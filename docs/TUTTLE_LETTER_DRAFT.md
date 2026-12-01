@@ -1,3 +1,7 @@
+**English | [Русский](TUTTLE_LETTER_DRAFT.ru.md)**
+
+[← Ecosystem index](../README.md)
+
 # Letter to Tuttle Capital Management (UFOD ETF) — draft for owner review
 
 **Date:** 20 November 2026 · **Status:** DRAFT — not sent · **Author position:** Founder & CEO, ASRP
