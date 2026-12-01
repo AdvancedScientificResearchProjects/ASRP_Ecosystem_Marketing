@@ -22,6 +22,7 @@ Detail pages behind the [front-page README](../README.md). Statuses and figures 
 | <img src="assets/icons/legal.svg" width="30" alt="legal icon"> | [Legal entities and registry verification](LEGAL_ENTITIES.md) | Florida LLC, Kazakhstan LLP, ownership / UBO disclaimer |
 | <img src="assets/icons/money.svg" width="30" alt="money icon"> | [Paths to money: research tracks](PATHS_TO_MONEY_RESEARCH.md) | UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS |
 | <img src="assets/icons/products.svg" width="30" alt="products icon"> | [Paths to money: products and platforms](PATHS_TO_MONEY_PRODUCTS.md) | ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross-promotion pattern, ASRP.dance, ASRP.fashion, DAAT Crystals, GMS → Banchenko-Market |
+| <img src="assets/icons/money.svg" width="30" alt="valuation icon"> | [Potential valuation and funding forecast](VALUATION.md) | methodologies applied, component ranges, aggregate scenarios, crowdfunding forecast, caveats |
 | <img src="assets/icons/track.svg" width="30" alt="track icon"> | [Track record and case studies](TRACK_RECORD.md) | Track record and case studies (nine cases) |
 | <img src="assets/icons/outreach.svg" width="30" alt="outreach icon"> | [Outreach dynamics](OUTREACH.md) | Engagement strategy, NSWC IHD, Cortical Labs, Stanford / Nolan Lab, investor outreach log |
 | <img src="assets/icons/funding.svg" width="30" alt="funding icon"> | [Funding sources and patrons](FUNDING.md) | Funding sources, funding stack, current patrons, support |

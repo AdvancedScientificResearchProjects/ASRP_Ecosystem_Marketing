@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="560" role="img" aria-labelledby="t d">
+<title id="t">Карта оценки компонентов экосистемы ASRP (потенциал)</title>
+<desc id="d">Сетка из девяти карточек, по одной на кластер экосистемы, каждая с диапазоном потенциальной стоимости и названием метода. Портфель ИС: 30–100 тыс. долл. по затратам, опционная стоимость только после выдачи. Научные программы: только аналогия затрат госпрограмм (AAWSAP ~10 млн долл. за 2 года — это затраты программы, не оценка). UAP/оборонные НИОКР: при контракте реалистичный объём финансирования 5–25 млн долл. на программу (цель, не обязательство). Образование и аудитория: 0–250 тыс. долл. как актив аудитории, доходы медиа не верифицированы. Поддержка меценатов ~165 тыс. долл., учитывается с коэффициентом 0,5–1 как валидация. Юрлица: структурные, не добавляют стоимости, неформальность владения — дисконт-фактор. Краудфандинг (Inspira-X): базовая цель 50–250 тыс. долл., 1 млн+ только при крупной медиа-кампании. Коммерческие платформы (биржа, арт, Kapusta): без выручки, только опционная стоимость. GFS: первая B2G-продажа прогноза — цель дорожной карты, выручки нет. Оговорка: все цифры — потенциал, не реализованная стоимость.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b18"/><stop offset="1" stop-color="#0d1530"/></linearGradient></defs>
+<rect width="1200" height="560" rx="18" fill="url(#bg)"/>
+<text x="24" y="46" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="26" fill="#e6ecff" font-weight="700">Карта оценки компонентов — потенциал, не реализованная стоимость</text>
+<text x="24" y="72" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#8ea0d6">Каждая цифра — округлённый диапазон по названному методу; ничего из этого не подписанный контракт и не выручка.</text>
+<text x="1176" y="46" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#4ecdc4" text-anchor="end" font-weight="700" letter-spacing="2">ASRP · ОЦЕНКА</text>
+<g font-family="'Segoe UI', Roboto, Arial, sans-serif">
+<g>
+<rect x="24" y="100" width="372" height="130" rx="12" fill="#0b1430" stroke="#1f6feb" stroke-width="1.6"/>
+<text x="40" y="130" font-size="15" fill="#e6ecff" font-weight="700">Портфель ИС (6 KZ + PCT + US ©)</text>
+<text x="40" y="156" font-size="13" fill="#8ea0d6">Себестоимость: $30–100 тыс. всего; до выдачи ≈ затраты</text>
+<text x="40" y="180" font-size="13" fill="#8ea0d6">Опционная стоимость после выдачи ($100 тыс.–1 млн+, спекулятивно)</text>
+<text x="40" y="206" font-size="13" fill="#ffcf5c" font-weight="700">Метод: затратный + реальные опционы</text>
+</g>
+<g>
+<rect x="414" y="100" width="372" height="130" rx="12" fill="#0b1430" stroke="#34d399" stroke-width="1.6"/>
+<text x="430" y="130" font-size="15" fill="#e6ecff" font-weight="700">Научные программы (плазма, агро, дрожжи)</text>
+<text x="430" y="156" font-size="13" fill="#8ea0d6">Частных компараторов нет; AAWSAP ~$10 млн/2 года —</text>
+<text x="430" y="180" font-size="13" fill="#8ea0d6">затраты госпрограммы, не оценка</text>
+<text x="430" y="206" font-size="13" fill="#ffcf5c" font-weight="700">Метод: аналогия потолка финансирования</text>
+</g>
+<g>
+<rect x="804" y="100" width="372" height="130" rx="12" fill="#0b1430" stroke="#ffa657" stroke-width="1.6"/>
+<text x="820" y="130" font-size="15" fill="#e6ecff" font-weight="700">UAP / оборонные НИОКР</text>
+<text x="820" y="156" font-size="13" fill="#8ea0d6">При контракте реалистичный объём финансирования:</text>
+<text x="820" y="180" font-size="13" fill="#8ea0d6">$5–25 млн на программу (цель, не обязательство)</text>
+<text x="820" y="206" font-size="13" fill="#ffcf5c" font-weight="700">Метод: компараторы затрат госпрограмм</text>
+</g>
+<g>
+<rect x="24" y="250" width="372" height="130" rx="12" fill="#0b1430" stroke="#a78bfa" stroke-width="1.6"/>
+<text x="40" y="280" font-size="15" fill="#e6ecff" font-weight="700">Образование и аудитория (Arcanum12th, бот)</text>
+<text x="40" y="306" font-size="13" fill="#8ea0d6">$0–250 тыс. как актив аудитории; доходы медиа</text>
+<text x="40" y="330" font-size="13" fill="#8ea0d6">заявлены проектом, НЕ ВЕРИФИЦИРОВАНЫ</text>
+<text x="40" y="356" font-size="13" fill="#ffcf5c" font-weight="700">Метод: скоринг (фактор аудитории)</text>
+</g>
+<g>
+<rect x="414" y="250" width="372" height="130" rx="12" fill="#0b1430" stroke="#34d399" stroke-width="1.6"/>
+<text x="40" y="430" font-size="15" fill="#e6ecff" font-weight="700">Поддержка меценатов</text><text x="40" y="456" font-size="13" fill="#8ea0d6">≈$165 тыс. накопленно (верифицировано $164,1 тыс.),</text>
+<text x="40" y="480" font-size="13" fill="#8ea0d6">коэффициент 0,5–1 как сигнал валидации</text>
+<text x="40" y="506" font-size="13" fill="#ffcf5c" font-weight="700">Метод: мультипликатор тракции</text>
+</g>
+<g>
+<rect x="804" y="250" width="372" height="130" rx="12" fill="#0b1430" stroke="#64748b" stroke-width="1.6"/>
+<text x="820" y="280" font-size="15" fill="#e6ecff" font-weight="700">Юрлица (FL LLC 2017, KZ LLP 2024)</text>
+<text x="820" y="306" font-size="13" fill="#8ea0d6">Структурные, не добавляют стоимости; неформальность</text>
+<text x="820" y="330" font-size="13" fill="#8ea0d6">владения — дисконт-фактор</text>
+<text x="820" y="356" font-size="13" fill="#ffcf5c" font-weight="700">Метод: структурная / рисковая корректировка</text>
+</g>
+<g>
+<rect x="24" y="400" width="372" height="130" rx="12" fill="#0b1430" stroke="#ffa657" stroke-width="1.6"/>
+<text x="40" y="430" font-size="15" fill="#e6ecff" font-weight="700">Краудфандинг (Inspira-X, планируется)</text>
+<text x="40" y="456" font-size="13" fill="#8ea0d6">Базовая цель $50–250 тыс.; $1 млн+ только при крупной</text>
+<text x="40" y="480" font-size="13" fill="#8ea0d6">медиа-кампании. Сценарий, никогда не обязательство</text>
+<text x="40" y="506" font-size="13" fill="#ffcf5c" font-weight="700">Метод: бенчмарк сопоставимых кампаний</text>
+</g>
+<g>
+<rect x="414" y="400" width="372" height="130" rx="12" fill="#0b1430" stroke="#a78bfa" stroke-width="1.6"/>
+<text x="430" y="430" font-size="15" fill="#e6ecff" font-weight="700">Коммерческие платформы (биржа, арт, Kapusta)</text>
+<text x="430" y="456" font-size="13" fill="#8ea0d6">Без выручки; только опционная стоимость; доходы</text>
+<text x="430" y="480" font-size="13" fill="#8ea0d6">от рекламы заявлены, НЕ ВЕРИФИЦИРОВАНЫ</text>
+<text x="430" y="506" font-size="13" fill="#ffcf5c" font-weight="700">Метод: реальные опционы</text>
+</g>
+<g>
+<rect x="804" y="400" width="372" height="130" rx="12" fill="#0b1430" stroke="#4ecdc4" stroke-width="1.6"/>
+<text x="820" y="430" font-size="15" fill="#e6ecff" font-weight="700">GFS / прогнозирование</text>
+<text x="820" y="456" font-size="13" fill="#8ea0d6">Первая B2G-продажа прогноза — цель дорожной карты;</text>
+<text x="820" y="480" font-size="13" fill="#8ea0d6">выручка от прогнозов сегодня не отражена</text>
+<text x="820" y="506" font-size="13" fill="#ffcf5c" font-weight="700">Метод: венчурный метод (требует выручки)</text>
+</g>
+<text x="24" y="552" font-size="12" fill="#8ea0d6">Источники: таблицы доказательств репозитория + стандартная литература по оценке проектов без выручки. Только округлённые числа.</text>
+</g>
+</svg>
