@@ -6,15 +6,21 @@ import shutil
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "docs/assets/interactive/money-engine"
 SITE = ROOT / "site"
-if SITE.exists():
-    shutil.rmtree(SITE)
-SITE.mkdir(parents=True)
-for p in SOURCE.iterdir():
-    target = SITE / p.name
-    if p.is_dir(): shutil.copytree(p, target)
-    else: shutil.copy2(p, target)
-for name in ("money-engine-v2.en.svg", "money-engine-v2.ru.svg", "money-engine-v2.en.png", "money-engine-v2.ru.png"):
-    src = ROOT / "docs/assets/infographics" / name
-    if src.exists(): shutil.copy2(src, SITE / name)
-(SITE / ".nojekyll").write_text("", encoding="utf-8")
-print(f"GitHub Pages site built: {SITE}")
+DOCS_SITE = ROOT / "docs" / "money-engine"
+
+def build_target(target: Path) -> None:
+    if target.exists():
+        shutil.rmtree(target)
+    target.mkdir(parents=True)
+    for p in SOURCE.iterdir():
+        dest = target / p.name
+        if p.is_dir(): shutil.copytree(p, dest)
+        else: shutil.copy2(p, dest)
+    for name in ("money-engine-v2.en.svg", "money-engine-v2.ru.svg", "money-engine-v2.en.png", "money-engine-v2.ru.png"):
+        src = ROOT / "docs/assets/infographics" / name
+        if src.exists(): shutil.copy2(src, target / name)
+    (target / ".nojekyll").write_text("", encoding="utf-8")
+
+build_target(SITE)
+build_target(DOCS_SITE)
+print(f"GitHub Pages sites built: {SITE} and {DOCS_SITE}")
