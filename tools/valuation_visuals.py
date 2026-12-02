@@ -81,6 +81,97 @@ def chip(o, x, y, w, s, color, box_extra=None):
     o.append(text(x + w / 2, y + 23, s, FS_SMALL, INK, "middle", 700, 0, bw))
 
 
+
+# --- v3 design system (art-direction & UX/UI agent team) --------------------------------------
+# layered depth: starfields, nebulae, glass panels, extruded 3D bars, shimmer sweeps, glow pulses.
+import random as _rnd
+
+def _shade(hex_color, f):
+    """f<1 darker, f>1 lighter."""
+    h = hex_color.lstrip('#')
+    r, g, b = (int(h[i:i+2], 16) for i in (0, 2, 4))
+    if f <= 1:
+        r, g, b = (int(c * f) for c in (r, g, b))
+    else:
+        r, g, b = (min(255, int(c + (255 - c) * (f - 1))) for c in (r, g, b))
+    return '#%02x%02x%02x' % (r, g, b)
+
+_DEFCOUNT = [0]
+
+def _uid():
+    _DEFCOUNT[0] += 1
+    return "g%d" % _DEFCOUNT[0]
+
+def lin_grad(o, c1, c2, x1=0, y1=0, x2=0, y2=1):
+    gid = _uid()
+    o.append("<defs><linearGradient id='%s' x1='%s' y1='%s' x2='%s' y2='%s'>"
+             "<stop offset='0' stop-color='%s'/><stop offset='1' stop-color='%s'/></linearGradient></defs>"
+             % (gid, x1, y1, x2, y2, c1, c2))
+    return gid
+
+def radial_glow(o, cx, cy, r, col, op=0.30):
+    gid = _uid()
+    o.append("<defs><radialGradient id='%s'><stop offset='0' stop-color='%s' stop-opacity='%.2f'/>"
+             "<stop offset='1' stop-color='%s' stop-opacity='0'/></radialGradient></defs>" % (gid, col, op, col))
+    o.append("<circle cx='%.1f' cy='%.1f' r='%.1f' fill='url(#%s)'/>" % (cx, cy, r, gid))
+
+def starfield(o, W, H, n=110, seed=42, y0=76, y1=None):
+    y1 = H - 24 if y1 is None else y1
+    rnd = _rnd.Random(seed)
+    o.append("<g>")
+    for _ in range(n):
+        x, y = rnd.uniform(10, W - 10), rnd.uniform(y0, y1)
+        r = rnd.choice([0.8, 1.0, 1.4, 1.9])
+        col = rnd.choice([INK, TEAL, GOLD, VIOLET, BLUE, MUTED])
+        dur = rnd.uniform(2.4, 5.6); beg = rnd.uniform(0, 4)
+        o.append("<circle cx='%.1f' cy='%.1f' r='%.1f' fill='%s' opacity='0.55'>"
+                 "<animate attributeName='opacity' values='0.55;0.08;0.55' dur='%.1fs' begin='%.1fs' repeatCount='indefinite'/>"
+                 "</circle>" % (x, y, r, col, dur, beg))
+    o.append("</g>")
+
+def glass(o, x, y, w, h, col=LINE, op=0.62, rx=14, glow_col=None):
+    """Glass panel: translucent body, gradient border, top highlight, optional under-glow."""
+    bg = lin_grad(o, _shade(col, 0.9), _shade(col, 1.35))
+    if glow_col:
+        o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' opacity='0.16' filter='url(#glow)'/>"
+                 % (x + 3, y + 3, w, h, rx, glow_col))
+    o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' fill-opacity='%.2f' stroke='url(#%s)' stroke-width='1.4'/>"
+             % (x, y, w, h, rx, PANEL, op, bg))
+    o.append("<rect x='%d' y='%d' width='%d' height='%.1f' rx='%d' fill='#ffffff' opacity='0.05'/>"
+             % (x + 2, y + 2, w - 4, h * 0.16, rx - 2))
+
+def bar3d_h(o, x, y, w, h, color, depth=7, shimmer=True, glow=False, label_clip=None):
+    """Extruded horizontal bar: gradient front + gloss + top face + right side; shimmer sweep."""
+    light = _shade(color, 1.5); dark = _shade(color, 0.55)
+    if glow:
+        o.append("<rect x='%d' y='%d' width='%.1f' height='%d' rx='6' fill='%s' opacity='0.35' filter='url(#glow)'/>"
+                 % (x, y - 2, w + depth, h + 4, color))
+    g = lin_grad(o, light, color, 0, 0, 0, 1)
+    o.append("<rect x='%d' y='%d' width='%.1f' height='%d' fill='url(#%s)' stroke='%s' stroke-width='1'/>"
+             % (x, y, w, h, g, dark))
+    o.append("<rect x='%d' y='%d' width='%.1f' height='%.1f' fill='#ffffff' opacity='0.16'/>"
+             % (x + 1, y + 1, max(w - 2, 2), h * 0.32))
+    o.append("<path d='M%d,%d L%.1f,%d L%.1f,%d L%.1f,%d Z' fill='%s'/>"
+             % (x, y, x + w, y, x + w + depth, y - depth, x + depth, y - depth, light))
+    o.append("<path d='M%.1f,%d L%.1f,%d L%.1f,%d L%.1f,%d Z' fill='%s'/>"
+             % (x + w, y, x + w + depth, y - depth, x + w + depth, y + h - depth, x + w, y + h, dark))
+    if shimmer and w > 60:
+        cid = _uid()
+        o.append("<defs><clipPath id='%s'><rect x='%d' y='%d' width='%.1f' height='%d'/></clipPath></defs>"
+                 % (cid, x, y, w, h))
+        o.append("<g clip-path='url(#%s)'><rect x='%d' y='%d' width='34' height='%d' fill='#ffffff' opacity='0.28' "
+                 "transform='translate(0,0)'><animate attributeName='x' from='%d' to='%.1f' dur='2.6s' repeatCount='indefinite'/>"
+                 "</rect></g>" % (cid, x - 40, y, h, x - 40, x + w + 6))
+
+def glow_num(o, x, y, s, size, col, anchor="middle", weight=800, box=None):
+    """Number with a soft glow behind (blur copy)."""
+    o.append("<g opacity='0.85' filter='url(#glow)'>%s</g>" % text(x, y, s, size, col, anchor, weight, 0, box))
+    o.append(text(x, y, s, size, INK, anchor, weight, 0, box))
+
+def credit(o, W, H, s_en):
+    o.append(text(W - 24, H - 6, "design: art-direction + UX/UI + motion agent team", FS_MIN - 1 if False else FS_MIN,
+                  MUTED, "end", 400, 0, 360))
+
 # --- dashboard --------------------------------------------------------------------------------
 VAL_DASH = {
     "en": {
@@ -156,57 +247,72 @@ SEG_COLORS = [BLUE, TEAL, GOLD]
 
 def dashboard(lang):
     c = VAL_DASH[lang]
-    W, H = 1200, 720
+    W, H = 1200, 760
     o = [svg_open(W, H, c["title"], c["desc"])]
+    # atmosphere
+    nebula = radial_glow(o, 950, 120, 300, VIOLET, 0.14)
+    nebula2 = radial_glow(o, 180, 620, 260, TEAL, 0.12)
+    starfield(o, W, H, n=130, seed=7)
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
 
-    # scenarios
-    o.append(text(24, 126, c["scen_lbl"], FS_KICKER, TEAL, "start", 800, 1.2, 500))
-    tx0, tx1, vmax = 402, 1150, 24e6
-    y = 148
-    for label, sub, (lo, hi), col, val in c["scen"]:
-        range_bar(o, y, lo, hi, vmax, tx0, tx1, col, label, sub, val)
-        y += 84
-    axis_ticks(o, y + 8, vmax, tx0, tx1, "M", 5e6)
+    # scenario 3D range bars
+    o.append(text(24, 128, c["scen_lbl"], FS_KICKER, TEAL, "start", 800, 1.2, 500))
+    tx0, tx1, vmax = 402, 1128, 24e6
+    ppm = (tx1 - tx0) / vmax
+    y = 152
+    for i, (label, sub, (lo, hi), col, val) in enumerate(c["scen"]):
+        label_w = tx0 - 24 - 16
+        o.append(text(24, y + 22, label, 15, INK, "start", 700, 0, label_w))
+        o.append(text(24, y + 45, sub, FS_SMALL, MUTED, "start", 400, 0, label_w))
+        x0, x1 = tx0 + lo * ppm, tx0 + hi * ppm
+        o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-opacity='0.55' stroke-width='2'/>"
+                 % (tx0, y + 24, tx1, y + 24, LINE))
+        bar3d_h(o, x0, y + 14, x1 - x0, 24, col, depth=7, shimmer=True, glow=(i == 2))
+        vb = 1200 - (x1 + 12) - 24
+        if vb >= 120:
+            o.append(text("%.1f" % (x1 + 12), y + 31, val, 16, col, "start", 800, 0, vb))
+        else:
+            o.append(text("%.1f" % (x1 - 12), y + 31, val, 15, INK, "end", 800, 0, x1 - x0 - 24))
+        y += 88
+    axis_ticks(o, y + 6, vmax, tx0, tx1, "M", 5e6)
 
-    # computed core panel
-    py, ph = 438, 168
-    o.append("<rect x='24' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s'/>"
-             % (py, W - 48, ph, RADIUS + 2, PANEL, LINE))
+    # computed core glass panel with 3D stacked segments
+    py, ph = 470, 172
+    glass(o, 24, py, W - 48, ph, LINE, 0.6, RADIUS + 2, glow_col=TEAL)
     o.append(text(40, py + 30, c["core_lbl"], FS_KICKER, TEAL, "start", 800, 0.6, 700))
-    cx0, cw = 40, 640
+    cx0, cw, seg_h, seg_d = 40, 620, 30, 8
     total = CORE[1]
     segs = [AION[1], HIER[1], OTHER[1]]
     x = cx0
     for i, v in enumerate(segs):
         w = cw * v / total
-        o.append("<rect x='%.1f' y='%d' width='%.1f' height='30' fill='%s' fill-opacity='0.75'/>"
-                 % (x, py + 48, w, SEG_COLORS[i]))
-        o.append(text("%.1f" % (x + w / 2), py + 96, c["seg_lbl"][i], FS_MIN, INK, "middle", 600, 0, max(w, 60)))
+        bar3d_h(o, x, py + 46, w - 3, seg_h, SEG_COLORS[i], depth=seg_d, shimmer=(i == 0))
+        o.append(text("%.1f" % (x + (w - 3) / 2), py + 100, c["seg_lbl"][i], FS_MIN, INK, "middle", 600, 0, max(w - 6, 56)))
         x += w
-    o.append(text(cx0 + cw + 24, py + 68, fmt_usd(total), 24, INK, "start", 800, 0, 200))
-    o.append(text(cx0 + cw + 24, py + 92, c["core_total"], FS_SMALL, MUTED, "start", 400, 0, 200))
-    # P10-P90 whisker
-    wy = py + 124
+    glow_num(o, cx0 + cw + 60, py + 72, fmt_usd(total), 26, GREEN, "start", 800, 230)
+    o.append(text(cx0 + cw + 60, py + 98, c["core_total"], FS_SMALL, MUTED, "start", 400, 0, 220))
+    wy = py + 126
     wvmax = 2.5e6
     wx0, wx1 = cx0, cx0 + cw
-    o.append(text(cx0, wy - 8, c["range_lbl"], FS_MIN, MUTED, "start", 400, 0, 300))
+    o.append(text(cx0, wy - 10, c["range_lbl"], FS_MIN, MUTED, "start", 400, 0, 300))
     o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-opacity='0.5'/>" % (wx0, wy, wx1, wy, LINE))
     for v, lbl, col in ((CORE[0], c["core_p10"], MUTED), (CORE[1], c["core_p50"], GREEN), (CORE[2], c["core_p90"], MUTED)):
         xx = wx0 + v * (wx1 - wx0) / wvmax
-        o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='2'/>" % (xx, wy - 8, xx, wy + 8, col))
-        o.append(text("%.1f" % xx, wy + 26, "%s %s" % (lbl, fmt_usd(v)), FS_MIN, col, "middle", 600, 0, 200))
+        o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='2.4'/>" % (xx, wy - 9, xx, wy + 9, col))
+        o.append(text("%.1f" % xx, wy + 28, "%s %s" % (lbl, fmt_usd(v)), FS_MIN, col, "middle", 600, 0, 200))
 
-    # chips
+    # glass chips
     x = 24
-    for s, col in c["chips"]:
-        w = int(text_width(s, FS_SMALL, True)) + 30
-        chip(o, x, 634, w, s, col)
+    for s_txt, col in c["chips"]:
+        w = int(text_width(s_txt, FS_SMALL, True)) + 30
+        glass(o, x, 676, w, 38, col, 0.5, 19)
+        o.append(text(x + w / 2, 700, s_txt, FS_SMALL, INK, "middle", 700, 0, w - 22))
         x += w + 12
 
-    o.append(text(24, H - 18, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    o.append(text(24, H - 34, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    credit(o, W, H, 1)
     o.append("</svg>\n")
     return "\n".join(o)
 
@@ -304,40 +410,44 @@ def subsystems(lang):
     c = VAL_SUB[lang]
     W, H = 1200, 1010
     o = [svg_open(W, H, c["title"], c["desc"])]
+    radial_glow(o, 1000, 90, 260, BLUE, 0.13)
+    radial_glow(o, 150, 880, 240, VIOLET, 0.12)
+    starfield(o, W, H, n=100, seed=11)
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
 
-    tx0, tx1 = 460, 1140
+    tx0, tx1 = 460, 1128
     vmax = float(AION[1])
     y = 118
     for label, v, col, computed in c["rows"]:
         lw = tx0 - 24 - 14
-        o.append(text(24, y + 16, label, FS_SMALL, INK, "start", 600, 0, lw))
-        bw = (tx1 - tx0) * v / vmax
-        o.append("<rect x='%d' y='%d' width='%.1f' height='18' rx='9' fill='%s' fill-opacity='0.85'/>"
-                 % (tx0, y, bw, col))
+        o.append(text(24, y + 15, label, FS_SMALL, INK, "start", 600, 0, lw))
+        bw = max((tx1 - tx0) * v / vmax, 2)
+        bar3d_h(o, tx0, y, bw, 18, col, depth=6, shimmer=(bw > 120), glow=(v == AION[1]))
         end = tx0 + bw
         box = 1200 - (end + 8) - 24
-        if box >= 90:
+        if box >= 110:
             o.append(text("%.1f" % (end + 8), y + 14, fmt_usd(v), FS_SMALL, INK, "start", 700, 0, box))
         else:
             o.append(text("%.1f" % (end - 10), y + 14, fmt_usd(v), FS_SMALL, BG0, "end", 700, 0, bw - 24))
         if computed:
-            o.append("<circle cx='%d' cy='%d' r='4' fill='%s'/>" % (tx0 - 8, y + 9, col))
+            o.append("<circle cx='%d' cy='%d' r='4' fill='%s'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>"
+                     % (tx0 - 8, y + 9, col))
         y += 40
     label, note = c["no_bar"]
-    o.append(text(24, y + 16, label, FS_SMALL, INK, "start", 600, 0, tx0 - 24 - 14))
-    o.append(text(tx0, y + 16, note, FS_SMALL, MUTED, "start", 400, 0, 400))
+    o.append(text(24, y + 15, label, FS_SMALL, INK, "start", 600, 0, tx0 - 24 - 14))
+    o.append(text(tx0, y + 15, note, FS_SMALL, MUTED, "start", 400, 0, 420))
 
     lx = 24
-    ly = H - 76
+    ly = H - 92
     o.append("<circle cx='%d' cy='%d' r='5' fill='%s'/>" % (lx + 6, ly - 4, TEAL))
     o.append(text(lx + 20, ly, c["legend"][0], FS_SMALL, MUTED, "start", 400, 0, 420))
     lx = lx + 20 + int(text_width(c["legend"][0], FS_SMALL)) + 34
     o.append("<circle cx='%d' cy='%d' r='5' fill='%s'/>" % (lx + 6, ly - 4, GOLD))
     o.append(text(lx + 20, ly, c["legend"][1], FS_SMALL, MUTED, "start", 400, 0, 420))
-    o.append(text(24, H - 18, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    o.append(text(24, H - 40, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    credit(o, W, H, 1)
     o.append("</svg>\n")
     return "\n".join(o)
 
@@ -420,45 +530,62 @@ VAL_SCEN = {
 
 def scenarios(lang):
     c = VAL_SCEN[lang]
-    W, H = 1200, 780
+    W, H = 1200, 820
     o = [svg_open(W, H, c["title"], c["desc"])]
+    radial_glow(o, 980, 110, 280, GOLD, 0.13)
+    radial_glow(o, 160, 700, 260, GREEN, 0.11)
+    starfield(o, W, H, n=110, seed=23)
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
 
-    tx0, tx1, vmax = 380, 1150, 24e6
-    y = 110
+    tx0, tx1, vmax = 402, 1128, 24e6
+    ppm = (tx1 - tx0) / vmax
+    y = 112
     for label, (lo, hi), col, val in c["scen"]:
-        range_bar(o, y, lo, hi, vmax, tx0, tx1, col, label, None, val)
-        y += 64
+        o.append(text(24, y + 22, label, 15, INK, "start", 700, 0, tx0 - 24 - 16))
+        x0, x1 = tx0 + lo * ppm, tx0 + hi * ppm
+        o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-opacity='0.55' stroke-width='2'/>"
+                 % (tx0, y + 24, tx1, y + 24, LINE))
+        bar3d_h(o, x0, y + 14, x1 - x0, 24, col, depth=7, shimmer=True, glow=("Upside" in label or "Верхний" in label))
+        vb = 1200 - (x1 + 12) - 24
+        if vb >= 120:
+            o.append(text("%.1f" % (x1 + 12), y + 31, val, 16, col, "start", 800, 0, vb))
+        else:
+            o.append(text("%.1f" % (x1 - 12), y + 31, val, 15, INK, "end", 800, 0, x1 - x0 - 24))
+        y += 66
     axis_ticks(o, y + 6, vmax, tx0, tx1, "M", 5e6)
 
-    # ladder
+    # glass ladder panel
     py = 350
-    o.append("<rect x='24' y='%d' width='%d' height='344' rx='%d' fill='%s' stroke='%s'/>"
-             % (py, W - 48, RADIUS + 2, PANEL, LINE))
+    glass(o, 24, py, W - 48, 356, LINE, 0.55, RADIUS + 2, glow_col=VIOLET)
     o.append(text(40, py + 30, c["ladder_lbl"], FS_KICKER, TEAL, "start", 800, 0.6, 900))
-    bw, bh, gap = 262, 118, 14
+    bw, bh, gap = 262, 122, 14
     for i, (title, line, val, col) in enumerate(c["steps"]):
         row, col_i = divmod(i, 4)
         x = 40 + col_i * (bw + gap)
-        by = py + 56 + row * (bh + 22)
+        by = py + 56 + row * (bh + 26)
         dashed = i == 7
-        dash = " stroke-dasharray='6 6'" if dashed else ""
-        o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s'%s/>"
-                 % (x, by, bw, bh, RADIUS, PANEL, col, dash))
-        o.append(text(x + 14, by + 28, title, 15, INK, "start", 700, 0, bw - 28))
-        o.append(text(x + 14, by + 54, line, FS_SMALL, MUTED, "start", 400, 0, bw - 28))
-        o.append(text(x + 14, by + 86, val, 15, col, "start", 800, 0, bw - 28))
+        glass(o, x, by, bw, bh, col, 0.5, 12, glow_col=None if dashed else col)
+        if not dashed:
+            # 3D top edge
+            o.append("<path d='M%d,%d L%d,%d L%d,%d L%d,%d Z' fill='%s' opacity='0.8'/>"
+                     % (x, by, x + bw, by, x + bw + 8, by - 8, x + 8, by - 8, _shade(col, 1.5)))
+        o.append(text(x + 14, by + 30, title, 15, INK, "start", 700, 0, bw - 28))
+        o.append(text(x + 14, by + 56, line, FS_SMALL, MUTED, "start", 400, 0, bw - 28))
+        glow_num(o, x + 14, by + 90, val, 15, col if not dashed else MUTED, "start", 800, bw - 28)
         if col_i < 3 and i < 6:
             ax = x + bw + 2
             ay = by + bh / 2
-            o.append("<line x1='%.0f' y1='%.0f' x2='%.0f' y2='%.0f' stroke='%s' stroke-width='2.2' "
-                     "marker-end='url(#vup)'/>" % (ax, ay, ax + gap - 4, ay, col))
+            o.append("<line x1='%.0f' y1='%.0f' x2='%.0f' y2='%.0f' stroke='%s' stroke-width='2.4' "
+                     "marker-end='url(#vup)' opacity='0.9'>"
+                     "<animate attributeName='opacity' values='0.35;1;0.35' dur='1.8s' begin='%.1fs' repeatCount='indefinite'/>"
+                     "</line>" % (ax, ay, ax + gap - 4, ay, col, i * 0.25))
     o.append("<defs><marker id='vup' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' "
              "orient='auto'><path d='M0,0 L10,5 L0,10z' fill='%s'/></marker></defs>" % TEAL)
 
-    o.append(text(24, H - 16, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    o.append(text(24, H - 40, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    credit(o, W, H, 1)
     o.append("</svg>\n")
     return "\n".join(o)
 
@@ -553,8 +680,11 @@ VAL_TENDERS = {
 
 def tenders(lang):
     c = VAL_TENDERS[lang]
-    W, H = 1200, 620
+    W, H = 1200, 640
     o = [svg_open(W, H, c["title"], c["desc"])]
+    radial_glow(o, 950, 100, 260, GREEN, 0.12)
+    radial_glow(o, 170, 560, 240, GOLD, 0.11)
+    starfield(o, W, H, n=90, seed=31)
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
@@ -563,15 +693,15 @@ def tenders(lang):
     x0 = 24
     for i, (name, note, col) in enumerate(c["stages"]):
         x = x0 + i * (cw + gap)
-        o.append("<rect x='%d' y='104' width='%d' height='64' rx='%d' fill='%s' stroke='%s' stroke-width='1.6'/>"
-                 % (x, cw, RADIUS, PANEL, col))
+        glass(o, x, 104, cw, 64, col, 0.55, RADIUS, glow_col=col)
+        o.append("<path d='M%d,%d L%d,%d L%d,%d L%d,%d Z' fill='%s' opacity='0.85'/>"
+                 % (x, 104, x + cw, 104, x + cw + 8, 96, x + 8, 96, _shade(col, 1.5)))
         o.append(text(x + 14, 130, name, 15, INK, "start", 700, 0, cw - 28))
         o.append(text(x + 14, 154, note, FS_SMALL, MUTED, "start", 400, 0, cw - 28))
-        yy = 192
+        yy = 196
         for item, status in c["cols"][i]:
             ih = 88
-            o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s' stroke-opacity='0.7'/>"
-                     % (x, yy, cw, ih, RADIUS, PANEL, col))
+            glass(o, x, yy, cw, ih, col, 0.42, RADIUS)
             lines = wrap(item, FS_SMALL, cw - 28, True)
             ty = yy + 26
             for ln in lines:
@@ -582,10 +712,16 @@ def tenders(lang):
                 ty += 18
             yy += ih + 16
         if i < 3:
-            o.append("<line x1='%d' y1='136' x2='%d' y2='136' stroke='%s' stroke-width='2.2' "
-                     "marker-end='url(#vup)'/>" % (x + cw + 2, x + cw + gap - 4, TEAL))
-    chip(o, 24, 540, 1152 - 4, c["envelope"], GOLD, box_extra=1120)
-    o.append(text(24, H - 16, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+            o.append("<line x1='%d' y1='136' x2='%d' y2='136' stroke='%s' stroke-width='2.6' "
+                     "marker-end='url(#vup)'><animate attributeName='stroke-dashoffset' from='26' to='0' "
+                     "dur='1.4s' repeatCount='indefinite'/></line>"
+                     % (x + cw + 2, x + cw + gap - 4, TEAL))
+    o.append("<defs><marker id='vup' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' "
+             "orient='auto'><path d='M0,0 L10,5 L0,10z' fill='%s'/></marker></defs>" % TEAL)
+    glass(o, 24, 548, 1148, 38, GOLD, 0.4, 19)
+    o.append(text(600, 572, c["envelope"], FS_SMALL, INK, "middle", 700, 0, 1118))
+    o.append(text(24, H - 42, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    credit(o, W, H, 1)
     o.append("</svg>\n")
     return "\n".join(o)
 
@@ -640,24 +776,39 @@ VAL_CF = {
 
 def crowdfunding(lang):
     c = VAL_CF[lang]
-    W, H = 1200, 500
+    W, H = 1200, 520
     o = [svg_open(W, H, c["title"], c["desc"])]
+    radial_glow(o, 960, 110, 260, VIOLET, 0.13)
+    radial_glow(o, 170, 440, 230, GOLD, 0.12)
+    starfield(o, W, H, n=80, seed=47)
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
 
-    tx0, tx1, vmax = 400, 1150, 1.2e6
-    y = 116
-    for label, (lo, hi), col, val in c["scen"]:
-        range_bar(o, y, lo, hi, vmax, tx0, tx1, col, label, None, val)
-        y += 66
+    tx0, tx1, vmax = 402, 1128, 1.2e6
+    ppm = (tx1 - tx0) / vmax
+    y = 118
+    for i, (label, (lo, hi), col, val) in enumerate(c["scen"]):
+        o.append(text(24, y + 22, label, 15, INK, "start", 700, 0, tx0 - 24 - 16))
+        x0, x1 = tx0 + lo * ppm, tx0 + hi * ppm
+        o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-opacity='0.55' stroke-width='2'/>"
+                 % (tx0, y + 24, tx1, y + 24, LINE))
+        bar3d_h(o, x0, y + 14, x1 - x0, 24, col, depth=7, shimmer=True, glow=(i == 2))
+        vb = 1200 - (x1 + 12) - 24
+        if vb >= 120:
+            o.append(text("%.1f" % (x1 + 12), y + 31, val, 16, col, "start", 800, 0, vb))
+        else:
+            o.append(text("%.1f" % (x1 - 12), y + 31, val, 15, INK, "end", 800, 0, x1 - x0 - 24))
+        y += 68
     axis_ticks(o, y + 6, vmax, tx0, tx1, "K", 200e3)
     x = 24
-    for s, col in c["chips"]:
-        w = int(text_width(s, FS_SMALL, True)) + 30
-        chip(o, x, 388, w, s, col)
+    for s_txt, col in c["chips"]:
+        w = int(text_width(s_txt, FS_SMALL, True)) + 30
+        glass(o, x, 396, w, 38, col, 0.5, 19)
+        o.append(text(x + w / 2, 420, s_txt, FS_SMALL, INK, "middle", 700, 0, w - 22))
         x += w + 12
-    o.append(text(24, H - 16, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    o.append(text(24, H - 42, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    credit(o, W, H, 1)
     o.append("</svg>\n")
     return "\n".join(o)
 
@@ -748,25 +899,28 @@ VAL_MAP = {
 
 def comp_map(lang):
     c = VAL_MAP[lang]
-    W, H = 1200, 640
+    W, H = 1200, 680
     o = [svg_open(W, H, c["title"], c["desc"])]
+    radial_glow(o, 980, 100, 260, TEAL, 0.13)
+    radial_glow(o, 160, 600, 250, VIOLET, 0.12)
+    starfield(o, W, H, n=95, seed=59)
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
 
-    cw, ch, gap = 372, 148, 18
+    cw, ch, gap = 372, 152, 18
     for i, (title, lines, method, col) in enumerate(c["cards"]):
         row, col_i = divmod(i, 3)
         x = 24 + col_i * (cw + gap)
         y = 100 + row * (ch + 16)
-        o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s' stroke-width='1.6'/>"
-                 % (x, y, cw, ch, RADIUS, PANEL, col))
-        tlines = wrap(title, 15, cw - 32, True)
-        ty = y + 28
-        for tl in tlines:
+        glass(o, x, y, cw, ch, col, 0.5, RADIUS, glow_col=col if i < 3 else None)
+        o.append("<path d='M%d,%d L%d,%d L%d,%d L%d,%d Z' fill='%s' opacity='0.85'/>"
+                 % (x, y, x + cw, y, x + cw + 8, y - 8, x + 8, y - 8, _shade(col, 1.5)))
+        ty = y + 30
+        for tl in wrap(title, 15, cw - 32, True):
             o.append(text(x + 16, ty, tl, 15, INK, "start", 700, 0, cw - 32))
             ty += 22
-        ty = max(ty + 4, y + 56)
+        ty = max(ty + 2, y + 56)
         for line in lines:
             for ln in wrap(line, FS_SMALL, cw - 32):
                 o.append(text(x + 16, ty, ln, FS_SMALL, MUTED, "start", 400, 0, cw - 32))
@@ -774,7 +928,8 @@ def comp_map(lang):
         for ln in wrap(method, FS_SMALL, cw - 32, True):
             o.append(text(x + 16, ty + 4, ln, FS_SMALL, col, "start", 800, 0, cw - 32))
             ty += 18
-    o.append(text(24, H - 16, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    o.append(text(24, H - 40, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    credit(o, W, H, 1)
     o.append("</svg>\n")
     return "\n".join(o)
 

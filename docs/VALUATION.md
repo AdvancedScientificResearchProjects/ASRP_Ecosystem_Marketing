@@ -15,7 +15,7 @@ worth — every subsystem, computed where a live valuation model exists and rang
 plus the tender pipeline and the crowdfunding forecast. **Every figure is potential, not realized.** No
 revenue is booked, no patent is granted yet, no signed customer exists, and this is not a public offer.
 
-![Ecosystem valuation dashboard](assets/infographics/valuation-dashboard.en.svg)
+![Ecosystem valuation dashboard](assets/infographics/valuation-dashboard.en.png)
 
 *Two disclosed cost bases. The market basis (AI-calibrated) is what a market participant would pay
 today; the human-team nominal basis is what the same assets would have cost a human team without AI
@@ -84,7 +84,7 @@ recompute on every run, and every ranged figure names its method and source belo
 
 ## Subsystem valuation map
 
-![Subsystem valuation map](assets/infographics/valuation-subsystems.en.svg)
+![Subsystem valuation map](assets/infographics/valuation-subsystems.en.png)
 
 | # | Subsystem | Value | Method | Status |
 |---|---|---|---|---|
@@ -95,7 +95,7 @@ recompute on every run, and every ranged figure names its method and source belo
 | 5 | UAP Study knowledge base | $20,000 | ~250 analysis pages × hours | computed point value |
 | 6 | AION brand | $2,000 | relief-from-royalty, crowded mark classes | computed point value |
 | 7 | IP portfolio (6 KZ filings + 1 PCT + 1 US ©) | **$30–100K at cost**; $100K–1M+ post-grant (speculative) | cost-based + real options | ranged, pending — no grant yet |
-| 8 | Education & audience (Arcanum12th, bot, channels) | **$0–250K** (mid $125K); school platform repo measured **$122,400** | scorecard audience factor; platform repo measured by `tools/ecosystem_valuation.py` | ranged + measured; media revenue NOT VERIFIED |
+| 8 | Education & audience (Arcanum12th, bot, channels) | **$0–250K** (mid $125K); school platform repo measured **$109,455** | scorecard audience factor; platform repo measured by `tools/ecosystem_valuation.py` | ranged + measured; media revenue NOT VERIFIED |
 | 9 | Patron traction | ≈$164.1K cumulative counted at 0.5–1× | traction multiplier — validation, not enterprise value | STATED, repo-summed |
 | 10 | Research programs (plasma, agri, yeast, DAAT) | measured cost basis: **DAAT $44,496**, agri **$7,216**, emitter archives **$2,262**; AAWSAP ~$10M/2yr remains a program **cost** analogy for contracts | measured cost (analysis code + authored docs, maturity-discounted); funding-ceiling analogy for contracts | lab-stage; media/dataset evidence not valued |
 | 11 | UAP / defense-adjacent R&D | $5–25M per program **if contracted** — revenue envelope, not equity value | program-cost comparables | target, not committed |
@@ -196,9 +196,9 @@ labelled as such, kept out of "measured"):
 
 | Platform | Basis (named analogue) | Analogy value |
 |---|---|---:|
-| asrp.science journal platform | measured Arcanum12th LMS repo ($122,400); a journal stack is simpler | $50,000 |
-| asrp.media platform (membership + payments) | measured Arcanum12th LMS repo ($122,400) | $40,000 |
-| asrp.tech corporate site platform | measured Arcanum12th LMS repo ($122,400); static content site | $25,000 |
+| asrp.science journal platform | measured Arcanum12th LMS repo ($109,455); a journal stack is simpler | $50,000 |
+| asrp.media platform (membership + payments) | measured Arcanum12th LMS repo ($109,455) | $40,000 |
+| asrp.tech corporate site platform | measured Arcanum12th LMS repo ($109,455); static content site | $25,000 |
 | **Platform analogies total** | | **$115,000** |
 
 **Web disclosed total: $137,388.** The journal you are growing is thus carried at **content $5,022 +
@@ -208,7 +208,7 @@ in the revenue model below.
 
 ## Aggregate scenarios
 
-![Aggregate scenarios and uplift ladder](assets/infographics/valuation-scenarios.en.svg)
+![Aggregate scenarios and uplift ladder](assets/infographics/valuation-scenarios.en.png)
 
 | Scenario | Range | Basis |
 |---|---|---|
@@ -237,7 +237,7 @@ no revenue is booked anywhere in this repository.
 
 ## Tenders and contract pipeline
 
-![Tender and contract pipeline](assets/infographics/valuation-tenders.en.svg)
+![Tender and contract pipeline](assets/infographics/valuation-tenders.en.png)
 
 | Stage | Channel | Status | Envelope if won |
 |---|---|---|---|
@@ -252,7 +252,7 @@ no revenue is booked anywhere in this repository.
 
 ## Crowdfunding forecast (Inspira-X)
 
-![Crowdfunding forecast](assets/infographics/valuation-crowdfunding.en.svg)
+![Crowdfunding forecast](assets/infographics/valuation-crowdfunding.en.png)
 
 Method: benchmark of 15–25 comparable hardware/medtech campaigns → median raise ~$30–150K, top decile
 $1–2M; **forecast = audience × conversion × average pledge**.
@@ -273,7 +273,7 @@ ladder, steps 5–7 are this repository's ranges:
 
 | Step | What happens | Typical effect |
 |---|---|---|
-| 1 | Today, as-is | core **$1.28M P50**; ecosystem base $3–5M |
+| 1 | Today, as-is | core **$1.28M P50**; measured grand ≈$1.93M |
 | 2 | Cure the AION chain of title (~$6K, ~1 month) | AION → $0.85M; core → **$1.39M** |
 | 3 | AION first paying pilot | AION → ≈$1.05M; core → **$1.70M** |
 | 4 | 3 partner LOIs + seed round | AION → ≈$1.30M; core → **$1.95M** |

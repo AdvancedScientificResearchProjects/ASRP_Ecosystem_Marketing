@@ -80,7 +80,7 @@ worth — every subsystem, computed where a live valuation model exists and rang
 plus the tender pipeline and the crowdfunding forecast. **Every figure is potential, not realized.** No
 revenue is booked, no patent is granted yet, no signed customer exists, and this is not a public offer.
 
-![Ecosystem valuation dashboard](docs/assets/infographics/valuation-dashboard.en.svg)
+![Ecosystem valuation dashboard](docs/assets/infographics/valuation-dashboard.en.png)
 
 *Two disclosed cost bases. The market basis (AI-calibrated) is what a market participant would pay
 today; the human-team nominal basis is what the same assets would have cost a human team without AI
@@ -125,7 +125,7 @@ Quick navigation inside this page: [Scope and reading](docs/VALUATION.md#scope-s
 | <img src="docs/assets/icons/whitepaper.svg" width="44" alt="whitepaper icon"> | **[Whitepapers](whitepaper/README.md)** | complete publication list, abstracts, authors, external scientific references |
 | <img src="docs/assets/icons/money.svg" width="44" alt="money icon"> | **[Paths to money: research](docs/PATHS_TO_MONEY_RESEARCH.md)** | UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS forecasting |
 | <img src="docs/assets/icons/products.svg" width="44" alt="products icon"> | **[Paths to money: products](docs/PATHS_TO_MONEY_PRODUCTS.md)** | ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross-promotion, ASRP.dance, ASRP.fashion, DAAT Crystals, GMS |
-| <img src="docs/assets/icons/money.svg" width="44" alt="valuation icon"> | **[Potential valuation & funding forecast](docs/VALUATION.md)** | computed asset core (Agents Hierarchy $425K P50 · AION $739K P50 · core $1.28M), subsystem map, aggregate scenarios ($0.8–1.5M / $3–5M / $10–22M, potential), annual revenue model, tender pipeline, Inspira-X crowdfunding forecast ($50–250K base goal), uplift ladder, frontier options, caveats |
+| <img src="docs/assets/icons/money.svg" width="44" alt="valuation icon"> | **[Potential valuation & funding forecast](docs/VALUATION.md)** | computed asset core (Agents Hierarchy $425K P50 · AION $739K P50 · core $1.28M), subsystem map, aggregate scenarios ($1.5–2.2M / $4–6M / $10–22M, potential), measured repo map, web properties, human-team basis $2.4M, annual revenue model, tender pipeline, Inspira-X crowdfunding forecast ($50–250K base goal), uplift ladder, frontier options, caveats |
 | <img src="docs/assets/icons/track.svg" width="44" alt="track record icon"> | **[Track record](docs/TRACK_RECORD.md)** | nine documented cases, including the ones that did not work out |
 | <img src="docs/assets/icons/outreach.svg" width="44" alt="outreach icon"> | **[Outreach](docs/OUTREACH.md)** | engagement funnel and the log of external reactions |
 | <img src="docs/assets/icons/funding.svg" width="44" alt="funding icon"> | **[Funding and patrons](docs/FUNDING.md)** | seven funding streams with status, patron tiers and current patrons, how to support |
