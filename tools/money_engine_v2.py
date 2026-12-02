@@ -85,7 +85,7 @@ node('tender','funding','Tenders / defence contracts','Тендеры / обор
 node('course_rev','revenue','Course revenue','Выручка курсов','MODELLED_POTENTIAL',['S001','S002'], 8,0,6,['fee UNKNOWN'], 'Price and paid enrolment count require evidence','Цена и оплаченные зачисления требуют доказательств')
 node('media_rev','revenue','Media/video/advertising revenue','Доход медиа/видео/рекламы','MODELLED_POTENTIAL',['S008'], 8,-2,6,['CPM/CPC; YouTube; sponsorship'], 'No realized amount asserted here','Фактическая сумма здесь не утверждается')
 node('apc_rev','revenue','APC / subscription revenue','APC / подписки','MODELLED_POTENTIAL',['S009','S011'], 8,2,6,['APC UNKNOWN'], 'Journal economics require official price list','Экономика журнала требует официального прайс-листа')
-node('dealer_rev','revenue','Dealer / affiliate commission','Дилерская / affiliate-комиссия','UNKNOWN',['S003','S004','S013'], 8,-10,6,['rate UNKNOWN'], 'No commission percentage found in verified materials','Процент комиссии не найден в проверенных материалах')
+node('dealer_rev','revenue','Dealer / affiliate commission','Дилерская / партнёрская комиссия','UNKNOWN',['S003','S004','S013'], 8,-10,6,['rate UNKNOWN'], 'No commission percentage found in verified materials','Процент комиссии не найден в проверенных материалах')
 node('product_rev','revenue','Product/store revenue','Доход продуктов/магазина','MODELLED_POTENTIAL',['S010','S011'], 10,-3,6,['DAAT/chocolate/shop scenarios'], 'Stated and forecast amounts are separate','Заявленные и прогнозные суммы разделены')
 node('contract_rev','revenue','Contract/licensing revenue','Контракты / лицензирование','TARGET',['S005','S011'], 11,4,6,['target $5–25M/programme'], 'No awarded contract treated as received','Ни один присуждённый контракт не считается полученным')
 node('feedback','feedback','Reinvest → research → attention → demand','Реинвест → исследования → внимание → спрос','MODELLED_POTENTIAL',['S011'], 2,8,7,['reinvestment loop'], 'Closed-loop hypothesis/model, not a realized cash flow','Гипотеза/модель замкнутого цикла, не подтверждённый денежный поток')
@@ -192,6 +192,7 @@ def write_json():
     (DATA/'money_engine_v2.json').write_text(json.dumps(DATASET,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (DATA/'money_engine_sources.json').write_text(json.dumps({"schema":"asrp.money_engine.sources.v1","sources":SOURCES},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (DATA/'money_engine_financial_edges.json').write_text(json.dumps({"schema":"asrp.money_engine.financial_edges.v1","edges":FIN},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    (INTERACTIVE/'money_engine_financial_edges.json').write_text(json.dumps({"schema":"asrp.money_engine.financial_edges.v1","edges":FIN},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (DATA/'money_engine_claims.json').write_text(json.dumps({"schema":"asrp.money_engine.claims.v1","claims":CLAIMS},ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 
 def html_app():

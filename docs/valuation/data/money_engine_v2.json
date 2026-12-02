@@ -693,7 +693,7 @@
       "id": "dealer_rev",
       "group": "revenue",
       "label_en": "Dealer / affiliate commission",
-      "label_ru": "Дилерская / affiliate-комиссия",
+      "label_ru": "Дилерская / партнёрская комиссия",
       "status": "UNKNOWN",
       "evidence": [
         "S003",

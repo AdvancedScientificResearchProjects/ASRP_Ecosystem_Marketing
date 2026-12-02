@@ -2,7 +2,7 @@
   "schema": "asrp.visual_audit.v1",
   "structural_status": "PASS",
   "human_browser_review": "PASS_WITH_RENDERER_WARNING",
-  "svg_count": 85,
+  "svg_count": 87,
   "errors": [],
   "warnings": [],
   "files": [
@@ -517,6 +517,24 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 1200 600",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/money-engine-financial.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 2400 1540",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/money-engine-financial.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 2400 1540",
       "min_font": 15.0
     },
     {

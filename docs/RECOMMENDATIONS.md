@@ -38,7 +38,7 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 The accepted direction is now an evidence-linked graph rather than the rejected flat poster:
 
 - [Open official GitHub Pages WebGL app](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) · [source files](assets/interactive/money-engine/index.html)
-- [EN static fallback](assets/infographics/money-engine-v2.en.svg) · [PNG](assets/infographics/money-engine-v2.en.png)
+- [EN system SVG](assets/infographics/money-engine-v2.en.svg) · [financial-flow SVG](assets/infographics/money-engine-financial.en.svg) · [PNG](assets/infographics/money-engine-financial.en.png)
 - [Machine-readable graph](valuation/data/money_engine_v2.json)
 - [Financial edges](valuation/data/money_engine_financial_edges.json)
 - [Gate 0 visual review](qa/gate0_visual_review.md)

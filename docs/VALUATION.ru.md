@@ -70,7 +70,7 @@
 
 ## Генератор денег — 8 контуров генерации выручки
 
-[Открыть официальное приложение GitHub Pages](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) · [исходные файлы](assets/interactive/money-engine/index.html)\n\n![Генератор денег ASRP — доказательная экосистема](assets/infographics/money-engine-v2.ru.svg)\n\nСтатический fallback: [PNG](assets/infographics/money-engine-v2.ru.png) · [JSON-граф](valuation/data/money_engine_v2.json) · [финансовые связи](valuation/data/money_engine_financial_edges.json)
+[Открыть официальное приложение GitHub Pages](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) · [исходные файлы](assets/interactive/money-engine/index.html)\n\n![Генератор денег ASRP — доказательная экосистема](assets/infographics/money-engine-v2.ru.svg)\n\nСтатический fallback: [системная SVG-схема](assets/infographics/money-engine-v2.ru.svg) · [SVG финансовых потоков](assets/infographics/money-engine-financial.ru.svg) · [PNG финансовых потоков](assets/infographics/money-engine-financial.ru.png) · [JSON-граф](valuation/data/money_engine_v2.json) · [финансовые связи](valuation/data/money_engine_financial_edges.json)
 
 Экосистема генерирует выручку через **восемь замкнутых контуров**, каждый — самоусиливающийся цикл:
 

@@ -1,16 +1,16 @@
 {
   "schema": "asrp.visual_inventory.v1",
-  "generated_at": "2026-12-02T15:50:17.704293+00:00",
+  "generated_at": "2026-12-02T17:40:00.539828+00:00",
   "scope": "docs/assets/**/*.svg and PNG twins",
   "warning": "Structural inventory is not human visual acceptance.",
   "summary": {
-    "svg": 85,
-    "png": 85,
+    "svg": 87,
+    "png": 87,
     "xml_invalid": 0,
     "png_twin_missing": 0,
     "language_twin_missing": 0,
-    "animation_missing": 39,
-    "review_required": 85
+    "animation_missing": 41,
+    "review_required": 87
   },
   "files": [
     {
@@ -1448,6 +1448,54 @@
       ]
     },
     {
+      "path": "docs/assets/infographics/money-engine-financial.en.svg",
+      "format": "SVG",
+      "bytes": 12991,
+      "xml_valid": true,
+      "width": "2400",
+      "height": "1540",
+      "viewBox": "0 0 2400 1540",
+      "text_count": 84,
+      "path_count": 4,
+      "rect_count": 43,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": 15.0,
+      "png_twin": "docs/assets/infographics/money-engine-financial.en.png",
+      "png_twin_missing": false,
+      "language": "en",
+      "language_twin": "docs/assets/infographics/money-engine-financial.ru.svg",
+      "generator_candidates": [],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
+      "path": "docs/assets/infographics/money-engine-financial.ru.svg",
+      "format": "SVG",
+      "bytes": 14809,
+      "xml_valid": true,
+      "width": "2400",
+      "height": "1540",
+      "viewBox": "0 0 2400 1540",
+      "text_count": 84,
+      "path_count": 4,
+      "rect_count": 43,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": 15.0,
+      "png_twin": "docs/assets/infographics/money-engine-financial.ru.png",
+      "png_twin_missing": false,
+      "language": "ru",
+      "language_twin": "docs/assets/infographics/money-engine-financial.en.svg",
+      "generator_candidates": [],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
       "path": "docs/assets/infographics/money-engine-full.en.svg",
       "format": "SVG",
       "bytes": 48602,
@@ -2122,6 +2170,8 @@
     "docs/assets/infographics/ecosystem-flow.ru.png",
     "docs/assets/infographics/maturity-map.en.png",
     "docs/assets/infographics/maturity-map.ru.png",
+    "docs/assets/infographics/money-engine-financial.en.png",
+    "docs/assets/infographics/money-engine-financial.ru.png",
     "docs/assets/infographics/money-engine-full.en.png",
     "docs/assets/infographics/money-engine-full.ru.png",
     "docs/assets/infographics/money-engine-v2.en.png",

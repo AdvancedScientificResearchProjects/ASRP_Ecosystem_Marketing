@@ -38,7 +38,7 @@
 Принятое направление теперь является графом доказательств, а не отклонённым плоским постером:
 
 - [Открыть официальное WebGL-приложение GitHub Pages](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) · [исходные файлы](assets/interactive/money-engine/index.html)
-- [Статический EN fallback](assets/infographics/money-engine-v2.en.svg) · [PNG](assets/infographics/money-engine-v2.en.png)
+- [EN системная SVG-схема](assets/infographics/money-engine-v2.en.svg) · [SVG финансовых потоков](assets/infographics/money-engine-financial.ru.svg) · [PNG](assets/infographics/money-engine-financial.ru.png)
 - [Машиночитаемый граф](valuation/data/money_engine_v2.json)
 - [Финансовые связи](valuation/data/money_engine_financial_edges.json)
 - [Gate 0 визуальная проверка](qa/gate0_visual_review.md)

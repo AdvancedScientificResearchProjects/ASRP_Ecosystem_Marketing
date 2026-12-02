@@ -3,7 +3,7 @@
 Structural status: **PASS**
 Human/browser inspection: **PASS_WITH_RENDERER_WARNING**
 
-SVG files checked: 85
+SVG files checked: 87
 Errors: 0
 Warnings: 0
 

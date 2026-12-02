@@ -16,7 +16,7 @@ def build_target(target: Path) -> None:
         dest = target / p.name
         if p.is_dir(): shutil.copytree(p, dest)
         else: shutil.copy2(p, dest)
-    for name in ("money-engine-v2.en.svg", "money-engine-v2.ru.svg", "money-engine-v2.en.png", "money-engine-v2.ru.png"):
+    for name in ("money-engine-v2.en.svg", "money-engine-v2.ru.svg", "money-engine-v2.en.png", "money-engine-v2.ru.png", "money-engine-financial.en.svg", "money-engine-financial.ru.svg", "money-engine-financial.en.png", "money-engine-financial.ru.png"): 
         src = ROOT / "docs/assets/infographics" / name
         if src.exists(): shutil.copy2(src, target / name)
     (target / ".nojekyll").write_text("", encoding="utf-8")
