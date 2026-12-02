@@ -1,0 +1,245 @@
+**English | [Русский](MONEY_ENGINE_TZ.ru.md)**
+
+[← ASRP Ecosystem](README.md)
+
+<div align="center">
+
+# TZ: ASRP Money Engine Diagram Specification
+
+</div>
+
+**Status:** Specification for an animated interactive diagram "how the ASRP money engine works".
+**Author:** Denis Banchenko (CEO) + visual agent team (art direction, UX/UI, infographics, QA).
+**Date:** 2026-12-01. **Version:** 1.0. **Target output:** a living diagram (animated SVG with SMIL)
+where every money flow is visually traced through the ecosystem.
+
+---
+
+## 1. Eight money-generation contours
+
+The ASRP ecosystem generates revenue not along one line but through **eight closed loops**. Each
+loop starts from a source of value (research, publication, product, event, consciousness state),
+passes through several monetisation nodes, and returns to the start amplified — new data, newly
+certified people, new reputation, new orders.
+
+### Contour 1 — DAAT Crystal (product → certification → referral)
+
+```
+Hyperbolic field research → DAAT crystal grown
+  → certification by censors (sensitives, trained and certified by ASRP)
+    → certified censors verify each crystal → they earn from each verification
+  → crystal sold as an artwork ($3,500)
+    → 10 sold (stated, $35,000)
+  → buyer receives a discount on the Arcanum12th course (referral programme)
+    → buyer completes the course → becomes a certified censor → loop closes
+  → each new censor certifies more crystals → scales
+```
+
+**Monetisation nodes in the contour:**
+- Crystal sale ($3,500/unit)
+- Arcanum12th course sale (discounted but paid)
+- Certification exam (paid)
+- Censor affiliate % on each subsequent sale
+
+### Contour 2 — Journal → news → course → product → paper
+
+```
+Research (plasma / agri / yeast / DAAT)
+  → scientific publication in ASRP.science (author pays APC)
+  → news in ASRP.media (CPM/CPC ads + affiliate banners)
+  → from paper + news → course in Arcanum12th (paid)
+  → from course → product (crystal, chocolate, Body Food System, Inspira-X)
+  → product ships with papers (back-link to ASRP.science — more publications)
+  → loop closes: each publication → news → course → product → new publication
+```
+
+**Monetisation nodes:**
+- APC (publication fee) in ASRP.science
+- CPM/CPC ads in ASRP.media
+- Affiliate banners (Amazon, sleep products — % of sale)
+- Arcanum12th course sale
+- Product sale (crystal, chocolate, BFS)
+
+### Contour 3 — Banner affiliate (media → store → partners)
+
+```
+ASRP.media + YouTube produce content
+  → banners recommend products from the core of the Banchenko Market
+    (sleep comfort: pillows, tea, pharma; OS: training, gadgets; partners: Amazon, etc.)
+  → each click = affiliate % (Amazon affiliate, CPM/CPC)
+  → banners drive traffic to ASRP.shop → direct sales (DAAT, chocolate)
+  → revenue funds new research → new publications → more content
+  → loop closes
+```
+
+### Contour 4 — Lucid dreams → state collection → GFS → forecast sales
+
+```
+Arcanum12th_BOT collects dream diaries + biosensor data (EEG, GSR, ANS)
+  → consciousness states accumulate in the Global Mental System (GMS)
+  → GMS feeds data into the Global Forecasting System (GFS)
+  → GFS generates forecasts (geopolitics, markets, geophysical events)
+  → forecasts sold via ASRP.exchange /stock (B2G, B2B, B2C)
+  → a person whose precognitive dream accurately predicted an event
+    is rewarded with Kapusta cryptocurrency → motivation → more data → GFS more accurate
+  → loop closes: more dreams → more accurate GFS → more expensive forecasts
+```
+
+**Monetisation nodes:**
+- GFS forecast sales (B2G/B2B/B2C)
+- Transaction fees on ASRP.exchange
+- Kapusta token: emission, fees, staking
+
+### Contour 5 — UAP Reverse Engineering → engineer training → defence contracts
+
+```
+Open repository UAP_Reverse_Engineering_Study (public, NDA tier)
+  → ASRP trains engineers in a new discipline (UAP reverse engineering)
+  → students pay for the Arcanum12th / specialised programme
+  → students are certified by ASRP
+  → certified engineers work on reverse engineering (ASRP projects)
+  → ASRP bids for tenders, contracts with defence primes
+    (DARPA BAA, DoD primes, VA — $5–25M envelope per programme)
+  → contract money funds new research → new publications → reputation
+  → more students → more certified engineers → more contracts
+  → loop closes
+```
+
+**Monetisation nodes:**
+- Engineer training course sale
+- Certification exam
+- Defence subcontract ($5–25M per programme)
+- Research grant ($1–10M)
+
+### Contour 6 — Consciousness economy → Banchenko Market → NFT / Kapusta
+
+```
+Banchenko Market concept (2023, МЭЖ) describes the lucid-dreaming market
+  → 4 NFT models: author token, token market, fan tokens, game with NFT
+  → Kapusta.money: rating + motivation (forecast accuracy ↑ → status ↑)
+  → ASRP.exchange /stock: consciousness-state marketplace
+  → consciousness-state tokens (mental objects on QRL) trade on the exchange
+  → commission on each transaction → ASRP revenue
+  → launch: Kapusta emitted → investors buy → liquidity → market grows
+  → loop closes
+```
+
+**Monetisation nodes:**
+- ASRP.exchange transaction fees
+- Kapusta token emission / sale
+- NFT publication sales
+- Fan tokens (model 3 from the paper)
+
+### Contour 7 — Banner affiliate → ASRP.shop → partners (sleep market)
+
+```
+ASRP.media / YouTube / TikTok produce science-heavy content
+  → banners recommend products from the core of the Banchenko Market
+    (pillows, bedding, tea, pharma, gadgets, essential oils, B6/choline diet)
+  → affiliate % (Amazon affiliate, CPM/CPC, direct sale %)
+  → traffic to ASRP.shop → direct sales (chocolate, BFS, Inspira-X)
+  → revenue reinvested into research and content
+  → loop closes
+```
+
+### Contour 8 — Grants and foundations (temporal engineering / UAP / medicine)
+
+```
+Publications and open research = trust
+  → applications: DARPA BAA, Templeton, FQxI, NSF, agri UA/MD, Tesla Business
+  → grant awarded ($50K–$5M) → funds lab, chronometry, staff
+  → results → new publications → more trust → more grants
+  → loop closes
+```
+
+---
+
+## 2. Сводная таблица всех потоков денег
+
+| # | Контур | Источник ценности | Монетизационные узлы | Статус | Год-1 EV |
+|---|---|---|---|---:|---|
+| 1 | DAAT Crystal | Hyperbolic field | Sale $3,500 + course + certification | 10 sold | $35K stated |
+| 2 | Journal → news → course → product | Publication | APC + ads + course + product | Live | $10–100K |
+| 3 | Banner → partners | Media content | CPM/CPC + affiliate % + ASRP.shop | Live | $10–50K |
+| 4 | Dreams → GMS → GFS → forecasts | Biosensor data | Forecast sales + fees | In development | $50–250K |
+| 5 | UAP → training → defence contract | Reverse engineering | Course + certification + contract | Target | $5–25M/programme |
+| 6 | Banchenko Market → NFT/Kapusta | Market concept | Fees + emission + NFT | Concept | $0–250K |
+| 7 | Chocolate 19-ch | Hyperbolic field | Sale €50/bar | 60 sold | $3.2K stated |
+| 8 | Grants and foundations | Publications and trust | Grants $50K–$5M | Pipeline | $372K EV |
+
+---
+
+## 3. Visual diagram requirements
+
+### 3.1 Format
+- Animated SVG (SMIL): living arrows, glowing flows, pulsing nodes
+- Plus PNG twin (guaranteed render)
+- Two languages: EN + RU
+- Width 1400px (larger than standard 1200 — to fit 8 contours)
+- Height per content (~1000–1200px)
+
+### 3.2 Visual language
+- Each contour gets its own colour (8 colours from the svgkit palette)
+- Money flows: gold glowing arrows with animation (stroke-dashoffset)
+- Monetisation nodes: 3D boxes with "$" icon and glow halo
+- Value sources: blue boxes with "🔬" or "💎" icon
+- Certification nodes: violet with "✓" icon
+- Data collection (GMS/GFS): green with "📡" icon
+- Status: ● live · ◐ in development · ○ concept — written as words in every node
+
+### 3.3 Diagram structure
+- 8 contours arranged in a circle or a 4×2 grid
+- Central node — ASRP logo (connects all contours)
+- Each contour is a mini-loop with 3–5 nodes and arrows
+- Contour intersections shown as dashed lines (e.g. the journal from contour 2 feeds
+  certification in contour 1 via the course; data from contour 4 feeds GFS in contour 5)
+
+### 3.4 Diagram data (machine-readable)
+- `docs/valuation/data/money_engine.json` — all nodes, flows, statuses, amounts
+- Generated by `tools/money_engine.py`
+- Each node: `{id, label, type, color, status, revenue_line, contour_id}`
+- Each arrow: `{from, to, label, animated, dashed}`
+
+---
+
+## 4. Acceptance criteria
+
+| Criterion | Pass? |
+|---|---|
+| All 8 contours visible | Yes/No |
+| Each contour closed (arrow returns to start) | Yes/No |
+| No text outside bounds | Acceptance gate = 0 violations |
+| Font ≥ 15px | Yes/No |
+| Animation present (SMIL) | Yes/No |
+| PNG twin exists | Yes/No |
+| EN/RU pairs | Yes/No |
+| JSON dump generated | Yes/No |
+| Statuses written as words | Yes/No |
+
+---
+
+## 5. Repository integration
+
+- Diagram: `docs/assets/infographics/money-engine.{en,ru}.svg` + `.png`
+- Section in `docs/VALUATION(.ru).md`: "Money engine — 8 contours" (before Subsystem map)
+- Front page: excerpt in the valuation section
+- JSON: `docs/valuation/data/money_engine.json`
+- Linked from RECOMMENDATIONS.md
+
+---
+
+## 6. Sources
+
+| Source | Used for |
+|---|---|
+| Banchenko et al. (2023), МЭЖ, DOI 10.55186/2413046X_2023_8_8_414 | Banchenko Market concept, 4 NFT models, 5.6%/yr growth |
+| Banchenko et al. (2025), RG 388438082 | GMS/GFS architecture, consciousness-state tokens |
+| AiF Samara (10 Jun 2024), "Dream Economy" | Public market description, cocoa +90%, stress correction, OS diet |
+| FINANCIAL_LEDGER.csv (DD repo) | DARPA 3×$1,999,000, NCI $300,500 — calibration for contour 5 |
+| docs/VALUATION.md v2.6 | All measured values, scenarios, revenue lines |
+| Owner verbal description (2026-12-01) | Censor-sensitives, crystal→course referral, dreams→GMS→GFS→sales, UAP→training→contract |
+
+---
+
+**End of TZ.** Implementation: `tools/money_engine.py` (data + SVG generator) → diagram → acceptance →
+integration into VALUATION + front page + RECOMMENDATIONS → tests → commit.
