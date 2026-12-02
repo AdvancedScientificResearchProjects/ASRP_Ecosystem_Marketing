@@ -69,6 +69,25 @@ Quick navigation inside this page: [Scope and reading](#scope-standard-of-value-
 
 ---
 
+## Money engine — 8 contours of revenue generation
+
+![ASRP money engine — 8 contours](assets/infographics/money-engine.en.svg)
+
+The ecosystem generates revenue through **eight closed loops**, each one a self-reinforcing cycle:
+
+| # | Contour | Status | Year-1 revenue |
+|---|---|---|---:|
+| 1 | DAAT Crystal (product → censor → referral) | ● 10 sold | $35K stated |
+| 2 | Journal → news → course → product | ● live | $10–100K |
+| 3 | Banner affiliate → ASRP.shop | ● live | $10–50K |
+| 4 | Dreams → GMS → GFS → forecast sales | ◐ dev | $50–250K |
+| 5 | UAP → training → defence contract | 🎯 target | $5–25M/programme |
+| 6 | Banchenko Market → NFT/Kapusta | ○ concept | $0–250K |
+| 7 | Chocolate 19-ch (60 bars × €50) | ● 60 sold | $3.2K stated |
+| 8 | Grants and foundations | ◐ pipeline | $372K EV |
+
+Full specification: [MONEY_ENGINE_TZ.md](MONEY_ENGINE_TZ.md). Machine-readable: [money_engine.json](valuation/data/money_engine.json).
+
 ## Scope, standard of value and how to read the ranges
 
 | Item | Statement |

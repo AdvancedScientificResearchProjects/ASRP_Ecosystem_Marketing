@@ -1,0 +1,660 @@
+{
+ "date": "2026-12-01",
+ "contours": 8,
+ "nodes": [
+  {
+   "id": "c1_n0",
+   "contour_id": 1,
+   "label": "💎 Crystal grown",
+   "type": "source",
+   "color": "#34d399",
+   "status": "● 10 SOLD",
+   "detail": "Hyperbolic field",
+   "revenue_line": "$35K stated",
+   "lang": "en"
+  },
+  {
+   "id": "c1_n1",
+   "contour_id": 1,
+   "label": "✓ Censor certified",
+   "type": "source",
+   "color": "#34d399",
+   "status": "● 10 SOLD",
+   "detail": "Trained by ASRP",
+   "revenue_line": "$35K stated",
+   "lang": "en"
+  },
+  {
+   "id": "c1_n2",
+   "contour_id": 1,
+   "label": "✓ Verified",
+   "type": "source",
+   "color": "#34d399",
+   "status": "● 10 SOLD",
+   "detail": "Each unit",
+   "revenue_line": "$35K stated",
+   "lang": "en"
+  },
+  {
+   "id": "c1_n3",
+   "contour_id": 1,
+   "label": "💰 Sold $3,500",
+   "type": "monetisation",
+   "color": "#34d399",
+   "status": "● 10 SOLD",
+   "detail": "Artwork + device",
+   "revenue_line": "$35K stated",
+   "lang": "en"
+  },
+  {
+   "id": "c1_n4",
+   "contour_id": 1,
+   "label": "🎓 Referral",
+   "type": "source",
+   "color": "#34d399",
+   "status": "● 10 SOLD",
+   "detail": "Buyer → course",
+   "revenue_line": "$35K stated",
+   "lang": "en"
+  },
+  {
+   "id": "c2_n0",
+   "contour_id": 2,
+   "label": "🔬 Research",
+   "type": "source",
+   "color": "#4ecdc4",
+   "status": "● LIVE",
+   "detail": "plasma/agri/yeast",
+   "revenue_line": "$10–100K",
+   "lang": "en"
+  },
+  {
+   "id": "c2_n1",
+   "contour_id": 2,
+   "label": "📄 Paper (APC)",
+   "type": "source",
+   "color": "#4ecdc4",
+   "status": "● LIVE",
+   "detail": "ASRP.science",
+   "revenue_line": "$10–100K",
+   "lang": "en"
+  },
+  {
+   "id": "c2_n2",
+   "contour_id": 2,
+   "label": "📰 News",
+   "type": "source",
+   "color": "#4ecdc4",
+   "status": "● LIVE",
+   "detail": "ASRP.media ads",
+   "revenue_line": "$10–100K",
+   "lang": "en"
+  },
+  {
+   "id": "c2_n3",
+   "contour_id": 2,
+   "label": "🎓 Course",
+   "type": "source",
+   "color": "#4ecdc4",
+   "status": "● LIVE",
+   "detail": "Arcanum12th paid",
+   "revenue_line": "$10–100K",
+   "lang": "en"
+  },
+  {
+   "id": "c2_n4",
+   "contour_id": 2,
+   "label": "📦 Product",
+   "type": "source",
+   "color": "#4ecdc4",
+   "status": "● LIVE",
+   "detail": "Crystal/chocolate/BFS",
+   "revenue_line": "$10–100K",
+   "lang": "en"
+  },
+  {
+   "id": "c3_n0",
+   "contour_id": 3,
+   "label": "📺 Media",
+   "type": "source",
+   "color": "#ffcf5c",
+   "status": "● LIVE",
+   "detail": "ASRP.media · YouTube",
+   "revenue_line": "$10–50K",
+   "lang": "en"
+  },
+  {
+   "id": "c3_n1",
+   "contour_id": 3,
+   "label": "🖼 Banners",
+   "type": "source",
+   "color": "#ffcf5c",
+   "status": "● LIVE",
+   "detail": "Sleep/OS products",
+   "revenue_line": "$10–50K",
+   "lang": "en"
+  },
+  {
+   "id": "c3_n2",
+   "contour_id": 3,
+   "label": "💰 Affiliate %",
+   "type": "monetisation",
+   "color": "#ffcf5c",
+   "status": "● LIVE",
+   "detail": "Amazon · CPM",
+   "revenue_line": "$10–50K",
+   "lang": "en"
+  },
+  {
+   "id": "c3_n3",
+   "contour_id": 3,
+   "label": "🛒 ASRP.shop",
+   "type": "source",
+   "color": "#ffcf5c",
+   "status": "● LIVE",
+   "detail": "DAAT · chocolate",
+   "revenue_line": "$10–50K",
+   "lang": "en"
+  },
+  {
+   "id": "c4_n0",
+   "contour_id": 4,
+   "label": "🤖 BOT dreams",
+   "type": "source",
+   "color": "#a78bfa",
+   "status": "◐ DEV",
+   "detail": "Diaries + EEG",
+   "revenue_line": "$50–250K",
+   "lang": "en"
+  },
+  {
+   "id": "c4_n1",
+   "contour_id": 4,
+   "label": "🧠 GMS QRL",
+   "type": "source",
+   "color": "#a78bfa",
+   "status": "◐ DEV",
+   "detail": "States",
+   "revenue_line": "$50–250K",
+   "lang": "en"
+  },
+  {
+   "id": "c4_n2",
+   "contour_id": 4,
+   "label": "📡 GFS forecasts",
+   "type": "source",
+   "color": "#a78bfa",
+   "status": "◐ DEV",
+   "detail": "Geo · markets",
+   "revenue_line": "$50–250K",
+   "lang": "en"
+  },
+  {
+   "id": "c4_n3",
+   "contour_id": 4,
+   "label": "💰 Sold /stock",
+   "type": "monetisation",
+   "color": "#a78bfa",
+   "status": "◐ DEV",
+   "detail": "B2G B2B B2C",
+   "revenue_line": "$50–250K",
+   "lang": "en"
+  },
+  {
+   "id": "c4_n4",
+   "contour_id": 4,
+   "label": "🪙 Kapusta",
+   "type": "source",
+   "color": "#a78bfa",
+   "status": "◐ DEV",
+   "detail": "Accurate → bonus",
+   "revenue_line": "$50–250K",
+   "lang": "en"
+  },
+  {
+   "id": "c5_n0",
+   "contour_id": 5,
+   "label": "📖 Open study",
+   "type": "source",
+   "color": "#6f9bff",
+   "status": "🎯 TARGET",
+   "detail": "Public NDA tier",
+   "revenue_line": "$5–25M/programme",
+   "lang": "en"
+  },
+  {
+   "id": "c5_n1",
+   "contour_id": 5,
+   "label": "🎓 Training",
+   "type": "source",
+   "color": "#6f9bff",
+   "status": "🎯 TARGET",
+   "detail": "Paid course",
+   "revenue_line": "$5–25M/programme",
+   "lang": "en"
+  },
+  {
+   "id": "c5_n2",
+   "contour_id": 5,
+   "label": "✓ Certified",
+   "type": "source",
+   "color": "#6f9bff",
+   "status": "🎯 TARGET",
+   "detail": "Reverse engineers",
+   "revenue_line": "$5–25M/programme",
+   "lang": "en"
+  },
+  {
+   "id": "c5_n3",
+   "contour_id": 5,
+   "label": "🏛 Contract $5–25M",
+   "type": "source",
+   "color": "#6f9bff",
+   "status": "🎯 TARGET",
+   "detail": "DARPA DoD",
+   "revenue_line": "$5–25M/programme",
+   "lang": "en"
+  },
+  {
+   "id": "c6_n0",
+   "contour_id": 6,
+   "label": "💡",
+   "type": "source",
+   "color": "#ffa657",
+   "status": "○ CONCEPT",
+   "detail": " ",
+   "revenue_line": "$0–250K",
+   "lang": "en"
+  },
+  {
+   "id": "c6_n1",
+   "contour_id": 6,
+   "label": "🎨",
+   "type": "source",
+   "color": "#ffa657",
+   "status": "○ CONCEPT",
+   "detail": " ",
+   "revenue_line": "$0–250K",
+   "lang": "en"
+  },
+  {
+   "id": "c6_n2",
+   "contour_id": 6,
+   "label": "🪙",
+   "type": "source",
+   "color": "#ffa657",
+   "status": "○ CONCEPT",
+   "detail": " ",
+   "revenue_line": "$0–250K",
+   "lang": "en"
+  },
+  {
+   "id": "c6_n3",
+   "contour_id": 6,
+   "label": "🔄",
+   "type": "source",
+   "color": "#ffa657",
+   "status": "○ CONCEPT",
+   "detail": " ",
+   "revenue_line": "$0–250K",
+   "lang": "en"
+  },
+  {
+   "id": "c6_n4",
+   "contour_id": 6,
+   "label": "📈",
+   "type": "source",
+   "color": "#ffa657",
+   "status": "○ CONCEPT",
+   "detail": " ",
+   "revenue_line": "$0–250K",
+   "lang": "en"
+  },
+  {
+   "id": "c7_n0",
+   "contour_id": 7,
+   "label": "🍫 Irradiated",
+   "type": "source",
+   "color": "#34d399",
+   "status": "● 60 SOLD",
+   "detail": "19-channel field",
+   "revenue_line": "$3.2K stated",
+   "lang": "en"
+  },
+  {
+   "id": "c7_n1",
+   "contour_id": 7,
+   "label": "💰 €50/bar",
+   "type": "monetisation",
+   "color": "#34d399",
+   "status": "● 60 SOLD",
+   "detail": "60 bars €3K",
+   "revenue_line": "$3.2K stated",
+   "lang": "en"
+  },
+  {
+   "id": "c7_n2",
+   "contour_id": 7,
+   "label": "🎯 LD practitioners",
+   "type": "source",
+   "color": "#34d399",
+   "status": "● 60 SOLD",
+   "detail": "Niche B2C",
+   "revenue_line": "$3.2K stated",
+   "lang": "en"
+  },
+  {
+   "id": "c8_n0",
+   "contour_id": 8,
+   "label": "📄 Papers = trust",
+   "type": "source",
+   "color": "#ffcf5c",
+   "status": "◐ PIPELINE",
+   "detail": "Open studies",
+   "revenue_line": "$372K EV",
+   "lang": "en"
+  },
+  {
+   "id": "c8_n1",
+   "contour_id": 8,
+   "label": "🏛 DARPA Templeton",
+   "type": "source",
+   "color": "#ffcf5c",
+   "status": "◐ PIPELINE",
+   "detail": "Applications",
+   "revenue_line": "$372K EV",
+   "lang": "en"
+  },
+  {
+   "id": "c8_n2",
+   "contour_id": 8,
+   "label": "💰 Grant $50K–5M",
+   "type": "monetisation",
+   "color": "#ffcf5c",
+   "status": "◐ PIPELINE",
+   "detail": "Lab · staff",
+   "revenue_line": "$372K EV",
+   "lang": "en"
+  }
+ ],
+ "flows": [
+  {
+   "from": "c1_n0",
+   "to": "c1_n1",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c1_n1",
+   "to": "c1_n2",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c1_n2",
+   "to": "c1_n3",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c1_n3",
+   "to": "c1_n4",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c1_n4",
+   "to": "c1_n0",
+   "animated": true,
+   "dashed": false,
+   "label": "loop close"
+  },
+  {
+   "from": "c2_n0",
+   "to": "c2_n1",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c2_n1",
+   "to": "c2_n2",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c2_n2",
+   "to": "c2_n3",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c2_n3",
+   "to": "c2_n4",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c2_n4",
+   "to": "c2_n0",
+   "animated": true,
+   "dashed": false,
+   "label": "loop close"
+  },
+  {
+   "from": "c3_n0",
+   "to": "c3_n1",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c3_n1",
+   "to": "c3_n2",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c3_n2",
+   "to": "c3_n3",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c3_n3",
+   "to": "c3_n0",
+   "animated": true,
+   "dashed": false,
+   "label": "loop close"
+  },
+  {
+   "from": "c4_n0",
+   "to": "c4_n1",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c4_n1",
+   "to": "c4_n2",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c4_n2",
+   "to": "c4_n3",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c4_n3",
+   "to": "c4_n4",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c4_n4",
+   "to": "c4_n0",
+   "animated": true,
+   "dashed": false,
+   "label": "loop close"
+  },
+  {
+   "from": "c5_n0",
+   "to": "c5_n1",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c5_n1",
+   "to": "c5_n2",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c5_n2",
+   "to": "c5_n3",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c5_n3",
+   "to": "c5_n0",
+   "animated": true,
+   "dashed": false,
+   "label": "loop close"
+  },
+  {
+   "from": "c6_n0",
+   "to": "c6_n1",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c6_n1",
+   "to": "c6_n2",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c6_n2",
+   "to": "c6_n3",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c6_n3",
+   "to": "c6_n4",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c6_n4",
+   "to": "c6_n0",
+   "animated": true,
+   "dashed": false,
+   "label": "loop close"
+  },
+  {
+   "from": "c7_n0",
+   "to": "c7_n1",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c7_n1",
+   "to": "c7_n2",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c7_n2",
+   "to": "c7_n0",
+   "animated": true,
+   "dashed": false,
+   "label": "loop close"
+  },
+  {
+   "from": "c8_n0",
+   "to": "c8_n1",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c8_n1",
+   "to": "c8_n2",
+   "animated": true,
+   "dashed": false
+  },
+  {
+   "from": "c8_n2",
+   "to": "c8_n0",
+   "animated": true,
+   "dashed": false,
+   "label": "loop close"
+  }
+ ],
+ "summary": [
+  {
+   "contour_id": 1,
+   "name": "DAAT Crystal",
+   "name_ru": "Кристалл DAAT",
+   "color": "#34d399",
+   "status": "● 10 SOLD",
+   "revenue_line": "$35K stated"
+  },
+  {
+   "contour_id": 2,
+   "name": "Journal → Product",
+   "name_ru": "Журнал → Продукт",
+   "color": "#4ecdc4",
+   "status": "● LIVE",
+   "revenue_line": "$10–100K"
+  },
+  {
+   "contour_id": 3,
+   "name": "Banner → Shop",
+   "name_ru": "Баннер → Магазин",
+   "color": "#ffcf5c",
+   "status": "● LIVE",
+   "revenue_line": "$10–50K"
+  },
+  {
+   "contour_id": 4,
+   "name": "Dreams → GFS",
+   "name_ru": "Сны → GFS",
+   "color": "#a78bfa",
+   "status": "◐ DEV",
+   "revenue_line": "$50–250K"
+  },
+  {
+   "contour_id": 5,
+   "name": "UAP → Contract",
+   "name_ru": "UAP → Контракт",
+   "color": "#6f9bff",
+   "status": "🎯 TARGET",
+   "revenue_line": "$5–25M/programme"
+  },
+  {
+   "contour_id": 6,
+   "name": "Banchenko Mkt",
+   "name_ru": "Рынок Банченко",
+   "color": "#ffa657",
+   "status": "○ CONCEPT",
+   "revenue_line": "$0–250K"
+  },
+  {
+   "contour_id": 7,
+   "name": "Chocolate 19-ch",
+   "name_ru": "Шоколад 19-кан",
+   "color": "#34d399",
+   "status": "● 60 SOLD",
+   "revenue_line": "$3.2K stated"
+  },
+  {
+   "contour_id": 8,
+   "name": "Grants",
+   "name_ru": "Гранты",
+   "color": "#ffcf5c",
+   "status": "◐ PIPELINE",
+   "revenue_line": "$372K EV"
+  }
+ ]
+}
