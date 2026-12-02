@@ -1,43 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" width="1200" height="490" role="img" aria-labelledby="t d">
 <title id="t">Banchenko-Market flow</title>
 <desc id="d">A linear eight-step flow. 1: User in Arcanum12th. 2: Consciousness content (dreams, art, forecasts). 3: Objectification (EEG / MEG / fMRI patterns). 4: AI classification (stable pattern extraction). 5: Mental Object (new asset class). 6: Tokenization (Kapusta.money (QRL), quantum-resistant ledger). 7: ASRP.exchange / ASRP Market (marketplace + /stock DB). 8: Revenue (TX fees, commissions, premium subs).</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='400' rx='18' fill='url(#bg)'/>
+<rect width='1200' height='490' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Banchenko-Market flow</text>
-<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · GMS</text>
-<rect x='24' y='100' width='252' height='110' rx='12' fill='#0b1430' stroke='#e6ecff' stroke-width='1.6'/>
-<text x='150.0' y='163.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>User in Arcanum12th</text>
-<rect x='324' y='100' width='252' height='110' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='450.0' y='153.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Consciousness content</text>
-<text x='450.0' y='173.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>dreams · art · forecasts</text>
-<rect x='624' y='100' width='252' height='110' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='750.0' y='153.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Objectification</text>
-<text x='750.0' y='173.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>EEG / MEG / fMRI patterns</text>
-<rect x='924' y='100' width='252' height='110' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='1050.0' y='153.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>AI classification</text>
-<text x='1050.0' y='173.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>stable pattern extraction</text>
-<rect x='24' y='270' width='252' height='110' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='150.0' y='323.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Mental Object</text>
-<text x='150.0' y='343.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>new asset class</text>
-<rect x='324' y='270' width='252' height='110' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='450.0' y='313.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Tokenization</text>
-<text x='450.0' y='333.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Kapusta.money (QRL)</text>
-<text x='450.0' y='353.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>quantum-resistant ledger</text>
-<rect x='624' y='270' width='252' height='110' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='750.0' y='312.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>ASRP.exchange / ASRP</text>
-<text x='750.0' y='335.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Market</text>
-<text x='750.0' y='355.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>marketplace + /stock DB</text>
-<rect x='924' y='270' width='252' height='110' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='1050.0' y='313.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Revenue</text>
-<text x='1050.0' y='333.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>TX fees · commissions · premium</text>
-<text x='1050.0' y='353.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>subs</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · GMS</text>
+<rect x='24' y='100' width='252' height='118' rx='12' fill='#0b1430' stroke='#e6ecff' stroke-width='1.6'/>
+<text x='150.0' y='167.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>User in Arcanum12th</text>
+<rect x='324' y='100' width='252' height='118' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='450.0' y='156.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Consciousness content</text>
+<text x='450.0' y='179.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>dreams · art · forecasts</text>
+<rect x='624' y='100' width='252' height='118' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='750.0' y='144.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Objectification</text>
+<text x='750.0' y='167.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>EEG / MEG / fMRI</text>
+<text x='750.0' y='190.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>patterns</text>
+<rect x='924' y='100' width='252' height='118' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='1050.0' y='156.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>AI classification</text>
+<text x='1050.0' y='179.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>stable pattern extraction</text>
+<rect x='24' y='286' width='252' height='118' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='150.0' y='342.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Mental Object</text>
+<text x='150.0' y='365.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>new asset class</text>
+<rect x='324' y='286' width='252' height='118' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='450.0' y='330.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Tokenization</text>
+<text x='450.0' y='353.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Kapusta.money (QRL)</text>
+<text x='450.0' y='376.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>quantum-resistant ledger</text>
+<rect x='624' y='286' width='252' height='118' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='750.0' y='330.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>ASRP.exchange / ASRP</text>
+<text x='750.0' y='353.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Market</text>
+<text x='750.0' y='376.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>marketplace + /stock DB</text>
+<rect x='924' y='286' width='252' height='118' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='1050.0' y='330.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Revenue</text>
+<text x='1050.0' y='353.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>TX fees · commissions ·</text>
+<text x='1050.0' y='376.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>premium subs</text>
 <defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
-<path d='M279.0,155.0 L320.0,155.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M579.0,155.0 L620.0,155.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M879.0,155.0 L920.0,155.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M1050.0,213.0 L1050.0,236.0 L150.0,236.0 L150.0,266.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M279.0,325.0 L320.0,325.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M579.0,325.0 L620.0,325.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M879.0,325.0 L920.0,325.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M279.0,159.0 L320.0,159.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M579.0,159.0 L620.0,159.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M879.0,159.0 L920.0,159.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M1050.0,221.0 L1050.0,236.0 L150.0,236.0 L150.0,282.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M279.0,345.0 L320.0,345.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M579.0,345.0 L620.0,345.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M879.0,345.0 L920.0,345.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
 </svg>

@@ -91,8 +91,8 @@
 <circle data-decor="1" cx='852.9' cy='97.9' r='1.9' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.7s' begin='2.9s' repeatCount='indefinite'/></circle>
 </g>
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Прогноз краудфандинга — Inspira-X (в планах)</text>
-<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Прогноз = аудитория × конверсия × средний чек; бенчмарк: 15–25 сопоставимых кампаний</text>
-<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ОЦЕНКА</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Прогноз = аудитория × конверсия × средний чек; бенчмарк: 15–25 сопоставимых кампаний</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ОЦЕНКА</text>
 <text x='24' y='140' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Пессимистичный — мягкий запуск</text>
 <line x1='402' y1='142' x2='1128' y2='142' stroke='#2a3b78' stroke-opacity='0.55' stroke-width='2'/>
 <defs><linearGradient id='g214' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
@@ -122,13 +122,13 @@
 <defs><clipPath id='g218'><rect x='553' y='268' width='453.8' height='24'/></clipPath></defs>
 <g clip-path='url(#g218)'><rect data-decor='1' x='513' y='268' width='34' height='24' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='513' to='1013.0' dur='2.6s' repeatCount='indefinite'/></rect></g>
 <text x='1019.0' y='285' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='start' font-weight='800'>$0,25–1 млн</text>
-<text x='402.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0K</text>
-<text x='523.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1K</text>
-<text x='644.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2K</text>
-<text x='765.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>3K</text>
-<text x='886.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>4K</text>
-<text x='1007.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>5K</text>
-<text x='1128.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>6K</text>
+<text x='402.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0K</text>
+<text x='523.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1K</text>
+<text x='644.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2K</text>
+<text x='765.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>3K</text>
+<text x='886.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>4K</text>
+<text x='1007.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>5K</text>
+<text x='1128.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>6K</text>
 <circle data-decor="1" cx='872.3' cy='403.9' r='2.8' fill='#ffcf5c' opacity='0.5'><animate attributeName='cy' values='403.9;343.9' dur='5.4s' begin='3.8s' repeatCount='indefinite'/><animate attributeName='opacity' values='0.5;0' dur='5.4s' begin='3.8s' repeatCount='indefinite'/></circle>
 <circle data-decor="1" cx='892.9' cy='374.2' r='1.6' fill='#ffcf5c' opacity='0.5'><animate attributeName='cy' values='374.2;314.2' dur='5.5s' begin='3.1s' repeatCount='indefinite'/><animate attributeName='opacity' values='0.5;0' dur='5.5s' begin='3.1s' repeatCount='indefinite'/></circle>
 <circle data-decor="1" cx='890.8' cy='426.1' r='1.6' fill='#ffcf5c' opacity='0.5'><animate attributeName='cy' values='426.1;366.1' dur='3.3s' begin='1.9s' repeatCount='indefinite'/><animate attributeName='opacity' values='0.5;0' dur='3.3s' begin='1.9s' repeatCount='indefinite'/></circle>
@@ -144,13 +144,13 @@
 <circle data-decor="1" cx='771.7' cy='398.7' r='1.6' fill='#ffcf5c' opacity='0.5'><animate attributeName='cy' values='398.7;338.7' dur='3.2s' begin='3.9s' repeatCount='indefinite'/><animate attributeName='opacity' values='0.5;0' dur='3.2s' begin='3.9s' repeatCount='indefinite'/></circle>
 <circle data-decor="1" cx='1103.9' cy='350.1' r='2.2' fill='#ffcf5c' opacity='0.5'><animate attributeName='cy' values='350.1;290.1' dur='4.2s' begin='2.2s' repeatCount='indefinite'/><animate attributeName='opacity' values='0.5;0' dur='4.2s' begin='2.2s' repeatCount='indefinite'/></circle>
 <defs><linearGradient id='g219' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
-<rect x='24' y='396' width='277' height='38' rx='19' fill='#0b1430' fill-opacity='0.50' stroke='url(#g219)' stroke-width='1.4'/>
-<rect x='26' y='398' width='273' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
-<text x='162.5' y='420' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>Статус: В ПЛАНАХ — НЕ ЗАПУЩЕНА</text>
+<rect x='24' y='396' width='335' height='38' rx='19' fill='#0b1430' fill-opacity='0.50' stroke='url(#g219)' stroke-width='1.4'/>
+<rect x='26' y='398' width='331' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
+<text x='191.5' y='420' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Статус: В ПЛАНАХ — НЕ ЗАПУЩЕНА</text>
 <defs><linearGradient id='g220' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#46b8b0'/><stop offset='1' stop-color='#8bded8'/></linearGradient></defs>
-<rect x='313' y='396' width='397' height='38' rx='19' fill='#0b1430' fill-opacity='0.50' stroke='url(#g220)' stroke-width='1.4'/>
-<rect x='315' y='398' width='393' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
-<text x='511.5' y='420' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>Донат-ссылка работает: asrp.tech/ru/donate/asrp</text>
-<text x='24' y='478' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Медиана сопоставимых сборов ~$30–150 тыс.; верхний дециль $1–2 млн. Прогноз — сценарий, не обязательство.</text>
-<text x='1176' y='514' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>design: art-direction + UX/UI + motion agent team</text>
+<rect x='371' y='396' width='482' height='38' rx='19' fill='#0b1430' fill-opacity='0.50' stroke='url(#g220)' stroke-width='1.4'/>
+<rect x='373' y='398' width='478' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
+<text x='612.0' y='420' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Донат-ссылка работает: asrp.tech/ru/donate/asrp</text>
+<text x='24' y='478' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Медиана сопоставимых сборов ~$30–150 тыс.; верхний дециль $1–2 млн. Прогноз — сценарий, не обязательство.</text>
+<text x='1176' y='514' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>design: art-direction · UX/UI · motion agents</text>
 </svg>

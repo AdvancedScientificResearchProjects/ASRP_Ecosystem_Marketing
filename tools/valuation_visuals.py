@@ -169,8 +169,8 @@ def glow_num(o, x, y, s, size, col, anchor="middle", weight=800, box=None):
     o.append(text(x, y, s, size, INK, anchor, weight, 0, box))
 
 def credit(o, W, H, s_en):
-    o.append(text(W - 24, H - 6, "design: art-direction + UX/UI + motion agent team", FS_MIN - 1 if False else FS_MIN,
-                  MUTED, "end", 400, 0, 360))
+    o.append(text(W - 24, H - 6, "design: art-direction · UX/UI · motion agents", FS_MIN,
+                  MUTED, "end", 400, 0, 420))
 
 # --- dashboard --------------------------------------------------------------------------------
 VAL_DASH = {
@@ -193,7 +193,7 @@ VAL_DASH = {
             ("Base — scorecard + measured portfolio", "core P50 + $2.32M measured repos", BASE, GREEN, "$4–6M"),
             ("Upside — patents granted + contracts landed", "conditional only", UPSIDE, VIOLET, "$10–22M"),
         ],
-        "core_lbl": "Computed asset core — sibling repositories' live models (P50)",
+        "core_lbl": "Computed asset core — live models (P50)",
         "core_total": "P50 total",
         "core_p10": "P10",
         "core_p50": "P50",
@@ -227,12 +227,12 @@ VAL_DASH = {
             ("Базовый — скоринг + измеренные репо", "ядро P50 + $2,32 млн портфель", BASE, GREEN, "$4–6 млн"),
             ("Верхний — патенты выданы + контракты", "только при условиях", UPSIDE, VIOLET, "$10–22 млн"),
         ],
-        "core_lbl": "Вычисленное ядро активов — живые модели смежных репозиториев (P50)",
+        "core_lbl": "Ядро активов — живые модели (P50)",
         "core_total": "Итого P50",
         "core_p10": "P10",
         "core_p50": "P50",
         "core_p90": "P90",
-        "seg_lbl": ["AION", "Иерархия", "Прочие"],
+        "seg_lbl": ["AION", "Иерархия", "Др."],
         "range_lbl": "Диапазон P10 – P90 ядра",
         "chips": [
             ("Тендерный коридор: $5–25 млн/программа при контракте", GOLD),
@@ -354,11 +354,11 @@ VAL_SUB = {
         "rows": [
             ("AION Command Center — as-is P50", AION[1], BLUE, True),
             ("ASRP Agents Hierarchy — P50", HIER[1], TEAL, True),
-            ("Hypercomplex KB — 1,176 authored cards (corpus excluded)", 106136, VIOLET, True),
+            ("Hypercomplex KB (corpus excluded)", 106136, VIOLET, True),
             ("Arcanum12th course platform (school)", 109455, TEAL, True),
             ("Crowdfunding research & campaign tooling", 85002, GOLD, True),
             ("Education & audience — mid of $0–250K", 125000, GOLD, False),
-            ("DAAT Crystal study (protocols, analysis, evidence)", 44496, AMBER, True),
+            ("DAAT Crystal study (protocols + analysis)", 44496, AMBER, True),
             ("Patron traction — 0.5–1× of $164.1K", 82050, GREEN, False),
             ("All Memory — organisational knowledge base", 28173, VIOLET, True),
             ("ASRP.art platform (Axionetic)", 27885, GOLD, True),
@@ -368,7 +368,7 @@ VAL_SUB = {
             ("Open AI Models Vault — curation only", VAULT[1], VIOLET, True),
             ("UAP Study knowledge base", UAP_KB[1], AMBER, True),
             ("AION brand", BRAND[1], BLUE, True),
-            ("9 smaller repos (newsroom, legal, UOS, emitter archives…)", 37510, MUTED, True),
+            ("9 smaller repos (newsroom, legal, UOS, …)", 37510, MUTED, True),
             ("Web: asrp.media platform (analogy)", 40000, GOLD, False),
             ("Web: asrp.science journal platform (analogy)", 50000, GOLD, False),
             ("Web: asrp.tech site platform (analogy)", 25000, GOLD, False),
@@ -399,26 +399,26 @@ VAL_SUB = {
             ("Корпус «гиперкомплексные числа» (сырой)", 691752, VIOLET, True),
             ("Платформа курса Arcanum12th (школа)", 122400, TEAL, True),
             ("Краудфандинг: исследования и инструменты", 85002, GOLD, True),
-            ("Образование и аудитория — середина $0–250 тыс.", 125000, GOLD, False),
-            ("Исследование DAAT Crystal (протоколы, анализ)", 44496, AMBER, True),
-            ("Меценатская тракция — 0,5–1 от $164,1 тыс.", 82050, GREEN, False),
+            ("Образование и аудитория (mid $0–250 т.)", 125000, GOLD, False),
+            ("DAAT Crystal study (протоколы, анализ)", 44496, AMBER, True),
+            ("Меценатская тракция (0,5–1× $164,1 т.)", 82050, GREEN, False),
             ("All Memory — база знаний организации", 28173, VIOLET, True),
             ("Платформа ASRP.art (Axionetic)", 27885, GOLD, True),
-            ("Портфель ИС — середина себестоимости $30–100 тыс.", 65000, GOLD, False),
+            ("Портфель ИС (mid себест. $30–100 т.)", 65000, GOLD, False),
             ("Маркетинговый хаб (этот репо)", 27204, AMBER, True),
             ("Контент курса UAP", UAP_COURSE[1], AMBER, True),
             ("Open AI Models Vault — только курация", VAULT[1], VIOLET, True),
             ("База знаний UAP Study", UAP_KB[1], AMBER, True),
             ("Бренд AION", BRAND[1], BLUE, True),
-            ("9 меньших репо (ньюсрум, юрреестр, UOS, эмиттер)", 37510, MUTED, True),
+            ("9 меньших репо (ньюсрум, юрреестр, …)", 37510, MUTED, True),
             ("Веб: платформа asrp.media (аналогия)", 40000, GOLD, False),
-            ("Веб: платформа журнала asrp.science (аналогия)", 50000, GOLD, False),
-            ("Веб: платформа сайта asrp.tech (аналогия)", 25000, GOLD, False),
+            ("Веб: платформа asrp.science (аналогия)", 50000, GOLD, False),
+            ("Веб: платформа asrp.tech (аналогия)", 25000, GOLD, False),
             ("Веб-контент: 4 сайта, 1 360 URL", 22388, TEAL, True),
         ],
-        "no_bar": ("GFS (код приватный) · коммерческие платформы", "здесь не измерить — опционная стоимость"),
+        "no_bar": ("GFS (приватно) · коммерция", "не измерить — опционная стоимость"),
         "legend": ["вычислено: выход живой модели оценки", "диапазон: середина потенциального диапазона"],
-        "foot": "Полосы в масштабе к наибольшей (AION $739 287). Измерено = tools/ecosystem_valuation.py, затратный подход. Ничего не реализовано; не публичная офферта.",
+        "foot": "Масштаб к наибольшей полосе. Измерено = tools/ecosystem_valuation.py. Потенциал; не офферта.",
     },
 }
 
@@ -500,10 +500,10 @@ VAL_SCEN = {
             ("2 · Cure AION title", "~$6K legal, ~1 month", "core → $1.39M", TEAL),
             ("3 · AION first paid pilot", "per AION valuation v2", "core → $1.70M", TEAL),
             ("4 · 3 LOIs + seed round", "per AION valuation v2", "core → $1.95M", TEAL),
-            ("5 · ≥1 patent granted", "IP: $30–100K → $100K–1M+", "ecosystem → $3.5–6M", GOLD),
+            ("5 · ≥1 patent granted", "IP -> $100K+", "ecosystem → $3.5–6M", GOLD),
             ("6 · First B2G/B2B contract", "scorecard + VC branch", "ecosystem → $10–22M", VIOLET),
             ("7 · Funded UAP program", "revenue envelope, 1–2 years", "+$5–25M program", GREEN),
-            ("Frontier options", "breakthrough tech, p ≈ 10⁻⁶", "≈$0 today — outside", MUTED),
+            ("Frontier options", "breakthroughs, p ≈ 10⁻⁶", "≈$0 today — outside", MUTED),
         ],
         "foot": "Ladder values are model outputs of the sibling valuations (2026-12-01); step 7 is a revenue envelope, not an asset value.",
     },
@@ -532,13 +532,13 @@ VAL_SCEN = {
         "ladder_lbl": "Модельная лестница роста — накопленные типовые значения (потенциал)",
         "steps": [
             ("1 · Сегодня — как есть", "ядро из живых моделей", "$1,28 млн P50", BLUE),
-            ("2 · Права AION оформлены", "~$6 тыс. юристам, ~1 месяц", "ядро → $1,39 млн", TEAL),
+            ("2 · Права AION оформлены", "~$6 тыс., ~1 месяц", "ядро → $1,39 млн", TEAL),
             ("3 · Первый пилот AION", "по оценке AION v2", "ядро → $1,70 млн", TEAL),
             ("4 · 3 LOI + seed-раунд", "по оценке AION v2", "ядро → $1,95 млн", TEAL),
-            ("5 · Выдан ≥1 патент", "ИС: $30–100 тыс. → $100 тыс.+", "экосистема → $3,5–6 млн", GOLD),
+            ("5 · Выдан ≥1 патент", "ИС → $100 тыс.+", "экосистема → $3,5–6 млн", GOLD),
             ("6 · Контракт B2G/B2B", "ветвь скоринга и VC", "экосистема → $10–22 млн", VIOLET),
             ("7 · Программа UAP", "коридор выручки, 1–2 года", "+$5–25 млн программа", GREEN),
-            ("Пограничные опционы", "прорывные технологии, p ≈ 10⁻⁶", "≈$0 — вне диапазона", MUTED),
+            ("Пограничные опционы", "прорывы, p ≈ 10⁻⁶", "≈$0 — вне диапазона", MUTED),
         ],
         "foot": "Значения лестницы — выходы моделей смежных оценок (2026-12-01); шаг 7 — коридор выручки, не стоимость актива.",
     },
@@ -589,11 +589,11 @@ def scenarios(lang):
             o.append("<path d='M%d,%d L%d,%d L%d,%d L%d,%d Z' fill='%s' opacity='0.8'/>"
                      % (x, by, x + bw, by, x + bw + 8, by - 8, x + 8, by - 8, _shade(col, 1.5)))
         if i == 0:
-            o.append("<rect x='%d' y='%d' width='112' height='20' rx='10' fill='%s' opacity='0.25'>"
+            o.append("<rect x='%d' y='%d' width='126' height='20' rx='10' fill='%s' opacity='0.25'>"
                      "<animate attributeName='opacity' values='0.25;0.6;0.25' dur='2s' repeatCount='indefinite'/>"
-                     "</rect>" % (x + bw - 118, by - 10, GREEN))
-            o.append(text(x + bw - 62, by + 4, "YOU ARE HERE" if lang == "en" else "ВЫ ЗДЕСЬ",
-                          FS_MIN, GREEN, "middle", 800, 0, 106))
+                     "</rect>" % (x + bw - 132, by - 10, GREEN))
+            o.append(text(x + bw - 69, by + 4, "YOU ARE HERE" if lang == "en" else "ВЫ ЗДЕСЬ",
+                          FS_MIN, GREEN, "middle", 800, 0, 120))
         o.append(text(x + 14, by + 30, title, 15, INK, "start", 700, 0, bw - 28))
         o.append(text(x + 14, by + 56, line, FS_SMALL, MUTED, "start", 400, 0, bw - 28))
         glow_num(o, x + 14, by + 90, val, 15, col if not dashed else MUTED, "start", 800, bw - 28)
@@ -653,7 +653,7 @@ VAL_TENDERS = {
                 ("No signed contract yet", "—"),
             ],
         ],
-        "envelope": "Envelope if won: $5–25M per program (AAWSAP ~$10M / 2 yrs is a program COST comparable — revenue over program years, not asset value)",
+        "envelope": "Envelope if won: $5–25M per program (AAWSAP ~$10M / 2 yrs — COST comparator; revenue over years, not asset value)",
         "foot": "DARPA item = proposal-portal access, not an award. Evidence: docs/RESEARCH_AND_IP.md · docs/TRACK_RECORD.md · docs/FUNDING.md",
     },
     "ru": {
@@ -695,8 +695,8 @@ VAL_TENDERS = {
                 ("Подписанных контрактов нет", "—"),
             ],
         ],
-        "envelope": "Коридор при выигрыше: $5–25 млн на программу (AAWSAP ~$10 млн / 2 года — компаратор ЗАТРАТ; выручка на годы, не оценка актива)",
-        "foot": "Пункт DARPA = доступ к порталу заявок, не награда. Доказательства: docs/RESEARCH_AND_IP.ru.md · docs/TRACK_RECORD.ru.md · docs/FUNDING.ru.md",
+        "envelope": "Коридор при выигрыше: $5–25 млн на программу (AAWSAP ~$10 млн/2 года — затраты, не оценка актива)",
+        "foot": "Пункт DARPA = доступ к порталу, не награда. Доказательства: docs/RESEARCH_AND_IP.ru.md · docs/TRACK_RECORD.ru.md",
     },
 }
 
@@ -923,7 +923,7 @@ VAL_MAP = {
             ("Коммерческие платформы · GFS", ["Биржа, арт, Kapusta: без выручки",
                                                "GFS: обратный расчёт требует несуществующей выручки"], "Метод: реальные опционы — не квантифицировано", AMBER),
         ],
-        "foot": "Только округлённые диапазоны — неопределённость на этой стадии измеряется кратностями, а не процентами. Ничего не реализовано; не публичная офферта.",
+        "foot": "Только округлённые диапазоны — неопределённость измеряется кратностями. Потенциал; не офферта.",
     },
 }
 
@@ -1046,7 +1046,7 @@ VAL_STORE = {
         "split_lbl": "Year-1 split, base scenario",
         "split": [("DAAT Crystal — 36 units × $3,500", "$126,000", BLUE),
                   ("Chocolate 19-ch — 1,200 bars × €50", "$64,800", GOLD)],
-        "stated": "Stated to date: 10 crystals ($35,000), 60 bars (~$3,240) — total $38,240 (NOT VERIFIED)",
+        "stated": "Stated to date: 10 crystals ($35K), 60 bars (~$3.2K) — total $38,240 (NOT VERIFIED)",
         "foot": "Model assumptions disclosed in docs/valuation/data/store_model.json; store build ~$15K (analogy). Potential, not realized.",
     },
     "ru": {
@@ -1071,7 +1071,7 @@ VAL_STORE = {
         "split_lbl": "Разрез года 1, базовый сценарий",
         "split": [("DAAT Crystal — 36 шт. × $3 500", "$126 000", BLUE),
                   ("Шоколад 19-канал — 1 200 плиток × €50", "$64 800", GOLD)],
-        "stated": "Уже заявлено на сегодня: 10 кристаллов ($35 000) + 60 плиток (~$3 240) = $38 240 (НЕ ПРОВЕРЕНО)",
+        "stated": "Заявлено: 10 кристаллов ($35 тыс.), 60 плиток (~$3,2 тыс.) — итого $38 240 (НЕ ПРОВЕРЕНО)",
         "foot": "Допущения модели раскрыты в docs/valuation/data/store_model.json; сборка магазина ~$15 тыс. (аналогия). Потенциал, не реализовано.",
     },
 }
@@ -1261,7 +1261,7 @@ def bridge(lang):
         bar3d_h(o, x, top, bw, step_h, col, depth=9, shimmer=(i in (2, 6)))
         for j, ln in enumerate(wrap(label, FS_SMALL, bw - 8, True)[:2]):
             o.append(text(x + 4, top + step_h + 18 + j * 16, ln, FS_MIN, INK, "start", 600, 0, bw - 8))
-        o.append(text(x + bw / 2, top - 10, val, 13, col, "middle", 800, 0, bw + gap + 16))
+        o.append(text(x + bw / 2, top - 12, val, 15, col, "middle", 800, 0, bw + gap + 26))
         if i < n - 1:
             o.append("<line x1='%.0f' y1='%.0f' x2='%.0f' y2='%.0f' stroke='%s' stroke-width='2' "
                      "stroke-dasharray='4 6' opacity='0.7'><animate attributeName='stroke-dashoffset' "
@@ -1338,7 +1338,7 @@ VAL_FUNDING = {
         ],
         "total_lbl": "Portfolio expected value (12–24 mo cycle)",
         "total_val": "$371,824",
-        "total_range": "judgement range $91K–$824K",
+        "total_range": "range $91K–$824K",
         "cal_lbl": "Calibration: 12 submitted · 0 awarded · $6.3M asked (DD repo ledger)",
         "foot": "Temporal Engineering program concept: $10M/3yr (lab $2.5M · chronometry $2M · staff $2M · modeling $1M · verification $1.5M · patents/prototypes $1M). Probabilities are judgements; EV is planning, not promise.",
     },
@@ -1372,7 +1372,7 @@ VAL_FUNDING = {
         ],
         "total_lbl": "Портфельное ожидание (цикл 12–24 мес)",
         "total_val": "$371 824",
-        "total_range": "суждение-диапазон $91–824 тыс.",
+        "total_range": "диапазон $91–824 тыс.",
         "cal_lbl": "Калибровка: подано 12 · выиграно 0 · запрошено $6,3 млн (реестр DD-репо)",
         "foot": "Концепт программы Temporal Engineering: $10 млн/3 года (лаборатория $2,5 млн · хронометрия $2 млн · персонал $2 млн · моделирование $1 млн · верификация $1,5 млн · патенты/прототипы $1 млн). Вероятности — суждения; EV — планирование, не обещание.",
     },
@@ -1390,7 +1390,7 @@ def funding(lang):
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
 
     vmax = 100000.0
-    tx0, tx1 = 470, 930
+    tx0, tx1 = 470, 900
     y = 122
     for label, ev, col, note in c["rows"]:
         o.append(text(24, y + 16, label, FS_SMALL, INK, "start", 600, 0, tx0 - 24 - 12))
@@ -1398,13 +1398,13 @@ def funding(lang):
         bar3d_h(o, tx0, y, bw, 18, col, depth=6, shimmer=(bw > 100))
         o.append(text("%.1f" % (tx0 + bw + 8), y + 15, "$%s" % "{:,}".format(ev).replace(",", " "),
                       FS_SMALL, col, "start", 800, 0, 90))
-        o.append(text(1038, y + 15, note, FS_MIN, MUTED, "start", 400, 0, 148))
+        o.append(text(1016, y + 15, note, FS_MIN, MUTED, "start", 400, 0, 170))
         y += 36
 
     glass(o, 24, y + 16, W - 48, 118, GOLD, 0.5, RADIUS + 2, glow_col=GOLD)
     o.append(text(44, y + 48, c["total_lbl"], FS_KICKER, INK, "start", 800, 0.6, 520))
     glow_num(o, 44, y + 92, c["total_val"], 30, GREEN, "start", 800, 260)
-    o.append(text(360, y + 92, c["total_range"], FS_SMALL, MUTED, "start", 400, 0, 260))
+    o.append(text(360, y + 92, c["total_range"], FS_SMALL, MUTED, "start", 400, 0, 300))
     o.append(text(660, y + 52, c["cal_lbl"][:56], FS_MIN, MUTED, "start", 400, 0, 500))
     o.append(text(660, y + 74, c["cal_lbl"][56:], FS_MIN, MUTED, "start", 400, 0, 500))
     fl = wrap(c["foot"], FS_MIN, 500)

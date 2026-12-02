@@ -141,11 +141,11 @@
 <circle data-decor="1" cx='76.6' cy='492.4' r='1.9' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.1s' begin='3.9s' repeatCount='indefinite'/></circle>
 </g>
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>ASRP ecosystem valuation — potential, not realized</text>
-<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Ranges from docs/VALUATION.md; core from sibling repositories' live models (2026-12-01)</text>
-<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · VALUATION</text>
-<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='1.2'>Aggregate ecosystem scenarios</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Ranges from docs/VALUATION.md; core from sibling repositories' live models (2026-12-01)</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · VALUATION</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='1.2'>Aggregate ecosystem scenarios</text>
 <text x='24' y='174' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Conservative — cost floor</text>
-<text x='24' y='197' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>core P10 + raw corpora discounted</text>
+<text x='24' y='197' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>core P10 + raw corpora discounted</text>
 <line x1='402' y1='176' x2='1128' y2='176' stroke='#2a3b78' stroke-opacity='0.55' stroke-width='2'/>
 <defs><linearGradient id='g3' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
 <rect x='438' y='166' width='24.2' height='24' fill='url(#g3)' stroke='#8c5b2f' stroke-width='1'/>
@@ -154,7 +154,7 @@
 <path d='M462.5,166 L469.5,159 L469.5,183 L462.5,190 Z' fill='#8c5b2f'/>
 <text x='474.5' y='183' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='start' font-weight='800'>$1.2–2M</text>
 <text x='24' y='262' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Base — scorecard + measured portfolio</text>
-<text x='24' y='285' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>core P50 + $2.32M measured repos</text>
+<text x='24' y='285' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>core P50 + $2.32M measured repos</text>
 <line x1='402' y1='264' x2='1128' y2='264' stroke='#2a3b78' stroke-opacity='0.55' stroke-width='2'/>
 <defs><linearGradient id='g4' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#99e9cc'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>
 <rect x='523' y='254' width='60.5' height='24' fill='url(#g4)' stroke='#1c7454' stroke-width='1'/>
@@ -165,7 +165,7 @@
 <g clip-path='url(#g5)'><rect data-decor='1' x='483' y='254' width='34' height='24' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='483' to='589.5' dur='2.6s' repeatCount='indefinite'/></rect></g>
 <text x='595.5' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>$4–6M</text>
 <text x='24' y='350' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Upside — patents granted + contracts landed</text>
-<text x='24' y='373' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>conditional only</text>
+<text x='24' y='373' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>conditional only</text>
 <line x1='402' y1='352' x2='1128' y2='352' stroke='#2a3b78' stroke-opacity='0.55' stroke-width='2'/>
 <rect x='704' y='340' width='370.0' height='28' rx='6' fill='#a78bfa' opacity='0.35' filter='url(#glow)'/>
 <defs><linearGradient id='g6' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
@@ -176,16 +176,16 @@
 <defs><clipPath id='g7'><rect x='704' y='342' width='363.0' height='24'/></clipPath></defs>
 <g clip-path='url(#g7)'><rect data-decor='1' x='664' y='342' width='34' height='24' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='664' to='1073.5' dur='2.6s' repeatCount='indefinite'/></rect></g>
 <text x='1055.5' y='359' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='800'>$10–22M</text>
-<text x='402.0' y='422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0M</text>
-<text x='553.2' y='422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1M</text>
-<text x='704.5' y='422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2M</text>
-<text x='855.8' y='422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>3M</text>
-<text x='1007.0' y='422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>4M</text>
+<text x='402.0' y='422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0M</text>
+<text x='553.2' y='422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1M</text>
+<text x='704.5' y='422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2M</text>
+<text x='855.8' y='422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>3M</text>
+<text x='1007.0' y='422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>4M</text>
 <defs><linearGradient id='g8' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#25356c'/><stop offset='1' stop-color='#747fa7'/></linearGradient></defs>
 <rect x='27' y='473' width='1152' height='172' rx='14' fill='#4ecdc4' opacity='0.16' filter='url(#glow)'/>
 <rect x='24' y='470' width='1152' height='172' rx='14' fill='#0b1430' fill-opacity='0.60' stroke='url(#g8)' stroke-width='1.4'/>
 <rect x='26' y='472' width='1148' height='27.5' rx='12' fill='#ffffff' opacity='0.05'/>
-<text x='40' y='500' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.6'>Computed asset core — sibling repositories' live models (P50)</text>
+<text x='40' y='500' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.6'>Computed asset core — live models (P50)</text>
 <defs><linearGradient id='g9' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#b7cdff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
 <rect x='40' y='516' width='354.4' height='30' fill='url(#g9)' stroke='#3d558c' stroke-width='1'/>
 <rect x='41' y='517' width='352.4' height='9.6' fill='#ffffff' opacity='0.16'/>
@@ -193,46 +193,46 @@
 <path d='M394.4,516 L402.4,508 L402.4,538 L394.4,546 Z' fill='#3d558c'/>
 <defs><clipPath id='g10'><rect x='40' y='516' width='354.4' height='30'/></clipPath></defs>
 <g clip-path='url(#g10)'><rect data-decor='1' x='0' y='516' width='34' height='30' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='0' to='400.4' dur='2.6s' repeatCount='indefinite'/></rect></g>
-<text x='217.2' y='570' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>AION</text>
+<text x='217.2' y='570' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='600'>AION</text>
 <defs><linearGradient id='g11' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a6e6e1'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
 <rect x='397' y='516' width='202.6' height='30' fill='url(#g11)' stroke='#2a706b' stroke-width='1'/>
 <rect x='398' y='517' width='200.6' height='9.6' fill='#ffffff' opacity='0.16'/>
 <path d='M397,516 L600.0,516 L608.0,508 L405.4,508 Z' fill='#a6e6e1'/>
 <path d='M600.0,516 L608.0,508 L608.0,538 L600.0,546 Z' fill='#2a706b'/>
-<text x='498.7' y='570' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Hierarchy</text>
+<text x='498.7' y='570' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='600'>Hierarchy</text>
 <defs><linearGradient id='g12' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
 <rect x='602' y='516' width='54.0' height='30' fill='url(#g12)' stroke='#8c7132' stroke-width='1'/>
 <rect x='603' y='517' width='52.0' height='9.6' fill='#ffffff' opacity='0.16'/>
 <path d='M602,516 L657.0,516 L665.0,508 L611.0,508 Z' fill='#ffe7ad'/>
 <path d='M657.0,516 L665.0,508 L665.0,538 L657.0,546 Z' fill='#8c7132'/>
-<text x='630.0' y='570' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Other</text>
+<text x='630.0' y='570' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='600'>Other</text>
 <g opacity='0.85' filter='url(#glow)'><text x='720' y='542' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#34d399' text-anchor='start' font-weight='800'>$1 282 595</text></g>
 <text x='720' y='542' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='800'>$1 282 595</text>
 <defs><clipPath id='g13'><rect x='720.0' y='552.0' width='172.7' height='6'/></clipPath></defs>
 <g clip-path='url(#g13)'><rect data-decor='1' x='680.0' y='552.0' width='40' height='6' fill='#34d399' opacity='0.85'><animate attributeName='x' from='680.0' to='888.7' dur='2.8s' repeatCount='indefinite'/></rect></g>
-<text x='720' y='578' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>P50 total</text>
-<text x='40' y='586' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>P10 – P90 range of the core</text>
+<text x='720' y='578' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>P50 total</text>
+<text x='40' y='586' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>P10 – P90 range of the core</text>
 <line x1='40' y1='596' x2='660' y2='596' stroke='#2a3b78' stroke-opacity='0.5'/>
 <line x1='160.4' y1='587' x2='160.4' y2='605' stroke='#8ea0d6' stroke-width='2.4'/>
-<text x='160.4' y='624' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='600'>P10 $485 484</text>
+<text x='160.4' y='624' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>P10 $485 484</text>
 <line x1='358.1' y1='587' x2='358.1' y2='605' stroke='#34d399' stroke-width='2.4'/>
-<text x='358.1' y='624' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='middle' font-weight='600'>P50 $1 282 595</text>
+<text x='358.1' y='624' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='middle' font-weight='600'>P50 $1 282 595</text>
 <line x1='591.6' y1='587' x2='591.6' y2='605' stroke='#8ea0d6' stroke-width='2.4'/>
-<text x='591.6' y='624' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='600'>P90 $2 224 216</text>
+<text x='591.6' y='624' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>P90 $2 224 216</text>
 <defs><clipPath id='g14'><rect x='24' y='470' width='1152' height='172' rx='14'/></clipPath></defs>
 <g clip-path='url(#g14)'><rect data-decor='1' x='-140' y='470' width='90' height='172' fill='#4ecdc4' opacity='0.10'><animate attributeName='x' from='-140' to='1240' dur='6s' repeatCount='indefinite'/></rect></g>
 <defs><linearGradient id='g15' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
-<rect x='24' y='676' width='395' height='38' rx='19' fill='#0b1430' fill-opacity='0.50' stroke='url(#g15)' stroke-width='1.4'/>
-<rect x='26' y='678' width='391' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
-<text x='221.5' y='700' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>Tender envelope: $5–25M per program if contracted</text>
+<rect x='24' y='676' width='479' height='38' rx='19' fill='#0b1430' fill-opacity='0.50' stroke='url(#g15)' stroke-width='1.4'/>
+<rect x='26' y='678' width='475' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
+<text x='263.5' y='700' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Tender envelope: $5–25M per program if contracted</text>
 <defs><linearGradient id='g16' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#46b8b0'/><stop offset='1' stop-color='#8bded8'/></linearGradient></defs>
-<rect x='431' y='676' width='378' height='38' rx='19' fill='#0b1430' fill-opacity='0.50' stroke='url(#g16)' stroke-width='1.4'/>
-<rect x='433' y='678' width='374' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
-<text x='620.0' y='700' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>Measured portfolio $1.86M · human-team $2.40M</text>
+<rect x='515' y='676' width='458' height='38' rx='19' fill='#0b1430' fill-opacity='0.50' stroke='url(#g16)' stroke-width='1.4'/>
+<rect x='517' y='678' width='454' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
+<text x='744.0' y='700' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Measured portfolio $1.86M · human-team $2.40M</text>
 <defs><linearGradient id='g17' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#7f90c0'/><stop offset='1' stop-color='#b5c1e4'/></linearGradient></defs>
-<rect x='24' y='720' width='431' height='38' rx='19' fill='#0b1430' fill-opacity='0.50' stroke='url(#g17)' stroke-width='1.4'/>
-<rect x='26' y='722' width='427' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
-<text x='239.5' y='744' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>Staffing equivalent $114.7M/yr — reference, never added</text>
-<text x='24' y='770' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Potential, not realized. No revenue booked, no patent granted, no signed customer. Not a public offer.</text>
-<text x='1176' y='794' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>design: art-direction + UX/UI + motion agent team</text>
+<rect x='24' y='720' width='524' height='38' rx='19' fill='#0b1430' fill-opacity='0.50' stroke='url(#g17)' stroke-width='1.4'/>
+<rect x='26' y='722' width='520' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
+<text x='286.0' y='744' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Staffing equivalent $114.7M/yr — reference, never added</text>
+<text x='24' y='770' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Potential, not realized. No revenue booked, no patent granted, no signed customer. Not a public offer.</text>
+<text x='1176' y='794' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>design: art-direction · UX/UI · motion agents</text>
 </svg>

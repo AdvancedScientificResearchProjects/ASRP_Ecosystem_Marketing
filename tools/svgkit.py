@@ -19,7 +19,7 @@ FONT = "'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
 BG0, BG1, PANEL, LINE = "#070b18", "#0d1530", "#0b1430", "#2a3b78"
 INK, MUTED = "#e6ecff", "#8ea0d6"
 TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE = "#4ecdc4", "#a78bfa", "#ffcf5c", "#34d399", "#ffa657", "#6f9bff"
-FS_KICKER, FS_BODY, FS_SMALL, FS_MIN = 14, 15, 13, 13  # px; nothing below FS_MIN
+FS_KICKER, FS_BODY, FS_SMALL, FS_MIN = 17, 17, 16, 15  # px; nothing below FS_MIN (v3 readability bump)
 RADIUS = 12
 
 

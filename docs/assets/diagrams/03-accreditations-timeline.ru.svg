@@ -1,172 +1,186 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1542" width="1200" height="1542" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1900" width="1200" height="1900" role="img" aria-labelledby="t d">
 <title id="t">Хронология аккредитаций ASRP</title>
 <desc id="d">Хронология аккредитаций ASRP. Юр. лицо: 10 октября 2017, ASRP LLC зарегистрирована | 28 февраля 2018, Смена названия FL | 27 января 2024, ТОО зарегистрирована (Байконур) | 10 июня 2025, FL LLC восстановлена | 28 февраля 2026, Отчёт FL LLC 2026 + смена адреса. Патент: 2024, Авт. право США · BFS | 27 ноября 2024, Патент · GFS | 20 сентября 2025, Патент · Inspira-X | 8 ноября 2025, Патенты · Fractal + Биофотон. | 2026, Патент · ASRP.art PCT | 24 марта 2026, Патент · ASRP.drift. Статьи: Январь 2024, Препринт · Мнемоника | 2024, Публикация · ASRP.drift | Октябрь 2024, Whitepaper · GMS/GFS | Январь 2025, Журнал · JIBF. Аккредитации: 22 августа 2025, Бизнес-программа Tesla | 16 сентября 2025, Аккредитация DARPA BAA. Событие: 11 сентября 2025, Хакатон · Берлин | Ноябрь 2025, AstanaHub · Pitch GFS. Предрегистрация: Апрель 2026, OSF · Предрегистрация: дрожжи.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1542' rx='18' fill='url(#bg)'/>
+<rect width='1200' height='1900' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Хронология аккредитаций ASRP</text>
-<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Юр. лица, патенты, статьи, аккредитации и события</text>
-<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · АККРЕДИТАЦИИ</text>
-<rect x='212' y='96' width='209.2' height='74' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
-<text x='316.6' y='140.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>2017–2018 · Основание</text>
-<rect x='465.2' y='96' width='280.3' height='74' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
-<text x='605.4' y='140.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>2024 · Наука и KZ</text>
-<rect x='749.5' y='96' width='280.3' height='74' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
-<text x='889.6' y='140.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>2025 · Аккредитации</text>
-<rect x='1033.8' y='96' width='138.2' height='74' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
-<text x='1102.9' y='130.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>2026 · Патенты и</text>
-<text x='1102.9' y='150.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>предрегистрации</text>
-<rect x='212' y='184' width='213.2' height='1214' fill='#0d1530' fill-opacity='0.55'/>
-<rect x='749.5' y='184' width='284.3' height='1214' fill='#0d1530' fill-opacity='0.55'/>
-<rect x='24' y='184' width='168' height='202' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='34' y='292.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>■ Юр. лицо</text>
-<line x1='212' y1='286' x2='425.2307692307692' y2='286' stroke='#2a3b78' stroke-width='2'/>
-<line x1='465.2307692307692' y1='286' x2='1176' y2='286' stroke='#2a3b78' stroke-width='2'/>
-<line x1='290.2' y1='286' x2='290.2' y2='300' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='290.2' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#6f9bff' text-anchor='middle' font-weight='800'>■</text>
-<line x1='399.2' y1='286' x2='399.2' y2='272' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='399.2' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#6f9bff' text-anchor='middle' font-weight='800'>■</text>
-<line x1='485.8' y1='286' x2='485.8' y2='300' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='485.8' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#6f9bff' text-anchor='middle' font-weight='800'>■</text>
-<line x1='875.1' y1='286' x2='875.1' y2='300' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='875.1' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#6f9bff' text-anchor='middle' font-weight='800'>■</text>
-<line x1='1078.9' y1='286' x2='1078.9' y2='300' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='1078.9' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#6f9bff' text-anchor='middle' font-weight='800'>■</text>
-<rect x='212' y='302' width='190' height='72' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='220' y='325.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>10 октября 2017</text>
-<text x='220' y='345.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>ASRP LLC</text>
-<text x='220' y='365.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>зарегистрирована</text>
-<rect x='304.2' y='198' width='190' height='72' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='312.2' y='221.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>28 февраля 2018</text>
-<text x='312.2' y='241.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Смена названия FL</text>
-<rect x='435.8' y='302' width='190' height='72' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='443.8' y='325.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>27 января 2024</text>
-<text x='443.8' y='345.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>ТОО зарегистрирована</text>
-<text x='443.8' y='365.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(Байконур)</text>
-<rect x='780.1' y='302' width='190' height='72' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='788.1' y='325.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>10 июня 2025</text>
-<text x='788.1' y='345.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>FL LLC восстановлена</text>
-<rect x='983.9' y='302' width='190' height='72' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='991.9' y='325.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>28 февраля 2026</text>
-<text x='991.9' y='345.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Отчёт FL LLC 2026 +</text>
-<text x='991.9' y='365.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>смена адреса</text>
-<rect x='24' y='394' width='168' height='366' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='34' y='584.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>▲ Патент</text>
-<line x1='212' y1='578' x2='425.2307692307692' y2='578' stroke='#2a3b78' stroke-width='2'/>
-<line x1='465.2307692307692' y1='578' x2='1176' y2='578' stroke='#2a3b78' stroke-width='2'/>
-<line x1='607.4' y1='578' x2='607.4' y2='592' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
-<rect x='465.2' y='574' width='284.3' height='8' rx='4' fill='#a78bfa' fill-opacity='0.7'/>
-<line x1='722.7' y1='578' x2='722.7' y2='564' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='722.7' y='585' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='middle' font-weight='800'>▲</text>
-<line x1='954.1' y1='578' x2='954.1' y2='592' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='954.1' y='585' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='middle' font-weight='800'>▲</text>
-<line x1='992.0' y1='578' x2='992.0' y2='564' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='992.0' y='585' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='middle' font-weight='800'>▲</text>
-<line x1='1104.9' y1='578' x2='1104.9' y2='674' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
-<rect x='1033.8' y='574' width='142.2' height='8' rx='4' fill='#a78bfa' fill-opacity='0.7'/>
-<line x1='1099.4' y1='578' x2='1099.4' y2='482' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='1099.4' y='585' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='middle' font-weight='800'>▲</text>
-<rect x='512.4' y='594' width='190' height='72' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='520.4' y='617.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>2024</text>
-<text x='520.4' y='637.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Авт. право США · BFS</text>
-<rect x='627.7' y='490' width='190' height='72' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='635.7' y='513.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>27 ноября 2024</text>
-<text x='635.7' y='533.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Патент · GFS</text>
-<rect x='859.1' y='594' width='190' height='72' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='867.1' y='617.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>20 сентября 2025</text>
-<text x='867.1' y='637.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Патент · Inspira-X</text>
-<rect x='897.0' y='490' width='190' height='72' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='905.0' y='513.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>8 ноября 2025</text>
-<text x='905.0' y='533.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Патенты · Fractal +</text>
-<text x='905.0' y='553.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Биофотон.</text>
-<rect x='986' y='676' width='190' height='72' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='994' y='699.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>2026</text>
-<text x='994' y='719.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Патент · ASRP.art PCT</text>
-<rect x='986' y='408' width='190' height='72' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='994' y='431.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>24 марта 2026</text>
-<text x='994' y='451.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Патент · ASRP.drift</text>
-<rect x='24' y='768' width='168' height='162' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='34' y='856.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>● Статьи</text>
-<line x1='212' y1='850' x2='425.2307692307692' y2='850' stroke='#2a3b78' stroke-width='2'/>
-<line x1='465.2307692307692' y1='850' x2='1176' y2='850' stroke='#2a3b78' stroke-width='2'/>
-<line x1='607.4' y1='850' x2='607.4' y2='864' stroke='#4ecdc4' stroke-width='1.6' stroke-dasharray='4 4'/>
-<rect x='465.2' y='846' width='284.3' height='8' rx='4' fill='#4ecdc4' fill-opacity='0.7'/>
-<line x1='476.3' y1='850' x2='476.3' y2='864' stroke='#4ecdc4' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='476.3' y='857' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#4ecdc4' text-anchor='middle' font-weight='800'>●</text>
-<line x1='689.5' y1='850' x2='689.5' y2='836' stroke='#4ecdc4' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='689.5' y='857' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#4ecdc4' text-anchor='middle' font-weight='800'>●</text>
-<line x1='760.6' y1='850' x2='760.6' y2='864' stroke='#4ecdc4' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='760.6' y='857' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#4ecdc4' text-anchor='middle' font-weight='800'>●</text>
-<rect x='512.4' y='866' width='190' height='52' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='520.4' y='889.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>2024</text>
-<text x='520.4' y='909.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Публикация · ASRP.drift</text>
-<rect x='300.3' y='866' width='190' height='52' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='308.3' y='889.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Январь 2024</text>
-<text x='308.3' y='909.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Препринт · Мнемоника</text>
-<rect x='594.5' y='782' width='190' height='52' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='602.5' y='805.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Октябрь 2024</text>
-<text x='602.5' y='825.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Whitepaper · GMS/GFS</text>
-<rect x='710.6' y='866' width='190' height='52' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='718.6' y='889.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Январь 2025</text>
-<text x='718.6' y='909.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Журнал · JIBF</text>
-<rect x='24' y='938' width='168' height='162' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='34' y='1026.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>◆ Аккредитации</text>
-<line x1='212' y1='1020' x2='425.2307692307692' y2='1020' stroke='#2a3b78' stroke-width='2'/>
-<line x1='465.2307692307692' y1='1020' x2='1176' y2='1020' stroke='#2a3b78' stroke-width='2'/>
-<line x1='932.0' y1='1020' x2='932.0' y2='1034' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='932.0' y='1027' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#ffcf5c' text-anchor='middle' font-weight='800'>◆</text>
-<line x1='950.9' y1='1020' x2='950.9' y2='1006' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='950.9' y='1027' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#ffcf5c' text-anchor='middle' font-weight='800'>◆</text>
-<rect x='837.0' y='1036' width='190' height='52' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='845.0' y='1059.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>22 августа 2025</text>
-<text x='845.0' y='1079.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Бизнес-программа Tesla</text>
-<rect x='855.9' y='952' width='190' height='52' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='863.9' y='975.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>16 сентября 2025</text>
-<text x='863.9' y='995.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Аккредитация DARPA BAA</text>
-<rect x='24' y='1108' width='168' height='162' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='34' y='1196.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>★ Событие</text>
-<line x1='212' y1='1190' x2='425.2307692307692' y2='1190' stroke='#2a3b78' stroke-width='2'/>
-<line x1='465.2307692307692' y1='1190' x2='1176' y2='1190' stroke='#2a3b78' stroke-width='2'/>
-<line x1='947.0' y1='1190' x2='947.0' y2='1204' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='947.0' y='1197' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>★</text>
-<line x1='997.5' y1='1190' x2='997.5' y2='1176' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='997.5' y='1197' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>★</text>
-<rect x='852.0' y='1206' width='190' height='52' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='860.0' y='1229.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>11 сентября 2025</text>
-<text x='860.0' y='1249.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Хакатон · Берлин</text>
-<rect x='902.5' y='1122' width='190' height='52' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='910.5' y='1145.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Ноябрь 2025</text>
-<text x='910.5' y='1165.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>AstanaHub · Pitch GFS</text>
-<rect x='24' y='1278' width='168' height='120' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
-<text x='34' y='1345.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>○ Предрегистрация</text>
-<line x1='212' y1='1298' x2='425.2307692307692' y2='1298' stroke='#2a3b78' stroke-width='2'/>
-<line x1='465.2307692307692' y1='1298' x2='1176' y2='1298' stroke='#2a3b78' stroke-width='2'/>
-<line x1='1116.0' y1='1298' x2='1116.0' y2='1312' stroke='#ffa657' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='1116.0' y='1305' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#ffa657' text-anchor='middle' font-weight='800'>○</text>
-<rect x='986' y='1314' width='190' height='72' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
-<text x='994' y='1337.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>Апрель 2026</text>
-<text x='994' y='1357.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>OSF · Предрегистрация:</text>
-<text x='994' y='1377.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>дрожжи</text>
-<line x1='212' y1='1408' x2='425.2307692307692' y2='1408' stroke='#8ea0d6' stroke-width='2'/>
-<line x1='465.2307692307692' y1='1408' x2='1176' y2='1408' stroke='#8ea0d6' stroke-width='2'/>
-<line x1='536.3' y1='1408' x2='536.3' y2='1414' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='607.4' y1='1408' x2='607.4' y2='1414' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='678.5' y1='1408' x2='678.5' y2='1414' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='820.6' y1='1408' x2='820.6' y2='1414' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='891.7' y1='1408' x2='891.7' y2='1414' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='962.8' y1='1408' x2='962.8' y2='1414' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='1104.9' y1='1408' x2='1104.9' y2='1414' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='354.2' y1='1405' x2='354.2' y2='1418' stroke='#e6ecff' stroke-width='2.4'/>
-<text x='354.2' y='1436' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>2018</text>
-<line x1='465.2' y1='1405' x2='465.2' y2='1418' stroke='#e6ecff' stroke-width='2.4'/>
-<text x='465.2' y='1436' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>2024</text>
-<line x1='749.5' y1='1405' x2='749.5' y2='1418' stroke='#e6ecff' stroke-width='2.4'/>
-<text x='749.5' y='1436' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>2025</text>
-<line x1='1033.8' y1='1405' x2='1033.8' y2='1418' stroke='#e6ecff' stroke-width='2.4'/>
-<text x='1033.8' y='1436' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>2026</text>
-<path d='M449.2,1402 l-6,12 M457.2,1402 l-6,12' stroke='#8ea0d6' stroke-width='2' fill='none'/>
-<text x='445.2307692307692' y='1460' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2019–2023</text>
-<text x='445.2307692307692' y='1477' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>(событий нет)</text>
-<rect x='24' y='1498' width='40' height='8' rx='4' fill='#8ea0d6' fill-opacity='0.7'/>
-<text x='74' y='1506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>полоса над годом: в источнике указан только год</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Юр. лица, патенты, статьи, аккредитации и события</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · АККРЕДИТАЦИИ</text>
+<rect x='212' y='96' width='209.2' height='84' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='316.6' y='135.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2017–2018 ·</text>
+<text x='316.6' y='158.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Основание</text>
+<rect x='465.2' y='96' width='280.3' height='84' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='605.4' y='146.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2024 · Наука и KZ</text>
+<rect x='749.5' y='96' width='280.3' height='84' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='889.6' y='146.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2025 · Аккредитации</text>
+<rect x='1033.8' y='96' width='138.2' height='84' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='1102.9' y='123.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2026 ·</text>
+<text x='1102.9' y='146.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Патенты +</text>
+<text x='1102.9' y='169.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>OSF-предрег</text>
+<rect x='212' y='194' width='213.2' height='1562' fill='#0d1530' fill-opacity='0.55'/>
+<rect x='749.5' y='194' width='284.3' height='1562' fill='#0d1530' fill-opacity='0.55'/>
+<rect x='24' y='194' width='188' height='274' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='34' y='339.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>■ Юр. лицо</text>
+<line x1='212' y1='332' x2='425.2307692307692' y2='332' stroke='#2a3b78' stroke-width='2'/>
+<line x1='465.2307692307692' y1='332' x2='1176' y2='332' stroke='#2a3b78' stroke-width='2'/>
+<line x1='290.2' y1='332' x2='290.2' y2='346' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='290.2' y='339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#6f9bff' text-anchor='middle' font-weight='800'>■</text>
+<line x1='399.2' y1='332' x2='399.2' y2='318' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='399.2' y='339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#6f9bff' text-anchor='middle' font-weight='800'>■</text>
+<line x1='485.8' y1='332' x2='485.8' y2='346' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='485.8' y='339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#6f9bff' text-anchor='middle' font-weight='800'>■</text>
+<line x1='875.1' y1='332' x2='875.1' y2='346' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='875.1' y='339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#6f9bff' text-anchor='middle' font-weight='800'>■</text>
+<line x1='1078.9' y1='332' x2='1078.9' y2='346' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='1078.9' y='339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#6f9bff' text-anchor='middle' font-weight='800'>■</text>
+<rect x='212' y='348' width='190' height='108' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='220' y='374.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>10 октября 2017</text>
+<text x='220' y='397.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ASRP LLC</text>
+<text x='220' y='420.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>зарегистрирована</text>
+<rect x='304.2' y='208' width='190' height='108' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='312.2' y='234.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>28 февраля 2018</text>
+<text x='312.2' y='257.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Смена названия FL</text>
+<rect x='435.8' y='348' width='190' height='108' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='443.8' y='374.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>27 января 2024</text>
+<text x='443.8' y='397.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ТОО</text>
+<text x='443.8' y='420.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>зарегистрирована</text>
+<text x='443.8' y='443.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>(Байконур)</text>
+<rect x='780.1' y='348' width='190' height='108' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='788.1' y='374.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>10 июня 2025</text>
+<text x='788.1' y='397.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>FL LLC</text>
+<text x='788.1' y='420.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>восстановлена</text>
+<rect x='983.9' y='348' width='190' height='108' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='991.9' y='374.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>28 февраля 2026</text>
+<text x='991.9' y='397.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Отчёт FL LLC 2026</text>
+<text x='991.9' y='420.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>+ смена адреса</text>
+<rect x='24' y='476' width='188' height='414' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='34' y='691.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>▲ Патент</text>
+<line x1='212' y1='684' x2='425.2307692307692' y2='684' stroke='#2a3b78' stroke-width='2'/>
+<line x1='465.2307692307692' y1='684' x2='1176' y2='684' stroke='#2a3b78' stroke-width='2'/>
+<line x1='607.4' y1='684' x2='607.4' y2='698' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
+<rect x='465.2' y='680' width='284.3' height='8' rx='4' fill='#a78bfa' fill-opacity='0.7'/>
+<line x1='722.7' y1='684' x2='722.7' y2='670' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='722.7' y='691' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='middle' font-weight='800'>▲</text>
+<line x1='954.1' y1='684' x2='954.1' y2='698' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='954.1' y='691' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='middle' font-weight='800'>▲</text>
+<line x1='992.0' y1='684' x2='992.0' y2='670' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='992.0' y='691' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='middle' font-weight='800'>▲</text>
+<line x1='1104.9' y1='684' x2='1104.9' y2='792' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
+<rect x='1033.8' y='680' width='142.2' height='8' rx='4' fill='#a78bfa' fill-opacity='0.7'/>
+<line x1='1099.4' y1='684' x2='1099.4' y2='576' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='1099.4' y='691' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='middle' font-weight='800'>▲</text>
+<rect x='512.4' y='700' width='190' height='84' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='520.4' y='726.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2024</text>
+<text x='520.4' y='749.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Авт. право США ·</text>
+<text x='520.4' y='772.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>BFS</text>
+<rect x='627.7' y='584' width='190' height='84' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='635.7' y='610.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>27 ноября 2024</text>
+<text x='635.7' y='633.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Патент · GFS</text>
+<rect x='859.1' y='700' width='190' height='84' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='867.1' y='726.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>20 сентября 2025</text>
+<text x='867.1' y='749.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Патент · Inspira-X</text>
+<rect x='897.0' y='584' width='190' height='84' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='905.0' y='610.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>8 ноября 2025</text>
+<text x='905.0' y='633.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Патенты · Fractal +</text>
+<text x='905.0' y='656.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Биофотон.</text>
+<rect x='986' y='794' width='190' height='84' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='994' y='820.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2026</text>
+<text x='994' y='843.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Патент · ASRP.art</text>
+<text x='994' y='866.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>PCT</text>
+<rect x='986' y='490' width='190' height='84' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='994' y='516.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>24 марта 2026</text>
+<text x='994' y='539.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Патент · ASRP.drift</text>
+<rect x='24' y='898' width='188' height='226' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='34' y='1019.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>● Статьи</text>
+<line x1='212' y1='1012' x2='425.2307692307692' y2='1012' stroke='#2a3b78' stroke-width='2'/>
+<line x1='465.2307692307692' y1='1012' x2='1176' y2='1012' stroke='#2a3b78' stroke-width='2'/>
+<line x1='607.4' y1='1012' x2='607.4' y2='1026' stroke='#4ecdc4' stroke-width='1.6' stroke-dasharray='4 4'/>
+<rect x='465.2' y='1008' width='284.3' height='8' rx='4' fill='#4ecdc4' fill-opacity='0.7'/>
+<line x1='476.3' y1='1012' x2='476.3' y2='1026' stroke='#4ecdc4' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='476.3' y='1019' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#4ecdc4' text-anchor='middle' font-weight='800'>●</text>
+<line x1='689.5' y1='1012' x2='689.5' y2='998' stroke='#4ecdc4' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='689.5' y='1019' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#4ecdc4' text-anchor='middle' font-weight='800'>●</text>
+<line x1='760.6' y1='1012' x2='760.6' y2='1026' stroke='#4ecdc4' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='760.6' y='1019' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#4ecdc4' text-anchor='middle' font-weight='800'>●</text>
+<rect x='512.4' y='1028' width='190' height='84' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='520.4' y='1054.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2024</text>
+<text x='520.4' y='1077.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Публикация ·</text>
+<text x='520.4' y='1100.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ASRP.drift</text>
+<rect x='300.3' y='1028' width='190' height='84' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='308.3' y='1054.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Январь 2024</text>
+<text x='308.3' y='1077.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Препринт ·</text>
+<text x='308.3' y='1100.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Мнемоника</text>
+<rect x='594.5' y='912' width='190' height='84' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='602.5' y='938.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Октябрь 2024</text>
+<text x='602.5' y='961.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Whitepaper ·</text>
+<text x='602.5' y='984.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>GMS/GFS</text>
+<rect x='710.6' y='1028' width='190' height='84' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='718.6' y='1054.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Январь 2025</text>
+<text x='718.6' y='1077.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Журнал · JIBF</text>
+<rect x='24' y='1132' width='188' height='226' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='34' y='1253.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>◆ Аккредитации</text>
+<line x1='212' y1='1246' x2='425.2307692307692' y2='1246' stroke='#2a3b78' stroke-width='2'/>
+<line x1='465.2307692307692' y1='1246' x2='1176' y2='1246' stroke='#2a3b78' stroke-width='2'/>
+<line x1='932.0' y1='1246' x2='932.0' y2='1260' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='932.0' y='1253' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#ffcf5c' text-anchor='middle' font-weight='800'>◆</text>
+<line x1='950.9' y1='1246' x2='950.9' y2='1232' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='950.9' y='1253' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#ffcf5c' text-anchor='middle' font-weight='800'>◆</text>
+<rect x='837.0' y='1262' width='190' height='84' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='845.0' y='1288.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>22 августа 2025</text>
+<text x='845.0' y='1311.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Бизнес-программа</text>
+<text x='845.0' y='1334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Tesla</text>
+<rect x='855.9' y='1146' width='190' height='84' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='863.9' y='1172.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>16 сентября 2025</text>
+<text x='863.9' y='1195.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Аккредитация</text>
+<text x='863.9' y='1218.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>DARPA BAA</text>
+<rect x='24' y='1366' width='188' height='226' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='34' y='1487.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>★ Событие</text>
+<line x1='212' y1='1480' x2='425.2307692307692' y2='1480' stroke='#2a3b78' stroke-width='2'/>
+<line x1='465.2307692307692' y1='1480' x2='1176' y2='1480' stroke='#2a3b78' stroke-width='2'/>
+<line x1='947.0' y1='1480' x2='947.0' y2='1494' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='947.0' y='1487' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>★</text>
+<line x1='997.5' y1='1480' x2='997.5' y2='1466' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='997.5' y='1487' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>★</text>
+<rect x='852.0' y='1496' width='190' height='84' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='860.0' y='1522.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>11 сентября 2025</text>
+<text x='860.0' y='1545.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Хакатон · Берлин</text>
+<rect x='902.5' y='1380' width='190' height='84' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='910.5' y='1406.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Ноябрь 2025</text>
+<text x='910.5' y='1429.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>AstanaHub · Pitch</text>
+<text x='910.5' y='1452.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>GFS</text>
+<rect x='24' y='1600' width='188' height='156' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='34' y='1675.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>○</text>
+<text x='34' y='1698.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Предрегистрация</text>
+<line x1='212' y1='1620' x2='425.2307692307692' y2='1620' stroke='#2a3b78' stroke-width='2'/>
+<line x1='465.2307692307692' y1='1620' x2='1176' y2='1620' stroke='#2a3b78' stroke-width='2'/>
+<line x1='1116.0' y1='1620' x2='1116.0' y2='1634' stroke='#ffa657' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text x='1116.0' y='1627' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#ffa657' text-anchor='middle' font-weight='800'>○</text>
+<rect x='986' y='1636' width='190' height='108' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='994' y='1662.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Апрель 2026</text>
+<text x='994' y='1685.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>OSF ·</text>
+<text x='994' y='1708.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Предрегистрация:</text>
+<text x='994' y='1731.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>дрожжи</text>
+<line x1='212' y1='1766' x2='425.2307692307692' y2='1766' stroke='#8ea0d6' stroke-width='2'/>
+<line x1='465.2307692307692' y1='1766' x2='1176' y2='1766' stroke='#8ea0d6' stroke-width='2'/>
+<line x1='536.3' y1='1766' x2='536.3' y2='1772' stroke='#8ea0d6' stroke-width='1.4'/>
+<line x1='607.4' y1='1766' x2='607.4' y2='1772' stroke='#8ea0d6' stroke-width='1.4'/>
+<line x1='678.5' y1='1766' x2='678.5' y2='1772' stroke='#8ea0d6' stroke-width='1.4'/>
+<line x1='820.6' y1='1766' x2='820.6' y2='1772' stroke='#8ea0d6' stroke-width='1.4'/>
+<line x1='891.7' y1='1766' x2='891.7' y2='1772' stroke='#8ea0d6' stroke-width='1.4'/>
+<line x1='962.8' y1='1766' x2='962.8' y2='1772' stroke='#8ea0d6' stroke-width='1.4'/>
+<line x1='1104.9' y1='1766' x2='1104.9' y2='1772' stroke='#8ea0d6' stroke-width='1.4'/>
+<line x1='354.2' y1='1763' x2='354.2' y2='1776' stroke='#e6ecff' stroke-width='2.4'/>
+<text x='354.2' y='1794' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>2018</text>
+<line x1='465.2' y1='1763' x2='465.2' y2='1776' stroke='#e6ecff' stroke-width='2.4'/>
+<text x='465.2' y='1794' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>2024</text>
+<line x1='749.5' y1='1763' x2='749.5' y2='1776' stroke='#e6ecff' stroke-width='2.4'/>
+<text x='749.5' y='1794' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>2025</text>
+<line x1='1033.8' y1='1763' x2='1033.8' y2='1776' stroke='#e6ecff' stroke-width='2.4'/>
+<text x='1033.8' y='1794' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>2026</text>
+<path d='M449.2,1760 l-6,12 M457.2,1760 l-6,12' stroke='#8ea0d6' stroke-width='2' fill='none'/>
+<text x='445.2307692307692' y='1818' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2019–2023</text>
+<text x='445.2307692307692' y='1835' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>(событий нет)</text>
+<rect x='24' y='1856' width='40' height='8' rx='4' fill='#8ea0d6' fill-opacity='0.7'/>
+<text x='74' y='1864' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>полоса над годом: в источнике указан только год</text>
 </svg>

@@ -102,7 +102,7 @@ def uap(lang):
     c = UAP[lang]
     H = 300
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], None, c["tag"])
-    chain(cv, [(str(i + 1), t, l, []) for i, (t, l) in enumerate(c["st"])], 5, 120, 112, 40, 0)
+    chain(cv, [(str(i + 1), t, l, []) for i, (t, l) in enumerate(c["st"])], 5, 120, 116, 40, 0)
     legend(cv, lang, H - 26)
     cv.save(OUT + "04-uap-funnel.%s.svg" % lang)
 
@@ -145,7 +145,7 @@ def plasma(lang):
     c = PLASMA[lang]
     H = 480
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], None, c["tag"])
-    w, h, gap = 244, 110, 44
+    w, h, gap = 244, 116, 44
     ymid = 275
     boxes = []
     for i, (t, l) in enumerate(c["st"]):
@@ -249,14 +249,14 @@ GFS = {
 
 def gfs(lang):
     c = GFS[lang]
-    H, cardh, fh = 700, 72, 88
+    H, cardh, fh = 716, 76, 96
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], None, c["tag"])
     # main chain
     bot = stage(cv, M, 100, 260, cardh, "1", c["bot"][0], c["bot"][1])
     ds = stage(cv, 520, 100, 300, cardh, "2", c["ds"][0], c["ds"][1])
     cv.arrow([right(bot), left(ds)])
     # funding group (dashed panel), 4 cards with straight arrows into the tall model card
-    py, ph = 204, 452
+    py, ph = 204, 484
     dashed_panel(cv, M, py, 424, ph, c["panel"], AMBER)
     fy = []
     for i, (t, l) in enumerate(c["fund"]):
@@ -335,7 +335,8 @@ def engagement(lang):
     H = 610
     cv = Canvas(W, H, c["title"], c["desc"], c["head"], c["sub"], c["tag"])
     boxes = chain(cv, [(str(i + 1), t, l, []) for i, (t, l) in enumerate(c["st"])], 4, 112, 100, 42, 54)
-    ch = 112
+    ch = 122
+    H = 622
     for idx, key in ((5, "case6"), (6, "case7")):
         s = boxes[idx]
         t, l, st = c[key]

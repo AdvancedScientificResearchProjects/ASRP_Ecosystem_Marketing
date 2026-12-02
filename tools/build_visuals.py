@@ -33,8 +33,8 @@ BANNER = {
         "kicker": "ADVANCED SCIENTIFIC RESEARCH PROJECTS",
         "tag": "MARKETING & MONETIZATION HUB",
         "sub": ["Research, education, media and deep tech", "in one cross-linked system"],
-        "nodes": ["Education", "Science", "Media", "R&D / Deep Tech", "Consciousness Tech", "Commerce"],
-        "chips": ["8 publications", "6 patent applications + 1 PCT", "4 open study repos"],
+        "nodes": ["Education", "Science", "Media", "R&D · Deep Tech", "Consciousness", "Commerce"],
+        "chips": ["8 publications", "6 patents + 1 PCT", "4 open repos"],
     },
     "ru": {
         "title": "Экосистема ASRP",
@@ -45,8 +45,8 @@ BANNER = {
         "kicker": "ADVANCED SCIENTIFIC RESEARCH PROJECTS",
         "tag": "ХАБ МАРКЕТИНГА И МОНЕТИЗАЦИИ",
         "sub": ["Исследования, образование, медиа и deep tech", "в одной связанной системе"],
-        "nodes": ["Образование", "Наука", "Медиа", "R&D / Deep Tech", "Технологии сознания", "Коммерция"],
-        "chips": ["8 публикаций", "6 патентных заявок + 1 PCT", "4 открытых репозитория"],
+        "nodes": ["Образование", "Наука", "Медиа", "R&D · Deep Tech", "Сознание-тех", "Коммерция"],
+        "chips": ["8 публикаций", "6 патентов + 1 PCT", "4 открытых репо"],
     },
 }
 NODE_COLORS = [GOLD, TEAL, VIOLET, GREEN, BLUE, AMBER]
@@ -146,18 +146,18 @@ MATURITY = {
         "tag": "ASRP · ЭКОСИСТЕМА",
         "cols": [
             ("РАБОТАЕТ", "4", "●", GREEN, "публичные сервисы в сети"),
-            ("В АКТИВНОЙ РАЗРАБОТКЕ", "12", "◐", GOLD, "прототип, заявка на ИС, пилот"),
-            ("ПЛАНИРУЕТСЯ", "3", "○", AMBER, "объём определён, запуск позже"),
+            ("В РАЗРАБОТКЕ", "12", "◐", GOLD, "прототип · ИС · пилот"),
+            ("ПЛАНИРУЕТСЯ", "3", "○", AMBER, "объём готов, запуск позже"),
             ("ИССЛЕДОВАНИЯ", "7", "◆", VIOLET, "видимость репо · стадия"),
         ],
         "research": [
-            ("Реверс-инжиниринг UAP", "публичный · часть под NDA"),
+            ("Реверс UAP", "публичный · часть под NDA"),
             ("Плазма крови", "публичный · опубликованы"),
-            ("Агроисследование", "публичный · полевые (день 4+)"),
+            ("Агроисследование", "публичный · полевые"),
             ("Дрожжи (S. cerevisiae)", "публичный · OSF"),
-            ("DAAT-кристалл", "закрытый · набор участников"),
-            ("Растения", "предрегистрация OSF в плане"),
-            ("Икра рыбы", "предрегистрация OSF в плане"),
+            ("DAAT-кристалл", "закрытый · набор"),
+            ("Растения", "OSF-предрег. в плане"),
+            ("Икра рыбы", "OSF-предрег. в плане"),
         ],
         "planned": ["ASRPshop", "ASRP Market /stock", "Краудфандинг Inspira-X"],
         "foot": "Разработка — не готовый продукт. Репозитории проверены 17.11.2026.",
@@ -165,8 +165,8 @@ MATURITY = {
 }
 LIVE = ["Arcanum12th_BOT", "ASRP.media", "ASRP.science", "asrp.tech"]
 ACTIVE = ["Arcanum12th.education", "YouTube @ASRPtech", "ASRP.art", "ASRP.drift (PlayOne)",
-          "GFS (forecasting system)", "Global Mental System", "Body Food System", "Inspira-X",
-          "ASRP.dance", "ASRP.fashion", "DAAT Crystal", "ASRP.exchange / ASRP Market"]
+          "GFS", "GMS", "Body Food System", "Inspira-X",
+          "ASRP.dance", "ASRP.fashion", "DAAT Crystal", "ASRP.exchange · Market"]
 
 
 def maturity(lang):
@@ -222,14 +222,14 @@ FLOW = {
         "sub": "The project's own model. Every box states its status in words.",
         "tag": "ASRP · ECOSYSTEM",
         "boxes": [
-            ("Education and audience", ["Telegram bot · Arcanum12th"], [("● LIVE · bot", GREEN), ("◐ PILOT · courses", GOLD)]),
+            ("Education and audience", ["Telegram bot · school"], [("● LIVE · bot", GREEN), ("◐ PILOT · courses", GOLD)]),
             ("R&D and deep tech", ["studies", "patent applications"], [("◐ IN DEVELOPMENT", GOLD)]),
             ("Science and media", ["papers · open repositories", "ASRP.media"], [("● LIVE", GREEN)]),
             ("Commerce", ["B2B / B2G · products", "licensing"], [("○ PLANNED", AMBER)]),
         ],
         "fund": ("Funding", [("● ACTIVE · patrons", GREEN), ("◐ IN PIPELINE · grants", GOLD), ("○ OPEN · investors", VIOLET)]),
-        "edges": ["data and attention", "results", "trust and reach (target)", "revenue (target)", "funding"],
-        "legend": ["solid arrow: runs today", "dashed arrow: target, loop not closed yet"],
+        "edges": ["data + attention", "results", "trust + reach (target)", "revenue (target)", "funding"],
+        "legend": ["solid: runs today", "dashed: target, not closed"],
     },
     "ru": {
         "title": "Как связаны части",
@@ -243,14 +243,14 @@ FLOW = {
         "sub": "Модель самого проекта. В каждом блоке статус написан словами.",
         "tag": "ASRP · ЭКОСИСТЕМА",
         "boxes": [
-            ("Образование и аудитория", ["Telegram-бот · Arcanum12th"], [("● РАБОТАЕТ · бот", GREEN), ("◐ ПИЛОТ · курсы", GOLD)]),
+            ("Образование и аудитория", ["Telegram-бот · школа"], [("● РАБОТАЕТ · бот", GREEN), ("◐ ПИЛОТ · курсы", GOLD)]),
             ("R&D и deep tech", ["исследования", "патентные заявки"], [("◐ В РАЗРАБОТКЕ", GOLD)]),
             ("Наука и медиа", ["статьи · репозитории", "ASRP.media"], [("● РАБОТАЕТ", GREEN)]),
             ("Коммерция", ["B2B / B2G · продукты", "лицензирование"], [("○ ПЛАНИРУЕТСЯ", AMBER)]),
         ],
         "fund": ("Финансирование", [("● АКТИВНО · меценаты", GREEN), ("◐ В РАБОТЕ · гранты", GOLD), ("○ ОТКРЫТО · инвесторы", VIOLET)]),
-        "edges": ["данные и внимание", "результаты", "доверие и охват (цель)", "выручка (цель)", "финансирование"],
-        "legend": ["сплошная стрелка: работает сегодня", "пунктирная стрелка: цель, контур ещё не замкнут"],
+        "edges": ["данные+внимание", "результаты", "доверие+охват (цель)", "выручка (цель)", "финансы"],
+        "legend": ["сплошная: работает сегодня", "пунктир: цель, не замкнуто"],
     },
 }
 

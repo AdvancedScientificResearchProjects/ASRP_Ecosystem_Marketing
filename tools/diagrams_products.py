@@ -92,7 +92,7 @@ STACK = {
                 ("Inspira-X", ["интерфейс управляемого дыхания"], TEAL),
                 ("Neurointerface", ["ЭЭГ + КГР"], BLUE),
                 ("Когнитивные команды", ["ментальные команды", "внимание · фокус"], GREEN)],
-        "ai": ("ASRP.drift AI", ["интерпретация и обратная связь"]),
+        "ai": ("ASRP.drift AI", ["разбор и обратная связь"]),
         "out": [("Рабочая память ↑", []), ("Ментальный шум ↓", []), ("Контроль внимания ↑", [])],
     },
 }
@@ -100,7 +100,7 @@ STACK = {
 
 def stack(lang):
     c = STACK[lang]
-    W, H = 1200, 560
+    W, H = 1200, 660
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], {"en": "Outcomes are targets; full study results are pending", "ru": "Результаты целевые; полные итоги исследования ожидаются"}[lang], c["tag"])
     bh, step, y0 = 96, 116, 96
     ys = [y0 + i * step for i in range(4)]
@@ -109,7 +109,7 @@ def stack(lang):
     ins = []
     for (t, ln, col), y in zip(c["inp"], ys):
         ins.append(cv.box(250, y, 290, t, ln, stroke=col, h=bh, title_size=16))
-    ai = cv.box(640, mid - 55, 250, c["ai"][0], c["ai"][1], stroke=GOLD, h=110, title_size=17, center=True)
+    ai = cv.box(640, mid - 58, 250, c["ai"][0], c["ai"][1], stroke=GOLD, h=116, title_size=17, center=True)
     oy = [mid - 130, mid - 40, mid + 50]
     outs = [cv.box(946, y, 230, t, ln, stroke=GREEN, h=80, title_size=15, center=True)
             for (t, ln), y in zip(c["out"], oy)]
@@ -135,7 +135,7 @@ LOOP = {
         "worn": ("Worn by user", []),
         "sens": [("EEG", ["gamma / alpha ratio"], BLUE), ("HRV", ["heart-brain coherence"], BLUE),
                  ("GSR", ["SNS / PNS balance"], BLUE), ("Inspira-X", ["respiratory biosensor"], TEAL)],
-        "ai": ("ASRP.drift AI", ["interpretation"]),
+        "ai": ("ASRP.drift AI", ["data readout"]),
         "met": ("Metrics", ["+ working memory", "− mental noise", "+ cognitive load"]),
         "prem": ("Premium B2C + B2B", ["individuals · executives"]),
     },
@@ -147,30 +147,30 @@ LOOP = {
                  "и Inspira-X (респираторный биосенсор). Все четыре идут в ASRP.drift AI (интерпретация), "
                  "который выдаёт метрики: плюс рабочая память, минус ментальный шум, плюс когнитивная нагрузка. "
                  "Метрики ведут к премиум B2C + B2B (физлица, топ-менеджмент)."),
-        "dc": ("DAAT Crystal", ["выращен в гиперболическом поле"]),
+        "dc": ("DAAT Crystal", ["выращен в гиперболич. поле"]),
         "worn": ("Носится пользователем", []),
         "sens": [("ЭЭГ", ["гамма / альфа"], BLUE), ("HRV", ["когерентность сердце-мозг"], BLUE),
                  ("КГР", ["баланс СНС / ПНС"], BLUE), ("Inspira-X", ["респираторный биосенсор"], TEAL)],
-        "ai": ("ASRP.drift AI", ["интерпретация"]),
+        "ai": ("ASRP.drift AI", ["разбор данных"]),
         "met": ("Метрики", ["+ рабочая память", "− ментальный шум", "+ когнитивная нагрузка"]),
-        "prem": ("Премиум B2C + B2B", ["физлица · топ-менеджмент"]),
+        "prem": ("Премиум B2C + B2B", ["физлица · C-level"]),
     },
 }
 
 
 def loop(lang):
     c = LOOP[lang]
-    W, H = 1200, 520
+    W, H = 1200, 613
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], {"en": "Metrics are target outcomes; full study results are pending", "ru": "Метрики — целевые результаты; полные итоги исследования ожидаются"}[lang], c["tag"])
-    sh, sg, y0 = 90, 14, 96
+    sh, sg, y0 = 104, 16, 96
     ys = [y0 + i * (sh + sg) for i in range(4)]
     mid = y0 + (4 * sh + 3 * sg) / 2
-    dc = cv.box(24, mid - 55, 150, c["dc"][0], c["dc"][1], stroke=VIOLET, h=110, center=True, title_size=16)
-    worn = cv.box(200, mid - 55, 170, c["worn"][0], c["worn"][1], stroke=INK, h=110, center=True, title_size=16)
+    dc = cv.box(24, mid - 62, 150, c["dc"][0], c["dc"][1], stroke=VIOLET, h=116, center=True, title_size=16)
+    worn = cv.box(200, mid - 55, 170, c["worn"][0], c["worn"][1], stroke=INK, h=116, center=True, title_size=16)
     sens = [cv.box(404, y, 215, t, ln, stroke=col, h=sh, title_size=16) for (t, ln, col), y in zip(c["sens"], ys)]
-    ai = cv.box(656, mid - 55, 150, c["ai"][0], c["ai"][1], stroke=GOLD, h=110, center=True, title_size=15)
-    met = cv.box(840, mid - 85, 140, c["met"][0], c["met"][1], stroke=AMBER, h=170, center=True, title_size=16)
-    prem = cv.box(1008, mid - 85, 168, c["prem"][0], c["prem"][1], stroke=GREEN, h=170, center=True, title_size=16)
+    ai = cv.box(656, mid - 62, 150, c["ai"][0], c["ai"][1], stroke=GOLD, h=116, center=True, title_size=15)
+    met = cv.box(840, mid - 116, 140, c["met"][0], c["met"][1], stroke=AMBER, h=232, center=True, title_size=16)
+    prem = cv.box(1008, mid - 92, 168, c["prem"][0], c["prem"][1], stroke=GREEN, h=184, center=True, title_size=16)
     cv.arrow([right(dc), left(worn)])
     for b in sens:
         yb = b[1] + b[3] / 2
@@ -211,7 +211,7 @@ BANCH = {
         "n": [("Пользователь в Arcanum12th", [], INK),
               ("Контент сознания", ["сны · искусство · прогнозы"], VIOLET),
               ("Объективизация", ["нейро-паттерны (ЭЭГ / МЭГ / фМРТ)"], BLUE),
-              ("AI-классификация", ["извлечение устойчивого паттерна"], TEAL),
+              ("AI-классификация + паттерн", ["извлечение устойчивого паттерна"], TEAL),
               ("Ментальный объект", ["новый класс активов"], GOLD),
               ("Токенизация", ["Kapusta.money (QRL)", "квантово-устойчивый ledger"], VIOLET),
               ("ASRP.exchange / ASRP Market", ["биржа + база /stock"], VIOLET),
@@ -222,10 +222,10 @@ BANCH = {
 
 def banchenko(lang):
     c = BANCH[lang]
-    W, H = 1200, 400
+    W, H = 1200, 490
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], None, c["tag"])
-    bw, bh, gap = 252, 110, 48
-    rows = (100, 270)
+    bw, bh, gap = 252, 118, 48
+    rows = (100, 286)
     bs = []
     for i, (t, ln, col) in enumerate(c["n"]):
         x, y = 24 + (i % 4) * (bw + gap), rows[i // 4]
@@ -281,12 +281,12 @@ PROMO = {
 
 def promo(lang):
     c = PROMO[lang]
-    W, H = 1200, 440
+    W, H = 1200, 600
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], None, c["tag"])
     cv.panel(350, 96, 340, 320, c["layer"], VIOLET)
-    cont = cv.box(24, 190, 290, c["content"][0], c["content"][1], stroke=BLUE, h=140, title_size=16)
-    ib = cv.box(366, 150, 308, c["int"][0], c["int"][1], stroke=GREEN, h=110, title_size=16)
-    eb = cv.box(366, 290, 308, c["ext"][0], c["ext"][1], stroke=AMBER, h=110, title_size=16)
+    cont = cv.box(24, 200, 290, c["content"][0], c["content"][1], stroke=BLUE, h=160, title_size=16)
+    ib = cv.box(366, 156, 308, c["int"][0], c["int"][1], stroke=GREEN, h=140, title_size=16)
+    eb = cv.box(366, 316, 308, c["ext"][0], c["ext"][1], stroke=AMBER, h=140, title_size=16)
     yi, ye = ib[1] + ib[3] / 2, eb[1] + eb[3] / 2
     buy = cv.box(740, yi - 40, 200, c["buy"][0], c["buy"][1], stroke=TEAL, h=80, title_size=16, center=True)
     pbuy = cv.box(740, ye - 40, 200, c["pbuy"][0], c["pbuy"][1], stroke=TEAL, h=80, title_size=16, center=True)
@@ -420,7 +420,7 @@ MEDIA = {
                   dict(title="AI-SEO (LLM)", lines=["ChatGPT · Perplexity · Gemini · Claude цитируют ASRP"])]]),
         "fun": ("Воронка монетизации",
                 [dict(lines=["asrp.tech + поддомены проектов", "Платные курсы Arcanum12th + сертификация",
-                             "Партнёрские баннеры ASRP.media (Amazon и др.)",
+                             "Партнёрские баннеры (Amazon…)",
                              "ASRP.exchange / ASRP Market / stock.asrp.*",
                              "Прямые B2B / B2G-каналы", "(оборонка · фарма · корпоративный wellness · агро)"],
                       status=[("○ ПЛАНИРУЕТСЯ: ASRPshop (B2C-витрина)", AMBER)], center=True)]),

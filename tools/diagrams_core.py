@@ -42,8 +42,8 @@ TAX = {
             ("Edu & Audience", GREEN, ["Arcanum12th (school · bot)", "YouTube @ASRPtech"], []),
             ("Content & Media", BLUE, ["ASRP.science (journal)", "ASRP.media (news + ads)"], []),
             ("R&D & Patents", GOLD, ["UAP reverse engineering", "ASRP.drift (PlayOne) · ASRP.dance",
-                                     "Hyperbolic Field Studies (plasma, agri, yeast, crystals)",
-                                     "Inspira-X · Biophotonic · Body Food System"], []),
+                                     "Hyperbolic studies: plasma, agri, yeast, crystals",
+                                     "Inspira-X · Biophotonic · BFS"], []),
             ("GMS meta-cluster", VIOLET, ["GFS · Arcanum12th · ASRP.art", "ASRP.exchange / ASRP Market",
                                           "Kapusta.money"], [("○ PLANNED · /stock", AMBER)]),
             ("Commerce & Lifestyle", AMBER, ["ASRP.fashion · DAAT Crystal (product)"],
@@ -56,7 +56,7 @@ TAX = {
                  "и аудитория: Arcanum12th (школа, бот), YouTube @ASRPtech. Контент и медиа: ASRP.science "
                  "(журнал), ASRP.media (СМИ и реклама). R&D и патенты: реверс-инжиниринг UAP, ASRP.drift "
                  "(PlayOne), ASRP.dance, исследования гиперболического поля (плазма, агро, дрожжи, кристаллы), "
-                 "Inspira-X, Biophotonic, Body Food System. Мета-кластер GMS: GFS, Arcanum12th, ASRP.art, "
+                 "Inspira-X, Biophotonic, BFS. Мета-кластер GMS: GFS, Arcanum12th, ASRP.art, "
                  "ASRP.exchange / ASRP Market (/stock планируется), Kapusta.money. Коммерция и Lifestyle: "
                  "ASRP.fashion, DAAT Crystal (продукт), ASRPshop — планируемая B2C-витрина."),
         "sub": "Основные кластеры под одним аккаунтом",
@@ -67,7 +67,7 @@ TAX = {
             ("Контент и медиа", BLUE, ["ASRP.science (журнал)", "ASRP.media (СМИ + реклама)"], []),
             ("R&D и патенты", GOLD, ["Реверс-инжиниринг UAP", "ASRP.drift (PlayOne) · ASRP.dance",
                                      "Исследования гиперболического поля (плазма, агро, дрожжи, кристаллы)",
-                                     "Inspira-X · Biophotonic · Body Food System"], []),
+                                     "Inspira-X · Biophotonic · BFS"], []),
             ("Мета-кластер GMS", VIOLET, ["GFS · Arcanum12th · ASRP.art", "ASRP.exchange / ASRP Market",
                                           "Kapusta.money"], [("○ ПЛАНИРУЕТСЯ · /stock", AMBER)]),
             ("Коммерция и Lifestyle", AMBER, ["ASRP.fashion · DAAT Crystal (продукт)"],
@@ -79,10 +79,10 @@ TAX = {
 
 def taxonomy(lang):
     c = TAX[lang]
-    W, H = 1200, 496
+    W, H = 1200, 562
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], c["sub"], c["tag"])
     sso = cv.box(430, 96, 340, c["sso"][0], c["sso"][1], stroke=TEAL, center=True, title_size=17)
-    gap, x0, y0, bh = 14, 24, 232, 236
+    gap, x0, y0, bh = 14, 24, 244, 292
     bw = (W - 2 * x0 - 4 * gap) / 5
     for i, (name, col, lines, status) in enumerate(c["clusters"]):
         x = x0 + i * (bw + gap)
@@ -139,12 +139,12 @@ MONEY = {
 
 def money(lang):
     c = MONEY[lang]
-    W, H = 1200, 600
+    W, H = 1200, 688
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], c["sub"], c["tag"])
     cv.label(40, 108, c["cols"][0], FS_SMALL, MUTED, "start", 800)
     cv.label(W - 40, 108, c["cols"][1], FS_SMALL, GOLD, "end", 800)
-    bw, bh = 270, 70
-    ys_pay = [124, 206, 288, 370, 452]
+    bw, bh = 270, 104
+    ys_pay = [124, 234, 344, 454, 564]
     pay = [cv.box(W - 40 - 300, ys_pay[i], 300, t, ln, stroke=GOLD, h=bh, title_size=16) for i, (t, ln) in enumerate(c["pay"])]
     rd = cv.box(450, 150, bw, c["mid"][0][0], c["mid"][0][1], stroke=TEAL, h=bh, title_size=16)
     gms = cv.box(450, 262, bw, c["mid"][1][0], c["mid"][1][1], stroke=VIOLET, h=bh, title_size=16)
@@ -177,12 +177,12 @@ DATA = {
                  "contributors, filters low-quality forecasts, motivates biosensors. Documented in the GFS patent."),
         "head": "ASRP data flow", "sub": "Raw biosignals → analytics → outputs",
         "tag": "ASRP · DATA FLOW",
-        "p_src": "RAW DATA", "p_out": "OUTPUTS", "p_kap": "KAPUSTA RATINGS",
+        "p_src": "RAW DATA", "p_out": "OUTPUTS", "p_kap": "KAPUSTA",
         "courses": ("Arcanum12th — courses", ["Extrasensory perception · Expanded cognitive perception · TORO · bodybuilding · etc.",
                                               "Students upload on enrolment:",
                                               "Genetic analysis · EEG · Electrodermal (GSR) · Parasympathetic / ANS · Medical workup"]),
         "bot": ("Arcanum12th_BOT", ["Dream journal · Biosensor stream · Geo-distributed", "Users worldwide"]),
-        "layer": ("Analytical layer", ["AI classification", "Pattern matching", "Kapustin Dream Match Search AI Model",
+        "layer": ("Analytical layer", ["AI classification · patterns", "Pattern matching", "Kapustin Dream Match Search AI Model",
                                        "Banchenko Algorithm Extended"]),
         "pubs": ("Scientific publications", ["ResearchGate + journal articles (see Complete publication list — 8 canonical works)"]),
         "gfs": ("GFS forecasts", ["Geopolitical · Markets · Geophysical events", "Sold B2G, B2B, B2C via ASRP Market"]),
@@ -213,30 +213,30 @@ DATA = {
                  "патенте GFS."),
         "head": "Поток данных ASRP", "sub": "Сырые биосигналы → аналитика → результаты",
         "tag": "ASRP · ПОТОК ДАННЫХ",
-        "p_src": "СЫРЫЕ ДАННЫЕ", "p_out": "РЕЗУЛЬТАТЫ", "p_kap": "РЕЙТИНГИ KAPUSTA",
+        "p_src": "СЫРЫЕ ДАННЫЕ", "p_out": "РЕЗУЛЬТАТЫ", "p_kap": "РЕЙТИНГИ",
         "courses": ("Arcanum12th — курсы", ["Экстрасенсорное восприятие · Расширенное когнитивное восприятие · ТОРО · бодибилдинг · и т. д.",
                                             "Студенты загружают при записи:",
                                             "Генетика · ЭЭГ · КГР · ВНС · Анализы"]),
         "bot": ("Arcanum12th_BOT", ["Дневник снов · Биосенсорный поток · Гео-распределённый", "Пользователи по всему миру"]),
-        "layer": ("Аналитический слой", ["AI-классификация", "Поиск паттернов", "Kapustin Dream Match Search AI Model",
+        "layer": ("Аналитический слой", ["AI-классификация + поиск паттернов", "Kapustin Dream Match Search AI Model",
                                          "Banchenko Algorithm Extended"]),
         "pubs": ("Научные публикации", ["ResearchGate + журнальные статьи (см. полный список публикаций — 8 канонических работ)"]),
         "gfs": ("Прогнозы GFS", ["Геополитика · Рынки · Геофизические события", "Продаются B2G, B2B, B2C через ASRP Market"]),
         "gms": ("GMS-токены", ["Ментальные объекты на QRL · Устойчивые нейропаттерны (ЭЭГ / МЭГ / фМРТ) · Токенизированные состояния сознания",
                                "Торгуются на ASRP.exchange / ASRP Market / stock.asrp.*"]),
-        "kap": ("Субстрат рейтингов: мотивация + стимуляция + фильтрация", ["Точность прогноза ↑ → статус контрибьютора ↑, больше Kapusta",
+        "kap": ("Субстрат рейтингов: мотивация, стимуляция, фильтрация", ["Точность прогноза ↑ → статус контрибьютора ↑, больше Kapusta",
                                                         "Точность прогноза ↓ → статус контрибьютора ↓",
                                                         "Документировано в патенте GFS"]),
-        "e": ["сырые биоданные", "сны + биосенсоры", "черновики статей", "кандидаты в прогнозы",
-              "объективизированные состояния", "результаты прогнозов", "продвижение контрибьюторов",
-              "фильтрация прогнозов", "мотивация биодатчиков"],
+        "e": ["сырые биоданные", "сны + биосенсорный поток", "черновики статей", "кандидаты в прогнозы",
+              "объективные состояния", "результаты прогнозов", "продвижение контрибьюторов",
+              "фильтрация прогнозов", "мотивация датчиков"],
         "legend": [("solid", TEAL, "данные и результаты"), ("dashed", VIOLET, "обратная связь рейтинга")],
     },
 }
 
 
 # canvas heights follow the content (Russian wraps into more lines)
-DATA_H = {"en": 730, "ru": 800}
+DATA_H = {"en": 860, "ru": 920}
 
 
 def gap_label(cv, cx, y_bottom, s, width, color=INK):
@@ -253,15 +253,15 @@ def data_flow(lang):
     slot = len(cv.o)  # panels are sized to their boxes and inserted behind them below
     courses = cv.box(30, 136, 232, c["courses"][0], c["courses"][1], stroke=GREEN)
     bot = cv.box(30, courses[1] + courses[3] + 16, 232, c["bot"][0], c["bot"][1], stroke=GREEN)
-    layer = cv.box(378, 250, 178, c["layer"][0], c["layer"][1], stroke=TEAL, title_size=16)
+    layer = cv.box(366, 250, 214, c["layer"][0], c["layer"][1], stroke=TEAL, title_size=16)
     pubs = cv.box(728, 136, 220, c["pubs"][0], c["pubs"][1], stroke=GOLD)
     gfs = cv.box(728, pubs[1] + pubs[3] + 16, 220, c["gfs"][0], c["gfs"][1], stroke=GOLD)
     gms = cv.box(728, gfs[1] + gfs[3] + 16, 220, c["gms"][0], c["gms"][1], stroke=GOLD)
-    kap = cv.box(972, 292, 198, c["kap"][0], c["kap"][1], stroke=VIOLET, title_size=13)
+    kap = cv.box(952, 292, 218, c["kap"][0], c["kap"][1], stroke=VIOLET, title_size=15)
     boxes, cv.o = cv.o[slot:], cv.o[:slot]
     cv.panel(24, 96, 244, bot[1] + bot[3] + 8 - 96, c["p_src"], GREEN)
     cv.panel(722, 96, 232, gms[1] + gms[3] + 8 - 96, c["p_out"], GOLD)
-    cv.panel(966, 250, 210, kap[1] + kap[3] + 8 - 250, c["p_kap"], VIOLET)
+    cv.panel(946, 250, 230, kap[1] + kap[3] + 8 - 250, c["p_kap"], VIOLET)
     cv.o += boxes
     e = c["e"]
     lt, lb = layer[1], layer[1] + layer[3]
@@ -271,14 +271,14 @@ def data_flow(lang):
     gap_label(cv, 323, ya, e[0], 104)
     ybot = bot[1] + bot[3] / 2
     cv.arrow([(bot[0] + bot[2] + 3, ybot), (358, ybot), (358, yb), (layer[0] - 4, yb)])
-    under = wrap(e[1], FS_SMALL, 84)
-    gap_label(cv, 312, ybot + 14 + 16 * len(under), e[1], 84)
+    under = wrap(e[1], FS_SMALL, 120)
+    gap_label(cv, 312, ybot + 14 + 16 * len(under), e[1], 120)
     # analytical layer -> outputs
     bus = 566
     for box, lab, y1 in ((pubs, e[2], lt + 26), (gfs, e[3], (lt + lb) / 2), (gms, e[4], lb - 26)):
         y2 = box[1] + box[3] / 2
         cv.arrow([(layer[0] + layer[2] + 3, y1), (bus, y1), (bus, y2), (box[0] - 4, y2)])
-        gap_label(cv, (bus + box[0]) / 2 - 2, y2, lab, 154)
+        gap_label(cv, (bus + box[0]) / 2 - 2, y2, lab, 188)
     # GFS forecasts -> Kapusta ratings
     yk = gfs[1] + gfs[3] / 2
     cv.arrow([(gfs[0] + gfs[2] + 3, yk), (960, yk), (960, kap[1] + 30), (kap[0] - 4, kap[1] + 30)], color=VIOLET, dashed=True)

@@ -121,8 +121,8 @@
 <circle data-decor="1" cx='99.5' cy='668.4' r='1.0' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.5s' begin='3.8s' repeatCount='indefinite'/></circle>
 </g>
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Сценарии и модельная лестница роста стоимости</text>
-<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Сценарии из docs/VALUATION.ru.md; лестница смоделирована по оценкам смежных репозиториев</text>
-<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ОЦЕНКА</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Сценарии из docs/VALUATION.ru.md; лестница смоделирована по оценкам смежных репозиториев</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ОЦЕНКА</text>
 <text x='24' y='134' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Консервативный</text>
 <line x1='402' y1='136' x2='1128' y2='136' stroke='#2a3b78' stroke-opacity='0.55' stroke-width='2'/>
 <defs><linearGradient id='g183' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
@@ -152,25 +152,25 @@
 <defs><clipPath id='g187'><rect x='704' y='258' width='363.0' height='24'/></clipPath></defs>
 <g clip-path='url(#g187)'><rect data-decor='1' x='664' y='258' width='34' height='24' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='664' to='1073.5' dur='2.6s' repeatCount='indefinite'/></rect></g>
 <text x='1055.5' y='275' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='800'>$10–22 млн</text>
-<text x='402.0' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0M</text>
-<text x='553.2' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1M</text>
-<text x='704.5' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2M</text>
-<text x='855.8' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>3M</text>
-<text x='1007.0' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>4M</text>
+<text x='402.0' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0M</text>
+<text x='553.2' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1M</text>
+<text x='704.5' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2M</text>
+<text x='855.8' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>3M</text>
+<text x='1007.0' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>4M</text>
 <defs><linearGradient id='g188' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#25356c'/><stop offset='1' stop-color='#747fa7'/></linearGradient></defs>
 <rect x='27' y='353' width='1152' height='356' rx='14' fill='#a78bfa' opacity='0.16' filter='url(#glow)'/>
 <rect x='24' y='350' width='1152' height='356' rx='14' fill='#0b1430' fill-opacity='0.55' stroke='url(#g188)' stroke-width='1.4'/>
 <rect x='26' y='352' width='1148' height='57.0' rx='12' fill='#ffffff' opacity='0.05'/>
-<text x='40' y='380' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.6'>Модельная лестница роста — накопленные типовые значения (потенциал)</text>
+<text x='40' y='380' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.6'>Модельная лестница роста — накопленные типовые значения (потенциал)</text>
 <defs><linearGradient id='g189' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#638be5'/><stop offset='1' stop-color='#a1beff'/></linearGradient></defs>
 <rect x='43' y='409' width='262' height='122' rx='12' fill='#6f9bff' opacity='0.16' filter='url(#glow)'/>
 <rect x='40' y='406' width='262' height='122' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g189)' stroke-width='1.4'/>
 <rect x='42' y='408' width='258' height='19.5' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M40,406 L302,406 L310,398 L48,398 Z' fill='#b7cdff' opacity='0.8'/>
-<rect x='184' y='396' width='112' height='20' rx='10' fill='#34d399' opacity='0.25'><animate attributeName='opacity' values='0.25;0.6;0.25' dur='2s' repeatCount='indefinite'/></rect>
-<text x='240' y='410' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='middle' font-weight='800'>ВЫ ЗДЕСЬ</text>
+<rect x='170' y='396' width='126' height='20' rx='10' fill='#34d399' opacity='0.25'><animate attributeName='opacity' values='0.25;0.6;0.25' dur='2s' repeatCount='indefinite'/></rect>
+<text x='233' y='410' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='middle' font-weight='800'>ВЫ ЗДЕСЬ</text>
 <text x='54' y='436' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>1 · Сегодня — как есть</text>
-<text x='54' y='462' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>ядро из живых моделей</text>
+<text x='54' y='462' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ядро из живых моделей</text>
 <g opacity='0.85' filter='url(#glow)'><text x='54' y='496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>$1,28 млн P50</text></g>
 <text x='54' y='496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='800'>$1,28 млн P50</text>
 <line x1='304' y1='467' x2='314' y2='467' stroke='#6f9bff' stroke-width='2.4' marker-end='url(#vup)' opacity='0.9'><animate attributeName='opacity' values='0.35;1;0.35' dur='1.8s' begin='0.0s' repeatCount='indefinite'/></line>
@@ -180,7 +180,7 @@
 <rect x='318' y='408' width='258' height='19.5' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M316,406 L578,406 L586,398 L324,398 Z' fill='#a6e6e1' opacity='0.8'/>
 <text x='330' y='436' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2 · Права AION оформлены</text>
-<text x='330' y='462' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>~$6 тыс. юристам, ~1 месяц</text>
+<text x='330' y='462' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>~$6 тыс., ~1 месяц</text>
 <g opacity='0.85' filter='url(#glow)'><text x='330' y='496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='800'>ядро → $1,39 млн</text></g>
 <text x='330' y='496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='800'>ядро → $1,39 млн</text>
 <line x1='580' y1='467' x2='590' y2='467' stroke='#4ecdc4' stroke-width='2.4' marker-end='url(#vup)' opacity='0.9'><animate attributeName='opacity' values='0.35;1;0.35' dur='1.8s' begin='0.2s' repeatCount='indefinite'/></line>
@@ -190,7 +190,7 @@
 <rect x='594' y='408' width='258' height='19.5' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M592,406 L854,406 L862,398 L600,398 Z' fill='#a6e6e1' opacity='0.8'/>
 <text x='606' y='436' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>3 · Первый пилот AION</text>
-<text x='606' y='462' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>по оценке AION v2</text>
+<text x='606' y='462' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>по оценке AION v2</text>
 <g opacity='0.85' filter='url(#glow)'><text x='606' y='496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='800'>ядро → $1,70 млн</text></g>
 <text x='606' y='496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='800'>ядро → $1,70 млн</text>
 <line x1='856' y1='467' x2='866' y2='467' stroke='#4ecdc4' stroke-width='2.4' marker-end='url(#vup)' opacity='0.9'><animate attributeName='opacity' values='0.35;1;0.35' dur='1.8s' begin='0.5s' repeatCount='indefinite'/></line>
@@ -200,7 +200,7 @@
 <rect x='870' y='408' width='258' height='19.5' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M868,406 L1130,406 L1138,398 L876,398 Z' fill='#a6e6e1' opacity='0.8'/>
 <text x='882' y='436' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>4 · 3 LOI + seed-раунд</text>
-<text x='882' y='462' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>по оценке AION v2</text>
+<text x='882' y='462' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>по оценке AION v2</text>
 <g opacity='0.85' filter='url(#glow)'><text x='882' y='496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='800'>ядро → $1,95 млн</text></g>
 <text x='882' y='496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='800'>ядро → $1,95 млн</text>
 <defs><linearGradient id='g193' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
@@ -209,7 +209,7 @@
 <rect x='42' y='556' width='258' height='19.5' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M40,554 L302,554 L310,546 L48,546 Z' fill='#ffe7ad' opacity='0.8'/>
 <text x='54' y='584' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>5 · Выдан ≥1 патент</text>
-<text x='54' y='610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>ИС: $30–100 тыс. → $100 тыс.+</text>
+<text x='54' y='610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ИС → $100 тыс.+</text>
 <g opacity='0.85' filter='url(#glow)'><text x='54' y='644' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>экосистема → $3,5–6 млн</text></g>
 <text x='54' y='644' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='800'>экосистема → $3,5–6 млн</text>
 <line x1='304' y1='615' x2='314' y2='615' stroke='#ffcf5c' stroke-width='2.4' marker-end='url(#vup)' opacity='0.9'><animate attributeName='opacity' values='0.35;1;0.35' dur='1.8s' begin='1.0s' repeatCount='indefinite'/></line>
@@ -219,7 +219,7 @@
 <rect x='318' y='556' width='258' height='19.5' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M316,554 L578,554 L586,546 L324,546 Z' fill='#d3c5fc' opacity='0.8'/>
 <text x='330' y='584' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>6 · Контракт B2G/B2B</text>
-<text x='330' y='610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>ветвь скоринга и VC</text>
+<text x='330' y='610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ветвь скоринга и VC</text>
 <g opacity='0.85' filter='url(#glow)'><text x='330' y='644' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='800'>экосистема → $10–22 млн</text></g>
 <text x='330' y='644' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='800'>экосистема → $10–22 млн</text>
 <line x1='580' y1='615' x2='590' y2='615' stroke='#a78bfa' stroke-width='2.4' marker-end='url(#vup)' opacity='0.9'><animate attributeName='opacity' values='0.35;1;0.35' dur='1.8s' begin='1.2s' repeatCount='indefinite'/></line>
@@ -229,17 +229,17 @@
 <rect x='594' y='556' width='258' height='19.5' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M592,554 L854,554 L862,546 L600,546 Z' fill='#99e9cc' opacity='0.8'/>
 <text x='606' y='584' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>7 · Программа UAP</text>
-<text x='606' y='610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>коридор выручки, 1–2 года</text>
+<text x='606' y='610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>коридор выручки, 1–2 года</text>
 <g opacity='0.85' filter='url(#glow)'><text x='606' y='644' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>+$5–25 млн программа</text></g>
 <text x='606' y='644' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='800'>+$5–25 млн программа</text>
 <defs><linearGradient id='g196' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#7f90c0'/><stop offset='1' stop-color='#b5c1e4'/></linearGradient></defs>
 <rect x='868' y='554' width='262' height='122' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g196)' stroke-width='1.4'/>
 <rect x='870' y='556' width='258' height='19.5' rx='10' fill='#ffffff' opacity='0.05'/>
 <text x='882' y='584' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Пограничные опционы</text>
-<text x='882' y='610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>прорывные технологии, p ≈ 10⁻⁶</text>
+<text x='882' y='610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>прорывы, p ≈ 10⁻⁶</text>
 <g opacity='0.85' filter='url(#glow)'><text x='882' y='644' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='800'>≈$0 — вне диапазона</text></g>
 <text x='882' y='644' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='800'>≈$0 — вне диапазона</text>
 <defs><marker id='vup' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
-<text x='24' y='780' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Значения лестницы — выходы моделей смежных оценок (2026-12-01); шаг 7 — коридор выручки, не стоимость актива.</text>
-<text x='1176' y='814' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>design: art-direction + UX/UI + motion agent team</text>
+<text x='24' y='780' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Значения лестницы — выходы моделей смежных оценок (2026-12-01); шаг 7 — коридор выручки, не стоимость актива.</text>
+<text x='1176' y='814' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>design: art-direction · UX/UI · motion agents</text>
 </svg>

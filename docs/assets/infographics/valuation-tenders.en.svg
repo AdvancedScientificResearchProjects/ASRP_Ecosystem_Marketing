@@ -101,31 +101,31 @@
 <circle data-decor="1" cx='1052.5' cy='640.0' r='1.9' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.5s' begin='3.1s' repeatCount='indefinite'/></circle>
 </g>
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Tender and contract pipeline — funding sources</text>
-<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Statuses are words with evidence levels; an access right is not an award</text>
-<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · VALUATION</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Statuses are words with evidence levels; an access right is not an award</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · VALUATION</text>
 <defs><linearGradient id='g61' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#7f90c0'/><stop offset='1' stop-color='#b5c1e4'/></linearGradient></defs>
 <rect x='27' y='107' width='272' height='64' rx='12' fill='#8ea0d6' opacity='0.16' filter='url(#glow)'/>
 <rect x='24' y='104' width='272' height='64' rx='12' fill='#0b1430' fill-opacity='0.55' stroke='url(#g61)' stroke-width='1.4'/>
 <rect x='26' y='106' width='268' height='10.2' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M24,104 L296,104 L304,96 L32,96 Z' fill='#c6cfea' opacity='0.85'/>
 <text x='38' y='130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>1 · Targets</text>
-<text x='38' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>outreach lists</text>
+<text x='38' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>outreach lists</text>
 <defs><linearGradient id='g62' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#7f90c0'/><stop offset='1' stop-color='#b5c1e4'/></linearGradient></defs>
 <rect x='24' y='196' width='272' height='88' rx='12' fill='#0b1430' fill-opacity='0.42' stroke='url(#g62)' stroke-width='1.4'/>
 <rect x='26' y='198' width='268' height='14.1' rx='10' fill='#ffffff' opacity='0.05'/>
-<text x='38' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>DoD primes — via UAP study</text>
-<text x='38' y='247' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='800'>TARGET</text>
+<text x='38' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>DoD primes — via UAP study</text>
+<text x='38' y='247' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='800'>TARGET</text>
 <defs><linearGradient id='g63' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#7f90c0'/><stop offset='1' stop-color='#b5c1e4'/></linearGradient></defs>
 <rect x='24' y='300' width='272' height='88' rx='12' fill='#0b1430' fill-opacity='0.42' stroke='url(#g63)' stroke-width='1.4'/>
 <rect x='26' y='302' width='268' height='14.1' rx='10' fill='#ffffff' opacity='0.05'/>
-<text x='38' y='326' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Foundations: FQxI ·</text>
-<text x='38' y='345' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Templeton-class</text>
-<text x='38' y='370' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='800'>TARGET · owner research</text>
+<text x='38' y='326' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Foundations: FQxI ·</text>
+<text x='38' y='345' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Templeton-class</text>
+<text x='38' y='370' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='800'>TARGET · owner research</text>
 <defs><linearGradient id='g64' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#7f90c0'/><stop offset='1' stop-color='#b5c1e4'/></linearGradient></defs>
 <rect x='24' y='404' width='272' height='88' rx='12' fill='#0b1430' fill-opacity='0.42' stroke='url(#g64)' stroke-width='1.4'/>
 <rect x='26' y='406' width='268' height='14.1' rx='10' fill='#ffffff' opacity='0.05'/>
-<text x='38' y='430' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Tuttle Capital / UFOD ETF</text>
-<text x='38' y='455' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='800'>LETTER DRAFTED · NOT SENT</text>
+<text x='38' y='430' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Tuttle Capital / UFOD ETF</text>
+<text x='38' y='455' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='800'>LETTER DRAFTED · NOT SENT</text>
 <line x1='298' y1='136' x2='312' y2='136' stroke='#4ecdc4' stroke-width='2.6' marker-end='url(#vup)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.4s' repeatCount='indefinite'/></line>
 <defs><linearGradient id='g65' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#638be5'/><stop offset='1' stop-color='#a1beff'/></linearGradient></defs>
 <rect x='319' y='107' width='272' height='64' rx='12' fill='#6f9bff' opacity='0.16' filter='url(#glow)'/>
@@ -133,23 +133,24 @@
 <rect x='318' y='106' width='268' height='10.2' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M316,104 L588,104 L596,96 L324,96 Z' fill='#b7cdff' opacity='0.85'/>
 <text x='330' y='130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2 · Access / portal</text>
-<text x='330' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>rights and talks</text>
+<text x='330' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>rights and talks</text>
 <defs><linearGradient id='g66' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#638be5'/><stop offset='1' stop-color='#a1beff'/></linearGradient></defs>
 <rect x='316' y='196' width='272' height='88' rx='12' fill='#0b1430' fill-opacity='0.42' stroke='url(#g66)' stroke-width='1.4'/>
 <rect x='318' y='198' width='268' height='14.1' rx='10' fill='#ffffff' opacity='0.05'/>
-<text x='330' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>DARPA BAA proposal portal</text>
-<text x='330' y='247' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='800'>ACCESS · STATED (not an award)</text>
+<text x='330' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>DARPA BAA proposal portal</text>
+<text x='330' y='247' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>ACCESS · STATED (not an</text>
+<text x='330' y='265' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>award)</text>
 <defs><linearGradient id='g67' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#638be5'/><stop offset='1' stop-color='#a1beff'/></linearGradient></defs>
 <rect x='316' y='300' width='272' height='88' rx='12' fill='#0b1430' fill-opacity='0.42' stroke='url(#g67)' stroke-width='1.4'/>
 <rect x='318' y='302' width='268' height='14.1' rx='10' fill='#ffffff' opacity='0.05'/>
-<text x='330' y='326' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Agri grants UA / MD</text>
-<text x='330' y='351' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='800'>PIPELINE · NOT VERIFIED</text>
+<text x='330' y='326' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Agri grants UA / MD</text>
+<text x='330' y='351' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>PIPELINE · NOT VERIFIED</text>
 <defs><linearGradient id='g68' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#638be5'/><stop offset='1' stop-color='#a1beff'/></linearGradient></defs>
 <rect x='316' y='404' width='272' height='88' rx='12' fill='#0b1430' fill-opacity='0.42' stroke='url(#g68)' stroke-width='1.4'/>
 <rect x='318' y='406' width='268' height='14.1' rx='10' fill='#ffffff' opacity='0.05'/>
-<text x='330' y='430' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Cortical Labs — sponsored</text>
-<text x='330' y='449' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>research</text>
-<text x='330' y='474' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='800'>TALKS ONGOING · STATED</text>
+<text x='330' y='430' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Cortical Labs — sponsored</text>
+<text x='330' y='449' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>research</text>
+<text x='330' y='474' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>TALKS ONGOING · STATED</text>
 <line x1='590' y1='136' x2='604' y2='136' stroke='#4ecdc4' stroke-width='2.6' marker-end='url(#vup)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.4s' repeatCount='indefinite'/></line>
 <defs><linearGradient id='g69' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
 <rect x='611' y='107' width='272' height='64' rx='12' fill='#ffcf5c' opacity='0.16' filter='url(#glow)'/>
@@ -157,14 +158,14 @@
 <rect x='610' y='106' width='268' height='10.2' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M608,104 L880,104 L888,96 L616,96 Z' fill='#ffe7ad' opacity='0.85'/>
 <text x='622' y='130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>3 · Proposal submitted</text>
-<text x='622' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>under evaluation</text>
+<text x='622' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>under evaluation</text>
 <defs><linearGradient id='g70' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
 <rect x='608' y='196' width='272' height='88' rx='12' fill='#0b1430' fill-opacity='0.42' stroke='url(#g70)' stroke-width='1.4'/>
 <rect x='610' y='198' width='268' height='14.1' rx='10' fill='#ffffff' opacity='0.05'/>
-<text x='622' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>NCI SBIR FY26 — pediatric &amp; rare</text>
-<text x='622' y='241' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>cancers</text>
-<text x='622' y='266' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>APPLIED AUG 2025 · CANCELLED</text>
-<text x='622' y='284' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>OCT 2025</text>
+<text x='622' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>NCI SBIR FY26 — pediatric</text>
+<text x='622' y='241' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>&amp; rare cancers</text>
+<text x='622' y='266' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>APPLIED AUG 2025 ·</text>
+<text x='622' y='284' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>CANCELLED OCT 2025</text>
 <line x1='882' y1='136' x2='896' y2='136' stroke='#4ecdc4' stroke-width='2.6' marker-end='url(#vup)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.4s' repeatCount='indefinite'/></line>
 <defs><linearGradient id='g71' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2ebd89'/><stop offset='1' stop-color='#7be2bc'/></linearGradient></defs>
 <rect x='903' y='107' width='272' height='64' rx='12' fill='#34d399' opacity='0.16' filter='url(#glow)'/>
@@ -172,17 +173,17 @@
 <rect x='902' y='106' width='268' height='10.2' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M900,104 L1172,104 L1180,96 L908,96 Z' fill='#99e9cc' opacity='0.85'/>
 <text x='914' y='130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>4 · Program / contract</text>
-<text x='914' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>funding flows</text>
+<text x='914' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>funding flows</text>
 <defs><linearGradient id='g72' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2ebd89'/><stop offset='1' stop-color='#7be2bc'/></linearGradient></defs>
 <rect x='900' y='196' width='272' height='88' rx='12' fill='#0b1430' fill-opacity='0.42' stroke='url(#g72)' stroke-width='1.4'/>
 <rect x='902' y='198' width='268' height='14.1' rx='10' fill='#ffffff' opacity='0.05'/>
-<text x='914' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>No signed contract yet</text>
-<text x='914' y='247' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>—</text>
+<text x='914' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>No signed contract yet</text>
+<text x='914' y='247' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>—</text>
 <defs><marker id='vup' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
 <defs><linearGradient id='g73' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
 <rect x='24' y='556' width='1148' height='38' rx='19' fill='#0b1430' fill-opacity='0.40' stroke='url(#g73)' stroke-width='1.4'/>
 <rect x='26' y='558' width='1144' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
-<text x='598' y='580' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>Envelope if won: $5–25M per program (AAWSAP ~$10M / 2 yrs is a program COST comparable — revenue over program years, not asset value)</text>
-<text x='24' y='626' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>DARPA item = proposal-portal access, not an award. Evidence: docs/RESEARCH_AND_IP.md · docs/TRACK_RECORD.md · docs/FUNDING.md</text>
-<text x='1176' y='658' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>design: art-direction + UX/UI + motion agent team</text>
+<text x='598' y='580' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Envelope if won: $5–25M per program (AAWSAP ~$10M / 2 yrs — COST comparator; revenue over years, not asset value)</text>
+<text x='24' y='626' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>DARPA item = proposal-portal access, not an award. Evidence: docs/RESEARCH_AND_IP.md · docs/TRACK_RECORD.md · docs/FUNDING.md</text>
+<text x='1176' y='658' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>design: art-direction · UX/UI · motion agents</text>
 </svg>

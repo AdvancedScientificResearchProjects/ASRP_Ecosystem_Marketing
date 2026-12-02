@@ -74,10 +74,10 @@ def lay_label(ev, lw, pad=8):
 
 def label_h(ev, lw, pad=8):
     t, b = lay_label(ev, lw, pad)
-    return pad + 20 * len(t) + 20 * len(b) + pad - 4
+    return pad + 24 * len(t) + 24 * len(b) + pad - 4
 
 
-def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lane_w=176):
+def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lane_w=196):
     """Draws epoch strip, lanes and axis starting at y0. Returns the y below the axis."""
     y = y0
     lane_layout = []
@@ -131,7 +131,7 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
 
     # epoch strip
     if epochs:
-        eh = 74
+        eh = 84
         for (lab, a, b) in epochs:
             cv.box(round(a, 1), y, round(b - a - 4, 1), lab[0], lab[1:], stroke=MUTED, h=eh, title_size=FS_SMALL,
                    pad=4, center=True)
@@ -188,7 +188,7 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
     for m_index, lab in ticks:
         x = xpos(m_index)
         cv.add("<line x1='%.1f' y1='%s' x2='%.1f' y2='%s' stroke='%s' stroke-width='2.4'/>" % (x, ay - 3, x, ay + 10, INK))
-        cv.add(text("%.1f" % x, ay + 28, lab, 14, INK, "middle", 700))
+        cv.add(text("%.1f" % x, ay + 28, lab, 15, INK, "middle", 700))
     gx = (XA1 + XB0) / 2
     cv.add("<path d='M%.1f,%s l-6,12 M%.1f,%s l-6,12' stroke='%s' stroke-width='2' fill='none'/>"
            % (gx + 4, ay - 6, gx + 12, ay - 6, MUTED))
@@ -265,7 +265,7 @@ ACC = {
         "epochs": [(["2017–2018 · Foundation"], XA0, XA1),
                    (["2024 · Science & KZ entity"], XB0, xpos(mi(2025, 1, 1))),
                    (["2025 · Accreditations"], xpos(mi(2025, 1, 1)), xpos(mi(2026, 1, 1))),
-                   (["2026 · Patents & preregistrations"], xpos(mi(2026, 1, 1)), XB1)],
+                   (["2026 · Patents + OSF prereg"], xpos(mi(2026, 1, 1)), XB1)],
         "break": ["2019–2023", "(no events)"],
         "bar": "bar over a year: only the year is given in the source",
     },
@@ -276,7 +276,7 @@ ACC = {
         "epochs": [(["2017–2018 · Основание"], XA0, XA1),
                    (["2024 · Наука и KZ"], XB0, xpos(mi(2025, 1, 1))),
                    (["2025 · Аккредитации"], xpos(mi(2025, 1, 1)), xpos(mi(2026, 1, 1))),
-                   (["2026 · Патенты и предрегистрации"], xpos(mi(2026, 1, 1)), XB1)],
+                   (["2026 · Патенты + OSF-предрег"], xpos(mi(2026, 1, 1)), XB1)],
         "break": ["2019–2023", "(событий нет)"],
         "bar": "полоса над годом: в источнике указан только год",
     },
@@ -414,7 +414,7 @@ def funding(lang):
     c = FUND[lang]
     H = 900
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], c["sub"], c["tag"])
-    sx, sw, bh, gap, y0 = 60, 360, 88, 14, 140
+    sx, sw, bh, gap, y0 = 60, 360, 100, 12, 140
     bus = 500
     ys = []
     for i, (name, body) in enumerate(c["src"]):
@@ -457,14 +457,14 @@ LAD = {
     "ru": {
         "title": "Частотная лестница контента",
         "sub": "От статьи в журнале вниз до короткого видео, бота и курса",
-        "tag": "ASRP · ЛЕСТНИЦА КОНТЕНТА",
+        "tag": "ASRP · ЛЕСТНИЦА",
         "rungs": [("ASRP.science", ["Рецензируемая статья", "1K читателей"], BLUE),
                   ("ASRP.media", ["Научпоп-статья", "100K читателей"], BLUE),
                   ("YouTube @ASRPtech", ["Видео-разбор", "1M зрителей"], GREEN),
                   ("TikTok / Shorts / Reels", ["30-сек хук", "10M просмотров"], GREEN),
                   ("Arcanum12th_BOT", ["Вход в воронку"], GREEN),
                   ("Arcanum12th.education", ["Курс"], AMBER)],
-        "aff": ("Партнёрская продажа", []), "aff_lab": ["Партнёрские баннеры", "Amazon"],
+        "aff": ("Партнёрская продажа", []), "aff_lab": ["Баннеры партнёров", "Amazon"],
         "legend": "пунктир: партнёрские баннеры ведут к партнёрской продаже",
     },
 }
@@ -475,7 +475,7 @@ def ladder(lang):
     r = c["rungs"]
     desc = (c["title"] + ". " + "; ".join("%s: %s" % (n, ", ".join(b)) for n, b, _ in r) + ". "
             + c["aff"][0] + " (" + " ".join(c["aff_lab"]) + ").")
-    bw, bh, step, gap, y0 = 420, 92, 120, 30, 110
+    bw, bh, step, gap, y0 = 420, 96, 120, 30, 110
     H = y0 + len(r) * bh + (len(r) - 1) * gap + 70
     cv = Canvas(W, H, c["title"], desc, c["title"], c["sub"], c["tag"])
     boxes = []
@@ -492,7 +492,7 @@ def ladder(lang):
     aff = cv.box(ax_x, m[1], 300, c["aff"][0], c["aff"][1], stroke=AMBER, h=bh, title_size=16, center=True)
     cv.arrow([(m[0] + m[2] + 3, m[1] + m[3] / 2), (ax_x - 4, m[1] + m[3] / 2)], color=GOLD, dashed=True)
     for i, ln in enumerate(c["aff_lab"]):
-        cv.label(m[0] + m[2] + 80, m[1] + m[3] / 2 - 26 + i * 17, ln, FS_SMALL, INK, "middle", 600, 190)
+        cv.label(m[0] + m[2] + 80, m[1] + m[3] / 2 - 26 + i * 17, ln, FS_SMALL, INK, "middle", 600, 210)
     cv.legend(24, H - 22, [("dashed", GOLD, c["legend"])])
     cv.save(OUT + "07-frequency-ladder.%s.svg" % lang)
 

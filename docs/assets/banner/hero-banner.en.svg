@@ -14,26 +14,26 @@
 <circle cx='232' cy='166' r='36' fill='#0b1430' stroke='#4ecdc4' stroke-width='2' filter='url(#glow)'/>
 <text x='232' y='173' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#e6ecff' text-anchor='middle' font-weight='800' letter-spacing='1'>ASRP</text>
 <circle cx='232.0' cy='66.0' r='9' fill='#070b18' stroke='#ffcf5c' stroke-width='2.4'/>
-<text x='232.0' y='48.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Education</text>
+<text x='232.0' y='48.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>Education</text>
 <circle cx='361.9' cy='116.0' r='9' fill='#070b18' stroke='#4ecdc4' stroke-width='2.4'/>
-<text x='361.9' y='143.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Science</text>
+<text x='361.9' y='143.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>Science</text>
 <circle cx='361.9' cy='216.0' r='9' fill='#070b18' stroke='#a78bfa' stroke-width='2.4'/>
-<text x='361.9' y='243.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Media</text>
+<text x='361.9' y='243.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>Media</text>
 <circle cx='232.0' cy='266.0' r='9' fill='#070b18' stroke='#34d399' stroke-width='2.4'/>
-<text x='232.0' y='293.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>R&amp;D / Deep Tech</text>
+<text x='232.0' y='293.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>R&amp;D · Deep Tech</text>
 <circle cx='102.1' cy='216.0' r='9' fill='#070b18' stroke='#6f9bff' stroke-width='2.4'/>
-<text x='102.1' y='243.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Consciousness Tech</text>
+<text x='102.1' y='243.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>Consciousness</text>
 <circle cx='102.1' cy='116.0' r='9' fill='#070b18' stroke='#ffa657' stroke-width='2.4'/>
-<text x='102.1' y='143.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='600'>Commerce</text>
-<text x='520' y='66' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ADVANCED SCIENTIFIC RESEARCH PROJECTS</text>
-<text x='1164' y='36' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='700' letter-spacing='2'>MARKETING &amp; MONETIZATION HUB</text>
+<text x='102.1' y='143.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>Commerce</text>
+<text x='520' y='66' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ADVANCED SCIENTIFIC RESEARCH PROJECTS</text>
+<text x='1164' y='36' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='end' font-weight='700' letter-spacing='2'>MARKETING &amp; MONETIZATION HUB</text>
 <text x='520' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='54' fill='#e6ecff' text-anchor='start' font-weight='800'>ASRP Ecosystem</text>
 <text x='520' y='170' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='21' fill='#8ea0d6' text-anchor='start' font-weight='400'>Research, education, media and deep tech</text>
 <text x='520' y='198' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='21' fill='#8ea0d6' text-anchor='start' font-weight='400'>in one cross-linked system</text>
-<rect x='520.0' y='246' width='131.7' height='38' rx='19' fill='#ffcf5c' fill-opacity='0.08' stroke='#ffcf5c'/>
-<text x='585.8' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>8 publications</text>
-<rect x='663.7' y='246' width='249.1' height='38' rx='19' fill='#4ecdc4' fill-opacity='0.08' stroke='#4ecdc4'/>
-<text x='788.2' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>6 patent applications + 1 PCT</text>
-<rect x='924.8' y='246' width='169.1' height='38' rx='19' fill='#34d399' fill-opacity='0.08' stroke='#34d399'/>
-<text x='1009.3' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='middle' font-weight='700'>4 open study repos</text>
+<rect x='520.0' y='246' width='153.9' height='38' rx='19' fill='#ffcf5c' fill-opacity='0.08' stroke='#ffcf5c'/>
+<text x='596.9' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>8 publications</text>
+<rect x='685.9' y='246' width='193.2' height='38' rx='19' fill='#4ecdc4' fill-opacity='0.08' stroke='#4ecdc4'/>
+<text x='782.5' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>6 patents + 1 PCT</text>
+<rect x='891.0' y='246' width='143.0' height='38' rx='19' fill='#34d399' fill-opacity='0.08' stroke='#34d399'/>
+<text x='962.5' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>4 open repos</text>
 </svg>
