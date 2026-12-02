@@ -1,7 +1,7 @@
 # Money engine visual audit
 
 Structural status: **PASS**
-Human/browser inspection: **PENDING**
+Human/browser inspection: **PASS_WITH_RENDERER_WARNING**
 
 SVG files checked: 85
 Errors: 0

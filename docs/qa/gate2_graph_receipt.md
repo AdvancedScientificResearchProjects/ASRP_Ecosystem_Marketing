@@ -1,6 +1,6 @@
 # Gate 2 — evidence graph receipt
 
-**Status:** `PASS_WITH_BROWSER_REVIEW_PENDING`
+**Status:** `PASS_WITH_BROWSER_QA / LEGAL_VERIFICATION_OPEN`
 
 ## Generated graph
 

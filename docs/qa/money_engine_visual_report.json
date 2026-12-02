@@ -1,7 +1,7 @@
 {
   "schema": "asrp.visual_audit.v1",
   "structural_status": "PASS",
-  "human_browser_review": "PENDING",
+  "human_browser_review": "PASS_WITH_RENDERER_WARNING",
   "svg_count": 85,
   "errors": [],
   "warnings": [],

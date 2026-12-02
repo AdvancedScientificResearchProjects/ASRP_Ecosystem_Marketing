@@ -1,0 +1,23 @@
+{
+  "schema": "asrp.money_engine.browser_qa.v1",
+  "status": "PASS_WITH_RENDERER_WARNING",
+  "renderer": "Playwright Chromium headless",
+  "viewport": [1440, 900],
+  "webgl": true,
+  "default_visible_labels": 10,
+  "graph_nodes": 41,
+  "contours": 8,
+  "source_records_embedded": 14,
+  "node_click_detail_panel": true,
+  "language_switch_ru": true,
+  "pause_control": true,
+  "flow_filter_control": true,
+  "orbit_zoom_controls": true,
+  "page_errors": [],
+  "console_errors": [],
+  "renderer_warnings": [
+    "Chromium headless reported GPU stall warnings while rendering WebGL; no page or JavaScript errors occurred."
+  ],
+  "screenshot": "docs/qa/money-engine-browser.en.png",
+  "note": "Default view intentionally shows macro labels only to prevent overlap. Contour selection and Show all graph nodes reveal detailed nodes."
+}

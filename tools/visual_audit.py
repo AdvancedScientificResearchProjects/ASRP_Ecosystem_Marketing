@@ -32,14 +32,19 @@ for fn in ('index.html','app.js','styles.css'):
 htmlp=interactive/'index.html'
 if htmlp.exists():
     h=htmlp.read_text(encoding='utf-8')
-    for marker in ('graph-data','source-data','app.js','styles.css','viewport','scene'):
+    for marker in ('graph-data','source-data','app.js','styles.css','viewport','glcanvas','labels'): 
         if marker not in h: errors.append(f'interactive missing marker {marker}')
-report={'schema':'asrp.visual_audit.v1','structural_status':'PASS' if not errors else 'FAIL','human_browser_review':'PENDING','svg_count':len(rows),'errors':errors,'warnings':warnings,'files':rows}
+browser_report=ROOT/'docs/qa/money-engine_browser_qa.json'
+browser_status='PENDING'
+if browser_report.exists():
+    try: browser_status=json.loads(browser_report.read_text(encoding='utf-8')).get('status','PENDING')
+    except Exception: pass
+report={'schema':'asrp.visual_audit.v1','structural_status':'PASS' if not errors else 'FAIL','human_browser_review':browser_status,'svg_count':len(rows),'errors':errors,'warnings':warnings,'files':rows}
 (ROOT/'docs/qa/money_engine_visual_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-lines=['# Money engine visual audit','',f"Structural status: **{report['structural_status']}**",'Human/browser inspection: **PENDING**','',f"SVG files checked: {len(rows)}",f"Errors: {len(errors)}",f"Warnings: {len(warnings)}",'']
+lines=['# Money engine visual audit','',f"Structural status: **{report['structural_status']}**",f"Human/browser inspection: **{browser_status}**",'',f"SVG files checked: {len(rows)}",f"Errors: {len(errors)}",f"Warnings: {len(warnings)}",'']
 for x in errors: lines.append('- ERROR: '+x)
 for x in warnings: lines.append('- WARNING: '+x)
 lines += ['', 'This report does not claim that an SVG is aesthetically acceptable. Raster/browser inspection is a separate gate.']
 (ROOT/'docs/qa/money_engine_visual_report.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
-print(f"svg={len(rows)} errors={len(errors)} warnings={len(warnings)} human_review=PENDING")
+print(f"svg={len(rows)} errors={len(errors)} warnings={len(warnings)} human_review={browser_status}")
 if errors: sys.exit(1)
