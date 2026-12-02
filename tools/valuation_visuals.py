@@ -1021,12 +1021,298 @@ def acceptance_gate(svg_text, W, H, name):
         return False
     return True
 
+
+# --- store / bridge / four lenses (v2.4) ------------------------------------------------------
+VAL_STORE = {
+    "en": {
+        "title": "ASRP.shop store potential — year-1 sales scenarios",
+        "desc": ("Store revenue model for the planned ASRP.shop storefront selling the two products "
+                 "already sold to date. DAAT Crystal at 3,500 dollars per unit (10 sold, stated): "
+                 "conservative 12 units per year = 42,000 dollars; base 36 units = 126,000 dollars; "
+                 "upside 96 units = 336,000 dollars. 19-channel irradiated chocolate 80 g at 50 euro "
+                 "per bar (60 bars sold, stated): conservative 360 bars = 18,000 euro (~19,440 "
+                 "dollars); base 1,200 bars = 60,000 euro (~64,800 dollars); upside 4,800 bars = "
+                 "240,000 euro (~259,200 dollars). Year-1 totals: conservative 61,440 dollars, base "
+                 "190,800 dollars, upside 595,200 dollars. Assumptions: linear monthly ramp, "
+                 "patrons/community + storefront channel, audience ~20K, store build ~15,000 dollars "
+                 "by analogy. Model, not statements; nothing realized beyond stated sales."),
+        "sub": "Forecast = units ramp × price; channel: patrons + community + storefront (planned)",
+        "tag": "ASRP · STORE",
+        "bars": [
+            ("Conservative — steady community sales", (61440, 61440), AMBER, "$61.4K"),
+            ("Base — storefront launched + content engine", (190800, 190800), GREEN, "$190.8K"),
+            ("Upside — validated efficacy + media push", (595200, 595200), VIOLET, "$595.2K"),
+        ],
+        "split_lbl": "Year-1 split, base scenario",
+        "split": [("DAAT Crystal — 36 units × $3,500", "$126,000", BLUE),
+                  ("Chocolate 19-ch — 1,200 bars × €50", "$64,800", GOLD)],
+        "stated": "Stated to date: 10 crystals ($35,000), 60 bars (~$3,240) — total $38,240 (NOT VERIFIED)",
+        "foot": "Model assumptions disclosed in docs/valuation/data/store_model.json; store build ~$15K (analogy). Potential, not realized.",
+    },
+    "ru": {
+        "title": "Потенциал магазина ASRP.shop — год 1",
+        "desc": ("Модель выручки планируемого витринного магазина ASRP.shop по двум продуктам, которые "
+                 "уже продаются. Кристалл DAAT по 3 500 долларов за штуку (продано 10, заявлено): "
+                 "консервативно 12 штук в год = 42 000 долларов; база 36 штук = 126 000; верх 96 штук = "
+                 "336 000. Шоколад, облучённый 19-каналом, 80 г по 50 евро за плитку (продано 60 "
+                 "плиток, заявлено): консервативно 360 плиток = 18 000 евро (~19 440 долларов); база "
+                 "1 200 плиток = 60 000 евро (~64 800); верх 4 800 плиток = 240 000 евро (~259 200). "
+                 "Итоги года 1: консервативный 61 440 долларов, база 190 800, верх 595 200. Допущения: "
+                 "линейный месячный разгон, канал меценаты/сообщество + витрина, аудитория ~20 тыс., "
+                 "сборка магазина ~15 тыс. долларов по аналогии. Модель, а не утверждения; за пределами "
+                 "заявленных продаж ничего не реализовано."),
+        "sub": "Прогноз = разгон штук × цена; канал: меценаты + сообщество + витрина (в планах)",
+        "tag": "ASRP · МАГАЗИН",
+        "bars": [
+            ("Консервативный — продажи сообществу", (61440, 61440), AMBER, "$61,4 тыс."),
+            ("База — витрина запущена + контент-машина", (190800, 190800), GREEN, "$190,8 тыс."),
+            ("Верх — подтверждённая эффективность + медиа", (595200, 595200), VIOLET, "$595,2 тыс."),
+        ],
+        "split_lbl": "Разрез года 1, базовый сценарий",
+        "split": [("DAAT Crystal — 36 шт. × $3 500", "$126 000", BLUE),
+                  ("Шоколад 19-канал — 1 200 плиток × €50", "$64 800", GOLD)],
+        "stated": "Уже заявлено на сегодня: 10 кристаллов ($35 000) + 60 плиток (~$3 240) = $38 240 (НЕ ПРОВЕРЕНО)",
+        "foot": "Допущения модели раскрыты в docs/valuation/data/store_model.json; сборка магазина ~$15 тыс. (аналогия). Потенциал, не реализовано.",
+    },
+}
+
+VAL_BRIDGE = {
+    "en": {
+        "title": "Capitalization bridge — from measured floor to scenarios",
+        "desc": ("Bridge from the measured cost floor to the aggregate scenarios. Steps: repositories "
+                 "measured 1,727,606 dollars; web disclosed +140,713 = grand measured 1,868,319; IP "
+                 "portfolio mid +65,000 ≈ 1,933,319; education and audience mid +125,000; patron "
+                 "traction validation mid +82,050 → as-is composite floor ≈ 2,140,369 dollars. Base "
+                 "scenario 4 to 6 million requires the drivers: first patent granted, first B2G/B2B "
+                 "contract, store ramp, journal indexing. Upside 10 to 22 million additionally requires "
+                 "contracts and validation envelopes. Every step labeled with its source; ranges are "
+                 "potential, not realized."),
+        "sub": "Every step is a separate lens — the lenses are never summed into one number",
+        "tag": "ASRP · VALUATION",
+        "steps": [
+            ("Repos measured", "$1.73M", TEAL),
+            ("+ Web disclosed", "$0.14M", BLUE),
+            ("Grand measured", "$1.87M", TEAL),
+            ("+ IP mid", "$0.065M", GOLD),
+            ("+ Education mid", "$0.125M", GOLD),
+            ("+ Traction mid", "$0.082M", GREEN),
+            ("As-is floor", "≈$2.14M", GREEN),
+            ("Base / Upside", "$4–6M / $10–22M", VIOLET),
+        ],
+        "drivers_lbl": "Base-scenario drivers: patent granted · B2G/B2B contract · store ramp · journal indexing",
+        "foot": "Bridge steps are disclosed mid-points of different lenses; they explain the floor, they do not promise it.",
+    },
+    "ru": {
+        "title": "Мост капитализации — от пола к сценариям",
+        "desc": ("Мост от измеренной затратной базы к сводным сценариям. Шаги: репозитории измерено "
+                 "1 727 606 долларов; веб раскрыто +140 713 = измеренный итог 1 868 319; середина "
+                 "портфеля ИС +65 000 ≈ 1 933 319; середина образования и аудитории +125 000; середина "
+                 "валидации меценатами +82 050 → составной пол «как есть» ≈ 2 140 369 долларов. Базовый "
+                 "сценарий 4–6 млн требует драйверов: выдан первый патент, заключён первый контракт "
+                 "B2G/B2B, разгон магазина, индексация журнала. Верх 10–22 млн дополнительно требует "
+                 "контрактов и коридоров подтверждения. Каждый шаг подписан источником; диапазоны — "
+                 "потенциал, не реализовано."),
+        "sub": "Каждый шаг — отдельная линза; линзы никогда не суммируются в одно число",
+        "tag": "ASRP · ОЦЕНКА",
+        "steps": [
+            ("Репо измерено", "$1,73 млн", TEAL),
+            ("+ Веб раскрыто", "$0,14 млн", BLUE),
+            ("Измеренный итог", "$1,87 млн", TEAL),
+            ("+ ИС середина", "$0,065 млн", GOLD),
+            ("+ Образование", "$0,125 млн", GOLD),
+            ("+ Тракция", "$0,082 млн", GREEN),
+            ("Пол «как есть»", "≈$2,14 млн", GREEN),
+            ("База / Верх", "$4–6 / $10–22 млн", VIOLET),
+        ],
+        "drivers_lbl": "Драйверы базы: выдан патент · контракт B2G/B2B · разгон магазина · индексация журнала",
+        "foot": "Шаги моста — раскрытые середины разных линз; они объясняют пол, а не обещают его.",
+    },
+}
+
+VAL_LENSES = {
+    "en": {
+        "title": "Four lenses — four different questions, never one number",
+        "desc": ("The valuation answers four different questions and keeps them separate. Lens 1 "
+                 "project cost: what has been built — measured grand 1.87 million dollars, human-team "
+                 "nominal 2.4 million, staffing equivalent 114.7 million per year. Lens 2 research "
+                 "programs: measured analysis costs 54 thousand dollars, program envelope 5 to 25 "
+                 "million if contracted, validation envelopes up to 100 million. Lens 3 "
+                 "capitalization: potential scenarios 1.5 to 2.2, 4 to 6, 10 to 22 million. Lens 4 "
+                 "sales forecast: stated 38,240 dollars to date, store year-1 scenarios 61 to 595 "
+                 "thousand dollars, plus media, education, licensing lines. The lenses are never "
+                 "summed with each other; each names its own method and status."),
+        "sub": "Cost ≠ research ≠ capitalization ≠ sales — each lens has its own method and status",
+        "tag": "ASRP · VALUATION",
+        "cards": [
+            ("1 · PROJECT COST", "what has been built", ["Grand measured: $1.87M (repos $1.73M + web $0.14M)",
+                                                          "Human-team nominal: $2.40M",
+                                                          "Staffing equivalent: $114.7M/yr — reference"],
+             "Method: COCOMO II AI-calibrated + pages", TEAL),
+            ("2 · RESEARCH PROGRAMS", "what research costs / pays", ["Measured analysis: $54K (DAAT, agri, emitter)",
+                                                                      "Program envelope IF contracted: $5–25M",
+                                                                      "Validation envelopes: up to $100M"],
+             "Method: program-cost comparables", AMBER),
+            ("3 · CAPITALIZATION", "what it could be worth", ["Conservative: $1.5–2.2M",
+                                                               "Base: $4–6M",
+                                                               "Upside: $10–22M (contracts + validation)"],
+             "Method: scorecard + VC + bridge", VIOLET),
+            ("4 · SALES FORECAST", "what products earn", ["Stated to date: $38,240",
+                                                           "Store yr-1: $61K / $191K / $595K",
+                                                           "Media · education · licensing lines"],
+             "Method: units ramp × price + lines model", GREEN),
+        ],
+        "foot": "Rule: a lens never borrows another lens's number. Machine-readable dump: docs/valuation/data/ (manifest.json).",
+    },
+    "ru": {
+        "title": "Четыре линзы — четыре вопроса, не одно число",
+        "desc": ("Оценка отвечает на четыре разных вопроса и держит их раздельно. Линза 1 стоимость "
+                 "проекта: что построено — измеренный итог 1,87 млн долларов, номинал человеческой "
+                 "команды 2,4 млн, штатный эквивалент 114,7 млн в год. Линза 2 исследовательские "
+                 "программы: измеренные затраты на анализ 54 тыс. долларов, коридор программы 5–25 млн "
+                 "при контракте, коридоры подтверждения до 100 млн. Линза 3 капитализация: "
+                 "потенциальные сценарии 1,5–2,2, 4–6, 10–22 млн. Линза 4 прогноз продаж: заявлено "
+                 "38 240 долларов на сегодня, сценарии магазина года 1 — 61–595 тыс. долларов, плюс "
+                 "линии медиа, образования, лицензирования. Линзы никогда не суммируются между собой; "
+                 "каждая называет свою методику и статус."),
+        "sub": "Стоимость ≠ исследования ≠ капитализация ≠ продажи — у каждой линзы своя методика",
+        "tag": "ASRP · ОЦЕНКА",
+        "cards": [
+            ("1 · СТОИМОСТЬ ПРОЕКТА", "что построено", ["Измеренный итог: $1,87 млн (репо $1,73 млн + веб $0,14 млн)",
+                                                         "Номинал команды: $2,40 млн",
+                                                         "Штатный эквивалент: $114,7 млн/год — справочно"],
+             "Метод: COCOMO II AI-калибровка + страницы", TEAL),
+            ("2 · ИССЛЕДОВАНИЯ", "что стоит / что платят", ["Измеренный анализ: $54 тыс. (DAAT, агро, эмиттер)",
+                                                            "Коридор программы ПРИ КОНТРАКТЕ: $5–25 млн",
+                                                            "Коридоры подтверждения: до $100 млн"],
+             "Метод: компараторы затрат госпрограмм", AMBER),
+            ("3 · КАПИТАЛИЗАЦИЯ", "чем это может стать", ["Консервативный: $1,5–2,2 млн",
+                                                           "База: $4–6 млн",
+                                                           "Верх: $10–22 млн (контракты + подтверждение)"],
+             "Метод: скоринг + VC + мост", VIOLET),
+            ("4 · ПРОГНОЗ ПРОДАЖ", "что заработают продукты", ["Заявлено на сегодня: $38 240",
+                                                               "Магазин год 1: $61 тыс. / $191 тыс. / $595 тыс.",
+                                                               "Линии: медиа · образование · лицензии"],
+             "Метод: разгон штук × цена + модель линий", GREEN),
+        ],
+        "foot": "Правило: линза никогда не заимствует число другой линзы. Машиночитаемый дамп: docs/valuation/data/ (manifest.json).",
+    },
+}
+
+
+def _store_bar(o, x, y, w, h, color, vmax, px_max):
+    bw = max(px_max * w / vmax, 6)
+    bar3d_h(o, x, y, bw, h, color, depth=7, shimmer=True)
+
+def store_chart(lang):
+    c = VAL_STORE[lang]
+    W, H = 1200, 620
+    o = [svg_open(W, H, c["title"], c["desc"])]
+    radial_glow(o, 980, 100, 260, GREEN, 0.12)
+    radial_glow(o, 160, 520, 230, GOLD, 0.12)
+    starfield(o, W, H, n=80, seed=71)
+    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
+    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
+    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
+
+    tx0, tx1, vmax = 440, 1000, 620000
+    y = 118
+    for i, (label, (lo, hi), col, val) in enumerate(c["bars"]):
+        o.append(text(24, y + 16, label, 15, INK, "start", 700, 0, tx0 - 24 - 14))
+        _store_bar(o, tx0, y, hi, 22, col, vmax, tx1 - tx0)
+        o.append(text("%.1f" % (tx0 + (tx1 - tx0) * hi / vmax + 10), y + 16, val, 15, col, "start", 800, 0,
+                      1200 - (tx0 + (tx1 - tx0) * hi / vmax + 10) - 24))
+        y += 52
+
+    glass(o, 24, y + 10, W - 48, 128, LINE, 0.55, RADIUS + 2)
+    o.append(text(40, y + 40, c["split_lbl"], FS_KICKER, TEAL, "start", 800, 0.6, 600))
+    sy = y + 64
+    for name, v, col in c["split"]:
+        o.append(text(56, sy, name, FS_SMALL, INK, "start", 600, 0, 520))
+        o.append(text(600, sy, v, FS_SMALL, col, "start", 800, 0, 200))
+        sy += 24
+    st_lines = wrap(c["stated"], FS_MIN, 288)
+    for j, ln in enumerate(st_lines):
+        o.append(text(880, y + 64 + j * 18, ln, FS_MIN, GOLD if j else MUTED, "start", 800 if j else 400, 0, 288))
+
+    o.append(text(24, H - 40, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    credit(o, W, H, 1)
+    o.append("</svg>\n")
+    return "\n".join(o)
+
+
+def bridge(lang):
+    c = VAL_BRIDGE[lang]
+    W, H = 1200, 640
+    o = [svg_open(W, H, c["title"], c["desc"])]
+    radial_glow(o, 980, 100, 260, VIOLET, 0.13)
+    radial_glow(o, 160, 540, 230, GREEN, 0.12)
+    starfield(o, W, H, n=90, seed=83)
+    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
+    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
+    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
+
+    n = len(c["steps"])
+    bw, gap = 130, 10
+    x0 = 40
+    base_y, step_h, rise = 430, 70, 26
+    for i, (label, val, col) in enumerate(c["steps"]):
+        x = x0 + i * (bw + gap)
+        top = base_y - i * (rise * 22 / 26) - step_h
+        bar3d_h(o, x, top, bw, step_h, col, depth=9, shimmer=(i in (2, 6)))
+        for j, ln in enumerate(wrap(label, FS_SMALL, bw - 8, True)[:2]):
+            o.append(text(x + 4, top + step_h + 18 + j * 16, ln, FS_MIN, INK, "start", 600, 0, bw - 8))
+        o.append(text(x + bw / 2, top - 10, val, 14, col, "middle", 800, 0, bw + 20))
+        if i < n - 1:
+            o.append("<line x1='%.0f' y1='%.0f' x2='%.0f' y2='%.0f' stroke='%s' stroke-width='2' "
+                     "stroke-dasharray='4 6' opacity='0.7'><animate attributeName='stroke-dashoffset' "
+                     "from='20' to='0' dur='1.2s' repeatCount='indefinite'/></line>"
+                     % (x + bw, top + 10, x + bw + gap, top - rise * 0.5, col))
+    o.append(text(24, 560, c["drivers_lbl"], FS_SMALL, TEAL, "start", 700, 0, W - 48))
+    o.append(text(24, H - 40, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    credit(o, W, H, 1)
+    o.append("</svg>\n")
+    return "\n".join(o)
+
+
+def lenses(lang):
+    c = VAL_LENSES[lang]
+    W, H = 1200, 700
+    o = [svg_open(W, H, c["title"], c["desc"])]
+    radial_glow(o, 980, 100, 260, TEAL, 0.12)
+    radial_glow(o, 160, 600, 250, GOLD, 0.12)
+    starfield(o, W, H, n=100, seed=97)
+    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
+    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
+    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
+
+    cw, ch, gap = 576, 208, 18
+    for i, (title, sub, lines, method, col) in enumerate(c["cards"]):
+        row, col_i = divmod(i, 2)
+        x = 24 + col_i * (cw + gap)
+        y = 100 + row * (ch + 18)
+        glass(o, x, y, cw, ch, col, 0.5, RADIUS, glow_col=col)
+        o.append("<path d='M%d,%d L%d,%d L%d,%d L%d,%d Z' fill='%s' opacity='0.85'/>"
+                 % (x, y, x + cw, y, x + cw + 8, y - 8, x + 8, y - 8, _shade(col, 1.5)))
+        o.append(text(x + 18, y + 30, title, 16, col, "start", 800, 1, cw - 36))
+        o.append(text(x + 18, y + 54, sub, FS_SMALL, MUTED, "start", 400, 0, cw - 36))
+        ty = y + 82
+        for line in lines:
+            o.append(text(x + 18, ty, line, FS_SMALL, INK, "start", 500, 0, cw - 36))
+            ty += 24
+        o.append(text(x + 18, y + ch - 16, method, FS_MIN, col, "start", 700, 0, cw - 36))
+    o.append(text(24, H - 40, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    credit(o, W, H, 1)
+    o.append("</svg>\n")
+    return "\n".join(o)
+
+
 # --- entry point ------------------------------------------------------------------------------
 def write_all():
     """Write every valuation infographic in both languages, with a geometry acceptance gate."""
     charts = {
         "dashboard": dashboard, "subsystems": subsystems, "scenarios": scenarios,
         "tenders": tenders, "crowdfunding": crowdfunding, "map": comp_map,
+        "lenses": lenses, "bridge": bridge, "store": store_chart,
     }
     ok = True
     for lang in ("en", "ru"):
@@ -1034,7 +1320,8 @@ def write_all():
             svg = fn(lang)
             if not acceptance_gate(svg, 1200, {"dashboard": 800, "subsystems": 1010,
                                                "scenarios": 820, "tenders": 640,
-                                               "crowdfunding": 520, "map": 680}[name],
+                                               "crowdfunding": 520, "map": 680,
+                                               "lenses": 700, "bridge": 640, "store": 620}[name],
                                   "%s.%s" % (name, lang)):
                 ok = False
                 continue

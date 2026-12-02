@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-01",
+ "generating_commands": [
+  "python3 tools/ecosystem_valuation.py",
+  "python3 tools/valuation_data.py"
+ ],
+ "files": {
+  "ecosystem_valuation.json": {
+   "path": "docs/valuation/ecosystem_valuation.json",
+   "schema": [
+    "rows[repo, code_bytes, doc_bytes, unique_share, maturity, value, human_team_nominal]",
+    "web[rows, content_total, platform_analogy]",
+    "totals",
+    "owner_stated_sales"
+   ],
+   "units": "USD; bytes; maturity 0..1; unique_share 0..1",
+   "produced_by": "tools/ecosystem_valuation.py (measures local clones live)"
+  },
+  "store_model.json": {
+   "path": "docs/valuation/data/store_model.json",
+   "schema": [
+    "products",
+    "scenarios[conservative|base|upside][crystal/choco units+revenue]",
+    "assumptions"
+   ],
+   "units": "USD; EUR where stated; units = pieces per year 1"
+  },
+  "capitalization.json": {
+   "path": "docs/valuation/data/capitalization.json",
+   "schema": [
+    "lenses[project_cost_basis|research_programs|capitalization_scenarios|sales_forecast]",
+    "bridge_usd"
+   ],
+   "units": "USD ranges [lo, hi]"
+  },
+  "sales_forecast.json": {
+   "path": "docs/valuation/data/sales_forecast.json",
+   "schema": [
+    "stated_to_date_usd",
+    "store_yr1_scenarios_usd",
+    "other_lines_yr1_usd (columns: now/base/upside)"
+   ],
+   "units": "USD"
+  }
+ },
+ "human_readable": "docs/VALUATION.md (+ .ru.md)",
+ "disclaimer": "potential, not realized; owner-stated sales are marked as such; not a public offer"
+}

@@ -112,6 +112,20 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 | **19-channel irradiated chocolate** (80 g bar, lucid-dreaming practitioners) | 60 × €50 | **≈$3,240** (€3,000) | sold; owner-stated, **NOT VERIFIED** |
 | **Total stated** | | **$38,240** | first product revenue; not audited, not in any financial statement |
 
+### Four lenses — cost ≠ research ≠ capitalization ≠ sales
+
+![Four lenses](docs/assets/infographics/valuation-lenses.en.svg)
+
+**These are four different questions and four different numbers; the lenses are never summed with
+each other.** This page is organized so each section answers exactly one lens:
+
+| Lens | Question | Where on this page |
+|---|---|---|
+| 1 · Project cost | What has been built? | [Subsystems](docs/VALUATION.md#subsystem-valuation-map) + [Repo map](docs/VALUATION.md#measured-repository-by-repository-valuation) + [Web](docs/VALUATION.md#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
+| 2 · Research programs | What does research cost / what would contracts pay? | [Research rows](docs/VALUATION.md#subsystem-valuation-map) + [Tenders](docs/VALUATION.md#tenders-and-contract-pipeline) + [Validation scenarios](docs/VALUATION.md#validation-uplift-scenarios-hyperbolic-medicine--medicine-of-time) |
+| 3 · Capitalization | What could it be worth? | [Aggregate scenarios](docs/VALUATION.md#aggregate-scenarios) + [Bridge](docs/VALUATION.md#capitalization-bridge--from-measured-floor-to-scenarios) |
+| 4 · Sales forecast | What can the products earn? | [Stated sales](docs/VALUATION.md#stated-product-sales-owner-disclosure) + [Store potential](docs/VALUATION.md#asrpshop-store-potential-year-1-scenarios) + [Revenue model](docs/VALUATION.md#potential-annual-revenue-model-not-statements) |
+
 Quick navigation inside this page: [Scope and reading](docs/VALUATION.md#scope-standard-of-value-and-how-to-read-the-ranges) ·
 [How it was produced](docs/VALUATION.md#how-this-valuation-was-produced) · [Methods](docs/VALUATION.md#methodologies-applied) ·
 [Subsystems](docs/VALUATION.md#subsystem-valuation-map) · [Repo map](docs/VALUATION.md#measured-repository-by-repository-valuation) · [Web](docs/VALUATION.md#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) · [Scenarios](docs/VALUATION.md#aggregate-scenarios) · [Revenue model](docs/VALUATION.md#potential-annual-revenue-model-not-statements) ·

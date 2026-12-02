@@ -1,0 +1,80 @@
+{
+ "date": "2026-12-01",
+ "lenses": {
+  "project_cost_basis": {
+   "question": "what has been built (replacement cost)",
+   "repos_measured_usd": 1727882,
+   "web_disclosed_usd": 140713,
+   "grand_measured_usd": 1868595,
+   "human_team_nominal_repos_usd": 2403776,
+   "staffing_equivalent_usd_per_year": 114722000,
+   "note": "never summed into capitalization"
+  },
+  "research_programs": {
+   "question": "what research costs / what contracts would pay",
+   "measured_analysis_cost_usd": {
+    "daat": 44496,
+    "agri": 7216,
+    "emitter_archive": 2262
+   },
+   "program_envelope_if_contracted_usd": [
+    5000000,
+    25000000
+   ],
+   "comparable": "AAWSAP ~$10M per 2 years (program COST, not a valuation)",
+   "validation_envelopes_usd": {
+    "plasma_daat_replication": [
+     5000000,
+     50000000
+    ],
+    "temporal_effect_confirmed": [
+     10000000,
+     100000000
+    ],
+    "agri_confirmed": [
+     1000000,
+     10000000
+    ],
+    "daat_demand_validated_usd_per_year": [
+     500000,
+     5000000
+    ]
+   }
+  },
+  "capitalization_scenarios": {
+   "question": "what the ecosystem could be worth (potential, not realized)",
+   "conservative_usd": [
+    1200000,
+    2000000
+   ],
+   "base_usd": [
+    4000000,
+    6000000
+   ],
+   "upside_usd": [
+    10000000,
+    22000000
+   ],
+   "bridge_usd": {
+    "repos_measured": 1727882,
+    "web_disclosed": 140713,
+    "ip_portfolio_mid": 65000.0,
+    "education_audience_mid": 125000.0,
+    "traction_validation_mid": 82050.0,
+    "as_is_composite_floor": 2140645
+   },
+   "upside_condition": "only IF a patent grants AND B2G/B2B contracts land"
+  },
+  "sales_forecast": {
+   "question": "what the products can earn",
+   "stated_to_date_usd": 38240,
+   "store_yr1_usd": {
+    "conservative": 61440,
+    "base": 190800,
+    "upside": 595200
+   },
+   "pointer": "sales_forecast.json"
+  }
+ },
+ "rule": "the four lenses answer different questions and are never summed with each other"
+}

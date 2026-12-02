@@ -45,6 +45,20 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 | **19-channel irradiated chocolate** (80 g bar, lucid-dreaming practitioners) | 60 × €50 | **≈$3,240** (€3,000) | sold; owner-stated, **NOT VERIFIED** |
 | **Total stated** | | **$38,240** | first product revenue; not audited, not in any financial statement |
 
+### Four lenses — cost ≠ research ≠ capitalization ≠ sales
+
+![Four lenses](assets/infographics/valuation-lenses.en.svg)
+
+**These are four different questions and four different numbers; the lenses are never summed with
+each other.** This page is organized so each section answers exactly one lens:
+
+| Lens | Question | Where on this page |
+|---|---|---|
+| 1 · Project cost | What has been built? | [Subsystems](#subsystem-valuation-map) + [Repo map](#measured-repository-by-repository-valuation) + [Web](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
+| 2 · Research programs | What does research cost / what would contracts pay? | [Research rows](#subsystem-valuation-map) + [Tenders](#tenders-and-contract-pipeline) + [Validation scenarios](#validation-uplift-scenarios-hyperbolic-medicine--medicine-of-time) |
+| 3 · Capitalization | What could it be worth? | [Aggregate scenarios](#aggregate-scenarios) + [Bridge](#capitalization-bridge--from-measured-floor-to-scenarios) |
+| 4 · Sales forecast | What can the products earn? | [Stated sales](#stated-product-sales-owner-disclosure) + [Store potential](#asrpshop-store-potential-year-1-scenarios) + [Revenue model](#potential-annual-revenue-model-not-statements) |
+
 Quick navigation inside this page: [Scope and reading](#scope-standard-of-value-and-how-to-read-the-ranges) ·
 [How it was produced](#how-this-valuation-was-produced) · [Methods](#methodologies-applied) ·
 [Subsystems](#subsystem-valuation-map) · [Repo map](#measured-repository-by-repository-valuation) · [Web](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) · [Scenarios](#aggregate-scenarios) · [Revenue model](#potential-annual-revenue-model-not-statements) ·
@@ -249,6 +263,23 @@ no revenue is booked anywhere in this repository.
 | UAP / defense program (if contracted) | $0 | $0 | **$5–25M program envelope** |
 | **Total** | **≈$63–123K stated/pipeline** | **≈$0.35–1.3M/yr** | **≈$2–6M/yr** + program envelope |
 
+## ASRP.shop store potential (year-1 scenarios)
+
+![Store potential](assets/infographics/valuation-store.en.svg)
+
+The storefront (planned) sells the two products with stated sales history:
+
+| Scenario | DAAT Crystal (units × $3,500) | Chocolate 19-ch (bars × €50) | Year-1 total |
+|---|---|---|---:|
+| Conservative — community sales only | 12 units = $42,000 | 360 bars = €18,000 (~$19.4K) | **$61,440** |
+| Base — storefront launched + content engine | 36 units = $126,000 | 1,200 bars = €60,000 (~$64.8K) | **$190,800** |
+| Upside — validated efficacy + media push | 96 units = $336,000 | 4,800 bars = €240,000 (~$259.2K) | **$595,200** |
+
+Assumptions (all disclosed in [store_model.json](valuation/data/store_model.json)): linear monthly
+ramp, channel = patrons + community (~20K audience reach) + storefront; store build ≈$15K (analogy
+range $10–30K). Sanity check: base year-1 orders ≈6% of audience — plausible with active marketing.
+Model, not statements; beyond the stated $38,240 nothing is realized.
+
 ## Tenders and contract pipeline
 
 ![Tender and contract pipeline](assets/infographics/valuation-tenders.en.svg)
@@ -314,6 +345,10 @@ Probability framing (honest): none of these envelopes is discounted into the hea
 replication chance the $5–50M envelope contributes **$0.25–2.5M** of option value — worth naming, still
 kept out of the measured totals until evidence exists.
 
+### Capitalization bridge — from measured floor to scenarios
+
+![Capitalization bridge](assets/infographics/valuation-bridge.en.svg)
+
 ## Value growth path (modelled uplift ladder)
 
 Cumulative typical values, modelled from the sibling valuations — steps 2–4 are AION v2's own published
@@ -374,6 +409,22 @@ every range above (the same discipline as AION v2):
 - All patents are pending applications, not granted patents; the $100K–1M+ post-grant range is speculative.
 - Round numbers only — uncertainty at this stage is measured in multiples, not percentages.
 - Frontier breakthrough options are excluded from every headline range on purpose.
+
+## Machine-readable data (for AI analysis)
+
+Every number on this page exists as structured data — built for AI tools and dashboards:
+
+| File | Contents |
+|---|---|
+| [docs/valuation/data/manifest.json](valuation/data/manifest.json) | index of all files: schema, units, generating commands |
+| [docs/valuation/data/ecosystem_valuation.json](valuation/ecosystem_valuation.json) | per-repo measured valuation + web + owner-stated sales |
+| [docs/valuation/data/store_model.json](valuation/data/store_model.json) | store scenarios, product prices, ramps, assumptions |
+| [docs/valuation/data/capitalization.json](valuation/data/capitalization.json) | the four lenses, bridge steps, envelopes |
+| [docs/valuation/data/sales_forecast.json](valuation/data/sales_forecast.json) | stated lines + year-1 scenarios + other revenue lines |
+
+Reproduce: `python3 tools/ecosystem_valuation.py` then `python3 tools/valuation_data.py --check`.
+An agent recommendations sweep (per-repository findings) lives in
+[RECOMMENDATIONS.md](RECOMMENDATIONS.md).
 
 ## Sources
 

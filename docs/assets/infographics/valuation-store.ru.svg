@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="t d">
+<title id="t">Потенциал магазина ASRP.shop — год 1</title>
+<desc id="d">Модель выручки планируемого витринного магазина ASRP.shop по двум продуктам, которые уже продаются. Кристалл DAAT по 3 500 долларов за штуку (продано 10, заявлено): консервативно 12 штук в год = 42 000 долларов; база 36 штук = 126 000; верх 96 штук = 336 000. Шоколад, облучённый 19-каналом, 80 г по 50 евро за плитку (продано 60 плиток, заявлено): консервативно 360 плиток = 18 000 евро (~19 440 долларов); база 1 200 плиток = 60 000 евро (~64 800); верх 4 800 плиток = 240 000 евро (~259 200). Итоги года 1: консервативный 61 440 долларов, база 190 800, верх 595 200. Допущения: линейный месячный разгон, канал меценаты/сообщество + витрина, аудитория ~20 тыс., сборка магазина ~15 тыс. долларов по аналогии. Модель, а не утверждения; за пределами заявленных продаж ничего не реализовано.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='620' rx='18' fill='url(#bg)'/>
+
+<defs><radialGradient id='g232'><stop offset='0' stop-color='#34d399' stop-opacity='0.12'/><stop offset='1' stop-color='#34d399' stop-opacity='0'/></radialGradient></defs>
+<circle cx='980.0' cy='100.0' r='260.0' fill='url(#g232)' data-decor='1'/>
+<defs><radialGradient id='g233'><stop offset='0' stop-color='#ffcf5c' stop-opacity='0.12'/><stop offset='1' stop-color='#ffcf5c' stop-opacity='0'/></radialGradient></defs>
+<circle cx='160.0' cy='520.0' r='230.0' fill='url(#g233)' data-decor='1'/>
+<g>
+<circle data-decor="1" cx='392.0' cy='398.4' r='0.8' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.5s' begin='3.3s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='1188.8' cy='212.9' r='1.0' fill='#6f9bff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.6s' begin='0.8s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='38.5' cy='435.7' r='1.4' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.8s' begin='1.4s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='206.8' cy='256.8' r='0.8' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.5s' begin='0.8s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='185.5' cy='538.0' r='1.9' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.4s' begin='3.9s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='793.5' cy='205.9' r='1.0' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.2s' begin='2.9s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='613.9' cy='230.9' r='0.8' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.5s' begin='1.6s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='91.8' cy='205.7' r='1.4' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.7s' begin='2.0s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='677.4' cy='517.8' r='1.4' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.1s' begin='2.5s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='199.5' cy='305.5' r='1.4' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.7s' begin='3.0s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='746.3' cy='400.1' r='0.8' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.1s' begin='0.9s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='394.7' cy='513.1' r='1.4' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.3s' begin='0.6s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='73.2' cy='355.6' r='1.0' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.3s' begin='0.4s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='1183.0' cy='305.1' r='1.9' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.2s' begin='1.2s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='641.2' cy='241.7' r='1.9' fill='#6f9bff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.2s' begin='2.0s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='1148.3' cy='288.1' r='1.9' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.5s' begin='2.0s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='802.9' cy='227.1' r='0.8' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.8s' begin='0.3s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='302.8' cy='386.9' r='1.0' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.6s' begin='2.2s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='416.3' cy='324.0' r='1.4' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.7s' begin='2.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='754.4' cy='235.9' r='1.4' fill='#8ea0d6' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.1s' begin='0.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='327.1' cy='242.9' r='1.4' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.5s' begin='0.4s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='541.0' cy='320.2' r='1.4' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.9s' begin='3.0s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='938.9' cy='375.1' r='1.9' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.0s' begin='2.6s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='542.2' cy='395.8' r='1.0' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.2s' begin='2.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='882.7' cy='199.2' r='1.0' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.5s' begin='3.0s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='436.7' cy='81.7' r='1.0' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.7s' begin='0.6s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='896.4' cy='80.6' r='1.9' fill='#6f9bff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.4s' begin='0.2s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='1037.9' cy='132.3' r='1.4' fill='#8ea0d6' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.2s' begin='3.9s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='319.8' cy='561.2' r='0.8' fill='#8ea0d6' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.2s' begin='3.9s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='232.0' cy='513.6' r='1.9' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.1s' begin='0.2s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='347.0' cy='477.1' r='1.4' fill='#6f9bff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.6s' begin='1.0s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='829.5' cy='252.5' r='1.9' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.4s' begin='1.3s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='713.0' cy='407.6' r='1.4' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.1s' begin='3.3s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='888.4' cy='283.0' r='1.4' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.2s' begin='3.8s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='956.0' cy='573.8' r='1.4' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.2s' begin='2.2s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='909.4' cy='511.6' r='1.4' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.5s' begin='0.3s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='341.5' cy='390.1' r='0.8' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.1s' begin='1.0s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='507.7' cy='467.3' r='0.8' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.5s' begin='2.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='236.9' cy='401.1' r='1.0' fill='#6f9bff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.6s' begin='3.4s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='423.2' cy='476.8' r='1.9' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.2s' begin='1.5s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='977.0' cy='481.7' r='1.9' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.2s' begin='1.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='1084.2' cy='314.0' r='1.9' fill='#6f9bff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.4s' begin='0.8s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='782.6' cy='179.9' r='1.0' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.6s' begin='3.9s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='768.4' cy='438.6' r='1.4' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.3s' begin='1.3s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='976.0' cy='513.9' r='1.9' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.4s' begin='3.5s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='206.8' cy='217.1' r='1.4' fill='#8ea0d6' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.5s' begin='3.4s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='361.5' cy='494.1' r='1.4' fill='#8ea0d6' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.3s' begin='0.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='310.8' cy='218.8' r='1.4' fill='#6f9bff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.4s' begin='1.7s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='652.0' cy='178.6' r='0.8' fill='#8ea0d6' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.1s' begin='0.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='432.1' cy='174.6' r='0.8' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.2s' begin='3.7s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='571.0' cy='411.4' r='1.0' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.2s' begin='2.8s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='99.9' cy='484.2' r='1.4' fill='#8ea0d6' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.1s' begin='1.3s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='1171.1' cy='129.3' r='0.8' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.7s' begin='0.8s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='790.6' cy='508.1' r='1.0' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.6s' begin='1.9s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='296.7' cy='88.2' r='1.0' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.3s' begin='2.7s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='303.1' cy='459.1' r='0.8' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.5s' begin='3.8s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='751.6' cy='350.1' r='0.8' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.7s' begin='1.4s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='887.6' cy='366.6' r='1.0' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.3s' begin='1.5s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='146.8' cy='160.6' r='1.4' fill='#8ea0d6' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.0s' begin='0.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='86.7' cy='571.0' r='0.8' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.4s' begin='0.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='617.4' cy='556.6' r='0.8' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.0s' begin='2.7s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='1181.9' cy='494.6' r='1.0' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.5s' begin='1.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='175.2' cy='480.7' r='1.0' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.8s' begin='2.9s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='833.1' cy='290.1' r='1.0' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.1s' begin='1.3s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='603.2' cy='305.6' r='1.4' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.7s' begin='0.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='858.2' cy='534.9' r='1.4' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.7s' begin='3.9s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='329.7' cy='533.3' r='0.8' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.1s' begin='2.6s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='47.5' cy='198.5' r='0.8' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.1s' begin='2.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='1139.2' cy='287.7' r='1.0' fill='#6f9bff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.3s' begin='0.4s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='716.0' cy='590.0' r='1.9' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.4s' begin='3.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='193.3' cy='206.0' r='1.9' fill='#8ea0d6' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.4s' begin='1.3s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='815.5' cy='451.8' r='1.4' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.0s' begin='3.4s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='639.1' cy='160.8' r='1.9' fill='#4ecdc4' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.3s' begin='1.0s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='985.1' cy='109.0' r='0.8' fill='#6f9bff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.3s' begin='1.6s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='302.1' cy='260.7' r='1.0' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.5s' begin='1.1s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='354.9' cy='328.5' r='1.0' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.8s' begin='1.6s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='636.7' cy='400.7' r='0.8' fill='#8ea0d6' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.5s' begin='0.9s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='997.5' cy='410.8' r='1.4' fill='#8ea0d6' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.9s' begin='1.9s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='119.2' cy='543.0' r='1.0' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.2s' begin='3.9s' repeatCount='indefinite'/></circle>
+<circle data-decor="1" cx='278.0' cy='389.3' r='1.9' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.8s' begin='2.6s' repeatCount='indefinite'/></circle>
+</g>
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Потенциал магазина ASRP.shop — год 1</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Прогноз = разгон штук × цена; канал: меценаты + сообщество + витрина (в планах)</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · МАГАЗИН</text>
+<text x='24' y='134' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Консервативный — продажи сообществу</text>
+<defs><linearGradient id='g234' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
+<rect x='440' y='118' width='55.5' height='22' fill='url(#g234)' stroke='#8c5b2f' stroke-width='1'/>
+<rect x='441' y='119' width='53.5' height='7.0' fill='#ffffff' opacity='0.16'/>
+<path d='M440,118 L495.5,118 L502.5,111 L447.0,111 Z' fill='#ffd2ab'/>
+<path d='M495.5,118 L502.5,111 L502.5,133 L495.5,140 Z' fill='#8c5b2f'/>
+<text x='505.5' y='134' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>$61,4 тыс.</text>
+<text x='24' y='186' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>База — витрина запущена + контент-машина</text>
+<defs><linearGradient id='g235' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#99e9cc'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>
+<rect x='440' y='170' width='172.3' height='22' fill='url(#g235)' stroke='#1c7454' stroke-width='1'/>
+<rect x='441' y='171' width='170.3' height='7.0' fill='#ffffff' opacity='0.16'/>
+<path d='M440,170 L612.3,170 L619.3,163 L447.0,163 Z' fill='#99e9cc'/>
+<path d='M612.3,170 L619.3,163 L619.3,185 L612.3,192 Z' fill='#1c7454'/>
+<defs><clipPath id='g236'><rect x='440' y='170' width='172.3' height='22'/></clipPath></defs>
+<g clip-path='url(#g236)'><rect data-decor='1' x='400' y='170' width='34' height='22' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='400' to='618.3' dur='2.6s' repeatCount='indefinite'/></rect></g>
+<text x='622.3' y='186' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>$190,8 тыс.</text>
+<text x='24' y='238' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Верх — подтверждённая эффективность + медиа</text>
+<defs><linearGradient id='g237' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
+<rect x='440' y='222' width='537.6' height='22' fill='url(#g237)' stroke='#5b4c89' stroke-width='1'/>
+<rect x='441' y='223' width='535.6' height='7.0' fill='#ffffff' opacity='0.16'/>
+<path d='M440,222 L977.6,222 L984.6,215 L447.0,215 Z' fill='#d3c5fc'/>
+<path d='M977.6,222 L984.6,215 L984.6,237 L977.6,244 Z' fill='#5b4c89'/>
+<defs><clipPath id='g238'><rect x='440' y='222' width='537.6' height='22'/></clipPath></defs>
+<g clip-path='url(#g238)'><rect data-decor='1' x='400' y='222' width='34' height='22' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='400' to='983.6' dur='2.6s' repeatCount='indefinite'/></rect></g>
+<text x='987.6' y='238' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='800'>$595,2 тыс.</text>
+<defs><linearGradient id='g239' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#25356c'/><stop offset='1' stop-color='#747fa7'/></linearGradient></defs>
+<rect x='24' y='284' width='1152' height='128' rx='14' fill='#0b1430' fill-opacity='0.55' stroke='url(#g239)' stroke-width='1.4'/>
+<rect x='26' y='286' width='1148' height='20.5' rx='12' fill='#ffffff' opacity='0.05'/>
+<text x='40' y='314' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.6'>Разрез года 1, базовый сценарий</text>
+<text x='56' y='338' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>DAAT Crystal — 36 шт. × $3 500</text>
+<text x='600' y='338' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='800'>$126 000</text>
+<text x='56' y='362' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Шоколад 19-канал — 1 200 плиток × €50</text>
+<text x='600' y='362' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>$64 800</text>
+<text x='880' y='338' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Уже заявлено на сегодня: 10 кристаллов</text>
+<text x='880' y='356' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>($35 000) + 60 плиток (~$3 240) = $38</text>
+<text x='880' y='374' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>240 (НЕ ПРОВЕРЕНО)</text>
+<text x='24' y='580' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Допущения модели раскрыты в docs/valuation/data/store_model.json; сборка магазина ~$15 тыс. (аналогия). Потенциал, не реализовано.</text>
+<text x='1176' y='614' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>design: art-direction + UX/UI + motion agent team</text>
+</svg>

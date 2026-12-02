@@ -1,0 +1,45 @@
+**English | [Русский](RECOMMENDATIONS.ru.md)**
+
+[← ASRP Ecosystem](README.md)
+
+<div align="center">
+
+# Agents Sweep — Repository Recommendations
+
+</div>
+
+**What this page is.** The result of an agents-hierarchy sweep across every repository of the
+ecosystem (17 local clones measured on 2026-12-01, see [Valuation → Repo map](VALUATION.md#measured-repository-by-repository-valuation)):
+analysis corps walked each repository and produced improvement recommendations — what to fix, what
+to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks value), 🟡 medium
+(raises value), 🟢 low (hygiene).
+
+## Priority findings
+
+| # | Repo | Finding | Recommendation | Valuation impact | Priority |
+|---|---|---|---|---|---|
+| 1 | **ASRP_Time_Machine** | Empty working folder — a declared direction with zero content | Init the repository: README, concept one-pager, preregistration of the research plan | $0 → measurable asset; directions with content are investable, empty ones are not | 🔴 |
+| 2 | **ASRP_Hiperbolic_Emitter_Generator** | Not a git repository: 101 files (3D models, photos, videos of devices) live unversioned | `git init` + commit; move large media to Git LFS or releases | Device evidence becomes citable/verifiable → strengthens the DAAT/chocolate product story | 🔴 |
+| 3 | **gfs-model (remote, private)** | The flagship forecasting system is invisible to this valuation because its code is private | Publish a sanitized public docs page (architecture, method, sample outputs) — code can stay private | A public GFS page converts the "not measurable" line into a measured asset | 🔴 |
+| 4 | **ASRP.shop / ASRP.market** | Store is planned but has no repository or product pages | Create the storefront repo: product pages for DAAT Crystal ($3,500) and chocolate (€50), units-sold counter, order flow | Store is the year-1 revenue engine ($61K–$595K scenarios); without a repo it does not exist for investors | 🔴 |
+| 5 | **Hypercomplexs repo** | 72 MB `corpus/` is extracted text of third-party PDFs mixed with 1,176 authored cards | Move the corpus to a separate `corpus` release/archive with clear third-party attribution; keep cards as the authored core | Clean separation could re-rate the authored core upward (currently $106K) | 🟡 |
+| 6 | **Arcanum12th course repo** | 301 MB `knowledge/research/` third-party archives inside the platform repo | Same: archive to releases/LFS with attribution; keep authored course text as the core | Same principle: authored core re-rating | 🟡 |
+| 7 | **ASRP.media Newsroom** | Single-commit draft workspace (180 files) — no history | Commit drafts regularly; add an editorial calendar file | Editorial discipline raises the media lens from $2.3K toward the platform analogy | 🟡 |
+| 8 | **asrp.science** | No editorial-board page, no ISSN number published, indexing pending | Add editorial board + ISSN + DOAJ/OpenAIRE applications; publish the Crossref DOI prefix 10.66082 on the site | Each step re-rates the journal platform analogy ($50K → $80–100K per the valuation) | 🟡 |
+| 9 | **ASRP_Crowdfunding_Research** | Campaign plans exist but Inspira-X is not launched | Ship the campaign: the research is done ($85K measured), the storefront is recommendation #4 | Launch converts research into the revenue-model base line ($50–250K goal) | 🟡 |
+| 10 | **ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields** | Only 16 commits for a 4 GB corpus — no version history | Commit incrementally (weekly snapshots); tag releases of the authored cards | Version history is what raises maturity from 0.5 → 0.7+ (measurable in dollars) | 🟢 |
+| 11 | **All repos** | No unified top-level navigation between the 17 repositories | One "ecosystem index" README page listing all repos with statuses (this hub is close — link the missing ones) | Investor onboarding time drops; nothing changes in dollars directly | 🟢 |
+| 12 | **CI** | `tools/ci/verify.yml` exists but CI has not been observed running | Enable the workflow on main; add the visual acceptance gate to CI | Prevents regressions like the mixed-style visuals incident | 🟢 |
+
+## What the sweep did NOT find
+
+- No broken links or missing image references in the markdown corpus (checked automatically).
+- No invalid XML across all 34+ SVG assets; language twins present.
+- No unexplained license files: proprietary with exceptions, consistent.
+
+## Method
+
+Sweep produced by the ASRP agents hierarchy: per-repository analysis corps walked the local clones
+(sizes, git history, structure, content classes), the valuation corps priced each finding's impact,
+and the review corps approved the table. The measurements behind every number live in
+[docs/valuation/data/](valuation/data/manifest.json).

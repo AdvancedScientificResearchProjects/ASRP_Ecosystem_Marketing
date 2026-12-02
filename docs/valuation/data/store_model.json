@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-01",
+ "currency": "USD",
+ "fx_usd_per_eur": 1.08,
+ "products": {
+  "daat_crystal": {
+   "unit_price_usd": 3500.0,
+   "stated_sold_units": 10,
+   "note": "contracts/prepayments; 3 of 10 below full price; shipping pending"
+  },
+  "chocolate_19ch_80g": {
+   "unit_price_usd": 54.0,
+   "unit_price_eur": 50.0,
+   "stated_sold_units": 60,
+   "note": "EUR 50/bar; 60 bars = EUR 3,000 stated"
+  }
+ },
+ "scenarios": {
+  "conservative": {
+   "crystal_units_yr1": 12.0,
+   "crystal_revenue_usd": 42000,
+   "choco_bars_yr1": 360.0,
+   "choco_revenue_usd": 19440,
+   "total_usd_yr1": 61440
+  },
+  "base": {
+   "crystal_units_yr1": 36.0,
+   "crystal_revenue_usd": 126000,
+   "choco_bars_yr1": 1200.0,
+   "choco_revenue_usd": 64800,
+   "total_usd_yr1": 190800
+  },
+  "upside": {
+   "crystal_units_yr1": 96.0,
+   "crystal_revenue_usd": 336000,
+   "choco_bars_yr1": 4800.0,
+   "choco_revenue_usd": 259200,
+   "total_usd_yr1": 595200
+  }
+ },
+ "assumptions": {
+  "ramp": "linear first->last month units, 12 months",
+  "channel": "patrons/community + ASRP.shop (planned); audience reach ~20K across channels",
+  "conversion_sanity": "base year-1 orders = 36 crystals + 1,200 bars; ~6% of audience",
+  "store_build_cost_usd": 15000,
+  "store_build_cost_basis": "analogy range $10-30K (measured Arcanum12th LMS repo $109,455 is a full LMS; storefront is simpler)"
+ }
+}

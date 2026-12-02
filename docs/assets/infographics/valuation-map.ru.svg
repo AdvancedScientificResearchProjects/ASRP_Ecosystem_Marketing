@@ -4,10 +4,10 @@
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='680' rx='18' fill='url(#bg)'/>
 
-<defs><radialGradient id='g177'><stop offset='0' stop-color='#4ecdc4' stop-opacity='0.13'/><stop offset='1' stop-color='#4ecdc4' stop-opacity='0'/></radialGradient></defs>
-<circle cx='980.0' cy='100.0' r='260.0' fill='url(#g177)' data-decor='1'/>
-<defs><radialGradient id='g178'><stop offset='0' stop-color='#a78bfa' stop-opacity='0.12'/><stop offset='1' stop-color='#a78bfa' stop-opacity='0'/></radialGradient></defs>
-<circle cx='160.0' cy='600.0' r='250.0' fill='url(#g178)' data-decor='1'/>
+<defs><radialGradient id='g203'><stop offset='0' stop-color='#4ecdc4' stop-opacity='0.13'/><stop offset='1' stop-color='#4ecdc4' stop-opacity='0'/></radialGradient></defs>
+<circle cx='980.0' cy='100.0' r='260.0' fill='url(#g203)' data-decor='1'/>
+<defs><radialGradient id='g204'><stop offset='0' stop-color='#a78bfa' stop-opacity='0.12'/><stop offset='1' stop-color='#a78bfa' stop-opacity='0'/></radialGradient></defs>
+<circle cx='160.0' cy='600.0' r='250.0' fill='url(#g204)' data-decor='1'/>
 <g>
 <circle data-decor="1" cx='274.5' cy='616.9' r='1.9' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.8s' begin='1.2s' repeatCount='indefinite'/></circle>
 <circle data-decor="1" cx='37.5' cy='436.6' r='1.9' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.0s' begin='3.6s' repeatCount='indefinite'/></circle>
@@ -108,9 +108,9 @@
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Карта оценки компонентов v2 — потенциал</text>
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Вычисленные строки из живых моделей смежных репозиториев (2026-12-01); диапазонные из docs/VALUATION.ru.md</text>
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ОЦЕНКА</text>
-<defs><linearGradient id='g179' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#46b8b0'/><stop offset='1' stop-color='#8bded8'/></linearGradient></defs>
+<defs><linearGradient id='g205' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#46b8b0'/><stop offset='1' stop-color='#8bded8'/></linearGradient></defs>
 <rect x='27' y='103' width='372' height='152' rx='12' fill='#4ecdc4' opacity='0.16' filter='url(#glow)'/>
-<rect x='24' y='100' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g179)' stroke-width='1.4'/>
+<rect x='24' y='100' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g205)' stroke-width='1.4'/>
 <rect x='26' y='102' width='368' height='24.3' rx='10' fill='#ffffff' opacity='0.05'/>
 <rect x='27' y='103' width='366' height='146' rx='10' fill='none' stroke='#4ecdc4' stroke-width='1.4' stroke-dasharray='4 10' opacity='0.75'><animate attributeName='stroke-dashoffset' from='56' to='0' dur='6s' repeatCount='indefinite'/></rect>
 <path d='M24,100 L396,100 L404,92 L32,92 Z' fill='#a6e6e1' opacity='0.85'/>
@@ -121,9 +121,9 @@
 <text x='40' y='213' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>прогонов)</text>
 <text x='40' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='800'>Метод: COCOMO II с AI-калибровкой +</text>
 <text x='40' y='254' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='800'>контракты</text>
-<defs><linearGradient id='g180' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#638be5'/><stop offset='1' stop-color='#a1beff'/></linearGradient></defs>
+<defs><linearGradient id='g206' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#638be5'/><stop offset='1' stop-color='#a1beff'/></linearGradient></defs>
 <rect x='417' y='103' width='372' height='152' rx='12' fill='#6f9bff' opacity='0.16' filter='url(#glow)'/>
-<rect x='414' y='100' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g180)' stroke-width='1.4'/>
+<rect x='414' y='100' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g206)' stroke-width='1.4'/>
 <rect x='416' y='102' width='368' height='24.3' rx='10' fill='#ffffff' opacity='0.05'/>
 <rect x='417' y='103' width='366' height='146' rx='10' fill='none' stroke='#6f9bff' stroke-width='1.4' stroke-dasharray='4 10' opacity='0.75'><animate attributeName='stroke-dashoffset' from='56' to='0' dur='6s' repeatCount='indefinite'/></rect>
 <path d='M414,100 L786,100 L794,92 L422,92 Z' fill='#b7cdff' opacity='0.85'/>
@@ -133,9 +133,9 @@
 <text x='430' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>$1,39 млн)</text>
 <text x='430' y='213' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Права оформлены: $0,85 млн P50</text>
 <text x='430' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='800'>Метод: 11 методик · Монте-Карло 20 тыс.</text>
-<defs><linearGradient id='g181' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2ebd89'/><stop offset='1' stop-color='#7be2bc'/></linearGradient></defs>
+<defs><linearGradient id='g207' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2ebd89'/><stop offset='1' stop-color='#7be2bc'/></linearGradient></defs>
 <rect x='807' y='103' width='372' height='152' rx='12' fill='#34d399' opacity='0.16' filter='url(#glow)'/>
-<rect x='804' y='100' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g181)' stroke-width='1.4'/>
+<rect x='804' y='100' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g207)' stroke-width='1.4'/>
 <rect x='806' y='102' width='368' height='24.3' rx='10' fill='#ffffff' opacity='0.05'/>
 <rect x='807' y='103' width='366' height='146' rx='10' fill='none' stroke='#34d399' stroke-width='1.4' stroke-dasharray='4 10' opacity='0.75'><animate attributeName='stroke-dashoffset' from='56' to='0' dur='6s' repeatCount='indefinite'/></rect>
 <path d='M804,100 L1176,100 L1184,92 L812,92 Z' fill='#99e9cc' opacity='0.85'/>
@@ -143,16 +143,16 @@
 <text x='820' y='156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Курс $64 тыс. · курация Vault $32 тыс.</text>
 <text x='820' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>База знаний UAP $20 тыс. · бренд $2 тыс.</text>
 <text x='820' y='198' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>Метод: затраты + доход, пополам (AION §A2)</text>
-<defs><linearGradient id='g182' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
-<rect x='24' y='268' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g182)' stroke-width='1.4'/>
+<defs><linearGradient id='g208' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
+<rect x='24' y='268' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g208)' stroke-width='1.4'/>
 <rect x='26' y='270' width='368' height='24.3' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M24,268 L396,268 L404,260 L32,260 Z' fill='#ffe7ad' opacity='0.85'/>
 <text x='40' y='298' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Портфель ИС (6 KZ + PCT + US ©)</text>
 <text x='40' y='324' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>По себестоимости: $30–100 тыс. (выдач нет)</text>
 <text x='40' y='343' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>После выдачи $100 тыс.–1 млн+ — спекулятивно</text>
 <text x='40' y='366' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>Метод: затратный + реальные опционы</text>
-<defs><linearGradient id='g183' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5954e'/><stop offset='1' stop-color='#ffc591'/></linearGradient></defs>
-<rect x='414' y='268' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g183)' stroke-width='1.4'/>
+<defs><linearGradient id='g209' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5954e'/><stop offset='1' stop-color='#ffc591'/></linearGradient></defs>
+<rect x='414' y='268' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g209)' stroke-width='1.4'/>
 <rect x='416' y='270' width='368' height='24.3' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M414,268 L786,268 L794,260 L422,260 Z' fill='#ffd2ab' opacity='0.85'/>
 <text x='430' y='298' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Исследовательские программы</text>
@@ -162,16 +162,16 @@
 <text x='430' y='382' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>AAWSAP ~$10 млн/2 года — аналогия ЗАТРАТ</text>
 <text x='430' y='401' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>программы</text>
 <text x='430' y='424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='800'>Метод: аналогия потолка финансирования</text>
-<defs><linearGradient id='g184' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#967de1'/><stop offset='1' stop-color='#c5b3fb'/></linearGradient></defs>
-<rect x='804' y='268' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g184)' stroke-width='1.4'/>
+<defs><linearGradient id='g210' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#967de1'/><stop offset='1' stop-color='#c5b3fb'/></linearGradient></defs>
+<rect x='804' y='268' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g210)' stroke-width='1.4'/>
 <rect x='806' y='270' width='368' height='24.3' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M804,268 L1176,268 L1184,260 L812,260 Z' fill='#d3c5fc' opacity='0.85'/>
 <text x='820' y='298' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>UAP / смежные оборонные НИОКР</text>
 <text x='820' y='324' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Коридор при контракте: $5–25 млн на программу</text>
 <text x='820' y='343' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>выручка на годы программы, не стоимость доли</text>
 <text x='820' y='366' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>Метод: компараторы затрат госпрограмм</text>
-<defs><linearGradient id='g185' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
-<rect x='24' y='436' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g185)' stroke-width='1.4'/>
+<defs><linearGradient id='g211' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
+<rect x='24' y='436' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g211)' stroke-width='1.4'/>
 <rect x='26' y='438' width='368' height='24.3' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M24,436 L396,436 L404,428 L32,428 Z' fill='#ffe7ad' opacity='0.85'/>
 <text x='40' y='466' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Образование и аудитория</text>
@@ -179,16 +179,16 @@
 <text x='40' y='511' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>тыс.)</text>
 <text x='40' y='530' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>доходы медиа НЕ ПРОВЕРЕНЫ</text>
 <text x='40' y='553' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>Метод: скоринг, фактор аудитории</text>
-<defs><linearGradient id='g186' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2ebd89'/><stop offset='1' stop-color='#7be2bc'/></linearGradient></defs>
-<rect x='414' y='436' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g186)' stroke-width='1.4'/>
+<defs><linearGradient id='g212' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2ebd89'/><stop offset='1' stop-color='#7be2bc'/></linearGradient></defs>
+<rect x='414' y='436' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g212)' stroke-width='1.4'/>
 <rect x='416' y='438' width='368' height='24.3' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M414,436 L786,436 L794,428 L422,428 Z' fill='#99e9cc' opacity='0.85'/>
 <text x='430' y='466' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Меценатская тракция</text>
 <text x='430' y='492' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>≈$165 тыс. накопленно (в репо $164,1 тыс.)</text>
 <text x='430' y='511' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>в пересчёте 0,5–1 — только валидация</text>
 <text x='430' y='534' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>Метод: мультипликатор тракции</text>
-<defs><linearGradient id='g187' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5954e'/><stop offset='1' stop-color='#ffc591'/></linearGradient></defs>
-<rect x='804' y='436' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g187)' stroke-width='1.4'/>
+<defs><linearGradient id='g213' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5954e'/><stop offset='1' stop-color='#ffc591'/></linearGradient></defs>
+<rect x='804' y='436' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g213)' stroke-width='1.4'/>
 <rect x='806' y='438' width='368' height='24.3' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M804,436 L1176,436 L1184,428 L812,428 Z' fill='#ffd2ab' opacity='0.85'/>
 <text x='820' y='466' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Коммерческие платформы · GFS</text>

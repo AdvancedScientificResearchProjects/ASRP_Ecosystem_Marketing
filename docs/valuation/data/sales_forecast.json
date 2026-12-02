@@ -1,0 +1,72 @@
+{
+ "date": "2026-12-01",
+ "stated_to_date_usd": 38240,
+ "stated_lines": [
+  {
+   "item_en": "DAAT Crystal (units, contracts/prepayments; shipping pending)",
+   "item_ru": "DAAT Crystal (шт., контракты/предоплаты; отгрузка не произведена)",
+   "units": 10,
+   "unit_price_usd": 3500,
+   "total_usd": 35000,
+   "note_en": "of 10, three below full price / prepayment terms; owner-stated, not verified",
+   "note_ru": "из 10 — три не по полной цене / на условиях предоплаты; заявлено владельцем, не верифицировано"
+  },
+  {
+   "item_en": "19-channel irradiated chocolate, 80 g bar (lucid-dreaming practitioners)",
+   "item_ru": "Облучённый 19-каналом шоколад, плитка 80 г (для практикующих осознанные сновидения)",
+   "units": 60,
+   "unit_price_usd": 54,
+   "total_usd": 3240,
+   "note_en": "EUR 50/bar, 60 bars = EUR 3,000; USD at ~1.08 judgement; owner-stated, not verified",
+   "note_ru": "EUR 50/плитка, 60 плиток = EUR 3 000; USD по ~1,08 — суждение; заявлено владельцем, не верифицировано"
+  }
+ ],
+ "store_yr1_scenarios_usd": {
+  "conservative": 61440,
+  "base": 190800,
+  "upside": 595200
+ },
+ "other_lines_yr1_usd": {
+  "media_ads_affiliate": [
+   0,
+   10000,
+   50000,
+   200000
+  ],
+  "education_courses": [
+   5000,
+   20000,
+   100000,
+   400000
+  ],
+  "patrons_annualised": [
+   20000,
+   30000,
+   80000,
+   150000
+  ],
+  "licensing_sponsored": [
+   0,
+   50000,
+   250000,
+   2000000
+  ],
+  "gfs_forecasts": [
+   0,
+   50000,
+   250000,
+   1500000
+  ],
+  "defense_program_envelope": [
+   0,
+   0,
+   0,
+   25000000
+  ]
+ },
+ "columns": [
+  "now(model)",
+  "base",
+  "upside"
+ ]
+}
