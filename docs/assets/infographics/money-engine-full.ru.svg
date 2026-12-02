@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1080" width="1500" height="1080" role="img" aria-labelledby="t d">
+<title id="t">Генератор денег ASRP — полный финансовый поток</title>
+<desc id="d">Генератор денег ASRP — полный финансовый поток. Каждый контур выручки экосистемы — от источника до монетизации и обратно</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1500' height='1080' rx='18' fill='url(#bg)'/>
+
+<defs><radialGradient id='neb1'><stop offset='0' stop-color='#ffcf5c' stop-opacity='0.1'/><stop offset='1' stop-color='#ffcf5c' stop-opacity='0'/></radialGradient></defs>
+<circle cx='750' cy='200' r='350' fill='url(#neb1)' data-decor='1'/>
+<circle data-decor='1' cx='956.4' cy='84.8' r='1.3' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.2s' begin='2.9s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1011.5' cy='943.3' r='0.8' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.8s' begin='0.1s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='333.6' cy='560.3' r='0.8' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.1s' begin='2.6s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='816.5' cy='278.2' r='1.3' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.8s' begin='0.6s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='635.5' cy='335.1' r='1.0' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='2.8s' begin='1.5s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='541.3' cy='400.5' r='1.3' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.7s' begin='2.1s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1450.2' cy='434.7' r='1.3' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='5.2s' begin='1.4s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='294.6' cy='128.9' r='1.0' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='5.5s' begin='3.4s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1292.4' cy='436.3' r='1.7' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.0s' begin='1.4s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1001.9' cy='754.8' r='0.8' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.4s' begin='2.1s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='372.3' cy='517.6' r='1.3' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.2s' begin='1.3s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1147.1' cy='115.4' r='0.8' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.7s' begin='0.3s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1361.4' cy='621.5' r='1.3' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.5s' begin='1.6s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1363.5' cy='514.3' r='1.3' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.2s' begin='2.2s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='398.9' cy='638.7' r='1.7' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.2s' begin='4.0s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='764.1' cy='150.0' r='0.8' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.0s' begin='0.6s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1017.1' cy='650.4' r='1.7' fill='#a78bfa' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.3s' begin='1.9s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='382.1' cy='607.7' r='0.8' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.5s' begin='2.1s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='404.9' cy='694.6' r='0.8' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.8s' begin='1.8s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1421.6' cy='927.1' r='1.3' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.8s' begin='2.0s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='167.5' cy='679.0' r='1.0' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.6s' begin='0.6s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1421.2' cy='973.2' r='0.8' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.5s' begin='0.1s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1385.1' cy='929.9' r='1.3' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='2.7s' begin='3.5s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1411.5' cy='144.8' r='1.7' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='5.4s' begin='2.1s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='196.1' cy='713.2' r='1.0' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.1s' begin='2.4s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1437.3' cy='979.6' r='1.0' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.7s' begin='2.7s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='562.7' cy='950.6' r='1.7' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.2s' begin='0.3s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='41.1' cy='608.4' r='1.0' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='2.7s' begin='2.5s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='348.8' cy='956.4' r='1.3' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.0s' begin='1.1s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='728.4' cy='593.8' r='1.7' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.9s' begin='3.2s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='291.8' cy='156.0' r='1.7' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.8s' begin='1.9s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1089.0' cy='726.6' r='0.8' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.7s' begin='1.4s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1285.3' cy='306.2' r='1.0' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.8s' begin='1.7s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='422.2' cy='307.3' r='0.8' fill='#a78bfa' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.9s' begin='3.4s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='154.9' cy='705.6' r='0.8' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='5.3s' begin='3.4s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='256.1' cy='540.8' r='1.0' fill='#a78bfa' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='5.2s' begin='0.7s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='13.2' cy='446.5' r='1.7' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.8s' begin='3.8s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1483.2' cy='610.2' r='1.7' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.1s' begin='0.9s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='96.6' cy='788.4' r='0.8' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='2.7s' begin='2.3s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='754.2' cy='904.2' r='1.0' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='5.4s' begin='0.3s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='285.0' cy='649.1' r='1.0' fill='#a78bfa' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='2.9s' begin='3.6s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='374.4' cy='648.6' r='0.8' fill='#a78bfa' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.5s' begin='2.3s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='478.2' cy='318.2' r='1.3' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.3s' begin='0.5s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='965.3' cy='512.7' r='0.8' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.9s' begin='4.0s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1484.2' cy='132.5' r='1.0' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.3s' begin='3.7s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1313.7' cy='930.5' r='1.3' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.0s' begin='3.3s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1051.2' cy='665.6' r='0.8' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.4s' begin='2.7s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1399.6' cy='192.9' r='0.8' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.7s' begin='0.6s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='427.0' cy='268.5' r='1.3' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.6s' begin='3.4s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='758.0' cy='308.6' r='0.8' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.4s' begin='3.3s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='75.2' cy='390.2' r='1.0' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.0s' begin='1.8s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1054.4' cy='615.3' r='0.8' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='5.3s' begin='2.8s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='230.6' cy='95.7' r='1.3' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.2s' begin='1.7s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='71.9' cy='421.0' r='0.8' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.1s' begin='1.0s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='162.1' cy='832.3' r='1.7' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.7s' begin='3.7s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='360.4' cy='220.9' r='1.0' fill='#a78bfa' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='2.6s' begin='2.9s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='501.6' cy='981.5' r='1.0' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.0s' begin='2.8s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='576.2' cy='98.3' r='1.7' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.1s' begin='3.7s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='527.5' cy='872.3' r='1.0' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='2.6s' begin='0.8s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='495.8' cy='915.7' r='1.3' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.4s' begin='1.6s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1462.1' cy='590.9' r='0.8' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='5.1s' begin='1.0s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='869.3' cy='1033.7' r='0.8' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.3s' begin='1.4s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1173.9' cy='492.0' r='0.8' fill='#a78bfa' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='5.2s' begin='0.8s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='75.7' cy='491.7' r='1.0' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.8s' begin='3.8s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1372.7' cy='676.9' r='0.8' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.0s' begin='2.7s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='492.8' cy='750.2' r='1.0' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.8s' begin='3.8s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1012.4' cy='953.8' r='1.3' fill='#a78bfa' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.1s' begin='0.0s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='434.6' cy='485.6' r='1.3' fill='#a78bfa' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.8s' begin='2.7s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='766.5' cy='845.8' r='1.0' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.4s' begin='2.7s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='926.5' cy='152.5' r='1.0' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.2s' begin='0.8s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='46.1' cy='302.4' r='1.7' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='5.0s' begin='0.3s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='623.4' cy='683.5' r='1.0' fill='#a78bfa' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.0s' begin='1.0s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='981.0' cy='65.5' r='0.8' fill='#a78bfa' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.2s' begin='3.2s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='1039.9' cy='519.9' r='1.0' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.9s' begin='3.2s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='998.0' cy='1038.0' r='1.3' fill='#a78bfa' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.3s' begin='2.9s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='757.1' cy='882.3' r='1.7' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.7s' begin='1.9s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='393.6' cy='304.8' r='1.3' fill='#6f9bff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.0s' begin='1.0s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='661.0' cy='766.4' r='1.0' fill='#ffcf5c' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.5s' begin='3.6s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='129.3' cy='209.3' r='1.7' fill='#4ecdc4' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='4.6s' begin='0.3s' repeatCount='indefinite'/></circle>
+<circle data-decor='1' cx='613.2' cy='597.2' r='1.7' fill='#e6ecff' opacity='0.4'><animate attributeName='opacity' values='0.4;0.06;0.4' dur='3.1s' begin='1.7s' repeatCount='indefinite'/></circle>
+<text x='24' y='44' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#e6ecff' text-anchor='start' font-weight='700'>Генератор денег ASRP — полный финансовый поток</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Каждый контур выручки экосистемы — от источника до монетизации и обратно</text>
+<text x='1476' y='44' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='end' font-weight='700' letter-spacing='2'>ДЕНЬГИ</text>
+<text x='44' y='100' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800' letter-spacing='1'>ИСТОЧНИКИ (создание ценности)</text>
+<text x='404' y='100' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='1'>ОБРАБОТКА</text>
+<text x='764' y='100' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='800' letter-spacing='1'>МОНЕТИЗАЦИЯ</text>
+<text x='1124' y='100' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='start' font-weight='800' letter-spacing='1'>ОБРАТНАЯ СВЯЗЬ</text>
+<line x1='384' y1='110' x2='384' y2='1040' stroke='#2a3b78' stroke-opacity='0.12' stroke-width='1'/>
+<line x1='744' y1='110' x2='744' y2='1040' stroke='#2a3b78' stroke-opacity='0.12' stroke-width='1'/>
+<line x1='1104' y1='110' x2='1104' y2='1040' stroke='#2a3b78' stroke-opacity='0.12' stroke-width='1'/>
+<defs><linearGradient id='me58' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe29d'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='34' y='120' width='340' height='72' rx='10' fill='url(#me58)' fill-opacity='0.18' stroke='#ffcf5c' stroke-width='1.6'/>
+<rect x='35' y='121' width='338' height='20' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='44' y='142' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>🎓 🎓 Школа Arcanum12th</text>
+<text x='44' y='159' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Экстрасенсорика · Искусство снов ·</text>
+<text x='44' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Бодибилдинг · UAP</text>
+<text x='44' y='184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>● LIVE · 8 open articles</text>
+<defs><linearGradient id='me60' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a8c3ff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
+<rect x='34' y='202' width='340' height='58' rx='10' fill='url(#me60)' fill-opacity='0.18' stroke='#6f9bff' stroke-width='1.6'/>
+<rect x='35' y='203' width='338' height='16' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='44' y='224' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>📖 📖 Реверс UAP</text>
+<text x='44' y='241' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Public repo · NDA tier</text>
+<text x='44' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>● OPEN</text>
+<defs><linearGradient id='me62' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#cab9fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
+<rect x='34' y='270' width='340' height='58' rx='10' fill='url(#me62)' fill-opacity='0.18' stroke='#a78bfa' stroke-width='1.6'/>
+<rect x='35' y='271' width='338' height='16' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='44' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>🤖 🤖 Бот Arcanum12th</text>
+<text x='44' y='309' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Dream diaries + biosensor feed</text>
+<text x='44' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='800'>● LIVE</text>
+<defs><linearGradient id='me64' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe29d'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='34' y='338' width='340' height='58' rx='10' fill='url(#me64)' fill-opacity='0.18' stroke='#ffcf5c' stroke-width='1.6'/>
+<rect x='35' y='339' width='338' height='16' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='44' y='360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>🏛 🏛 DARPA · Templeton · FQxI · NSF</text>
+<text x='44' y='377' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Applications in pipeline</text>
+<text x='44' y='388' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>◐ PIPELINE</text>
+<defs><linearGradient id='me66' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a8c3ff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
+<rect x='34' y='406' width='340' height='58' rx='10' fill='url(#me66)' fill-opacity='0.18' stroke='#6f9bff' stroke-width='1.6'/>
+<rect x='35' y='407' width='338' height='16' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='44' y='428' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>📺 📺 ASRP.media · YouTube · TikTok</text>
+<text x='44' y='445' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>CPM/CPC · affiliate banners</text>
+<text x='44' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>● LIVE</text>
+<defs><linearGradient id='me68' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#94e1db'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
+<rect x='394' y='120' width='340' height='72' rx='10' fill='url(#me68)' fill-opacity='0.18' stroke='#4ecdc4' stroke-width='1.6'/>
+<rect x='395' y='121' width='338' height='20' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='404' y='142' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>📡 📡 Сбор нейро-данных</text>
+<text x='404' y='159' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>ЭЭГ · КГР · ВНС · Inspira-X пневмограф</text>
+<text x='404' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>нейроинтерфейс → дилерская комиссия</text>
+<text x='404' y='184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='800'>● DURING COURSES</text>
+<defs><linearGradient id='me70' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe29d'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='394' y='202' width='340' height='58' rx='10' fill='url(#me70)' fill-opacity='0.18' stroke='#ffcf5c' stroke-width='1.6'/>
+<rect x='395' y='203' width='338' height='16' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='404' y='224' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>✓ ✓ Сертификация (цензоры,</text>
+<text x='404' y='241' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>инженеры)</text>
+<text x='404' y='258' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Paid exam → certified status</text>
+<text x='404' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>● ACTIVE</text>
+<defs><linearGradient id='me72' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#94e1db'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
+<rect x='394' y='270' width='340' height='58' rx='10' fill='url(#me72)' fill-opacity='0.18' stroke='#4ecdc4' stroke-width='1.6'/>
+<rect x='395' y='271' width='338' height='16' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='404' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>📄 📄 Научная публикация</text>
+<text x='404' y='309' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>ASRP.science · ResearchGate · journals</text>
+<text x='404' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='800'>● 8 canonical + ongoing</text>
+<defs><linearGradient id='me74' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#85e4c1'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>
+<rect x='394' y='338' width='340' height='72' rx='10' fill='url(#me74)' fill-opacity='0.18' stroke='#34d399' stroke-width='1.6'/>
+<rect x='395' y='339' width='338' height='20' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='404' y='360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>⚙ ⚙ Разработка продуктов</text>
+<text x='404' y='377' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>DAAT Crystal · Chocolate 19-ch · BFS ·</text>
+<text x='404' y='393' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Inspira-X</text>
+<text x='404' y='402' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>● ACTIVE</text>
+<defs><linearGradient id='me76' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#cab9fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
+<rect x='394' y='420' width='340' height='58' rx='10' fill='url(#me76)' fill-opacity='0.18' stroke='#a78bfa' stroke-width='1.6'/>
+<rect x='395' y='421' width='338' height='16' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='404' y='442' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>🧠 🧠 GMS → GFS</text>
+<text x='404' y='459' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Dream data → forecasting engine</text>
+<text x='404' y='470' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='800'>◐ DEV</text>
+<defs><linearGradient id='me78' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#94e1db'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
+<rect x='754' y='120' width='340' height='58' rx='10' fill='url(#me78)' fill-opacity='0.18' stroke='#4ecdc4' stroke-width='1.6'/>
+<rect x='755' y='121' width='338' height='16' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='764' y='142' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>💰 💰 Доход ASRP.science</text>
+<text x='764' y='159' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>APC · subscriptions · institutional</text>
+<text x='764' y='170' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='800'>● LIVE</text>
+<defs><linearGradient id='me80' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a8c3ff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
+<rect x='754' y='188' width='340' height='72' rx='10' fill='url(#me80)' fill-opacity='0.18' stroke='#6f9bff' stroke-width='1.6'/>
+<rect x='755' y='189' width='338' height='20' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='764' y='210' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>💰 💰 Доход медиа</text>
+<text x='764' y='227' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>CPM/CPC · Amazon % · партнёрские</text>
+<text x='764' y='243' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>баннеры</text>
+<text x='764' y='259' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Banners → ASRP.shop + partner products</text>
+<text x='764' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>● LIVE</text>
+<defs><linearGradient id='me82' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe29d'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='754' y='270' width='340' height='58' rx='10' fill='url(#me82)' fill-opacity='0.18' stroke='#ffcf5c' stroke-width='1.6'/>
+<rect x='755' y='271' width='338' height='16' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='764' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>💰 💰 Доход курсов</text>
+<text x='764' y='309' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Arcanum12th · certification fees</text>
+<text x='764' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>● LIVE</text>
+<defs><linearGradient id='me84' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#85e4c1'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>
+<rect x='754' y='338' width='340' height='72' rx='10' fill='url(#me84)' fill-opacity='0.18' stroke='#34d399' stroke-width='1.6'/>
+<rect x='755' y='339' width='338' height='20' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='764' y='360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>💰 💰 ASRP.shop / ASRP.market</text>
+<text x='764' y='377' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>DAAT Crystal $3,500 · chocolate €50 ·</text>
+<text x='764' y='393' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>BFS</text>
+<text x='764' y='409' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Certified products · artefacts</text>
+<text x='764' y='402' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>◐ BUILDING</text>
+<defs><linearGradient id='me86' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a8c3ff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
+<rect x='754' y='420' width='340' height='58' rx='10' fill='url(#me86)' fill-opacity='0.18' stroke='#6f9bff' stroke-width='1.6'/>
+<rect x='755' y='421' width='338' height='16' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='764' y='442' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>💰 💰 Оборонные контракты</text>
+<text x='764' y='459' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>DARPA · DoD primes · $5–25M envelope</text>
+<text x='764' y='470' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>🎯 TARGET</text>
+<defs><linearGradient id='me88' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#cab9fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
+<rect x='754' y='488' width='340' height='58' rx='10' fill='url(#me88)' fill-opacity='0.18' stroke='#a78bfa' stroke-width='1.6'/>
+<rect x='755' y='489' width='338' height='16' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='764' y='510' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>💰 💰 Продажа прогнозов GFS</text>
+<text x='764' y='527' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>/stock · B2G · B2B · Kapusta rewards</text>
+<text x='764' y='538' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='800'>◐ DEV</text>
+<defs><linearGradient id='me90' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffc99a'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
+<rect x='754' y='556' width='340' height='72' rx='10' fill='url(#me90)' fill-opacity='0.18' stroke='#ffa657' stroke-width='1.6'/>
+<rect x='755' y='557' width='338' height='20' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='764' y='578' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>🪙 🪙 Капуста · NFT · ASRP.exchange</text>
+<text x='764' y='595' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Token fees · emission · NFT publications</text>
+<text x='764' y='611' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>4 business models (2023 paper)</text>
+<text x='764' y='620' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>○ CONCEPT</text>
+<defs><linearGradient id='me92' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#85e4c1'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>
+<rect x='1119' y='120' width='340' height='96' rx='10' fill='url(#me92)' fill-opacity='0.18' stroke='#34d399' stroke-width='1.6'/>
+<rect x='1120' y='121' width='338' height='26' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='1129' y='142' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>🔄 🔄 РЕИНВЕСТ</text>
+<text x='1129' y='159' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Выручка → исследования → публикации</text>
+<text x='1129' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>→
+больше контента → больше студентов</text>
+<text x='1129' y='191' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>→ больше выручки</text>
+<text x='1129' y='207' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Каждый контур замкнут и</text>
+<text x='1129' y='223' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>масштабируется</text>
+<text x='1129' y='208' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>● RUNNING</text>
+<defs><linearGradient id='me94' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe29d'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='1119' y='226' width='340' height='72' rx='10' fill='url(#me94)' fill-opacity='0.18' stroke='#ffcf5c' stroke-width='1.6'/>
+<rect x='1120' y='227' width='338' height='20' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='1129' y='248' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>💰 💰 ЗАЯВЛЕННЫЕ ПРОДАЖИ</text>
+<text x='1129' y='265' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>DAAT 10 × $3,500 = $35,000 (shipping</text>
+<text x='1129' y='281' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>pending)</text>
+<text x='1129' y='297' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Chocolate 60 × €50 = €3,000 (~$3,240)</text>
+<text x='1129' y='313' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Total: $38,240 (NOT VERIFIED)</text>
+<text x='1129' y='290' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>STATED</text>
+<defs><linearGradient id='me96' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a8c3ff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
+<rect x='1119' y='308' width='340' height='58' rx='10' fill='url(#me96)' fill-opacity='0.18' stroke='#6f9bff' stroke-width='1.6'/>
+<rect x='1120' y='309' width='338' height='16' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='1129' y='330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>📊 📊 Измеренный портфель: $1,81</text>
+<text x='1129' y='347' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>млн</text>
+<text x='1129' y='364' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Human-team nominal: $2.62M · Staffing:</text>
+<text x='1129' y='380' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>$114.7M/yr</text>
+<text x='1129' y='358' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>COMPUTED</text>
+<defs><linearGradient id='me98' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#cab9fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
+<rect x='1119' y='376' width='340' height='58' rx='10' fill='url(#me98)' fill-opacity='0.18' stroke='#a78bfa' stroke-width='1.6'/>
+<rect x='1120' y='377' width='338' height='16' rx='10' fill='#ffffff' opacity='0.06'/>
+<text x='1129' y='398' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>🎯 🎯 Прогноз EV: $372 тыс./цикл</text>
+<text x='1129' y='415' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>11 programs · p×envelope · 12–24mo cycle</text>
+<text x='1129' y='426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='800'>MODEL</text>
+<defs><marker id='me99' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<line x1='374.0' y1='156.0' x2='394.0' y2='156.0' stroke='#4ecdc4' stroke-width='2' stroke-dasharray='5 5' marker-end='url(#me99)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<defs><marker id='me100' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<line x1='734.0' y1='156.0' x2='394.0' y2='231.0' stroke='#4ecdc4' stroke-width='2' marker-end='url(#me100)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<defs><marker id='me101' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffcf5c'/></marker></defs>
+<line x1='734.0' y1='231.0' x2='394.0' y2='374.0' stroke='#ffcf5c' stroke-width='2' marker-end='url(#me101)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<defs><marker id='me102' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#34d399'/></marker></defs>
+<line x1='734.0' y1='374.0' x2='754.0' y2='374.0' stroke='#34d399' stroke-width='2' marker-end='url(#me102)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<text x='924.0' y='424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='middle' font-weight='700'>продажа → выручка ($3,500/кристалл)</text>
+<defs><marker id='me103' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<line x1='734.0' y1='299.0' x2='754.0' y2='149.0' stroke='#4ecdc4' stroke-width='2' marker-end='url(#me103)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<defs><marker id='me104' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffa657'/></marker></defs>
+<line x1='754.0' y1='224.0' x2='374.0' y2='435.0' stroke='#ffa657' stroke-width='2' stroke-dasharray='5 5' marker-end='url(#me104)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<defs><marker id='me105' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#34d399'/></marker></defs>
+<line x1='924.0' y1='188.0' x2='1119.0' y2='168.0' stroke='#34d399' stroke-width='2' stroke-dasharray='5 5' marker-end='url(#me105)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<defs><marker id='me106' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#6f9bff'/></marker></defs>
+<line x1='374.0' y1='231.0' x2='394.0' y2='231.0' stroke='#6f9bff' stroke-width='2' stroke-dasharray='5 5' marker-end='url(#me106)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<defs><marker id='me107' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#6f9bff'/></marker></defs>
+<line x1='734.0' y1='231.0' x2='754.0' y2='449.0' stroke='#6f9bff' stroke-width='2' stroke-dasharray='5 5' marker-end='url(#me107)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<defs><marker id='me108' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a78bfa'/></marker></defs>
+<line x1='374.0' y1='299.0' x2='394.0' y2='449.0' stroke='#a78bfa' stroke-width='2' stroke-dasharray='5 5' marker-end='url(#me108)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<defs><marker id='me109' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a78bfa'/></marker></defs>
+<line x1='734.0' y1='449.0' x2='754.0' y2='517.0' stroke='#a78bfa' stroke-width='2' marker-end='url(#me109)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<defs><marker id='me110' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffcf5c'/></marker></defs>
+<line x1='374.0' y1='367.0' x2='394.0' y2='299.0' stroke='#ffcf5c' stroke-width='2' stroke-dasharray='5 5' marker-end='url(#me110)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<defs><marker id='me111' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#34d399'/></marker></defs>
+<line x1='734.0' y1='374.0' x2='754.0' y2='364.0' stroke='#34d399' stroke-width='2' stroke-dasharray='5 5' marker-end='url(#me111)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<defs><marker id='me112' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='6' markerHeight='6' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffa657'/></marker></defs>
+<line x1='1094.0' y1='517.0' x2='764.0' y2='592.0' stroke='#ffa657' stroke-width='2' stroke-dasharray='5 5' marker-end='url(#me112)' opacity='0.7'><animate attributeName='stroke-opacity' values='0.4;0.9;0.4' dur='2s' repeatCount='indefinite'/></line>
+<path d='M1479.0,168.0 V80.0 H204.0 V126.0' fill='none' stroke='#34d399' stroke-width='2.5' stroke-dasharray='8 6' marker-end='url(#fed)' opacity='0.6'><animate attributeName='stroke-dashoffset' from='28' to='0' dur='3s' repeatCount='indefinite'/></path>
+<defs><marker id='fed' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#34d399'/></marker></defs>
+<text x='24' y='1052' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>● работает · ◐ разраб. · 🎯 цель · ○ концепция · ЗАЯВЛЕНО = владелец, НЕ ПРОВЕРЕНО. Все цифры потенциальные.</text>
+<text x='1476' y='1074' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>design: art-direction · UX/UI · motion agents</text>
+</svg>

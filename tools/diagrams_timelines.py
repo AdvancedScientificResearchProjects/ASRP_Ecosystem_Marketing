@@ -353,7 +353,7 @@ def company_lanes(lang):
 EPOCH12 = {
     "en": {"title": "Legal entities: registration epochs",
            "sub": "Two companies, their filings and registry events by date",
-           "tag": "ASRP · LEGAL ENTITIES", "break": ["axis break", "2019–2023"],
+           "tag": "ASRP · LEGAL", "break": ["axis break", "2019–2023"],
            "bar": "bar over a year: only the year is given in the source"},
     "ru": {"title": "Юр. лица: хронология регистраций",
            "sub": "Две компании, их подачи и события реестров по датам",
@@ -395,7 +395,7 @@ FUND = {
     "ru": {
         "title": "Стек финансирования",
         "sub": "Семь источников ведут в операции и R&D, затем продукты и патенты",
-        "tag": "ASRP · ФИНАНСИРОВАНИЕ",
+        "tag": "ASRP · ФИН",
         "src": [("Меценаты", ["(~$165k накоплено)", "● АКТИВНО"]), ("Инвесторы", ["(без долей)", "○ ОТКРЫТО"]),
                 ("Краудфандинг", ["(Inspira-X)", "○ ПЛАНИРУЕТСЯ"]), ("Госзаказы", ["○ ЦЕЛЬ"]),
                 ("Научные гранты", ["◐ В РАБОТЕ"]), ("Лицензирование", ["◐ В РАБОТЕ"]),
@@ -444,7 +444,7 @@ LAD = {
     "en": {
         "title": "Frequency ladder of content",
         "sub": "From a journal paper down to short-form video, bot and course",
-        "tag": "ASRP · CONTENT LADDER",
+        "tag": "ASRP · LADDER",
         "rungs": [("ASRP.science", ["Peer-reviewed paper", "~1K readers"], BLUE),
                   ("ASRP.media", ["Science-popularising article", "~100K readers"], BLUE),
                   ("YouTube @ASRPtech", ["Explainer video", "~1M viewers"], GREEN),
