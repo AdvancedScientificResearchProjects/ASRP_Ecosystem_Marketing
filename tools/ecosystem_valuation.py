@@ -130,11 +130,11 @@ WEB_PAGES = {  # unique authored pages (EN master), measured from sitemaps
     "asrp.tech": 29,             # 11 project pages + 5 research pages + 13 core/legal
     "asrp.science": 26,          # journal sections, 3 published articles, 9 author pages
     "asrp.media": 47,            # 9 articles + 21 interviews + 2 researches + 15 core/payment
-    "arcanum12th.education": 20, # LMS sections (platform code already valued in its repo)
+    "arcanum12th.education": 32, # LMS sections + 8 open research articles + 4 open course pages (crawled)
 }
 WEB_TEXT_CHARS = {"asrp.tech": 160000, "asrp.science": 52000, "asrp.media": 90000,
-                  "arcanum12th.education": 25000}  # measured EN text of sampled pages
-WEB_DEEP_PAGES = {"asrp.media": 30, "asrp.science": 3}  # articles/interviews need extra depth hours
+                  "arcanum12th.education": 68000}  # measured EN text of sampled pages
+WEB_DEEP_PAGES = {"asrp.media": 30, "asrp.science": 3, "arcanum12th.education": 12}  # articles/interviews need extra depth hours
 HOURS_PER_WEBPAGE = 1.5      # authored+layout per unique page
 HOURS_PER_DEEP_PAGE = 2.0    # additional depth for articles/interviews
 HOURS_PER_LOCALIZATION = 0.3 # assisted translation per localized page (AI factor applies)
@@ -145,6 +145,24 @@ WEB_PLATFORM_ANALOGY = [
     ("asrp.science journal platform", "analogy: measured Arcanum12th LMS repo ($122,400), journal is simpler", 50000),
     ("asrp.media platform (membership/payments)", "analogy: measured Arcanum12th LMS repo ($122,400)", 40000),
     ("asrp.tech corporate site platform", "analogy: measured Arcanum12th LMS repo ($122,400), static content site", 25000),
+]
+
+# Owner-stated product sales (2026-12-01, owner correction; NOT independently verified):
+# DAAT Crystal: 10 units x $35,000 = $350,000 booked as contracts/prepayments, shipment pending;
+# of the 10, three were sold below full price / with prepayment terms (owner disclosure).
+# 19-channel irradiated chocolate (80 g bar, for lucid-dreaming practitioners):
+# 40 bars x EUR 50 = EUR 2,000 (~$2,160 at ~1.08 USD/EUR; rate judgement, disclosed).
+OWNER_STATED_SALES = [
+    {"item_en": "DAAT Crystal (units, contracts/prepayments; shipping pending)",
+     "item_ru": "DAAT Crystal (шт., контракты/предоплаты; отгрузка не произведена)",
+     "units": 10, "unit_price_usd": 35000, "total_usd": 350000,
+     "note_en": "of 10, three below full price / prepayment terms; owner-stated, not verified",
+     "note_ru": "из 10 — три не по полной цене / на условиях предоплаты; заявлено владельцем, не верифицировано"},
+    {"item_en": "19-channel irradiated chocolate, 80 g bar (lucid-dreaming practitioners)",
+     "item_ru": "Облучённый 19-каналом шоколад, плитка 80 г (для практикующих осознанные сновидения)",
+     "units": 40, "unit_price_usd": 54, "total_usd": 2160,
+     "note_en": "EUR 50/bar, 40 bars = EUR 2,000; USD at ~1.08 judgement; owner-stated, not verified",
+     "note_ru": "EUR 50/плитка, 40 плиток = EUR 2 000; USD по ~1,08 — суждение; заявлено владельцем, не верифицировано"},
 ]
 
 # published P50s carried over verbatim from the sibling live models (2026-12-01)
@@ -309,7 +327,9 @@ def compute():
             "web_content_and_platforms_disclosed": web_total + analogy_total,
             "grand_total_with_web": core + sum(measured) + web_total + analogy_total,
             "human_team_nominal_repos": human_nominal,
+            "owner_stated_sales_usd": sum(x["total_usd"] for x in OWNER_STATED_SALES),
         },
+        "owner_stated_sales": OWNER_STATED_SALES,
     }
     return result
 

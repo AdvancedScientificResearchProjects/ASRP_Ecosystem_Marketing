@@ -291,6 +291,11 @@ def dashboard(lang):
         bar3d_h(o, x, py + 46, w - 3, seg_h, SEG_COLORS[i], depth=seg_d, shimmer=(i == 0))
         o.append(text("%.1f" % (x + (w - 3) / 2), py + 100, c["seg_lbl"][i], FS_MIN, INK, "middle", 600, 0, max(w - 6, 56)))
         x += w
+    rcx, rcy = cx0 + cw + 118, py + 58
+    o.append("<circle cx='%d' cy='%d' r='34' fill='none' stroke='%s' stroke-width='1.6' stroke-dasharray='6 8' "
+             "opacity='0.8'><animateTransform attributeName='transform' type='rotate' from='0 %d %d' "
+             "to='360 %d %d' dur='14s' repeatCount='indefinite'/></circle>"
+             % (rcx, rcy, GREEN, rcx, rcy, rcx, rcy))
     glow_num(o, cx0 + cw + 60, py + 72, fmt_usd(total), 26, GREEN, "start", 800, 230)
     o.append(text(cx0 + cw + 60, py + 98, c["core_total"], FS_SMALL, MUTED, "start", 400, 0, 220))
     wy = py + 126
@@ -303,6 +308,13 @@ def dashboard(lang):
         o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='2.4'/>" % (xx, wy - 9, xx, wy + 9, col))
         o.append(text("%.1f" % xx, wy + 28, "%s %s" % (lbl, fmt_usd(v)), FS_MIN, col, "middle", 600, 0, 200))
 
+    # scan beam sweeping the core panel
+    bid = _uid()
+    o.append("<defs><clipPath id='%s'><rect x='24' y='%d' width='%d' height='%d' rx='%d'/></clipPath></defs>"
+             % (bid, py, W - 48, ph, RADIUS + 2))
+    o.append("<g clip-path='url(#%s)'><rect x='-140' y='%d' width='90' height='%d' fill='%s' opacity='0.10'>"
+             "<animate attributeName='x' from='-140' to='%d' dur='6s' repeatCount='indefinite'/></rect></g>"
+             % (bid, py, ph, TEAL, W + 40))
     # glass chips
     x = 24
     for s_txt, col in c["chips"]:
@@ -571,6 +583,12 @@ def scenarios(lang):
             # 3D top edge
             o.append("<path d='M%d,%d L%d,%d L%d,%d L%d,%d Z' fill='%s' opacity='0.8'/>"
                      % (x, by, x + bw, by, x + bw + 8, by - 8, x + 8, by - 8, _shade(col, 1.5)))
+        if i == 0:
+            o.append("<rect x='%d' y='%d' width='112' height='20' rx='10' fill='%s' opacity='0.25'>"
+                     "<animate attributeName='opacity' values='0.25;0.6;0.25' dur='2s' repeatCount='indefinite'/>"
+                     "</rect>" % (x + bw - 118, by - 10, GREEN))
+            o.append(text(x + bw - 62, by + 4, "YOU ARE HERE" if lang == "en" else "ВЫ ЗДЕСЬ",
+                          FS_MIN, GREEN, "middle", 800, 0, 106))
         o.append(text(x + 14, by + 30, title, 15, INK, "start", 700, 0, bw - 28))
         o.append(text(x + 14, by + 56, line, FS_SMALL, MUTED, "start", 400, 0, bw - 28))
         glow_num(o, x + 14, by + 90, val, 15, col if not dashed else MUTED, "start", 800, bw - 28)
@@ -801,6 +819,14 @@ def crowdfunding(lang):
             o.append(text("%.1f" % (x1 - 12), y + 31, val, 15, INK, "end", 800, 0, x1 - x0 - 24))
         y += 68
     axis_ticks(o, y + 6, vmax, tx0, tx1, "K", 200e3)
+    rnd = _rnd.Random(5)
+    for _ in range(14):
+        px = rnd.uniform(430, 1140); py0 = rnd.uniform(300, 440)
+        dd = rnd.uniform(3.0, 6.0); bb = rnd.uniform(0, 4)
+        o.append("<circle cx='%.1f' cy='%.1f' r='%.1f' fill='%s' opacity='0.5'>"
+                 "<animate attributeName='cy' values='%.1f;%.1f' dur='%.1fs' begin='%.1fs' repeatCount='indefinite'/>"
+                 "<animate attributeName='opacity' values='0.5;0' dur='%.1fs' begin='%.1fs' repeatCount='indefinite'/>"
+                 "</circle>" % (px, py0, rnd.choice([1.6, 2.2, 2.8]), GOLD, py0, py0 - 60, dd, bb, dd, bb))
     x = 24
     for s_txt, col in c["chips"]:
         w = int(text_width(s_txt, FS_SMALL, True)) + 30
@@ -914,6 +940,11 @@ def comp_map(lang):
         x = 24 + col_i * (cw + gap)
         y = 100 + row * (ch + 16)
         glass(o, x, y, cw, ch, col, 0.5, RADIUS, glow_col=col if i < 3 else None)
+        if i < 3:
+            o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='none' stroke='%s' "
+                     "stroke-width='1.4' stroke-dasharray='4 10' opacity='0.75'>"
+                     "<animate attributeName='stroke-dashoffset' from='56' to='0' dur='6s' repeatCount='indefinite'/>"
+                     "</rect>" % (x + 3, y + 3, cw - 6, ch - 6, RADIUS - 2, col))
         o.append("<path d='M%d,%d L%d,%d L%d,%d L%d,%d Z' fill='%s' opacity='0.85'/>"
                  % (x, y, x + cw, y, x + cw + 8, y - 8, x + 8, y - 8, _shade(col, 1.5)))
         ty = y + 30

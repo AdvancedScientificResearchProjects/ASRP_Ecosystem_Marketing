@@ -12,10 +12,12 @@
 
 **What this page is.** A transparent, methodology-based estimate of what the whole ASRP ecosystem could be
 worth — every subsystem, computed where a live valuation model exists and ranged where only methods apply —
-plus the tender pipeline and the crowdfunding forecast. **Every figure is potential, not realized.** No
-revenue is booked, no patent is granted yet, no signed customer exists, and this is not a public offer.
+plus the tender pipeline and the crowdfunding forecast. **Most figures are potential, not realized.** No patent is granted yet, no signed customer exists, and this is
+not a public offer. The one realized money event is owner-stated, not yet audited: **$352,160 of product
+sales** (10 DAAT crystals at $35,000 as contracts/prepayments — three below full price, shipment pending —
+plus 40 bars of 19-channel irradiated chocolate at €50). See [Stated product sales](#stated-product-sales-owner-disclosure).
 
-![Ecosystem valuation dashboard](assets/infographics/valuation-dashboard.en.png)
+![Ecosystem valuation dashboard](assets/infographics/valuation-dashboard.en.svg)
 
 *Two disclosed cost bases. The market basis (AI-calibrated) is what a market participant would pay
 today; the human-team nominal basis is what the same assets would have cost a human team without AI
@@ -26,7 +28,8 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 |---|---|---|
 | **Computed asset core** (Agents Hierarchy + AION + 4 smaller assets) | **$1.28M at P50** ($0.49M–$2.22M at P10–P90) | live valuation models of the sibling repositories, 2026-12-01 — [Subsystems](#subsystem-valuation-map) |
 | **Measured repository portfolio** (16 sibling repos + this one) | **$1.73M cost basis** ($986.8K newly measured this run) | `tools/ecosystem_valuation.py` across local clones — [Repo map](#measured-repository-by-repository-valuation) |
-| **Web properties** (asrp.tech, asrp.science journal, asrp.media, arcanum12th.education) | **$137.4K** (content measured + platform analogies) | live crawl + named analogies — [Web](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
+| **Web properties** (asrp.tech, asrp.science journal, asrp.media, arcanum12th.education) | **$140.7K** (content measured + platform analogies) | live crawl + named analogies — [Web](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
+| **Stated product revenue (owner, 2026-12-01)** | **$352,160** | 10 DAAT crystals × $35K (contracts/prepayments, shipping pending) + 40 chocolate bars × €50 — [Sales](#stated-product-sales-owner-disclosure) |
 | Human-team nominal, repos (no AI discount) | **$2.40M** | COCOMO nominal, disclosed second basis — never summed into market value |
 | **Ecosystem aggregate, base scenario** | **$4–6M** | scorecard mid + measured portfolio + patron validation — [Scenarios](#aggregate-scenarios) |
 | **Ecosystem aggregate, upside** | **$10–22M** | only IF patents are granted AND B2G/B2B contracts land — conditional, not a forecast |
@@ -34,9 +37,18 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 | Crowdfunding goal (Inspira-X, planned) | $50–250K base | comparable-campaign benchmark — [Crowdfunding](#crowdfunding-forecast-inspira-x) |
 | Staffing equivalent of the Agents Hierarchy | $114.7M/year | reference metric (what the same human team would cost) — **never added** to any value |
 
+### Stated product sales (owner disclosure)
+
+| Product | Units × price | Stated revenue | Status |
+|---|---|---:|---|
+| **DAAT Crystal** | 10 × $35,000 | **$350,000** | contracts/prepayments booked; **shipment pending**; 3 of 10 below full price / on prepayment terms; owner-stated, **NOT VERIFIED** |
+| **19-channel irradiated chocolate** (80 g bar, lucid-dreaming practitioners) | 40 × €50 | **≈$2,160** (€2,000) | sold; owner-stated, **NOT VERIFIED** |
+| **Total stated** | | **$352,160** | first product revenue; not audited, not in any financial statement |
+
 Quick navigation inside this page: [Scope and reading](#scope-standard-of-value-and-how-to-read-the-ranges) ·
 [How it was produced](#how-this-valuation-was-produced) · [Methods](#methodologies-applied) ·
 [Subsystems](#subsystem-valuation-map) · [Repo map](#measured-repository-by-repository-valuation) · [Web](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) · [Scenarios](#aggregate-scenarios) · [Revenue model](#potential-annual-revenue-model-not-statements) ·
+[Sales](#stated-product-sales-owner-disclosure) · [Journal](#asrpscience-journal-valuation-dedicated-view) · [Validation](#validation-uplift-scenarios-hyperbolic-medicine--medicine-of-time) ·
 [Tenders](#tenders-and-contract-pipeline) · [Crowdfunding](#crowdfunding-forecast-inspira-x) ·
 [Uplift ladder](#value-growth-path-modelled-uplift-ladder) · [Frontier options](#frontier-options-outside-the-range) ·
 [Evidence](#evidence-status) · [Caveats](#mandatory-caveats) · [Sources](#sources)
@@ -84,7 +96,7 @@ recompute on every run, and every ranged figure names its method and source belo
 
 ## Subsystem valuation map
 
-![Subsystem valuation map](assets/infographics/valuation-subsystems.en.png)
+![Subsystem valuation map](assets/infographics/valuation-subsystems.en.svg)
 
 | # | Subsystem | Value | Method | Status |
 |---|---|---|---|---|
@@ -97,7 +109,7 @@ recompute on every run, and every ranged figure names its method and source belo
 | 7 | IP portfolio (6 KZ filings + 1 PCT + 1 US ©) | **$30–100K at cost**; $100K–1M+ post-grant (speculative) | cost-based + real options | ranged, pending — no grant yet |
 | 8 | Education & audience (Arcanum12th, bot, channels) | **$0–250K** (mid $125K); school platform repo measured **$109,455** | scorecard audience factor; platform repo measured by `tools/ecosystem_valuation.py` | ranged + measured; media revenue NOT VERIFIED |
 | 9 | Patron traction | ≈$164.1K cumulative counted at 0.5–1× | traction multiplier — validation, not enterprise value | STATED, repo-summed |
-| 10 | Research programs (plasma, agri, yeast, DAAT) | measured cost basis: **DAAT $44,496**, agri **$7,216**, emitter archives **$2,262**; AAWSAP ~$10M/2yr remains a program **cost** analogy for contracts | measured cost (analysis code + authored docs, maturity-discounted); funding-ceiling analogy for contracts | lab-stage; media/dataset evidence not valued |
+| 10 | Research programs (plasma, agri, yeast, DAAT) | measured cost basis: **DAAT $44,496**, agri **$7,216**, emitter archives **$2,262**; AAWSAP ~$10M/2yr remains a program **cost** analogy for contracts; **plus stated DAAT sales $350,000** (see [Sales](#stated-product-sales-owner-disclosure)) | measured cost (analysis code + authored docs, maturity-discounted); funding-ceiling analogy for contracts | lab-stage; media/dataset evidence not valued |
 | 11 | UAP / defense-adjacent R&D | $5–25M per program **if contracted** — revenue envelope, not equity value | program-cost comparables | target, not committed |
 | 12 | Commerce platforms (exchange, art, Kapusta, shop) | option value only; **ASRP.art repo measured $27,885** | real options + measured cost | pre-revenue |
 | 13 | GFS / forecasting | **not measurable locally** (analysis code is private, `gfs-model`); back-solve needs revenue that does not exist yet | VC method | roadmap target, not quantified |
@@ -180,16 +192,17 @@ pages): **asrp.tech** (29 authored pages × 2 languages, incl. 11 project pages 
 **asrp.science** (the journal: 26 authored pages × 14 languages = 373 URLs — sections, 3 published
 articles, 9 author pages, issues/podcasts/subscription infrastructure), **asrp.media** (47 authored
 pages × 14 languages = 658 URLs — 9 articles, 21 interviews, membership + payment stack),
-**arcanum12th.education** (the live school: 20 LMS sections × 14 languages = 280 URLs; the platform's
-code is already valued in its repository).
+**arcanum12th.education** (the live school: 32 pages × 14 languages = 448 URLs — 20 LMS sections,
+8 open research articles and 4 open course pages crawled individually; the platform's code is already
+valued in its repository).
 
 | Site | Unique pages | Languages | Localized URLs | Measured content value |
 |---|---:|---:|---:|---:|
 | asrp.tech | 29 | 2 | 58 | $2,312 |
 | asrp.science (journal) | 26 | 14 | 373 | $5,022 |
 | asrp.media | 47 | 14 | 658 | $11,410 |
-| arcanum12th.education | 20 | 14 | 280 | $3,644 |
-| **Content total** | **122** | — | **1,360** | **$22,388** |
+| arcanum12th.education (LMS + 8 open research articles + 4 open course pages) | 32 | 14 | 448 | $6,969 |
+| **Content total** | **134** | — | **1,448** | **$25,713** |
 
 **Platform code that is not in any local clone** is estimated by disclosed analogy (not measured,
 labelled as such, kept out of "measured"):
@@ -201,14 +214,14 @@ labelled as such, kept out of "measured"):
 | asrp.tech corporate site platform | measured Arcanum12th LMS repo ($109,455); static content site | $25,000 |
 | **Platform analogies total** | | **$115,000** |
 
-**Web disclosed total: $137,388.** The journal you are growing is thus carried at **content $5,022 +
+**Web disclosed total: $140,713.** The journal you are growing is thus carried at **content $5,022 +
 platform-analogy $50,000**, the school at **repo $109,455 + LMS-site content $3,644**, the media at
 **platform $40,000 + content $11,410** — all potential, nothing realized; ad/membership revenue stays
 in the revenue model below.
 
 ## Aggregate scenarios
 
-![Aggregate scenarios and uplift ladder](assets/infographics/valuation-scenarios.en.png)
+![Aggregate scenarios and uplift ladder](assets/infographics/valuation-scenarios.en.svg)
 
 | Scenario | Range | Basis |
 |---|---|---|
@@ -231,13 +244,14 @@ no revenue is booked anywhere in this repository.
 | Patrons (annualised) | $20–60K | $30–80K | $50–150K |
 | Licensing & sponsored research (plasma, agri, yeast, B2B) | $0 | $50–250K | $0.5–2M |
 | GFS forecast sales (B2G/B2B) | $0 | $50–250K | $0.5–1.5M |
-| DAAT Crystal + Inspira-X B2C (incl. crowdfunding) | $0 | $50–200K | $0.25–1M |
+| DAAT Crystal + Inspira-X B2C (incl. crowdfunding) | **$350K stated** (10 units) | $150–400K | $0.5–1.5M |
+| 19-channel irradiated chocolate (B2C consumable) | **$2.2K stated** (40 bars) | $10–60K | $50–200K |
 | UAP / defense program (if contracted) | $0 | $0 | **$5–25M program envelope** |
-| **Total** | **≈$25–85K/yr** | **≈$0.2–1M/yr** | **≈$1.5–5M/yr** + program envelope |
+| **Total** | **≈$377–412K stated/pipeline** | **≈$0.35–1.3M/yr** | **≈$2–6M/yr** + program envelope |
 
 ## Tenders and contract pipeline
 
-![Tender and contract pipeline](assets/infographics/valuation-tenders.en.png)
+![Tender and contract pipeline](assets/infographics/valuation-tenders.en.svg)
 
 | Stage | Channel | Status | Envelope if won |
 |---|---|---|---|
@@ -252,7 +266,7 @@ no revenue is booked anywhere in this repository.
 
 ## Crowdfunding forecast (Inspira-X)
 
-![Crowdfunding forecast](assets/infographics/valuation-crowdfunding.en.png)
+![Crowdfunding forecast](assets/infographics/valuation-crowdfunding.en.svg)
 
 Method: benchmark of 15–25 comparable hardware/medtech campaigns → median raise ~$30–150K, top decile
 $1–2M; **forecast = audience × conversion × average pledge**.
@@ -265,6 +279,40 @@ $1–2M; **forecast = audience × conversion × average pledge**.
 
 The campaign is planned, not launched; the forecast is a scenario, never a commitment. Donate link already
 live: <https://asrp.tech/en/donate/asrp>.
+
+## ASRP.science journal valuation (dedicated view)
+
+The journal you are building is carried in three layers, all disclosed:
+
+| Layer | Value | Basis |
+|---|---:|---|
+| Platform (issues, authors, commentary, podcasts, subscription, payment stack) | **$50,000** | measured-analogy: Arcanum12th LMS repo ($109,455), journal stack simpler — ANALOGY ESTIMATE |
+| Authored content (26 pages × 14 languages = 373 URLs, 3 published articles, 9 author pages) | **$5,022** | measured crawl, cost approach — COMPUTED |
+| Editorial/peer-review infrastructure (reviewer workflows, canonical publication record of 8 works on ResearchGate incl. 7 journal articles) | **$15,000** | cost analogy: ~120 authored/review hours — MODEL |
+| **Journal carrying value (cost basis)** | **≈$70,000** | sum of layers |
+
+**Revenue potential (model, not statements):** subscriptions + publication fees + institutional access.
+Base **$10–40K/yr** (first paying tier on the existing membership/payment stack), upside **$40–150K/yr**
+(after indexing: ISSN running, DOI via Crossref prefix 10.66082 already held; next levers: editorial
+board page, indexing in DOAJ/OpenAIRE, first APC cohort). Value inflection: first 25 paying
+subscriptions ≈ +$15–30K/yr; first indexing acceptance ≈ platform analogy re-rating toward $80–100K.
+
+## Validation uplift scenarios (hyperbolic medicine / medicine of time)
+
+These are the scenarios you asked to be priced explicitly — what happens to the ecosystem **if** the
+hyperbolic-field biomedical effects (blood plasma, DAAT, agri) or temporal effects are independently
+replicated. Until replication, they stay **outside every base range**; each is a conditional envelope:
+
+| Trigger event | Value envelope unlocked | Why |
+|---|---|---|
+| Independent replication of the plasma/DAAT protocols by a Stanford-class centre (talks exist, unconfirmed) | **$5–50M** licensing/sponsored-research envelope | pharma and wellness licensing of protocols + device stack (Inspira-X, DAAT) |
+| Time-perception/temporal effect confirmed with instrumentation | **$10–100M** program-class envelope; foundation money (FQxI/Templeton class) becomes reachable | temporal-engineering program budget analogies; scarce-asset premium |
+| Agri yield effect confirmed at scale | **$1–10M** grants + licensing (UA/MD programs, agri holdings) | food-security program comparables |
+| DAAT Crystal demand at validated efficacy | **$1–10M/yr** B2C/B2B at current $35K price point | 10 units already sold stated; waitlist unknown — model |
+
+Probability framing (honest): none of these envelopes is discounted into the headline; at a 5%
+replication chance the $5–50M envelope contributes **$0.25–2.5M** of option value — worth naming, still
+kept out of the measured totals until evidence exists.
 
 ## Value growth path (modelled uplift ladder)
 

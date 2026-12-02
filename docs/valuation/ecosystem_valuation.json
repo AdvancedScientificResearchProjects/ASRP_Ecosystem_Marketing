@@ -23,14 +23,14 @@
    "note": "not re-valued here: published P50 carried over from its live model",
    "status": "git measured",
    "tracked_or_declared": null,
-   "code_bytes": 15125375,
+   "code_bytes": 15126091,
    "doc_bytes": 9750592,
    "third_party_bytes_excluded": 0,
    "unique_share": 0.2,
    "maturity": 0.804,
    "ksloc": 59.7,
    "pages": 2166,
-   "code_value": 233946,
+   "code_value": 233958,
    "doc_value": 165317,
    "value": 739287,
    "value_source": "published P50",
@@ -323,18 +323,18 @@
    "note": "this repository itself",
    "status": "git measured",
    "tracked_or_declared": null,
-   "code_bytes": 1057613,
-   "doc_bytes": 955910,
+   "code_bytes": 1144163,
+   "doc_bytes": 970445,
    "third_party_bytes_excluded": 0,
    "unique_share": 0.3,
    "maturity": 0.6,
-   "ksloc": 6.3,
-   "pages": 212,
-   "code_value": 15337,
-   "doc_value": 12095,
-   "value": 27432,
+   "ksloc": 6.8,
+   "pages": 215,
+   "code_value": 16695,
+   "doc_value": 12279,
+   "value": 28974,
    "value_source": "cost approach (this script)",
-   "human_team_nominal": 59159
+   "human_team_nominal": 61933
   }
  ],
  "web": {
@@ -374,17 +374,17 @@
    },
    {
     "site": "arcanum12th.education",
-    "unique_pages": 20,
+    "unique_pages": 32,
     "languages": 14,
-    "localized_urls": 280,
-    "text_chars_en": 25000,
-    "deep_pages": 0,
-    "hours": 77,
-    "value": 3644,
+    "localized_urls": 448,
+    "text_chars_en": 68000,
+    "deep_pages": 12,
+    "hours": 147,
+    "value": 6969,
     "value_source": "cost approach on live crawl (2026-12-01)"
    }
   ],
-  "content_total": 22388,
+  "content_total": 25713,
   "platform_analogy": [
    {
     "item": "asrp.science journal platform",
@@ -403,14 +403,35 @@
    }
   ],
   "platform_analogy_total": 115000,
-  "total_disclosed": 137388
+  "total_disclosed": 140713
  },
  "totals": {
-  "measured_new_repos": 443469,
+  "measured_new_repos": 445011,
   "published_core_incl_separate": 1282595,
-  "measured_ecosystem_total": 1726064,
-  "web_content_and_platforms_disclosed": 137388,
-  "grand_total_with_web": 1863452,
-  "human_team_nominal_repos": 2400328
- }
+  "measured_ecosystem_total": 1727606,
+  "web_content_and_platforms_disclosed": 140713,
+  "grand_total_with_web": 1868319,
+  "human_team_nominal_repos": 2403102,
+  "owner_stated_sales_usd": 352160
+ },
+ "owner_stated_sales": [
+  {
+   "item_en": "DAAT Crystal (units, contracts/prepayments; shipping pending)",
+   "item_ru": "DAAT Crystal (шт., контракты/предоплаты; отгрузка не произведена)",
+   "units": 10,
+   "unit_price_usd": 35000,
+   "total_usd": 350000,
+   "note_en": "of 10, three below full price / prepayment terms; owner-stated, not verified",
+   "note_ru": "из 10 — три не по полной цене / на условиях предоплаты; заявлено владельцем, не верифицировано"
+  },
+  {
+   "item_en": "19-channel irradiated chocolate, 80 g bar (lucid-dreaming practitioners)",
+   "item_ru": "Облучённый 19-каналом шоколад, плитка 80 г (для практикующих осознанные сновидения)",
+   "units": 40,
+   "unit_price_usd": 54,
+   "total_usd": 2160,
+   "note_en": "EUR 50/bar, 40 bars = EUR 2,000; USD at ~1.08 judgement; owner-stated, not verified",
+   "note_ru": "EUR 50/плитка, 40 плиток = EUR 2 000; USD по ~1,08 — суждение; заявлено владельцем, не верифицировано"
+  }
+ ]
 }
