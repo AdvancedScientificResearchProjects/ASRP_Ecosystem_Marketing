@@ -43,6 +43,70 @@ STORE_RAMP = {
 def ramp_total(a, b):
     return sum(a + (b - a) * i / 11 for i in range(12))
 
+
+# --- funding participation forecast (tenders / DARPA / Tesla / foundations) --------------------
+# Calibration base: ASRP_Investment_Due_Diligence_and_Deal_Analysis repo (FINANCIAL_LEDGER.csv,
+# 2026-12-01): 12 submitted, 0 awarded to date -> historical win rate 0/12 anchors the
+# conservative probabilities below; playbook-adjusted judgement ranges are disclosed per row.
+# EV = probability(midpoint) x envelope midpoint, per 12-24 month cycle.
+FUNDING_PROGRAMS = [
+    {"program": "DARPA BAA office-wide (BTO/I2O) — resubmission", "status": "3 abstracts rejected 2026-08 (PA-485/488/026)",
+     "probability": [0.05, 0.10], "envelope_usd": [500000, 2000000],
+     "basis": "per-abstract ask $1,999,000; DD post-mortem fixes format/template issues", "ev": 112500},
+    {"program": "NCI SBIR FY26 — pediatric & rare cancers", "status": "PENDING $300,500 (no decision date)",
+     "probability": [0.10, 0.20], "envelope_usd": [300500, 300500],
+     "basis": "ledger FIN pending line", "ev": 45075},
+    {"program": "IONS partner-referral line", "status": "$11,600 inside partner proposal (~2026-10-30)",
+     "probability": [0.08, 0.20], "envelope_usd": [11600, 11600],
+     "basis": "share forecast 8-20% held at 11.6% historically", "ev": 1624},
+    {"program": "NSF — temporal/physics track (Mallett precedent)", "status": "decision memo exists (DD repo)",
+     "probability": [0.03, 0.06], "envelope_usd": [200000, 1000000],
+     "basis": "NSF supported cyclic-laser spacetime research (UConn); precedent, not award", "ev": 27000},
+    {"program": "FQxI Zenith Grants (reopen)", "status": "cycle closed; proposal submission possible",
+     "probability": [0.10, 0.20], "envelope_usd": [75000, 500000],
+     "basis": "FQxI explicitly lists time-travel studies; cumulative funding $29M+", "ev": 43125},
+    {"program": "John Templeton Foundation — nature of time", "status": "target; grants $0.5-5M documented",
+     "probability": [0.02, 0.05], "envelope_usd": [500000, 5000000],
+     "basis": "WOST $4.74M / Foundational Answers $4.99M / Emergence of Time $1.5M precedents", "ev": 96250},
+    {"program": "Time Travel Foundation", "status": "contact; fundraising-stage org",
+     "probability": [0.05, 0.15], "envelope_usd": [5000, 50000],
+     "basis": "no external grant program verified", "ev": 2750},
+    {"program": "Temporal Sciences Foundation", "status": "scientific collaboration target",
+     "probability": [0.05, 0.15], "envelope_usd": [5000, 25000],
+     "basis": "funding not verified; partnership value", "ev": 1500},
+    {"program": "Agri grants UA / MD", "status": "in pipeline, NOT VERIFIED",
+     "probability": [0.20, 0.40], "envelope_usd": [50000, 300000],
+     "basis": "field trials Day-4+ documented in agri repo", "ev": 52500},
+    {"program": "Tesla Business Program — pilot/partnership", "status": "registered 2025-08-22 (STATED)",
+     "probability": [0.10, 0.20], "envelope_usd": [10000, 100000],
+     "basis": "enterprise program; pilot credits/partnership value judgement", "ev": 8250},
+    {"program": "UFOD / Tuttle Capital — investor introduction", "status": "letter drafted, not sent",
+     "probability": [0.10, 0.25], "envelope_usd": [0, 0],
+     "basis": "introduction channel, not direct funding; leads to equity lens (excluded here)", "ev": 0},
+]
+
+def build_funding():
+    rows = []
+    tot_lo = tot_hi = 0.0
+    for x in FUNDING_PROGRAMS:
+        p_mid = (x["probability"][0] + x["probability"][1]) / 2
+        e_mid = (x["envelope_usd"][0] + x["envelope_usd"][1]) / 2
+        ev = p_mid * e_mid
+        tot_lo += x["probability"][0] * x["envelope_usd"][0]
+        tot_hi += x["probability"][1] * x["envelope_usd"][1]
+        rows.append(dict(x, p_mid=round(p_mid, 3), ev_usd=round(ev)))
+    return {
+        "date": DATE,
+        "calibration": "historical win rate 0/12 submitted (FINANCIAL_LEDGER.csv, DD repo); playbook-adjusted judgement probabilities",
+        "cycle": "12-24 months",
+        "formula": "EV = probability(midpoint) x envelope midpoint",
+        "rows": rows,
+        "totals": {"expected_value_usd": round(sum(r["ev_usd"] for r in rows)),
+                    "range_usd": [round(tot_lo), round(tot_hi)],
+                    "asked_to_date_usd": 6297500, "awarded_to_date_usd": 0},
+        "note": "probabilities are judgements calibrated on the DD repo's 0/12 history; EV is a planning metric, not a promise",
+    }
+
 def build(base):
     web_total = base["web"]["content_total"] + base["web"]["platform_analogy_total"]
     grand = base["totals"]["grand_total_with_web"]
@@ -178,8 +242,14 @@ def build(base):
         "human_readable": "docs/VALUATION.md (+ .ru.md)",
         "disclaimer": "potential, not realized; owner-stated sales are marked as such; not a public offer",
     }
+    funding = build_funding()
+    manifest["files"]["funding_programs.json"] = {
+        "path": "docs/valuation/data/funding_programs.json",
+        "schema": ["rows[program, status, probability, envelope_usd, ev_usd]", "totals[expected_value_usd, range_usd]"],
+        "units": "USD; probability 0..1 (judgement, calibrated 0/12 DD history)",
+    }
     return {"store_model": store, "capitalization": capitalization,
-            "sales_forecast": sales_forecast, "manifest": manifest}
+            "sales_forecast": sales_forecast, "funding_programs": funding, "manifest": manifest}
 
 
 def main():

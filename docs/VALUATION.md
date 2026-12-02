@@ -27,10 +27,10 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 | Measure | Figure | Basis |
 |---|---|---|
 | **Computed asset core** (Agents Hierarchy + AION + 4 smaller assets) | **$1.28M at P50** ($0.49M–$2.22M at P10–P90) | live valuation models of the sibling repositories, 2026-12-01 — [Subsystems](#subsystem-valuation-map) |
-| **Measured repository portfolio** (16 sibling repos + this one) | **$1.73M cost basis** ($986.8K newly measured this run) | `tools/ecosystem_valuation.py` across local clones — [Repo map](#measured-repository-by-repository-valuation) |
+| **Measured repository portfolio** (17 sibling repos + this one) | **$1.81M cost basis** ($1.03M newly measured this run) | `tools/ecosystem_valuation.py` across local clones — [Repo map](#measured-repository-by-repository-valuation) |
 | **Web properties** (asrp.tech, asrp.science journal, asrp.media, arcanum12th.education) | **$140.7K** (content measured + platform analogies) | live crawl + named analogies — [Web](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
 | **Stated product revenue (owner, 2026-12-01)** | **$38,240** | 10 DAAT crystals × $3,500 (contracts/prepayments, shipping pending) + 60 chocolate bars × €50 — [Sales](#stated-product-sales-owner-disclosure) |
-| Human-team nominal, repos (no AI discount) | **$2.40M** | COCOMO nominal, disclosed second basis — never summed into market value |
+| Human-team nominal, repos (no AI discount) | **$2.62M** | COCOMO nominal, disclosed second basis — never summed into market value |
 | **Ecosystem aggregate, base scenario** | **$4–6M** | scorecard mid + measured portfolio + patron validation — [Scenarios](#aggregate-scenarios) |
 | **Ecosystem aggregate, upside** | **$10–22M** | only IF patents are granted AND B2G/B2B contracts land — conditional, not a forecast |
 | Tender envelope, if a program is won | $5–25M per program | AAWSAP-class program-cost comparable — revenue over program years, **not** an asset value |
@@ -63,7 +63,7 @@ Quick navigation inside this page: [Scope and reading](#scope-standard-of-value-
 [How it was produced](#how-this-valuation-was-produced) · [Methods](#methodologies-applied) ·
 [Subsystems](#subsystem-valuation-map) · [Repo map](#measured-repository-by-repository-valuation) · [Web](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) · [Scenarios](#aggregate-scenarios) · [Revenue model](#potential-annual-revenue-model-not-statements) ·
 [Sales](#stated-product-sales-owner-disclosure) · [Journal](#asrpscience-journal-valuation-dedicated-view) · [Validation](#validation-uplift-scenarios-hyperbolic-medicine--medicine-of-time) ·
-[Tenders](#tenders-and-contract-pipeline) · [Crowdfunding](#crowdfunding-forecast-inspira-x) ·
+[Tenders](#tenders-and-contract-pipeline) · [Funding forecast](#funding-participation-forecast--tenders-darpa-tesla-foundations) · [Crowdfunding](#crowdfunding-forecast-inspira-x) ·
 [Uplift ladder](#value-growth-path-modelled-uplift-ladder) · [Frontier options](#frontier-options-outside-the-range) ·
 [Evidence](#evidence-status) · [Caveats](#mandatory-caveats) · [Sources](#sources)
 
@@ -162,11 +162,11 @@ per-repository maturity discount. Generated table (reproduce with
 | Legal entities & contracts registry | **$2,543** | cost approach |
 | Time Machine direction (empty working folder) | **$0** | cost approach |
 | Ecosystem marketing hub (this repository) | **$27,204** | cost approach |
-| Measured this run (16 sibling repos + this one, cost approach) | **$986,757** | replacement cost, maturity-discounted |
-| **Measured ecosystem total, repos (incl. published core)** | **$1,726,064** | cost approach + published P50s, 2026-12-01 |
-| Web properties (4 sites, 1,360 localized URLs) — content + platform analogies | **$137,388** | live crawl 2026-12-01 + named analogies — [Web](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
-| **Grand total, AI-calibrated cost basis (repos + web + IP mid)** | **≈$1.93M** | this page, 2026-12-01 |
-| Human-team nominal (same repos, NO AI discount) | **$2,400,328** | COCOMO nominal — disclosed second basis, never summed into market value |
+| Measured this run (17 sibling repos + this one, cost approach) | **$1,032,193** | replacement cost, maturity-discounted |
+| **Measured ecosystem total, repos (incl. published core)** | **$1,810,908** | cost approach + published P50s, 2026-12-01 |
+| Web properties (4 sites, 1,360 localized URLs) — content + platform analogies | **$140,713** | live crawl 2026-12-01 + named analogies — [Web](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
+| **Grand total, AI-calibrated cost basis (repos + web + IP mid)** | **≈$1.95M** | this page, 2026-12-01 |
+| Human-team nominal (same repos, NO AI discount) | **$2,616,497** | COCOMO nominal — disclosed second basis, never summed into market value |
 
 **What the measurement shows, in plain words:**
 
@@ -240,11 +240,11 @@ in the revenue model below.
 | Scenario | Range | Basis |
 |---|---|---|
 | **Conservative** (cost floor, as-is) | **$1.5–2.2M** | grand measured $1.86M at floor + IP mid |
-| **Base** (most likely today) | **$4–6M** | scorecard mid ($1.5–4M range) + grand measured **$1.93M** + patron validation; no double count: platform code ≠ IP portfolio ≠ audience |
+| **Base** (most likely today) | **$4–6M** | scorecard mid ($1.5–4M range) + grand measured **$1.95M** + patron validation; no double count: platform code ≠ IP portfolio ≠ audience |
 | **Upside** (conditional) | **$10–22M** | only IF ≥1 patent grants AND B2G/B2B contracts land; VC-method branch + measured P50-equivalents |
 
 The v1 aggregate ($0.3–1M / $1.5–4M / $8–20M) predated any cross-repository measurement; v2.2 grounds the
-floor in the measured portfolio ($1.93M grand, AI-calibrated) and keeps the upside anchored to contracts.
+floor in the measured portfolio ($1.95M grand, AI-calibrated) and keeps the upside anchored to contracts.
 
 ## Potential annual revenue (model, not statements)
 
@@ -262,6 +262,35 @@ no revenue is booked anywhere in this repository.
 | 19-channel irradiated chocolate (B2C consumable) | **$3.2K stated** (60 bars) | $15–90K | $75–300K |
 | UAP / defense program (if contracted) | $0 | $0 | **$5–25M program envelope** |
 | **Total** | **≈$63–123K stated/pipeline** | **≈$0.35–1.3M/yr** | **≈$2–6M/yr** + program envelope |
+
+## Funding participation forecast — tenders, DARPA, Tesla, foundations
+
+![Funding participation forecast](assets/infographics/valuation-funding.en.svg)
+
+**Calibration is honest:** the [Investment Due Diligence repo](https://github.com/AdvancedScientificResearchProjects/ASRP_Investment_Due_Diligence_and_Deal_Analysis)
+records **12 submitted, 0 awarded, $6,297,500 asked** (DARPA 3 × $1,999,000 rejected; NCI $300,500
+pending; IONS referral $11,600 pending). The forecast therefore uses playbook-adjusted judgement
+probabilities, anchored on that 0/12 history. **EV = probability(mid) × envelope(mid)**, per
+12–24-month cycle:
+
+| Program | Status | p | Envelope | Expected value |
+|---|---|---|---|---:|
+| John Templeton — nature of time | target; $0.5–5M grants documented | 2–5% | ≤$5M | **$96,250** |
+| DARPA BAA office-wide — resubmission | 3 abstracts rejected 2026-08 | 5–10% | ≤$2M | **$93,750** |
+| Agri grants UA / MD | in pipeline, NOT VERIFIED | 20–40% | ≤$300K | **$52,500** |
+| NCI SBIR — pending | $300,500 pending | 10–20% | $300.5K | **$45,075** |
+| FQxI Zenith | cycle closed; submission possible | 10–20% | ≤$500K | **$43,125** |
+| NSF — temporal track | decision memo exists (DD repo) | 3–6% | ≤$1M | **$27,000** |
+| Tesla Business Program | registered 2025-08-22 (STATED) | 10–20% | ≤$100K | **$8,250** |
+| Time Travel + Temporal Sciences Foundations | contact; funding unverified | 5–15% | ≤$75K | **$4,250** |
+| IONS partner referral | $11,600 pending (~2026-10-30) | 8–20% | $11.6K | **$1,624** |
+| UFOD / Tuttle Capital | letter drafted, not sent | 10–25% | intro only | $0 (introductions) |
+| **Portfolio expected value** | | | | **$371,824 / cycle** (range $91K–$824K) |
+
+The **Temporal Engineering Initiative** ($10M/3yr concept: lab $2.5M · chronometry $2M · staff $2M ·
+modeling $1M · verification $1.5M · patents/prototypes $1M) is the program these applications would
+fund; its full probability framing lives in [Validation scenarios](#validation-uplift-scenarios-hyperbolic-medicine--medicine-of-time).
+Machine-readable: [funding_programs.json](valuation/data/funding_programs.json).
 
 ## ASRP.shop store potential (year-1 scenarios)
 
@@ -356,7 +385,7 @@ ladder, steps 5–7 are this repository's ranges:
 
 | Step | What happens | Typical effect |
 |---|---|---|
-| 1 | Today, as-is | core **$1.28M P50**; measured grand ≈$1.93M |
+| 1 | Today, as-is | core **$1.28M P50**; measured grand ≈$1.95M |
 | 2 | Cure the AION chain of title (~$6K, ~1 month) | AION → $0.85M; core → **$1.39M** |
 | 3 | AION first paying pilot | AION → ≈$1.05M; core → **$1.70M** |
 | 4 | 3 partner LOIs + seed round | AION → ≈$1.30M; core → **$1.95M** |
@@ -390,7 +419,7 @@ every range above (the same discipline as AION v2):
 | Hierarchy P50 $425,308; 837/810 agents; $114.7M staffing equivalent | ASRP_Agents_Hierarchy `AGENT_VALUATION.md`, generated by `scripts/agent_valuation.py` | **COMPUTED** — live model, 2026-12-01 |
 | UAP course $64K · Vault $32K · KB $20K · brand $2K | AION v2 §A2 (separate-assets table) | **COMPUTED** point values |
 | Core totals P10/P50/P90 $485,484 / $1,282,595 / $2,224,216 | sum of the rows above | **COMPUTED** sums, indicative (no cross-repo Monte Carlo) |
-| Measured repository portfolio $1,726,064 ($986,757 newly measured) + web $137,388 | `tools/ecosystem_valuation.py` over local clones + live crawl of 4 sites; committed `docs/valuation/ecosystem_valuation.json`, `--check` reproduces | **MEASURED + COMPUTED** — cost basis, maturity-discounted, third-party bytes excluded and disclosed, 2026-12-01 |
+| Measured repository portfolio $1,810,908 ($1,032,193 measured) + web $140,713 | `tools/ecosystem_valuation.py` over local clones + live crawl of 4 sites; committed `docs/valuation/ecosystem_valuation.json`, `--check` reproduces | **MEASURED + COMPUTED** — cost basis, maturity-discounted, third-party bytes excluded and disclosed, 2026-12-01 |
 | Aggregate scenarios $1.2–2M / $4–6M / $10–22M | methods table + component ranges on this page | **MODEL** — judgement ranges, disclosed |
 | Revenue table (annual $) | assumption ranges, this page | **MODEL** — no revenue booked |
 | Patron traction ≈$164.1K from 22 named patrons | [FUNDING](FUNDING.md) patron table | **STATED**, repo-summed |
@@ -421,6 +450,7 @@ Every number on this page exists as structured data — built for AI tools and d
 | [docs/valuation/data/store_model.json](valuation/data/store_model.json) | store scenarios, product prices, ramps, assumptions |
 | [docs/valuation/data/capitalization.json](valuation/data/capitalization.json) | the four lenses, bridge steps, envelopes |
 | [docs/valuation/data/sales_forecast.json](valuation/data/sales_forecast.json) | stated lines + year-1 scenarios + other revenue lines |
+| [docs/valuation/data/funding_programs.json](valuation/data/funding_programs.json) | funding-participation EV model (tenders, DARPA, Tesla, foundations) |
 
 Reproduce: `python3 tools/ecosystem_valuation.py` then `python3 tools/valuation_data.py --check`.
 An agent recommendations sweep (per-repository findings) lives in
@@ -433,7 +463,7 @@ An agent recommendations sweep (per-repository findings) lives in
 | `ASRP_Agents_Hierarchy/AGENT_VALUATION.md` (+ `scripts/agent_valuation.py`) | Hierarchy P50/P10/P90, 837/810 agents, staffing equivalent, COCOMO II AI-calibration | 2026-12-01 |
 | `ASRP_AION_Command_Center/docs/00-overview/AION_VALUATION.md` v2 (+ `tools/aion_valuation.py --check`, `aion_valuation.json`, 169 sources) | AION P50/P10/P90 as-is and cured, uplift steps 2–4, UAP course/Vault/KB/brand values, frontier-option arithmetic | 2026-12-01 |
 | `docs/VALUATION.md` v1 and `docs/FUNDING.md` | scorecard ranges, traction multiplier, crowdfunding benchmark | 2026-11 / 2026-Q2 |
-| `tools/ecosystem_valuation.py` + `docs/valuation/ecosystem_valuation.json` | measured repository portfolio (16 sibling repos + this one), per-repo judgements, third-party exclusions | measured 2026-12-01 |
+| `tools/ecosystem_valuation.py` + `docs/valuation/ecosystem_valuation.json` | measured repository portfolio (17 sibling repos + this one), per-repo judgements, third-party exclusions | measured 2026-12-01 |
 | Live crawl of asrp.tech / asrp.science / asrp.media / arcanum12th.education (sitemaps + samples) | web-properties section: 122 authored pages, 1,360 localized URLs, platform analogies | crawled 2026-12-01 |
 | `docs/RESEARCH_AND_IP.md`, `docs/TRACK_RECORD.md`, `docs/TUTTLE_LETTER_DRAFT.md` | IP portfolio status, DARPA/Tesla/NCI items, outreach targets | 2026-Q2 / 2026-11 |
 | IVSC IVS 104 / 105 / 210; Boehm et al., COCOMO II (2000); US BLS OES May 2024 | valuation standard, effort model, labour rates (as cited inside the sibling valuations) | 2025 |

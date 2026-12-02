@@ -703,7 +703,7 @@ VAL_TENDERS = {
 
 def tenders(lang):
     c = VAL_TENDERS[lang]
-    W, H = 1200, 640
+    W, H = 1200, 664
     o = [svg_open(W, H, c["title"], c["desc"])]
     radial_glow(o, 950, 100, 260, GREEN, 0.12)
     radial_glow(o, 170, 560, 240, GOLD, 0.11)
@@ -741,9 +741,9 @@ def tenders(lang):
                      % (x + cw + 2, x + cw + gap - 4, TEAL))
     o.append("<defs><marker id='vup' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' "
              "orient='auto'><path d='M0,0 L10,5 L0,10z' fill='%s'/></marker></defs>" % TEAL)
-    glass(o, 24, 548, 1148, 38, GOLD, 0.4, 19)
-    o.append(text(600, 572, c["envelope"], FS_SMALL, INK, "middle", 700, 0, 1118))
-    o.append(text(24, H - 42, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    glass(o, 24, 556, 1148, 38, GOLD, 0.4, 19)
+    o.append(text(598, 580, c["envelope"], FS_SMALL, INK, "middle", 700, 0, 1114))
+    o.append(text(24, H - 38, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
     credit(o, W, H, 1)
     o.append("</svg>\n")
     return "\n".join(o)
@@ -1097,7 +1097,7 @@ VAL_BRIDGE = {
             ("+ Education mid", "$0.125M", GOLD),
             ("+ Traction mid", "$0.082M", GREEN),
             ("As-is floor", "≈$2.14M", GREEN),
-            ("Base / Upside", "$4–6M / $10–22M", VIOLET),
+            ("Base / Upside", "$4–6 · $10–22M", VIOLET),
         ],
         "drivers_lbl": "Base-scenario drivers: patent granted · B2G/B2B contract · store ramp · journal indexing",
         "foot": "Bridge steps are disclosed mid-points of different lenses; they explain the floor, they do not promise it.",
@@ -1122,7 +1122,7 @@ VAL_BRIDGE = {
             ("+ Образование", "$0,125 млн", GOLD),
             ("+ Тракция", "$0,082 млн", GREEN),
             ("Пол «как есть»", "≈$2,14 млн", GREEN),
-            ("База / Верх", "$4–6 / $10–22 млн", VIOLET),
+            ("База / Верх", "$4–6 · $10–22 м", VIOLET),
         ],
         "drivers_lbl": "Драйверы базы: выдан патент · контракт B2G/B2B · разгон магазина · индексация журнала",
         "foot": "Шаги моста — раскрытые середины разных линз; они объясняют пол, а не обещают его.",
@@ -1261,7 +1261,7 @@ def bridge(lang):
         bar3d_h(o, x, top, bw, step_h, col, depth=9, shimmer=(i in (2, 6)))
         for j, ln in enumerate(wrap(label, FS_SMALL, bw - 8, True)[:2]):
             o.append(text(x + 4, top + step_h + 18 + j * 16, ln, FS_MIN, INK, "start", 600, 0, bw - 8))
-        o.append(text(x + bw / 2, top - 10, val, 14, col, "middle", 800, 0, bw + 20))
+        o.append(text(x + bw / 2, top - 10, val, 13, col, "middle", 800, 0, bw + gap + 16))
         if i < n - 1:
             o.append("<line x1='%.0f' y1='%.0f' x2='%.0f' y2='%.0f' stroke='%s' stroke-width='2' "
                      "stroke-dasharray='4 6' opacity='0.7'><animate attributeName='stroke-dashoffset' "
@@ -1306,22 +1306,131 @@ def lenses(lang):
     return "\n".join(o)
 
 
+
+VAL_FUNDING = {
+    "en": {
+        "title": "Funding participation forecast — tenders & foundations",
+        "desc": ("Expected-value model per 12-24 month cycle, calibrated on the due-diligence "
+                 "repository's history: 12 submitted, 0 awarded to date ($6,297,500 asked: DARPA "
+                 "3 x $1,999,000 rejected; NCI $300,500 pending; IONS line $11,600 pending). "
+                 "Programs and expected values: DARPA BAA resubmission p=7% EV $93,750; Templeton "
+                 "nature-of-time p=4% EV $96,250; agri grants UA/MD p=30% EV $52,500; FQxI Zenith "
+                 "p=15% EV $43,125; NCI pending p=15% EV $45,075; NSF temporal track p=4% EV "
+                 "$27,000; Tesla Business Program p=15% EV $8,250; Time Travel Foundation p=10% "
+                 "EV $2,750; Temporal Sciences Foundation p=10% EV $1,500; IONS referral p=14% EV "
+                 "$1,624; UFOD/Tuttle introduction EV 0 (introduction channel). Portfolio expected "
+                 "value $371,824 per cycle; judgement range $90,978 to $823,670. Probabilities are "
+                 "disclosed judgements anchored on the 0/12 history; EV is a planning metric, not "
+                 "a promise. The Temporal Engineering program budget ($10M/3yr concept) is the "
+                 "vehicle these applications would fund."),
+        "sub": "EV = probability × envelope midpoint; calibrated on 0/12 DD history; cycle 12–24 months",
+        "tag": "ASRP · FORECAST",
+        "rows": [
+            ("Templeton — nature of time", 96250, GOLD, "p 2–5% · ≤$5M"),
+            ("DARPA BAA — resubmission", 93750, BLUE, "p 5–10% · ≤$2M"),
+            ("Agri grants UA / MD", 52500, GREEN, "p 20–40% · ≤$300K"),
+            ("NCI SBIR — pending", 45075, GOLD, "p 10–20% · $300K"),
+            ("FQxI Zenith", 43125, VIOLET, "p 10–20% · ≤$500K"),
+            ("NSF — temporal track", 27000, BLUE, "p 3–6% · ≤$1M"),
+            ("Tesla Business Program", 8250, GREEN, "p 10–20% · ≤$100K"),
+            ("Time Travel + Temporal Sciences Fdtn", 4250, AMBER, "p 5–15% · ≤$75K"),
+            ("IONS referral", 1624, AMBER, "p 8–20% · $11.6K"),
+        ],
+        "total_lbl": "Portfolio expected value (12–24 mo cycle)",
+        "total_val": "$371,824",
+        "total_range": "judgement range $91K–$824K",
+        "cal_lbl": "Calibration: 12 submitted · 0 awarded · $6.3M asked (DD repo ledger)",
+        "foot": "Temporal Engineering program concept: $10M/3yr (lab $2.5M · chronometry $2M · staff $2M · modeling $1M · verification $1.5M · patents/prototypes $1M). Probabilities are judgements; EV is planning, not promise.",
+    },
+    "ru": {
+        "title": "Прогноз участия в финансировании — фонды и тендеры",
+        "desc": ("Модель ожидаемой ценности на цикл 12–24 месяца, откалиброванная на истории "
+                 "due-diligence репозитория: подано 12, выиграно 0 (запрошено $6 297 500: DARPA "
+                 "3 × $1 999 000 — отклонено; NCI $300 500 — ожидает; строка IONS $11 600 — "
+                 "ожидает). Программы и ожидания: повторная подача DARPA BAA p=7% EV $93 750; "
+                 "Templeton «природа времени» p=4% EV $96 250; агрогранты UA/MD p=30% EV $52 500; "
+                 "FQxI Zenith p=15% EV $43 125; NCI ожидает p=15% EV $45 075; NSF темпоральный "
+                 "трек p=4% EV $27 000; Tesla Business Program p=15% EV $8 250; Time Travel "
+                 "Foundation p=10% EV $2 750; Temporal Sciences Foundation p=10% EV $1 500; IONS "
+                 "реферал p=14% EV $1 624; UFOD/Tuttle введение EV 0 (канал знакомств). Портфельное "
+                 "ожидание $371 824 за цикл; суждение-диапазон $90 978–823 670. Вероятности — "
+                 "раскрытые суждения, заякоренные на истории 0/12; EV — плановая метрика, не "
+                 "обещание. Бюджет программы Temporal Engineering ($10 млн/3 года) — то, что эти "
+                 "заявки могли бы финансировать."),
+        "sub": "EV = вероятность × середина коридора; калибровка на истории 0/12; цикл 12–24 мес",
+        "tag": "ASRP · ПРОГНОЗ",
+        "rows": [
+            ("Templeton — природа времени", 96250, GOLD, "p 2–5% · $0,5–5 м"),
+            ("DARPA BAA — повторная подача", 93750, BLUE, "p 5–10% · $0,5–2 м"),
+            ("Агрогранты UA / MD", 52500, GREEN, "p 20–40% · $50–300 т"),
+            ("NCI SBIR — ожидает", 45075, GOLD, "p 10–20% · $300,5 т"),
+            ("FQxI Zenith", 43125, VIOLET, "p 10–20% · до $500 т"),
+            ("NSF — темпоральный трек", 27000, BLUE, "p 3–6% · $0,2–1 м"),
+            ("Tesla Business Program", 8250, GREEN, "p 10–20% · $10–100 т"),
+            ("Time Travel + Temporal Sciences Fdtn", 4250, AMBER, "p 5–15% · $5–75 т"),
+            ("IONS реферал", 1624, AMBER, "p 8–20% · $11,6 т"),
+        ],
+        "total_lbl": "Портфельное ожидание (цикл 12–24 мес)",
+        "total_val": "$371 824",
+        "total_range": "суждение-диапазон $91–824 тыс.",
+        "cal_lbl": "Калибровка: подано 12 · выиграно 0 · запрошено $6,3 млн (реестр DD-репо)",
+        "foot": "Концепт программы Temporal Engineering: $10 млн/3 года (лаборатория $2,5 млн · хронометрия $2 млн · персонал $2 млн · моделирование $1 млн · верификация $1,5 млн · патенты/прототипы $1 млн). Вероятности — суждения; EV — планирование, не обещание.",
+    },
+}
+
+def funding(lang):
+    c = VAL_FUNDING[lang]
+    W, H = 1200, 760
+    o = [svg_open(W, H, c["title"], c["desc"])]
+    radial_glow(o, 980, 100, 270, BLUE, 0.13)
+    radial_glow(o, 160, 640, 240, GOLD, 0.12)
+    starfield(o, W, H, n=100, seed=101)
+    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
+    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
+    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
+
+    vmax = 100000.0
+    tx0, tx1 = 470, 930
+    y = 122
+    for label, ev, col, note in c["rows"]:
+        o.append(text(24, y + 16, label, FS_SMALL, INK, "start", 600, 0, tx0 - 24 - 12))
+        bw = max((tx1 - tx0) * ev / vmax, 4)
+        bar3d_h(o, tx0, y, bw, 18, col, depth=6, shimmer=(bw > 100))
+        o.append(text("%.1f" % (tx0 + bw + 8), y + 15, "$%s" % "{:,}".format(ev).replace(",", " "),
+                      FS_SMALL, col, "start", 800, 0, 90))
+        o.append(text(1038, y + 15, note, FS_MIN, MUTED, "start", 400, 0, 148))
+        y += 36
+
+    glass(o, 24, y + 16, W - 48, 118, GOLD, 0.5, RADIUS + 2, glow_col=GOLD)
+    o.append(text(44, y + 48, c["total_lbl"], FS_KICKER, INK, "start", 800, 0.6, 520))
+    glow_num(o, 44, y + 92, c["total_val"], 30, GREEN, "start", 800, 260)
+    o.append(text(360, y + 92, c["total_range"], FS_SMALL, MUTED, "start", 400, 0, 260))
+    o.append(text(660, y + 52, c["cal_lbl"][:56], FS_MIN, MUTED, "start", 400, 0, 500))
+    o.append(text(660, y + 74, c["cal_lbl"][56:], FS_MIN, MUTED, "start", 400, 0, 500))
+    fl = wrap(c["foot"], FS_MIN, 500)
+    for j, ln in enumerate(fl[:4]):
+        o.append(text(660, y + 48 + j * 17, ln, FS_MIN, GOLD if j == 0 else MUTED, "start", 400, 0, 500))
+    credit(o, W, H, 1)
+    o.append("</svg>\n")
+    return "\n".join(o)
+
+
 # --- entry point ------------------------------------------------------------------------------
 def write_all():
     """Write every valuation infographic in both languages, with a geometry acceptance gate."""
     charts = {
         "dashboard": dashboard, "subsystems": subsystems, "scenarios": scenarios,
         "tenders": tenders, "crowdfunding": crowdfunding, "map": comp_map,
-        "lenses": lenses, "bridge": bridge, "store": store_chart,
+        "lenses": lenses, "bridge": bridge, "store": store_chart, "funding": funding,
     }
     ok = True
     for lang in ("en", "ru"):
         for name, fn in charts.items():
             svg = fn(lang)
             if not acceptance_gate(svg, 1200, {"dashboard": 800, "subsystems": 1010,
-                                               "scenarios": 820, "tenders": 640,
+                                               "scenarios": 820, "tenders": 664,
                                                "crowdfunding": 520, "map": 680,
-                                               "lenses": 700, "bridge": 640, "store": 620}[name],
+                                               "lenses": 700, "bridge": 640, "store": 620, "funding": 760}[name],
                                   "%s.%s" % (name, lang)):
                 ok = False
                 continue

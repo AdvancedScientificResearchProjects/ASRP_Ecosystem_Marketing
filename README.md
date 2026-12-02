@@ -94,10 +94,10 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 | Measure | Figure | Basis |
 |---|---|---|
 | **Computed asset core** (Agents Hierarchy + AION + 4 smaller assets) | **$1.28M at P50** ($0.49M–$2.22M at P10–P90) | live valuation models of the sibling repositories, 2026-12-01 — [Subsystems](docs/VALUATION.md#subsystem-valuation-map) |
-| **Measured repository portfolio** (16 sibling repos + this one) | **$1.73M cost basis** ($986.8K newly measured this run) | `tools/ecosystem_valuation.py` across local clones — [Repo map](docs/VALUATION.md#measured-repository-by-repository-valuation) |
+| **Measured repository portfolio** (17 sibling repos + this one) | **$1.81M cost basis** ($1.03M newly measured this run) | `tools/ecosystem_valuation.py` across local clones — [Repo map](docs/VALUATION.md#measured-repository-by-repository-valuation) |
 | **Web properties** (asrp.tech, asrp.science journal, asrp.media, arcanum12th.education) | **$140.7K** (content measured + platform analogies) | live crawl + named analogies — [Web](docs/VALUATION.md#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
 | **Stated product revenue (owner, 2026-12-01)** | **$38,240** | 10 DAAT crystals × $3,500 (contracts/prepayments, shipping pending) + 60 chocolate bars × €50 — [Sales](docs/VALUATION.md#stated-product-sales-owner-disclosure) |
-| Human-team nominal, repos (no AI discount) | **$2.40M** | COCOMO nominal, disclosed second basis — never summed into market value |
+| Human-team nominal, repos (no AI discount) | **$2.62M** | COCOMO nominal, disclosed second basis — never summed into market value |
 | **Ecosystem aggregate, base scenario** | **$4–6M** | scorecard mid + measured portfolio + patron validation — [Scenarios](docs/VALUATION.md#aggregate-scenarios) |
 | **Ecosystem aggregate, upside** | **$10–22M** | only IF patents are granted AND B2G/B2B contracts land — conditional, not a forecast |
 | Tender envelope, if a program is won | $5–25M per program | AAWSAP-class program-cost comparable — revenue over program years, **not** an asset value |
@@ -130,7 +130,7 @@ Quick navigation inside this page: [Scope and reading](docs/VALUATION.md#scope-s
 [How it was produced](docs/VALUATION.md#how-this-valuation-was-produced) · [Methods](docs/VALUATION.md#methodologies-applied) ·
 [Subsystems](docs/VALUATION.md#subsystem-valuation-map) · [Repo map](docs/VALUATION.md#measured-repository-by-repository-valuation) · [Web](docs/VALUATION.md#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) · [Scenarios](docs/VALUATION.md#aggregate-scenarios) · [Revenue model](docs/VALUATION.md#potential-annual-revenue-model-not-statements) ·
 [Sales](docs/VALUATION.md#stated-product-sales-owner-disclosure) · [Journal](docs/VALUATION.md#asrpscience-journal-valuation-dedicated-view) · [Validation](docs/VALUATION.md#validation-uplift-scenarios-hyperbolic-medicine--medicine-of-time) ·
-[Tenders](docs/VALUATION.md#tenders-and-contract-pipeline) · [Crowdfunding](docs/VALUATION.md#crowdfunding-forecast-inspira-x) ·
+[Tenders](docs/VALUATION.md#tenders-and-contract-pipeline) · [Funding forecast](docs/VALUATION.md#funding-participation-forecast--tenders-darpa-tesla-foundations) · [Crowdfunding](docs/VALUATION.md#crowdfunding-forecast-inspira-x) ·
 [Uplift ladder](docs/VALUATION.md#value-growth-path-modelled-uplift-ladder) · [Frontier options](docs/VALUATION.md#frontier-options-outside-the-range) ·
 [Evidence](docs/VALUATION.md#evidence-status) · [Caveats](docs/VALUATION.md#mandatory-caveats) · [Sources](docs/VALUATION.md#sources)
 <!-- /excerpt -->

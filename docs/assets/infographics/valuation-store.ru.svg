@@ -4,10 +4,10 @@
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='620' rx='18' fill='url(#bg)'/>
 
-<defs><radialGradient id='g232'><stop offset='0' stop-color='#34d399' stop-opacity='0.12'/><stop offset='1' stop-color='#34d399' stop-opacity='0'/></radialGradient></defs>
-<circle cx='980.0' cy='100.0' r='260.0' fill='url(#g232)' data-decor='1'/>
-<defs><radialGradient id='g233'><stop offset='0' stop-color='#ffcf5c' stop-opacity='0.12'/><stop offset='1' stop-color='#ffcf5c' stop-opacity='0'/></radialGradient></defs>
-<circle cx='160.0' cy='520.0' r='230.0' fill='url(#g233)' data-decor='1'/>
+<defs><radialGradient id='g250'><stop offset='0' stop-color='#34d399' stop-opacity='0.12'/><stop offset='1' stop-color='#34d399' stop-opacity='0'/></radialGradient></defs>
+<circle cx='980.0' cy='100.0' r='260.0' fill='url(#g250)' data-decor='1'/>
+<defs><radialGradient id='g251'><stop offset='0' stop-color='#ffcf5c' stop-opacity='0.12'/><stop offset='1' stop-color='#ffcf5c' stop-opacity='0'/></radialGradient></defs>
+<circle cx='160.0' cy='520.0' r='230.0' fill='url(#g251)' data-decor='1'/>
 <g>
 <circle data-decor="1" cx='392.0' cy='398.4' r='0.8' fill='#ffcf5c' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='5.5s' begin='3.3s' repeatCount='indefinite'/></circle>
 <circle data-decor="1" cx='1188.8' cy='212.9' r='1.0' fill='#6f9bff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.6s' begin='0.8s' repeatCount='indefinite'/></circle>
@@ -94,32 +94,32 @@
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Прогноз = разгон штук × цена; канал: меценаты + сообщество + витрина (в планах)</text>
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · МАГАЗИН</text>
 <text x='24' y='134' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Консервативный — продажи сообществу</text>
-<defs><linearGradient id='g234' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
-<rect x='440' y='118' width='55.5' height='22' fill='url(#g234)' stroke='#8c5b2f' stroke-width='1'/>
+<defs><linearGradient id='g252' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
+<rect x='440' y='118' width='55.5' height='22' fill='url(#g252)' stroke='#8c5b2f' stroke-width='1'/>
 <rect x='441' y='119' width='53.5' height='7.0' fill='#ffffff' opacity='0.16'/>
 <path d='M440,118 L495.5,118 L502.5,111 L447.0,111 Z' fill='#ffd2ab'/>
 <path d='M495.5,118 L502.5,111 L502.5,133 L495.5,140 Z' fill='#8c5b2f'/>
 <text x='505.5' y='134' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>$61,4 тыс.</text>
 <text x='24' y='186' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>База — витрина запущена + контент-машина</text>
-<defs><linearGradient id='g235' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#99e9cc'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>
-<rect x='440' y='170' width='172.3' height='22' fill='url(#g235)' stroke='#1c7454' stroke-width='1'/>
+<defs><linearGradient id='g253' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#99e9cc'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>
+<rect x='440' y='170' width='172.3' height='22' fill='url(#g253)' stroke='#1c7454' stroke-width='1'/>
 <rect x='441' y='171' width='170.3' height='7.0' fill='#ffffff' opacity='0.16'/>
 <path d='M440,170 L612.3,170 L619.3,163 L447.0,163 Z' fill='#99e9cc'/>
 <path d='M612.3,170 L619.3,163 L619.3,185 L612.3,192 Z' fill='#1c7454'/>
-<defs><clipPath id='g236'><rect x='440' y='170' width='172.3' height='22'/></clipPath></defs>
-<g clip-path='url(#g236)'><rect data-decor='1' x='400' y='170' width='34' height='22' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='400' to='618.3' dur='2.6s' repeatCount='indefinite'/></rect></g>
+<defs><clipPath id='g254'><rect x='440' y='170' width='172.3' height='22'/></clipPath></defs>
+<g clip-path='url(#g254)'><rect data-decor='1' x='400' y='170' width='34' height='22' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='400' to='618.3' dur='2.6s' repeatCount='indefinite'/></rect></g>
 <text x='622.3' y='186' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>$190,8 тыс.</text>
 <text x='24' y='238' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Верх — подтверждённая эффективность + медиа</text>
-<defs><linearGradient id='g237' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
-<rect x='440' y='222' width='537.6' height='22' fill='url(#g237)' stroke='#5b4c89' stroke-width='1'/>
+<defs><linearGradient id='g255' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
+<rect x='440' y='222' width='537.6' height='22' fill='url(#g255)' stroke='#5b4c89' stroke-width='1'/>
 <rect x='441' y='223' width='535.6' height='7.0' fill='#ffffff' opacity='0.16'/>
 <path d='M440,222 L977.6,222 L984.6,215 L447.0,215 Z' fill='#d3c5fc'/>
 <path d='M977.6,222 L984.6,215 L984.6,237 L977.6,244 Z' fill='#5b4c89'/>
-<defs><clipPath id='g238'><rect x='440' y='222' width='537.6' height='22'/></clipPath></defs>
-<g clip-path='url(#g238)'><rect data-decor='1' x='400' y='222' width='34' height='22' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='400' to='983.6' dur='2.6s' repeatCount='indefinite'/></rect></g>
+<defs><clipPath id='g256'><rect x='440' y='222' width='537.6' height='22'/></clipPath></defs>
+<g clip-path='url(#g256)'><rect data-decor='1' x='400' y='222' width='34' height='22' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='400' to='983.6' dur='2.6s' repeatCount='indefinite'/></rect></g>
 <text x='987.6' y='238' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='800'>$595,2 тыс.</text>
-<defs><linearGradient id='g239' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#25356c'/><stop offset='1' stop-color='#747fa7'/></linearGradient></defs>
-<rect x='24' y='284' width='1152' height='128' rx='14' fill='#0b1430' fill-opacity='0.55' stroke='url(#g239)' stroke-width='1.4'/>
+<defs><linearGradient id='g257' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#25356c'/><stop offset='1' stop-color='#747fa7'/></linearGradient></defs>
+<rect x='24' y='284' width='1152' height='128' rx='14' fill='#0b1430' fill-opacity='0.55' stroke='url(#g257)' stroke-width='1.4'/>
 <rect x='26' y='286' width='1148' height='20.5' rx='12' fill='#ffffff' opacity='0.05'/>
 <text x='40' y='314' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.6'>Разрез года 1, базовый сценарий</text>
 <text x='56' y='338' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>DAAT Crystal — 36 шт. × $3 500</text>

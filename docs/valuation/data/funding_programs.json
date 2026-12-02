@@ -1,0 +1,194 @@
+{
+ "date": "2026-12-01",
+ "calibration": "historical win rate 0/12 submitted (FINANCIAL_LEDGER.csv, DD repo); playbook-adjusted judgement probabilities",
+ "cycle": "12-24 months",
+ "formula": "EV = probability(midpoint) x envelope midpoint",
+ "rows": [
+  {
+   "program": "DARPA BAA office-wide (BTO/I2O) — resubmission",
+   "status": "3 abstracts rejected 2026-08 (PA-485/488/026)",
+   "probability": [
+    0.05,
+    0.1
+   ],
+   "envelope_usd": [
+    500000,
+    2000000
+   ],
+   "basis": "per-abstract ask $1,999,000; DD post-mortem fixes format/template issues",
+   "ev": 112500,
+   "p_mid": 0.075,
+   "ev_usd": 93750
+  },
+  {
+   "program": "NCI SBIR FY26 — pediatric & rare cancers",
+   "status": "PENDING $300,500 (no decision date)",
+   "probability": [
+    0.1,
+    0.2
+   ],
+   "envelope_usd": [
+    300500,
+    300500
+   ],
+   "basis": "ledger FIN pending line",
+   "ev": 45075,
+   "p_mid": 0.15,
+   "ev_usd": 45075
+  },
+  {
+   "program": "IONS partner-referral line",
+   "status": "$11,600 inside partner proposal (~2026-10-30)",
+   "probability": [
+    0.08,
+    0.2
+   ],
+   "envelope_usd": [
+    11600,
+    11600
+   ],
+   "basis": "share forecast 8-20% held at 11.6% historically",
+   "ev": 1624,
+   "p_mid": 0.14,
+   "ev_usd": 1624
+  },
+  {
+   "program": "NSF — temporal/physics track (Mallett precedent)",
+   "status": "decision memo exists (DD repo)",
+   "probability": [
+    0.03,
+    0.06
+   ],
+   "envelope_usd": [
+    200000,
+    1000000
+   ],
+   "basis": "NSF supported cyclic-laser spacetime research (UConn); precedent, not award",
+   "ev": 27000,
+   "p_mid": 0.045,
+   "ev_usd": 27000
+  },
+  {
+   "program": "FQxI Zenith Grants (reopen)",
+   "status": "cycle closed; proposal submission possible",
+   "probability": [
+    0.1,
+    0.2
+   ],
+   "envelope_usd": [
+    75000,
+    500000
+   ],
+   "basis": "FQxI explicitly lists time-travel studies; cumulative funding $29M+",
+   "ev": 43125,
+   "p_mid": 0.15,
+   "ev_usd": 43125
+  },
+  {
+   "program": "John Templeton Foundation — nature of time",
+   "status": "target; grants $0.5-5M documented",
+   "probability": [
+    0.02,
+    0.05
+   ],
+   "envelope_usd": [
+    500000,
+    5000000
+   ],
+   "basis": "WOST $4.74M / Foundational Answers $4.99M / Emergence of Time $1.5M precedents",
+   "ev": 96250,
+   "p_mid": 0.035,
+   "ev_usd": 96250
+  },
+  {
+   "program": "Time Travel Foundation",
+   "status": "contact; fundraising-stage org",
+   "probability": [
+    0.05,
+    0.15
+   ],
+   "envelope_usd": [
+    5000,
+    50000
+   ],
+   "basis": "no external grant program verified",
+   "ev": 2750,
+   "p_mid": 0.1,
+   "ev_usd": 2750
+  },
+  {
+   "program": "Temporal Sciences Foundation",
+   "status": "scientific collaboration target",
+   "probability": [
+    0.05,
+    0.15
+   ],
+   "envelope_usd": [
+    5000,
+    25000
+   ],
+   "basis": "funding not verified; partnership value",
+   "ev": 1500,
+   "p_mid": 0.1,
+   "ev_usd": 1500
+  },
+  {
+   "program": "Agri grants UA / MD",
+   "status": "in pipeline, NOT VERIFIED",
+   "probability": [
+    0.2,
+    0.4
+   ],
+   "envelope_usd": [
+    50000,
+    300000
+   ],
+   "basis": "field trials Day-4+ documented in agri repo",
+   "ev": 52500,
+   "p_mid": 0.3,
+   "ev_usd": 52500
+  },
+  {
+   "program": "Tesla Business Program — pilot/partnership",
+   "status": "registered 2025-08-22 (STATED)",
+   "probability": [
+    0.1,
+    0.2
+   ],
+   "envelope_usd": [
+    10000,
+    100000
+   ],
+   "basis": "enterprise program; pilot credits/partnership value judgement",
+   "ev": 8250,
+   "p_mid": 0.15,
+   "ev_usd": 8250
+  },
+  {
+   "program": "UFOD / Tuttle Capital — investor introduction",
+   "status": "letter drafted, not sent",
+   "probability": [
+    0.1,
+    0.25
+   ],
+   "envelope_usd": [
+    0,
+    0
+   ],
+   "basis": "introduction channel, not direct funding; leads to equity lens (excluded here)",
+   "ev": 0,
+   "p_mid": 0.175,
+   "ev_usd": 0
+  }
+ ],
+ "totals": {
+  "expected_value_usd": 371824,
+  "range_usd": [
+   90978,
+   823670
+  ],
+  "asked_to_date_usd": 6297500,
+  "awarded_to_date_usd": 0
+ },
+ "note": "probabilities are judgements calibrated on the DD repo's 0/12 history; EV is a planning metric, not a promise"
+}

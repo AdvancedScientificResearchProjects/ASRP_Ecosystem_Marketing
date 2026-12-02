@@ -3,10 +3,10 @@
  "lenses": {
   "project_cost_basis": {
    "question": "what has been built (replacement cost)",
-   "repos_measured_usd": 1727882,
+   "repos_measured_usd": 1810908,
    "web_disclosed_usd": 140713,
-   "grand_measured_usd": 1868595,
-   "human_team_nominal_repos_usd": 2403776,
+   "grand_measured_usd": 1951621,
+   "human_team_nominal_repos_usd": 2616497,
    "staffing_equivalent_usd_per_year": 114722000,
    "note": "never summed into capitalization"
   },
@@ -56,12 +56,12 @@
     22000000
    ],
    "bridge_usd": {
-    "repos_measured": 1727882,
+    "repos_measured": 1810908,
     "web_disclosed": 140713,
     "ip_portfolio_mid": 65000.0,
     "education_audience_mid": 125000.0,
     "traction_validation_mid": 82050.0,
-    "as_is_composite_floor": 2140645
+    "as_is_composite_floor": 2223671
    },
    "upside_condition": "only IF a patent grants AND B2G/B2B contracts land"
   },

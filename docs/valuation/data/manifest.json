@@ -41,6 +41,14 @@
     "other_lines_yr1_usd (columns: now/base/upside)"
    ],
    "units": "USD"
+  },
+  "funding_programs.json": {
+   "path": "docs/valuation/data/funding_programs.json",
+   "schema": [
+    "rows[program, status, probability, envelope_usd, ev_usd]",
+    "totals[expected_value_usd, range_usd]"
+   ],
+   "units": "USD; probability 0..1 (judgement, calibrated 0/12 DD history)"
   }
  },
  "human_readable": "docs/VALUATION.md (+ .ru.md)",
