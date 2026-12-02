@@ -71,7 +71,7 @@ Quick navigation inside this page: [Scope and reading](#scope-standard-of-value-
 
 ## Money engine — 8 contours of revenue generation
 
-[Open live preview now](https://raw.githack.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/main/site/index.html) · [GitHub Pages](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/money-engine/) · [source files](assets/interactive/money-engine/index.html)\n\n![ASRP money engine — evidence-linked ecosystem](assets/infographics/money-engine-v2.en.svg)\n\nStatic fallback: [PNG](assets/infographics/money-engine-v2.en.png) · [JSON graph](valuation/data/money_engine_v2.json) · [financial edges](valuation/data/money_engine_financial_edges.json)
+[Open official GitHub Pages app](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) · [source files](assets/interactive/money-engine/index.html)\n\n![ASRP money engine — evidence-linked ecosystem](assets/infographics/money-engine-v2.en.svg)\n\nStatic fallback: [PNG](assets/infographics/money-engine-v2.en.png) · [JSON graph](valuation/data/money_engine_v2.json) · [financial edges](valuation/data/money_engine_financial_edges.json)
 
 The ecosystem generates revenue through **eight closed loops**, each one a self-reinforcing cycle:
 
