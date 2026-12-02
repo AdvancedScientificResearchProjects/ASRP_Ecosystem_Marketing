@@ -1,75 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="560" role="img" aria-labelledby="t d">
-<title id="t">ASRP ecosystem — component valuation map (potential)</title>
-<desc id="d">A grid of nine cards, one per ecosystem cluster, each with a potential value range and its method. IP portfolio 30 to 100 thousand dollars at cost, option value only after grant. Research programs: funded-program analogy only (AAWSAP about 10 million dollars per 2 years is a program cost, not a valuation). Education and audience: 0 to 250 thousand dollars as audience asset, media revenue unverified. Patron traction about 165 thousand dollars counted at 0.5 to 1x as validation. Legal entities: structural, zero added value, ownership informality is a discount factor. Crowdfunding (Inspira-X): base goal 50 to 250 thousand dollars, 1 million plus only with a major media push. UAP and defense-adjacent: no private comparables; realistic funding envelope 5 to 25 million dollars per program if contracted. Commerce platforms (exchange, art, Kapusta): pre-revenue, option value. Caveat: all figures are potential, not realized.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b18"/><stop offset="1" stop-color="#0d1530"/></linearGradient></defs>
-<rect width="1200" height="560" rx="18" fill="url(#bg)"/>
-<text x="24" y="46" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="26" fill="#e6ecff" font-weight="700">Component valuation map — potential, not realized</text>
-<text x="24" y="72" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#8ea0d6">Every figure is a rounded range from a named method; nothing here is a signed contract or revenue.</text>
-<text x="1176" y="46" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#4ecdc4" text-anchor="end" font-weight="700" letter-spacing="2">ASRP · VALUATION</text>
-<g font-family="'Segoe UI', Roboto, Arial, sans-serif">
-<g>
-<rect x="24" y="100" width="372" height="130" rx="12" fill="#0b1430" stroke="#1f6feb" stroke-width="1.6"/>
-<text x="40" y="130" font-size="15" fill="#e6ecff" font-weight="700">IP portfolio (6 KZ + PCT + US ©)</text>
-<text x="40" y="156" font-size="13" fill="#8ea0d6">Cost basis: $30–100k total; pre-grant ≈ cost</text>
-<text x="40" y="180" font-size="13" fill="#8ea0d6">Option value post-grant only ($100k–1M+, speculative)</text>
-<text x="40" y="206" font-size="13" fill="#ffcf5c" font-weight="700">Method: cost-based + real options</text>
-</g>
-<g>
-<rect x="414" y="100" width="372" height="130" rx="12" fill="#0b1430" stroke="#34d399" stroke-width="1.6"/>
-<text x="430" y="130" font-size="15" fill="#e6ecff" font-weight="700">Research programs (plasma, agri, yeast)</text>
-<text x="430" y="156" font-size="13" fill="#8ea0d6">No private comparables; AAWSAP ~$10M/2yr is a</text>
-<text x="430" y="180" font-size="13" fill="#8ea0d6">program COST analogy, not a valuation</text>
-<text x="430" y="206" font-size="13" fill="#ffcf5c" font-weight="700">Method: funding-ceiling analogy</text>
-</g>
-<g>
-<rect x="804" y="100" width="372" height="130" rx="12" fill="#0b1430" stroke="#ffa657" stroke-width="1.6"/>
-<text x="820" y="130" font-size="15" fill="#e6ecff" font-weight="700">UAP / defense-adjacent R&amp;D</text>
-<text x="820" y="156" font-size="13" fill="#8ea0d6">Realistic funding envelope if contracted:</text>
-<text x="820" y="180" font-size="13" fill="#8ea0d6">$5–25M per program (target, not committed)</text>
-<text x="820" y="206" font-size="13" fill="#ffcf5c" font-weight="700">Method: program-cost comparables</text>
-</g>
-<g>
-<rect x="24" y="250" width="372" height="130" rx="12" fill="#0b1430" stroke="#a78bfa" stroke-width="1.6"/>
-<text x="40" y="280" font-size="15" fill="#e6ecff" font-weight="700">Education &amp; audience (Arcanum12th, bot)</text>
-<text x="40" y="306" font-size="13" fill="#8ea0d6">$0–250k as audience asset; media revenue</text>
-<text x="40" y="330" font-size="13" fill="#8ea0d6">self-reported, NOT VERIFIED</text>
-<text x="40" y="356" font-size="13" fill="#ffcf5c" font-weight="700">Method: scorecard audience factor</text>
-</g>
-<g>
-<rect x="414" y="250" width="372" height="130" rx="12" fill="#0b1430" stroke="#34d399" stroke-width="1.6"/>
-<text x="430" y="280" font-size="15" fill="#e6ecff" font-weight="700">Patron traction</text>
-<text x="430" y="306" font-size="13" fill="#8ea0d6">≈$165k cumulative (repo-verified $164.1k),</text>
-<text x="430" y="330" font-size="13" fill="#8ea0d6">counted at 0.5–1× as validation signal</text>
-<text x="430" y="356" font-size="13" fill="#ffcf5c" font-weight="700">Method: traction multiplier</text>
-</g>
-<g>
-<rect x="804" y="250" width="372" height="130" rx="12" fill="#0b1430" stroke="#64748b" stroke-width="1.6"/>
-<text x="820" y="280" font-size="15" fill="#e6ecff" font-weight="700">Legal entities (FL LLC 2017, KZ LLP 2024)</text>
-<text x="820" y="306" font-size="13" fill="#8ea0d6">Structural, no added value; documented UBO</text>
-<text x="820" y="330" font-size="13" fill="#8ea0d6">informality is a valuation DISCOUNT factor</text>
-<text x="820" y="356" font-size="13" fill="#ffcf5c" font-weight="700">Method: structural / risk adjustment</text>
-</g>
-<g>
-<rect x="24" y="400" width="372" height="130" rx="12" fill="#0b1430" stroke="#ffa657" stroke-width="1.6"/>
-<text x="40" y="430" font-size="15" fill="#e6ecff" font-weight="700">Crowdfunding (Inspira-X, planned)</text>
-<text x="40" y="456" font-size="13" fill="#8ea0d6">Base goal $50–250k; $1M+ only with a major</text>
-<text x="40" y="480" font-size="13" fill="#8ea0d6">media push. Scenario, never a commitment</text>
-<text x="40" y="506" font-size="13" fill="#ffcf5c" font-weight="700">Method: comparable-campaign benchmark</text>
-</g>
-<g>
-<rect x="414" y="400" width="372" height="130" rx="12" fill="#0b1430" stroke="#a78bfa" stroke-width="1.6"/>
-<text x="430" y="430" font-size="15" fill="#e6ecff" font-weight="700">Commerce platforms (exchange, art, Kapusta)</text>
-<text x="430" y="456" font-size="13" fill="#8ea0d6">Pre-revenue; option value only; ads/affiliate</text>
-<text x="430" y="480" font-size="13" fill="#8ea0d6">self-reported, NOT VERIFIED; option value only</text>
-<text x="430" y="506" font-size="13" fill="#ffcf5c" font-weight="700">Method: real options (platform option value)</text>
-</g>
-<g>
-<rect x="804" y="400" width="372" height="130" rx="12" fill="#0b1430" stroke="#4ecdc4" stroke-width="1.6"/>
-<text x="820" y="430" font-size="15" fill="#e6ecff" font-weight="700">GFS / forecasting</text>
-<text x="820" y="456" font-size="13" fill="#8ea0d6">First B2G forecast sale is a roadmap target;</text>
-<text x="820" y="480" font-size="13" fill="#8ea0d6">no forecast revenue booked today</text>
-<text x="820" y="506" font-size="13" fill="#ffcf5c" font-weight="700">Method: VC method (back-solve, needs revenue)</text>
-</g>
-<text x="24" y="552" font-size="12" fill="#8ea0d6">Sources: repo evidence tables + standard pre-revenue valuation literature. Round numbers only.</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
+<title id="t">Component valuation map v2 — potential, not realized</title>
+<desc id="d">Nine component cards with value ranges and methods. ASRP Agents Hierarchy: computed asset 425,308 dollars P50, live model, 837 agents, 810 tool-verified. AION Command Center: as-is 739,287 dollars P50, eleven methods, Monte Carlo 20 thousand runs; cured title 0.85 million. UAP course, Vault, knowledge base, brand: 64, 32, 20 and 2 thousand dollars. IP portfolio of 6 Kazpatent applications plus PCT plus US copyright: 30 to 100 thousand at cost, option value after grant. Research programs plasma, agri, yeast, DAAT: lab stage, funding-ceiling analogy only. UAP and defense-adjacent R&amp;D: 5 to 25 million per program if contracted; revenue envelope, not equity value. Education and audience: 0 to 250 thousand, media revenue not verified. Patron traction: about 165 thousand counted at 0.5 to 1 as validation. Commerce platforms and GFS: option value, pre-revenue. Every figure potential.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='640' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Component valuation map v2 — potential, not realized</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Computed rows from live sibling-repository models (2026-12-01); ranged rows from docs/VALUATION.md</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · VALUATION</text>
+<rect x='24' y='100' width='372' height='148' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='40' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>ASRP Agents Hierarchy</text>
+<text x='40' y='156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>837 agents · 810 tool-verified (96.8%)</text>
+<text x='40' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Computed asset: $425,308 P50</text>
+<text x='40' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>P10 $245K · P90 $714K (20k runs)</text>
+<text x='40' y='217' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='800'>Method: COCOMO II AI-calibrated + contracts</text>
+<rect x='414' y='100' width='372' height='148' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='430' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>AION Command Center</text>
+<text x='430' y='156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Prototype 0.1.0-alpha.4</text>
+<text x='430' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>As-is: $739,287 P50 (P10 $123K · P90 $1.39M)</text>
+<text x='430' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Title cured: $0.85M P50</text>
+<text x='430' y='217' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='800'>Method: 11 methods · Monte Carlo 20k</text>
+<rect x='804' y='100' width='372' height='148' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='820' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>UAP course · Vault · KB · brand</text>
+<text x='820' y='156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Course $64K · Vault curation $32K</text>
+<text x='820' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>UAP knowledge base $20K · brand $2K</text>
+<text x='820' y='198' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>Method: cost + income halves (AION §A2)</text>
+<rect x='24' y='264' width='372' height='148' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>IP portfolio (6 KZ + PCT + US ©)</text>
+<text x='40' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>At cost: $30–100K (grants: none yet)</text>
+<text x='40' y='339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Post-grant $100K–1M+ — speculative</text>
+<text x='40' y='362' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>Method: cost-based + real options</text>
+<rect x='414' y='264' width='372' height='148' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='430' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Research programs (plasma, agri, yeast)</text>
+<text x='430' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Lab stage; no private comparables</text>
+<text x='430' y='339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>AAWSAP ~$10M/2yr is a program COST analogy</text>
+<text x='430' y='362' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='800'>Method: funding-ceiling analogy</text>
+<rect x='804' y='264' width='372' height='148' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='820' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>UAP / defense-adjacent R&amp;D</text>
+<text x='820' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Envelope if contracted: $5–25M per program</text>
+<text x='820' y='339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>revenue over program years, not equity value</text>
+<text x='820' y='362' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>Method: program-cost comparables</text>
+<rect x='24' y='428' width='372' height='148' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Education &amp; audience</text>
+<text x='40' y='484' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>$0–250K audience asset (mid $125K)</text>
+<text x='40' y='503' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>media revenue NOT VERIFIED</text>
+<text x='40' y='526' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>Method: scorecard audience factor</text>
+<rect x='414' y='428' width='372' height='148' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='430' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Patron traction</text>
+<text x='430' y='484' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>≈$165K cumulative ($164.1K repo-summed)</text>
+<text x='430' y='503' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>counted at 0.5–1× as validation only</text>
+<text x='430' y='526' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>Method: traction multiplier</text>
+<rect x='804' y='428' width='372' height='148' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='820' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Commerce platforms · GFS</text>
+<text x='820' y='484' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Exchange, art, Kapusta: pre-revenue</text>
+<text x='820' y='503' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>GFS: back-solve needs revenue that does not exist</text>
+<text x='820' y='526' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='800'>Method: real options — not quantified</text>
+<text x='24' y='624' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Round ranges only — uncertainty at this stage is measured in multiples, not percentages. Nothing realized; not a public offer.</text>
 </svg>

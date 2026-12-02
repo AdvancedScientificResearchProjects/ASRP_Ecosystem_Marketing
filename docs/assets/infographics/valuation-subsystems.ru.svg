@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1010" width="1200" height="1010" role="img" aria-labelledby="t d">
+<title id="t">Карта оценки подсистем — средние значения, потенциал</title>
+<desc id="d">Горизонтальные полосы значений подсистем в долларах, измеренных 2026-12-01 скриптом tools/ecosystem_valuation.py по локальным клонам (затратный подход: COCOMO II с AI-калибровкой для кода плюс канал написанных страниц, со скидкой на зрелость): AION 739 287 P50 и иерархия агентов 425 308 P50 из их живых моделей; корпус «гиперкомплексные числа» 691 752 (сырой, 16 коммитов); платформа школы Arcanum12th 122 400; краудфандинг 85 002; образование и аудитория — середина 0–250 тыс. = 125 000; исследование DAAT Crystal 44 496; меценатская тракция — середина 82 050; All Memory 28 173; ASRP.art 27 885; портфель ИС — середина 65 000; маркетинговый хаб 27 204; курс UAP 64 000; курация Models Vault 32 000; база знаний UAP 20 000; бренд AION 2 000; девять меньших репо 37 510. GFS (приватный код) и коммерческие платформы — опционные статьи без полос. Все значения потенциальные.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='1010' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Карта оценки подсистем — средние значения, потенциал</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Измерено tools/ecosystem_valuation.py по локальным клонам (2026-12-01); диапазонные строки — середины</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ОЦЕНКА</text>
+<text x='24' y='134' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>AION Command Center — как есть P50</text>
+<rect x='460' y='118' width='680.0' height='18' rx='9' fill='#6f9bff' fill-opacity='0.85'/>
+<text x='1130.0' y='132' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#070b18' text-anchor='end' font-weight='700'>$739 287</text>
+<circle cx='452' cy='127' r='4' fill='#6f9bff'/>
+<text x='24' y='174' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Иерархия агентов ASRP — P50</text>
+<rect x='460' y='158' width='391.2' height='18' rx='9' fill='#4ecdc4' fill-opacity='0.85'/>
+<text x='859.2' y='172' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$425 308</text>
+<circle cx='452' cy='167' r='4' fill='#4ecdc4'/>
+<text x='24' y='214' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Корпус «гиперкомплексные числа» (сырой)</text>
+<rect x='460' y='198' width='636.3' height='18' rx='9' fill='#a78bfa' fill-opacity='0.85'/>
+<text x='1086.3' y='212' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#070b18' text-anchor='end' font-weight='700'>$691 752</text>
+<circle cx='452' cy='207' r='4' fill='#a78bfa'/>
+<text x='24' y='254' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Платформа курса Arcanum12th (школа)</text>
+<rect x='460' y='238' width='112.6' height='18' rx='9' fill='#4ecdc4' fill-opacity='0.85'/>
+<text x='580.6' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$122 400</text>
+<circle cx='452' cy='247' r='4' fill='#4ecdc4'/>
+<text x='24' y='294' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Краудфандинг: исследования и инструменты</text>
+<rect x='460' y='278' width='78.2' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='546.2' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$85 002</text>
+<circle cx='452' cy='287' r='4' fill='#ffcf5c'/>
+<text x='24' y='334' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Образование и аудитория — середина $0–250 тыс.</text>
+<rect x='460' y='318' width='115.0' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='583.0' y='332' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$125 000</text>
+<text x='24' y='374' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Исследование DAAT Crystal (протоколы, анализ)</text>
+<rect x='460' y='358' width='40.9' height='18' rx='9' fill='#ffa657' fill-opacity='0.85'/>
+<text x='508.9' y='372' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$44 496</text>
+<circle cx='452' cy='367' r='4' fill='#ffa657'/>
+<text x='24' y='414' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Меценатская тракция — 0,5–1 от $164,1 тыс.</text>
+<rect x='460' y='398' width='75.5' height='18' rx='9' fill='#34d399' fill-opacity='0.85'/>
+<text x='543.5' y='412' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$82 050</text>
+<text x='24' y='454' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>All Memory — база знаний организации</text>
+<rect x='460' y='438' width='25.9' height='18' rx='9' fill='#a78bfa' fill-opacity='0.85'/>
+<text x='493.9' y='452' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$28 173</text>
+<circle cx='452' cy='447' r='4' fill='#a78bfa'/>
+<text x='24' y='494' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Платформа ASRP.art (Axionetic)</text>
+<rect x='460' y='478' width='25.6' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='493.6' y='492' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$27 885</text>
+<circle cx='452' cy='487' r='4' fill='#ffcf5c'/>
+<text x='24' y='534' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Портфель ИС — середина себестоимости $30–100 тыс.</text>
+<rect x='460' y='518' width='59.8' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='527.8' y='532' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$65 000</text>
+<text x='24' y='574' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Маркетинговый хаб (этот репо)</text>
+<rect x='460' y='558' width='25.0' height='18' rx='9' fill='#ffa657' fill-opacity='0.85'/>
+<text x='493.0' y='572' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$27 204</text>
+<circle cx='452' cy='567' r='4' fill='#ffa657'/>
+<text x='24' y='614' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Контент курса UAP</text>
+<rect x='460' y='598' width='58.9' height='18' rx='9' fill='#ffa657' fill-opacity='0.85'/>
+<text x='526.9' y='612' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$64 000</text>
+<circle cx='452' cy='607' r='4' fill='#ffa657'/>
+<text x='24' y='654' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Open AI Models Vault — только курация</text>
+<rect x='460' y='638' width='29.4' height='18' rx='9' fill='#a78bfa' fill-opacity='0.85'/>
+<text x='497.4' y='652' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$32 000</text>
+<circle cx='452' cy='647' r='4' fill='#a78bfa'/>
+<text x='24' y='694' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>База знаний UAP Study</text>
+<rect x='460' y='678' width='18.4' height='18' rx='9' fill='#ffa657' fill-opacity='0.85'/>
+<text x='486.4' y='692' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$20 000</text>
+<circle cx='452' cy='687' r='4' fill='#ffa657'/>
+<text x='24' y='734' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Бренд AION</text>
+<rect x='460' y='718' width='1.8' height='18' rx='9' fill='#6f9bff' fill-opacity='0.85'/>
+<text x='469.8' y='732' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$2 000</text>
+<circle cx='452' cy='727' r='4' fill='#6f9bff'/>
+<text x='24' y='774' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>9 меньших репо (ньюсрум, юрреестр, UOS, эмиттер)</text>
+<rect x='460' y='758' width='34.5' height='18' rx='9' fill='#8ea0d6' fill-opacity='0.85'/>
+<text x='502.5' y='772' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$37 510</text>
+<circle cx='452' cy='767' r='4' fill='#8ea0d6'/>
+<text x='24' y='814' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Веб: платформа asrp.media (аналогия)</text>
+<rect x='460' y='798' width='36.8' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='504.8' y='812' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$40 000</text>
+<text x='24' y='854' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Веб: платформа журнала asrp.science (аналогия)</text>
+<rect x='460' y='838' width='46.0' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='514.0' y='852' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$50 000</text>
+<text x='24' y='894' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Веб: платформа сайта asrp.tech (аналогия)</text>
+<rect x='460' y='878' width='23.0' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='491.0' y='892' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$25 000</text>
+<text x='24' y='934' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Веб-контент: 4 сайта, 1 360 URL</text>
+<rect x='460' y='918' width='20.6' height='18' rx='9' fill='#4ecdc4' fill-opacity='0.85'/>
+<text x='488.6' y='932' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$22 388</text>
+<circle cx='452' cy='927' r='4' fill='#4ecdc4'/>
+<text x='24' y='974' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>GFS (код приватный) · коммерческие платформы</text>
+<text x='460' y='974' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>здесь не измерить — опционная стоимость</text>
+<circle cx='30' cy='930' r='5' fill='#4ecdc4'/>
+<text x='44' y='934' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>вычислено: выход живой модели оценки</text>
+<circle cx='360' cy='930' r='5' fill='#ffcf5c'/>
+<text x='374' y='934' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>диапазон: середина потенциального диапазона</text>
+<text x='24' y='992' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Полосы в масштабе к наибольшей (AION $739 287). Измерено = tools/ecosystem_valuation.py, затратный подход. Ничего не реализовано; не публичная офферта.</text>
+</svg>

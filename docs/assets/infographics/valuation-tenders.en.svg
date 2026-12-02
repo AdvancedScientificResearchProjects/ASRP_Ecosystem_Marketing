@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="t d">
+<title id="t">Tender and contract pipeline — funding sources</title>
+<desc id="d">Four pipeline stages. Stage 1 targets: DoD primes via the UAP study (target); foundations FQxI and Templeton class for the temporal-research direction (target from owner research, not verified); Tuttle Capital and the UFOD ETF (letter drafted, not sent). Stage 2 access and portal: DARPA BAA proposal-portal access since September 2025 (stated; portal access, not an award); agri grants UA and MD (pipeline, not verified); Cortical Labs sponsored-research talks (ongoing, stated). Stage 3 proposals submitted: NCI SBIR FY26 pediatric and rare cancers — applied August 2025, systemically cancelled October 2025. Stage 4 programs and contracts: none signed yet. Envelope if a program is won: 5 to 25 million dollars per program, AAWSAP-class program-cost comparable (about 10 million dollars per 2 years); that envelope is revenue over program years, not an asset valuation.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='620' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Tender and contract pipeline — funding sources</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Statuses are words with evidence levels; an access right is not an award</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · VALUATION</text>
+<rect x='24' y='104' width='272' height='64' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='38' y='130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>1 · Targets</text>
+<text x='38' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>outreach lists</text>
+<rect x='24' y='192' width='272' height='88' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-opacity='0.7'/>
+<text x='38' y='218' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>DoD primes — via UAP study</text>
+<text x='38' y='243' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='800'>TARGET</text>
+<rect x='24' y='296' width='272' height='88' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-opacity='0.7'/>
+<text x='38' y='322' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Foundations: FQxI ·</text>
+<text x='38' y='341' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Templeton-class</text>
+<text x='38' y='366' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='800'>TARGET · owner research</text>
+<rect x='24' y='400' width='272' height='88' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-opacity='0.7'/>
+<text x='38' y='426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Tuttle Capital / UFOD ETF</text>
+<text x='38' y='451' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='800'>LETTER DRAFTED · NOT SENT</text>
+<line x1='298' y1='136' x2='312' y2='136' stroke='#4ecdc4' stroke-width='2.2' marker-end='url(#vup)'/>
+<rect x='316' y='104' width='272' height='64' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='330' y='130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2 · Access / portal</text>
+<text x='330' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>rights and talks</text>
+<rect x='316' y='192' width='272' height='88' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-opacity='0.7'/>
+<text x='330' y='218' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>DARPA BAA proposal portal</text>
+<text x='330' y='243' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='800'>ACCESS · STATED (not an award)</text>
+<rect x='316' y='296' width='272' height='88' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-opacity='0.7'/>
+<text x='330' y='322' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Agri grants UA / MD</text>
+<text x='330' y='347' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='800'>PIPELINE · NOT VERIFIED</text>
+<rect x='316' y='400' width='272' height='88' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-opacity='0.7'/>
+<text x='330' y='426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Cortical Labs — sponsored</text>
+<text x='330' y='445' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>research</text>
+<text x='330' y='470' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='800'>TALKS ONGOING · STATED</text>
+<line x1='590' y1='136' x2='604' y2='136' stroke='#4ecdc4' stroke-width='2.2' marker-end='url(#vup)'/>
+<rect x='608' y='104' width='272' height='64' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='622' y='130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>3 · Proposal submitted</text>
+<text x='622' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>under evaluation</text>
+<rect x='608' y='192' width='272' height='88' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-opacity='0.7'/>
+<text x='622' y='218' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>NCI SBIR FY26 — pediatric &amp; rare</text>
+<text x='622' y='237' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>cancers</text>
+<text x='622' y='262' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>APPLIED AUG 2025 · CANCELLED</text>
+<text x='622' y='280' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>OCT 2025</text>
+<line x1='882' y1='136' x2='896' y2='136' stroke='#4ecdc4' stroke-width='2.2' marker-end='url(#vup)'/>
+<rect x='900' y='104' width='272' height='64' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='914' y='130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>4 · Program / contract</text>
+<text x='914' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>funding flows</text>
+<rect x='900' y='192' width='272' height='88' rx='12' fill='#0b1430' stroke='#34d399' stroke-opacity='0.7'/>
+<text x='914' y='218' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>No signed contract yet</text>
+<text x='914' y='243' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>—</text>
+<rect x='24' y='540' width='1148' height='36' rx='18' fill='#ffcf5c' fill-opacity='0.08' stroke='#ffcf5c'/>
+<text x='598.0' y='563' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>Envelope if won: $5–25M per program (AAWSAP ~$10M / 2 yrs is a program COST comparable — revenue over program years, not asset value)</text>
+<text x='24' y='604' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>DARPA item = proposal-portal access, not an award. Evidence: docs/RESEARCH_AND_IP.md · docs/TRACK_RECORD.md · docs/FUNDING.md</text>
+</svg>

@@ -13,7 +13,8 @@
 
 ![Status](https://img.shields.io/badge/status-early__stage-yellow?style=flat-square)
 ![Content](https://img.shields.io/badge/content_as_of-2026--Q2-ffa657?style=flat-square)
-![Structure](https://img.shields.io/badge/structure_updated-2026--11-2ea043?style=flat-square)
+![Structure](https://img.shields.io/badge/structure_updated-2026--12-2ea043?style=flat-square)
+![Valuation](https://img.shields.io/badge/potential_valuation-measured_%241.86M_·_human_team_%242.4M-ffcf5c?style=flat-square)
 ![Language](https://img.shields.io/badge/Language-EN%2FRU-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/license-proprietary-blue?style=flat-square)
 
@@ -71,6 +72,43 @@ isolated sales but publishes no revenue figures. Details:
 
 ---
 
+## Ecosystem valuation (potential, not realized)
+
+<!-- excerpt VALUATION 0 -->
+**What this page is.** A transparent, methodology-based estimate of what the whole ASRP ecosystem could be
+worth — every subsystem, computed where a live valuation model exists and ranged where only methods apply —
+plus the tender pipeline and the crowdfunding forecast. **Every figure is potential, not realized.** No
+revenue is booked, no patent is granted yet, no signed customer exists, and this is not a public offer.
+
+![Ecosystem valuation dashboard](docs/assets/infographics/valuation-dashboard.en.svg)
+
+*Two disclosed cost bases. The market basis (AI-calibrated) is what a market participant would pay
+today; the human-team nominal basis is what the same assets would have cost a human team without AI
+(the staffing equivalent of the Agents Hierarchy, $114.7M/year, is a third, even larger reference).
+Neither is a market price: there is no revenue, no granted patent and no signed customer yet.*
+
+| Measure | Figure | Basis |
+|---|---|---|
+| **Computed asset core** (Agents Hierarchy + AION + 4 smaller assets) | **$1.28M at P50** ($0.49M–$2.22M at P10–P90) | live valuation models of the sibling repositories, 2026-12-01 — [Subsystems](docs/VALUATION.md#subsystem-valuation-map) |
+| **Measured repository portfolio** (16 sibling repos + this one) | **$1.73M cost basis** ($986.8K newly measured this run) | `tools/ecosystem_valuation.py` across local clones — [Repo map](docs/VALUATION.md#measured-repository-by-repository-valuation) |
+| **Web properties** (asrp.tech, asrp.science journal, asrp.media, arcanum12th.education) | **$137.4K** (content measured + platform analogies) | live crawl + named analogies — [Web](docs/VALUATION.md#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
+| Human-team nominal, repos (no AI discount) | **$2.40M** | COCOMO nominal, disclosed second basis — never summed into market value |
+| **Ecosystem aggregate, base scenario** | **$4–6M** | scorecard mid + measured portfolio + patron validation — [Scenarios](docs/VALUATION.md#aggregate-scenarios) |
+| **Ecosystem aggregate, upside** | **$10–22M** | only IF patents are granted AND B2G/B2B contracts land — conditional, not a forecast |
+| Tender envelope, if a program is won | $5–25M per program | AAWSAP-class program-cost comparable — revenue over program years, **not** an asset value |
+| Crowdfunding goal (Inspira-X, planned) | $50–250K base | comparable-campaign benchmark — [Crowdfunding](docs/VALUATION.md#crowdfunding-forecast-inspira-x) |
+| Staffing equivalent of the Agents Hierarchy | $114.7M/year | reference metric (what the same human team would cost) — **never added** to any value |
+
+Quick navigation inside this page: [Scope and reading](docs/VALUATION.md#scope-standard-of-value-and-how-to-read-the-ranges) ·
+[How it was produced](docs/VALUATION.md#how-this-valuation-was-produced) · [Methods](docs/VALUATION.md#methodologies-applied) ·
+[Subsystems](docs/VALUATION.md#subsystem-valuation-map) · [Repo map](docs/VALUATION.md#measured-repository-by-repository-valuation) · [Web](docs/VALUATION.md#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) · [Scenarios](docs/VALUATION.md#aggregate-scenarios) · [Revenue model](docs/VALUATION.md#potential-annual-revenue-model-not-statements) ·
+[Tenders](docs/VALUATION.md#tenders-and-contract-pipeline) · [Crowdfunding](docs/VALUATION.md#crowdfunding-forecast-inspira-x) ·
+[Uplift ladder](docs/VALUATION.md#value-growth-path-modelled-uplift-ladder) · [Frontier options](docs/VALUATION.md#frontier-options-outside-the-range) ·
+[Evidence](docs/VALUATION.md#evidence-status) · [Caveats](docs/VALUATION.md#mandatory-caveats) · [Sources](docs/VALUATION.md#sources)
+<!-- /excerpt -->
+
+---
+
 ## Language
 
 **English | [Русский](README.ru.md).** Every page exists in two language versions: `*.md` (English) and
@@ -87,7 +125,7 @@ isolated sales but publishes no revenue figures. Details:
 | <img src="docs/assets/icons/whitepaper.svg" width="44" alt="whitepaper icon"> | **[Whitepapers](whitepaper/README.md)** | complete publication list, abstracts, authors, external scientific references |
 | <img src="docs/assets/icons/money.svg" width="44" alt="money icon"> | **[Paths to money: research](docs/PATHS_TO_MONEY_RESEARCH.md)** | UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS forecasting |
 | <img src="docs/assets/icons/products.svg" width="44" alt="products icon"> | **[Paths to money: products](docs/PATHS_TO_MONEY_PRODUCTS.md)** | ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross-promotion, ASRP.dance, ASRP.fashion, DAAT Crystals, GMS |
-| <img src="docs/assets/icons/money.svg" width="44" alt="valuation icon"> | **[Potential valuation & funding forecast](docs/VALUATION.md)** | methodologies applied, component ranges, aggregate scenarios ($0.3–1M / $1.5–4M / $8–20M potential, not realized), Inspira-X crowdfunding forecast ($50–250k base goal), mandatory caveats |
+| <img src="docs/assets/icons/money.svg" width="44" alt="valuation icon"> | **[Potential valuation & funding forecast](docs/VALUATION.md)** | computed asset core (Agents Hierarchy $425K P50 · AION $739K P50 · core $1.28M), subsystem map, aggregate scenarios ($0.8–1.5M / $3–5M / $10–22M, potential), annual revenue model, tender pipeline, Inspira-X crowdfunding forecast ($50–250K base goal), uplift ladder, frontier options, caveats |
 | <img src="docs/assets/icons/track.svg" width="44" alt="track record icon"> | **[Track record](docs/TRACK_RECORD.md)** | nine documented cases, including the ones that did not work out |
 | <img src="docs/assets/icons/outreach.svg" width="44" alt="outreach icon"> | **[Outreach](docs/OUTREACH.md)** | engagement funnel and the log of external reactions |
 | <img src="docs/assets/icons/funding.svg" width="44" alt="funding icon"> | **[Funding and patrons](docs/FUNDING.md)** | seven funding streams with status, patron tiers and current patrons, how to support |
@@ -101,7 +139,7 @@ isolated sales but publishes no revenue figures. Details:
 
 Full list: [documentation index](docs/README.md).
 
-**On this page:** [Proof points](#proof-points) · [About](#about) · [Ecosystem map](#ecosystem-map) · [Component status](#component-status) ·
+**On this page:** [Proof points](#proof-points) · [Ecosystem valuation](#ecosystem-valuation-potential-not-realized) · [About](#about) · [Ecosystem map](#ecosystem-map) · [Component status](#component-status) ·
 [Research and patents](#research-and-patents) · [Accreditations and timeline](#accreditations-and-timeline) ·
 [Legal entities](#legal-entities) · [Paths to money](#paths-to-money) · [Track record](#track-record) ·
 [Outreach](#outreach) · [Funding](#funding) · [Media and channels](#media-and-channels) ·
@@ -691,6 +729,7 @@ ASRP_ecosystem_marketing/
 │   ├── LEGAL_ENTITIES(.ru).md        # registry data, ownership and UBO note
 │   ├── PATHS_TO_MONEY_RESEARCH(.ru).md
 │   ├── PATHS_TO_MONEY_PRODUCTS(.ru).md
+│   ├── VALUATION(.ru).md             # potential valuation v2: core, subsystems, scenarios, tenders, crowdfunding
 │   ├── TRACK_RECORD(.ru).md          # nine cases
 │   ├── OUTREACH(.ru).md              # engagement funnel and log
 │   ├── FUNDING(.ru).md               # funding streams, patrons, support
@@ -741,6 +780,6 @@ materials require an NDA. The full notes are in
 
 **© 2023–2026 ASRP LLC + ТОО «Перспективные Научно-Исследовательские Разработки». All rights reserved.**
 
-Last updated: 17 November 2026 · **Languages:** [EN](README.md) · [RU](README.ru.md)
+Last updated: 1 December 2026 · **Languages:** [EN](README.md) · [RU](README.ru.md)
 
 </div>

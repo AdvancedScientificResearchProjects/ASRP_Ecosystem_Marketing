@@ -1,74 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="560" role="img" aria-labelledby="t d">
-<title id="t">Карта оценки компонентов экосистемы ASRP (потенциал)</title>
-<desc id="d">Сетка из девяти карточек, по одной на кластер экосистемы, каждая с диапазоном потенциальной стоимости и названием метода. Портфель ИС: 30–100 тыс. долл. по затратам, опционная стоимость только после выдачи. Научные программы: только аналогия затрат госпрограмм (AAWSAP ~10 млн долл. за 2 года — это затраты программы, не оценка). UAP/оборонные НИОКР: при контракте реалистичный объём финансирования 5–25 млн долл. на программу (цель, не обязательство). Образование и аудитория: 0–250 тыс. долл. как актив аудитории, доходы медиа не верифицированы. Поддержка меценатов ~165 тыс. долл., учитывается с коэффициентом 0,5–1 как валидация. Юрлица: структурные, не добавляют стоимости, неформальность владения — дисконт-фактор. Краудфандинг (Inspira-X): базовая цель 50–250 тыс. долл., 1 млн+ только при крупной медиа-кампании. Коммерческие платформы (биржа, арт, Kapusta): без выручки, только опционная стоимость. GFS: первая B2G-продажа прогноза — цель дорожной карты, выручки нет. Оговорка: все цифры — потенциал, не реализованная стоимость.</desc>
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b18"/><stop offset="1" stop-color="#0d1530"/></linearGradient></defs>
-<rect width="1200" height="560" rx="18" fill="url(#bg)"/>
-<text x="24" y="46" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="26" fill="#e6ecff" font-weight="700">Карта оценки компонентов — потенциал, не реализованная стоимость</text>
-<text x="24" y="72" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#8ea0d6">Каждая цифра — округлённый диапазон по названному методу; ничего из этого не подписанный контракт и не выручка.</text>
-<text x="1176" y="46" font-family="'Segoe UI', Roboto, Arial, sans-serif" font-size="14" fill="#4ecdc4" text-anchor="end" font-weight="700" letter-spacing="2">ASRP · ОЦЕНКА</text>
-<g font-family="'Segoe UI', Roboto, Arial, sans-serif">
-<g>
-<rect x="24" y="100" width="372" height="130" rx="12" fill="#0b1430" stroke="#1f6feb" stroke-width="1.6"/>
-<text x="40" y="130" font-size="15" fill="#e6ecff" font-weight="700">Портфель ИС (6 KZ + PCT + US ©)</text>
-<text x="40" y="156" font-size="13" fill="#8ea0d6">Себестоимость: $30–100 тыс. всего; до выдачи ≈ затраты</text>
-<text x="40" y="180" font-size="13" fill="#8ea0d6">Опционная стоимость после выдачи ($100 тыс.–1 млн+, спекулятивно)</text>
-<text x="40" y="206" font-size="13" fill="#ffcf5c" font-weight="700">Метод: затратный + реальные опционы</text>
-</g>
-<g>
-<rect x="414" y="100" width="372" height="130" rx="12" fill="#0b1430" stroke="#34d399" stroke-width="1.6"/>
-<text x="430" y="130" font-size="15" fill="#e6ecff" font-weight="700">Научные программы (плазма, агро, дрожжи)</text>
-<text x="430" y="156" font-size="13" fill="#8ea0d6">Частных компараторов нет; AAWSAP ~$10 млн/2 года —</text>
-<text x="430" y="180" font-size="13" fill="#8ea0d6">затраты госпрограммы, не оценка</text>
-<text x="430" y="206" font-size="13" fill="#ffcf5c" font-weight="700">Метод: аналогия потолка финансирования</text>
-</g>
-<g>
-<rect x="804" y="100" width="372" height="130" rx="12" fill="#0b1430" stroke="#ffa657" stroke-width="1.6"/>
-<text x="820" y="130" font-size="15" fill="#e6ecff" font-weight="700">UAP / оборонные НИОКР</text>
-<text x="820" y="156" font-size="13" fill="#8ea0d6">При контракте реалистичный объём финансирования:</text>
-<text x="820" y="180" font-size="13" fill="#8ea0d6">$5–25 млн на программу (цель, не обязательство)</text>
-<text x="820" y="206" font-size="13" fill="#ffcf5c" font-weight="700">Метод: компараторы затрат госпрограмм</text>
-</g>
-<g>
-<rect x="24" y="250" width="372" height="130" rx="12" fill="#0b1430" stroke="#a78bfa" stroke-width="1.6"/>
-<text x="40" y="280" font-size="15" fill="#e6ecff" font-weight="700">Образование и аудитория (Arcanum12th, бот)</text>
-<text x="40" y="306" font-size="13" fill="#8ea0d6">$0–250 тыс. как актив аудитории; доходы медиа</text>
-<text x="40" y="330" font-size="13" fill="#8ea0d6">заявлены проектом, НЕ ВЕРИФИЦИРОВАНЫ</text>
-<text x="40" y="356" font-size="13" fill="#ffcf5c" font-weight="700">Метод: скоринг (фактор аудитории)</text>
-</g>
-<g>
-<rect x="414" y="250" width="372" height="130" rx="12" fill="#0b1430" stroke="#34d399" stroke-width="1.6"/>
-<text x="40" y="430" font-size="15" fill="#e6ecff" font-weight="700">Поддержка меценатов</text><text x="40" y="456" font-size="13" fill="#8ea0d6">≈$165 тыс. накопленно (верифицировано $164,1 тыс.),</text>
-<text x="40" y="480" font-size="13" fill="#8ea0d6">коэффициент 0,5–1 как сигнал валидации</text>
-<text x="40" y="506" font-size="13" fill="#ffcf5c" font-weight="700">Метод: мультипликатор тракции</text>
-</g>
-<g>
-<rect x="804" y="250" width="372" height="130" rx="12" fill="#0b1430" stroke="#64748b" stroke-width="1.6"/>
-<text x="820" y="280" font-size="15" fill="#e6ecff" font-weight="700">Юрлица (FL LLC 2017, KZ LLP 2024)</text>
-<text x="820" y="306" font-size="13" fill="#8ea0d6">Структурные, не добавляют стоимости; неформальность</text>
-<text x="820" y="330" font-size="13" fill="#8ea0d6">владения — дисконт-фактор</text>
-<text x="820" y="356" font-size="13" fill="#ffcf5c" font-weight="700">Метод: структурная / рисковая корректировка</text>
-</g>
-<g>
-<rect x="24" y="400" width="372" height="130" rx="12" fill="#0b1430" stroke="#ffa657" stroke-width="1.6"/>
-<text x="40" y="430" font-size="15" fill="#e6ecff" font-weight="700">Краудфандинг (Inspira-X, планируется)</text>
-<text x="40" y="456" font-size="13" fill="#8ea0d6">Базовая цель $50–250 тыс.; $1 млн+ только при крупной</text>
-<text x="40" y="480" font-size="13" fill="#8ea0d6">медиа-кампании. Сценарий, никогда не обязательство</text>
-<text x="40" y="506" font-size="13" fill="#ffcf5c" font-weight="700">Метод: бенчмарк сопоставимых кампаний</text>
-</g>
-<g>
-<rect x="414" y="400" width="372" height="130" rx="12" fill="#0b1430" stroke="#a78bfa" stroke-width="1.6"/>
-<text x="430" y="430" font-size="15" fill="#e6ecff" font-weight="700">Коммерческие платформы (биржа, арт, Kapusta)</text>
-<text x="430" y="456" font-size="13" fill="#8ea0d6">Без выручки; только опционная стоимость; доходы</text>
-<text x="430" y="480" font-size="13" fill="#8ea0d6">от рекламы заявлены, НЕ ВЕРИФИЦИРОВАНЫ</text>
-<text x="430" y="506" font-size="13" fill="#ffcf5c" font-weight="700">Метод: реальные опционы</text>
-</g>
-<g>
-<rect x="804" y="400" width="372" height="130" rx="12" fill="#0b1430" stroke="#4ecdc4" stroke-width="1.6"/>
-<text x="820" y="430" font-size="15" fill="#e6ecff" font-weight="700">GFS / прогнозирование</text>
-<text x="820" y="456" font-size="13" fill="#8ea0d6">Первая B2G-продажа прогноза — цель дорожной карты;</text>
-<text x="820" y="480" font-size="13" fill="#8ea0d6">выручка от прогнозов сегодня не отражена</text>
-<text x="820" y="506" font-size="13" fill="#ffcf5c" font-weight="700">Метод: венчурный метод (требует выручки)</text>
-</g>
-<text x="24" y="552" font-size="12" fill="#8ea0d6">Источники: таблицы доказательств репозитория + стандартная литература по оценке проектов без выручки. Только округлённые числа.</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d">
+<title id="t">Карта оценки компонентов v2 — потенциал</title>
+<desc id="d">Девять карточек компонентов с диапазонами и методами. Иерархия агентов ASRP: вычисленный актив 425 308 долларов P50, живая модель, 837 агентов, 810 инструментально проверены. AION Command Center: как есть 739 287 долларов P50, одиннадцать методов, Монте-Карло 20 тыс. прогонов; с оформленными правами 0,85 млн. Курс UAP, Vault, база знаний, бренд: 64, 32, 20 и 2 тыс. долларов. Портфель ИС из 6 заявок Казпатента плюс PCT плюс авторское право США: 30–100 тыс. по себестоимости, опционная стоимость после выдачи. Исследовательские программы плазма, агро, дрожжи, DAAT: лабораторная стадия, только аналогия потолка финансирования. UAP и смежные оборонные НИОКР: 5–25 млн на программу при контракте; коридор выручки, не стоимость доли. Образование и аудитория: 0–250 тыс., доходы медиа не проверены. Меценатская тракция: около 165 тыс. в пересчёте 0,5–1 как валидация. Коммерческие платформы и GFS: опционная стоимость, без выручки. Каждая цифра — потенциал.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='640' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Карта оценки компонентов v2 — потенциал</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Вычисленные строки из живых моделей смежных репозиториев (2026-12-01); диапазонные из docs/VALUATION.ru.md</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ОЦЕНКА</text>
+<rect x='24' y='100' width='372' height='148' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='40' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Иерархия агентов ASRP</text>
+<text x='40' y='156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>837 агентов · 810 проверены (96,8%)</text>
+<text x='40' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Вычисленный актив: $425 308 P50</text>
+<text x='40' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>P10 $245 тыс. · P90 $714 тыс. (20 тыс.</text>
+<text x='40' y='213' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>прогонов)</text>
+<text x='40' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='800'>Метод: COCOMO II с AI-калибровкой +</text>
+<text x='40' y='254' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='800'>контракты</text>
+<rect x='414' y='100' width='372' height='148' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='430' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>AION Command Center</text>
+<text x='430' y='156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Прототип 0.1.0-alpha.4</text>
+<text x='430' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Как есть: $739 287 P50 (P10 $123 тыс. · P90</text>
+<text x='430' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>$1,39 млн)</text>
+<text x='430' y='213' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Права оформлены: $0,85 млн P50</text>
+<text x='430' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='800'>Метод: 11 методик · Монте-Карло 20 тыс.</text>
+<rect x='804' y='100' width='372' height='148' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='820' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Курс UAP · Vault · база · бренд</text>
+<text x='820' y='156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Курс $64 тыс. · курация Vault $32 тыс.</text>
+<text x='820' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>База знаний UAP $20 тыс. · бренд $2 тыс.</text>
+<text x='820' y='198' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>Метод: затраты + доход, пополам (AION §A2)</text>
+<rect x='24' y='264' width='372' height='148' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Портфель ИС (6 KZ + PCT + US ©)</text>
+<text x='40' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>По себестоимости: $30–100 тыс. (выдач нет)</text>
+<text x='40' y='339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>После выдачи $100 тыс.–1 млн+ — спекулятивно</text>
+<text x='40' y='362' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>Метод: затратный + реальные опционы</text>
+<rect x='414' y='264' width='372' height='148' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='430' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Исследовательские программы</text>
+<text x='430' y='314' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>(плазма, агро, дрожжи)</text>
+<text x='430' y='340' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Лабораторная стадия; частных компараторов</text>
+<text x='430' y='359' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>нет</text>
+<text x='430' y='378' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>AAWSAP ~$10 млн/2 года — аналогия ЗАТРАТ</text>
+<text x='430' y='397' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>программы</text>
+<text x='430' y='420' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='800'>Метод: аналогия потолка финансирования</text>
+<rect x='804' y='264' width='372' height='148' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='820' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>UAP / смежные оборонные НИОКР</text>
+<text x='820' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Коридор при контракте: $5–25 млн на программу</text>
+<text x='820' y='339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>выручка на годы программы, не стоимость доли</text>
+<text x='820' y='362' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#a78bfa' text-anchor='start' font-weight='800'>Метод: компараторы затрат госпрограмм</text>
+<rect x='24' y='428' width='372' height='148' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='40' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Образование и аудитория</text>
+<text x='40' y='484' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Актив аудитории $0–250 тыс. (середина $125</text>
+<text x='40' y='503' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>тыс.)</text>
+<text x='40' y='522' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>доходы медиа НЕ ПРОВЕРЕНЫ</text>
+<text x='40' y='545' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>Метод: скоринг, фактор аудитории</text>
+<rect x='414' y='428' width='372' height='148' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='430' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Меценатская тракция</text>
+<text x='430' y='484' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>≈$165 тыс. накопленно (в репо $164,1 тыс.)</text>
+<text x='430' y='503' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>в пересчёте 0,5–1 — только валидация</text>
+<text x='430' y='526' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>Метод: мультипликатор тракции</text>
+<rect x='804' y='428' width='372' height='148' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='820' y='456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Коммерческие платформы · GFS</text>
+<text x='820' y='484' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Биржа, арт, Kapusta: без выручки</text>
+<text x='820' y='503' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>GFS: обратный расчёт требует несуществующей</text>
+<text x='820' y='522' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>выручки</text>
+<text x='820' y='545' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='800'>Метод: реальные опционы — не</text>
+<text x='820' y='563' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='start' font-weight='800'>квантифицировано</text>
+<text x='24' y='624' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Только округлённые диапазоны — неопределённость на этой стадии измеряется кратностями, а не процентами. Ничего не реализовано; не публичная офферта.</text>
 </svg>

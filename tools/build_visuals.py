@@ -379,6 +379,8 @@ def main():
         write("docs/assets/infographics/ecosystem-flow.%s.svg" % lang, flow(lang))
     for name, (col, body, title) in ICONS.items():
         write("docs/assets/icons/%s.svg" % name, icon(col, body, title))
+    from valuation_visuals import write_all as write_valuation  # noqa: E402  (same tools/ dir)
+    write_valuation()
 
 
 if __name__ == "__main__":

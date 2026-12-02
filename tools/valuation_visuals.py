@@ -1,0 +1,796 @@
+#!/usr/bin/env python3
+"""Valuation infographics v2 for the ASRP ecosystem marketing repository.
+
+Called from tools/build_visuals.py (so tests run this code with every build).
+
+Every figure is a sourced copy, never an invention:
+  * computed assets come from the sibling repositories' live valuation models, both dated
+    2026-12-01: ASRP_Agents_Hierarchy/AGENT_VALUATION.md (scripts/agent_valuation.py) and
+    ASRP_AION_Command_Center/docs/00-overview/AION_VALUATION.md (tools/aion_valuation.py --check);
+  * this repository's own ranges come from docs/VALUATION.md (scorecard, comparables, options).
+Nothing here is a realized value: every chart carries the "potential, not realized" wording.
+
+ASRP visual standard (tools/svgkit.py): title/desc/viewBox/role, measured text that must fit,
+statuses as words, one token palette. Languages stay separated: *.en.svg vs *.ru.svg.
+"""
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from svgkit import (  # noqa: E402,F401,F403
+    BG0, PANEL, LINE, INK, MUTED, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE,
+    FS_KICKER, FS_BODY, FS_SMALL, FS_MIN, RADIUS,
+    text, fit, wrap, svg_open, write, text_width,
+)
+
+# --- sourced numbers (USD) --------------------------------------------------------------------
+# (p10, p50, p90) for computed assets; point values repeated across the tuple.
+HIER = (244937, 425308, 713906)          # ASRP Agents Hierarchy, AGENT_VALUATION.md 2026-12-01
+AION = (122547, 739287, 1392310)         # AION Command Center as-is, AION_VALUATION.md v2
+UAP_COURSE = (64000, 64000, 64000)       # AION_VALUATION.md section A2 (separate asset)
+VAULT = (32000, 32000, 32000)            # curation only; models themselves $0 (open source)
+UAP_KB = (20000, 20000, 20000)           # AION_VALUATION.md section A2
+BRAND = (2000, 2000, 2000)               # relief-from-royalty, AION_VALUATION.md section A2
+OTHER = tuple(sum(x) for x in zip(UAP_COURSE, VAULT, UAP_KB, BRAND))
+CORE = tuple(sum(x) for x in zip(HIER, AION, OTHER))  # 485 484 / 1 282 595 / 2 224 216
+
+STAFF_EQ = 114722000                     # reference metric, never added to any value
+TENDER_LO, TENDER_HI = 5_000_000, 25_000_000   # program envelope IF contracted (AAWSAP-class)
+CF_BASE = (50000, 250000)                # crowdfunding base goal, planned not launched
+
+CONSERV = (1.2e6, 2.0e6)   # cost floor: core P10 + measured repos discounted (raw corpora)
+BASE = (4.0e6, 6.0e6)      # scorecard mid + measured portfolio $2.32M + patron validation
+UPSIDE = (10.0e6, 22.0e6)  # patents granted AND B2G/B2B contracts landed
+
+
+def fmt_usd(v):
+    return "${:,}".format(int(round(v))).replace(",", " ")
+
+
+# --- shared small components ------------------------------------------------------------------
+def range_bar(o, y, lo, hi, vmax, tx0, tx1, color, label, sub, value_text):
+    """One scenario range bar. Label/sub on the left, value text to the right of the bar."""
+    label_w = tx0 - 24 - 16
+    o.append(text(24, y + 21, label, 15, INK, "start", 700, 0, label_w))
+    if sub:
+        o.append(text(24, y + 44, sub, FS_SMALL, MUTED, "start", 400, 0, label_w))
+    ppm = (tx1 - tx0) / vmax
+    x0, x1 = tx0 + lo * ppm, tx0 + hi * ppm
+    o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-opacity='0.6'/>"
+             % (tx0, y + 23, tx1, y + 23, LINE))
+    o.append("<rect x='%.1f' y='%d' width='%.1f' height='26' rx='13' fill='%s' fill-opacity='0.25' "
+             "stroke='%s' stroke-width='1.8'/>" % (x0, y + 10, x1 - x0, color, color))
+    box = 1200 - (x1 + 10) - 24
+    if box >= 95:
+        o.append(text("%.1f" % (x1 + 10), y + 28, value_text, 15, color, "start", 800, 0, box))
+    else:
+        o.append(text("%.1f" % (x1 - 12), y + 28, value_text, 15, INK, "end", 800, 0, x1 - x0 - 24))
+
+
+def axis_ticks(o, y, vmax, tx0, tx1, unit, step):
+    for v in range(0, int(vmax / step) + 1):
+        x = tx0 + v * step * (tx1 - tx0) / vmax
+        lbl = ("%d" % int(v)) + unit
+        o.append(text("%.1f" % x, y, lbl, FS_MIN, MUTED, "middle", 400, 0, 90))
+
+
+def chip(o, x, y, w, s, color, box_extra=None):
+    o.append("<rect x='%d' y='%d' width='%d' height='36' rx='18' fill='%s' fill-opacity='0.08' stroke='%s'/>"
+             % (x, y, w, color, color))
+    bw = w - 24 if box_extra is None else box_extra
+    o.append(text(x + w / 2, y + 23, s, FS_SMALL, INK, "middle", 700, 0, bw))
+
+
+# --- dashboard --------------------------------------------------------------------------------
+VAL_DASH = {
+    "en": {
+        "title": "ASRP ecosystem valuation — potential, not realized",
+        "desc": ("Valuation dashboard. Aggregate scenario ranges: conservative 0.8 to 1.5 million dollars "
+                 "(cost floor: computed core at P10 plus this repository's items at cost), base 3 to 5 million "
+                 "(scorecard mid plus computed core P50 plus patron validation), upside 10 to 22 million "
+                 "(only if patents are granted and B2G/B2B contracts are signed). Computed asset core from "
+                 "sibling repositories' live models, 2026-12-01: AION 739,287 dollars, Agents Hierarchy 425,308 "
+                 "dollars, other assets 118,000 dollars, total 1,282,595 dollars at P50; range 485,484 to "
+                 "2,224,216 dollars P10 to P90. Reference strips: tender envelope 5 to 25 million dollars per "
+                 "program if contracted; crowdfunding base goal 50 to 250 thousand dollars, planned; staffing "
+                 "equivalent 114.7 million dollars per year is a reference metric, never added to value."),
+        "sub": "Ranges from docs/VALUATION.md; core from sibling repositories' live models (2026-12-01)",
+        "tag": "ASRP · VALUATION",
+        "scen_lbl": "Aggregate ecosystem scenarios",
+        "scen": [
+            ("Conservative — cost floor", "core P10 + raw corpora discounted", CONSERV, AMBER, "$1.2–2M"),
+            ("Base — scorecard + measured portfolio", "core P50 + $2.32M measured repos", BASE, GREEN, "$4–6M"),
+            ("Upside — patents granted + contracts landed", "conditional only", UPSIDE, VIOLET, "$10–22M"),
+        ],
+        "core_lbl": "Computed asset core — sibling repositories' live models (P50)",
+        "core_total": "P50 total",
+        "core_p10": "P10",
+        "core_p50": "P50",
+        "core_p90": "P90",
+        "seg_lbl": ["AION", "Hierarchy", "Other"],
+        "range_lbl": "P10 – P90 range of the core",
+        "chips": [
+            ("Tender envelope: $5–25M per program if contracted", GOLD),
+            ("Measured portfolio $1.86M · human-team $2.40M", TEAL),
+            ("Staffing equivalent $114.7M/yr — reference, never added", MUTED),
+        ],
+        "foot": "Potential, not realized. No revenue booked, no patent granted, no signed customer. Not a public offer.",
+    },
+    "ru": {
+        "title": "Капитализация экосистемы ASRP — потенциал",
+        "desc": ("Панель оценки. Диапазоны сводных сценариев: консервативный 0,8–1,5 млн долларов "
+                 "(затратный пол: ядро на P10 плюс статьи этого репозитория по себестоимости), базовый "
+                 "3–5 млн (середина скоринга плюс ядро на P50 плюс валидация меценатами), верхний "
+                 "10–22 млн (только при выданных патентах и подписанных контрактах B2G/B2B). Вычисленное "
+                 "ядро активов из живых моделей смежных репозиториев, 2026-12-01: AION 739 287 долларов, "
+                 "иерархия агентов 425 308 долларов, прочие активы 118 000 долларов, итого 1 282 595 "
+                 "доллара на P50; диапазон 485 484 – 2 224 216 долларов P10–P90. Справочные полосы: "
+                 "тендерный потенциал 5–25 млн долларов на программу при заключении контракта; цель "
+                 "краудфандинга 50–250 тыс. долларов, в планах; штатный эквивалент 114,7 млн долларов "
+                 "в год — справочная метрика, никогда не прибавляется к стоимости."),
+        "sub": "Диапазоны из docs/VALUATION.ru.md; ядро из живых моделей смежных репозиториев (2026-12-01)",
+        "tag": "ASRP · ОЦЕНКА",
+        "scen_lbl": "Сводные сценарии экосистемы",
+        "scen": [
+            ("Консервативный — затратный пол", "ядро P10 + сырые корпуса с дисконтом", CONSERV, AMBER, "$1,2–2 млн"),
+            ("Базовый — скоринг + измеренные репо", "ядро P50 + $2,32 млн портфель", BASE, GREEN, "$4–6 млн"),
+            ("Верхний — патенты выданы + контракты", "только при условиях", UPSIDE, VIOLET, "$10–22 млн"),
+        ],
+        "core_lbl": "Вычисленное ядро активов — живые модели смежных репозиториев (P50)",
+        "core_total": "Итого P50",
+        "core_p10": "P10",
+        "core_p50": "P50",
+        "core_p90": "P90",
+        "seg_lbl": ["AION", "Иерархия", "Прочие"],
+        "range_lbl": "Диапазон P10 – P90 ядра",
+        "chips": [
+            ("Тендерный коридор: $5–25 млн/программа при контракте", GOLD),
+            ("Измерено $1,86 млн · номинал команды $2,40 млн", TEAL),
+            ("Штатный эквивалент $114,7 млн/год — справочно", MUTED),
+        ],
+        "foot": "Потенциал, не реализовано. Выручки нет, патенты не выданы, подписанных клиентов нет. Не публичная офферта.",
+    },
+}
+SEG_COLORS = [BLUE, TEAL, GOLD]
+
+
+def dashboard(lang):
+    c = VAL_DASH[lang]
+    W, H = 1200, 720
+    o = [svg_open(W, H, c["title"], c["desc"])]
+    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
+    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
+    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
+
+    # scenarios
+    o.append(text(24, 126, c["scen_lbl"], FS_KICKER, TEAL, "start", 800, 1.2, 500))
+    tx0, tx1, vmax = 402, 1150, 24e6
+    y = 148
+    for label, sub, (lo, hi), col, val in c["scen"]:
+        range_bar(o, y, lo, hi, vmax, tx0, tx1, col, label, sub, val)
+        y += 84
+    axis_ticks(o, y + 8, vmax, tx0, tx1, "M", 5e6)
+
+    # computed core panel
+    py, ph = 438, 168
+    o.append("<rect x='24' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s'/>"
+             % (py, W - 48, ph, RADIUS + 2, PANEL, LINE))
+    o.append(text(40, py + 30, c["core_lbl"], FS_KICKER, TEAL, "start", 800, 0.6, 700))
+    cx0, cw = 40, 640
+    total = CORE[1]
+    segs = [AION[1], HIER[1], OTHER[1]]
+    x = cx0
+    for i, v in enumerate(segs):
+        w = cw * v / total
+        o.append("<rect x='%.1f' y='%d' width='%.1f' height='30' fill='%s' fill-opacity='0.75'/>"
+                 % (x, py + 48, w, SEG_COLORS[i]))
+        o.append(text("%.1f" % (x + w / 2), py + 96, c["seg_lbl"][i], FS_MIN, INK, "middle", 600, 0, max(w, 60)))
+        x += w
+    o.append(text(cx0 + cw + 24, py + 68, fmt_usd(total), 24, INK, "start", 800, 0, 200))
+    o.append(text(cx0 + cw + 24, py + 92, c["core_total"], FS_SMALL, MUTED, "start", 400, 0, 200))
+    # P10-P90 whisker
+    wy = py + 124
+    wvmax = 2.5e6
+    wx0, wx1 = cx0, cx0 + cw
+    o.append(text(cx0, wy - 8, c["range_lbl"], FS_MIN, MUTED, "start", 400, 0, 300))
+    o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-opacity='0.5'/>" % (wx0, wy, wx1, wy, LINE))
+    for v, lbl, col in ((CORE[0], c["core_p10"], MUTED), (CORE[1], c["core_p50"], GREEN), (CORE[2], c["core_p90"], MUTED)):
+        xx = wx0 + v * (wx1 - wx0) / wvmax
+        o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='2'/>" % (xx, wy - 8, xx, wy + 8, col))
+        o.append(text("%.1f" % xx, wy + 26, "%s %s" % (lbl, fmt_usd(v)), FS_MIN, col, "middle", 600, 0, 200))
+
+    # chips
+    x = 24
+    for s, col in c["chips"]:
+        w = int(text_width(s, FS_SMALL, True)) + 30
+        chip(o, x, 634, w, s, col)
+        x += w + 12
+
+    o.append(text(24, H - 18, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    o.append("</svg>\n")
+    return "\n".join(o)
+
+
+# --- subsystem bars ---------------------------------------------------------------------------
+VAL_SUB = {
+    "en": {
+        "title": "Subsystem valuation map — mid values, potential",
+        "desc": ("Horizontal bars of subsystem values: repositories measured by tools/ecosystem_valuation.py "
+                 "across local clones (cost approach, COCOMO II "
+                 "AI-calibrated code channel plus authored-pages channel, maturity-discounted): AION "
+                 "739,287 P50 and Agents Hierarchy 425,308 P50 from their live models; hypercomplex "
+                 "numbers corpus 691,752 (raw, 16 commits); Arcanum12th school platform 122,400; "
+                 "crowdfunding research 85,002; education and audience mid of 0 to 250 thousand = "
+                 "125,000; DAAT Crystal study 44,496; patron traction mid 82,050; All Memory 28,173; "
+                 "ASRP.art 27,885; IP portfolio mid 65,000; marketing hub 27,204; UAP course 64,000; "
+                 "Models Vault curation 32,000; UAP knowledge base 20,000; AION brand 2,000; nine "
+                 "smaller repos 37,510. GFS (private code) and commerce platforms are option-value "
+                 "items without bars. All values potential."),
+        "sub": "Measured by tools/ecosystem_valuation.py on local clones (2026-12-01); ranged rows are mid-points",
+        "tag": "ASRP · VALUATION",
+        "rows": [
+            ("AION Command Center — as-is P50", AION[1], BLUE, True),
+            ("ASRP Agents Hierarchy — P50", HIER[1], TEAL, True),
+            ("Hypercomplex KB — 1,176 authored cards (corpus excluded)", 106136, VIOLET, True),
+            ("Arcanum12th course platform (school)", 109455, TEAL, True),
+            ("Crowdfunding research & campaign tooling", 85002, GOLD, True),
+            ("Education & audience — mid of $0–250K", 125000, GOLD, False),
+            ("DAAT Crystal study (protocols, analysis, evidence)", 44496, AMBER, True),
+            ("Patron traction — 0.5–1× of $164.1K", 82050, GREEN, False),
+            ("All Memory — organisational knowledge base", 28173, VIOLET, True),
+            ("ASRP.art platform (Axionetic)", 27885, GOLD, True),
+            ("IP portfolio — mid of at-cost $30–100K", 65000, GOLD, False),
+            ("Ecosystem marketing hub (this repo)", 27204, AMBER, True),
+            ("UAP course content", UAP_COURSE[1], AMBER, True),
+            ("Open AI Models Vault — curation only", VAULT[1], VIOLET, True),
+            ("UAP Study knowledge base", UAP_KB[1], AMBER, True),
+            ("AION brand", BRAND[1], BLUE, True),
+            ("9 smaller repos (newsroom, legal, UOS, emitter archives…)", 37510, MUTED, True),
+            ("Web: asrp.media platform (analogy)", 40000, GOLD, False),
+            ("Web: asrp.science journal platform (analogy)", 50000, GOLD, False),
+            ("Web: asrp.tech site platform (analogy)", 25000, GOLD, False),
+            ("Web content: 4 sites, 1,360 localized URLs", 22388, TEAL, True),
+        ],
+        "no_bar": ("GFS (code private) · commerce platforms", "not measurable here — option value"),
+        "legend": ["computed: live valuation model output", "ranged: mid of a potential range"],
+        "foot": "Bars to scale against the largest bar (AION $739,287). Measured = tools/ecosystem_valuation.py, cost approach. Nothing realized; not a public offer.",
+    },
+    "ru": {
+        "title": "Карта оценки подсистем — средние значения, потенциал",
+        "desc": ("Горизонтальные полосы значений подсистем в долларах, измеренных 2026-12-01 скриптом "
+                 "tools/ecosystem_valuation.py по локальным клонам (затратный подход: COCOMO II с "
+                 "AI-калибровкой для кода плюс канал написанных страниц, со скидкой на зрелость): AION "
+                 "739 287 P50 и иерархия агентов 425 308 P50 из их живых моделей; корпус «гиперкомплексные "
+                 "числа» 691 752 (сырой, 16 коммитов); платформа школы Arcanum12th 122 400; краудфандинг "
+                 "85 002; образование и аудитория — середина 0–250 тыс. = 125 000; исследование DAAT "
+                 "Crystal 44 496; меценатская тракция — середина 82 050; All Memory 28 173; ASRP.art "
+                 "27 885; портфель ИС — середина 65 000; маркетинговый хаб 27 204; курс UAP 64 000; "
+                 "курация Models Vault 32 000; база знаний UAP 20 000; бренд AION 2 000; девять меньших "
+                 "репо 37 510. GFS (приватный код) и коммерческие платформы — опционные статьи без "
+                 "полос. Все значения потенциальные."),
+        "sub": "Измерено tools/ecosystem_valuation.py по локальным клонам (2026-12-01); диапазонные строки — середины",
+        "tag": "ASRP · ОЦЕНКА",
+        "rows": [
+            ("AION Command Center — как есть P50", AION[1], BLUE, True),
+            ("Иерархия агентов ASRP — P50", HIER[1], TEAL, True),
+            ("Корпус «гиперкомплексные числа» (сырой)", 691752, VIOLET, True),
+            ("Платформа курса Arcanum12th (школа)", 122400, TEAL, True),
+            ("Краудфандинг: исследования и инструменты", 85002, GOLD, True),
+            ("Образование и аудитория — середина $0–250 тыс.", 125000, GOLD, False),
+            ("Исследование DAAT Crystal (протоколы, анализ)", 44496, AMBER, True),
+            ("Меценатская тракция — 0,5–1 от $164,1 тыс.", 82050, GREEN, False),
+            ("All Memory — база знаний организации", 28173, VIOLET, True),
+            ("Платформа ASRP.art (Axionetic)", 27885, GOLD, True),
+            ("Портфель ИС — середина себестоимости $30–100 тыс.", 65000, GOLD, False),
+            ("Маркетинговый хаб (этот репо)", 27204, AMBER, True),
+            ("Контент курса UAP", UAP_COURSE[1], AMBER, True),
+            ("Open AI Models Vault — только курация", VAULT[1], VIOLET, True),
+            ("База знаний UAP Study", UAP_KB[1], AMBER, True),
+            ("Бренд AION", BRAND[1], BLUE, True),
+            ("9 меньших репо (ньюсрум, юрреестр, UOS, эмиттер)", 37510, MUTED, True),
+            ("Веб: платформа asrp.media (аналогия)", 40000, GOLD, False),
+            ("Веб: платформа журнала asrp.science (аналогия)", 50000, GOLD, False),
+            ("Веб: платформа сайта asrp.tech (аналогия)", 25000, GOLD, False),
+            ("Веб-контент: 4 сайта, 1 360 URL", 22388, TEAL, True),
+        ],
+        "no_bar": ("GFS (код приватный) · коммерческие платформы", "здесь не измерить — опционная стоимость"),
+        "legend": ["вычислено: выход живой модели оценки", "диапазон: середина потенциального диапазона"],
+        "foot": "Полосы в масштабе к наибольшей (AION $739 287). Измерено = tools/ecosystem_valuation.py, затратный подход. Ничего не реализовано; не публичная офферта.",
+    },
+}
+
+
+def subsystems(lang):
+    c = VAL_SUB[lang]
+    W, H = 1200, 1010
+    o = [svg_open(W, H, c["title"], c["desc"])]
+    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
+    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
+    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
+
+    tx0, tx1 = 460, 1140
+    vmax = float(AION[1])
+    y = 118
+    for label, v, col, computed in c["rows"]:
+        lw = tx0 - 24 - 14
+        o.append(text(24, y + 16, label, FS_SMALL, INK, "start", 600, 0, lw))
+        bw = (tx1 - tx0) * v / vmax
+        o.append("<rect x='%d' y='%d' width='%.1f' height='18' rx='9' fill='%s' fill-opacity='0.85'/>"
+                 % (tx0, y, bw, col))
+        end = tx0 + bw
+        box = 1200 - (end + 8) - 24
+        if box >= 90:
+            o.append(text("%.1f" % (end + 8), y + 14, fmt_usd(v), FS_SMALL, INK, "start", 700, 0, box))
+        else:
+            o.append(text("%.1f" % (end - 10), y + 14, fmt_usd(v), FS_SMALL, BG0, "end", 700, 0, bw - 24))
+        if computed:
+            o.append("<circle cx='%d' cy='%d' r='4' fill='%s'/>" % (tx0 - 8, y + 9, col))
+        y += 40
+    label, note = c["no_bar"]
+    o.append(text(24, y + 16, label, FS_SMALL, INK, "start", 600, 0, tx0 - 24 - 14))
+    o.append(text(tx0, y + 16, note, FS_SMALL, MUTED, "start", 400, 0, 400))
+
+    lx = 24
+    ly = H - 76
+    o.append("<circle cx='%d' cy='%d' r='5' fill='%s'/>" % (lx + 6, ly - 4, TEAL))
+    o.append(text(lx + 20, ly, c["legend"][0], FS_SMALL, MUTED, "start", 400, 0, 420))
+    lx = lx + 20 + int(text_width(c["legend"][0], FS_SMALL)) + 34
+    o.append("<circle cx='%d' cy='%d' r='5' fill='%s'/>" % (lx + 6, ly - 4, GOLD))
+    o.append(text(lx + 20, ly, c["legend"][1], FS_SMALL, MUTED, "start", 400, 0, 420))
+    o.append(text(24, H - 18, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    o.append("</svg>\n")
+    return "\n".join(o)
+
+
+# --- scenarios + uplift ladder ---------------------------------------------------------------
+VAL_SCEN = {
+    "en": {
+        "title": "Aggregate scenarios and modelled value growth path",
+        "desc": ("Top: aggregate ecosystem scenario ranges on one scale, conservative 0.8 to 1.5 million "
+                 "dollars, base 3 to 5 million, upside 10 to 22 million dollars, all potential. Bottom: "
+                 "modelled milestone ladder with cumulative typical values: today as-is core P50 "
+                 "1,282,595 dollars; cure AION chain of title adds about 111 thousand dollars (AION to "
+                 "about 850 thousand); AION first paying pilot lifts AION to about 1.05 million (core "
+                 "about 1.70 million); three letters of intent plus a seed round lift AION to about "
+                 "1.30 million (core about 1.95 million); one patent granted lifts IP to 100 thousand "
+                 "to 1 million plus (ecosystem base about 3.5 to 6 million); first B2G/B2B contract opens "
+                 "the upside branch 10 to 22 million; a funded UAP or defense program adds a 5 to 25 "
+                 "million dollar program envelope, revenue over program years, outside asset value. "
+                 "Frontier breakthrough options are kept outside the range: at one in a million chance "
+                 "and a 10 billion dollar payoff discounted 25 percent over 15 years the option is "
+                 "worth about 350 dollars today; 1 million dollars would need about 0.28 percent "
+                 "probability, which no evidence supports. Everything potential, nothing realized."),
+        "sub": "Scenarios from docs/VALUATION.md; ladder modelled from sibling-repository valuations",
+        "tag": "ASRP · VALUATION",
+        "scen": [
+            ("Conservative", CONSERV, AMBER, "$0.8–1.5M"),
+            ("Base", BASE, GREEN, "$3–5M"),
+            ("Upside", UPSIDE, VIOLET, "$10–22M"),
+        ],
+        "ladder_lbl": "Modelled uplift ladder — cumulative typical values (potential)",
+        "steps": [
+            ("1 · Today — as-is", "computed core, live models", "$1.28M P50", BLUE),
+            ("2 · Cure AION title", "~$6K legal, ~1 month", "core → $1.39M", TEAL),
+            ("3 · AION first paid pilot", "per AION valuation v2", "core → $1.70M", TEAL),
+            ("4 · 3 LOIs + seed round", "per AION valuation v2", "core → $1.95M", TEAL),
+            ("5 · ≥1 patent granted", "IP: $30–100K → $100K–1M+", "ecosystem → $3.5–6M", GOLD),
+            ("6 · First B2G/B2B contract", "scorecard + VC branch", "ecosystem → $10–22M", VIOLET),
+            ("7 · Funded UAP program", "revenue envelope, 1–2 years", "+$5–25M program", GREEN),
+            ("Frontier options", "breakthrough tech, p ≈ 10⁻⁶", "≈$0 today — outside", MUTED),
+        ],
+        "foot": "Ladder values are model outputs of the sibling valuations (2026-12-01); step 7 is a revenue envelope, not an asset value.",
+    },
+    "ru": {
+        "title": "Сценарии и модельная лестница роста стоимости",
+        "desc": ("Сверху: диапазоны сводных сценариев экосистемы на одной шкале — консервативный 0,8–1,5 "
+                 "млн долларов, базовый 3–5 млн, верхний 10–22 млн, всё потенциально. Снизу: модельная "
+                 "лестница вех с накопленными типовыми значениями: сегодня как есть — ядро P50 "
+                 "1 282 595 долларов; устранение разрыва прав на AION добавляет около 111 тыс. долларов "
+                 "(AION до ~850 тыс.); первый платный пилот AION поднимает AION до ~1,05 млн (ядро ~1,70 млн); "
+                 "три письма о намерениях плюс seed-раунд — AION до ~1,30 млн (ядро ~1,95 млн); выдача "
+                 "хотя бы одного патента поднимает ИС до 100 тыс. – 1 млн+ (экосистема ~3,5–6 млн); "
+                 "первый контракт B2G/B2B открывает верхнюю ветвь 10–22 млн; профинансированная программа "
+                 "UAP или обороны добавляет тендерный коридор 5–25 млн долларов — выручка на годы "
+                 "программы, вне стоимости активов. Пограничные прорывные опционы остаются вне диапазона: "
+                 "при вероятности один к миллиону и выплате 10 млрд долларов с дисконтом 25% на 15 лет "
+                 "опцион стоит сегодня около 350 долларов; для 1 млн долларов нужна вероятность около "
+                 "0,28%, подтверждений которой нет. Всё потенциально, ничего не реализовано."),
+        "sub": "Сценарии из docs/VALUATION.ru.md; лестница смоделирована по оценкам смежных репозиториев",
+        "tag": "ASRP · ОЦЕНКА",
+        "scen": [
+            ("Консервативный", CONSERV, AMBER, "$0,8–1,5 млн"),
+            ("Базовый", BASE, GREEN, "$3–5 млн"),
+            ("Верхний", UPSIDE, VIOLET, "$10–22 млн"),
+        ],
+        "ladder_lbl": "Модельная лестница роста — накопленные типовые значения (потенциал)",
+        "steps": [
+            ("1 · Сегодня — как есть", "ядро из живых моделей", "$1,28 млн P50", BLUE),
+            ("2 · Права AION оформлены", "~$6 тыс. юристам, ~1 месяц", "ядро → $1,39 млн", TEAL),
+            ("3 · Первый пилот AION", "по оценке AION v2", "ядро → $1,70 млн", TEAL),
+            ("4 · 3 LOI + seed-раунд", "по оценке AION v2", "ядро → $1,95 млн", TEAL),
+            ("5 · Выдан ≥1 патент", "ИС: $30–100 тыс. → $100 тыс.+", "экосистема → $3,5–6 млн", GOLD),
+            ("6 · Контракт B2G/B2B", "ветвь скоринга и VC", "экосистема → $10–22 млн", VIOLET),
+            ("7 · Программа UAP", "коридор выручки, 1–2 года", "+$5–25 млн программа", GREEN),
+            ("Пограничные опционы", "прорывные технологии, p ≈ 10⁻⁶", "≈$0 — вне диапазона", MUTED),
+        ],
+        "foot": "Значения лестницы — выходы моделей смежных оценок (2026-12-01); шаг 7 — коридор выручки, не стоимость актива.",
+    },
+}
+
+
+def scenarios(lang):
+    c = VAL_SCEN[lang]
+    W, H = 1200, 780
+    o = [svg_open(W, H, c["title"], c["desc"])]
+    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
+    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
+    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
+
+    tx0, tx1, vmax = 380, 1150, 24e6
+    y = 110
+    for label, (lo, hi), col, val in c["scen"]:
+        range_bar(o, y, lo, hi, vmax, tx0, tx1, col, label, None, val)
+        y += 64
+    axis_ticks(o, y + 6, vmax, tx0, tx1, "M", 5e6)
+
+    # ladder
+    py = 350
+    o.append("<rect x='24' y='%d' width='%d' height='344' rx='%d' fill='%s' stroke='%s'/>"
+             % (py, W - 48, RADIUS + 2, PANEL, LINE))
+    o.append(text(40, py + 30, c["ladder_lbl"], FS_KICKER, TEAL, "start", 800, 0.6, 900))
+    bw, bh, gap = 262, 118, 14
+    for i, (title, line, val, col) in enumerate(c["steps"]):
+        row, col_i = divmod(i, 4)
+        x = 40 + col_i * (bw + gap)
+        by = py + 56 + row * (bh + 22)
+        dashed = i == 7
+        dash = " stroke-dasharray='6 6'" if dashed else ""
+        o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s'%s/>"
+                 % (x, by, bw, bh, RADIUS, PANEL, col, dash))
+        o.append(text(x + 14, by + 28, title, 15, INK, "start", 700, 0, bw - 28))
+        o.append(text(x + 14, by + 54, line, FS_SMALL, MUTED, "start", 400, 0, bw - 28))
+        o.append(text(x + 14, by + 86, val, 15, col, "start", 800, 0, bw - 28))
+        if col_i < 3 and i < 6:
+            ax = x + bw + 2
+            ay = by + bh / 2
+            o.append("<line x1='%.0f' y1='%.0f' x2='%.0f' y2='%.0f' stroke='%s' stroke-width='2.2' "
+                     "marker-end='url(#vup)'/>" % (ax, ay, ax + gap - 4, ay, col))
+    o.append("<defs><marker id='vup' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' "
+             "orient='auto'><path d='M0,0 L10,5 L0,10z' fill='%s'/></marker></defs>" % TEAL)
+
+    o.append(text(24, H - 16, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    o.append("</svg>\n")
+    return "\n".join(o)
+
+
+# --- tender / contract pipeline --------------------------------------------------------------
+VAL_TENDERS = {
+    "en": {
+        "title": "Tender and contract pipeline — funding sources",
+        "desc": ("Four pipeline stages. Stage 1 targets: DoD primes via the UAP study (target); "
+                 "foundations FQxI and Templeton class for the temporal-research direction (target from "
+                 "owner research, not verified); Tuttle Capital and the UFOD ETF (letter drafted, not sent). "
+                 "Stage 2 access and portal: DARPA BAA proposal-portal access since September 2025 (stated; "
+                 "portal access, not an award); agri grants UA and MD (pipeline, not verified); Cortical Labs "
+                 "sponsored-research talks (ongoing, stated). Stage 3 proposals submitted: NCI SBIR FY26 "
+                 "pediatric and rare cancers — applied August 2025, systemically cancelled October 2025. "
+                 "Stage 4 programs and contracts: none signed yet. Envelope if a program is won: 5 to 25 "
+                 "million dollars per program, AAWSAP-class program-cost comparable (about 10 million dollars "
+                 "per 2 years); that envelope is revenue over program years, not an asset valuation."),
+        "sub": "Statuses are words with evidence levels; an access right is not an award",
+        "tag": "ASRP · VALUATION",
+        "stages": [
+            ("1 · Targets", "outreach lists", MUTED),
+            ("2 · Access / portal", "rights and talks", BLUE),
+            ("3 · Proposal submitted", "under evaluation", GOLD),
+            ("4 · Program / contract", "funding flows", GREEN),
+        ],
+        "cols": [
+            [
+                ("DoD primes — via UAP study", "TARGET"),
+                ("Foundations: FQxI · Templeton-class", "TARGET · owner research"),
+                ("Tuttle Capital / UFOD ETF", "LETTER DRAFTED · NOT SENT"),
+            ],
+            [
+                ("DARPA BAA proposal portal", "ACCESS · STATED (not an award)"),
+                ("Agri grants UA / MD", "PIPELINE · NOT VERIFIED"),
+                ("Cortical Labs — sponsored research", "TALKS ONGOING · STATED"),
+            ],
+            [
+                ("NCI SBIR FY26 — pediatric & rare cancers", "APPLIED AUG 2025 · CANCELLED OCT 2025"),
+            ],
+            [
+                ("No signed contract yet", "—"),
+            ],
+        ],
+        "envelope": "Envelope if won: $5–25M per program (AAWSAP ~$10M / 2 yrs is a program COST comparable — revenue over program years, not asset value)",
+        "foot": "DARPA item = proposal-portal access, not an award. Evidence: docs/RESEARCH_AND_IP.md · docs/TRACK_RECORD.md · docs/FUNDING.md",
+    },
+    "ru": {
+        "title": "Тендеры и конвейер — источники финансирования",
+        "desc": ("Четыре стадии конвейера. Стадия 1, цели: primes DoD через исследование UAP (цель); "
+                 "фонды класса FQxI и Templeton для направления темпоральных исследований (цель из "
+                 "собственных проработок владельца, не проверено); Tuttle Capital и ETF UFOD (письмо "
+                 "составлено, не отправлено). Стадия 2, доступ и порталы: доступ к порталу заявок DARPA BAA "
+                 "с сентября 2025 (заявлено; доступ к порталу, не награда); агрогранты UA и MD (в работе, "
+                 "не проверено); переговоры о спонсируемом исследовании с Cortical Labs (идут, заявлено). "
+                 "Стадия 3, поданные заявки: NCI SBIR FY26 по детским и редким ракам — подана в августе "
+                 "2025, системно отменена в октябре 2025. Стадия 4, программы и контракты: подписанных "
+                 "нет. Коридор при выигрыше программы: 5–25 млн долларов на программу, компаратор затрат "
+                 "госпрограмм класса AAWSAP (около 10 млн долларов за 2 года); этот коридор — выручка "
+                 "на годы программы, а не оценка стоимости актива."),
+        "sub": "Статусы — слова с уровнем доказательности; право доступа — не награда",
+        "tag": "ASRP · ОЦЕНКА",
+        "stages": [
+            ("1 · Цели", "списки аутрича", MUTED),
+            ("2 · Доступ / портал", "права и переговоры", BLUE),
+            ("3 · Заявка подана", "на рассмотрении", GOLD),
+            ("4 · Программа / контракт", "финансирование", GREEN),
+        ],
+        "cols": [
+            [
+                ("Primes DoD — через исследование UAP", "ЦЕЛЬ"),
+                ("Фонды: FQxI · класса Templeton", "ЦЕЛЬ · проработка владельца"),
+                ("Tuttle Capital / ETF UFOD", "ПИСЬМО СОСТАВЛЕНО · НЕ ОТПРАВЛЕНО"),
+            ],
+            [
+                ("Портал заявок DARPA BAA", "ДОСТУП · ЗАЯВЛЕНО (не награда)"),
+                ("Агрогранты UA / MD", "В РАБОТЕ · НЕ ПРОВЕРЕНО"),
+                ("Cortical Labs — спонсируемое исследование", "ПЕРЕГОВОРЫ · ЗАЯВЛЕНО"),
+            ],
+            [
+                ("NCI SBIR FY26 — детские и редкие раки", "ПОДАНО АВГ 2025 · ОТМЕНЕНО ОКТ 2025"),
+            ],
+            [
+                ("Подписанных контрактов нет", "—"),
+            ],
+        ],
+        "envelope": "Коридор при выигрыше: $5–25 млн на программу (AAWSAP ~$10 млн / 2 года — компаратор ЗАТРАТ; выручка на годы, не оценка актива)",
+        "foot": "Пункт DARPA = доступ к порталу заявок, не награда. Доказательства: docs/RESEARCH_AND_IP.ru.md · docs/TRACK_RECORD.ru.md · docs/FUNDING.ru.md",
+    },
+}
+
+
+def tenders(lang):
+    c = VAL_TENDERS[lang]
+    W, H = 1200, 620
+    o = [svg_open(W, H, c["title"], c["desc"])]
+    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
+    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
+    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
+
+    cw, gap = 272, 20
+    x0 = 24
+    for i, (name, note, col) in enumerate(c["stages"]):
+        x = x0 + i * (cw + gap)
+        o.append("<rect x='%d' y='104' width='%d' height='64' rx='%d' fill='%s' stroke='%s' stroke-width='1.6'/>"
+                 % (x, cw, RADIUS, PANEL, col))
+        o.append(text(x + 14, 130, name, 15, INK, "start", 700, 0, cw - 28))
+        o.append(text(x + 14, 154, note, FS_SMALL, MUTED, "start", 400, 0, cw - 28))
+        yy = 192
+        for item, status in c["cols"][i]:
+            ih = 88
+            o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s' stroke-opacity='0.7'/>"
+                     % (x, yy, cw, ih, RADIUS, PANEL, col))
+            lines = wrap(item, FS_SMALL, cw - 28, True)
+            ty = yy + 26
+            for ln in lines:
+                o.append(text(x + 14, ty, ln, FS_SMALL, INK, "start", 600, 0, cw - 28))
+                ty += 19
+            for sl in wrap(status, FS_MIN, cw - 28, True):
+                o.append(text(x + 14, ty + 6, sl, FS_MIN, col, "start", 800, 0, cw - 28))
+                ty += 18
+            yy += ih + 16
+        if i < 3:
+            o.append("<line x1='%d' y1='136' x2='%d' y2='136' stroke='%s' stroke-width='2.2' "
+                     "marker-end='url(#vup)'/>" % (x + cw + 2, x + cw + gap - 4, TEAL))
+    chip(o, 24, 540, 1152 - 4, c["envelope"], GOLD, box_extra=1120)
+    o.append(text(24, H - 16, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    o.append("</svg>\n")
+    return "\n".join(o)
+
+
+# --- crowdfunding forecast -------------------------------------------------------------------
+VAL_CF = {
+    "en": {
+        "title": "Crowdfunding forecast — Inspira-X (planned)",
+        "desc": ("Three forecast scenario bars on one scale: pessimistic 15 to 50 thousand dollars, base "
+                 "goal 50 to 250 thousand, optimistic 250 thousand to 1 million (only with a major media "
+                 "push). Method: benchmark of 15 to 25 comparable hardware and medtech campaigns gives a "
+                 "median raise of about 30 to 150 thousand dollars and a top decile of 1 to 2 million; "
+                 "forecast = audience times conversion times average pledge. The campaign is planned, "
+                 "not launched; the forecast is a scenario, never a commitment; nothing here is realized "
+                 "revenue."),
+        "sub": "Forecast = audience × conversion × average pledge; benchmark: 15–25 comparable campaigns",
+        "tag": "ASRP · VALUATION",
+        "scen": [
+            ("Pessimistic — soft launch to patrons", (15e3, 50e3), AMBER, "$15–50K"),
+            ("Base goal — Kickstarter-class campaign", CF_BASE, GREEN, "$50–250K"),
+            ("Optimistic — only with a major media push", (250e3, 1e6), VIOLET, "$250K–1M"),
+        ],
+        "chips": [
+            ("Status: PLANNED — NOT LAUNCHED", GOLD),
+            ("Donate link live: asrp.tech/en/donate/asrp", TEAL),
+        ],
+        "foot": "Median comparable raise ~$30–150K; top decile $1–2M. A forecast is a scenario, never a commitment.",
+    },
+    "ru": {
+        "title": "Прогноз краудфандинга — Inspira-X (в планах)",
+        "desc": ("Три прогнозных сценария на одной шкале: пессимистичный 15–50 тыс. долларов, базовая "
+                 "цель 50–250 тыс., оптимистичный 250 тыс. – 1 млн (только при крупной медиа-кампании). "
+                 "Метод: бенчмарк 15–25 сопоставимых hardware- и medtech-кампаний даёт медиану сбора "
+                 "~30–150 тыс. долларов и верхний дециль 1–2 млн; прогноз = аудитория × конверсия × "
+                 "средний чек. Кампания в планах, не запущена; прогноз — сценарий, никогда не "
+                 "обязательство; здесь нет реализованной выручки."),
+        "sub": "Прогноз = аудитория × конверсия × средний чек; бенчмарк: 15–25 сопоставимых кампаний",
+        "tag": "ASRP · ОЦЕНКА",
+        "scen": [
+            ("Пессимистичный — мягкий запуск", (15e3, 50e3), AMBER, "$15–50 тыс."),
+            ("Базовая цель — кампания Kickstarter", CF_BASE, GREEN, "$50–250 тыс."),
+            ("Оптимистичный — при медиа-кампании", (250e3, 1e6), VIOLET, "$0,25–1 млн"),
+        ],
+        "chips": [
+            ("Статус: В ПЛАНАХ — НЕ ЗАПУЩЕНА", GOLD),
+            ("Донат-ссылка работает: asrp.tech/ru/donate/asrp", TEAL),
+        ],
+        "foot": "Медиана сопоставимых сборов ~$30–150 тыс.; верхний дециль $1–2 млн. Прогноз — сценарий, не обязательство.",
+    },
+}
+
+
+def crowdfunding(lang):
+    c = VAL_CF[lang]
+    W, H = 1200, 500
+    o = [svg_open(W, H, c["title"], c["desc"])]
+    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
+    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
+    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
+
+    tx0, tx1, vmax = 400, 1150, 1.2e6
+    y = 116
+    for label, (lo, hi), col, val in c["scen"]:
+        range_bar(o, y, lo, hi, vmax, tx0, tx1, col, label, None, val)
+        y += 66
+    axis_ticks(o, y + 6, vmax, tx0, tx1, "K", 200e3)
+    x = 24
+    for s, col in c["chips"]:
+        w = int(text_width(s, FS_SMALL, True)) + 30
+        chip(o, x, 388, w, s, col)
+        x += w + 12
+    o.append(text(24, H - 16, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    o.append("</svg>\n")
+    return "\n".join(o)
+
+
+# --- component cards (regenerated replacement for the hand-made valuation-map) ----------------
+VAL_MAP = {
+    "en": {
+        "title": "Component valuation map v2 — potential, not realized",
+        "desc": ("Nine component cards with value ranges and methods. ASRP Agents Hierarchy: computed "
+                 "asset 425,308 dollars P50, live model, 837 agents, 810 tool-verified. AION Command "
+                 "Center: as-is 739,287 dollars P50, eleven methods, Monte Carlo 20 thousand runs; cured "
+                 "title 0.85 million. UAP course, Vault, knowledge base, brand: 64, 32, 20 and 2 thousand "
+                 "dollars. IP portfolio of 6 Kazpatent applications plus PCT plus US copyright: 30 to 100 "
+                 "thousand at cost, option value after grant. Research programs plasma, agri, yeast, DAAT: "
+                 "lab stage, funding-ceiling analogy only. UAP and defense-adjacent R&D: 5 to 25 million "
+                 "per program if contracted; revenue envelope, not equity value. Education and audience: "
+                 "0 to 250 thousand, media revenue not verified. Patron traction: about 165 thousand "
+                 "counted at 0.5 to 1 as validation. Commerce platforms and GFS: option value, "
+                 "pre-revenue. Every figure potential."),
+        "sub": "Computed rows from live sibling-repository models (2026-12-01); ranged rows from docs/VALUATION.md",
+        "tag": "ASRP · VALUATION",
+        "cards": [
+            ("ASRP Agents Hierarchy", ["837 agents · 810 tool-verified (96.8%)",
+                                        "Computed asset: $425,308 P50",
+                                        "P10 $245K · P90 $714K (20k runs)"], "Method: COCOMO II AI-calibrated + contracts", TEAL),
+            ("AION Command Center", ["Prototype 0.1.0-alpha.4",
+                                      "As-is: $739,287 P50 (P10 $123K · P90 $1.39M)",
+                                      "Title cured: $0.85M P50"], "Method: 11 methods · Monte Carlo 20k", BLUE),
+            ("UAP course · Vault · KB · brand", ["Course $64K · Vault curation $32K",
+                                                  "UAP knowledge base $20K · brand $2K"], "Method: cost + income halves (AION §A2)", GREEN),
+            ("IP portfolio (6 KZ + PCT + US ©)", ["At cost: $30–100K (grants: none yet)",
+                                                   "Post-grant $100K–1M+ — speculative"], "Method: cost-based + real options", GOLD),
+            ("Research programs (plasma, agri, yeast)", ["Lab stage; no private comparables",
+                                                          "AAWSAP ~$10M/2yr is a program COST analogy"], "Method: funding-ceiling analogy", AMBER),
+            ("UAP / defense-adjacent R&D", ["Envelope if contracted: $5–25M per program",
+                                             "revenue over program years, not equity value"], "Method: program-cost comparables", VIOLET),
+            ("Education & audience", ["$0–250K audience asset (mid $125K)",
+                                       "media revenue NOT VERIFIED"], "Method: scorecard audience factor", GOLD),
+            ("Patron traction", ["≈$165K cumulative ($164.1K repo-summed)",
+                                  "counted at 0.5–1× as validation only"], "Method: traction multiplier", GREEN),
+            ("Commerce platforms · GFS", ["Exchange, art, Kapusta: pre-revenue",
+                                           "GFS: back-solve needs revenue that does not exist"], "Method: real options — not quantified", AMBER),
+        ],
+        "foot": "Round ranges only — uncertainty at this stage is measured in multiples, not percentages. Nothing realized; not a public offer.",
+    },
+    "ru": {
+        "title": "Карта оценки компонентов v2 — потенциал",
+        "desc": ("Девять карточек компонентов с диапазонами и методами. Иерархия агентов ASRP: "
+                 "вычисленный актив 425 308 долларов P50, живая модель, 837 агентов, 810 "
+                 "инструментально проверены. AION Command Center: как есть 739 287 долларов P50, одиннадцать "
+                 "методов, Монте-Карло 20 тыс. прогонов; с оформленными правами 0,85 млн. Курс UAP, Vault, "
+                 "база знаний, бренд: 64, 32, 20 и 2 тыс. долларов. Портфель ИС из 6 заявок Казпатента плюс "
+                 "PCT плюс авторское право США: 30–100 тыс. по себестоимости, опционная стоимость после "
+                 "выдачи. Исследовательские программы плазма, агро, дрожжи, DAAT: лабораторная стадия, "
+                 "только аналогия потолка финансирования. UAP и смежные оборонные НИОКР: 5–25 млн на "
+                 "программу при контракте; коридор выручки, не стоимость доли. Образование и аудитория: "
+                 "0–250 тыс., доходы медиа не проверены. Меценатская тракция: около 165 тыс. в пересчёте "
+                 "0,5–1 как валидация. Коммерческие платформы и GFS: опционная стоимость, без выручки. "
+                 "Каждая цифра — потенциал."),
+        "sub": "Вычисленные строки из живых моделей смежных репозиториев (2026-12-01); диапазонные из docs/VALUATION.ru.md",
+        "tag": "ASRP · ОЦЕНКА",
+        "cards": [
+            ("Иерархия агентов ASRP", ["837 агентов · 810 проверены (96,8%)",
+                                        "Вычисленный актив: $425 308 P50",
+                                        "P10 $245 тыс. · P90 $714 тыс. (20 тыс. прогонов)"], "Метод: COCOMO II с AI-калибровкой + контракты", TEAL),
+            ("AION Command Center", ["Прототип 0.1.0-alpha.4",
+                                      "Как есть: $739 287 P50 (P10 $123 тыс. · P90 $1,39 млн)",
+                                      "Права оформлены: $0,85 млн P50"], "Метод: 11 методик · Монте-Карло 20 тыс.", BLUE),
+            ("Курс UAP · Vault · база · бренд", ["Курс $64 тыс. · курация Vault $32 тыс.",
+                                                  "База знаний UAP $20 тыс. · бренд $2 тыс."], "Метод: затраты + доход, пополам (AION §A2)", GREEN),
+            ("Портфель ИС (6 KZ + PCT + US ©)", ["По себестоимости: $30–100 тыс. (выдач нет)",
+                                                  "После выдачи $100 тыс.–1 млн+ — спекулятивно"], "Метод: затратный + реальные опционы", GOLD),
+            ("Исследовательские программы (плазма, агро, дрожжи)", ["Лабораторная стадия; частных компараторов нет",
+                                                                     "AAWSAP ~$10 млн/2 года — аналогия ЗАТРАТ программы"], "Метод: аналогия потолка финансирования", AMBER),
+            ("UAP / смежные оборонные НИОКР", ["Коридор при контракте: $5–25 млн на программу",
+                                                "выручка на годы программы, не стоимость доли"], "Метод: компараторы затрат госпрограмм", VIOLET),
+            ("Образование и аудитория", ["Актив аудитории $0–250 тыс. (середина $125 тыс.)",
+                                          "доходы медиа НЕ ПРОВЕРЕНЫ"], "Метод: скоринг, фактор аудитории", GOLD),
+            ("Меценатская тракция", ["≈$165 тыс. накопленно (в репо $164,1 тыс.)",
+                                     "в пересчёте 0,5–1 — только валидация"], "Метод: мультипликатор тракции", GREEN),
+            ("Коммерческие платформы · GFS", ["Биржа, арт, Kapusta: без выручки",
+                                               "GFS: обратный расчёт требует несуществующей выручки"], "Метод: реальные опционы — не квантифицировано", AMBER),
+        ],
+        "foot": "Только округлённые диапазоны — неопределённость на этой стадии измеряется кратностями, а не процентами. Ничего не реализовано; не публичная офферта.",
+    },
+}
+
+
+def comp_map(lang):
+    c = VAL_MAP[lang]
+    W, H = 1200, 640
+    o = [svg_open(W, H, c["title"], c["desc"])]
+    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
+    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
+    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
+
+    cw, ch, gap = 372, 148, 18
+    for i, (title, lines, method, col) in enumerate(c["cards"]):
+        row, col_i = divmod(i, 3)
+        x = 24 + col_i * (cw + gap)
+        y = 100 + row * (ch + 16)
+        o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s' stroke-width='1.6'/>"
+                 % (x, y, cw, ch, RADIUS, PANEL, col))
+        tlines = wrap(title, 15, cw - 32, True)
+        ty = y + 28
+        for tl in tlines:
+            o.append(text(x + 16, ty, tl, 15, INK, "start", 700, 0, cw - 32))
+            ty += 22
+        ty = max(ty + 4, y + 56)
+        for line in lines:
+            for ln in wrap(line, FS_SMALL, cw - 32):
+                o.append(text(x + 16, ty, ln, FS_SMALL, MUTED, "start", 400, 0, cw - 32))
+                ty += 19
+        for ln in wrap(method, FS_SMALL, cw - 32, True):
+            o.append(text(x + 16, ty + 4, ln, FS_SMALL, col, "start", 800, 0, cw - 32))
+            ty += 18
+    o.append(text(24, H - 16, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    o.append("</svg>\n")
+    return "\n".join(o)
+
+
+# --- entry point ------------------------------------------------------------------------------
+def write_all():
+    """Write every valuation infographic in both languages."""
+    for lang in ("en", "ru"):
+        write("docs/assets/infographics/valuation-dashboard.%s.svg" % lang, dashboard(lang))
+        write("docs/assets/infographics/valuation-subsystems.%s.svg" % lang, subsystems(lang))
+        write("docs/assets/infographics/valuation-scenarios.%s.svg" % lang, scenarios(lang))
+        write("docs/assets/infographics/valuation-tenders.%s.svg" % lang, tenders(lang))
+        write("docs/assets/infographics/valuation-crowdfunding.%s.svg" % lang, crowdfunding(lang))
+        write("docs/assets/infographics/valuation-map.%s.svg" % lang, comp_map(lang))
+
+
+if __name__ == "__main__":
+    write_all()
+

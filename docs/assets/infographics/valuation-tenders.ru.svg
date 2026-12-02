@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="t d">
+<title id="t">Тендеры и конвейер — источники финансирования</title>
+<desc id="d">Четыре стадии конвейера. Стадия 1, цели: primes DoD через исследование UAP (цель); фонды класса FQxI и Templeton для направления темпоральных исследований (цель из собственных проработок владельца, не проверено); Tuttle Capital и ETF UFOD (письмо составлено, не отправлено). Стадия 2, доступ и порталы: доступ к порталу заявок DARPA BAA с сентября 2025 (заявлено; доступ к порталу, не награда); агрогранты UA и MD (в работе, не проверено); переговоры о спонсируемом исследовании с Cortical Labs (идут, заявлено). Стадия 3, поданные заявки: NCI SBIR FY26 по детским и редким ракам — подана в августе 2025, системно отменена в октябре 2025. Стадия 4, программы и контракты: подписанных нет. Коридор при выигрыше программы: 5–25 млн долларов на программу, компаратор затрат госпрограмм класса AAWSAP (около 10 млн долларов за 2 года); этот коридор — выручка на годы программы, а не оценка стоимости актива.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='620' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Тендеры и конвейер — источники финансирования</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Статусы — слова с уровнем доказательности; право доступа — не награда</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ОЦЕНКА</text>
+<rect x='24' y='104' width='272' height='64' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='38' y='130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>1 · Цели</text>
+<text x='38' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>списки аутрича</text>
+<rect x='24' y='192' width='272' height='88' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-opacity='0.7'/>
+<text x='38' y='218' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Primes DoD — через исследование</text>
+<text x='38' y='237' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>UAP</text>
+<text x='38' y='262' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='800'>ЦЕЛЬ</text>
+<rect x='24' y='296' width='272' height='88' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-opacity='0.7'/>
+<text x='38' y='322' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Фонды: FQxI · класса Templeton</text>
+<text x='38' y='347' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='800'>ЦЕЛЬ · проработка владельца</text>
+<rect x='24' y='400' width='272' height='88' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-opacity='0.7'/>
+<text x='38' y='426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Tuttle Capital / ETF UFOD</text>
+<text x='38' y='451' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='800'>ПИСЬМО СОСТАВЛЕНО · НЕ</text>
+<text x='38' y='469' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='800'>ОТПРАВЛЕНО</text>
+<line x1='298' y1='136' x2='312' y2='136' stroke='#4ecdc4' stroke-width='2.2' marker-end='url(#vup)'/>
+<rect x='316' y='104' width='272' height='64' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='330' y='130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2 · Доступ / портал</text>
+<text x='330' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>права и переговоры</text>
+<rect x='316' y='192' width='272' height='88' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-opacity='0.7'/>
+<text x='330' y='218' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Портал заявок DARPA BAA</text>
+<text x='330' y='243' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='800'>ДОСТУП · ЗАЯВЛЕНО (не награда)</text>
+<rect x='316' y='296' width='272' height='88' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-opacity='0.7'/>
+<text x='330' y='322' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Агрогранты UA / MD</text>
+<text x='330' y='347' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='800'>В РАБОТЕ · НЕ ПРОВЕРЕНО</text>
+<rect x='316' y='400' width='272' height='88' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-opacity='0.7'/>
+<text x='330' y='426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Cortical Labs — спонсируемое</text>
+<text x='330' y='445' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>исследование</text>
+<text x='330' y='470' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#6f9bff' text-anchor='start' font-weight='800'>ПЕРЕГОВОРЫ · ЗАЯВЛЕНО</text>
+<line x1='590' y1='136' x2='604' y2='136' stroke='#4ecdc4' stroke-width='2.2' marker-end='url(#vup)'/>
+<rect x='608' y='104' width='272' height='64' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='622' y='130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>3 · Заявка подана</text>
+<text x='622' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>на рассмотрении</text>
+<rect x='608' y='192' width='272' height='88' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-opacity='0.7'/>
+<text x='622' y='218' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>NCI SBIR FY26 — детские и</text>
+<text x='622' y='237' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>редкие раки</text>
+<text x='622' y='262' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>ПОДАНО АВГ 2025 · ОТМЕНЕНО</text>
+<text x='622' y='280' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='800'>ОКТ 2025</text>
+<line x1='882' y1='136' x2='896' y2='136' stroke='#4ecdc4' stroke-width='2.2' marker-end='url(#vup)'/>
+<rect x='900' y='104' width='272' height='64' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='914' y='130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>4 · Программа / контракт</text>
+<text x='914' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>финансирование</text>
+<rect x='900' y='192' width='272' height='88' rx='12' fill='#0b1430' stroke='#34d399' stroke-opacity='0.7'/>
+<text x='914' y='218' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Подписанных контрактов нет</text>
+<text x='914' y='243' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='start' font-weight='800'>—</text>
+<rect x='24' y='540' width='1148' height='36' rx='18' fill='#ffcf5c' fill-opacity='0.08' stroke='#ffcf5c'/>
+<text x='598.0' y='563' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>Коридор при выигрыше: $5–25 млн на программу (AAWSAP ~$10 млн / 2 года — компаратор ЗАТРАТ; выручка на годы, не оценка актива)</text>
+<text x='24' y='604' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Пункт DARPA = доступ к порталу заявок, не награда. Доказательства: docs/RESEARCH_AND_IP.ru.md · docs/TRACK_RECORD.ru.md · docs/FUNDING.ru.md</text>
+</svg>

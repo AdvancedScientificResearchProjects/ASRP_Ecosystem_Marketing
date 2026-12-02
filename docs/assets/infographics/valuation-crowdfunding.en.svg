@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500" role="img" aria-labelledby="t d">
+<title id="t">Crowdfunding forecast — Inspira-X (planned)</title>
+<desc id="d">Three forecast scenario bars on one scale: pessimistic 15 to 50 thousand dollars, base goal 50 to 250 thousand, optimistic 250 thousand to 1 million (only with a major media push). Method: benchmark of 15 to 25 comparable hardware and medtech campaigns gives a median raise of about 30 to 150 thousand dollars and a top decile of 1 to 2 million; forecast = audience times conversion times average pledge. The campaign is planned, not launched; the forecast is a scenario, never a commitment; nothing here is realized revenue.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='500' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Crowdfunding forecast — Inspira-X (planned)</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Forecast = audience × conversion × average pledge; benchmark: 15–25 comparable campaigns</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · VALUATION</text>
+<text x='24' y='137' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Pessimistic — soft launch to patrons</text>
+<line x1='400' y1='139' x2='1150' y2='139' stroke='#2a3b78' stroke-opacity='0.6'/>
+<rect x='409.4' y='126' width='21.9' height='26' rx='13' fill='#ffa657' fill-opacity='0.25' stroke='#ffa657' stroke-width='1.8'/>
+<text x='441.2' y='144' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>$15–50K</text>
+<text x='24' y='203' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Base goal — Kickstarter-class campaign</text>
+<line x1='400' y1='205' x2='1150' y2='205' stroke='#2a3b78' stroke-opacity='0.6'/>
+<rect x='431.2' y='192' width='125.0' height='26' rx='13' fill='#34d399' fill-opacity='0.25' stroke='#34d399' stroke-width='1.8'/>
+<text x='566.2' y='210' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>$50–250K</text>
+<text x='24' y='269' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Optimistic — only with a major media push</text>
+<line x1='400' y1='271' x2='1150' y2='271' stroke='#2a3b78' stroke-opacity='0.6'/>
+<rect x='556.2' y='258' width='468.8' height='26' rx='13' fill='#a78bfa' fill-opacity='0.25' stroke='#a78bfa' stroke-width='1.8'/>
+<text x='1035.0' y='276' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='800'>$250K–1M</text>
+<text x='400.0' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0K</text>
+<text x='525.0' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1K</text>
+<text x='650.0' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2K</text>
+<text x='775.0' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>3K</text>
+<text x='900.0' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>4K</text>
+<text x='1025.0' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>5K</text>
+<text x='1150.0' y='320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>6K</text>
+<rect x='24' y='388' width='277' height='36' rx='18' fill='#ffcf5c' fill-opacity='0.08' stroke='#ffcf5c'/>
+<text x='162.5' y='411' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>Status: PLANNED — NOT LAUNCHED</text>
+<rect x='313' y='388' width='326' height='36' rx='18' fill='#4ecdc4' fill-opacity='0.08' stroke='#4ecdc4'/>
+<text x='476.0' y='411' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='middle' font-weight='700'>Donate link live: asrp.tech/en/donate/asrp</text>
+<text x='24' y='484' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Median comparable raise ~$30–150K; top decile $1–2M. A forecast is a scenario, never a commitment.</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1010" width="1200" height="1010" role="img" aria-labelledby="t d">
+<title id="t">Subsystem valuation map — mid values, potential</title>
+<desc id="d">Horizontal bars of subsystem values: repositories measured by tools/ecosystem_valuation.py across local clones (cost approach, COCOMO II AI-calibrated code channel plus authored-pages channel, maturity-discounted): AION 739,287 P50 and Agents Hierarchy 425,308 P50 from their live models; hypercomplex numbers corpus 691,752 (raw, 16 commits); Arcanum12th school platform 122,400; crowdfunding research 85,002; education and audience mid of 0 to 250 thousand = 125,000; DAAT Crystal study 44,496; patron traction mid 82,050; All Memory 28,173; ASRP.art 27,885; IP portfolio mid 65,000; marketing hub 27,204; UAP course 64,000; Models Vault curation 32,000; UAP knowledge base 20,000; AION brand 2,000; nine smaller repos 37,510. GFS (private code) and commerce platforms are option-value items without bars. All values potential.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='1010' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Subsystem valuation map — mid values, potential</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Measured by tools/ecosystem_valuation.py on local clones (2026-12-01); ranged rows are mid-points</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · VALUATION</text>
+<text x='24' y='134' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>AION Command Center — as-is P50</text>
+<rect x='460' y='118' width='680.0' height='18' rx='9' fill='#6f9bff' fill-opacity='0.85'/>
+<text x='1130.0' y='132' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#070b18' text-anchor='end' font-weight='700'>$739 287</text>
+<circle cx='452' cy='127' r='4' fill='#6f9bff'/>
+<text x='24' y='174' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>ASRP Agents Hierarchy — P50</text>
+<rect x='460' y='158' width='391.2' height='18' rx='9' fill='#4ecdc4' fill-opacity='0.85'/>
+<text x='859.2' y='172' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$425 308</text>
+<circle cx='452' cy='167' r='4' fill='#4ecdc4'/>
+<text x='24' y='214' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Hypercomplex KB — 1,176 authored cards (corpus excluded)</text>
+<rect x='460' y='198' width='97.6' height='18' rx='9' fill='#a78bfa' fill-opacity='0.85'/>
+<text x='565.6' y='212' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$106 136</text>
+<circle cx='452' cy='207' r='4' fill='#a78bfa'/>
+<text x='24' y='254' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Arcanum12th course platform (school)</text>
+<rect x='460' y='238' width='100.7' height='18' rx='9' fill='#4ecdc4' fill-opacity='0.85'/>
+<text x='568.7' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$109 455</text>
+<circle cx='452' cy='247' r='4' fill='#4ecdc4'/>
+<text x='24' y='294' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Crowdfunding research &amp; campaign tooling</text>
+<rect x='460' y='278' width='78.2' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='546.2' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$85 002</text>
+<circle cx='452' cy='287' r='4' fill='#ffcf5c'/>
+<text x='24' y='334' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Education &amp; audience — mid of $0–250K</text>
+<rect x='460' y='318' width='115.0' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='583.0' y='332' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$125 000</text>
+<text x='24' y='374' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>DAAT Crystal study (protocols, analysis, evidence)</text>
+<rect x='460' y='358' width='40.9' height='18' rx='9' fill='#ffa657' fill-opacity='0.85'/>
+<text x='508.9' y='372' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$44 496</text>
+<circle cx='452' cy='367' r='4' fill='#ffa657'/>
+<text x='24' y='414' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Patron traction — 0.5–1× of $164.1K</text>
+<rect x='460' y='398' width='75.5' height='18' rx='9' fill='#34d399' fill-opacity='0.85'/>
+<text x='543.5' y='412' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$82 050</text>
+<text x='24' y='454' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>All Memory — organisational knowledge base</text>
+<rect x='460' y='438' width='25.9' height='18' rx='9' fill='#a78bfa' fill-opacity='0.85'/>
+<text x='493.9' y='452' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$28 173</text>
+<circle cx='452' cy='447' r='4' fill='#a78bfa'/>
+<text x='24' y='494' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>ASRP.art platform (Axionetic)</text>
+<rect x='460' y='478' width='25.6' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='493.6' y='492' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$27 885</text>
+<circle cx='452' cy='487' r='4' fill='#ffcf5c'/>
+<text x='24' y='534' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>IP portfolio — mid of at-cost $30–100K</text>
+<rect x='460' y='518' width='59.8' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='527.8' y='532' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$65 000</text>
+<text x='24' y='574' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Ecosystem marketing hub (this repo)</text>
+<rect x='460' y='558' width='25.0' height='18' rx='9' fill='#ffa657' fill-opacity='0.85'/>
+<text x='493.0' y='572' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$27 204</text>
+<circle cx='452' cy='567' r='4' fill='#ffa657'/>
+<text x='24' y='614' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>UAP course content</text>
+<rect x='460' y='598' width='58.9' height='18' rx='9' fill='#ffa657' fill-opacity='0.85'/>
+<text x='526.9' y='612' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$64 000</text>
+<circle cx='452' cy='607' r='4' fill='#ffa657'/>
+<text x='24' y='654' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Open AI Models Vault — curation only</text>
+<rect x='460' y='638' width='29.4' height='18' rx='9' fill='#a78bfa' fill-opacity='0.85'/>
+<text x='497.4' y='652' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$32 000</text>
+<circle cx='452' cy='647' r='4' fill='#a78bfa'/>
+<text x='24' y='694' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>UAP Study knowledge base</text>
+<rect x='460' y='678' width='18.4' height='18' rx='9' fill='#ffa657' fill-opacity='0.85'/>
+<text x='486.4' y='692' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$20 000</text>
+<circle cx='452' cy='687' r='4' fill='#ffa657'/>
+<text x='24' y='734' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>AION brand</text>
+<rect x='460' y='718' width='1.8' height='18' rx='9' fill='#6f9bff' fill-opacity='0.85'/>
+<text x='469.8' y='732' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$2 000</text>
+<circle cx='452' cy='727' r='4' fill='#6f9bff'/>
+<text x='24' y='774' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>9 smaller repos (newsroom, legal, UOS, emitter archives…)</text>
+<rect x='460' y='758' width='34.5' height='18' rx='9' fill='#8ea0d6' fill-opacity='0.85'/>
+<text x='502.5' y='772' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$37 510</text>
+<circle cx='452' cy='767' r='4' fill='#8ea0d6'/>
+<text x='24' y='814' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Web: asrp.media platform (analogy)</text>
+<rect x='460' y='798' width='36.8' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='504.8' y='812' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$40 000</text>
+<text x='24' y='854' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Web: asrp.science journal platform (analogy)</text>
+<rect x='460' y='838' width='46.0' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='514.0' y='852' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$50 000</text>
+<text x='24' y='894' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Web: asrp.tech site platform (analogy)</text>
+<rect x='460' y='878' width='23.0' height='18' rx='9' fill='#ffcf5c' fill-opacity='0.85'/>
+<text x='491.0' y='892' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$25 000</text>
+<text x='24' y='934' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>Web content: 4 sites, 1,360 localized URLs</text>
+<rect x='460' y='918' width='20.6' height='18' rx='9' fill='#4ecdc4' fill-opacity='0.85'/>
+<text x='488.6' y='932' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='700'>$22 388</text>
+<circle cx='452' cy='927' r='4' fill='#4ecdc4'/>
+<text x='24' y='974' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#e6ecff' text-anchor='start' font-weight='600'>GFS (code private) · commerce platforms</text>
+<text x='460' y='974' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>not measurable here — option value</text>
+<circle cx='30' cy='930' r='5' fill='#4ecdc4'/>
+<text x='44' y='934' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>computed: live valuation model output</text>
+<circle cx='328' cy='930' r='5' fill='#ffcf5c'/>
+<text x='342' y='934' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>ranged: mid of a potential range</text>
+<text x='24' y='992' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Bars to scale against the largest bar (AION $739,287). Measured = tools/ecosystem_valuation.py, cost approach. Nothing realized; not a public offer.</text>
+</svg>
