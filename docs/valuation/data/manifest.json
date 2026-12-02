@@ -42,6 +42,15 @@
    ],
    "units": "USD"
   },
+  "banchenko_market.json": {
+   "path": "docs/valuation/data/banchenko_market.json",
+   "schema": [
+    "external_tam (sleep economy, lucid dreaming growth, NFT market)",
+    "asrp_slices[6 slices: sleep retail, education, NFT, tokens, forecasts, stress]",
+    "banner_tiein"
+   ],
+   "units": "USD B/M; percentages are ASRP-reachable share of TAM (judgement)"
+  },
   "funding_programs.json": {
    "path": "docs/valuation/data/funding_programs.json",
    "schema": [

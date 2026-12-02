@@ -63,7 +63,7 @@ Quick navigation inside this page: [Scope and reading](#scope-standard-of-value-
 [How it was produced](#how-this-valuation-was-produced) · [Methods](#methodologies-applied) ·
 [Subsystems](#subsystem-valuation-map) · [Repo map](#measured-repository-by-repository-valuation) · [Web](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) · [Scenarios](#aggregate-scenarios) · [Revenue model](#potential-annual-revenue-model-not-statements) ·
 [Sales](#stated-product-sales-owner-disclosure) · [Journal](#asrpscience-journal-valuation-dedicated-view) · [Validation](#validation-uplift-scenarios-hyperbolic-medicine--medicine-of-time) ·
-[Tenders](#tenders-and-contract-pipeline) · [Funding forecast](#funding-participation-forecast--tenders-darpa-tesla-foundations) · [Crowdfunding](#crowdfunding-forecast-inspira-x) ·
+[Tenders](#tenders-and-contract-pipeline) · [Funding forecast](#funding-participation-forecast--tenders-darpa-tesla-foundations) · [Consciousness Economy](#consciousness-economy--banchenko-market-kapusta--banner-affiliate-model) · [Crowdfunding](#crowdfunding-forecast-inspira-x) ·
 [Uplift ladder](#value-growth-path-modelled-uplift-ladder) · [Frontier options](#frontier-options-outside-the-range) ·
 [Evidence](#evidence-status) · [Caveats](#mandatory-caveats) · [Sources](#sources)
 
@@ -291,6 +291,57 @@ The **Temporal Engineering Initiative** ($10M/3yr concept: lab $2.5M · chronome
 modeling $1M · verification $1.5M · patents/prototypes $1M) is the program these applications would
 fund; its full probability framing lives in [Validation scenarios](#validation-uplift-scenarios-hyperbolic-medicine--medicine-of-time).
 Machine-readable: [funding_programs.json](valuation/data/funding_programs.json).
+
+## Consciousness Economy — Banchenko Market, Kapusta & banner affiliate model
+
+![Consciousness economy](assets/infographics/valuation-banchenko.en.svg)
+
+**What this lens covers.** The Banchenko Market concept (2023, Московский экономический журнал,
+DOI 10.55186/2413046X_2023_8_8_414) defines a new economic direction: the market for lucid dreams
+and other transcendental states of consciousness. The peer-reviewed GMS/GFS paper (Jan 2025,
+Journal of Investment Banking and Finance, RG 388438082) formalised the infrastructure layer.
+The AiF interview (Jun 2024) publicly announced the market's formation.
+
+**External market signals (sourced):**
+
+- Lucid-dreaming research interest grows **5.6%/yr** (Pepe, University of Leuven, cited in the 2023 paper)
+- Global sleep economy: **$400–600B** (pillows, bedding, devices, pharma, food, services)
+- NFT market: peaked at **$25B** (2021), now ~$10B — the funding model uses author-token sales
+- MIT/Harvard/Montreal essay: marketers targeting dreams; TDI test 5/18 subjects dreamed the product
+- Cocoa stock rose ~90% after the Banchenko-Market article (cocoa → lucid-dreaming induction link)
+
+**ASRP-reachable slices** (from [banchenko_market.json](valuation/data/banchenko_market.json)):
+
+| Slice | ASRP channel | TAM reference | ASRP-reachable |
+|---|---|---|---|
+| Sleep comfort retail | media banners + ASRP.shop | $30–100B | 0.01–0.1% |
+| Lucid-dreaming education | Arcanum12th + ASRP.science + YouTube | $100–500M | 1–5% |
+| NFT author-token sales | ASRP.exchange + Kapusta.money | $0.5–25B | 0.01–0.5% |
+| Consciousness-state tokens (GMS on QRL) | ASRP.exchange + Kapusta | $1–10B | 0.1–2% |
+| GFS forecast sales | ASRP.exchange /stock + Kapusta rating | $5–50B | 0.01–0.5% |
+| Stress correction (Гривцова) | Arcanum12th + Body Food System | $10–50B | 0.01–0.1% |
+
+**Banner affiliate model — how the media ties in.** ASRP.media + YouTube banners recommend the
+market's own product slices (sleep comfort, tea, food, devices, pharma) to the audience; each click
+generates affiliate revenue (% of partner sale via Amazon, etc.) and drives traffic to ASRP.shop
+(DAAT Crystal, chocolate, future products). This is the self-reinforcing loop: media content →
+banner → affiliate/store revenue → funds research → publications → more media content. The loop is
+**running today** (media is live, banners active, store partially deployed).
+
+**Kapusta.money + ASRP.exchange: the token layer.** Kapusta.money is a rating substrate (centralised
++ decentralised layers; forecast accuracy ↑ → contributor status ↑). ASRP.exchange /stock is the
+consciousness-state marketplace. Together they form the trading infrastructure for the Banchenko
+Market's digital layer. Launch potential is modelled as:
+
+| Metric | Conservative | Base | Upside |
+|---|---|---|---:|
+| Transaction fees (yr-1, if launched) | $0 | $10–50K | $50–250K |
+| Token sale (Kapusta, if issued) | $0 | $50–250K | $250K–1M |
+| NFT publication-token sales | $0 | $5–20K | $20–100K |
+
+**Caveat:** the token/NFT lines are launch-scenario only; no token is issued, no exchange is live.
+The Banchenko Market itself is a concept from peer-reviewed papers — the market exists, but ASRP's
+dominant position in it is not yet validated by external users or revenue.
 
 ## ASRP.shop store potential (year-1 scenarios)
 

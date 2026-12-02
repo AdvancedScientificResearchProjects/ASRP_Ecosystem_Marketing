@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-01",
+ "external_tam": {
+  "global_sleep_economy_usd_b": [
+   400,
+   600
+  ],
+  "lucid_dreaming_research_growth_pct_yr": 5.6,
+  "nft_market_peak_usd_b": 25,
+  "nft_market_2024_usd_b": 10,
+  "dream_gadget_note": "MIT/Harvard/Montreal essay: TDI ad test 5/18 subjects dreamed product"
+ },
+ "asrp_slices": {
+  "sleep_comfort_retail": {
+   "desc": "pillows, bedding, devices, pharma, tea, food (B6/choline/tryptophan)",
+   "channel": "media banners + ASRP.shop",
+   "tam_usd_b": [
+    30,
+    100
+   ],
+   "asrp_pct": [
+    0.01,
+    0.1
+   ]
+  },
+  "lucid_dreaming_education": {
+   "desc": "OS courses, certification, books (Arcanum12th)",
+   "channel": "Arcanum12th + ASRP.science + YouTube",
+   "tam_usd_m": [
+    100,
+    500
+   ],
+   "asrp_pct": [
+    1,
+    5
+   ]
+  },
+  "nft_token_sales": {
+   "desc": "author-token model (4 NFT business models)",
+   "channel": "ASRP.exchange + Kapusta.money",
+   "tam_usd_m": [
+    500,
+    25000
+   ],
+   "asrp_pct": [
+    0.01,
+    0.5
+   ]
+  },
+  "consciousness_state_tokens": {
+   "desc": "GMS mental objects on QRL",
+   "channel": "ASRP.exchange + Kapusta",
+   "tam_usd_b": [
+    1,
+    10
+   ],
+   "asrp_pct": [
+    0.1,
+    2
+   ]
+  },
+  "gfs_forecast_sales": {
+   "desc": "forecasts as tradable asset",
+   "channel": "ASRP.exchange /stock",
+   "tam_usd_b": [
+    5,
+    50
+   ],
+   "asrp_pct": [
+    0.01,
+    0.5
+   ]
+  },
+  "stress_correction": {
+   "desc": "stress→dream content (Гривцова)",
+   "channel": "Arcanum12th + BFS + media",
+   "tam_usd_b": [
+    10,
+    50
+   ],
+   "asrp_pct": [
+    0.01,
+    0.1
+   ]
+  }
+ },
+ "banner_tiein": "banners → partner products + ASRP.shop",
+ "sources": [
+  "МЭЖ 2023 DOI 10.55186/2413046X_2023_8_8_414",
+  "RG 388438082 Jan 2025",
+  "АиФ Самара 10 Jun 2024",
+  "Pepe (Leuven) 5.6%/yr",
+  "MIT/Harvard/Montreal dream-invasion essay"
+ ]
+}

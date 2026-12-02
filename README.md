@@ -130,7 +130,7 @@ Quick navigation inside this page: [Scope and reading](docs/VALUATION.md#scope-s
 [How it was produced](docs/VALUATION.md#how-this-valuation-was-produced) · [Methods](docs/VALUATION.md#methodologies-applied) ·
 [Subsystems](docs/VALUATION.md#subsystem-valuation-map) · [Repo map](docs/VALUATION.md#measured-repository-by-repository-valuation) · [Web](docs/VALUATION.md#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) · [Scenarios](docs/VALUATION.md#aggregate-scenarios) · [Revenue model](docs/VALUATION.md#potential-annual-revenue-model-not-statements) ·
 [Sales](docs/VALUATION.md#stated-product-sales-owner-disclosure) · [Journal](docs/VALUATION.md#asrpscience-journal-valuation-dedicated-view) · [Validation](docs/VALUATION.md#validation-uplift-scenarios-hyperbolic-medicine--medicine-of-time) ·
-[Tenders](docs/VALUATION.md#tenders-and-contract-pipeline) · [Funding forecast](docs/VALUATION.md#funding-participation-forecast--tenders-darpa-tesla-foundations) · [Crowdfunding](docs/VALUATION.md#crowdfunding-forecast-inspira-x) ·
+[Tenders](docs/VALUATION.md#tenders-and-contract-pipeline) · [Funding forecast](docs/VALUATION.md#funding-participation-forecast--tenders-darpa-tesla-foundations) · [Consciousness Economy](docs/VALUATION.md#consciousness-economy--banchenko-market-kapusta--banner-affiliate-model) · [Crowdfunding](docs/VALUATION.md#crowdfunding-forecast-inspira-x) ·
 [Uplift ladder](docs/VALUATION.md#value-growth-path-modelled-uplift-ladder) · [Frontier options](docs/VALUATION.md#frontier-options-outside-the-range) ·
 [Evidence](docs/VALUATION.md#evidence-status) · [Caveats](docs/VALUATION.md#mandatory-caveats) · [Sources](docs/VALUATION.md#sources)
 <!-- /excerpt -->

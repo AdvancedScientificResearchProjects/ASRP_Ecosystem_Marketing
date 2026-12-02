@@ -243,6 +243,13 @@ def build(base):
         "disclaimer": "potential, not realized; owner-stated sales are marked as such; not a public offer",
     }
     funding = build_funding()
+    manifest["files"]["banchenko_market.json"] = {
+        "path": "docs/valuation/data/banchenko_market.json",
+        "schema": ["external_tam (sleep economy, lucid dreaming growth, NFT market)",
+                   "asrp_slices[6 slices: sleep retail, education, NFT, tokens, forecasts, stress]",
+                   "banner_tiein"],
+        "units": "USD B/M; percentages are ASRP-reachable share of TAM (judgement)",
+    }
     manifest["files"]["funding_programs.json"] = {
         "path": "docs/valuation/data/funding_programs.json",
         "schema": ["rows[program, status, probability, envelope_usd, ev_usd]", "totals[expected_value_usd, range_usd]"],

@@ -1415,13 +1415,133 @@ def funding(lang):
     return "\n".join(o)
 
 
+
+VAL_BANCHENKO = {
+    "en": {
+        "title": "Consciousness economy — Banchenko Market model",
+        "desc": ("The Banchenko Market concept (2023) defines the lucid-dreaming and transcendental-states "
+                 "market. External signals: research interest grows 5.6%/yr; global sleep economy $400-600B; "
+                 "NFT market peaked $25B. ASRP-reachable slices shown as bars: sleep comfort retail $30-100B "
+                 "(0.01-0.1% reachable), lucid-dreaming education $100-500M (1-5%), NFT author tokens $0.5-25B "
+                 "(0.01-0.5%), consciousness-state tokens $1-10B (0.1-2%), GFS forecasts $5-50B (0.01-0.5%), "
+                 "stress correction $10-50B (0.01-0.1%). The banner affiliate loop: media content → banners "
+                 "recommend sleep/OS products → affiliate % + store traffic → revenue → funds research → "
+                 "publications → more content. Kapusta token + ASRP.exchange launch scenarios: fees $10-250K, "
+                 "token sale $50K-1M, NFT publications $5-100K. Nothing launched yet; model, not statements."),
+        "sub": "Market defined in the 2023 peer-reviewed paper (МЭЖ, DOI 10.55186/2413046X_2023_8_8_414)",
+        "tag": "ASRP · ECONOMY",
+        "bars": [
+            ("Sleep comfort retail ($30–100B)", [30e9, 100e9], GREEN, "0.01–0.1% ASRP"),
+            ("GFS forecast sales ($5–50B)", [5e9, 50e9], BLUE, "0.01–0.5% ASRP"),
+            ("Stress correction ($10–50B)", [10e9, 50e9], GOLD, "0.01–0.1% ASRP"),
+            ("Consciousness tokens ($1–10B)", [1e9, 10e9], VIOLET, "0.1–2% ASRP"),
+            ("NFT author tokens ($0.5–25B)", [5e8, 25e9], AMBER, "0.01–0.5% ASRP"),
+            ("LD education ($100–500M)", [1e8, 5e8], TEAL, "1–5% ASRP"),
+        ],
+        "vmax": 100e9,
+        "loop_lbl": "Banner affiliate loop (running today)",
+        "loop_steps": ["media content", "banners → sleep/OS products", "affiliate % + store traffic", "revenue → research → publications"],
+        "token_lbl": "Kapusta + exchange launch scenarios",
+        "token_scen": [("Transaction fees yr-1", "$0 / $10–50K / $50–250K"),
+                       ("Kapusta token sale", "$0 / $50–250K / $250K–1M"),
+                       ("NFT publication tokens", "$0 / $5–20K / $20–100K")],
+        "growth_note": "LD research interest grows 5.6%/yr (Pepe, Leuven)",
+        "cocoa_note": "Cocoa stock +90% after Banchenko-Market article",
+        "foot": "TAM is whole-market reference, not ASRP revenue. Token/NFT lines: launch scenario only, nothing issued. Model, not statements.",
+    },
+    "ru": {
+        "title": "Экономика сознания — Рынок Банченко",
+        "desc": ("Концепция «Рынка-Банченко» (2023) определяет рынок осознанных сновидений и "
+                 "трансцендентальных состояний. Внешние сигналы: интерес растёт 5,6%/год; экономика сна "
+                 "$400–600 млрд; пик NFT $25 млрд. Достижимые для ASRP сегменты: комфорт сна $30–100 млрд "
+                 "(0,01–0,1%), образование ОС $100–500 млн (1–5%), авторские NFT $0,5–25 млрд (0,01–0,5%), "
+                 "токены сознания $1–10 млрд (0,1–2%), прогнозы GFS $5–50 млрд (0,01–0,5%), коррекция "
+                 "стресса $10–50 млрд (0,01–0,1%). Баннерный контур: медиа-контент → баннеры рекомендуют "
+                 "продукты сна/ОС → партнёрский % + трафик в магазин → выручка → исследования → публикации "
+                 "→ больше контента. Сценарии запуска Капусты + биржи: комиссии $10–250 тыс., продажа "
+                 "токена $50 тыс.–1 млн, NFT публикаций $5–100 тыс. Ничего не запущено; модель, а не утверждения."),
+        "sub": "Рынок определён в рецензируемой статье 2023 (МЭЖ, DOI 10.55186/2413046X_2023_8_8_414)",
+        "tag": "ASRP · ЭКОНОМИКА",
+        "bars": [
+            ("Комфорт сна ($30–100 млрд)", [30e9, 100e9], GREEN, "0,01–0,1% ASRP"),
+            ("Прогнозы GFS ($5–50 млрд)", [5e9, 50e9], BLUE, "0,01–0,5% ASRP"),
+            ("Коррекция стресса ($10–50 млрд)", [10e9, 50e9], GOLD, "0,01–0,1% ASRP"),
+            ("Токены сознания ($1–10 млрд)", [1e9, 10e9], VIOLET, "0,1–2% ASRP"),
+            ("Авторские NFT ($0,5–25 млрд)", [5e8, 25e9], AMBER, "0,01–0,5% ASRP"),
+            ("Образование ОС ($100–500 млн)", [1e8, 5e8], TEAL, "1–5% ASRP"),
+        ],
+        "vmax": 100e9,
+        "loop_lbl": "Баннерный контур (работает сегодня)",
+        "loop_steps": ["медиа-контент", "баннеры → товары сна/ОС", "партнёрский % + магазин", "выручка → исследования → публикации"],
+        "token_lbl": "Капуста + биржа: сценарии запуска",
+        "token_scen": [("Комиссии (год 1)", "$0 / $10–50 т / $50–250 т"),
+                       ("Продажа токена", "$0 / $50–250 т / $0,25–1 м"),
+                       ("NFT публикаций", "$0 / $5–20 т / $20–100 т")],
+        "growth_note": "Интерес к ОС растёт 5,6%/год (Pepe, Лёвен)",
+        "cocoa_note": "Какао +90% после статьи Рынок-Банченко",
+        "foot": "TAM — весь рынок, не выручка ASRP. Токены/NFT: только сценарий запуска, ничего не эмитировано. Модель, не утверждения.",
+    },
+}
+
+def banchenko(lang):
+    c = VAL_BANCHENKO[lang]
+    W, H = 1200, 800
+    o = [svg_open(W, H, c["title"], c["desc"])]
+    radial_glow(o, 1000, 100, 280, GOLD, 0.14)
+    radial_glow(o, 140, 680, 240, VIOLET, 0.12)
+    starfield(o, W, H, n=110, seed=113)
+    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
+    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
+    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
+
+    # market slices as 3D bars
+    tx0, tx1 = 460, 980
+    vmax = float(c["vmax"])
+    y = 118
+    for label, (lo, hi), col, note in c["bars"]:
+        o.append(text(24, y + 16, label, FS_SMALL, INK, "start", 600, 0, tx0 - 24 - 12))
+        bw = max((tx1 - tx0) * hi / vmax, 4)
+        bar3d_h(o, tx0, y, bw, 18, col, depth=6, shimmer=(bw > 100))
+        o.append(text("%.1f" % (tx0 + bw + 8), y + 15, "$%s–%s" % ("{:,.0f}".format(lo/1e9).rstrip('.0'), "{:,.0f}".format(hi/1e9).rstrip('.0')) + "B",
+                      FS_MIN, col, "start", 700, 0, 90))
+        o.append(text(996, y + 15, note, FS_MIN, MUTED, "start", 400, 0, 185))
+        y += 36
+
+    # growth + cocoa notes
+    glass(o, 24, y + 8, W - 48, 66, LINE, 0.5, RADIUS + 2)
+    o.append(text(44, y + 34, c["growth_note"], FS_SMALL, TEAL, "start", 700, 0, 500))
+    o.append(text(44, y + 56, c["cocoa_note"], FS_SMALL, GOLD, "start", 700, 0, 500))
+
+    # banner loop panel
+    py2 = y + 86
+    glass(o, 24, py2, W - 48, 136, TEAL, 0.45, RADIUS + 2, glow_col=TEAL)
+    o.append(text(40, py2 + 28, c["loop_lbl"], FS_KICKER, TEAL, "start", 800, 0.6, 500))
+    ly = py2 + 54
+    for j, st in enumerate(c["loop_steps"]):
+        o.append(text(56, ly, "→ " + st, FS_SMALL, INK, "start", 600, 0, 540))
+        ly += 20
+
+    # token launch scenarios
+    o.append(text(640, py2 + 28, c["token_lbl"], FS_KICKER, GOLD, "start", 800, 0.6, 500))
+    ty = py2 + 54
+    for name, vals in c["token_scen"]:
+        o.append(text(656, ty, name, FS_SMALL, INK, "start", 600, 0, 196))
+        o.append(text(856, ty, vals, FS_MIN, GOLD, "start", 700, 0, 320))
+        ty += 22
+
+    o.append(text(24, H - 30, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    credit(o, W, H, 1)
+    o.append("</svg>\n")
+    return "\n".join(o)
+
+
 # --- entry point ------------------------------------------------------------------------------
 def write_all():
     """Write every valuation infographic in both languages, with a geometry acceptance gate."""
     charts = {
         "dashboard": dashboard, "subsystems": subsystems, "scenarios": scenarios,
         "tenders": tenders, "crowdfunding": crowdfunding, "map": comp_map,
-        "lenses": lenses, "bridge": bridge, "store": store_chart, "funding": funding,
+        "lenses": lenses, "bridge": bridge, "store": store_chart, "funding": funding, "banchenko": banchenko,
     }
     ok = True
     for lang in ("en", "ru"):
@@ -1430,7 +1550,7 @@ def write_all():
             if not acceptance_gate(svg, 1200, {"dashboard": 800, "subsystems": 1010,
                                                "scenarios": 820, "tenders": 664,
                                                "crowdfunding": 520, "map": 680,
-                                               "lenses": 700, "bridge": 640, "store": 620, "funding": 760}[name],
+                                               "lenses": 700, "bridge": 640, "store": 620, "funding": 760, "banchenko": 800}[name],
                                   "%s.%s" % (name, lang)):
                 ok = False
                 continue

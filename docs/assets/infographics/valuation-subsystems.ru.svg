@@ -4,10 +4,10 @@
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='1010' rx='18' fill='url(#bg)'/>
 
-<defs><radialGradient id='g155'><stop offset='0' stop-color='#6f9bff' stop-opacity='0.13'/><stop offset='1' stop-color='#6f9bff' stop-opacity='0'/></radialGradient></defs>
-<circle cx='1000.0' cy='90.0' r='260.0' fill='url(#g155)' data-decor='1'/>
-<defs><radialGradient id='g156'><stop offset='0' stop-color='#a78bfa' stop-opacity='0.12'/><stop offset='1' stop-color='#a78bfa' stop-opacity='0'/></radialGradient></defs>
-<circle cx='150.0' cy='880.0' r='240.0' fill='url(#g156)' data-decor='1'/>
+<defs><radialGradient id='g169'><stop offset='0' stop-color='#6f9bff' stop-opacity='0.13'/><stop offset='1' stop-color='#6f9bff' stop-opacity='0'/></radialGradient></defs>
+<circle cx='1000.0' cy='90.0' r='260.0' fill='url(#g169)' data-decor='1'/>
+<defs><radialGradient id='g170'><stop offset='0' stop-color='#a78bfa' stop-opacity='0.12'/><stop offset='1' stop-color='#a78bfa' stop-opacity='0'/></radialGradient></defs>
+<circle cx='150.0' cy='880.0' r='240.0' fill='url(#g170)' data-decor='1'/>
 <g>
 <circle data-decor="1" cx='543.8' cy='585.4' r='1.9' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.0s' begin='2.3s' repeatCount='indefinite'/></circle>
 <circle data-decor="1" cx='227.9' cy='541.8' r='1.0' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.8s' begin='0.6s' repeatCount='indefinite'/></circle>
@@ -115,168 +115,168 @@
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ОЦЕНКА</text>
 <text x='24' y='133' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>AION Command Center — как есть P50</text>
 <rect x='460' y='116' width='674.0' height='22' rx='6' fill='#6f9bff' opacity='0.35' filter='url(#glow)'/>
-<defs><linearGradient id='g157' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#b7cdff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
-<rect x='460' y='118' width='668.0' height='18' fill='url(#g157)' stroke='#3d558c' stroke-width='1'/>
+<defs><linearGradient id='g171' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#b7cdff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
+<rect x='460' y='118' width='668.0' height='18' fill='url(#g171)' stroke='#3d558c' stroke-width='1'/>
 <rect x='461' y='119' width='666.0' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,118 L1128.0,118 L1134.0,112 L466.0,112 Z' fill='#b7cdff'/>
 <path d='M1128.0,118 L1134.0,112 L1134.0,130 L1128.0,136 Z' fill='#3d558c'/>
-<defs><clipPath id='g158'><rect x='460' y='118' width='668.0' height='18'/></clipPath></defs>
-<g clip-path='url(#g158)'><rect data-decor='1' x='420' y='118' width='34' height='18' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='420' to='1134.0' dur='2.6s' repeatCount='indefinite'/></rect></g>
+<defs><clipPath id='g172'><rect x='460' y='118' width='668.0' height='18'/></clipPath></defs>
+<g clip-path='url(#g172)'><rect data-decor='1' x='420' y='118' width='34' height='18' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='420' to='1134.0' dur='2.6s' repeatCount='indefinite'/></rect></g>
 <text x='1118.0' y='132' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#070b18' text-anchor='end' font-weight='700'>$739 287</text>
 <circle cx='452' cy='127' r='4' fill='#6f9bff'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='173' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Иерархия агентов ASRP — P50</text>
-<defs><linearGradient id='g159' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a6e6e1'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
-<rect x='460' y='158' width='384.3' height='18' fill='url(#g159)' stroke='#2a706b' stroke-width='1'/>
+<defs><linearGradient id='g173' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a6e6e1'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
+<rect x='460' y='158' width='384.3' height='18' fill='url(#g173)' stroke='#2a706b' stroke-width='1'/>
 <rect x='461' y='159' width='382.3' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,158 L844.3,158 L850.3,152 L466.0,152 Z' fill='#a6e6e1'/>
 <path d='M844.3,158 L850.3,152 L850.3,170 L844.3,176 Z' fill='#2a706b'/>
-<defs><clipPath id='g160'><rect x='460' y='158' width='384.3' height='18'/></clipPath></defs>
-<g clip-path='url(#g160)'><rect data-decor='1' x='420' y='158' width='34' height='18' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='420' to='850.3' dur='2.6s' repeatCount='indefinite'/></rect></g>
+<defs><clipPath id='g174'><rect x='460' y='158' width='384.3' height='18'/></clipPath></defs>
+<g clip-path='url(#g174)'><rect data-decor='1' x='420' y='158' width='34' height='18' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='420' to='850.3' dur='2.6s' repeatCount='indefinite'/></rect></g>
 <text x='852.3' y='172' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$425 308</text>
 <circle cx='452' cy='167' r='4' fill='#4ecdc4'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='213' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Корпус «гиперкомплексные числа» (сырой)</text>
-<defs><linearGradient id='g161' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
-<rect x='460' y='198' width='625.0' height='18' fill='url(#g161)' stroke='#5b4c89' stroke-width='1'/>
+<defs><linearGradient id='g175' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
+<rect x='460' y='198' width='625.0' height='18' fill='url(#g175)' stroke='#5b4c89' stroke-width='1'/>
 <rect x='461' y='199' width='623.0' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,198 L1085.0,198 L1091.0,192 L466.0,192 Z' fill='#d3c5fc'/>
 <path d='M1085.0,198 L1091.0,192 L1091.0,210 L1085.0,216 Z' fill='#5b4c89'/>
-<defs><clipPath id='g162'><rect x='460' y='198' width='625.0' height='18'/></clipPath></defs>
-<g clip-path='url(#g162)'><rect data-decor='1' x='420' y='198' width='34' height='18' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='420' to='1091.0' dur='2.6s' repeatCount='indefinite'/></rect></g>
+<defs><clipPath id='g176'><rect x='460' y='198' width='625.0' height='18'/></clipPath></defs>
+<g clip-path='url(#g176)'><rect data-decor='1' x='420' y='198' width='34' height='18' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='420' to='1091.0' dur='2.6s' repeatCount='indefinite'/></rect></g>
 <text x='1075.0' y='212' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#070b18' text-anchor='end' font-weight='700'>$691 752</text>
 <circle cx='452' cy='207' r='4' fill='#a78bfa'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='253' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Платформа курса Arcanum12th (школа)</text>
-<defs><linearGradient id='g163' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a6e6e1'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
-<rect x='460' y='238' width='110.6' height='18' fill='url(#g163)' stroke='#2a706b' stroke-width='1'/>
+<defs><linearGradient id='g177' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a6e6e1'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
+<rect x='460' y='238' width='110.6' height='18' fill='url(#g177)' stroke='#2a706b' stroke-width='1'/>
 <rect x='461' y='239' width='108.6' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,238 L570.6,238 L576.6,232 L466.0,232 Z' fill='#a6e6e1'/>
 <path d='M570.6,238 L576.6,232 L576.6,250 L570.6,256 Z' fill='#2a706b'/>
 <text x='578.6' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$122 400</text>
 <circle cx='452' cy='247' r='4' fill='#4ecdc4'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Краудфандинг: исследования и инструменты</text>
-<defs><linearGradient id='g164' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='278' width='76.8' height='18' fill='url(#g164)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g178' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='278' width='76.8' height='18' fill='url(#g178)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='279' width='74.8' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,278 L536.8,278 L542.8,272 L466.0,272 Z' fill='#ffe7ad'/>
 <path d='M536.8,278 L542.8,272 L542.8,290 L536.8,296 Z' fill='#8c7132'/>
 <text x='544.8' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$85 002</text>
 <circle cx='452' cy='287' r='4' fill='#ffcf5c'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='333' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Образование и аудитория (mid $0–250 т.)</text>
-<defs><linearGradient id='g165' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='318' width='112.9' height='18' fill='url(#g165)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g179' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='318' width='112.9' height='18' fill='url(#g179)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='319' width='110.9' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,318 L572.9,318 L578.9,312 L466.0,312 Z' fill='#ffe7ad'/>
 <path d='M572.9,318 L578.9,312 L578.9,330 L572.9,336 Z' fill='#8c7132'/>
 <text x='580.9' y='332' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$125 000</text>
 <text x='24' y='373' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>DAAT Crystal study (протоколы, анализ)</text>
-<defs><linearGradient id='g166' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
-<rect x='460' y='358' width='40.2' height='18' fill='url(#g166)' stroke='#8c5b2f' stroke-width='1'/>
+<defs><linearGradient id='g180' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
+<rect x='460' y='358' width='40.2' height='18' fill='url(#g180)' stroke='#8c5b2f' stroke-width='1'/>
 <rect x='461' y='359' width='38.2' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,358 L500.2,358 L506.2,352 L466.0,352 Z' fill='#ffd2ab'/>
 <path d='M500.2,358 L506.2,352 L506.2,370 L500.2,376 Z' fill='#8c5b2f'/>
 <text x='508.2' y='372' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$44 496</text>
 <circle cx='452' cy='367' r='4' fill='#ffa657'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='413' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Меценатская тракция (0,5–1× $164,1 т.)</text>
-<defs><linearGradient id='g167' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#99e9cc'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>
-<rect x='460' y='398' width='74.1' height='18' fill='url(#g167)' stroke='#1c7454' stroke-width='1'/>
+<defs><linearGradient id='g181' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#99e9cc'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>
+<rect x='460' y='398' width='74.1' height='18' fill='url(#g181)' stroke='#1c7454' stroke-width='1'/>
 <rect x='461' y='399' width='72.1' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,398 L534.1,398 L540.1,392 L466.0,392 Z' fill='#99e9cc'/>
 <path d='M534.1,398 L540.1,392 L540.1,410 L534.1,416 Z' fill='#1c7454'/>
 <text x='542.1' y='412' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$82 050</text>
 <text x='24' y='453' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>All Memory — база знаний организации</text>
-<defs><linearGradient id='g168' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
-<rect x='460' y='438' width='25.5' height='18' fill='url(#g168)' stroke='#5b4c89' stroke-width='1'/>
+<defs><linearGradient id='g182' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
+<rect x='460' y='438' width='25.5' height='18' fill='url(#g182)' stroke='#5b4c89' stroke-width='1'/>
 <rect x='461' y='439' width='23.5' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,438 L485.5,438 L491.5,432 L466.0,432 Z' fill='#d3c5fc'/>
 <path d='M485.5,438 L491.5,432 L491.5,450 L485.5,456 Z' fill='#5b4c89'/>
 <text x='493.5' y='452' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$28 173</text>
 <circle cx='452' cy='447' r='4' fill='#a78bfa'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='493' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Платформа ASRP.art (Axionetic)</text>
-<defs><linearGradient id='g169' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='478' width='25.2' height='18' fill='url(#g169)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g183' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='478' width='25.2' height='18' fill='url(#g183)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='479' width='23.2' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,478 L485.2,478 L491.2,472 L466.0,472 Z' fill='#ffe7ad'/>
 <path d='M485.2,478 L491.2,472 L491.2,490 L485.2,496 Z' fill='#8c7132'/>
 <text x='493.2' y='492' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$27 885</text>
 <circle cx='452' cy='487' r='4' fill='#ffcf5c'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='533' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Портфель ИС (mid себест. $30–100 т.)</text>
-<defs><linearGradient id='g170' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='518' width='58.7' height='18' fill='url(#g170)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g184' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='518' width='58.7' height='18' fill='url(#g184)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='519' width='56.7' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,518 L518.7,518 L524.7,512 L466.0,512 Z' fill='#ffe7ad'/>
 <path d='M518.7,518 L524.7,512 L524.7,530 L518.7,536 Z' fill='#8c7132'/>
 <text x='526.7' y='532' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$65 000</text>
 <text x='24' y='573' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Маркетинговый хаб (этот репо)</text>
-<defs><linearGradient id='g171' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
-<rect x='460' y='558' width='24.6' height='18' fill='url(#g171)' stroke='#8c5b2f' stroke-width='1'/>
+<defs><linearGradient id='g185' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
+<rect x='460' y='558' width='24.6' height='18' fill='url(#g185)' stroke='#8c5b2f' stroke-width='1'/>
 <rect x='461' y='559' width='22.6' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,558 L484.6,558 L490.6,552 L466.0,552 Z' fill='#ffd2ab'/>
 <path d='M484.6,558 L490.6,552 L490.6,570 L484.6,576 Z' fill='#8c5b2f'/>
 <text x='492.6' y='572' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$27 204</text>
 <circle cx='452' cy='567' r='4' fill='#ffa657'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='613' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Контент курса UAP</text>
-<defs><linearGradient id='g172' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
-<rect x='460' y='598' width='57.8' height='18' fill='url(#g172)' stroke='#8c5b2f' stroke-width='1'/>
+<defs><linearGradient id='g186' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
+<rect x='460' y='598' width='57.8' height='18' fill='url(#g186)' stroke='#8c5b2f' stroke-width='1'/>
 <rect x='461' y='599' width='55.8' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,598 L517.8,598 L523.8,592 L466.0,592 Z' fill='#ffd2ab'/>
 <path d='M517.8,598 L523.8,592 L523.8,610 L517.8,616 Z' fill='#8c5b2f'/>
 <text x='525.8' y='612' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$64 000</text>
 <circle cx='452' cy='607' r='4' fill='#ffa657'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='653' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Open AI Models Vault — только курация</text>
-<defs><linearGradient id='g173' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
-<rect x='460' y='638' width='28.9' height='18' fill='url(#g173)' stroke='#5b4c89' stroke-width='1'/>
+<defs><linearGradient id='g187' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
+<rect x='460' y='638' width='28.9' height='18' fill='url(#g187)' stroke='#5b4c89' stroke-width='1'/>
 <rect x='461' y='639' width='26.9' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,638 L488.9,638 L494.9,632 L466.0,632 Z' fill='#d3c5fc'/>
 <path d='M488.9,638 L494.9,632 L494.9,650 L488.9,656 Z' fill='#5b4c89'/>
 <text x='496.9' y='652' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$32 000</text>
 <circle cx='452' cy='647' r='4' fill='#a78bfa'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='693' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>База знаний UAP Study</text>
-<defs><linearGradient id='g174' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
-<rect x='460' y='678' width='18.1' height='18' fill='url(#g174)' stroke='#8c5b2f' stroke-width='1'/>
+<defs><linearGradient id='g188' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
+<rect x='460' y='678' width='18.1' height='18' fill='url(#g188)' stroke='#8c5b2f' stroke-width='1'/>
 <rect x='461' y='679' width='16.1' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,678 L478.1,678 L484.1,672 L466.0,672 Z' fill='#ffd2ab'/>
 <path d='M478.1,678 L484.1,672 L484.1,690 L478.1,696 Z' fill='#8c5b2f'/>
 <text x='486.1' y='692' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$20 000</text>
 <circle cx='452' cy='687' r='4' fill='#ffa657'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='733' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Бренд AION</text>
-<defs><linearGradient id='g175' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#b7cdff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
-<rect x='460' y='718' width='2.0' height='18' fill='url(#g175)' stroke='#3d558c' stroke-width='1'/>
+<defs><linearGradient id='g189' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#b7cdff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
+<rect x='460' y='718' width='2.0' height='18' fill='url(#g189)' stroke='#3d558c' stroke-width='1'/>
 <rect x='461' y='719' width='2.0' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,718 L462.0,718 L468.0,712 L466.0,712 Z' fill='#b7cdff'/>
 <path d='M462.0,718 L468.0,712 L468.0,730 L462.0,736 Z' fill='#3d558c'/>
 <text x='470.0' y='732' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$2 000</text>
 <circle cx='452' cy='727' r='4' fill='#6f9bff'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='773' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>9 меньших репо (ньюсрум, юрреестр, …)</text>
-<defs><linearGradient id='g176' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#c6cfea'/><stop offset='1' stop-color='#8ea0d6'/></linearGradient></defs>
-<rect x='460' y='758' width='33.9' height='18' fill='url(#g176)' stroke='#4e5875' stroke-width='1'/>
+<defs><linearGradient id='g190' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#c6cfea'/><stop offset='1' stop-color='#8ea0d6'/></linearGradient></defs>
+<rect x='460' y='758' width='33.9' height='18' fill='url(#g190)' stroke='#4e5875' stroke-width='1'/>
 <rect x='461' y='759' width='31.9' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,758 L493.9,758 L499.9,752 L466.0,752 Z' fill='#c6cfea'/>
 <path d='M493.9,758 L499.9,752 L499.9,770 L493.9,776 Z' fill='#4e5875'/>
 <text x='501.9' y='772' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$37 510</text>
 <circle cx='452' cy='767' r='4' fill='#8ea0d6'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='813' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Веб: платформа asrp.media (аналогия)</text>
-<defs><linearGradient id='g177' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='798' width='36.1' height='18' fill='url(#g177)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g191' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='798' width='36.1' height='18' fill='url(#g191)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='799' width='34.1' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,798 L496.1,798 L502.1,792 L466.0,792 Z' fill='#ffe7ad'/>
 <path d='M496.1,798 L502.1,792 L502.1,810 L496.1,816 Z' fill='#8c7132'/>
 <text x='504.1' y='812' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$40 000</text>
 <text x='24' y='853' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Веб: платформа asrp.science (аналогия)</text>
-<defs><linearGradient id='g178' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='838' width='45.2' height='18' fill='url(#g178)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g192' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='838' width='45.2' height='18' fill='url(#g192)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='839' width='43.2' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,838 L505.2,838 L511.2,832 L466.0,832 Z' fill='#ffe7ad'/>
 <path d='M505.2,838 L511.2,832 L511.2,850 L505.2,856 Z' fill='#8c7132'/>
 <text x='513.2' y='852' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$50 000</text>
 <text x='24' y='893' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Веб: платформа asrp.tech (аналогия)</text>
-<defs><linearGradient id='g179' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='878' width='22.6' height='18' fill='url(#g179)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g193' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='878' width='22.6' height='18' fill='url(#g193)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='879' width='20.6' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,878 L482.6,878 L488.6,872 L466.0,872 Z' fill='#ffe7ad'/>
 <path d='M482.6,878 L488.6,872 L488.6,890 L482.6,896 Z' fill='#8c7132'/>
 <text x='490.6' y='892' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$25 000</text>
 <text x='24' y='933' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Веб-контент: 4 сайта, 1 360 URL</text>
-<defs><linearGradient id='g180' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a6e6e1'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
-<rect x='460' y='918' width='20.2' height='18' fill='url(#g180)' stroke='#2a706b' stroke-width='1'/>
+<defs><linearGradient id='g194' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a6e6e1'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
+<rect x='460' y='918' width='20.2' height='18' fill='url(#g194)' stroke='#2a706b' stroke-width='1'/>
 <rect x='461' y='919' width='18.2' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,918 L480.2,918 L486.2,912 L466.0,912 Z' fill='#a6e6e1'/>
 <path d='M480.2,918 L486.2,912 L486.2,930 L480.2,936 Z' fill='#2a706b'/>
