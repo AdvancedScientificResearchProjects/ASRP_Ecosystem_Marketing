@@ -1,0 +1,775 @@
+{
+  "schema": "asrp.visual_audit.v1",
+  "structural_status": "PASS",
+  "human_browser_review": "PENDING",
+  "svg_count": 85,
+  "errors": [],
+  "warnings": [],
+  "files": [
+    {
+      "path": "docs/assets/banner/hero-banner.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 6,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 330",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/banner/hero-banner.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 6,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 330",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/01-taxonomy.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 562",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/01-taxonomy.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 562",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/02-money-flow.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 688",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/02-money-flow.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 688",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/03-accreditations-timeline.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1828",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/03-accreditations-timeline.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1900",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/04-uap-funnel.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 300",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/04-uap-funnel.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 300",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/06-funding-stack.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 960",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/06-funding-stack.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 960",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/07-frequency-ladder.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 906",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/07-frequency-ladder.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 906",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/08-cognitive-stack.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 660",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/08-cognitive-stack.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 660",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/09-daat-loop.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 613",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/09-daat-loop.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 613",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/10-banchenko-market.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 490",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/10-banchenko-market.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 490",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/11-cross-promo.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 600",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/11-cross-promo.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 600",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/12-company-epochs.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1078",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/12-company-epochs.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1174",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/13-plasma-funnel.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 480",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/13-plasma-funnel.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 480",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/14-agri-funnel.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 450",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/14-agri-funnel.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 450",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/15-gfs-with-funding.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 716",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/15-gfs-with-funding.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 716",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/16-engagement-funnel.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 2,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 610",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/16-engagement-funnel.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 2,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 610",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/17-media-strategy.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1474",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/17-media-strategy.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1556",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/18-data-flow.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 860",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/18-data-flow.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 920",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/icons/archive.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/ecosystem.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/funding.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/graph.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/legal.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/markets.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/media.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/money.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/outreach.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/products.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/report.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/research.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/roadmap.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/team.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/terms.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/track.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/icons/whitepaper.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 64 64",
+      "min_font": null
+    },
+    {
+      "path": "docs/assets/infographics/ecosystem-flow.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 2,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 470",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/ecosystem-flow.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 2,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 470",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/maturity-map.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 600",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/maturity-map.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 600",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/money-engine-full.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 95,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1500 1080",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/money-engine-full.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 95,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1500 1080",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/money-engine-v2.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 8,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1800 1100",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/money-engine-v2.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 8,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1800 1100",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/money-engine.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 148,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1400 926",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/money-engine.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 148,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1400 926",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-banchenko.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 114,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 800",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-banchenko.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 114,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 800",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-bridge.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 99,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 640",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-bridge.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 99,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 640",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-crowdfunding.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 110,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 520",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-crowdfunding.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 110,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 520",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-dashboard.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 135,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 800",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-dashboard.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 135,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 800",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-funding.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 106,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 760",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-funding.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 106,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 760",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-lenses.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 100,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 700",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-lenses.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 100,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 700",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-map.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 98,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 680",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-map.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 98,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 680",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-scenarios.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 118,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 820",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-scenarios.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 118,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 820",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-store.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 82,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 620",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-store.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 82,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 620",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-subsystems.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 117,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1010",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-subsystems.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 118,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1010",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-tenders.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 93,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 664",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-tenders.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 93,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 664",
+      "min_font": 15.0
+    }
+  ]
+}

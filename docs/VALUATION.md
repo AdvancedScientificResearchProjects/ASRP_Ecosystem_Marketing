@@ -71,7 +71,7 @@ Quick navigation inside this page: [Scope and reading](#scope-standard-of-value-
 
 ## Money engine — 8 contours of revenue generation
 
-![ASRP money engine — 8 contours](assets/infographics/money-engine-full.en.svg)
+[Open interactive ASRP money engine (2.5D evidence graph)](assets/interactive/money-engine/index.html)\n\n![ASRP money engine — evidence-linked ecosystem](assets/infographics/money-engine-v2.en.svg)\n\nStatic fallback: [PNG](assets/infographics/money-engine-v2.en.png) · [JSON graph](valuation/data/money_engine_v2.json) · [financial edges](valuation/data/money_engine_financial_edges.json)
 
 The ecosystem generates revenue through **eight closed loops**, each one a self-reinforcing cycle:
 
@@ -86,7 +86,7 @@ The ecosystem generates revenue through **eight closed loops**, each one a self-
 | 7 | Chocolate 19-ch (60 bars × €50) | ● 60 sold | $3.2K stated |
 | 8 | Grants and foundations | ◐ pipeline | $372K EV |
 
-Full specification: [MONEY_ENGINE_TZ.md](MONEY_ENGINE_TZ.md). Machine-readable: [money_engine.json](valuation/data/money_engine.json).
+Full specification: [MONEY_ENGINE_TZ.md](MONEY_ENGINE_TZ.md). Machine-readable: [money_engine_v2.json](valuation/data/money_engine_v2.json), [sources](valuation/data/money_engine_sources.json), [claims](valuation/data/money_engine_claims.json). The previous `money-engine-full` poster is retained as a historical rejected prototype; it is not the accepted interactive implementation.
 
 ## Scope, standard of value and how to read the ranges
 

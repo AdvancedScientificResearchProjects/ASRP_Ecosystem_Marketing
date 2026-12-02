@@ -1,0 +1,70 @@
+{
+  "schema": "asrp.money_engine.claims.v1",
+  "claims": [
+    {
+      "id": "C001",
+      "claim": "Course exact title exists in course.yaml",
+      "status": "VERIFIED_REPOSITORY_EVIDENCE",
+      "evidence": [
+        "S001"
+      ]
+    },
+    {
+      "id": "C002",
+      "claim": "Course is draft and publication not authorized",
+      "status": "VERIFIED_REPOSITORY_EVIDENCE",
+      "evidence": [
+        "S002"
+      ]
+    },
+    {
+      "id": "C003",
+      "claim": "Executed Neiry/dealer contract exists",
+      "status": "NOT_EVIDENCED",
+      "evidence": [
+        "S003",
+        "S004"
+      ]
+    },
+    {
+      "id": "C004",
+      "claim": "Affiliate/referral commission percentage",
+      "status": "UNKNOWN",
+      "evidence": [
+        "S013"
+      ]
+    },
+    {
+      "id": "C005",
+      "claim": "DAAT sales total $35,000",
+      "status": "OWNER_STATED_NOT_VERIFIED",
+      "evidence": [
+        "S010"
+      ]
+    },
+    {
+      "id": "C006",
+      "claim": "Chocolate sales total approximately $3,240",
+      "status": "OWNER_STATED_NOT_VERIFIED",
+      "evidence": [
+        "S010"
+      ]
+    },
+    {
+      "id": "C007",
+      "claim": "DARPA requested amounts are received income",
+      "status": "FALSE_BY_LEDGER_STATUS",
+      "evidence": [
+        "S005"
+      ]
+    },
+    {
+      "id": "C008",
+      "claim": "Interactive 3D map exists in previous release",
+      "status": "FALSE",
+      "evidence": [
+        "S011"
+      ]
+    }
+  ]
+}

@@ -70,7 +70,7 @@
 
 ## Генератор денег — 8 контуров генерации выручки
 
-![Генератор денег ASRP — 8 контуров](assets/infographics/money-engine-full.ru.svg)
+[Открыть интерактивный генератор денег ASRP (2.5D граф доказательств)](assets/interactive/money-engine/index.html)\n\n![Генератор денег ASRP — доказательная экосистема](assets/infographics/money-engine-v2.ru.svg)\n\nСтатический fallback: [PNG](assets/infographics/money-engine-v2.ru.png) · [JSON-граф](valuation/data/money_engine_v2.json) · [финансовые связи](valuation/data/money_engine_financial_edges.json)
 
 Экосистема генерирует выручку через **восемь замкнутых контуров**, каждый — самоусиливающийся цикл:
 
@@ -85,7 +85,7 @@
 | 7 | Шоколад 19-кан. (60 плиток × €50) | ● 60 продано | $3,2 тыс. заявлено |
 | 8 | Гранты и фонды | ◐ пайплайн | $372 тыс. EV |
 
-Полное ТЗ: [MONEY_ENGINE_TZ.ru.md](MONEY_ENGINE_TZ.ru.md). Машиночитаемо: [money_engine.json](valuation/data/money_engine.json).
+Полное ТЗ: [MONEY_ENGINE_TZ.ru.md](MONEY_ENGINE_TZ.ru.md). Машиночитаемо: [money_engine_v2.json](valuation/data/money_engine_v2.json), [источники](valuation/data/money_engine_sources.json), [утверждения](valuation/data/money_engine_claims.json). Предыдущий постер `money-engine-full` сохранён как исторический отклонённый прототип; принятой интерактивной реализацией он не является.
 
 ## Объём, стандарт стоимости и как читать диапазоны
 

@@ -1,0 +1,202 @@
+{
+  "schema": "asrp.money_engine.financial_edges.v1",
+  "edges": [
+    {
+      "id": "F001",
+      "line": "DAAT Crystal stated sales",
+      "from": "daat",
+      "to": "product_rev",
+      "payer": "buyer",
+      "recipient": "ASRP_entity",
+      "gross_amount": 35000,
+      "currency": "USD",
+      "basis": "10 × $3,500",
+      "status": "OWNER_STATED_NOT_VERIFIED",
+      "evidence": [
+        "S010"
+      ],
+      "confidence": "LOW",
+      "legal_status": "REQUIRES_VERIFICATION",
+      "time_horizon": "historical_claim",
+      "received": false
+    },
+    {
+      "id": "F002",
+      "line": "Chocolate stated sales",
+      "from": "chocolate",
+      "to": "product_rev",
+      "payer": "buyer",
+      "recipient": "ASRP_entity",
+      "gross_amount": 3240,
+      "currency": "USD_APPROX",
+      "basis": "60 × €50; conversion used in existing valuation",
+      "status": "OWNER_STATED_NOT_VERIFIED",
+      "evidence": [
+        "S010"
+      ],
+      "confidence": "LOW",
+      "legal_status": "REQUIRES_VERIFICATION",
+      "time_horizon": "historical_claim",
+      "received": false
+    },
+    {
+      "id": "F003",
+      "line": "Course fees",
+      "from": "school",
+      "to": "course_rev",
+      "payer": "student",
+      "recipient": "ASRP_entity",
+      "gross_amount": null,
+      "currency": "USD",
+      "basis": "price and paid enrolment count not located",
+      "status": "MODELLED_POTENTIAL",
+      "evidence": [
+        "S001",
+        "S002"
+      ],
+      "confidence": "LOW",
+      "legal_status": "REQUIRES_OFFER_AND_RECEIPTS",
+      "time_horizon": "year_1",
+      "received": false
+    },
+    {
+      "id": "F004",
+      "line": "Neurointerface dealer commission",
+      "from": "neuro",
+      "to": "dealer_rev",
+      "payer": "vendor",
+      "recipient": "ASRP_entity",
+      "gross_amount": null,
+      "currency": "USD",
+      "basis": "percentage and executed agreement unknown",
+      "status": "UNKNOWN",
+      "evidence": [
+        "S003",
+        "S004",
+        "S013"
+      ],
+      "confidence": "NONE",
+      "legal_status": "NO_EXECUTED_CONTRACT_EVIDENCED",
+      "time_horizon": "future",
+      "received": false
+    },
+    {
+      "id": "F005",
+      "line": "Sleep partner affiliate commission",
+      "from": "sleep",
+      "to": "dealer_rev",
+      "payer": "merchant",
+      "recipient": "ASRP_entity",
+      "gross_amount": null,
+      "currency": "USD",
+      "basis": "affiliate terms not located",
+      "status": "UNKNOWN",
+      "evidence": [
+        "S013"
+      ],
+      "confidence": "NONE",
+      "legal_status": "TERMS_NOT_LOCATED",
+      "time_horizon": "future",
+      "received": false
+    },
+    {
+      "id": "F006",
+      "line": "Media CPM/CPC/video/sponsorship",
+      "from": "media",
+      "to": "media_rev",
+      "payer": "advertiser/platform",
+      "recipient": "ASRP_entity",
+      "gross_amount": null,
+      "currency": "USD",
+      "basis": "model requires traffic, rate cards and platform eligibility",
+      "status": "MODELLED_POTENTIAL",
+      "evidence": [
+        "S008"
+      ],
+      "confidence": "LOW",
+      "legal_status": "REQUIRES_PLATFORM_AND_CONTRACT_DATA",
+      "time_horizon": "year_1",
+      "received": false
+    },
+    {
+      "id": "F007",
+      "line": "ASRP.science APC/subscription",
+      "from": "science",
+      "to": "apc_rev",
+      "payer": "author/institution",
+      "recipient": "journal_entity",
+      "gross_amount": null,
+      "currency": "USD",
+      "basis": "official price list and payment records not located",
+      "status": "MODELLED_POTENTIAL",
+      "evidence": [
+        "S009",
+        "S011"
+      ],
+      "confidence": "LOW",
+      "legal_status": "REQUIRES_JOURNAL_TERMS",
+      "time_horizon": "year_1",
+      "received": false
+    },
+    {
+      "id": "F008",
+      "line": "Funding participation expected value",
+      "from": "grant",
+      "to": "research",
+      "payer": "funder",
+      "recipient": "ASRP_entity",
+      "gross_amount": 371824,
+      "currency": "USD",
+      "basis": "probability-weighted model; 12 submissions, 0 awards calibration",
+      "status": "MODELLED_POTENTIAL",
+      "evidence": [
+        "S005",
+        "S012"
+      ],
+      "confidence": "MEDIUM",
+      "legal_status": "APPLICATIONS_NOT_AWARDS",
+      "time_horizon": "12_24_months",
+      "received": false
+    },
+    {
+      "id": "F009",
+      "line": "UAP/defence programme target",
+      "from": "tender",
+      "to": "contract_rev",
+      "payer": "government/prime",
+      "recipient": "ASRP_entity",
+      "gross_amount_low": 5000000,
+      "gross_amount_high": 25000000,
+      "currency": "USD",
+      "basis": "target envelope per programme",
+      "status": "TARGET",
+      "evidence": [
+        "S005",
+        "S011"
+      ],
+      "confidence": "LOW",
+      "legal_status": "NO_AWARDED_CONTRACT_EVIDENCED",
+      "time_horizon": "future",
+      "received": false
+    },
+    {
+      "id": "F010",
+      "line": "ASRP.shop year-one scenarios",
+      "from": "market",
+      "to": "product_rev",
+      "gross_amount_low": 61440,
+      "gross_amount_base": 190800,
+      "gross_amount_high": 595200,
+      "currency": "USD",
+      "basis": "existing store model scenarios; not realized sales",
+      "status": "MODELLED_POTENTIAL",
+      "evidence": [
+        "S011"
+      ],
+      "confidence": "LOW",
+      "legal_status": "REQUIRES_STORE_AND_UNIT_ECONOMICS",
+      "time_horizon": "year_1",
+      "received": false
+    }
+  ]
+}

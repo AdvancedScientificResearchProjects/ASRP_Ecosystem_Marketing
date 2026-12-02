@@ -1,0 +1,131 @@
+{
+  "schema": "asrp.money_engine.sources.v1",
+  "sources": [
+    {
+      "id": "S001",
+      "type": "repository",
+      "title": "Arcanum12th course.yaml",
+      "path": "../ASRP_Arcanum12th_Extrasensory_Course/course.yaml",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Extrasensory_Course/blob/main/course.yaml",
+      "status": "VERIFIED_REPOSITORY_EVIDENCE",
+      "note": "Exact course title and status=draft."
+    },
+    {
+      "id": "S002",
+      "type": "repository",
+      "title": "Course release readiness",
+      "path": "../ASRP_Arcanum12th_Extrasensory_Course/reports/session67_course/RELEASE_READINESS.md",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Extrasensory_Course/blob/main/reports/session67_course/RELEASE_READINESS.md",
+      "status": "VERIFIED_REPOSITORY_EVIDENCE",
+      "note": "Scientific review, human safety review and publication are pending/not authorized."
+    },
+    {
+      "id": "S003",
+      "type": "legal_registry",
+      "title": "Entity and contract audit",
+      "path": "../ASRP_Legal_Entities_and_Contracts_Registry/ENTITY_AND_CONTRACT_AUDIT.md",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Legal_Entities_and_Contracts_Registry/blob/main/ENTITY_AND_CONTRACT_AUDIT.md",
+      "status": "VERIFIED_REPOSITORY_EVIDENCE",
+      "note": "Repository audit states no executed supplier/customer contracts are held."
+    },
+    {
+      "id": "S004",
+      "type": "legal_draft",
+      "title": "Neiry outreach draft",
+      "path": "../ASRP_Legal_Entities_and_Contracts_Registry/drafts/NEIRY_OUTREACH_DRAFT.ru.md",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Legal_Entities_and_Contracts_Registry/blob/main/drafts/NEIRY_OUTREACH_DRAFT.ru.md",
+      "status": "VERIFIED_REPOSITORY_EVIDENCE",
+      "note": "Draft only; CL-002 and CL-003 block sending; no Neiry authorization is evidenced."
+    },
+    {
+      "id": "S005",
+      "type": "due_diligence",
+      "title": "Financial ledger",
+      "path": "../ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/FINANCIAL_LEDGER.csv",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Investment_Due_Diligence_and_Deal_Analysis/blob/main/registry/FINANCIAL_LEDGER.csv",
+      "status": "VERIFIED_REPOSITORY_EVIDENCE",
+      "note": "DARPA requests are recorded as rejected; requested is not received."
+    },
+    {
+      "id": "S006",
+      "type": "publication",
+      "title": "Banchenko Market DOI metadata",
+      "path": null,
+      "url": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+      "status": "PUBLIC_SOURCE",
+      "note": "Crossref metadata retrieved; article discusses NFT/consciousness-market concepts."
+    },
+    {
+      "id": "S007",
+      "type": "publication",
+      "title": "Lucid dreaming / Banchenko Algorithm",
+      "path": null,
+      "url": "https://www.researchgate.net/publication/370913525_Research_on_methods_of_inducing_lucid_dreaming_in_the_framework_of_Ban-chenko_Algorithm",
+      "status": "PUBLIC_SOURCE_UNRETRIEVED",
+      "note": "ResearchGate returned HTTP 403 during automated retrieval; do not promote claims beyond local citations."
+    },
+    {
+      "id": "S008",
+      "type": "repository",
+      "title": "ASRP.media drafts",
+      "path": "../ASRP_ASRP.media_Newsroom_Drafts",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Newsroom_Drafts",
+      "status": "VERIFIED_REPOSITORY_EVIDENCE",
+      "note": "Draft newsroom artifacts, fact-check and legal workflow files exist."
+    },
+    {
+      "id": "S009",
+      "type": "repository",
+      "title": "ASRP.art technical/publication corpus",
+      "path": "../ASRP_Axionetic_Sensing_Reactions_Platform_in_Art",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art",
+      "status": "VERIFIED_REPOSITORY_EVIDENCE",
+      "note": "Research platform and bilingual publication materials exist; claims remain hypothesis-bounded."
+    },
+    {
+      "id": "S010",
+      "type": "owner_statement",
+      "title": "Owner description in task brief",
+      "path": null,
+      "url": null,
+      "status": "OWNER_STATED_NOT_VERIFIED",
+      "note": "DAAT/chocolate sales, referral relationships and ecosystem pathways require independent evidence."
+    },
+    {
+      "id": "S011",
+      "type": "project_docs",
+      "title": "Money engine specification",
+      "path": "../MONEY_ENGINE_TZ.md",
+      "url": null,
+      "status": "VERIFIED_REPOSITORY_EVIDENCE",
+      "note": "Prior eight-contour specification; incomplete relative to the expanded owner brief."
+    },
+    {
+      "id": "S012",
+      "type": "model",
+      "title": "Funding participation model",
+      "path": "money_engine.json / funding_programs.json",
+      "url": null,
+      "status": "MODELLED_POTENTIAL",
+      "note": "Probability-weighted EV is a model, not awarded funding."
+    },
+    {
+      "id": "S013",
+      "type": "unknown",
+      "title": "Affiliate/referral commission terms",
+      "path": null,
+      "url": null,
+      "status": "UNKNOWN",
+      "note": "Official commission rate and executed agreement not located; never infer a percentage."
+    },
+    {
+      "id": "S014",
+      "type": "github",
+      "title": "Funding-stack raw SVG",
+      "path": null,
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/raw/main/docs/assets/diagrams/06-funding-stack.en.svg",
+      "status": "VERIFIED_PUBLIC_ASSET",
+      "note": "Used for visual QA; not financial evidence."
+    }
+  ]
+}

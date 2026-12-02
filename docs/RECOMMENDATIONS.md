@@ -33,6 +33,20 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 | 13 | **ASRP_Investment_Due_Diligence_and_Deal_Analysis** | Strong asset (19 canonical cases, FINANCIAL_LEDGER.csv, 14 DD agents) but the recorded learning shows only 2.5/10 lesson tests applied between cases; 12 submitted / 0 awarded | Enforce the repo's own NEXT_TIME_PLAYBOOK gates (calendar + second reviewer + pre-submission gate) before every new submission; keep the ledger as the calibration source for the [funding forecast](VALUATION.md#funding-participation-forecast--tenders-darpa-tesla-foundations) | Win-rate above 0/12 converts the forecast EV (~$372K/cycle) into real awards; every +5pp win rate ≈ +$100–150K EV | 🔴 |
 | 14 | **ASRP_Legal_Entities_and_Contracts_Registry** | Local clone has diverged from origin/main (owner commits ahead); origin/main adds a bilingual legal-dossier portal (14 sections × 2 langs, 2,083 files) that the local measure missed | Owner: reconcile local main with origin/main (merge/rebase); publish the portal build (GitHub Pages) — it is the single strongest due-diligence trust signal for the [funding forecast](VALUATION.md#funding-participation-forecast--tenders-darpa-tesla-foundations) | A public legal-dossier portal directly raises DD pass rates with Templeton/NSF/DARPA reviewers | 🔴 |
 
+## Money engine implementation status
+
+The accepted direction is now an evidence-linked graph rather than the rejected flat poster:
+
+- [Interactive 2.5D money engine](assets/interactive/money-engine/index.html)
+- [EN static fallback](assets/infographics/money-engine-v2.en.svg) · [PNG](assets/infographics/money-engine-v2.en.png)
+- [Machine-readable graph](valuation/data/money_engine_v2.json)
+- [Financial edges](valuation/data/money_engine_financial_edges.json)
+- [Gate 0 visual review](qa/gate0_visual_review.md)
+
+The graph distinguishes verified repository evidence, owner-stated/not verified,
+modelled potential, target, concept and unknown commission terms. It must not be
+read as a realized-revenue statement.
+
 ## What the sweep did NOT find
 
 - No broken links or missing image references in the markdown corpus (checked automatically).

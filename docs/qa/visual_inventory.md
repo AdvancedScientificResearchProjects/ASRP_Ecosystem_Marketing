@@ -1,18 +1,18 @@
 # Gate 0 — visual inventory
 
-Generated: `2026-12-02T14:59:53.847886+00:00`
+Generated: `2026-12-02T15:10:22.707297+00:00`
 
 > Structural inventory only. Every rendered image remains `REVIEW_REQUIRED` until browser/raster inspection is recorded.
 
 ## Summary
 
-- **svg:** 83
-- **png:** 83
+- **svg:** 85
+- **png:** 85
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 0
 - **animation_missing:** 39
-- **review_required:** 83
+- **review_required:** 85
 
 ## Files
 
@@ -77,6 +77,8 @@ Generated: `2026-12-02T14:59:53.847886+00:00`
 | `docs/assets/infographics/maturity-map.ru.svg` | PASS | `0 0 1200 600` | 45 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/infographics/money-engine-full.en.svg` | PASS | `0 0 1500 1080` | 89 | 95 | 15.0 | yes | — |
 | `docs/assets/infographics/money-engine-full.ru.svg` | PASS | `0 0 1500 1080` | 91 | 95 | 15.0 | yes | — |
+| `docs/assets/infographics/money-engine-v2.en.svg` | PASS | `0 0 1800 1100` | 22 | 8 | 15.0 | yes | — |
+| `docs/assets/infographics/money-engine-v2.ru.svg` | PASS | `0 0 1800 1100` | 22 | 8 | 15.0 | yes | — |
 | `docs/assets/infographics/money-engine.en.svg` | PASS | `0 0 1400 926` | 65 | 148 | 15.0 | yes | — |
 | `docs/assets/infographics/money-engine.ru.svg` | PASS | `0 0 1400 926` | 65 | 148 | 15.0 | yes | — |
 | `docs/assets/infographics/valuation-banchenko.en.svg` | PASS | `0 0 1200 800` | 37 | 114 | 15.0 | yes | — |

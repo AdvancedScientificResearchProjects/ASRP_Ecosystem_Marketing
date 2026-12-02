@@ -1,0 +1,42 @@
+name: verify
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          fetch-tags: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install SVG renderer
+        run: sudo apt-get update && sudo apt-get install -y librsvg2-bin
+      - name: Python regression tests
+        run: python3 -m unittest discover -s tests -v
+      - name: Evidence graph audit
+        run: |
+          python3 tools/graph_audit.py
+          python3 tools/financial_flow_audit.py
+      - name: Visual structural audit
+        run: python3 tools/visual_audit.py
+      - name: Gate 0 inventory is reproducible
+        run: |
+          python3 tools/gate0_inventory.py > /tmp/gate0.json
+          test "$(python3 -c 'import json; print(json.load(open("/tmp/gate0.json"))["png_twin_missing"])')" = "0"
+          test "$(python3 -c 'import json; print(json.load(open("/tmp/gate0.json"))["xml_invalid"])')" = "0"
+      - name: Interactive JavaScript syntax
+        run: node --check docs/assets/interactive/money-engine/app.js
+      - name: Rebuild generated documentation
+        run: python3 tools/build_readme_excerpts.py
+      - name: Generated documentation is committed
+        run: git diff --exit-code -- README.md README.ru.md docs/qa/visual_inventory.json docs/qa/visual_inventory.md
