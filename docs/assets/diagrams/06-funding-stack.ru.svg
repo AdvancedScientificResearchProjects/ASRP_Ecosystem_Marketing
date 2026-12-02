@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" width="1200" height="960" role="img" aria-labelledby="t d">
 <title id="t">Стек финансирования</title>
 <desc id="d">Семь источников финансирования: меценаты (~$165k накопленно), инвесторы (без долей), краудфандинг (Inspira-X), госзаказы, научные гранты, лицензирование, реклама и партнёрка. Все семь питают операции и R&amp;D, которые питают продукты и патенты. Пунктирная стрелка ведёт от продуктов и патентов обратно к меценатам.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='900' rx='18' fill='url(#bg)'/>
+<rect width='1200' height='960' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Стек финансирования</text>
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Семь источников ведут в операции и R&amp;D, затем продукты и патенты</text>
@@ -48,6 +48,6 @@
 <path d='M853.0,526.0 L926.0,526.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
 <defs><marker id='mffcf5c' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffcf5c'/></marker></defs>
 <path d='M1050.0,472.0 L1050.0,106.0 L240.0,106.0 L240.0,136.0' fill='none' stroke='#ffcf5c' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffcf5c)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<line x1='24' y1='872' x2='64' y2='872' stroke='#ffcf5c' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffcf5c)'/>
-<text x='74' y='876' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>пунктирная стрелка: от продуктов и патентов обратно к меценатам</text>
+<line x1='24' y1='932' x2='64' y2='932' stroke='#ffcf5c' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffcf5c)'/>
+<text x='74' y='936' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>пунктирная стрелка: от продуктов и патентов обратно к меценатам</text>
 </svg>

@@ -24,10 +24,11 @@ class NoLossTest(unittest.TestCase):
 
     def test_every_diagram_has_both_languages_and_metadata(self):
         d = os.path.join(ROOT, "docs", "assets", "diagrams")
-        names = sorted(os.listdir(d))
+        names = sorted(n for n in os.listdir(d) if n.endswith(".svg"))
+        all_names = set(os.listdir(d))
         for n in names:
             twin = n.replace(".en.svg", ".ru.svg") if n.endswith(".en.svg") else n.replace(".ru.svg", ".en.svg")
-            self.assertIn(twin, names, "missing language twin for " + n)
+            self.assertIn(twin, all_names, "missing language twin for " + n)
             svg = open(os.path.join(d, n), encoding="utf-8").read()
             for need in ("<title", "<desc", "viewBox", 'role="img"'):
                 self.assertIn(need, svg, n + " lacks " + need)

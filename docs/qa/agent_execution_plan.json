@@ -1,0 +1,115 @@
+{
+  "schema": "asrp.agent_execution_plan.v1",
+  "generated_at": "2026-12-02T14:59:53.847886+00:00",
+  "orchestrator": "GLOBAL_ORCHESTRATOR",
+  "execution_mode": "orchestrator_receipts_required",
+  "roles": [
+    {
+      "role": "GLOBAL_ORCHESTRATOR",
+      "agent_id": "GLOBAL_ORCHESTRATOR",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "receipt": "Gate 0 executed by repository tools"
+    },
+    {
+      "role": "REPOSITORY_DEEP_AUDITOR",
+      "agent_id": "REPOSITORY_DEEP_AUDITOR",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "repository evidence ledger"
+    },
+    {
+      "role": "EVIDENCE_REVIEWER",
+      "agent_id": "EVIDENCE_REVIEWER",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "claim/source audit"
+    },
+    {
+      "role": "RESEARCH_DATA_STEWARD",
+      "agent_id": "RESEARCH_DATA_STEWARD",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "data and consent boundaries"
+    },
+    {
+      "role": "RESEARCH_METHODOLOGIST",
+      "agent_id": "RESEARCH_METHODOLOGIST",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "research provenance"
+    },
+    {
+      "role": "EDUCATION_COURSE_ORCHESTRATOR",
+      "agent_id": "EDUCATION_COURSE_ORCHESTRATOR",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "course and graduate pathways"
+    },
+    {
+      "role": "REVERSE_ENGINEERING_ORCHESTRATOR",
+      "agent_id": "REVERSE_ENGINEERING_ORCHESTRATOR",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "UAP engineering pathway"
+    },
+    {
+      "role": "NEUROSCIENCE_BCI_ORCHESTRATOR",
+      "agent_id": "NEUROSCIENCE_BCI_ORCHESTRATOR",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "neurointerface/data pathway"
+    },
+    {
+      "role": "UX_ARCHITECT",
+      "agent_id": "UX_ARCHITECT",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "interaction architecture"
+    },
+    {
+      "role": "DATA_VISUALIZATION_SPECIALIST",
+      "agent_id": "DATA_VISUALIZATION_SPECIALIST",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "graph visual grammar"
+    },
+    {
+      "role": "INFOGRAPHIC_DESIGNER",
+      "agent_id": "INFOGRAPHIC_DESIGNER",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "SVG/PNG visual system"
+    },
+    {
+      "role": "MOTION_DESIGNER",
+      "agent_id": "MOTION_DESIGNER",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "moving particle/flow design"
+    },
+    {
+      "role": "VISUAL_DESIGN_REVIEWER",
+      "agent_id": "VISUAL_DESIGN_REVIEWER",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "independent visual review"
+    },
+    {
+      "role": "UX_REVIEWER",
+      "agent_id": "UX_REVIEWER",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "interaction review"
+    },
+    {
+      "role": "TOOL_EXECUTION_AUDITOR",
+      "agent_id": "TOOL_EXECUTION_AUDITOR",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "execution receipts"
+    },
+    {
+      "role": "SPECIALIST_COMPLETENESS_AUDITOR",
+      "agent_id": "SPECIALIST_COMPLETENESS_AUDITOR",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "missing-role audit"
+    },
+    {
+      "role": "ASSUMPTION_AUDITOR",
+      "agent_id": "ASSUMPTION_AUDITOR",
+      "status": "AVAILABLE_IN_REGISTRY",
+      "deliverable": "claims and assumptions audit"
+    }
+  ],
+  "not_claimed": [
+    "Native hierarchy action_runtime execution was not invoked by this shell session.",
+    "No web browser visual inspection is claimed by Gate 0.",
+    "No legal contract existence is inferred from owner description."
+  ]
+}

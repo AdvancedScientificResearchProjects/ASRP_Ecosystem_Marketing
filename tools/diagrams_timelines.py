@@ -412,7 +412,8 @@ FUND = {
 
 def funding(lang):
     c = FUND[lang]
-    H = 900
+    # Seven 100px source cards plus gaps reach y=912; keep a 48px bottom margin.
+    H = 960
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], c["sub"], c["tag"])
     sx, sw, bh, gap, y0 = 60, 360, 100, 12, 140
     bus = 500
