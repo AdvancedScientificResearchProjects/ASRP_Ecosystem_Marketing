@@ -71,7 +71,7 @@ Quick navigation inside this page: [Scope and reading](#scope-standard-of-value-
 
 ## Money engine — 8 contours of revenue generation
 
-[Open interactive ASRP money engine (2.5D evidence graph)](assets/interactive/money-engine/index.html)\n\n![ASRP money engine — evidence-linked ecosystem](assets/infographics/money-engine-v2.en.svg)\n\nStatic fallback: [PNG](assets/infographics/money-engine-v2.en.png) · [JSON graph](valuation/data/money_engine_v2.json) · [financial edges](valuation/data/money_engine_financial_edges.json)
+[Open interactive ASRP money engine (WebGL evidence graph)](assets/interactive/money-engine/index.html)\n\n![ASRP money engine — evidence-linked ecosystem](assets/infographics/money-engine-v2.en.svg)\n\nStatic fallback: [PNG](assets/infographics/money-engine-v2.en.png) · [JSON graph](valuation/data/money_engine_v2.json) · [financial edges](valuation/data/money_engine_financial_edges.json)
 
 The ecosystem generates revenue through **eight closed loops**, each one a self-reinforcing cycle:
 

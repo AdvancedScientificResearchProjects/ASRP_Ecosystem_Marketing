@@ -39,6 +39,6 @@ No target, modelled, or owner-stated amount is classified as received cash.
 - `docs/valuation/data/money_engine_sources.json`
 - `docs/valuation/data/money_engine_financial_edges.json`
 - `docs/valuation/data/money_engine_claims.json`
-- `docs/assets/interactive/money-engine/`
+- `docs/assets/interactive/money-engine/` — dependency-free WebGL renderer with orbit, zoom, particles and node evidence panels
 - `docs/assets/infographics/money-engine-v2.en.svg`
 - `docs/assets/infographics/money-engine-v2.ru.svg`

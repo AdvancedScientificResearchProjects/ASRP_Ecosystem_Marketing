@@ -1,6 +1,6 @@
 {
   "schema": "asrp.visual_inventory.v1",
-  "generated_at": "2026-12-02T15:10:22.707297+00:00",
+  "generated_at": "2026-12-02T15:32:32.192285+00:00",
   "scope": "docs/assets/**/*.svg and PNG twins",
   "warning": "Structural inventory is not human visual acceptance.",
   "summary": {

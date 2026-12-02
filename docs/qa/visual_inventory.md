@@ -1,6 +1,6 @@
 # Gate 0 — visual inventory
 
-Generated: `2026-12-02T15:10:22.707297+00:00`
+Generated: `2026-12-02T15:32:32.192285+00:00`
 
 > Structural inventory only. Every rendered image remains `REVIEW_REQUIRED` until browser/raster inspection is recorded.
 
