@@ -43,6 +43,18 @@
 - Language audit across all pages: body text stays unmixed (EN pages keep only the language switch,
   registry names such as ТОО ПНИР, quoted source divergences and legacy anchors in Cyrillic; RU pages
   mirror them), graphics strictly `*.en.svg` / `*.ru.svg`.
+## 2026-12-01 (later) — v2.3.1: sales figures corrected by owner + visual acceptance gate
+
+- Owner correction: DAAT Crystal unit price is **$3,500** (10 units = $35,000, not $35,000/unit /
+  $350,000) and the chocolate figure is **60 bars** × EUR 50 = EUR 3,000 (~$3,240). Stated total
+  corrected **$352,160 → $38,240** everywhere (headline, sales table, revenue model, subsystem row,
+  validation-scenario price point, README claims, badge).
+- Visual acceptance gate added to tools/valuation_visuals.py: every generated chart is checked
+  geometry-wise (all structural rects/circles/text/paths must stay inside the canvas; decorative
+  layers marked data-decor are exempt; build fails on violation). First run caught a real defect:
+  the dashboard chip row overflowed the right edge (x+w > 1200) — fixed with auto-wrap rows;
+  the rotating ring that crossed the headline number was replaced by a bounded underline sweep.
+
 ## 2026-11-17 — showcase restructuring (branch `marketing-update-2026-11`)
 
 - The single bilingual root README (201 510 bytes) became a showcase in two language versions,

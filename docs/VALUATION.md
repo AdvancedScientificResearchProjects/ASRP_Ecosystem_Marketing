@@ -13,9 +13,9 @@
 **What this page is.** A transparent, methodology-based estimate of what the whole ASRP ecosystem could be
 worth — every subsystem, computed where a live valuation model exists and ranged where only methods apply —
 plus the tender pipeline and the crowdfunding forecast. **Most figures are potential, not realized.** No patent is granted yet, no signed customer exists, and this is
-not a public offer. The one realized money event is owner-stated, not yet audited: **$352,160 of product
-sales** (10 DAAT crystals at $35,000 as contracts/prepayments — three below full price, shipment pending —
-plus 40 bars of 19-channel irradiated chocolate at €50). See [Stated product sales](#stated-product-sales-owner-disclosure).
+not a public offer. The one realized money event is owner-stated, not yet audited: **$38,240 of product
+sales** (10 DAAT crystals at $3,500 as contracts/prepayments — three below full price, shipment pending —
+plus 60 bars of 19-channel irradiated chocolate at €50). See [Stated product sales](#stated-product-sales-owner-disclosure).
 
 ![Ecosystem valuation dashboard](assets/infographics/valuation-dashboard.en.svg)
 
@@ -29,7 +29,7 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 | **Computed asset core** (Agents Hierarchy + AION + 4 smaller assets) | **$1.28M at P50** ($0.49M–$2.22M at P10–P90) | live valuation models of the sibling repositories, 2026-12-01 — [Subsystems](#subsystem-valuation-map) |
 | **Measured repository portfolio** (16 sibling repos + this one) | **$1.73M cost basis** ($986.8K newly measured this run) | `tools/ecosystem_valuation.py` across local clones — [Repo map](#measured-repository-by-repository-valuation) |
 | **Web properties** (asrp.tech, asrp.science journal, asrp.media, arcanum12th.education) | **$140.7K** (content measured + platform analogies) | live crawl + named analogies — [Web](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
-| **Stated product revenue (owner, 2026-12-01)** | **$352,160** | 10 DAAT crystals × $35K (contracts/prepayments, shipping pending) + 40 chocolate bars × €50 — [Sales](#stated-product-sales-owner-disclosure) |
+| **Stated product revenue (owner, 2026-12-01)** | **$38,240** | 10 DAAT crystals × $3,500 (contracts/prepayments, shipping pending) + 60 chocolate bars × €50 — [Sales](#stated-product-sales-owner-disclosure) |
 | Human-team nominal, repos (no AI discount) | **$2.40M** | COCOMO nominal, disclosed second basis — never summed into market value |
 | **Ecosystem aggregate, base scenario** | **$4–6M** | scorecard mid + measured portfolio + patron validation — [Scenarios](#aggregate-scenarios) |
 | **Ecosystem aggregate, upside** | **$10–22M** | only IF patents are granted AND B2G/B2B contracts land — conditional, not a forecast |
@@ -41,9 +41,9 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 
 | Product | Units × price | Stated revenue | Status |
 |---|---|---:|---|
-| **DAAT Crystal** | 10 × $35,000 | **$350,000** | contracts/prepayments booked; **shipment pending**; 3 of 10 below full price / on prepayment terms; owner-stated, **NOT VERIFIED** |
-| **19-channel irradiated chocolate** (80 g bar, lucid-dreaming practitioners) | 40 × €50 | **≈$2,160** (€2,000) | sold; owner-stated, **NOT VERIFIED** |
-| **Total stated** | | **$352,160** | first product revenue; not audited, not in any financial statement |
+| **DAAT Crystal** | 10 × $3,500 | **$35,000** | contracts/prepayments booked; **shipment pending**; 3 of 10 below full price / on prepayment terms; owner-stated, **NOT VERIFIED** |
+| **19-channel irradiated chocolate** (80 g bar, lucid-dreaming practitioners) | 60 × €50 | **≈$3,240** (€3,000) | sold; owner-stated, **NOT VERIFIED** |
+| **Total stated** | | **$38,240** | first product revenue; not audited, not in any financial statement |
 
 Quick navigation inside this page: [Scope and reading](#scope-standard-of-value-and-how-to-read-the-ranges) ·
 [How it was produced](#how-this-valuation-was-produced) · [Methods](#methodologies-applied) ·
@@ -109,7 +109,7 @@ recompute on every run, and every ranged figure names its method and source belo
 | 7 | IP portfolio (6 KZ filings + 1 PCT + 1 US ©) | **$30–100K at cost**; $100K–1M+ post-grant (speculative) | cost-based + real options | ranged, pending — no grant yet |
 | 8 | Education & audience (Arcanum12th, bot, channels) | **$0–250K** (mid $125K); school platform repo measured **$109,455** | scorecard audience factor; platform repo measured by `tools/ecosystem_valuation.py` | ranged + measured; media revenue NOT VERIFIED |
 | 9 | Patron traction | ≈$164.1K cumulative counted at 0.5–1× | traction multiplier — validation, not enterprise value | STATED, repo-summed |
-| 10 | Research programs (plasma, agri, yeast, DAAT) | measured cost basis: **DAAT $44,496**, agri **$7,216**, emitter archives **$2,262**; AAWSAP ~$10M/2yr remains a program **cost** analogy for contracts; **plus stated DAAT sales $350,000** (see [Sales](#stated-product-sales-owner-disclosure)) | measured cost (analysis code + authored docs, maturity-discounted); funding-ceiling analogy for contracts | lab-stage; media/dataset evidence not valued |
+| 10 | Research programs (plasma, agri, yeast, DAAT) | measured cost basis: **DAAT $44,496**, agri **$7,216**, emitter archives **$2,262**; AAWSAP ~$10M/2yr remains a program **cost** analogy for contracts; **plus stated DAAT sales $35,000** (see [Sales](#stated-product-sales-owner-disclosure)) | measured cost (analysis code + authored docs, maturity-discounted); funding-ceiling analogy for contracts | lab-stage; media/dataset evidence not valued |
 | 11 | UAP / defense-adjacent R&D | $5–25M per program **if contracted** — revenue envelope, not equity value | program-cost comparables | target, not committed |
 | 12 | Commerce platforms (exchange, art, Kapusta, shop) | option value only; **ASRP.art repo measured $27,885** | real options + measured cost | pre-revenue |
 | 13 | GFS / forecasting | **not measurable locally** (analysis code is private, `gfs-model`); back-solve needs revenue that does not exist yet | VC method | roadmap target, not quantified |
@@ -244,10 +244,10 @@ no revenue is booked anywhere in this repository.
 | Patrons (annualised) | $20–60K | $30–80K | $50–150K |
 | Licensing & sponsored research (plasma, agri, yeast, B2B) | $0 | $50–250K | $0.5–2M |
 | GFS forecast sales (B2G/B2B) | $0 | $50–250K | $0.5–1.5M |
-| DAAT Crystal + Inspira-X B2C (incl. crowdfunding) | **$350K stated** (10 units) | $150–400K | $0.5–1.5M |
-| 19-channel irradiated chocolate (B2C consumable) | **$2.2K stated** (40 bars) | $10–60K | $50–200K |
+| DAAT Crystal + Inspira-X B2C (incl. crowdfunding) | **$35K stated** (10 units) | $50–250K | $0.25–1.2M |
+| 19-channel irradiated chocolate (B2C consumable) | **$3.2K stated** (60 bars) | $15–90K | $75–300K |
 | UAP / defense program (if contracted) | $0 | $0 | **$5–25M program envelope** |
-| **Total** | **≈$377–412K stated/pipeline** | **≈$0.35–1.3M/yr** | **≈$2–6M/yr** + program envelope |
+| **Total** | **≈$63–123K stated/pipeline** | **≈$0.35–1.3M/yr** | **≈$2–6M/yr** + program envelope |
 
 ## Tenders and contract pipeline
 
@@ -308,7 +308,7 @@ replicated. Until replication, they stay **outside every base range**; each is a
 | Independent replication of the plasma/DAAT protocols by a Stanford-class centre (talks exist, unconfirmed) | **$5–50M** licensing/sponsored-research envelope | pharma and wellness licensing of protocols + device stack (Inspira-X, DAAT) |
 | Time-perception/temporal effect confirmed with instrumentation | **$10–100M** program-class envelope; foundation money (FQxI/Templeton class) becomes reachable | temporal-engineering program budget analogies; scarce-asset premium |
 | Agri yield effect confirmed at scale | **$1–10M** grants + licensing (UA/MD programs, agri holdings) | food-security program comparables |
-| DAAT Crystal demand at validated efficacy | **$1–10M/yr** B2C/B2B at current $35K price point | 10 units already sold stated; waitlist unknown — model |
+| DAAT Crystal demand at validated efficacy | **$0.5–5M/yr** B2C/B2B at the $3,500 price point | 10 units already sold stated; waitlist unknown — model |
 
 Probability framing (honest): none of these envelopes is discounted into the headline; at a 5%
 replication chance the $5–50M envelope contributes **$0.25–2.5M** of option value — worth naming, still

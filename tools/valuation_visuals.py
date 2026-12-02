@@ -113,7 +113,7 @@ def radial_glow(o, cx, cy, r, col, op=0.30):
     gid = _uid()
     o.append("<defs><radialGradient id='%s'><stop offset='0' stop-color='%s' stop-opacity='%.2f'/>"
              "<stop offset='1' stop-color='%s' stop-opacity='0'/></radialGradient></defs>" % (gid, col, op, col))
-    o.append("<circle cx='%.1f' cy='%.1f' r='%.1f' fill='url(#%s)'/>" % (cx, cy, r, gid))
+    o.append("<circle cx='%.1f' cy='%.1f' r='%.1f' fill='url(#%s)' data-decor='1'/>" % (cx, cy, r, gid))
 
 def starfield(o, W, H, n=110, seed=42, y0=76, y1=None):
     y1 = H - 24 if y1 is None else y1
@@ -124,9 +124,9 @@ def starfield(o, W, H, n=110, seed=42, y0=76, y1=None):
         r = rnd.choice([0.8, 1.0, 1.4, 1.9])
         col = rnd.choice([INK, TEAL, GOLD, VIOLET, BLUE, MUTED])
         dur = rnd.uniform(2.4, 5.6); beg = rnd.uniform(0, 4)
-        o.append("<circle cx='%.1f' cy='%.1f' r='%.1f' fill='%s' opacity='0.55'>"
-                 "<animate attributeName='opacity' values='0.55;0.08;0.55' dur='%.1fs' begin='%.1fs' repeatCount='indefinite'/>"
-                 "</circle>" % (x, y, r, col, dur, beg))
+        o.append(("<circle cx='%.1f' cy='%.1f' r='%.1f' fill='%s' opacity='0.55'>"
+                  "<animate attributeName='opacity' values='0.55;0.08;0.55' dur='%.1fs' begin='%.1fs' repeatCount='indefinite'/>"
+                  "</circle>" % (x, y, r, col, dur, beg)).replace("<circle ", '<circle data-decor="1" '))
     o.append("</g>")
 
 def glass(o, x, y, w, h, col=LINE, op=0.62, rx=14, glow_col=None):
@@ -159,8 +159,8 @@ def bar3d_h(o, x, y, w, h, color, depth=7, shimmer=True, glow=False, label_clip=
         cid = _uid()
         o.append("<defs><clipPath id='%s'><rect x='%d' y='%d' width='%.1f' height='%d'/></clipPath></defs>"
                  % (cid, x, y, w, h))
-        o.append("<g clip-path='url(#%s)'><rect x='%d' y='%d' width='34' height='%d' fill='#ffffff' opacity='0.28' "
-                 "transform='translate(0,0)'><animate attributeName='x' from='%d' to='%.1f' dur='2.6s' repeatCount='indefinite'/>"
+        o.append("<g clip-path='url(#%s)'><rect data-decor='1' x='%d' y='%d' width='34' height='%d' fill='#ffffff' opacity='0.28'>"
+                 "<animate attributeName='x' from='%d' to='%.1f' dur='2.6s' repeatCount='indefinite'/>"
                  "</rect></g>" % (cid, x - 40, y, h, x - 40, x + w + 6))
 
 def glow_num(o, x, y, s, size, col, anchor="middle", weight=800, box=None):
@@ -247,7 +247,7 @@ SEG_COLORS = [BLUE, TEAL, GOLD]
 
 def dashboard(lang):
     c = VAL_DASH[lang]
-    W, H = 1200, 760
+    W, H = 1200, 800
     o = [svg_open(W, H, c["title"], c["desc"])]
     # atmosphere
     nebula = radial_glow(o, 950, 120, 300, VIOLET, 0.14)
@@ -291,13 +291,16 @@ def dashboard(lang):
         bar3d_h(o, x, py + 46, w - 3, seg_h, SEG_COLORS[i], depth=seg_d, shimmer=(i == 0))
         o.append(text("%.1f" % (x + (w - 3) / 2), py + 100, c["seg_lbl"][i], FS_MIN, INK, "middle", 600, 0, max(w - 6, 56)))
         x += w
-    rcx, rcy = cx0 + cw + 118, py + 58
-    o.append("<circle cx='%d' cy='%d' r='34' fill='none' stroke='%s' stroke-width='1.6' stroke-dasharray='6 8' "
-             "opacity='0.8'><animateTransform attributeName='transform' type='rotate' from='0 %d %d' "
-             "to='360 %d %d' dur='14s' repeatCount='indefinite'/></circle>"
-             % (rcx, rcy, GREEN, rcx, rcy, rcx, rcy))
     glow_num(o, cx0 + cw + 60, py + 72, fmt_usd(total), 26, GREEN, "start", 800, 230)
-    o.append(text(cx0 + cw + 60, py + 98, c["core_total"], FS_SMALL, MUTED, "start", 400, 0, 220))
+    # animated underline sweep under the total (bounded, no collisions)
+    tw = text_width(fmt_usd(total), 26, True)
+    uid2 = _uid()
+    o.append("<defs><clipPath id='%s'><rect x='%.1f' y='%.1f' width='%.1f' height='6'/></clipPath></defs>"
+             % (uid2, cx0 + cw + 60, py + 82, tw + 8))
+    o.append("<g clip-path='url(#%s)'><rect data-decor='1' x='%.1f' y='%.1f' width='40' height='6' fill='%s' opacity='0.85'>"
+             "<animate attributeName='x' from='%.1f' to='%.1f' dur='2.8s' repeatCount='indefinite'/></rect></g>"
+             % (uid2, cx0 + cw + 60 - 40, py + 82, GREEN, cx0 + cw + 60 - 40, cx0 + cw + 60 + tw + 4))
+    o.append(text(cx0 + cw + 60, py + 108, c["core_total"], FS_SMALL, MUTED, "start", 400, 0, 220))
     wy = py + 126
     wvmax = 2.5e6
     wx0, wx1 = cx0, cx0 + cw
@@ -312,18 +315,20 @@ def dashboard(lang):
     bid = _uid()
     o.append("<defs><clipPath id='%s'><rect x='24' y='%d' width='%d' height='%d' rx='%d'/></clipPath></defs>"
              % (bid, py, W - 48, ph, RADIUS + 2))
-    o.append("<g clip-path='url(#%s)'><rect x='-140' y='%d' width='90' height='%d' fill='%s' opacity='0.10'>"
+    o.append("<g clip-path='url(#%s)'><rect data-decor='1' x='-140' y='%d' width='90' height='%d' fill='%s' opacity='0.10'>"
              "<animate attributeName='x' from='-140' to='%d' dur='6s' repeatCount='indefinite'/></rect></g>"
              % (bid, py, ph, TEAL, W + 40))
-    # glass chips
-    x = 24
+    # glass chips (auto-wrap rows, acceptance-safe)
+    x, cy_row = 24, 676
     for s_txt, col in c["chips"]:
         w = int(text_width(s_txt, FS_SMALL, True)) + 30
-        glass(o, x, 676, w, 38, col, 0.5, 19)
-        o.append(text(x + w / 2, 700, s_txt, FS_SMALL, INK, "middle", 700, 0, w - 22))
+        if x + w > 1176:
+            x, cy_row = 24, cy_row + 44
+        glass(o, x, cy_row, w, 38, col, 0.5, 19)
+        o.append(text(x + w / 2, cy_row + 24, s_txt, FS_SMALL, INK, "middle", 700, 0, w - 22))
         x += w + 12
 
-    o.append(text(24, H - 34, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    o.append(text(24, H - 30, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
     credit(o, W, H, 1)
     o.append("</svg>\n")
     return "\n".join(o)
@@ -823,10 +828,10 @@ def crowdfunding(lang):
     for _ in range(14):
         px = rnd.uniform(430, 1140); py0 = rnd.uniform(300, 440)
         dd = rnd.uniform(3.0, 6.0); bb = rnd.uniform(0, 4)
-        o.append("<circle cx='%.1f' cy='%.1f' r='%.1f' fill='%s' opacity='0.5'>"
-                 "<animate attributeName='cy' values='%.1f;%.1f' dur='%.1fs' begin='%.1fs' repeatCount='indefinite'/>"
-                 "<animate attributeName='opacity' values='0.5;0' dur='%.1fs' begin='%.1fs' repeatCount='indefinite'/>"
-                 "</circle>" % (px, py0, rnd.choice([1.6, 2.2, 2.8]), GOLD, py0, py0 - 60, dd, bb, dd, bb))
+        o.append(("<circle cx='%.1f' cy='%.1f' r='%.1f' fill='%s' opacity='0.5'>"
+                  "<animate attributeName='cy' values='%.1f;%.1f' dur='%.1fs' begin='%.1fs' repeatCount='indefinite'/>"
+                  "<animate attributeName='opacity' values='0.5;0' dur='%.1fs' begin='%.1fs' repeatCount='indefinite'/>"
+                  "</circle>" % (px, py0, rnd.choice([1.6, 2.2, 2.8]), GOLD, py0, py0 - 60, dd, bb, dd, bb)).replace("<circle ", '<circle data-decor="1" '))
     x = 24
     for s_txt, col in c["chips"]:
         w = int(text_width(s_txt, FS_SMALL, True)) + 30
@@ -965,16 +970,78 @@ def comp_map(lang):
     return "\n".join(o)
 
 
+
+
+# --- acceptance gate (QA: nothing may leave the canvas) ---------------------------------------
+import re as _re
+
+def acceptance_gate(svg_text, W, H, name):
+    """Geometry acceptance: every structural rect/circle/text/path must stay inside the canvas.
+    Decorative layers (marked data-decor) and <defs> content are exempt; clipped sweeps are decor."""
+    body = _re.sub(r"<defs>.*?</defs>", "", svg_text, flags=_re.S)
+    bad = []
+    for m in _re.finditer(r"<rect([^>]*)>", body):
+        a = m.group(1)
+        if 'data-decor' in a:
+            continue
+        def _at(k, d=0.0):
+            mm = _re.search(r"(?:^|\s)%s='([-.\d]+)'" % k, a)
+            return float(mm.group(1)) if mm else d
+        x, y = _at('x'), _at('y')
+        w, h = _at('width'), _at('height')
+        if x + w > W + 2 or y + h > H + 2 or x < -2 or y < -2:
+            bad.append('rect@%d: x=%.0f y=%.0f w=%.0f h=%.0f' % (m.start(), x, y, w, h))
+    for m in _re.finditer(r"<circle([^>]*)>", body):
+        a = m.group(1)
+        if 'data-decor' in a:
+            continue
+        def _at2(k, d=0.0):
+            mm = _re.search(r"(?:^|\s)%s='([-.\d]+)'" % k, a)
+            return float(mm.group(1)) if mm else d
+        cx, cy, r = _at2('cx'), _at2('cy'), _at2('r')
+        if cx - r < -2 or cy - r < -2 or cx + r > W + 2 or cy + r > H + 2:
+            bad.append('circle@%d: cx=%.0f cy=%.0f r=%.0f' % (m.start(), cx, cy, r))
+    for m in _re.finditer(r"<text x='([-.\d]+)' y='([-.\d]+)'", body):
+        x, y = float(m.group(1)), float(m.group(2))
+        if x < -2 or x > W + 2 or y < 0 or y > H + 2:
+            bad.append('text@%d: x=%.0f y=%.0f' % (m.start(), x, y))
+    for m in _re.finditer(r"<path[^>]*d='([^']*)'", body):
+        if 'data-decor' in m.group(0):
+            continue
+        pts = [float(v) for v in _re.findall(r'-?\d+\.?\d*', m.group(1))]
+        for i in range(0, len(pts) - 1, 2):
+            px, py = pts[i], pts[i + 1]
+            if px < -2 or px > W + 2 or py < -2 or py > H + 2:
+                bad.append('path@%d: point (%.0f, %.0f)' % (m.start(), px, py))
+                break
+    if bad:
+        print("ACCEPTANCE FAIL (%s): %d violation(s)" % (name, len(bad)))
+        for b in bad[:8]:
+            print("   ", b)
+        return False
+    return True
+
 # --- entry point ------------------------------------------------------------------------------
 def write_all():
-    """Write every valuation infographic in both languages."""
+    """Write every valuation infographic in both languages, with a geometry acceptance gate."""
+    charts = {
+        "dashboard": dashboard, "subsystems": subsystems, "scenarios": scenarios,
+        "tenders": tenders, "crowdfunding": crowdfunding, "map": comp_map,
+    }
+    ok = True
     for lang in ("en", "ru"):
-        write("docs/assets/infographics/valuation-dashboard.%s.svg" % lang, dashboard(lang))
-        write("docs/assets/infographics/valuation-subsystems.%s.svg" % lang, subsystems(lang))
-        write("docs/assets/infographics/valuation-scenarios.%s.svg" % lang, scenarios(lang))
-        write("docs/assets/infographics/valuation-tenders.%s.svg" % lang, tenders(lang))
-        write("docs/assets/infographics/valuation-crowdfunding.%s.svg" % lang, crowdfunding(lang))
-        write("docs/assets/infographics/valuation-map.%s.svg" % lang, comp_map(lang))
+        for name, fn in charts.items():
+            svg = fn(lang)
+            if not acceptance_gate(svg, 1200, {"dashboard": 800, "subsystems": 1010,
+                                               "scenarios": 820, "tenders": 640,
+                                               "crowdfunding": 520, "map": 680}[name],
+                                  "%s.%s" % (name, lang)):
+                ok = False
+                continue
+            write("docs/assets/infographics/valuation-%s.%s.svg" % (name, lang), svg)
+    if not ok:
+        raise SystemExit("ACCEPTANCE FAILED: see violations above")
+
 
 
 if __name__ == "__main__":

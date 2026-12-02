@@ -323,18 +323,18 @@
    "note": "this repository itself",
    "status": "git measured",
    "tracked_or_declared": null,
-   "code_bytes": 1144163,
-   "doc_bytes": 970445,
+   "code_bytes": 1149415,
+   "doc_bytes": 985692,
    "third_party_bytes_excluded": 0,
    "unique_share": 0.3,
    "maturity": 0.6,
    "ksloc": 6.8,
-   "pages": 215,
-   "code_value": 16695,
-   "doc_value": 12279,
-   "value": 28974,
+   "pages": 219,
+   "code_value": 16778,
+   "doc_value": 12472,
+   "value": 29250,
    "value_source": "cost approach (this script)",
-   "human_team_nominal": 61933
+   "human_team_nominal": 62607
   }
  ],
  "web": {
@@ -406,32 +406,32 @@
   "total_disclosed": 140713
  },
  "totals": {
-  "measured_new_repos": 445011,
+  "measured_new_repos": 445287,
   "published_core_incl_separate": 1282595,
-  "measured_ecosystem_total": 1727606,
+  "measured_ecosystem_total": 1727882,
   "web_content_and_platforms_disclosed": 140713,
-  "grand_total_with_web": 1868319,
-  "human_team_nominal_repos": 2403102,
-  "owner_stated_sales_usd": 352160
+  "grand_total_with_web": 1868595,
+  "human_team_nominal_repos": 2403776,
+  "owner_stated_sales_usd": 38240
  },
  "owner_stated_sales": [
   {
    "item_en": "DAAT Crystal (units, contracts/prepayments; shipping pending)",
    "item_ru": "DAAT Crystal (шт., контракты/предоплаты; отгрузка не произведена)",
    "units": 10,
-   "unit_price_usd": 35000,
-   "total_usd": 350000,
+   "unit_price_usd": 3500,
+   "total_usd": 35000,
    "note_en": "of 10, three below full price / prepayment terms; owner-stated, not verified",
    "note_ru": "из 10 — три не по полной цене / на условиях предоплаты; заявлено владельцем, не верифицировано"
   },
   {
    "item_en": "19-channel irradiated chocolate, 80 g bar (lucid-dreaming practitioners)",
    "item_ru": "Облучённый 19-каналом шоколад, плитка 80 г (для практикующих осознанные сновидения)",
-   "units": 40,
+   "units": 60,
    "unit_price_usd": 54,
-   "total_usd": 2160,
-   "note_en": "EUR 50/bar, 40 bars = EUR 2,000; USD at ~1.08 judgement; owner-stated, not verified",
-   "note_ru": "EUR 50/плитка, 40 плиток = EUR 2 000; USD по ~1,08 — суждение; заявлено владельцем, не верифицировано"
+   "total_usd": 3240,
+   "note_en": "EUR 50/bar, 60 bars = EUR 3,000; USD at ~1.08 judgement; owner-stated, not verified",
+   "note_ru": "EUR 50/плитка, 60 плиток = EUR 3 000; USD по ~1,08 — суждение; заявлено владельцем, не верифицировано"
   }
  ]
 }

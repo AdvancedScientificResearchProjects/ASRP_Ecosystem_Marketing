@@ -147,22 +147,22 @@ WEB_PLATFORM_ANALOGY = [
     ("asrp.tech corporate site platform", "analogy: measured Arcanum12th LMS repo ($122,400), static content site", 25000),
 ]
 
-# Owner-stated product sales (2026-12-01, owner correction; NOT independently verified):
-# DAAT Crystal: 10 units x $35,000 = $350,000 booked as contracts/prepayments, shipment pending;
+# Owner-stated product sales (2026-12-01, owner correction #2; NOT independently verified):
+# DAAT Crystal: 10 units x $3,500 = $35,000 booked as contracts/prepayments, shipment pending;
 # of the 10, three were sold below full price / with prepayment terms (owner disclosure).
 # 19-channel irradiated chocolate (80 g bar, for lucid-dreaming practitioners):
-# 40 bars x EUR 50 = EUR 2,000 (~$2,160 at ~1.08 USD/EUR; rate judgement, disclosed).
+# 60 bars x EUR 50 = EUR 3,000 (~$3,240 at ~1.08 USD/EUR; rate judgement, disclosed).
 OWNER_STATED_SALES = [
     {"item_en": "DAAT Crystal (units, contracts/prepayments; shipping pending)",
      "item_ru": "DAAT Crystal (шт., контракты/предоплаты; отгрузка не произведена)",
-     "units": 10, "unit_price_usd": 35000, "total_usd": 350000,
+     "units": 10, "unit_price_usd": 3500, "total_usd": 35000,
      "note_en": "of 10, three below full price / prepayment terms; owner-stated, not verified",
      "note_ru": "из 10 — три не по полной цене / на условиях предоплаты; заявлено владельцем, не верифицировано"},
     {"item_en": "19-channel irradiated chocolate, 80 g bar (lucid-dreaming practitioners)",
      "item_ru": "Облучённый 19-каналом шоколад, плитка 80 г (для практикующих осознанные сновидения)",
-     "units": 40, "unit_price_usd": 54, "total_usd": 2160,
-     "note_en": "EUR 50/bar, 40 bars = EUR 2,000; USD at ~1.08 judgement; owner-stated, not verified",
-     "note_ru": "EUR 50/плитка, 40 плиток = EUR 2 000; USD по ~1,08 — суждение; заявлено владельцем, не верифицировано"},
+     "units": 60, "unit_price_usd": 54, "total_usd": 3240,
+     "note_en": "EUR 50/bar, 60 bars = EUR 3,000; USD at ~1.08 judgement; owner-stated, not verified",
+     "note_ru": "EUR 50/плитка, 60 плиток = EUR 3 000; USD по ~1,08 — суждение; заявлено владельцем, не верифицировано"},
 ]
 
 # published P50s carried over verbatim from the sibling live models (2026-12-01)

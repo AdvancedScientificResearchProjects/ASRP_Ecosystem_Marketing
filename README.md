@@ -14,7 +14,7 @@
 ![Status](https://img.shields.io/badge/status-early__stage-yellow?style=flat-square)
 ![Content](https://img.shields.io/badge/content_as_of-2026--Q2-ffa657?style=flat-square)
 ![Structure](https://img.shields.io/badge/structure_updated-2026--12-2ea043?style=flat-square)
-![Valuation](https://img.shields.io/badge/potential_valuation-measured_%241.93M_·_stated_sales_%24352K-ffcf5c?style=flat-square)
+![Valuation](https://img.shields.io/badge/potential_valuation-measured_%241.93M_·_stated_sales_%2438K-ffcf5c?style=flat-square)
 ![Language](https://img.shields.io/badge/Language-EN%2FRU-brightgreen?style=flat-square)
 ![License](https://img.shields.io/badge/license-proprietary-blue?style=flat-square)
 
@@ -45,8 +45,8 @@
   copyright, two legal entities with registry numbers, ≈$165 k from 22 named patrons. Evidence and check
   status per item: [Proof points](#proof-points).
 - **What this page does not claim.** No audited revenue, no signed customers, no clinical or regulatory
-  claims. First product sales are owner-stated, not independently verified: 10 DAAT crystals × $35,000
-  (contracts/prepayments, shipment pending) and 40 bars of 19-channel irradiated chocolate × €50 —
+  claims. First product sales are owner-stated, not independently verified: 10 DAAT crystals × $3,500
+  (contracts/prepayments, shipment pending) and 60 bars of 19-channel irradiated chocolate × €50 —
   see [Valuation → Stated product sales](docs/VALUATION.md#stated-product-sales-owner-disclosure).
   Outreach targets are targets, contacts are contacts, and the DARPA
   item is portal access, not an award. The detail pages carry the project's own wording, dated 2026-Q2.
@@ -80,9 +80,9 @@ isolated sales but publishes no revenue figures. Details:
 **What this page is.** A transparent, methodology-based estimate of what the whole ASRP ecosystem could be
 worth — every subsystem, computed where a live valuation model exists and ranged where only methods apply —
 plus the tender pipeline and the crowdfunding forecast. **Most figures are potential, not realized.** No patent is granted yet, no signed customer exists, and this is
-not a public offer. The one realized money event is owner-stated, not yet audited: **$352,160 of product
-sales** (10 DAAT crystals at $35,000 as contracts/prepayments — three below full price, shipment pending —
-plus 40 bars of 19-channel irradiated chocolate at €50). See [Stated product sales](docs/VALUATION.md#stated-product-sales-owner-disclosure).
+not a public offer. The one realized money event is owner-stated, not yet audited: **$38,240 of product
+sales** (10 DAAT crystals at $3,500 as contracts/prepayments — three below full price, shipment pending —
+plus 60 bars of 19-channel irradiated chocolate at €50). See [Stated product sales](docs/VALUATION.md#stated-product-sales-owner-disclosure).
 
 ![Ecosystem valuation dashboard](docs/assets/infographics/valuation-dashboard.en.svg)
 
@@ -96,7 +96,7 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 | **Computed asset core** (Agents Hierarchy + AION + 4 smaller assets) | **$1.28M at P50** ($0.49M–$2.22M at P10–P90) | live valuation models of the sibling repositories, 2026-12-01 — [Subsystems](docs/VALUATION.md#subsystem-valuation-map) |
 | **Measured repository portfolio** (16 sibling repos + this one) | **$1.73M cost basis** ($986.8K newly measured this run) | `tools/ecosystem_valuation.py` across local clones — [Repo map](docs/VALUATION.md#measured-repository-by-repository-valuation) |
 | **Web properties** (asrp.tech, asrp.science journal, asrp.media, arcanum12th.education) | **$140.7K** (content measured + platform analogies) | live crawl + named analogies — [Web](docs/VALUATION.md#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
-| **Stated product revenue (owner, 2026-12-01)** | **$352,160** | 10 DAAT crystals × $35K (contracts/prepayments, shipping pending) + 40 chocolate bars × €50 — [Sales](docs/VALUATION.md#stated-product-sales-owner-disclosure) |
+| **Stated product revenue (owner, 2026-12-01)** | **$38,240** | 10 DAAT crystals × $3,500 (contracts/prepayments, shipping pending) + 60 chocolate bars × €50 — [Sales](docs/VALUATION.md#stated-product-sales-owner-disclosure) |
 | Human-team nominal, repos (no AI discount) | **$2.40M** | COCOMO nominal, disclosed second basis — never summed into market value |
 | **Ecosystem aggregate, base scenario** | **$4–6M** | scorecard mid + measured portfolio + patron validation — [Scenarios](docs/VALUATION.md#aggregate-scenarios) |
 | **Ecosystem aggregate, upside** | **$10–22M** | only IF patents are granted AND B2G/B2B contracts land — conditional, not a forecast |
@@ -108,9 +108,9 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 
 | Product | Units × price | Stated revenue | Status |
 |---|---|---:|---|
-| **DAAT Crystal** | 10 × $35,000 | **$350,000** | contracts/prepayments booked; **shipment pending**; 3 of 10 below full price / on prepayment terms; owner-stated, **NOT VERIFIED** |
-| **19-channel irradiated chocolate** (80 g bar, lucid-dreaming practitioners) | 40 × €50 | **≈$2,160** (€2,000) | sold; owner-stated, **NOT VERIFIED** |
-| **Total stated** | | **$352,160** | first product revenue; not audited, not in any financial statement |
+| **DAAT Crystal** | 10 × $3,500 | **$35,000** | contracts/prepayments booked; **shipment pending**; 3 of 10 below full price / on prepayment terms; owner-stated, **NOT VERIFIED** |
+| **19-channel irradiated chocolate** (80 g bar, lucid-dreaming practitioners) | 60 × €50 | **≈$3,240** (€3,000) | sold; owner-stated, **NOT VERIFIED** |
+| **Total stated** | | **$38,240** | first product revenue; not audited, not in any financial statement |
 
 Quick navigation inside this page: [Scope and reading](docs/VALUATION.md#scope-standard-of-value-and-how-to-read-the-ranges) ·
 [How it was produced](docs/VALUATION.md#how-this-valuation-was-produced) · [Methods](docs/VALUATION.md#methodologies-applied) ·
