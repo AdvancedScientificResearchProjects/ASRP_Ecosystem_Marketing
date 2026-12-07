@@ -1,0 +1,20 @@
+id,file,claim_quote,value,value_low,value_high,unit,repo_status
+C01,docs/PATHS_TO_MONEY_PRODUCTS.md,Global art market turnover ≈ $600 B / year,600,,,USD billion,NOT VERIFIED (per the page's own evidence table)
+C02,docs/VALUATION.md,"Global sleep economy: $400–600B (pillows, bedding, devices, pharma, food, services)",,400,600,USD billion,presented as sourced
+C03,docs/VALUATION.md,"NFT market: peaked at $25B (2021), now ~$10B",25,,,USD billion,presented as sourced
+C04,docs/VALUATION.md,"NFT market: peaked at $25B (2021), now ~$10B",10,,,USD billion,presented as sourced
+C05,docs/VALUATION.md,"Lucid-dreaming research interest grows 5.6%/yr (Pepe, University of Leuven, cited in the 2023 paper)",5.6,,,% per year,presented as sourced
+C06,docs/VALUATION.md,Cocoa stock rose ~90% after the Banchenko-Market article (cocoa → lucid-dreaming induction link),90,,,%,presented as sourced
+C07,docs/VALUATION.md,Base goal $50–250K — Kickstarter-class campaign as planned,,50000,250000,USD,model
+C08,docs/valuation/data/store_model.json,"chocolate_19ch_80g: unit_price_usd 54.0, unit_price_eur 50.0 (80 g bar)",54,,,USD per 80 g bar,owner-stated
+C09,docs/valuation/data/store_model.json,daat_crystal: unit_price_usd 3500.0,3500,,,USD per unit,owner-stated
+C10,docs/valuation/data/banchenko_market.json,"sleep_comfort_retail: tam_usd_b [30, 100]",,30,100,USD billion,judgement
+C11,docs/valuation/data/banchenko_market.json,"sleep_comfort_retail: asrp_pct [0.01, 0.1]",,0.01,0.1,% of TAM,judgement
+C12,docs/valuation/data/banchenko_market.json,"nft_token_sales: tam_usd_m [500, 25000]",,0.5,25,USD billion,judgement
+C13,docs/valuation/data/banchenko_market.json,"nft_token_sales: asrp_pct [0.01, 0.5]",,0.01,0.5,% of TAM,judgement
+C14,docs/VALUATION.md,"Media: ads + affiliate (ASRP.media, YouTube, TikTok) — base year $10–50K",,10000,50000,USD per year,model
+C15,docs/VALUATION.md,Education: Arcanum12th courses & certification — base year $20–100K,,20000,100000,USD per year,model
+C16,docs/valuation/data/store_model.json,"scenarios: conservative 61440, base 190800, upside 595200 (total_usd_yr1)",190800,61440,595200,USD in year 1,model
+C17,docs/PATHS_TO_MONEY_RESEARCH.md,Boeing-class DoD reverse-engineering spend is tracked to ~$40 M / year on single technology lines,40,,,USD million per year,NOT VERIFIED (per the page's own evidence table)
+C18,docs/valuation/data/banchenko_market.json,"lucid_dreaming_education: tam_usd_m [100, 500]",,100,500,USD million,judgement
+C19,docs/VALUATION.md,NFT publication-token sales — base $5–20K,,5000,20000,USD in year 1,model

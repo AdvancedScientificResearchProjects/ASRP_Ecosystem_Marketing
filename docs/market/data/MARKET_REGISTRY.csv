@@ -1,0 +1,31 @@
+market_id,group,tier,name_en,name_ru,asrp_component,repo_source,headline_row
+cultured_meat,vertical,core,Cultured meat and cell-based nutrition,Клеточное мясо и клеточное питание,Hyperbolic-field modulation platform (acceleration track),docs/TARGET_MARKETS.md,R1-001
+agri_inputs,vertical,core,"Agri-holdings: seeds, crop protection, biostimulants","Агрохолдинги: семена, защита растений, биостимуляторы",Hyperbolic Field Agricultural / Plants studies,docs/TARGET_MARKETS.md,R1-016
+vertical_farming,vertical,context,Vertical farming,Вертикальные фермы,Hyperbolic Field Agricultural study,docs/TARGET_MARKETS.md,
+mushrooms_mycoprotein,vertical,context,Mushrooms and mycoprotein,Грибы и микопротеин,Hyperbolic-field modulation platform,docs/TARGET_MARKETS.md,R1-026
+microalgae,vertical,core,"Bioreactors: spirulina, chlorella, microalgae","Биореакторы: спирулина, хлорелла, микроводоросли",Hyperbolic-field modulation platform,docs/TARGET_MARKETS.md,R2-007
+pharma,vertical,context,Pharma and bioprocess,Фарма и биопроизводство,Hyperbolic-field modulation platform (deceleration / healing tracks),docs/TARGET_MARKETS.md,R3-001
+dietary_supplements,vertical,core,Dietary supplements and nutrition ingredients,БАД и нутриентные ингредиенты,Hyperbolic-field modulation platform,docs/TARGET_MARKETS.md,R3-010
+probiotics,vertical,core,Probiotics,Пробиотики,Hyperbolic-field modulation platform (probiotic potentiation),docs/TARGET_MARKETS.md,R3-020
+neurotech_bci,vertical,core,"Neurotechnology, BCI and biohybrid compute","Нейротехнологии, нейроинтерфейсы и биогибридные вычисления",DAAT Crystal + Inspira-X + neurointerface stack; ASRP.drift,docs/TARGET_MARKETS.md,R5-001
+gut_health_beverages,vertical,core,Gut-health functional beverages,Функциональные напитки для ЖКТ,Hyperbolic-field modulation platform (healing-kinetics track),docs/TARGET_MARKETS.md,R3-036
+defense_rd,vertical,core,Defense R&D funding,Оборонные НИОКР,UAP Reverse Engineering study; military wound-healing track,docs/TARGET_MARKETS.md; docs/ECOSYSTEM.md,R6-001
+wound_care,vertical,core,Wound care (military and civilian),Заживление ран (военное и гражданское),Hyperbolic-field modulation platform (healing track),docs/TARGET_MARKETS.md,R6-008
+sports_nutrition,vertical,core,Sports nutrition,Спортивное питание,Hyperbolic-field modulation platform; ASRPshop,docs/TARGET_MARKETS.md,R4-015
+personalized_nutrition,vertical,core,Personalised nutrition,Персонализированное питание,Body Food System,docs/TARGET_MARKETS.md,R4-032
+education_online,ecosystem,core,Online education,Онлайн-образование,Arcanum12th; Arcanum12th_BOT,docs/ECOSYSTEM.md (Education),R7-023
+scholarly_publishing,ecosystem,core,Scholarly publishing,Научное издательство,ASRP.science,docs/ECOSYSTEM.md (Science),R7-047
+digital_media_ads,ecosystem,core,Digital media and advertising,Цифровые медиа и реклама,ASRP.media; YouTube @ASRPtech,docs/ECOSYSTEM.md (Media),R7-007
+forecasting_prediction,ecosystem,core,Forecasting and prediction markets,Прогнозирование и рынки предсказаний,GFS — Global Forecasting System,docs/ECOSYSTEM.md (R&D / Deep Tech),R6-029
+blood_plasma_biomed,ecosystem,core,Blood plasma products and haemostasis,Препараты плазмы крови и гемостаз,Hyperbolic Field Blood Plasma study,docs/ECOSYSTEM.md (R&D / Deep Tech),R2-041
+fermentation_yeast,ecosystem,context,Yeast and industrial fermentation,Дрожжи и промышленная ферментация,Hyperbolic Field Yeast study,docs/ECOSYSTEM.md (R&D / Deep Tech),R2-028
+aquaculture_caviar,ecosystem,context,Aquaculture and caviar,Аквакультура и икра,Hyperbolic Field Fish Caviar study (planned),docs/ECOSYSTEM.md (R&D / Deep Tech),R2-031
+ai,ecosystem,context,Artificial intelligence,Искусственный интеллект,AI direction of the R&D cluster,docs/ECOSYSTEM.md (R&D / Deep Tech),R5-046
+art_market,ecosystem,context,Art market,Арт-рынок,ASRP.art,docs/ECOSYSTEM.md (Consciousness Technology),R8-001
+sleep_dream_economy,ecosystem,core,Sleep economy and lucid dreaming,Экономика сна и осознанные сновидения,GMS / Banchenko Market; Arcanum12th,docs/ECOSYSTEM.md (Consciousness Technology); docs/VALUATION.md,R8-034
+wellness_corporate,ecosystem,core,"Wellness economy, workplace wellness, neurofeedback","Экономика велнеса, корпоративный велнес, нейрообратная связь",ASRP.drift; GMS; ASRP.dance,docs/ECOSYSTEM.md (Consciousness Technology),R8-013
+cognitive_wearables_crystals,ecosystem,core,Wellness wearables and crystals,Велнес-носимые устройства и кристаллы,DAAT Crystal; Inspira-X,docs/ECOSYSTEM.md (Commerce & Lifestyle),R5-027
+tokens_nft_crypto,ecosystem,core,"NFTs, tokenised assets and token issuance","NFT, токенизированные активы и выпуск токенов",ASRP.exchange; Kapusta.money,docs/ECOSYSTEM.md (Commerce & Lifestyle),R9-005
+biomaterials_fashion,ecosystem,core,Bio-based materials and fashion,Биоматериалы и мода,ASRP.fashion,docs/ECOSYSTEM.md (Commerce & Lifestyle),R9-026
+ecommerce_crowdfunding,ecosystem,core,E-commerce and crowdfunding,Электронная коммерция и краудфандинг,ASRPshop; Inspira-X crowdfunding,docs/ECOSYSTEM.md (Commerce & Lifestyle),R9-039
+premium_chocolate,ecosystem,context,Premium chocolate and cocoa,Премиальный шоколад и какао,19-channel chocolate (stated product sales),docs/VALUATION.md,R4-110

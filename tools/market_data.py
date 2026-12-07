@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Market registers: schema, loader and validator (standard library only).
+
+    python3 tools/market_data.py            validate the committed CSV registers (exit 1 on error)
+    python3 tools/market_data.py --ingest   rebuild the registers from reports/market_staging/*.jsonl
+                                            (the staging folder is a local working area, not in git)
+
+Registers (docs/market/data/):
+    MARKET_REGISTRY.csv       one row per market: id, EN/RU name, group, tier, ASRP component
+    MARKET_SOURCE_CACHE.csv   one row per figure: value, unit, basis, scope, URL, locator, dates,
+                              verbatim quote, access mode, status
+    MARKET_PLAYERS.csv        key players with one sourced fact each
+    MARKET_GAPS.csv           what was sought and not established; repository claims not confirmed
+
+Rules enforced by `validate()` (see docs/market/MARKET_METHODOLOGY.md):
+    * status is from the vocabulary; basis is from the vocabulary; market_id exists in the registry;
+    * a row with a value has a URL, a locator or section, a retrieval date and a verbatim quote;
+    * the quote contains the digits of the value as printed (value_text);
+    * VERIFIED needs access = full_page_read or pdf_read and a source that is not press / agency;
+    * UNKNOWN and NOT DISCLOSED rows carry no value.
+"""
+import csv
+import glob
+import json
+import os
+import re
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA = os.path.join(ROOT, "docs", "market", "data")
+STAGING = os.path.join(ROOT, "reports", "market_staging")
+
+STATUSES = ["VERIFIED", "SECONDARY", "DERIVED — COMPATIBLE DENOMINATOR", "THIRD-PARTY ESTIMATE", "PUBLIC BUT OLD",
+            "CONTRACTUAL", "NOT DISCLOSED", "NOT COMPARABLE", "UNKNOWN"]
+BASES = ["market_size_estimate", "forecast", "growth_rate", "company_revenue", "segment_revenue", "gmv_or_volume",
+         "funding_raised", "investment_flow", "budget", "production_volume", "count", "price", "share", "other"]
+FIG_COLS = ["id", "market_id", "entity", "metric", "value", "value_low", "value_high", "value_text", "unit", "period",
+            "basis", "scope", "source_url", "publisher", "source_type", "source_locator", "source_date",
+            "retrieved_date", "quote", "access", "status", "notes"]
+PLAYER_COLS = ["id", "market_id", "player", "country", "role", "listed_in_target_markets", "fact", "source_url",
+               "source_locator", "source_date", "retrieved_date", "quote", "status", "notes"]
+GAP_COLS = ["id", "market_id", "sought", "tried", "result", "notes"]
+REG_COLS = ["market_id", "group", "tier", "name_en", "name_ru", "asrp_component", "repo_source", "headline_row"]
+NOT_PRIMARY = ("press", "research_agency")
+WORDS = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
+
+
+def load(name):
+    with open(os.path.join(DATA, name), encoding="utf-8", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def save(name, cols, rows):
+    os.makedirs(DATA, exist_ok=True)
+    with open(os.path.join(DATA, name), "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore", lineterminator="\n")
+        w.writeheader()
+        for r in rows:
+            w.writerow({c: _cell(r.get(c)) for c in cols})
+
+
+def _cell(v):
+    if v is None:
+        return ""
+    if isinstance(v, bool):
+        return "yes" if v else "no"
+    if isinstance(v, float) and v == int(v) and abs(v) < 1e15:
+        return str(int(v))
+    return re.sub(r"\s+", " ", str(v)).strip()
+
+
+def num(row):
+    """Numeric value of a figure row, or None."""
+    try:
+        return float(row["value"])
+    except (TypeError, ValueError):
+        return None
+
+
+def figures():
+    return {r["id"]: r for r in load("MARKET_SOURCE_CACHE.csv")}
+
+
+def _digits(s):
+    return re.sub(r"[^0-9]", "", s or "")
+
+
+def quote_has_value(row):
+    """True when the digits of the printed value occur in the quote (separators ignored)."""
+    q = _digits(row.get("quote"))
+    text = (row.get("value_text") or "").lower()
+    if not re.search(r"\d", text):          # a fact stated in words: a number word or the wording itself
+        ql = (row.get("quote") or "").lower()
+        words = [w for w in WORDS if re.search(r"\b%s\b" % w, text)]
+        return any(re.search(r"\b%s\b" % w, ql) for w in words) if words else row.get("value", "") == ""
+    for cand in (row.get("value_text"), row.get("value")):
+        for token in re.findall(r"\d[\d.,  ]*\d|\d", cand or ""):
+            d = _digits(token)
+            if d and d in q:
+                return True
+    return False
+
+
+def validate(verbose=True):
+    errs, warns = [], []
+    reg = {r["market_id"] for r in load("MARKET_REGISTRY.csv")}
+    figs = load("MARKET_SOURCE_CACHE.csv")
+    seen = set()
+    for r in figs:
+        i = r["id"]
+        if i in seen:
+            errs.append("%s: duplicate id" % i)
+        seen.add(i)
+        if r["market_id"] not in reg:
+            errs.append("%s: unknown market_id %r" % (i, r["market_id"]))
+        if r["status"] not in STATUSES:
+            errs.append("%s: status %r not in vocabulary" % (i, r["status"]))
+        if r["basis"] not in BASES:
+            errs.append("%s: basis %r not in vocabulary" % (i, r["basis"]))
+        has_value = r["value"] != "" or r["value_text"] != ""
+        if r["status"] in ("UNKNOWN", "NOT DISCLOSED"):
+            if r["value"] != "":
+                errs.append("%s: %s row must not carry a value" % (i, r["status"]))
+            continue
+        if has_value:
+            for c in ("source_url", "retrieved_date", "quote"):
+                if not r[c]:
+                    errs.append("%s: value without %s" % (i, c))
+            if not r["source_locator"]:
+                warns.append("%s: no page/section locator" % i)
+            if r["quote"] and not quote_has_value(r):
+                errs.append("%s: quote does not contain the value %r" % (i, r["value_text"] or r["value"]))
+        if r["status"] == "VERIFIED":
+            if r["access"] not in ("full_page_read", "pdf_read"):
+                errs.append("%s: VERIFIED with access=%r" % (i, r["access"]))
+            if r["source_type"] in NOT_PRIMARY:
+                errs.append("%s: VERIFIED from a %s source" % (i, r["source_type"]))
+    for r in load("MARKET_PLAYERS.csv"):
+        if r["market_id"] not in reg:
+            errs.append("%s: unknown market_id %r" % (r["id"], r["market_id"]))
+        if r["status"] in ("VERIFIED", "SECONDARY") and not (r["source_url"] and r["quote"]):
+            errs.append("%s: player fact without URL or quote" % r["id"])
+    for r in load("MARKET_GAPS.csv"):
+        if r["market_id"] not in reg and r["market_id"] != "all":
+            errs.append("%s: unknown market_id %r" % (r["id"], r["market_id"]))
+    covered = {r["market_id"] for r in figs} | {r["market_id"] for r in load("MARKET_GAPS.csv")}
+    for m in sorted(reg - covered):
+        errs.append("market %s has neither a figure nor a recorded gap" % m)
+    if verbose:
+        for w in warns:
+            print("WARN", w)
+        for e in errs:
+            print("ERROR", e)
+        print("figures=%d errors=%d warnings=%d" % (len(figs), len(errs), len(warns)))
+    return errs
+
+
+def _jsonl(pattern):
+    out = []
+    for p in sorted(glob.glob(os.path.join(STAGING, pattern))):
+        for n, line in enumerate(open(p, encoding="utf-8"), 1):
+            line = line.strip()
+            if line:
+                try:
+                    out.append(json.loads(line))
+                except ValueError as e:
+                    raise SystemExit("%s:%d: %s" % (p, n, e))
+    return out
+
+
+def ingest():
+    save("MARKET_SOURCE_CACHE.csv", FIG_COLS, _jsonl("R*_figures.jsonl"))
+    save("MARKET_PLAYERS.csv", PLAYER_COLS, _jsonl("R*_players.jsonl"))
+    save("MARKET_GAPS.csv", GAP_COLS, _jsonl("R*_gaps.jsonl"))
+
+
+if __name__ == "__main__":
+    if "--ingest" in sys.argv:
+        ingest()
+    sys.exit(1 if validate() else 0)
