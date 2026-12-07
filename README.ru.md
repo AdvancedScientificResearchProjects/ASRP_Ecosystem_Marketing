@@ -158,6 +158,7 @@
 | <img src="docs/assets/icons/funding.svg" width="44" alt="значок финансирования"> | **[Финансирование и меценаты](docs/FUNDING.ru.md)** | семь потоков финансирования со статусом, уровни меценатства и текущие меценаты, как поддержать |
 | <img src="docs/assets/icons/media.svg" width="44" alt="значок медиа"> | **[Медиа и каналы](docs/MEDIA_AND_CHANNELS.ru.md)** | частотная лестница, конвейер контент-завода, перечень каналов с охватом, темы в прессе |
 | <img src="docs/assets/icons/markets.svg" width="44" alt="значок рынков"> | **[Целевые рынки](docs/TARGET_MARKETS.ru.md)** | компании, к которым ASRP намерена выходить, по вертикалям (цели, а не партнёры) |
+| <img src="docs/assets/icons/markets.svg" width="44" alt="значок анализа рынков"> | **[Анализ рынков](docs/MARKET_ANALYSIS.ru.md)** | внешние данные из источников по каждой целевой вертикали и направлению экосистемы; где они расходятся с утверждениями проекта |
 | <img src="docs/assets/icons/roadmap.svg" width="44" alt="значок дорожной карты"> | **[Дорожная карта](docs/ROADMAP.ru.md)** | пять этапов вывода продуктов и R&D |
 | <img src="docs/assets/icons/team.svg" width="44" alt="значок команды"> | **[Команда](docs/TEAM.ru.md)** | команда руководства и роли |
 | <img src="docs/assets/icons/legal.svg" width="44" alt="значок юрлиц"> | **[Юридические лица](docs/LEGAL_ENTITIES.ru.md)** | данные реестров по Florida LLC и казахстанскому ТОО, примечание о владении и UBO |

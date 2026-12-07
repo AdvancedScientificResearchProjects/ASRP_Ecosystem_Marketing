@@ -33,6 +33,14 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 
 *ASRP component: Hyperbolic-field modulation platform (acceleration track) · Depth: core · Named in: `docs/TARGET_MARKETS.md`*
 
+### What the sources show
+
+The registers hold no revenue or market-size figure for cultivated meat; the search for one from a primary source found nothing [R1-G01]. What exists is investment and counts, from the Good Food Institute (GFI), which publishes its method. Companies operating primarily in cultivated meat raised $73.9 million in 2025 [R1-001], against $139 million in 2024 [R1-002], a fall of -46.8% [D01]. Cumulative capital since 2016 is $3.4 billion [R1-003]. Funding is not sales and must not be read as market size.
+
+The sector is small and contracting. GFI's database counted 142 companies primarily dedicated to cultivated meat and seafood in 2025 [R1-005], down from 155 in 2024 [R1-006]. Seven companies hold regulatory clearance to sell products [R1-007], but only three have consistently sustained sales [R1-008]. Seven US states had temporary or indefinite bans on cultivated meat sales by the end of 2025 [R1-009]. The largest 2025 rounds were Aleph Farms at $29 million [R1-012], Mosa Meat at $17.6 million [R1-013] and BlueNalu at $11 million [R1-014]. The largest production bioreactor reached is 20,000 liters, at Vow in Sydney [R1-015].
+
+Cell culture media is the largest operating cost, and GFI reports a decrease of over 99 percent over about a decade [R1-011]; several companies announced media costs of $0.20 per liter or below, which are company announcements and not audited [R1-010]. Of the companies the repository names, BlueNalu, Mosa Meat and Aleph Farms raised money in 2025 [R1-P03] [R1-P04] [R1-P05]. UPSIDE Foods is described in docs/TARGET_MARKETS.md as FDA-cleared; the FDA completed a pre-market consultation and does not use the word cleared, and the firm's 2025-2026 status is not established [R1-G11] [R1-G03]. The current status of MIRAI Foods is also unknown [R1-G02].
+
 ### Figures
 
 | id | Figure | Value as printed | Period | Basis | Source | Status |
@@ -81,11 +89,26 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **UPSIDE Foods 2025-2026 operating status** (UNKNOWN) — search returned only 2024 layoff coverage
 - **TARGET_MARKETS: UPSIDE Foods 'FDA-cleared'** (UNCONFIRMED) — FDA completed a pre-market consultation; the agency does not use 'cleared'. USDA grant of inspection not checked.
 
+### Implications for ASRP — judgement, not data
+
+- A buyer in this market has little money and a hard cost problem. With sector funding of $73.9 million in 2025 [R1-001], a licence fee for an unvalidated modulation technology would compete with media cost and scale-up, which GFI treats as the main constraints [R1-011].
+- ASRP would have to show, in an independent replication, faster cell growth or lower cost per kilogram in a bioreactor before any of the named companies could justify a trial. No such data are in this repository, and its own evidence tables mark the claims NOT VERIFIED.
+- Of the named targets, only a company with sustained sales or a recent round is a realistic counterpart; the three with sustained sales are a small list [R1-008], and the repository does not say which of its targets are on it beyond GOOD Meat [R1-P02]. The statement that UPSIDE Foods is FDA-cleared in docs/TARGET_MARKETS.md should be reworded to a completed FDA pre-market consultation [R1-G11].
+- SAM and SOM cannot be computed: there is no sourced sector revenue [R1-G01], no price for the ASRP service and no pilot.
+
 ---
 
 ## Agri-holdings: seeds, crop protection, biostimulants
 
 *ASRP component: Hyperbolic Field Agricultural / Plants studies · Depth: core · Named in: `docs/TARGET_MARKETS.md`*
+
+### What the sources show
+
+The registers do not size the global seed or crop-protection market; the ISF and FAO figures were not obtained [R1-G04]. They hold company and segment revenue, which are not market totals and are not added here. Syngenta Group reported sales of $28.4 billion for 2025 [R1-016], of which Crop Protection was $13.7 billion [R1-017] and Seeds $4.8 billion [R1-018]. BASF Agricultural Solutions had €9,587 million [R1-020], of which Seeds & Traits was 2,026 million euros [R1-021]. Bayer Crop Science (21.622 billion euros [R1-019]) and Corteva ($17,401 million [R1-023]) come from secondary copies of their filings [R1-G05]. Limagrain, a cooperative with seeds and agri-food, reported 2.452 billion euros [R1-022].
+
+Biostimulants, the closest category to a growth-modulation technology, rest on one third-party estimate relayed by the European Biostimulants Industry Council: a European market of USD 1.5-2 billion in 2022 [R1-024], growing 10-12% a year [R1-025]. It is an agency estimate for Europe only, and no primary global figure was found [R1-G06].
+
+The buyers are a few very large groups. Corteva announced on 1 October 2025 its intent to separate Seed and Crop Protection into two companies, per secondary sources [R1-P11]. docs/TARGET_MARKETS.md describes Limagrain as a seed-fund supplier; its own site gives no basis for that, and it calls itself the 4th largest seed company in the world [R1-P12]. Entry rules for a new input (regulation, field-trial protocols) were not researched in this pass.
 
 ### Figures
 
@@ -118,11 +141,21 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **Bayer Crop Science and Corteva segment sales from the primary filing** (SECONDARY only) — bayer.com 403; sec.gov 403 to curl; investors.corteva.com 403
 - **Global biostimulants market from a primary source** (SECONDARY only) — EBIC page relays analyst estimates only
 
+### Implications for ASRP — judgement, not data
+
+- These buyers run multi-year, multi-site field programmes and judge a new input on independent replicated trials. ASRP's Agricultural and Plants studies are described by the repository as field trials and a planned preregistration, with contents not read and registration not confirmed (docs/ECOSYSTEM.md, evidence table); they would not meet that bar yet.
+- The realistic first step is a small trial with a seed or biostimulant business, paid for by ASRP or a grant, not a licence. Biostimulant firms are a better fit than the largest groups because the category is defined around effects on growth and yield [R1-024].
+- SAM and SOM cannot be computed: the market totals are missing [R1-G04] [R1-G06], and there is no price or pilot. The seed-fund label for Limagrain in docs/TARGET_MARKETS.md should be removed [R1-P12].
+
 ---
 
 ## Vertical farming
 
 *ASRP component: Hyperbolic Field Agricultural study · Depth: context · Named in: `docs/TARGET_MARKETS.md`*
+
+### What the sources show
+
+The registers hold no market-size figure from a primary source or from two agencies [R1-G07]; this market was researched thinly. What they show is capital lost, not sales: Plenty raised nearly $1B before bankruptcy in March 2025 [R1-030], and Bowery Farming raised more than $700 million before reported shutdown in November 2024 [R1-031]; both are press reports. AeroFarms, named in docs/TARGET_MARKETS.md, filed Chapter 11 in 2023 and its Danville farm was sold to its existing investors (secondary source) [R1-P14]; its 2026 status is not established [R1-G08].
 
 ### Figures
 
@@ -144,11 +177,22 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **Market size from a primary source; two agency estimates** (UNKNOWN) — Only failure/consolidation facts recorded.
 - **AeroFarms status in 2026** (UNKNOWN) — search found 2023 emergence and a later refinancing report only
 
+### Implications for ASRP — judgement, not data
+
+- Weak target: the three best-known operators failed or were restructured [R1-P14] [R1-P15] [R1-P16], and the sector's evidence is of funding raised, not sales.
+- Any approach would be to surviving operators with an energy or yield problem, backed by independent trial data that ASRP does not have. No SAM or SOM can be stated.
+
 ---
 
 ## Mushrooms and mycoprotein
 
 *ASRP component: Hyperbolic-field modulation platform · Depth: context · Named in: `docs/TARGET_MARKETS.md`*
+
+### What the sources show
+
+The only sized figures are for United States mushroom growing, from USDA NASS: sales of the 2025-2026 crop were worth $922 million [R1-026], 636 million pounds [R1-027] at an average price of $1.45 per pound [R1-028]. Specialty mushrooms such as shiitake and oyster were $75.0 million [R1-029], 8.13% of crop value [D04]. These are growers' first-sale values, not a mycoprotein market. World production, Quorn revenue and fermentation investment were not obtained [R1-G09].
+
+Of the named companies, Monterey Mushrooms calls itself a leading North American grower; docs/TARGET_MARKETS.md's phrase vertical mushroom leader is not the company's wording [R1-P17]. Promyc (ex-Mycorena) went bankrupt in 2024 and was acquired by Naplasol; the repository calls it a reorganisation, which sources contradict [R1-G10] [R1-P18]. MycoTechnology's status was not checked [R1-P19].
 
 ### Figures
 
@@ -178,11 +222,24 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **World mushroom production (FAOSTAT); Quorn revenue; GFI fermentation investment; MycoTechnology status** (UNKNOWN) — not collected in this pass
 - **TARGET_MARKETS: Promyc 'rebranded after 2024 reorganisation'** (CONTRADICTED) — It was a bankruptcy followed by acquisition by Naplasol (VEOS Group), not a reorganisation.
 
+### Implications for ASRP — judgement, not data
+
+- Growing mushrooms is a commodity business with a falling price and value [R1-028]; a yield-modulation claim would be judged on grower trials. ASRP has none.
+- Correct docs/TARGET_MARKETS.md: Promyc's case was a bankruptcy and acquisition [R1-G10], so it is a poor target. No SAM or SOM can be stated.
+
 ---
 
 ## Bioreactors: spirulina, chlorella, microalgae
 
 *ASRP component: Hyperbolic-field modulation platform · Depth: core · Named in: `docs/TARGET_MARKETS.md`*
+
+### What the sources show
+
+Recorded global microalgae cultivation was approximately 64 000 tonnes in 2020, mainly spirulina, per FAO [R2-007], under 0.2 percent of global algae cultivation tonnage [R2-008]. No later FAO figure was found [R2-G04]. For spirulina value, three agencies disagree on base year and scope: USD 685.0 million for 2025 [R2-012], USD 0.6688 billion for 2025 [R2-014] and USD 0.84 billion for 2026 [R2-009]. Astaxanthin is sized at USD 445.28 million [R2-015] and USD 585 million for 2025 [R2-017], a 1.31-fold spread [D07]. These are agency estimates, and synthetic astaxanthin held 83.18% of the Mordor total [R2-016], so natural-algae revenue is far smaller than the headline.
+
+The structure is a handful of producers. Cyanotech's net sales for the year to 31 March 2025 were $24,215 thousand [R2-001], of which astaxanthin was 65.0% [D05] and spirulina 31.5% [D06]; this is one company's table, not market share. Cyanotech named Parry Nutraceuticals and Earthrise as direct spirulina competitors [R2-P02]. Earthrise has belonged to DIC since 2005, and DIC's revenue or tonnage for it was not found [R2-G01].
+
+Two repository entries are wrong or unsupported. AlgaTech (Algatech) has been owned by Solabia since 2019, so it is not an independent target [R2-G25] [R2-P03]. The claim that Earthrise runs the world's largest spirulina farm rests on the company's own description [R2-G03]. Cyanotech filed Form 15 on 2026-02-13 after a going-private transaction and no longer files with the SEC [R2-P01]; the repository's entry is confirmed with that caveat [R2-G26].
 
 ### Figures
 
@@ -237,11 +294,23 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **Repository claim: AlgaTech listed as independent target** (CONTRADICTED) — Algatech is Solabia-owned (since 2019); outreach would go to the Solabia group. Source: https://en.globes.co.il/en/article-1001286782
 - **Repository claim: Cyanotech as a bioreactor operator target "spirulina + astaxanthin"** (CONFIRMED with caveat) — Product lines are correct; company went private in early 2026 and no longer files with the SEC.
 
+### Implications for ASRP — judgement, not data
+
+- The market is small and concentrated, and astaxanthin is dominated by synthetic product [R2-016]. A supplier of a growth-modulation method would sell on a measured gain in biomass or pigment yield per pond or reactor, which ASRP has not shown independently.
+- Cyanotech is the best-documented counterpart, with product-line sales visible [R2-001], but its going-private move cuts public information [R2-P01]. Outreach to Algatech should go to Solabia [R2-G25], and the Earthrise claim should be reworded as a company statement [R2-G03].
+- SAM and SOM cannot be computed: the agency estimates differ in scope, no yield-gain evidence exists and there is no price for the service.
+
 ---
 
 ## Pharma and bioprocess
 
 *ASRP component: Hyperbolic-field modulation platform (deceleration / healing tracks) · Depth: context · Named in: `docs/TARGET_MARKETS.md`*
+
+### What the sources show
+
+Pharma is a context market here: the registers hold the frame, not a sized opportunity for ASRP. One industry body expects global medicines spending to exceed $2.6Tn by 2030, growing 5–8% per year [R3-001]; this is a forecast measured before off-invoice discounts and rebates. In the US, the FDA's drug centre approved 46 novel drugs in 2025 [R3-002]. Lonza, a contract manufacturer, reported CHF 6.5 billion of continuing-business sales in FY2025 [R3-003]; that is one company's revenue, not a market size.
+
+The only ASRP-adjacent segment sized in the registers is scar treatment, and the agencies disagree by a wide margin: Grand View Research puts it at USD 2.9 billion in 2025 [R3-004], Mordor Intelligence at USD 24.78 billion [R3-007], an 8.54-fold spread [D14]. The register note says the two measure different things, so neither is used as a TAM. No source was found that ties scar-resorption, oncology-adjunct or process-optimisation work to ASRP's technology [R3-G19], and `docs/TARGET_MARKETS.md` itself says each direction needs case-by-case IRB and regulatory design.
 
 ### Figures
 
@@ -275,11 +344,24 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **EFPIA Pharmaceutical Industry in Figures; Sartorius and Danaher/Cytiva bioprocess revenues** (UNKNOWN) — Not reached within effort budget
 - **Repo claim: scar-resorption ointments / oncology adjunct / process optimisation as feasible ASRP entries** (UNCONFIRMED) — TARGET_MARKETS.md itself says each requires case-by-case IRB/regulatory design.
 
+### Implications for ASRP — judgement, not data
+
+- A pharma buyer would require independent, controlled evidence of effect before any discussion of licensing; the repository has none, so this market is a long-horizon option, not a revenue line. The cost and duration of clinical validation could not be sourced [R3-G17], so no investment figure can be stated.
+- If a pharma-side pilot is pursued, a process-optimisation test with a contract manufacturer is the lowest-regulation entry because it does not involve a drug claim; the registers contain no data on what such a buyer would pay. SAM and SOM are not computable.
+
 ---
 
 ## Dietary supplements and nutrition ingredients
 
 *ASRP component: Hyperbolic-field modulation platform · Depth: core · Named in: `docs/TARGET_MARKETS.md`*
+
+### What the sources show
+
+Two agencies size the global dietary supplements market for 2025 at USD 209.5 billion (Grand View Research) [R3-010] and USD 196.00 billion (Precedence Research) [R3-012], a 1.07-fold spread [D13]. These are paid estimates with undisclosed methods. On the demand side, a survey of US adults commissioned by the trade body CRN found that 75% currently use dietary supplements [R3-009]; that is a usage share, not a sales figure.
+
+The large players report segments much wider than supplements, so none of these figures is a market share. Abbott's Nutrition segment had $8,451 million of sales in FY2025 [R3-013]; Nestlé Health Science CHF 6.6 billion, from a press copy [R3-014]; dsm-firmenich's Health, Nutrition & Care segment 2,102 (EUR million) [R3-015], of which dietary supplements and I-Health were 846 [R4-011]; BASF's Nutrition & Health division 1,744 (EUR million), down 11.8% [R3-016]. Herbalife, a direct seller, reported $5.0 billion, also second-hand [R3-017]. These figures overlap in scope and are not added together.
+
+Entry is governed by claims law. In the US, structure/function claims are not pre-approved by the FDA, but the maker needs substantiation and must notify the agency within 30 days [R3-P11]; disease claims are reserved to drugs. In the EU, health claims are prohibited unless authorised and listed [R3-P12]. Nestlé Health Science is being folded into a single integrated Nutrition business [R3-P04], and BASF's unit is a division, not a standalone segment [R3-P08]; both facts bear on who an outside supplier would actually approach.
 
 ### Figures
 
@@ -321,11 +403,26 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **Nestlé Health Science sales from an opened verbatim sentence** (SECONDARY only) — nestle.com table read via WebFetch (CHF 6,551 m, 3.2%); finanzen.net 403
 - **Herbalife full-year net sales from release** (SECONDARY only) — Business Wire 403 to WebFetch
 
+### Implications for ASRP — judgement, not data
+
+- The realistic offer is business-to-business: a process or ingredient-quality technology sold to an ingredient maker such as dsm-firmenich or BASF, which sell to supplement brands. That buyer would need a measurable, independently reproduced effect on a defined ingredient attribute; the repository has no such study.
+- Claims are the constraint. A supplement carrying an ASRP-derived effect claim would need substantiation under the FDA route [R3-P11] and an authorised wording in the EU [R3-P12]; the registers do not show whether any such wording exists for ASRP's mechanism.
+- `docs/TARGET_MARKETS.md` lists Abbott as a supplement-adjacent target, but its segment is mainly infant and adult clinical nutrition [R3-013]; dsm-firmenich and BASF are the closer structural fits. BASF's division shrank [R3-016], which may make it more cost-focused; the registers do not say.
+- SAM and SOM are not computable: there is no sourced filter for the share of supplements an ASRP technology could address, no price and no pilot.
+
 ---
 
 ## Probiotics
 
 *ASRP component: Hyperbolic-field modulation platform (probiotic potentiation) · Depth: core · Named in: `docs/TARGET_MARKETS.md`*
+
+### What the sources show
+
+Probiotics is sized on three incompatible scopes. MarketsandMarkets puts all probiotic foods, beverages, supplements and ingredients at USD 76.59 billion for 2025 [R3-020]. For supplements only, the International Probiotics Association (via trade press) gives US$ 9.4 billion for 2023 [R3-018] and Grand View Research gives USD 9.71 billion for 2024 [R3-022]; the IPA also puts the US at $2.6 billion for 2024 [R3-019]. The scopes and years differ, so no spread is computed and no figure is used as a TAM.
+
+Revenue sits with companies whose segments are broader than probiotics. Danone's Essential Dairy & Plant-Based category, home of Activia and Actimel, had 13,158 (EUR million) in FY2025 [R3-024], 48.2% of group sales [D16]. The specialist BioGaia reported SEK 1,538.2 million, with organic growth of 14% [R3-026], and SEK 372.5 million in Adult Health [R3-027]. Novonesis reported 8% organic growth in Food & Health [R3-028]; its Human Health division is reported at €494.8 million by a trade outlet [R3-029]. Supplier consolidation is visible: Symrise controls 98.7 per cent of Probi [R3-040].
+
+Regulation limits what a supplier can claim. The Irish food regulator states that no application for a probiotic health claim has received a positive EFSA opinion, so no probiotic claims are on the EU register [R3-P12]. The US treats supplement claims under the structure/function route [R3-P11]. Chr. Hansen, named in `docs/TARGET_MARKETS.md` as a probiotic-culture target, no longer exists as an independent company: it combined with Novozymes into Novonesis [R3-P01].
 
 ### Figures
 
@@ -376,11 +473,26 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **IPA 2024 global supplements figure (USD 9.3 bn) as printed** (UNCONFIRMED) — NutraIngredients 2024 article gives 9.4 bn for 2023; 2026 article gives US 2.6 bn/APAC 3.7 bn; 9.3 bn total not found on page text
 - **Repo claim: Chr. Hansen website responds 000** (CONTRADICTED) — Minor: the site exists behind Cloudflare; but the company has merged into Novonesis.
 
+### Implications for ASRP — judgement, not data
+
+- `docs/TARGET_MARKETS.md` should replace Chr. Hansen with Novonesis. Its note that chr-hansen.com gave no response (000) is also contradicted: the register recorded a bot-challenge page (HTTP 403), not a dead site [R3-G20].
+- "Probiotic potentiation" would have to be shown as a strain-level effect on viability or measured benefit, by an independent laboratory, before a culture maker would test it. The EU claims position [R3-P12] means even a proven effect cannot easily be marketed on the label in Europe.
+- Buyers are few and consolidating [R3-040]. BioGaia, growing at 14% [R3-026], is a smaller, product-led company and may be more approachable than Danone, whose relevant brands are a dairy business [D16]; no contact exists with either.
+- SAM and SOM are not computable: the scope spread is too wide to choose a base, and there is no price, pilot or validation.
+
 ---
 
 ## Neurotechnology, BCI and biohybrid compute
 
 *ASRP component: DAAT Crystal + Inspira-X + neurointerface stack; ASRP.drift · Depth: core · Named in: `docs/TARGET_MARKETS.md`*
+
+### What the sources show
+
+Sources do not agree on how big brain-computer interfaces (BCI) are, because they define the market differently. MarketsandMarkets puts BCI at USD 262 million for 2024 [R5-006]; Mordor Intelligence puts it at USD 1.4 billion for 2026 [R5-009]; Grand View Research labels invasive BCI alone a total addressable market of USD 168.3 billion for 2025 [R5-012], and sizes non-invasive BCI at USD 397.59 million [R5-013]. The largest and smallest agency figures differ by a factor of 642 [D26]. All are agency estimates with undisclosed methods; none is used here as a market total.
+
+Money flows are better documented than sales. UNESCO, citing NeuroTech Analytics, reports $7.3 billion of private investment in neurotech companies in 2020 [R5-001] and $6 billion of government investment in national brain-research initiatives since 2013 [R5-003]. These are funding, not revenue. The US NIH BRAIN Initiative received $402 million in FY2024 [R5-024] (press-sourced). Neuralink announced a $650M Series E [R5-014] and 21 implanted participants [R5-016]; Synchron reportedly raised $200M [R5-017]. At the consumer end, Neurable One sells at $499 [R5-019] and the Muse S Athena headband from $474.99 [R5-020]. Implanted devices go through FDA trials; Colorado now treats neural data as sensitive data [R5-026].
+
+Two companies named in TARGET_MARKETS.md are visible. Cortical Labs sells a biological computer, reported at $35,000 per unit [R5-021] and $300 weekly for cloud access [R5-022] (press); it took a 2026 investment whose amount is not stated [R5-023]. The repository's "active negotiations" with Cortical Labs is unconfirmed [R5-G01], and TARGET_MARKETS.md itself marks it NOT VERIFIED. Koniku sells a smell processor built on living neurons on silicon and states it does not ship human cells [R5-G02]; the repository's gut-brain axis framing is not supported by that page.
 
 ### Figures
 
@@ -447,11 +559,25 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **California SB 1223 neural-data law text; FDA Breakthrough Device counts for BCI** (UNKNOWN) — search results only; not opened
 - **Neurable / Master & Dynamic MW75 Neuro price** (UNKNOWN) — masterdynamic.com page fetched, no clear price extracted
 
+### Implications for ASRP — judgement, not data
+
+- Do not quote any BCI TAM. The agency spread [D26] shows that "BCI" covers different things, and ASRP has no product in implanted or EEG-headset BCI that would map onto any of these definitions. SAM and SOM are not computable: there is no sourced price, pilot or validation for a DAAT Crystal or Inspira-X neurointerface.
+- The nearest real counterpart is the consumer neurotech tier, where products sell for hundreds of dollars [R5-019] [R5-020] and make wellness claims only. A buyer or partner would require independent measurement that ASRP's modulation changes a neural or behavioural signal before any partnership with Cortical Labs or Koniku could be more than a conversation.
+- Correct TARGET_MARKETS.md: describe Cortical Labs as a possible counterparty with no confirmed contact, and describe Koniku as it describes itself. Do not present neural-data or implant markets as an addressable route; the regulatory and trial burden sits with funded firms such as Neuralink and Synchron.
+
 ---
 
 ## Gut-health functional beverages
 
 *ASRP component: Hyperbolic-field modulation platform (healing-kinetics track) · Depth: core · Named in: `docs/TARGET_MARKETS.md`*
+
+### What the sources show
+
+No agency sizes gut-health beverages as such, so the registers use proxies. Global kombucha is USD 4.8 billion (Grand View Research) [R3-036] or USD 3.25 billion (Mordor Intelligence) [R3-037], a 1.48-fold spread [D15]. Citi, quoted in Fortune, put US prebiotic and probiotic soda at approximately $820 million in retail sales [R3-034]; SPINS tracked US kombucha retail at $694 million in the 52 weeks to 2023-01-01 [R3-035]. These are retail sales (second-hand, one dated), not revenue. Global functional drinks, a far broader category, are USD 164.7 billion [R3-038].
+
+The category is being bought and copied by large beverage groups. PepsiCo closed the poppi acquisition for $1.95 billion, including $300 million of anticipated cash tax benefits [R3-030]. Olipop was valued at $1.85 billion in a round that raised $50 million [R3-031], a valuation and not sales; press reports its 2024 sales above $400 million, unaudited [R3-032]. Coca-Cola launched Simply Pop at $2.49 per 12-ounce can [R3-033]. Poppi and Olipop revenue is not disclosed [R3-G14].
+
+The repository frames this as a healing-kinetics track for ulcers and inflammatory bowel conditions. The FDA states that only a drug can claim to diagnose, treat, cure or prevent disease and that conventional foods are likely to be judged on the same line [R3-P21]. That a drink for ulcers or IBD is therefore a drug-type claim is an inference; no FDA example was found [R3-G15]. `docs/TARGET_MARKETS.md` lists Nestlé Health Science and Danone as partner overlap; the repository's own evidence table marks that NOT VERIFIED and no source records any ASRP partnership [R3-G21].
 
 ### Figures
 
@@ -492,11 +618,26 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **Fortune Business Insights kombucha estimate** (SECONDARY only) — Not recorded as figure.
 - **Repo claim: initial partner overlap with Nestlé Health Science and Danone for gut-healing beverages** (UNCONFIRMED) — Both companies exist and sell relevant products (Danone Actimel/Activia confirmed); NHS is being merged into Nutrition.
 
+### Implications for ASRP — judgement, not data
+
+- The ulcer/IBD framing should be dropped from public positioning: it moves a beverage into the drug pathway, with the validation burden of pharma, for a product sold as a soft drink. A structure/function framing is the only beverage-side route and would need its own substantiation.
+- The registers show large groups buying or launching their own prebiotic sodas [R3-030] [R3-033]; they show nothing about those groups licensing external technology. A partnership would have to be argued from a demonstrated effect on product quality, not from the market size.
+- The statement in `docs/TARGET_MARKETS.md` about partner overlap with Nestlé Health Science and Danone should be removed or reworded as a target list, since no contact is documented.
+- SAM and SOM are not computable: the category has no agreed definition, and no price, volume or pilot exists.
+
 ---
 
 ## Defense R&D funding
 
 *ASRP component: UAP Reverse Engineering study; military wound-healing track · Depth: core · Named in: `docs/TARGET_MARKETS.md; docs/ECOSYSTEM.md`*
+
+### What the sources show
+
+The budget lines are large and mostly closed to a small outside supplier. US DoD research, development, test and evaluation (RDT&E) funding enacted for FY2025 was $143.7 billion [R6-001], and the FY2026 request shows $37 billion of reconciliation funding for RDT&E [R6-002]. This is money appropriated to programmes, not contracts available to a newcomer. The Congressionally Directed Medical Research Programs include a Peer Reviewed Medical Research Program line of $370 million for FY2026 [R6-003] and a Military Burn line of $10.0 million [R6-004], read from a flattened table. NATO DIANA selected 150 companies from 24 NATO countries for 2026 [R6-007]; whether companies outside NATO countries are eligible was not established [R6-G06].
+
+The only documented funding for a UAP-related study is the DIA's AAWSAP: $10M in FY2008 [R6-005] and $12 million for the FY2010 continuation [R6-006], together 22.0 USD million [D29], with Bigelow Aerospace Advanced Space Studies as sole contractor [R6-P06]. The figures come from a released briefing hosted by a third party and were not confirmed on a primary site. The study examined foreign advanced aerospace threats; it was not a reverse-engineering contract. The AARO historical report is reported to have found no evidence of reverse-engineering programmes [R6-P02] (press quotation); the register records the premise of such programmes as contradicted [R6-G02].
+
+For a foreign-owned or foreign-based supplier, the NISP rule on foreign ownership, control or influence makes a US entity ineligible for access to classified information until the influence is mitigated [R6-P04]. The repository's claim of Boeing-class reverse-engineering spend of about $40 M per year [C17] has no public source [R6-G01]; it is 1.82 times everything documented for AAWSAP [D30], and no source ties Boeing to such spend [R6-P07]. The claim that DARPA proposal-portal access is already active is unconfirmed [R6-G03].
 
 ### Figures
 
@@ -538,11 +679,25 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **DoD SBIR/STTR budget and Phase I/II award sizes (sbir.gov); AARO budget; DARPA proposal success rate** (UNKNOWN) — Reauthorization fact verified via CRS fetch but not logged as a row; no value for award size.
 - **SAM.gov registration / ITAR eligibility quotes from official pages; NATO DIANA eligibility for non-NATO-country (Kazakhstan) companies** (UNKNOWN) — Only 32 CFR 117.11 (Cornell LII) and DIANA announcement opened; DIANA FAQ page held no eligibility text.
 
+### Implications for ASRP — judgement, not data
+
+- Correct PATHS_TO_MONEY_RESEARCH.md: remove the $40 M per year figure [C17] and the Boeing-class reverse-engineering framing, since the only documented comparable is the AAWSAP threat study [D29] and the premise is contradicted by public statements [R6-G02]. The same applies to TARGET_MARKETS.md for the DARPA portal claim [R6-G03].
+- Aggregate budgets [R6-001] say nothing about what ASRP could win. A realistic first step is a small, named programme, such as a medical research topic, with a stated eligibility check; SAM and SOM are not computable because award sizes, SBIR terms and DIANA eligibility are not established [R6-G05] [R6-G06].
+- A defense buyer would require independent, reproducible evidence of the claimed effect and a clean ownership and security position [R6-P04] before any contact leads to funding.
+
 ---
 
 ## Wound care (military and civilian)
 
 *ASRP component: Hyperbolic-field modulation platform (healing track) · Depth: core · Named in: `docs/TARGET_MARKETS.md`*
+
+### What the sources show
+
+No agency estimate of wound-care market size is held in the registers; structure is shown by company segments, which are not the market and are not added together. Solventum's Advanced Wound Care had net sales of $1,883 million in FY2025 [R6-013]; Smith+Nephew's Advanced Wound Management had $1,793 million [R6-008], 29.1% of its group [D31]; Convatec's Advanced Wound Care had $753m [R6-015], 30.9% of its group [D32]. Coloplast bought the fish-skin business Kerecis for up to USD 1.3 billion [R6-022] (press). Chronic-wound prevalence and cost could not be sourced [R6-G07].
+
+The largest recent shock is regulatory. Medicare Part B spent over $10 billion on skin substitutes in 2024 [R6-023], and CMS estimated a reduction of $19.6 billion in CY2026 from paying them as supplies at a flat $127.14/cm2 [R6-025] [R6-024]. Organogenesis guides 2026 revenue between $350.0 million and $420.0 million [R6-019] against $563.0 million in 2025 [R6-018], a midpoint change of -31.6% [D33]; MiMedx guides $340 to $360 million [R6-021] against $419 million [R6-020], -16.5% [D34]. These are company guidance in press copies of releases.
+
+For military wound care, the only direct line found is the CDMRP Military Burn programme at $10.0 million for FY2026 [R6-004]. DARPA's BETR programme made at least one $22 million award for muscle regrowth after large tissue loss [R6-036] (press, 2020), a different problem from healing acceleration. FDA routes for dressings and biologics were not retrieved [R6-G09], and the repository's DARPA BAA entry route is unconfirmed [R6-G10].
 
 ### Figures
 
@@ -597,11 +752,25 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **FDA regulatory routes for dressings/biologics (510(k), PMA, BLA); DARPA BETR award sizes beyond one $22M award** (UNKNOWN) — Not retrieved from FDA pages; darpa.mil unreachable.
 - **Repo claim: military wound-healing entry via DARPA BAA** (UNCONFIRMED) — BETR solicitation of 2019 found; no current open DARPA wound-healing BAA verified. CDMRP Military Burn line $10.0M FY2026 is a separate congressionally directed programme.
 
+### Implications for ASRP — judgement, not data
+
+- Incumbents with segment sales in the hundreds of millions [R6-015] to nearly two billion dollars [R6-013] hold the channels; a small technology supplier realistically enters by licensing or by a funded study, not by selling products. Sizing a SAM is not possible without a defined product, regulatory route and price.
+- The skin-substitute reimbursement cut [R6-024] shows how quickly payer rules can remove revenue; any ASRP wound-care product tied to Medicare-paid biologics would carry that risk.
+- Before any buyer would engage, ASRP must show independent wound-healing data from a controlled study. Correct TARGET_MARKETS.md to say the DARPA BAA route is not evidenced [R6-G10].
+
 ---
 
 ## Sports nutrition
 
 *ASRP component: Hyperbolic-field modulation platform; ASRPshop · Depth: core · Named in: `docs/TARGET_MARKETS.md`*
+
+### What the sources show
+
+Agencies disagree on the size of global sports nutrition by more than a factor of two: Grand View Research gives USD 71.6 billion for 2025 [R4-015], Mordor Intelligence USD 33.33 billion [R4-018], a 2.15-fold spread [D17]. A third agency, via a press copy, gives USD 59.13 billion [R4-021]. The definitions differ, and none of the figures is used as a TAM.
+
+The real structure is a handful of listed protein companies. Glanbia's Performance Nutrition segment (Optimum Nutrition) had $1,801.1 million of FY2025 revenue [R4-001], 45.6% of the group's wholly-owned revenue [D18]; its EBITDA margin fell to 13.0% from 16.9%, which the company attributes to record whey input costs [R4-003]. Glanbia also sold SlimFast and Body & Fit [R4-P01]. BellRing Brands (Premier Protein, Dymatize) reported $2,316.6 million, up 16.1% [R4-006]; Simply Good Foods $1,450.9 million [R4-013]. US WPC80 whey hit a record $13 per pound in June 2026 [R4-022] and was around $11.75 per pound in September [R4-023]. These are company revenues, not market shares.
+
+Entry is decided by testing and claims. Informed Sport states that it tests every single batch for banned substances and has certified over 3,000 products [R4-025] [R4-026]. In the EU, the authorised protein claims are for growth in and maintenance of muscle mass [R4-027]; no authorised claim on protein absorption or recovery was found in the original 2012 text [R4-G02] (later amendments unchecked). In the US, a structure/function claim must carry a disclaimer that the FDA has not evaluated it [R4-028].
 
 ### Figures
 
@@ -672,11 +841,26 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **USDA Dairy Market News WPC80 weekly series (primary)** (SECONDARY only) — Not opened; relied on press/calculator citing USDA.
 - **Second Glanbia source (annual report PDF) and Glanbia 2025 'restructuring'** (SECONDARY only) — RNS itself is primary; no separate restructuring document opened.
 
+### Implications for ASRP — judgement, not data
+
+- The repository's positioning (improved protein absorption, accelerated recovery) has no study linked in `docs/TARGET_MARKETS.md`, and no matching authorised EU claim was found [R4-027]. A sports-nutrition buyer would need an independent trial on those outcomes plus batch certification of the product [R4-026] before commercial discussion.
+- Abbott Nutrition, listed as a primary target, is mostly paediatric and adult medical nutrition and is not a sports specialist; its sales fell 8.9 percent in the fourth quarter of 2025 [R4-010]. Glanbia is the stronger structural fit, but its margin is under cost pressure [R4-003], which makes an unproven technology a hard sale this year.
+- Growing companies the repository does not name, such as BellRing [R4-007], are an equally plausible audience; the registers hold no contact with any of them.
+- SAM and SOM are not computable: the 2.15-fold spread [D17] means the market base is unsettled, and there is no price or pilot. The ASRPshop channel has no sourced volume.
+
 ---
 
 ## Personalised nutrition
 
 *ASRP component: Body Food System · Depth: core · Named in: `docs/TARGET_MARKETS.md`*
+
+### What the sources show
+
+Three agencies size global personalised nutrition for 2025 in a narrow band: USD 15.79 billion (MarketsandMarkets) [R4-029], USD 16.32 billion (Mordor Intelligence) [R4-032] and USD 15.35 billion (Fortune Business Insights, second-hand) [R4-035]. All three say the scope is not public, so the agreement may reflect similar methods rather than a verified market. Both MarketsandMarkets and Mordor forecast growth of 14.4% [R4-031] and 14.06% [R4-034] a year; these are forecasts, not facts. No derived spread is computed.
+
+The company evidence is mainly funding and exits, not sales. Viome reported cumulative funding of $175 million [R4-036]; ZOE reported $118 million in total and more than 100,000 paying customers in July 2024 [R4-039] [R4-040], and announced a cost cut of around 20% in April 2024 [R4-041]. Funding is not revenue. 23andMe's assets were sold in bankruptcy for $305 million [R4-042]. Bayer bought Care/of for $225 million in 2020 and later closed it [R4-045]; Herbalife bought Bioniq in a deal valued at up to $150 million [R4-044]. These are press reports.
+
+The scientific base for genotype-led advice is mixed. In Food4Me, mean weight reductions at month 6 were greater for FTO risk carriers told their genotype than for noncarriers [R4-047]. DIETFITS found no significant diet-genotype interaction (P = .20) [R4-048]. In PREDICT 1, genetic variants had a modest effect on predicting glucose responses, 9.5% [R4-049]. On regulation, a US court vacated the FDA's lab-developed-test rule on March 31, 2025 [R4-050], so no FDA premarket regime currently applies to such tests. Several named competitors (DayTwo, InsideTracker, Levels, Nutrigenomix, Nutrisense) were not researched.
 
 ### Figures
 
@@ -731,5 +915,11 @@ One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad 
 - **23andMe: SEC/court primary document and closing of sale** (SECONDARY only) — Only press (NPR) opened; barchart copy of company release returned empty.
 - **FDA position on direct-to-consumer genetic tests** (UNKNOWN) — Not researched; only LDT rule status read.
 - **Second Food4Me/PREDICT-type evidence on microbiome-based advice outcomes** (UNKNOWN) — Read Food4Me FTO, DIETFITS genotype and PREDICT 1 abstracts only; no microbiome-guided-advice RCT abstract read.
+
+### Implications for ASRP — judgement, not data
+
+- Body Food System is described in `docs/TARGET_MARKETS.md` as stacking genetics, microbiome and biological-response modulation; the page's evidence table marks this NOT VERIFIED. The sourced record shows that the first two layers have a weak or contested evidence base [R4-048] [R4-049] and that the sector has seen retrenchment [R4-041] [R4-045] and distressed sales [R4-042].
+- A realistic entry is as a hypothesis to test inside someone else's validated programme, not as a platform. ASRP would have to show the modulation layer adds a measurable outcome on top of a standard personalised-nutrition service; no such data exist in the repository.
+- No SAM or SOM can be computed: the agencies' scope is undisclosed, ASRP has no sourced price or volume, and sales data for the main private competitors were not found.
 
 ---

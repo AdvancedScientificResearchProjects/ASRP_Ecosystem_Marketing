@@ -159,6 +159,7 @@ Quick navigation inside this page: [Scope and reading](docs/VALUATION.md#scope-s
 | <img src="docs/assets/icons/funding.svg" width="44" alt="funding icon"> | **[Funding and patrons](docs/FUNDING.md)** | seven funding streams with status, patron tiers and current patrons, how to support |
 | <img src="docs/assets/icons/media.svg" width="44" alt="media icon"> | **[Media and channels](docs/MEDIA_AND_CHANNELS.md)** | frequency ladder, content-factory pipeline, channel inventory with reach, press topics |
 | <img src="docs/assets/icons/markets.svg" width="44" alt="markets icon"> | **[Target markets](docs/TARGET_MARKETS.md)** | companies ASRP intends to approach, by vertical (targets, not partners) |
+| <img src="docs/assets/icons/markets.svg" width="44" alt="market analysis icon"> | **[Market analysis](docs/MARKET_ANALYSIS.md)** | external, sourced figures for every target vertical and ecosystem direction; where they contradict the project's own claims |
 | <img src="docs/assets/icons/roadmap.svg" width="44" alt="roadmap icon"> | **[Roadmap](docs/ROADMAP.md)** | five-phase product and R&D rollout |
 | <img src="docs/assets/icons/team.svg" width="44" alt="team icon"> | **[Team](docs/TEAM.md)** | leadership team and roles |
 | <img src="docs/assets/icons/legal.svg" width="44" alt="legal icon"> | **[Legal entities](docs/LEGAL_ENTITIES.md)** | Florida LLC and Kazakhstan LLP registry data, ownership and UBO note |

@@ -35,6 +35,14 @@ One section per direction of the ecosystem named in the [README](../../README.md
 
 *ASRP component: Arcanum12th; Arcanum12th_BOT · Depth: core · Named in: `docs/ECOSYSTEM.md (Education)`*
 
+### What the sources show
+
+No agency estimate of the size of online education was obtained; the HolonIQ market-size figure is a logged gap [R7-G09]. What exists is company revenue, which is not a market total. Coursera reported $757.5 million in FY2025 [R7-023], of which the Consumer segment was $502.2 million [R7-024], or 66.3% [D36]. Coursera completed its combination with Udemy in May 2026 [R7-028], and a November 2026 filing reports a workforce reduction plan [R7-P01]. Udemy listed more than 90,000 instructors [R7-032] who earned $168 million in 2025 [R7-031].
+
+Creator-platform figures are volumes, not sales of the platforms. Thinkific reports revenue of $73.2 million [R7-033] on creator GMV of $460.0 million [R7-034], a ratio of 15.9% [D38]; both are second-hand copies of a company release. Kajabi states more than $10 billion of cumulative creator earnings since launch [R7-045], also second-hand. Edtech venture investment was $2.6 billion in 2025 [R7-043] by a third-party tracker; that is funding, not sales, and workforce training took 38% of deal volume [R7-044]. In Russia, the top-100 companies grew 12% in 2025 [R7-038] (press copy of a ranking), with children's education at 36% and adult professional education at 34% of their revenue [R7-042]. No segment for esoteric or self-development courses was found [R7-G06].
+
+Courses face no regulatory gate; the barrier is audience and price. Mindvalley charges $499 a year [R7-071] and Teachable plans start at $39 a month [R7-072]. Gaia, the closest listed comparable to ASRP's content, booked $99.0 million [R7-036] from 903,000 members [R7-037], about $110 per member per year [D37]. Mindvalley revenue is not disclosed [R7-G01]. As a scenario resting on assumption A02, Arcanum12th with 500, 2000 or 10000 paying members at Gaia's revenue per member would earn $54,817, $219,269 or $1,096,346 a year [S02]. The member counts are not evidenced: paid enrolment is not located in the repository [A02].
+
 ### Figures
 
 | id | Figure | Value as printed | Period | Basis | Source | Status |
@@ -106,11 +114,26 @@ One section per direction of the ecosystem named in the [README](../../README.md
 - **Course completion / conversion benchmarks from a primary source** (UNKNOWN) — Not found in any source opened
 - **HolonIQ edtech market size (as opposed to venture funding)** (UNKNOWN) — Only the venture-funding note opened
 
+### Implications for ASRP — judgement, not data
+
+- The repository's $20,000 to $100,000 base-year line for Arcanum12th [C15] cannot be tested against a market size, because none was sourced. It can only be tested against a paying-member count, which the repository does not have [A02]. Publishing that count is the first step.
+- Scenario S02 [S02] shows the revenue that follows from a given number of paying members at a comparable's revenue per member [D37]; the result depends wholly on the assumed members [A02], not on market data. Treat it as an arithmetic illustration, not a forecast.
+- Subscription video at Gaia's scale is a different business from selling courses through a bot. For a partner, the better-supported offer is content for an existing audience, with price points set against the sourced anchors [R7-071] [R7-072].
+- The statement in docs/ECOSYSTEM.md that courses collect raw biological data that feeds publications and forecasts is marked NOT VERIFIED there; no register row supports it, and it should not be presented as an asset until consent terms and data volumes are shown.
+
 ---
 
 ## Scholarly publishing
 
 *ASRP component: ASRP.science · Depth: core · Named in: `docs/ECOSYSTEM.md (Science)`*
+
+### What the sources show
+
+No sourced market size in dollars exists in the registers; the STM market-size figure is a logged gap [R7-G10]. The incumbents are segment revenues, not a market total. Elsevier's STM segment reported £2,714 million [R7-047] at a 38.1% adjusted operating margin [R7-049]. Springer Nature reported €1,926.4 million [R7-050], of which Research was €1,517.2 million [R7-051], or 78.8% [D41]. Wiley's Research segment was $1,129.9 million in FY2026 [R7-P13]. MDPI, fully open access, published more than 260,000 articles in 2025 [R7-065].
+
+Open access has moved the price to the author. The STM Association puts the gold open-access share of global articles at 44% [R7-054]; Springer Nature says more than 53% of its primary research articles are open access [R7-053]. List prices vary widely: $7,350 for Nature Communications [R7-057], an average of $2,511 stated by Frontiers [R7-058], CHF 2600 for MDPI's Sensors [R7-059]. The institution-reported OpenAPC dataset holds 299,082 articles [R7-069] and an average of €2,108 per article [D40], skewed to European institutions. Free options are large: 14,914 of 23,888 journals in DOAJ charge no fee [R7-056] [R7-055], or 62.4% [D39], and arXiv received 244,031 new submissions in 2024 [R7-067].
+
+A new journal's entry barrier is indexing and trust, not licensing. Scopus review requires a regular publication schedule and a registered ISSN, among other listed criteria [R7-063], and covers titles from more than 7,000 publishers [R7-064]. Web of Science criteria were not obtained [R7-G14]. Wiley's open-access output fell 23% in FY2024 after the Hindawi special-issues disruption [R7-062], which shows what a paying-author model costs when review is questioned. Under a scenario resting on assumption A01 (10, 50 or 200 paid articles a year [A01]), ASRP.science at the OpenAPC average would earn €21,080, €105,398 or €421,592 a year [S01]; the repository's own ecosystem page lists ASRP.science as a peer-review journal without evidence of a review process, issues or board.
 
 ### Figures
 
@@ -173,11 +196,25 @@ One section per direction of the ecosystem named in the [README](../../README.md
 - **Hindawi retraction counts and write-off amount** (UNKNOWN) — Only the FY2024 sentence is recorded.
 - **Springer Nature OA article counts beyond share; Nature Communications APC beyond one title; Taylor & Francis** (SECONDARY only) — Springer Nature release gives 53% share; 539,000 article count was only in a search summary, not recorded
 
+### Implications for ASRP — judgement, not data
+
+- No paid article is evidenced anywhere in the repository [A01], so the S01 range [S01] is an upper bound on price, not a revenue estimate. A journal that is not indexed has no evidenced pricing power, and the sourced anchors for non-indexed titles are the free alternatives [R7-056].
+- The first thing to prove is an editorial record: named reviewers, issues, an ISSN and an indexing application [R7-063]. Without them an author-fee model is not credible, and the Hindawi episode [R7-062] shows the downside.
+- The strongest use of ASRP.science is as the credibility and distribution layer for the group's own studies, not as a revenue line. Revenue from outside authors should be modelled only after the first indexed issue.
+
 ---
 
 ## Digital media and advertising
 
 *ASRP component: ASRP.media; YouTube @ASRPtech · Depth: core · Named in: `docs/ECOSYSTEM.md (Media)`*
+
+### What the sources show
+
+Two agencies size global advertising differently and neither is a TAM. Dentsu forecasts about $1.09 trillion for 2026 [R7-001]; WPP Media forecasts $1.3 trillion for 2026 [R7-005], excluding US political advertising. Dentsu expects digital to pass 70% of spend in 2027 [R7-003]. In the US, IAB and PwC count $294.6 billion of digital advertising revenue in 2025 [R7-007], including digital video of $78B [R7-009], or 26.5% [D43], and creator advertising of $37B [R7-010]. Goldman Sachs forecast a creator economy of $480 billion by 2027 from $250 billion [R7-074], a 2023 estimate now old. Russian estimates also diverge by definition: more than 980 billion rubles [R7-012] against 1.569 trillion rubles [R7-073], both second-hand.
+
+Revenue is concentrated in platforms. Alphabet's advertising revenue was $294,691 million in FY2025 [R7-016], of which YouTube ads were $40,367 million [R7-014], or 13.7% [D42]; Meta reported $196,175 million [R7-076]. A small publisher is a creator inside these systems. YouTube pays 55% of net long-form ad revenue [R7-017] and 45% for Shorts through a pool [R7-018], and full monetisation requires 1,000 subscribers and 4,000 watch hours in 12 months [R7-019]. Telegram shares 50% of ad revenue in public channels of at least 1000 subscribers [R7-020]. Amazon Associates pays 4.50% on physical books [R7-006].
+
+Science-media comparables and Substack payout figures were not found [R7-G19], and YouTube's monetisation position for Russia is unconfirmed [R7-G17]. Under a scenario resting on assumption A03, affiliate sales driven by ASRP links of $10,000, $100,000 or $500,000 a year at the Amazon books rate would pay $450, $4,500 or $22,500 [S03]. No affiliate sales record exists in the repository [A03].
 
 ### Figures
 
@@ -231,11 +268,24 @@ One section per direction of the ecosystem named in the [README](../../README.md
 - **AKAR primary release** (SECONDARY only) — akarussia.ru home page opened, no release text; figures recorded from AdIndex and Sostav
 - **YouTube Partner Programme thresholds change (Feb 2027)** (SECONDARY only) — Thresholds recorded are current page text.
 
+### Implications for ASRP — judgement, not data
+
+- The repository's $10,000 to $50,000 base-year media line [C14] sits above the base case of scenario S03 [S03], where commission is $4,500 at the sourced book rate [R7-006]; reaching it needs either advertising income or driven sales well above the assumed base [A03].
+- The one worked example in docs/PATHS_TO_MONEY_PRODUCTS.md, a single reader purchase through a banner, proves that the mechanism works once. It says nothing about volume, and the file's own evidence table does not verify it.
+- The gate is audience: the YouTube threshold [R7-019] is the first measurable target. Publishing channel statistics and revenue per thousand views would let this line be sized instead of assumed.
+- ASRP.media is better valued as the top of the funnel for Arcanum12th and ASRPshop than as an ad business; platform shares [R7-017] leave little margin at a small scale.
+
 ---
 
 ## Forecasting and prediction markets
 
 *ASRP component: GFS — Global Forecasting System · Depth: core · Named in: `docs/ECOSYSTEM.md (R&D / Deep Tech)`*
+
+### What the sources show
+
+Prediction markets are growing fast, but the figures are volume and valuation, not market revenue. Kalshi reportedly raised $1 billion at a $22 billion valuation [R6-026], and its annualized trading volume is reported to have risen from $52 billion to $178 billion in six months [R6-027] (press, notional contracts traded). Its 2025 fee revenue was reported as $263.5 million on $22.9 billion of volume [R6-028], a fee rate of 1.15% [D35]; this is second-hand. Kalshi and Polymarket together exceeded $40 billion in volume in 2025 [R6-029]. ICE's investment in Polymarket implies a $9 billion post-money valuation [R6-030], and Robinhood reported $156 million of prediction-market revenue in the second quarter of 2026 [R6-031].
+
+Regulation decides who can operate. Kalshi has been a CFTC-designated contract market since November 2020 [R6-034], and the CFTC's proposed rule on which event contracts are contrary to the public interest closed for comment in July 2026 [R6-033]. On the research side, the only paid-foresight proxy is Gartner's company revenue of $6.5 billion [R6-032], which covers far more than forecasting. Public-good forecasting is funded by grants: Open Philanthropy gave Metaculus $5,500,000 [R6-035]. No evidence was found for forecasts sourced from dream or biosensor data [R6-G14].
 
 ### Figures
 
@@ -279,11 +329,25 @@ One section per direction of the ecosystem named in the [README](../../README.md
 - **Market size of paid foresight / forecast-buying (Gartner Insights segment FY2025)** (SECONDARY only) — Total revenue and contract value only (release reprint); segment revenue not extracted.
 - **Evidence on sourcing forecasts from dream/biosensor data** (UNKNOWN) — Not sought.
 
+### Implications for ASRP — judgement, not data
+
+- GFS cannot be placed in the trading market without a licensed exchange or a partner; the CFTC route [R6-034] is that of a regulated exchange with large capital behind it [R6-026]. A forecasting product built on dream or biosensor data has no evidence of accuracy [R6-G14], which is what any buyer would test first.
+- The more realistic offer is a research or signal product for institutions that already buy foresight [R6-032]. Its size cannot be computed: the registers lack a paid-foresight market figure [R6-G13] and a price.
+- Do not present Kalshi or Polymarket volume [R6-029] as a market ASRP can address; it is traded notional value, and fee revenue is roughly 1.15% of it [D35].
+
 ---
 
 ## Blood plasma products and haemostasis
 
 *ASRP component: Hyperbolic Field Blood Plasma study · Depth: core · Named in: `docs/ECOSYSTEM.md (R&D / Deep Tech)`*
+
+### What the sources show
+
+Two agencies put plasma fractionation at USD 38.88 billion [R2-052] and USD 36.7 billion for 2025 [R2-054], a 1.06-fold spread [D09]; both are agency estimates of plasma-derived medicines, mostly immunoglobulins. The supply side is physical: about 90 M liters of plasma were collected worldwide in 2024 [R2-049], with the EU above 10 million liters [R2-050], at least 11.1% of the total [D10]. PPTA represents more than 1,100 collection centers in North America and Europe [R2-051].
+
+The players are vertically integrated groups, shown by segment revenue: CSL Behring $11.4 billion [R2-041], of which immunoglobulins were $6.2 billion [R2-042], 54.4% [D08]; Grifols Biopharma €6.5 billion [R2-044]; Takeda's plasma-derived therapies were 23% of its revenue [R2-046]; Kedrion €1.65 billion, per a search excerpt [R2-048]. These figures overlap with the market estimates and are not added to them. Kcentra, a coagulation-reversal product, fell 17% on US price pressure [R2-043].
+
+Entry is regulated and closed to a small supplier. Fractionated plasma products are regulated as Biologics License Applications [R2-057], and coagulation analyzers are Class II devices [R2-056]. ASRP's repository names Cortical Labs as in active negotiation through the Blood Plasma study; no counterpart confirmation was found, and the repository itself marks it NOT VERIFIED [R2-G24].
 
 ### Figures
 
@@ -338,11 +402,23 @@ One section per direction of the ecosystem named in the [README](../../README.md
 - **Fortune Business Insights / MarketsandMarkets plasma fractionation page text** (SECONDARY only) — Two agencies read (Mordor, GMI).
 - **Repository claim: Cortical Labs "active negotiations" via Blood Plasma Study** (UNCONFIRMED) — TARGET_MARKETS.md already labels it NOT VERIFIED; this agent found nothing to change that.
 
+### Implications for ASRP — judgement, not data
+
+- ASRP's study concerns coagulation, which points to diagnostics or research use, not to the fractionation business, where buyers are the integrated groups above and the route is a BLA [R2-057]. A diagnostics route faces its own device rules [R2-056].
+- Before any approach, ASRP needs independent replication of the coagulation result. Haemostasis diagnostics segment revenue is not disclosed by Sysmex, Stago or Werfen [R2-G20], so no diagnostics market can be sized.
+- The Cortical Labs negotiation statement should stay marked unverified or be removed from docs/TARGET_MARKETS.md [R2-G24]. SAM and SOM cannot be computed.
+
 ---
 
 ## Yeast and industrial fermentation
 
 *ASRP component: Hyperbolic Field Yeast study · Depth: context · Named in: `docs/ECOSYSTEM.md (R&D / Deep Tech)`*
+
+### What the sources show
+
+Two agencies size the global yeast market: USD 5.83 billion in 2025, including yeast ingredients [R2-028], and US$5.1 Bn for 2025E [R2-029]. Definitions differ, so the two are not averaged. The structure is a few large groups, shown here by company revenue and not market shares: Lesaffre at 3 billion euros [R2-020], Angel Yeast at 167.29 亿元 [R2-023], and ABF's Ingredients segment at 2,105 GBP million, which is wider than yeast [R2-021]. Lallemand's revenue is unknown [R2-G08]. For alternative-protein fermentation, GFI counts $357 million raised in 2025 [R2-026], which is funding, not sales.
+
+ASRP's yeast study is described as registered on OSF with the registration content unchecked (docs/ECOSYSTEM.md). The registers hold no source on what these producers would pay for a kinetics improvement.
 
 ### Figures
 
@@ -385,11 +461,22 @@ One section per direction of the ecosystem named in the [README](../../README.md
 - **Yeast market estimate from Grand View, MarketsandMarkets, Fortune** (SECONDARY only) — Two agency pages were read (Mordor, Persistence); search excerpts suggest MarketsandMarkets and Fortune near USD 6 billion for 2025, not recorded.
 - **Precision-fermentation market size (non-GFI)** (UNKNOWN) — GFI cumulative capital is a different basis from market size.
 
+### Implications for ASRP — judgement, not data
+
+- Industrial yeast producers buy on measured yield and consistency at plant scale; a laboratory kinetics result from a small study will not move them without independent replication.
+- A more plausible start is a research collaboration with a smaller fermentation group; the large players in the registers are not a fit at this stage. SAM and SOM cannot be computed: no price, no pilot, and no filter on the yeast market.
+
 ---
 
 ## Aquaculture and caviar
 
 *ASRP component: Hyperbolic Field Fish Caviar study (planned) · Depth: context · Named in: `docs/ECOSYSTEM.md (R&D / Deep Tech)`*
+
+### What the sources show
+
+World aquaculture produced 130.9 million tonnes in 2022, valued at USD 313 billion [R2-030] [R2-031]; this frame is far wider than caviar. For caviar itself the registers hold only second-hand figures: about 700 tons a year globally, as cited in a review [R2-036]. China accounted for 84% of global sturgeon production in 2020 [R2-033]. About 20 tonnes of sturgeon meat are produced for each tonne of caviar [R2-034], and females take 8 to 10 years to mature [R2-035]. EUMOFA's caviar market report and CITES trade data were not obtained [R2-G14] [R2-G15].
+
+One company dominates by its own account: Kaluga Queen reported producing over 260 metric tons in 2024 [R2-037] and a 36.1% share of global caviar sales volume in 2025, citing a consultant [R2-038]; both are company statements via press [R2-G16]. Its 2025 revenue was 769 million yuan [R2-040]. ASRP's caviar study is only planned, and its OSF preregistration is not confirmed (docs/ECOSYSTEM.md).
 
 ### Figures
 
@@ -428,11 +515,22 @@ One section per direction of the ecosystem named in the [README](../../README.md
 - **Salmon egg volumes (Benchmark Genetics / AquaGen)** (UNKNOWN) — Benchmark Genetics 2025 page (ownership only); search found no egg count; Benchmark Holdings delisted, Genetics now private (Novo Holdings)
 - **Sturgeon/caviar farm-gate or retail price per kg (current)** (UNKNOWN) — Not found in any page opened
 
+### Implications for ASRP — judgement, not data
+
+- The sturgeon cycle of 8 to 10 years before caviar [R2-035] makes any effect on egg development slow to prove commercially; an early test would be on embryonic development in a hatchery, not on caviar output.
+- With the caviar market concentrated in one Chinese producer by its own claim [R2-038], the buyer set is narrow. The study is a plan, so nothing here supports outreach yet. No SAM or SOM can be stated; prices are missing [R2-G18].
+
 ---
 
 ## Artificial intelligence
 
 *ASRP component: AI direction of the R&D cluster · Depth: context · Named in: `docs/ECOSYSTEM.md (R&D / Deep Tech)`*
+
+### What the sources show
+
+AI is a context market here: the registers give the frame, not an ASRP-specific opportunity. The Stanford AI Index 2026 reports global corporate AI investment of $581.7 billion in 2025 [R5-045], of which private investment in AI companies was $344.7 billion [R5-046] and US private investment $285.9 billion [R5-047]. Private generative AI funding grew by more than 200% [R5-048]. These are investment flows, not sales.
+
+Spending forecasts come from agencies and use different scopes: IDC forecasts AI IT spending of $1.3 trillion in 2029 [R5-049], and Gartner's January 2026 edition (press copy) gives $2.52 trillion for 2026 [R5-051]. They are not comparable with each other or with the investment figures. The registers hold no data on a market segment that ASRP's AI work could serve.
 
 ### Figures
 
@@ -450,11 +548,22 @@ One section per direction of the ecosystem named in the [README](../../README.md
 
 - **Gartner AI spending primary page** (SECONDARY only) — gartner.com 403
 
+### Implications for ASRP — judgement, not data
+
+- The AI figures show where capital is, not where a small supplier can sell. ASRP would need to state a specific AI product, customer and price before any serviceable market can be drawn from these totals; none is computable now.
+- Avoid citing the $2.52 trillion [R5-051] as an addressable market: it includes infrastructure, software and services that ASRP does not sell.
+
 ---
 
 ## Art market
 
 *ASRP component: ASRP.art · Depth: context · Named in: `docs/ECOSYSTEM.md (Consciousness Technology)`*
+
+### What the sources show
+
+Art Basel and UBS, through Arts Economics, put global sales of art and antiques at $59.6 billion in 2025 [R8-001], up 4% [R8-002]. Dealers and galleries sold $34.8 billion [R8-003], public auctions $20.7 billion [R8-004] and auction-house private sales just under $4.2 billion [R8-005]. Online-only sales were $9.2 billion [R8-006], or 15.4% [D45]; that is an overlapping channel inside the other three, not a fourth sector. The US accounts for 44% of sales by value [R8-008]. Sotheby's reported $7.1 billion [R8-010] and Christie's $6.2 billion [R8-011] in total sales.
+
+docs/PATHS_TO_MONEY_PRODUCTS.md states global art market turnover of about $600 B [C01], which is 10.1 times the sourced figure [D44]. No edition of the report gives that number and it is likely a decimal error [R8-G04]. The page's own evidence table marks it NOT VERIFIED. Authentication and provenance comparators (Art Loss Register, Verisart, Artory) were not verified [R8-P20]; no sourced price, buyer or validation standard for neurophysiological valuation was found.
 
 ### Figures
 
@@ -495,11 +604,26 @@ One section per direction of the ecosystem named in the [README](../../README.md
 - **Christie's / Sotheby's own 2025 press releases; Artprice annual report; art-authentication comparators (Art Loss Register, Verisart, Artory, Chubb/AXA)** (SECONDARY only) — Christie's $6.2B and Sotheby's $7.1B are as reported in the Arts Economics PDF.
 - **Art Basel report publication date, official page** (SECONDARY only) — Date 12 March 2026 from search result descriptions (artbasel.com news page, theartnewspaper 2026/03/12).
 
+### Implications for ASRP — judgement, not data
+
+- Correct the repository's $600 B [C01] to the sourced figure [R8-001] and state the definition (dealers, auctions and private sales of art and antiques).
+- A buyer of an objective valuation layer would be a dealer, auction house or insurer, and would require independent validation of the method against sale outcomes; none is in the repository. SAM and SOM are not computable until a unit price and a validation study exist.
+
 ---
 
 ## Sleep economy and lucid dreaming
 
 *ASRP component: GMS / Banchenko Market; Arcanum12th · Depth: core · Named in: `docs/ECOSYSTEM.md (Consciousness Technology); docs/VALUATION.md`*
+
+### What the sources show
+
+The sleep economy has no agreed size. Statista, via Sleep Foundation, projects $585 billion for 2024 [R8-035], second-hand and very broad. The Global Wellness Institute measures "senses, spaces and sleep" at $120.3 billion for 2025 [R8-034], which is wider than sleep. For sleep aids, Grand View Research gives USD 49.1 billion [R8-037] and Mordor Intelligence USD 91.76 billion [R8-040], a spread of 1.87 times [D49] that reflects definitions. Sleep apnea devices are $13.5 billion [R8-036]. RAND's figure of up to $411 billion a year is the economic cost of insufficient sleep in the US, not a market [R8-042].
+
+Real sales sit with large device and bedding firms: ResMed's net revenue was $5,653.443 million in FY2026 [R8-043], Somnigroup's net sales were $7,476.5 million in 2025 [R8-044] and Sleep Number's $1,411.45 million [R8-045]. These are company revenues, not shares of a market, and are not summed. Eight Sleep lists its Pod from $1,999 [R8-P05]. Muse tracks sleep with a consumer headband it says is not a medical device [R8-P07].
+
+Lucid dreaming is a research topic with little commercial history. A meta-analysis finds that 55% of people report a lifetime lucid dream [R8-046] and 23% report one monthly or more [R8-047]. In one double-blind crossover of 121 participants, 42% reported a lucid dream on 8 mg galantamine against 14% on placebo [R8-048]. PubMed records for lucid dreaming were 23 in 2025 [R8-073] and 97.0 over 2021 to 2025 [D52]. Prophetic AI reportedly raised $1.1 million [R8-050] for a headband concept, with no evidence found that it shipped [R8-P04]; the fates of earlier lucid-dream masks are unknown [R8-P08].
+
+Three repository statements do not hold as written. The sleep-economy range of $400-600B [C02] has no primary source; its lower end is 3.33 times the GWI segment [D50]. The 5.6% growth [R8-049] is the annual growth of Scopus publication counts from 1966 to 2019, not research interest [R8-G02]. The repository's account of a test in which 5 of 18 subjects dreamed the product is contradicted by the essay it cites [R8-G03]. The repository's own sleep-retail slice yields $3,000,000 … $100,000,000 per year [S04], from judgement inputs [C10] [C11].
 
 ### Figures
 
@@ -562,11 +686,25 @@ Series kept in the register and shown on a figure, not listed here: 24 rows (R8-
 - **Melatonin / sleep supplement data (CRN, NIH)** (UNKNOWN) — Found only JAMA 2022 research letter "Trends in Use of Melatonin Supplements Among US Adults, 1999-2018" (PMID 35103775); abstract carries no numbers. CRN not searched.
 - **Lucid-dreaming apps/courses price points (official pages)** (UNKNOWN) — Not retrieved.
 
+### Implications for ASRP — judgement, not data
+
+- Correct docs/VALUATION.md: replace the sleep-economy range [C02] with the GWI segment [R8-034] and label it as wider than sleep. Reword the 5.6% research-interest claim [C05] as growth in publication counts [R8-049], and remove or re-source the subject-test claim [R8-G03].
+- The realistic offer is content, courses or a consumer product with sleep-and-wellness claims, sold at consumer prices in a market led by device makers [R8-043] [R8-044]. A lucid-dream induction device would face the history of failed or unverified devices [R8-P08] and needs controlled evidence of its own.
+- The [S04] range is scale illustration from the repository's own percentages, not evidence; SAM and SOM are not computable until a product, price and unit volume exist.
+
 ---
 
 ## Wellness economy, workplace wellness, neurofeedback
 
 *ASRP component: ASRP.drift; GMS; ASRP.dance · Depth: core · Named in: `docs/ECOSYSTEM.md (Consciousness Technology)`*
+
+### What the sources show
+
+The Global Wellness Institute, a non-profit that publishes its method, sizes the global wellness economy at $7.5 trillion for 2025 [R8-013], growing 8.9% [R8-014]. Workplace wellness, which is spending by employers, is $55.9 billion [R8-018], 0.75% of the total [D46]; mental wellness is $300.7 billion [R8-015], 4.01% [D47]. The sectors overlap with health care and food and are not added. The 2024 edition gave $51.8 billion for workplace wellness in 2023 [R8-023], older data.
+
+Employers do buy, but evidence of benefit is weak. KFF finds that 83% of large US firms offered a wellness programme in 2025 [R8-024]. A randomised trial across 160 worksites found no significant differences in spending, utilisation or employment outcomes after 18 months [R8-025], and the Illinois study followed more than 12,000 workers [R8-026]. A meta-analysis of neurofeedback in ADHD found that it fails to support neurofeedback as an effective treatment [R8-027]. A 2026 meta-analysis pooled 19 randomised trials of dance interventions and depressive symptoms, with 1,375 participants [R8-028], mostly community adults.
+
+Neurofeedback is sold as training, not treatment. Myndlift shows 41,000+ members [R8-031]; NeurOptimal practitioner sessions run between $75 and $150 [R8-032]; the Muse S Athena costs $474.99 and states it is not a medical device [R8-033]. Catapult, a listed sports-performance wearables firm, had revenue of US$140.7 million [R8-029]; its annualized contract value of US$133.8M is a run-rate metric, not revenue [R8-030]. Neurofeedback regulatory status and a dance-therapy market figure were not disclosed [R8-G14] [R8-G13].
 
 ### Figures
 
@@ -621,11 +759,25 @@ Series kept in the register and shown on a figure, not listed here: 24 rows (R8-
 - **GWI sector figures: dance/movement therapy-specific market** (NOT DISCLOSED) — GWI Physical Activity ($1,232.6b) and Mental Wellness ($300.7b) contain dance/neurofeedback but no isolated figure.
 - **Neurofeedback regulatory/FDA status facts and BCIA founding year** (NOT DISCLOSED) — BCIA page does not state founding year; NeurOptimal page does not state FDA status.
 
+### Implications for ASRP — judgement, not data
+
+- Workplace wellness is a real buyer category [R8-018], but the buyer evidence is sceptical [R8-025]. ASRP.drift or ASRP.dance would need pilot data with outcome measures, not engagement figures, to be taken seriously by an employer or benefits adviser.
+- The practical entry is as a wellness practice or app priced like current offers [R8-032] [R8-033], with wellness claims only. Treatment claims for neurofeedback face a negative meta-analysis [R8-027].
+- SAM and SOM are not computable: no sourced price or volume exists for ASRP's offer, and GWI sector totals [R8-013] are far wider than any product ASRP sells.
+
 ---
 
 ## Wellness wearables and crystals
 
 *ASRP component: DAAT Crystal; Inspira-X · Depth: core · Named in: `docs/ECOSYSTEM.md (Commerce & Lifestyle)`*
+
+### What the sources show
+
+Wearables are a large, hardware-led market dominated by consumer-electronics firms. IDC counts about 148 million units shipped worldwide in the second quarter of 2026 [R5-033] and forecasts about 625 million for 2026 [R5-034]; these are units, not revenue. Garmin's Fitness segment had net sales of $2,357 million in FY2025 [R5-027], up 33% [R5-029], and is a segment, not a market. Oura states a valuation of approximately $11 billion [R5-030] and more than 5.5 million rings sold [R5-031]; the Oura Ring 5 starts at $399 [R5-032]. A valuation is not a market size.
+
+Nearer to ASRP's positioning are biofeedback and wellness devices: HeartMath lists coherence sensors at $249.00 [R5-035] and $399.00 [R5-036], and Apollo Neuro sells a wearable with a membership bundle at $348 [R5-037]. For crystals, two agencies differ in scope rather than in view: Strategic Market Research sizes healing crystals at USD 2.7 billion for 2025 [R5-038], while M2Square sizes the wider spiritual and wellness products category at USD 11.3 billion [R5-041]. They are not averaged or nested. No primary trade data on crystals was found [R5-G14].
+
+In the US, the FDA's general wellness policy, updated in January 2026, lets low-risk products be marketed without premarket review if they make wellness claims only [R5-044]. The repository prices the DAAT Crystal at $3,500 [C09], owner-stated, which is 8.77 times the Oura Ring 5 price [D28]; the products are not equivalent, and no comparable crystal or orgonite devices at that price were found [R5-G16].
 
 ### Figures
 
@@ -675,11 +827,25 @@ Series kept in the register and shown on a figure, not listed here: 24 rows (R8-
 - **FTC enforcement actions on health claims** (SECONDARY only) — FTC Health Products Compliance Guidance found in search, PDF returned HTML shell
 - **Premium crystal jewellery / orgonite device prices; repo claim DAAT Crystal $3,500 comparables** (UNKNOWN) — not searched
 
+### Implications for ASRP — judgement, not data
+
+- A $3,500 crystal [C09] sits in a category where sourced prices run from hundreds of dollars [R5-032] [R5-035] for devices with sensors and published claims. It would need to be sold on design, provenance or collectability, not on a measured effect, until independent evidence exists.
+- Stay within wellness claims to remain outside FDA premarket review [R5-044]; any cognitive-enhancement claim would move the product out of that route and require evidence ASRP does not have.
+- Do not use the crystal-market figures [R5-038] [R5-041] as TAM. The only defensible statement is a price positioning against known products, with SAM and SOM not computable until comparable crystal-device sales data exist [R5-G16].
+
 ---
 
 ## NFTs, tokenised assets and token issuance
 
 *ASRP component: ASRP.exchange; Kapusta.money · Depth: core · Named in: `docs/ECOSYSTEM.md (Commerce & Lifestyle)`*
+
+### What the sources show
+
+There is no market size for NFTs, only trading volume, which is traded value and not revenue, and the sources disagree. CryptoSlam shows $23.7 billion in 2022 [R9-002] and about $5.63 billion in 2025 [R9-005], a fall of 76.2% [D53]. DappRadar printed $25.1 billion of organic volume for 2021 [R9-006] and later restated 2022 as $57.2 billion [R9-008]. The Block annualises $5.5 billion for 2025 [R9-011], and CoinGecko puts the NFT sector's token market capitalisation at $3.1 billion [R9-012], which is token value and not sales. All of these are press copies. Peak year and size depend on the source and definition [R9-G01].
+
+docs/VALUATION.md says the NFT market peaked at $25B in 2021 and is now about $10B [C03] [C04]. The $25B holds only in DappRadar's trading-volume definition [R9-006]; CryptoSlam shows $15.7 billion for 2021 [R9-001]. The $10B is 1.78 times the 2025 CryptoSlam figure [D54] and is closer to 2024, when CryptoSlam shows $8.83 billion [R9-004] and DappRadar $13.7 billion [R9-010]. Tokenised real-world assets are a separate category with their own gaps: rwa.xyz shows $42.52B distributed value [R9-014] and $467.07B represented value [R9-015], two measures not to be compared; BCG and Ripple estimate $0.6 trillion in 2025 [R9-018] and forecast $18.9 trillion by 2033 [R9-017], on a scope that includes stablecoins.
+
+Entry depends on regulation. MiCA applies from 30 December 2024 [R9-019], requires a white paper for public offers above EUR 1,000,000 in 12 months [R9-021], and excludes unique non-fungible crypto-assets [R9-022]. In the US, the SEC Chair said in a speech that digital collectibles are not securities [R9-023]; it is a personal, non-binding view. The SEC closed its OpenSea investigation in February 2025 after a Wells notice in August 2024 [R9-P01]. Whether the AIFC rules in Kazakhstan govern a token offering was not established [R9-G10]. OpenSea's fee is 1.0% [R9-013]. As scenarios, the repository's percentages [C13] on 2025 volume give $563,000 to $28,150,000 a year [S06], and OpenSea's fee on the whole volume would give a fee pool of $56,300,000 [S07]; both are volumes times assumptions, not obtainable revenue.
 
 ### Figures
 
@@ -740,11 +906,24 @@ Series kept in the register and shown on a figure, not listed here: 24 rows (R8-
 - **AFSA/AIFC rules on token offering (issuance) requirements and applicability to an offering by a Kazakhstan entity** (UNKNOWN) — aifc.kz rules landing page opened: lists versions only; PDF of DAA rules located by search but not read
 - **SEC Howey application to a platform/author-token sale (2025 developments beyond Atkins speech and Feb 2025 meme-coin staff statement)** (SECONDARY only) — only Atkins speech read; no SEC rule or staff statement fetched
 
+### Implications for ASRP — judgement, not data
+
+- Correct docs/VALUATION.md: state the NFT figures as trading volume from a named source, and replace 'now ~$10B' [C04] with the series used, since the claim exceeds the 2025 figure [D54].
+- The repository's NFT base goal of $5,000 to $20,000 [C19] and its reachable-share percentages [C13] have no sourced buyer or unit price behind them. SAM and SOM are not computable until there is a product, a price and a jurisdiction.
+- Whether ASRP.exchange or Kapusta.money issues anything that is a crypto-asset offered to the public in the EU is a legal question that decides whether a white paper is needed [R9-021]; unique non-fungible items fall outside MiCA [R9-022], fungible rating tokens would not. Take legal advice before any issuance.
+- Tokenised-asset figures [R9-014] [R9-018] do not apply to consciousness-state or rating tokens; they should not be used as ASRP's market.
+
 ---
 
 ## Bio-based materials and fashion
 
 *ASRP component: ASRP.fashion · Depth: core · Named in: `docs/ECOSYSTEM.md (Commerce & Lifestyle)`*
+
+### What the sources show
+
+The fashion market is large but the figure that exists is for luxury, not for bio-based materials. Bain and Altagamma put personal luxury goods at €364 billion in 2024 [R9-026] and forecast €358 billion for 2025 [R9-027]; overall luxury spending including experiences is €1.44 trillion [R9-028], a wider scope. LVMH reported group revenue of €80.8 billion [R9-029], and its Fashion and Leather Goods division €37,770 million [R9-030]. Textile Exchange, in a press copy, shows global fibre production of 132 million tonnes in 2024 [R9-031], with polyester at 59% [R9-032] and cotton at 19% [R9-033]. Medical textiles, the nearest sized category to a biocompatible textile, are estimated by Grand View at $48.04 billion by 2030 [R9-034] and by Mordor at $32.11 billion in 2026 [R9-036], on different definitions and years.
+
+The sector's record is cautionary. MycoWorks announced in October 2025 that it would stop growing mycelium and close its South Carolina plant, according to press [R9-P07]. Renewcell filed for bankruptcy in February 2024, with price named as a key factor and its fibres nearly a third dearer than viscose [R9-P08]. Investment totals and the fates of Bolt Threads, Modern Meadow, Ecovative and others were not obtained [R9-G12] [R9-G14], nor were EU textile rules [R9-G15]. No source prices a 'living' textile or shows a buyer for one. The claim in docs/PATHS_TO_MONEY_PRODUCTS.md that garments stay alive rests on the repository's own hyperbolic-field studies, which have no independent validation.
 
 ### Figures
 
@@ -780,11 +959,25 @@ Series kept in the register and shown on a figure, not listed here: 24 rows (R8-
 - **Bolt Threads (Mylo paused 2023; later SPAC/delisting), Modern Meadow, Ecovative, Spiber, Polybion, VitroLabs, Natural Fiber Welding funding and status; Hermes-MycoWorks; Kering; Stella McCartney** (UNKNOWN) — Do not use excerpt numbers.
 - **Hermes and Kering annual report segment revenues; EU ESPR/textile strategy facts; medical textiles 2022/2024 base values** (UNKNOWN) — hermes.com 403; Kering/ESPR not searched
 
+### Implications for ASRP — judgement, not data
+
+- A fashion buyer would first require a material that survives wear, washing and certification at a price near the incumbent. Evidence from this sector points to cost and scale, not growth speed, as what failed [R9-P07] [R9-P08], so a pitch built on faster growth needs cost data to be heard.
+- SAM and SOM are not computable: there is no sourced price, volume or buyer for ASRP.fashion. The luxury figures [R9-026] [R9-029] are context, not a market for the product, and should not be quoted as one.
+- The most realistic first step is a sampling agreement with a small designer or a bio-materials grower, with an independent test of the material, rather than a consumer line sold through ASRPshop.
+
 ---
 
 ## E-commerce and crowdfunding
 
 *ASRP component: ASRPshop; Inspira-X crowdfunding · Depth: core · Named in: `docs/ECOSYSTEM.md (Commerce & Lifestyle)`*
+
+### What the sources show
+
+E-commerce platforms report volume and revenue that must not be mixed. Shopify processed $378.4 billion of merchant sales in FY2025 [R9-039], up 29.5% [D57], and booked revenue of $11.6 billion [R9-041], which is 3.07% of its GMV [D56]. Etsy reported consolidated GMS of $11,916.9 million [R9-043] and a 24.2% revenue take rate [R9-046], with 5.6 million active sellers on its marketplace [R9-047], an average of $2,128 of GMS per seller a year [D58]. In the US, e-commerce was 17.9% of retail sales in Q3 2026 [R9-048], second-hand. A Shopify Basic plan costs €19 a month on yearly billing [R9-058]; opening a storefront is cheap and getting buyers is not.
+
+Crowdfunding is a channel with rules. Kickstarter's page shows about $7.96 billion pledged and 257,336 funded projects since launch [R9-051], of unknown date. Its fee is 5% [R9-052] and Indiegogo's is a flat 5% [R9-054]. Kickstarter prohibits items claiming to diagnose, cure, treat or prevent a serious illness [R9-053], and FDA 510(k) devices cannot be distributed before clearance [R9-057]. Mollick's 2014 dataset found that over 75% of funded projects delivered late [R9-056], an old study. Oura, a health wearable, raised $650,000 on Kickstarter in 2015 [R9-055], which is 2.60 times the top of the repository's base goal [D60]; it is one success, not a distribution. The repository's claim of comparable campaigns raising a median of $30-150K could not be confirmed [R9-G02].
+
+As scenarios, the repository's base-case store of $190,800 in year one [C16] is 89.7 times average GMS per Etsy active seller [D59], under assumption A04 of one seller. The base crowdfunding goal of $50,000 to $250,000 [C07] would net $47,500 to $237,500 after Kickstarter's fee [S08], before payment processing, production, fulfilment and tax. The fee row is second-hand, so even this ceiling is an arithmetic illustration; no campaign has been launched and no pledge is evidenced in the registers.
 
 ### Figures
 
@@ -841,11 +1034,26 @@ Series kept in the register and shown on a figure, not listed here: 24 rows (R8-
 - **Etsy fees page; Kickstarter fee text; Indiegogo content policy (medical rules)** (UNKNOWN) — etsy.com/legal/fees 403; Kickstarter 403; Indiegogo policy page returned only title
 - **Health-wearable campaigns: Muse, Spire, any respiratory/ECG/breathing wearable final raises** (UNKNOWN) — Oura figure comes from company page only.
 
+### Implications for ASRP — judgement, not data
+
+- The store model in store_model.json [C16] assumes sales about 90 times those of an average Etsy seller [D59]. Rebase it on a stated number of orders and a price, or present it as an upside case only.
+- A crowdfunding campaign for a cognitive or health device must avoid disease claims [R9-053] and may need device clearance if it makes medical claims [R9-057]; that is a product-definition decision before it is a marketing one.
+- The Oura example [R9-055] supports a campaign only with a working product, a launched audience and a delivery plan; late delivery is the norm [R9-056]. The repository's base goal [C07] has no sourced comparable [R9-G02].
+- GMV figures [R9-039] [R9-043] are not a market ASRP can capture; the only defensible sizing is a seller's own orders and price.
+
 ---
 
 ## Premium chocolate and cocoa
 
 *ASRP component: 19-channel chocolate (stated product sales) · Depth: context · Named in: `docs/VALUATION.md`*
+
+### What the sources show
+
+Two agencies size global premium chocolate for 2025 at USD 32.9 billion (Grand View Research) [R4-110] and USD 25.91 billion (Mordor Intelligence) [R4-113], a 1.27-fold spread [D19]. Large makers report company revenue that is not a premium-chocolate market share: Barry Callebaut CHF 14,788.6 million, up 42.4% in Swiss francs, which the company attributes to cocoa bean price increases, on volume down 6.8% [R4-105] [R4-104]; Lindt & Sprüngli 5.92 billion Swiss francs, organic growth 12.4% [R4-106] [R4-107]. At the top end, To'ak lists a 50 g bar at $55.00 [R4-108], $110 per 100 g [D20].
+
+Cocoa is the input whose price this section tests. The World Bank's monthly series, based on the ICCO daily price, was $3.46 per kg in August 2023 [R4-058], $4.21 in December 2023 [R4-062] and $9.74 in April 2024 [R4-066]. It peaked in the series at $10.75 in January 2025 [R4-075], fell to $3.24 in March 2026 [R4-089], and stood at $5.34 in November 2026 [R4-097]. Measured from August 2023 the change is 21.7% to December 2023 [D21], 182% to April 2024 [D22], 211% to the peak [D23] and 54.3% to the latest month [D24]; from the peak to the March 2026 trough it is -69.9% [D25].
+
+The sources state their own causes. The World Bank attributes the early surge to lower-than-expected production in Côte d'Ivoire linked to heavy rains tied to El Niño [R4-098], and the December 2024 rise to concerns over poor weather in West Africa plus strong seasonal demand [R4-099]; it estimates global production fell 14 percent to 4.2 million metric tons in 2023-24 [R4-100]. ICCO forecast a production deficit of 462,000 tonnes for 2023/24 [R4-102] and cites adverse weather, aged trees, pests and diseases [R4-103]. None of these sources mentions lucid dreaming or the Banchenko-Market article.
 
 ### Figures
 
@@ -904,5 +1112,11 @@ Series kept in the register and shown on a figure, not listed here: 47 rows (R4-
 - **Barry Callebaut, Lindt official reports** (SECONDARY only) — Barry Callebaut 403/bot wall; Lindt company release not opened (RTTNews via WebFetch).
 - **Mondelez, Hershey, Ferrero revenues; functional/mushroom/nootropic chocolate makers; Amedei price** (UNKNOWN) — Not searched.
 - **To'ak flagship edition price per 100 g** (SECONDARY only) — Two shop price points recorded; 18 mini-bar box weights ambiguous and omitted.
+
+### Implications for ASRP — judgement, not data
+
+- `docs/VALUATION.md` states that cocoa stock rose ~90% after the Banchenko-Market article [C06]. The registers hold a price series, not a stock, and "cocoa stock" is undefined. Depending on the two months chosen, the same series gives changes from 21.7% [D21] to 211% [D23], and the article's date is not known, so the series cannot test the claim. The sources attribute the price path to the causes above and do not mention the article. The line should be removed or rewritten with the instrument, the dates and a source.
+- ASRP's chocolate is a small owner-stated product: a 19-channel 80 g bar priced at 54 USD [C08], about 0.61 times To'ak's price per 100 g [S09]. The agency market totals are context only; no sourced volume or pilot supports a SAM or SOM.
+- The price path implies that cocoa cost is a larger swing factor for any chocolate maker than the product's positioning, a point to cover when pricing the bar. Any marketing claim about the bar's effects falls under food rules that these registers did not research.
 
 ---

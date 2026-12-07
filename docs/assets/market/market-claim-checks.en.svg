@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1209" width="1200" height="1209" role="img" aria-labelledby="t d">
+<title id="t">Repository claims against sources</title>
+<desc id="d">Repository claims against sourced figures. Art market: repository $600 B vs Art Basel/UBS $59.6 B, 10.1×. NFT now: $10 B vs $5.63 B in 2025, 1.78×. Sleep economy: lower end $400 B vs GWI segment $120.3 B, 3.33×. UAP-type funding: $40 M per year vs $22.0 M documented in total, 1.82×. Cocoa: claim 90% vs 21.7%, 182% and 54.3% depending on the window.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='1209' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Repository claims against sources</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Five checks, a pair of bars each; units differ between panels</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>CLAIM vs SOURCE</text>
+<defs><pattern id='hatch' width='8' height='8' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><rect width='8' height='8' fill='#4ecdc4' fill-opacity='0.12'/><line x1='0' y1='0' x2='0' y2='8' stroke='#4ecdc4' stroke-width='3'/></pattern></defs>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='700'>Each pair has its own scale. The repository figure is shown hollow, the sourced figure solid.</text>
+<rect x='24' y='134' width='1152' height='154' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='44' y='162' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Art market: repository vs</text>
+<text x='44' y='184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Art Basel &amp; UBS</text>
+<text x='44' y='206' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>10.1× the source (D44)</text>
+<text x='44' y='230' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Claim: not verified by the repository's own</text>
+<text x='44' y='251' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>evidence table. Source: VERIFIED.</text>
+<text x='410' y='165' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Repository claim</text>
+<text x='410' y='184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C01</text>
+<rect x='700.0' y='154.0' width='290.0' height='26.0' rx='4' fill='#ffa657' fill-opacity='0.14' stroke='#ffa657' stroke-width='2' stroke-dasharray='6 4'/>
+<text x='1000.0' y='173' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='start' font-weight='800'>~$600 B</text>
+<text x='410' y='209' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Source</text>
+<text x='410' y='228' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Art Basel / UBS · R8-001</text>
+<rect x='700.0' y='198.0' width='28.8' height='26.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='738.8' y='217' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='800'>$59.6 B</text>
+<rect x='24' y='300' width='1152' height='166' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='44' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>NFT market “now”: repository vs</text>
+<text x='44' y='350' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>CryptoSlam</text>
+<text x='44' y='372' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>1.78× the 2025 volume (D54)</text>
+<text x='44' y='396' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Claim: presented as sourced, but no source</text>
+<text x='44' y='417' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>row supports it. Source: SECONDARY.</text>
+<text x='410' y='331' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Repository claim “now”</text>
+<text x='410' y='350' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C04</text>
+<rect x='700.0' y='320.0' width='290.0' height='26.0' rx='4' fill='#ffa657' fill-opacity='0.14' stroke='#ffa657' stroke-width='2' stroke-dasharray='6 4'/>
+<text x='1000.0' y='339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='start' font-weight='800'>~$10 B</text>
+<text x='410' y='375' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Source, 2024</text>
+<text x='410' y='394' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>CryptoSlam · R9-004</text>
+<rect x='700.0' y='364.0' width='256.1' height='26.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='966.1' y='383' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='800'>$8.83 B</text>
+<text x='410' y='419' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Source, 2025</text>
+<text x='410' y='438' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>CryptoSlam · R9-005</text>
+<rect x='700.0' y='408.0' width='163.3' height='26.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='873.3' y='427' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='800'>$5.63 B</text>
+<rect x='24' y='478' width='1152' height='178' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='44' y='506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Sleep economy: repository range vs</text>
+<text x='44' y='528' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>GWI</text>
+<text x='44' y='550' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>lower end is 3.33× the source (D50)</text>
+<text x='44' y='574' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Claim: presented as sourced, but no source</text>
+<text x='44' y='595' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>row supports it. Source: VERIFIED.</text>
+<text x='410' y='509' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Repository claim</text>
+<text x='410' y='528' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C02</text>
+<rect x='893.3' y='498.0' width='96.7' height='26.0' rx='13' fill='#ffa657' fill-opacity='0.14' stroke='#ffa657' stroke-width='2' stroke-dasharray='6 4'/>
+<text x='1000.0' y='517' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='start' font-weight='800'>$400–600 B</text>
+<text x='410' y='553' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Source: GWI segment</text>
+<text x='410' y='572' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Global Wellness Institute · R8-034</text>
+<rect x='700.0' y='542.0' width='58.1' height='26.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='768.1' y='561' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='800'>$120.3 B</text>
+<text x='410' y='594' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Second-hand only: Statista figure via Sleep Foundation, $585 B (SECONDARY, R8-035);</text>
+<text x='410' y='615' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>not drawn.</text>
+<rect x='24' y='668' width='1152' height='178' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='44' y='696' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>UAP-type programme: repository vs</text>
+<text x='44' y='718' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>AAWSAP</text>
+<text x='44' y='740' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>1.82× the whole documented funding</text>
+<text x='44' y='762' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>(D30)</text>
+<text x='44' y='786' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Claim: not verified by the repository's own</text>
+<text x='44' y='807' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>evidence table. Source: SECONDARY.</text>
+<text x='410' y='699' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Repository claim, per year</text>
+<text x='410' y='718' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C17</text>
+<rect x='700.0' y='688.0' width='290.0' height='26.0' rx='4' fill='#ffa657' fill-opacity='0.14' stroke='#ffa657' stroke-width='2' stroke-dasharray='6 4'/>
+<text x='1000.0' y='707' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='start' font-weight='800'>~$40 M</text>
+<text x='410' y='743' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Source: documented, total</text>
+<text x='410' y='762' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>DIA / AAWSAP · D29</text>
+<rect x='700.0' y='732.0' width='72.5' height='26.0' rx='4' fill='#4ecdc4' fill-opacity='0.65' stroke='none' stroke-width='1'/>
+<text x='736.2' y='750' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#070b18' text-anchor='middle' font-weight='800'>10</text>
+<rect x='772.5' y='732.0' width='87.0' height='26.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='none' stroke-width='1'/>
+<text x='816.0' y='750' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#070b18' text-anchor='middle' font-weight='800'>12</text>
+<line x1='772.5' y1='732.0' x2='772.5' y2='758.0' stroke='#070b18' stroke-width='2' stroke-opacity='1'/>
+<text x='869.5' y='751' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='800'>$22.0 M</text>
+<text x='410' y='784' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Basis differs: the claim is per year; the source is two single-year amounts, summed:</text>
+<text x='410' y='805' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>FY2008: $10 M and FY2010: $12 M.</text>
+<rect x='24' y='858' width='1152' height='210' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='44' y='886' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Cocoa “rose ~90%”: repository vs</text>
+<text x='44' y='908' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>World Bank</text>
+<text x='44' y='930' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>depends on the window: from 21.7% to</text>
+<text x='44' y='952' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>182%</text>
+<text x='44' y='976' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Claim: presented as sourced, but no source</text>
+<text x='44' y='997' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>row supports it. Source: VERIFIED,</text>
+<text x='44' y='1018' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>computed from monthly prices.</text>
+<text x='410' y='889' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Repository claim</text>
+<text x='410' y='908' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C06</text>
+<rect x='700.0' y='878.0' width='143.4' height='26.0' rx='4' fill='#ffa657' fill-opacity='0.14' stroke='#ffa657' stroke-width='2' stroke-dasharray='6 4'/>
+<text x='853.4' y='897' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='start' font-weight='800'>~90%</text>
+<text x='410' y='933' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Aug 2023 → Dec 2023</text>
+<text x='410' y='952' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: World Bank · D21</text>
+<rect x='700.0' y='922.0' width='34.6' height='26.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='744.6' y='941' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='800'>+21.7%</text>
+<text x='410' y='977' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Aug 2023 → Apr 2024</text>
+<text x='410' y='996' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: World Bank · D22</text>
+<rect x='700.0' y='966.0' width='290.0' height='26.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='1000.0' y='985' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='800'>+182%</text>
+<text x='410' y='1021' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Aug 2023 → Nov 2026</text>
+<text x='410' y='1040' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: World Bank · D24</text>
+<rect x='700.0' y='1010.0' width='86.5' height='26.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='796.5' y='1029' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='800'>+54.3%</text>
+<line x1='24.0' y1='1080.0' x2='1176.0' y2='1080.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1104' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: Art Basel / UBS (Arts Economics); Cointelegraph (citing CryptoSlam); Global Wellness Institute; Sleep Foundation (citing Statista); US</text>
+<text x='24' y='1125' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Defense Intelligence Agency; World Bank (Commodity Markets Pink Sheet) (rows R4-058, R4-062, R4-066, R4-097, R6-005, R6-006, R8-001,</text>
+<text x='24' y='1146' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R8-034, R8-035, R9-004, R9-005); repository claims C01, C02, C04, C06, C17; derived D21, D22, D24, D29, D30, D44, D50, D54; retrieved</text>
+<text x='24' y='1167' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-07.</text>
+<text x='24' y='1188' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - repository claims C01, C02, C04, C06, C17 vs sourced figures; each panel states the source status.</text>
+</svg>

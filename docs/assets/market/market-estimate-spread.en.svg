@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 844" width="1200" height="844" role="img" aria-labelledby="t d">
+<title id="t">Where research agencies disagree</title>
+<desc id="d">Where research agencies disagree, 2025 market size estimates on a logarithmic axis. Scar treatment: Grand View Research $2.9 B - Mordor Intelligence $24.78 B, 8.54×; Sports nutrition: Mordor Intelligence $33.33 B - Grand View Research $71.6 B, 2.15×; Sleep aids: Grand View Research $49.1 B - Mordor Intelligence $91.76 B, 1.87×; Kombucha: Mordor Intelligence $3.25 B - Grand View Research $4.8 B, 1.48×; Astaxanthin: Mordor Intelligence $445.28 M - Global Market Insights $585 M, 1.31×; Premium chocolate: Mordor Intelligence $25.91 B - Grand View Research $32.9 B, 1.27×; Dietary supplements: Precedence Research $196 B - Grand View Research $209.5 B, 1.07×; Plasma fractionation: Global Market Insights $36.7 B - Mordor Intelligence $38.88 B, 1.06×. A spread above about 2× means the definitions differ: scar treatment 8.54×, sports nutrition 2.15×.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='844' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Where research agencies disagree</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025 market size, USD billion, log axis; min and max per market</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>THIRD-PARTY ESTIMATE</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>A spread above about 2× means the definitions differ: scar treatment 8.54×, sports nutrition 2.15×.</text>
+<line x1='260.0' y1='134.0' x2='260.0' y2='662.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='260.0' y='686' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>$0.1 B</text>
+<line x1='433.6' y1='134.0' x2='433.6' y2='662.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='433.6' y='686' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>$1 B</text>
+<line x1='607.2' y1='134.0' x2='607.2' y2='662.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='607.2' y='686' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>$10 B</text>
+<line x1='780.8' y1='134.0' x2='780.8' y2='662.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='780.8' y='686' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>$100 B</text>
+<rect x='20.0' y='136.0' width='1160.0' height='62.0' rx='6' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='160' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Scar treatment</text>
+<text x='1164' y='160' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='end' font-weight='800'>8.54× spread (D14) · definitions differ</text>
+<line x1='513.9' y1='182.0' x2='675.6' y2='182.0' stroke='#ffcf5c' stroke-width='3.5' stroke-opacity='0.9'/>
+<circle cx='513.9' cy='182.0' r='7' fill='none' stroke='#ffcf5c' stroke-width='2'/>
+<circle cx='675.6' cy='182.0' r='7' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='499.9' y='187' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='400'>Grand View Research · $2.9 B</text>
+<text x='689.6' y='187' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Mordor Intelligence · $24.78 B</text>
+<text x='36' y='226' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Sports nutrition</text>
+<text x='1164' y='226' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='end' font-weight='800'>2.15× spread (D17) · definitions differ</text>
+<line x1='698.0' y1='248.0' x2='755.6' y2='248.0' stroke='#ffcf5c' stroke-width='3.5' stroke-opacity='0.9'/>
+<circle cx='698.0' cy='248.0' r='7' fill='none' stroke='#ffcf5c' stroke-width='2'/>
+<circle cx='755.6' cy='248.0' r='7' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='684.0' y='253' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='400'>Mordor Intelligence · $33.33 B</text>
+<text x='769.6' y='253' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Grand View Research · $71.6 B</text>
+<rect x='20.0' y='268.0' width='1160.0' height='62.0' rx='6' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Sleep aids</text>
+<text x='1164' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='end' font-weight='400'>1.87× spread (D49)</text>
+<line x1='727.2' y1='314.0' x2='774.4' y2='314.0' stroke='#a78bfa' stroke-width='3.5' stroke-opacity='0.9'/>
+<circle cx='727.2' cy='314.0' r='7' fill='none' stroke='#a78bfa' stroke-width='2'/>
+<circle cx='774.4' cy='314.0' r='7' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='713.2' y='319' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='400'>Grand View Research · $49.1 B</text>
+<text x='788.4' y='319' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Mordor Intelligence · $91.76 B</text>
+<text x='36' y='358' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Kombucha</text>
+<text x='1164' y='358' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='end' font-weight='400'>1.48× spread (D15)</text>
+<line x1='522.5' y1='380.0' x2='551.9' y2='380.0' stroke='#a78bfa' stroke-width='3.5' stroke-opacity='0.9'/>
+<circle cx='522.5' cy='380.0' r='7' fill='none' stroke='#a78bfa' stroke-width='2'/>
+<circle cx='551.9' cy='380.0' r='7' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='508.5' y='385' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='400'>Mordor Intelligence · $3.25 B</text>
+<text x='565.9' y='385' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Grand View Research · $4.8 B</text>
+<rect x='20.0' y='400.0' width='1160.0' height='62.0' rx='6' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Astaxanthin</text>
+<text x='1164' y='424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='end' font-weight='400'>1.31× spread (D07)</text>
+<line x1='372.6' y1='446.0' x2='393.2' y2='446.0' stroke='#a78bfa' stroke-width='3.5' stroke-opacity='0.9'/>
+<circle cx='372.6' cy='446.0' r='7' fill='none' stroke='#a78bfa' stroke-width='2'/>
+<circle cx='393.2' cy='446.0' r='7' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='358.6' y='451' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='400'>Mordor Intelligence · $445.28 M</text>
+<text x='407.2' y='451' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Global Market Insights · $585 M</text>
+<text x='36' y='490' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Premium chocolate</text>
+<text x='1164' y='490' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='end' font-weight='400'>1.27× spread (D19)</text>
+<line x1='679.0' y1='512.0' x2='697.0' y2='512.0' stroke='#a78bfa' stroke-width='3.5' stroke-opacity='0.9'/>
+<circle cx='679.0' cy='512.0' r='7' fill='none' stroke='#a78bfa' stroke-width='2'/>
+<circle cx='697.0' cy='512.0' r='7' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='665.0' y='517' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='400'>Mordor Intelligence · $25.91 B</text>
+<text x='711.0' y='517' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Grand View Research · $32.9 B</text>
+<rect x='20.0' y='532.0' width='1160.0' height='62.0' rx='6' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='556' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Dietary supplements</text>
+<text x='1164' y='556' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='end' font-weight='400'>1.07× spread (D13)</text>
+<line x1='831.6' y1='578.0' x2='836.6' y2='578.0' stroke='#a78bfa' stroke-width='3.5' stroke-opacity='0.9'/>
+<circle cx='831.6' cy='578.0' r='7' fill='none' stroke='#a78bfa' stroke-width='2'/>
+<circle cx='836.6' cy='578.0' r='7' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='817.6' y='583' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='400'>Precedence Research · $196 B</text>
+<text x='850.6' y='583' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Grand View Research · $209.5 B</text>
+<text x='36' y='622' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Plasma fractionation</text>
+<text x='1164' y='622' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='end' font-weight='400'>1.06× spread (D09)</text>
+<line x1='705.3' y1='644.0' x2='709.6' y2='644.0' stroke='#a78bfa' stroke-width='3.5' stroke-opacity='0.9'/>
+<circle cx='705.3' cy='644.0' r='7' fill='none' stroke='#a78bfa' stroke-width='2'/>
+<circle cx='709.6' cy='644.0' r='7' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='691.3' y='649' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='400'>Global Market Insights · $36.7 B</text>
+<text x='723.6' y='649' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Mordor Intelligence · $38.88 B</text>
+<line x1='24.0' y1='736.0' x2='1176.0' y2='736.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='760' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: Grand View Research; Mordor Intelligence; Precedence Research; Global Market Insights (rows R2-015, R2-017, R2-052, R2-054, R3-004,</text>
+<text x='24' y='781' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-007, R3-010, R3-012, R3-036, R3-037, R4-015, R4-018, R4-110, R4-113, R8-037, R8-040); derived D07, D09, D13…D15, D17, D19, D49;</text>
+<text x='24' y='802' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>retrieved 2026-12-07.</text>
+<text x='24' y='823' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - THIRD-PARTY ESTIMATE: commercial research agencies; definitions not harmonised.</text>
+<circle cx='32.0' cy='712.0' r='6' fill='none' stroke='#a78bfa' stroke-width='2'/>
+<text x='46' y='717' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>lower estimate</text>
+<circle cx='250.0' cy='712.0' r='6' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='264' y='717' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>higher estimate</text>
+<text x='470' y='717' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>gold = spread above about 2× (rule of thumb)</text>
+</svg>

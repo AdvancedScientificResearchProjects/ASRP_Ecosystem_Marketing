@@ -44,7 +44,7 @@ The vocabulary is the one used by the ASRP.art market section (its `MARKET_METHO
 | **CONTRACTUAL** | Terms that hold only under a contract. Not used in this edition. |
 | **UNKNOWN** | Sought and not found or not openable. No value; listed among the gaps. |
 
-**Independent verification.** Every row first marked VERIFIED was re-checked by a separate verifier that re-opened the source and tried to refute the row. Rows that failed were removed or downgraded; rows that passed with a corrected field carry the correction. Every verdict is in [`MARKET_VERIFICATION_LOG.csv`](data/MARKET_VERIFICATION_LOG.csv). SECONDARY and THIRD-PARTY ESTIMATE rows were not re-verified: their status already says that the number is not established.
+**Independent verification.** Every row first marked VERIFIED was re-checked by a separate verifier that re-opened the source and tried to refute the row. Rows that failed were removed or downgraded; rows that passed with a corrected field carry the correction. Every verdict is in [`MARKET_VERIFICATION_LOG.csv`](data/MARKET_VERIFICATION_LOG.csv). SECONDARY and THIRD-PARTY ESTIMATE rows were not re-verified: their status already says that the number is not established. Statuses in `MARKET_PLAYERS.csv` (qualitative facts about companies) were assigned by the researchers and were not part of the independent re-check.
 
 ## 4. What must not be compared
 
