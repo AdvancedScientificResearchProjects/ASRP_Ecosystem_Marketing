@@ -582,7 +582,7 @@ The registers hold one optimistic and one sceptical position, each from an insti
 | R3-009 | CRN / US adults — share of adults currently using dietary supplements | 75% | survey Sept 2026 | share | [Council for Responsible Nutrition](https://crnusa.org/newsroom/new-crn-survey-finds-76-americans-say-fda-supplement-listing-would-increase-consumer) — press release, 2026-10-07 | **VERIFIED** |
 | R3-010 | Grand View Research / global dietary supplements — market size | USD 209.5 billion | 2025 | market size estimate | [Grand View Research](https://www.grandviewresearch.com/industry-analysis/dietary-supplements-market) — report landing page | **THIRD-PARTY ESTIMATE** |
 | R3-011 | Grand View Research / global dietary supplements — forecast and CAGR | USD 431.7 billion | 2033; CAGR 9.5% 2026-2033 | forecast | [Grand View Research](https://www.grandviewresearch.com/industry-analysis/dietary-supplements-market) — report landing page | **THIRD-PARTY ESTIMATE** |
-| R3-012 | Precedence Research / global dietary supplements — market size and forecast | USD 196.00 billion | 2025; forecast USD 407.74 billion 2035,… | market size estimate | [Precedence Research](https://www.precedenceresearch.com/dietary-supplements-market) — report landing page | **THIRD-PARTY ESTIMATE** |
+| R3-012 | Precedence Research / global dietary supplements — market size and forecast | USD 196.00 billion | 2025 | market size estimate | [Precedence Research](https://www.precedenceresearch.com/dietary-supplements-market) — report landing page | **THIRD-PARTY ESTIMATE** |
 | R3-013 | Abbott Laboratories / Nutrition segment — net sales | 8,451 | FY2025 | segment revenue | [Abbott Laboratories](https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook) — Q4/FY2025 earnings release, Nutrition non-GAAP reconciliati… | **VERIFIED** |
 | R3-014 | Nestlé Health Science — sales | 6,551 | FY2025 | segment revenue | [Nestlé S.A. (full-year results 2025 press relea…](https://www.nestle.com/sites/default/files/2026-02/full-year-results-press-release-2025-en.pdf) — p. 10 operating segment review | **VERIFIED** |
 | R3-015 | dsm-firmenich / Health, Nutrition & Care — net sales | 2,102 | FY2025 | segment revenue | [dsm-firmenich](https://annualreport.dsm-firmenich.com/2025/financial-statements/consolidated-financial-statements/notes/segment-information.html) — Integrated Annual Report 2025, segment information note | **VERIFIED** |
@@ -754,7 +754,7 @@ The register's opposing positions are mostly about evidence, not sales. The Amer
 
 ### What the sources show
 
-Sources do not agree on how big brain-computer interfaces (BCI) are, because they define the market differently. MarketsandMarkets puts BCI at USD 262 million for 2024 [R5-006]; Mordor Intelligence puts it at USD 1.4 billion for 2026 [R5-009]; Grand View Research labels invasive BCI alone a total addressable market of USD 168.3 billion for 2025 [R5-012] and sizes non-invasive BCI at USD 397.59 million [R5-013]. The largest and smallest agency figures differ by a factor of 642 [D26]. All are agency estimates with undisclosed methods; none is used here as a market total.
+Sources do not agree on how big brain-computer interfaces (BCI) are, because they define the market differently. MarketsandMarkets puts BCI at USD 262 million for 2024 [R5-006]; Mordor Intelligence puts it at USD 1.4 billion for 2026 [R5-009]; Grand View Research labels invasive BCI alone a total addressable market of USD 168.3 billion for 2025 [R5-012] and sizes non-invasive BCI at USD 397.59 million [R5-013]. The largest figure is 642 times the smallest [D26], but the two are for different years and different definitions, so this is not a spread between two estimates of one quantity. All are agency estimates with undisclosed methods; none is used here as a market total.
 
 Money flows are better documented than sales. UNESCO, citing NeuroTech Analytics, reports $7.3 billion of private investment in neurotech companies in 2020 [R5-001] and $6 billion of government investment in national brain-research initiatives since 2013 [R5-003]. These are funding, not revenue. At the implant end, Neuralink closed a $650M Series E [R5-014] and had 21 implanted participants by January 2026 [R5-016]; Synchron raised $200 Million [R11-040]. Press reports add a $102 million Series C for Precision Neuroscience [R11-041] and a $200 million Tether investment in Blackrock Neurotech [R11-042]. Entry here runs through the FDA: Neuralink announced approval of its LINK Pivotal Study [R11-036], Precision Neuroscience holds a 510(k) decision of Substantially Equivalent for Layer 7-T [R11-039], and Paradromics is reported to have an investigational device exemption from November 2025 [R11-045].
 
@@ -832,7 +832,7 @@ The views in the register come from companies, not from independent analysts. Ne
 
 | id | Measure | Result | Formula | Inputs' status |
 |---|---|---|---|---|
-| D26 | Ratio of the largest to the smallest agency BCI market figure (different years and definitions) (DERIVED) | **642 x** | `R5-012 * 1000 / R5-006` | THIRD-PARTY ESTIMATE |
+| D26 | Grand View invasive-BCI addressable market (2025) as a multiple of the MarketsandMarkets BCI market (2024) (DERIVED) | **642 x** | `R5-012 * 1000 / R5-006` | THIRD-PARTY ESTIMATE |
 
 ### Opposing views — sourced positions, not this analysis's opinion
 
@@ -861,7 +861,7 @@ The views in the register come from companies, not from independent analysts. Ne
 
 ### Implications for ASRP — judgement, not data
 
-- Do not quote any BCI TAM. The agency spread [D26] shows that "BCI" covers different things, and ASRP has no product in implanted or EEG-headset BCI that would map onto any of these definitions. SAM and SOM are not computable: there is no sourced price, pilot or validation for a DAAT Crystal or Inspira-X neurointerface.
+- Do not quote any BCI TAM. The distance between the agency figures [D26] shows that "BCI" covers different things, and ASRP has no product in implanted or EEG-headset BCI that would map onto any of these definitions. SAM and SOM are not computable: there is no sourced price, pilot or validation for a DAAT Crystal or Inspira-X neurointerface.
 - The implant route is a poor fit: a pivotal trial [R11-036] or a 510(k) [R11-039] is carried by companies that have raised hundreds of millions [R5-014] [R11-040]. The nearest real counterpart is the consumer neurotech tier, where products sell for hundreds of dollars [R5-019] [R5-020] and make wellness claims only.
 - Neurable is the better-fitting target in the repository's list, because it is a consumer EEG product [R11-P15]; it would still require independent measurement that ASRP's modulation changes a neural or behavioural signal. Cortical Labs and Koniku are conversations at best until that evidence exists.
 - Correct TARGET_MARKETS.md: describe Cortical Labs as a possible counterparty with no confirmed contact [R5-G01], and Koniku as it describes itself [R5-G02]. Any neural-data handling by ASRP would meet the privacy concern documented by the Neurorights review [R12-V09].

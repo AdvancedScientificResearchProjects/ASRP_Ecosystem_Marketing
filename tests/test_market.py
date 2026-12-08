@@ -74,12 +74,34 @@ class MarketTest(unittest.TestCase):
                 if c not in mm.TEXT_OK and c not in ("market_id", "group", "tier", "headline_row", "headline_basis",
                                                      "headline_status", "size_class") and " / " not in v:
                     float(v)  # a count or a percentage
+            self.assertEqual(sum(int(n) for n in x["players_outcome"].split(" / ")), int(x["players"]),
+                             "%s: players_outcome must partition the player rows" % x["market_id"])
+        # the tag-based columns are counts of the register tags, nothing else
+        figs, views = md.load("MARKET_SOURCE_CACHE.csv"), md.load("MARKET_VIEWS.csv")
+        for e, col in (("rule", "events_rule"), ("approval", "events_approval"), ("insolvency", "events_insolvency"),
+                       ("court_ruling", "events_court")):
+            self.assertEqual(sum(int(x[col]) for x in rows), sum(1 for r in figs + views if r["event_type"] == e), col)
+        growth = [r for r in figs if r["basis"] == "growth_rate" and (r["value"] or r["value_text"])]
+        self.assertEqual(sum(sum(int(n) for n in x["growth_rows_by_level"].split(" / ")) for x in rows), len(growth))
+        claims = md.load("MARKET_REPO_CLAIMS.csv")
+        listed = {c.split(":")[0] for x in rows if x["claims_check"] != "none" for c in x["claims_check"].split("; ")}
+        self.assertEqual(listed, {c["id"] for c in claims if c["market_id"] != "n/a"}, "every claim with a market is listed")
         for lang in ("en", "ru"):
             lines = mm.render(lang, rows)
             table = [ln for ln in lines if ln.startswith("| ")]
             self.assertEqual(len(table), len(reg) + 1, "rendered %s table must have a header and one line per market" % lang)
             self.assertEqual(len({ln.count(" | ") for ln in table}), 1, "rendered %s table has ragged rows" % lang)
             self.assertEqual(mm.render(lang, rows), lines)
+
+    def test_tag_columns_present_and_validated(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import market_data as md
+        for name, cols in (("MARKET_SOURCE_CACHE.csv", md.FIG_COLS), ("MARKET_VIEWS.csv", md.VIEW_COLS),
+                           ("MARKET_PLAYERS.csv", md.PLAYER_COLS), ("MARKET_REPO_CLAIMS.csv", md.CLAIM_COLS)):
+            rows = md.load(name)
+            self.assertEqual(list(rows[0].keys()), cols, name + " header must equal the column list in market_data.py")
+        for p in md.load("MARKET_PLAYERS.csv"):
+            self.assertEqual(p["outcome"] == "unknown", p["outcome_row"] == "", p["id"])
 
     def test_market_pages_have_twins(self):
         d = os.path.join(ROOT, "docs", "market")

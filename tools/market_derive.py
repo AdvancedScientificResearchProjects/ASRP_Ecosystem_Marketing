@@ -88,10 +88,14 @@ SPECS = [
     ("D25", "premium_chocolate", "DERIVED", "Cocoa price change, Jan 2025 peak → Mar 2026 trough", "Изменение цены какао, пик янв. 2025 → минимум марта 2026",
      "(R4-089 / R4-075 - 1) * 100", "%", "World Bank Pink Sheet monthly averages.", "Среднемесячные цены World Bank Pink Sheet."),
     # --- neuro, wearables ----------------------------------------------------------------------
-    ("D26", "neurotech_bci", "DERIVED", "Ratio of the largest to the smallest agency BCI market figure (different years and definitions)",
-     "Отношение наибольшей оценки рынка BCI к наименьшей (разные годы и определения)", "R5-012 * 1000 / R5-006", "x",
-     "Grand View 'invasive BCI total addressable market' 2025 vs MarketsandMarkets BCI market 2024. The ratio shows that 'BCI market' is not one quantity.",
-     "Grand View «полный адресуемый рынок инвазивных BCI» 2025 и MarketsandMarkets «рынок BCI» 2024. Отношение показывает, что «рынок BCI» — не одна величина."),
+    ("D26", "neurotech_bci", "DERIVED", "Grand View invasive-BCI addressable market (2025) as a multiple of the MarketsandMarkets BCI market (2024)",
+     "Адресуемый рынок инвазивных BCI по Grand View (2025), кратность к рынку BCI по MarketsandMarkets (2024)", "R5-012 * 1000 / R5-006", "x",
+     "The largest and the smallest agency BCI figures in the register: Grand View 'invasive BCI total addressable market' for 2025 (USD billion) "
+     "vs MarketsandMarkets BCI market for 2024 (USD million, converted). Different years, different definitions (an addressable market vs revenue): "
+     "not a spread between two estimates of one quantity. The ratio shows that 'BCI market' is not one quantity.",
+     "Наибольшая и наименьшая оценки BCI агентств в реестре: Grand View «полный адресуемый рынок инвазивных BCI» на 2025 год (млрд USD) "
+     "и MarketsandMarkets «рынок BCI» на 2024 год (млн USD, пересчитано). Разные годы и разные определения (адресуемый рынок и выручка): "
+     "это не разброс двух оценок одной величины. Отношение показывает, что «рынок BCI» — не одна величина."),
     ("D27", "cognitive_wearables_crystals", "DERIVED", "Garmin Fitness segment growth, FY2025 vs FY2024 (recomputed)", "Рост сегмента Fitness Garmin, 2025 к 2024 (пересчёт)",
      "(R5-027 / R5-028 - 1) * 100", "%", "Recomputed from the two segment rows; Garmin prints 33%.", "Пересчитано по двум строкам сегмента; Garmin указывает 33%."),
     ("D28", "cognitive_wearables_crystals", "CLAIM CHECK", "DAAT Crystal stated price as a multiple of the Oura Ring 5 price",

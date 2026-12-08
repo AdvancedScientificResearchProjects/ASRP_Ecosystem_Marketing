@@ -10,7 +10,9 @@
 The matrix describes the evidence; it does not rate the markets. There is no score, no weight and no ranking.
 Every cell is a count, a list of register ids, a register field copied as is, or a ratio already computed
 in MARKET_DERIVED.csv. The only ordinal column (`size_class`) is an explicit rule on `basis` and `status`.
-Free-text fields (scope, notes, fact, claim, sought) are never read to classify anything.
+Free-text fields (scope, notes, fact, claim, sought) are never read to classify anything; the classifications used
+(`event_type`, `level`, `outcome`, `check_result`) are controlled tag columns of the registers, validated by
+tools/market_data.py and copied here as counts.
 """
 import collections
 import os
@@ -60,8 +62,10 @@ MATRIX_COLUMNS = {
     "gaps_open": "Gap rows whose `result` is one of: " + ", ".join(GAP_OPEN) + ".",
     "gaps_contradicted": "Gap rows with result CONTRADICTED (a statement checked and found wrong).",
     "gaps_unconfirmed": "Gap rows with result UNCONFIRMED.",
-    "growth_rows_v_s_t": "Figure rows with basis growth_rate and a value, by status V / S / T as above. Company, segment and "
-                         "market growth are not told apart (no field says which).",
+    "growth_rows_v_s_t": "Figure rows with basis growth_rate and a value, by status V / S / T as above (all levels together; "
+                         "see growth_rows_by_level).",
+    "growth_rows_by_level": "The same growth rows by the register's `level` tag: market / segment / company / other (product, "
+                            "programme and other together).",
     "forecast_rows": "Figure rows with basis forecast.",
     "primary_series": "Groups of VERIFIED or PUBLIC BUT OLD rows with a numeric value sharing `entity`, `basis` and `unit` "
                       "and having two or more distinct `period` values.",
@@ -70,17 +74,31 @@ MATRIX_COLUMNS = {
     "reg_fig_rows": "Figure rows with source_type regulator.",
     "reg_view_rows": "View rows (MARKET_VIEWS.csv) with who_type regulator or court.",
     "reg_player_rows": "Player rows (MARKET_PLAYERS.csv) with role regulator.",
+    "events_enforcement": "Figure and view rows whose `event_type` is enforcement_order, settlement or warning_letter. Rows are "
+                          "counted, not distinct events: one order quoted in two rows counts twice.",
+    "events_court": "Figure and view rows with event_type court_ruling.",
+    "events_rule": "Figure and view rows with event_type rule (a statute, regulation, rulebook, final or proposed rule, or a "
+                   "regulator's published guidance).",
+    "events_approval": "Figure and view rows with event_type approval (a product, study or venue authorised by a regulator).",
+    "events_insolvency": "Figure and view rows with event_type insolvency (bankruptcy, Chapter 11, administration).",
     "views_bull": "View rows with stance bull.",
     "views_mixed": "View rows with stance mixed.",
     "views_bear": "View rows with stance bear.",
     "players": "Player rows of the market.",
     "players_named": "Player rows with listed_in_target_markets = yes.",
     "players_status_unknown": "Player rows with status UNKNOWN.",
+    "players_outcome": "Player rows by `outcome`: profitable / loss_making / failed (bankrupt_or_ch11 + wound_down) / other event "
+                       "(acquired + restructuring + write_down) / unknown. An outcome other than unknown is set only where a "
+                       "register row's verbatim quote states it (`outcome_row`).",
+    "players_outcome_rows": "Player rows with an outcome other than unknown, as player id:outcome:evidence row; `none` otherwise.",
     "verif_checks": "Rows of MARKET_VERIFICATION_LOG.csv for the market (both rounds; figures and views).",
     "verif_downgraded": "Verification rows whose `action` begins with 'downgraded'.",
     "claims": "Repository claim ids (C…) that occur in a formula of a MARKET_DERIVED.csv row of the market; `none` otherwise.",
     "claim_rows": "Those MARKET_DERIVED.csv rows as id:kind (CLAIM CHECK or SCENARIO); `none` otherwise.",
     "claim_repo_status": "`repo_status` of each claim in MARKET_REPO_CLAIMS.csv, as id:status.",
+    "claims_check": "Claims whose `market_id` in MARKET_REPO_CLAIMS.csv names the market, as id:check_result (contradicted, "
+                    "unconfirmed, consistent, not_comparable, not_checked); `none` otherwise. The result is copied from the "
+                    "register, which takes it from the derived rows, gaps and the hub's Discrepancies section.",
 }
 
 MATRIX_COLUMNS_RU = {
@@ -112,8 +130,10 @@ MATRIX_COLUMNS_RU = {
     "gaps_open": "Строки пробелов с `result` из списка: " + ", ".join(GAP_OPEN) + ".",
     "gaps_contradicted": "Строки пробелов с результатом CONTRADICTED (утверждение проверено и оказалось неверным).",
     "gaps_unconfirmed": "Строки пробелов с результатом UNCONFIRMED.",
-    "growth_rows_v_s_t": "Строки цифр с basis growth_rate и значением, по статусам V / S / T. Рост компании, сегмента и рынка "
-                         "не различаются (нет поля, которое это указывает).",
+    "growth_rows_v_s_t": "Строки цифр с basis growth_rate и значением, по статусам V / S / T (все уровни вместе; см. "
+                         "growth_rows_by_level).",
+    "growth_rows_by_level": "Те же строки роста по тегу реестра `level`: market / segment / company / other (product, programme "
+                            "и other вместе).",
     "forecast_rows": "Строки цифр с basis forecast.",
     "primary_series": "Группы строк VERIFIED или PUBLIC BUT OLD с числовым значением и одинаковыми `entity`, `basis` и `unit`, "
                       "у которых не менее двух различных `period`.",
@@ -122,22 +142,42 @@ MATRIX_COLUMNS_RU = {
     "reg_fig_rows": "Строки цифр с source_type regulator.",
     "reg_view_rows": "Строки точек зрения (MARKET_VIEWS.csv) с who_type regulator или court.",
     "reg_player_rows": "Строки игроков (MARKET_PLAYERS.csv) с role regulator.",
+    "events_enforcement": "Строки цифр и точек зрения с `event_type` enforcement_order, settlement или warning_letter. "
+                          "Считаются строки, а не отдельные события: одно предписание, процитированное в двух строках, "
+                          "считается дважды.",
+    "events_court": "Строки цифр и точек зрения с event_type court_ruling.",
+    "events_rule": "Строки цифр и точек зрения с event_type rule (закон, регламент, свод правил, окончательное или "
+                   "предлагаемое правило, опубликованное руководство регулятора).",
+    "events_approval": "Строки цифр и точек зрения с event_type approval (продукт, исследование или площадка, разрешённые "
+                       "регулятором).",
+    "events_insolvency": "Строки цифр и точек зрения с event_type insolvency (банкротство, Chapter 11, внешнее управление).",
     "views_bull": "Строки точек зрения со stance bull.",
     "views_mixed": "Строки точек зрения со stance mixed.",
     "views_bear": "Строки точек зрения со stance bear.",
     "players": "Строки игроков рынка.",
     "players_named": "Строки игроков с listed_in_target_markets = yes.",
     "players_status_unknown": "Строки игроков со статусом UNKNOWN.",
+    "players_outcome": "Строки игроков по `outcome`: profitable / loss_making / failed (bankrupt_or_ch11 + wound_down) / "
+                       "другое событие (acquired + restructuring + write_down) / unknown. Значение, отличное от unknown, "
+                       "ставится только там, где его называет дословная цитата строки реестра (`outcome_row`).",
+    "players_outcome_rows": "Строки игроков с outcome, отличным от unknown, в виде id игрока:outcome:строка-основание; иначе `none`.",
     "verif_checks": "Строки MARKET_VERIFICATION_LOG.csv по рынку (оба раунда; цифры и точки зрения).",
     "verif_downgraded": "Строки проверки, у которых `action` начинается с 'downgraded'.",
     "claims": "Идентификаторы заявлений репозитория (C…), входящие в формулу строки MARKET_DERIVED.csv этого рынка; иначе `none`.",
     "claim_rows": "Эти строки MARKET_DERIVED.csv в виде id:kind (CLAIM CHECK или SCENARIO); иначе `none`.",
     "claim_repo_status": "`repo_status` каждого заявления из MARKET_REPO_CLAIMS.csv в виде id:статус.",
+    "claims_check": "Заявления, у которых `market_id` в MARKET_REPO_CLAIMS.csv называет этот рынок, в виде id:check_result "
+                    "(contradicted, unconfirmed, consistent, not_comparable, not_checked); иначе `none`. Результат скопирован "
+                    "из реестра, который берёт его из производных строк, пробелов и раздела «Расхождения» хаба.",
 }
 
 COLS = list(MATRIX_COLUMNS)
 # Cells that may legitimately read `none` / `n/a: …`; every other cell must be a number or a register value.
-TEXT_OK = {"size_spread_rows", "size_spread_max_x", "size_spread_unpaired", "longest_series_ids", "claims", "claim_rows", "claim_repo_status"}
+TEXT_OK = {"size_spread_rows", "size_spread_max_x", "size_spread_unpaired", "longest_series_ids", "claims", "claim_rows", "claim_repo_status",
+           "players_outcome_rows", "claims_check"}
+ENFORCEMENT = ("enforcement_order", "settlement", "warning_letter")
+FAILED = ("bankrupt_or_ch11", "wound_down")
+OTHER_EVENT = ("acquired", "restructuring", "write_down")
 
 
 def _idkey(i):
@@ -236,7 +276,11 @@ def build_rows():
         row["gaps_contradicted"] = sum(1 for g in G if g["result"] == "CONTRADICTED")
         row["gaps_unconfirmed"] = sum(1 for g in G if g["result"] == "UNCONFIRMED")
 
-        row["growth_rows_v_s_t"] = _vst([r for r in F if r["basis"] == "growth_rate" and (r["value"] or r["value_text"])])
+        growth = [r for r in F if r["basis"] == "growth_rate" and (r["value"] or r["value_text"])]
+        row["growth_rows_v_s_t"] = _vst(growth)
+        lv = collections.Counter(r["level"] for r in growth)
+        row["growth_rows_by_level"] = "%d / %d / %d / %d" % (lv["market"], lv["segment"], lv["company"],
+                                                             len(growth) - lv["market"] - lv["segment"] - lv["company"])
         row["forecast_rows"] = sum(1 for r in F if r["basis"] == "forecast")
         ser = collections.defaultdict(list)
         for r in F:
@@ -254,6 +298,12 @@ def build_rows():
         row["reg_fig_rows"] = sum(1 for r in F if r["source_type"] in REG_SOURCE_TYPES)
         row["reg_view_rows"] = sum(1 for v in V if v["who_type"] in REG_WHO_TYPES)
         row["reg_player_rows"] = sum(1 for p in b["players"] if p["role"] == "regulator")
+        ev = collections.Counter(r["event_type"] for r in F + V)
+        row["events_enforcement"] = sum(ev[e] for e in ENFORCEMENT)
+        row["events_court"] = ev["court_ruling"]
+        row["events_rule"] = ev["rule"]
+        row["events_approval"] = ev["approval"]
+        row["events_insolvency"] = ev["insolvency"]
         for s in ("bull", "mixed", "bear"):
             row["views_" + s] = sum(1 for v in V if v["stance"] == s)
 
@@ -261,6 +311,12 @@ def build_rows():
         row["players"] = len(P)
         row["players_named"] = sum(1 for p in P if p["listed_in_target_markets"] == "yes")
         row["players_status_unknown"] = sum(1 for p in P if p["status"] == "UNKNOWN")
+        oc = collections.Counter(p["outcome"] for p in P)
+        row["players_outcome"] = "%d / %d / %d / %d / %d" % (oc["profitable"], oc["loss_making"], sum(oc[o] for o in FAILED),
+                                                             sum(oc[o] for o in OTHER_EVENT), oc["unknown"])
+        tagged = [p for p in P if p["outcome"] != "unknown"]
+        row["players_outcome_rows"] = ("; ".join("%s:%s:%s" % (p["id"], p["outcome"], p["outcome_row"])
+                                                 for p in sorted(tagged, key=lambda p: _idkey(p["id"]))) if tagged else "none")
 
         L = b["vlog"]
         row["verif_checks"] = len(L)
@@ -278,6 +334,9 @@ def build_rows():
         row["claims"] = _ids(cids)
         row["claim_rows"] = "; ".join(sorted(crow, key=_idkey)) if crow else "none"
         row["claim_repo_status"] = "; ".join("%s:%s" % (c, claims[c]["repo_status"]) for c in sorted(cids, key=_idkey)) if cids else "none"
+        mine = sorted((c for c in claims.values() if mid in [x.strip() for x in c["market_id"].split(";")]),
+                      key=lambda c: _idkey(c["id"]))
+        row["claims_check"] = "; ".join("%s:%s" % (c["id"], c["check_result"]) for c in mine) if mine else "none"
         out.append(row)
     return out
 
@@ -291,13 +350,16 @@ def build():
 
 # ---- Markdown rendering ----------------------------------------------------------------------------------------
 TABLE = ["market", "size_class", "headline_status", "size", "size_spread_max_x", "vst", "primary_source_pct", "gaps_open",
-         "growth_rows_v_s_t", "primary_series", "reg", "views", "claims"]
+         "growth_rows_v_s_t", "growth_rows_by_level", "primary_series", "reg", "events", "views", "outcomes", "claims"]
 LABELS = {
     "en": {"market": "Market", "size_class": "Size row status", "headline_status": "Anchor status",
            "size": "Size rows / publishers", "size_spread_max_x": "Agency spread (max, x)", "vst": "Figures V / S / T",
            "primary_source_pct": "Primary-source rows, %", "gaps_open": "Open gaps", "growth_rows_v_s_t": "Growth rows V / S / T",
            "primary_series": "Primary series", "reg": "Regulator rows: figures / views / players",
-           "views": "Views bull / mixed / bear", "claims": "Repository claims checked",
+           "growth_rows_by_level": "Growth rows: market / segment / company / other",
+           "events": "Event rows: enforcement or court / rule / approval / insolvency",
+           "outcomes": "Comparables: profitable / loss-making / failed / other event / unknown",
+           "views": "Views bull / mixed / bear", "claims": "Repository claims: check result",
            "non-primary only": "non-primary only", "none": "none", "n/a": "—",
            "intro": "Every cell is counted from the registers by [`tools/market_matrix.py`](%s); the full matrix with %d columns and "
                     "their definitions is [`MARKET_MATRIX.csv`](%s) and the methodology. The matrix describes the evidence; it "
@@ -308,7 +370,10 @@ LABELS = {
            "primary_source_pct": "Строки из первичных источников, %", "gaps_open": "Открытые пробелы",
            "growth_rows_v_s_t": "Строки роста V / S / T", "primary_series": "Первичные ряды",
            "reg": "Строки регуляторов: цифры / позиции / игроки", "views": "Позиции bull / mixed / bear",
-           "claims": "Проверенные заявления репозитория",
+           "growth_rows_by_level": "Строки роста: рынок / сегмент / компания / прочее",
+           "events": "Строки событий: надзор или суд / правило / разрешение / несостоятельность",
+           "outcomes": "Аналоги: прибыль / убыток / провал / другое событие / неизвестно",
+           "claims": "Заявления репозитория: итог проверки",
            "non-primary only": "только не первичные", "none": "нет", "n/a": "—",
            "intro": "Каждая ячейка подсчитана по реестрам скриптом [`tools/market_matrix.py`](%s); полная матрица (столбцов: %d) с "
                     "определениями — [`MARKET_MATRIX.csv`](%s) и методология. Матрица описывает доказательную базу и не оценивает "
@@ -339,8 +404,12 @@ def render(lang="en", rows=None, tool_href="../tools/market_matrix.py", csv_href
             "growth_rows_v_s_t": r["growth_rows_v_s_t"],
             "primary_series": r["primary_series"],
             "reg": "%s / %s / %s" % (r["reg_fig_rows"], r["reg_view_rows"], r["reg_player_rows"]),
+            "growth_rows_by_level": r["growth_rows_by_level"],
+            "events": "%d / %s / %s / %s" % (int(r["events_enforcement"]) + int(r["events_court"]), r["events_rule"],
+                                             r["events_approval"], r["events_insolvency"]),
             "views": "%s / %s / %s" % (r["views_bull"], r["views_mixed"], r["views_bear"]),
-            "claims": t["none"] if r["claims"] == "none" else r["claims"].replace("; ", ", "),
+            "outcomes": r["players_outcome"],
+            "claims": t["none"] if r["claims_check"] == "none" else r["claims_check"].replace(":", " ").replace("_", " ").replace("; ", ", "),
         }
         if lang == "ru" and cells["size_spread_max_x"] != t["n/a"]:
             cells["size_spread_max_x"] = cells["size_spread_max_x"].replace(".", ",")

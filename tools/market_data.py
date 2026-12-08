@@ -12,13 +12,17 @@ Registers (docs/market/data/):
     MARKET_PLAYERS.csv        key players with one sourced fact each
     MARKET_GAPS.csv           what was sought and not established; repository claims not confirmed
     MARKET_VIEWS.csv          sourced opposing positions (bull / bear / mixed) per market, each with a quote
+    MARKET_REPO_CLAIMS.csv    figures the repository itself states, with the market and the result of their check
 
 Rules enforced by `validate()` (see docs/market/MARKET_METHODOLOGY.md):
     * status is from the vocabulary; basis is from the vocabulary; market_id exists in the registry;
     * a row with a value has a URL, a locator or section, a retrieval date and a verbatim quote;
     * the quote contains the digits of the value as printed (value_text);
     * VERIFIED needs access = full_page_read or pdf_read and a source that is not press / agency;
-    * UNKNOWN and NOT DISCLOSED rows carry no value.
+    * UNKNOWN and NOT DISCLOSED rows carry no value;
+    * the tag columns hold vocabulary values: event_type (figures, views), level (figures),
+      outcome + outcome_row (players), market_id + check_result + check_rows (repository claims);
+      outcome_row and check_rows must name rows that exist.
 """
 import csv
 import glob
@@ -35,14 +39,25 @@ STATUSES = ["VERIFIED", "SECONDARY", "DERIVED — COMPATIBLE DENOMINATOR", "THIR
             "CONTRACTUAL", "NOT DISCLOSED", "NOT COMPARABLE", "UNKNOWN"]
 BASES = ["market_size_estimate", "forecast", "growth_rate", "company_revenue", "segment_revenue", "gmv_or_volume",
          "funding_raised", "investment_flow", "budget", "production_volume", "count", "price", "share", "other"]
+# Controlled tag columns (appended after the original columns; see docs/market/MARKET_METHODOLOGY.md §2a).
+EVENT_TYPES = ["enforcement_order", "settlement", "warning_letter", "rule", "approval", "court_ruling", "insolvency", "none"]
+LEVELS = ["market", "segment", "company", "programme", "product", "other"]
+OUTCOMES = ["profitable", "loss_making", "bankrupt_or_ch11", "acquired", "restructuring", "write_down", "wound_down",
+            "unknown"]
+CHECK_RESULTS = ["contradicted", "unconfirmed", "consistent", "not_comparable", "not_checked"]
+# Value a merge or ingest gives a new row that nobody has tagged yet.
+TAG_DEFAULTS = {"event_type": "none", "level": "other", "outcome": "unknown", "outcome_row": ""}
+
 FIG_COLS = ["id", "market_id", "entity", "metric", "value", "value_low", "value_high", "value_text", "unit", "period",
             "basis", "scope", "source_url", "publisher", "source_type", "source_locator", "source_date",
-            "retrieved_date", "quote", "access", "status", "notes"]
+            "retrieved_date", "quote", "access", "status", "notes", "event_type", "level"]
 PLAYER_COLS = ["id", "market_id", "player", "country", "role", "listed_in_target_markets", "fact", "source_url",
-               "source_locator", "source_date", "retrieved_date", "quote", "status", "notes"]
+               "source_locator", "source_date", "retrieved_date", "quote", "status", "notes", "outcome", "outcome_row"]
 GAP_COLS = ["id", "market_id", "sought", "tried", "result", "notes"]
 VIEW_COLS = ["id", "market_id", "stance", "who", "who_type", "claim", "source_url", "source_locator", "source_date",
-             "retrieved_date", "quote", "status", "notes"]
+             "retrieved_date", "quote", "status", "notes", "event_type"]
+CLAIM_COLS = ["id", "file", "claim_quote", "value", "value_low", "value_high", "unit", "repo_status", "market_id",
+              "check_result", "check_rows", "notes"]
 STANCES = ["bull", "bear", "mixed"]
 REG_COLS = ["market_id", "group", "tier", "name_en", "name_ru", "asrp_component", "repo_source", "headline_row"]
 NOT_PRIMARY = ("press", "research_agency")
@@ -121,6 +136,10 @@ def validate(verbose=True):
             errs.append("%s: status %r not in vocabulary" % (i, r["status"]))
         if r["basis"] not in BASES:
             errs.append("%s: basis %r not in vocabulary" % (i, r["basis"]))
+        if r.get("event_type") not in EVENT_TYPES:
+            errs.append("%s: event_type %r not in vocabulary" % (i, r.get("event_type")))
+        if r.get("level") not in LEVELS:
+            errs.append("%s: level %r not in vocabulary" % (i, r.get("level")))
         has_value = r["value"] != "" or r["value_text"] != ""
         if r["status"] in ("UNKNOWN", "NOT DISCLOSED"):
             if r["value"] != "":
@@ -139,16 +158,39 @@ def validate(verbose=True):
                 errs.append("%s: VERIFIED with access=%r" % (i, r["access"]))
             if r["source_type"] in NOT_PRIMARY:
                 errs.append("%s: VERIFIED from a %s source" % (i, r["source_type"]))
-    for r in load("MARKET_PLAYERS.csv"):
+    fig_by = {r["id"]: r for r in figs}
+    players = load("MARKET_PLAYERS.csv")
+    player_by = {r["id"]: r for r in players}
+    derived = {r["id"] for r in load("MARKET_DERIVED.csv")} if os.path.exists(os.path.join(DATA, "MARKET_DERIVED.csv")) else set()
+    gaps = load("MARKET_GAPS.csv")
+    for r in players:
         if r["market_id"] not in reg:
             errs.append("%s: unknown market_id %r" % (r["id"], r["market_id"]))
         if r["status"] in ("VERIFIED", "SECONDARY") and not (r["source_url"] and r["quote"]):
             errs.append("%s: player fact without URL or quote" % r["id"])
-    for r in load("MARKET_GAPS.csv"):
+        o, ref = r.get("outcome"), r.get("outcome_row", "")
+        if o not in OUTCOMES:
+            errs.append("%s: outcome %r not in vocabulary" % (r["id"], o))
+        elif o == "unknown":
+            if ref:
+                errs.append("%s: outcome unknown but outcome_row %r given" % (r["id"], ref))
+        elif not ref:
+            errs.append("%s: outcome %s without outcome_row" % (r["id"], o))
+        elif ref in fig_by:
+            if not fig_by[ref]["quote"]:
+                errs.append("%s: outcome_row %s has no quote" % (r["id"], ref))
+        elif ref in player_by:
+            if not player_by[ref]["quote"]:
+                errs.append("%s: outcome_row %s has no quote" % (r["id"], ref))
+        elif ref not in derived:
+            errs.append("%s: outcome_row %r is not a figure, derived or player row" % (r["id"], ref))
+    for r in gaps:
         if r["market_id"] not in reg and r["market_id"] != "all":
             errs.append("%s: unknown market_id %r" % (r["id"], r["market_id"]))
+    view_ids = set()
     if os.path.exists(os.path.join(DATA, "MARKET_VIEWS.csv")):
         for r in load("MARKET_VIEWS.csv"):
+            view_ids.add(r["id"])
             if r["market_id"] not in reg:
                 errs.append("%s: unknown market_id %r" % (r["id"], r["market_id"]))
             if r["stance"] not in STANCES:
@@ -157,7 +199,28 @@ def validate(verbose=True):
                 errs.append("%s: view status %r" % (r["id"], r["status"]))
             if not (r["source_url"] and r["quote"] and r["who"]):
                 errs.append("%s: view without holder, URL or quote" % r["id"])
-    covered = {r["market_id"] for r in figs} | {r["market_id"] for r in load("MARKET_GAPS.csv")}
+            if r.get("event_type") not in EVENT_TYPES:
+                errs.append("%s: event_type %r not in vocabulary" % (r["id"], r.get("event_type")))
+    checkable = set(fig_by) | derived | {g["id"] for g in gaps} | view_ids
+    for c in load("MARKET_REPO_CLAIMS.csv"):
+        i = c["id"]
+        mids = [m.strip() for m in (c.get("market_id") or "").split(";")]
+        if mids == ["n/a"]:
+            if not c.get("notes"):
+                errs.append("%s: market_id n/a without a reason in notes" % i)
+        else:
+            for m in mids:
+                if m not in reg:
+                    errs.append("%s: unknown market_id %r" % (i, m))
+        if c.get("check_result") not in CHECK_RESULTS:
+            errs.append("%s: check_result %r not in vocabulary" % (i, c.get("check_result")))
+        rows = [x.strip() for x in (c.get("check_rows") or "").split(";") if x.strip()]
+        if not rows and c.get("check_result") != "not_checked":
+            errs.append("%s: check_result %s without check_rows" % (i, c.get("check_result")))
+        for x in rows:
+            if x not in checkable:
+                errs.append("%s: check_rows names unknown row %r" % (i, x))
+    covered = {r["market_id"] for r in figs} | {r["market_id"] for r in gaps}
     for m in sorted(reg - covered):
         errs.append("market %s has neither a figure nor a recorded gap" % m)
     if verbose:
@@ -182,9 +245,19 @@ def _jsonl(pattern):
     return out
 
 
+def with_tags(name, rows, tag_cols):
+    """Carry the tag columns of rows already in `name` over to `rows` (matched by id); a new row gets TAG_DEFAULTS."""
+    old = {r["id"]: r for r in load(name)} if os.path.exists(os.path.join(DATA, name)) else {}
+    for r in rows:
+        for c in tag_cols:
+            if not r.get(c):
+                r[c] = old.get(r.get("id"), {}).get(c) or TAG_DEFAULTS[c]
+    return rows
+
+
 def ingest():
-    save("MARKET_SOURCE_CACHE.csv", FIG_COLS, _jsonl("R*_figures.jsonl"))
-    save("MARKET_PLAYERS.csv", PLAYER_COLS, _jsonl("R*_players.jsonl"))
+    save("MARKET_SOURCE_CACHE.csv", FIG_COLS, with_tags("MARKET_SOURCE_CACHE.csv", _jsonl("R*_figures.jsonl"), ("event_type", "level")))
+    save("MARKET_PLAYERS.csv", PLAYER_COLS, with_tags("MARKET_PLAYERS.csv", _jsonl("R*_players.jsonl"), ("outcome", "outcome_row")))
     save("MARKET_GAPS.csv", GAP_COLS, _jsonl("R*_gaps.jsonl"))
 
 
