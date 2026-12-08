@@ -11,6 +11,7 @@ Registers (docs/market/data/):
                               verbatim quote, access mode, status
     MARKET_PLAYERS.csv        key players with one sourced fact each
     MARKET_GAPS.csv           what was sought and not established; repository claims not confirmed
+    MARKET_VIEWS.csv          sourced opposing positions (bull / bear / mixed) per market, each with a quote
 
 Rules enforced by `validate()` (see docs/market/MARKET_METHODOLOGY.md):
     * status is from the vocabulary; basis is from the vocabulary; market_id exists in the registry;
@@ -40,6 +41,9 @@ FIG_COLS = ["id", "market_id", "entity", "metric", "value", "value_low", "value_
 PLAYER_COLS = ["id", "market_id", "player", "country", "role", "listed_in_target_markets", "fact", "source_url",
                "source_locator", "source_date", "retrieved_date", "quote", "status", "notes"]
 GAP_COLS = ["id", "market_id", "sought", "tried", "result", "notes"]
+VIEW_COLS = ["id", "market_id", "stance", "who", "who_type", "claim", "source_url", "source_locator", "source_date",
+             "retrieved_date", "quote", "status", "notes"]
+STANCES = ["bull", "bear", "mixed"]
 REG_COLS = ["market_id", "group", "tier", "name_en", "name_ru", "asrp_component", "repo_source", "headline_row"]
 NOT_PRIMARY = ("press", "research_agency")
 WORDS = ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"]
@@ -143,6 +147,16 @@ def validate(verbose=True):
     for r in load("MARKET_GAPS.csv"):
         if r["market_id"] not in reg and r["market_id"] != "all":
             errs.append("%s: unknown market_id %r" % (r["id"], r["market_id"]))
+    if os.path.exists(os.path.join(DATA, "MARKET_VIEWS.csv")):
+        for r in load("MARKET_VIEWS.csv"):
+            if r["market_id"] not in reg:
+                errs.append("%s: unknown market_id %r" % (r["id"], r["market_id"]))
+            if r["stance"] not in STANCES:
+                errs.append("%s: stance %r not in vocabulary" % (r["id"], r["stance"]))
+            if r["status"] not in ("VERIFIED", "SECONDARY"):
+                errs.append("%s: view status %r" % (r["id"], r["status"]))
+            if not (r["source_url"] and r["quote"] and r["who"]):
+                errs.append("%s: view without holder, URL or quote" % r["id"])
     covered = {r["market_id"] for r in figs} | {r["market_id"] for r in load("MARKET_GAPS.csv")}
     for m in sorted(reg - covered):
         errs.append("market %s has neither a figure nor a recorded gap" % m)
