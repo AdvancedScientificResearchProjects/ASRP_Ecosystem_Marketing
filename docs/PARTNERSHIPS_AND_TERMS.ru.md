@@ -27,7 +27,7 @@
 - 📧 Email: `info@asrp.tech`
 - 💬 Telegram: [@Arcanum12th_BOT](https://t.me/Arcanum12th_BOT)
 - 💻 GitHub: [AdvancedScientificResearchProjects](https://github.com/AdvancedScientificResearchProjects)
-- 📍 Юр. лица: **ASRP LLC** (US / Florida, операционная) + ТОО «Перспективные Научно-Исследовательские Разработки», Komarova St. 37/56, Baikonur, 468320, Kazakhstan (патентодержатель) + **UK entity** (на стадии восстановления корпоративного статуса). См. раздел [«Юр. лица — UBO-оговорка»](LEGAL_ENTITIES.ru.md) — примечание о бенефициарном владении.
+- 📍 Юрлица: **ASRP LLC** (US / Florida, операционная) + ТОО «Перспективные Научно-Исследовательские Разработки», Komarova St. 37/56, Baikonur, 468320, Kazakhstan (патентодержатель) + **UK entity** (на стадии восстановления корпоративного статуса). См. раздел [«Юр. лица — UBO-оговорка»](LEGAL_ENTITIES.ru.md) — примечание о бенефициарном владении.
 
 ---
 
