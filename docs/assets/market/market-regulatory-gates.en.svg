@@ -14,7 +14,7 @@
 <text x='24' y='204' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Cultured meat and cell-based nutrition (4)</text>
 <rect x='20.0' y='214.0' width='1160.0' height='78.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Approval of cell-cultured quail (Vow)</text>
-<text x='44' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>18 June 2025</text>
+<text x='44' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>18 June 2025</text>
 <text x='44' y='272' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>FSANZ (Australia and New Zealand)</text>
 <circle cx='957.0' cy='226.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
@@ -26,13 +26,13 @@
 <text x='950' y='330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-038</text>
 <rect x='20.0' y='350.0' width='1160.0' height='78.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='368' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Cell-culture-derived food applications received</text>
-<text x='44' y='388' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>first, and so far only</text>
+<text x='44' y='388' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>first, and so far only</text>
 <text x='44' y='408' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>EFSA (EU)</text>
 <circle cx='957.0' cy='362.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='368' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='950' y='388' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-039</text>
 <text x='44' y='446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Novel-food review timeline for cultivated meat</text>
-<text x='44' y='466' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>nine to 12 month</text>
+<text x='44' y='466' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>nine to 12 month</text>
 <text x='44' y='486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Singapore Food Agency</text>
 <rect x='951.0' y='434.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
 <text x='972' y='446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='700'>SECONDARY</text>
@@ -58,8 +58,8 @@
 <text x='24' y='746' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Dietary supplements and nutrition ingredients (1)</text>
 <rect x='20.0' y='756.0' width='1160.0' height='98.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='774' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Consequence of a disease claim on a supplement (regulatory text)</text>
-<text x='44' y='794' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>the product will be subject to regulation as a drug unless the claim is an authorized health claim for which the</text>
-<text x='44' y='814' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>product qualifies</text>
+<text x='44' y='794' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>the product will be subject to regulation as a drug unless the claim is an authorized health claim for which the</text>
+<text x='44' y='814' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>product qualifies</text>
 <text x='44' y='834' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>US FDA / 21 CFR 101.93(f)</text>
 <circle cx='957.0' cy='768.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='774' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
@@ -67,30 +67,30 @@
 <text x='24' y='882' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Probiotics (4)</text>
 <rect x='20.0' y='892.0' width='1160.0' height='118.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='910' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Definition of live biotherapeutic product (FDA guidance)</text>
-<text x='44' y='930' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>An LBP, for the purposes of this guidance document, is a biological product that: 1) contains live organisms,</text>
-<text x='44' y='950' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>such as bacteria; 2) is applicable to the prevention, treatment, or cure of a disease or condition of human</text>
-<text x='44' y='970' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>beings; and 3) is not a vaccine.</text>
+<text x='44' y='930' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>An LBP, for the purposes of this guidance document, is a biological product that: 1) contains live organisms,</text>
+<text x='44' y='950' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>such as bacteria; 2) is applicable to the prevention, treatment, or cure of a disease or condition of human</text>
+<text x='44' y='970' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>beings; and 3) is not a vaccine.</text>
 <text x='44' y='990' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>US FDA CBER / LBP guidance</text>
 <circle cx='957.0' cy='904.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='910' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='950' y='930' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R13-012</text>
 <text x='44' y='1028' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Number of EU authorised health claims on probiotics / prebiotics</text>
-<text x='44' y='1048' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>none of the submitted applications obtained a favourable opinion by EFSA. As a result, no health claim on</text>
-<text x='44' y='1068' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>“probiotic” and/or “prebiotic” is authorised for use on food on the EU market</text>
+<text x='44' y='1048' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>none of the submitted applications obtained a favourable opinion by EFSA. As a result, no health claim on</text>
+<text x='44' y='1068' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>“probiotic” and/or “prebiotic” is authorised for use on food on the EU market</text>
 <text x='44' y='1088' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>European Commission (reply to European Ombudsman, case 2273/2023)</text>
 <circle cx='957.0' cy='1022.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='1028' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='950' y='1048' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R13-013</text>
 <rect x='20.0' y='1108.0' width='1160.0' height='78.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='1126' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Commission position that the word "probiotic" on a food label is a health claim</text>
-<text x='44' y='1146' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>the reference to probiotics on foods constitutes a health claim</text>
+<text x='44' y='1146' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>the reference to probiotics on foods constitutes a health claim</text>
 <text x='44' y='1166' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>European Commission (reply to European Ombudsman, case 2273/2023)</text>
 <circle cx='957.0' cy='1120.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='1126' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='950' y='1146' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R13-014</text>
 <text x='44' y='1204' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>EU: authorised health claims on probiotics (national regulator statement)</text>
-<text x='44' y='1224' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>There are no approved health claims for probiotics. Applications for health claims on probiotics have been</text>
-<text x='44' y='1244' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>submitted for evaluation to EFSA and no application has received a positive opinion.</text>
+<text x='44' y='1224' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>There are no approved health claims for probiotics. Applications for health claims on probiotics have been</text>
+<text x='44' y='1244' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>submitted for evaluation to EFSA and no application has received a positive opinion.</text>
 <text x='44' y='1264' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Food Safety Authority of Ireland</text>
 <circle cx='957.0' cy='1198.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='1204' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
@@ -98,8 +98,8 @@
 <text x='24' y='1312' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Gut-health functional beverages (1)</text>
 <rect x='20.0' y='1322.0' width='1160.0' height='98.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='1340' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Limit of structure/function claims for conventional foods (beverages) versus supplements</text>
-<text x='44' y='1360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>Structure/function claims for conventional foods focus on effects derived from nutritive value, while</text>
-<text x='44' y='1380' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>structure/function claims for dietary supplements may focus on non-nutritive as well as nutritive effects.</text>
+<text x='44' y='1360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>Structure/function claims for conventional foods focus on effects derived from nutritive value, while</text>
+<text x='44' y='1380' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>structure/function claims for dietary supplements may focus on non-nutritive as well as nutritive effects.</text>
 <text x='44' y='1400' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>US FDA / structure-function claims page</text>
 <circle cx='957.0' cy='1334.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='1340' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
@@ -107,20 +107,20 @@
 <text x='24' y='1448' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Defense R&amp;D funding (3)</text>
 <rect x='20.0' y='1458.0' width='1160.0' height='78.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='1476' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>SBIR awardee ownership and control requirement</text>
-<text x='44' y='1496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>more than 50% directly owned and controlled by ... citizens or permanent resident aliens of the United States</text>
+<text x='44' y='1496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>more than 50% directly owned and controlled by ... citizens or permanent resident aliens of the United States</text>
 <text x='44' y='1516' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>SBA / 13 CFR 121.702</text>
 <circle cx='957.0' cy='1470.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='1476' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='950' y='1496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R11-003</text>
 <text x='44' y='1554' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Definition of business concern: place of business in the US</text>
-<text x='44' y='1574' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>a place of business located in the United States</text>
+<text x='44' y='1574' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>a place of business located in the United States</text>
 <text x='44' y='1594' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>SBA / 13 CFR 121.105</text>
 <circle cx='957.0' cy='1548.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='1554' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='950' y='1574' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R11-004</text>
 <rect x='20.0' y='1614.0' width='1160.0' height='78.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='1632' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Participation rule for entities from non-associated third countries</text>
-<text x='44' y='1652' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>without receiving EDF funding</text>
+<text x='44' y='1652' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>without receiving EDF funding</text>
 <text x='44' y='1672' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>European Commission / European Defence Fund</text>
 <circle cx='957.0' cy='1626.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='1632' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
@@ -128,20 +128,20 @@
 <text x='24' y='1720' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Wound care (military and civilian) (3)</text>
 <rect x='20.0' y='1730.0' width='1160.0' height='78.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='1748' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Hydrophilic wound dressing class and premarket route</text>
-<text x='44' y='1768' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>Class I (general controls) ... exempt from the premarket notification procedures</text>
+<text x='44' y='1768' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>Class I (general controls) ... exempt from the premarket notification procedures</text>
 <text x='44' y='1788' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>21 CFR 878.4018 (FDA)</text>
 <circle cx='957.0' cy='1742.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='1748' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='950' y='1768' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R11-029</text>
 <text x='44' y='1826' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Criteria for a tissue product regulated solely under section 361 (no premarket approval)</text>
-<text x='44' y='1846' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>minimally manipulated; homologous use only</text>
+<text x='44' y='1846' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>minimally manipulated; homologous use only</text>
 <text x='44' y='1866' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>21 CFR 1271.10 (FDA)</text>
 <circle cx='957.0' cy='1820.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='1826' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='950' y='1846' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R11-030</text>
 <rect x='20.0' y='1886.0' width='1160.0' height='78.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='1904' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Regulatory route when HCT/P criteria are not met</text>
-<text x='44' y='1924' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>regulated as a drug, device, and/or biological product under section 351</text>
+<text x='44' y='1924' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>regulated as a drug, device, and/or biological product under section 351</text>
 <text x='44' y='1944' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>FDA (HCT/P small entity compliance guide)</text>
 <circle cx='957.0' cy='1898.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='1904' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
@@ -149,26 +149,26 @@
 <text x='24' y='1992' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Scholarly publishing (4)</text>
 <rect x='20.0' y='2002.0' width='1160.0' height='78.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='2020' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Number of quality criteria a journal must meet</text>
-<text x='44' y='2040' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>24 quality criteria</text>
+<text x='44' y='2040' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>24 quality criteria</text>
 <text x='44' y='2060' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Clarivate Web of Science Core Collection</text>
 <circle cx='957.0' cy='2014.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='2020' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='950' y='2040' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R14-034</text>
 <text x='44' y='2098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>New journal submissions evaluated on quality criteria only</text>
-<text x='44' y='2118' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>All new submissions are evaluated using the 24 quality criteria only</text>
+<text x='44' y='2118' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>All new submissions are evaluated using the 24 quality criteria only</text>
 <text x='44' y='2138' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Clarivate Web of Science Core Collection</text>
 <circle cx='957.0' cy='2092.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='2098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='950' y='2118' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R14-035</text>
 <rect x='20.0' y='2158.0' width='1160.0' height='78.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='2176' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Minimum number of research articles per year for inclusion</text>
-<text x='44' y='2196' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>Publish at least five research articles per year</text>
+<text x='44' y='2196' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>Publish at least five research articles per year</text>
 <text x='44' y='2216' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>DOAJ</text>
 <circle cx='957.0' cy='2170.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='2176' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='950' y='2196' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R14-036</text>
 <text x='44' y='2254' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>New journal threshold before applying</text>
-<text x='44' y='2274' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>published at least ten open access research articles</text>
+<text x='44' y='2274' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>published at least ten open access research articles</text>
 <text x='44' y='2294' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>DOAJ</text>
 <circle cx='957.0' cy='2248.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='2254' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
@@ -176,21 +176,21 @@
 <text x='24' y='2342' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>NFTs, tokenised assets and token issuance (3)</text>
 <rect x='20.0' y='2352.0' width='1160.0' height='78.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='2370' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>MiCA scope: unique non-fungible crypto-assets</text>
-<text x='44' y='2390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>Crypto-assets that are unique and non-fungible</text>
+<text x='44' y='2390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>Crypto-assets that are unique and non-fungible</text>
 <text x='44' y='2410' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Joint ESAs (EBA, EIOPA, ESMA) / MiCA</text>
 <circle cx='957.0' cy='2364.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='2370' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='950' y='2390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R15-006</text>
 <text x='44' y='2448' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>MiCA scope: NFTs in a series or collection</text>
-<text x='44' y='2468' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>So-called non-fungible token (NFTs) that are part of a series or collection may, however, still fall within the</text>
-<text x='44' y='2488' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>scope of MiCA.</text>
+<text x='44' y='2468' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>So-called non-fungible token (NFTs) that are part of a series or collection may, however, still fall within the</text>
+<text x='44' y='2488' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>scope of MiCA.</text>
 <text x='44' y='2508' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Joint ESAs (EBA, EIOPA, ESMA) / MiCA</text>
 <circle cx='957.0' cy='2442.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='2448' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='950' y='2468' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R15-007</text>
 <rect x='20.0' y='2528.0' width='1160.0' height='78.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='44' y='2546' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>DAA 3.12(3): authorised firms and utility / non-fungible tokens</text>
-<text x='44' y='2566' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>An Authorised Firm may not carry on an activity related to a Utility Token or Non-Fungible Token.</text>
+<text x='44' y='2566' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='400'>An Authorised Firm may not carry on an activity related to a Utility Token or Non-Fungible Token.</text>
 <text x='44' y='2586' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>AFSA / AIFC (Kazakhstan)</text>
 <circle cx='957.0' cy='2540.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='972' y='2546' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>

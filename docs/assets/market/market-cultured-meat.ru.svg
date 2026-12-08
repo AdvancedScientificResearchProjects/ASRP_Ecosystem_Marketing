@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1694" width="1200" height="1694" role="img" aria-labelledby="t d">
 <title id="t">Клеточное мясо: инвестиции, допуск, затраты</title>
-<desc id="d">Клеточное мясо: инвестиции, допуск, затраты. Частные инвестиции снизились на 46,8 %: с 139 млн $ в 2024 до 73,9 млн $ в 2025 (D01); число компаний изменилось с 155 до 142; разрешение на продажу есть у 7 компаний, устойчиво продают 3. Модельная себестоимость: 6,43 $/кг (SECONDARY) и 6,2 $/фунт (VERIFIED). </desc>
+<desc id="d">Клеточное мясо: инвестиции, допуск, затраты. Частные инвестиции снизились на 46,8 %: с 139 млн $ в 2024 до 73,9 млн $ в 2025 (D01); число компаний изменилось с 155 до 142; разрешение на продажу есть у 7 компаний, устойчиво продают 3. Модельная себестоимость: 6,43 $/кг (SECONDARY) и 6,2 $/фунт (VERIFIED). </desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='1694' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Клеточное мясо: инвестиции, допуск, затраты</text>
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>У каждой панели своя единица и своя шкала</text>
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>ЦИФРЫ ИЗ ИСТОЧНИКОВ</text>
-<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Частные инвестиции снизились на 46,8 %: с 139 млн $ в 2024 до 73,9 млн $ в 2025 (D01); число компаний</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Частные инвестиции снизились на 46,8 %: с 139 млн $ в 2024 до 73,9 млн $ в 2025 (D01); число компаний</text>
 <text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>изменилось с 155 до 142; разрешение на продажу есть у 7 компаний, устойчиво продают 3. Модельная</text>
 <text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>себестоимость: 6,43 $/кг (SECONDARY) и 6,2 $/фунт (VERIFIED).</text>
 <rect x='24' y='178' width='760.0' height='306' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
@@ -15,19 +15,19 @@
 <text x='42' y='230' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>млн $; линейная шкала от 0</text>
 <text x='42' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2024</text>
 <text x='42' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-002 · 2024 · VERIFIED</text>
-<rect x='42.0' y='314.0' width='611.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='663.7' y='332' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>139 млн $</text>
+<rect x='42.0' y='314.0' width='607.2' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='659.2' y='332' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>139 млн $</text>
 <text x='42' y='368' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2025</text>
 <text x='42' y='390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-001 · 2025 · VERIFIED</text>
-<rect x='42.0' y='411.0' width='325.2' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='377.2' y='429' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>73,9 млн $</text>
+<rect x='42.0' y='411.0' width='322.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='374.8' y='429' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>73,9 млн $</text>
 <text x='42' y='451' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Изменение 2025 к 2024: -46,8 % (D01)</text>
 <rect x='796.0' y='178' width='380.0' height='306' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
 <text x='814.0' y='210' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Накопленные инвестиции</text>
 <text x='814.0' y='230' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>млрд $; сумма, а не годовая цифра</text>
 <text x='814.0' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Совокупный капитал, вложенный в</text>
 <text x='814.0' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>отрасль</text>
-<text x='814.0' y='343' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>3,4 млрд $</text>
+<text x='814.0' y='343' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>3,4 млрд $</text>
 <text x='814.0' y='361' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-003 · 2016–2025 нарастающим итогом</text>
 <text x='814.0' y='382' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>· VERIFIED</text>
 <rect x='24' y='496' width='376.0' height='388' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
@@ -69,7 +69,7 @@
 <text x='42' y='928' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Одобрения и экспертизы по юрисдикциям</text>
 <text x='42' y='948' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>текст как в источнике; числа и даты, общей шкалы нет</text>
 <text x='42' y='989' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>FSANZ (Australia and New Zealand)</text>
-<text x='42' y='1011' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='600'>18 June 2025</text>
+<text x='42' y='1011' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='600'>18 июня 2025 г.</text>
 <text x='42' y='1033' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Одобрение клеточной перепёлки (Vow) · R10-037 · 2025 · VERIFIED</text>
 <text x='42' y='1076' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>US FDA / USDA-FSIS</text>
 <text x='42' y='1098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Одобрения в США в 2025 г. (Wildtype, Mission Barns, Believer) · R10-038 · 2025 · VERIFIED</text>
@@ -83,8 +83,8 @@
 <text x='42' y='1314' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(начало 2027) · VERIFIED</text>
 <text x='42' y='1357' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Singapore Food Agency</text>
 <text x='42' y='1379' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='600'>nine to 12 month</text>
-<text x='42' y='1401' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Сроки рассмотрения клеточного мяса как нового продукта питания · R10-041 · прогноз</text>
-<text x='42' y='1422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>компании март 2025 · SECONDARY</text>
+<text x='42' y='1401' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Сроки рассмотрения клеточного мяса как нового продукта питания · R10-041 ·</text>
+<text x='42' y='1422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>руководство, март 2025 · SECONDARY</text>
 <text x='42' y='1465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>GFI / cultivated meat sector</text>
 <text x='42' y='1487' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='600'>10 safety evaluations</text>
 <text x='42' y='1509' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Компании со стабильно устойчивыми продажами и число завершённых оценок</text>
@@ -113,7 +113,7 @@
 <text x='814.0' y='1473' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>текущие технологии · SECONDARY</text>
 <line x1='24.0' y1='1565.0' x2='1176.0' y2='1565.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
 <text x='24' y='1589' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: Good Food Institute; Food Standards Australia New Zealand; European Food Safety Authority; UK Food Standards Agency; Good Food</text>
-<text x='24' y='1610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Institute (reporting SFA guidance); CE Delft; Nature Food (строки R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041,</text>
+<text x='24' y='1610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Institute (о руководстве SFA); CE Delft; Nature Food (строки R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041,</text>
 <text x='24' y='1631' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-046…R10-048); расчёт D01; получено 2026-12-07 и 2026-12-08.</text>
 <text x='24' y='1652' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - по статусу строк: VERIFIED: R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-040, R10-048; SECONDARY: R10-041,</text>
 <text x='24' y='1673' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R10-046, R10-047; D01: VERIFIED исходные данные.</text>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 810" width="1200" height="810" role="img" aria-labelledby="t d">
 <title id="t">Научные публикации об осознанных сновидениях</title>
-<desc id="d">Записи PubMed по lucid dream* по годам. Число публикаций об осознанных сновидениях росло на 10,7 % в год с 2010 по 2025 (сложный процент); 97 записей за 2021–2025. Последний год 2026 неполный. Заявление C05 5,6 % в год несопоставимо.</desc>
+<desc id="d">Записи PubMed по lucid dream* по годам. Записей PubMed: 5 в 2010 и 23 в 2025 (D51: 10,7 % в год, сложный процент), максимум - 29 в 2020; 97 записей за 2021–2025. Последний год 2026 неполный. Заявление C05 5,6 % в год несопоставимо.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='810' rx='18' fill='url(#bg)'/>
 
@@ -8,7 +8,7 @@
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Записи PubMed в год по «lucid dream*» (штук)</text>
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>VERIFIED</text>
 <defs><pattern id='hatch' width='8' height='8' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'><rect width='8' height='8' fill='#4ecdc4' fill-opacity='0.12'/><line x1='0' y1='0' x2='0' y2='8' stroke='#4ecdc4' stroke-width='3'/></pattern></defs>
-<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Число публикаций об осознанных сновидениях росло на 10,7 % в год с 2010 по 2025 (сложный процент);</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Записей PubMed: 5 в 2010 и 23 в 2025 (D51: 10,7 % в год, сложный процент), максимум - 29 в 2020;</text>
 <text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>97 записей за 2021–2025.</text>
 <rect x='24' y='152' width='1152' height='68' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
 <text x='44' y='178' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Заявление репозитория C05: 5,6 % в год. Вероятный источник, R8-049 (SECONDARY): 5,6 % в год по Scopus, 1966-2019 - другая</text>

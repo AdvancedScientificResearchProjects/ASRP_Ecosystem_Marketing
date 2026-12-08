@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1138" width="1200" height="1138" role="img" aria-labelledby="t d">
 <title id="t">SCENARIO — не факт: линии выручки ASRP</title>
-<desc id="d">SCENARIO, не факт. Низкий / базовый / высокий результат: S01 21 080 € / 105 398 € / 421 592 €; S02 54 817 $ / 219 269 $ / 1 096 346 $; S03 450 $ / 4 500 $ / 22 500 $; S08 47 500 $ / 237 500 $. Для сравнения модельные строки репозитория: C15 от 20 тыс. $ до 100 тыс. $, C14 от 10 тыс. $ до 50 тыс. $ в год.</desc>
+<desc id="d">SCENARIO, не факт. Низкий / базовый / высокий результат: S01 21 080 € / 105 398 € / 421 592 €; S02 54 817 $ / 219 269 $ / 1 096 346 $; S03 450 $ / 4 500 $ / 22 500 $; S08 47 500 $ / 237 500 $. Для сравнения модельные строки репозитория: C15 от 20 тыс. $ до 100 тыс. $, C14 от 10 тыс. $ до 50 тыс. $ в год.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='1138' rx='18' fill='url(#bg)'/>
 
@@ -43,7 +43,7 @@
 <circle cx='950.0' cy='417.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
 <text x='950.0' y='397' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>высокий 1 096 346 $</text>
 <rect x='459.1' y='461.0' width='36.5' height='16.0' rx='8' fill='#a78bfa' fill-opacity='0.25' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='450' y='499' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>модель репозитория C15 (образование): 20 тыс. $ – 100 тыс. $</text>
+<text x='450' y='499' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>модель репозитория C15 (образование): 20 тыс. $ – 100 тыс. $</text>
 <text x='44' y='537' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Формула S02: [A02.lo * R7-036 * 1e6 / R7-037, A02.base * R7-036 * 1e6 / R7-037, A02.hi * R7-036 * 1e6 / R7-037]</text>
 <rect x='24' y='572' width='1152' height='219' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
 <text x='44' y='600' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Партнёрская комиссия по ставке Amazon</text>
@@ -63,7 +63,7 @@
 <circle cx='675.0' cy='648.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
 <text x='675.0' y='628' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>высокий 22 500 $</text>
 <rect x='550.0' y='692.0' width='400.0' height='16.0' rx='8' fill='#a78bfa' fill-opacity='0.25' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='450' y='730' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>модель репозитория C14 (реклама + партнёрки): 10 тыс. $ – 50 тыс. $</text>
+<text x='450' y='730' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>модель репозитория C14 (реклама + партнёрки): 10 тыс. $ – 50 тыс. $</text>
 <text x='44' y='768' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Формула S03: [A03.lo * R7-006 / 100, A03.base * R7-006 / 100, A03.hi * R7-006 / 100]</text>
 <rect x='24' y='803' width='1152' height='194' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
 <text x='44' y='831' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Чистые поступления по базовой цели</text>
@@ -83,7 +83,7 @@
 <text x='44' y='974' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Формула S08: [C07.lo * (1 - R9-052 / 100), C07.hi * (1 - R9-052 / 100)]</text>
 <line x1='24.0' y1='1009.0' x2='1176.0' y2='1009.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
 <text x='24' y='1033' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: OpenAPC (данные о затратах учреждений на APC); OpenAPC (Bielefeld University Library et al.); Gaia, Inc. (8-K Ex.99.1, SEC EDGAR);</text>
-<text x='24' y='1054' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Amazon; Kickstarter, PBC (company blog) (строки R7-006, R7-036, R7-037, R7-069, R7-070, R9-052); заявления репозитория C07, C14, C15;</text>
+<text x='24' y='1054' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Amazon; Kickstarter, PBC (блог компании) (строки R7-006, R7-036, R7-037, R7-069, R7-070, R9-052); заявления репозитория C07, C14, C15;</text>
 <text x='24' y='1075' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>допущения A01…A03; расчёт S01…S03, S08; получено 2026-12-07 и 2026-12-08.</text>
 <text x='24' y='1096' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - SCENARIO: S01, S02, S03, S08 рассчитаны из допущений, а не наблюдаются; C14, C15 - собственные модельные строки</text>
 <text x='24' y='1117' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>репозитория.</text>

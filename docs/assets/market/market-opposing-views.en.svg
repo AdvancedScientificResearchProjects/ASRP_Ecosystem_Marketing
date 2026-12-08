@@ -9,17 +9,17 @@
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>OPPOSING VIEWS</text>
 <text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>97 sourced positions in 30 markets: 33 bull, 20 mixed, 44 bear; bear outnumbers bull in 11 markets. A market with more</text>
 <text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>positions is not a bigger or better market.</text>
-<circle cx='32.0' cy='149.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<path d='M32.0,142.0 L39.0,155.0 L25.0,155.0 Z' fill='#34d399' stroke='#34d399' stroke-width='2' stroke-linejoin='round'/>
 <text x='48' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>bull: 33</text>
 <path d='M146.9,141.0 L154.9,149.0 L146.9,157.0 L138.9,149.0 Z' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
 <text x='162.9' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>mixed: 20</text>
-<rect x='274.3' y='143.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<path d='M280.3,156.0 L287.3,143.0 L273.3,143.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
 <text x='296.3' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>bear: 44</text>
 <text x='24' y='196' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>market</text>
 <text x='520' y='196' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>stacked bar</text>
-<circle cx='960.0' cy='190.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<path d='M960.0,184.0 L966.0,195.0 L954.0,195.0 Z' fill='#34d399' stroke='#34d399' stroke-width='2' stroke-linejoin='round'/>
 <path d='M1020.0,183.0 L1027.0,190.0 L1020.0,197.0 L1013.0,190.0 Z' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
-<rect x='1075.0' y='185.0' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<path d='M1080.0,196.0 L1086.0,185.0 L1074.0,185.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
 <text x='1145' y='196' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>total</text>
 <rect x='20.0' y='206.0' width='1160.0' height='27.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='24' y='225' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Wellness wearables and crystals</text>

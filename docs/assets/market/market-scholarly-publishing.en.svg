@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1095" width="1200" height="1095" role="img" aria-labelledby="t d">
 <title id="t">Scholarly publishing: fees, prices and publisher revenue</title>
-<desc id="d">Scholarly publishing: fees, prices and publisher revenue. 62.4% of DOAJ journals charge no APC (D39); the average APC actually paid in OpenAPC is €2,108 (D40); APC prices in the sources run from $2,511 to $7,350. </desc>
+<desc id="d">Scholarly publishing: fees, prices and publisher revenue. 62.4% of DOAJ journals charge no APC (D39); the average APC actually paid in OpenAPC is €2,108 (D40); USD APC prices in the sources run from $2,511 to $7,350. </desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='1095' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Scholarly publishing: fees, prices and publisher revenue</text>
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Panels by unit and currency; nothing is converted or summed</text>
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>VERIFIED</text>
-<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>62.4% of DOAJ journals charge no APC (D39); the average APC actually paid in OpenAPC is €2,108 (D40); APC prices in the</text>
-<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>sources run from $2,511 to $7,350.</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>62.4% of DOAJ journals charge no APC (D39); the average APC actually paid in OpenAPC is €2,108 (D40); USD APC prices in</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>the sources run from $2,511 to $7,350.</text>
 <rect x='24' y='156' width='570.0' height='321' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
 <text x='42' y='188' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Journals with no publication fee</text>
 <text x='42' y='208' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>share of journals; full bar = all indexed journals</text>

@@ -1061,7 +1061,7 @@
    ],
    "source_caption": {
     "en": "Source: OpenAPC (institutional APC cost data); OpenAPC (Bielefeld University Library et al.); Gaia, Inc. (8-K Ex.99.1, SEC EDGAR); Amazon; Kickstarter, PBC (company blog) (rows R7-006, R7-036, R7-037, R7-069, R7-070, R9-052); repository claims C07, C14, C15; assumptions A01…A03; derived S01…S03, S08; retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: OpenAPC (данные о затратах учреждений на APC); OpenAPC (Bielefeld University Library et al.); Gaia, Inc. (8-K Ex.99.1, SEC EDGAR); Amazon; Kickstarter, PBC (company blog) (строки R7-006, R7-036, R7-037, R7-069, R7-070, R9-052); заявления репозитория C07, C14, C15; допущения A01…A03; расчёт S01…S03, S08; получено 2026-12-07 и 2026-12-08."
+    "ru": "Источник: OpenAPC (данные о затратах учреждений на APC); OpenAPC (Bielefeld University Library et al.); Gaia, Inc. (8-K Ex.99.1, SEC EDGAR); Amazon; Kickstarter, PBC (блог компании) (строки R7-006, R7-036, R7-037, R7-069, R7-070, R9-052); заявления репозитория C07, C14, C15; допущения A01…A03; расчёт S01…S03, S08; получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-scenarios.en.svg",
@@ -1180,7 +1180,7 @@
    ],
    "source_caption": {
     "en": "Source: Good Food Institute; Food Standards Australia New Zealand; European Food Safety Authority; UK Food Standards Agency; Good Food Institute (reporting SFA guidance); CE Delft; Nature Food (rows R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041, R10-046…R10-048); derived D01; retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: Good Food Institute; Food Standards Australia New Zealand; European Food Safety Authority; UK Food Standards Agency; Good Food Institute (reporting SFA guidance); CE Delft; Nature Food (строки R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041, R10-046…R10-048); расчёт D01; получено 2026-12-07 и 2026-12-08."
+    "ru": "Источник: Good Food Institute; Food Standards Australia New Zealand; European Food Safety Authority; UK Food Standards Agency; Good Food Institute (о руководстве SFA); CE Delft; Nature Food (строки R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041, R10-046…R10-048); расчёт D01; получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-cultured-meat.en.svg",
@@ -1215,7 +1215,7 @@
    ],
    "source_caption": {
     "en": "Source: Smith+Nephew plc; Solventum Corp.; Convatec Group plc; Organogenesis Holdings Inc.; Organogenesis Holdings Inc. (reprint); MiMedx Group; MiMedx Group (reprint); Centers for Medicare & Medicaid Services; Mölnlycke Health Care; Coloplast A/S; IMARC Group; P&S Intelligence; Grand View Research (search-result summary) (rows R11-015, R11-018, R11-021…R11-024, R11-026…R11-028, R6-008, R6-013, R6-015, R6-018…R6-021, R6-023); derived D33, D34, D72; retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: Smith+Nephew plc; Solventum Corp.; Convatec Group plc; Organogenesis Holdings Inc.; Organogenesis Holdings Inc. (reprint); MiMedx Group; MiMedx Group (reprint); Centers for Medicare & Medicaid Services; Mölnlycke Health Care; Coloplast A/S; IMARC Group; P&S Intelligence; Grand View Research (search-result summary) (строки R11-015, R11-018, R11-021…R11-024, R11-026…R11-028, R6-008, R6-013, R6-015, R6-018…R6-021, R6-023); расчёт D33, D34, D72; получено 2026-12-07 и 2026-12-08."
+    "ru": "Источник: Smith+Nephew plc; Solventum Corp.; Convatec Group plc; Organogenesis Holdings Inc.; Organogenesis Holdings Inc. (перепечатка); MiMedx Group; MiMedx Group (перепечатка); Centers for Medicare & Medicaid Services; Mölnlycke Health Care; Coloplast A/S; IMARC Group; P&S Intelligence; Grand View Research (сводка результатов поиска) (строки R11-015, R11-018, R11-021…R11-024, R11-026…R11-028, R6-008, R6-013, R6-015, R6-018…R6-021, R6-023); расчёт D33, D34, D72; получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-wound-care.en.svg",
@@ -1279,7 +1279,7 @@
    ],
    "source_caption": {
     "en": "Source: Congressional Research Service; US Defense Intelligence Agency; Congressional Research Service (IF10349); CDMRP; DARPA (via search-result summary); VA Budget in Brief (search-result summary); NATO DIANA; eCFR (Office of the Federal Register / GPO); Cornell LII (13 CFR 121.105); SBIR.gov (US Small Business Administration); European Commission DG DEFIS; Janes (search-result summary) (rows R11-001…R11-011, R11-013, R6-001…R6-007); repository claims C17; derived D29, D74; retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: Congressional Research Service; US Defense Intelligence Agency; Congressional Research Service (IF10349); CDMRP; DARPA (via search-result summary); VA Budget in Brief (search-result summary); NATO DIANA; eCFR (Office of the Federal Register / GPO); Cornell LII (13 CFR 121.105); SBIR.gov (US Small Business Administration); European Commission DG DEFIS; Janes (search-result summary) (строки R11-001…R11-011, R11-013, R6-001…R6-007); заявления репозитория C17; расчёт D29, D74; получено 2026-12-07 и 2026-12-08."
+    "ru": "Источник: Congressional Research Service; US Defense Intelligence Agency; Congressional Research Service (IF10349); CDMRP; DARPA (по сводке результатов поиска); VA Budget in Brief (сводка результатов поиска); NATO DIANA; eCFR (Office of the Federal Register / GPO); Cornell LII (13 CFR 121.105); SBIR.gov (US Small Business Administration); European Commission DG DEFIS; Janes (сводка результатов поиска) (строки R11-001…R11-011, R11-013, R6-001…R6-007); заявления репозитория C17; расчёт D29, D74; получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-defense-rd.en.svg",
@@ -1914,7 +1914,7 @@
    ],
    "source_caption": {
     "en": "Source: eCFR (Office of the Federal Register / GPO); Cornell LII (13 CFR 121.105); European Commission DG DEFIS; European Commission (via European Ombudsman); Food Safety Authority of Ireland; US FDA (eCFR); US FDA CBER; US FDA; legislation.gov.uk; Swedish Chemicals Agency (KemI) on Regulation (EU) 2019/1009; Food Standards Australia New Zealand; Good Food Institute; European Food Safety Authority; Good Food Institute (reporting SFA guidance); AFSA / AIFC; European Supervisory Authorities; Clarivate; Directory of Open Access Journals; eCFR (FDA); FDA CBER (rows R10-017…R10-019, R10-037…R10-039, R10-041, R11-003, R11-004, R11-012, R11-029…R11-031, R13-003, R13-005, R13-012…R13-015, R14-034…R14-037, R15-006, R15-007, R15-009); retrieved 2026-12-08.",
-    "ru": "Источник: eCFR (Office of the Federal Register / GPO); Cornell LII (13 CFR 121.105); European Commission DG DEFIS; European Commission (via European Ombudsman); Food Safety Authority of Ireland; US FDA (eCFR); US FDA CBER; US FDA; legislation.gov.uk; Swedish Chemicals Agency (KemI) on Regulation (EU) 2019/1009; Food Standards Australia New Zealand; Good Food Institute; European Food Safety Authority; Good Food Institute (reporting SFA guidance); AFSA / AIFC; European Supervisory Authorities; Clarivate; Directory of Open Access Journals; eCFR (FDA); FDA CBER (строки R10-017…R10-019, R10-037…R10-039, R10-041, R11-003, R11-004, R11-012, R11-029…R11-031, R13-003, R13-005, R13-012…R13-015, R14-034…R14-037, R15-006, R15-007, R15-009); получено 2026-12-08."
+    "ru": "Источник: eCFR (Office of the Federal Register / GPO); Cornell LII (13 CFR 121.105); European Commission DG DEFIS; European Commission (via European Ombudsman); Food Safety Authority of Ireland; US FDA (eCFR); US FDA CBER; US FDA; legislation.gov.uk; Swedish Chemicals Agency (KemI) on Regulation (EU) 2019/1009; Food Standards Australia New Zealand; Good Food Institute; European Food Safety Authority; Good Food Institute (о руководстве SFA); AFSA / AIFC; European Supervisory Authorities; Clarivate; Directory of Open Access Journals; eCFR (FDA); FDA CBER (строки R10-017…R10-019, R10-037…R10-039, R10-041, R11-003, R11-004, R11-012, R11-029…R11-031, R13-003, R13-005, R13-012…R13-015, R14-034…R14-037, R15-006, R15-007, R15-009); получено 2026-12-08."
    },
    "files": [
     "market-regulatory-gates.en.svg",
@@ -1948,7 +1948,7 @@
     "R14-018"
    ],
    "source_caption": {
-    "en": "Source: АКАР; Smart Ranking; Skillbox Media (citing Smart Ranking) (rows R14-001…R14-019); derived D71; retrieved 2026-12-08.",
+    "en": "Source: AKAR; Smart Ranking; Skillbox Media (citing Smart Ranking) (rows R14-001…R14-019); derived D71; retrieved 2026-12-08.",
     "ru": "Источник: АКАР; Smart Ranking; Skillbox Media (со ссылкой на Smart Ranking) (строки R14-001…R14-019); расчёт D71; получено 2026-12-08."
    },
    "files": [

@@ -9,17 +9,17 @@
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>ВЗГЛЯДЫ</text>
 <text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>97 позиций из источников по 30 рынкам: 33 бычьих, 20 смешанных, 44 медвежьих; медвежьих больше бычьих на 11</text>
 <text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>рынках. Больше позиций не значит, что рынок больше или лучше.</text>
-<circle cx='32.0' cy='149.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='48' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>быки: 33</text>
-<path d='M162.6,141.0 L170.6,149.0 L162.6,157.0 L154.6,149.0 Z' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
-<text x='178.6' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>смешанная: 20</text>
-<rect x='339.9' y='143.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
-<text x='361.9' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>медведи: 44</text>
+<path d='M32.0,142.0 L39.0,155.0 L25.0,155.0 Z' fill='#34d399' stroke='#34d399' stroke-width='2' stroke-linejoin='round'/>
+<text x='48' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>бычьи: 33</text>
+<path d='M172.2,141.0 L180.2,149.0 L172.2,157.0 L164.2,149.0 Z' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<text x='188.2' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>смешанные: 20</text>
+<path d='M360.3,156.0 L367.3,143.0 L353.3,143.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<text x='376.3' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>медвежьи: 44</text>
 <text x='24' y='196' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>рынок</text>
 <text x='520' y='196' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>столбик</text>
-<circle cx='960.0' cy='190.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<path d='M960.0,184.0 L966.0,195.0 L954.0,195.0 Z' fill='#34d399' stroke='#34d399' stroke-width='2' stroke-linejoin='round'/>
 <path d='M1020.0,183.0 L1027.0,190.0 L1020.0,197.0 L1013.0,190.0 Z' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
-<rect x='1075.0' y='185.0' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<path d='M1080.0,196.0 L1086.0,185.0 L1074.0,185.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
 <text x='1145' y='196' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>всего</text>
 <rect x='20.0' y='206.0' width='1160.0' height='27.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='24' y='225' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Велнес-носимые устройства и кристаллы</text>

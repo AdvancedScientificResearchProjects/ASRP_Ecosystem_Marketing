@@ -122,7 +122,7 @@ def money(s, unit, lang, approx=False):
     sign = CUR_SIGN.get(code)
     if lang == "en":
         return "%s%s%s %s" % (pre, sign if sign else code + NB, n, SCALE_EN[scale])
-    return "%s%s%s%s %s" % (pre, n, NB, SCALE_RU[scale], sign or code)
+    return "%s%s%s%s%s%s" % (pre, n, NB, SCALE_RU[scale], NB, sign or code)
 
 
 def money_range(lo, hi, unit, lang):
@@ -150,7 +150,7 @@ def kfmt(v, cur, lang):
     p = 0 if n >= 100 or n == int(n) else 1 if n >= 10 else 2
     s = fnum(n, lang, p)
     return "%s%s%s" % (cur, s, (" " + en_u) if en_u else "") if lang == "en" else \
-        "%s%s %s" % (s, (NB + ru_u) if ru_u else "", cur)
+        "%s%s\xa0%s" % (s, (NB + ru_u) if ru_u else "", cur)
 
 
 def pct(s, lang, sign=False):
@@ -247,12 +247,65 @@ PERIOD_EXTRA = ((r"\b(\d{3})0s\b", r"\g<1>0-е"), (r"\bprogramme end\b", "кон
 
 RU_PERIOD_EN = set()
 
+# Russian month forms for dates inside register sentences ("16 Nov 2022" -> "16 ноября 2022 г.")
+_MON_KEYS = {}
+for _k, (_full, _ab) in enumerate(zip(RU_MONTH_FULL, MONTHS["en"])):
+    _MON_KEYS[_full] = _MON_KEYS[_ab] = _k
+_MON_RX = "(%s)" % "|".join(sorted(_MON_KEYS, key=len, reverse=True))
+RU_MON_GEN = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"]
+RU_MON_PREP = ["январе", "феврале", "марте", "апреле", "мае", "июне", "июле", "августе", "сентябре", "октябре", "ноябре", "декабре"]
+RU_MON_NOM = list(RU_MONTH_FULL.values())
+RU_CUR = {"$": "$", "USD": "$", "EUR": "€", "GBP": "£", "CHF": "CHF", "RMB": "RMB", "DKK": "DKK"}
+RU_SCALE = {"M": "млн", "m": "млн", "B": "млрд", "bn": "млрд", "K": "тыс.", "million": "млн", "billion": "млрд",
+            "млн": "млн", "млрд": "млрд"}
+
+
+def ru_num(s):
+    """'21.622' -> '21,622'; '9,898' -> '9 898' (an English number written the Russian way)."""
+    return s.replace(",", NB).replace(".", ",")
+
+
+def ru_norm(s):
+    """English dates, fiscal years, quarters and amounts left inside a Russian register sentence, in Russian form.
+    Only the notation changes; every number keeps its digits."""
+    mk = lambda m, i: _MON_KEYS[m.group(i)]
+    s = re.sub(r"\b(\d{1,2}) %s (\d{4})\b" % _MON_RX, lambda m: "%s%s%s %s%sг." % (m.group(1), NB, RU_MON_GEN[mk(m, 2)], m.group(3), NB), s)
+    s = re.sub(r"\b([вВ]) %s (\d{4})( г\.)?" % _MON_RX, lambda m: "%s %s %s%sг." % (m.group(1), RU_MON_PREP[mk(m, 2)], m.group(3), NB), s)
+    s = re.sub(r"\b([сС]) %s (\d{4})( г\.)?" % _MON_RX, lambda m: "%s %s %s%sг." % (m.group(1), RU_MON_GEN[mk(m, 2)], m.group(3), NB), s)
+    s = re.sub(r"\b%s (\d{4})\b" % _MON_RX, lambda m: "%s %s" % (RU_MON_NOM[mk(m, 1)], m.group(2)), s)
+    s = re.sub(r"\bFY(\d{4})[-/](\d{2,4})\b", lambda m: "%s/%s%sф.%sг." % (m.group(1), m.group(2)[-2:], NB, NB), s)
+    s = re.sub(r"\bFY(\d{4})\b", lambda m: "%s%sф.%sг." % (m.group(1), NB, NB), s)
+    s = re.sub(r"\bfiscal (\d{4})\b", lambda m: "%s%sф.%sг." % (m.group(1), NB, NB), s)
+    s = re.sub(r"\bin Q([1-4]) (\d{4})\b", lambda m: "в %s%sкв.%s%s" % (ROMAN[m.group(1)], NB, NB, m.group(2)), s)
+    s = re.sub(r"\bQ([1-4]) (\d{4})\b", lambda m: "%s%sкв.%s%s" % (ROMAN[m.group(1)], NB, NB, m.group(2)), s)
+    s = re.sub(r"\b(\d{4}) ([1-4]) кв\.", lambda m: "%s%sкв.%s%s" % (ROMAN[m.group(2)], NB, NB, m.group(1)), s)
+    s = re.sub(r"(?<![\d,.])([1-4]) кв\.", lambda m: "%s%sкв." % (ROMAN[m.group(1)], NB), s)
+    # amounts: $11M, $28.4B, USD 8,451 m, EUR 27,283m, EUR 21.6B, $9,898 млн, CHF 6,551 млн, 1,949 млн евро
+    num = r"(\d[\d,]*(?:\.\d+)?)"
+    s = re.sub(r"(\$|\b(?:USD|EUR|GBP|CHF|RMB|DKK) ?)%s ?(M|B|K|m|bn|million|billion|млн|млрд)\b" % num,
+               lambda m: "%s%s%s %s" % (ru_num(m.group(2)), NB, RU_SCALE[m.group(3)], RU_CUR[m.group(1).strip()]), s)
+    s = re.sub(r"%s ?(млн|млрд)(?= евро| руб| \$| €)" % num, lambda m: "%s%s%s" % (ru_num(m.group(1)), NB, m.group(2)), s)
+    s = re.sub(r"\$(\d[\d,]*(?:\.\d+)?)", lambda m: "%s%s$" % (ru_num(m.group(1)), NB), s)
+    s = re.sub(r"(?<![\d.,])(-?\d+(?:\.\d+)?)%", lambda m: "%s%s%%" % (ru_num(m.group(1)), NB), s)
+    s = re.sub(r"(?<![\d.,])(\d{1,3}(?:,\d{3})+)(?![\d.,])(?= [а-яё])", lambda m: m.group(1).replace(",", NB), s)
+    return s.replace("г..", "г.")
+
 
 def period(s, lang):
     """A register period string in the figure language: 2023Q4 - Feb 2024 | IV кв. 2023 - фев. 2024."""
     if lang == "en":
         return s
     orig = s
+    s = re.sub(r"\bFY(\d{4})[-/](\d{2,4})\b", lambda m: "%s/%s%sф.%sг." % (m.group(1), m.group(2)[-2:], NB, NB), s)
+    s = re.sub(r"\bFY(\d{4}) request\b", lambda m: "запрос на %s%sф.%sг." % (m.group(1), NB, NB), s)
+    s = re.sub(r"\bFY(\d{4}) enacted\b", lambda m: "%s%sф.%sг., принят" % (m.group(1), NB, NB), s)
+    s = re.sub(r"\bFY(\d{4}) guidance\b", lambda m: "прогноз компании на %s%sф.%sг." % (m.group(1), NB, NB), s)
+    s = re.sub(r"^guidance\b", "руководство,", s)
+    s = re.sub(r"^fiscal (\d{4})$", lambda m: "%s%sф.%sг." % (m.group(1), NB, NB), s)
+    s = re.sub(r"\b(?:CY(\d{4})|(\d{4}) calendar|calendar (\d{4}))\b",
+               lambda m: "календарный %s%sг." % (m.group(1) or m.group(2) or m.group(3), NB), s)
+    s = re.sub(r"\b(\d{4}-\d{4}) season\b", r"сезон \1", s)
+    s = re.sub(r"\bearly (\d{4}) decision, filing (\d{4})\b", r"решение начала \1 г., отчёт \2 г.", s)
     s = re.sub(r"\bQ([1-4]) (\d{4})\b", lambda m: "%s%sкв.%s%s" % (ROMAN[m.group(1)], NB, NB, m.group(2)), s)
     s = re.sub(r"\b(\d{4})Q([1-4])\b", lambda m: "%s%sкв.%s%s" % (ROMAN[m.group(2)], NB, NB, m.group(1)), s)
     s = re.sub(r"\bFY(\d{4})\b", lambda m: "%s%sф.%sг." % (m.group(1), NB, NB), s)
@@ -275,6 +328,9 @@ def lower_name(n):
 
 
 PUB_RU = ((r"\(citing ", "(со ссылкой на "), (r"\(search-engine summary\)", "(по сводке поисковой системы)"),
+          (r"\(via search-result summary\)", "(по сводке результатов поиска)"),
+          (r"\(search-result summary\)", "(сводка результатов поиска)"), (r"\(company blog\)", "(блог компании)"),
+          (r"\(reporting SFA guidance\)", "(о руководстве SFA)"), (r"\(reprint\)", "(перепечатка)"),
           (r"\(Prospects Group data blog\)", "(блог Prospects Group)"),
           (r"\(institutional APC cost data\)", "(данные о затратах учреждений на APC)"))
 
@@ -342,6 +398,9 @@ def glyph(kind, cx, cy, col, r=6, hollow=False):
     if kind == "square":
         return ("<rect x='%.1f' y='%.1f' width='%s' height='%s' fill='%s' stroke='%s' stroke-width='2'/>"
                 % (cx - r, cy - r, 2 * r, 2 * r, f, col))
+    if kind == "tri_down":
+        return ("<path d='M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f Z' fill='%s' stroke='%s' stroke-width='2' "
+                "stroke-linejoin='round'/>" % (cx, cy + r + 1, cx + r + 1, cy - r, cx - r - 1, cy - r, f, col))
     if kind == "triangle":
         return ("<path d='M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f Z' fill='%s' stroke='%s' stroke-width='2' "
                 "stroke-linejoin='round'/>" % (cx, cy - r - 1, cx + r + 1, cy + r, cx - r - 1, cy + r, f, col))
@@ -416,7 +475,8 @@ def captions(ctx, lang, pubs_override=None, rows_override=None):
     if d_ids or s_ids:
         parts_en.append("derived %s" % idspan(d_ids + s_ids))
         parts_ru.append("расчёт %s" % idspan(d_ids + s_ids))
-    cap = {"en": "Source: %s; retrieved %s." % ("; ".join(parts_en), fmt_dates(dates, "en")),
+    # a Cyrillic publisher name (АКАР) is written in Latin letters on an English figure
+    cap = {"en": "Source: %s; retrieved %s." % ("; ".join(parts_en).replace("АКАР", "AKAR"), fmt_dates(dates, "en")),
            "ru": "Источник: %s; получено %s." % (pub_ru("; ".join(parts_ru)), fmt_dates(dates, "ru"))}
     by = {}
     for i in r_ids:
@@ -510,7 +570,7 @@ def fig_coverage(lang):
     take = T("Evidence is thickest for %s (%d figures) and thinnest for %s (%d); %d of %d markets have no VERIFIED figure.",
              "Больше всего данных по рынку «%s» (%d), меньше всего — по рынку «%s» (%d); "
              "у %d из %d рынков нет ни одной цифры со статусом VERIFIED.")
-    keep = lambda m: nm(m).replace(" ", NB)          # a market name is never split across lines
+    keep = lambda m: (lower_name(nm(m)) if lang == "en" else nm(m)).replace(" ", NB)   # never split across lines
     take = take % (keep(top), tot[top], keep(low), tot[low], no_ver, n_mk)
     if no_ver == 0:
         take = take.split("; ")[0] + T("; every one of the %d markets has at least one VERIFIED figure.", "; у каждого из %d рынков есть хотя бы одна цифра со статусом VERIFIED.") % n_mk
@@ -704,8 +764,8 @@ def fig_claims(lang):
                 block_h(p["status"], LW, FS_MIN))
         right = len(p["bars"]) * ROW + (block_h(p["note"], W - 68 - LX, FS_MIN) + 14 if p["note"] else 0)
         ph.append(max(left, right) + 34)
-    take = T("Each pair has its own scale. The repository figure is shown hollow, the sourced figure solid.",
-             "У каждой пары своя шкала. Цифра репозитория - контуром, цифра из источника - заливкой.")
+    take = T("Each panel has its own scale. The repository figure is shown hollow, the sourced figures solid.",
+             "У каждой панели своя шкала. Цифра репозитория - контуром, цифры из источников - заливкой.")
     y0 = 100 + 22 + 12
     ch = y0 + sum(ph) + 12 * len(ph)
     cap, status = captions(ctx, lang)
@@ -728,7 +788,7 @@ def fig_claims(lang):
         money(v("C17"), "USD million", lang), money(v("D29"), "USD million", lang), times(v("D30"), lang),
         pct(v("C06"), lang), pct(v("D21"), lang), pct(v("D22"), lang), pct(v("D24"), lang))
     c = make_canvas(H, T("Repository claims against sources", "Заявления репозитория против источников"),
-                    T("Five checks, a pair of bars each; units differ between panels", "Пять проверок, пара столбцов в каждой; единицы разные"),
+                    T("Five checks: claim bar vs source bars; units differ by panel", "Пять проверок: заявление и источники; единицы разные"),
                     T("CLAIM vs SOURCE", "ЗАЯВЛЕНИЕ И ИСТОЧНИК"), desc)
     c.add(HATCH_DEF)
     banner(c, 106, take, MUTED)
@@ -811,7 +871,7 @@ def fig_cocoa(lang):
     for lead, body in qs:
         qlines.append((lead, wrap(body, FS_SMALL, QW)))
     qh = 46 + sum(22 + 21 * len(b) + 8 for _, b in qlines) + 6
-    take = T("From %s in %s to %s in %s, then back to %s in %s.",
+    take = T("From %s in %s to %s in %s, then down to %s in %s.",
              "От %s в %s до %s в %s, затем снижение до %s в %s.") % (
         usd(iaug), mon(per[iaug], lang), usd(ipk), mon(per[ipk], lang), usd(itr), mon(per[itr], lang))
     ch = ybot + 46 + 14 + qh + 14
@@ -1220,9 +1280,14 @@ def fig_lucid(lang):
              "Заявление репозитория C05: %s в год. Вероятный источник, R8-049 (%s): %s в год по Scopus, %s - другая база и период, несопоставимо со счётом PubMed ниже.") % (
         pct(c05["value"], lang), sword(r49["status"], lang), pct(r49["value"], lang), r49["period"])
     nh = block_h(note, W - 80, FS_SMALL)
-    take = T("Publications on lucid dreaming grew %s a year from %s to %s (compound); %s records in %s–%s.",
-             "Число публикаций об осознанных сновидениях росло на %s в год с %s по %s (сложный процент); %s записей за %s–%s.") % (
-        pct(d51["value"], lang), y_start, y_end, fnum(d52["value"], lang, 0), y52a, y52b)
+    full = [i for i in range(n) if not partial[i]]
+    ipk = max(full, key=lambda i: cnts[i])
+    v_at = lambda y: fnum(rows[idx[y[:4]]]["value"], lang, 0)
+    # an end-to-end rate over a series that peaked and fell: the takeaway names the peak, not only the rate
+    take = T("PubMed records went from %s in %s to %s in %s (D51: %s a year, compound), peaking at %s in %s; %s records in %s–%s.",
+             "Записей PubMed: %s в %s и %s в %s (D51: %s в год, сложный процент), максимум - %s в %s; %s записей за %s–%s.") % (
+        v_at(y_start), y_start, v_at(y_end), y_end, pct(d51["value"], lang), fnum(rows[ipk]["value"], lang, 0), years[ipk],
+        fnum(d52["value"], lang, 0), y52a, y52b)
     th = block_h(take, W - 48, FS_BODY, 700, 22)
     yn = 96 + th + 12
     ytop = yn + nh + 30 + 40
@@ -1309,7 +1374,17 @@ def reg_text(rid, field, lang):
     if (rid, field) not in TR:
         RU_FALLBACK.add((rid, field))
         return TABLE_OF_ID(rid)[rid][field]
-    return TR[(rid, field)]
+    return ru_norm(TR[(rid, field)])
+
+
+def value_text(r, lang):
+    """A register value_text as printed. In a Russian figure a short numeric text ('+5% in Q1 2026 (...)') gets the
+    Russian notation; sentences quoted from a source stay in the original. In an English figure a Russian
+    conjunction inside a numeric text ('20% и 6%') is written in English."""
+    vt = r["value_text"].strip()
+    if lang == "ru":
+        return ru_norm(vt) if len(re.findall(r"[A-Za-z]{2,}", vt)) <= 3 else vt
+    return re.sub(r"(?<=%) и (?=\d)", " and ", vt)
 
 
 def TABLE_OF_ID(rid):
@@ -1356,10 +1431,21 @@ def rdisp(v):
     return v if places(v) < 3 else "%.0f" % float(v) if float(v) >= 100 else "%.1f" % float(v)
 
 
+def reg_precise(r):
+    """The row's value with the precision the source printed: value 1 with value_text '$1.0 million' -> '1.0'."""
+    v = rdisp(r["value"])
+    fv = float(v)
+    for m in re.findall(r"\d[\d,]*(?:\.\d+)?", r.get("value_text", "")):
+        t = m.replace(",", "")
+        if float(t) == abs(fv) < 10 and places(v) < places(t) == 1:      # '$1.0 million', not '971.0
+            return ("-" if fv < 0 else "") + t
+    return v
+
+
 def fmt_row(r, lang, qual=True):
     """A figure row's value with its unit, in the figure language (decimal comma in RU)."""
     u = r["unit"].split(" (")[0]
-    v = rdisp(r["value"])
+    v = reg_precise(r)
     pre = lead_flag(r) if qual else ""
     if UNIT_RX.match(u):
         s = money(v, u, lang, pre == "~")
@@ -1480,8 +1566,10 @@ def draw_item(c, x, y, w, it, vmax, bw=None):
         else:                                   # range: low to high
             xa = x0 + it["lo"] / vmax * bw
             wpx = it["val"] / vmax * bw
-            rect(c, xa, y + 4, wpx - (xa - x0), 24, VIOLET, 0.25, VIOLET, 1.6, 4)
-            col = VIOLET
+            # a published range (company guidance, a company's own estimate): teal outline, since violet is
+            # the THIRD-PARTY ESTIMATE colour in every other figure
+            rect(c, xa, y + 4, wpx - (xa - x0), 24, TEAL, 0.22, TEAL, 1.6, 4)
+            col = TEAL
         put(c, x0 + wpx + 10, y + 22, it["txt"], FS_SMALL, col, "start", 700, box=inner - wpx - 10)
         y += 34
         if it.get("note"):
@@ -1603,7 +1691,7 @@ def pw(wts, k, n_gap=12):
 def fact_item(ctx, rid, lang, max_lines=3, width=470, label=None, show_text=True, col=TEAL):
     """A text fact as the register prints it (value_text, cut at a clause boundary only when it is long)."""
     r = ctx.g(rid)
-    vt = r["value_text"].strip()
+    vt = value_text(r, lang)
     txt = clip_fact(vt, width, max_lines, FS_SMALL, True) if (show_text and vt) else ""
     return dict(t="fact", label=label or r["entity"], txt=txt, sub=sub_of(r, lang, True), col=col)
 
@@ -1687,7 +1775,7 @@ def fig_anchors(lang):
                     T("ANCHOR FIGURES", "ОПОРНЫЕ ЦИФРЫ"), desc)
     banner(c, 106, take, GOLD)
     hd = lambda x, s, anc="start": put(c, x, y_col + 12, s, FS_MIN, MUTED, anc, 400, box=230)
-    hd(cols["name"], T("market", "рынок"))
+    put(c, cols["name"], y_col + 12, T("market (bold = core tier)", "рынок (жирным - уровень «ядро»)"), FS_MIN, MUTED, box=NW)
     hd(cols["fig_r"], T("headline figure", "заголовочная цифра"), "end")
     hd(cols["kind"], T("kind of number", "вид цифры"))
     hd(cols["per"], T("period", "период"))
@@ -1843,9 +1931,9 @@ def fig_wound(lang):
                T("DKK billion; an estimate by a company; own scale", "млрд DKK; оценка компании; своя шкала"), own_est),
              P(1, T("How to read this figure", "Как читать этот рисунок"), T("scope", "границы"), note, GOLD)]]
     ag_lo, ag_hi = min(agency, key=lambda b: b["val"]), max(agency, key=lambda b: b["val"])
-    take = T("Segment revenue: %s %s, %s %s, %s %s; Organogenesis's own guidance is %s below its latest revenue and MiMedx's %s (%s, %s); "
+    take = T("Segment revenue: %s %s, %s %s, %s %s; the midpoint of Organogenesis's own 2026 guidance is %s below its 2025 revenue, MiMedx's %s (%s, %s); "
              "agencies put the advanced wound-care market at %s to %s - segments and estimates, not a market total.",
-             "Выручка сегментов: %s %s, %s %s, %s %s; собственный прогноз Organogenesis на %s ниже последней выручки, MiMedx - на %s (%s, %s); "
+             "Выручка сегментов: %s %s, %s %s, %s %s; середина собственного прогноза Organogenesis на 2026 год на %s ниже выручки 2025 года, у MiMedx - на %s (%s, %s); "
              "агентства оценивают рынок современных перевязочных средств от %s до %s - это сегменты и оценки, а не размер рынка.") % (
         seg[0]["label"], seg[0]["txt"], seg[1]["label"], seg[1]["txt"], seg[2]["label"], seg[2]["txt"],
         pct(str(abs(float(d33["value"]))), lang), pct(str(abs(float(d34["value"]))), lang), "D33", "D34", ag_lo["txt"], ag_hi["txt"])
@@ -1900,8 +1988,8 @@ def fig_scholarly(lang):
             [P(1, T("Publisher segment revenue, EUR", "Выручка издательского сегмента, евро"), T("EUR million; one segment, one fiscal year", "млн €; один сегмент, один финансовый год"), rev[1:2]),
              P(1, T("Publisher segment revenue, USD", "Выручка издательского сегмента, долл. США"), T("USD million; one segment, one fiscal year", "млн $; один сегмент, один финансовый год"), rev[2:]),
              P(1, T("How to read this figure", "Как читать этот рисунок"), T("scope", "границы"), note, GOLD)]]
-    take = T("%s of DOAJ journals charge no APC (D39); the average APC actually paid in OpenAPC is %s (D40); APC prices in the sources run from %s to %s.",
-             "%s журналов DOAJ не берут APC (D39); средний фактически уплаченный APC в OpenAPC - %s (D40); цены APC в источниках - от %s до %s.") % (
+    take = T("%s of DOAJ journals charge no APC (D39); the average APC actually paid in OpenAPC is %s (D40); USD APC prices in the sources run from %s to %s.",
+             "%s журналов DOAJ не берут APC (D39); средний фактически уплаченный APC в OpenAPC - %s (D40); цены APC в долларах в источниках - от %s до %s.") % (
         pct(d39["value"], lang), eur[0]["txt"], usd[-1]["txt"], usd[0]["txt"])
     status = stat_line("Status - ", "Статус - ", [i for i in ctx.ids if FIG_ID.match(i)], lang,
                        [der_note(["D39", "D40"], lang)])
@@ -1925,7 +2013,7 @@ def fig_defense(lang):
     for rid in ("R6-001", "R6-002", "R6-003", "R6-004", "R6-005", "R6-006", "R11-005", "R11-006", "R11-007", "R11-008", "R11-013"):
         r = g(rid)
         pts.append(dict(id=rid, kind="src", m=float(r["value"]) * to_m[r["unit"]], label=r["entity"], txt=fmt_row(r, lang),
-                        sub="%s · %s" % (cap1(reg_text(rid, "metric", lang)), per_short(r["period"], lang)), st=r["status"]))
+                        sub=metric_period(rid, r, lang), st=r["status"]))
     d29, c17 = g("D29"), g("C17")
     pts.append(dict(id="D29", kind="sum", m=float(d29["value"]) * to_m[d29["unit"]], label=T("AAWSAP, sum of two fiscal years", "AAWSAP, сумма двух финансовых лет"),
                     txt=money(d29["value"], d29["unit"], lang), sub=T("R6-005 + R6-006 · a total of two single-year amounts", "R6-005 + R6-006 · сумма двух разовых годовых сумм"),
@@ -2047,6 +2135,12 @@ def fig_defense(lang):
     return c, ctx, cap
 
 
+def metric_period(rid, r, lang):
+    """'metric · period', the period left out when the metric already names it ('... enacted FY2025 · FY2025')."""
+    m, p = cap1(reg_text(rid, "metric", lang)), per_short(r["period"], lang)
+    return m if p.replace(NB, " ").lower() in m.replace(NB, " ").lower() else "%s · %s" % (m, p)
+
+
 def c17_txt(lang, c17):
     return money(c17["value"], "USD million", lang, True)
 
@@ -2074,7 +2168,7 @@ def fig_wearables(lang):
         g(r["id"])
         return dict(t="hbar", label=label or r["entity"], sub=sub_of(r, lang, True, 220), val=float(r["value"]), txt=fmt_row(r, lang), kind="solid")
     claim_sub = T("C09 · stated unit price · REPOSITORY CLAIM · %s the Oura Ring 5 price (D28), %s the Sens.ai headset (D66), %s Healy Pro 'From' (D67)",
-                  "C09 · заявленная цена единицы · REPOSITORY CLAIM · %s от цены Oura Ring 5 (D28), %s от Sens.ai (D66), %s от Healy Pro 'From' (D67)") % (
+                  "C09 · заявленная цена единицы · REPOSITORY CLAIM · %s от цены Oura Ring 5 (D28), %s от Sens.ai (D66), %s от Healy Pro «От» (D67)") % (
         times(d28["value"], lang), times(d66["value"], lang), times(d67["value"], lang))
     claim_item = dict(t="hbar", label=T("Repository claim: DAAT Crystal price", "Заявление репозитория: цена DAAT Crystal"),
                       sub=claim_sub, val=float(c09["value"]), txt=plain_money(float(c09["value"]), "$", lang), kind="hollow")
@@ -2090,7 +2184,7 @@ def fig_wearables(lang):
                            val=float(rdisp(r["value"])), txt=fmt_row(r, lang), kind="solid"))
     garmin = garmin[::-1]
     r29 = g("R5-029")
-    garmin[-1]["note"] = T("Growth FY2025 vs FY2024: %s (R5-029)", "Рост FY2025 к FY2024: %s (R5-029)") % pct(r29["value"], lang, True)
+    garmin[-1]["note"] = T("Growth FY2025 vs FY2024: %s (R5-029)", "Рост 2025 ф. г. к 2024 ф. г.: %s (R5-029)") % pct(r29["value"], lang, True)
     d64, d65 = g("D64"), g("D65")
     o24, o25, o9 = g("R12-015"), g("R12-014"), g("R12-016")
     out = [bar_item(ctx, "R12-015", lang, label=T("Total revenue, fiscal 2024", "Выручка, фискальный 2024")),
@@ -2119,7 +2213,7 @@ def fig_wearables(lang):
     cheapest, dearest = min(solid, key=lambda b: b["val"]), max(solid, key=lambda b: b["val"])
     take = T("The repository states a DAAT Crystal price of %s: %s the Oura Ring 5 price of %s (D28), %s the Sens.ai headset (D66) and %s Healy Pro's 'From' price (D67); "
              "device price tags run from %s to %s, crystal list prices from %s to %s.",
-             "Репозиторий называет цену DAAT Crystal %s: это %s от цены Oura Ring 5, %s (D28), %s от Sens.ai (D66) и %s от цены Healy Pro 'From' (D67); "
+             "Репозиторий называет цену DAAT Crystal %s: это %s от цены Oura Ring 5, %s (D28), %s от Sens.ai (D66) и %s от цены Healy Pro «От» (D67); "
              "ценники устройств - от %s до %s, прайс кристаллов - от %s до %s.") % (
         plain_money(float(c09["value"]), "$", lang), times(d28["value"], lang), fmt_row(oura, lang), times(d66["value"], lang), times(d67["value"], lang),
         cheapest["txt"], dearest["txt"], min((b for b in cry_items if b["kind"] == "solid"), key=lambda b: b["val"])["txt"],
@@ -2267,7 +2361,7 @@ def fig_targets(lang, part):
     take = T("%d register rows on %d companies named in TARGET_MARKETS; %d of the rows show a changed state or a contradicted or unconfirmed claim (gold). "
              "Row status: %s.",
              "%d строк реестра о %d компаниях, названных в TARGET_MARKETS; в %d строках - изменившееся состояние либо опровергнутое или неподтверждённое утверждение (золотом). "
-             "Статус строк: %s.") % (len(allrows), n_co, n_hl, ", ".join("%s %d" % (sword(k, lang), cnt[k]) for k in ("VERIFIED", "SECONDARY", "UNKNOWN") if k in cnt))
+             "Статус строк: %s.") % (len(allrows), n_co, n_hl, ", ".join("%s %d" % (sword(k, lang), cnt[k]) for k in ("VERIFIED", "SECONDARY", "UNKNOWN") if k in cnt))
     th = block_h(take, W - 48, FS_BODY, 700, 22)
     y_hdr = 96 + th + 26
     y_rows = y_hdr + 14
@@ -2347,6 +2441,13 @@ VERDICTS = [("CONFIRMED", GREEN), ("CONFIRMED_WITH_CORRECTION", TEAL), ("NOT_PRI
 VIEW_ID = re.compile(r"R\d+-V\d+")
 
 
+def gap_word(k, lang):
+    """A gap result in the figure language: the status words stay, the English qualifiers are translated."""
+    if lang == "en":
+        return k
+    return k.replace("SECONDARY only", "только SECONDARY").replace(" with caveat", " с оговоркой")
+
+
 def gap_class(res):
     if res.startswith("CLOSED"):
         return "CLOSED"
@@ -2400,9 +2501,9 @@ def fig_gaps(lang):
     ok = sum(gc[k]["CONFIRMED"] for k in groups)
     ok_fig = gc[(1, "fig")]["CONFIRMED"] + gc[(2, "fig")]["CONFIRMED"]
     ks = [k for k, _ in GAP_CLASSES if k != "other" and allc[k]]
-    take = T("The gap register holds %d rows (%d markets plus cross-cutting claims): %s. Verification ran in two rounds: of %d figure checks %d were CONFIRMED and %d led to a change; the %d checks of sourced positions are counted apart.",
-             "В реестре пробелов %d строк (%d рынков и сквозные заявления): %s. Проверка шла в два раунда: из %d проверок цифр %d CONFIRMED, %d привели к изменению; %d проверок позиций из источников посчитаны отдельно.") % (
-        len(GAP), len([m for m in per if m != "all"]), ", ".join("%s %d" % (k, allc[k]) for k in ks) + (", other %d" % allc["other"] if allc["other"] else ""),
+    take = T("The gap register holds %d rows (%d markets plus cross-cutting claims): %s. Verification ran in two rounds: of %d figure checks %d were CONFIRMED and %d got another verdict; the %d checks of sourced positions are counted apart.",
+             "В реестре пробелов %d строк (%d рынков и сквозные заявления): %s. Проверка шла в два раунда: из %d проверок цифр %d CONFIRMED, %d получили другой вердикт; %d проверок позиций из источников посчитаны отдельно.") % (
+        len(GAP), len([m for m in per if m != "all"]), ", ".join("%s %d" % (gap_word(k, lang), allc[k]) for k in ks) + ((T(", other %d", ", прочее %d") % allc["other"]) if allc["other"] else ""),
         n_fig, ok_fig, n_fig - ok_fig, gn[(2, "view")])
     th = block_h(take, W - 48, FS_BODY, 700, 22)
     RH = 23
@@ -2411,8 +2512,8 @@ def fig_gaps(lang):
     RW = W - 24 - RX0
     y0 = 96 + th + 16
     leg_lines = 2
-    other_txt = T("other = %s", "прочее = %s") % ", ".join(others) if others else ""
-    leg_h = 34 + 24 * leg_lines + (block_h(other_txt, LW - 36, FS_MIN) if others else 0)
+    other_txt = T("other = %s", "прочее = %s") % ", ".join(gap_word(o, lang) for o in others) if others else ""
+    leg_h = 24 * (leg_lines - 1) + (block_h(other_txt, LW - 36, FS_MIN) + 24 if others else 0) + 4
     left_h = 54 + leg_h + len(order) * RH + 14
     vrows_h = [24 + 3 * 22 + block_h(expl[k], RW - 2 * PAD, FS_MIN) + 14 for k, _ in VERDICTS]
     right_h = 54 + sum(vrows_h) + 10
@@ -2436,7 +2537,7 @@ def fig_gaps(lang):
     for k, col in GAP_CLASSES:
         if k == "other" and not others:
             continue
-        lab = k if k != "other" else T("other", "прочее")
+        lab = gap_word(k, lang) if k != "other" else T("other", "прочее")
         w_ = 22 + text_width(lab, FS_MIN) + 18
         if lx + w_ > LX0 + LW - 12:
             lx, ly = LX0 + 18, ly + 24
@@ -2520,7 +2621,7 @@ def fig_russian(lang):
     r4 = g("R14-004")
     over = ">" if re.match(r"(превысил|exceeded|more than|over)\b", r4["value_text"].strip().lower()) else ""
     tri = [num_item(ctx, "R14-004", lang, txt=over + fmt_row(r4, lang, False))]
-    grow = [fact_item(ctx, "R14-006", lang, 3, pw((1, 1, 1), 1), label=cap1(reg_text("R14-006", "metric", lang)))]
+    grow = [fact_item(ctx, "R14-006", lang, 3, pw((1, 1), 1), label=cap1(reg_text("R14-006", "metric", lang)))]
     sr_pct = [num_item(ctx, "R14-013", lang, label=cap1(reg_text("R14-013", "metric", lang))),
               num_item(ctx, "R14-014", lang, label=cap1(reg_text("R14-014", "metric", lang))),
               fact_item(ctx, "R14-019", lang, 2, pw((1, 1, 1), 2), label=cap1(reg_text("R14-019", "metric", lang)))]
@@ -2534,15 +2635,15 @@ def fig_russian(lang):
              P(2, T("AKAR: parts of 2026", "АКАР: части 2026 года"),
                T("RUB billion; ranges as published; periods shorter than a year", "млрд ₽; диапазоны как опубликованы; периоды короче года"), part)],
             [P(1, T("AKAR: marketing communications", "АКАР: маркетинговые коммуникации"), T("RUB trillion; 2025", "трлн ₽; 2025 год"), tri),
-             P(1, T("AKAR: ad-market growth", "АКАР: рост рекламного рынка"), T("per cent; text as printed", "проценты; текст как в источнике"), grow),
-             P(1, T("Smart Ranking: shares and growth", "Smart Ranking: доли и рост"), T("per cent; text as printed", "проценты; текст как в источнике"), sr_pct)],
+             P(1, T("AKAR: ad-market growth", "АКАР: рост рекламного рынка"), T("per cent; text as printed", "проценты; текст как в источнике"), grow)],
             [P(1, T("Smart Ranking: top-100 online education", "Smart Ranking: топ-100 онлайн-образования"),
                T("RUB billion; quarter bars on one scale; nine months is a different period", "млрд ₽; столбцы за квартал на одной шкале; девять месяцев - другой период"), sr_q),
+             P(1, T("Smart Ranking: shares and growth", "Smart Ranking: доли и рост"), T("per cent; text as printed", "проценты; текст как в источнике"), sr_pct),
              P(1, T("Smart Ranking: top companies, 2025", "Smart Ranking: крупнейшие компании, 2025"),
                T("RUB billion; revenue from the profile product; own scale", "млрд ₽; выручка от профильного продукта; своя шкала"), sr_co)]]
     r1, r2, r10 = g("R14-001"), g("R14-002"), g("R14-010")
-    take = T("Internet services are %s of the Russian advertising market in 2025 (D71: %s of %s, AKAR); the top-100 Russian online-education companies earned %s in Q3 2026 (Smart Ranking, %s).",
-             "Интернет-сервисы - %s российского рекламного рынка в 2025 году (D71: %s из %s, АКАР); топ-100 российских компаний онлайн-образования заработали %s в III квартале 2026 года (Smart Ranking, %s).") % (
+    take = T("Internet services are %s of AKAR's 2025 media-advertising volume (D71: %s of %s); the revenue of the top-100 Russian online-education companies was %s in Q3 2026 (Smart Ranking, %s).",
+             "Интернет-сервисы - %s объёма медийной рекламы 2025 года по данным АКАР (D71: %s из %s); выручка топ-100 российских компаний онлайн-образования - %s в III кв. 2026 (Smart Ranking, %s).") % (
         pct(d71["value"], lang), fmt_row(r2, lang), fmt_row(r1, lang), fmt_row(r10, lang), r10["status"])
     status = stat_line("Status - AKAR company rows are VERIFIED, Smart Ranking is a rating agency; by row status: ",
                        "Статус - строки АКАР - VERIFIED, Smart Ranking - рейтинговое агентство; по статусу строк: ",
@@ -2562,7 +2663,7 @@ def fig_outcomes(lang):
     zoe[2]["note"] = T("Change vs prior year: %s (D63)", "Изменение к прошлому году: %s (D63)") % pct(d63["value"], lang, True)
     r26 = g("R12-026")
     zoe.append(num_item(ctx, "R12-026", lang, label=T("Operating loss", "Операционный убыток"), txt=neg_money(r26, lang), col=GOLD))
-    zoe.append(fact_item(ctx, "R12-027", lang, 3, pw((1, 1, 1), 0), label=T("Reason stated by ZOE", "Причина по словам ZOE")))
+    zoe.append(fact_item(ctx, "R12-027", lang, 3, pw((1, 1, 1), 0), label=T("Reason stated by ZOE", "Причина по словам ZOE (цитата)")))
     oura = [bar_item(ctx, "R12-015", lang, label=T("Revenue, fiscal 2024", "Выручка, фискальный 2024")),
             bar_item(ctx, "R12-014", lang, label=T("Revenue, fiscal 2025", "Выручка, фискальный 2025")),
             bar_item(ctx, "R12-016", lang, label=T("Revenue, nine months only", "Выручка, только девять месяцев"))]
@@ -2574,7 +2675,7 @@ def fig_outcomes(lang):
     bolt = [num_item(ctx, "R15-020", lang, label=T("Accumulated deficit", "Накопленный дефицит")),
             num_item(ctx, "R15-021", lang, label=T("Cash and equivalents", "Денежные средства")),
             num_item(ctx, "R15-022", lang, label=T("Net loss, six months", "Чистый убыток, шесть месяцев"), col=GOLD),
-            fact_item(ctx, "R15-023", lang, 3, pw((1, 1, 1), 1), label=T("Mylo leather", "Кожа Mylo"))]
+            fact_item(ctx, "R15-023", lang, 3, pw((1, 1, 1), 1), label=T("Mylo leather", "Кожа Mylo (цитата)"))]
     lin = [num_item(ctx, "R12-028", lang, label=T("Group sales, 2025", "Продажи группы, 2025")),
            num_item(ctx, "R12-029", lang, label=T("EBIT, 2025", "EBIT, 2025")),
            num_item(ctx, "R12-030", lang, label=T("Price effect in organic growth", "Ценовой эффект в органическом росте"), txt=pct(g("R12-030")["value"], lang, True)),
@@ -2589,7 +2690,7 @@ def fig_outcomes(lang):
              P(T("Lindt & Sprüngli", "Lindt & Sprüngli"), T("CHF billion, CHF million and per cent: no common scale", "млрд CHF, млн CHF и проценты: общей шкалы нет"), lin),
              P(T("Kaluga Queen (caviar)", "Kaluga Queen (икра)"), T("RMB million, per cent and kg; own scale for the bars", "млн RMB, проценты и кг; своя шкала у столбцов"), kal)]]
     take = T("Closest comparables, as filed: ZOE revenue %s in FY2025 vs %s in FY2024 (%s, D63), Oura %s in fiscal 2025 vs %s (%s, D64), Marlow Foods %s operating loss on %s revenue (D69). Each panel has its own currency; no comparison across companies.",
-             "Ближайшие аналоги по отчётности: выручка ZOE %s в FY2025 против %s в FY2024 (%s, D63), Oura %s в фискальном 2025 против %s (%s, D64), у Marlow Foods операционный убыток %s при выручке %s (D69). У каждой панели своя валюта; компании между собой не сравниваются.") % (
+             "Ближайшие аналоги по отчётности: выручка ZOE %s в 2025 ф. г. против %s в 2024 ф. г. (%s, D63), Oura %s в 2025 ф. г. против %s (%s, D64), у Marlow Foods операционный убыток %s при выручке %s (D69). У каждой панели своя валюта; компании между собой не сравниваются.") % (
         fmt_row(g("R12-023"), lang), fmt_row(g("R12-024"), lang), pct(d63["value"], lang, True), fmt_row(g("R12-014"), lang), fmt_row(g("R12-015"), lang),
         pct(d64["value"], lang, True), neg_money(r54, lang)[1:], fmt_row(g("R10-052"), lang))
     status = stat_line("Status - results from company filings, by row status: ", "Статус - результаты из отчётности компаний, по статусу строк: ",
@@ -2617,7 +2718,7 @@ def fig_gates(lang):
     for x in rows:
         r = x["r"]
         x["head"] = wrap(cap1(reg_text(r["id"], "metric", lang)), FS_SMALL, TW, True)
-        vt = r["value_text"].strip()
+        vt = value_text(r, lang)
         x["body"] = wrap(clip_fact(vt, TW, 3), FS_MIN, TW) if vt else []
         x["ent"] = wrap(r["entity"], FS_MIN, TW)
         x["h"] = 20 * (len(x["head"]) + len(x["body"]) + len(x["ent"])) + 18
@@ -2639,7 +2740,7 @@ def fig_gates(lang):
                     T("One row per rule or eligibility fact, as registered", "Одна строка на правило или условие допуска, как в реестре"),
                     T("ENTRY GATES", "УСЛОВИЯ ДОПУСКА"), desc)
     banner(c, 106, take, GOLD)
-    put(c, TX, y_hdr, T("market, then the gate: what the rule says", "рынок, затем условие: что говорит правило"), FS_MIN, MUTED, box=500)
+    put(c, TX, y_hdr, T("market, then the gate: what the rule says", "рынок, затем условие: что говорит правило (цитата на языке источника)"), FS_MIN, MUTED, box=800)
     put(c, SX, y_hdr, T("row and status", "строка и статус"), FS_MIN, MUTED, box=220)
     y = y_hdr + 14
     for m in mk:
@@ -2655,7 +2756,7 @@ def fig_gates(lang):
                 put(c, TX, yy, ln, FS_SMALL, INK, "start", 700, box=TW)
                 yy += 20
             for ln in x["body"]:
-                put(c, TX, yy, ln, FS_MIN, GOLD, "start", 400, box=TW)
+                put(c, TX, yy, ln, FS_MIN, TEAL, "start", 400, box=TW)
                 yy += 20
             for ln in x["ent"]:
                 put(c, TX, yy, ln, FS_MIN, MUTED, "start", 400, box=TW)
@@ -2670,13 +2771,16 @@ def fig_gates(lang):
 
 
 VIEW_COL = {"bull": GREEN, "mixed": BLUE, "bear": AMBER}
-VIEW_SHAPE = {"bull": "circle", "mixed": "diamond", "bear": "square"}
+# up / down triangles: the circle and the square already mean VERIFIED / SECONDARY in the other figures
+VIEW_SHAPE = {"bull": "triangle", "mixed": "diamond", "bear": "tri_down"}
 VIEW_MARKETS = ["cultured_meat", "probiotics", "cognitive_wearables_crystals", "tokens_nft_crypto", "personalized_nutrition",
                 "vertical_farming", "defense_rd", "education_online"]
 
 
-def stance_word(k, lang):
-    return {"bull": ("bull", "быки"), "mixed": ("mixed", "смешанная"), "bear": ("bear", "медведи")}[k][0 if lang == "en" else 1]
+def stance_word(k, lang, one=False):
+    """Legend word (plural in RU) or, with one=True, the word for a single position."""
+    ru = {"bull": ("бычьи", "бычья"), "mixed": ("смешанные", "смешанная"), "bear": ("медвежьи", "медвежья")}[k][1 if one else 0]
+    return k if lang == "en" else ru
 
 
 def fig_views(lang):
@@ -2771,8 +2875,8 @@ def fig_view_pairs(lang):
             pair.append(dict(w=w, who=who, claim=claim))
         h = max(20 * len(p["who"]) + 20 * len(p["claim"]) + 74 for p in pair)
         blocks.append((m, pair, h))
-    take = T("For %d markets that matter to the project, a bull and a bear position side by side - the first VERIFIED one by id, or the only one when none is VERIFIED; markets are not scored, and a position is not an endorsement.",
-             "По %d рынкам, важным для проекта, - бычья и медвежья позиции рядом - первая по id со статусом VERIFIED, а если такой нет, то единственная; рынки не оцениваются, позиция - не одобрение.") % len(VIEW_MARKETS)
+    take = T("For %d markets that matter to the project, a bull and a bear position side by side: the first VERIFIED one by id, or the only one when none is VERIFIED; markets are not scored, and a position is not an endorsement.",
+             "Для %d рынков, важных для проекта, бычья и медвежья позиции стоят рядом: первая по id со статусом VERIFIED, а если такой нет - единственная; рынки не оцениваются, позиция - не одобрение.") % len(VIEW_MARKETS)
     th = block_h(take, W - 48, FS_BODY, 700, 22)
     y0 = 96 + th + 16
     ch = y0 + sum(34 + h + 14 for _, _, h in blocks)
@@ -2784,7 +2888,7 @@ def fig_view_pairs(lang):
         "%s: %s - %s; %s - %s" % (rname(m, lang), p[0]["w"]["who"], p[0]["w"]["id"], p[1]["w"]["who"], p[1]["w"]["id"]) for m, p, _ in blocks) + ". " + take
     c = make_canvas(H, T("Opposing views: one bull, one bear per market", "Бычья и медвежья позиции по рынкам"),
                     T("Who says it, what the claim is, and the register id", "Кто говорит, в чём утверждение, и id строки"),
-                    T("BULL AND BEAR", "БЫКИ И МЕДВЕДИ"), desc)
+                    T("BULL AND BEAR", "БЫЧЬИ И МЕДВЕЖЬИ"), desc)
     banner(c, 106, take, GOLD)
     y = y0
     for m, pair, h in blocks:
@@ -2797,7 +2901,7 @@ def fig_view_pairs(lang):
             rect(c, x, y, CW, h, PANEL, 1, col, 1.6, 8)
             c.add(glyph(VIEW_SHAPE[w["stance"]], x + 18, y + 20, col, 6))
             yy = y + 26
-            put(c, x + 34, yy - 6, stance_word(w["stance"], lang).upper(), FS_MIN, col, "start", 800, box=200)
+            put(c, x + 34, yy - 6, stance_word(w["stance"], lang, True).upper(), FS_MIN, col, "start", 800, box=200)
             yy += 14
             for ln in p["who"]:
                 put(c, x + 14, yy + 6, ln, FS_SMALL, INK, "start", 700, box=CW - 28)
@@ -2805,7 +2909,8 @@ def fig_view_pairs(lang):
             for ln in p["claim"]:
                 put(c, x + 14, yy + 6, ln, FS_MIN, MUTED, "start", 400, box=CW - 28)
                 yy += 20
-            put(c, x + 14, y + h - 12, "%s · %s" % (w["id"], sword(w["status"], lang)), FS_MIN, col, "start", 700, box=CW - 28)
+            # the row status in neutral ink: the frame colour is the stance, not the status
+            put(c, x + 14, y + h - 12, "%s · %s" % (w["id"], sword(w["status"], lang)), FS_MIN, INK, "start", 700, box=CW - 28)
         y += h + 14
     draw_footer(c, ch, fl)
     return c, ctx, cap
