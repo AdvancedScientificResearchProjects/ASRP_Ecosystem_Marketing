@@ -31,15 +31,15 @@ Depth follows two criteria: how close a market is to something ASRP states it al
 <!-- gen:counts -->
 | Status | Rows |
 |---|---|
-| VERIFIED | 1470 |
-| SECONDARY | 154 |
-| THIRD-PARTY ESTIMATE | 184 |
+| VERIFIED | 1701 |
+| SECONDARY | 146 |
+| THIRD-PARTY ESTIMATE | 186 |
 | PUBLIC BUT OLD | 15 |
 | NOT DISCLOSED | 7 |
-| **Total figures** | **1830** |
-| Key players | 394 |
-| Gaps and unconfirmed claims | 326 |
-| Opposing views (optimistic / mixed / sceptical: 48 / 27 / 69) | 144 |
+| **Total figures** | **2055** |
+| Key players | 418 |
+| Gaps and unconfirmed claims | 342 |
+| Opposing views (optimistic / mixed / sceptical: 53 / 27 / 76) | 156 |
 | Derived rows (script) | 83 |
 <!-- /gen -->
 
@@ -56,20 +56,20 @@ The anchor figure is the single best-sourced number that frames the market. It i
 <!-- gen:summary_vertical -->
 | Market | Depth | Anchor figure (as printed) | What it measures | Status | V / S / T / other | Gaps |
 |---|---|---|---|---|---|---|
-| [Cultured meat and cell-based nutrition](market/VERTICALS.md#cultured-meat-and-cell-based-nutrition) | core | $73.9 million (2025) `R1-001` | investment flow: GFI / global cultivated meat sector | **VERIFIED** | 33 / 5 / 7 / 0 | 13 |
+| [Cultured meat and cell-based nutrition](market/VERTICALS.md#cultured-meat-and-cell-based-nutrition) | core | $73.9 million (2025) `R1-001` | investment flow: GFI / global cultivated meat sector | **VERIFIED** | 52 / 5 / 9 / 0 | 15 |
 | [Agri-holdings: seeds, crop protection, biostimulants](market/VERTICALS.md#agri-holdings-seeds-crop-protection-biostimulants) | core | $28.4 billion (FY2025) `R1-016` | company revenue: Syngenta Group | **VERIFIED** | 32 / 4 / 17 / 1 | 10 |
-| [Vertical farming](market/VERTICALS.md#vertical-farming) | context | USD 6.27 billion (2025) `R10-022` | market size estimate: Mordor Intelligence / global vertical farming market | **THIRD-PARTY ESTIMATE** | 8 / 10 / 4 / 0 | 5 |
-| [Mushrooms and mycoprotein](market/VERTICALS.md#mushrooms-and-mycoprotein) | context | $922 million (2025-2026 season) `R1-026` | market size estimate: USDA NASS / US mushroom crop | **VERIFIED** | 15 / 2 / 2 / 0 | 6 |
-| [Bioreactors: spirulina, chlorella, microalgae](market/VERTICALS.md#bioreactors-spirulina-chlorella-microalgae) | core | approximately 64 000 tonnes (2020) `R2-007` | production: FAO / world microalgae cultivation | **VERIFIED** | 31 / 2 / 9 / 1 | 11 |
-| [Pharma and bioprocess](market/VERTICALS.md#pharma-and-bioprocess) | context | $2.6Tn (by 2030 (forecast)) `R3-001` | forecast: IQVIA Institute / global medicines | **VERIFIED** | 19 / 2 / 5 / 0 | 5 |
+| [Vertical farming](market/VERTICALS.md#vertical-farming) | context | USD 6.27 billion (2025) `R10-022` | market size estimate: Mordor Intelligence / global vertical farming market | **THIRD-PARTY ESTIMATE** | 8 / 11 / 4 / 0 | 5 |
+| [Mushrooms and mycoprotein](market/VERTICALS.md#mushrooms-and-mycoprotein) | context | $922 million (2025-2026 season) `R1-026` | market size estimate: USDA NASS / US mushroom crop | **VERIFIED** | 18 / 2 / 2 / 0 | 7 |
+| [Bioreactors: spirulina, chlorella, microalgae](market/VERTICALS.md#bioreactors-spirulina-chlorella-microalgae) | core | approximately 64 000 tonnes (2020) `R2-007` | production: FAO / world microalgae cultivation | **VERIFIED** | 42 / 6 / 9 / 1 | 13 |
+| [Pharma and bioprocess](market/VERTICALS.md#pharma-and-bioprocess) | context | $2.6Tn (by 2030 (forecast)) `R3-001` | forecast: IQVIA Institute / global medicines | **VERIFIED** | 22 / 2 / 5 / 0 | 5 |
 | [Dietary supplements and nutrition ingredients](market/VERTICALS.md#dietary-supplements-and-nutrition-ingredients) | core | USD 209.5 billion (2025) `R3-010` | market size estimate: Grand View Research / global dietary supplements | **THIRD-PARTY ESTIMATE** | 111 / 5 / 6 / 0 | 13 |
-| [Probiotics](market/VERTICALS.md#probiotics) | core | USD 76.59 billion (2025) `R3-020` | market size estimate: MarketsandMarkets / global probiotics | **THIRD-PARTY ESTIMATE** | 63 / 7 / 2 / 1 | 12 |
+| [Probiotics](market/VERTICALS.md#probiotics) | core | USD 76.59 billion (2025) `R3-020` | market size estimate: MarketsandMarkets / global probiotics | **THIRD-PARTY ESTIMATE** | 82 / 7 / 2 / 1 | 13 |
 | [Neurotechnology, BCI and biohybrid compute](market/VERTICALS.md#neurotechnology-bci-and-biohybrid-compute) | core | $7.3 billion (2020) `R5-001` | investment flow: UNESCO / global neurotechnology sector | **VERIFIED** | 74 / 7 / 10 / 3 | 17 |
 | [Gut-health functional beverages](market/VERTICALS.md#gut-health-functional-beverages) | core | USD 4.8 billion (2025) `R3-036` | market size estimate: Grand View Research / global kombucha | **THIRD-PARTY ESTIMATE** | 24 / 11 / 5 / 0 | 7 |
 | [Defense R&D funding](market/VERTICALS.md#defense-rd-funding) | core | $143.7 billion (FY2025) `R6-001` | budget: US DoD (all components) | **VERIFIED** | 58 / 9 / 0 / 0 | 15 |
 | [Wound care (military and civilian)](market/VERTICALS.md#wound-care-military-and-civilian) | core | 1,793 (FY2025 (year ended 31…) `R6-008` | segment revenue: Smith+Nephew plc | **VERIFIED** | 74 / 4 / 6 / 0 | 10 |
 | [Sports nutrition](market/VERTICALS.md#sports-nutrition) | core | USD 71.6 billion (2025) `R4-015` | market size estimate: Grand View Research | **THIRD-PARTY ESTIMATE** | 33 / 3 / 9 / 0 | 12 |
-| [Personalised nutrition](market/VERTICALS.md#personalised-nutrition) | core | USD 16.32 billion (2025) `R4-032` | market size estimate: Mordor Intelligence | **THIRD-PARTY ESTIMATE** | 19 / 8 / 7 / 0 | 12 |
+| [Personalised nutrition](market/VERTICALS.md#personalised-nutrition) | core | USD 16.32 billion (2025) `R4-032` | market size estimate: Mordor Intelligence | **THIRD-PARTY ESTIMATE** | 37 / 8 / 7 / 0 | 12 |
 <!-- /gen -->
 
 ## Ecosystem directions at a glance
@@ -77,22 +77,22 @@ The anchor figure is the single best-sourced number that frames the market. It i
 <!-- gen:summary_ecosystem -->
 | Market | Depth | Anchor figure (as printed) | What it measures | Status | V / S / T / other | Gaps |
 |---|---|---|---|---|---|---|
-| [Online education](market/ECOSYSTEM_DIRECTIONS.md#online-education) | core | $757.5 million (FY2025) `R7-023` | company revenue: Coursera, Inc. | **VERIFIED** | 73 / 21 / 14 / 3 | 18 |
-| [Scholarly publishing](market/ECOSYSTEM_DIRECTIONS.md#scholarly-publishing) | core | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047` | segment revenue: RELX / Elsevier (STM segment) | **VERIFIED** | 36 / 2 / 0 / 0 | 11 |
-| [Digital media and advertising](market/ECOSYSTEM_DIRECTIONS.md#digital-media-and-advertising) | core | $294.6 billion (2025 calendar) `R7-007` | market size estimate: IAB / PwC US internet advertising | **VERIFIED** | 55 / 3 / 5 / 1 | 9 |
-| [Forecasting and prediction markets](market/ECOSYSTEM_DIRECTIONS.md#forecasting-and-prediction-markets) | core | exceeded $40 billion (CY2025) `R6-029` | GMV / traded volume: Kalshi + Polymarket (combined) | **THIRD-PARTY ESTIMATE** | 21 / 4 / 2 / 0 | 8 |
+| [Online education](market/ECOSYSTEM_DIRECTIONS.md#online-education) | core | $757.5 million (FY2025) `R7-023` | company revenue: Coursera, Inc. | **VERIFIED** | 124 / 14 / 14 / 3 | 19 |
+| [Scholarly publishing](market/ECOSYSTEM_DIRECTIONS.md#scholarly-publishing) | core | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047` | segment revenue: RELX / Elsevier (STM segment) | **VERIFIED** | 54 / 2 / 0 / 0 | 11 |
+| [Digital media and advertising](market/ECOSYSTEM_DIRECTIONS.md#digital-media-and-advertising) | core | $294.6 billion (2025 calendar) `R7-007` | market size estimate: IAB / PwC US internet advertising | **VERIFIED** | 57 / 4 / 5 / 1 | 10 |
+| [Forecasting and prediction markets](market/ECOSYSTEM_DIRECTIONS.md#forecasting-and-prediction-markets) | core | exceeded $40 billion (CY2025) `R6-029` | GMV / traded volume: Kalshi + Polymarket (combined) | **THIRD-PARTY ESTIMATE** | 34 / 2 / 2 / 0 | 10 |
 | [Blood plasma products and haemostasis](market/ECOSYSTEM_DIRECTIONS.md#blood-plasma-products-and-haemostasis) | core | $11.4 billion (fiscal year ended 202…) `R2-041` | segment revenue: CSL Limited - CSL Behring | **VERIFIED** | 25 / 0 / 5 / 1 | 11 |
-| [Yeast and industrial fermentation](market/ECOSYSTEM_DIRECTIONS.md#yeast-and-industrial-fermentation) | context | USD 5.83 billion (2025) `R2-028` | market size estimate: Mordor Intelligence | **THIRD-PARTY ESTIMATE** | 18 / 3 / 3 / 0 | 9 |
-| [Aquaculture and caviar](market/ECOSYSTEM_DIRECTIONS.md#aquaculture-and-caviar) | context | USD 313 billion (2022) `R2-031` | GMV / traded volume: FAO SOFIA 2024 | **VERIFIED** | 35 / 4 / 6 / 0 | 11 |
-| [Artificial intelligence](market/ECOSYSTEM_DIRECTIONS.md#artificial-intelligence) | context | $344.7 billion (2025) `R5-046` | investment flow: Stanford HAI AI Index 2026 | **VERIFIED** | 47 / 2 / 12 / 0 | 10 |
-| [Art market](market/ECOSYSTEM_DIRECTIONS.md#art-market) | context | $59.6 billion (calendar 2025) `R8-001` | market size estimate: Art Basel & UBS / Arts Economics - global art and a… | **VERIFIED** | 23 / 0 / 0 / 0 | 6 |
+| [Yeast and industrial fermentation](market/ECOSYSTEM_DIRECTIONS.md#yeast-and-industrial-fermentation) | context | USD 5.83 billion (2025) `R2-028` | market size estimate: Mordor Intelligence | **THIRD-PARTY ESTIMATE** | 18 / 3 / 3 / 0 | 10 |
+| [Aquaculture and caviar](market/ECOSYSTEM_DIRECTIONS.md#aquaculture-and-caviar) | context | USD 313 billion (2022) `R2-031` | GMV / traded volume: FAO SOFIA 2024 | **VERIFIED** | 38 / 4 / 6 / 0 | 12 |
+| [Artificial intelligence](market/ECOSYSTEM_DIRECTIONS.md#artificial-intelligence) | context | $344.7 billion (2025) `R5-046` | investment flow: Stanford HAI AI Index 2026 | **VERIFIED** | 49 / 2 / 12 / 0 | 11 |
+| [Art market](market/ECOSYSTEM_DIRECTIONS.md#art-market) | context | $59.6 billion (calendar 2025) `R8-001` | market size estimate: Art Basel & UBS / Arts Economics - global art and a… | **VERIFIED** | 34 / 0 / 0 / 0 | 8 |
 | [Sleep economy and lucid dreaming](market/ECOSYSTEM_DIRECTIONS.md#sleep-economy-and-lucid-dreaming) | core | $120.3 billion (2025) `R8-034` | market size estimate: Global Wellness Institute (Monitor 2026) - see well… | **VERIFIED** | 82 / 6 / 6 / 3 | 13 |
-| [Wellness economy, workplace wellness, neurofeedback](market/ECOSYSTEM_DIRECTIONS.md#wellness-economy-workplace-wellness-neurofeedback) | core | $7.5 trillion (2025) `R8-013` | market size estimate: Global Wellness Institute - Global Wellness Economy… | **VERIFIED** | 78 / 1 / 4 / 1 | 5 |
+| [Wellness economy, workplace wellness, neurofeedback](market/ECOSYSTEM_DIRECTIONS.md#wellness-economy-workplace-wellness-neurofeedback) | core | $7.5 trillion (2025) `R8-013` | market size estimate: Global Wellness Institute - Global Wellness Economy… | **VERIFIED** | 105 / 1 / 4 / 1 | 5 |
 | [Wellness wearables and crystals](market/ECOSYSTEM_DIRECTIONS.md#wellness-wearables-and-crystals) | core | 2,357,000 (fiscal year ended 202…) `R5-027` | segment revenue: Garmin Ltd. | **VERIFIED** | 117 / 3 / 10 / 2 | 13 |
-| [NFTs, tokenised assets and token issuance](market/ECOSYSTEM_DIRECTIONS.md#nfts-tokenised-assets-and-token-issuance) | core | about $5.63 billion (2025) `R9-005` | GMV / traded volume: CryptoSlam / global NFT market | **SECONDARY** | 100 / 15 / 7 / 1 | 16 |
-| [Bio-based materials and fashion](market/ECOSYSTEM_DIRECTIONS.md#bio-based-materials-and-fashion) | core | €364 billion (2024) `R9-026` | market size estimate: Bain & Company / Altagamma | **THIRD-PARTY ESTIMATE** | 15 / 4 / 8 / 0 | 10 |
-| [E-commerce and crowdfunding](market/ECOSYSTEM_DIRECTIONS.md#e-commerce-and-crowdfunding) | core | $378.4 billion (FY2025) `R9-039` | GMV / traded volume: Shopify Inc. | **VERIFIED** | 64 / 5 / 0 / 4 | 14 |
-| [Premium chocolate and cocoa](market/ECOSYSTEM_DIRECTIONS.md#premium-chocolate-and-cocoa) | context | USD 32.9 billion (2025) `R4-110` | market size estimate: Grand View Research | **THIRD-PARTY ESTIMATE** | 87 / 2 / 13 / 0 | 10 |
+| [NFTs, tokenised assets and token issuance](market/ECOSYSTEM_DIRECTIONS.md#nfts-tokenised-assets-and-token-issuance) | core | about $5.63 billion (2025) `R9-005` | GMV / traded volume: CryptoSlam / global NFT market | **SECONDARY** | 114 / 13 / 7 / 1 | 16 |
+| [Bio-based materials and fashion](market/ECOSYSTEM_DIRECTIONS.md#bio-based-materials-and-fashion) | core | €364 billion (2024) `R9-026` | market size estimate: Bain & Company / Altagamma | **THIRD-PARTY ESTIMATE** | 15 / 4 / 8 / 0 | 11 |
+| [E-commerce and crowdfunding](market/ECOSYSTEM_DIRECTIONS.md#e-commerce-and-crowdfunding) | core | $378.4 billion (FY2025) `R9-039` | GMV / traded volume: Shopify Inc. | **VERIFIED** | 80 / 2 / 0 / 4 | 14 |
+| [Premium chocolate and cocoa](market/ECOSYSTEM_DIRECTIONS.md#premium-chocolate-and-cocoa) | context | USD 32.9 billion (2025) `R4-110` | market size estimate: Grand View Research | **THIRD-PARTY ESTIMATE** | 88 / 2 / 13 / 0 | 10 |
 <!-- /gen -->
 
 ---
