@@ -2341,7 +2341,7 @@ Positions differ by segment. The BIS calls tokenisation of money, securities and
 - **NFT market annual volume 2025 from originator (DappRadar / CryptoSlam)** (UNKNOWN) — Not opened at originator.
 - **Express statement in AIFC rules that an issuer outside "authorised firm" status may issue a Utility Token and under what licence** (UNKNOWN) — Do not infer permission from silence; ask AFSA.
 - **FCA: treatment of NFTs in the financial-promotions regime; FCA/ASA crypto ad rulings** (PARTLY CLOSED) — No page read stating NFT treatment.
-- **Google Ads, YouTube, Yandex, VK, Telegram Ads, Stripe, app-store policies (Plane B1/B3)** (NOT ATTEMPTED) — not reached in this session; Meta, TikTok, X, Reddit, Amazon, PayPal, Etsy, Patreon, Indiegogo read
+- **Google Ads, YouTube, Yandex, VK, Telegram Ads, Stripe, app-store policies (Plane B1/B3)** (UNKNOWN) — Not attempted in this round.
 
 ### Implications for ASRP — judgement, not data
 
