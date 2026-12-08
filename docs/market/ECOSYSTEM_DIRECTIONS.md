@@ -371,6 +371,7 @@ The sources that bear on the outlook mostly lean cautious. Smart Ranking reads t
 - **Coursera / Udemy deal value in USD** (SECONDARY only) — 8-K prints only the 0.800 exchange ratio; no USD price.
 - **Dollar customer-acquisition cost or payback disclosed in a filing by a consumer-subscription comparable (Gaia, Teladoc)** (NOT DISCLOSED) — Gaia mentions customer acquisition costs inside corporate G&A without a number; Teladoc gives total advertising and marketing only.
 - **Coursera / Udemy / Chegg paid subscribers, retention, ARPU** (UNKNOWN) — SEC 10-Ks not read.
+- **Kazakhstan online education and wearable devices market figures** (UNKNOWN) — Kaspi / Magnum reports not opened.
 
 ### Implications for ASRP — judgement, not data
 
@@ -493,6 +494,10 @@ Views differ on how open the indexed system is. Clarivate says new journals can 
 | R33-171 | John Wiley & Sons, Inc. — net income (loss) | 221617 | FY2026 | other fact | [John Wiley & Sons, Inc. (Form 10-K FY ended 202…](https://www.sec.gov/Archives/edgar/data/107140/000162828026045111/jwa-20260430.htm) — Consolidated statements of income (loss) (USD thousand) | **VERIFIED** |
 | R33-172 | John Wiley & Sons, Inc. — net income (loss) | 84161 | FY2025 | other fact | [John Wiley & Sons, Inc. (Form 10-K FY ended 202…](https://www.sec.gov/Archives/edgar/data/107140/000162828026045111/jwa-20260430.htm) — Consolidated statements of income (loss) (USD thousand) | **VERIFIED** |
 | R33-173 | John Wiley & Sons, Inc. — net income (loss) | -200319 | FY2024 | other fact | [John Wiley & Sons, Inc. (Form 10-K FY ended 202…](https://www.sec.gov/Archives/edgar/data/107140/000162828026045111/jwa-20260430.htm) — Consolidated statements of income (loss) (USD thousand) | **VERIFIED** |
+| R34-010 | Informa PLC - Academic Markets (Taylor & Francis) — Academic Markets (Taylor & Francis) revenue | £671m | FY2025 | segment revenue | [Informa PLC (Annual Report 2025, ESEF iXBRL vie…](https://resources.informa.com/Annual-Reports/5493006VM2LKUPSEDU20-2025-12-31-T01_preview.xhtml) — Business review - Academic Markets, divisional summary box | **VERIFIED** |
+| R34-011 | Informa PLC - Academic Markets (Taylor & Francis) — Academic Markets (Taylor & Francis) revenue, prior year | £698m | FY2024 | segment revenue | [Informa PLC (Annual Report 2025, ESEF iXBRL vie…](https://resources.informa.com/Annual-Reports/5493006VM2LKUPSEDU20-2025-12-31-T01_preview.xhtml) — Business review - Academic Markets, divisional summary box | **VERIFIED** |
+| R34-012 | Informa PLC - Academic Markets (Taylor & Francis) — Academic Markets adjusted operating profit | £246m | FY2025 | segment revenue | [Informa PLC (Annual Report 2025, ESEF iXBRL vie…](https://resources.informa.com/Annual-Reports/5493006VM2LKUPSEDU20-2025-12-31-T01_preview.xhtml) — Business review - Academic Markets, divisional summary box | **VERIFIED** |
+| R34-013 | Informa PLC - Academic Markets (Taylor & Francis) — share of Academic Markets revenue from subscriptions | 57% Subscriptions | FY2025 | share | [Informa PLC (Annual Report 2025, ESEF iXBRL vie…](https://resources.informa.com/Annual-Reports/5493006VM2LKUPSEDU20-2025-12-31-T01_preview.xhtml) — Business review - Academic Markets, divisional summary box | **VERIFIED** |
 
 ### Key players
 
@@ -536,6 +541,7 @@ Views differ on how open the indexed system is. Clarivate says new journals can 
 | R14-V06 | sceptical | Richardson et al., PNAS | Organised paper-mill output is growing much faster than legitimate publishing and only a minority will ever be retracted, which undermines trust in indexed journals. | “Extrapolating from current trends, we estimate that only around 25% of suspected paper mill products will ever be retracted and that only around 10% of suspected paper mill products will ever reside in a deindexed journal” ([source](https://amaral.northwestern.edu/media/publication_pdfs/richardson-et-al-the-entities.pdf)) | **VERIFIED** |
 | R14-V08 | sceptical | Wiley (via Retraction Watch) | Wiley paid a large revenue price for mass paper-mill infiltration of open-access special issues at its Hindawi unit. | “Reckoning with Hindawi’s paper mill problem has cost Wiley, which bought the open-access publisher in 2021, an estimated $35-40 million in lost revenue in the current fiscal year” ([source](https://retractionwatch.com/2023/12/19/hindawi-reveals-process-for-retracting-more-than-8000-paper-mill-articles/)) | **SECONDARY** |
 | R18-V07 | sceptical | PLOS | PLOS says the research-article-centred incentive system is flawed and enables integrity threats such as AI misuse and paper mills; it commits to a global shift away from APCs | “The incentive system is flawed. When knowledge sharing revolves around the research article, there is no reward for sharing of additional research components, researchers feel pressure to publish more often, and we create an ecosystem for large scale integrity threats like AI misuse and paper mills to flourish.” ([source](https://plos.org/financial-overview/)) | **VERIFIED** |
+| R34-V01 | sceptical | Informa PLC (Academic Markets / Taylor & Francis), Annual Report 2025 | drop 'largest commercial academic publisher' or add a source; the page supports only: Academic Markets revenue £671m vs £698m, underlying (2.1)%, reported (3.9)% | “Academic MarketsRevenue£671m2024: £698mRevenue growth underlying \| reported(2.1)% \| (3.9)%” ([source](https://resources.informa.com/Annual-Reports/5493006VM2LKUPSEDU20-2025-12-31-T01_preview.xhtml)) | **VERIFIED** |
 
 ### Data gaps
 
@@ -552,6 +558,7 @@ Views differ on how open the indexed system is. Clarivate says new journals can 
 - **Hindawi write-off amount (accounting) from Wiley filings** (CLOSED) — Round 3: closed by R18-077, R18-078. Wiley 10-K FY2024: Hindawi revenue effect read; no write-off figure for Hindawi specifically (revenue effect only; goodwill impairments listed are other units). \| Earlier result: SECONDARY only.
 - **Clarivate FY2025 10-K net result** (UNKNOWN) — Main 10-K document returned an empty page (27 characters, only the browser downloads panel) after two loads; not read.
 - **Springer Nature, MDPI, Frontiers, PLOS, Crossref, DOAJ, Scopus, arXiv** (UNKNOWN) — Not read in this pass; Crossref/DOAJ/arXiv/PLOS are non-profits or services, not company outcomes.
+- **Frontiers revenue (company annual report)** (UNKNOWN) — Revenue likely in the PDF; needs a non-browser PDF reader.
 
 ### Implications for ASRP — judgement, not data
 
@@ -713,6 +720,7 @@ Views are mostly favourable on platforms and mixed on Russia. YouTube's statemen
 - **Platform-published average CPM or CPC by vertical (health, supplements, finance) for Meta, TikTok, Pinterest, LinkedIn** (NOT DISCLOSED) — Platforms print direction of price, never a vertical level. Level benchmarks exist only in agency or tool-vendor reports (SECONDARY, not collected).
 - **Remaining work-list/gap items and coordinator extras (market-size rows for ai/forecasting/ecommerce, art bear view, ads scope notes, Gaia 10-K, views, players)** (UNKNOWN) — Applies to several markets (recorded under one). See R18_notes.md "Where I stopped".
 - **Ofcom Online Nation 2025 and Ofcom media reports** (UNKNOWN) — Ofcom pages showed a Cloudflare security check in Chrome; left alone
+- **Ofcom podcast / online video audience figures** (UNKNOWN) — IPA not tried.
 
 ### Implications for ASRP — judgement, not data
 
@@ -784,6 +792,8 @@ The positions in the register mostly favour the sector but flag its regulatory d
 | R31-046 | Crunchbase — late-stage rounds incl. prediction markets (qualitative) | The largest late-stage rounds went to automated coding, energy, semic… | Q4 2025 | other fact | [Crunchbase News](https://news.crunchbase.com/venture/funding-data-third-largest-year-2025/) — Global Venture Funding In 2025 Surged... | **THIRD-PARTY ESTIMATE** |
 | R31-097 | Republic of Kazakhstan, Law "On Advertising" No. 508 — KZ Law on Advertising art.13(1-5): bookmaker/totalizator advertising may contain only name, trademark element… | Advertising of bookmakers and totalizators may contain only the name,… | current page | other fact | [Institute of Legislation and Legal Information…](https://adilet.zan.kz/rus/docs/Z030000508_) — Article 13. Features of advertising of certain kinds of pro… | **VERIFIED** |
 | R31-114 | Telegram Ads — Telegram Ads 5.6: gambling incl. "tips, odds, forecasts" and sports picks prohibited | Ads must not promote online or offline gambling, gaming, casino activ… | current page | other fact | [Telegram FZ-LLC (Telegram Ad Platform)](https://ads.telegram.org/guidelines) — Ad Policies and Guidelines, section 5 Prohibited content | **VERIFIED** |
+| R34-008 | Metaculus — cumulative predictions on platform | 4.88M+ predictions | as of page read 2026-12-08 | count | [Metaculus](https://www.metaculus.com/services/) — Partner with Metaculus, header stats | **SECONDARY** |
+| R34-009 | Metaculus — prize pool, Bridgewater Forecasting Contest 2025 (sponsored tournament) | $25,000 | 2025 | budget | [Metaculus](https://www.metaculus.com/services/) — Launch a Tournament examples | **SECONDARY** |
 
 ### Key players
 
@@ -843,6 +853,7 @@ The positions in the register mostly favour the sector but flag its regulatory d
 - **ICE investment in Polymarket (up to USD 2 billion) and valuation** (SECONDARY only) — Search excerpts only (not recorded as rows).
 - **Good Judgment service prices / revenue** (NOT DISCLOSED) — Services listed: FutureFirst, custom forecasts, training, GJ Open, FAST.
 - **market-size row from regulator (CFTC) or official stats** (SECONDARY only) — Only Robinhood company filings (R18-025..029) are primary.
+- **paid-service list prices of Good Judgment (FutureFirst subscription, training, workshops, custom) and Metaculus (private instance, pro forecasters)** (NOT DISCLOSED) — Both sell by quote / contact; no list prices on opened pages.
 
 ### Implications for ASRP — judgement, not data
 
@@ -918,6 +929,8 @@ Only company-side views were found, and they diverge. Octapharma reports that it
 | R33-201 | Grifols, S.A. — net revenue | 7212 | FY2024 | company revenue | [Grifols, S.A. (Form 20-F FY2025, accession 0001…](https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm) — Operating and financial review: Consolidated Statement of P… | **VERIFIED** |
 | R33-202 | Grifols, S.A. — consolidated net profit | 500 | FY2025 | other fact | [Grifols, S.A. (Form 20-F FY2025, accession 0001…](https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm) — Operating and financial review: Consolidated Statement of P… | **VERIFIED** |
 | R33-203 | Grifols, S.A. — consolidated net profit | 213 | FY2024 | other fact | [Grifols, S.A. (Form 20-F FY2025, accession 0001…](https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm) — Operating and financial review: Consolidated Statement of P… | **VERIFIED** |
+| R34-006 | PPTA (Plasma Protein Therapeutics Association) — IQPP-certified plasma donation centers in the United States | more than 1,000 | current (page undated, read 2026-12-08) | count | [PPTA](https://www.pptaglobal.org/resources/plasma-faqs) — Plasma FAQs, "How many plasma donation centers are there in… | **VERIFIED** |
+| R34-007 | PPTA (Plasma Protein Therapeutics Association) — PPTA-member plasma donation centers in Europe | more than 150 | current (page undated, read 2026-12-08) | count | [PPTA](https://www.pptaglobal.org/resources/plasma-faqs) — Plasma FAQs, Europe centers question | **VERIFIED** |
 
 ### Key players
 
@@ -965,6 +978,7 @@ Only company-side views were found, and they diverge. Octapharma reports that it
 - **Grifols centre count and 2025 segment revenue from the Grifols results page (round 1 has 20-F figure)** (UNKNOWN) — R2-044 already holds Biopharma revenue.
 - **Repository claim: Cortical Labs "active negotiations" via Blood Plasma Study** (UNCONFIRMED) — Unchanged from round 1 (R2-G24).
 - **CSL, Kedrion, Werfen, Sysmex FY results; Takeda is a segment player (skipped)** (UNKNOWN) — Not read in this pass.
+- **US plasma collection volume in litres (PPTA own page)** (UNKNOWN) — Only centre counts found on PPTA site; litres not published on pages opened.
 
 ### Implications for ASRP — judgement, not data
 
@@ -1066,6 +1080,7 @@ The views are mixed. GFI says fermentation-derived food production is scaling, b
 - **Lallemand, Lesaffre, AB Mauri stand-alone revenues** (NOT DISCLOSED / UNKNOWN) — Unchanged from round 1.
 - **Precision-fermentation market size from non-GFI source** (UNKNOWN) — not pursued; GFI capital data is a different basis
 - **Angel Yeast 2025 annual report lines** (UNKNOWN) — Only PDF versions (cninfo, angelyeast.com) found; Chrome PDF viewer gives no text
+- **Lallemand revenue/turnover** (UNKNOWN) — lallemand.com showed a bot-check interstitial (left alone); /en/about-us rendered empty
 
 ### Implications for ASRP — judgement, not data
 
@@ -1600,6 +1615,7 @@ Three repository statements do not hold as written. The sleep-economy range of $
 | R31-124 | VK Ads — VK Ads PROHIBITED: predictions, witchcraft, esotericism, tarot, extrasensory services, NLP | Advertising prohibited for goods/services banned by law or contrary t… | current page | other fact | [VK (VK Реклама)](https://ads.vk.ru/help/articles/moderation) — Правила размещения рекламы (VK Ads help, ads.vk.com redirec… | **VERIFIED** |
 | R32-082 | Headspace — acquisition agreement | Sword, the world’s leading AI health company, today announced it has… | 2026-09-16 | other fact | [Sword Health (GLOBE NEWSWIRE release on its new…](https://sword.com/newsroom/sword-acquires-headspace) — press release lead | **VERIFIED** |
 | R32-084 | Eight Sleep — trading status (company blog, dated items 2026) | blog items dated Oct 16, Oct 28 and Nov 30, 2026; holiday sale banner… | 2026-12-08 | other fact | [Eight Sleep (company blog)](https://www.eightsleep.com/blog/) — blog index | **VERIFIED** |
+| R34-030 | Calm — app downloads (company-stated) | over 180 million downloads | as of page read 2026-12-08 | count | [Calm](https://www.calm.com/about) — About page | **VERIFIED** |
 
 Series kept in the register and shown on a figure, not listed here: 24 rows (R8-051 … R8-074).
 
@@ -1838,6 +1854,7 @@ The Global Wellness Institute argues the optimistic case, reporting that the wel
 | R33-162 | Hims & Hers Health, Inc. — net income (loss) | 128365 | FY2025 | other fact | [Hims & Hers Health, Inc. (Form 10-K FY2025, acc…](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm) — Selected financial data / cash flow statement (USD thousand) | **VERIFIED** |
 | R33-163 | Hims & Hers Health, Inc. — net income (loss) | 126038 | FY2024 | other fact | [Hims & Hers Health, Inc. (Form 10-K FY2025, acc…](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm) — Selected financial data / cash flow statement (USD thousand) | **VERIFIED** |
 | R33-164 | Hims & Hers Health, Inc. — net income (loss) | -23546 | FY2023 | other fact | [Hims & Hers Health, Inc. (Form 10-K FY2025, acc…](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm) — Selected financial data / cash flow statement (USD thousand) | **VERIFIED** |
+| R34-031 | Headspace — app downloads (company-stated) | Over 105 million app downloads | as of page read 2026-12-08 | count | [Headspace](https://www.headspace.com/about-us) — About Us stats strip | **VERIFIED** |
 
 ### Key players
 
@@ -1854,6 +1871,7 @@ The Global Wellness Institute argues the optimistic case, reporting that the wel
 | ZOE Limited | UK | challenger | UK personalised-nutrition company; group revenue fell from 66,108 to 34,070 (GBP thousand) in the year to 31 Aug 2025 on lower membership pricing. ([source](https://find-and-update.company-information.service.gov.uk/company/10902884/filing-history/MzUxMjc3NzQ2OGFkaXF6a2N4/document?format=pdf&download=0)) | **VERIFIED** |
 | Hims & Hers Health | US | incumbent | Listed online health platform, FY2025 revenue $2,347.6m. ([source](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm)) | **VERIFIED** |
 | Global Wellness Institute | US | industry_association | Sizes the wellness economy: $10.9 trillion forecast for 2030. ([source](https://globalwellnessinstitute.org/press-room/statistics-and-facts/)) | **VERIFIED** |
+| Headspace | US | incumbent (named in TARGET_MARKETS) | Headspace describes itself as "now part of Sword" and sells to employers and health plans as well as consumers. ([source](https://www.headspace.com/about-us)) | **VERIFIED** |
 
 ### Derived by script
 
@@ -1885,6 +1903,7 @@ The Global Wellness Institute argues the optimistic case, reporting that the wel
 - **UK fitness market value and members (ukactive / Leisure DB 2026 report)** (UNKNOWN) — ukactive page is login-gated; flippingbook report page renders no text
 - **Catapult Group (ASX: CAT) outcome** (UNKNOWN) — Results page lists Appendix 4D/4E, ASX announcements and presentations only as Google Drive PDF links; no extractable text in Chrome.
 - **WHOOP, Myndlift, NeurOptimal (Zengar), Catapult (see gap), BCIA/GWI/KFF (non-companies)** (UNKNOWN) — Not read in this pass.
+- **revenue of Calm, Headspace, Mindvalley (company-stated)** (NOT DISCLOSED) — Private companies; only usage claims on own pages.
 
 ### Implications for ASRP — judgement, not data
 
@@ -2689,6 +2708,17 @@ Views on crowdfunding for devices are mixed. Kickstarter says its Design & Techn
 | R32-090 | Paddle.com Market Limited (UK 08172165) — loss for the financial year | £(22,894,487) (2024: £(29,544,487)) | FY2025 | other fact | [Companies House, group accounts for year ended…](https://find-and-update.company-information.service.gov.uk/company/08172165/filing-history/MzU1MzY1NDE0NWFkaXF6a2N4/document?format=pdf&download=0) — Strategic Report (Continued), Key Performance Indicators, p… | **VERIFIED** |
 | R32-091 | Paddle.com Market Limited (UK 08172165) — revenue from operations (excl. £4.7m Price Intelligently) | £79.6m, +27.2% year on year | FY2025 | other fact | [Companies House, group accounts for year ended…](https://find-and-update.company-information.service.gov.uk/company/08172165/filing-history/MzU1MzY1NDE0NWFkaXF6a2N4/document?format=pdf&download=0) — Strategic Report (Continued), Key Performance Indicators, p… | **VERIFIED** |
 | R32-092 | Paddle.com Market Limited (UK 08172165) — Adjusted EBITDA | £(7,469,256) (2024: £(5,371,950)) | FY2025 | other fact | [Companies House, group accounts for year ended…](https://find-and-update.company-information.service.gov.uk/company/08172165/filing-history/MzU1MzY1NDE0NWFkaXF6a2N4/document?format=pdf&download=0) — Strategic Report (Continued), Key Performance Indicators, p… | **VERIFIED** |
+| R34-001 | ONS Retail Sales Index, Great Britain — share of retail sales made online (internet sales proportion) | 29.2% | October 2026 | share | [Office for National Statistics](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/latest) — Section 4 Online sales (bulletin of 20 November 2026) | **VERIFIED** |
+| R34-002 | ONS Retail Sales Index, Great Britain — share of retail sales made online (internet sales proportion) | 29.1% | September 2026 | share | [Office for National Statistics](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/latest) — Section 4 Online sales (bulletin of 20 November 2026) | **VERIFIED** |
+| R34-003 | ONS Retail Sales Index, Great Britain — online spending values growth, Oct 2026 vs Oct 2025 | 9.7% higher | October 2026 vs October 2025 | growth rate | [Office for National Statistics](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/latest) — Section 4 Online sales | **VERIFIED** |
+| R34-004 | Kickstarter — Publishing category funds raised 2025 | more than $45M | 2025 | GMV / traded volume | [Kickstarter (company blog)](https://updates.kickstarter.com/a-year-in-review-2025-kickstarter-highlights/) — item 04 | **VERIFIED** |
+| R34-005 | Kickstarter Open Calls — success rate of Open Call projects 2025 | close to an 80% success rate | 2025 | share | [Kickstarter (company blog)](https://updates.kickstarter.com/a-year-in-review-2025-kickstarter-highlights/) — item on Open Calls | **VERIFIED** |
+| R34-017 | Bureau of National Statistics (Kazakhstan) — share of e-commerce in total retail trade volume | 14,3 %, 2025 | 2025 | share | [Bureau of National Statistics of the Agency for…](https://stat.gov.kz/en/industries/economy/local-market/) — Statistics of domestic trade, Key indicators | **VERIFIED** |
+| R34-018 | Bureau of National Statistics (Kazakhstan) — retail trade volume | 23034,5 billion tenge | January-October 2026 | GMV / traded volume | [Bureau of National Statistics (Kazakhstan)](https://stat.gov.kz/en/industries/economy/local-market/publications/420912/) — publication "On internal trade ... (January-October 2026)" | **VERIFIED** |
+| R34-026 | Bureau of National Statistics (Kazakhstan) — e-commerce share of retail trade, series 2013-2025 | 0.5 \| 0.7 \| 0.8 \| 1 \| 1.2 \| 1.4 \| 1.8 \| 4.1 \| 3.6 \| 12.5 \|… | 2013-2025 (2025 = 14.3) | share | [Bureau of National Statistics (Kazakhstan)](https://stat.gov.kz/api/iblock/element/37413/file/en/) — Dynamic tables > Electronic commerce > "E-commerce in the R… | **VERIFIED** |
+| R34-027 | Bureau of National Statistics (Kazakhstan) — e-commerce retail volume 2025 | 3768821.8 million tenge | 2025 | GMV / traded volume | [Bureau of National Statistics (Kazakhstan)](https://stat.gov.kz/api/iblock/element/37413/file/en/) — Dynamic tables > Electronic commerce > "E-commerce in the R… | **VERIFIED** |
+| R34-028 | Bureau of National Statistics (Kazakhstan) — e-commerce retail volume 2023 | 2439821.534 million tenge | 2023 | GMV / traded volume | [Bureau of National Statistics (Kazakhstan)](https://stat.gov.kz/api/iblock/element/37413/file/en/) — Dynamic tables > Electronic commerce > "E-commerce in the R… | **VERIFIED** |
+| R34-029 | Bureau of National Statistics (Kazakhstan) — cross-border card payments by Kazakhstan issuers abroad via the Internet, amount 2025 | 2581065.2 million tenge | 2025 | GMV / traded volume | [Bureau of National Statistics (Kazakhstan)](https://stat.gov.kz/api/iblock/element/37413/file/en/) — Dynamic tables > Electronic commerce > "E-commerce in the R… | **VERIFIED** |
 
 ### Key players
 
@@ -2731,8 +2761,10 @@ Views on crowdfunding for devices are mixed. Kickstarter says its Design & Techn
 | id | Stance | Who | Position | Quote (original language) | Status |
 |---|---|---|---|---|---|
 | R12-V11 | optimistic | Kickstarter, PBC | The platform says its Design & Technology category had its best year in 2025. | “Design & Technology had its biggest year ever” ([source](https://updates.kickstarter.com/a-year-in-review-2025-kickstarter-highlights/)) | **VERIFIED** |
+| R34-V02 | optimistic | Bureau of National Statistics of Kazakhstan | add: from 2022 the series includes marketplace sales | “the share of e-commerce in the total volume of retail trade, % \| 0.5 \| 0.7 \| 0.8 \| 1 \| 1.2 \| 1.4 \| 1.8 \| 4.1 \| 3.6 \| 12.5 \| 12.7 \| 14.1 \| 14.3” ([source](https://stat.gov.kz/api/iblock/element/37413/file/en/)) | **VERIFIED** |
 | R12-V13 | mixed | Mollick & Kuppuswamy (draft) | A survey of design, technology and games projects found most successful projects survived as ventures but many were late and over budget. | “Consistent with other research (Mollick, 2014), many projects were delayed for a variety of reasons, and 37% went over budget.” ([source](https://leeds-faculty.colorado.edu/bhagat/AfterCampaignCrowdfunding.pdf)) | **VERIFIED** |
 | R12-V14 | mixed | IEEE Spectrum (E. Strickland) | Lucid-dream wearables raised money easily on Kickstarter, but whether they work well enough for consumers was open. | “It's an enticing prospect and the companies have easily raised money in Kickstarter campaigns. Whether any of the devices will work well enough to catch on as consumer devices, however, is another question.” ([source](https://spectrum.ieee.org/tech-for-lucid-dreaming-takes-off-but-will-any-of-it-work)) | **SECONDARY** |
+| R34-V03 | mixed | Office for National Statistics (UK) | say 'online +1.5% vs total +1.2% in October 2026 (month)'; do not compare online values y/y with total volumes | “As a result, the proportion of sales made online rose from 29.1% in September 2026 to 29.2% in October 2026.” ([source](https://www.ons.gov.uk/businessindustryandtrade/retailindustry/bulletins/retailsales/latest)) | **VERIFIED** |
 | R12-V12 | sceptical | US FTC, case against a Kickstarter creator | Backers carry non-delivery risk, and the FTC has treated failure to deliver rewards and refunds as deception. | “Despite Chevalier’s promises he did not provide the rewards, nor did he provide refunds to his backers.” ([source](https://www.ftc.gov/news-events/news/press-releases/2015/06/crowdfunding-project-creator-settles-ftc-charges-deception)) | **VERIFIED** |
 
 ### Data gaps
@@ -2753,6 +2785,9 @@ Views on crowdfunding for devices are mixed. Kickstarter says its Design & Techn
 - **PayPal restricted-activities text, Patreon and Indiegogo prohibited lists** (PARTLY CLOSED) — 403 / bot checks; see still_blocked. Later row R28-V01 covers the PayPal list.
 - **Indiegogo / Boomstarter / Planeta rules for wellness devices and food; Stripe/Shopify prohibited-business lists** (UNKNOWN) — Next pass.
 - **ONS internet sales share of retail (series J4MC) level** (UNKNOWN) — Only growth in the retail bulletin recorded.
+- **Kickstarter stats page: platform success rate, success by category (Technology)** (UNKNOWN) — Stats page appears retired; year-in-review has only Publishing >$45M and Open Call ~80%.
+- **Ozon seller commission schedule for BAD / food** (UNKNOWN) — No commission text read.
+- **Wildberries commission schedule for BAD / food** (UNKNOWN) — Commission table probably in a section not reached; only "Коэффициент вознаграждения" page listed.
 
 ### Implications for ASRP — judgement, not data
 
@@ -2839,6 +2874,7 @@ For Kazakhstan, a consultancy summary (third-party) reports confectionery import
 | R27-001 | Hershey Company / LesserEvil, LLC — consideration for acquisition of LesserEvil | consideration of $815.2 million | completed 2025-11-18 | other fact | [The Hershey Company (Form 10-K 2025, accession…](https://www.sec.gov/Archives/edgar/data/47111/000162828026008586/hsy-20251231.htm) — Report of independent registered public accounting firm, cr… | **VERIFIED** |
 | R31-056 | UK ASA / CAP Code — CAP 15.1.1 (UK): ONLY authorised health claims, or claims with same consumer meaning, may be used (permitted… | Only nutrition claims listed in the applicable register, and only hea… | current page | other fact | [Advertising Standards Authority / CAP](https://www.asa.org.uk/type/non_broadcast/code_section/15.html) — CAP Code section 15 Food, food supplements and associated h… | **VERIFIED** |
 | R32-089 | Ferrero Group — consolidated turnover, FY ended 31 Aug 2025 | €19.3 billion (+4.6%) | FY2024/25 | other fact | [Ferrero International (company key-figures page)](https://www.ferrero.com/int/en/about-us/key-figures) — Key Figures, headline paragraph | **VERIFIED** |
+| R34-019 | Bureau of National Statistics (Kazakhstan) — share of food products in total retail trade volume | 35,7% | January-October 2026 | share | [Bureau of National Statistics (Kazakhstan)](https://stat.gov.kz/en/industries/economy/local-market/publications/420912/) — publication text, retail trade | **VERIFIED** |
 
 Series kept in the register and shown on a figure, not listed here: 47 rows (R4-051 … R4-097).
 

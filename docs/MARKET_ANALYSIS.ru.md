@@ -52,6 +52,9 @@ ASRP — центр экосистемы, поэтому у него много 
 - **[Направления экосистемы](market/ECOSYSTEM_DIRECTIONS.ru.md)** — шестнадцать рынков, в которых находятся собственные продукты и каналы ASRP: образование, научные публикации, медиа, глубокотехнологичные исследовательские треки, технологии сознания, коммерция.
 - **[Проверка утверждений и сценарии](market/CLAIM_CHECKS_AND_SCENARIOS.ru.md)** — утверждения репозитория в сопоставлении с подтверждёнными источниками цифрами, арифметика сценариев, текущее состояние каждой компании, названной в TARGET_MARKETS.
 - **Противоположные точки зрения** — по каждому рынку страницы разделов содержат таблицу подтверждённых источниками позиций «за» и «против» из [`MARKET_VIEWS.csv`](market/data/MARKET_VIEWS.csv). Это позиции других сторон, приведённые как цитаты; этот анализ не выносит по ним решения в разделе фактов.
+- **[Дебаты по направлениям](market/DIRECTION_DEBATES.ru.md)** — доводы за и против и разбор по каждому из шестнадцати направлений экосистемы.
+- **[Сегменты продуктов](market/PRODUCT_SEGMENTS.ru.md)** — по каждому продукту: кто покупает смежное, законные каналы, цены и чего не хватает.
+- **[Оценка стоимости и реестры данных](market/VALUATION_RECONCILIATION.ru.md)** — оценка проекта в сопоставлении с данными: что реестры подтверждают, предлагаемые формулировки, что может решить только владелец, аналоги и вводные для сценария «снизу вверх».
 - **[Методология](market/MARKET_METHODOLOGY.ru.md)** — правило доказательности, словарь статусов, что нельзя сопоставлять.
 
 ### Как распределялась глубина
@@ -63,15 +66,15 @@ ASRP — центр экосистемы, поэтому у него много 
 <!-- gen:counts -->
 | Статус | Строк |
 |---|---|
-| VERIFIED | 2241 |
-| SECONDARY | 241 |
+| VERIFIED | 2264 |
+| SECONDARY | 243 |
 | THIRD-PARTY ESTIMATE | 212 |
 | PUBLIC BUT OLD | 16 |
 | NOT DISCLOSED | 7 |
-| **Всего цифр** | **2717** |
-| Ключевые игроки | 418 |
-| Пробелы и непроверенные заявления | 380 |
-| Противоположные точки зрения (оптимистичных / смешанных / скептических: 63 / 29 / 80) | 172 |
+| **Всего цифр** | **2742** |
+| Ключевые игроки | 420 |
+| Пробелы и непроверенные заявления | 393 |
+| Противоположные точки зрения (оптимистичных / смешанных / скептических: 64 / 30 / 81) | 175 |
 | Производные строки (скрипт) | 119 |
 <!-- /gen -->
 
@@ -94,13 +97,13 @@ ASRP — центр экосистемы, поэтому у него много 
 | [Грибы и микопротеин](market/VERTICALS.ru.md#грибы-и-микопротеин) | контекстный | $922 million (2025-2026 season) `R1-026` | оценка размера рынка: USDA NASS / US mushroom crop | **VERIFIED** | 19 / 2 / 4 / 0 | 8 |
 | [Биореакторы: спирулина, хлорелла, микроводоросли](market/VERTICALS.ru.md#биореакторы-спирулина-хлорелла-микроводоросли) | основной | approximately 64 000 tonnes (2020) `R2-007` | производство: FAO / world microalgae cultivation | **VERIFIED** | 42 / 6 / 9 / 1 | 13 |
 | [Фарма и биопроизводство](market/VERTICALS.ru.md#фарма-и-биопроизводство) | контекстный | $2.6Tn (by 2030 (forecast)) `R3-001` | прогноз: IQVIA Institute / global medicines | **VERIFIED** | 24 / 2 / 6 / 0 | 5 |
-| [БАД и нутриентные ингредиенты](market/VERTICALS.ru.md#бад-и-нутриентные-ингредиенты) | основной | USD 209.5 billion (2025) `R3-010` | оценка размера рынка: Grand View Research / global dietary supplements | **THIRD-PARTY ESTIMATE** | 155 / 7 / 6 / 0 | 15 |
+| [БАД и нутриентные ингредиенты](market/VERTICALS.ru.md#бад-и-нутриентные-ингредиенты) | основной | USD 209.5 billion (2025) `R3-010` | оценка размера рынка: Grand View Research / global dietary supplements | **THIRD-PARTY ESTIMATE** | 155 / 7 / 6 / 0 | 16 |
 | [Пробиотики](market/VERTICALS.ru.md#пробиотики) | основной | USD 76.59 billion (2025) `R3-020` | оценка размера рынка: MarketsandMarkets / global probiotics | **THIRD-PARTY ESTIMATE** | 93 / 12 / 2 / 1 | 14 |
 | [Нейротехнологии, нейроинтерфейсы и биогибридные вычисления](market/VERTICALS.ru.md#нейротехнологии-нейроинтерфейсы-и-биогибридные-вычисления) | основной | $7.3 billion (2020) `R5-001` | поток инвестиций: UNESCO (counter not named) / global neurotech sector | **SECONDARY** | 94 / 10 / 10 / 3 | 19 |
-| [Функциональные напитки для ЖКТ](market/VERTICALS.ru.md#функциональные-напитки-для-жкт) | основной | USD 4.8 billion (2025) `R3-036` | оценка размера рынка: Grand View Research / global kombucha | **THIRD-PARTY ESTIMATE** | 27 / 11 / 5 / 0 | 7 |
+| [Функциональные напитки для ЖКТ](market/VERTICALS.ru.md#функциональные-напитки-для-жкт) | основной | USD 4.8 billion (2025) `R3-036` | оценка размера рынка: Grand View Research / global kombucha | **THIRD-PARTY ESTIMATE** | 27 / 11 / 5 / 0 | 8 |
 | [Оборонные НИОКР](market/VERTICALS.ru.md#оборонные-ниокр) | основной | $143.7 billion (FY2025) `R6-001` | бюджет: US DoD (all components) | **VERIFIED** | 100 / 9 / 0 / 0 | 17 |
 | [Заживление ран (военное и гражданское)](market/VERTICALS.ru.md#заживление-ран-военное-и-гражданское) | основной | 1,793 (FY2025 (year ended 31…) `R6-008` | выручка сегмента: Smith+Nephew plc | **VERIFIED** | 123 / 5 / 6 / 0 | 12 |
-| [Спортивное питание](market/VERTICALS.ru.md#спортивное-питание) | основной | USD 71.6 billion (2025) `R4-015` | оценка размера рынка: Grand View Research | **THIRD-PARTY ESTIMATE** | 89 / 3 / 9 / 0 | 13 |
+| [Спортивное питание](market/VERTICALS.ru.md#спортивное-питание) | основной | USD 71.6 billion (2025) `R4-015` | оценка размера рынка: Grand View Research | **THIRD-PARTY ESTIMATE** | 92 / 3 / 9 / 0 | 14 |
 | [Персонализированное питание](market/VERTICALS.ru.md#персонализированное-питание) | основной | USD 16.32 billion (2025) `R4-032` | оценка размера рынка: Mordor Intelligence | **THIRD-PARTY ESTIMATE** | 44 / 8 / 7 / 0 | 12 |
 <!-- /gen -->
 
@@ -109,22 +112,22 @@ ASRP — центр экосистемы, поэтому у него много 
 <!-- gen:summary_ecosystem -->
 | Рынок | Глубина | Опорная цифра (как в источнике) | Что это за величина | Статус | V / S / T / прочие | Пробелы |
 |---|---|---|---|---|---|---|
-| [Онлайн-образование](market/ECOSYSTEM_DIRECTIONS.ru.md#онлайн-образование) | основной | $757.5 million (FY2025) `R7-023` | выручка компании: Coursera, Inc. | **VERIFIED** | 188 / 22 / 26 / 3 | 19 |
-| [Научное издательство](market/ECOSYSTEM_DIRECTIONS.ru.md#научное-издательство) | основной | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047` | выручка сегмента: RELX / Elsevier (STM segment) | **VERIFIED** | 64 / 26 / 0 / 0 | 13 |
-| [Цифровые медиа и реклама](market/ECOSYSTEM_DIRECTIONS.ru.md#цифровые-медиа-и-реклама) | основной | $294.6 billion (2025 calendar) `R7-007` | оценка размера рынка: IAB / PwC US internet advertising | **VERIFIED** | 66 / 4 / 5 / 1 | 11 |
-| [Прогнозирование и рынки предсказаний](market/ECOSYSTEM_DIRECTIONS.ru.md#прогнозирование-и-рынки-предсказаний) | основной | exceeded $40 billion (CY2025) `R6-029` | GMV / объём сделок: Kalshi + Polymarket (KPMG; origin not stated) | **SECONDARY** | 37 / 4 / 1 / 0 | 10 |
-| [Препараты плазмы крови и гемостаз](market/ECOSYSTEM_DIRECTIONS.ru.md#препараты-плазмы-крови-и-гемостаз) | основной | $11.4 billion (fiscal year ended 202…) `R2-041` | выручка сегмента: CSL Limited - CSL Behring | **VERIFIED** | 40 / 0 / 5 / 1 | 12 |
-| [Дрожжи и промышленная ферментация](market/ECOSYSTEM_DIRECTIONS.ru.md#дрожжи-и-промышленная-ферментация) | контекстный | USD 5.83 billion (2025) `R2-028` | оценка размера рынка: Mordor Intelligence | **THIRD-PARTY ESTIMATE** | 23 / 3 / 7 / 0 | 10 |
+| [Онлайн-образование](market/ECOSYSTEM_DIRECTIONS.ru.md#онлайн-образование) | основной | $757.5 million (FY2025) `R7-023` | выручка компании: Coursera, Inc. | **VERIFIED** | 188 / 22 / 26 / 3 | 20 |
+| [Научное издательство](market/ECOSYSTEM_DIRECTIONS.ru.md#научное-издательство) | основной | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047` | выручка сегмента: RELX / Elsevier (STM segment) | **VERIFIED** | 68 / 26 / 0 / 0 | 14 |
+| [Цифровые медиа и реклама](market/ECOSYSTEM_DIRECTIONS.ru.md#цифровые-медиа-и-реклама) | основной | $294.6 billion (2025 calendar) `R7-007` | оценка размера рынка: IAB / PwC US internet advertising | **VERIFIED** | 66 / 4 / 5 / 1 | 12 |
+| [Прогнозирование и рынки предсказаний](market/ECOSYSTEM_DIRECTIONS.ru.md#прогнозирование-и-рынки-предсказаний) | основной | exceeded $40 billion (CY2025) `R6-029` | GMV / объём сделок: Kalshi + Polymarket (KPMG; origin not stated) | **SECONDARY** | 37 / 6 / 1 / 0 | 11 |
+| [Препараты плазмы крови и гемостаз](market/ECOSYSTEM_DIRECTIONS.ru.md#препараты-плазмы-крови-и-гемостаз) | основной | $11.4 billion (fiscal year ended 202…) `R2-041` | выручка сегмента: CSL Limited - CSL Behring | **VERIFIED** | 42 / 0 / 5 / 1 | 13 |
+| [Дрожжи и промышленная ферментация](market/ECOSYSTEM_DIRECTIONS.ru.md#дрожжи-и-промышленная-ферментация) | контекстный | USD 5.83 billion (2025) `R2-028` | оценка размера рынка: Mordor Intelligence | **THIRD-PARTY ESTIMATE** | 23 / 3 / 7 / 0 | 11 |
 | [Аквакультура и икра](market/ECOSYSTEM_DIRECTIONS.ru.md#аквакультура-и-икра) | контекстный | USD 313 billion (2022) `R2-031` | GMV / объём сделок: FAO SOFIA 2024 | **VERIFIED** | 37 / 4 / 7 / 0 | 12 |
 | [Искусственный интеллект](market/ECOSYSTEM_DIRECTIONS.ru.md#искусственный-интеллект) | контекстный | $344.7 billion (2025) `R5-046` | поток инвестиций: Stanford HAI AI Index 2026 | **VERIFIED** | 49 / 2 / 13 / 0 | 11 |
 | [Арт-рынок](market/ECOSYSTEM_DIRECTIONS.ru.md#арт-рынок) | контекстный | $59.6 billion (calendar 2025) `R8-001` | оценка размера рынка: Art Basel & UBS / Arts Economics - global art and a… | **VERIFIED** | 34 / 0 / 0 / 0 | 8 |
-| [Экономика сна и осознанные сновидения](market/ECOSYSTEM_DIRECTIONS.ru.md#экономика-сна-и-осознанные-сновидения) | основной | $120.3 billion (2025) `R8-034` | оценка размера рынка: Global Wellness Institute (Monitor 2026) - see well… | **VERIFIED** | 117 / 55 / 6 / 3 | 16 |
-| [Экономика велнеса, корпоративный велнес, нейрообратная связь](market/ECOSYSTEM_DIRECTIONS.ru.md#экономика-велнеса-корпоративный-велнес-нейрообратная-связь) | основной | $7.5 trillion (2025) `R8-013` | оценка размера рынка: Global Wellness Institute - Global Wellness Economy… | **VERIFIED** | 133 / 1 / 4 / 1 | 11 |
+| [Экономика сна и осознанные сновидения](market/ECOSYSTEM_DIRECTIONS.ru.md#экономика-сна-и-осознанные-сновидения) | основной | $120.3 billion (2025) `R8-034` | оценка размера рынка: Global Wellness Institute (Monitor 2026) - see well… | **VERIFIED** | 118 / 55 / 6 / 3 | 16 |
+| [Экономика велнеса, корпоративный велнес, нейрообратная связь](market/ECOSYSTEM_DIRECTIONS.ru.md#экономика-велнеса-корпоративный-велнес-нейрообратная-связь) | основной | $7.5 trillion (2025) `R8-013` | оценка размера рынка: Global Wellness Institute - Global Wellness Economy… | **VERIFIED** | 134 / 1 / 4 / 1 | 12 |
 | [Велнес-носимые устройства и кристаллы](market/ECOSYSTEM_DIRECTIONS.ru.md#велнес-носимые-устройства-и-кристаллы) | основной | 2,357,000 (fiscal year ended 202…) `R5-027` | выручка сегмента: Garmin Ltd. | **VERIFIED** | 167 / 3 / 10 / 3 | 17 |
 | [NFT, токенизированные активы и выпуск токенов](market/ECOSYSTEM_DIRECTIONS.ru.md#nft-токенизированные-активы-и-выпуск-токенов) | основной | about $5.63 billion (2025) `R9-005` | GMV / объём сделок: CryptoSlam / global NFT market | **SECONDARY** | 144 / 13 / 8 / 1 | 19 |
 | [Биоматериалы и мода](market/ECOSYSTEM_DIRECTIONS.ru.md#биоматериалы-и-мода) | основной | €364 billion (2024) `R9-026` | оценка размера рынка: Bain & Company / Altagamma | **THIRD-PARTY ESTIMATE** | 15 / 4 / 8 / 0 | 11 |
-| [Электронная коммерция и краудфандинг](market/ECOSYSTEM_DIRECTIONS.ru.md#электронная-коммерция-и-краудфандинг) | основной | $378.4 billion (FY2025) `R9-039` | GMV / объём сделок: Shopify Inc. | **VERIFIED** | 103 / 2 / 0 / 4 | 16 |
-| [Премиальный шоколад и какао](market/ECOSYSTEM_DIRECTIONS.ru.md#премиальный-шоколад-и-какао) | контекстный | USD 32.9 billion (2025) `R4-110` | оценка размера рынка: Grand View Research | **THIRD-PARTY ESTIMATE** | 90 / 2 / 13 / 0 | 11 |
+| [Электронная коммерция и краудфандинг](market/ECOSYSTEM_DIRECTIONS.ru.md#электронная-коммерция-и-краудфандинг) | основной | $378.4 billion (FY2025) `R9-039` | GMV / объём сделок: Shopify Inc. | **VERIFIED** | 114 / 2 / 0 / 4 | 19 |
+| [Премиальный шоколад и какао](market/ECOSYSTEM_DIRECTIONS.ru.md#премиальный-шоколад-и-какао) | контекстный | USD 32.9 billion (2025) `R4-110` | оценка размера рынка: Grand View Research | **THIRD-PARTY ESTIMATE** | 91 / 2 / 13 / 0 | 11 |
 <!-- /gen -->
 
 ---

@@ -1019,6 +1019,7 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 - **FAS Russia fines for BAD advertising (amounts, dates)** (UNKNOWN) — No row written.
 - **HFMA Health of the Nation 2025 (64% take a supplement daily per search snippet)** (UNKNOWN) — HFMA publishes only PDFs; Chrome PDF viewer gives no text
 - **US state rules (federal page pointing to them); FDA structure/function notification procedure confirmed; FTC action list** (PARTLY CLOSED) — No federal page opened that points to state rules; none recorded.
+- **Kazakhstan official figures for supplements (BAD), functional/soft drinks, chocolate & confectionery retail, online education, wearable devices** (PARTLY CLOSED) — Category-level data likely in dynamic tables / xlsx on stat.gov.kz not opened.
 
 ### Выводы для ASRP — суждение, не данные
 
@@ -1551,6 +1552,7 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 - **Утверждение репозитория: начальное пересечение партнёров с Nestlé Health Science и Danone по напиткам для восстановления кишечника** (UNCONFIRMED) — Обе компании существуют и продают релевантные продукты (Danone Actimel/Activia подтверждены); NHS объединяется с Nutrition.
 - **Заявление FDA именно о напитке "от язв / воспалительных заболеваний кишечника"** (UNCONFIRMED) — Правило (болезнь = повреждение органа, из-за которого он не функционирует должным образом) и письма для чаёв и добавок со ссылкой на колит и язвы охватывают логику; письма производителю напитков по заявлениям об IBD не найдено.
 - **Kazakhstan functional/soft drinks market** (UNKNOWN) — Not found
+- **Olipop and poppi revenue (company-stated)** (UNKNOWN) — No revenue figure on company pages.
 
 ### Выводы для ASRP — суждение, не данные
 
@@ -2124,6 +2126,9 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 | R33-197 | Glanbia plc — EBITDA (USD million) | 499.1 | FY2025 | прочий факт | [Glanbia plc (Full Year 2025 Results press relea…](https://www.glanbia.com/media/press-releases/full-year-2025-results) — FY25 highlights, Group financial performance | **VERIFIED** |
 | R33-198 | Glanbia plc — EBITDA (USD million) | 551.3 | FY2024 | прочий факт | [Glanbia plc (Full Year 2025 Results press relea…](https://www.glanbia.com/media/press-releases/full-year-2025-results) — FY25 highlights, Group financial performance | **VERIFIED** |
 | R33-199 | Science in Sport — change of control / company type (Companies House) | Previous name SCIENCE IN SPORT PLC 25 Jun 2013 - 25 Jun 2025; now SCI… | 2025-06-16 | прочий факт | [Companies House](https://find-and-update.company-information.service.gov.uk/company/08535116/filing-history) — Filing history and overview, company 08535116 | **VERIFIED** |
+| R34-014 | THG plc - THG Nutrition (Myprotein) — THG Nutrition revenue | £609.1m | FY2025 | выручка сегмента | [THG plc (Annual Report 2025, ESEF xhtml)](https://static.thcdn.com/21380066N3SV9O8IDP37-2025-12-31-T01.xhtml) — Strategic report, THG Nutrition | **VERIFIED** |
+| R34-015 | THG plc - THG Nutrition (Myprotein) — THG Nutrition revenue, prior year | £580.3m | FY2024 | выручка сегмента | [THG plc (Annual Report 2025, ESEF xhtml)](https://static.thcdn.com/21380066N3SV9O8IDP37-2025-12-31-T01.xhtml) — Strategic report, THG Nutrition | **VERIFIED** |
+| R34-016 | THG plc - THG Nutrition (Myprotein) — THG group revenue by business: Beauty vs Nutrition | Beauty £1,107.9m Nutrition £609.1m | FY2025 | выручка компании | [THG plc (Annual Report 2025, ESEF xhtml)](https://static.thcdn.com/21380066N3SV9O8IDP37-2025-12-31-T01.xhtml) — Strategic report, "Group revenue by business" graphic | **VERIFIED** |
 
 ### Ключевые игроки
 
@@ -2143,6 +2148,7 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 | Glanbia | IE | лидер рынка | Performance Nutrition margin 13.0% in FY2025 on record whey input costs. ([источник](https://www.glanbia.com/media/press-releases/full-year-2025-results)) | **VERIFIED** |
 | BellRing Brands | US | лидер рынка (назван в TARGET_MARKETS) | Listed protein-shake company; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-078. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001772016.json)) | **VERIFIED** |
 | The Simply Good Foods Company | US | лидер рынка (назван в TARGET_MARKETS) | Listed nutritional snacking company; bought OWYN in 2024. Latest revenue row in R20 figures: R20-096. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json)) | **VERIFIED** |
+| Science in Sport plc | GB | претендент (назван в TARGET_MARKETS) | RNS headlines show a scheme of arrangement became effective on 16 Jun 2025, trading on AIM suspended, and the listing cancelled on 17 Jun 2025 - i.e. the company was taken private/acquired; acquirer not read. ([источник](https://www.investegate.co.uk/company/SIS)) | **SECONDARY** |
 
 ### Рассчитано скриптом
 
@@ -2176,6 +2182,7 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 - **Заключения EFSA о сывороточном белке/казеине и восстановлении (первичный текст)** (SECONDARY only) — Академическая работа R13-063 утверждает, что "Post-workout recovery" не является разрешённым заявлением; заявление о белке по Commission Regulation 432/2012 - R4-027.
 - **Утверждение репозитория: "улучшенное усвоение белка, ускоренное восстановление"** (UNCONFIRMED) — Заявление остаётся неподтверждённым; ничто из прочитанного не противоречит тому, что заявление о мышечной массе для белка существует (R4-027).
 - **THG (Myprotein), dsm-firmenich HNC (segment), Informed Sport (LGC, product/programme)** (UNKNOWN) — Not read in this pass.
+- **Science in Sport revenue (audited / company-stated)** (UNKNOWN) — Company acquired by scheme 16 Jun 2025 per RNS headlines.
 
 ### Выводы для ASRP — суждение, не данные
 

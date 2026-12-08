@@ -1019,6 +1019,7 @@ The registers hold sceptical positions from regulators and courts and one optimi
 - **FAS Russia fines for BAD advertising (amounts, dates)** (UNKNOWN) — No row written.
 - **HFMA Health of the Nation 2025 (64% take a supplement daily per search snippet)** (UNKNOWN) — HFMA publishes only PDFs; Chrome PDF viewer gives no text
 - **US state rules (federal page pointing to them); FDA structure/function notification procedure confirmed; FTC action list** (PARTLY CLOSED) — No federal page opened that points to state rules; none recorded.
+- **Kazakhstan official figures for supplements (BAD), functional/soft drinks, chocolate & confectionery retail, online education, wearable devices** (PARTLY CLOSED) — Category-level data likely in dynamic tables / xlsx on stat.gov.kz not opened.
 
 ### Implications for ASRP — judgement, not data
 
@@ -1551,6 +1552,7 @@ The register's opposing positions are about consumer demand versus claim credibi
 - **Repo claim: initial partner overlap with Nestlé Health Science and Danone for gut-healing beverages** (UNCONFIRMED) — Both companies exist and sell relevant products (Danone Actimel/Activia confirmed); NHS is being merged into Nutrition.
 - **FDA statement specific to a beverage "for ulcers / inflammatory bowel conditions"** (UNCONFIRMED) — The rule (disease = damage to an organ so that it does not function properly) and letters for teas and supplements citing colitis and ulcers cover the logic; no letter to a beverage maker for IBD claims was found.
 - **Kazakhstan functional/soft drinks market** (UNKNOWN) — Not found
+- **Olipop and poppi revenue (company-stated)** (UNKNOWN) — No revenue figure on company pages.
 
 ### Implications for ASRP — judgement, not data
 
@@ -2124,6 +2126,9 @@ The register holds optimistic and sceptical positions. A meta-analysis of random
 | R33-197 | Glanbia plc — EBITDA (USD million) | 499.1 | FY2025 | other fact | [Glanbia plc (Full Year 2025 Results press relea…](https://www.glanbia.com/media/press-releases/full-year-2025-results) — FY25 highlights, Group financial performance | **VERIFIED** |
 | R33-198 | Glanbia plc — EBITDA (USD million) | 551.3 | FY2024 | other fact | [Glanbia plc (Full Year 2025 Results press relea…](https://www.glanbia.com/media/press-releases/full-year-2025-results) — FY25 highlights, Group financial performance | **VERIFIED** |
 | R33-199 | Science in Sport — change of control / company type (Companies House) | Previous name SCIENCE IN SPORT PLC 25 Jun 2013 - 25 Jun 2025; now SCI… | 2025-06-16 | other fact | [Companies House](https://find-and-update.company-information.service.gov.uk/company/08535116/filing-history) — Filing history and overview, company 08535116 | **VERIFIED** |
+| R34-014 | THG plc - THG Nutrition (Myprotein) — THG Nutrition revenue | £609.1m | FY2025 | segment revenue | [THG plc (Annual Report 2025, ESEF xhtml)](https://static.thcdn.com/21380066N3SV9O8IDP37-2025-12-31-T01.xhtml) — Strategic report, THG Nutrition | **VERIFIED** |
+| R34-015 | THG plc - THG Nutrition (Myprotein) — THG Nutrition revenue, prior year | £580.3m | FY2024 | segment revenue | [THG plc (Annual Report 2025, ESEF xhtml)](https://static.thcdn.com/21380066N3SV9O8IDP37-2025-12-31-T01.xhtml) — Strategic report, THG Nutrition | **VERIFIED** |
+| R34-016 | THG plc - THG Nutrition (Myprotein) — THG group revenue by business: Beauty vs Nutrition | Beauty £1,107.9m Nutrition £609.1m | FY2025 | company revenue | [THG plc (Annual Report 2025, ESEF xhtml)](https://static.thcdn.com/21380066N3SV9O8IDP37-2025-12-31-T01.xhtml) — Strategic report, "Group revenue by business" graphic | **VERIFIED** |
 
 ### Key players
 
@@ -2143,6 +2148,7 @@ The register holds optimistic and sceptical positions. A meta-analysis of random
 | Glanbia | IE | incumbent | Performance Nutrition margin 13.0% in FY2025 on record whey input costs. ([source](https://www.glanbia.com/media/press-releases/full-year-2025-results)) | **VERIFIED** |
 | BellRing Brands | US | incumbent (named in TARGET_MARKETS) | Listed protein-shake company; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-078. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001772016.json)) | **VERIFIED** |
 | The Simply Good Foods Company | US | incumbent (named in TARGET_MARKETS) | Listed nutritional snacking company; bought OWYN in 2024. Latest revenue row in R20 figures: R20-096. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json)) | **VERIFIED** |
+| Science in Sport plc | GB | challenger (named in TARGET_MARKETS) | RNS headlines show a scheme of arrangement became effective on 16 Jun 2025, trading on AIM suspended, and the listing cancelled on 17 Jun 2025 - i.e. the company was taken private/acquired; acquirer not read. ([source](https://www.investegate.co.uk/company/SIS)) | **SECONDARY** |
 
 ### Derived by script
 
@@ -2176,6 +2182,7 @@ The register holds optimistic and sceptical positions. A meta-analysis of random
 - **EFSA opinions on whey/casein protein and recovery (primary text)** (SECONDARY only) — Academic paper R13-063 states "Post-workout recovery" is not an authorised claim; Commission Regulation 432/2012 protein claim is R4-027.
 - **Repository claim: "improved protein absorption, accelerated recovery"** (UNCONFIRMED) — Claim still unconfirmed; nothing read contradicts that a muscle-mass claim for protein exists (R4-027).
 - **THG (Myprotein), dsm-firmenich HNC (segment), Informed Sport (LGC, product/programme)** (UNKNOWN) — Not read in this pass.
+- **Science in Sport revenue (audited / company-stated)** (UNKNOWN) — Company acquired by scheme 16 Jun 2025 per RNS headlines.
 
 ### Implications for ASRP — judgement, not data
 

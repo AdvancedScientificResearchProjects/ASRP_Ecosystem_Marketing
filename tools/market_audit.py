@@ -24,7 +24,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import market_data as md  # noqa: E402
 import market_derive  # noqa: E402
 
-ID = re.compile(r"\b(R\d{1,2}-\d{3,4}|[DSCA]\d{2}|R\d{1,2}-[PGV]\d{2,3})\b")
+ID = re.compile(r"\b(R\d{1,2}-\d{3,4}|[DSCA]\d{2,3}|R\d{1,2}-[PGV]\d{2,3})\b")
 NUMTOK = re.compile(r"\d[\d.,  ]*\d|\d")
 
 
@@ -99,7 +99,10 @@ def main():
                         check_text("narrative %s/%s/%s[%d]" % (m, lang, key, n), para, toks, errs)
     else:
         errs.append("A3 MARKET_NARRATIVE.json missing")
-    for name in ("MARKET_ANALYSIS.md", "MARKET_ANALYSIS.ru.md"):
+    for name in ("MARKET_ANALYSIS.md", "MARKET_ANALYSIS.ru.md",
+                 "market/VALUATION_RECONCILIATION.md", "market/VALUATION_RECONCILIATION.ru.md",
+                 "market/DIRECTION_DEBATES.md", "market/DIRECTION_DEBATES.ru.md",
+                 "market/PRODUCT_SEGMENTS.md", "market/PRODUCT_SEGMENTS.ru.md"):
         p = os.path.join(md.ROOT, "docs", name)
         if not os.path.exists(p):
             errs.append("hub page missing: " + name)

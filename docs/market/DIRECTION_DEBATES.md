@@ -109,7 +109,7 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ### Rebuttals
 
-**For, answering A1.** Free journals coexist with a large fee market: PLOS took gross publication fees of 44,871 ($000's) in 2025 [R18-065]. The barrier is an editorial record, and the floor for that record is low and published [R14-036, R14-V07]; 24 months is long enough to meet it.
+**For, answering A1.** Free journals coexist with a large fee market: PLOS took gross publication fees of 44,871 ($000's) in 2025 [R18-065]. The barrier is an editorial record, and the floor for that record is low and published [R14-036, R14-V07]; two years is long enough to meet it.
 
 **Against, answering F1.** The $27.2B [R18-068] and PLOS's revenue belong to publishers with long indexed records; the only outcomes recorded here are two profitable incumbents [R7-P11, R7-P12], which says nothing about the survival of new journals. No row links fee levels to a journal's age or indexing status.
 

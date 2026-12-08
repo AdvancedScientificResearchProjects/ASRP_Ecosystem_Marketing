@@ -236,6 +236,8 @@ Every row uses at least one assumption (`A…`) or repository model input (`C…
 | Marlow Foods Limited (Quorn) | Mushrooms and mycoprotein | Quorn owner; company states underlying operating loss halved in 2025 and £30m borrowing repaid; outcome loss_making. See R27-117. ([source](https://www.quorn.co.uk/company/press/marlow-foods-2025-accounts)) | **VERIFIED** |
 | Auction Technology Group plc | Art market | Online art/antiques auction marketplaces; FY2025 loss before tax after goodwill impairment; outcome loss_making. See R27-096. ([source](https://data.fca.org.uk/artefacts/NSM/DirectUpload/NI-000135492/reports/213800U8Q9K2XI3WRE39-2025-09-30-T01.html)) | **VERIFIED** |
 | Mowi ASA | Aquaculture and caviar | Salmon farmer (aquaculture comparable); outcome profitable on operational EBIT. See R27-122. ([source](https://mowi.com/news/a-record-fourth-quarter-ends-a-record-year-for-mowi/)) | **VERIFIED** |
+| Science in Sport plc | Sports nutrition | RNS headlines show a scheme of arrangement became effective on 16 Jun 2025, trading on AIM suspended, and the listing cancelled on 17 Jun 2025 - i.e. the company was taken private/acquired; acquirer not read. ([source](https://www.investegate.co.uk/company/SIS)) | **SECONDARY** |
+| Headspace | Wellness economy, workplace wellness, neurofeedback | Headspace describes itself as "now part of Sword" and sells to employers and health plans as well as consumers. ([source](https://www.headspace.com/about-us)) | **VERIFIED** |
 
 ## Repository claims: contradicted or unconfirmed
 
