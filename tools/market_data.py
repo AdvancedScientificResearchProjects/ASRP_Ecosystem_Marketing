@@ -43,7 +43,7 @@ BASES = ["market_size_estimate", "forecast", "growth_rate", "company_revenue", "
 EVENT_TYPES = ["enforcement_order", "settlement", "warning_letter", "rule", "approval", "court_ruling", "insolvency", "none"]
 LEVELS = ["market", "segment", "company", "programme", "product", "other"]
 OUTCOMES = ["profitable", "loss_making", "bankrupt_or_ch11", "acquired", "restructuring", "write_down", "wound_down",
-            "unknown"]
+            "operating_no_accounts", "acquisition_agreed", "unknown"]
 CHECK_RESULTS = ["contradicted", "unconfirmed", "consistent", "not_comparable", "not_checked"]
 # Value a merge or ingest gives a new row that nobody has tagged yet.
 TAG_DEFAULTS = {"event_type": "none", "level": "other", "outcome": "unknown", "outcome_row": ""}
@@ -194,8 +194,8 @@ def validate(verbose=True):
         elif ref in player_by:
             if not player_by[ref]["quote"]:
                 errs.append("%s: outcome_row %s has no quote" % (r["id"], ref))
-        elif ref not in derived:
-            errs.append("%s: outcome_row %r is not a figure, derived or player row" % (r["id"], ref))
+        elif ref not in derived and ref not in {a["id"] for a in accounts()}:
+            errs.append("%s: outcome_row %r is not a figure, derived, player or company-accounts row" % (r["id"], ref))
     for r in gaps:
         if r["market_id"] not in reg and r["market_id"] != "all":
             errs.append("%s: unknown market_id %r" % (r["id"], r["market_id"]))

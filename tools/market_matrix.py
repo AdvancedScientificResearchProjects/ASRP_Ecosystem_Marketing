@@ -88,7 +88,7 @@ MATRIX_COLUMNS = {
     "players_named": "Player rows with listed_in_target_markets = yes.",
     "players_status_unknown": "Player rows with status UNKNOWN.",
     "players_outcome": "Player rows by `outcome`: profitable / loss_making / failed (bankrupt_or_ch11 + wound_down) / other event "
-                       "(acquired + restructuring + write_down) / unknown. An outcome other than unknown is set only where a "
+                       "(acquired + restructuring + write_down + acquisition_agreed + operating_no_accounts: trading, no public accounts) / unknown. An outcome other than unknown is set only where a "
                        "register row's verbatim quote states it (`outcome_row`).",
     "players_outcome_rows": "Player rows with an outcome other than unknown, as player id:outcome:evidence row; `none` otherwise.",
     "verif_checks": "Rows of MARKET_VERIFICATION_LOG.csv for the market (both rounds; figures and views).",
@@ -158,7 +158,7 @@ MATRIX_COLUMNS_RU = {
     "players_named": "Строки игроков с listed_in_target_markets = yes.",
     "players_status_unknown": "Строки игроков со статусом UNKNOWN.",
     "players_outcome": "Строки игроков по `outcome`: profitable / loss_making / failed (bankrupt_or_ch11 + wound_down) / "
-                       "другое событие (acquired + restructuring + write_down) / unknown. Значение, отличное от unknown, "
+                       "другое событие (acquired + restructuring + write_down + acquisition_agreed + operating_no_accounts: trading, no public accounts) / unknown. Значение, отличное от unknown, "
                        "ставится только там, где его называет дословная цитата строки реестра (`outcome_row`).",
     "players_outcome_rows": "Строки игроков с outcome, отличным от unknown, в виде id игрока:outcome:строка-основание; иначе `none`.",
     "verif_checks": "Строки MARKET_VERIFICATION_LOG.csv по рынку (оба раунда; цифры и точки зрения).",
@@ -177,7 +177,7 @@ TEXT_OK = {"size_spread_rows", "size_spread_max_x", "size_spread_unpaired", "lon
            "players_outcome_rows", "claims_check"}
 ENFORCEMENT = ("enforcement_order", "settlement", "warning_letter")
 FAILED = ("bankrupt_or_ch11", "wound_down")
-OTHER_EVENT = ("acquired", "restructuring", "write_down")
+OTHER_EVENT = ("acquired", "restructuring", "write_down", "operating_no_accounts", "acquisition_agreed")
 
 
 def _idkey(i):
