@@ -64,5 +64,5 @@
 <line x1='24.0' y1='697.0' x2='1176.0' y2='697.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
 <text x='24' y='721' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: Cointelegraph (со ссылкой на CryptoSlam); Decrypt (со ссылкой на DappRadar); The Block (со ссылкой на DappRadar) (строки</text>
 <text x='24' y='742' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R9-001…R9-010); заявления репозитория C03, C04; получено 2026-12-07.</text>
-<text x='24' y='763' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - SECONDARY: цифры пересказаны прессой (R9-001…R9-010); заявления репозитория C03, C04 без источника.</text>
+<text x='24' y='763' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - цифры трекеров по статусу строк: SECONDARY: R9-001…R9-010; заявления репозитория C03, C04 без источника.</text>
 </svg>

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 844" width="1200" height="844" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 865" width="1200" height="865" role="img" aria-labelledby="t d">
 <title id="t">Where research agencies disagree</title>
 <desc id="d">Where research agencies disagree, 2025 market size estimates on a logarithmic axis. Scar treatment: Grand View Research $2.9 B - Mordor Intelligence $24.78 B, 8.54×; Sports nutrition: Mordor Intelligence $33.33 B - Grand View Research $71.6 B, 2.15×; Sleep aids: Grand View Research $49.1 B - Mordor Intelligence $91.76 B, 1.87×; Kombucha: Mordor Intelligence $3.25 B - Grand View Research $4.8 B, 1.48×; Astaxanthin: Mordor Intelligence $445.28 M - Global Market Insights $585 M, 1.31×; Premium chocolate: Mordor Intelligence $25.91 B - Grand View Research $32.9 B, 1.27×; Dietary supplements: Precedence Research $196 B - Grand View Research $209.5 B, 1.07×; Plasma fractionation: Global Market Insights $36.7 B - Mordor Intelligence $38.88 B, 1.06×. A spread above about 2× means the definitions differ: scar treatment 8.54×, sports nutrition 2.15×.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='844' rx='18' fill='url(#bg)'/>
+<rect width='1200' height='865' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Where research agencies disagree</text>
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025 market size, USD billion, log axis; min and max per market</text>
@@ -80,7 +80,8 @@
 <text x='24' y='760' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: Grand View Research; Mordor Intelligence; Precedence Research; Global Market Insights (rows R2-015, R2-017, R2-052, R2-054, R3-004,</text>
 <text x='24' y='781' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-007, R3-010, R3-012, R3-036, R3-037, R4-015, R4-018, R4-110, R4-113, R8-037, R8-040); derived D07, D09, D13…D15, D17, D19, D49;</text>
 <text x='24' y='802' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>retrieved 2026-12-07.</text>
-<text x='24' y='823' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - THIRD-PARTY ESTIMATE: commercial research agencies; definitions not harmonised.</text>
+<text x='24' y='823' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - research-agency estimates, by row status: THIRD-PARTY ESTIMATE: R2-015, R2-017, R2-052, R2-054, R3-004, R3-007,</text>
+<text x='24' y='844' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R3-010, R3-012, R3-036, R3-037, R4-015, R4-018, R4-110, R4-113, R8-037, R8-040; definitions not harmonised.</text>
 <circle cx='32.0' cy='712.0' r='6' fill='none' stroke='#a78bfa' stroke-width='2'/>
 <text x='46' y='717' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>lower estimate</text>
 <circle cx='250.0' cy='712.0' r='6' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>

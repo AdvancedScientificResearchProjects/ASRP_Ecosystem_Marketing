@@ -10,7 +10,7 @@
 
 ## 1. The evidence rule
 
-A figure is in this analysis only if it was fetched from a real source during this work (retrieval date 2026-12-07), and the sentence or table cell that prints it is stored verbatim in [`data/MARKET_SOURCE_CACHE.csv`](data/MARKET_SOURCE_CACHE.csv) together with the URL, the page or section, the source date and the retrieval date. Model memory is not a source. Figures that already stand in this repository ([Target markets](../TARGET_MARKETS.md), [Valuation](../VALUATION.md), `docs/valuation/data/`) are the project's statements; they enter the analysis only as claims to be checked ([`data/MARKET_REPO_CLAIMS.csv`](data/MARKET_REPO_CLAIMS.csv)), never as market data.
+A figure is in this analysis only if it was fetched from a real source during this work (retrieval dates 2026-12-07 and 2026-12-08, recorded per row), and the sentence or table cell that prints it is stored verbatim in [`data/MARKET_SOURCE_CACHE.csv`](data/MARKET_SOURCE_CACHE.csv) together with the URL, the page or section, the source date and the retrieval date. Model memory is not a source. Figures that already stand in this repository ([Target markets](../TARGET_MARKETS.md), [Valuation](../VALUATION.md), `docs/valuation/data/`) are the project's statements; they enter the analysis only as claims to be checked ([`data/MARKET_REPO_CLAIMS.csv`](data/MARKET_REPO_CLAIMS.csv)), never as market data.
 
 When a source would not open (HTTP 403, paywall, bot wall), the figure is either recorded as SECONDARY from a press copy or search excerpt that did open, or it is left out and logged in [`data/MARKET_GAPS.csv`](data/MARKET_GAPS.csv). No approximate value is substituted. A gap is an acceptable result; an invented number is not.
 
@@ -22,10 +22,12 @@ When a source would not open (HTTP 403, paywall, bot wall), the figure is either
 | [`MARKET_SOURCE_CACHE.csv`](data/MARKET_SOURCE_CACHE.csv) | a figure or a regulatory fact | value, value as printed, unit, period, basis, scope, URL, locator, source date, retrieval date, verbatim quote, access mode, status |
 | [`MARKET_PLAYERS.csv`](data/MARKET_PLAYERS.csv) | a key player in a market | role, whether TARGET_MARKETS names it, one sourced fact, quote, status |
 | [`MARKET_GAPS.csv`](data/MARKET_GAPS.csv) | something sought and not established | what was sought, what was tried and how it failed, result |
+| [`MARKET_VIEWS.csv`](data/MARKET_VIEWS.csv) | a sourced position on a market held by a named party | stance (bull / bear / mixed), who holds it, a neutral one-sentence statement, verbatim quote, status |
+| [`MARKET_SECONDARY_RECHECK.csv`](data/MARKET_SECONDARY_RECHECK.csv) | a SECONDARY figure row that could not be confirmed in its primary source | what was tried and how it failed |
 | [`MARKET_REPO_CLAIMS.csv`](data/MARKET_REPO_CLAIMS.csv) | a figure the repository itself states | file, quote, value |
 | [`MARKET_SCENARIO_ASSUMPTIONS.csv`](data/MARKET_SCENARIO_ASSUMPTIONS.csv) | an assumption used by a scenario | low / base / high, basis |
 | [`MARKET_DERIVED.csv`](data/MARKET_DERIVED.csv) | a computed figure | formula over register ids, inputs, result, statuses of the inputs |
-| [`MARKET_VERIFICATION_LOG.csv`](data/MARKET_VERIFICATION_LOG.csv) | one independent re-check of a VERIFIED row | verdict, action taken, URL actually read, evidence |
+| [`MARKET_VERIFICATION_LOG.csv`](data/MARKET_VERIFICATION_LOG.csv) | one independent re-check of a VERIFIED row or of an opposing view (two rounds) | verdict, action taken, URL actually read, evidence |
 | [`MARKET_TRANSLATIONS_RU.csv`](data/MARKET_TRANSLATIONS_RU.csv) | a Russian rendering of a descriptive cell | id, field, text (quotes are never translated) |
 
 ## 3. Status vocabulary
@@ -44,7 +46,9 @@ The vocabulary is the one used by the ASRP.art market section (its `MARKET_METHO
 | **CONTRACTUAL** | Terms that hold only under a contract. Not used in this edition. |
 | **UNKNOWN** | Sought and not found or not openable. No value; listed among the gaps. |
 
-**Independent verification.** Every row first marked VERIFIED was re-checked by a separate verifier that re-opened the source and tried to refute the row. Rows that failed were removed or downgraded; rows that passed with a corrected field carry the correction. Every verdict is in [`MARKET_VERIFICATION_LOG.csv`](data/MARKET_VERIFICATION_LOG.csv). SECONDARY and THIRD-PARTY ESTIMATE rows were not re-verified: their status already says that the number is not established. Statuses in `MARKET_PLAYERS.csv` (qualitative facts about companies) were assigned by the researchers and were not part of the independent re-check.
+**Independent verification.** Every row marked VERIFIED, in both research rounds, was re-checked by a separate verifier that re-opened the source and tried to refute the row; so was every row of the opposing-views register. Rows that failed were removed or downgraded; rows that passed with a corrected field carry the correction. Every verdict is in [`MARKET_VERIFICATION_LOG.csv`](data/MARKET_VERIFICATION_LOG.csv). SECONDARY and THIRD-PARTY ESTIMATE figure rows were not re-verified: their status already says that the number is not established. In the second round a separate pass tried to confirm each round-one SECONDARY row in its primary source; rows confirmed were raised to VERIFIED and then re-checked like any other, and the rest are listed with what was tried in [`MARKET_SECONDARY_RECHECK.csv`](data/MARKET_SECONDARY_RECHECK.csv). Statuses in `MARKET_PLAYERS.csv` (qualitative facts about companies) were assigned by the researchers and were not part of the independent re-check.
+
+**Opposing views.** `MARKET_VIEWS.csv` holds positions, not facts about the market: what a regulator, a review, an industry body or a company says about where a market is going or whether a product class works. A view is recorded with the party that holds it, a verbatim quote and a neutral one-sentence statement that contains no number absent from the quote. The pages show optimistic and sceptical positions side by side and do not adjudicate; weighing them is done only under *Implications*, which is judgement. Which positions were recorded was the researchers' choice, so the register is not a survey of opinion, and a market with a single stance means only that one was found.
 
 ## 4. What must not be compared
 
@@ -74,7 +78,7 @@ A serviceable market (SAM) is computed only where a sourced filter exists, and a
 
 ## 6. Depth
 
-Depth follows two things: how close the market is to a product ASRP actually states it sells or plans to sell next, and how much primary data is public. Markets marked *core* carry company filings, regulatory routes and at least two independent size estimates where they exist; markets marked *context* carry the frame only. One cluster (cultured meat, agri inputs, vertical farming, mushrooms) was researched in a single pass with fewer sources than the others; its gaps are listed.
+Depth follows two things: how close the market is to a product ASRP actually states it sells or plans to sell next, and how much primary data is public. Markets marked *core* carry company filings, regulatory routes and at least two independent size estimates where they exist; markets marked *context* carry the frame only. The work ran in two rounds: the first built the registers, the second returned to every market for primary filings behind press-relayed figures, regulatory and eligibility rules, price comparables, the Russian-language market and opposing views.
 
 ## 7. Reproducing
 
@@ -89,7 +93,8 @@ python3 -m unittest discover -s tests   # includes tests/test_market.py
 
 ## 8. Known limits
 
-- Sources were read by automated fetch. Several official sites refuse it (sec.gov without a declared client, bayer.com, kickstarter.com, census.gov, many newswires), which is why some company figures are SECONDARY although a primary document exists.
-- The web-search allowance ran out during research; several planned comparables were never searched and are listed as gaps.
-- Live pages (prices, platform dashboards, PubMed counts, crypto market data) are snapshots of 2026-12-07 and will drift.
+- Sources were read by automated fetch. Several official sites refuse it (census.gov, the US defence budget and DARPA sites, kickstarter.com, the NFT trackers, many investor-relations pages and newswires). A refusal was left alone: the figure stays SECONDARY, or becomes a gap, although a primary document exists.
+- The web-search allowance ran out during the first round; the second round returned to the affected markets, and what is still missing is listed as gaps.
+- Two company accounts (Marlow Foods, ZOE) are scanned filings read by OCR, and some long quotes from sec.gov were read in fragments; the rows say so.
+- Live pages (prices, platform dashboards, PubMed counts, crypto market data) are snapshots of their retrieval date and will drift.
 - Research agencies do not publish their methods; their figures are shown as ranges and never used as the base of a scenario without saying so.

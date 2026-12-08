@@ -109,5 +109,5 @@
 <line x1='24.0' y1='680.0' x2='1176.0' y2='680.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
 <text x='24' y='704' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: NCBI E-utilities esearch; International Journal of Dream Research (rows R8-049, R8-051…R8-074); repository claims C05; derived D51, D52;</text>
 <text x='24' y='725' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>retrieved 2026-12-07.</text>
-<text x='24' y='746' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - VERIFIED: live PubMed counts (R8-051…R8-074), will drift; R8-049 is SECONDARY; C05 is a repository claim.</text>
+<text x='24' y='746' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - live PubMed counts will drift; by row status: VERIFIED: R8-051…R8-074; SECONDARY: R8-049; C05 is a repository claim.</text>
 </svg>

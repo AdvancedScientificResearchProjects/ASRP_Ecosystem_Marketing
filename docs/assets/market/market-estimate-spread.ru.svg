@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 844" width="1200" height="844" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 865" width="1200" height="865" role="img" aria-labelledby="t d">
 <title id="t">Где агентства расходятся в оценках</title>
 <desc id="d">Где расходятся исследовательские агентства: оценки рынка 2025 года на логарифмической шкале. Лечение рубцов: Grand View Research 2,9 млрд $ - Mordor Intelligence 24,78 млрд $, 8,54×; Спортивное питание: Mordor Intelligence 33,33 млрд $ - Grand View Research 71,6 млрд $, 2,15×; Средства для сна: Grand View Research 49,1 млрд $ - Mordor Intelligence 91,76 млрд $, 1,87×; Комбуча: Mordor Intelligence 3,25 млрд $ - Grand View Research 4,8 млрд $, 1,48×; Астаксантин: Mordor Intelligence 445,28 млн $ - Global Market Insights 585 млн $, 1,31×; Премиальный шоколад: Mordor Intelligence 25,91 млрд $ - Grand View Research 32,9 млрд $, 1,27×; БАД: Precedence Research 196 млрд $ - Grand View Research 209,5 млрд $, 1,07×; Фракционирование плазмы: Global Market Insights 36,7 млрд $ - Mordor Intelligence 38,88 млрд $, 1,06×. Разброс больше примерно 2× означает разные определения рынка: лечение рубцов 8,54×, спортивное питание 2,15×.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='844' rx='18' fill='url(#bg)'/>
+<rect width='1200' height='865' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Где агентства расходятся в оценках</text>
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Размер рынка 2025, млрд $, логарифмическая шкала; мин. и макс.</text>
@@ -80,7 +80,8 @@
 <text x='24' y='760' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: Grand View Research; Mordor Intelligence; Precedence Research; Global Market Insights (строки R2-015, R2-017, R2-052, R2-054,</text>
 <text x='24' y='781' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-004, R3-007, R3-010, R3-012, R3-036, R3-037, R4-015, R4-018, R4-110, R4-113, R8-037, R8-040); расчёт D07, D09, D13…D15, D17, D19,</text>
 <text x='24' y='802' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>D49; получено 2026-12-07.</text>
-<text x='24' y='823' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - THIRD-PARTY ESTIMATE: коммерческие исследовательские агентства; определения не согласованы.</text>
+<text x='24' y='823' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - оценки исследовательских агентств, по статусу строк: THIRD-PARTY ESTIMATE: R2-015, R2-017, R2-052, R2-054, R3-004,</text>
+<text x='24' y='844' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R3-007, R3-010, R3-012, R3-036, R3-037, R4-015, R4-018, R4-110, R4-113, R8-037, R8-040; определения не согласованы.</text>
 <circle cx='32.0' cy='712.0' r='6' fill='none' stroke='#a78bfa' stroke-width='2'/>
 <text x='46' y='717' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>нижняя оценка</text>
 <circle cx='250.0' cy='712.0' r='6' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>

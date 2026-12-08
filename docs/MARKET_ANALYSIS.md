@@ -8,7 +8,7 @@
 
 </div>
 
-> Every figure on this page and the pages behind it was collected from an external source on 2026-12-07 and is stored with its URL, locator and verbatim quote in [`market/data/MARKET_SOURCE_CACHE.csv`](market/data/MARKET_SOURCE_CACHE.csv). Ids in square brackets point to register rows. Figures stated elsewhere in this repository are the project's claims; here they appear only as claims that were checked. Facts and scenarios are kept apart: anything headed *scenario* or *implications* is judgement.
+> Every figure on this page and the pages behind it was collected from an external source on 2026-12-07 or 2026-12-08 (the date is in each row) and is stored with its URL, locator and verbatim quote in [`market/data/MARKET_SOURCE_CACHE.csv`](market/data/MARKET_SOURCE_CACHE.csv). Ids in square brackets point to register rows. Figures stated elsewhere in this repository are the project's claims; here they appear only as claims that were checked. Facts and scenarios are kept apart: anything headed *scenario* or *implications* is judgement.
 
 ---
 
@@ -19,11 +19,12 @@ ASRP is a hub of an ecosystem, so it has many markets, not one. The analysis tak
 - **[Target verticals](market/VERTICALS.md)** — the fourteen markets ASRP wants to sell its growth-modulation technology or nutrition products into.
 - **[Ecosystem directions](market/ECOSYSTEM_DIRECTIONS.md)** — the sixteen markets that ASRP's own products and channels sit in: education, science publishing, media, deep-tech research tracks, consciousness technology, commerce.
 - **[Claim checks and scenarios](market/CLAIM_CHECKS_AND_SCENARIOS.md)** — repository claims set against sourced figures, the scenario arithmetic, the current state of every company TARGET_MARKETS names.
+- **Opposing views** — for every market the section pages carry a table of sourced positions for and against, from [`MARKET_VIEWS.csv`](market/data/MARKET_VIEWS.csv). They are other parties' positions, quoted; this analysis does not adjudicate them in the facts.
 - **[Methodology](market/MARKET_METHODOLOGY.md)** — the evidence rule, the status vocabulary, what must not be compared.
 
 ### How depth was allocated
 
-Depth follows two criteria: how close a market is to something ASRP states it already sells or plans to launch next, and how much primary data is public. *Core* markets carry company filings, regulatory routes and, where they exist, two independent size estimates. *Context* markets (pharma as a whole, vertical farming, mushrooms, yeast, aquaculture, AI, the art market, premium chocolate) carry the frame only: they are either too large for ASRP's entry point to matter against the total, or already analysed in depth elsewhere (the art market in the ASRP.art repository), or peripheral to a single small product. One cluster — cultured meat, agri inputs, vertical farming, mushrooms — was researched in a single pass and is thinner than its *core* label deserves; its gaps are listed in the section.
+Depth follows two criteria: how close a market is to something ASRP states it already sells or plans to launch next, and how much primary data is public. *Core* markets carry company filings, regulatory routes and, where they exist, two independent size estimates. *Context* markets (pharma as a whole, vertical farming, mushrooms, yeast, aquaculture, AI, the art market, premium chocolate) carry the frame only: they are either too large for ASRP's entry point to matter against the total, or already analysed in depth elsewhere (the art market in the ASRP.art repository), or peripheral to a single small product. The work ran in two rounds. The first built the registers; the second went back to every market for what was missing — primary filings behind press-relayed figures, regulatory and eligibility rules, price comparables, the Russian-language market, and positions that disagree with each other.
 
 ### The register in numbers
 
@@ -38,10 +39,11 @@ Depth follows two criteria: how close a market is to something ASRP states it al
 | **Total figures** | **856** |
 | Key players | 304 |
 | Gaps and unconfirmed claims | 276 |
+| Opposing views (optimistic / mixed / sceptical: 33 / 20 / 44) | 97 |
 | Derived rows (script) | 83 |
 <!-- /gen -->
 
-Every row first marked VERIFIED was re-opened by an independent verifier that tried to refute it; the verdicts are in [`MARKET_VERIFICATION_LOG.csv`](market/data/MARKET_VERIFICATION_LOG.csv). No wrong number or magnitude was found. Rows read from a mirror, an aggregator or a relayed agency figure were downgraded, one row with an unclear period was removed, and several dozen had a field (scope, period, source URL, basis) corrected.
+Every row marked VERIFIED, in both rounds, was re-opened by an independent verifier that tried to refute it, and so was every opposing view; the verdicts are in [`MARKET_VERIFICATION_LOG.csv`](market/data/MARKET_VERIFICATION_LOG.csv). No wrong number or magnitude was found in either round. Rows read from a mirror, an aggregator or a relayed agency figure were downgraded, one figure row with an unclear period and one view whose quote was not in the source were removed, and about a hundred rows had a field (scope, period, source URL, locator, basis) corrected. Rows still marked SECONDARY, with what was tried to confirm each, are listed in [`MARKET_SECONDARY_RECHECK.csv`](market/data/MARKET_SECONDARY_RECHECK.csv).
 
 ![Evidence coverage by market](assets/market/market-evidence-coverage.en.svg)
 
@@ -95,7 +97,7 @@ The anchor figure is the single best-sourced number that frames the market. It i
 
 ---
 
-## What the sources show — ten findings
+## What the sources show — sixteen findings
 
 **1. The cultivated-meat window has narrowed.** Private investment in the sector fell to $73.9 million in 2025 [R1-001] from $139 million a year earlier [R1-002]; only three companies had sustained sales [R1-008]; seven US states restrict sales [R1-009]. The cost lever ASRP's pitch names — culture media — has already fallen by over 99 percent in a decade according to the same report [R1-011].
 
@@ -117,6 +119,23 @@ The anchor figure is the single best-sourced number that frames the market. It i
 
 **10. ASRP's own price points sit far from the nearest mass comparables.** The stated DAAT Crystal price [C09] is 8.77 x the Oura Ring 5 [D28]; the base year-1 store scenario [C16] is 89.7 x the average sales of an active Etsy seller [D59]. Gaia, the closest listed company in consciousness media, earns about 110 USD per member per year [D37].
 
+## Opposing views
+
+The second round collected sourced positions that disagree about where each market is going — more of them sceptical than optimistic — from regulators, peer-reviewed reviews, company filings and industry bodies. Every market's section sets them side by side and the narrative's last fact paragraph summarises them. Three patterns recur. Where an industry body is optimistic, the sceptical side is usually a regulator or a systematic review (probiotics, supplements, personalised nutrition, lucid-dream induction). Where a company is optimistic, the sceptical side is often the same company's risk disclosure or accounts (plasma, caviar, bio-materials). And in several markets only one side was found; the section says so.
+
+
+**11. US defence grants are closed to a company that is not US-owned.** SBIR/STTR awards run up to $335,937 for Phase I [R11-001] and $2,239,578 for Phase II [R11-002], but the awardee must be more than 50% owned and controlled by US citizens or permanent residents [R11-003] and have a place of business in the United States [R11-004]. The European Defence Fund lets entities from non-associated third countries take part only without receiving funding [R11-012]. No public source supports the repository's statement that DARPA proposal-portal access is "already active" [R6-G03].
+
+**12. The planned jurisdiction restricts the planned token business.** The AIFC rules on digital-asset activities say an authorised firm may not carry on an activity related to a utility token or non-fungible token [R15-009]; no rule on a token offering was found in the text read [R9-G10]. In the EU, NFTs that are part of a series or collection may fall within MiCA [R15-007]. Chainalysis identified 262 users who repeatedly sold NFTs to addresses they financed themselves [R15-001].
+
+**13. "Gut-healing" and "probiotic" are regulated words.** In the EU no health claim on probiotics is authorised [R13-013], and the Commission treats the word "probiotic" on a food as a health claim in itself [R13-014]. In the US a supplement that carries a disease claim is regulated as a drug [R13-003], and FDA warning letters have applied this to probiotic products marketed for ulcerative colitis and inflammatory bowel disease [R13-007]. Poppi, bought by PepsiCo for $1.95 billion in cash [R13-025], agreed to an $8.9 million settlement over its gut-health advertising according to press reports [R13-058].
+
+**14. The nearest priced comparables for the crystal are frequency and neurofeedback devices, and that category draws enforcement.** A Sens.ai headset lists at $1,500 [R12-004] and a Healy Pro from $4,049 [R12-007]; the stated DAAT Crystal price [C09] is 2.33 x the first [D66] and 0.86 x the second [D67]. None is like-for-like, and no crystal sold for cognition with a published basis was found [R12-G08]. The FTC obtained $2 million from Lumosity [R12-045] and at least $4 million over the Quell wearable [R12-046] for unsupported claims.
+
+**15. The closest comparables with public accounts show how hard these markets are.** ZOE's revenue fell 48.5 % in a year [D63]; Quorn's maker ran an operating margin of -7.86 % [D69]; Bolt Threads' parent reports an accumulated deficit of $472.3 million [R15-020] and stopped developing its mycelium leather [R15-023]. Oura is the counter-example: revenue of $907.9 million in fiscal 2025 [R12-014], up 123 % [D64], with membership at 17.5 % of revenue [D65]. Of the vertical farms the press tallies, Plenty had raised $940 million+ [R10-029] and Bowery $938 million [R10-030] before failing.
+
+**16. The Russian-language market now has numbers.** AKAR puts 2025 advertising at 981.6 billion RUB [R14-001], of which internet services are 510.1 billion [R14-002], or 52.0 % [D71]. Smart Ranking, an agency, puts the top-100 EdTech companies' third-quarter 2026 revenue at 43,5 billion RUB [R14-010]. No current size exists for the esoteric and self-development course segment that the school sells into [R14-G02].
+
 ---
 
 ## Figures
@@ -134,6 +153,28 @@ All figures are generated by [`tools/gen_market_figures.py`](../tools/gen_market
 ![Lucid-dreaming research output](assets/market/market-lucid-dream-research.en.svg)
 
 ![Scenarios](assets/market/market-scenarios.en.svg)
+
+![One anchor figure per market](assets/market/market-anchor-figures.en.svg)
+
+![Opposing views by market](assets/market/market-opposing-views.en.svg)
+
+![One optimistic and one sceptical position for eight markets](assets/market/market-opposing-views-positions.en.svg)
+
+![Regulatory and eligibility gates](assets/market/market-regulatory-gates.en.svg)
+
+![What the closest comparables reported](assets/market/market-company-outcomes.en.svg)
+
+![Russian-language market: advertising and EdTech](assets/market/market-russian-market.en.svg)
+
+![Target companies: current state (1)](assets/market/market-target-companies-1.en.svg)
+
+![Target companies: current state (2)](assets/market/market-target-companies-2.en.svg)
+
+![Target companies: current state (3)](assets/market/market-target-companies-3.en.svg)
+
+![Gaps by market and verification verdicts](assets/market/market-gaps-and-verification.en.svg)
+
+Figures that belong to one market (cultivated meat, wound care, defence R&D, scholarly publishing, wearable prices) are shown in that market's section.
 
 ---
 
@@ -181,10 +222,10 @@ A serviceable or obtainable market is computed only where the registers hold a s
 
 Gaps are listed per market on the two section pages and in [`MARKET_GAPS.csv`](market/data/MARKET_GAPS.csv). The ones that matter most:
 
-- No primary size for cultivated-meat sales, the global seed and crop-protection market, vertical farming, world caviar production, haemostasis diagnostics, STM publishing, or the Kickstarter distribution by category.
-- Company filings that exist but would not open to automated fetch (Bayer, Corteva segments, Abbott, PepsiCo, US Census e-commerce) — recorded as SECONDARY.
+- No primary size for cultivated-meat sales, the global seed and crop-protection market, haemostasis diagnostics, STM publishing, or the Kickstarter distribution by category. Vertical farming and world caviar volume now have agency or consultant estimates only.
+- Official documents that exist but refuse automated requests: Corteva segments, US Census e-commerce, Kickstarter statistics, the NFT trackers' own pages, the DIA document behind the AAWSAP amounts — recorded as SECONDARY. Bayer, Abbott and PepsiCo were confirmed in primary sources in the second round.
 - Nothing primary on crystals or "spiritual products": two agency estimates only, and no comparable price for the stated DAAT Crystal price.
-- DARPA and Biological Technologies Office budget lines, SBIR award sizes and contractor-eligibility rules were not retrieved.
+- DARPA and Biological Technologies Office budget lines were not retrieved (the budget documents refuse automated requests); SBIR award limits and ownership rules were.
 - Revenue of the closest private comparables (Mindvalley, ZOE, Oura, Calm, Headspace, Poppi, Olipop) is not disclosed or only press-reported.
 
 ---
@@ -196,6 +237,10 @@ Gaps are listed per market on the two section pages and in [`MARKET_GAPS.csv`](m
 3. Section pages are generated from the registers so that the English and Russian tables cannot drift; only the narrative, this hub and the methodology are hand-written.
 4. Source quotes are kept in the original language and are never translated.
 5. A figure relayed by an official body from a research agency is THIRD-PARTY ESTIMATE, not VERIFIED; a company release read in a mirror copy is SECONDARY.
-6. Independent verification covered rows marked VERIFIED, as requested; SECONDARY and THIRD-PARTY rows keep the researchers' reading.
+6. Independent verification covered rows marked VERIFIED and all opposing views; SECONDARY and THIRD-PARTY figure rows keep the researchers' reading.
 7. Scenario volumes (members, articles, driven sales) are placeholders chosen to show scale; they are not forecasts and have no evidence behind them.
 8. Existing documents were not edited apart from adding links to this analysis; contradictions are shown here.
+9. Opposing views are other parties' positions. Which positions to record was the researchers' choice; the register does not claim to be a complete survey of opinion, and a market with one stance recorded means only one was found.
+10. Figures on live pages (price lists, the tokenised-asset tracker, PubMed counts) drift; the row holds what the page showed on its retrieval date.
+11. Two company accounts were scanned filings read by OCR (Marlow Foods, ZOE); the rows say so.
+12. A site that refused automated requests was left alone; the figure stays SECONDARY or becomes a gap.

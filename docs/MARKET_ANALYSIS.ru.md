@@ -38,6 +38,7 @@ ASRP — центр экосистемы, поэтому у него много 
 | **Всего цифр** | **856** |
 | Ключевые игроки | 304 |
 | Пробелы и непроверенные заявления | 276 |
+| Противоположные точки зрения (оптимистичных / смешанных / скептических: 33 / 20 / 44) | 97 |
 | Производные строки (скрипт) | 83 |
 <!-- /gen -->
 
@@ -134,6 +135,26 @@ ASRP — центр экосистемы, поэтому у него много 
 ![Объём исследований осознанных сновидений](assets/market/market-lucid-dream-research.ru.svg)
 
 ![Сценарии](assets/market/market-scenarios.ru.svg)
+
+![Одна опорная цифра на рынок](assets/market/market-anchor-figures.ru.svg)
+
+![Противоположные точки зрения по рынкам](assets/market/market-opposing-views.ru.svg)
+
+![Одна оптимистичная и одна скептическая позиция по восьми рынкам](assets/market/market-opposing-views-positions.ru.svg)
+
+![Регуляторные и квалификационные барьеры](assets/market/market-regulatory-gates.ru.svg)
+
+![Что сообщили ближайшие аналоги](assets/market/market-company-outcomes.ru.svg)
+
+![Русскоязычный рынок: реклама и EdTech](assets/market/market-russian-market.ru.svg)
+
+![Целевые компании: текущее состояние (1)](assets/market/market-target-companies-1.ru.svg)
+
+![Целевые компании: текущее состояние (2)](assets/market/market-target-companies-2.ru.svg)
+
+![Целевые компании: текущее состояние (3)](assets/market/market-target-companies-3.ru.svg)
+
+![Пробелы по рынкам и вердикты проверки](assets/market/market-gaps-and-verification.ru.svg)
 
 ---
 

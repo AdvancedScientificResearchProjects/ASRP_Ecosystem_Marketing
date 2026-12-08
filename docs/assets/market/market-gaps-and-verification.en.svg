@@ -1,0 +1,307 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1301" width="1200" height="1301" role="img" aria-labelledby="t d">
+<title id="t">What is still unknown, and how figures were checked</title>
+<desc id="d">Open gaps per market and verification verdicts. The gap register holds 276 rows (30 markets plus cross-cutting claims): CONTRADICTED 8, UNCONFIRMED 33, SECONDARY only 64, NOT DISCLOSED 18, UNKNOWN 121, PARTLY CLOSED 10, CLOSED 18, other 4. Verification ran in two rounds: of 591 figure checks 491 were CONFIRMED and 100 led to a change; the 98 checks of sourced positions are counted apart. round 1 figures: CONFIRMED 280, CONFIRMED_WITH_CORRECTION 37, NOT_PRIMARY 15, SCOPE_MISMATCH 1; round 2 figures: CONFIRMED 211, CONFIRMED_WITH_CORRECTION 40, NOT_PRIMARY 4, SOURCE_UNREACHABLE 3; round 2 positions: CONFIRMED 65, CONFIRMED_WITH_CORRECTION 25, NOT_PRIMARY 3, SOURCE_UNREACHABLE 4, QUOTE_NOT_FOUND 1</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='1301' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>What is still unknown, and how figures were checked</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Left: gap rows per market by result. Right: verdicts by round</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>GAPS AND CHECKS</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>The gap register holds 276 rows (30 markets plus cross-cutting claims): CONTRADICTED 8, UNCONFIRMED 33, SECONDARY</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>only 64, NOT DISCLOSED 18, UNKNOWN 121, PARTLY CLOSED 10, CLOSED 18, other 4. Verification ran in two rounds: of</text>
+<text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>591 figure checks 491 were CONFIRMED and 100 led to a change; the 98 checks of sourced positions are counted apart.</text>
+<rect x='24' y='178' width='720' height='982' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='40' y='206' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800' letter-spacing='0.6'>GAP ROWS PER MARKET, BY RESULT</text>
+<rect x='42.0' y='220.0' width='14.0' height='14.0' rx='2' fill='#ffcf5c' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='62' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>CONTRADICTED</text>
+<rect x='204.4' y='220.0' width='14.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='224.4' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>UNCONFIRMED</text>
+<rect x='359.9' y='220.0' width='14.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='379.9' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>SECONDARY only</text>
+<rect x='525.9' y='220.0' width='14.0' height='14.0' rx='2' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='545.9' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>NOT DISCLOSED</text>
+<rect x='42.0' y='244.0' width='14.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='62' y='256' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>UNKNOWN</text>
+<rect x='156.7' y='244.0' width='14.0' height='14.0' rx='2' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='176.7' y='256' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>PARTLY CLOSED</text>
+<rect x='323.6' y='244.0' width='14.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='343.6' y='256' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>CLOSED</text>
+<rect x='424.8' y='244.0' width='14.0' height='14.0' rx='2' fill='#d9def5' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='444.8' y='256' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>other</text>
+<text x='42' y='280' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>other = CONFIRMED with caveat, NOT DISCLOSED / UNKNOWN, PUBLIC BUT OLD, n/a</text>
+<rect x='30.0' y='332.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='349' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Online education</text>
+<rect x='424.0' y='337.0' width='15.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='337.0' width='60.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='499.0' y='337.0' width='45.0' height='14.0' rx='2' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='544.0' y='337.0' width='120.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='672.0' y='349' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>16</text>
+<text x='42' y='372' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Neurotechnology, BCI and biohybrid compute</text>
+<rect x='424.0' y='360.0' width='30.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='360.0' width='75.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='529.0' y='360.0' width='30.0' height='14.0' rx='2' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='559.0' y='360.0' width='75.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='634.0' y='360.0' width='15.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='657.0' y='372' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>15</text>
+<rect x='30.0' y='378.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='395' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>NFTs, tokenised assets and token issuance</text>
+<rect x='424.0' y='383.0' width='15.0' height='14.0' rx='2' fill='#ffcf5c' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='383.0' width='15.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='383.0' width='90.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='544.0' y='383.0' width='60.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='604.0' y='383.0' width='15.0' height='14.0' rx='2' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='627.0' y='395' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>13</text>
+<text x='42' y='418' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Defense R&amp;D funding</text>
+<rect x='424.0' y='406.0' width='30.0' height='14.0' rx='2' fill='#ffcf5c' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='406.0' width='45.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='499.0' y='406.0' width='45.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='544.0' y='406.0' width='45.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='589.0' y='406.0' width='15.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='612.0' y='418' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>12</text>
+<rect x='30.0' y='424.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='441' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Sleep economy and lucid dreaming</text>
+<rect x='424.0' y='429.0' width='15.0' height='14.0' rx='2' fill='#ffcf5c' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='429.0' width='30.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='469.0' y='429.0' width='15.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='484.0' y='429.0' width='15.0' height='14.0' rx='2' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='499.0' y='429.0' width='90.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='589.0' y='429.0' width='15.0' height='14.0' rx='2' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='612.0' y='441' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>12</text>
+<text x='42' y='464' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Sports nutrition</text>
+<rect x='424.0' y='452.0' width='30.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='452.0' width='60.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='514.0' y='452.0' width='60.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='574.0' y='452.0' width='30.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='612.0' y='464' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>12</text>
+<rect x='30.0' y='470.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='487' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Bioreactors: spirulina, chlorella, microalgae</text>
+<rect x='424.0' y='475.0' width='15.0' height='14.0' rx='2' fill='#ffcf5c' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='475.0' width='15.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='475.0' width='15.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='469.0' y='475.0' width='75.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='544.0' y='475.0' width='15.0' height='14.0' rx='2' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='559.0' y='475.0' width='15.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='574.0' y='475.0' width='15.0' height='14.0' rx='2' fill='#d9def5' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='597.0' y='487' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>11</text>
+<text x='42' y='510' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Blood plasma products and haemostasis</text>
+<rect x='424.0' y='498.0' width='30.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='498.0' width='15.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='469.0' y='498.0' width='30.0' height='14.0' rx='2' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='499.0' y='498.0' width='75.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='574.0' y='498.0' width='15.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='597.0' y='510' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>11</text>
+<rect x='30.0' y='516.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='533' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Cultured meat and cell-based nutrition</text>
+<rect x='424.0' y='521.0' width='30.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='521.0' width='15.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='469.0' y='521.0' width='15.0' height='14.0' rx='2' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='484.0' y='521.0' width='105.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='597.0' y='533' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>11</text>
+<text x='42' y='556' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Probiotics</text>
+<rect x='424.0' y='544.0' width='15.0' height='14.0' rx='2' fill='#ffcf5c' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='544.0' width='15.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='544.0' width='45.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='499.0' y='544.0' width='15.0' height='14.0' rx='2' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='514.0' y='544.0' width='60.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='574.0' y='544.0' width='15.0' height='14.0' rx='2' fill='#d9def5' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='597.0' y='556' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>11</text>
+<rect x='30.0' y='562.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='579' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Scholarly publishing</text>
+<rect x='424.0' y='567.0' width='45.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='469.0' y='567.0' width='120.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='597.0' y='579' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>11</text>
+<text x='42' y='602' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Aquaculture and caviar</text>
+<rect x='424.0' y='590.0' width='15.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='590.0' width='15.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='590.0' width='75.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='529.0' y='590.0' width='15.0' height='14.0' rx='2' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='544.0' y='590.0' width='30.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='582.0' y='602' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>10</text>
+<rect x='30.0' y='608.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='625' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>E-commerce and crowdfunding</text>
+<rect x='424.0' y='613.0' width='30.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='613.0' width='30.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='484.0' y='613.0' width='90.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='582.0' y='625' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>10</text>
+<text x='42' y='648' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Personalised nutrition</text>
+<rect x='424.0' y='636.0' width='30.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='636.0' width='15.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='469.0' y='636.0' width='90.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='559.0' y='636.0' width='15.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='582.0' y='648' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>10</text>
+<rect x='30.0' y='654.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='671' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Wellness wearables and crystals</text>
+<rect x='424.0' y='659.0' width='30.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='659.0' width='75.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='529.0' y='659.0' width='15.0' height='14.0' rx='2' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='544.0' y='659.0' width='30.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='582.0' y='671' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>10</text>
+<text x='42' y='694' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Bio-based materials and fashion</text>
+<rect x='424.0' y='682.0' width='60.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='484.0' y='682.0' width='75.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='567.0' y='694' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>9</text>
+<rect x='30.0' y='700.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='717' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Premium chocolate and cocoa</text>
+<rect x='424.0' y='705.0' width='30.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='705.0' width='45.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='499.0' y='705.0' width='45.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='544.0' y='705.0' width='15.0' height='14.0' rx='2' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='567.0' y='717' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>9</text>
+<text x='42' y='740' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Yeast and industrial fermentation</text>
+<rect x='424.0' y='728.0' width='30.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='728.0' width='30.0' height='14.0' rx='2' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='484.0' y='728.0' width='60.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='544.0' y='728.0' width='15.0' height='14.0' rx='2' fill='#d9def5' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='567.0' y='740' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>9</text>
+<rect x='30.0' y='746.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='763' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Agri-holdings</text>
+<rect x='424.0' y='751.0' width='15.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='751.0' width='45.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='484.0' y='751.0' width='45.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='529.0' y='751.0' width='15.0' height='14.0' rx='2' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='552.0' y='763' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>8</text>
+<text x='42' y='786' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Digital media and advertising</text>
+<rect x='424.0' y='774.0' width='15.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='774.0' width='90.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='529.0' y='774.0' width='15.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='552.0' y='786' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>8</text>
+<rect x='30.0' y='792.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='809' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Wound care (military and civilian)</text>
+<rect x='424.0' y='797.0' width='15.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='797.0' width='45.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='484.0' y='797.0' width='30.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='514.0' y='797.0' width='15.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='529.0' y='797.0' width='15.0' height='14.0' rx='2' fill='#d9def5' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='552.0' y='809' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>8</text>
+<text x='42' y='832' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Dietary supplements and nutrition ingredients</text>
+<rect x='424.0' y='820.0' width='15.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='820.0' width='45.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='484.0' y='820.0' width='15.0' height='14.0' rx='2' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='499.0' y='820.0' width='30.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='537.0' y='832' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>7</text>
+<rect x='30.0' y='838.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='855' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Forecasting and prediction markets</text>
+<rect x='424.0' y='843.0' width='45.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='469.0' y='843.0' width='60.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='537.0' y='855' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>7</text>
+<text x='42' y='878' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Gut-health functional beverages</text>
+<rect x='424.0' y='866.0' width='30.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='866.0' width='30.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='484.0' y='866.0' width='15.0' height='14.0' rx='2' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='499.0' y='866.0' width='15.0' height='14.0' rx='2' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='522.0' y='878' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>6</text>
+<rect x='30.0' y='884.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='901' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Art market</text>
+<rect x='424.0' y='889.0' width='15.0' height='14.0' rx='2' fill='#ffcf5c' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='889.0' width='45.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='484.0' y='889.0' width='15.0' height='14.0' rx='2' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='507.0' y='901' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>5</text>
+<text x='42' y='924' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Mushrooms and mycoprotein</text>
+<rect x='424.0' y='912.0' width='15.0' height='14.0' rx='2' fill='#ffcf5c' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='912.0' width='15.0' height='14.0' rx='2' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='912.0' width='30.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='484.0' y='912.0' width='15.0' height='14.0' rx='2' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='507.0' y='924' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>5</text>
+<rect x='30.0' y='930.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='947' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Vertical farming</text>
+<rect x='424.0' y='935.0' width='15.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='935.0' width='45.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='484.0' y='935.0' width='15.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='507.0' y='947' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>5</text>
+<text x='42' y='970' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Wellness economy</text>
+<rect x='424.0' y='958.0' width='45.0' height='14.0' rx='2' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='469.0' y='958.0' width='30.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='507.0' y='970' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>5</text>
+<rect x='30.0' y='976.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='993' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Pharma and bioprocess</text>
+<rect x='424.0' y='981.0' width='15.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='439.0' y='981.0' width='15.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='981.0' width='30.0' height='14.0' rx='2' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='492.0' y='993' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>4</text>
+<text x='42' y='1016' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Artificial intelligence</text>
+<rect x='424.0' y='1004.0' width='30.0' height='14.0' rx='2' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='1004.0' width='15.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='477.0' y='1016' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>3</text>
+<rect x='30.0' y='1022.0' width='708.0' height='23.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='42' y='1039' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>all markets (cross-cutting claims)</text>
+<rect x='424.0' y='1027.0' width='30.0' height='14.0' rx='2' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<rect x='454.0' y='1027.0' width='15.0' height='14.0' rx='2' fill='#8ea0d6' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='477.0' y='1039' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>3</text>
+<rect x='756' y='178' width='420' height='982' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='772' y='206' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800' letter-spacing='0.6'>VERIFICATION VERDICTS (ROWS)</text>
+<text x='774' y='246' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>CONFIRMED</text>
+<text x='774' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 1 · figures</text>
+<rect x='928.0' y='259.0' width='174.0' height='14.0' rx='3' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='1110.0' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>280</text>
+<text x='774' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 2 · figures</text>
+<rect x='928.0' y='281.0' width='131.1' height='14.0' rx='3' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='1067.1' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>211</text>
+<text x='774' y='315' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 2 · positions</text>
+<rect x='928.0' y='303.0' width='40.4' height='14.0' rx='3' fill='#34d399' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='976.4' y='315' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>65</text>
+<text x='774' y='336' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>value and quote found at the cited source; status</text>
+<text x='774' y='357' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>kept</text>
+<text x='774' y='392' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>CONFIRMED_WITH_CORRECTION</text>
+<text x='774' y='417' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 1 · figures</text>
+<rect x='928.0' y='405.0' width='23.0' height='14.0' rx='3' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='959.0' y='417' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='800'>37</text>
+<text x='774' y='439' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 2 · figures</text>
+<rect x='928.0' y='427.0' width='24.9' height='14.0' rx='3' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='960.9' y='439' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='800'>40</text>
+<text x='774' y='461' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 2 · positions</text>
+<rect x='928.0' y='449.0' width='15.5' height='14.0' rx='3' fill='#4ecdc4' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='951.5' y='461' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='800'>25</text>
+<text x='774' y='482' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>figure kept; a descriptive field was corrected,</text>
+<text x='774' y='503' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>most often source_locator (35), scope (25),</text>
+<text x='774' y='524' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>claim (19)</text>
+<text x='774' y='559' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>NOT_PRIMARY</text>
+<text x='774' y='584' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 1 · figures</text>
+<rect x='928.0' y='572.0' width='9.3' height='14.0' rx='3' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='945.3' y='584' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>15</text>
+<text x='774' y='606' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 2 · figures</text>
+<rect x='928.0' y='594.0' width='3.0' height='14.0' rx='3' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='939' y='606' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>4</text>
+<text x='774' y='628' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 2 · positions</text>
+<rect x='928.0' y='616.0' width='3.0' height='14.0' rx='3' fill='#ffa657' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='939' y='628' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>3</text>
+<text x='774' y='649' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>figure present, but the source is not primary: 22</text>
+<text x='774' y='670' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>rows downgraded to SECONDARY</text>
+<text x='774' y='705' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>SOURCE_UNREACHABLE</text>
+<text x='774' y='730' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 1 · figures</text>
+<text x='936.0' y='730' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='800'>0</text>
+<text x='774' y='752' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 2 · figures</text>
+<rect x='928.0' y='740.0' width='3.0' height='14.0' rx='3' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='939' y='752' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>3</text>
+<text x='774' y='774' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 2 · positions</text>
+<rect x='928.0' y='762.0' width='3.0' height='14.0' rx='3' fill='#6f9bff' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='939' y='774' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>4</text>
+<text x='774' y='795' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>the source could not be opened or read; 5 rows</text>
+<text x='774' y='816' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>downgraded to SECONDARY, the others kept as</text>
+<text x='774' y='837' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>they were</text>
+<text x='774' y='872' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>SCOPE_MISMATCH</text>
+<text x='774' y='897' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 1 · figures</text>
+<rect x='928.0' y='885.0' width='3.0' height='14.0' rx='3' fill='#ffcf5c' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='939' y='897' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>1</text>
+<text x='774' y='919' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 2 · figures</text>
+<text x='936.0' y='919' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='800'>0</text>
+<text x='774' y='941' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 2 · positions</text>
+<text x='936.0' y='941' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='800'>0</text>
+<text x='774' y='962' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>the row did not match its source text: removed</text>
+<text x='774' y='983' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>from the register (R5-005)</text>
+<text x='774' y='1018' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>QUOTE_NOT_FOUND</text>
+<text x='774' y='1043' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 1 · figures</text>
+<text x='936.0' y='1043' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='800'>0</text>
+<text x='774' y='1065' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 2 · figures</text>
+<text x='936.0' y='1065' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='800'>0</text>
+<text x='774' y='1087' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>round 2 · positions</text>
+<rect x='928.0' y='1075.0' width='3.0' height='14.0' rx='3' fill='#a78bfa' fill-opacity='0.95' stroke='none' stroke-width='1'/>
+<text x='939' y='1087' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='800'>1</text>
+<text x='774' y='1108' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>the quoted sentence was not found in the source:</text>
+<text x='774' y='1129' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>removed from the register (R11-V09)</text>
+<line x1='24.0' y1='1172.0' x2='1176.0' y2='1172.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1196' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: MARKET_GAPS.csv, rows R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14,</text>
+<text x='24' y='1217' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R2-G01…R2-G26, R3-G01…R3-G21, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14,</text>
+<text x='24' y='1238' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (all 276); MARKET_VERIFICATION_LOG.csv, all 689 verdict rows (two rounds); retrieved</text>
+<text x='24' y='1259' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-07 and 2026-12-08.</text>
+<text x='24' y='1280' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - register bookkeeping, not market figures: gap rows counted by result; verification verdicts counted as logged.</text>
+</svg>

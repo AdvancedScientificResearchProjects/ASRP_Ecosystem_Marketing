@@ -258,6 +258,7 @@ def claims_page(lang, reg, figs, players, gaps, derived, tm):
 
 
 def hub_blocks(lang, reg, figs, players, gaps, derived):
+    VC = tuple(sum(1 for v in VIEWS if v["stance"] == k) for k in ("bull", "mixed", "bear"))
     ru = lang == "ru"
     fb = {r["id"]: r for r in figs}
     cnt = collections.defaultdict(collections.Counter)
@@ -290,6 +291,7 @@ def hub_blocks(lang, reg, figs, players, gaps, derived):
         "| **%s** | **%d** |" % ("Всего цифр" if ru else "Total figures", len(figs)),
         "| %s | %d |" % ("Ключевые игроки" if ru else "Key players", len(players)),
         "| %s | %d |" % ("Пробелы и непроверенные заявления" if ru else "Gaps and unconfirmed claims", len(gaps)),
+        "| %s | %d |" % ("Противоположные точки зрения (оптимистичных / смешанных / скептических: %d / %d / %d)" % VC if ru else "Opposing views (optimistic / mixed / sceptical: %d / %d / %d)" % VC, len(VIEWS)),
         "| %s | %d |" % ("Производные строки (скрипт)" if ru else "Derived rows (script)", len(derived))]
     o = ["| id | " + ("Проверка | Результат | Формула |" if ru else "Check | Result | Formula |"), "|---|---|---|---|"]
     for d in derived:

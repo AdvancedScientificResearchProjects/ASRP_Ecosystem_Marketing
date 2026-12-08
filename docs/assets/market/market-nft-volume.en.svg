@@ -64,5 +64,5 @@
 <line x1='24.0' y1='697.0' x2='1176.0' y2='697.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
 <text x='24' y='721' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: Cointelegraph (citing CryptoSlam); Decrypt (citing DappRadar); The Block (citing DappRadar) (rows R9-001…R9-010); repository claims C03,</text>
 <text x='24' y='742' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C04; retrieved 2026-12-07.</text>
-<text x='24' y='763' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - SECONDARY: figures relayed by press (R9-001…R9-010); repository claims C03, C04 are not sourced.</text>
+<text x='24' y='763' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - tracker figures by row status: SECONDARY: R9-001…R9-010; repository claims C03, C04 are not sourced.</text>
 </svg>

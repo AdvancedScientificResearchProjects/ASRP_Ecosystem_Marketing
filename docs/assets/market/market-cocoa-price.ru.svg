@@ -66,5 +66,5 @@
 <line x1='24.0' y1='769.0' x2='1176.0' y2='769.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
 <text x='24' y='793' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: World Bank (Commodity Markets Pink Sheet); World Bank (блог Prospects Group) (строки R4-051…R4-099); заявления репозитория C06;</text>
 <text x='24' y='814' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>расчёт D21, D22, D24; получено 2026-12-07.</text>
-<text x='24' y='835' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - VERIFIED: месячные средние Всемирного банка (строки R4-051…R4-097) и названные им причины.</text>
+<text x='24' y='835' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - месячные средние Всемирного банка и названные им причины, по статусу строк: VERIFIED: R4-051…R4-099.</text>
 </svg>

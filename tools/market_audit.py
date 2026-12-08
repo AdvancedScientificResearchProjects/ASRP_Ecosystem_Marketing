@@ -24,7 +24,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import market_data as md  # noqa: E402
 import market_derive  # noqa: E402
 
-ID = re.compile(r"\b(R\d-\d{3}|[DSCA]\d{2}|R\d-[PG]\d{2})\b")
+ID = re.compile(r"\b(R\d{1,2}-\d{3}|[DSCA]\d{2}|R\d{1,2}-[PGV]\d{2,3})\b")
 NUMTOK = re.compile(r"\d[\d.,  ]*\d|\d")
 
 
@@ -36,7 +36,9 @@ def row_tokens():
     """id -> set of digit strings printed anywhere in that row."""
     out = {}
     for name in ("MARKET_SOURCE_CACHE.csv", "MARKET_DERIVED.csv", "MARKET_REPO_CLAIMS.csv", "MARKET_SCENARIO_ASSUMPTIONS.csv",
-                 "MARKET_PLAYERS.csv", "MARKET_GAPS.csv"):
+                 "MARKET_PLAYERS.csv", "MARKET_GAPS.csv", "MARKET_VIEWS.csv"):
+        if not os.path.exists(os.path.join(md.DATA, name)):
+            continue
         for r in md.load(name):
             toks = set()
             for v in r.values():
@@ -105,7 +107,7 @@ def main():
         s = re.sub(r"<!-- gen:\w+ -->.*?<!-- /gen -->", "", open(p, encoding="utf-8").read(), flags=re.S)
         for n, line in enumerate(s.split("\n"), 1):
             if line.strip() and not line.startswith(("#", "![", "[←", "**English", "**[English")):
-                check_text("%s:%d" % (name, n), line, toks, errs)
+                check_text("%s:%d" % (name, n), re.sub(r"^(\*\*)?\d+\. ", r"\1", line), toks, errs)
     mp = os.path.join(md.ROOT, "docs", "assets", "market", "figures_manifest.json")
     if os.path.exists(mp):
         man = json.load(open(mp, encoding="utf-8"))
@@ -118,7 +120,7 @@ def main():
                 for ext in (".svg", ".png"):
                     if not os.path.exists(base + ext):
                         errs.append("A6 missing %s.%s%s" % (stem, lang, ext))
-                if os.path.exists(base + ".svg") and "2026-12-07" not in open(base + ".svg", encoding="utf-8").read() \
+                if os.path.exists(base + ".svg") and not any(d in open(base + ".svg", encoding="utf-8").read() for d in ("2026-12-07", "2026-12-08")) \
                         and "07.12.2026" not in open(base + ".svg", encoding="utf-8").read():
                     errs.append("A6 %s.%s.svg has no source caption with the retrieval date" % (stem, lang))
     else:
