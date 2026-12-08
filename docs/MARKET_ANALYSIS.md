@@ -24,17 +24,17 @@ ASRP is a hub of an ecosystem, so it has many markets, not one. The analysis tak
 
 ### How depth was allocated
 
-Depth follows two criteria: how close a market is to something ASRP states it already sells or plans to launch next, and how much primary data is public. *Core* markets carry company filings, regulatory routes and, where they exist, two independent size estimates. *Context* markets (pharma as a whole, vertical farming, mushrooms, yeast, aquaculture, AI, the art market, premium chocolate) carry the frame only: they are either too large for ASRP's entry point to matter against the total, or already analysed in depth elsewhere (the art market in the ASRP.art repository), or peripheral to a single small product. The work ran in two rounds. The first built the registers; the second went back to every market for what was missing — primary filings behind press-relayed figures, regulatory and eligibility rules, price comparables, the Russian-language market, and positions that disagree with each other.
+Depth follows two criteria: how close a market is to something ASRP states it already sells or plans to launch next, and how much primary data is public. *Core* markets carry company filings, regulatory routes and, where they exist, two agency size estimates, whose independence and methods are not established. *Context* markets (pharma as a whole, vertical farming, mushrooms, yeast, aquaculture, AI, the art market, premium chocolate) carry the frame only: they are either too large for ASRP's entry point to matter against the total, or already analysed in depth elsewhere (the art market in the ASRP.art repository), or peripheral to a single small product. The work ran in two rounds. The first built the registers; the second went back to every market for what was missing — primary filings behind press-relayed figures, regulatory and eligibility rules, price comparables, the Russian-language market, and positions that disagree with each other.
 
 ### The register in numbers
 
 <!-- gen:counts -->
 | Status | Rows |
 |---|---|
-| VERIFIED | 2029 |
-| SECONDARY | 235 |
-| THIRD-PARTY ESTIMATE | 193 |
-| PUBLIC BUT OLD | 15 |
+| VERIFIED | 2003 |
+| SECONDARY | 241 |
+| THIRD-PARTY ESTIMATE | 212 |
+| PUBLIC BUT OLD | 16 |
 | NOT DISCLOSED | 7 |
 | **Total figures** | **2479** |
 | Key players | 418 |
@@ -43,7 +43,7 @@ Depth follows two criteria: how close a market is to something ASRP states it al
 | Derived rows (script) | 83 |
 <!-- /gen -->
 
-Every row marked VERIFIED, in both rounds, was re-opened by an independent verifier that tried to refute it, and so was every opposing view; the verdicts are in [`MARKET_VERIFICATION_LOG.csv`](market/data/MARKET_VERIFICATION_LOG.csv). No wrong number or magnitude was found in either round. Rows read from a mirror, an aggregator or a relayed agency figure were downgraded, one figure row with an unclear period and one view whose quote was not in the source were removed, and about a hundred rows had a field (scope, period, source URL, locator, basis) corrected. Rows still marked SECONDARY, with what was tried to confirm each, are listed in [`MARKET_SECONDARY_RECHECK.csv`](market/data/MARKET_SECONDARY_RECHECK.csv).
+Every row marked VERIFIED, in both rounds, was re-opened by an independent verifier that tried to refute it, and so was every opposing view; the verdicts are in [`MARKET_VERIFICATION_LOG.csv`](market/data/MARKET_VERIFICATION_LOG.csv). No wrong number or magnitude was found in either round. Rows read from a mirror, an aggregator or a relayed agency figure were downgraded, one figure row with an unclear period and one view whose quote was not in the source were removed, and about a hundred rows had a field (scope, period, source URL, locator, basis) corrected. Rows still marked SECONDARY, with what was tried to confirm each, are listed in [`MARKET_SECONDARY_RECHECK.csv`](market/data/MARKET_SECONDARY_RECHECK.csv). The status table counts rows: where one figure from one document is recorded in several rows or under several market ids (GFI's investment counts, Abbott's and Herbalife's results, among others), each row is counted, so the table overstates the number of distinct sources.
 
 ![Evidence coverage by market](assets/market/market-evidence-coverage.en.svg)
 
@@ -56,15 +56,15 @@ The anchor figure is the single best-sourced number that frames the market. It i
 <!-- gen:summary_vertical -->
 | Market | Depth | Anchor figure (as printed) | What it measures | Status | V / S / T / other | Gaps |
 |---|---|---|---|---|---|---|
-| [Cultured meat and cell-based nutrition](market/VERTICALS.md#cultured-meat-and-cell-based-nutrition) | core | $73.9 million (2025) `R1-001` | investment flow: GFI / global cultivated meat sector | **VERIFIED** | 52 / 5 / 10 / 0 | 17 |
+| [Cultured meat and cell-based nutrition](market/VERTICALS.md#cultured-meat-and-cell-based-nutrition) | core | $73.9 million (2025) `R1-001` | investment flow: GFI / global cultivated meat sector | **THIRD-PARTY ESTIMATE** | 47 / 6 / 14 / 0 | 17 |
 | [Agri-holdings: seeds, crop protection, biostimulants](market/VERTICALS.md#agri-holdings-seeds-crop-protection-biostimulants) | core | $28.4 billion (FY2025) `R1-016` | company revenue: Syngenta Group | **VERIFIED** | 34 / 4 / 17 / 1 | 10 |
 | [Vertical farming](market/VERTICALS.md#vertical-farming) | context | USD 6.27 billion (2025) `R10-022` | market size estimate: Mordor Intelligence / global vertical farming market | **THIRD-PARTY ESTIMATE** | 8 / 11 / 4 / 0 | 5 |
-| [Mushrooms and mycoprotein](market/VERTICALS.md#mushrooms-and-mycoprotein) | context | $922 million (2025-2026 season) `R1-026` | market size estimate: USDA NASS / US mushroom crop | **VERIFIED** | 20 / 2 / 3 / 0 | 8 |
+| [Mushrooms and mycoprotein](market/VERTICALS.md#mushrooms-and-mycoprotein) | context | $922 million (2025-2026 season) `R1-026` | market size estimate: USDA NASS / US mushroom crop | **VERIFIED** | 19 / 2 / 4 / 0 | 8 |
 | [Bioreactors: spirulina, chlorella, microalgae](market/VERTICALS.md#bioreactors-spirulina-chlorella-microalgae) | core | approximately 64 000 tonnes (2020) `R2-007` | production: FAO / world microalgae cultivation | **VERIFIED** | 42 / 6 / 9 / 1 | 13 |
 | [Pharma and bioprocess](market/VERTICALS.md#pharma-and-bioprocess) | context | $2.6Tn (by 2030 (forecast)) `R3-001` | forecast: IQVIA Institute / global medicines | **VERIFIED** | 24 / 2 / 6 / 0 | 5 |
-| [Dietary supplements and nutrition ingredients](market/VERTICALS.md#dietary-supplements-and-nutrition-ingredients) | core | USD 209.5 billion (2025) `R3-010` | market size estimate: Grand View Research / global dietary supplements | **THIRD-PARTY ESTIMATE** | 151 / 8 / 6 / 0 | 15 |
-| [Probiotics](market/VERTICALS.md#probiotics) | core | USD 76.59 billion (2025) `R3-020` | market size estimate: MarketsandMarkets / global probiotics | **THIRD-PARTY ESTIMATE** | 87 / 9 / 2 / 1 | 14 |
-| [Neurotechnology, BCI and biohybrid compute](market/VERTICALS.md#neurotechnology-bci-and-biohybrid-compute) | core | $7.3 billion (2020) `R5-001` | investment flow: UNESCO / global neurotechnology sector | **VERIFIED** | 77 / 9 / 10 / 3 | 18 |
+| [Dietary supplements and nutrition ingredients](market/VERTICALS.md#dietary-supplements-and-nutrition-ingredients) | core | USD 209.5 billion (2025) `R3-010` | market size estimate: Grand View Research / global dietary supplements | **THIRD-PARTY ESTIMATE** | 152 / 7 / 6 / 0 | 15 |
+| [Probiotics](market/VERTICALS.md#probiotics) | core | USD 76.59 billion (2025) `R3-020` | market size estimate: MarketsandMarkets / global probiotics | **THIRD-PARTY ESTIMATE** | 84 / 12 / 2 / 1 | 14 |
+| [Neurotechnology, BCI and biohybrid compute](market/VERTICALS.md#neurotechnology-bci-and-biohybrid-compute) | core | $7.3 billion (2020) `R5-001` | investment flow: UNESCO (counter not named) / global neurotech sector | **SECONDARY** | 76 / 10 / 10 / 3 | 18 |
 | [Gut-health functional beverages](market/VERTICALS.md#gut-health-functional-beverages) | core | USD 4.8 billion (2025) `R3-036` | market size estimate: Grand View Research / global kombucha | **THIRD-PARTY ESTIMATE** | 27 / 11 / 5 / 0 | 7 |
 | [Defense R&D funding](market/VERTICALS.md#defense-rd-funding) | core | $143.7 billion (FY2025) `R6-001` | budget: US DoD (all components) | **VERIFIED** | 91 / 9 / 0 / 0 | 16 |
 | [Wound care (military and civilian)](market/VERTICALS.md#wound-care-military-and-civilian) | core | 1,793 (FY2025 (year ended 31…) `R6-008` | segment revenue: Smith+Nephew plc | **VERIFIED** | 74 / 5 / 6 / 0 | 10 |
@@ -77,18 +77,18 @@ The anchor figure is the single best-sourced number that frames the market. It i
 <!-- gen:summary_ecosystem -->
 | Market | Depth | Anchor figure (as printed) | What it measures | Status | V / S / T / other | Gaps |
 |---|---|---|---|---|---|---|
-| [Online education](market/ECOSYSTEM_DIRECTIONS.md#online-education) | core | $757.5 million (FY2025) `R7-023` | company revenue: Coursera, Inc. | **VERIFIED** | 198 / 22 / 14 / 3 | 19 |
+| [Online education](market/ECOSYSTEM_DIRECTIONS.md#online-education) | core | $757.5 million (FY2025) `R7-023` | company revenue: Coursera, Inc. | **VERIFIED** | 186 / 22 / 26 / 3 | 19 |
 | [Scholarly publishing](market/ECOSYSTEM_DIRECTIONS.md#scholarly-publishing) | core | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047` | segment revenue: RELX / Elsevier (STM segment) | **VERIFIED** | 55 / 26 / 0 / 0 | 11 |
 | [Digital media and advertising](market/ECOSYSTEM_DIRECTIONS.md#digital-media-and-advertising) | core | $294.6 billion (2025 calendar) `R7-007` | market size estimate: IAB / PwC US internet advertising | **VERIFIED** | 66 / 4 / 5 / 1 | 11 |
-| [Forecasting and prediction markets](market/ECOSYSTEM_DIRECTIONS.md#forecasting-and-prediction-markets) | core | exceeded $40 billion (CY2025) `R6-029` | GMV / traded volume: Kalshi + Polymarket (combined) | **THIRD-PARTY ESTIMATE** | 37 / 2 / 3 / 0 | 10 |
+| [Forecasting and prediction markets](market/ECOSYSTEM_DIRECTIONS.md#forecasting-and-prediction-markets) | core | exceeded $40 billion (CY2025) `R6-029` | GMV / traded volume: Kalshi + Polymarket (KPMG; origin not stated) | **SECONDARY** | 37 / 4 / 1 / 0 | 10 |
 | [Blood plasma products and haemostasis](market/ECOSYSTEM_DIRECTIONS.md#blood-plasma-products-and-haemostasis) | core | $11.4 billion (fiscal year ended 202…) `R2-041` | segment revenue: CSL Limited - CSL Behring | **VERIFIED** | 25 / 0 / 5 / 1 | 11 |
-| [Yeast and industrial fermentation](market/ECOSYSTEM_DIRECTIONS.md#yeast-and-industrial-fermentation) | context | USD 5.83 billion (2025) `R2-028` | market size estimate: Mordor Intelligence | **THIRD-PARTY ESTIMATE** | 18 / 3 / 4 / 0 | 10 |
-| [Aquaculture and caviar](market/ECOSYSTEM_DIRECTIONS.md#aquaculture-and-caviar) | context | USD 313 billion (2022) `R2-031` | GMV / traded volume: FAO SOFIA 2024 | **VERIFIED** | 38 / 4 / 6 / 0 | 12 |
+| [Yeast and industrial fermentation](market/ECOSYSTEM_DIRECTIONS.md#yeast-and-industrial-fermentation) | context | USD 5.83 billion (2025) `R2-028` | market size estimate: Mordor Intelligence | **THIRD-PARTY ESTIMATE** | 15 / 3 / 7 / 0 | 10 |
+| [Aquaculture and caviar](market/ECOSYSTEM_DIRECTIONS.md#aquaculture-and-caviar) | context | USD 313 billion (2022) `R2-031` | GMV / traded volume: FAO SOFIA 2024 | **VERIFIED** | 37 / 4 / 7 / 0 | 12 |
 | [Artificial intelligence](market/ECOSYSTEM_DIRECTIONS.md#artificial-intelligence) | context | $344.7 billion (2025) `R5-046` | investment flow: Stanford HAI AI Index 2026 | **VERIFIED** | 49 / 2 / 13 / 0 | 11 |
 | [Art market](market/ECOSYSTEM_DIRECTIONS.md#art-market) | context | $59.6 billion (calendar 2025) `R8-001` | market size estimate: Art Basel & UBS / Arts Economics - global art and a… | **VERIFIED** | 34 / 0 / 0 / 0 | 8 |
 | [Sleep economy and lucid dreaming](market/ECOSYSTEM_DIRECTIONS.md#sleep-economy-and-lucid-dreaming) | core | $120.3 billion (2025) `R8-034` | market size estimate: Global Wellness Institute (Monitor 2026) - see well… | **VERIFIED** | 115 / 55 / 6 / 3 | 16 |
 | [Wellness economy, workplace wellness, neurofeedback](market/ECOSYSTEM_DIRECTIONS.md#wellness-economy-workplace-wellness-neurofeedback) | core | $7.5 trillion (2025) `R8-013` | market size estimate: Global Wellness Institute - Global Wellness Economy… | **VERIFIED** | 127 / 1 / 4 / 1 | 9 |
-| [Wellness wearables and crystals](market/ECOSYSTEM_DIRECTIONS.md#wellness-wearables-and-crystals) | core | 2,357,000 (fiscal year ended 202…) `R5-027` | segment revenue: Garmin Ltd. | **VERIFIED** | 164 / 3 / 10 / 2 | 17 |
+| [Wellness wearables and crystals](market/ECOSYSTEM_DIRECTIONS.md#wellness-wearables-and-crystals) | core | 2,357,000 (fiscal year ended 202…) `R5-027` | segment revenue: Garmin Ltd. | **VERIFIED** | 163 / 3 / 10 / 3 | 17 |
 | [NFTs, tokenised assets and token issuance](market/ECOSYSTEM_DIRECTIONS.md#nfts-tokenised-assets-and-token-issuance) | core | about $5.63 billion (2025) `R9-005` | GMV / traded volume: CryptoSlam / global NFT market | **SECONDARY** | 144 / 13 / 8 / 1 | 19 |
 | [Bio-based materials and fashion](market/ECOSYSTEM_DIRECTIONS.md#bio-based-materials-and-fashion) | core | €364 billion (2024) `R9-026` | market size estimate: Bain & Company / Altagamma | **THIRD-PARTY ESTIMATE** | 15 / 4 / 8 / 0 | 11 |
 | [E-commerce and crowdfunding](market/ECOSYSTEM_DIRECTIONS.md#e-commerce-and-crowdfunding) | core | $378.4 billion (FY2025) `R9-039` | GMV / traded volume: Shopify Inc. | **VERIFIED** | 98 / 2 / 0 / 4 | 16 |
@@ -99,7 +99,7 @@ The anchor figure is the single best-sourced number that frames the market. It i
 
 ## What the sources show — sixteen findings
 
-**1. The cultivated-meat window has narrowed.** Private investment in the sector fell to $73.9 million in 2025 [R1-001] from $139 million a year earlier [R1-002]. Seven companies had regulatory clearance to sell by April 2026 [R1-007], but only three had sustained sales in 2025 [R1-008], and seven US states restrict sales [R1-009]. The cost ASRP's pitch targets, culture medium, is still the largest operating cost according to GFI, which also reports that it has fallen by over 99 percent in a decade [R1-011]; in CE Delft's model on 2021 prices the medium was the vast majority of production cost, about 80 percent of it recombinant proteins [R10-046, R17-029]. A further cut would still be worth money, but ASRP would be competing to reduce a cost that others have already cut sharply.
+**1. The cultivated-meat window has narrowed.** Private investment in the sector fell to $73.9 million in 2025 [R1-001] from $139 million a year earlier [R1-002], by GFI's analysis of Net Zero Insights deal data; another GFI text gives $144 million for 2024 [R26-079]. Seven companies had regulatory clearance to sell by April 2026 [R1-007], but only three had sustained sales in 2025 [R1-008], and seven US states restrict sales [R1-009]. The cost ASRP's pitch targets, culture medium, is still the largest operating cost according to GFI, which also reports that it has fallen by over 99 percent in a decade [R1-011]; in the same report GFI ties that fall to unaudited company announcements of $0.20 per liter or below [R1-010], so this is one GFI claim, not two; in CE Delft's model on 2021 prices the medium was the vast majority of production cost, about 80 percent of it recombinant proteins [R10-046, R17-029]. A further cut would still be worth money, but ASRP would be competing to reduce a cost that others have already cut sharply.
 
 **2. Several named targets are no longer what TARGET_MARKETS says.** Mycorena went bankrupt and was bought by Naplasol [R1-G10]; AlgaTech has been owned by Solabia since 2019 [R2-G25]; Chr. Hansen merged into Novonesis [R3-P01]; Cyanotech is going private [R2-P01]; Corteva is splitting into two companies [R1-P11]; AeroFarms went through Chapter 11 [R1-P14]. The list of all thirty-odd companies with their sourced state is on the [claim checks page](market/CLAIM_CHECKS_AND_SCENARIOS.md).
 
@@ -107,9 +107,9 @@ The anchor figure is the single best-sourced number that frames the market. It i
 
 **4. The art market is a tenth of what the repository states.** Art Basel & UBS put 2025 global sales at $59.6 billion [R8-001]; `docs/PATHS_TO_MONEY_PRODUCTS.md` says about $600 B [C01], a 10.1 x overstatement [D44].
 
-**5. The NFT market is about half of the repository's "now" figure.** Two trackers put 2025 NFT volume at about $5.63 billion [R9-005] and $5.5 billion annualised [R9-011], against the repository's "now ~$10B" [C04], about 1.8 times as much [D54]; the 2025 figure is 76.2 % below the 2022 figure of the same series [D53]. The repository's figure lies between the two trackers' 2024 figures, $8.83 billion and $13.7 billion [R9-004, R9-010], so it describes 2024, not 2025. All these figures are press-relayed (SECONDARY), and they are traded volume, not marketplace revenue.
+**5. The NFT market is about half of the repository's "now" figure.** CryptoSlam (via Cointelegraph) puts 2025 NFT volume at about $5.63 billion [R9-005], and a press estimate that names no tracker at $5.5 billion annualised [R9-011], against the repository's "now ~$10B" [C04], about 1.8 times as much [D54]; the 2025 figure is 76.2 % below the 2022 figure of the same series [D53]. The repository's figure lies between CryptoSlam's and DappRadar's 2024 figures, $8.83 billion and $13.7 billion [R9-004, R9-010], so it describes 2024, not 2025. All these figures are press-relayed (SECONDARY), and they are traded volume, not marketplace revenue.
 
-**6. No method-publishing source supports a $400–600B sleep economy.** The Global Wellness Institute measures a "senses, spaces, and sleep" segment of $120.3 billion [R8-034]; agency estimates for sleep aids are $49.1 billion [R8-037] and $91.76 billion [R8-040]. A $585 billion figure [R8-035] exists only second-hand. The repository's range [C02] is unconfirmed.
+**6. No method-publishing source supports a $400–600B sleep economy.** The Global Wellness Institute measures a "senses, spaces, and sleep" segment of $120.3 billion [R8-034]; agency estimates for sleep aids are $49.1 billion [R8-037] and $91.76 billion [R8-040]. A $585 billion figure [R8-035] appears only in a Sleep Foundation article that attributes it to Statista by a link; the linked Statista page does not show it [R19-001]. The repository's range [C02] is unconfirmed.
 
 **7. Cocoa did rise sharply after August 2023 — and the sources give the reason.** The World Bank monthly price was up 21.7 % by December 2023 [D21] and 182 % by April 2024 [D22], then fell 69.9 % from the January 2025 peak to March 2026 [D25]. The World Bank attributes the surge to lower production in Côte d'Ivoire after heavy rains [R4-098]; no source connects it to the article the repository cites [R4-G01].
 

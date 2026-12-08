@@ -100,6 +100,14 @@ def figures():
     return {r["id"]: r for r in load("MARKET_SOURCE_CACHE.csv")}
 
 
+ACCOUNTS = "MARKET_COMPANY_ACCOUNTS.csv"     # bulk company financials read from the SEC XBRL company-facts data
+
+
+def accounts():
+    """Rows of the company accounts register (same columns as the figure register); [] when the file is absent."""
+    return load(ACCOUNTS) if os.path.exists(os.path.join(DATA, ACCOUNTS)) else []
+
+
 def _digits(s):
     return re.sub(r"[^0-9]", "", s or "")
 
@@ -125,8 +133,12 @@ def validate(verbose=True):
     reg = {r["market_id"] for r in load("MARKET_REGISTRY.csv")}
     figs = load("MARKET_SOURCE_CACHE.csv")
     seen = set()
-    for r in figs:
+    acc_rows = accounts()
+    acc_ids = {r["id"] for r in acc_rows}
+    for r in figs + acc_rows:
         i = r["id"]
+        if i in acc_ids and r["status"] != "VERIFIED":
+            errs.append("%s: company accounts row must be VERIFIED" % i)
         if i in seen:
             errs.append("%s: duplicate id" % i)
         seen.add(i)

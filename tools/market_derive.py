@@ -29,7 +29,9 @@ PINK = {"2023-08": "R4-058", "2023-12": "R4-062", "2024-04": "R4-066", "2024-12"
 SPECS = [
     # --- cultured meat -------------------------------------------------------------------------
     ("D01", "cultured_meat", "DERIVED", "Change in private investment, 2025 vs 2024", "Изменение частных инвестиций, 2025 к 2024",
-     "(R1-001 / R1-002 - 1) * 100", "%", "Same GFI series.", "Один ряд GFI."),
+     "(R1-001 / R1-002 - 1) * 100", "%",
+     "Same GFI series (GFI analysis of Net Zero Insights data). GFI prints 2024 as $139 million here and as $144 million in another text (R26-079), so the change is -46.8% or -48.7%.",
+     "Один ряд GFI (анализ GFI данных Net Zero Insights). GFI печатает 2024 год как $139 млн здесь и как $144 млн в другом тексте (R26-079), поэтому изменение составляет -46,8% или -48,7%."),
     ("D02", "cultured_meat", "DERIVED", "Cultivated meat share of all alternative-protein investment, 2025",
      "Доля клеточного мяса во всех инвестициях в альтернативные белки, 2025",
      "R1-001 / R1-004 * 100", "%", "Same GFI report; GFI itself says 'less than one-tenth'.", "Тот же отчёт GFI; сам GFI пишет «менее одной десятой»."),
@@ -151,8 +153,8 @@ SPECS = [
      "R8-040 / R8-037", "x", "Mordor vs Grand View; definitions differ.", "Mordor и Grand View; определения различаются."),
     ("D50", "sleep_dream_economy", "CLAIM CHECK", "Repository's sleep-economy range vs the only method-publishing figure found (GWI segment)",
      "Диапазон «экономики сна» из репозитория к единственной найденной цифре с опубликованной методикой (сегмент GWI)",
-     "C02.lo / R8-034", "x", "Lower end of the repository range over the GWI segment. A Statista figure of $585B exists only second-hand (SECONDARY).",
-     "Нижняя граница диапазона из репозитория к сегменту GWI. Цифра Statista $585 млрд есть только из вторых рук (SECONDARY)."),
+     "C02.lo / R8-034", "x", "Lower end of the repository range over the GWI segment. A $585B figure exists only in a Sleep Foundation article that attributes it to Statista by a link; the linked Statista page does not show it (R8-035, SECONDARY; R19-001).",
+     "Нижняя граница диапазона из репозитория к сегменту GWI. Цифра $585 млрд есть только в статье Sleep Foundation, которая приписывает её Statista ссылкой; на связанной странице Statista её нет (R8-035, SECONDARY; R19-001)."),
     ("D51", "sleep_dream_economy", "DERIVED", "PubMed records matching 'lucid dream*': compound annual growth 2010 → 2025", "Записи PubMed по запросу «lucid dream*»: среднегодовой рост 2010 → 2025",
      "((R8-073 / R8-058) ** (1 / 15) - 1) * 100", "% per year", "Counts are tiny (single to low double digits per year), so the rate is unstable.", "Числа очень малы (единицы — десятки в год), темп неустойчив."),
     ("D52", "sleep_dream_economy", "DERIVED", "PubMed records matching 'lucid dream*', 2021–2025 total", "Записи PubMed по запросу «lucid dream*», всего за 2021–2025",

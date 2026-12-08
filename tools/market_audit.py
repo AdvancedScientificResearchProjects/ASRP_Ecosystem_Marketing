@@ -36,7 +36,7 @@ def row_tokens():
     """id -> set of digit strings printed anywhere in that row."""
     out = {}
     for name in ("MARKET_SOURCE_CACHE.csv", "MARKET_DERIVED.csv", "MARKET_REPO_CLAIMS.csv", "MARKET_SCENARIO_ASSUMPTIONS.csv",
-                 "MARKET_PLAYERS.csv", "MARKET_GAPS.csv", "MARKET_VIEWS.csv"):
+                 "MARKET_PLAYERS.csv", "MARKET_GAPS.csv", "MARKET_VIEWS.csv", md.ACCOUNTS):
         if not os.path.exists(os.path.join(md.DATA, name)):
             continue
         for r in md.load(name):

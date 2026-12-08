@@ -103,6 +103,18 @@ class MarketTest(unittest.TestCase):
         for p in md.load("MARKET_PLAYERS.csv"):
             self.assertEqual(p["outcome"] == "unknown", p["outcome_row"] == "", p["id"])
 
+    def test_company_accounts_register(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import market_data as md
+        rows = md.accounts()
+        self.assertTrue(rows)
+        self.assertEqual(list(rows[0].keys()), md.FIG_COLS)
+        main = {r["id"] for r in md.load("MARKET_SOURCE_CACHE.csv")}
+        ids = [r["id"] for r in rows]
+        self.assertEqual(len(ids), len(set(ids)))
+        self.assertFalse(main & set(ids), "ids must be unique across both registers")
+        self.assertTrue(all(r["status"] == "VERIFIED" and "data.sec.gov/api/xbrl" in r["source_url"] for r in rows))
+
     def test_market_pages_have_twins(self):
         d = os.path.join(ROOT, "docs", "market")
         for name in sorted(os.listdir(d)):
