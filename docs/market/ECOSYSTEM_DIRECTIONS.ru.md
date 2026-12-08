@@ -2078,8 +2078,8 @@ Global Wellness Institute излагает оптимистичный случа
 - **Kazakhstan wearables market figures** (UNKNOWN) — Not found
 - **WHOOP iOS app rating count** (UNKNOWN) — apps.apple.com/us/app/whoop/id1103184787 renders only the store shell (455 chars) - id may be wrong
 - **Healy own user/sales numbers** (UNKNOWN) — Prices already in R12-006..009.
-- **MHRA wellness-app/device guidance beyond borderline page; GB NHC register content (which claims for probiotics/cocoa flavanols/magnesium); ASA CAP guidance on wellness devices/sleep** (PARTIAL) — Authorised claim wording per ingredient not read.
-- **KZ medical-device registration procedure (rules text); KZ SGR processing time and fee** (PARTIAL) — DSM-336/2020 annex 3 points 4-6 read; service card behind login; gov.kz page JS-only
+- **MHRA wellness-app/device guidance beyond borderline page; GB NHC register content (which claims for probiotics/cocoa flavanols/magnesium); ASA CAP guidance on wellness devices/sleep** (PARTLY CLOSED) — Authorised claim wording per ingredient not read.
+- **KZ medical-device registration procedure (rules text); KZ SGR processing time and fee** (PARTLY CLOSED) — DSM-336/2020 annex 3 points 4-6 read; service card behind login; gov.kz page JS-only
 
 ### Выводы для ASRP — суждение, не данные
 
@@ -2340,7 +2340,7 @@ docs/VALUATION.md утверждает, что рынок NFT достиг пи�
 - **Meta rule on NFT ads: whether NFTs sit in the 'permission needed' or 'no permission' list** (UNCONFIRMED) — R25-093 is marked SECONDARY for that reason; needs a browser read.
 - **NFT market annual volume 2025 from originator (DappRadar / CryptoSlam)** (UNKNOWN) — Not opened at originator.
 - **Express statement in AIFC rules that an issuer outside "authorised firm" status may issue a Utility Token and under what licence** (UNKNOWN) — Do not infer permission from silence; ask AFSA.
-- **FCA: treatment of NFTs in the financial-promotions regime; FCA/ASA crypto ad rulings** (PARTIAL) — No page read stating NFT treatment.
+- **FCA: treatment of NFTs in the financial-promotions regime; FCA/ASA crypto ad rulings** (PARTLY CLOSED) — No page read stating NFT treatment.
 - **Google Ads, YouTube, Yandex, VK, Telegram Ads, Stripe, app-store policies (Plane B1/B3)** (NOT ATTEMPTED) — not reached in this session; Meta, TikTok, X, Reddit, Amazon, PayPal, Etsy, Patreon, Indiegogo read
 
 ### Выводы для ASRP — суждение, не данные

@@ -956,7 +956,7 @@ The registers hold one optimistic and one sceptical position, each from an insti
 - **Product-liability insurance price for supplements and devices** (UNKNOWN) — Only a search snippet gave a vendor range; no page read, so nothing recorded.
 - **FAS Russia fines for BAD advertising (amounts, dates)** (UNKNOWN) — No row written.
 - **HFMA Health of the Nation 2025 (64% take a supplement daily per search snippet)** (UNKNOWN) — HFMA publishes only PDFs; Chrome PDF viewer gives no text
-- **US state rules (federal page pointing to them); FDA structure/function notification procedure confirmed; FTC action list** (PARTIAL) — No federal page opened that points to state rules; none recorded.
+- **US state rules (federal page pointing to them); FDA structure/function notification procedure confirmed; FTC action list** (PARTLY CLOSED) — No federal page opened that points to state rules; none recorded.
 
 ### Implications for ASRP — judgement, not data
 
