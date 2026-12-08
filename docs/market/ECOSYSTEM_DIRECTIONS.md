@@ -281,7 +281,7 @@ The sources that bear on the outlook disagree. Smart Ranking itself reads the co
 | R28-022 | Mindvalley — students worldwide (company claim) | 20 mil Students worldwide | 2026-12-08 page text | count | [Mindvalley](https://www.mindvalley.com/about) — About page, stats strip and 'The Mindvalley Difference' | **VERIFIED** |
 | R28-023 | Mindvalley — course completion rate vs industry average (company claim) | *333% better completion rate than industry average | 2026-12-08 page text | other fact | [Mindvalley](https://www.mindvalley.com/about) — About page, stats strip and 'The Mindvalley Difference' | **VERIFIED** |
 | R28-024 | Mindvalley events — event attendees annually (company claim) | 10,000+ Event attendees annually | annual (company claim), page read 2026-… | count | [Mindvalley](https://www.mindvalley.com/events) — Events page, stats strips | **VERIFIED** |
-| R28-025 | Mindvalley events — Mindvalley U Portugal 2027 attendees (company) | 500+ attendees | annual (company claim), page read 2026-… | count | [Mindvalley](https://www.mindvalley.com/events) — Events page, stats strips | **VERIFIED** |
+| R28-025 | Mindvalley events — Mindvalley U Portugal 2027 expected attendees (organiser's advertised figure, future event) | 500+ attendees | 12-24 July 2027 (planned event; page re… | count | [Mindvalley](https://www.mindvalley.com/events) — Events page, stats strips | **VERIFIED** |
 | R28-047 | «Третий уровень» (Boomstarter, documentary, cancelled) — crowdfunding raised vs goal (Boomstarter) | 750 из 1 968 912 собрано, 5 спонсоров, 0% | project marked 'отмененный'; rewards da… | other fact | [Boomstarter (campaign page)](https://boomstarter.ru/projects/596742/tretiy_uroven) — campaign header | **VERIFIED** |
 
 ### Key players
