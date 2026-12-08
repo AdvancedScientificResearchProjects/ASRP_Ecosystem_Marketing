@@ -823,7 +823,7 @@ def fig_view_pairs(lang):
              "Для %d рынков, важных для проекта, бычья и медвежья позиции стоят рядом: первая по id со статусом VERIFIED, а если такой нет - единственная; рынки не оцениваются, позиция - не одобрение.") % len(G.VIEW_MARKETS)
     status = G.stat_line("Status - positions by row status: ", "Статус - позиции по статусу строк: ", list(ctx.ids), lang)
     desc = T("One bull and one bear position per market. ", "Одна бычья и одна медвежья позиция по рынку. ") + "; ".join(
-        "%s: %s - %s; %s - %s" % (G.rname(m, lang), p[0]["w"]["who"], p[0]["w"]["id"], p[1]["w"]["who"], p[1]["w"]["id"]) for m, p in blocks) + ". " + take
+        "%s: %s - %s; %s - %s" % (G.rname(m, lang), G.ent_ru(p[0]["w"]["who"], lang), p[0]["w"]["id"], G.ent_ru(p[1]["w"]["who"], lang), p[1]["w"]["id"]) for m, p in blocks) + ". " + take
     title = T("Opposing views: one bull, one bear per market", "Бычья и медвежья позиции по рынкам")
     P = Page()
     y = P.header(T("BULL AND BEAR", "БЫЧЬИ И МЕДВЕЖЬИ"), title,
@@ -834,11 +834,11 @@ def fig_view_pairs(lang):
             w = p["w"]
             col = G.VIEW_COL[w["stance"]]
             iw = CW - 24
-            h = 14 + 20 + P.height(w["who"], S_BODY, 700, iw) + P.height(p["claim"], S_SMALL, 400, iw, 19) + 34
+            h = 14 + 20 + P.height(G.ent_ru(w["who"], lang), S_BODY, 700, iw) + P.height(p["claim"], S_SMALL, 400, iw, 19) + 34
             P.rect(MX, y, CW, h, PANEL, 1, col, 1.6, 10)
             P.glyph(G.VIEW_SHAPE[w["stance"]], MX + 20, y + 20, col, 6)
             P.put(MX + 36, y + 25, G.stance_word(w["stance"], lang, True).upper(), S_MIN, col, "start", 800, box=200)
-            yy = P.para(y + 38, w["who"], S_BODY, INK, 700, x=MX + 12, width=iw)
+            yy = P.para(y + 38, G.ent_ru(w["who"], lang), S_BODY, INK, 700, x=MX + 12, width=iw)
             yy = P.para(yy + 2, p["claim"], S_SMALL, MUTED, x=MX + 12, width=iw, adv=19)
             P.put(MX + 12, yy + 20, "%s · %s" % (w["id"], G.sword(w["status"], lang)), S_MIN, INK, "start", 700, box=iw)
             y += h + 10
@@ -1006,7 +1006,7 @@ def fig_gates(lang):
     DESK_W = 840                    # the text is cut at the same clause boundary as on the desktop figure
     for x in rows:
         r = x["r"]
-        vt = G.value_text(r, lang)
+        vt = r["value_text"].strip()       # verbatim, as on the desktop figure
         x["head"] = G.cap1(G.reg_text(r["id"], "metric", lang))
         x["body"] = G.clip_fact(vt, DESK_W, 3) if vt else ""
     mk = [m for m in order if any(x["m"] == m for x in rows)]
@@ -1029,13 +1029,13 @@ def fig_gates(lang):
         y = P.para(y + 4, "%s (%d)" % (G.rname(m, lang), len(rs)), S_BODY + 2, TEAL, 800, adv=24, gap=2)
         for k, x in enumerate(rs):
             r = x["r"]
-            h = 8 + P.height(x["head"], S_BODY, 700) + (P.height(x["body"], S_SMALL, adv=19) if x["body"] else 0) + P.height(r["entity"], S_MIN, adv=18) + 26
+            h = 8 + P.height(x["head"], S_BODY, 700) + (P.height(x["body"], S_SMALL, adv=19) if x["body"] else 0) + P.height(G.ent_ru(r["entity"], lang), S_MIN, adv=18) + 26
             if k % 2 == 0:
                 P.stripe(y, h)
             yy = P.para(y + 8, x["head"], S_BODY, INK, 700)
             if x["body"]:
                 yy = P.para(yy, x["body"], S_SMALL, TEAL, adv=19)
-            yy = P.para(yy, r["entity"], S_MIN, MUTED, adv=18)
+            yy = P.para(yy, G.ent_ru(r["entity"], lang), S_MIN, MUTED, adv=18)
             shp, col = G.stat_style(r["status"])
             P.glyph(shp, MX + 7, yy + 12, col, 5)
             P.put(MX + 20, yy + 17, "%s · %s" % (G.sword(r["status"], lang), r["id"]), S_MIN, col, "start", 700, box=CW - 20)

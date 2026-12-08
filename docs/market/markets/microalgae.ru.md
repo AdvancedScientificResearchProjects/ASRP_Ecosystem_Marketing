@@ -48,11 +48,17 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 47 · SECONDARY 6 · THIRD-PARTY ESTIMATE 9 · PUBLIC BUT OLD 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R2-001** · $ 24,215 · финансовый год, закончившийся 2025-03-31 · **VERIFIED**<br>Cyanotech Corporation — чистые продажи, всего (все продукты и контрактная экстракция) · выручка компании<br>[Cyanotech Corporation (SEC)](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm) — Note on disaggregation of revenue (filing p. 45)
 - **R2-002** · $ 13,145 · финансовый год, закончившийся 2025-03-31 · **VERIFIED**<br>Cyanotech Corporation — чистые продажи, астаксантин в потребительской упаковке · выручка сегмента<br>[Cyanotech Corporation (SEC)](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm) — Note on disaggregation of revenue (filing p. 45)
 - **R2-003** · 5,223 · финансовый год, закончившийся 2025-03-31 · **VERIFIED**<br>Cyanotech Corporation — чистые продажи, спирулина в потребительской упаковке · выручка сегмента<br>[Cyanotech Corporation (SEC)](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm) — Note on disaggregation of revenue (filing p. 45)
 - **R2-004** · 2,593 · финансовый год, закончившийся 2025-03-31 · **VERIFIED**<br>Cyanotech Corporation — чистые продажи, астаксантин навалом · выручка сегмента<br>[Cyanotech Corporation (SEC)](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm) — Note on disaggregation of revenue (filing p. 45)
 - **R2-005** · 2,405 · финансовый год, закончившийся 2025-03-31 · **VERIFIED**<br>Cyanotech Corporation — чистые продажи, спирулина навалом · выручка сегмента<br>[Cyanotech Corporation (SEC)](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm) — Note on disaggregation of revenue (filing p. 45)
+
+<details>
+<summary><b>Ещё 58 цифр</b> — id, значение, период, источник</summary>
+
 - **R2-006** · 21% · финансовый год, закончившийся 2025-03-31 · **VERIFIED**<br>Cyanotech Corporation — доля чистых продаж за пределами США · доля<br>[Cyanotech Corporation (SEC)](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm) — Item 1 / MD&A
 - **R2-007** · около 64 000 т · 2020 · **VERIFIED**<br>FAO / мировое выращивание микроводорослей — зарегистрированное мировое культивирование микроводорослей · производство<br>[FAO Sub-Committee on Aquaculture (COFI:AQ/XII/2023/5)](https://www.fao.org/3/cc5728en/cc5728en.pdf) — p. 3, para 9
 - **R2-008** · less than 0.2 % · 2020 · **VERIFIED**<br>FAO / мировое выращивание водорослей — доля зарегистрированных микроводорослей в мировом тоннаже культивируемых водорослей · доля<br>[FAO Sub-Committee on Aquaculture (COFI:AQ/XII/2023/5)](https://www.fao.org/3/cc5728en/cc5728en.pdf) — p. 2, para 5
@@ -112,21 +118,31 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 - **R35-002** · -2352 · шесть месяцев, закончившихся 2024-09-30 · **VERIFIED**<br>Cyanotech Corporation — чистая прибыль (убыток) · прочий факт<br>[Cyanotech Corporation (Form 10-Q for the quarter ended 2025-09-30, accession 0001437749-25-034093)](https://www.sec.gov/Archives/edgar/data/768408/000143774925034093/cyan20250930_10q.htm) — MD&A / results table
 - **R35-003** · 12797 · шесть месяцев, закончившихся 2025-09-30 · **VERIFIED**<br>Cyanotech Corporation — чистые продажи · выручка компании<br>[Cyanotech Corporation (Form 10-Q for the quarter ended 2025-09-30, accession 0001437749-25-034093)](https://www.sec.gov/Archives/edgar/data/768408/000143774925034093/cyan20250930_10q.htm) — MD&A / results table
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 11. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Cyanotech Corporation** · US · цель аутрича · **VERIFIED**<br>Работает на Гавайях; предложила обратное дробление акций 400-к-1 в рамках сделки по выводу с биржи по Schedule 13E-3 (Jan 2026) и подала Form 15 2026-02-13, поэтому более не подаёт в SEC формы 10-K/10-Q. ([источник](https://www.sec.gov/Archives/edgar/data/768408/000094787126000021/ss5794632_sc13e3.htm))
 - **Parry Nutraceuticals (Murugappa Group, India)** · IN · лидер рынка · **VERIFIED**<br>Названа Cyanotech прямым конкурентом по спирулине наряду с Earthrise и фермами в Китае. ([источник](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm))
 - **AlgaTechnologies (Algatech), Kibbutz Ketura, Israel** · IL · цель аутрича · **VERIFIED**<br>С May 2019 принадлежит Solabia Group (80% по данным Globes; оставшиеся 20% в тексте страницы не указаны) - запись в репозитории как независимой целевой компании устарела; Algatech продаёт бренд астаксантина AstaPure и ингредиенты из микроводорослей. ([источник](https://en.globes.co.il/en/article-1001286782))
 - **DIC Corporation / Earthrise Nutritionals, LLC** · JP / US · цель аутрича · **VERIFIED**<br>Earthrise с 2005 г. является полностью дочерней компанией DIC; DIC заявляет, что DIC Group - крупнейший в мире производитель спирулины, а Earthrise управляет крупнейшей в мире фермой спирулины (заявление компании, независимого подтверждения не найдено). ([источник](https://www.earthrise.com/history))
 - **Cyanotech Corporation** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Завершила обратное/прямое дробление акций для вывода из публичного статуса 2026-02-09 и подала Form 15 2026-02-13; больше не подаёт в SEC годовые и квартальные отчёты. ([источник](https://www.sec.gov/Archives/edgar/data/768408/000094787126000143/ss5948989_sc13e3.htm))
+
+<details>
+<summary><b>Ещё 6 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **Algatech (AlgaTechnologies Ltd) / Solabia Group** · IL / FR · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Приобретена Solabia Group, объявлено 2019-05-22; Kibbutz Ketura сохраняет миноритарную долю; финансовые условия не раскрыты. ([источник](https://www.biospace.com/solabia-group-announces-its-acquisition-of-algatech-a-global-leader-in-the-microalgae-industry))
 - **Earthrise Nutritionals (DIC Corporation)** · US / JP · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Дочерняя компания DIC в полной собственности; страница DIC сообщает, что выращивает спирулину на открытом воздухе в Калифорнии на 180,000 кв. метров и называет объект крупнейшим в мире. ([источник](https://www.earthrise.com/article-5))
 - **Cyanotech Corporation** · US · цель аутрича · **VERIFIED**<br>Производитель спирулины / астаксантина; подаёт 10-K, последний финансовый год в данных SEC XBRL закончился 2025-03-31. Последняя строка выручки в данных R20: R20-001. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0000768408.json))
 - **REALM / NECTON-COMPANHIA PORTUGUESA DE CULTURAS MARINHAS SA** · PT · претендент · **VERIFIED**<br>Получатель гранта по схеме Horizon Europe HORIZON-IA (Reusing Effluents from Agriculture to unLock the potential of Microalgae) ([источник](https://cordis.europa.eu/project/id/101060991))
 - **CleanAlgae2Value / SOLMEGIA MONOPROSOPI I.K.E.** · GR · претендент · **VERIFIED**<br>Получатель гранта по схеме Horizon Europe HORIZON-JU-IA (CBE JU) (Demonstrating ... intensified micro-algae bioprocess for food-grade medium value) ([источник](https://cordis.europa.eu/project/id/101213354))
 - **Cyanotech Corporation** · US · цель аутрича · **VERIFIED**<br>Производитель спирулины и астаксантина; чистый убыток в FY2025 и FY2024; результат loss_making. См. R27-106. ([источник](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -145,11 +161,17 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 
 ## Пробелы в данных
 
+*По статусам: UNKNOWN 5 · CLOSED 2 · CONFIRMED with caveat 1 · CONTRADICTED 1 · PARTLY CLOSED 2 · SECONDARY only 1 · UNCONFIRMED 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Выручка DIC Corporation / Earthrise, тоннаж или продажи Linablue** (UNKNOWN) — Выручка по спирулине/Linablue, по-видимому, отдельно не раскрывается; статус NOT DISCLOSED не подтверждён, так как PDF DIC Report не открывался.
 - **Показатели Cyanotech за фискальный 2026 г. (год по 2026-03-31)** (CLOSED) — Раунд 2: закрыт R13-036, R13-038, R13-039. Cyanotech не подала 10-K за fiscal 2026: дерегистрировалась в феврале 2026 г.; последний отчёт - 10-Q за шесть месяцев по 2025-09-30. \| Результат раунда 1: NOT DISCLOSED. Компания дерегистрировалась после сделки по выводу из публичного статуса; последние…
 - **Независимое подтверждение, что Earthrise управляет крупнейшей в мире фермой спирулины** (UNCONFIRMED) — Утверждение репозитория основано только на самоописании компании. На страницах earthrise.com в извлечённом тексте нет чёткой даты публикации.
 - **Актуальный тоннаж производства микроводорослей по FAO после 2020 г.; показатель по микроводорослям из FAO SOFIA 2024** (CLOSED) — Раунд 3: закрыт R17-125. Оценка мирового производства только микроводорослей — 130,000 t сухого веса (2022 г., EABA по отчёту CIRCALGAE) — SECONDARY, определение включает цианобактерии. \| Предыдущий результат: UNKNOWN. Зафиксирован только показатель 2020 г. около 64 000 тонн.
 - **Тоннаж производства микроводорослей в ЕС/по EABA и число производителей** (PARTLY CLOSED) — Раунд 3: частично закрыт R17-099. Частично: число производителей/единиц (447 единиц, 23 страны; >50% микроводоросли/Spirulina) из аннотации JRC. Тоннаж по-прежнему не прочитан (EU4Algae D1.1 / отчёт CIRCALGAE на zenodo не открывались). \| Предыдущий результат: UNKNOWN.
+
+<details>
+<summary><b>Ещё 8 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Размеры рынка спирулины по Grand View Research и Fortune Business Insights; база 2025 г. по астаксантину у GVR** (SECONDARY only) — Выдержки поисковой системы приписывают USD 1.9 billion (2025) GVR и USD 1.97 billion Fortune по астаксантину, что на порядок выше Mordor/GMI; не зафиксировано, так как текст страниц не видели. Разброс по астаксантину считать неразрешённым.
 - **Актуальная выручка и объём Algatech или личность владельца 20%** (PARTLY CLOSED) — Раунд 2: частично закрыт R13-P03. Частично: в релизе Solabia указано, что Kibbutz Ketura сохраняет миноритарную долю; процента и выручки нет. \| Результат раунда 1: NOT DISCLOSED. Частная компания, цифр не найдено.
 - **Утверждение репозитория: AlgaTech указана как независимая целевая компания** (CONTRADICTED) — Algatech принадлежит Solabia (с 2019 г.); обращение пойдёт в группу Solabia. Источник: https://en.globes.co.il/en/article-1001286782
@@ -158,6 +180,8 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 - **Текущая выручка или тоннаж DIC / Earthrise** (UNKNOWN) — То же, что R2-G01.
 - **Объём производства только микроводорослей в тоннах после 2020 г. (FAO, EABA, CIRCALGAE)** (UNKNOWN) — Совокупная цифра по водорослям записана для контекста; это не цифра по микроводорослям.
 - **Годовые результаты Fermentalg за 2025 г.** (UNKNOWN) — Выдержки из поиска (не зафиксированы) дают выручку за 2025 г. около EUR 13.4m.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

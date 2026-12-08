@@ -46,11 +46,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 93 · SECONDARY 12 · THIRD-PARTY ESTIMATE 2 · PUBLIC BUT OLD 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R3-018** · US$ 9.4 млрд · 2023 · **SECONDARY**<br>International Probiotics Association (as reported by NutraIngredients) — мировой рынок пробиотических добавок · оценка размера рынка<br>[NutraIngredients (quoting IPA)](https://www.nutraingredients.com/Article/2024/11/12/US-still-the-1-probiotics-supplement-market-but-China-is-catching-up-IPA-Chief) — article, 2024-11-12
 - **R3-019** · $2.6 млрд · 2024 · **SECONDARY**<br>International Probiotics Association (as reported by NutraIngredients) — рынок пробиотических добавок в США (крупнейшая страна) · оценка размера рынка<br>[NutraIngredients (quoting IPA data)](https://www.nutraingredients.com/Article/2026/11/20/china-likely-to-become-the-biggest-probiotic-market-by-2030-says-ipa-chief/) — article, 2026-11-20
 - **R3-020** · USD 76.59 млрд · 2025 · **THIRD-PARTY ESTIMATE**<br>MarketsandMarkets / мировой рынок пробиотиков — размер рынка · оценка размера рынка<br>[MarketsandMarkets](https://www.marketsandmarkets.com/blog/FB/probiotics-market-forecast-2030) — blog/press page
 - **R3-021** · USD 301.17 млрд · 2033; CAGR 12.8% 2026-2033 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / мировой рынок пробиотиков — прогноз · прогноз<br>[Grand View Research](https://www.grandviewresearch.com/press-release/global-probiotics-market) — press release
 - **R3-022** · USD 9.71 млрд · 2024 · **SECONDARY**<br>Grand View Research / probiotic dietary supplements — размер рынка · оценка размера рынка<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/probiotic-dietary-supplement-market) — search-result excerpt
+
+<details>
+<summary><b>Ещё 103 цифры</b> — id, значение, период, источник</summary>
+
 - **R3-023** · €27,283m · FY2025 · **VERIFIED**<br>Danone — чистые продажи (группа) · выручка компании<br>[Danone](https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/pressreleases/danonepr200226.pdf) — p. 1, FY2025 results press release
 - **R3-024** · 13,158 · FY2025 · **VERIFIED**<br>Danone / Essential Dairy & Plant-Based — чистые продажи · выручка сегмента<br>[Danone](https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/pressreleases/danonepr200226.pdf) — p. 2 and p. 13, sales by category tables
 - **R3-025** · 9,277 · FY2025 · **VERIFIED**<br>Danone / Specialized Nutrition — чистые продажи · выручка сегмента<br>[Danone](https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/pressreleases/danonepr200226.pdf) — p. 2, sales by category table
@@ -155,15 +161,23 @@
 - **R32-094** · ¥249,949m (+3.6%) · 1 апреля - 30 сентября 2026 (H1 ФГ, заканчивающегося в марте 2027) · **VERIFIED**<br>Yakult Honsha Co., Ltd. — чистые продажи, 1-е полугодие · прочий факт<br>[Yakult Honsha, H1 FY3/2027 consolidated results (決算短信, PDF)](https://www.yakult.co.jp/maintenance/news/pdf/20261113.pdf) — p.1, (1) consolidated results, cumulative
 - **R32-095** · ¥23,578m (△6.9%) · 1 апреля - 30 сентября 2026 (H1 ФГ, заканчивающегося в марте 2027) · **VERIFIED**<br>Yakult Honsha Co., Ltd. — операционная прибыль, 1-е полугодие · прочий факт<br>[Yakult Honsha, H1 FY3/2027 consolidated results (決算短信, PDF)](https://www.yakult.co.jp/maintenance/news/pdf/20261113.pdf) — p.1, (1) consolidated results, cumulative
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 14 · SECONDARY 1 · UNKNOWN 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Chr. Hansen (now Novonesis)** · DK · цель аутрича · **VERIFIED**<br>Chr. Hansen как независимая компания больше не существует: объединилась с Novozymes в Novonesis (слияние завершено 29 Jan 2024 по выдержке из поиска); chr-hansen.com закрыт проверкой Cloudflare (HTTP 403 для curl). ([источник](https://novonesis.com/en/news/combination-of-novozymes-and-chr-hansen-now-successfully-completed))
 - **Novonesis** · DK · лидер рынка · **SECONDARY**<br>Группа биорешений (Chr. Hansen + Novozymes); Food & Health Biosolutions выросла на 8% органически в 2025 г.; включает бизнес Human Health (пробиотики). ([источник](https://www.inderes.dk/en/releases/novonesis-annual-report-2025))
 - **Danone** · FR · цель аутрича · **VERIFIED**<br>Выпускает Activia и Actimel (Essential Dairy & Plant-Based); продажи за FY2025 EUR 27,283m. Activia (Bio) названа драйвером роста в Японии. ([источник](https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/pressreleases/danonepr200226.pdf))
 - **Nestlé Health Science** · CH · цель аутрича · **VERIFIED**<br>NHS интегрируется в единый бизнес Nutrition; CEO NHS покидает правление 28 Feb 2026 (по данным прессы). ([источник](https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2025))
 - **EU Reg. 1924/2006 / EFSA / national authorities (FSAI)** · EU · регулятор · **VERIFIED**<br>ЕС: заявления о пользе для здоровья запрещены, если не разрешены и не внесены в реестр; FSAI указывает, что термин «probiotic» на этикетке пищевого продукта является заявлением о пользе для здоровья, и ни одно пробиотическое заявление в реестре ЕС не разрешено. ([источник](https://fsai.ie/business-advice/nutrition/probiotic-health-claims))
+
+<details>
+<summary><b>Ещё 12 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **Yakult Honsha** · JP · лидер рынка · **UNKNOWN**<br>Японская компания по пробиотическим молочным напиткам; официальные PDF с IR/профилем получить не удалось (техобслуживание сайта / 404 для автоматических клиентов). ([источник](https://www.yakult.co.jp/english/ir/management/pdf/Executive_Summary_March_31.2026.pdf))
 - **BioGaia** · SE · лидер рынка · **VERIFIED**<br>Листингованный специалист по пробиотикам, чистые продажи SEK 1,538.2 m в 2025 г., органический рост 14%. ([источник](https://news.cision.com/biogaia/r/biogaia-ab--year-end-report-january---december-2025,c4306339))
 - **Probi AB / Symrise** · SE/DE · лидер рынка · **VERIFIED**<br>Probi поглощена Symrise: после окончания продлённого периода акцепта предложения 29 Jan 2025 Symrise владела 98.7% акций; объявлены принудительный выкуп и делистинг. ([источник](https://news.cision.com/symrise-ag/r/symrise-announces-outcome-of-the-extended-acceptance-period-in-the-recommended-offer-to-the-sharehol,c4098422))
@@ -176,6 +190,8 @@
 - **BioGaia AB** · SE · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Компания в сфере пробиотиков; результат profitable в FY2025 и FY2024. См. R27-095. ([источник](https://www.biogaiagroup.com/press/biogaia-ab-year-end-report-january-december-2025))
 - **Yakult Honsha Co., Ltd.** · JP · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Пробиотические напитки; прибыльна в финансовых годах, закончившихся в марте 2024–2026 гг., согласно странице ключевых показателей (highlights). См. R27-114. ([источник](https://www.yakult.co.jp/maintenance/english/ir/finance/highlight.html))
 - **Novonesis** · DK · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Группа биорешений, включая пробиотики; скорректированная маржа EBITDA приведена за 2025 г.; результат profitable по скорректированным показателям. См. R27-124. ([источник](https://www.novonesis.com/en/news/novonesis-delivered-strong-organic-sales-growth-7-2025))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -195,11 +211,17 @@
 
 ## Пробелы в данных
 
+*По статусам: PUBLIC BUT OLD 1 · NOT DISCLOSED 1 · UNKNOWN 5 · CLOSED 5 · CONTRADICTED 1 · UNCONFIRMED 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Текущий корпоративный статус Chr. Hansen по её собственному сайту** (CLOSED) — Раунд 3: закрыт R17-P02, R17-050. Статус Chr. Hansen: объединена с Novonesis 29 января 2024 г. согласно Novonesis Annual Report 2025 (PDF, с. 21); chr-hansen.com не потребовался. \| Предыдущий результат: SECONDARY only. Репозиторий (docs/TARGET_MARKETS.md l.59) указывает Chr. Hansen как цель для…
 - **Дата завершения слияния Chr. Hansen / Novonesis из открытого источника** (CLOSED) — Раунд 3: закрыт R17-050. Дата слияния «January 29, 2024» напечатана в годовом отчёте, PDF с. 21; см. показатель R17 о дате завершения объединения. \| Предыдущий результат: SECONDARY only.
 - **Чистые продажи группы Novonesis и Food & Health Biosolutions в EUR из годового отчёта** (CLOSED) — Раунд 3: закрыт R17-045, R17-047, R17-044. Чистые продажи группы Novonesis, Food & Health и Human Health прочитаны в Annual Report 2025. \| Предыдущий результат: UNKNOWN. Сводка поиска приводит продажи группы EUR 4.157 bn, но страница не открывалась.
 - **Чистые продажи Yakult и бутылок в день** (UNKNOWN) — В сводках поиска упомянуты ~38.24 million бутылок/день (профиль FY2024) и чистые продажи ~JPY 486 bn (FY, закончившийся в Mar 2026); не открывались, поэтому не зафиксированы как показатели.
 - **Продажи IFF Health & Biosciences за полный 2025 г.** (CLOSED) — Раунд 3: закрыт R17-111, R17-112, R17-113. Чистые продажи IFF Health & Biosciences за FY2023-FY2025 прочитаны в 10-K за FY2025. \| Предыдущий результат: UNKNOWN.
+
+<details>
+<summary><b>Ещё 9 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Продажи Probi AB за 2025 г.** (UNKNOWN) — Probi после поглощения Symrise более не отчитывается; показателя не найдено
 - **Мировой показатель БАД по IPA за 2024 г. (USD 9.3 bn) в печатном виде** (UNCONFIRMED) — Статья NutraIngredients 2024 г. даёт 9.4 bn за 2023 г.; статья 2026 г. даёт US 2.6 bn/APAC 3.7 bn; общая сумма 9.3 bn в тексте страницы не найдена
 - **Утверждение репозитория: сайт Chr. Hansen отвечает 000** (CONTRADICTED) — Незначительно: сайт существует за Cloudflare; но компания слилась с Novonesis.
@@ -209,6 +231,8 @@
 - **Категория Probiotics в NIH RCDC** (UNKNOWN) — В прочитанных таблицах нет отдельной строки по пробиотикам; использована строка Microbiome
 - **Отчётность сегментов пробиотиков Danone, Chr. Hansen, IFF; третий финансовый год для BioGaia** (UNKNOWN) — В пресс-релизе BioGaia только два года.
 - **Официальный размер категории в Великобритании, США и Казахстане для пробиотиков, напитков для здоровья кишечника, спортивного питания, премиального шоколада, экономики сна, когнитивных носимых устройств** (UNKNOWN) — ONS Prodcom (какао, шоколад и сахаристые кондитерские изделия) только в xlsx; розничная торговля продуктами KZ stat.gov.kz и US Census Annual Retail Trade пока не прочитаны.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

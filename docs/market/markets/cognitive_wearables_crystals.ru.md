@@ -50,11 +50,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 167 · SECONDARY 3 · THIRD-PARTY ESTIMATE 10 · PUBLIC BUT OLD 3. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R5-027** · 2,357,000 · финансовый год, закончившийся 2025-12-27 · **VERIFIED**<br>Garmin Ltd. — чистые продажи сегмента Fitness в FY2025 · выручка сегмента<br>[Garmin Ltd.](https://www8.garmin.com/aboutGarmin/invRelations/reports/2025_Q4_Earnings_Press_Release.pdf) — p. 2 segment table (USD thousands)
 - **R5-028** · 1,774,487 · финансовый 2024 год · **VERIFIED**<br>Garmin Ltd. — чистые продажи сегмента Fitness в FY2024 · выручка сегмента<br>[Garmin Ltd.](https://www8.garmin.com/aboutGarmin/invRelations/reports/2025_Q4_Earnings_Press_Release.pdf) — p. 2 segment table
 - **R5-029** · 33% · FY2025 против FY2024 · **VERIFIED**<br>Garmin Ltd. — рост сегмента Fitness в FY2025 · темп роста<br>[Garmin Ltd.](https://www8.garmin.com/aboutGarmin/invRelations/reports/2025_Q4_Earnings_Press_Release.pdf) — p. 2 segment table
 - **R5-030** · около $11 млрд · по состоянию на 2026-03-05 · **VERIFIED**<br>Oura — оценка стоимости (заявление компании) · прочий факт<br>[Oura](https://ouraring.com/blog/oura-acquires-doublepoint/) — post body
 - **R5-031** · more than 5.5 млн rings · нарастающим итогом по 2026-03-05 · **VERIFIED**<br>Oura — проданные кольца с момента запуска · производство<br>[Oura](https://ouraring.com/blog/oura-acquires-doublepoint/) — post body
+
+<details>
+<summary><b>Ещё 178 цифр</b> — id, значение, период, источник</summary>
+
 - **R5-032** · Silver, $399 · текущая розница 2026-12 · **VERIFIED**<br>Oura — цена Oura Ring 5 · цена<br>[Oura](https://ouraring.com/store/rings) — ring store page
 - **R5-033** · около 148 млн units · Q2 2026 · **THIRD-PARTY ESTIMATE**<br>IDC — мировые поставки носимых устройств, 2 квартал 2026 · GMV / объём сделок<br>[IDC](https://www.idc.com/promo/wearablevendor) — Worldwide Wearable Device Market, Q2 2026
 - **R5-034** · около 625 млн units · 2026 · **THIRD-PARTY ESTIMATE**<br>IDC — прогноз мировых поставок носимых устройств на 2026 · прогноз<br>[IDC](https://www.idc.com/promo/wearablevendor) — Wearables Market Outlook
@@ -234,15 +240,23 @@
 - **R32-083** · net income of $60.8 млн (9 млн to 30 Jun 2026); $0.01 млн FY2025; $3.6 млн FY2024 · 9 месяцев, закончившихся 2026-06-30 · **VERIFIED**<br>Oura Inc. — чистая прибыль, девять месяцев по 2026-06-30 · прочий факт<br>[SEC EDGAR, Oura Inc. Form S-1/A (filed 2026-09-21)](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm) — Risk factors, p.24
 - **R32-085** · articles dated April 23, Feb 12, Jan 22 2026; 'JOIN NOW' membership sales; no financials public · 2026-12-08 · **VERIFIED**<br>WHOOP — статус деятельности (блог компании, записи 2026 года) · прочий факт<br>[WHOOP (The Locker, company blog)](https://www.whoop.com/us/en/thelocker/) — blog index
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 22. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Oura** · FI · лидер рынка · **VERIFIED**<br>Крупнейший независимый производитель умных колец по собственному заявлению: оценка ~$11B, продано 5.5M+ колец. ([источник](https://ouraring.com/blog/oura-acquires-doublepoint/))
 - **Garmin** · CH/US · лидер рынка · **VERIFIED**<br>Сегмент фитнеса - самый быстрорастущий; продажи сегмента за FY2025 - в файле показателей. ([источник](https://www8.garmin.com/aboutGarmin/invRelations/reports/2025_Q4_Earnings_Press_Release.pdf))
 - **HeartMath** · US · лидер рынка · **VERIFIED**<br>Продаёт устройства биологической обратной связи по когерентности HRV ($249 и $399 по прайс-листу). ([источник](https://store.heartmath.com))
 - **Apollo Neuro** · US · претендент · **VERIFIED**<br>Продаёт носимое устройство для вибрационного оздоровления с платной подпиской. ([источник](https://apolloneuro.com))
 - **US FDA (CDRH)** · US · регулятор · **VERIFIED**<br>Политика в отношении общего самочувствия обновлена 6 Jan 2026; только заявления об оздоровлении, низкий риск. ([источник](https://www.fda.gov/media/90652/download))
+
+<details>
+<summary><b>Ещё 17 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **US FDA (CDRH)** · US · регулятор · **VERIFIED**<br>Письмо-предупреждение от 14 июл 2025 г. сообщило WHOOP, что функция Blood Pressure Insights является устройством, продаваемым без разрешения; закрывающее письмо от 17 июн 2026 г. гласит, что FDA не намерена применять меры к продукту в изменённом виде. ([источник](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-07142025))
 - **WHOOP** · US · лидер рынка · **VERIFIED**<br>Производитель носимых устройств по подписке; получил и затем закрыл письмо-предупреждение FDA по функции артериального давления. whoop.com отклонил автоматические запросы (HTTP 403), поэтому цены и выручка не прочитаны. ([источник](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-06172026))
 - **NeuroField, Inc.** · US · лидер рынка · **VERIFIED**<br>Производитель систем pEMF/нейростимуляции и EEG; письмо-предупреждение FDA от 28 фев 2022 г. признало заявления о лечении стимуляцией выходящими за классификацию биофидбэка. ([источник](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/neurofield-inc-621767-02282022))
@@ -260,6 +274,8 @@
 - **Garmin Ltd.** · CH · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичный производитель носимых устройств; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-772. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001121788.json))
 - **WHOOP** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Компания, продающая членство вместе с носимым устройством; Series G объявлен 2026-03-31. См. R20-1399. ([источник](https://www.whoop.com/us/en/press-center/whoop-announces-series-g-funding/))
 - **Oura Inc.** · FI/US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Подала Form S-1/A для IPO на Nasdaq (тикер OURA) в сентябре 2026 г.; проспект содержит число участников, удержание, цены и статьи затрат (см. строки R20 по Oura). ([источник](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -280,11 +296,17 @@
 
 *В каждой записи: id · позиция (оптимистичная, смешанная или скептическая) · кто её высказывает · статус; ниже — суть позиции и цитата на языке оригинала.*
 
+*По статусам: VERIFIED 15 · SECONDARY 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R12-V07** · оптимистичная · Oura Inc. (S-1/A) · **VERIFIED**<br>Ведущий производитель умных колец сообщает о росте выручки более чем вдвое в fiscal 2025.<br>“We have experienced significant and rapid growth, with total revenue increasing from $406.8 million in fiscal 2024 to $907.9 million in fiscal 2025, representing approximately 123% year-over-year growth, and from $697.6 million in the nine months ended June 30, 2025 to $1,214.5 million in the nine months ended June 30, 2026, representing approximately 74% year-over-year growth.” ([источник](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm))
 - **R20-V01** · оптимистичная · Oura Inc. (S-1/A prospectus) · **VERIFIED**<br>Эмитент утверждает, что продажа самого кольца окупает затраты на привлечение клиента, а затем следует подписка с высоким удержанием.<br>“Hardware economics recover customer acquisition costs on day one, after which members enter a highly retentive subscription model.” ([источник](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm))
 - **R21-V01** · оптимистичная · US FDA / CDRH (General Wellness guidance reissued 6 Jan 2026) · **VERIFIED**<br>FDA заявляет, что не намерено проверять продукты для общего самочувствия с низким риском на соответствие предрыночным требованиям к медицинским изделиям, и называет среди примеров заявлений об общем самочувствии расслабление/стресс, «qi energy» и остроту ума.<br>“CDRH does not intend to examine low risk general wellness products to determine whether they are devices within the meaning of the FD&C Act or, if they are devices, whether they comply with the premarket review and post-market regulatory requirements for devices under the FD&C Act and implementing regulations” ([источник](https://www.fda.gov/media/90652/download))
 - **R12-V02** · смешанная · US FDA (CDRH), closeout letter to WHOOP · **VERIFIED**<br>Позднее FDA заявила, что не будет применять правила об устройствах к той же функции после её изменения, согласно обновлённому руководству по общему самочувствию, поэтому wellness-путь остаётся открытым при ограничении заявлений.<br>“Based on changes your firm has made to your "Blood Pressure Insights" product ("BPI") and its labeling in response to our Warning Letter dated July 14, 2025, and consistent with the Food and Drug Administration's updated guidance document, General Wellness: Policy for Low Risk Devices , 1 FDA does not intend to enforce the device statutory and regulatory requirements for your BPI product as modified.” ([источник](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-06172026))
 - **R12-V06** · смешанная · NIH NCCIH · **VERIFIED**<br>Центр NIH США не находит убедительных доказательств для статических магнитов, но видит некоторую поддержку импульсной электромагнитной терапии при мышечно-скелетной боли, при неоднозначных данных.<br>“The existing research on the use of static magnets for pain is extremely limited, and no conclusive evidence of static magnets' effectiveness for any form of pain has been found.” ([источник](https://www.nccih.nih.gov/health/magnets-for-pain-what-you-need-to-know))
+
+<details>
+<summary><b>Ещё 11 позиций</b> — позиция, кто высказывает, суть, цитата</summary>
+
 - **R12-V08** · смешанная · Oura Inc. (S-1/A risk factor) · **VERIFIED**<br>Сама компания предупреждает, что её позиция по wellness-продуктам может быть отвергнута регуляторами.<br>“We currently market certain of our products and product features as general wellness products that we believe are not actively subject to the medical device regulatory requirements of the FDA and comparable regulatory authorities outside of the United States.” ([источник](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm))
 - **R12-V10** · смешанная · JMIR mHealth systematic review of consumer wrist wearables vs polysomnography · **VERIFIED**<br>Некоторые потребительские носимые устройства точно оценивают общее время сна, но сильнее расходятся по стадиям сна, а литературы мало.<br>“The findings of this systematic literature review indicate that the devices with higher relative agreement and sensitivities to multistate sleep (ie, Fitbit Charge 4 and WHOOP) seem appropriate for deriving suitable estimates of sleep parameters.” ([источник](https://pmc.ncbi.nlm.nih.gov/articles/PMC11004611/))
 - **R12-V01** · скептическая · US FDA (CDRH), warning letter to WHOOP · **VERIFIED**<br>FDA сочла, что функция носимого устройства, оценивающая показатель здоровья, является устройством, требующим разрешения, несмотря на wellness-маркетинг.<br>“The United States Food and Drug Administration (FDA) has learned that your firm is marketing Blood Pressure Insights (hereinafter, "BPI") in the United States without marketing clearance or approval, in violation of the Federal Food, Drug, and Cosmetic Act (The Act).” ([источник](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-07142025))
@@ -297,13 +319,21 @@
 - **R21-V02** · скептическая · US FDA / CDRH (same guidance) · **VERIFIED**<br>То же руководство ограничивает эту политику продуктами, предназначенными исключительно для общего самочувствия и представляющими низкий риск для пользователей и других лиц.<br>“CDRH defines general wellness products as products that meet the following two factors: (1) are intended for only general wellness use, as defined in this guidance, and (2) present a low risk to the safety of users and other persons.” ([источник](https://www.fda.gov/media/90652/download))
 - **R26-V06** · скептическая · US FDA warning letter to WHOOP Inc. · **VERIFIED**<br>FDA считает функцию носимого устройства медицинским изделием, если её предполагаемое назначение указывает на диагностику, как бы её ни позиционировали в рамках wellness.<br>“Based on FDA's evaluation of BPI's intended use, the product is intended to provide a measurement or estimation of a user's blood pressure, which is inherently associated with the diagnosis of hypo- and hypertension, and is therefore intended for use in the diagnosis of a disease or other condition” ([источник](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-07142025))
 
+</details>
+
 ## Пробелы в данных
+
+*По статусам: UNKNOWN 7 · CLOSED 5 · PARTLY CLOSED 3 · UNCONFIRMED 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Выручка Oura за 2024/2025 гг.** (CLOSED) — Раунд 2: закрыт R12-014, R12-015, R12-016, R12-017, R12-018, R12-019. Выручка Oura теперь прочитана из SEC Form S-1/A: $907.9m FY2025, $406.8m FY2024, $1,214.5m за девять месяцев по 30 июн 2026 г. \| Результат раунда 1: SECONDARY only.
 - **Цены WHOOP, Pulsetto; сегмент носимых устройств Apple (10-K); Fitbit/Google; Polar; Flow Neuroscience** (CLOSED) — Раунд 3: закрыт R19-022, R19-023, R19-024, R19-025, R19-026. 5-летний ряд по категории носимых устройств Apple из 10-K (FY2022-FY2026). Цены WHOOP закрыты в R12-G06 (R19-009..011); цена Neurable One R19-018. Pulsetto, Fitbit/Google, Polar, Flow: см. более поздние строки / ещё открыты. \| Предыдущий…
 - **Первичные торговые данные по кристаллам (импорт кварца в США, UN Comtrade), данные Etsy по метафизике** (UNKNOWN) — Зафиксированы только оценки агентств (Strategic Market Research, M2Square).
 - **Меры принуждения FTC по заявлениям о здоровье** (CLOSED) — Раунд 2: закрыт R12-045, R12-046. Мировые соглашения FTC по Lumosity и Quell прочитаны на ftc.gov через WebFetch; письма-предупреждения FDA к WHOOP и NeuroField прочитаны на fda.gov (мнения V01-V03). \| Результат раунда 1: SECONDARY only.
 - **Цены премиальных кристальных украшений / устройств из оргонита; утверждение репозитория о сопоставимых для DAAT Crystal $3,500** (PARTLY CLOSED) — Раунд 2: частично закрыт R12-006, R12-007, R12-008, R12-009, R12-011, R12-012, R12-013. Частично закрыт: найдены прайс-листы частотных устройств Healy ($799-$6,400) и прайс-лист дилера кристаллов. Ни оргонита, ни товара дилера ровно за $3,500 как сопоставимого продукта не найдено; сопоставимого с…
+
+<details>
+<summary><b>Ещё 12 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Цена Neurosity Crown по прайс-листу со страницы производителя** (UNKNOWN) — Выдержка поиска приписала $1,499; не записано.
 - **WHOOP, цены членства Whoop и выручка** (CLOSED) — Раунд 3: закрыт R19-009, R19-010, R19-011. Цены членства WHOOP прочитаны на whoop.com в Chrome (открылась без блокировки). Выручки на странице нет (частная компания); только цены членства. \| Предыдущий результат: UNKNOWN. Оставлено как есть по указанию. Документов WHOOP не найдено.
 - **Цены: NeoRhythm/OmniPEMF, Apollo (сделано в R5), оргонит или другие энергетические устройства около $3,500** (CLOSED) — Раунд 3: закрыт R19-031. Цена NeoRhythm прочитана на omnipemf.com ($399 по прайс-листу). Устройство из оргонита/энергетическое за ~$3,500 не найдено; Healy Pro уже в R12-001..; для остального заблокировано. \| Предыдущий результат: UNKNOWN. Ближайшие опубликованные прайс-листы: Healy Pro $4,049 и…
@@ -316,6 +346,8 @@
 - **Собственные данные Healy о пользователях/продажах** (UNKNOWN) — Цены уже в R12-006..009.
 - **Руководство MHRA по приложениям и устройствам для здоровья помимо страницы о пограничных случаях; содержимое реестра GB NHC (какие заявления разрешены для пробиотиков/какао-флавонолов/магния); руководство ASA CAP по…** (PARTLY CLOSED) — Формулировка разрешённого заявления для каждого ингредиента не читалась.
 - **Процедура регистрации медицинских изделий в KZ (текст правил); срок рассмотрения и сбор за SGR в KZ** (PARTLY CLOSED) — Прочитаны пункты 4-6 приложения 3 к DSM-336/2020; карточка услуги доступна только после входа; страница gov.kz работает только на JS
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

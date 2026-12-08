@@ -46,11 +46,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 39 · SECONDARY 4 · THIRD-PARTY ESTIMATE 7. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R2-030** · 130.9 млн тонн · 2022 · **VERIFIED**<br>FAO SOFIA 2024 — мировое производство аквакультуры, 2022 · производство<br>[FAO](https://openknowledge.fao.org/server/api/core/bitstreams/1273bc36-339b-43d2-8163-af4d805f2ad2/content/sofia/2024/executive-summary.html) — Executive summary, World review
 - **R2-031** · USD 313 млрд · 2022 · **VERIFIED**<br>FAO SOFIA 2024 — стоимость мирового производства аквакультуры, 2022 · GMV / объём сделок<br>[FAO](https://openknowledge.fao.org/server/api/core/bitstreams/1273bc36-339b-43d2-8163-af4d805f2ad2/content/sofia/2024/executive-summary.html) — Executive summary, World review
 - **R2-032** · USD 296 млрд · 2022 · **VERIFIED**<br>FAO SOFIA 2024 — стоимость первой продажи водных животных из аквакультуры, 2022 · GMV / объём сделок<br>[FAO](https://openknowledge.fao.org/server/api/core/bitstreams/1273bc36-339b-43d2-8163-af4d805f2ad2/content/sofia/2024/world-fisheries-aquaculture-production.html) — World review - Total fisheries and aquaculture production
 - **R2-033** · 84% · 2020 · **VERIFIED**<br>EUMOFA / FAO data — доля Китая в мировом производстве осетровых, 2020 · доля<br>[EUMOFA (European Commission)](https://eumofa.eu/documents/20178/432372/Sturgeon+meat.pdf/) — study summary
 - **R2-034** · Around 20 т of sturgeon meat are produced for each tonne of caviar. · как указано · **VERIFIED**<br>EUMOFA — мясо осетровых на тонну икры · прочий факт<br>[EUMOFA (European Commission)](https://eumofa.eu/documents/20178/432372/Sturgeon+meat.pdf/) — study summary
+
+<details>
+<summary><b>Ещё 45 цифр</b> — id, значение, период, источник</summary>
+
 - **R2-035** · between 8 10 years · как указано · **VERIFIED**<br>EUMOFA — половая зрелость самок осетровых до получения икры · прочий факт<br>[EUMOFA (European Commission)](https://eumofa.eu/documents/20178/432372/Sturgeon+meat.pdf/) — study summary
 - **R2-036** · 700 т of caviar · в год, как цитируется (год не указан) · **SECONDARY**<br>Degani & Yom Din (2022), Businesses 2(3), MDPI - farm case study — оценка мирового производства икры · производство<br>[MDPI (Businesses 2(3):290-299; Degani & Yom Din)](https://www.mdpi.com/2673-7116/2/3/19/htm) — Section 4 'Discussion', first sentence
 - **R2-037** · более 260 metric tons · 2024 · **SECONDARY**<br>Kaluga Queen (Hangzhou Qiandaohu Xunlong Sci-Tech) — произведённая икра, 2024 · производство<br>[China Daily (Zhejiang edition)](https://regional.chinadaily.com.cn/ezhejiang/2025-07/17/c_1110336.htm) — article body
@@ -97,6 +103,8 @@
 - **R35-032** · 727 · FY2025 · **VERIFIED**<br>Mowi ASA — операционный EBIT · прочий факт<br>[Mowi ASA (press release "A record fourth quarter ends a record year for Mowi", 2026-02-11)](https://mowi.com/news/a-record-fourth-quarter-ends-a-record-year-for-mowi/) — news page, paragraph 4
 - **R35-033** · 5.73 · FY2025 · **VERIFIED**<br>Mowi ASA — оборот · выручка компании<br>[Mowi ASA (press release "A record fourth quarter ends a record year for Mowi", 2026-02-11)](https://mowi.com/news/a-record-fourth-quarter-ends-a-record-year-for-mowi/) — news page, paragraph 2
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
@@ -123,11 +131,17 @@
 
 ## Пробелы в данных
 
+*По статусам: UNKNOWN 6 · CLOSED 3 · CLOSED (see gaps_closed) 1 · PARTLY CLOSED 1 · UNCONFIRMED 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **EUMOFA 2021 «The Caviar Market»: мировое производство икры в тоннах, ведущие страны, цены** (CLOSED) — Раунд 3: закрыт R17-051, R17-057, R17-058, R17-059, R17-052, R17-053, R17-054, R17-055. PDF отчёта EUMOFA 2021 об икре открыт через страницу обсерватории Еврокомиссии в Chrome: 380 t в мире (2018), ряд производства в ЕС за 2015-2018, уровни цен. \| Предыдущий результат: UNKNOWN. Выдержки из поиска…
 - **Данные CITES о торговле икрой (актуальные)** (UNKNOWN) — Поиск вернул документы CITES (SC74 doc 48 и др.); ни один не открывался
 - **Листинговый документ Kaluga Queen на HKEX / независимый аудит производства** (CLOSED) — Раунд 2: закрыт R15-043, R15-039, R15-046, R15-051. Проспект HKEX от 2026-06-22 найден на hkexnews.hk и прочитан; выручка, объём, цена и доля рынка теперь из отчётности. \| Результат раунда 1: SECONDARY only. Выпуск 260 тонн (2024) по China Daily; выдержка поиска упоминает объём продаж 292 тонны в…
 - **Объёмы лососёвой икры (Benchmark Genetics / AquaGen)** (UNKNOWN) — Страница Benchmark Genetics за 2025 г. (только о собственности); поиск не нашёл количества икры; Benchmark Holdings снята с листинга, Genetics теперь частная (Novo Holdings)
 - **Цена осетровых/икры за кг на ферме или в рознице (актуальная)** (PARTLY CLOSED) — Раунд 2: частично закрыт R15-047, R15-048, R15-049. Частично: цены за кг теперь из проспекта (ASP компании, экспортная цена Китая). Розничной цены в ЕС и цены с фермы нет. \| Результат раунда 1: UNKNOWN.
+
+<details>
+<summary><b>Ещё 7 пробелов</b> — что искали, результат, примечание</summary>
+
 - **PDF EUMOFA 2021 Caviar Market и цены импорта в ЕС за кг** (CLOSED) — Раунд 3: закрыт R17-051, R17-057, R17-052, R17-053, R17-054, R17-055. То же: PDF EUMOFA прочитан; импортная цена ЕС 430 -> 264 EUR/kg (2014-2018). \| Предыдущий результат: SECONDARY only. Прочитан только обзор FEAP (380 тонн в 2018 г.).
 - **База торговли CITES: текущий экспорт икры; документы CITES SC74 doc 48** (UNKNOWN) — PDF cites.org не вернули текста; trade.cites.org - инструмент запросов; более старые цифры только в выдержках поиска
 - **Agroittica (Италия) и прочие факты о конкурентах; независимый аудит производства** (UNKNOWN) — Не утверждается, что Company C - это Agroittica.
@@ -135,6 +149,8 @@
 - **Первичное подтверждение 'произведено более 260 метрических тонн икры в 2024 г.' (R2-037)** (UNCONFIRMED) — Строка раунда 1 - ретрансляция China Daily заявления компании о производстве; первичная отчётность даёт другой показатель (объём продаж, 258.3 тонны за 2024 г.). Не противоречие, но утверждения 'произведено более 260' в первичной отчётности нет.
 - **Официальная стоимость (EUR/USD) мирового рынка икры** (UNKNOWN) — Только объёмы; стоимость пришлось бы рассчитывать как объём x цена, и она не записана.
 - **Отчётность Kaluga Queen из проспекта HKEX** (UNKNOWN) — Не открывалось (источник только в PDF)
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

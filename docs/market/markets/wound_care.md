@@ -50,11 +50,17 @@ On views, CMS expects the CY2026 payment change to cut Medicare skin-substitute 
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 123 · SECONDARY 5 · THIRD-PARTY ESTIMATE 6. The rest is folded below: tap to open.*
+
 - **R6-008** · 1,793 · FY2025 (year ended 31 Dec 2025) · **VERIFIED**<br>Smith+Nephew plc — Advanced Wound Management revenue · segment revenue<br>[Smith+Nephew plc (Form 6-K, results announcement 2 Mar 2026)](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm) — Note 2a revenue disaggregation table
 - **R6-009** · 766 · FY2025 (year ended 31 Dec 2025) · **VERIFIED**<br>Smith+Nephew plc — Advanced Wound Care sub-segment revenue · segment revenue<br>[Smith+Nephew plc (Form 6-K, results announcement 2 Mar 2026)](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm) — Note 2a revenue disaggregation table
 - **R6-010** · 621 · FY2025 (year ended 31 Dec 2025) · **VERIFIED**<br>Smith+Nephew plc — Advanced Wound Bioactives sub-segment revenue · segment revenue<br>[Smith+Nephew plc (Form 6-K, results announcement 2 Mar 2026)](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm) — Note 2a revenue disaggregation table
 - **R6-011** · 406 · FY2025 (year ended 31 Dec 2025) · **VERIFIED**<br>Smith+Nephew plc — Advanced Wound Devices sub-segment revenue · segment revenue<br>[Smith+Nephew plc (Form 6-K, results announcement 2 Mar 2026)](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm) — Note 2a revenue disaggregation table
 - **R6-012** · 6,164 · FY2025 · **VERIFIED**<br>Smith+Nephew plc — group total revenue · company revenue<br>[Smith+Nephew plc (Form 6-K)](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm) — Note 2a revenue table, 'Total'
+
+<details>
+<summary><b>Remaining 129 figures</b> — id, value, period, source</summary>
+
 - **R6-013** · 1,883 · FY2025 (12 months ended 31 Dec 2025) · **VERIFIED**<br>Solventum (ex-3M Health Care) — Advanced Wound Care net sales (within MedSurg segment) · segment revenue<br>[Solventum Corp.](https://investors.solventum.com/_assets/_f02aff1ea640dc378f9fb90c6f2920f6/solventum/db/3734/35330/earnings_release/SOLV_4Q25_Earnings+press+release_02262026_vF.pdf) — p. 8, 'Segment and Total Company Net Sales' table
 - **R6-014** · 4,817 · FY2025 · **VERIFIED**<br>Solventum — MedSurg segment net sales · segment revenue<br>[Solventum Corp.](https://investors.solventum.com/_assets/_f02aff1ea640dc378f9fb90c6f2920f6/solventum/db/3734/35330/earnings_release/SOLV_4Q25_Earnings+press+release_02262026_vF.pdf) — p. 8 segment table
 - **R6-015** · $753m · FY2025 · **VERIFIED**<br>Convatec Group — Advanced Wound Care revenue · segment revenue<br>[Convatec Group plc](https://www.convatecgroup.com/siteassets/investors/convatec-fy25-results-press-release.pdf) — p. 5 'Advanced Wound Care' paragraph
@@ -185,15 +191,23 @@ On views, CMS expects the CY2026 payment change to cut Medicare skin-substitute 
 - **R33-184** · -30224 · FY2024 · **VERIFIED**<br>MediWound Ltd. — net loss · other fact<br>[MediWound Ltd. (Form 20-F FY2025, accession 0001178913-26-000749)](https://www.sec.gov/Archives/edgar/data/1593984/000117891326000749/zk2634458.htm) — Consolidated statements of profit or loss (USD thousand)
 - **R33-185** · -6716 · FY2023 · **VERIFIED**<br>MediWound Ltd. — net loss · other fact<br>[MediWound Ltd. (Form 20-F FY2025, accession 0001178913-26-000749)](https://www.sec.gov/Archives/edgar/data/1593984/000117891326000749/zk2634458.htm) — Consolidated statements of profit or loss (USD thousand)
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 14 · SECONDARY 3 · UNKNOWN 1. The rest is folded below: tap to open.*
 
 - **Smith+Nephew** · UK · incumbent · **VERIFIED**<br>Advanced Wound Management franchise, USD 1,793m in 2025 [R6-008]. ([source](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm))
 - **Solventum** · US · incumbent · **VERIFIED**<br>Advanced Wound Care USD 1,883m in 2025; closed Acera Surgical acquisition Dec 2025 (search excerpt). ([source](https://investors.solventum.com/_assets/_f02aff1ea640dc378f9fb90c6f2920f6/solventum/db/3734/35330/earnings_release/SOLV_4Q25_Earnings+press+release_02262026_vF.pdf))
 - **Convatec** · UK · incumbent · **VERIFIED**<br>AWC revenue $753m; skin-substitute product InnovaMatrix hit by CMS change. ([source](https://www.convatecgroup.com/siteassets/investors/convatec-fy25-results-press-release.pdf))
 - **Coloplast (Kerecis)** · DK · incumbent · **SECONDARY**<br>Bought Kerecis for up to USD 1.3bn; Kerecis integrated into Advanced Wound Care business area. ([source](https://www.biospace.com/coloplast-announces-agreement-to-acquire-kerecis-and-raises-long-term-growth-expectations))
 - **Organogenesis** · US · incumbent · **SECONDARY**<br>Skin substitutes; guiding 2026 revenue down 25-38% after CMS payment change. ([source](https://finviz.com/news/324223/organogenesis-holdings-inc-reports-fourth-quarter-2025-financial-results-posts-record-revenue))
+
+<details>
+<summary><b>Remaining 13 key players</b> — player, country, role, fact</summary>
+
 - **MiMedx** · US · incumbent · **SECONDARY**<br>Skin-substitute/placental products; guiding 2026 net sales $340-360m vs $419m in 2025. ([source](https://finviz.com/news/322369/mimedx-announces-record-fourth-quarter-and-full-year-2025-operating-and-financial-results))
 - **CMS (Centers for Medicare & Medicaid Services)** · US · regulator · **VERIFIED**<br>CY2026 PFS pays skin substitutes as incident-to supplies at a flat rate; CMS expects ~90% spend cut. ([source](https://www.cms.gov/newsroom/press-releases/cms-modernizes-payment-accuracy-significantly-cuts-spending-waste))
 - **Mölnlycke Health Care** · SE · incumbent · **UNKNOWN**<br>Large wound-care player; annual report figures not retrieved.
@@ -207,6 +221,8 @@ On views, CMS expects the CY2026 payment change to cut Medicare skin-substitute 
 - **Solventum Corporation** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed health-care spin-off from 3M; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-206. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001964738.json))
 - **Kerecis (Coloplast)** · IS · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>Fish-skin biologics wound care; acquired by Coloplast, closed 2023-08-31 per Coloplast (not opened). See R20-1308. ([source](https://www.kerecis.com/coloplast-announces-agreement-to-acquire-kerecis-and-raises-long-term-growth-expectations/))
 - **US FDA (CDRH)** · US · regulator · **VERIFIED**<br>Publishes FY2027 MDUFA fee schedule (1 Oct 2026 - 30 Sep 2027) incl. 510(k), De Novo and PMA fees. ([source](https://www.fda.gov/industry/fda-user-fee-programs/medical-device-user-fee-amendments-mdufa-fees))
+
+</details>
 
 ## Derived by script
 
@@ -230,11 +246,17 @@ On views, CMS expects the CY2026 payment change to cut Medicare skin-substitute 
 
 ## Data gaps
 
+*By status: UNKNOWN 5 · CLOSED 2 · PARTLY CLOSED 1 · SECONDARY only 2 · UNCONFIRMED 1 · n/a 1. The rest is folded below: tap to open.*
+
 - **Chronic-wound prevalence and cost from peer-reviewed/CMS source** (CLOSED) — Round 3: closed by R17-103, R17-104, R17-105. Carter et al. 2023 abstract opened on PubMed (Medicare claims): beneficiaries with a wound, prevalence, expenditure 2014 vs 2019. \| Earlier result: SECONDARY only. Search excerpt (unverified, not recorded): Medicare chronic-wound spend and prevalence…
 - **Mölnlycke wound care revenue; Coloplast Advanced Wound Care revenue FY2024/25; Smith+Nephew/Convatec market-share** (CLOSED) — Round 2: closed by R11-023, R11-024, R11-026, R11-027, R11-028. Mölnlycke wound care segment revenue (EUR) and Coloplast Wound & Tissue Repair segment revenue (DKK) read in annual reports. \| Round-1 result: UNKNOWN.
 - **FDA regulatory routes for dressings/biologics (510(k), PMA, BLA); DARPA BETR award sizes beyond one $22M award** (PARTLY CLOSED) — Round 3: partly closed by R17-101, R17-102. Partly: FDA pages for 510(k) and PMA read in Chrome. BLA/HCT/P (361 vs 351) FDA page URL tried returned "Page Not Found"; DARPA BETR award sizes beyond $22M not found (darpa.mil unreachable). \| Earlier result: UNKNOWN.
 - **Repo claim: military wound-healing entry via DARPA BAA** (UNCONFIRMED) — BETR solicitation of 2019 found; no current open DARPA wound-healing BAA verified. CDMRP Military Burn line $10.0M FY2026 is a separate congressionally directed programme.
 - **Smith+Nephew/Solventum/Convatec/MiMedx/Organogenesis segment revenues** (n/a) — Already in round 1 (R6-008..021); not re-collected.
+
+<details>
+<summary><b>Remaining 7 data gaps</b> — what was sought, result, notes</summary>
+
 - **FDA route per product type (510(k) vs PMA vs BLA) from an FDA product-specific page** (SECONDARY only) — Route per product not stated in a single FDA page read; PMA/De Novo mention only in search summary.
 - **Grand View Research and MarketsandMarkets advanced wound care pages** (SECONDARY only) — GVR via search summary [R11-021]; used IMARC and P&S as opened pairs.
 - **Military wound-care research programme amounts beyond MTEC ceilings (USAISR budget)** (UNKNOWN) — MTEC pages read; USAISR budget not located.
@@ -242,6 +264,8 @@ On views, CMS expects the CY2026 payment change to cut Medicare skin-substitute 
 - **CDMRP programme budgets (wound care related)** (UNKNOWN) — Not reached in this session
 - **Convatec FY2025 profit and Smith+Nephew FY2025 profit** (UNKNOWN) — Convatec ESEF file stayed on Loading iXBRL Viewer (no text); results press release is PDF only. Smith+Nephew site returned Server Error 119 on two URLs; SEC lists Smith & Nephew plc but no read of a primary result was possible.
 - **Coloplast, Kerecis, Molnlycke FY results** (UNKNOWN) — Result pages link to PDF reports only; no figures in page text.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

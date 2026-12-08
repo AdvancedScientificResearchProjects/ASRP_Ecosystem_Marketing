@@ -162,7 +162,7 @@ def main():
             continue
         s = nav.strip_nav(re.sub(r"<!-- gen:\w+ -->.*?<!-- /gen -->", "", open(p, encoding="utf-8").read(), flags=re.S))
         for n, line in enumerate(s.split("\n"), 1):
-            if line.strip() and not line.startswith(("#", "![", "<picture", "[←", "**English", "**[English")):
+            if line.strip() and not line.startswith(("#", "![", "<picture", "<details", "</details", "<summary", "[←", "**English", "**[English")):
                 check_text("%s:%d" % (name, n), re.sub(r"^(\*\*)?\d+\. ", r"\1", line), toks, errs)
     mp = os.path.join(md.ROOT, "docs", "assets", "market", "figures_manifest.json")
     if os.path.exists(mp):

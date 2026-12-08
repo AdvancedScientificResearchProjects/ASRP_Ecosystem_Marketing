@@ -50,11 +50,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 123 · SECONDARY 5 · THIRD-PARTY ESTIMATE 6. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R6-008** · 1,793 · FY2025 (год, закончившийся 31 декабря 2025) · **VERIFIED**<br>Smith+Nephew plc — выручка Advanced Wound Management · выручка сегмента<br>[Smith+Nephew plc (Form 6-K, results announcement 2 Mar 2026)](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm) — Note 2a revenue disaggregation table
 - **R6-009** · 766 · FY2025 (год, закончившийся 31 декабря 2025) · **VERIFIED**<br>Smith+Nephew plc — выручка подсегмента Advanced Wound Care · выручка сегмента<br>[Smith+Nephew plc (Form 6-K, results announcement 2 Mar 2026)](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm) — Note 2a revenue disaggregation table
 - **R6-010** · 621 · FY2025 (год, закончившийся 31 декабря 2025) · **VERIFIED**<br>Smith+Nephew plc — выручка подсегмента Advanced Wound Bioactives · выручка сегмента<br>[Smith+Nephew plc (Form 6-K, results announcement 2 Mar 2026)](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm) — Note 2a revenue disaggregation table
 - **R6-011** · 406 · FY2025 (год, закончившийся 31 декабря 2025) · **VERIFIED**<br>Smith+Nephew plc — выручка подсегмента Advanced Wound Devices · выручка сегмента<br>[Smith+Nephew plc (Form 6-K, results announcement 2 Mar 2026)](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm) — Note 2a revenue disaggregation table
 - **R6-012** · 6,164 · FY2025 · **VERIFIED**<br>Smith+Nephew plc — общая выручка группы · выручка компании<br>[Smith+Nephew plc (Form 6-K)](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm) — Note 2a revenue table, 'Total'
+
+<details>
+<summary><b>Ещё 129 цифр</b> — id, значение, период, источник</summary>
+
 - **R6-013** · 1,883 · FY2025 (12 месяцев по 31 декабря 2025) · **VERIFIED**<br>Solventum (ex-3M Health Care) — чистые продажи Advanced Wound Care (в составе сегмента MedSurg) · выручка сегмента<br>[Solventum Corp.](https://investors.solventum.com/_assets/_f02aff1ea640dc378f9fb90c6f2920f6/solventum/db/3734/35330/earnings_release/SOLV_4Q25_Earnings+press+release_02262026_vF.pdf) — p. 8, 'Segment and Total Company Net Sales' table
 - **R6-014** · 4,817 · FY2025 · **VERIFIED**<br>Solventum — чистые продажи сегмента MedSurg · выручка сегмента<br>[Solventum Corp.](https://investors.solventum.com/_assets/_f02aff1ea640dc378f9fb90c6f2920f6/solventum/db/3734/35330/earnings_release/SOLV_4Q25_Earnings+press+release_02262026_vF.pdf) — p. 8 segment table
 - **R6-015** · $753m · FY2025 · **VERIFIED**<br>Convatec Group — выручка Advanced Wound Care · выручка сегмента<br>[Convatec Group plc](https://www.convatecgroup.com/siteassets/investors/convatec-fy25-results-press-release.pdf) — p. 5 'Advanced Wound Care' paragraph
@@ -185,15 +191,23 @@
 - **R33-184** · -30224 · FY2024 · **VERIFIED**<br>MediWound Ltd. — чистый убыток · прочий факт<br>[MediWound Ltd. (Form 20-F FY2025, accession 0001178913-26-000749)](https://www.sec.gov/Archives/edgar/data/1593984/000117891326000749/zk2634458.htm) — Consolidated statements of profit or loss (USD thousand)
 - **R33-185** · -6716 · FY2023 · **VERIFIED**<br>MediWound Ltd. — чистый убыток · прочий факт<br>[MediWound Ltd. (Form 20-F FY2025, accession 0001178913-26-000749)](https://www.sec.gov/Archives/edgar/data/1593984/000117891326000749/zk2634458.htm) — Consolidated statements of profit or loss (USD thousand)
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 14 · SECONDARY 3 · UNKNOWN 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Smith+Nephew** · UK · лидер рынка · **VERIFIED**<br>Франшиза Advanced Wound Management, USD 1,793m в 2025 г. [R6-008]. ([источник](https://www.sec.gov/Archives/edgar/data/845982/000110465926021793/snn-20260302x6k.htm))
 - **Solventum** · US · лидер рынка · **VERIFIED**<br>Advanced Wound Care USD 1,883m в 2025 г.; закрыла приобретение Acera Surgical в Dec 2025 (выдержка из поиска). ([источник](https://investors.solventum.com/_assets/_f02aff1ea640dc378f9fb90c6f2920f6/solventum/db/3734/35330/earnings_release/SOLV_4Q25_Earnings+press+release_02262026_vF.pdf))
 - **Convatec** · UK · лидер рынка · **VERIFIED**<br>Выручка AWC $753m; продукт-заменитель кожи InnovaMatrix пострадал от изменения CMS. ([источник](https://www.convatecgroup.com/siteassets/investors/convatec-fy25-results-press-release.pdf))
 - **Coloplast (Kerecis)** · DK · лидер рынка · **SECONDARY**<br>Купила Kerecis за сумму до USD 1.3bn; Kerecis интегрирована в бизнес-направление Advanced Wound Care. ([источник](https://www.biospace.com/coloplast-announces-agreement-to-acquire-kerecis-and-raises-long-term-growth-expectations))
 - **Organogenesis** · US · лидер рынка · **SECONDARY**<br>Заменители кожи; прогноз выручки на 2026 г. снижен на 25-38% после изменения выплат CMS. ([источник](https://finviz.com/news/324223/organogenesis-holdings-inc-reports-fourth-quarter-2025-financial-results-posts-record-revenue))
+
+<details>
+<summary><b>Ещё 13 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **MiMedx** · US · лидер рынка · **SECONDARY**<br>Продукты-заменители кожи/плацентарные продукты; прогноз чистых продаж на 2026 г. $340-360m против $419m в 2025 г. ([источник](https://finviz.com/news/322369/mimedx-announces-record-fourth-quarter-and-full-year-2025-operating-and-financial-results))
 - **CMS (Centers for Medicare & Medicaid Services)** · US · регулятор · **VERIFIED**<br>CY2026 PFS оплачивает заменители кожи как сопутствующие расходные материалы по единой ставке; CMS ожидает сокращения расходов примерно на 90%. ([источник](https://www.cms.gov/newsroom/press-releases/cms-modernizes-payment-accuracy-significantly-cuts-spending-waste))
 - **Mölnlycke Health Care** · SE · лидер рынка · **UNKNOWN**<br>Крупный игрок в сфере ухода за ранами; показатели годового отчёта не получены.
@@ -207,6 +221,8 @@
 - **Solventum Corporation** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания в сфере здравоохранения, выделенная из 3M; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-206. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001964738.json))
 - **Kerecis (Coloplast)** · IS · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Биопрепараты из рыбьей кожи для ухода за ранами; куплена Coloplast, сделка закрыта 2023-08-31 по данным Coloplast (не открывалось). См. R20-1308. ([источник](https://www.kerecis.com/coloplast-announces-agreement-to-acquire-kerecis-and-raises-long-term-growth-expectations/))
 - **US FDA (CDRH)** · US · регулятор · **VERIFIED**<br>Публикует график сборов MDUFA на FY2027 (1 октября 2026 г. - 30 сентября 2027 г.), включая сборы за 510(k), De Novo и PMA. ([источник](https://www.fda.gov/industry/fda-user-fee-programs/medical-device-user-fee-amendments-mdufa-fees))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -230,11 +246,17 @@
 
 ## Пробелы в данных
 
+*По статусам: UNKNOWN 5 · CLOSED 2 · PARTLY CLOSED 1 · SECONDARY only 2 · UNCONFIRMED 1 · n/a 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Распространённость и стоимость хронических ран из рецензируемого источника/CMS** (CLOSED) — Раунд 3: закрыт R17-103, R17-104, R17-105. Аннотация Carter et al. 2023 открыта на PubMed (заявки Medicare): получатели с раной, распространённость, расходы 2014 г. против 2019 г. \| Предыдущий результат: SECONDARY only. Выдержка из поиска (не проверена, не зафиксирована): существуют исследования…
 - **Выручка Mölnlycke по уходу за ранами; выручка Coloplast Advanced Wound Care за FY2024/25; доли рынка Smith+Nephew/Convatec** (CLOSED) — Раунд 2: закрыт R11-023, R11-024, R11-026, R11-027, R11-028. Выручка сегмента ухода за ранами Mölnlycke (EUR) и выручка сегмента Wound & Tissue Repair Coloplast (DKK) прочитаны в годовых отчётах. \| Результат раунда 1: UNKNOWN.
 - **Регуляторные пути FDA для перевязочных материалов/биопрепаратов (510(k), PMA, BLA); размеры грантов DARPA BETR помимо одного гранта $22M** (PARTLY CLOSED) — Раунд 3: частично закрыт R17-101, R17-102. Частично: страницы FDA о 510(k) и PMA прочитаны в Chrome. URL страницы FDA о BLA/HCT/P (361 против 351) вернул «Page Not Found»; размеры грантов DARPA BETR свыше $22M не найдены (darpa.mil недоступен). \| Предыдущий результат: UNKNOWN.
 - **Утверждение репозитория: вход на рынок военного заживления ран через DARPA BAA** (UNCONFIRMED) — Найден запрос BETR 2019 г.; действующий открытый BAA DARPA по заживлению ран не подтверждён. Линия CDMRP Military Burn $10.0M на FY2026 - отдельная программа, определяемая Конгрессом.
 - **Выручка сегментов Smith+Nephew/Solventum/Convatec/MiMedx/Organogenesis** (n/a) — Уже в раунде 1 (R6-008..021); повторно не собиралось.
+
+<details>
+<summary><b>Ещё 7 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Путь FDA по типу продукта (510(k) против PMA против BLA) со страницы FDA по конкретному продукту** (SECONDARY only) — Путь для каждого продукта не указан на одной прочитанной странице FDA; PMA/De Novo упомянуты только в сводке поиска.
 - **Страницы Grand View Research и MarketsandMarkets по передовому уходу за ранами** (SECONDARY only) — GVR по сводке поиска [R11-021]; использованы IMARC и P&S как открытые пары.
 - **Суммы военных исследовательских программ по уходу за ранами сверх потолков MTEC (бюджет USAISR)** (UNKNOWN) — Страницы MTEC прочитаны; бюджет USAISR не найден.
@@ -242,6 +264,8 @@
 - **Бюджеты программ CDMRP (связанные с уходом за ранами)** (UNKNOWN) — В этой сессии не дошли
 - **Прибыль Convatec за FY2025 и прибыль Smith+Nephew за FY2025** (UNKNOWN) — Файл ESEF Convatec так и не вышел из состояния «Loading iXBRL Viewer» (без текста); пресс-релиз о результатах только в PDF. Сайт Smith+Nephew вернул Server Error 119 по двум URL; SEC перечисляет Smith & Nephew plc, но прочитать первичный результат не удалось.
 - **Результаты Coloplast, Kerecis, Molnlycke за финансовый год** (UNKNOWN) — Страницы результатов ведут только на PDF-отчёты; цифр в тексте страниц нет.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

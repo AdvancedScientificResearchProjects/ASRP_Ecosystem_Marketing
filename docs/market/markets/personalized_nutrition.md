@@ -46,11 +46,17 @@ The register's opposing positions are evidence- or accounts-based. The ZOE METHO
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 44 · SECONDARY 8 · THIRD-PARTY ESTIMATE 7. The rest is folded below: tap to open.*
+
 - **R4-029** · USD 15.79 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>MarketsandMarkets — Global personalized nutrition market size · market size estimate<br>[MarketsandMarkets](https://www.marketsandmarkets.com/Market-Reports/personalized-nutrition-market-249208030.html) — report page overview, 'Market Size and Forecast' list
 - **R4-030** · USD 30.94 billion · 2030 · **THIRD-PARTY ESTIMATE**<br>MarketsandMarkets — Global personalized nutrition market forecast · forecast<br>[MarketsandMarkets](https://www.marketsandmarkets.com/Market-Reports/personalized-nutrition-market-249208030.html) — Report summary
 - **R4-031** · 14.4% · 2025-2030 · **THIRD-PARTY ESTIMATE**<br>MarketsandMarkets — Global personalized nutrition CAGR · growth rate<br>[MarketsandMarkets](https://www.marketsandmarkets.com/Market-Reports/personalized-nutrition-market-249208030.html) — Report summary
 - **R4-032** · USD 16.32 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence — Global personalized nutrition market size · market size estimate<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/personalized-nutrition-market) — Report overview paragraph
 - **R4-033** · USD 35.96 billion · 2031 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence — Global personalized nutrition market forecast · forecast<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/personalized-nutrition-market) — Report overview paragraph
+
+<details>
+<summary><b>Remaining 54 figures</b> — id, value, period, source</summary>
+
 - **R4-034** · 14.06% · 2026-2031 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence — Global personalized nutrition CAGR · growth rate<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/personalized-nutrition-market) — Report overview paragraph
 - **R4-035** · USD 15.35 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>Fortune Business Insights — Global personalized nutrition market size · market size estimate<br>[Fortune Business Insights](https://www.fortunebusinessinsights.com/personalized-nutrition-market-106054) — Overview paragraph 1 and Key Takeaways
 - **R4-036** · $175M · as of Aug 2023 · **VERIFIED**<br>Viome Life Sciences — Total funding raised to date · funding raised<br>[Viome Life Sciences (PR Newswire release)](https://www.prnewswire.com/news-releases/preventative-health-and-longevity-company-viome-life-sciences-closes-86-5m-oversubscribed-series-c-funding-round-301904081.html) — release paragraph 1
@@ -106,15 +112,23 @@ The register's opposing positions are evidence- or accounts-based. The ZOE METHO
 - **R32-066** · The directors of the company have elected not to include a copy of the profit and loss account within the financial stat[ements] · 31 Dec 2024 · **VERIFIED**<br>Bioniq Health-Tech Solutions Limited (UK 11781130; identified by name only) — profit and loss account filing · other fact<br>[Companies House (filed unaudited small-company accounts)](https://find-and-update.company-information.service.gov.uk/company/11781130/filing-history/MzQ5NTQwNDk2MmFkaXF6a2N4/document?format=xhtml&download=0) — Balance sheet as at 31 December 2024
 - **R32-067** · Company status Active; last accounts made up to 31 December 2024 · 31 Dec 2024 · **VERIFIED**<br>Bioniq Health-Tech Solutions Limited (UK 11781130; identified by name only) — company status · other fact<br>[Companies House (filed unaudited small-company accounts)](https://find-and-update.company-information.service.gov.uk/company/11781130) — overview
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 5 · SECONDARY 8 · UNKNOWN 5. The rest is folded below: tap to open.*
 
 - **23andMe (assets bought by TTAM Research Institute)** · US · incumbent · **SECONDARY**<br>23andMe went through Chapter 11; its assets were sold to Anne Wojcicki's non-profit TTAM Research Institute after a court-approved sale. ([source](https://www.npr.org/2025/06/30/nx-s1-5451398/23andme-sale-approved-dna-data))
 - **ZOE** · GB · incumbent · **SECONDARY**<br>UK microbiome/glucose personalised nutrition company; cut about 20% of costs in 2024 after over-expansion; relaunched as 'ZOE 2.0' app membership per search summary. ([source](https://www.nutraingredients.com/Article/2024/04/16/zoe-staff-cuts-reflect-industry-wide-customer-churn-challenge))
 - **Viome Life Sciences** · US · incumbent · **SECONDARY**<br>Microbiome/RNA personalised testing company; last disclosed total funding $175 million (Aug 2023). ([source](https://www.healthcareittoday.com/2023/08/31/preventative-health-and-longevity-company-viome-life-sciences-closes-86-5m-oversubscribed-series-c-funding-round/))
 - **Bioniq (acquired by Herbalife)** · GB · challenger · **SECONDARY**<br>Personalised supplements from blood biomarkers; acquired by Herbalife in a deal valued at up to $150 million (March 2026). ([source](https://thenextweb.com/news/herbalife-acquires-bioniq-150m))
 - **Care/of (Bayer)** · US · incumbent · **SECONDARY**<br>Personalised vitamin brand bought by Bayer in 2020 and closed by Bayer in 2024. ([source](https://www.nutraingredients.com/Article/2024/08/30/Can-advances-in-personalized-nutrition-democratize-health-wellness/))
+
+<details>
+<summary><b>Remaining 13 key players</b> — player, country, role, fact</summary>
+
 - **Persona Nutrition (Nestlé Health Science)** · US · incumbent · **SECONDARY**<br>Nestlé bought Persona in 2019 per press; whether it was later shut down was not established. ([source](https://www.nutraingredients.com/Article/2024/08/30/Can-advances-in-personalized-nutrition-democratize-health-wellness/))
 - **US FDA** · US · regulator · **VERIFIED**<br>FDA's LDT rule was vacated in March 2025 and removed from the CFR in Sept 2025; no FDA premarket regime for lab-developed tests currently. ([source](https://public-inspection.federalregister.gov/2025-18239.pdf))
 - **DayTwo** · IL · challenger · **UNKNOWN**<br>Not researched to a primary source in this session.
@@ -128,6 +142,8 @@ The register's opposing positions are evidence- or accounts-based. The ZOE METHO
 - **Viome Life Sciences** · US · challenger · **VERIFIED**<br>Closed $86.5M Series C in 2023; total raised $175M then. ([source](https://www.prnewswire.com/news-releases/preventative-health-and-longevity-company-viome-life-sciences-closes-86-5m-oversubscribed-series-c-funding-round-301904081.html))
 - **Hims & Hers Health** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>Listed telehealth/wellness platform; bought Zava in 2025. Latest revenue row in R20 figures: R20-534. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001773751.json))
 - **23andMe Holding Co.** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Filed Chapter 11 on 2025-03-23; assets sold to TTAM Research Institute. See R20-1397. ([source](https://www.sec.gov/Archives/edgar/data/1804591/000119312525158551/d11473d8k.htm))
+
+</details>
 
 ## Derived by script
 
@@ -148,11 +164,17 @@ The register's opposing positions are evidence- or accounts-based. The ZOE METHO
 
 ## Data gaps
 
+*By status: UNKNOWN 7 · CLOSED 1 · SECONDARY only 2 · UNCONFIRMED 2. The rest is folded below: tap to open.*
+
 - **ZOE current revenue, losses, members, redundancies 2025-26** (CLOSED) — Round 2: closed by R13-049, R13-050, R13-051. ZOE revenue, loss and cash for the year to 2025-08-31 read in statutory accounts (members/redundancies still open). \| Round-1 result: UNKNOWN. Only the April 2024 cost cut and July 2024 funding are sourced.
 - **Viome funding after Aug 2023; operating status 2026** (UNKNOWN) — Not found.
 - **DayTwo, Nutrigenomix, InsideTracker, Levels, Nutrisense status and funding** (UNKNOWN) — One combined search returned nothing on them.
 - **REPO/brief lead: Nestlé's Persona shutdown** (UNCONFIRMED) — Found 2019 acquisition by Nestlé and a 2024 article on Bayer closing Care/of; nothing on Persona shutdown.
 - **23andMe: SEC/court primary document and closing of sale** (SECONDARY only) — Only press (NPR) opened; barchart copy of company release returned empty.
+
+<details>
+<summary><b>Remaining 7 data gaps</b> — what was sought, result, notes</summary>
+
 - **FDA position on direct-to-consumer genetic tests** (UNKNOWN) — Not researched; only LDT rule status read.
 - **Second Food4Me/PREDICT-type evidence on microbiome-based advice outcomes** (UNKNOWN) — Read Food4Me FTO, DIETFITS genotype and PREDICT 1 abstracts only; no microbiome-guided-advice RCT abstract read.
 - **Viome funding after 2023, DayTwo/Nutrigenomix/InsideTracker/Levels current status from primary sources** (UNKNOWN) — Search returned press only for DayTwo; no hits for Nutrigenomix or Habit; Viome not re-searched
@@ -160,6 +182,8 @@ The register's opposing positions are evidence- or accounts-based. The ZOE METHO
 - **ZOE membership numbers and redundancies in primary source** (UNKNOWN) — Companies House accounts read (revenue, loss, cash); press (The Grocer 403) not opened; the accounts text read did not state headcount cuts
 - **Bayer purchase price of Care/of and shutdown in primary** (SECONDARY only) — Bayer release opened: no price; shutdown pages not opened
 - **ZOE FY2025 accounts figures from filing** (UNKNOWN) — Companies House filing history opened, PDF not readable
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

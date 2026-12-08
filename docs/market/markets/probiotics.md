@@ -46,11 +46,17 @@ The register's opposing positions are mostly about evidence, not sales. The Amer
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 93 · SECONDARY 12 · THIRD-PARTY ESTIMATE 2 · PUBLIC BUT OLD 1. The rest is folded below: tap to open.*
+
 - **R3-018** · US$ 9.4 billion · 2023 · **SECONDARY**<br>International Probiotics Association (as reported by NutraIngredients) — global probiotic supplements market · market size estimate<br>[NutraIngredients (quoting IPA)](https://www.nutraingredients.com/Article/2024/11/12/US-still-the-1-probiotics-supplement-market-but-China-is-catching-up-IPA-Chief) — article, 2024-11-12
 - **R3-019** · $2.6 billion · 2024 · **SECONDARY**<br>International Probiotics Association (as reported by NutraIngredients) — US probiotic supplement market (largest country) · market size estimate<br>[NutraIngredients (quoting IPA data)](https://www.nutraingredients.com/Article/2026/11/20/china-likely-to-become-the-biggest-probiotic-market-by-2030-says-ipa-chief/) — article, 2026-11-20
 - **R3-020** · USD 76.59 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>MarketsandMarkets / global probiotics — market size · market size estimate<br>[MarketsandMarkets](https://www.marketsandmarkets.com/blog/FB/probiotics-market-forecast-2030) — blog/press page
 - **R3-021** · USD 301.17 billion · 2033; CAGR 12.8% 2026-2033 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / global probiotics — forecast · forecast<br>[Grand View Research](https://www.grandviewresearch.com/press-release/global-probiotics-market) — press release
 - **R3-022** · USD 9.71 billion · 2024 · **SECONDARY**<br>Grand View Research / probiotic dietary supplements — market size · market size estimate<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/probiotic-dietary-supplement-market) — search-result excerpt
+
+<details>
+<summary><b>Remaining 103 figures</b> — id, value, period, source</summary>
+
 - **R3-023** · €27,283m · FY2025 · **VERIFIED**<br>Danone — net sales (group) · company revenue<br>[Danone](https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/pressreleases/danonepr200226.pdf) — p. 1, FY2025 results press release
 - **R3-024** · 13,158 · FY2025 · **VERIFIED**<br>Danone / Essential Dairy & Plant-Based — net sales · segment revenue<br>[Danone](https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/pressreleases/danonepr200226.pdf) — p. 2 and p. 13, sales by category tables
 - **R3-025** · 9,277 · FY2025 · **VERIFIED**<br>Danone / Specialized Nutrition — net sales · segment revenue<br>[Danone](https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/pressreleases/danonepr200226.pdf) — p. 2, sales by category table
@@ -155,15 +161,23 @@ The register's opposing positions are mostly about evidence, not sales. The Amer
 - **R32-094** · ¥249,949m (+3.6%) · 1 Apr - 30 Sep 2026 (H1 FY ending Mar 2027) · **VERIFIED**<br>Yakult Honsha Co., Ltd. — net sales, H1 · other fact<br>[Yakult Honsha, H1 FY3/2027 consolidated results (決算短信, PDF)](https://www.yakult.co.jp/maintenance/news/pdf/20261113.pdf) — p.1, (1) consolidated results, cumulative
 - **R32-095** · ¥23,578m (△6.9%) · 1 Apr - 30 Sep 2026 (H1 FY ending Mar 2027) · **VERIFIED**<br>Yakult Honsha Co., Ltd. — operating profit, H1 · other fact<br>[Yakult Honsha, H1 FY3/2027 consolidated results (決算短信, PDF)](https://www.yakult.co.jp/maintenance/news/pdf/20261113.pdf) — p.1, (1) consolidated results, cumulative
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 14 · SECONDARY 1 · UNKNOWN 2. The rest is folded below: tap to open.*
 
 - **Chr. Hansen (now Novonesis)** · DK · outreach target · **VERIFIED**<br>Chr. Hansen no longer exists as an independent company: it combined with Novozymes into Novonesis (merger completed 29 Jan 2024 per search excerpt); chr-hansen.com sits behind a Cloudflare challenge (HTTP 403 to curl). ([source](https://novonesis.com/en/news/combination-of-novozymes-and-chr-hansen-now-successfully-completed))
 - **Novonesis** · DK · incumbent · **SECONDARY**<br>Biosolutions group (Chr. Hansen + Novozymes); Food & Health Biosolutions grew 8% organically in 2025; includes Human Health (probiotics) business. ([source](https://www.inderes.dk/en/releases/novonesis-annual-report-2025))
 - **Danone** · FR · outreach target · **VERIFIED**<br>Operates Activia and Actimel (Essential Dairy & Plant-Based); FY2025 sales EUR 27,283m. Activia (Bio) cited as growth driver in Japan. ([source](https://www.danone.com/content/dam/corp/global/danonecom/investors/en-all-publications/2026/pressreleases/danonepr200226.pdf))
 - **Nestlé Health Science** · CH · outreach target · **VERIFIED**<br>NHS is being integrated into a single Nutrition business; NHS CEO leaving executive board 28 Feb 2026 (per press). ([source](https://www.nestle.com/media/pressreleases/allpressreleases/full-year-results-2025))
 - **EU Reg. 1924/2006 / EFSA / national authorities (FSAI)** · EU · regulator · **VERIFIED**<br>EU: health claims prohibited unless authorised and listed; FSAI says the term 'probiotic' on a food label is a health claim and no probiotic claim is authorised on the EU register. ([source](https://fsai.ie/business-advice/nutrition/probiotic-health-claims))
+
+<details>
+<summary><b>Remaining 12 key players</b> — player, country, role, fact</summary>
+
 - **Yakult Honsha** · JP · incumbent · **UNKNOWN**<br>Japanese probiotic dairy-drink company; official IR/profile PDFs could not be retrieved (site maintenance / 404 to automated clients). ([source](https://www.yakult.co.jp/english/ir/management/pdf/Executive_Summary_March_31.2026.pdf))
 - **BioGaia** · SE · incumbent · **VERIFIED**<br>Listed probiotic specialist, SEK 1,538.2 m net sales 2025, 14% organic growth. ([source](https://news.cision.com/biogaia/r/biogaia-ab--year-end-report-january---december-2025,c4306339))
 - **Probi AB / Symrise** · SE/DE · incumbent · **VERIFIED**<br>Probi was taken over by Symrise: Symrise held 98.7% of shares after the offer's extended acceptance period ended 29 Jan 2025; squeeze-out and delisting announced. ([source](https://news.cision.com/symrise-ag/r/symrise-announces-outcome-of-the-extended-acceptance-period-in-the-recommended-offer-to-the-sharehol,c4098422))
@@ -176,6 +190,8 @@ The register's opposing positions are mostly about evidence, not sales. The Amer
 - **BioGaia AB** · SE · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Probiotics company; outcome profitable in FY2025 and FY2024. See R27-095. ([source](https://www.biogaiagroup.com/press/biogaia-ab-year-end-report-january-december-2025))
 - **Yakult Honsha Co., Ltd.** · JP · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Probiotic drinks; profitable in the fiscal years to March 2024–2026 per its highlights page. See R27-114. ([source](https://www.yakult.co.jp/maintenance/english/ir/finance/highlight.html))
 - **Novonesis** · DK · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Biosolutions group incl. probiotics; adjusted EBITDA margin printed for 2025; outcome profitable on adjusted measures. See R27-124. ([source](https://www.novonesis.com/en/news/novonesis-delivered-strong-organic-sales-growth-7-2025))
+
+</details>
 
 ## Derived by script
 
@@ -195,11 +211,17 @@ The register's opposing positions are mostly about evidence, not sales. The Amer
 
 ## Data gaps
 
+*By status: PUBLIC BUT OLD 1 · NOT DISCLOSED 1 · UNKNOWN 5 · CLOSED 5 · CONTRADICTED 1 · UNCONFIRMED 1. The rest is folded below: tap to open.*
+
 - **Chr. Hansen current corporate status per its own site** (CLOSED) — Round 3: closed by R17-P02, R17-050. Chr. Hansen status: combined into Novonesis on January 29, 2024 per Novonesis Annual Report 2025 (PDF p. 21); chr-hansen.com not needed. \| Earlier result: SECONDARY only. Repo (docs/TARGET_MARKETS.md l.59) lists Chr. Hansen as an outreach target; it merged into…
 - **Chr. Hansen / Novonesis merger completion date from an opened source** (CLOSED) — Round 3: closed by R17-050. Merger date "January 29, 2024" printed in the annual report, PDF p. 21; see R17 figure on combination completion date. \| Earlier result: SECONDARY only.
 - **Novonesis group and Food & Health Biosolutions net sales in EUR from annual report** (CLOSED) — Round 3: closed by R17-045, R17-047, R17-044. Novonesis group, Food & Health and Human Health net sales read in the Annual Report 2025. \| Earlier result: UNKNOWN. Search summary quoted EUR 4.157 bn group sales but page never opened.
 - **Yakult net sales and bottles per day** (UNKNOWN) — Search summaries mention ~38.24 million bottles/day (FY2024 profile) and net sales ~JPY 486 bn (FY ended Mar 2026); not opened, so not recorded as figures.
 - **IFF Health & Biosciences full-year 2025 sales** (CLOSED) — Round 3: closed by R17-111, R17-112, R17-113. IFF Health & Biosciences net sales FY2023-FY2025 read in the FY2025 10-K. \| Earlier result: UNKNOWN.
+
+<details>
+<summary><b>Remaining 9 data gaps</b> — what was sought, result, notes</summary>
+
 - **Probi AB sales 2025** (UNKNOWN) — Probi no longer reports after Symrise takeover; no figure found
 - **IPA 2024 global supplements figure (USD 9.3 bn) as printed** (UNCONFIRMED) — NutraIngredients 2024 article gives 9.4 bn for 2023; 2026 article gives US 2.6 bn/APAC 3.7 bn; 9.3 bn total not found on page text
 - **Repo claim: Chr. Hansen website responds 000** (CONTRADICTED) — Minor: the site exists behind Cloudflare; but the company has merged into Novonesis.
@@ -209,6 +231,8 @@ The register's opposing positions are mostly about evidence, not sales. The Amer
 - **NIH RCDC Probiotics category** (UNKNOWN) — Table has no standalone probiotics row among those read; Microbiome row used
 - **Danone, Chr. Hansen, IFF probiotic segment accounts; third fiscal year for BioGaia** (UNKNOWN) — BioGaia press release has two years only.
 - **UK, US and Kazakhstan official category size for probiotics, gut-health drinks, sports nutrition, premium chocolate, sleep economy, cognitive wearables** (UNKNOWN) — ONS Prodcom (cocoa, chocolate and sugar confectionery) is xlsx-only; KZ stat.gov.kz food retail and US Census Annual Retail Trade not yet read.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

@@ -46,11 +46,17 @@ The positions in the register mostly favour the sector but flag its regulatory d
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 37 · SECONDARY 6 · THIRD-PARTY ESTIMATE 1. The rest is folded below: tap to open.*
+
 - **R6-026** · $22 billion valuation · 2026-05-07 · **VERIFIED**<br>Kalshi — funding round (Series F) and post-money valuation · funding raised<br>[Kalshi (company news site)](https://news.kalshi.com/p/kalshi-raises-1-billion-22-billion-valuation-institutional-demand-surges) — Press release 'Kalshi Raises $1 Billion at a $22 Billion…
 - **R6-027** · from $52 billion to $178 billion · annualized, six months to ~May 2026 · **VERIFIED**<br>Kalshi — annualized trading volume (press, institutional growth context) · GMV / traded volume<br>[Kalshi (company news site)](https://news.kalshi.com/p/kalshi-raises-1-billion-22-billion-valuation-institutional-demand-surges) — Press release of 2026-05-07, paragraph on trading volume
 - **R6-028** · $263.5 million in fee revenue on $22.9 billion of volume · CY2025 · **SECONDARY**<br>Kalshi — 2025 fee revenue · company revenue<br>[KPMG US, 'Prediction Markets: Paths to Entry'](https://kpmg.com/us/en/articles/2026/prediction-markets-path-entry.html) — footnotes 1-3
 - **R6-029** · exceeded $40 billion · CY2025 · **SECONDARY**<br>Kalshi + Polymarket (KPMG; origin not stated) — combined trading volume · GMV / traded volume<br>[KPMG US](https://kpmg.com/us/en/articles/2026/prediction-markets-path-entry.html) — footnotes 1-3
 - **R6-030** · approximately $8 billion pre-investment · 2025-10-07 · **VERIFIED**<br>Polymarket (ICE investment) — ICE strategic investment (up to $2 billion), pre-investment valuation · funding raised<br>[Intercontinental Exchange, Inc. (Form 8-K Exhibit 99.1)](https://www.sec.gov/Archives/edgar/data/1571949/000094787125000890/ss5432176_ex9901.htm) — 8-K filed 2025-10-07, Exhibit 99.1 press release, para 2
+
+<details>
+<summary><b>Remaining 39 figures</b> — id, value, period, source</summary>
+
 - **R6-031** · event contracts revenue of $156 million · Q2 2026 · **VERIFIED**<br>Robinhood prediction markets — Q2 2026 event contracts revenue · segment revenue<br>[Robinhood Markets, Inc. (investor relations)](https://investors.robinhood.com/news-releases/news-release-details/robinhood-reports-second-quarter-2026-results) — Q2 2026 results press release, highlights
 - **R6-032** · $6.5 billion · FY2025 · **VERIFIED**<br>Gartner Inc. — total revenue (proxy for paid research / foresight) · company revenue<br>[Gartner, Inc. (investor relations)](https://investor.gartner.com/news-releases/news-release-details/gartner-reports-fourth-quarter-2025-financial-results) — Press release, "FULL YEAR 2025 HIGHLIGHTS"
 - **R6-033** · Comments must be in writing and received by July 27, 2026 · 2026-06-12 publication · **VERIFIED**<br>CFTC — proposed rule on event contracts: comment deadline · other fact<br>[Federal Register / CFTC](https://www.govinfo.gov/content/pkg/FR-2026-06-12/html/2026-11854.htm) — DATES (91 FR 35806, RIN 3038-AF65)
@@ -91,15 +97,23 @@ The positions in the register mostly favour the sector but flag its regulatory d
 - **R34-008** · 4.88M+ predictions · as of page read 2026-12-08 · **SECONDARY**<br>Metaculus — cumulative predictions on platform · count<br>[Metaculus](https://www.metaculus.com/services/) — Partner with Metaculus, header stats
 - **R34-009** · $25,000 · 2025 · **SECONDARY**<br>Metaculus — prize pool, Bridgewater Forecasting Contest 2025 (sponsored tournament) · budget<br>[Metaculus](https://www.metaculus.com/services/) — Launch a Tournament examples
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 11 · SECONDARY 5 · UNKNOWN 3. The rest is folded below: tap to open.*
 
 - **Kalshi** · US · platform · **VERIFIED**<br>CFTC-designated contract market since 2020-11-03; $22bn valuation May 2026. ([source](https://cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/42993))
 - **Polymarket** · US/global · platform · **SECONDARY**<br>ICE announced up to $2bn investment Oct 2025 ($9bn post-money, press). ([source](https://finance.yahoo.com/news/polymarket-valued-9-billion-nyse-143641371.html))
 - **Robinhood** · US · platform · **SECONDARY**<br>Prediction markets revenue $156m in Q2 2026 (press). ([source](https://fortune.com/2026/07/29/robinhood-q2-prediction-markets/))
 - **CFTC** · US · regulator · **VERIFIED**<br>Proposed (12 Jun 2026) amendments on which event contracts may be contrary to public interest; comments closed 27 Jul 2026. ([source](https://www.govinfo.gov/content/pkg/FR-2026-06-12/html/2026-11854.htm))
 - **IARPA (ACE, HFC)** · US · funder · **VERIFIED**<br>HFC completed nearly three years of research in May 2020. ([source](https://www.iarpa.gov/research-programs/hfc))
+
+<details>
+<summary><b>Remaining 14 key players</b> — player, country, role, fact</summary>
+
 - **Metaculus** · US · platform · **SECONDARY**<br>Funded by Open Philanthropy grants (search excerpt); legal status not confirmed. ([source](https://www.openphilanthropy.org/grants/metaculus-platform-development-2024))
 - **Gartner** · US · incumbent · **SECONDARY**<br>Paid research/advisory incumbent; 2025 revenue $6.5bn (proxy for B2B research buying only). ([source](https://www.financialcontent.com/article/bizwire-2026-2-3-gartner-reports-fourth-quarter-2025-financial-results))
 - **Good Judgment Inc** · US · incumbent · **UNKNOWN**<br>Commercial superforecasting firm; no source opened.
@@ -114,6 +128,8 @@ The positions in the register mostly favour the sector but flag its regulatory d
 - **Polymarket / Intercontinental Exchange** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>ICE agreed to invest up to $2bn in Polymarket at ~$8bn pre-investment valuation (Oct 2025). ([source](https://www.sec.gov/Archives/edgar/data/1571949/000094787125000890/ss5432176_ex9901.htm))
 - **Metaculus** · US · outreach target · **VERIFIED**<br>Operating forecasting platform and Public Benefit Corporation; funded by grants. ([source](https://www.metaculus.com/about/))
 - **Good Judgment Inc.** · US · outreach target · **VERIFIED**<br>Operating; sells FutureFirst subscription forecasts, custom Superforecasts and training; no prices published; Coefficient Giving grant January 2026 listed. ([source](https://goodjudgment.com/services/))
+
+</details>
 
 ## Derived by script
 
@@ -139,17 +155,25 @@ The positions in the register mostly favour the sector but flag its regulatory d
 
 ## Data gaps
 
+*By status: NOT DISCLOSED 2 · UNKNOWN 3 · PARTLY CLOSED 1 · SECONDARY only 5. The rest is folded below: tap to open.*
+
 - **Kalshi $40bn valuation round (search engine claimed Oct 2026) and Series F dating; Polymarket current CFTC/US status; PredictIt; Good Judgment Inc revenue/clients; Metaculus legal status** (UNKNOWN) — Only search excerpts; no primary page opened (Kalshi site, ICE press release 404/ Cloudflare).
 - **IARPA ACE budget/award facts** (UNKNOWN) — CitizenScience.gov redirect; iarpa.gov HFC page gave dates only.
 - **Market size of paid foresight / forecast-buying (Gartner Insights segment FY2025)** (SECONDARY only) — Total revenue and contract value only (release reprint); segment revenue not extracted.
 - **Evidence on sourcing forecasts from dream/biosensor data** (UNKNOWN) — Not sought.
 - **Good Judgment and Metaculus official service pages and prices** (PARTLY CLOSED) — Round 3: partly closed by R18-081. PARTIAL: both sites opened. Good Judgment prices not published; Metaculus about stats read. \| Earlier result: UNKNOWN.
+
+<details>
+<summary><b>Remaining 6 data gaps</b> — what was sought, result, notes</summary>
+
 - **Kalshi / Polymarket official volume and revenue figures** (SECONDARY only) — Round 1 rows R6-026..R6-031 remain secondary.
 - **Court opinions on state-versus-federal jurisdiction (Third Circuit, April 2026)** (SECONDARY only) — Only search excerpts: Third Circuit ruled 2-1 for Kalshi; not used as a row.
 - **ICE investment in Polymarket (up to USD 2 billion) and valuation** (SECONDARY only) — Search excerpts only (not recorded as rows).
 - **Good Judgment service prices / revenue** (NOT DISCLOSED) — Services listed: FutureFirst, custom forecasts, training, GJ Open, FAST.
 - **market-size row from regulator (CFTC) or official stats** (SECONDARY only) — Only Robinhood company filings (R18-025..029) are primary.
 - **paid-service list prices of Good Judgment (FutureFirst subscription, training, workshops, custom) and Metaculus (private instance, pro forecasters)** (NOT DISCLOSED) — Both sell by quote / contact; no list prices on opened pages.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

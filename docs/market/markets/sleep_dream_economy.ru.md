@@ -48,11 +48,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 94 · SECONDARY 55 · THIRD-PARTY ESTIMATE 6 · PUBLIC BUT OLD 3. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R8-034** · $120.3 млрд · 2025 · **VERIFIED**<br>Global Wellness Institute (Monitor 2026) - see wellness_corporate — сегмент «ощущения, пространства и сон» · оценка размера рынка<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 38
 - **R8-035** · $585 млрд · 2024 (прогноз) · **SECONDARY**<br>Sleep Foundation (attributed to Statista) — мировая индустрия сна · оценка размера рынка<br>[Sleep Foundation (attributes the figure to Statista by a link; the linked Statista page, R19-001, does not show it)](https://www.sleepfoundation.org/sleep-news/2024-projected-to-be-biggest-year-yet-for-sleep-industry) — article body
 - **R8-036** · $13.5 млрд · 2024 · **SECONDARY**<br>Sleep Foundation / Roots Analysis — мировой рынок устройств от апноэ сна · оценка размера рынка<br>[Sleep Foundation (citing Roots Analysis)](https://www.sleepfoundation.org/sleep-news/2024-projected-to-be-biggest-year-yet-for-sleep-industry) — article body
 - **R8-037** · USD 49.1 млрд · 2025 базовый год · **THIRD-PARTY ESTIMATE**<br>Grand View Research - sleep aids — мировой рынок снотворных средств · оценка размера рынка<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/sleep-aids-market-report) — report summary
 - **R8-038** · USD 95.2 млрд by 2033 · 2033 · **THIRD-PARTY ESTIMATE**<br>Grand View Research - sleep aids — прогноз на 2033 · прогноз<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/sleep-aids-market-report) — report summary
+
+<details>
+<summary><b>Ещё 153 цифры</b> — id, значение, период, источник</summary>
+
 - **R8-039** · 8.7% · 2026-2033 · **THIRD-PARTY ESTIMATE**<br>Grand View Research - sleep aids — CAGR, 2026-2033 · темп роста<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/sleep-aids-market-report) — report summary
 - **R8-040** · USD 91.76 млрд · 2025 базовый год · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence - sleeping aids — мировой рынок снотворных средств · оценка размера рынка<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/sleeping-aids) — report summary
 - **R8-041** · USD 134.47 млрд · 2031 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence - sleeping aids — прогноз на 2031 и CAGR · прогноз<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/sleeping-aids) — report summary
@@ -207,17 +213,25 @@
 - **R32-084** · blog items dated Oct 16, Oct 28 and Nov 30, 2026; holiday sale banner live; no financials public · 2026-12-08 · **VERIFIED**<br>Eight Sleep — статус деятельности (блог компании, записи 2026 года) · прочий факт<br>[Eight Sleep (company blog)](https://www.eightsleep.com/blog/) — blog index
 - **R34-030** · более 180 млн downloads · по состоянию на страница прочитана 2026-12-08 · **VERIFIED**<br>Calm — загрузки приложения (по данным компании) · количество<br>[Calm](https://www.calm.com/about) — About page
 
+</details>
+
 Ряды, которые хранятся в реестре и показаны на фигуре, здесь не перечислены: 24 строк (R8-051 … R8-074).
 
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
 
+*По статусам: VERIFIED 14 · SECONDARY 1 · UNKNOWN 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **ResMed** · US · лидер рынка · **VERIFIED**<br>Производитель устройств при апноэ сна и респираторных устройств; два сегмента: Sleep and Breathing Health, Residential Care Software. ([источник](https://www.sec.gov/Archives/edgar/data/943819/000094381926000047/rmd-20260630.htm))
 - **Somnigroup International (ex-Tempur Sealy)** · US · лидер рынка · **VERIFIED**<br>Крупнейшая группа по постельным принадлежностям в выборке; приобрела Mattress Firm 5 Feb 2025; переименована из Tempur Sealy. ([источник](https://www.sec.gov/Archives/edgar/data/1206264/000120626426000015/sgi-20251231.htm))
 - **Sleep Number** · US · лидер рынка · **VERIFIED**<br>Американская компания умных кроватей, по-прежнему подаёт 10-K за FY, закончившийся 3 Jan 2026. ([источник](https://data.sec.gov/api/xbrl/companyconcept/CIK0000827187/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json))
 - **Prophetic AI (Halo)** · US · претендент · **SECONDARY**<br>Стартап, продающий концепцию налобной повязки для индукции осознанных сновидений; привлёк по сообщениям $1.1 million; отгрузки планировались на весну 2025 г.; данных об отгрузке не получено. ([источник](https://www.cnbc.com/2023/10/04/ai-startup-prophetic-aims-to-build-headset-that-lets-you-control-dreams.html))
 - **Eight Sleep** · US · претендент · **VERIFIED**<br>Производитель умных кроватей Pod; на сайте одноместные размеры от $1,999; финансирование не получено. ([источник](https://www.eightsleep.com/))
+
+<details>
+<summary><b>Ещё 11 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **Oura** · FI · претендент · **VERIFIED**<br>Производитель колец для сна/здоровья; на сайте только утверждение по опросу участников; цены/выручки/финансирования не получено. ([источник](https://ouraring.com/))
 - **Muse (Interaxon)** · CA · претендент · **VERIFIED**<br>Потребительская налобная повязка EEG, включая определение стадий сна; не является медицинским изделием. ([источник](https://choosemuse.com/))
 - **Aurora / iWinks, NovaDreamer, Remee, Lucid Dreamer devices** · - · претендент · **UNKNOWN**<br>Исторические маски для осознанных сновидений: судьба не изучена (источники не получены).
@@ -229,6 +243,8 @@
 - **Eight Sleep** · US · претендент · **VERIFIED**<br>Продаёт систему сна с контролем температуры Pod 6 по списочной цене $2,899 (вся кровать) плюс подписку Autopilot. ([источник](https://www.eightsleep.com/product/pod-cover/))
 - **Prophetic** · US · цель аутрича · **VERIFIED**<br>Продаёт ультразвуковые налобные повязки для осознанных сновидений (Dual $449, Phase $1299); открыт заказ второй партии (Batch 2). ([источник](https://www.prophetic.com/))
 - **Resmed Inc.** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичный производитель устройств при апноэ сна; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-734. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0000943819.json))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -256,11 +272,17 @@
 
 ## Пробелы в данных
 
+*По статусам: NOT DISCLOSED 1 · UNKNOWN 9 · CLOSED 1 · CONTRADICTED 2 · PARTLY CLOSED 1 · SECONDARY only 1 · UNCONFIRMED 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **УТВЕРЖДЕНИЕ РЕПОЗИТОРИЯ (i) «Global sleep economy: $400-600B» (docs/VALUATION.md, строка 327)** (UNCONFIRMED) — $585B (Statista, 2024, через Sleep Foundation) лежит внутри $400-600B, но это SECONDARY, платная методика, и охватывает гораздо более широкое определение, чем измеренные GWI расходы на сон ($120.3B). Ни один первичный источник не даёт $400-600B. Репозиторий перечисляет «pillows, bedding, devices…
 - **УТВЕРЖДЕНИЕ РЕПОЗИТОРИЯ (ii) «Lucid-dreaming research interest grows 5.6%/yr (Pepe, University of Leuven, cited in the 2023 paper)»** (CLOSED) — Раунд 3: закрыт R8-049-upgrade. Аннотация Pepe 2020 прочитана в браузере: 'The documents annual growth rate was 5.60.' Подтверждает число и то, что это рост публикаций, 1966-2019 Scopus (306 статей). Единица в аннотации не напечатана; принадлежности к Leuven на странице нет; ссылка '2023 paper' не…
 - **УТВЕРЖДЕНИЕ РЕПОЗИТОРИЯ (iii) «MIT/Harvard/Montreal essay: marketers targeting dreams; TDI test 5/18 subjects dreamed the product»** (CONTRADICTED) — Часть 1 подтверждена: эссе Aeon говорит «Advertisers have begun invading our sleep» и приводит исследование AMA New York 2021 г. «of more than 400 marketers ... 77 per cent of them aim to deploy dream-tech for advertising in the next three years». Часть 2 CONTRADICTED в заявленном виде: эссе…
 - **Показатели McKinsey 2017 «Investing in the growing sleep-health economy»** (UNKNOWN) — Сводка поиска (не открывалась): рынок матрасов $8 billion; Crunchbase приписывает McKinsey $30-40B; непригодно.
 - **Отдельный показатель по сну от Global Wellness Institute; методика Statista** (UNKNOWN) — У GWI есть только сегмент «senses, spaces, and sleep»; Statista 403.
+
+<details>
+<summary><b>Ещё 11 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Финансирование Eight Sleep; выручка/финансирование/цены Oura; Hatch; Calm/Headspace** (PARTLY CLOSED) — Раунд 2: частично закрыт R12-014, R12-015. Частично закрыт: выручка Oura из документа SEC. Финансирование/выручка Eight Sleep, Hatch, Calm и Headspace по-прежнему не найдены ни в одном первичном источнике. \| Результат раунда 1: UNKNOWN.
 - **Исход Prophetic Halo; Aurora/iWinks на Kickstarter; NovaDreamer; Remee** (UNKNOWN) — Виден только Prophetic (CNBC 2023-10-04, финансирование $1.1M). Источников об отгрузках или судьбе других устройств нет.
 - **Данные по мелатонину / добавкам для сна (CRN, NIH)** (UNKNOWN) — Найдено только исследовательское письмо JAMA 2022 «Trends in Use of Melatonin Supplements Among US Adults, 1999-2018» (PMID 35103775); в аннотации нет чисел. CRN не искали.
@@ -272,6 +294,8 @@
 - **Годовой MD&A Hapbee за FY2025 (копия SEDAR+ на newsfile.moomoo.com)** (UNKNOWN) — Повторить другим способом передачи данных; не использовать цифру агрегатора.
 - **Подписчики официального YouTube-канала Wim Hof** (UNKNOWN) — youtube.com/@wimhof/about показывает канал с 7 подписчиками (не официальный); имя канала неизвестно
 - **Размер британской экономики сна или опрос о сне из официального источника или источника отраслевой ассоциации** (UNKNOWN) — Поиск нашёл только опросы Sleep Council за 2013-2018 гг. на вторичных сайтах
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

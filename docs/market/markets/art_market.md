@@ -46,11 +46,17 @@ Positions on record come from industry reports and company filings. Arts Economi
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 46. The rest is folded below: tap to open.*
+
 - **R8-001** · $59.6 billion · calendar 2025 · **VERIFIED**<br>Art Basel & UBS / Arts Economics - global art and antiques market — global sales of art and antiques · market size estimate<br>[Art Basel / UBS (Arts Economics)](https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026) — press release, paragraph 1
 - **R8-002** · 4% · 2025 vs 2024 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — global sales growth 2025 vs 2024 · growth rate<br>[Art Basel / UBS (Arts Economics)](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf) — PDF p. 16, Key Findings 1
 - **R8-003** · $34.8 billion · 2025 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — dealer and gallery sales · segment revenue<br>[Art Basel / UBS (Arts Economics)](https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026) — press release paragraph 1
 - **R8-004** · $20.7 billion · 2025 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — public auction sales · segment revenue<br>[Art Basel / UBS (Arts Economics)](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf) — PDF p. 143 Key Findings (auction chapter)
 - **R8-005** · just under $4.2 billion · 2025 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — private sales by auction houses · segment revenue<br>[Art Basel / UBS (Arts Economics)](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf) — PDF p. 146, section 3.1
+
+<details>
+<summary><b>Remaining 41 figures</b> — id, value, period, source</summary>
+
 - **R8-006** · $9.2 billion · 2025 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — online-only sales · segment revenue<br>[Art Basel / UBS (Arts Economics)](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf) — PDF p. 17, Key Findings 10 (also p. 30)
 - **R8-007** · 41.5 million · 2025 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — number of transactions · count<br>[Art Basel / UBS (Arts Economics)](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf) — PDF p. 16, Key Findings 3
 - **R8-008** · 44% · 2025 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — US share of global sales by value · share<br>[Art Basel / UBS (Arts Economics)](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf) — PDF p. 16, Key Findings 4
@@ -92,6 +98,8 @@ Positions on record come from industry reports and company filings. Arts Economi
 - **R35-045** · 32292 · FY2024 · **VERIFIED**<br>Christie's International PLC — profit for the financial year · other fact<br>[Christie's International PLC (Companies House 01053499), Statutory Annual Report and Consolidated Accounts for the year ended 31 December 2025, filed 2026-07-09](https://find-and-update.company-information.service.gov.uk/company/01053499/filing-history/MzUzMDI4NzYxNWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 20 of 69, Consolidated Profit and Loss Account
 - **R35-046** · 43180 · FY2025 · **VERIFIED**<br>Christie's International PLC — operating profit · other fact<br>[Christie's International PLC (Companies House 01053499), Statutory Annual Report and Consolidated Accounts for the year ended 31 December 2025, filed 2026-07-09](https://find-and-update.company-information.service.gov.uk/company/01053499/filing-history/MzUzMDI4NzYxNWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 20 of 69, Consolidated Profit and Loss Account
 - **R35-047** · 686420 · FY2025 · **VERIFIED**<br>Christie's International PLC — turnover · company revenue<br>[Christie's International PLC (Companies House 01053499), Statutory Annual Report and Consolidated Accounts for the year ended 31 December 2025, filed 2026-07-09](https://find-and-update.company-information.service.gov.uk/company/01053499/filing-history/MzUzMDI4NzYxNWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 20 of 69, Consolidated Profit and Loss Account
+
+</details>
 
 ## Key players
 

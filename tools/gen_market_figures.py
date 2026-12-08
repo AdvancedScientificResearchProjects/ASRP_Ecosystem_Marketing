@@ -26,7 +26,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import market_data as md  # noqa: E402
 from svgkit import (  # noqa: E402
     ROOT, INK, MUTED, LINE, PANEL, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE,
-    FS_KICKER, FS_BODY, FS_SMALL, FS_MIN, Canvas, text, wrap, fit, text_width,
+    FS_KICKER, FS_BODY, FS_SMALL, FS_MIN, Canvas, text, wrap as _wrap_base, fit, text_width,
 )
 
 W = 1200
@@ -34,7 +34,33 @@ OUT = "docs/assets/market"
 RSVG = "/opt/homebrew/bin/rsvg-convert"
 SPREAD_RULE = 2.0          # brief's rule of thumb: "a spread above about 2x means the definitions differ"
 NB = " "
+SEPM = "\x1f"          # marks a " \u00b7 " separator that may be dropped at a line break (a line never starts or ends with "\u00b7")
 LANGS = ("en", "ru")
+
+
+def sep_wrap(s, size, width, bold, base):
+    """Wrap with `base`; a SEPM mark is a ' · ' between segments: kept inside a line, dropped when the line breaks there."""
+    if SEPM not in s:
+        return base(s, size, width, bold)
+    segs = s.split(SEPM)
+    lines = base(segs[0], size, width, bold)
+    cur = lines.pop()
+    for seg in segs[1:]:
+        trial = cur + " \u00b7 " + seg
+        if text_width(trial, size, bold) <= width:
+            cur = trial
+        else:
+            lines.append(cur)
+            w = base(seg, size, width, bold)
+            lines += w[:-1]
+            cur = w[-1]
+    lines.append(cur)
+    return lines
+
+
+def wrap(s, size, width, bold=False):
+    return sep_wrap(s, size, width, bold, _wrap_base)
+
 
 # ---------------------------------------------------------------------------------------------------
 # registers
@@ -338,12 +364,51 @@ def lower_name(n):
     return n if w.isupper() else n[:1].lower() + n[1:]
 
 
+# our own descriptive words inside entity / publisher / "who" names; the names themselves stay as published
+QUAL_RU = (
+    (r"\(techno-economic assessment, commissioned by GFI and others\)", "(технико-экономическая оценка по заказу GFI и других)"),
+    (r"\(techno-economic assessment\)", "(технико-экономическая оценка)"),
+    (r"\(independent techno-economic analysis\)", "(независимый технико-экономический анализ)"),
+    (r"\(Nature Food; authors from industry and academia\)", "(Nature Food; авторы из промышленности и науки)"),
+    (r"\(committee review of DoD SBIR/STTR\)", "(обзор комитетом программ DoD SBIR/STTR)"),
+    (r"\(clinical practice guideline panel\)", "(группа по клиническим рекомендациям)"),
+    (r"\(annual report risk factors\)", "(годовой отчёт, факторы риска)"),
+    (r"\(year-end report\)", "(отчёт по итогам года)"),
+    (r"\(own risk factors, 10-K FY2025\)", "(собственные факторы риска, 10-K FY2025)"),
+    (r"\(S-1/A prospectus, risk factors\)", "(проспект S-1/A, факторы риска)"),
+    (r"\(S-1/A prospectus\)", "(проспект S-1/A)"),
+    (r"\(S-1/A risk factor\)", "(S-1/A, фактор риска)"),
+    (r"\(S-1/A\)", "(S-1/A)"),
+    (r"\bwarning letter to\b", "письмо-предупреждение компании"),
+    (r"\bcloseout letter to\b", "письмо о закрытии дела компании"),
+    (r"\(Direct Help, English\)", "(Direct Help, на английском)"),
+    (r"\(attributed to Statista\)", "(приписано Statista)"),
+    (r"\(with PwC\)", "(совместно с PwC)"),
+    (r"\(via European Ombudsman\)", "(через Европейского омбудсмена)"),
+    (r"\(now Novonesis\)", "(ныне Novonesis)"),
+    (r"\(ex-3M Health Care\)", "(бывш. 3M Health Care)"),
+    (r"\(all components\)", "(все составляющие)"),
+    (r"\(Australia and New Zealand\)", "(Австралия и Новая Зеландия)"),
+    (r"\(Kazakhstan\)", "(Казахстан)"),
+    (r"\(SEC filing\)", "(документ SEC)"),
+    (r"\(filed group accounts\)", "(поданная консолидированная отчётность)"),
+    (r"\(reply to European Ombudsman, case (\d+/\d+)\)", r"(ответ Европейскому омбудсмену, дело \1)"),
+    (r"\(HCT/P small entity compliance guide\)", "(руководство по соблюдению HCT/P для малых организаций)"),
+    (r"/ structure-function claims page", "/ страница о заявлениях о структуре и функции"),
+    (r"^GFI / cultivated meat sector$", "GFI / сектор клеточного мяса"),
+    (r"^Smart Ranking Q3 2026 report$", "Smart Ranking, отчёт за 3 кв. 2026"),
+    (r"\(Smart Ranking top-10\)", "(топ-10 Smart Ranking)"),
+    (r"; ex-Mycorena\)", "; бывш. Mycorena)"),
+    (r"\bSearch-engine summary attributed to ", "Сводка поисковой системы со ссылкой на "),
+    (r"\(GVR page not read\)", "(страница GVR не прочитана)"),
+)
+
 PUB_RU = ((r"\(citing ", "(со ссылкой на "), (r"\(search-engine summary\)", "(по сводке поисковой системы)"),
           (r"\(via search-result summary\)", "(по сводке результатов поиска)"),
           (r"\(search-result summary\)", "(сводка результатов поиска)"), (r"\(company blog\)", "(блог компании)"),
           (r"\(reporting SFA guidance\)", "(о руководстве SFA)"), (r"\(reprint\)", "(перепечатка)"),
           (r"\(Prospects Group data blog\)", "(блог Prospects Group)"),
-          (r"\(institutional APC cost data\)", "(данные о затратах учреждений на APC)"), (r"\(KZ route\)", "(маршрут КЗ)"), (r"\(press release\)", "(пресс-релиз)"))
+          (r"\(institutional APC cost data\)", "(данные о затратах учреждений на APC)"), (r"\(KZ route\)", "(маршрут КЗ)"), (r"\(press release\)", "(пресс-релиз)")) + QUAL_RU
 
 
 def pub_ru(s):
@@ -1428,7 +1493,7 @@ ENT_RU = ((r"\bUS adults\b", "взрослые США"), (r"\bUK adults\b", "в�
           (r"^Sens\.ai membership", "Членство Sens.ai"), (r"\b2nd gen\b", "2-е поколение"),
           (r"^ICMR \(ex GfK-Rus\) retail panel: Russia smart watches and fitness bands$",
            "ICMR (бывш. GfK-Rus), розничная панель: умные часы и фитнес-браслеты в России"),
-          (r"^(.+?) / (\S+) (.+) stake$", r"\1 / доля \2 в \3"))
+          (r"^(.+?) / (\S+) (.+) stake$", r"\1 / доля \2 в \3")) + QUAL_RU
 
 
 def ent_ru(s, lang):
@@ -1737,7 +1802,7 @@ def vmax_of(items):
 def bar_item(ctx, rid, lang, label=None, sub_extra="", kind="solid", txt=None, val=None, subj=None):
     r = ctx.g(rid)
     sub = subj if subj is not None else "%s · %s · %s" % (rid, period(r["period"], lang), sword(r["status"], lang))
-    return dict(t="bar", label=label if label is not None else r["entity"], sub=sub + sub_extra,
+    return dict(t="bar", label=label if label is not None else ent_ru(r["entity"], lang), sub=sub + sub_extra,
                 val=float(r["value"]) if val is None else val, txt=txt or fmt_row(r, lang), kind=kind)
 
 
@@ -1758,7 +1823,7 @@ def fact_item(ctx, rid, lang, max_lines=3, width=470, label=None, show_text=True
     r = ctx.g(rid)
     vt = value_text(r, lang)
     txt = clip_fact(vt, width, max_lines, FS_SMALL, True) if (show_text and vt) else ""
-    return dict(t="fact", label=label or r["entity"], txt=txt, sub=sub_of(r, lang, True), col=col)
+    return dict(t="fact", label=label or ent_ru(r["entity"], lang), txt=txt, sub=sub_of(r, lang, True), col=col)
 
 
 def num_item(ctx, rid, lang, label=None, txt=None, col=TEAL, sub=None):
@@ -2077,7 +2142,7 @@ def fig_defense(lang):
     pts = []
     for rid in ("R6-001", "R6-002", "R6-003", "R6-004", "R6-005", "R6-006", "R11-005", "R11-006", "R11-007", "R11-008", "R11-013"):
         r = g(rid)
-        pts.append(dict(id=rid, kind="src", m=float(r["value"]) * to_m[r["unit"]], label=r["entity"], txt=fmt_row(r, lang),
+        pts.append(dict(id=rid, kind="src", m=float(r["value"]) * to_m[r["unit"]], label=ent_ru(r["entity"], lang), txt=fmt_row(r, lang),
                         sub=metric_period(rid, r, lang), st=r["status"]))
     d29, c17 = g("D29"), g("C17")
     pts.append(dict(id="D29", kind="sum", m=float(d29["value"]) * to_m[d29["unit"]], label=T("AAWSAP, sum of two fiscal years", "AAWSAP, сумма двух финансовых лет"),
@@ -2351,12 +2416,12 @@ def fig_wearables(lang):
              P(1, T("Membership, per month", "Членство, в месяц"), T("USD per month; recurring, not a purchase price; own scale", "долл. США в месяц; регулярный платёж, не цена покупки; своя шкала"), mon_items),
              P(1, T("Membership, per year", "Членство, в год"), T("USD per year; recurring, not a purchase price; own scale", "долл. США в год; регулярный платёж, не цена покупки; своя шкала"), yr_items)],
             [P(1, T("How to read this figure", "Как читать этот рисунок"), T("scope", "границы"), note, GOLD)]]
-    for row_ in rows:                       # a wrapped line never starts with a bare "·": it stays with the item before it
+    for row_ in rows:                       # a wrapped line neither starts nor ends with "·": the separator is dropped at a break
         for pn_ in row_:
             for it_ in pn_["items"]:
                 for k_ in ("label", "sub", "note"):
                     if it_.get(k_):
-                        it_[k_] = it_[k_].replace(" · ", NB + "· ")
+                        it_[k_] = it_[k_].replace(" · ", SEPM)
     solid = [b for b in dev_items if b["kind"] == "solid"]
     cheapest, dearest = min(solid, key=lambda b: b["val"]), max(solid, key=lambda b: b["val"])
     take = T("The repository states a DAAT Crystal price of %s: %s the Oura Ring 5 price of %s (D28), %s the Sens.ai headset (D66) and %s Healy Pro's 'From' price (D67); "
@@ -2927,9 +2992,9 @@ def fig_gates(lang):
     for x in rows:
         r = x["r"]
         x["head"] = wrap(cap1(reg_text(r["id"], "metric", lang)), FS_SMALL, TW, True)
-        vt = value_text(r, lang)
+        vt = r["value_text"].strip()      # the column is "quote in the source language": verbatim, never re-notated (a date stays "18 June 2025")
         x["body"] = wrap(clip_fact(vt, TW, 3), FS_MIN, TW) if vt else []
-        x["ent"] = wrap(r["entity"], FS_MIN, TW)
+        x["ent"] = wrap(ent_ru(r["entity"], lang), FS_MIN, TW)
         x["h"] = 20 * (len(x["head"]) + len(x["body"]) + len(x["ent"])) + 18
     mk = [m for m in order if any(x["m"] == m for x in rows)]
     cnt = Counter(x["r"]["status"] for x in rows)
@@ -3079,7 +3144,7 @@ def fig_view_pairs(lang):
         for st in ("bull", "bear"):
             w = pick_view(m, st)
             ctx.g(w["id"])
-            who = wrap(w["who"], FS_SMALL, CW - 28, True)
+            who = wrap(ent_ru(w["who"], lang), FS_SMALL, CW - 28, True)
             claim = wrap(reg_text(w["id"], "claim", lang), FS_MIN, CW - 28)
             pair.append(dict(w=w, who=who, claim=claim))
         h = max(20 * len(p["who"]) + 20 * len(p["claim"]) + 74 for p in pair)
@@ -3094,7 +3159,7 @@ def fig_view_pairs(lang):
     fl = footer_lines(cap, status, lang)
     H = ch + foot_h(fl)
     desc = T("One bull and one bear position per market. ", "Одна бычья и одна медвежья позиция по рынку. ") + "; ".join(
-        "%s: %s - %s; %s - %s" % (rname(m, lang), p[0]["w"]["who"], p[0]["w"]["id"], p[1]["w"]["who"], p[1]["w"]["id"]) for m, p, _ in blocks) + ". " + take
+        "%s: %s - %s; %s - %s" % (rname(m, lang), ent_ru(p[0]["w"]["who"], lang), p[0]["w"]["id"], ent_ru(p[1]["w"]["who"], lang), p[1]["w"]["id"]) for m, p, _ in blocks) + ". " + take
     c = make_canvas(H, T("Opposing views: one bull, one bear per market", "Бычья и медвежья позиции по рынкам"),
                     T("Who says it, what the claim is, and the register id", "Кто говорит, в чём утверждение, и id строки"),
                     T("BULL AND BEAR", "БЫЧЬИ И МЕДВЕЖЬИ"), desc)

@@ -46,11 +46,17 @@ The register's opposing positions are about consumer demand versus claim credibi
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 29 · SECONDARY 11 · THIRD-PARTY ESTIMATE 5. The rest is folded below: tap to open.*
+
 - **R3-030** · $ 1.95 billion · closed 2025-05-19 · **VERIFIED**<br>PepsiCo / poppi acquisition — purchase price · price<br>[PepsiCo, Inc. (Form 10-K FY2025)](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm) — Note 13 Acquisitions and Divestitures
 - **R3-031** · $1.85 billion · 2025-02 · **SECONDARY**<br>Olipop — valuation in Series C · funding raised<br>[NBC News](https://www.nbcnews.com/business/business-news/prebiotic-soda-brand-olipop-valued-1point85-billion-latest-funding-rcna191894) — article, 2025-02-12
 - **R3-032** · $400 million · 2024 · **SECONDARY**<br>Olipop — annual sales (as reported by press) · company revenue<br>[NBC News](https://www.nbcnews.com/business/business-news/prebiotic-soda-brand-olipop-valued-1point85-billion-latest-funding-rcna191894) — article, 2025-02-12
 - **R3-033** · $2.49 · launch Feb 2025 · **SECONDARY**<br>Coca-Cola / Simply Pop — retail price per 12 oz can · price<br>[Fortune](https://fortune.com/2025/02/18/coca-cola-simply-pop-prebiotic-soda/) — article, 2025-02-18
 - **R3-034** · approximately $820 million · c. 2024-25 · **SECONDARY**<br>Citi (via Fortune) / US prebiotic-probiotic soda — retail sales · GMV / traded volume<br>[Fortune (quoting Citi analyst)](https://fortune.com/2025/02/18/coca-cola-simply-pop-prebiotic-soda/) — article, 2025-02-18
+
+<details>
+<summary><b>Remaining 40 figures</b> — id, value, period, source</summary>
+
 - **R3-035** · $694 million · 52 weeks ending 2023-01-01 · **SECONDARY**<br>SPINS via Beverage Industry / US kombucha — retail dollar sales · GMV / traded volume<br>[Beverage Industry](https://www.bevindustry.com/articles/95661-kombuchas-claim-to-fame) — article
 - **R3-036** · USD 4.8 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / global kombucha — market size · market size estimate<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/kombucha-market) — report landing page
 - **R3-037** · USD 3.25 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence / global kombucha — market size · market size estimate<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/kombucha-market) — report landing page
@@ -92,15 +98,23 @@ The register's opposing positions are about consumer demand versus claim credibi
 - **R34-036** · 61,605,716 · 2025 · **VERIFIED**<br>Bureau of National Statistics (Kazakhstan) — retail sales of mineral water, Kazakhstan · GMV / traded volume<br>[Bureau of National Statistics of the Agency for Strategic Planning and Reforms of Kazakhstan](https://stat.gov.kz/api/iblock/element/67878/file/en/) — Dynamic tables > Retail trade > "Structure of retail…
 - **R34-037** · 430,728,816 · 2025 · **VERIFIED**<br>Bureau of National Statistics (Kazakhstan) — retail sales of other non-alcoholic beverages, Kazakhstan · GMV / traded volume<br>[Bureau of National Statistics of the Agency for Strategic Planning and Reforms of Kazakhstan](https://stat.gov.kz/api/iblock/element/67878/file/en/) — Dynamic tables > Retail trade > "Structure of retail…
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 10 · SECONDARY 3. The rest is folded below: tap to open.*
 
 - **PepsiCo (poppi)** · US · incumbent · **VERIFIED**<br>Closed the poppi acquisition on 19 May 2025 for USD 1.95 bn incl. tax benefits. ([source](https://www.nasdaq.com/press-release/pepsico-completes-acquisition-poppi-accelerating-strategic-portfolio-transformation))
 - **Olipop** · US · challenger · **SECONDARY**<br>Private prebiotic soda brand valued at USD 1.85 bn (Feb 2025 round). ([source](https://www.nbcnews.com/business/business-news/prebiotic-soda-brand-olipop-valued-1point85-billion-latest-funding-rcna191894))
 - **Coca-Cola (Simply Pop)** · US · incumbent · **SECONDARY**<br>Launched Simply Pop prebiotic soda, regional rollout from late Feb 2025. ([source](https://fortune.com/2025/02/18/coca-cola-simply-pop-prebiotic-soda/))
 - **Danone (Actimel/Activia)** · FR · outreach target · **VERIFIED**<br>Listed on danone.com as Essential Dairy & Plant-Based brands: Actimel, Activia. ([source](https://www.danone.com/newsroom/press-releases/full-year-results-2025.html))
 - **US FDA (conventional foods / beverages claims)** · US · regulator · **VERIFIED**<br>For conventional foods FDA is likely to apply the same structure/function vs disease-claim line as for supplements; disease claims are drug claims. ([source](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/structurefunction-claims))
+
+<details>
+<summary><b>Remaining 8 key players</b> — player, country, role, fact</summary>
+
 - **PepsiCo (poppi / VNGR Beverage, LLC)** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Acquired all poppi equity on 2025-05-19 for $1.95 billion cash plus contingent consideration; poppi sits in PepsiCo Beverages North America. ([source](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm))
 - **poppi (VNGR Beverage, LLC), defendant in Cobbs v. VNGR Beverage** · US · incumbent (named in TARGET_MARKETS) · **SECONDARY**<br>Agreed to an $8.9 million class settlement of allegations that its gut-health advertising was false; no admission reported. ([source](https://www.classaction.org/news/8.9m-poppi-settlement-resolves-class-action-lawsuit-over-gut-healthy-claims))
 - **The Coca-Cola Company (Simply Pop)** · US · incumbent · **VERIFIED**<br>Launched Simply Pop prebiotic soda, 6 g prebiotic fiber, five flavours, 12-oz slim cans, phased US rollout via Amazon Fresh and select regional retailers (Feb 2025). ([source](https://www.coca-colacompany.com/media-center/simply-brings-a-juicy-pop-to-booming-prebiotic-soda-category))
@@ -109,6 +123,8 @@ The register's opposing positions are about consumer demand versus claim credibi
 - **Celsius Holdings** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>Listed functional-beverage company that acquired Alani Nu in 2025; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-118. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json))
 - **Zevia PBC** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>Listed zero-sugar soda company; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-137. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001854139.json))
 - **The Vita Coco Company** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>Listed coconut-water beverage company; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-096. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
+
+</details>
 
 ## Derived by script
 

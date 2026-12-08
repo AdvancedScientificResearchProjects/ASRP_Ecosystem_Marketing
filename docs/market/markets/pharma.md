@@ -44,11 +44,17 @@ Danaher's own filing assumes 2026 bioprocessing sales growth like 2025, with con
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 33 · SECONDARY 2 · THIRD-PARTY ESTIMATE 6. The rest is folded below: tap to open.*
+
 - **R3-001** · $2.6Tn · by 2030 (forecast) · **VERIFIED**<br>IQVIA Institute / global medicines — global medicine spending outlook · forecast<br>[IQVIA Institute](https://www.iqvia.com/en-gb/insights/the-iqvia-institute/reports-and-publications/reports/global-medicine-use-trends-2026) — report page summary
 - **R3-002** · 46 · calendar 2025 · **VERIFIED**<br>FDA CDER / US — novel drugs approved by CDER · count<br>[US FDA](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025) — Novel Drug Approvals for 2025
 - **R3-003** · CHF 6.5 billion · FY2025 · **VERIFIED**<br>Lonza / continuing CDMO business — sales · company revenue<br>[Lonza Group](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf) — p. 1, news release
 - **R3-004** · USD 2.9 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / global scar treatment — market size · market size estimate<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/scar-treatment-market) — report landing page
 - **R3-005** · USD 6.45 billion · 2033 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / global scar treatment — forecast · forecast<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/scar-treatment-market) — report landing page
+
+<details>
+<summary><b>Remaining 36 figures</b> — id, value, period, source</summary>
+
 - **R3-006** · 10.6% · 2026-2033 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / global scar treatment — growth_rate CAGR · growth rate<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/scar-treatment-market) — report landing page
 - **R3-007** · USD 24.78 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence / global scar treatment — market size · market size estimate<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/scar-treatment-market) — report landing page
 - **R3-008** · USD 7.93 billion · 2034 · **SECONDARY**<br>Fortune Business Insights / global scar treatment — forecast · forecast<br>[Fortune Business Insights](https://www.fortunebusinessinsights.com/ar/scar-treatment-market-105608) — search-result excerpt
@@ -85,6 +91,8 @@ Danaher's own filing assumes 2026 bioprocessing sales growth like 2025, with con
 - **R35-026** · 6531 · FY2025 · **VERIFIED**<br>Lonza Group — sales in AER · company revenue<br>[Lonza Group (Full-Year Results 2025 News Release - Ad Hoc announcement, filed on SGX)](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf) — PDF p. 5 of 6, Group Financial Summary for 2025: Continuing…
 - **R35-027** · 1239 · FY2025 · **VERIFIED**<br>Lonza Group — EBIT · other fact<br>[Lonza Group (Full-Year Results 2025 News Release - Ad Hoc announcement, filed on SGX)](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf) — PDF p. 5 of 6, Group Financial Summary for 2025: Continuing…
 - **R35-028** · 908 · FY2024 · **VERIFIED**<br>Lonza Group — EBIT · other fact<br>[Lonza Group (Full-Year Results 2025 News Release - Ad Hoc announcement, filed on SGX)](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf) — PDF p. 5 of 6, Group Financial Summary for 2025: Continuing…
+
+</details>
 
 ## Key players
 

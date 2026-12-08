@@ -34,6 +34,10 @@ These are the project's statements, not market data. Each gets an id `C…` so t
 - **C03** · `docs/VALUATION.md` · presented as sourced<br>NFT market: peaked at $25B (2021), now ~$10B
 - **C04** · `docs/VALUATION.md` · presented as sourced<br>NFT market: peaked at $25B (2021), now ~$10B
 - **C05** · `docs/VALUATION.md` · presented as sourced<br>Lucid-dreaming research interest grows 5.6%/yr (Pepe, University of Leuven, cited in the 2023 paper)
+
+<details>
+<summary><b>Remaining 14 claims</b> — id, file, status, claim</summary>
+
 - **C06** · `docs/VALUATION.md` · presented as sourced<br>Cocoa stock rose ~90% after the Banchenko-Market article (cocoa → lucid-dreaming induction link)
 - **C07** · `docs/VALUATION.md` · model<br>Base goal $50–250K — Kickstarter-class campaign as planned
 - **C08** · `docs/valuation/data/store_model.json` · owner-stated<br>chocolate_19ch_80g: unit_price_usd 54.0, unit_price_eur 50.0 (80 g bar)
@@ -48,6 +52,8 @@ These are the project's statements, not market data. Each gets an id `C…` so t
 - **C17** · `docs/PATHS_TO_MONEY_RESEARCH.md` · NOT VERIFIED (per the page's own evidence table)<br>Boeing-class DoD reverse-engineering spend is tracked to ~$40 M / year on single technology lines
 - **C18** · `docs/valuation/data/banchenko_market.json` · judgement<br>lucid_dreaming_education: tam_usd_m [100, 500]
 - **C19** · `docs/VALUATION.md` · model<br>NFT publication-token sales — base $5–20K
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="../assets/market/market-claim-check-results-mobile.en.svg"><img src="../assets/market/market-claim-check-results.en.svg" alt="The 19 repository claims by the status the repository gives them and by check result"></picture>
 
@@ -64,6 +70,10 @@ Each entry sets a repository claim against a sourced figure. Discrepancies are s
 - **D44** · Art market · **10.1 x**<br>Repository's art-market figure as a multiple of Art Basel & UBS global sales 2025<br>`C01 / R8-001`<br>*Inputs:* C01=600; R8-001=59.6<br>docs/PATHS_TO_MONEY_PRODUCTS.md overstates the market about tenfold.
 - **D50** · Sleep economy and lucid dreaming · **3.33 x**<br>Repository's sleep-economy range vs the only method-publishing figure found (GWI segment)<br>`C02.lo / R8-034`<br>*Inputs:* C02.lo=400; R8-034=120.3<br>Lower end of the repository range over the GWI segment. A $585B figure exists only in a Sleep Foundation article that attributes it to Statista by a link; the linked Statista page does not show it (R8-035, SECONDARY; R19-001).
 - **D54** · NFTs, tokenised assets and token issuance · **1.78 x**<br>Repository's 'now ~$10B' NFT figure vs 2025 sales volume<br>`C04 / R9-005`<br>*Inputs:* C04=10; R9-005=5.63<br>The claim is about 1.8 times the 2025 figure; it is close to the 2024 values instead.
+
+<details>
+<summary><b>Remaining 10 entries</b> — id, market, result, formula, inputs</summary>
+
 - **D59** · E-commerce and crowdfunding · **89.7 x**<br>Repository's base store scenario as a multiple of average Etsy GMS per active seller<br>`C16 / (R9-043 * 1e6 / (R9-047 * 1e6))`<br>*Inputs:* C16=190800; R9-043=11916.9; R9-047=5.6<br>The base year-1 store scenario assumes sales about 90 times an average active Etsy seller. The numerator is consolidated Etsy GMS (R9-043: Etsy marketplace plus Depop plus Reverb, Reverb only until its sale on 2025-06-02) and the denominator counts active sellers of the Etsy marketplace only (R9-047), so the average is overstated.
 - **D60** · E-commerce and crowdfunding · **2.60 x**<br>Oura's 2015 Kickstarter raise as a multiple of the upper end of the repository's base goal<br>`R9-055 / C07.hi`<br>*Inputs:* R9-055=650000; C07.hi=250000<br>One successful comparable, not a distribution; the Kickstarter statistics by category could not be opened.
 - **D66** · Wellness wearables and crystals · **2.33 x**<br>DAAT Crystal stated price as a multiple of the Sens.ai headset price<br>`C09 / R12-004`<br>*Inputs:* C09=3500; R12-004=1500<br>List prices of different products; not like-for-like.
@@ -74,6 +84,8 @@ Each entry sets a repository claim against a sourced figure. Discrepancies are s
 - **D79** · E-commerce and crowdfunding · **18.0 x**<br>Stated product sales ($38,240, docs/VALUATION.md) as a multiple of average Etsy gross merchandise sales per active seller<br>`38240 / (R9-043 / R9-047)`<br>*Inputs:* R9-043=11916.9; R9-047=5.6<br>The $38,240 is owner-stated and not verified (docs/VALUATION.md); the Etsy average includes many hobby sellers, so the benchmark is weak in either direction. The numerator is consolidated GMS including Depop and Reverb (R9-043) while the denominator counts Etsy marketplace sellers only (R9-047).
 - **D84** · Online education · **5.47 x**<br>Lower end of the repository's base education line as a multiple of the Kajabi expert's median lifetime earnings<br>`C15.lo / R18-058`<br>*Inputs:* C15.lo=20000; R18-058=3653<br>The Kajabi median is lifetime earnings of experts with at least one sale, not annual revenue.
 - **D93** · Defense R&D funding · **2.20 x**<br>Documented AAWSAP funding as a multiple of the repository's '~$10M' (docs/VALUATION.md)<br>`R17-023 / 10`<br>*Inputs:* R17-023=22<br>The repository's text says 'AAWSAP ~$10M/2yr'; AARO's text gives $22 million in two appropriations.
+
+</details>
 
 ## Scenarios (not facts)
 
@@ -86,6 +98,10 @@ Every entry uses at least one assumption (`A…`) or repository model input (`C�
 - **S03** · Digital media and advertising · **450 … 4,500 … 22,500 USD per year**<br>Affiliate commission at the Amazon Associates books rate, low / base / high driven sales<br>`[A03.lo * R7-006 / 100, A03.base * R7-006 / 100, A03.hi * R7-006 / 100]`<br>*Inputs:* A03.lo=10000; R7-006=4.5; A03.base=100000; A03.hi=500000<br>Rate is from the official table; the driven sales volume is an assumption.
 - **S04** · Sleep economy and lucid dreaming · **3,000,000 … 100,000,000 USD per year**<br>Repository 'ASRP-reachable' sleep-retail slice recomputed on its own inputs (low × low, high × high)<br>`[C10.lo * 1e9 * C11.lo / 100, C10.hi * 1e9 * C11.hi / 100]`<br>*Inputs:* C10.lo=30; C11.lo=0.01; C10.hi=100; C11.hi=0.1<br>Arithmetic on the repository's own JSON. Compare with the repository's base revenue line for media + affiliate ($10–50K): the two differ by two to three orders of magnitude.
 - **S05** · Sleep economy and lucid dreaming · **4,910,000 … 120,300,000 USD per year**<br>Same reachable percentages applied to the sourced range (GWI segment … Mordor sleep aids)<br>`[R8-037 * 1e9 * C11.lo / 100, R8-034 * 1e9 * C11.hi / 100]`<br>*Inputs:* R8-037=49.1; C11.lo=0.01; R8-034=120.3; C11.hi=0.1<br>The percentages are the repository's judgement, not evidence; shown only to expose the scale they imply.
+
+<details>
+<summary><b>Remaining 23 entries</b> — id, market, result, formula, inputs</summary>
+
 - **S06** · NFTs, tokenised assets and token issuance · **563,000 … 28,150,000 USD per year**<br>Repository NFT 'reachable' percentages applied to 2025 NFT sales volume<br>`[R9-005 * 1e9 * C13.lo / 100, R9-005 * 1e9 * C13.hi / 100]`<br>*Inputs:* R9-005=5.63; C13.lo=0.01; C13.hi=0.5<br>Sales volume is traded value (GMV-like), not marketplace revenue; at OpenSea's 1% fee the revenue pool is a hundredth of it.
 - **S07** · NFTs, tokenised assets and token issuance · **56,300,000 USD per year**<br>Marketplace fee pool implied by 2025 NFT sales volume at OpenSea's fee<br>`R9-005 * 1e9 * R9-013 / 100`<br>*Inputs:* R9-005=5.63; R9-013=1<br>Illustrative: applies one marketplace's current fee to the whole market's volume.
 - **S08** · E-commerce and crowdfunding · **47,500 … 237,500 USD**<br>Net proceeds of the repository's base crowdfunding goal after the Kickstarter platform fee<br>`[C07.lo * (1 - R9-052 / 100), C07.hi * (1 - R9-052 / 100)]`<br>*Inputs:* C07.lo=50000; R9-052=5; C07.hi=250000<br>Before payment processing, production, fulfilment and tax. The fee row is SECONDARY.
@@ -110,6 +126,8 @@ Every entry uses at least one assumption (`A…`) or repository model input (`C�
 - **D98** · Forecasting and prediction markets · **500,000 … 250,000,000 USD per year**<br>Repository 'ASRP-reachable' GFS forecast-sales slice on its own inputs (TAM $5B-$50B, 0.01%-0.5%)<br>`[5e9 * 0.01 / 100, 50e9 * 0.5 / 100]`<br>Arithmetic on banchenko_market.json (low x low, high x high); the percentages are judgement.
 - **D99** · Sleep economy and lucid dreaming · **1,000,000 … 50,000,000 USD per year**<br>Repository 'ASRP-reachable' stress-correction slice on its own inputs (TAM $10B-$50B, 0.01%-0.1%)<br>`[10e9 * 0.01 / 100, 50e9 * 0.1 / 100]`<br>Arithmetic on banchenko_market.json (low x low, high x high); the percentages are judgement.
 
+</details>
+
 ## Scenario assumptions
 
 *Each entry: assumption id · scenario · parameter; then the low, base and high values and the unit; then the basis.*
@@ -123,11 +141,17 @@ Every entry uses at least one assumption (`A…`) or repository model input (`C�
 
 *Each entry: company · market · status; then one sourced fact.*
 
+*By status: VERIFIED 109 · SECONDARY 17 · UNKNOWN 6. The rest is folded below: tap to open.*
+
 - **UPSIDE Foods** · Cultured meat and cell-based nutrition · **VERIFIED**<br>First FDA pre-market consultation completed 16 Nov 2022 (FDA page does not name the firm); repeated layoffs in 2024; litigating state bans. ([source](https://www.fda.gov/food/food-ingredients-packaging/human-food-made-cultured-animal-cells))
 - **GOOD Meat (Eat Just)** · Cultured meat and cell-based nutrition · **VERIFIED**<br>One of three companies with consistently sustained sales in 2025; FDA consultation file 000001 response letter dated 2023-03-20. ([source](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
 - **BlueNalu** · Cultured meat and cell-based nutrition · **VERIFIED**<br>Raised $11M in 2025; accepted into the UK FSA regulatory sandbox; no product on sale. ([source](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
 - **Mosa Meat** · Cultured meat and cell-based nutrition · **VERIFIED**<br>Raised $17.6M in 2025 with Invest-NL participating. ([source](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
 - **Aleph Farms** · Cultured meat and cell-based nutrition · **VERIFIED**<br>Largest 2025 round ($29M); approval application pending in Thailand. ([source](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
+
+<details>
+<summary><b>Remaining 127 companies</b> — company, market, status, fact</summary>
+
 - **Meatly** · Cultured meat and cell-based nutrition · **VERIFIED**<br>UK clearance for cultivated chicken for pet food (July 2024); first retail sale 7 Feb 2025. ([source](https://meatly.pet/meatly-approval/))
 - **MIRAI Foods AG** · Cultured meat and cell-based nutrition · **UNKNOWN**<br>Current status not established: miraifoods.com redirects to miraiint.com; no 2025-2026 news found. ([source](https://en.wikipedia.org/wiki/Mirai_Foods))
 - **Syngenta Group** · Agri-holdings: seeds, crop protection, biostimulants · **VERIFIED**<br>$28.4B group sales in 2025; biologicals (incl. biostimulants) growing double-digit. ([source](https://www.syngentagroup.com/sites/default/files/2026-03/260331-Syngenta-Group-FYR-Q4-EN_1e822b2f.pdf))
@@ -256,15 +280,23 @@ Every entry uses at least one assumption (`A…`) or repository model input (`C�
 - **Science in Sport plc** · Sports nutrition · **SECONDARY**<br>RNS headlines show a scheme of arrangement became effective on 16 Jun 2025, trading on AIM suspended, and the listing cancelled on 17 Jun 2025 - i.e. the company was taken private/acquired; acquirer not read. ([source](https://www.investegate.co.uk/company/SIS))
 - **Headspace** · Wellness economy, workplace wellness, neurofeedback · **VERIFIED**<br>Headspace describes itself as "now part of Sword" and sells to employers and health plans as well as consumers. ([source](https://www.headspace.com/about-us))
 
+</details>
+
 ## Repository claims: contradicted or unconfirmed
 
 *Each entry: gap id · market · result of the check; then what was checked; then the explanation.*
+
+*By status: CONTRADICTED 9 · UNCONFIRMED 33. The rest is folded below: tap to open.*
 
 - **R1-G10** · Mushrooms and mycoprotein · **CONTRADICTED**<br>TARGET_MARKETS: Promyc 'rebranded after 2024 reorganisation'<br>It was a bankruptcy followed by acquisition by Naplasol (VEOS Group), not a reorganisation.
 - **R1-G11** · Cultured meat and cell-based nutrition · **UNCONFIRMED**<br>TARGET_MARKETS: UPSIDE Foods 'FDA-cleared'<br>FDA completed a pre-market consultation; the agency does not use 'cleared'. USDA grant of inspection not checked.
 - **R2-G03** · Bioreactors: spirulina, chlorella, microalgae · **UNCONFIRMED**<br>Independent confirmation that Earthrise operates the world's largest spirulina farm<br>Repository claim rests on company self-description only. The earthrise.com pages carry no clear publication date in extracted text.
 - **R2-G24** · Blood plasma products and haemostasis · **UNCONFIRMED**<br>Repository claim: Cortical Labs "active negotiations" via Blood Plasma Study<br>TARGET_MARKETS.md already labels it NOT VERIFIED; this agent found nothing to change that.
 - **R2-G25** · Bioreactors: spirulina, chlorella, microalgae · **CONTRADICTED**<br>Repository claim: AlgaTech listed as independent target<br>Algatech is Solabia-owned (since 2019); outreach would go to the Solabia group. Source: https://en.globes.co.il/en/article-1001286782
+
+<details>
+<summary><b>Remaining 37 gaps</b> — id, market, result, explanation</summary>
+
 - **R3-G07** · Probiotics · **UNCONFIRMED**<br>IPA 2024 global supplements figure (USD 9.3 bn) as printed<br>NutraIngredients 2024 article gives 9.4 bn for 2023; 2026 article gives US 2.6 bn/APAC 3.7 bn; 9.3 bn total not found on page text
 - **R3-G19** · Pharma and bioprocess · **UNCONFIRMED**<br>Repo claim: scar-resorption ointments / oncology adjunct / process optimisation as feasible ASRP entries<br>TARGET_MARKETS.md itself says each requires case-by-case IRB/regulatory design.
 - **R3-G20** · Probiotics · **CONTRADICTED**<br>Repo claim: Chr. Hansen website responds 000<br>Minor: the site exists behind Cloudflare; but the company has merged into Novonesis.
@@ -302,6 +334,8 @@ Every entry uses at least one assumption (`A…`) or repository model input (`C�
 - **R19-G02** · Sleep economy and lucid dreaming · **CONTRADICTED**<br>Source of $585B sleep economy figure<br>Repo claim $400-600B stays unconfirmed; the cited Statista page does not show 585
 - **R20-G08** · Bio-based materials and fashion · **UNCONFIRMED**<br>Bolt Projects FY2022 XBRL rows<br>Treat Bolt Projects rows dated FY2022 as the shell company; FY2023 and FY2024 post-merger statements are the operating company's (merger closed 2024-08-13 per 10-K excerpt).
 - **R25-G04** · NFTs, tokenised assets and token issuance · **UNCONFIRMED**<br>Meta rule on NFT ads: whether NFTs sit in the 'permission needed' or 'no permission' list<br>R25-093 is marked SECONDARY for that reason; needs a browser read.
+
+</details>
 
 <!-- nav-footer:start -->
 

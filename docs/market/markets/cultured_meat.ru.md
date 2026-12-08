@@ -50,11 +50,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 65 · SECONDARY 6 · THIRD-PARTY ESTIMATE 14. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R1-001** · $73.9 млн · 2025 · **THIRD-PARTY ESTIMATE**<br>GFI / мировой сектор культивируемого мяса — частные инвестиции, привлечённые компаниями в сфере клеточного мяса и морепродуктов · поток инвестиций<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 15, Investments — Overview
 - **R1-002** · $139 млн · 2024 · **THIRD-PARTY ESTIMATE**<br>GFI / мировой сектор культивируемого мяса — частные инвестиции, привлечённые годом ранее · поток инвестиций<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 5, Executive summary
 - **R1-003** · $3.4 млрд · 2016–2025 нарастающим итогом · **THIRD-PARTY ESTIMATE**<br>GFI / мировой сектор культивируемого мяса — совокупный капитал, вложенный в отрасль · поток инвестиций<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 15, Investments — Overview
 - **R1-004** · $881 млн · 2025 · **THIRD-PARTY ESTIMATE**<br>GFI / сектор альтернативных белков — инвестиции, привлечённые всеми компаниями в сфере альтернативных белков · поток инвестиций<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 15
 - **R1-005** · 142 companies · 2025 · **VERIFIED**<br>GFI company database — компании, специализирующиеся преимущественно на клеточном мясе и морепродуктах · количество<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 9, Company landscape
+
+<details>
+<summary><b>Ещё 80 цифр</b> — id, значение, период, источник</summary>
+
 - **R1-006** · 155 companies · 2024 · **VERIFIED**<br>GFI company database — компании, специализирующиеся преимущественно на клеточном мясе, годом ранее · количество<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 9, Company landscape
 - **R1-007** · seven companies · на дату публикации (апрель 2026) · **VERIFIED**<br>GFI — компании с разрешением регуляторов на продажу продуктов из клеточного мяса · количество<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 7, Conclusion
 - **R1-008** · three companies · 2025 · **VERIFIED**<br>GFI — компании со стабильными продажами · количество<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 34
@@ -136,15 +142,23 @@
 - **R33-178** · -8521 · FY2024 · **VERIFIED**<br>Steakholder Foods Ltd. — убыток за год · прочий факт<br>[Steakholder Foods Ltd. (Form 20-F FY2025, accession 0001213900-26-050174)](https://www.sec.gov/Archives/edgar/data/1828098/000121390026050174/ea0287480-20f_steakholder.htm) — Results of operations (USD thousand)
 - **R33-179** · -16864 · FY2023 · **VERIFIED**<br>Steakholder Foods Ltd. — убыток за год · прочий факт<br>[Steakholder Foods Ltd. (Form 20-F FY2025, accession 0001213900-26-050174)](https://www.sec.gov/Archives/edgar/data/1828098/000121390026050174/ea0287480-20f_steakholder.htm) — Results of operations (USD thousand)
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 20 · UNKNOWN 3. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **UPSIDE Foods** · US · цель аутрича · **VERIFIED**<br>Первая консультация FDA перед выходом на рынок завершена 16 Nov 2022 (на странице FDA компания не названа); неоднократные сокращения в 2024 г.; оспаривает в суде запреты штатов. ([источник](https://www.fda.gov/food/food-ingredients-packaging/human-food-made-cultured-animal-cells))
 - **GOOD Meat (Eat Just)** · US · цель аутрича · **VERIFIED**<br>Одна из трёх компаний с устойчивыми продажами в 2025 г.; ответное письмо по консультационному файлу FDA 000001 датировано 2023-03-20. ([источник](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
 - **BlueNalu** · US · цель аутрича · **VERIFIED**<br>Привлекла $11M в 2025 г.; принята в регуляторную «песочницу» FSA (Великобритания); продукта в продаже нет. ([источник](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
 - **Mosa Meat** · NL · цель аутрича · **VERIFIED**<br>Привлекла $17.6M в 2025 г. при участии Invest-NL. ([источник](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
 - **Aleph Farms** · IL · цель аутрича · **VERIFIED**<br>Крупнейший раунд 2025 г. ($29M); заявка на одобрение в Таиланде на рассмотрении. ([источник](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
+
+<details>
+<summary><b>Ещё 18 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **Meatly** · UK · цель аутрича · **VERIFIED**<br>Разрешение в Великобритании на клеточное (культивируемое) куриное мясо для кормов для животных (July 2024); первая розничная продажа 7 Feb 2025. ([источник](https://meatly.pet/meatly-approval/))
 - **MIRAI Foods AG** · CH · цель аутрича · **UNKNOWN**<br>Текущий статус не установлен: miraifoods.com перенаправляет на miraiint.com; новостей за 2025-2026 гг. не найдено. ([источник](https://en.wikipedia.org/wiki/Mirai_Foods))
 - **Vow** · AU · лидер рынка · **VERIFIED**<br>Эксплуатирует крупнейший завод по производству клеточного (культивируемого) мяса (масштаб 20,000 л); устойчивые продажи в 2025 г. ([источник](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
@@ -163,6 +177,8 @@
 - **Beyond Meat, Inc.** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания, выпускающая растительное мясо, смежный аналог (не клеточное мясо); годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-358. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001655210.json))
 - **EFSA** · EU · регулятор · **VERIFIED**<br>Проводит оценку рисков новых пищевых продуктов (novel food) в ЕС; заявляет, что оценка полной заявки должна занимать 9 месяцев. ([источник](https://www.efsa.europa.eu/en/applications/novel-food))
 - **Steakholder Foods Ltd.** · IL · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Компания клеточного мяса/3D-печати, торгуется на Nasdaq; подаёт 20-F; результат loss_making, всё ещё подаёт отчётность за FY2025. См. R27-020. ([источник](https://www.sec.gov/Archives/edgar/data/1828098/000121390026050174/ea0287480-20f_steakholder.htm))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -187,11 +203,17 @@
 
 ## Пробелы в данных
 
+*По статусам: NOT DISCLOSED 1 · UNKNOWN 11 · CLOSED 1 · SECONDARY only 3 · UNCONFIRMED 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Выручка сектора / размер рынка из первичного источника** (UNKNOWN) — Оценки агентств не собирались; продажи имеют масштаб ресторанов.
 - **Текущий статус MIRAI Foods** (UNKNOWN) — miraifoods.com перенаправляет; на странице Wikipedia нет сведений после 2022 г.; поиск не нашёл новостей за 2025-2026 гг.
 - **Операционный статус UPSIDE Foods в 2025-2026 гг.** (UNKNOWN) — поиск выдал только материалы о сокращениях 2024 г.
 - **TARGET_MARKETS: UPSIDE Foods «FDA-cleared»** (UNCONFIRMED) — FDA завершило консультацию перед выходом на рынок; ведомство не использует слово «cleared». Разрешение USDA на инспекцию не проверялось.
 - **Объём продаж или выручка сектора клеточного мяса или любой компании** (NOT DISCLOSED) — GFI сообщает лишь о трёх фирмах с устойчивыми продажами; итоговая выручка не опубликована. IntegriCulture сообщила о прибыльности за счёт непищевых продуктов (GFI).
+
+<details>
+<summary><b>Ещё 13 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Операционный статус UPSIDE Foods в 2025-2026 гг. и выдача USDA инспекционного разрешения** (UNKNOWN) — Пробел раунда 1 R1-G03 остаётся открытым; судебные споры показывают, что она существует в 2025 г. TARGET_MARKETS "FDA-cleared": FDA называет консультацию добровольной и "not an approval" (страница FDA прочитана; см. примечания R10-038).
 - **Текущий статус MIRAI Foods AG** (UNKNOWN) — Без изменений с R1-G02.
 - **Собственный список одобрений SFA Сингапура и даты одобрения Vow/UPSIDE** (SECONDARY only) — Выдержки поиска относят одобрение Vow к марту/апрелю 2024 г.
@@ -205,6 +227,8 @@
 - **Ликвидация Meatable (Agronomics RNS 19 декабря 2025 г.); заявление о закрытии Believer Meats** (UNKNOWN) — Выдержки из поиска сообщают, что совет и акционеры Meatable решили ликвидировать компанию (не записано как строка; страница не читалась).
 - **Документы об исходах UPSIDE Foods, GOOD Meat/Eat Just, Aleph Farms, Mosa Meat, Meatly, Vow, MIRAI** (UNKNOWN) — Не дошли; в основном частные компании, отчётность в голландском, израильском и британском реестрах лежит в PDF
 - **Исходы UPSIDE Foods, GOOD Meat/Eat Just, Aleph Farms, Mosa Meat, Meatly, Vow, Wildtype, Mission Barns, Believer, PARIMA, MIRAI, BlueNalu** (UNKNOWN) — В этом проходе не читалось; первичная запись не открывалась. Оставлено неизвестным.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

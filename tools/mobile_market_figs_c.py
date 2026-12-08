@@ -50,7 +50,7 @@ def _glue(s):
 from svgkit import fit as gmf_fit  # noqa: E402
 
 
-def m_wrap(s, size, width, bold=False):
+def _m_wrap_plain(s, size, width, bold=False):
     """Greedy word wrap; words joined with NBSP by _glue are never split (the generator's wrap, plus _glue)."""
     lines, cur = [], ""
     for w in _glue(s).split(" "):
@@ -66,6 +66,10 @@ def m_wrap(s, size, width, bold=False):
     for ln in lines:
         gmf_fit(ln, size, width, bold)
     return lines
+
+
+def m_wrap(s, size, width, bold=False):
+    return gmf.sep_wrap(s, size, width, bold, _m_wrap_plain)
 
 
 wrap = m_wrap

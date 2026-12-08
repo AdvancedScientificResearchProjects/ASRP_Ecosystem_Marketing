@@ -44,11 +44,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 33 · SECONDARY 2 · THIRD-PARTY ESTIMATE 6. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R3-001** · $2.6 трлн · к 2030 (прогноз) · **VERIFIED**<br>IQVIA Institute / мировой рынок лекарств — прогноз мировых расходов на лекарства · прогноз<br>[IQVIA Institute](https://www.iqvia.com/en-gb/insights/the-iqvia-institute/reports-and-publications/reports/global-medicine-use-trends-2026) — report page summary
 - **R3-002** · 46 · календарный 2025 год · **VERIFIED**<br>FDA CDER / US — новые лекарственные препараты, одобренные CDER · количество<br>[US FDA](https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2025) — Novel Drug Approvals for 2025
 - **R3-003** · CHF 6.5 млрд · FY2025 · **VERIFIED**<br>Lonza / continuing CDMO business — продажи · выручка компании<br>[Lonza Group](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf) — p. 1, news release
 - **R3-004** · USD 2.9 млрд · 2025 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / мировой рынок лечения шрамов — размер рынка · оценка размера рынка<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/scar-treatment-market) — report landing page
 - **R3-005** · USD 6.45 млрд · 2033 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / мировой рынок лечения шрамов — прогноз · прогноз<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/scar-treatment-market) — report landing page
+
+<details>
+<summary><b>Ещё 36 цифр</b> — id, значение, период, источник</summary>
+
 - **R3-006** · 10.6% · 2026-2033 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / мировой рынок лечения шрамов — темп роста, CAGR · темп роста<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/scar-treatment-market) — report landing page
 - **R3-007** · USD 24.78 млрд · 2025 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence / мировой рынок лечения шрамов — размер рынка · оценка размера рынка<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/scar-treatment-market) — report landing page
 - **R3-008** · USD 7.93 млрд · 2034 · **SECONDARY**<br>Fortune Business Insights / мировой рынок лечения шрамов — прогноз · прогноз<br>[Fortune Business Insights](https://www.fortunebusinessinsights.com/ar/scar-treatment-market-105608) — search-result excerpt
@@ -85,6 +91,8 @@
 - **R35-026** · 6531 · FY2025 · **VERIFIED**<br>Lonza Group — продажи по фактическим валютным курсам (AER) · выручка компании<br>[Lonza Group (Full-Year Results 2025 News Release - Ad Hoc announcement, filed on SGX)](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf) — PDF p. 5 of 6, Group Financial Summary for 2025: Continuing…
 - **R35-027** · 1239 · FY2025 · **VERIFIED**<br>Lonza Group — EBIT · прочий факт<br>[Lonza Group (Full-Year Results 2025 News Release - Ad Hoc announcement, filed on SGX)](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf) — PDF p. 5 of 6, Group Financial Summary for 2025: Continuing…
 - **R35-028** · 908 · FY2024 · **VERIFIED**<br>Lonza Group — EBIT · прочий факт<br>[Lonza Group (Full-Year Results 2025 News Release - Ad Hoc announcement, filed on SGX)](https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf) — PDF p. 5 of 6, Group Financial Summary for 2025: Continuing…
+
+</details>
 
 ## Ключевые игроки
 

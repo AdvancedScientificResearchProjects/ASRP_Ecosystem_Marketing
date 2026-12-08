@@ -4,10 +4,10 @@
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='1125' rx='18' fill='url(#bg)'/>
 
-<defs><radialGradient id='g18'><stop offset='0' stop-color='#6f9bff' stop-opacity='0.13'/><stop offset='1' stop-color='#6f9bff' stop-opacity='0'/></radialGradient></defs>
-<circle cx='1000.0' cy='90.0' r='260.0' fill='url(#g18)' data-decor='1'/>
-<defs><radialGradient id='g19'><stop offset='0' stop-color='#a78bfa' stop-opacity='0.12'/><stop offset='1' stop-color='#a78bfa' stop-opacity='0'/></radialGradient></defs>
-<circle cx='150.0' cy='995.0' r='240.0' fill='url(#g19)' data-decor='1'/>
+<defs><radialGradient id='g1'><stop offset='0' stop-color='#6f9bff' stop-opacity='0.13'/><stop offset='1' stop-color='#6f9bff' stop-opacity='0'/></radialGradient></defs>
+<circle cx='1000.0' cy='90.0' r='260.0' fill='url(#g1)' data-decor='1'/>
+<defs><radialGradient id='g2'><stop offset='0' stop-color='#a78bfa' stop-opacity='0.12'/><stop offset='1' stop-color='#a78bfa' stop-opacity='0'/></radialGradient></defs>
+<circle cx='150.0' cy='995.0' r='240.0' fill='url(#g2)' data-decor='1'/>
 <g>
 <circle data-decor="1" cx='543.8' cy='649.8' r='1.9' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.0s' begin='2.3s' repeatCount='indefinite'/></circle>
 <circle data-decor="1" cx='227.9' cy='600.7' r='1.0' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='3.8s' begin='0.6s' repeatCount='indefinite'/></circle>
@@ -115,166 +115,166 @@
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · VALUATION</text>
 <text x='24' y='133' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>AION Command Center — as-is P50</text>
 <rect x='460' y='116' width='674.0' height='22' rx='6' fill='#6f9bff' opacity='0.35' filter='url(#glow)'/>
-<defs><linearGradient id='g20' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#b7cdff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
-<rect x='460' y='118' width='668.0' height='18' fill='url(#g20)' stroke='#3d558c' stroke-width='1'/>
+<defs><linearGradient id='g3' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#b7cdff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
+<rect x='460' y='118' width='668.0' height='18' fill='url(#g3)' stroke='#3d558c' stroke-width='1'/>
 <rect x='461' y='119' width='666.0' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,118 L1128.0,118 L1134.0,112 L466.0,112 Z' fill='#b7cdff'/>
 <path d='M1128.0,118 L1134.0,112 L1134.0,130 L1128.0,136 Z' fill='#3d558c'/>
-<defs><clipPath id='g21'><rect x='460' y='118' width='668.0' height='18'/></clipPath></defs>
-<g clip-path='url(#g21)'><rect data-decor='1' x='420' y='118' width='34' height='18' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='420' to='1134.0' dur='2.6s' repeatCount='indefinite'/></rect></g>
+<defs><clipPath id='g4'><rect x='460' y='118' width='668.0' height='18'/></clipPath></defs>
+<g clip-path='url(#g4)'><rect data-decor='1' x='420' y='118' width='34' height='18' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='420' to='1134.0' dur='2.6s' repeatCount='indefinite'/></rect></g>
 <text x='1118.0' y='132' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#070b18' text-anchor='end' font-weight='700'>$739 287</text>
 <circle cx='452' cy='127' r='4' fill='#6f9bff'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='173' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>ASRP Agents Hierarchy — P50</text>
-<defs><linearGradient id='g22' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a6e6e1'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
-<rect x='460' y='158' width='384.3' height='18' fill='url(#g22)' stroke='#2a706b' stroke-width='1'/>
+<defs><linearGradient id='g5' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a6e6e1'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
+<rect x='460' y='158' width='384.3' height='18' fill='url(#g5)' stroke='#2a706b' stroke-width='1'/>
 <rect x='461' y='159' width='382.3' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,158 L844.3,158 L850.3,152 L466.0,152 Z' fill='#a6e6e1'/>
 <path d='M844.3,158 L850.3,152 L850.3,170 L844.3,176 Z' fill='#2a706b'/>
-<defs><clipPath id='g23'><rect x='460' y='158' width='384.3' height='18'/></clipPath></defs>
-<g clip-path='url(#g23)'><rect data-decor='1' x='420' y='158' width='34' height='18' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='420' to='850.3' dur='2.6s' repeatCount='indefinite'/></rect></g>
+<defs><clipPath id='g6'><rect x='460' y='158' width='384.3' height='18'/></clipPath></defs>
+<g clip-path='url(#g6)'><rect data-decor='1' x='420' y='158' width='34' height='18' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='420' to='850.3' dur='2.6s' repeatCount='indefinite'/></rect></g>
 <text x='852.3' y='172' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$425 308</text>
 <circle cx='452' cy='167' r='4' fill='#4ecdc4'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='213' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Hypercomplex KB (corpus excluded)</text>
-<defs><linearGradient id='g24' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
-<rect x='460' y='198' width='95.9' height='18' fill='url(#g24)' stroke='#5b4c89' stroke-width='1'/>
+<defs><linearGradient id='g7' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
+<rect x='460' y='198' width='95.9' height='18' fill='url(#g7)' stroke='#5b4c89' stroke-width='1'/>
 <rect x='461' y='199' width='93.9' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,198 L555.9,198 L561.9,192 L466.0,192 Z' fill='#d3c5fc'/>
 <path d='M555.9,198 L561.9,192 L561.9,210 L555.9,216 Z' fill='#5b4c89'/>
 <text x='563.9' y='212' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$106 136</text>
 <circle cx='452' cy='207' r='4' fill='#a78bfa'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='253' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Arcanum12th course platform (school)</text>
-<defs><linearGradient id='g25' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a6e6e1'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
-<rect x='460' y='238' width='98.9' height='18' fill='url(#g25)' stroke='#2a706b' stroke-width='1'/>
+<defs><linearGradient id='g8' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a6e6e1'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
+<rect x='460' y='238' width='98.9' height='18' fill='url(#g8)' stroke='#2a706b' stroke-width='1'/>
 <rect x='461' y='239' width='96.9' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,238 L558.9,238 L564.9,232 L466.0,232 Z' fill='#a6e6e1'/>
 <path d='M558.9,238 L564.9,232 L564.9,250 L558.9,256 Z' fill='#2a706b'/>
 <text x='566.9' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$109 455</text>
 <circle cx='452' cy='247' r='4' fill='#4ecdc4'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Crowdfunding research &amp; campaign tooling</text>
-<defs><linearGradient id='g26' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='278' width='76.8' height='18' fill='url(#g26)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g9' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='278' width='76.8' height='18' fill='url(#g9)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='279' width='74.8' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,278 L536.8,278 L542.8,272 L466.0,272 Z' fill='#ffe7ad'/>
 <path d='M536.8,278 L542.8,272 L542.8,290 L536.8,296 Z' fill='#8c7132'/>
 <text x='544.8' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$85 002</text>
 <circle cx='452' cy='287' r='4' fill='#ffcf5c'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='333' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Education &amp; audience — mid of $0–250K</text>
-<defs><linearGradient id='g27' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='318' width='112.9' height='18' fill='url(#g27)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g10' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='318' width='112.9' height='18' fill='url(#g10)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='319' width='110.9' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,318 L572.9,318 L578.9,312 L466.0,312 Z' fill='#ffe7ad'/>
 <path d='M572.9,318 L578.9,312 L578.9,330 L572.9,336 Z' fill='#8c7132'/>
 <text x='580.9' y='332' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$125 000</text>
 <text x='24' y='373' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>DAAT Crystal study (protocols + analysis)</text>
-<defs><linearGradient id='g28' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
-<rect x='460' y='358' width='40.2' height='18' fill='url(#g28)' stroke='#8c5b2f' stroke-width='1'/>
+<defs><linearGradient id='g11' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
+<rect x='460' y='358' width='40.2' height='18' fill='url(#g11)' stroke='#8c5b2f' stroke-width='1'/>
 <rect x='461' y='359' width='38.2' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,358 L500.2,358 L506.2,352 L466.0,352 Z' fill='#ffd2ab'/>
 <path d='M500.2,358 L506.2,352 L506.2,370 L500.2,376 Z' fill='#8c5b2f'/>
 <text x='508.2' y='372' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$44 496</text>
 <circle cx='452' cy='367' r='4' fill='#ffa657'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='413' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Patron traction — 0.5–1× of $164.1K</text>
-<defs><linearGradient id='g29' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#99e9cc'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>
-<rect x='460' y='398' width='74.1' height='18' fill='url(#g29)' stroke='#1c7454' stroke-width='1'/>
+<defs><linearGradient id='g12' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#99e9cc'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>
+<rect x='460' y='398' width='74.1' height='18' fill='url(#g12)' stroke='#1c7454' stroke-width='1'/>
 <rect x='461' y='399' width='72.1' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,398 L534.1,398 L540.1,392 L466.0,392 Z' fill='#99e9cc'/>
 <path d='M534.1,398 L540.1,392 L540.1,410 L534.1,416 Z' fill='#1c7454'/>
 <text x='542.1' y='412' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$82 050</text>
 <text x='24' y='453' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>All Memory — organisational knowledge base</text>
-<defs><linearGradient id='g30' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
-<rect x='460' y='438' width='25.5' height='18' fill='url(#g30)' stroke='#5b4c89' stroke-width='1'/>
+<defs><linearGradient id='g13' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
+<rect x='460' y='438' width='25.5' height='18' fill='url(#g13)' stroke='#5b4c89' stroke-width='1'/>
 <rect x='461' y='439' width='23.5' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,438 L485.5,438 L491.5,432 L466.0,432 Z' fill='#d3c5fc'/>
 <path d='M485.5,438 L491.5,432 L491.5,450 L485.5,456 Z' fill='#5b4c89'/>
 <text x='493.5' y='452' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$28 173</text>
 <circle cx='452' cy='447' r='4' fill='#a78bfa'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='493' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>ASRP.art platform (Axionetic)</text>
-<defs><linearGradient id='g31' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='478' width='25.2' height='18' fill='url(#g31)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g14' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='478' width='25.2' height='18' fill='url(#g14)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='479' width='23.2' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,478 L485.2,478 L491.2,472 L466.0,472 Z' fill='#ffe7ad'/>
 <path d='M485.2,478 L491.2,472 L491.2,490 L485.2,496 Z' fill='#8c7132'/>
 <text x='493.2' y='492' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$27 885</text>
 <circle cx='452' cy='487' r='4' fill='#ffcf5c'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='533' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>IP portfolio — mid of at-cost $30–100K</text>
-<defs><linearGradient id='g32' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='518' width='58.7' height='18' fill='url(#g32)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g15' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='518' width='58.7' height='18' fill='url(#g15)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='519' width='56.7' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,518 L518.7,518 L524.7,512 L466.0,512 Z' fill='#ffe7ad'/>
 <path d='M518.7,518 L524.7,512 L524.7,530 L518.7,536 Z' fill='#8c7132'/>
 <text x='526.7' y='532' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$65 000</text>
 <text x='24' y='573' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Ecosystem marketing hub (this repo)</text>
-<defs><linearGradient id='g33' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
-<rect x='460' y='558' width='24.6' height='18' fill='url(#g33)' stroke='#8c5b2f' stroke-width='1'/>
+<defs><linearGradient id='g16' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
+<rect x='460' y='558' width='24.6' height='18' fill='url(#g16)' stroke='#8c5b2f' stroke-width='1'/>
 <rect x='461' y='559' width='22.6' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,558 L484.6,558 L490.6,552 L466.0,552 Z' fill='#ffd2ab'/>
 <path d='M484.6,558 L490.6,552 L490.6,570 L484.6,576 Z' fill='#8c5b2f'/>
 <text x='492.6' y='572' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$27 204</text>
 <circle cx='452' cy='567' r='4' fill='#ffa657'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='613' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>UAP course content</text>
-<defs><linearGradient id='g34' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
-<rect x='460' y='598' width='57.8' height='18' fill='url(#g34)' stroke='#8c5b2f' stroke-width='1'/>
+<defs><linearGradient id='g17' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
+<rect x='460' y='598' width='57.8' height='18' fill='url(#g17)' stroke='#8c5b2f' stroke-width='1'/>
 <rect x='461' y='599' width='55.8' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,598 L517.8,598 L523.8,592 L466.0,592 Z' fill='#ffd2ab'/>
 <path d='M517.8,598 L523.8,592 L523.8,610 L517.8,616 Z' fill='#8c5b2f'/>
 <text x='525.8' y='612' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$64 000</text>
 <circle cx='452' cy='607' r='4' fill='#ffa657'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='653' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Open AI Models Vault — curation only</text>
-<defs><linearGradient id='g35' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
-<rect x='460' y='638' width='28.9' height='18' fill='url(#g35)' stroke='#5b4c89' stroke-width='1'/>
+<defs><linearGradient id='g18' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#d3c5fc'/><stop offset='1' stop-color='#a78bfa'/></linearGradient></defs>
+<rect x='460' y='638' width='28.9' height='18' fill='url(#g18)' stroke='#5b4c89' stroke-width='1'/>
 <rect x='461' y='639' width='26.9' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,638 L488.9,638 L494.9,632 L466.0,632 Z' fill='#d3c5fc'/>
 <path d='M488.9,638 L494.9,632 L494.9,650 L488.9,656 Z' fill='#5b4c89'/>
 <text x='496.9' y='652' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$32 000</text>
 <circle cx='452' cy='647' r='4' fill='#a78bfa'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='693' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>UAP Study knowledge base</text>
-<defs><linearGradient id='g36' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
-<rect x='460' y='678' width='18.1' height='18' fill='url(#g36)' stroke='#8c5b2f' stroke-width='1'/>
+<defs><linearGradient id='g19' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffd2ab'/><stop offset='1' stop-color='#ffa657'/></linearGradient></defs>
+<rect x='460' y='678' width='18.1' height='18' fill='url(#g19)' stroke='#8c5b2f' stroke-width='1'/>
 <rect x='461' y='679' width='16.1' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,678 L478.1,678 L484.1,672 L466.0,672 Z' fill='#ffd2ab'/>
 <path d='M478.1,678 L484.1,672 L484.1,690 L478.1,696 Z' fill='#8c5b2f'/>
 <text x='486.1' y='692' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$20 000</text>
 <circle cx='452' cy='687' r='4' fill='#ffa657'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='733' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>AION brand</text>
-<defs><linearGradient id='g37' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#b7cdff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
-<rect x='460' y='718' width='2.0' height='18' fill='url(#g37)' stroke='#3d558c' stroke-width='1'/>
+<defs><linearGradient id='g20' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#b7cdff'/><stop offset='1' stop-color='#6f9bff'/></linearGradient></defs>
+<rect x='460' y='718' width='2.0' height='18' fill='url(#g20)' stroke='#3d558c' stroke-width='1'/>
 <rect x='461' y='719' width='2.0' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,718 L462.0,718 L468.0,712 L466.0,712 Z' fill='#b7cdff'/>
 <path d='M462.0,718 L468.0,712 L468.0,730 L462.0,736 Z' fill='#3d558c'/>
 <text x='470.0' y='732' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$2 000</text>
 <circle cx='452' cy='727' r='4' fill='#6f9bff'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='773' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>9 smaller repos (newsroom, legal, UOS, …)</text>
-<defs><linearGradient id='g38' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#c6cfea'/><stop offset='1' stop-color='#8ea0d6'/></linearGradient></defs>
-<rect x='460' y='758' width='33.9' height='18' fill='url(#g38)' stroke='#4e5875' stroke-width='1'/>
+<defs><linearGradient id='g21' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#c6cfea'/><stop offset='1' stop-color='#8ea0d6'/></linearGradient></defs>
+<rect x='460' y='758' width='33.9' height='18' fill='url(#g21)' stroke='#4e5875' stroke-width='1'/>
 <rect x='461' y='759' width='31.9' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,758 L493.9,758 L499.9,752 L466.0,752 Z' fill='#c6cfea'/>
 <path d='M493.9,758 L499.9,752 L499.9,770 L493.9,776 Z' fill='#4e5875'/>
 <text x='501.9' y='772' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$37 510</text>
 <circle cx='452' cy='767' r='4' fill='#8ea0d6'><animate attributeName='opacity' values='1;0.25;1' dur='2.4s' repeatCount='indefinite'/></circle>
 <text x='24' y='813' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Web: asrp.media platform (analogy)</text>
-<defs><linearGradient id='g39' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='798' width='36.1' height='18' fill='url(#g39)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g22' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='798' width='36.1' height='18' fill='url(#g22)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='799' width='34.1' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,798 L496.1,798 L502.1,792 L466.0,792 Z' fill='#ffe7ad'/>
 <path d='M496.1,798 L502.1,792 L502.1,810 L496.1,816 Z' fill='#8c7132'/>
 <text x='504.1' y='812' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$40 000</text>
 <text x='24' y='853' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Web: asrp.science journal platform (analogy)</text>
-<defs><linearGradient id='g40' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='838' width='45.2' height='18' fill='url(#g40)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g23' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='838' width='45.2' height='18' fill='url(#g23)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='839' width='43.2' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,838 L505.2,838 L511.2,832 L466.0,832 Z' fill='#ffe7ad'/>
 <path d='M505.2,838 L511.2,832 L511.2,850 L505.2,856 Z' fill='#8c7132'/>
 <text x='513.2' y='852' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$50 000</text>
 <text x='24' y='893' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Web: asrp.tech site platform (analogy)</text>
-<defs><linearGradient id='g41' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
-<rect x='460' y='878' width='22.6' height='18' fill='url(#g41)' stroke='#8c7132' stroke-width='1'/>
+<defs><linearGradient id='g24' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#ffe7ad'/><stop offset='1' stop-color='#ffcf5c'/></linearGradient></defs>
+<rect x='460' y='878' width='22.6' height='18' fill='url(#g24)' stroke='#8c7132' stroke-width='1'/>
 <rect x='461' y='879' width='20.6' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,878 L482.6,878 L488.6,872 L466.0,872 Z' fill='#ffe7ad'/>
 <path d='M482.6,878 L488.6,872 L488.6,890 L482.6,896 Z' fill='#8c7132'/>
 <text x='490.6' y='892' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>$25 000</text>
 <text x='24' y='933' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Web content: 4 sites, 1,360 localized URLs</text>
-<defs><linearGradient id='g42' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a6e6e1'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
-<rect x='460' y='918' width='20.2' height='18' fill='url(#g42)' stroke='#2a706b' stroke-width='1'/>
+<defs><linearGradient id='g25' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a6e6e1'/><stop offset='1' stop-color='#4ecdc4'/></linearGradient></defs>
+<rect x='460' y='918' width='20.2' height='18' fill='url(#g25)' stroke='#2a706b' stroke-width='1'/>
 <rect x='461' y='919' width='18.2' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,918 L480.2,918 L486.2,912 L466.0,912 Z' fill='#a6e6e1'/>
 <path d='M480.2,918 L486.2,912 L486.2,930 L480.2,936 Z' fill='#2a706b'/>

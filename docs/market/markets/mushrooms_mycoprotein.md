@@ -44,11 +44,17 @@ The views on mycoprotein are mostly cautionary, with one favourable. ENOUGH's co
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 30 · SECONDARY 3 · THIRD-PARTY ESTIMATE 4. The rest is folded below: tap to open.*
+
 - **R1-026** · $922 million · 2025-2026 season · **VERIFIED**<br>USDA NASS / US mushroom crop — value of sales, all mushrooms · market size estimate<br>[USDA National Agricultural Statistics Service](https://esmis.nal.usda.gov/sites/default/release-files/796023/mush0826.txt) — Mushrooms report, released 2026-08-19
 - **R1-027** · 636 million pounds · 2025-2026 season · **VERIFIED**<br>USDA NASS / US mushroom crop — volume of sales, all mushrooms · production<br>[USDA National Agricultural Statistics Service](https://esmis.nal.usda.gov/sites/default/release-files/796023/mush0826.txt) — Mushrooms report, released 2026-08-19
 - **R1-028** · $1.45 per pound · 2025-2026 season · **VERIFIED**<br>USDA NASS / US mushroom crop — average price · price<br>[USDA National Agricultural Statistics Service](https://esmis.nal.usda.gov/sites/default/release-files/796023/mush0826.txt) — Mushrooms report, released 2026-08-19
 - **R1-029** · $75.0 million · 2025-2026 season · **VERIFIED**<br>USDA NASS / US specialty mushrooms — value of sales, specialty mushrooms · market size estimate<br>[USDA National Agricultural Statistics Service](https://esmis.nal.usda.gov/sites/default/release-files/796023/mush0826.txt) — Mushrooms report, released 2026-08-19
 - **R10-050** · 51595327.300000 · 2024 · **VERIFIED**<br>FAO / world mushrooms and truffles production — production quantity, World · production<br>[FAO (FAOSTAT)](https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip) — Production_Crops_Livestock_E_All_Data_(Normalized).csv…
+
+<details>
+<summary><b>Remaining 32 figures</b> — id, value, period, source</summary>
+
 - **R10-051** · 48614558.190000 · 2024 · **VERIFIED**<br>FAO / China mushrooms and truffles production — production quantity, China · production<br>[FAO (FAOSTAT)](https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip) — same file, Area=China
 - **R10-052** · 184.5 · FY2025 (calendar 2025) · **VERIFIED**<br>Marlow Foods Limited (Quorn, Cauldron) — group revenue · company revenue<br>[Companies House (filed group accounts)](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 4, Strategic Report, "Trading"
 - **R10-053** · 186.7 · FY2024 · **VERIFIED**<br>Marlow Foods Limited (Quorn, Cauldron) — group revenue, prior year · company revenue<br>[Companies House (filed group accounts)](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 12, Strategic Report summary table
@@ -81,6 +87,8 @@ The views on mycoprotein are mostly cautionary, with one favourable. ENOUGH's co
 - **R35-039** · 495 · FY2025 · **SECONDARY**<br>Monde Nissin Corporation — meat alternative EBITDA · other fact<br>[Monde Nissin Corporation, Full Year 2025 earnings call transcript (company PDF, call of 2026-03-26)](https://mondenissin.com/wp-content/uploads/2026/03/Monde-Nissin-Corporation-MONDE-FY-2025-Earnings-Call.pdf) — PDF p. 2, remarks on meat alternative business
 - **R35-048** · 48 · 2026-12-08 · **VERIFIED**<br>Monterey Mushrooms — delivery footprint (states served + Mexico) · other fact<br>[Monterey Mushrooms (own About page)](https://www.montereymushrooms.com/about-monterey-mushrooms) — About page, Our Logistics
 - **R35-049** · MycoTechnology’s Honey Truffle Sweet Protein Achieves Regulatory Milestone, Enters U.S. Market at Commercial Scale · 2026-03-03 · **VERIFIED**<br>MycoTechnology, Inc. — operating status: press release (US commercial-scale entry) · other fact<br>[MycoTechnology (own press release archive)](https://www.mycoiq.com/category/press-release/) — press release list
+
+</details>
 
 ## Key players
 

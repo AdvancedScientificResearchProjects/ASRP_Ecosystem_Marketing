@@ -46,11 +46,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 29 · SECONDARY 11 · THIRD-PARTY ESTIMATE 5. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R3-030** · $ 1.95 млрд · закрыто 2025-05-19 · **VERIFIED**<br>PepsiCo / poppi acquisition — цена покупки · цена<br>[PepsiCo, Inc. (Form 10-K FY2025)](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm) — Note 13 Acquisitions and Divestitures
 - **R3-031** · $1.85 млрд · 2025-02 · **SECONDARY**<br>Olipop — оценка стоимости в раунде серии C · привлечённое финансирование<br>[NBC News](https://www.nbcnews.com/business/business-news/prebiotic-soda-brand-olipop-valued-1point85-billion-latest-funding-rcna191894) — article, 2025-02-12
 - **R3-032** · $400 млн · 2024 · **SECONDARY**<br>Olipop — годовые продажи (по данным прессы) · выручка компании<br>[NBC News](https://www.nbcnews.com/business/business-news/prebiotic-soda-brand-olipop-valued-1point85-billion-latest-funding-rcna191894) — article, 2025-02-12
 - **R3-033** · $2.49 · запуск февраль 2025 · **SECONDARY**<br>Coca-Cola / Simply Pop — розничная цена за банку 12 унций · цена<br>[Fortune](https://fortune.com/2025/02/18/coca-cola-simply-pop-prebiotic-soda/) — article, 2025-02-18
 - **R3-034** · около $820 млн · c. 2024-25 · **SECONDARY**<br>Citi (via Fortune) / US prebiotic-probiotic soda — розничные продажи · GMV / объём сделок<br>[Fortune (quoting Citi analyst)](https://fortune.com/2025/02/18/coca-cola-simply-pop-prebiotic-soda/) — article, 2025-02-18
+
+<details>
+<summary><b>Ещё 40 цифр</b> — id, значение, период, источник</summary>
+
 - **R3-035** · $694 млн · 52 недели, закончившиеся 2023-01-01 · **SECONDARY**<br>SPINS via Beverage Industry / US kombucha — розничные продажи в долларах · GMV / объём сделок<br>[Beverage Industry](https://www.bevindustry.com/articles/95661-kombuchas-claim-to-fame) — article
 - **R3-036** · USD 4.8 млрд · 2025 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / мировой рынок комбучи — размер рынка · оценка размера рынка<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/kombucha-market) — report landing page
 - **R3-037** · USD 3.25 млрд · 2025 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence / мировой рынок комбучи — размер рынка · оценка размера рынка<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/kombucha-market) — report landing page
@@ -92,15 +98,23 @@
 - **R34-036** · 61,605,716 · 2025 · **VERIFIED**<br>Bureau of National Statistics (Kazakhstan) — розничные продажи минеральной воды, Казахстан · GMV / объём сделок<br>[Bureau of National Statistics of the Agency for Strategic Planning and Reforms of Kazakhstan](https://stat.gov.kz/api/iblock/element/67878/file/en/) — Dynamic tables > Retail trade > "Structure of retail…
 - **R34-037** · 430,728,816 · 2025 · **VERIFIED**<br>Bureau of National Statistics (Kazakhstan) — розничные продажи прочих безалкогольных напитков, Казахстан · GMV / объём сделок<br>[Bureau of National Statistics of the Agency for Strategic Planning and Reforms of Kazakhstan](https://stat.gov.kz/api/iblock/element/67878/file/en/) — Dynamic tables > Retail trade > "Structure of retail…
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 10 · SECONDARY 3. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **PepsiCo (poppi)** · US · лидер рынка · **VERIFIED**<br>Закрыла сделку по приобретению poppi 19 May 2025 за USD 1.95 bn с учётом налоговых выгод. ([источник](https://www.nasdaq.com/press-release/pepsico-completes-acquisition-poppi-accelerating-strategic-portfolio-transformation))
 - **Olipop** · US · претендент · **SECONDARY**<br>Частный бренд пребиотической газировки с оценкой USD 1.85 bn (раунд Feb 2025). ([источник](https://www.nbcnews.com/business/business-news/prebiotic-soda-brand-olipop-valued-1point85-billion-latest-funding-rcna191894))
 - **Coca-Cola (Simply Pop)** · US · лидер рынка · **SECONDARY**<br>Запустила пребиотическую газировку Simply Pop, региональный запуск с конца Feb 2025. ([источник](https://fortune.com/2025/02/18/coca-cola-simply-pop-prebiotic-soda/))
 - **Danone (Actimel/Activia)** · FR · цель аутрича · **VERIFIED**<br>Указаны на danone.com как бренды Essential Dairy & Plant-Based: Actimel, Activia. ([источник](https://www.danone.com/newsroom/press-releases/full-year-results-2025.html))
 - **US FDA (conventional foods / beverages claims)** · US · регулятор · **VERIFIED**<br>Для обычных пищевых продуктов FDA, вероятно, применит ту же границу между заявлениями о структуре/функции и о заболевании, что и для БАД; заявления о заболевании приравниваются к заявлениям о лекарстве. ([источник](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/structurefunction-claims))
+
+<details>
+<summary><b>Ещё 8 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **PepsiCo (poppi / VNGR Beverage, LLC)** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Приобрела весь капитал poppi 2025-05-19 за $1.95 млрд наличными плюс условное вознаграждение; poppi входит в PepsiCo Beverages North America. ([источник](https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/pep-20251227.htm))
 - **poppi (VNGR Beverage, LLC), defendant in Cobbs v. VNGR Beverage** · US · лидер рынка (назван в TARGET_MARKETS) · **SECONDARY**<br>Согласилась на мировое соглашение по коллективному иску на $8.9 млн о ложной рекламе здоровья кишечника; признание вины не сообщается. ([источник](https://www.classaction.org/news/8.9m-poppi-settlement-resolves-class-action-lawsuit-over-gut-healthy-claims))
 - **The Coca-Cola Company (Simply Pop)** · US · лидер рынка · **VERIFIED**<br>Запустила пребиотическую газировку Simply Pop: 6 г пребиотической клетчатки, пять вкусов, тонкие банки по 12 унций, поэтапный запуск в США через Amazon Fresh и отдельные региональные сети (февраль 2025 г.). ([источник](https://www.coca-colacompany.com/media-center/simply-brings-a-juicy-pop-to-booming-prebiotic-soda-category))
@@ -109,6 +123,8 @@
 - **Celsius Holdings** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания, выпускающая функциональные напитки; в 2025 г. приобрела Alani Nu; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-118. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001341766.json))
 - **Zevia PBC** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания, выпускающая газировку без сахара; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-137. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001854139.json))
 - **The Vita Coco Company** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания, выпускающая напитки на кокосовой воде; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-096. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
+
+</details>
 
 ## Рассчитано скриптом
 

@@ -46,11 +46,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 188 · SECONDARY 22 · THIRD-PARTY ESTIMATE 26 · PUBLIC BUT OLD 2 · NOT DISCLOSED 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R7-020** · 50% · объявлено 2024-03-31; актуальность условий на дату получения не проверена · **VERIFIED**<br>Telegram — доля авторов в рекламной выручке публичных каналов · доля<br>[Telegram](https://telegram.org/blog/monetization-for-channels?setln=en) — blog post body
 - **R7-021** · более 1 трлн views in channels every month · 2024-03 · **VERIFIED**<br>Telegram — просмотры канала в месяц · прочий факт<br>[Telegram](https://telegram.org/blog/monetization-for-channels?setln=en) — blog post body
 - **R7-022** · significantly более 1 млрд monthly active users · 2025-03 · **VERIFIED**<br>Telegram — активные пользователи · количество<br>[Pavel Durov (Telegram channel @durov)](https://t.me/durov/404) — Channel post no. 404, 2025-03-19 14:35 UTC (read via…
 - **R7-023** · $757.5 млн · FY2025 · **VERIFIED**<br>Coursera, Inc. — общая выручка · выручка компании<br>[Coursera, Inc.](https://www.sec.gov/Archives/edgar/data/1651562/000165156226000015/cour-20251231.htm) — 10-K FY2025, Key Financial Results
 - **R7-024** · $ 502.2 · FY2025 · **VERIFIED**<br>Coursera, Inc. — выручка сегмента Consumer · выручка сегмента<br>[Coursera, Inc.](https://www.sec.gov/Archives/edgar/data/1651562/000165156226000015/cour-20251231.htm) — 10-K FY2025, MD&A revenue table
+
+<details>
+<summary><b>Ещё 234 цифры</b> — id, значение, период, источник</summary>
+
 - **R7-025** · около 197 млн · по состоянию на 2025-12-31 · **VERIFIED**<br>Coursera, Inc. — совокупное число зарегистрированных учащихся · количество<br>[Coursera, Inc.](https://www.sec.gov/Archives/edgar/data/1651562/000165156226000015/cour-20251231.htm) — 10-K FY2025, Business overview
 - **R7-026** · 54.4 млн course enrollments · FY2025 · **VERIFIED**<br>Coursera, Inc. — записи на курсы · количество<br>[Coursera, Inc.](https://www.sec.gov/Archives/edgar/data/1651562/000165156226000015/cour-20251231.htm) — 10-K FY2025, Business
 - **R7-027** · 0.800 shares of our common stock · соглашение 2025-12-17 · **VERIFIED**<br>Coursera–Udemy merger — коэффициент обмена акций при слиянии · прочий факт<br>[Coursera, Inc.](https://www.sec.gov/Archives/edgar/data/1651562/000165156226000015/cour-20251231.htm) — 10-K FY2025, Pending Udemy Business Combination
@@ -286,15 +292,23 @@
 - **R32-063** · On the Closing Date, pursuant to the Merger Agreement, Merger Sub merged with and into Udemy (the “Merger”), with Udemy surviving the Merger as a direct wholly · 8-K подан 2026-05-11 · **VERIFIED**<br>Udemy, Inc. — приобретение компанией Coursera завершено · прочий факт<br>[Udemy, Inc. Form 8-K (items 1.02, 2.01, 3.01, 3.03, 5.01)](https://www.sec.gov/Archives/edgar/data/1607939/000114036126020398/ef20072946_8k.htm) — Item 2.01
 - **R32-076** · Net loss was $3.8 млн (Q3 2025: net income $0.2 млн); restructuring costs $4.7 млн · Q3 2026 (пресс-релиз 2026-11-03) · **VERIFIED**<br>Thinkific Labs Inc. — чистая прибыль (убыток), 3-й квартал 2026 · прочий факт<br>[Thinkific Labs Inc. (TSX: THNC) press release](https://investors.thinkific.com/2026-11-03-Thinkific-Announces-Third-Quarter-2026-Financial-Results) — Highlights / Financial results
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 16 · SECONDARY 10. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Coursera (incl. Udemy)** · US · лидер рынка · **VERIFIED**<br>Завершила объединение с Udemy 2026-05-11; в 8-K за Nov 2026 сообщается о плане сокращения штата. ([источник](https://www.sec.gov/Archives/edgar/data/1651562/000165156226000075/cour-20261109.htm))
 - **Udemy** · US · лидер рынка · **VERIFIED**<br>Маркетплейс из более чем 90,000 преподавателей; Enterprise - 66% выручки 2025 г.; с 2026-05-11 входит в Coursera. ([источник](https://www.sec.gov/Archives/edgar/data/1607939/000160793926000034/udmy-20251231.htm))
 - **Thinkific** · CA · платформа · **SECONDARY**<br>SaaS для создателей курсов, опубликованы выручка и GMV за FY2025; GMV без изменений. ([источник](https://www.placera.se/pressmeddelanden/thinkific-labs-thinkific-announces-fourth-quarter-and-full-year-2025-financial-results-20260305))
 - **Teachable** · US · платформа · **VERIFIED**<br>Платформа курсов для авторов; публичные цены от $39/мес. с комиссией за транзакцию 7.5% на тарифе Starter. ([источник](https://www.teachable.com/pricing))
 - **Kajabi** · US · платформа · **SECONDARY**<br>Платформа для авторов, заявляющая о более чем $10 billion совокупного заработка авторов и 100 thousand авторах (Aug 2025). ([источник](https://markets.financialcontent.com/wral/article/bizwire-2025-8-6-10b-in-creator-revenue-and-climbing-kajabi-creators-are-achieving-long-term-financial-success))
+
+<details>
+<summary><b>Ещё 21 игрок</b> — игрок, страна, роль, факт</summary>
+
 - **Mindvalley** · MY/US · лидер рынка · **VERIFIED**<br>Членство в сфере саморазвития; годовая цена $499 на сайте; выручка в первичном источнике не найдена. ([источник](https://www.mindvalley.com/membership))
 - **Gaia** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная стриминговая компания осознанных медиа; выручка за FY2025 $99.0m, 903,000 участников. ([источник](https://www.boardroomalpha.com/sec/gaia-8-k-2026-03-02-0001193125-26-085353/gaia-ex99_1.htm))
 - **Skillbox** · RU · лидер рынка · **SECONDARY**<br>№2 в российском edtech по выручке за 2025 г. по Smart Ranking (12.8 bn RUB). ([источник](https://skillbox.ru/media/edtech/v-2025-godu-rossiyskiy-edtech-vyros-vsego-na-12/))
@@ -317,6 +331,8 @@
 - **GetCourse** · RU · платформа (назван в TARGET_MARKETS) · **SECONDARY**<br>Действующая; собственный сайт не открылся; данные о выручке в Smart Ranking закрыты; в 2025 г. впервые снизились доходы школ. ([источник](https://edtechs.ru/analitika-i-intervyu/trendy-na-getcourse-kakim-byl-2025-god-dlya-infobiznesa/))
 - **Skillbox Holding** · RU · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Smart Ranking показывает выручку 2025 г. 7,577 млн руб. (оценка), -37.9%. ([источник](https://edtechs.ru/rating/))
 
+</details>
+
 ## Рассчитано скриптом
 
 | id · Показатель · Формула | Результат · Статус вводных |
@@ -335,23 +351,37 @@
 
 *В каждой записи: id · позиция (оптимистичная, смешанная или скептическая) · кто её высказывает · статус; ниже — суть позиции и цитата на языке оригинала.*
 
+*По статусам: VERIFIED 7 · SECONDARY 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R14-V02** · оптимистичная · Smart Ranking Q3 2026 report · **SECONDARY**<br>Российский edtech продолжает расти теми же темпами, что и в прошлом году, за счёт детских платформ, при этом растёт заработок на удержании.<br>“Edtech медленно растет. В третьем квартале 2026 года российский рынок edtech продолжил расти темпами последнего года” ([источник](https://smartranking.ru/ru/researchshop/edtech/edtech-q3-2026/))
 - **R14-V05** · смешанная · Gaia, Inc. (annual report risk factors) · **VERIFIED**<br>Провайдер подписочных wellness / духовных медиа говорит, что должен постоянно добавлять участников взамен отказавшихся и что массовые отказы повысят маркетинговые расходы.<br>“If too many of our members cancel our service, or if we are unable to attract new members in numbers sufficient to sustain and grow our business, our operating results will be adversely affected.” ([источник](https://www.sec.gov/Archives/edgar/data/1089872/000119312526096522/gaia-20251231.htm))
 - **R14-V01** · скептическая · Smart Ranking (Russian edtech rating agency) · **SECONDARY**<br>Агентство трактует продолжающееся замедление роста выручки российского онлайн-образования как стагнацию и ожидает продолжения нисходящего тренда в 2026 г.<br>“В целом в SmartRanking расценивают продолжающееся падение темпов роста как стагнацию рынка и предполагают, что в 2026 году нисходящая динамика сохранится.” ([источник](https://skillbox.ru/media/edtech/v-2025-godu-rossiyskiy-edtech-vyros-vsego-na-12/))
 - **R14-V03** · скептическая · Udemy, Inc. (annual report risk factors) · **VERIFIED**<br>Udemy предупреждает, что способный генеративный ИИ может вовсе снизить потребность в человеческом обучении или тренингах и тем самым сократить спрос на онлайн-обучение.<br>“as LLMs and generative AI platforms become more capable, organizations and individuals may increasingly rely on these technologies to perform tasks directly, which could potentially reduce the need for human learning or training altogether.” ([источник](https://www.sec.gov/Archives/edgar/data/1607939/000160793926000034/udmy-20251231.htm))
 - **R14-V04** · скептическая · Reich and Ruipérez-Valiente (Science, edX data) · **VERIFIED**<br>Бесплатные открытые онлайн-курсы не стали массовой разрушительной моделью; слушатели редко возвращаются, а доля завершивших не улучшилась.<br>“The vast majority of MOOC learners never return after their first year, the growth in MOOC participation has been concentrated almost entirely in the world's most affluent countries, 15 and the bane of MOOCs—low completion rates—has not improved over 6 years.” ([источник](https://webs.um.es/jruiperez/papers/journals/2019_Science_MOOCPivot_postprint.pdf))
+
+<details>
+<summary><b>Ещё 4 позиции</b> — позиция, кто высказывает, суть, цитата</summary>
+
 - **R25-V01** · скептическая · Gaia, Inc. (annual report risk factors) · **VERIFIED**<br>Gaia предупреждает, что ей может потребоваться потратить на маркетинг значительно больше ожидаемого, если подписку будет отменять слишком много участников.<br>“we may be required to incur significantly higher marketing expenditures than we currently anticipate” ([источник](https://www.sec.gov/Archives/edgar/data/1089872/000119312526096522/gaia-20251231.htm))
 - **R25-V02** · скептическая · Teladoc Health (BetterHelp, annual report MD&A) · **VERIFIED**<br>Привлечение клиентов дороже в предновогодний праздничный сезон, настолько, что сегмент с оплатой потребителем сокращает тогда маркетинг.<br>“Due to the higher cost of customer acquisition during the end-of-year holiday season, \| our BetterHelp segment has historically reduced marketing activity during the fourth quarter.” ([источник](https://www.sec.gov/Archives/edgar/data/1477449/000147744926000012/tdoc-20251231.htm))
 - **R18-V03** · скептическая · Smart Ranking (founder) · **VERIFIED**<br>Российский рынок edtech перешёл от роста к реструктуризации и фактически падает.<br>“«I квартал 2026 года показывает, что рынок edtech окончательно перешел из фазы роста в фазу пересборки. Приходится признать, что фактически рынок падает.” ([источник](https://edtechs.ru/analitika-i-intervyu/v-2026-godu-edtech-rynok-sohranyaet-rost-tolko-za-schet-detskogo-obrazovaniya/))
 - **R18-V04** · скептическая · Kajabi · **VERIFIED**<br>Большинство продавцов курсов зарабатывают мало: доходы распределены крайне неравномерно.<br>“The top 1% of experts collect 44.3% of everything ever earned on the platform. ... So the market splits into two groups with a canyon between them. Most experts earn close to nothing.” ([источник](https://www.kajabi.com/blog/is-selling-online-courses-profitable))
 
+</details>
+
 ## Пробелы в данных
+
+*По статусам: NOT DISCLOSED 3 · UNKNOWN 9 · PARTLY CLOSED 3 · SECONDARY only 4 · UNCONFIRMED 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Выручка Mindvalley (первичная)** (NOT DISCLOSED) — В поисковых сниппетах видны только вторичные утверждения; ни одно не зафиксировано.
 - **Выручка / цены MasterClass, Skillshare, Hay House** (PARTLY CLOSED) — Раунд 3: частично закрыт R18-061. PARTIAL: цена входного уровня MasterClass прочитана; страница членства Skillshare - форма регистрации без цены; Hay House не пробовали. \| Предыдущий результат: UNKNOWN.
 - **Выручка компаний Kajabi и Teachable** (NOT DISCLOSED) — Частные компании.
 - **Проценты разделения выручки с преподавателями Udemy** (UNKNOWN) — В 10-K отмечено, что изменение разделения выручки от Nov 2023 вступило в полную силу в Jan 2026.
 - **Данные первичного сайта Smart Ranking и статистика платформы GetCourse** (SECONDARY only) — Skillbox Media - компания в рейтинге.
+
+<details>
+<summary><b>Ещё 15 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Российские эзотерические курсы / курсы саморазвития как сегмент** (UNKNOWN) — Видны сегменты Smart Ranking: дети, ДПО; эзотерического или духовного сегмента ни в чём из открытого нет
 - **Условия монетизации Telegram Stars, официальные** (SECONDARY only) — Лимит поиска закончился до того, как удалось найти другие официальные страницы.
 - **Ориентиры по завершению курсов / конверсии из первичного источника** (UNKNOWN) — Не найдено ни в одном открытом источнике
@@ -367,6 +397,8 @@
 - **Стоимость привлечения клиента или срок окупаемости в долларах, раскрытые в отчётности сопоставимой компании с потребительской подпиской (Gaia, Teladoc)** (NOT DISCLOSED) — Gaia упоминает затраты на привлечение клиентов в составе общих и административных расходов (G&A), не приводя суммы; Teladoc приводит только общие расходы на рекламу и маркетинг.
 - **Платные подписчики, удержание, ARPU Coursera / Udemy / Chegg** (UNKNOWN) — SEC 10-K не прочитаны.
 - **Данные о рынках онлайн-образования и носимых устройств в Казахстане** (UNKNOWN) — Отчёты Kaspi / Magnum не открывались.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

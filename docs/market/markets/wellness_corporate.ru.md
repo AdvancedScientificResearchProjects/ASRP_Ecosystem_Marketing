@@ -48,11 +48,17 @@ Global Wellness Institute излагает оптимистичный случа
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 134 · SECONDARY 1 · THIRD-PARTY ESTIMATE 4 · PUBLIC BUT OLD 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R8-013** · $7.5 трлн · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — мировая индустрия благополучия (wellness), всего · оценка размера рынка<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 16 (printed p. 2), Chapter 1
 - **R8-014** · 8.9% · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — рост индустрии благополучия, 2024-2025 · темп роста<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 16
 - **R8-015** · $300.7 млрд · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — сектор ментального благополучия · оценка размера рынка<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 37, Chapter 4 summary
 - **R8-016** · $120.3 млрд · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — ментальное благополучие: сегмент «ощущения, пространства и сон» · оценка размера рынка<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 38
 - **R8-017** · 11.9% · 2019-2025 CAGR · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — ментальное благополучие: рост, 2019-2025 · темп роста<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 13 (Explosive Growth Sectors)
+
+<details>
+<summary><b>Ещё 135 цифр</b> — id, значение, период, источник</summary>
+
 - **R8-018** · $55.9 млрд · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — сектор корпоративного благополучия · оценка размера рынка<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 152, Chapter 13
 - **R8-019** · $1,232.6b · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — сектор физической активности · оценка размера рынка<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 83, Chapter 5
 - **R8-020** · $646.3b · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — сектор традиционной и дополнительной медицины · оценка размера рынка<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 109, Chapter 8
@@ -189,15 +195,23 @@ Global Wellness Institute излагает оптимистичный случа
 - **R33-164** · -23546 · FY2023 · **VERIFIED**<br>Hims & Hers Health, Inc. — чистая прибыль (убыток) · прочий факт<br>[Hims & Hers Health, Inc. (Form 10-K FY2025, accession 0001773751-26-000022)](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm) — Selected financial data / cash flow statement (USD thousand)
 - **R34-031** · Over 105 млн app downloads · по состоянию на страница прочитана 2026-12-08 · **VERIFIED**<br>Headspace — загрузки приложения (по данным компании) · количество<br>[Headspace](https://www.headspace.com/about-us) — About Us stats strip
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 11 · UNKNOWN 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Global Wellness Institute** · US · источник финансирования · **VERIFIED**<br>Некоммерческая организация, публикующая Global Wellness Economy Monitor (выпуск 2026 г. - Nov 2026); основной источник оценки размера сектора оздоровления. ([источник](https://globalwellnessinstitute.org/industry-research/2026-global-wellness-economy-monitor/))
 - **BCIA (Biofeedback Certification International Alliance)** · US · регулятор · **VERIFIED**<br>Сертифицирующий орган для специалистов по биологической обратной связи и нейрофидбэку; квалификации включают BCN-L (лицензированный) и BCN-P (performance, без лицензии). ([источник](https://www.bcia.org/))
 - **Myndlift** · IL · претендент · **VERIFIED**<br>Приложение удалённого нейрофидбэка с клиническим использованием: заявлено 41,000+ участников, 1.6M сессий. ([источник](https://www.myndlift.com/))
 - **NeurOptimal (Zengar)** · CA · претендент · **VERIFIED**<br>Динамическая система нейрофидбэка; позиционируется как инструмент тренировки, а не медицинское лечение. ([источник](https://neuroptimal.com/))
 - **Muse (Interaxon)** · CA · претендент · **VERIFIED**<br>Потребительская налобная повязка EEG для медитации/сна. ([источник](https://choosemuse.com/))
+
+<details>
+<summary><b>Ещё 7 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **Catapult Sports** · AU · лидер рынка · **VERIFIED**<br>Публичный SaaS для спортивных технологий; выручка FY26 US$140.7M; приобрела Perch и IMPECT. ([источник](https://drive.google.com/open?id=1kboR2qvjAh_cTVxBjnDCl6i0ky9d_Svx))
 - **WHOOP** · US · лидер рынка · **UNKNOWN**<br>Носимое устройство: whoop.com вернул HTTP 403; данных нет. ([источник](https://www.whoop.com/))
 - **KFF** · US · источник финансирования · **VERIFIED**<br>Публикует ежегодное Employer Health Benefits Survey (выпуск 2025 г. - 22 Oct 2025). ([источник](https://www.kff.org/health-costs/2025-employer-health-benefits-survey/))
@@ -205,6 +219,8 @@ Global Wellness Institute излагает оптимистичный случа
 - **Hims & Hers Health** · US · лидер рынка · **VERIFIED**<br>Публичная онлайн-платформа здоровья, выручка FY2025 $2,347.6m. ([источник](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm))
 - **Global Wellness Institute** · US · industry_association · **VERIFIED**<br>Оценивает индустрию благополучия: прогноз на 2030 г. $10.9 трлн. ([источник](https://globalwellnessinstitute.org/press-room/statistics-and-facts/))
 - **Headspace** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Headspace называет себя «now part of Sword» и продаёт работодателям и медицинским страховщикам (health plans), а также потребителям. ([источник](https://www.headspace.com/about-us))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -225,11 +241,17 @@ Global Wellness Institute излагает оптимистичный случа
 
 ## Пробелы в данных
 
+*По статусам: NOT DISCLOSED 4 · UNKNOWN 7 · PARTLY CLOSED 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Опрос McKinsey Future of Wellness; глобальный отчёт IHRSA/Health & Fitness Association; факты ADTA; WHOOP; BrainMaster** (UNKNOWN) — URL healthandfitness.org 404; adta.org ошибка TLS; americandancetherapy.org сбой DNS; whoop.com 403; McKinsey/BrainMaster не пробовали (лимит поиска исчерпан).
 - **KFF: доля фирм с программами по психическому здоровью/стрессу** (UNKNOWN) — Текст страницы KFF: такой доли в первых 100k символов нет; более поздняя часть не читалась.
 - **Показатели секторов GWI: рынок, специфичный для танцевально-двигательной терапии** (NOT DISCLOSED) — GWI Physical Activity ($1,232.6b) и Mental Wellness ($300.7b) включают танцы/нейрофидбэк, но отдельного показателя нет.
 - **Факты о регуляторном статусе нейрофидбэка/FDA и годе основания BCIA** (NOT DISCLOSED) — Страница BCIA не указывает год основания; страница NeurOptimal не указывает статус FDA.
 - **Выручка Whoop, Calm, Headspace, Mindvalley** (NOT DISCLOSED) — ZOE (Companies House) и Oura (SEC S-1) - единственная выручка частных компаний, прочитанная в этом проходе.
+
+<details>
+<summary><b>Ещё 7 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Конкурсы Innovate UK, открытые сейчас для британского МСП; право британских компаний на грант EIC Accelerator; Seedrs/Republic Europe; условие SEIS о присутствии (establishment) в Великобритании** (PARTLY CLOSED) — В следующем проходе. R30-110 фиксирует, что компании, учреждённые в ассоциированных странах, имеют право участвовать; R29-021 фиксирует ассоциацию Великобритании. Предложение на странице о самой Великобритании открыть не удалось.
 - **Доля успешных заявок Фонда науки и конкурсы Комитета науки для юридических лиц; статус Байконура** (UNKNOWN) — Конкурсный документ прочитан; доля успешных заявок не указана; Комитет науки и Байконур не открывались.
 - **Прецеденты: Healy World, Apollo Neuro, NeuroSky, Muse, Therabody, Sensate, To'ak (в R17 есть цены To'ak), выручка Insight Timer (видны только цифры третьих сторон), Yakult/Calm** (UNKNOWN) — Insight Timer: TechCrunch называет около $20M выручки от подписок за 2023 г. (только выдержка).
@@ -237,6 +259,8 @@ Global Wellness Institute излагает оптимистичный случа
 - **Исход Catapult Group (ASX: CAT)** (UNKNOWN) — Страница результатов даёт Appendix 4D/4E, объявления ASX и презентации только как ссылки на PDF в Google Drive; текст в Chrome не извлекается.
 - **WHOOP, Myndlift, NeurOptimal (Zengar), Catapult (см. пробел), BCIA/GWI/KFF (не компании)** (UNKNOWN) — В этом проходе не читалось.
 - **выручка Calm, Headspace, Mindvalley (заявленная компаниями)** (NOT DISCLOSED) — Частные компании; только заявления об использовании на их собственных страницах.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

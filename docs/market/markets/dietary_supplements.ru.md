@@ -46,11 +46,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 156 · SECONDARY 7 · THIRD-PARTY ESTIMATE 6. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R3-009** · 75% · опрос, сентябрь 2026 · **VERIFIED**<br>CRN / US adults — доля взрослых, принимающих БАД в настоящее время · доля<br>[Council for Responsible Nutrition](https://crnusa.org/newsroom/new-crn-survey-finds-76-americans-say-fda-supplement-listing-would-increase-consumer) — press release, 2026-10-07
 - **R3-010** · USD 209.5 млрд · 2025 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / мировой рынок БАД — размер рынка · оценка размера рынка<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/dietary-supplements-market) — report landing page
 - **R3-011** · USD 431.7 млрд · 2033; CAGR 9.5% 2026-2033 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / мировой рынок БАД — прогноз и CAGR · прогноз<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/dietary-supplements-market) — report landing page
 - **R3-012** · USD 196.00 млрд · 2025 · **THIRD-PARTY ESTIMATE**<br>Precedence Research / мировой рынок БАД — размер рынка и прогноз · оценка размера рынка<br>[Precedence Research](https://www.precedenceresearch.com/dietary-supplements-market) — report landing page
 - **R3-013** · 8,451 · FY2025 · **VERIFIED**<br>Abbott Laboratories / Nutrition segment — чистые продажи · выручка сегмента<br>[Abbott Laboratories](https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook) — Q4/FY2025 earnings release, Nutrition non-GAAP…
+
+<details>
+<summary><b>Ещё 164 цифры</b> — id, значение, период, источник</summary>
+
 - **R3-014** · 6,551 · FY2025 · **VERIFIED**<br>Nestlé Health Science — продажи · выручка сегмента<br>[Nestlé S.A. (full-year results 2025 press release)](https://www.nestle.com/sites/default/files/2026-02/full-year-results-press-release-2025-en.pdf) — p. 10 operating segment review
 - **R3-015** · 2,102 · FY2025 · **VERIFIED**<br>dsm-firmenich / Health, Nutrition & Care — чистые продажи · выручка сегмента<br>[dsm-firmenich](https://annualreport.dsm-firmenich.com/2025/financial-statements/consolidated-financial-statements/notes/segment-information.html) — Integrated Annual Report 2025, segment information note
 - **R3-016** · 1,744 · FY2025 · **VERIFIED**<br>BASF / Nutrition & Health division — продажи третьим лицам · выручка сегмента<br>[BASF](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/nutrition-care.html) — BASF Report 2025, Nutrition & Care segment data table
@@ -216,15 +222,23 @@
 - **R32-070** · -€1,039 млн (2024: +€280m by subtraction) · FY2025 · **VERIFIED**<br>dsm-firmenich — чистая прибыль (убыток), всего по группе · прочий факт<br>[dsm-firmenich Integrated Annual Report 2025](https://annualreport.dsm-firmenich.com/2025/our-performance/financial-performance/net-profit.html) — Financial performance > Net profit
 - **R34-032** · 86,653,202 · 2025 · **VERIFIED**<br>Bureau of National Statistics (Kazakhstan) — розничные продажи БАД, Казахстан · GMV / объём сделок<br>[Bureau of National Statistics of the Agency for Strategic Planning and Reforms of Kazakhstan](https://stat.gov.kz/api/iblock/element/67878/file/en/) — Dynamic tables > Retail trade > "Structure of retail…
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 12 · SECONDARY 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Nestlé Health Science** · CH · цель аутрича · **SECONDARY**<br>То же, что в строке о пробиотиках: сегмент включён в интегрированный бизнес Nutrition; Orgain и Pure Encapsulations названы сильными исполнителями. ([источник](https://www.foodingredientsfirst.com/news/nestle-infant-formula-recall-results.html))
 - **Abbott Laboratories (Nutrition)** · US · цель аутрича · **VERIFIED**<br>Nutrition - один из четырёх сегментов; чистые продажи Nutrition за FY2025 USD 8,451 m, примерно на уровне 2024 г. ([источник](https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook))
 - **dsm-firmenich** · CH/NL · цель аутрича · **VERIFIED**<br>Чистые продажи сегмента HNC EUR 2,102 m в 2025 г.; Animal Nutrition & Health отчуждается (прекращённая деятельность). ([источник](https://annualreport.dsm-firmenich.com/2025/financial-statements/consolidated-financial-statements/notes/segment-information.html))
 - **BASF Nutrition & Health** · DE · цель аутрича · **VERIFIED**<br>Подразделение внутри сегмента Nutrition & Care компании BASF (не самостоятельный сегмент); продажи третьим лицам EUR 1,744 m в 2025 г., -11.8%. ([источник](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/nutrition-care.html))
 - **Herbalife** · US · лидер рынка · **SECONDARY**<br>Компания прямых продаж в сфере питания, чистые продажи ~USD 5.0 bn в 2025 г. ([источник](https://www.businesswire.com/news/home/20260218518159/en/))
+
+<details>
+<summary><b>Ещё 9 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **Council for Responsible Nutrition (CRN)** · US · платформа · **VERIFIED**<br>Отраслевая ассоциация; поддерживает федеральный реестр БАД (Dietary Supplement Listing Act of 2026), то есть листинг в FDA в США пока не обязателен. ([источник](https://crnusa.org/newsroom/new-crn-survey-finds-76-americans-say-fda-supplement-listing-would-increase-consumer))
 - **US FDA (DSHEA structure/function regime)** · US · регулятор · **VERIFIED**<br>Заявления о структуре/функции для БАД не одобряются FDA заранее; производитель обязан иметь обоснование и уведомить FDA в течение 30 дней после начала продаж; требуется дисклеймер; только лекарство может заявлять о диагностике, лечении, излечении или профилактике заболевания. ([источник](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/structurefunction-claims))
 - **Nestlé Health Science** · CH · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Продажи CHF 6,551 млн в 2025 г.; Nestlé объединяет её с Nutrition в один бизнес и убирает глобально управляемую структуру. ([источник](https://www.nestle.com/sites/default/files/2026-02/full-year-results-press-release-2025-en.pdf))
@@ -234,6 +248,8 @@
 - **Herbalife Ltd.** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания прямых продаж продуктов питания; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-021. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001180262.json))
 - **USANA Health Sciences** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания прямых продаж добавок; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-040. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0000896264.json))
 - **Amazon (third-party marketplace)** · US · платформа · **VERIFIED**<br>БАД требуют cGMP и сторонней проверки TIC; рецептурные медицинские изделия запрещены. ([источник](https://sell.amazon.com/blog/how-to-sell-health-personal-care))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -256,11 +272,17 @@
 
 ## Пробелы в данных
 
+*По статусам: UNKNOWN 7 · CLOSED 5 · PARTLY CLOSED 2 · SECONDARY only 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Показатели продаж БАД по Nutrition Business Journal** (UNKNOWN) — Не достигнуто в проведённых поисках
 - **Правила FDA об уведомлении NDI и специфические для БАД правила ЕС 1924/2006 от регуляторов** (CLOSED) — Раунд 3: закрыт R19-055. Справочная страница FDA по NDI прочитана в Chrome (уведомление за 75 дней до выхода на рынок, section 413). Reg 1924/2006 ЕС оставлен строкам R13. \| Предыдущий результат: PARTLY CLOSED. Раунд 2: частично закрыт R13-013, R13-014, R13-015. Частично закрыт: позиция ЕС по…
 - **Выручка Haleon по VMS; продажи Amway; Glanbia** (CLOSED) — Раунд 3: закрыт R19-050, R19-051, R19-052. VMS у Haleon закрыт через SEC 20-F XBRL (3 года). Amway и Glanbia: см. отдельные строки, если они есть; Amway в этом проходе не искали. \| Предыдущий результат: UNKNOWN.
 - **Продажи Nestlé Health Science из открытого дословного предложения** (CLOSED) — Раунд 2: закрыт R13-042, R13-043. Продажи Nestlé Health Science CHF 6,551 млн в PDF пресс-релиза Nestlé за FY2025. \| Результат раунда 1: SECONDARY only.
 - **Чистые продажи Herbalife за полный год из релиза** (CLOSED) — Раунд 2: закрыт R13-031. Чистые продажи Herbalife $5,037.5 млн прочитаны в 10-K. \| Результат раунда 1: SECONDARY only.
+
+<details>
+<summary><b>Ещё 11 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Выручка категории VMS Haleon за 2025 г. (£ млн)** (CLOSED) — Раунд 3: закрыт R19-050, R19-051, R19-052. Выручка Haleon по VMS прочитана в SEC 20-F XBRL (R68): GBP 1,685m FY2025, 1,696m FY2024, 1,640m FY2023. \| Предыдущий результат: UNKNOWN. Выручка группы Haleon также не прочитана в первичном источнике.
 - **Ежегодный потребительский опрос CRN 2026 и статистика IPA с сайтов ассоциаций** (SECONDARY only) — Данные IPA только через прессу (R13-060/061).
 - **Сбор и срок SGR в Казахстане на страницах gov.kz / adilet.kz / egov.kz, прочитанных в браузере** (SECONDARY only) — Только выдержки из поиска.
@@ -272,6 +294,8 @@
 - **HFMA Health of the Nation 2025 (64% принимают добавку ежедневно по выдержке из поиска)** (UNKNOWN) — HFMA публикует только PDF; просмотрщик PDF в Chrome не даёт текста
 - **Правила штатов США (федеральная страница, указывающая на них); подтверждение процедуры уведомления FDA о заявлениях о структуре/функции; список действий FTC** (PARTLY CLOSED) — Ни одна федеральная страница, указывающая на правила штатов, не открывалась; ничего не записано.
 - **Официальные данные Казахстана по добавкам (БАД), функциональным/безалкогольным напиткам, розничной торговле шоколадом и кондитерскими изделиями, онлайн-образованию, носимым устройствам** (PARTLY CLOSED) — Данные по категориям, вероятно, в динамических таблицах / xlsx на stat.gov.kz, не открывались.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

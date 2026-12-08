@@ -43,11 +43,17 @@ Stanford HAI утверждает, что внедрение распростр�
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 50 · SECONDARY 2 · THIRD-PARTY ESTIMATE 13. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R5-045** · $581.7 млрд · 2025 · **VERIFIED**<br>Stanford HAI AI Index 2026 — мировые корпоративные инвестиции в ИИ, 2025 · поток инвестиций<br>[Stanford HAI](https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report) — "The AI Investment Surge"
 - **R5-046** · $344.7 млрд · 2025 · **VERIFIED**<br>Stanford HAI AI Index 2026 — мировые частные инвестиции в ИИ, 2025 · поток инвестиций<br>[Stanford HAI](https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report) — "The AI Investment Surge"
 - **R5-047** · $285.9 млрд · 2025 · **VERIFIED**<br>Stanford HAI AI Index 2026 — частные инвестиции в ИИ в США, 2025 · поток инвестиций<br>[Stanford HAI](https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report) — "The AI Investment Surge"
 - **R5-048** · more than 200% · 2025 против 2024 · **VERIFIED**<br>Stanford HAI AI Index 2026 — рост частного финансирования генеративного ИИ · темп роста<br>[Stanford HAI](https://hai.stanford.edu/ai-index/2026-ai-index-report/economy) — Economy chapter, top takeaways
 - **R5-049** · $1.3 трлн · 2029 · **THIRD-PARTY ESTIMATE**<br>IDC / мировые ИТ-расходы на ИИ — прогноз расходов на ИТ для ИИ на 2029 · прогноз<br>[IDC](https://www.idc.com/resource-center/press-releases/agentic-ai-to-dominate-it-budget-expansion-over-next-five-years-exceeding-26-of-worldwide-it-spending-and-1-3-trillion-in-2029-according-to-idc/) — press release lead
+
+<details>
+<summary><b>Ещё 60 цифр</b> — id, значение, период, источник</summary>
+
 - **R5-050** · 31.9% · 2025-2029 · **THIRD-PARTY ESTIMATE**<br>IDC / мировые ИТ-расходы на ИИ — рост расходов на ИТ для ИИ, 2025-2029 · темп роста<br>[IDC](https://www.idc.com/resource-center/press-releases/agentic-ai-to-dominate-it-budget-expansion-over-next-five-years-exceeding-26-of-worldwide-it-spending-and-1-3-trillion-in-2029-according-to-idc/) — press release lead
 - **R5-051** · $2.52 трлн · 2026 · **SECONDARY**<br>Gartner / мировые расходы на ИИ — расходы на ИИ в 2026 году, прогноз (редакция января 2026 года) · прогноз<br>[Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-1-15-gartner-says-worldwide-ai-spending-will-total-2-point-5-trillion-dollars-in-2026) — press release 2026-01-15
 - **R14-049** · $2 / MTok input, $10 / MTok output · текущий (получено 2026-12-08) · **VERIFIED**<br>Anthropic API price page — базовая цена Claude Sonnet 5.5 за входные / выходные токены на миллион · цена<br>[Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) — "Model pricing" table
@@ -109,6 +115,8 @@ Stanford HAI утверждает, что внедрение распростр�
 - **R31-043** · $211 млрд · 2025 · **THIRD-PARTY ESTIMATE**<br>Crunchbase — венчурное финансирование сектора ИИ, мир · поток инвестиций<br>[Crunchbase News](https://news.crunchbase.com/venture/funding-data-third-largest-year-2025/) — Global Venture Funding In 2025 Surged...
 - **R35-021** · 13 · объявлено 2025-09-02 · **VERIFIED**<br>Anthropic, PBC — привлечено финансирование Series F · прочий факт<br>[Anthropic (own news post)](https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation) — news post, first paragraph
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
@@ -132,17 +140,25 @@ Stanford HAI утверждает, что внедрение распростр�
 
 ## Пробелы в данных
 
+*По статусам: UNKNOWN 6 · SECONDARY only 5. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Первичная страница Gartner по расходам на ИИ** (SECONDARY only) — gartner.com 403
 - **Страницы цен токенов OpenAI / Google** (UNKNOWN) — Прочитана только страница цен Anthropic.
 - **Данные McKinsey State of AI о внедрении** (SECONDARY only) — Вместо этого использован Stanford AI Index.
 - **Совокупные суммы грантов NSF по ключевым словам (поиск по грантам)** (UNKNOWN) — api.nsf.gov возвращает до 25 грантов на страницу без общего числа; записаны только примеры грантов
 - **Дата применения DSA для малых платформ** (UNKNOWN) — Зафиксировано только предложение о «более мягких требованиях для микро- и малых компаний».
+
+<details>
+<summary><b>Ещё 6 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Официальный текст российского закона 150-ФЗ и поправок о лицензировании российского онлайн-образования** (SECONDARY only) — Официальный текст pravo.gov.ru не открывался; рубеж 2027 г. для российского онлайн-образования не установлен.
 - **Итоги Kickstarter / краудфандинговой отрасли по годам** (UNKNOWN) — Страница отрисовывается JS; не зафиксировано.
 - **Итоги венчурных инвестиций в оборонные технологии по годам от первоисточника (PitchBook)** (SECONDARY only) — Показатели из прессы не зафиксированы.
 - **Статус окончательного правила USDA FSIS о маркировке клеточного мяса** (UNKNOWN) — Официальная страница FSIS/Unified Agenda не открывалась; рубеж не зафиксирован.
 - **Ряд GFI по годовым инвестициям в клеточное мясо за 2021-2023 гг.** (UNKNOWN) — Более ранние годы содержатся в предыдущих отчётах GFI, которые не открывались.
 - **оценка размера рынка (выручка) из официальной статистики; Gartner - первичный источник** (SECONDARY only) — Цифры Stanford - это инвестиции, а не выручка рынка.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

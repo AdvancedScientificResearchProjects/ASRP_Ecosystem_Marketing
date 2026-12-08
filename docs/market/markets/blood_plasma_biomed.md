@@ -46,11 +46,17 @@ Only company-side views were found, and they diverge. Octapharma reports that it
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 42 · THIRD-PARTY ESTIMATE 5 · NOT DISCLOSED 1. The rest is folded below: tap to open.*
+
 - **R2-041** · $11.4 billion · fiscal year ended 2026-06-30 · **VERIFIED**<br>CSL Limited - CSL Behring — segment total revenue FY2026 · segment revenue<br>[CSL Limited (ASX results release)](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vps0nphgdnj.pdf) — p. 2, Business performance
 - **R2-042** · $6.2 billion · fiscal year ended 2026-06-30 · **VERIFIED**<br>CSL Limited - CSL Behring — immunoglobulin sales FY2026 · segment revenue<br>[CSL Limited (ASX results release)](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vps0nphgdnj.pdf) — p. 2, Business performance
 - **R2-043** · KCENTRA® declined by 17%4 · FY2026 · **VERIFIED**<br>CSL Limited - CSL Behring — Kcentra (prothrombin complex concentrate) sales change FY2026 · growth rate<br>[CSL Limited (ASX results release)](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vps0nphgdnj.pdf) — p. 2, Business performance
 - **R2-044** · €6.5 billion · 2025 · **VERIFIED**<br>Grifols S.A. - Biopharma — Biopharma business unit net revenue 2025 · segment revenue<br>[Grifols S.A. (SEC Form 20-F FY2025)](https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm) — Item 5 operating results, Biopharma
 - **R2-045** · over one million people · 2025 · **VERIFIED**<br>Grifols S.A. — unique plasma donors · count<br>[Grifols S.A. (SEC Form 20-F FY2025)](https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm) — Item 4 (Information on the Company)
+
+<details>
+<summary><b>Remaining 43 figures</b> — id, value, period, source</summary>
+
 - **R2-046** · 23% PDT · fiscal year ended 2026-03-31 (FY2025) · **VERIFIED**<br>Takeda - plasma-derived therapies (PDT) — PDT share of FY2025 revenue · share<br>[Takeda Pharmaceutical (Annual Integrated Report 2026)](https://assets-dam.takeda.com/image/upload/Global/Investor/AIR/2026/AIR_2026_EN.pdf) — p. 5, FY2025 highlights
 - **R2-047** · 790.6B · fiscal year ended 2026-03-31 (FY2025) · **VERIFIED**<br>Takeda - plasma-derived therapies — immunoglobulin product revenue FY2025 · segment revenue<br>[Takeda Pharmaceutical (Annual Integrated Report 2026)](https://assets-dam.takeda.com/image/upload/Global/Investor/AIR/2026/AIR_2026_EN.pdf) — p. 42, Growth & Launch Products
 - **R2-048** · Euro 1.65 billion · 2025 · **VERIFIED**<br>Kedrion — group revenue 2025 · company revenue<br>[Kedrion S.p.A.](https://www.kedrion.com/wp-content/uploads/2026/04/Kedrion-Group_Annual-Financial-Report_311225_Audited.pdf) — Annual Financial Report 31 Dec 2025 (audited), PDF p. 28…
@@ -95,15 +101,23 @@ Only company-side views were found, and they diverge. Octapharma reports that it
 - **R34-006** · more than 1,000 · current (page undated, read 2026-12-08) · **VERIFIED**<br>PPTA (Plasma Protein Therapeutics Association) — IQPP-certified plasma donation centers in the United States · count<br>[PPTA](https://www.pptaglobal.org/resources/plasma-faqs) — Plasma FAQs, "How many plasma donation centers are there in…
 - **R34-007** · more than 150 · current (page undated, read 2026-12-08) · **VERIFIED**<br>PPTA (Plasma Protein Therapeutics Association) — PPTA-member plasma donation centers in Europe · count<br>[PPTA](https://www.pptaglobal.org/resources/plasma-faqs) — Plasma FAQs, Europe centers question
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 9 · SECONDARY 1 · UNKNOWN 2. The rest is folded below: tap to open.*
 
 - **CSL Limited (CSL Behring, CSL Plasma)** · AU / US · incumbent · **VERIFIED**<br>Largest plasma-products company by revenue among those checked; FY2026 was a restructuring year and the company expects mid-single-digit CSL Behring growth in FY2027. ([source](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vps0nphgdnj.pdf))
 - **Grifols S.A.** · ES · incumbent · **VERIFIED**<br>Vertically integrated plasma collector/fractionator; acquired plasma centres from ImmunoTek in Feb 2025. ([source](https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm))
 - **Takeda (plasma-derived therapies)** · JP · incumbent · **VERIFIED**<br>PDT is a Takeda focus area; immunoglobulin and albumin are its main plasma products. ([source](https://assets-dam.takeda.com/image/upload/Global/Investor/AIR/2026/AIR_2026_EN.pdf))
 - **Kedrion** · IT · incumbent · **SECONDARY**<br>Italian plasma-derived medicines company; 2025 revenue per search excerpt. ([source](https://www.kedrion.com/?p=6105))
 - **Octapharma AG** · CH · incumbent · **UNKNOWN**<br>Privately owned plasma products maker (Lachen, Switzerland); no current figures verified. ([source](https://www.octapharma.com))
+
+<details>
+<summary><b>Remaining 7 key players</b> — player, country, role, fact</summary>
+
 - **Werfen (Instrumentation Laboratory hemostasis)** · ES · incumbent · **VERIFIED**<br>In-vitro diagnostics group with a hemostasis area of expertise; 2025 group sales in figures file; sold its Medical Devices business in July 2024 per search excerpt only. ([source](https://www.werfen.com/en/werfen-reaches-eu21-billion-sales-and-bolsters-operational-resilience))
 - **Sysmex Corporation (haemostasis analyzers)** · JP · incumbent · **UNKNOWN**<br>Hemostasis is a Sysmex business line; no verified segment figure. ([source](https://www.sysmex.com))
 - **Plasma Protein Therapeutics Association (PPTA)** · US · platform · **VERIFIED**<br>Trade association for plasma collectors and manufacturers; certifies centres via IQPP. ([source](https://www.pptaglobal.org/about-ppta))
@@ -111,6 +125,8 @@ Only company-side views were found, and they diverge. Octapharma reports that it
 - **Octapharma AG** · Switzerland · incumbent · **VERIFIED**<br>Private group with net sales of EUR 3.64 billion in 2025 and 200+ own centres in the US and Germany. ([source](https://www.octapharma.com/api/download/x/43b698dc9e/octapharma_ar2025_english.pdf))
 - **Biotest AG (Grifols group)** · Germany · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Plasma-protein maker; 2025 revenue EUR 648.9 million, EBIT negative; operates 47 own plasma centres in Europe. ([source](https://www.biotest.com/de/files/pdf9/biotest-annual-report-2025.pdf))
 - **ADMA Biologics** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>Listed plasma-derived biologics maker; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-427. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001368514.json))
+
+</details>
 
 ## Derived by script
 
@@ -129,11 +145,17 @@ Only company-side views were found, and they diverge. Octapharma reports that it
 
 ## Data gaps
 
+*By status: NOT DISCLOSED 1 · UNKNOWN 7 · CLOSED 2 · SECONDARY only 1 · UNCONFIRMED 2. The rest is folded below: tap to open.*
+
 - **Octapharma sales and centre count** (CLOSED) — Round 2: closed by R15-027, R15-030, R15-029. Octapharma Annual Report 2025 and Financial review 2024 read on octapharma.com. \| Round-1 result: UNKNOWN.
 - **Sysmex, Stago and Werfen hemostasis segment revenue** (CLOSED) — Round 3: closed by R17-117, R17-118, R17-119, R17-120, R17-121. Sysmex hemostasis net sales FY2021-FY2025 read on the company IR page. Stago (private) and Werfen hemostasis still not disclosed. \| Earlier result: NOT DISCLOSED. Werfen release does not split hemostasis. Sysmex hemostasis ratio not…
 - **Topical haemostats (Baxter, Ethicon) segment revenue** (UNKNOWN) — Not searched beyond the brief list; no page opened
 - **Number of US plasma collection centres and US litres (PPTA / MRB)** (UNKNOWN) — Takeda total PDT revenue in yen was also not retrieved; only immunoglobulin revenue and the 23% share (R2-046, R2-047).
 - **Fortune Business Insights / MarketsandMarkets plasma fractionation page text** (SECONDARY only) — Two agencies read (Mordor, GMI).
+
+<details>
+<summary><b>Remaining 8 data gaps</b> — what was sought, result, notes</summary>
+
 - **Repository claim: Cortical Labs "active negotiations" via Blood Plasma Study** (UNCONFIRMED) — TARGET_MARKETS.md already labels it NOT VERIFIED; this agent found nothing to change that.
 - **Marketing Research Bureau / PPTA current US plasma litres and US centre count** (UNKNOWN) — Agency figure from a market-intelligence site not recorded.
 - **Stago and Siemens Healthineers hemostasis revenue** (NOT DISCLOSED) — Search returned nothing for Stago (private) or a Siemens Healthineers split; Sysmex quarterly gives qualitative text only
@@ -142,6 +164,8 @@ Only company-side views were found, and they diverge. Octapharma reports that it
 - **Repository claim: Cortical Labs "active negotiations" via Blood Plasma Study** (UNCONFIRMED) — Unchanged from round 1 (R2-G24).
 - **CSL, Kedrion, Werfen, Sysmex FY results; Takeda is a segment player (skipped)** (UNKNOWN) — Not read in this pass.
 - **US plasma collection volume in litres (PPTA own page)** (UNKNOWN) — Only centre counts found on PPTA site; litres not published on pages opened.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

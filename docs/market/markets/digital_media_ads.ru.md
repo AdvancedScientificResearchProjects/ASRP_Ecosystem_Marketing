@@ -48,11 +48,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 66 · SECONDARY 4 · THIRD-PARTY ESTIMATE 5 · PUBLIC BUT OLD 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R7-001** · около $1.09 трлн · 2026 прогноз · **THIRD-PARTY ESTIMATE**<br>Dentsu / мировая реклама — прогноз мировых расходов на рекламу на 2026 год и рост · прогноз<br>[Dentsu](https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf) — p. 5
 - **R7-002** · $1.16 трлн · 2027 прогноз · **THIRD-PARTY ESTIMATE**<br>Dentsu / мировая реклама — прогноз мировых расходов на рекламу на 2027 год · прогноз<br>[Dentsu](https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf) — p. 5
 - **R7-003** · to pass 70% of total spend for the first time · 2027 прогноз · **THIRD-PARTY ESTIMATE**<br>Dentsu / мировая реклама — доля цифровой рекламы в мировых расходах на рекламу, 2027 · доля<br>[Dentsu](https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf) — p. 2
 - **R7-004** · 8.9% · 2026 прогноз · **THIRD-PARTY ESTIMATE**<br>WPP Media / мировая реклама — рост мировой рекламной выручки в 2026 году (прогноз на середину года) · темп роста<br>[WPP Media](https://www.wppmedia.com/news/report-this-year-next-year-midyear-2026) — This Year Next Year 2026 Midyear, body
 - **R7-005** · $1.3 трлн · 2026 прогноз · **THIRD-PARTY ESTIMATE**<br>WPP Media / мировая реклама — мировая рекламная выручка в 2026 году (прогноз на середину года) · прогноз<br>[WPP Media](https://www.wppmedia.com/news/report-this-year-next-year-midyear-2026) — body
+
+<details>
+<summary><b>Ещё 71 цифра</b> — id, значение, период, источник</summary>
+
 - **R7-006** · 4.50% · текущие условия программы (страница без даты) · **VERIFIED**<br>Amazon Associates — фиксированная ставка комиссии, физические книги · цена<br>[Amazon](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ) — Fixed Standard Commission Income Rates table
 - **R7-007** · $294.6 млрд · календарный 2025 год · **VERIFIED**<br>IAB / PwC US internet advertising — выручка от цифровой рекламы в США · оценка размера рынка<br>[IAB (with PwC)](https://www.iab.com/news/digital-ad-revenue-climbs-to-nearly-300b-as-iab-celebrates-30-year-anniversary/) — press release body
 - **R7-008** · $117.7 млрд · 2025 · **VERIFIED**<br>IAB / PwC US internet advertising — выручка от рекламы в социальных сетях в США · выручка сегмента<br>[IAB (with PwC)](https://www.iab.com/news/digital-ad-revenue-climbs-to-nearly-300b-as-iab-celebrates-30-year-anniversary/) — Growth by Advertising Category table
@@ -125,15 +131,23 @@
 - **R31-050** · Applies from 17 February 2024; Article 24(2),(3),(6), 33(3)-(6), 37(7), 40(13), 43 and Chapter IV Sections 4-6 applied from 16 November 2022 · текущая страница · **VERIFIED**<br>European Union (DSA, Regulation 2022/2065) — дата общего применения DSA (Plane F1) · прочий факт<br>[EUR-Lex / Official Journal of the EU](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2065) — Article 93 (entry into force and application); Article 19
 - **R31-051** · Section 3 does not apply to online platforms that are micro or small enterprises, except Article 24(3) · текущая страница · **VERIFIED**<br>European Union (DSA, Regulation 2022/2065) — DSA, статья 19: обязанности раздела 3 для онлайн-платформ не распространяются на микро- и малые предприятия (кроме ст. 24(3)) · прочий факт<br>[EUR-Lex / Official Journal of the EU](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2065) — Article 93 (entry into force and application); Article 19
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 14. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Alphabet / YouTube** · US · платформа · **VERIFIED**<br>Выручка YouTube от рекламы $40.4bn за FY2025; YPP выплачивает 55% чистой рекламной выручки от длинных видео и 45% в пуле Shorts. ([источник](https://support.google.com/youtube/answer/72902?hl=en))
 - **Meta Platforms** · US · лидер рынка · **VERIFIED**<br>Рекламная выручка $196.2bn за FY2025. ([источник](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm))
 - **Amazon Associates** · US · платформа · **VERIFIED**<br>Фиксированная таблица комиссий: Physical Books 4.50%, All Other 4.00%. ([источник](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ))
 - **WPP Media / Dentsu / IAB (forecasters)** · UK/JP/US · источник финансирования · **VERIFIED**<br>Независимые мировые прогнозы рекламы: Dentsu ~$1.09tn на 2026 г., WPP Media $1.3tn на 2026 г. (разный охват). ([источник](https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf))
 - **АКАР** · RU · источник финансирования · **VERIFIED**<br>Российская ассоциация коммуникационных агентств; публикует стандартные оценки объёма рынка. ([источник](https://akarussia.ru/volumes/obem-rynka-marketingovyh-kommunikacij-v-2025-godu/))
+
+<details>
+<summary><b>Ещё 9 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **YouTube** · US · платформа · **VERIFIED**<br>Заявляет о выплатах свыше $100 млрд в 2022-2025 гг. ([источник](https://www.youtube.com/howyoutubeworks/youtubes-impact/))
 - **Telegram** · AE · платформа · **VERIFIED**<br>Владельцы каналов получают 100% Stars от платных реакций (документация API). ([источник](https://core.telegram.org/api/stars))
 - **Alphabet Inc.** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичный владелец YouTube; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-675. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json))
@@ -143,6 +157,8 @@
 - **Yandex Direct** · US · платформа · **VERIFIED**<br>Отклоняет немедицинские продукты с описанием терапевтического эффекта и обещания гарантированного дохода. ([источник](https://yandex.ru/support/direct/en/moderation/restricted-categories))
 - **Pinterest ads** · US · платформа · **VERIFIED**<br>Запрещает нереалистичные заявления или заявления о «магических свойствах» и БАД для похудения. ([источник](https://policy.pinterest.com/en/advertising-guidelines))
 - **LinkedIn ads** · US · платформа · **VERIFIED**<br>Запрещает рекламу толкования снов (не развлекательную) и нереалистичные заявления о здоровье. ([источник](https://www.linkedin.com/legal/ads-policy))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -166,11 +182,17 @@
 
 ## Пробелы в данных
 
+*По статусам: NOT DISCLOSED 1 · UNKNOWN 9 · CLOSED 1 · SECONDARY only 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Приостановка монетизации YouTube для России: официальное заявление Google** (UNKNOWN) — Строка не зафиксирована; утверждения только из прессы не открывались.
 - **Глобальный прогноз рекламы MAGNA / Omnicom Media** (UNKNOWN) — Поиск указывает, что публичные глобальные прогнозы Magna могли прекратиться; ни один не открывался. Dentsu и WPP Media использованы как две независимые оценки
 - **Аналоги в научных медиа (Kurzgesagt, Veritasium, Quanta/Simons), данные о выплатах Substack** (UNKNOWN) — Не пробовали до окончания лимита поиска
 - **Первичный релиз AKAR** (CLOSED) — Раунд 2: закрыт R14-001, R14-002. Первичный релиз AKAR за 2025 г. (и релизы за 1 кв. и январь-сентябрь 2026 г.) открыт на akarussia.ru. \| Результат раунда 1: SECONDARY only.
 - **Изменение порогов YouTube Partner Programme (Feb 2027)** (SECONDARY only) — Зафиксированные пороги соответствуют текущему тексту страницы.
+
+<details>
+<summary><b>Ещё 7 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Комиссии и условия выплат Substack со страниц Substack** (UNKNOWN) — support.substack.com вернул 403; оставлено как есть
 - **Ставки комиссий партнёрских программ (график Amazon Associates)** (UNKNOWN) — R7-006 уже содержит одну ставку Amazon.
 - **Размер экономики авторов из источника с опубликованной методикой** (UNKNOWN) — Цифра Goldman в раунде 1 устарела; страницы агентств (GVR, Fortune BI) вернули ошибки или были только выдержками поиска
@@ -178,6 +200,8 @@
 - **Оставшиеся пункты списка работ/пробелов и дополнения координатора (строки размера рынка для ai/forecasting/ecommerce, скептическая позиция по искусству, примечания по охвату рекламы, Gaia 10-K, позиции, игроки)** (UNKNOWN) — Относится к нескольким рынкам (записано по одному из них). См. R18_notes.md «Where I stopped».
 - **Ofcom Online Nation 2025 и медиаотчёты Ofcom** (UNKNOWN) — Страницы Ofcom показали проверку безопасности Cloudflare в Chrome; обходить не стали
 - **Данные Ofcom об аудитории подкастов и онлайн-видео** (UNKNOWN) — IPA не пробовали.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

@@ -46,11 +46,17 @@ The register holds optimistic and sceptical positions. A meta-analysis of random
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 92 · SECONDARY 3 · THIRD-PARTY ESTIMATE 9. The rest is folded below: tap to open.*
+
 - **R4-001** · 1,801.1 · FY2025 (52 weeks to 3 Jan 2026) · **VERIFIED**<br>Glanbia plc / Performance Nutrition — Performance Nutrition segment revenue · segment revenue<br>[Glanbia plc (RNS via Investegate)](https://www.glanbia.com/sites/glanbia-plc/files/glanbia/investors/results-presentations/2026/Glanbia-Full-Year-25-Results.pdf) — Glanbia FY2025 Results PDF, p6, Performance Nutrition table…
 - **R4-002** · 233.8 · FY2025 (52 weeks to 3 Jan 2026) · **VERIFIED**<br>Glanbia plc / Performance Nutrition — Performance Nutrition segment EBITDA · segment revenue<br>[Glanbia plc (RNS via Investegate)](https://www.glanbia.com/sites/glanbia-plc/files/glanbia/investors/results-presentations/2026/Glanbia-Full-Year-25-Results.pdf) — Glanbia FY2025 Results PDF, p6, Performance Nutrition table
 - **R4-003** · 13.0% · FY2025 (52 weeks to 3 Jan 2026) · **VERIFIED**<br>Glanbia plc / Performance Nutrition — Performance Nutrition EBITDA margin · other fact<br>[Glanbia plc (RNS via Investegate)](https://www.glanbia.com/sites/glanbia-plc/files/glanbia/investors/results-presentations/2026/Glanbia-Full-Year-25-Results.pdf) — Glanbia FY2025 Results PDF, p2, FY25 highlights
 - **R4-004** · +4.5% · FY2025 (52 weeks to 3 Jan 2026) · **VERIFIED**<br>Glanbia plc / Performance Nutrition — Performance Nutrition pro-forma like-for-like revenue growth · growth rate<br>[Glanbia plc (RNS via Investegate)](https://www.glanbia.com/sites/glanbia-plc/files/glanbia/investors/results-presentations/2026/Glanbia-Full-Year-25-Results.pdf) — Glanbia FY2025 Results PDF, p2, FY25 highlights, footnote 3
 - **R4-005** · 3,946.4 · FY2025 · **VERIFIED**<br>Glanbia plc / group — Group wholly-owned businesses revenue · company revenue<br>[Glanbia plc (RNS via Investegate)](https://www.glanbia.com/sites/glanbia-plc/files/glanbia/investors/results-presentations/2026/Glanbia-Full-Year-25-Results.pdf) — Glanbia FY2025 Results PDF, p3, Summary financials (also p8…
+
+<details>
+<summary><b>Remaining 99 figures</b> — id, value, period, source</summary>
+
 - **R4-006** · $2,316.6 million · FY2025 (to 30 Sep 2025) · **VERIFIED**<br>BellRing Brands — Total net sales · company revenue<br>[BellRing Brands, Inc.](https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5) — Fiscal Year 2025 Results
 - **R4-007** · 16.8% · FY2025 · **VERIFIED**<br>BellRing Brands / Premier Protein — Premier Protein net sales growth · growth rate<br>[BellRing Brands, Inc.](https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5) — Fiscal Year 2025 Results
 - **R4-008** · 13.3% · FY2025 · **VERIFIED**<br>BellRing Brands / Dymatize — Dymatize net sales growth · growth rate<br>[BellRing Brands, Inc.](https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5) — Fiscal Year 2025 Results
@@ -151,15 +157,23 @@ The register holds optimistic and sceptical positions. A meta-analysis of random
 - **R34-015** · £580.3m · FY2024 · **VERIFIED**<br>THG plc - THG Nutrition (Myprotein) — THG Nutrition revenue, prior year · segment revenue<br>[THG plc (Annual Report 2025, ESEF xhtml)](https://static.thcdn.com/21380066N3SV9O8IDP37-2025-12-31-T01.xhtml) — Strategic report, THG Nutrition
 - **R34-016** · Beauty £1,107.9m Nutrition £609.1m · FY2025 · **VERIFIED**<br>THG plc - THG Nutrition (Myprotein) — THG group revenue by business: Beauty vs Nutrition · company revenue<br>[THG plc (Annual Report 2025, ESEF xhtml)](https://static.thcdn.com/21380066N3SV9O8IDP37-2025-12-31-T01.xhtml) — Strategic report, "Group revenue by business" graphic
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 7 · SECONDARY 4 · UNKNOWN 4. The rest is folded below: tap to open.*
 
 - **Glanbia Performance Nutrition** · IE · outreach target · **VERIFIED**<br>Glanbia's Performance Nutrition segment is still operating and reports FY2025 revenue and a margin cut by record whey costs; it sold non-core brands SlimFast and Body & Fit. ([source](https://www.investegate.co.uk/announcement/rns/glanbia-cdi---glb/glanbia-full-year-2025-results/9445349))
 - **Abbott Laboratories (Nutrition)** · US · outreach target · **SECONDARY**<br>Abbott Nutrition is a large, mostly paediatric and adult medical/consumer nutrition business, shrinking in Q4 2025; it is not a sports-nutrition specialist. ([source](https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook))
 - **dsm-firmenich (Health, Nutrition & Care)** · NL/CH · outreach target · **VERIFIED**<br>dsm-firmenich remains an ingredient supplier; HNC contains dietary supplements and early life nutrition; Animal Nutrition & Health is being divested (reported by search summary). ([source](https://annualreport.dsm-firmenich.com/2025/financial-statements/consolidated-financial-statements/notes/net-sales-and-costs.html))
 - **BellRing Brands (Premier Protein, Dymatize)** · US · incumbent · **VERIFIED**<br>Listed protein shake/powder company, FY2025 net sales grew 16.1%. ([source](https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5))
 - **The Simply Good Foods Company** · US · incumbent · **SECONDARY**<br>Owner of Quest and OWYN; Atkins brand impaired. ([source](https://www.sec.gov/Archives/edgar/data/1702744/000170274425000043/a991_pressreleasexq4x2025.htm))
+
+<details>
+<summary><b>Remaining 10 key players</b> — player, country, role, fact</summary>
+
 - **Herbalife** · US · incumbent · **SECONDARY**<br>Direct-selling nutrition company; also acquirer of personalised-supplement firm Bioniq (March 2026). ([source](https://businesswire.com/news/home/20260218518159/en/Herbalife-Delivers-Fourth-Quarter-and-Full-Year-Net-Sales-Growth-Net-Sales-and-Adjusted-EBITDA1-Exceed-Guidance))
 - **Informed Sport (LGC)** · GB · platform · **VERIFIED**<br>Anti-doping batch-testing certification scheme widely used for sports supplements. ([source](https://sport.wetestyoutrust.com/what-informed-sport))
 - **Nestlé Health Science (Orgain, Vital Proteins)** · CH · incumbent · **UNKNOWN**<br>Not researched to a primary source in this session.
@@ -170,6 +184,8 @@ The register holds optimistic and sceptical positions. A meta-analysis of random
 - **BellRing Brands** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed protein-shake company; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-078. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001772016.json))
 - **The Simply Good Foods Company** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed nutritional snacking company; bought OWYN in 2024. Latest revenue row in R20 figures: R20-096. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
 - **Science in Sport plc** · GB · challenger (named in TARGET_MARKETS) · **SECONDARY**<br>RNS headlines show a scheme of arrangement became effective on 16 Jun 2025, trading on AIM suspended, and the listing cancelled on 17 Jun 2025 - i.e. the company was taken private/acquired; acquirer not read. ([source](https://www.investegate.co.uk/company/SIS))
+
+</details>
 
 ## Derived by script
 
@@ -190,11 +206,17 @@ The register holds optimistic and sceptical positions. A meta-analysis of random
 
 ## Data gaps
 
+*By status: UNKNOWN 6 · CLOSED 3 · SECONDARY only 3 · UNCONFIRMED 2. The rest is folded below: tap to open.*
+
 - **REPO CLAIM: marketing of 'improved protein absorption, accelerated recovery'** (UNCONFIRMED) — No authorised EU health claim on protein absorption or recovery found in the original 2012 annex; later amendments and EFSA opinions not checked. FDA allows structure/function claims with notification within 30 days and disclaimer (figures file).
 - **Nestlé Health Science (Orgain, Vital Proteins) sports/protein revenue** (UNKNOWN) — Not searched to a primary source (time).
 - **THG plc Nutrition segment (Myprotein) revenue** (UNKNOWN) — Not searched.
 - **Science in Sport plc revenue / status; Celsius revenue** (UNKNOWN) — Not searched.
 - **Abbott 10-K Nutrition segment (SEC)** (CLOSED) — Round 2: closed by R13-028, R13-029, R13-035. Abbott 10-K segment table read on EDGAR. \| Round-1 result: SECONDARY only. Abbott Nutrition figures are WebFetch-extracted from the company release.
+
+<details>
+<summary><b>Remaining 9 data gaps</b> — what was sought, result, notes</summary>
+
 - **Herbalife official table (ir.herbalife.com / Business Wire)** (CLOSED) — Round 2: closed by R13-031, R13-032. Herbalife 10-K read on EDGAR (the ir.herbalife.com table was not needed). \| Round-1 result: SECONDARY only. Search excerpt only.
 - **Fortune Business Insights sports nutrition page** (CLOSED) — Round 3: closed by R4-021-upgrade. Fortune BI sports nutrition page opens in Chrome; read in full. \| Earlier result: SECONDARY only. Search excerpt only.
 - **NSF Certified for Sport programme size/requirements** (UNKNOWN) — nsfsport.com opened but menu text only; no figure extracted.
@@ -204,6 +226,8 @@ The register holds optimistic and sceptical positions. A meta-analysis of random
 - **Repository claim: "improved protein absorption, accelerated recovery"** (UNCONFIRMED) — Claim still unconfirmed; nothing read contradicts that a muscle-mass claim for protein exists (R4-027).
 - **THG (Myprotein), dsm-firmenich HNC (segment), Informed Sport (LGC, product/programme)** (UNKNOWN) — Not read in this pass.
 - **Science in Sport revenue (audited / company-stated)** (UNKNOWN) — Company acquired by scheme 16 Jun 2025 per RNS headlines.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

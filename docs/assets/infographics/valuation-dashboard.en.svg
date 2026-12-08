@@ -213,11 +213,11 @@
 <text x='720' y='578' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>P50 total</text>
 <text x='40' y='586' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>P10 – P90 range of the core</text>
 <line x1='40' y1='596' x2='660' y2='596' stroke='#2a3b78' stroke-opacity='0.5'/>
-<line x1='160.4' y1='587' x2='160.4' y2='605' stroke='#8ea0d6' stroke-width='2.4'/>
+<line x1='160.4' y1='593' x2='160.4' y2='605' stroke='#8ea0d6' stroke-width='2.4'/>
 <text x='160.4' y='624' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>P10 $485 484</text>
-<line x1='358.1' y1='587' x2='358.1' y2='605' stroke='#34d399' stroke-width='2.4'/>
+<line x1='358.1' y1='593' x2='358.1' y2='605' stroke='#34d399' stroke-width='2.4'/>
 <text x='358.1' y='624' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='middle' font-weight='600'>P50 $1 282 595</text>
-<line x1='591.6' y1='587' x2='591.6' y2='605' stroke='#8ea0d6' stroke-width='2.4'/>
+<line x1='591.6' y1='593' x2='591.6' y2='605' stroke='#8ea0d6' stroke-width='2.4'/>
 <text x='591.6' y='624' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>P90 $2 224 216</text>
 <defs><clipPath id='g14'><rect x='24' y='470' width='1152' height='172' rx='14'/></clipPath></defs>
 <g clip-path='url(#g14)'><rect data-decor='1' x='-140' y='470' width='90' height='172' fill='#4ecdc4' opacity='0.10'><animate attributeName='x' from='-140' to='1240' dur='6s' repeatCount='indefinite'/></rect></g>

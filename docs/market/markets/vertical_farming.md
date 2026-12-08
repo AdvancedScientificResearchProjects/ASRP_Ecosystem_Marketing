@@ -42,11 +42,17 @@ The views divide on scale. A peer-reviewed back-of-envelope analysis argues that
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 10 · SECONDARY 11 · THIRD-PARTY ESTIMATE 4. The rest is folded below: tap to open.*
+
 - **R1-030** · nearly $1B · to March 2025 · **SECONDARY**<br>Plenty — capital raised before Chapter 11 · funding raised<br>[TechCrunch](https://techcrunch.com/2025/03/24/vertical-farming-company-plenty-files-for-bankruptcy-after-raising-nearly-1b) — headline
 - **R1-031** · more than $700 million · to November 2024 · **SECONDARY**<br>Bowery Farming — capital raised before shutdown · funding raised<br>[TechCrunch](https://techcrunch.com/2025/03/24/vertical-farming-company-plenty-files-for-bankruptcy-after-raising-nearly-1b) — body
 - **R10-022** · USD 6.27 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence / global vertical farming market — market size · market size estimate<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/vertical-farming-market) — Report landing page, first paragraph
 - **R10-023** · CAGR of 9.98% · 2026-2031 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence / global vertical farming market — growth_rate (CAGR 2026-2031) · growth rate<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/vertical-farming-market) — as above
 - **R10-024** · USD 7.4 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>Global Market Insights / global vertical farming market — market size · market size estimate<br>[Global Market Insights](https://www.gminsights.com/industry-analysis/vertical-farming-market) — Report landing page, "Vertical Farming Market Size"
+
+<details>
+<summary><b>Remaining 20 figures</b> — id, value, period, source</summary>
+
 - **R10-025** · 14.5% CAGR · 2026-2035 · **THIRD-PARTY ESTIMATE**<br>Global Market Insights / global vertical farming market — growth_rate (CAGR 2026-2035) · growth rate<br>[Global Market Insights](https://www.gminsights.com/industry-analysis/vertical-farming-market) — as above
 - **R10-026** · Case No. 23-10737 · case 2023; emergence announced 18 Sep 2023 · **SECONDARY**<br>AeroFarms — Chapter 11 case, emergence · other fact<br>[The Packer (reporting AeroFarms announcement)](https://www.thepacker.com/news/industry/aerofarms-emerges-chapter-11-plans-future-profitable-growth) — article body
 - **R10-027** · $42 million · 2022 opening · **SECONDARY**<br>AeroFarms — capital invested in Pittsylvania County (Danville area) farm · funding raised<br>[Cardinal News](https://cardinalnews.org/2026/03/04/with-sale-possible-aerofarms-pushes-back-potential-closure-date/) — article body
@@ -67,6 +73,8 @@ The views divide on scale. A peer-reviewed back-of-envelope analysis argues that
 - **R17-123** · WARN notice rescinded 2026-04-29 · Dec 2025 - Apr 2026 · **SECONDARY**<br>AeroFarms (Ringgold, Virginia facility) — corporate status after WARN-notice saga · other fact<br>[Cardinal News (press)](https://cardinalnews.org/2026/05/05/aerofarms-avoids-shutdown-says-it-will-be-a-stronger-more-stable-business/) — article body
 - **R35-004** · 2023-07-23 · 2023-07-23 · **VERIFIED**<br>AppHarvest, Inc. — Chapter 11 petition filing date · other fact<br>[AppHarvest, Inc. (Form 8-K, accession 0001807707-23-000104)](https://www.sec.gov/Archives/edgar/data/1807707/000180770723000104/apph-20230719.htm) — Item 1.03
 - **R35-005** · 2023-12-05 · 2023-12-05 · **VERIFIED**<br>AppHarvest, Inc. — Plan of Liquidation effective date · other fact<br>[AppHarvest, Inc. (Form 8-K, accession 0001807707-23-000152)](https://www.sec.gov/Archives/edgar/data/1807707/000180770723000152/apph-20231201.htm) — Item 1.03
+
+</details>
 
 ## Key players
 

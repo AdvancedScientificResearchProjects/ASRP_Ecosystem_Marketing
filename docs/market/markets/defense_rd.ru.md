@@ -48,11 +48,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 100 · SECONDARY 9. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R6-001** · $143.7 млрд · FY2025 · **VERIFIED**<br>US DoD (all components) — общее финансирование НИОКР и испытаний (RDT&E), утверждённое на FY2025 · бюджет<br>[Congressional Research Service (In Focus IF10553), congress.gov](https://www.congress.gov/crs_external_products/IF/HTML/IF10553.html) — 'Funding Profile of DOD RDT&E' section
 - **R6-002** · $37 млрд · FY2026, запрос · **VERIFIED**<br>US DoD (all components) — финансирование RDT&E по бюджету на FY2026 в рамках бюджетного согласования (reconciliation), согласно запросу · бюджет<br>[Congressional Research Service (In Focus IF10553), congress.gov](https://www.congress.gov/crs_external_products/IF/HTML/IF10553.html) — 'RDT&E Appropriations Structure' section
 - **R6-003** · $370 млн · FY2026 · **VERIFIED**<br>CDMRP (DoD Congressionally Directed Medical Research Programs) — ассигнования на Peer Reviewed Medical Research Program на FY2026 · бюджет<br>[Congressional Research Service (In Focus IF10349), congress.gov](https://www.congress.gov/crs_external_products/IF/HTML/IF10349.html) — 'Peer Reviewed Medical Research Program' section
 - **R6-004** · Military Burn $10.0 · FY2026 · **VERIFIED**<br>CDMRP — ассигнования на программу Military Burn research на FY2026 · бюджет<br>[Congressional Research Service (In Focus IF10349), congress.gov](https://www.congress.gov/crs_external_products/IF/HTML/IF10349.html) — Table 1 (CDMRP funding by programme, FY2026; $ millions)
 - **R6-005** · $10 млн · FY2008 · **SECONDARY**<br>DIA / AAWSAP (Advanced Aerospace Weapon System Applications Program) — ассигнования FY2008 на исследование AAWSAP · бюджет<br>[US Defense Intelligence Agency (FOIA reading room document, copy hosted by The Black Vault)](https://documents2.theblackvault.com/documents/dia/AAWSAP/Contract_Status_Briefing.pdf) — p. 2 'History' slide (briefing, c. 2009)
+
+<details>
+<summary><b>Ещё 104 цифры</b> — id, значение, период, источник</summary>
+
 - **R6-006** · $12 млн · FY2010 · **SECONDARY**<br>DIA / AAWSAP — финансирование FY2010 на продление контракта AAWSAP (опционный год 1) · бюджет<br>[US Defense Intelligence Agency (FOIA reading room document, copy hosted by The Black Vault)](https://documents2.theblackvault.com/documents/dia/AAWSAP/Contract_Status_Briefing.pdf) — p. 4 'Aerospace Contract Status (continued)'; also p. 7
 - **R6-007** · 150 pioneering companies from 24 NATO countries · набор 2026 (объявлен 2025-12-10) · **VERIFIED**<br>NATO DIANA — компании, отобранные для программы конкурса 2026 года · количество<br>[NATO DIANA](https://www.diana.nato.int/connect/nato-diana-announces-largestever-cohort-150-innovators-selected-across-ten-challenge-areas-for-2026-challenge-programme.html) — announcement text
 - **R11-001** · $335,937 · по состоянию на 2026-10-16 · **VERIFIED**<br>SBA / sbir.gov (all agencies) — лимит гранта SBIR/STTR Phase I без отказа SBA от ограничения · прочий факт<br>[SBIR.gov (US Small Business Administration)](https://www.sbir.gov/about) — 'About' page, award guidelines paragraph
@@ -158,15 +164,23 @@
 - **R33-193** · -11829 · FY2024 · **VERIFIED**<br>The Boeing Company — чистая прибыль/(убыток) · прочий факт<br>[The Boeing Company (Form 10-K FY2025, accession 0001628280-26-004357)](https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm) — Consolidated statements of operations (USD million)
 - **R33-194** · -2242 · FY2023 · **VERIFIED**<br>The Boeing Company — чистая прибыль/(убыток) · прочий факт<br>[The Boeing Company (Form 10-K FY2025, accession 0001628280-26-004357)](https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm) — Consolidated statements of operations (USD million)
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 11 · SECONDARY 4 · UNKNOWN 3. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **DARPA** · US · источник финансирования (назван в TARGET_MARKETS) · **SECONDARY**<br>Владелец программы BETR; в репозитории утверждается, что доступ к порталу DARPA BAA «already active» (не подтверждено). ([источник](https://www.darpa.mil/research/programs/bioelectronics-for-tissue-regeneration))
 - **AARO (All-domain Anomaly Resolution Office)** · US · регулятор · **SECONDARY**<br>Исторический отчёт AARO, том I (8 Mar 2024), не выявил доказательств обратного инжиниринга инопланетных технологий или программ обратного инжиниринга UAP. ([источник](https://www.space.com/pentagon-ufo-office-aaro-historical-report-no-emprical-evidence-alien-technology))
 - **CDMRP / USAMRDC** · US · источник финансирования · **VERIFIED**<br>Конгресс выделяет средства на линии CDMRP внутри RDT&E Defense Health Program; не входят в бюджетный запрос Президента. ([источник](https://www.everycrsreport.com/reports/IF10349.html))
 - **DCSA (Defense Counterintelligence and Security Agency) / NISP FOCI rule** · US · регулятор · **VERIFIED**<br>Американская организация под иностранной собственностью, контролем или влиянием не допускается к секретной информации, пока FOCI не смягчено (32 CFR 117.11). ([источник](https://www.law.cornell.edu/cfr/text/32/117.11))
 - **NATO DIANA** · NATO · источник финансирования · **VERIFIED**<br>Акселератор, отбирающий 150 фирм из 24 стран NATO на 2026 г. ([источник](https://www.diana.nato.int/connect/nato-diana-announces-largestever-cohort-150-innovators-selected-across-ten-challenge-areas-for-2026-challenge-programme.html))
+
+<details>
+<summary><b>Ещё 13 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **Bigelow Aerospace Advanced Space Studies (BAASS)** · US · лидер рынка · **VERIFIED**<br>Единственный подрядчик исследования DIA AAWSAP (контракт HHM402-08-C-0072); единственный найденный документированный контракт Минобороны, смежный с UAP. ([источник](https://documents2.theblackvault.com/documents/dia/AAWSAP/Contract_Status_Briefing.pdf))
 - **Boeing** · US · лидер рынка (назван в TARGET_MARKETS) · **UNKNOWN**<br>В репозитории Boeing назван направлением взаимодействия «DoD reverse-engineering spend»; источник не найден.
 - **DARPA** · US · источник финансирования (назван в TARGET_MARKETS) · **SECONDARY**<br>Владелец программ для BAA; darpa.mil здесь недоступен, утверждённый бюджет FY2026 и запрос FY2027 только по сводке поиска [R11-007, R11-008]. ([источник](https://www.darpa.mil/about-us/mission))
@@ -180,6 +194,8 @@
 - **Kazakhstan Committee of Science (MNVO)** · KZ · источник финансирования · **VERIFIED**<br>Проводит национальные конкурсы грантов; руководители должны быть резидентами Казахстана; проекты должны выполняться в Казахстане. ([источник](https://www.gov.kz/uploads/2025/9/23/7df6e917a7a975abb0f95bc6300a9cfb_original.134904.docx))
 - **Russian Science Foundation (RSF)** · RU · источник финансирования · **UNKNOWN**<br>Официальные отчёты есть на rscf.ru (отчёт за 2024 г., сведения о деятельности за 2025 г.), но сайт не ответил из этой сети, поэтому ни одна цифра не прочитана. ([источник](https://www.rscf.ru/fondfiles/documents/otchet-RSF-2024.pdf))
 - **AARO (All-domain Anomaly Resolution Office)** · US · регулятор · **VERIFIED**<br>Подразделение DoD создано 2022-07-20 при OUSD(I&S) для работы с сообщениями о UAP; в феврале 2024 г. опубликовало Historical Record Report Vol. I. ([источник](https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-CLEARED-508-COMPLIANT-HRRV1-08-MAR-2024-FINAL.PDF))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -198,11 +214,17 @@
 
 *В каждой записи: id · позиция (оптимистичная, смешанная или скептическая) · кто её высказывает · статус; ниже — суть позиции и цитата на языке оригинала.*
 
+*По статусам: VERIFIED 12 · SECONDARY 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R11-V03** · оптимистичная · DARPA (as summarised by search engine) · **SECONDARY**<br>Собственная страница DARPA показывает рост запроса с утверждённого FY2026 до FY2027.<br>“DARPA's own mission page lists the FY2026 enacted budget as $4.322 billion, and the FY2027 request as $5.039 billion” ([источник](https://www.darpa.mil/about-us/mission))
 - **R23-V01** · оптимистичная · US National Academies of Sciences, Engineering, and Medicine (committee review of DoD SBIR/STTR) · **VERIFIED**<br>Обзор заключает, что программа DoD SBIR/STTR достигла своих целей и связывает малые компании с оборонными НИОКР, а компании с несколькими грантами показывают лучшие результаты.<br>“the overall tenor of the evidence in the report supports the idea that the DOD SBIR/STTR program has been successful in its goals of supporting the mission of DOD itself.” ([источник](https://nap.nationalacademies.org/read/29329/chapter/1))
 - **R26-V10** · оптимистичная · European Commission · **VERIFIED**<br>Комиссия предлагает Европейский фонд конкурентоспособности в €234bn, который вместе с Horizon Europe (€175bn) объединил бы €409bn, 21% будущего бюджета ЕС.<br>“With a budget of €234 billion, combined with Horizon Europe (€175 billion), it will bring together €409 billion (or 21% of the future EU budget)” ([источник](https://single-market-economy.ec.europa.eu/access-finance/european-competitiveness-fund_en?prefLang=uk))
 - **R29-V01** · оптимистичная · DARPA (Defense Sciences Office BAA HR001126S0015) · **VERIFIED**<br>DARPA принимает предложения от заявителей за пределами США на постоянной основе<br>“All responsible sources capable of satisfying the Government's needs, including both U.S. and non-U.S. sources, may submit a proposal that shall be considered by DARPA.” ([источник](https://apply07.grants.gov/grantsws/rest/opportunity/att/download/354844))
 - **R29-V02** · оптимистичная · Space Florida and UK Space Agency · **VERIFIED**<br>Совместный конкурс рассчитан на одну коммерческую компанию из Флориды и одну коммерческую компанию из Великобритании<br>“To be eligible, applicants must be a partnership consisting of at least one for-profit Florida company and one for-profit UK company.” ([источник](https://www.spaceflorida.gov/uk-space-agency-space-innovation-partnership))
+
+<details>
+<summary><b>Ещё 9 позиций</b> — позиция, кто высказывает, суть, цитата</summary>
+
 - **R29-V03** · оптимистичная · UK Defence Innovation (DASA) · **VERIFIED**<br>Финансирование UKDI, как правило, не ограничено гражданством<br>“In most cases there are no nationality restrictions, however UKDI individual competition documents will detail any necessary restrictions.” ([источник](https://www.gov.uk/guidance/defence-and-security-accelerator-terms-and-conditions-and-contract-guidance))
 - **R22-V01** · смешанная · GAO · **VERIFIED**<br>Ведомства SBIR/STTR не провели оценку риска мошенничества в соответствии с передовой практикой, из-за чего программа уязвима для мошенничества, расточительства и злоупотреблений.<br>“Most agencies did not conduct SBIR/STTR fraud risk assessments in alignment with GAO's leading practices.” ([источник](https://www.gao.gov/products/gao-24-105470))
 - **R17-V02** · смешанная · DoD Office of Inspector General · **VERIFIED**<br>DoD IG установил, что у DoD нет общей политики по UAP, а потому нет уверенности, что угрозы национальной безопасности и безопасности полётов со стороны UAP выявлены и устранены.<br>“determined that the DoD has no overarching UAP policy and, as a result, it lacks assurance that national security and flight safety threats to the United States from UAP have been identified and mitigated.” ([источник](https://media.defense.gov/2024/Jan/25/2003381266/-1/-1/1/UNCLASSIFIED%20SUMMARY_UNIDENTIFIED%20ANOMALOUS%20PHENOMENA%20SECURE.PDF))
@@ -213,13 +235,21 @@
 - **R23-V02** · скептическая · European Court of Auditors (Special report 24/2026) · **VERIFIED**<br>Аудиторы установили, что Horizon 2020 SME Instrument эффективно поддерживал передачу технологий, но дал лишь ограниченные результаты в выводе на рынок (проблемы с финансированием, слабое планирование использования результатов, регуляторные препятствия, ограниченные возможности передачи технологий).<br>“The SME Instrument provided effective support for technology transfer, but it had only limited results in terms of market uptake due to funding issues, weak exploitation planning, regulatory obstacles, and limited technology transfer capacity.” ([источник](https://www.eca.europa.eu/en/publications?ref=SR-2026-24))
 - **R17-V01** · скептическая · DoD All-domain Anomaly Resolution Office (AARO) · **VERIFIED**<br>AARO не нашло доказательств того, что какое-либо расследование правительства США, исследование при поддержке академических кругов или официальная экспертная комиссия подтвердили, что какое-либо наблюдение UAP представляло внеземную технологию.<br>“AARO found no evidence that any USG investigation, academic-sponsored research, or official review panel has confirmed that any sighting of a UAP represented extraterrestrial technology.” ([источник](https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-CLEARED-508-COMPLIANT-HRRV1-08-MAR-2024-FINAL.PDF))
 
+</details>
+
 ## Пробелы в данных
+
+*По статусам: UNKNOWN 7 · CLOSED 4 · CONTRADICTED 2 · SECONDARY only 1 · UNCONFIRMED 3. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Утверждение репозитория: «Boeing-class DoD reverse-engineering spend ~$40M/year on single technology lines (per congressional disclosure patterns); subcontractor can target ~$2M/year»** (UNCONFIRMED) — Публичной бюджетной строки или раскрытия Конгрессу по «UAP reverse engineering» не найдено. Документированные средства AAWSAP: $10M (FY08) и $12M (FY10) [R6-005, R6-006]; итог $22M - данные прессы (сумма в брифинге не указана).
 - **Проверка предпосылки: существование программ обратного инжиниринга UAP, которые нужно финансировать** (CONTRADICTED) — Только вторичные данные: AARO сообщает, что не нашло доказательств обратно спроектированных технологий и что описанных программ не существует (см. строку игрока об AARO). Заявления о законодательной/бюджетной классификации финансирования AARO не найдено.
 - **Утверждение репозитория: доступ к порталу заявок DARPA BAA «already active»** (UNCONFIRMED) — BETR сам был запросом 2019 г.; процесс BAA для заявителя типа ASRP не подтверждён.
 - **Итог RDT&E Минобороны за FY2026 из Comptroller R-1 ($ billion); общий бюджет DARPA; строки DARPA BTO** (CLOSED) — Раунд 3: закрыт R17-012, R17-013, R17-014, R17-015, R17-016, R17-017, R17-018, R17-019, R17-020, R17-021. R-1 Минобороны на FY2027 и обоснование бюджета DARPA PB2027 открыты на comptroller.war.gov (через Chrome). R-1 на FY2026 не прочитан; R-1 на FY2027 содержит фактические данные за FY2025…
 - **Бюджет SBIR/STTR Минобороны и размеры грантов Phase I/II (sbir.gov); бюджет AARO; доля успешных заявок DARPA** (CLOSED) — Раунд 2: закрыт R11-001, R11-002. Потолки SBIR/STTR Phase I и II прочитаны на sbir.gov; бюджет DoD SBIR и показатель успеха DARPA по-прежнему не найдены. \| Результат раунда 1: UNKNOWN. Факт о реавторизации проверен через CRS, но не внесён строкой; значения размера гранта нет.
+
+<details>
+<summary><b>Ещё 12 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Цитаты о регистрации в SAM.gov / соответствии ITAR с официальных страниц; допуск NATO DIANA для компаний из стран вне NATO (Kazakhstan)** (UNKNOWN) — Открыты только 32 CFR 117.11 (Cornell LII) и объявление DIANA; на странице FAQ DIANA текста о допуске не было.
 - **Общий бюджет DARPA и суммы по программным элементам Biological Technologies Office из J-book RDT&E (PB2026/PB2027)** (CLOSED) — Раунд 3: закрыт R17-012, R17-013, R17-014, R17-015, R17-016, R17-017, R17-021. Итог DARPA и суммы по PE-преемнику BTO прочитаны в R-1 и в XML J-book DARPA. У старых PE 0602115E/0602715E есть только фактические данные FY2025; у PE-преемника 0602024E — FY2026/27. \| Предыдущий результат: SECONDARY…
 - **Утверждение репозитория: программа обратного инжиниринга '~$40M / год'** (CONTRADICTED) — AARO (через Space.com) сообщает об отсутствии свидетельств существования таких программ [R11-014]; ни один источник не даёт строку $40M/год.
@@ -232,6 +262,8 @@
 - **Ключевые показатели годового отчёта Российского научного фонда** (UNKNOWN) — не пробовали в этой сессии после изменения охвата работ; R22 сообщил о тайм-аутах
 - **Раскрытие иностранного владения по DoD SBIR, SBIR именно от DARPA; PDF-руководство SBA по соответствию требованиям** (UNKNOWN) — Страницы SBA FAQ и NIH прочитаны; PDF-руководство и страницы DoD не открывались; darpa.mil не открывается.
 - **Государственные органы (DARPA, AARO, CDMRP, DCSA, NATO DIANA, SBA, DoD IG, EDF, RSF, Комитет науки Казахстана) и Bigelow BAASS** (UNKNOWN) — Это ведомства, а не компании; исход намеренно оставлен неизвестным.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

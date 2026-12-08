@@ -48,11 +48,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 68 · SECONDARY 26. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R7-047** · Scientific, Technical & Medical 2,624 2,714 · FY2025 · **VERIFIED**<br>RELX / Elsevier (STM segment) — выручка сегмента STM · выручка сегмента<br>[RELX PLC](https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf) — 2025 results presentation, p. 14 Revenue table
 - **R7-048** · Scientific, Technical & Medical 981 1,035 · FY2025 · **VERIFIED**<br>RELX / Elsevier (STM segment) — скорректированная операционная прибыль STM · прочий факт<br>[RELX PLC](https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf) — 2025 results presentation, p. 15
 - **R7-049** · Scientific, Technical & Medical 37.4% 38.1% · FY2025 · **VERIFIED**<br>RELX / Elsevier (STM segment) — скорректированная операционная маржа STM · доля<br>[RELX PLC](https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf) — 2025 results presentation, p. 16
 - **R7-050** · €1,926.4m · FY2025 · **VERIFIED**<br>Springer Nature Group — выручка группы · выручка компании<br>[Springer Nature](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734) — results press release, opening
 - **R7-051** · €1,517.2m · FY2025 · **VERIFIED**<br>Springer Nature Group — выручка сегмента Research · выручка сегмента<br>[Springer Nature](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734) — Segments
+
+<details>
+<summary><b>Ещё 89 цифр</b> — id, значение, период, источник</summary>
+
 - **R7-052** · €543.6m · FY2025 · **VERIFIED**<br>Springer Nature Group — скорректированная операционная прибыль группы · прочий факт<br>[Springer Nature](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734) — results press release, opening
 - **R7-053** · more than 53% of primary research articles published OA · FY2025 · **VERIFIED**<br>Springer Nature Group — доля оригинальных научных статей, опубликованных в открытом доступе · доля<br>[Springer Nature](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734) — results highlights
 - **R7-054** · 44% · 2025 · **VERIFIED**<br>STM Association / STM Open Access Dashboard — доля золотого открытого доступа среди мировых статей, обзоров и докладов конференций · доля<br>[STM Association](https://stm-assoc.org/?p=40362) — Newsroom post
@@ -143,15 +149,23 @@
 - **R34-012** · £246m · FY2025 · **VERIFIED**<br>Informa PLC - Academic Markets (Taylor & Francis) — скорректированная операционная прибыль Academic Markets · выручка сегмента<br>[Informa PLC (Annual Report 2025, ESEF iXBRL viewer)](https://resources.informa.com/Annual-Reports/5493006VM2LKUPSEDU20-2025-12-31-T01_preview.xhtml) — Business review - Academic Markets, divisional summary box
 - **R34-013** · 57% Subscriptions · FY2025 · **VERIFIED**<br>Informa PLC - Academic Markets (Taylor & Francis) — доля выручки Academic Markets от подписок · доля<br>[Informa PLC (Annual Report 2025, ESEF iXBRL viewer)](https://resources.informa.com/Annual-Reports/5493006VM2LKUPSEDU20-2025-12-31-T01_preview.xhtml) — Business review - Academic Markets, divisional summary box
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 16 · SECONDARY 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Springer Nature** · DE/UK · лидер рынка · **VERIFIED**<br>Публичный издатель (IPO 2024); выручка за FY2025 EUR 1,926.4m, более 53% первичных научных статей в открытом доступе. ([источник](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734))
 - **RELX / Elsevier** · UK/NL · лидер рынка · **VERIFIED**<br>Выручка сегмента STM GBP 2,714m при скорректированной операционной марже 38.1% в 2025 г. ([источник](https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf))
 - **Wiley** · US · лидер рынка · **VERIFIED**<br>Выручка сегмента Research $1,129.9m за FY2026; специальные выпуски Hindawi приостановлены в Q3 FY2023. ([источник](https://www.sec.gov/Archives/edgar/data/107140/000162828026045111/jwa-20260430.htm))
 - **MDPI** · CH · претендент · **VERIFIED**<br>Более 260,000 статей опубликовано в 2025 г.; все журналы полностью в открытом доступе. ([источник](https://www.mdpi.com/annual-report-2025))
 - **Frontiers** · CH · претендент · **VERIFIED**<br>Публикует собственный показатель средней APC US$2,511 (подборка June 2024). ([источник](https://www.frontiersin.org/about/publishing-fees))
+
+<details>
+<summary><b>Ещё 12 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **DOAJ** · UK · источник финансирования · **VERIFIED**<br>Каталог из 23,888 журналов открытого доступа на момент получения, 14,914 без APC. ([источник](https://doaj.org/api/search/journals/bibjson.apc.has_apc:false?pageSize=1))
 - **Scopus (Elsevier)** · NL · платформа · **VERIFIED**<br>Индекс-привратник: до проверки CSAB требуются ISSN, описание рецензирования, заявление об этике и история публикаций. ([источник](https://www.elsevier.com/products/scopus/content/content-policy-and-selection))
 - **arXiv** · US · платформа · **VERIFIED**<br>Некоммерческий сервер препринтов; 244,031 новая подача в 2024 г., финансируется членскими взносами, NSF и дарами Simons. ([источник](https://info.arxiv.org/about/reports/2024_arXiv_annual_report.pdf))
@@ -164,6 +178,8 @@
 - **PLOS** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Некоммерческое издательство открытого доступа; выручка FY2025 $49.2M. ([источник](https://plos.org/financial-overview/))
 - **Wiley (Hindawi)** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Hindawi приостановил специальные выпуски, закрыл четыре журнала, отозвал более 1,700 статей. ([источник](https://www.sec.gov/Archives/edgar/data/107140/000010714024000114/jwa-20240430.htm))
 - **Clarivate (Web of Science)** · US · платформа (назван в TARGET_MARKETS) · **VERIFIED**<br>Индекс-«фильтр» (gatekeeper), отбирающий журналы по 28 критериям. ([источник](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/editorial-selection-process/journal-evaluation-process-selection-criteria/))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -189,11 +205,17 @@
 
 ## Пробелы в данных
 
+*По статусам: UNKNOWN 8 · CLOSED 3 · PARTLY CLOSED 1 · SECONDARY only 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Размер рынка по STM Global Brief (USD) и число статей** (UNKNOWN) — Открыта новость stm-assoc.org о дашборде OA (золотой OA 44%); показатель размера рынка из Global Brief не открывался; поиск вернул только оценки сторонних вендоров, не зафиксированы
 - **Финансовые показатели PLOS / APC PLOS ONE** (CLOSED) — Раунд 3: закрыт R18-062, R18-063, R18-064, R18-065. Страница тарифов PLOS и финансовый обзор FY2025 прочитаны в Chrome (plos.org). \| Предыдущий результат: UNKNOWN. Показатели PLOS не зафиксированы.
 - **Отчёт Frontiers о прогрессе (выручка, статьи) и выручка MDPI** (UNKNOWN) — Число статей зафиксировано только для MDPI.
 - **Годовой отчёт Taylor & Francis (Informa)** (UNKNOWN) — не пробовали до окончания лимита поиска
 - **Критерии отбора Clarivate Web of Science; COPE; число хищнических журналов по Cabells** (PARTLY CLOSED) — Раунд 3: частично закрыт R18-080. PARTIAL: критерии отбора Clarivate прочитаны. Главная страница COPE открыта, но ничего не зафиксировано; число хищнических журналов по Cabells не найдено. \| Предыдущий результат: UNKNOWN. Вместо этого зафиксированы критерии Scopus.
+
+<details>
+<summary><b>Ещё 9 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Число отзывов статей Hindawi и сумма списания** (UNKNOWN) — Зафиксировано только предложение за FY2024.
 - **Число статей OA Springer Nature помимо доли; APC Nature Communications помимо одного издания; Taylor & Francis** (SECONDARY only) — Релиз Springer Nature даёт долю 53%; число статей 539,000 было только в сводке поиска, не зафиксировано
 - **Размер рынка STM Global Brief / STM Report (USD) и число статей** (CLOSED) — Раунд 3: закрыт R18-068, R18-069, R18-070, R18-071, R18-072, R18-073, R18-074. STM Publishing in Numbers (numbers.stm-assoc.org) прочитан; размеры — оценки Outsell, опубликованные STM. \| Предыдущий результат: UNKNOWN. Выдержка поиска сообщала цифру Outsell $27-28 млрд за 2019 г. и Simba 13.5 млрд…
@@ -203,6 +225,8 @@
 - **Чистый финансовый результат Clarivate по 10-K за FY2025** (UNKNOWN) — Основной документ 10-K после двух загрузок вернул пустую страницу (27 символов, только панель загрузок браузера); не прочитан.
 - **Springer Nature, MDPI, Frontiers, PLOS, Crossref, DOAJ, Scopus, arXiv** (UNKNOWN) — В этом проходе не читалось; Crossref/DOAJ/arXiv/PLOS — некоммерческие организации или сервисы, а не исходы компаний.
 - **Выручка Frontiers (годовой отчёт компании)** (UNKNOWN) — Выручка, вероятно, в PDF; нужна программа чтения PDF вне браузера.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 
