@@ -1,0 +1,295 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 7034" width="480" height="7034" role="img" aria-labelledby="t d">
+<title id="t">Wearables: price tags and the DAAT Crystal claim</title>
+<desc id="d">Wearables: price tags and the DAAT Crystal claim. The repository states a DAAT Crystal price of $3,500: 8.77× the Oura Ring 5 price of $399 (D28), 2.33× the Sens.ai headset (D66) and 0.86× Healy Pro's 'From' price (D67); device price tags run from $89.99 (sale price, R28-050) to $6,400, crystal list prices from $3,125 to $11,205. </desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='7034' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>PRICES VS CLAIM</text>
+<text x='24' y='68' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Wearables: price tags and the DAAT</text>
+<text x='24' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Crystal claim</text>
+<text x='24' y='124' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Prices and revenues in separate panels; never one scale</text>
+<g transform='translate(0,46)'>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>The repository states a DAAT Crystal price of</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>$3,500: 8.77× the Oura Ring 5 price of $399</text>
+<text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>(D28), 2.33× the Sens.ai headset (D66) and</text>
+<text x='24' y='172' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>0.86× Healy Pro's 'From' price (D67); device</text>
+<text x='24' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>price tags run from $89.99 (sale price,</text>
+<text x='24' y='216' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>R28-050) to $6,400, crystal list prices from</text>
+<text x='24' y='238' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>$3,125 to $11,205.</text>
+<rect x='24' y='266' width='432.0' height='3057' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='42' y='298' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>One-off price of a device or product</text>
+<text x='42' y='318' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD per unit; list or regular price unless the label</text>
+<text x='42' y='339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>says sale or promotional price; linear scale from 0;</text>
+<text x='42' y='360' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>hollow dashed = repository's stated price</text>
+<text x='42' y='383' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>scale: 0–$6,400</text>
+<text x='42' y='424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Healy Ultimate Obsidian Bundle (US</text>
+<text x='42' y='446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>shop)</text>
+<text x='438.0' y='446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$6,400</text>
+<text x='42' y='468' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>List price of bundle · R12-009 · VERIFIED</text>
+<rect x='42.0' y='489.0' width='396.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='543' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Healy Obsidian edition (US shop)</text>
+<text x='438.0' y='543' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$4,599</text>
+<text x='42' y='565' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>List price, "From" · R12-008 · VERIFIED</text>
+<rect x='42.0' y='586.0' width='284.6' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='640' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Healy Pro edition (US shop)</text>
+<text x='438.0' y='640' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$4,049</text>
+<text x='42' y='662' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>List price, "From" · R12-007 · VERIFIED</text>
+<rect x='42.0' y='683.0' width='250.5' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='737' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Repository claim: DAAT Crystal price</text>
+<text x='438.0' y='737' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='end' font-weight='700'>$3,500</text>
+<text x='42' y='759' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C09 · stated unit price · REPOSITORY CLAIM ·</text>
+<text x='42' y='780' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>8.77× the Oura Ring 5 price (D28), 2.33× the</text>
+<text x='42' y='801' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Sens.ai headset (D66), 0.86× Healy Pro 'From'</text>
+<text x='42' y='822' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(D67)</text>
+<rect x='42.0' y='843.0' width='216.6' height='24.0' rx='4' fill='#ffa657' fill-opacity='0.14' stroke='#ffa657' stroke-width='2' stroke-dasharray='6 4'/>
+<text x='42' y='897' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Eight Sleep · sleep market</text>
+<text x='438.0' y='897' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$2,899</text>
+<text x='42' y='919' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Pod 6 list price, whole-bed (standard) cover ·</text>
+<text x='42' y='940' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-008 · 2026-12-08 (holiday sale) · VERIFIED</text>
+<rect x='42.0' y='961.0' width='179.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='1015' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Sens.ai Brain Training System</text>
+<text x='438.0' y='1015' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$1,500</text>
+<text x='42' y='1037' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>List price of headset · R12-004 · VERIFIED</text>
+<rect x='42.0' y='1058.0' width='92.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='1112' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Prophetic (ultrasonic dream headband) · sleep</text>
+<text x='42' y='1134' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>market</text>
+<text x='438.0' y='1134' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$1,299</text>
+<text x='42' y='1156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Prophetic Phase headband list price · R19-033 ·</text>
+<text x='42' y='1177' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
+<rect x='42.0' y='1198.0' width='80.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='1252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Healy Discover edition (US shop)</text>
+<text x='438.0' y='1252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$799</text>
+<text x='42' y='1274' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>List price, "From" · R12-006 · VERIFIED</text>
+<rect x='42.0' y='1295.0' width='49.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='1349' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Interaxon (Muse) (bundle with membership)</text>
+<text x='42' y='1371' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Muse S Athena + 1 year Premium bundle price ·</text>
+<text x='42' y='1392' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-028 · 2026-12-08 · VERIFIED</text>
+<text x='438.0' y='1392' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$539</text>
+<rect x='42.0' y='1413.0' width='33.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='1467' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura Ring 5 (gold finish)</text>
+<text x='438.0' y='1467' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$499</text>
+<text x='42' y='1489' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>List price · R12-010 · VERIFIED</text>
+<rect x='42.0' y='1510.0' width='30.9' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='1564' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Neurable</text>
+<text x='438.0' y='1564' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$499</text>
+<text x='42' y='1586' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Neurable One EEG headphones list price · R19-018 ·</text>
+<text x='42' y='1607' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
+<rect x='42.0' y='1628.0' width='30.9' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='1682' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Interaxon (Muse)</text>
+<text x='438.0' y='1682' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$474.99</text>
+<text x='42' y='1704' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Muse S Athena headband only, list price · R19-027 ·</text>
+<text x='42' y='1725' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
+<rect x='42.0' y='1746.0' width='29.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='1800' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Prophetic (ultrasonic dream headband) · sleep</text>
+<text x='42' y='1822' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>market</text>
+<text x='438.0' y='1822' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$449</text>
+<text x='42' y='1844' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Prophetic Dual headband list price · R19-032 ·</text>
+<text x='42' y='1865' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
+<rect x='42.0' y='1886.0' width='27.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='1940' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Apollo Neuroscience (Apollo wearable) (bundle</text>
+<text x='42' y='1962' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>with membership)</text>
+<text x='438.0' y='1962' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$448</text>
+<text x='42' y='1984' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Apollo wearable + 1-year SmartVibes AI</text>
+<text x='42' y='2005' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>membership, regular price · R19-030 · 2026-12-08</text>
+<text x='42' y='2026' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>· VERIFIED</text>
+<rect x='42.0' y='2047.0' width='27.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='2101' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura</text>
+<text x='438.0' y='2101' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$399</text>
+<text x='42' y='2123' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Oura Ring 5 price · R5-032 · current retail 2026-12</text>
+<text x='42' y='2144' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>· VERIFIED</text>
+<rect x='42.0' y='2165.0' width='24.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='2219' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>HeartMath</text>
+<text x='438.0' y='2219' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$399</text>
+<text x='42' y='2241' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>emWave Pro Multi-user price · R5-036 · list price</text>
+<text x='42' y='2262' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12 · VERIFIED</text>
+<rect x='42.0' y='2283.0' width='24.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='2337' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Hapbee neckband</text>
+<text x='438.0' y='2337' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$399</text>
+<text x='42' y='2359' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>List price shown ("Starts at") · R12-003 ·</text>
+<text x='42' y='2380' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='42.0' y='2401.0' width='24.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='2455' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>OmniPEMF (NeoRhythm)</text>
+<text x='438.0' y='2455' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$399</text>
+<text x='42' y='2477' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>NeoRhythm PEMF wearable list price · R19-031 ·</text>
+<text x='42' y='2498' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
+<rect x='42.0' y='2519.0' width='24.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='2573' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Hapbee sleep pad</text>
+<text x='438.0' y='2573' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$349</text>
+<text x='42' y='2595' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>List price shown ("Starts at") · R12-002 ·</text>
+<text x='42' y='2616' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='42.0' y='2637.0' width='21.6' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='2691' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Apollo Neuro (bundle with membership) ·</text>
+<text x='42' y='2713' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>promotional price</text>
+<text x='438.0' y='2713' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$348</text>
+<text x='42' y='2735' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Apollo Wearable + SmartVibes AI membership bundle</text>
+<text x='42' y='2756' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>price · R5-037 · promo price 2026-12 · VERIFIED</text>
+<rect x='42.0' y='2777.0' width='21.5' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='2831' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Muse (Interaxon) Muse 2</text>
+<text x='438.0' y='2831' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$249.99</text>
+<text x='42' y='2853' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>List price, headband only · R12-001, R19-029 ·</text>
+<text x='42' y='2874' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='42.0' y='2895.0' width='15.5' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='2949' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>HeartMath</text>
+<text x='438.0' y='2949' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$249</text>
+<text x='42' y='2971' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Inner Balance Coherence Plus price · R5-035 · list</text>
+<text x='42' y='2992' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>price 2026-12 · VERIFIED</text>
+<rect x='42.0' y='3013.0' width='15.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='3067' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Therabody Smart Goggles 2nd gen ·</text>
+<text x='42' y='3089' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>sale price</text>
+<text x='438.0' y='3089' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$169.99</text>
+<text x='42' y='3111' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Selling price (sale / regular) · R28-051 · holiday</text>
+<text x='42' y='3132' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>sale prices read 2026-12-08 · VERIFIED</text>
+<rect x='42.0' y='3153.0' width='10.5' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='3207' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Therabody SleepMask · sale price</text>
+<text x='438.0' y='3207' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$89.99</text>
+<text x='42' y='3229' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Selling price (sale / regular) · R28-050 · holiday</text>
+<text x='42' y='3250' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>sale prices read 2026-12-08 · VERIFIED</text>
+<rect x='42.0' y='3271.0' width='5.6' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<rect x='24' y='3335' width='432.0' height='808' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='42' y='3367' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura revenue</text>
+<text x='42' y='3387' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD million; Oura Inc., from its filing; periods</text>
+<text x='42' y='3408' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>differ, see each row; own scale</text>
+<text x='42' y='3431' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>scale: 0–$1,214.5 M</text>
+<text x='42' y='3472' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Total revenue, fiscal 2024</text>
+<text x='438.0' y='3472' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$406.8 M</text>
+<text x='42' y='3494' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-015 · FY2024 (to 30 Sep 2024) · VERIFIED</text>
+<rect x='42.0' y='3515.0' width='132.6' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='3569' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Total revenue, fiscal 2025</text>
+<text x='438.0' y='3569' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$907.9 M</text>
+<text x='42' y='3591' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-014 · FY2025 (to 30 Sep 2025) · VERIFIED</text>
+<rect x='42.0' y='3612.0' width='296.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='3652' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Growth fiscal 2025 vs 2024: +123% (D64)</text>
+<text x='42' y='3693' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Revenue, nine months only</text>
+<text x='438.0' y='3693' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$1,214.5 M</text>
+<text x='42' y='3715' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-016 · 9 months to 30 Jun 2026 · VERIFIED</text>
+<rect x='42.0' y='3736.0' width='396.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='3790' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>of which hardware, fiscal 2025</text>
+<text x='438.0' y='3790' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$749.4 M</text>
+<text x='42' y='3812' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-017 · FY2025 (to 30 Sep 2025) · VERIFIED</text>
+<rect x='42.0' y='3833.0' width='244.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='3887' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>of which membership, fiscal 2025</text>
+<text x='438.0' y='3887' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$158.5 M</text>
+<text x='42' y='3909' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-018 · FY2025 (to 30 Sep 2025) · VERIFIED</text>
+<rect x='42.0' y='3930.0' width='51.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='3970' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Membership share of fiscal 2025 revenue: 17.5%</text>
+<text x='42' y='3991' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>(D65)</text>
+<text x='42' y='4032' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Net income, nine months</text>
+<text x='42' y='4082' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>$60.8 M</text>
+<text x='42' y='4100' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-019 · 9 months to 30 Jun 2026 · VERIFIED</text>
+<rect x='24' y='4155' width='432.0' height='356' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='42' y='4187' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Garmin Fitness segment revenue</text>
+<text x='42' y='4207' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD million; one company segment; own scale</text>
+<text x='42' y='4230' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>scale: 0–$2,357 M</text>
+<text x='42' y='4271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Fitness segment net sales FY2024</text>
+<text x='42' y='4293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-028 · fiscal 2024 · VERIFIED</text>
+<text x='438.0' y='4293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$1,774 M</text>
+<rect x='42.0' y='4314.0' width='298.1' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='4368' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Fitness segment net sales FY2025</text>
+<text x='42' y='4390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-027 · fiscal year ended 2025-12-27 ·</text>
+<text x='42' y='4411' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<text x='438.0' y='4411' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$2,357 M</text>
+<rect x='42.0' y='4432.0' width='396.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='4472' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Growth FY2025 vs FY2024: +33% (R5-029)</text>
+<rect x='24' y='4523' width='432.0' height='587' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='42' y='4555' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Price of a crystal</text>
+<text x='42' y='4575' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD per piece; online dealer list prices; own scale</text>
+<text x='42' y='4598' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>scale: 0–$11,205</text>
+<text x='42' y='4639' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Mineral Miners (online crystal</text>
+<text x='42' y='4661' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>dealer)</text>
+<text x='438.0' y='4661' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$11,205</text>
+<text x='42' y='4683' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>List price, 16.6 lb polished elestial citrine (highest</text>
+<text x='42' y='4704' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>quartz-page price seen) · R12-013 · VERIFIED</text>
+<rect x='42.0' y='4725.0' width='396.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='4779' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Repository claim: DAAT Crystal price</text>
+<text x='438.0' y='4779' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='end' font-weight='700'>$3,500</text>
+<text x='42' y='4801' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C09 · stated unit price · REPOSITORY CLAIM</text>
+<rect x='42.0' y='4822.0' width='123.7' height='24.0' rx='4' fill='#ffa657' fill-opacity='0.14' stroke='#ffa657' stroke-width='2' stroke-dasharray='6 4'/>
+<text x='42' y='4876' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Mineral Miners (online crystal dealer)</text>
+<text x='42' y='4898' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>List price, 21.8 lb polished elestial smoky quartz</text>
+<text x='42' y='4919' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(code smqp183) · R12-012 · VERIFIED</text>
+<text x='438.0' y='4919' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$3,375</text>
+<rect x='42.0' y='4940.0' width='119.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='4994' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Mineral Miners (online crystal dealer)</text>
+<text x='42' y='5016' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>List price, 37.4 lb natural quartz cluster (code</text>
+<text x='42' y='5037' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>rkxm622) · R12-011 · VERIFIED</text>
+<text x='438.0' y='5037' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$3,125</text>
+<rect x='42.0' y='5058.0' width='110.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<rect x='24' y='5122' width='432.0' height='371' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='42' y='5154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Membership, per month</text>
+<text x='42' y='5174' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD per month; recurring, not a purchase price; own</text>
+<text x='42' y='5195' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>scale</text>
+<text x='42' y='5218' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>scale: 0–$29/mo</text>
+<text x='42' y='5259' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Sens.ai membership (Personal)</text>
+<text x='438.0' y='5259' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$29/mo</text>
+<text x='42' y='5281' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Monthly membership after trial · R12-005 ·</text>
+<text x='42' y='5302' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='42.0' y='5323.0' width='396.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='5377' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura Inc.</text>
+<text x='438.0' y='5377' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$5.99/mo</text>
+<text x='42' y='5399' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Membership subscription price (monthly) ·</text>
+<text x='42' y='5420' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R20-1296 · 2026 (United States) · VERIFIED</text>
+<rect x='42.0' y='5441.0' width='81.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<rect x='24' y='5505' width='432.0' height='607' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='42' y='5537' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Membership, per year</text>
+<text x='42' y='5557' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD per year; recurring, not a purchase price; own</text>
+<text x='42' y='5578' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>scale</text>
+<text x='42' y='5601' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>scale: 0–$359/yr</text>
+<text x='42' y='5642' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>WHOOP</text>
+<text x='438.0' y='5642' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$359/yr</text>
+<text x='42' y='5664' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>WHOOP Life membership price (WHOOP MG device) ·</text>
+<text x='42' y='5685' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-011 · 2026-12-08 · VERIFIED</text>
+<rect x='42.0' y='5706.0' width='396.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='5760' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>WHOOP</text>
+<text x='438.0' y='5760' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$239/yr</text>
+<text x='42' y='5782' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>WHOOP Peak membership price · R19-010 ·</text>
+<text x='42' y='5803' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
+<rect x='42.0' y='5824.0' width='263.6' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='5878' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>WHOOP</text>
+<text x='438.0' y='5878' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$199/yr</text>
+<text x='42' y='5900' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>WHOOP One membership price (includes WHOOP 5.0</text>
+<text x='42' y='5921' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>device) · R19-009 · 2026-12-08 · VERIFIED</text>
+<rect x='42.0' y='5942.0' width='219.5' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='42' y='5996' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura Inc.</text>
+<text x='438.0' y='5996' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='end' font-weight='700'>$69.99/yr</text>
+<text x='42' y='6018' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Membership subscription price (annual) · R20-1297</text>
+<text x='42' y='6039' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>· 2026 (United States) · VERIFIED</text>
+<rect x='42.0' y='6060.0' width='77.2' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<rect x='24' y='6124' width='432.0' height='429' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffcf5c'/>
+<text x='42' y='6156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>How to read this figure</text>
+<text x='42' y='6176' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>scope</text>
+<text x='42' y='6215' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Prices are per product in USD; revenue is a</text>
+<text x='42' y='6236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>company figure in USD million. They are not</text>
+<text x='42' y='6257' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>drawn on one scale and not divided by each other.</text>
+<text x='42' y='6278' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>D28, D66 and D67 compare only price tags; the</text>
+<text x='42' y='6299' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>products are not equivalent. Memberships billed</text>
+<text x='42' y='6320' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>per month or per year are recurring charges, not</text>
+<text x='42' y='6341' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>purchase prices, and have their own panels; a</text>
+<text x='42' y='6362' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>bundle price includes a membership period. Fees,</text>
+<text x='42' y='6383' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>tickets, courses and memberships sold on their</text>
+<text x='42' y='6404' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>own are not device prices and are left out.</text>
+<text x='42' y='6447' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Not drawn: R23-082 (ICMR (ex GfK-Rus) retail</text>
+<text x='42' y='6468' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>panel: Russia smart watches and fitness bands,</text>
+<text x='42' y='6489' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>RUB); R20-1295 (Oura Inc.: a range, no single</text>
+<text x='42' y='6510' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>value).</text>
+<line x1='24.0' y1='6565.0' x2='456.0' y2='6565.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='6589' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: Oura; HeartMath; Apollo Neuro; Interaxon</text>
+<text x='24' y='6610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(Muse); Muse (Interaxon); Hapbee; Sens.ai; Healy</text>
+<text x='24' y='6631' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(us.healy.shop); Eight Sleep; Neurable; Apollo</text>
+<text x='24' y='6652' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Neuroscience; OmniPEMF; Prophetic; Therabody; Mineral</text>
+<text x='24' y='6673' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Miners; Oura Inc.; WHOOP; ICMR (GfK-Rus); Garmin</text>
+<text x='24' y='6694' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Ltd.; Oura Inc. (SEC Form S-1/A) (rows</text>
+<text x='24' y='6715' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-001…R12-019, R19-008…R19-011, R19-018,</text>
+<text x='24' y='6736' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-027…R19-033, R20-1295…R20-1297, R23-082,</text>
+<text x='24' y='6757' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R28-050, R28-051, R5-027…R5-029, R5-032,</text>
+<text x='24' y='6778' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-035…R5-037); repository claims C09; derived D28,</text>
+<text x='24' y='6799' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>D64…D67; retrieved 2026-12-07 and 2026-12-08.</text>
+<text x='24' y='6820' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - VERIFIED: R12-001…R12-019,</text>
+<text x='24' y='6841' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R19-008…R19-011, R19-018, R19-027…R19-033,</text>
+<text x='24' y='6862' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R20-1295…R20-1297, R28-050, R28-051,</text>
+<text x='24' y='6883' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R5-027…R5-029, R5-032, R5-035…R5-037;</text>
+<text x='24' y='6904' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>SECONDARY: R23-082; C09: REPOSITORY CLAIM</text>
+<text x='24' y='6925' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>(owner-stated); D28, D66, D67: derived from C09</text>
+<text x='24' y='6946' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>and a price row; D64, D65: VERIFIED inputs. Rows</text>
+<text x='24' y='6967' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>without their own date: page as of 2026-12-08.</text>
+</g>
+</svg>

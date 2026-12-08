@@ -28,7 +28,7 @@ The hub's section on what the evidence supports and the [sixteen findings](FINDI
 
 ### A. Demand: what people already do and pay for
 
-![Shares of adults who already do the adjacent thing](../assets/market/market-adjacent-demand.en.svg)
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-adjacent-demand-mobile.en.svg"><img src="../assets/market/market-adjacent-demand.en.svg" alt="Shares of adults who already do the adjacent thing"></picture>
 
 1. Sleep problems are common among US adults. In the 2024 National Health Interview Survey (NHIS, the federal household health survey), 30.5% of adults slept less than 7 hours on average and 18.1% had trouble staying asleep on most days or every day; 12.9% used a sleep aid most days or every day, and 5.7% used over-the-counter medications or supplements for this. The 2020 survey asked a narrower question (any medication, 8.4%), so the two years do not form a series. [R24-163, R24-162, R24-158, R24-159, R24-164]
 
@@ -52,7 +52,7 @@ Not found: official category sizes for probiotics, gut-health drinks, sports nut
 
 ### B. Reaching buyers: platform rules, marketplaces, crowdfunding and the cost of acquisition
 
-![Platform rules by product category](../assets/market/market-platform-rules.en.svg)
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-platform-rules-mobile.en.svg"><img src="../assets/market/market-platform-rules.en.svg" alt="Platform rules by product category"></picture>
 
 1. Every advertising platform read bars some claims that a product cures disease or has unproven effects, with different reach. Google Ads prohibits "miracle cures" and supplements marketed as preventing, curing or treating a disease without government approval; Meta bars claims, including those by health professionals, to cure, heal or eliminate the incurable diseases and terminal illnesses on an exhaustive list on its page, and the page does not cover treating or managing symptoms; Pinterest bars products that "purport to have magical properties"; Telegram Ads bars products with unverified healthful, curative or stimulating effects; and Yandex Direct does not accept non-medical products described as having a therapeutic effect. [R25-001, R25-006, R25-097, R25-121, R25-038, R25-150]
 
@@ -98,11 +98,11 @@ Not found: member counts of Reddit communities (not shown to visitors) and sever
 
 ### D. Capital: grants, venture money, deal prices and unit economics
 
-![Funding routes for the three entities](../assets/market/market-funding-routes.en.svg)
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-funding-routes-mobile.en.svg"><img src="../assets/market/market-funding-routes.en.svg" alt="Funding routes for the three entities"></picture>
 
-![Acquisition prices in the registers](../assets/market/market-deals.en.svg)
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-deals-mobile.en.svg"><img src="../assets/market/market-deals.en.svg" alt="Acquisition prices in the registers"></picture>
 
-![Series from primary sources](../assets/market/market-time-series.en.svg)
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-time-series-mobile.en.svg"><img src="../assets/market/market-time-series.en.svg" alt="Series from primary sources"></picture>
 
 1. The EU's main start-up grant accepts companies from countries associated to Horizon Europe, which includes the UK, and funds only some of the proposals it assesses. The EIC Accelerator offers grants of up to €2.5 million plus equity of EUR 1M up to EUR 10M; it received 923 full applications at its 1 October 2025 cut-off. In its latest evaluation round, announced on 17 February 2026 (the page does not print which cut-off it covers), it selected 61 companies out of 121 proposals that reached the interview stage, and a further 60 were assessed positively but left unfunded for lack of budget. A company established in an associated country is eligible on the same terms as one from a Member State, and one from a non-associated third country must prove its establishment in a Member State or an associated country when it submits the full proposal. The UK has been associated since 1 January 2024; the EIC pages read do not name the UK, so UK eligibility rests on that association, which narrows a question that the section on what the evidence supports left open. The 2027 budget is EUR 428 million for open calls and EUR 150 million for challenges. [R22-085, R30-107, R22-078, R22-081, R22-083, R22-084, R30-106, R30-109, R30-110, R29-021, R30-108]
 
@@ -148,7 +148,7 @@ Not found: product-liability and clinical-trial insurance prices [R26-G01]; Russ
 
 ### F. Horizon 2027–2030: scheduled events and labelled forecasts
 
-![Dated rules and programme deadlines](../assets/market/market-horizon.en.svg)
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-horizon-mobile.en.svg"><img src="../assets/market/market-horizon.en.svg" alt="Dated rules and programme deadlines"></picture>
 
 1. The EU AI Act's rules for high-risk systems in areas including education and biometrics apply from 2 December 2027, and for systems integrated into products such as lifts or toys from 2 August 2028, after the amendment known as the "AI Omnibus" entered into force on 27 July 2026. [R26-002, R26-004, R26-005]
 

@@ -84,7 +84,7 @@ ASRP — центр экосистемы, поэтому у него много 
 - **[Шестнадцать выводов](market/FINDINGS.ru.md)** — что источники показывают о цифрах репозитория и о действующих условиях, вывод за выводом, с идентификаторами реестра.
 - **[За пределами размера рынка](market/BEYOND_MARKET_SIZE.ru.md)** — спрос, правила платформ и каналы, аудитории, капитал, юридический риск и запланированные события до 2030 года.
 - **[Проверка утверждений и сценарии](market/CLAIM_CHECKS_AND_SCENARIOS.ru.md)** — утверждения репозитория в сопоставлении с подтверждёнными источниками цифрами, арифметика сценариев, текущее состояние каждой компании, названной в TARGET_MARKETS.
-- **Противоположные точки зрения** — по каждому рынку его собственная страница содержит таблицу подтверждённых источниками позиций «за» и «против» из [`MARKET_VIEWS.csv`](market/data/MARKET_VIEWS.csv). Это позиции других сторон, приведённые как цитаты; этот анализ не выносит по ним решения в разделе фактов.
+- **Противоположные точки зрения** — по каждому рынку его собственная страница содержит список подтверждённых источниками позиций «за» и «против» из [`MARKET_VIEWS.csv`](market/data/MARKET_VIEWS.csv). Это позиции других сторон, приведённые как цитаты; этот анализ не выносит по ним решения в разделе фактов.
 - **[Дебаты по направлениям](market/DIRECTION_DEBATES.ru.md)** — доводы за и против и разбор по каждому из шестнадцати направлений экосистемы.
 - **[Сегменты продуктов](market/PRODUCT_SEGMENTS.ru.md)** — по каждому продукту: кто покупает смежное, законные каналы, цены и чего не хватает.
 - **[Оценка стоимости и реестры данных](market/VALUATION_RECONCILIATION.ru.md)** — оценка проекта в сопоставлении с данными: что реестры подтверждают, предлагаемые формулировки, что может решить только владелец, аналоги и вводные для сценария «снизу вверх».
@@ -113,54 +113,54 @@ ASRP — центр экосистемы, поэтому у него много 
 
 Каждая строка, помеченная VERIFIED, в обоих раундах была заново открыта независимым верификатором, который пытался её опровергнуть, как и каждая противоположная точка зрения; вердикты находятся в [`MARKET_VERIFICATION_LOG.csv`](market/data/MARKET_VERIFICATION_LOG.csv). Ни одного неверного числа или порядка величины не обнаружено ни в одном из раундов. Строки, прочитанные из зеркала, агрегатора или пересказанной цифры агентства, были понижены в статусе, одна строка с цифрой с неясным периодом и одна точка зрения, цитаты которой не оказалось в источнике, были удалены, а примерно в сотне строк было исправлено поле (охват, период, URL источника, локатор, база). Строки, всё ещё помеченные SECONDARY, с указанием того, что пробовали для подтверждения каждой, перечислены в [`MARKET_SECONDARY_RECHECK.csv`](market/data/MARKET_SECONDARY_RECHECK.csv). Таблица статусов считает строки: если одна цифра из одного документа записана в нескольких строках или под несколькими идентификаторами рынков (подсчёты инвестиций GFI, результаты Abbott и Herbalife и другие), считается каждая строка, поэтому таблица завышает число отдельных источников.
 
-![Охват рынков доказательствами](assets/market/market-evidence-coverage.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-evidence-coverage-mobile.ru.svg"><img src="assets/market/market-evidence-coverage.ru.svg" alt="Охват рынков доказательствами"></picture>
 
 ---
 
 ## Целевые вертикали одним взглядом
 
-Опорная цифра — это единственное лучшее по источнику число, задающее рамку рынка. Это не всегда размер рынка: там, где обоснованного размера нет, опорной цифрой служит выручка сегмента лидера, поток финансирования или объём производства, а соседний столбец говорит, какой именно.
+Опорная цифра — это единственное лучшее по источнику число, задающее рамку рынка. Это не всегда размер рынка: там, где обоснованного размера нет, опорной цифрой служит выручка сегмента лидера, поток финансирования или объём производства, а строка под ней говорит, какой именно.
 
 <!-- gen:summary_vertical -->
-| Рынок | Глубина | Опорная цифра (как в источнике) | Что это за величина | Статус | V / S / T / прочие | Пробелы |
-|---|---|---|---|---|---|---|
-| [Культивируемое мясо и клеточное питание](market/markets/cultured_meat.ru.md) | основной | $73.9 млн (2025) `R1-001` | поток инвестиций: GFI / мировой сектор культивируемого мяса | **THIRD-PARTY ESTIMATE** | 65 / 6 / 14 / 0 | 18 |
-| [Агрохолдинги: семена, защита растений, биостимуляторы](market/markets/agri_inputs.ru.md) | основной | $28.4 млрд (FY2025) `R1-016` | выручка компании: Syngenta Group | **VERIFIED** | 51 / 4 / 17 / 1 | 11 |
-| [Вертикальные фермы](market/markets/vertical_farming.ru.md) | контекстный | USD 6.27 млрд (2025) `R10-022` | оценка размера рынка: Mordor Intelligence / мировой рынок вертикальных ферм | **THIRD-PARTY ESTIMATE** | 10 / 11 / 4 / 0 | 5 |
-| [Грибы и микопротеин](market/markets/mushrooms_mycoprotein.ru.md) | контекстный | $922 млн (2025-2026 сезон) `R1-026` | оценка размера рынка: USDA NASS / урожай грибов в США | **VERIFIED** | 30 / 3 / 4 / 0 | 8 |
-| [Биореакторы: спирулина, хлорелла, микроводоросли](market/markets/microalgae.ru.md) | основной | около 64 000 т (2020) `R2-007` | производство: FAO / мировое выращивание микроводорослей | **VERIFIED** | 47 / 6 / 9 / 1 | 13 |
-| [Фарма и биопроизводство](market/markets/pharma.ru.md) | контекстный | $2.6 трлн (к 2030 (прогноз)) `R3-001` | прогноз: IQVIA Institute / мировой рынок лекарств | **VERIFIED** | 33 / 2 / 6 / 0 | 5 |
-| [БАД и нутриентные ингредиенты](market/markets/dietary_supplements.ru.md) | основной | USD 209.5 млрд (2025) `R3-010` | оценка размера рынка: Grand View Research / мировой рынок БАД | **THIRD-PARTY ESTIMATE** | 156 / 7 / 6 / 0 | 16 |
-| [Пробиотики](market/markets/probiotics.ru.md) | основной | USD 76.59 млрд (2025) `R3-020` | оценка размера рынка: MarketsandMarkets / мировой рынок пробиотиков | **THIRD-PARTY ESTIMATE** | 93 / 12 / 2 / 1 | 14 |
-| [Нейротехнологии, нейроинтерфейсы и биогибридные вычисления](market/markets/neurotech_bci.ru.md) | основной | $7.3 млрд (2020) `R5-001` | поток инвестиций: UNESCO (кто считал, не указано) / мировой сектор нейротехнологий | **SECONDARY** | 94 / 10 / 10 / 3 | 19 |
-| [Функциональные напитки для ЖКТ](market/markets/gut_health_beverages.ru.md) | основной | USD 4.8 млрд (2025) `R3-036` | оценка размера рынка: Grand View Research / мировой рынок комбучи | **THIRD-PARTY ESTIMATE** | 29 / 11 / 5 / 0 | 8 |
-| [Оборонные НИОКР](market/markets/defense_rd.ru.md) | основной | $143.7 млрд (FY2025) `R6-001` | бюджет: US DoD (all components) | **VERIFIED** | 100 / 9 / 0 / 0 | 17 |
-| [Заживление ран (военное и гражданское)](market/markets/wound_care.ru.md) | основной | 1,793 (FY2025 (год, закончившийся 31 декабря 2…) `R6-008` | выручка сегмента: Smith+Nephew plc | **VERIFIED** | 123 / 5 / 6 / 0 | 12 |
-| [Спортивное питание](market/markets/sports_nutrition.ru.md) | основной | USD 71.6 млрд (2025) `R4-015` | оценка размера рынка: Grand View Research | **THIRD-PARTY ESTIMATE** | 92 / 3 / 9 / 0 | 14 |
-| [Персонализированное питание](market/markets/personalized_nutrition.ru.md) | основной | USD 16.32 млрд (2025) `R4-032` | оценка размера рынка: Mordor Intelligence | **THIRD-PARTY ESTIMATE** | 44 / 8 / 7 / 0 | 12 |
+| Рынок | Опорная цифра, статус и счётчики |
+|---|---|
+| [Культивируемое мясо и клеточное питание](market/markets/cultured_meat.ru.md)<br>основной | $73.9 млн (2025) `R1-001`<br>поток инвестиций: GFI / мировой сектор культивируемого мяса<br>**THIRD-PARTY ESTIMATE**<br>Пробелы: 18<br>Строк: 65 VERIFIED · 6 SECONDARY · 14 оценка · 0 прочее |
+| [Агрохолдинги: семена, защита растений, биостимуляторы](market/markets/agri_inputs.ru.md)<br>основной | $28.4 млрд (FY2025) `R1-016`<br>выручка компании: Syngenta Group<br>**VERIFIED**<br>Пробелы: 11<br>Строк: 51 VERIFIED · 4 SECONDARY · 17 оценка · 1 прочее |
+| [Вертикальные фермы](market/markets/vertical_farming.ru.md)<br>контекстный | USD 6.27 млрд (2025) `R10-022`<br>оценка размера рынка: Mordor Intelligence / мировой рынок вертикальных ферм<br>**THIRD-PARTY ESTIMATE**<br>Пробелы: 5<br>Строк: 10 VERIFIED · 11 SECONDARY · 4 оценка · 0 прочее |
+| [Грибы и микопротеин](market/markets/mushrooms_mycoprotein.ru.md)<br>контекстный | $922 млн (2025-2026 сезон) `R1-026`<br>оценка размера рынка: USDA NASS / урожай грибов в США<br>**VERIFIED**<br>Пробелы: 8<br>Строк: 30 VERIFIED · 3 SECONDARY · 4 оценка · 0 прочее |
+| [Биореакторы: спирулина, хлорелла, микроводоросли](market/markets/microalgae.ru.md)<br>основной | около 64 000 т (2020) `R2-007`<br>производство: FAO / мировое выращивание микроводорослей<br>**VERIFIED**<br>Пробелы: 13<br>Строк: 47 VERIFIED · 6 SECONDARY · 9 оценка · 1 прочее |
+| [Фарма и биопроизводство](market/markets/pharma.ru.md)<br>контекстный | $2.6 трлн (к 2030 (прогноз)) `R3-001`<br>прогноз: IQVIA Institute / мировой рынок лекарств<br>**VERIFIED**<br>Пробелы: 5<br>Строк: 33 VERIFIED · 2 SECONDARY · 6 оценка · 0 прочее |
+| [БАД и нутриентные ингредиенты](market/markets/dietary_supplements.ru.md)<br>основной | USD 209.5 млрд (2025) `R3-010`<br>оценка размера рынка: Grand View Research / мировой рынок БАД<br>**THIRD-PARTY ESTIMATE**<br>Пробелы: 16<br>Строк: 156 VERIFIED · 7 SECONDARY · 6 оценка · 0 прочее |
+| [Пробиотики](market/markets/probiotics.ru.md)<br>основной | USD 76.59 млрд (2025) `R3-020`<br>оценка размера рынка: MarketsandMarkets / мировой рынок пробиотиков<br>**THIRD-PARTY ESTIMATE**<br>Пробелы: 14<br>Строк: 93 VERIFIED · 12 SECONDARY · 2 оценка · 1 прочее |
+| [Нейротехнологии, нейроинтерфейсы и биогибридные вычисления](market/markets/neurotech_bci.ru.md)<br>основной | $7.3 млрд (2020) `R5-001`<br>поток инвестиций: UNESCO (кто считал, не указано) / мировой сектор нейротехнологий<br>**SECONDARY**<br>Пробелы: 19<br>Строк: 94 VERIFIED · 10 SECONDARY · 10 оценка · 3 прочее |
+| [Функциональные напитки для ЖКТ](market/markets/gut_health_beverages.ru.md)<br>основной | USD 4.8 млрд (2025) `R3-036`<br>оценка размера рынка: Grand View Research / мировой рынок комбучи<br>**THIRD-PARTY ESTIMATE**<br>Пробелы: 8<br>Строк: 29 VERIFIED · 11 SECONDARY · 5 оценка · 0 прочее |
+| [Оборонные НИОКР](market/markets/defense_rd.ru.md)<br>основной | $143.7 млрд (FY2025) `R6-001`<br>бюджет: US DoD (all components)<br>**VERIFIED**<br>Пробелы: 17<br>Строк: 100 VERIFIED · 9 SECONDARY · 0 оценка · 0 прочее |
+| [Заживление ран (военное и гражданское)](market/markets/wound_care.ru.md)<br>основной | 1,793 (FY2025 (год, закончившийся 31 декабря 2…) `R6-008`<br>выручка сегмента: Smith+Nephew plc<br>**VERIFIED**<br>Пробелы: 12<br>Строк: 123 VERIFIED · 5 SECONDARY · 6 оценка · 0 прочее |
+| [Спортивное питание](market/markets/sports_nutrition.ru.md)<br>основной | USD 71.6 млрд (2025) `R4-015`<br>оценка размера рынка: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>Пробелы: 14<br>Строк: 92 VERIFIED · 3 SECONDARY · 9 оценка · 0 прочее |
+| [Персонализированное питание](market/markets/personalized_nutrition.ru.md)<br>основной | USD 16.32 млрд (2025) `R4-032`<br>оценка размера рынка: Mordor Intelligence<br>**THIRD-PARTY ESTIMATE**<br>Пробелы: 12<br>Строк: 44 VERIFIED · 8 SECONDARY · 7 оценка · 0 прочее |
 <!-- /gen -->
 
 ## Направления экосистемы одним взглядом
 
 <!-- gen:summary_ecosystem -->
-| Рынок | Глубина | Опорная цифра (как в источнике) | Что это за величина | Статус | V / S / T / прочие | Пробелы |
-|---|---|---|---|---|---|---|
-| [Онлайн-образование](market/markets/education_online.ru.md) | основной | $757.5 млн (FY2025) `R7-023` | выручка компании: Coursera, Inc. | **VERIFIED** | 188 / 22 / 26 / 3 | 20 |
-| [Научное издательство](market/markets/scholarly_publishing.ru.md) | основной | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047` | выручка сегмента: RELX / Elsevier (STM segment) | **VERIFIED** | 68 / 26 / 0 / 0 | 14 |
-| [Цифровые медиа и реклама](market/markets/digital_media_ads.ru.md) | основной | $294.6 млрд (календарный 2025 год) `R7-007` | оценка размера рынка: IAB / PwC US internet advertising | **VERIFIED** | 66 / 4 / 5 / 1 | 12 |
-| [Прогнозирование и рынки предсказаний](market/markets/forecasting_prediction.ru.md) | основной | более $40 млрд (CY2025) `R6-029` | GMV / объём сделок: Kalshi + Polymarket (KPMG; источник не указан) | **SECONDARY** | 37 / 6 / 1 / 0 | 11 |
-| [Препараты плазмы крови и гемостаз](market/markets/blood_plasma_biomed.ru.md) | основной | $11.4 млрд (финансовый год, закончившийся 2026-06-30) `R2-041` | выручка сегмента: CSL Limited - CSL Behring | **VERIFIED** | 42 / 0 / 5 / 1 | 13 |
-| [Дрожжи и промышленная ферментация](market/markets/fermentation_yeast.ru.md) | контекстный | USD 5.83 млрд (2025) `R2-028` | оценка размера рынка: Mordor Intelligence | **THIRD-PARTY ESTIMATE** | 27 / 3 / 7 / 0 | 11 |
-| [Аквакультура и икра](market/markets/aquaculture_caviar.ru.md) | контекстный | USD 313 млрд (2022) `R2-031` | GMV / объём сделок: FAO SOFIA 2024 | **VERIFIED** | 39 / 4 / 7 / 0 | 12 |
-| [Искусственный интеллект](market/markets/ai.ru.md) | контекстный | $344.7 млрд (2025) `R5-046` | поток инвестиций: Stanford HAI AI Index 2026 | **VERIFIED** | 50 / 2 / 13 / 0 | 11 |
-| [Арт-рынок](market/markets/art_market.ru.md) | контекстный | $59.6 млрд (календарный 2025 год) `R8-001` | оценка размера рынка: Art Basel & UBS / Arts Economics - мировой рынок искусства и ан… | **VERIFIED** | 46 / 0 / 0 / 0 | 8 |
-| [Экономика сна и осознанные сновидения](market/markets/sleep_dream_economy.ru.md) | основной | $120.3 млрд (2025) `R8-034` | оценка размера рынка: Global Wellness Institute (Monitor 2026) - see wellness_corpora… | **VERIFIED** | 118 / 55 / 6 / 3 | 16 |
-| [Экономика велнеса, корпоративный велнес, нейрообратная связь](market/markets/wellness_corporate.ru.md) | основной | $7.5 трлн (2025) `R8-013` | оценка размера рынка: Global Wellness Institute - Global Wellness Economy Monitor 2026 | **VERIFIED** | 134 / 1 / 4 / 1 | 12 |
-| [Велнес-носимые устройства и кристаллы](market/markets/cognitive_wearables_crystals.ru.md) | основной | 2,357,000 (финансовый год, закончившийся 2025-12-27) `R5-027` | выручка сегмента: Garmin Ltd. | **VERIFIED** | 167 / 3 / 10 / 3 | 17 |
-| [NFT, токенизированные активы и выпуск токенов](market/markets/tokens_nft_crypto.ru.md) | основной | около $5.63 млрд (2025) `R9-005` | GMV / объём сделок: CryptoSlam / мировой рынок NFT | **SECONDARY** | 144 / 13 / 8 / 1 | 19 |
-| [Биоматериалы и мода](market/markets/biomaterials_fashion.ru.md) | основной | €364 млрд (2024) `R9-026` | оценка размера рынка: Bain & Company / Altagamma | **THIRD-PARTY ESTIMATE** | 19 / 4 / 8 / 0 | 11 |
-| [Электронная коммерция и краудфандинг](market/markets/ecommerce_crowdfunding.ru.md) | основной | $378.4 млрд (FY2025) `R9-039` | GMV / объём сделок: Shopify Inc. | **VERIFIED** | 116 / 2 / 0 / 4 | 19 |
-| [Премиальный шоколад и какао](market/markets/premium_chocolate.ru.md) | контекстный | USD 32.9 млрд (2025) `R4-110` | оценка размера рынка: Grand View Research | **THIRD-PARTY ESTIMATE** | 94 / 2 / 13 / 0 | 11 |
+| Рынок | Опорная цифра, статус и счётчики |
+|---|---|
+| [Онлайн-образование](market/markets/education_online.ru.md)<br>основной | $757.5 млн (FY2025) `R7-023`<br>выручка компании: Coursera, Inc.<br>**VERIFIED**<br>Пробелы: 20<br>Строк: 188 VERIFIED · 22 SECONDARY · 26 оценка · 3 прочее |
+| [Научное издательство](market/markets/scholarly_publishing.ru.md)<br>основной | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047`<br>выручка сегмента: RELX / Elsevier (STM segment)<br>**VERIFIED**<br>Пробелы: 14<br>Строк: 68 VERIFIED · 26 SECONDARY · 0 оценка · 0 прочее |
+| [Цифровые медиа и реклама](market/markets/digital_media_ads.ru.md)<br>основной | $294.6 млрд (календарный 2025 год) `R7-007`<br>оценка размера рынка: IAB / PwC US internet advertising<br>**VERIFIED**<br>Пробелы: 12<br>Строк: 66 VERIFIED · 4 SECONDARY · 5 оценка · 1 прочее |
+| [Прогнозирование и рынки предсказаний](market/markets/forecasting_prediction.ru.md)<br>основной | более $40 млрд (CY2025) `R6-029`<br>GMV / объём сделок: Kalshi + Polymarket (KPMG; источник не указан)<br>**SECONDARY**<br>Пробелы: 11<br>Строк: 37 VERIFIED · 6 SECONDARY · 1 оценка · 0 прочее |
+| [Препараты плазмы крови и гемостаз](market/markets/blood_plasma_biomed.ru.md)<br>основной | $11.4 млрд (финансовый год, закончившийся 2026-06-30) `R2-041`<br>выручка сегмента: CSL Limited - CSL Behring<br>**VERIFIED**<br>Пробелы: 13<br>Строк: 42 VERIFIED · 0 SECONDARY · 5 оценка · 1 прочее |
+| [Дрожжи и промышленная ферментация](market/markets/fermentation_yeast.ru.md)<br>контекстный | USD 5.83 млрд (2025) `R2-028`<br>оценка размера рынка: Mordor Intelligence<br>**THIRD-PARTY ESTIMATE**<br>Пробелы: 11<br>Строк: 27 VERIFIED · 3 SECONDARY · 7 оценка · 0 прочее |
+| [Аквакультура и икра](market/markets/aquaculture_caviar.ru.md)<br>контекстный | USD 313 млрд (2022) `R2-031`<br>GMV / объём сделок: FAO SOFIA 2024<br>**VERIFIED**<br>Пробелы: 12<br>Строк: 39 VERIFIED · 4 SECONDARY · 7 оценка · 0 прочее |
+| [Искусственный интеллект](market/markets/ai.ru.md)<br>контекстный | $344.7 млрд (2025) `R5-046`<br>поток инвестиций: Stanford HAI AI Index 2026<br>**VERIFIED**<br>Пробелы: 11<br>Строк: 50 VERIFIED · 2 SECONDARY · 13 оценка · 0 прочее |
+| [Арт-рынок](market/markets/art_market.ru.md)<br>контекстный | $59.6 млрд (календарный 2025 год) `R8-001`<br>оценка размера рынка: Art Basel & UBS / Arts Economics - мировой рынок искусства и ан…<br>**VERIFIED**<br>Пробелы: 8<br>Строк: 46 VERIFIED · 0 SECONDARY · 0 оценка · 0 прочее |
+| [Экономика сна и осознанные сновидения](market/markets/sleep_dream_economy.ru.md)<br>основной | $120.3 млрд (2025) `R8-034`<br>оценка размера рынка: Global Wellness Institute (Monitor 2026) - see wellness_corpora…<br>**VERIFIED**<br>Пробелы: 16<br>Строк: 118 VERIFIED · 55 SECONDARY · 6 оценка · 3 прочее |
+| [Экономика велнеса, корпоративный велнес, нейрообратная связь](market/markets/wellness_corporate.ru.md)<br>основной | $7.5 трлн (2025) `R8-013`<br>оценка размера рынка: Global Wellness Institute - Global Wellness Economy Monitor 2026<br>**VERIFIED**<br>Пробелы: 12<br>Строк: 134 VERIFIED · 1 SECONDARY · 4 оценка · 1 прочее |
+| [Велнес-носимые устройства и кристаллы](market/markets/cognitive_wearables_crystals.ru.md)<br>основной | 2,357,000 (финансовый год, закончившийся 2025-12-27) `R5-027`<br>выручка сегмента: Garmin Ltd.<br>**VERIFIED**<br>Пробелы: 17<br>Строк: 167 VERIFIED · 3 SECONDARY · 10 оценка · 3 прочее |
+| [NFT, токенизированные активы и выпуск токенов](market/markets/tokens_nft_crypto.ru.md)<br>основной | около $5.63 млрд (2025) `R9-005`<br>GMV / объём сделок: CryptoSlam / мировой рынок NFT<br>**SECONDARY**<br>Пробелы: 19<br>Строк: 144 VERIFIED · 13 SECONDARY · 8 оценка · 1 прочее |
+| [Биоматериалы и мода](market/markets/biomaterials_fashion.ru.md)<br>основной | €364 млрд (2024) `R9-026`<br>оценка размера рынка: Bain & Company / Altagamma<br>**THIRD-PARTY ESTIMATE**<br>Пробелы: 11<br>Строк: 19 VERIFIED · 4 SECONDARY · 8 оценка · 0 прочее |
+| [Электронная коммерция и краудфандинг](market/markets/ecommerce_crowdfunding.ru.md)<br>основной | $378.4 млрд (FY2025) `R9-039`<br>GMV / объём сделок: Shopify Inc.<br>**VERIFIED**<br>Пробелы: 19<br>Строк: 116 VERIFIED · 2 SECONDARY · 0 оценка · 4 прочее |
+| [Премиальный шоколад и какао](market/markets/premium_chocolate.ru.md)<br>контекстный | USD 32.9 млрд (2025) `R4-110`<br>оценка размера рынка: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>Пробелы: 11<br>Строк: 94 VERIFIED · 2 SECONDARY · 13 оценка · 0 прочее |
 <!-- /gen -->
 
 ---
@@ -276,41 +276,41 @@ ASRP — центр экосистемы, поэтому у него много 
 
 Все иллюстрации генерируются скриптом [`tools/gen_market_figures.py`](../tools/gen_market_figures.py) из реестров; идентификаторы, стоящие за каждой из них, указаны в [`assets/market/figures_manifest.json`](assets/market/figures_manifest.json).
 
-![Утверждения репозитория в сопоставлении с подтверждёнными источниками цифрами](assets/market/market-claim-checks.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-claim-checks-mobile.ru.svg"><img src="assets/market/market-claim-checks.ru.svg" alt="Утверждения репозитория в сопоставлении с подтверждёнными источниками цифрами"></picture>
 
-![Цена какао, по месяцам](assets/market/market-cocoa-price.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-cocoa-price-mobile.ru.svg"><img src="assets/market/market-cocoa-price.ru.svg" alt="Цена какао, по месяцам"></picture>
 
-![Рынок NFT по годам](assets/market/market-nft-volume.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-nft-volume-mobile.ru.svg"><img src="assets/market/market-nft-volume.ru.svg" alt="Рынок NFT по годам"></picture>
 
-![Где исследовательские агентства расходятся](assets/market/market-estimate-spread.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-estimate-spread-mobile.ru.svg"><img src="assets/market/market-estimate-spread.ru.svg" alt="Где исследовательские агентства расходятся"></picture>
 
-![Объём исследований осознанных сновидений](assets/market/market-lucid-dream-research.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-lucid-dream-research-mobile.ru.svg"><img src="assets/market/market-lucid-dream-research.ru.svg" alt="Объём исследований осознанных сновидений"></picture>
 
-![Сценарии](assets/market/market-scenarios.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-scenarios-mobile.ru.svg"><img src="assets/market/market-scenarios.ru.svg" alt="Сценарии"></picture>
 
-![Одна опорная цифра на рынок](assets/market/market-anchor-figures.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-anchor-figures-mobile.ru.svg"><img src="assets/market/market-anchor-figures.ru.svg" alt="Одна опорная цифра на рынок"></picture>
 
-![Противоположные точки зрения по рынкам](assets/market/market-opposing-views.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-opposing-views-mobile.ru.svg"><img src="assets/market/market-opposing-views.ru.svg" alt="Противоположные точки зрения по рынкам"></picture>
 
-![Одна оптимистичная и одна скептическая позиция по восьми рынкам](assets/market/market-opposing-views-positions.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-opposing-views-positions-mobile.ru.svg"><img src="assets/market/market-opposing-views-positions.ru.svg" alt="Одна оптимистичная и одна скептическая позиция по восьми рынкам"></picture>
 
-![Регуляторные и квалификационные барьеры](assets/market/market-regulatory-gates.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-regulatory-gates-mobile.ru.svg"><img src="assets/market/market-regulatory-gates.ru.svg" alt="Регуляторные и квалификационные барьеры"></picture>
 
-![Что сообщили ближайшие аналоги](assets/market/market-company-outcomes.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-company-outcomes-mobile.ru.svg"><img src="assets/market/market-company-outcomes.ru.svg" alt="Что сообщили ближайшие аналоги"></picture>
 
-![Строки игроков по рынкам: известные и неизвестные записанные исходы](assets/market/market-outcome-coverage.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-outcome-coverage-mobile.ru.svg"><img src="assets/market/market-outcome-coverage.ru.svg" alt="Строки игроков по рынкам: известные и неизвестные записанные исходы"></picture>
 
 *Строки, а не компании; компании, публикующие отчётность, классифицировать легче, поэтому известные исходы не выборка рынка.*
 
-![Русскоязычный рынок: реклама и EdTech](assets/market/market-russian-market.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-russian-market-mobile.ru.svg"><img src="assets/market/market-russian-market.ru.svg" alt="Русскоязычный рынок: реклама и EdTech"></picture>
 
-![Целевые компании: текущее состояние (1)](assets/market/market-target-companies-1.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-1-mobile.ru.svg"><img src="assets/market/market-target-companies-1.ru.svg" alt="Целевые компании: текущее состояние (1)"></picture>
 
-![Целевые компании: текущее состояние (2)](assets/market/market-target-companies-2.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-2-mobile.ru.svg"><img src="assets/market/market-target-companies-2.ru.svg" alt="Целевые компании: текущее состояние (2)"></picture>
 
-![Целевые компании: текущее состояние (3)](assets/market/market-target-companies-3.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-3-mobile.ru.svg"><img src="assets/market/market-target-companies-3.ru.svg" alt="Целевые компании: текущее состояние (3)"></picture>
 
-![Пробелы по рынкам и вердикты проверки](assets/market/market-gaps-and-verification.ru.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/market/market-gaps-and-verification-mobile.ru.svg"><img src="assets/market/market-gaps-and-verification.ru.svg" alt="Пробелы по рынкам и вердикты проверки"></picture>
 
 Иллюстрации, относящиеся к одному рынку (культивируемое мясо, лечение ран, оборонные НИОКР, научные публикации, цены носимых устройств), показаны на странице этого рынка.
 
@@ -321,23 +321,23 @@ ASRP — центр экосистемы, поэтому у него много 
 Ничто в существующих страницах не переписывалось. В таблице указано, где этот анализ противоречит им или не подтверждает их; полный список с источниками приведён на [странице проверки утверждений](market/CLAIM_CHECKS_AND_SCENARIOS.ru.md).
 
 <!-- gen:claim_checks -->
-| id | Проверка | Результат | Формула |
-|---|---|---|---|
-| D28 | Заявленная цена DAAT Crystal, кратность к цене Oura Ring 5 | **8.77 x** | `C09 / R5-032` |
-| D30 | «~$40 млн в год на одну технологическую линию» из репозитория к полному документированному финансированию AAWSAP | **1.82 x** | `C17 / (R6-005 + R6-006)` |
-| D44 | Цифра арт-рынка из репозитория, кратность к мировым продажам 2025 по Art Basel & UBS | **10.1 x** | `C01 / R8-001` |
-| D50 | Диапазон «экономики сна» из репозитория к единственной найденной цифре с опубликованной методикой (сегмент GWI) | **3.33 x** | `C02.lo / R8-034` |
-| D54 | «Сейчас ~$10 млрд» из репозитория к объёму продаж 2025 | **1.78 x** | `C04 / R9-005` |
-| D59 | Базовый сценарий магазина из репозитория, кратность к среднему GMS активного продавца Etsy | **89.7 x** | `C16 / (R9-043 * 1e6 / (R9-047 * 1e6))` |
-| D60 | Сбор Oura на Kickstarter (2015), кратность к верхней границе базовой цели из репозитория | **2.60 x** | `R9-055 / C07.hi` |
-| D66 | Заявленная цена DAAT Crystal, кратность к цене гарнитуры Sens.ai | **2.33 x** | `C09 / R12-004` |
-| D67 | Заявленная цена DAAT Crystal, кратность к цене «от» Healy Pro | **0.86 x** | `C09 / R12-007` |
-| D68 | Сбор Neuroon на Kickstarter, кратность к верхней границе базовой цели из репозитория | **1.75 x** | `R12-039 / C07.hi` |
-| S09 | Заявленная цена шоколада за 100 г к цене To'ak Signature за 100 г | **0.61 x** | `(C08 / 80 * 100) / (R4-108 / 50 * 100)` |
-| D78 | Заявленная цена шоколада за 100 г, кратность к цене за 100 г самой дорогой выдержанной плитки To'ak | **0.14 x** | `(C08 / 80 * 100) / (R17-114 / 50 * 100)` |
-| D79 | Заявленные продажи продуктов ($38,240, docs/VALUATION.md), кратность к средним GMS Etsy на активного продавца | **18.0 x** | `38240 / (R9-043 / R9-047)` |
-| D84 | Нижняя граница базовой строки образования из репозитория, кратность к медианному заработку эксперта Kajabi за всё время | **5.47 x** | `C15.lo / R18-058` |
-| D93 | Документированное финансирование AAWSAP, кратность к «~$10M» из репозитория (docs/VALUATION.md) | **2.20 x** | `R17-023 / 10` |
+| Проверка | Результат · id · формула |
+|---|---|
+| Заявленная цена DAAT Crystal, кратность к цене Oura Ring 5 | **8.77 x** · D28<br>Формула: `C09 / R5-032` |
+| «~$40 млн в год на одну технологическую линию» из репозитория к полному документированному финансированию AAWSAP | **1.82 x** · D30<br>Формула: `C17 / (R6-005 + R6-006)` |
+| Цифра арт-рынка из репозитория, кратность к мировым продажам 2025 по Art Basel & UBS | **10.1 x** · D44<br>Формула: `C01 / R8-001` |
+| Диапазон «экономики сна» из репозитория к единственной найденной цифре с опубликованной методикой (сегмент GWI) | **3.33 x** · D50<br>Формула: `C02.lo / R8-034` |
+| «Сейчас ~$10 млрд» из репозитория к объёму продаж 2025 | **1.78 x** · D54<br>Формула: `C04 / R9-005` |
+| Базовый сценарий магазина из репозитория, кратность к среднему GMS активного продавца Etsy | **89.7 x** · D59<br>Формула: `C16 / (R9-043 * 1e6 / (R9-047 * 1e6))` |
+| Сбор Oura на Kickstarter (2015), кратность к верхней границе базовой цели из репозитория | **2.60 x** · D60<br>Формула: `R9-055 / C07.hi` |
+| Заявленная цена DAAT Crystal, кратность к цене гарнитуры Sens.ai | **2.33 x** · D66<br>Формула: `C09 / R12-004` |
+| Заявленная цена DAAT Crystal, кратность к цене «от» Healy Pro | **0.86 x** · D67<br>Формула: `C09 / R12-007` |
+| Сбор Neuroon на Kickstarter, кратность к верхней границе базовой цели из репозитория | **1.75 x** · D68<br>Формула: `R12-039 / C07.hi` |
+| Заявленная цена шоколада за 100 г к цене To'ak Signature за 100 г | **0.61 x** · S09<br>Формула: `(C08 / 80 * 100) / (R4-108 / 50 * 100)` |
+| Заявленная цена шоколада за 100 г, кратность к цене за 100 г самой дорогой выдержанной плитки To'ak | **0.14 x** · D78<br>Формула: `(C08 / 80 * 100) / (R17-114 / 50 * 100)` |
+| Заявленные продажи продуктов ($38,240, docs/VALUATION.md), кратность к средним GMS Etsy на активного продавца | **18.0 x** · D79<br>Формула: `38240 / (R9-043 / R9-047)` |
+| Нижняя граница базовой строки образования из репозитория, кратность к медианному заработку эксперта Kajabi за всё время | **5.47 x** · D84<br>Формула: `C15.lo / R18-058` |
+| Документированное финансирование AAWSAP, кратность к «~$10M» из репозитория (docs/VALUATION.md) | **2.20 x** · D93<br>Формула: `R17-023 / 10` |
 <!-- /gen -->
 
 Дополнительные пункты, не являющиеся арифметикой:

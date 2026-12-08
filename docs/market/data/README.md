@@ -21,37 +21,46 @@ This page describes each register file: what one row is, how many rows it holds,
 
 ## Register files
 
-Row counts are computed when the page is built. The descriptions of what one row is and of the key columns come from the Registers table of the [methodology](../MARKET_METHODOLOGY.md) page.
+Row counts are computed when the page is built. The descriptions of what one row is and of the key columns come from the Registers section of the [methodology](../MARKET_METHODOLOGY.md) page.
 
-| File | One row is | Rows | Key columns | Written by |
-|---|---|---|---|---|
-| [`MARKET_REGISTRY.csv`](MARKET_REGISTRY.csv) | a market | 30 | group (vertical / ecosystem), depth tier, ASRP component, where the repository names it, anchor row | by hand; validated by `tools/market_data.py` |
-| [`MARKET_SOURCE_CACHE.csv`](MARKET_SOURCE_CACHE.csv) | a figure or a regulatory fact | 2801 | value, value as printed, unit, period, basis, scope, URL, locator, source date, retrieval date, verbatim quote, access mode, status | `tools/market_data.py --ingest` (from the local staging folder), then the merge scripts kept there |
-| [`MARKET_COMPANY_ACCOUNTS.csv`](MARKET_COMPANY_ACCOUNTS.csv) | a company financial figure read from the SEC XBRL data | 1413 | same columns as the figure register | no script in `tools/`; built from the SEC XBRL company-facts data (see the methodology) |
-| [`MARKET_PLAYERS.csv`](MARKET_PLAYERS.csv) | a key player in a market | 420 | role, whether TARGET_MARKETS names it, one sourced fact, quote, status | `tools/market_data.py --ingest`, then the merge scripts in the local staging folder |
-| [`MARKET_GAPS.csv`](MARKET_GAPS.csv) | something sought and not established | 393 | what was sought, what was tried and how it failed, result | `tools/market_data.py --ingest`, then the merge scripts in the local staging folder |
-| [`MARKET_VIEWS.csv`](MARKET_VIEWS.csv) | a sourced position on a market held by a named party | 175 | stance (bull / bear / mixed), who holds it, a neutral one-sentence statement, verbatim quote, status | merge scripts in the local staging folder (not in git) |
-| [`MARKET_SECONDARY_RECHECK.csv`](MARKET_SECONDARY_RECHECK.csv) | a SECONDARY figure row that could not be confirmed in its primary source | 270 | what was tried and how it failed | merge scripts in the local staging folder (not in git) |
-| [`MARKET_REPO_CLAIMS.csv`](MARKET_REPO_CLAIMS.csv) | a figure the repository itself states | 19 | file, quote, value, market, result of its check | by hand; validated by `tools/market_data.py` |
-| [`MARKET_SCENARIO_ASSUMPTIONS.csv`](MARKET_SCENARIO_ASSUMPTIONS.csv) | an assumption used by a scenario | 4 | low / base / high, basis | by hand; read by `tools/market_derive.py` |
-| [`MARKET_DERIVED.csv`](MARKET_DERIVED.csv) | a computed figure | 129 | formula over register ids, inputs, result, statuses of the inputs | `tools/market_derive.py` |
-| [`MARKET_MATRIX.csv`](MARKET_MATRIX.csv) | a market: counts and ids taken from the other registers | 30 | market_id, size and status of the anchor row, counts of figures by status, gaps, players, events, claims | `tools/market_matrix.py` |
-| [`MARKET_VERIFICATION_LOG.csv`](MARKET_VERIFICATION_LOG.csv) | one independent re-check of a VERIFIED row or of an opposing view (two rounds) | 2600 | verdict, action taken, URL actually read, evidence | merge scripts in the local staging folder (not in git) |
-| [`MARKET_TRANSLATIONS_RU.csv`](MARKET_TRANSLATIONS_RU.csv) | a Russian rendering of a descriptive cell | 1828 | id, field, text (quotes are never translated) | merge scripts in the local staging folder (not in git) |
-| [`MARKET_NARRATIVE.json`](MARKET_NARRATIVE.json) | a market: its facts and implications paragraphs, in English and Russian | 30 | market id, language (`en` / `ru`), `facts`, `implications` | by hand; checked by `tools/market_audit.py`, read by `tools/build_market_pages.py` |
+- [`MARKET_REGISTRY.csv`](MARKET_REGISTRY.csv) · **Rows:** 30<br>**One row is:** a market<br>**Key columns:** group (vertical / ecosystem), depth tier, ASRP component, where the repository names it, anchor row<br>**Written by:** by hand; validated by `tools/market_data.py`
+- [`MARKET_SOURCE_CACHE.csv`](MARKET_SOURCE_CACHE.csv) · **Rows:** 2801<br>**One row is:** a figure or a regulatory fact<br>**Key columns:** value, value as printed, unit, period, basis, scope, URL, locator, source date, retrieval date, verbatim quote, access mode, status<br>**Written by:** `tools/market_data.py --ingest` (from the local staging folder), then the merge scripts kept there
+- [`MARKET_COMPANY_ACCOUNTS.csv`](MARKET_COMPANY_ACCOUNTS.csv) · **Rows:** 1413<br>**One row is:** a company financial figure read from the SEC XBRL data<br>**Key columns:** same columns as the figure register<br>**Written by:** no script in `tools/`; built from the SEC XBRL company-facts data (see the methodology)
+- [`MARKET_PLAYERS.csv`](MARKET_PLAYERS.csv) · **Rows:** 420<br>**One row is:** a key player in a market<br>**Key columns:** role, whether TARGET_MARKETS names it, one sourced fact, quote, status<br>**Written by:** `tools/market_data.py --ingest`, then the merge scripts in the local staging folder
+- [`MARKET_GAPS.csv`](MARKET_GAPS.csv) · **Rows:** 393<br>**One row is:** something sought and not established<br>**Key columns:** what was sought, what was tried and how it failed, result<br>**Written by:** `tools/market_data.py --ingest`, then the merge scripts in the local staging folder
+- [`MARKET_VIEWS.csv`](MARKET_VIEWS.csv) · **Rows:** 175<br>**One row is:** a sourced position on a market held by a named party<br>**Key columns:** stance (bull / bear / mixed), who holds it, a neutral one-sentence statement, verbatim quote, status<br>**Written by:** merge scripts in the local staging folder (not in git)
+- [`MARKET_SECONDARY_RECHECK.csv`](MARKET_SECONDARY_RECHECK.csv) · **Rows:** 270<br>**One row is:** a SECONDARY figure row that could not be confirmed in its primary source<br>**Key columns:** what was tried and how it failed<br>**Written by:** merge scripts in the local staging folder (not in git)
+- [`MARKET_REPO_CLAIMS.csv`](MARKET_REPO_CLAIMS.csv) · **Rows:** 19<br>**One row is:** a figure the repository itself states<br>**Key columns:** file, quote, value, market, result of its check<br>**Written by:** by hand; validated by `tools/market_data.py`
+- [`MARKET_SCENARIO_ASSUMPTIONS.csv`](MARKET_SCENARIO_ASSUMPTIONS.csv) · **Rows:** 4<br>**One row is:** an assumption used by a scenario<br>**Key columns:** low / base / high, basis<br>**Written by:** by hand; read by `tools/market_derive.py`
+- [`MARKET_DERIVED.csv`](MARKET_DERIVED.csv) · **Rows:** 129<br>**One row is:** a computed figure<br>**Key columns:** formula over register ids, inputs, result, statuses of the inputs<br>**Written by:** `tools/market_derive.py`
+- [`MARKET_MATRIX.csv`](MARKET_MATRIX.csv) · **Rows:** 30<br>**One row is:** a market: counts and ids taken from the other registers<br>**Key columns:** market_id, size and status of the anchor row, counts of figures by status, gaps, players, events, claims<br>**Written by:** `tools/market_matrix.py`
+- [`MARKET_VERIFICATION_LOG.csv`](MARKET_VERIFICATION_LOG.csv) · **Rows:** 2600<br>**One row is:** one independent re-check of a VERIFIED row or of an opposing view (two rounds)<br>**Key columns:** verdict, action taken, URL actually read, evidence<br>**Written by:** merge scripts in the local staging folder (not in git)
+- [`MARKET_TRANSLATIONS_RU.csv`](MARKET_TRANSLATIONS_RU.csv) · **Rows:** 1828<br>**One row is:** a Russian rendering of a descriptive cell<br>**Key columns:** id, field, text (quotes are never translated)<br>**Written by:** merge scripts in the local staging folder (not in git)
+- [`MARKET_NARRATIVE.json`](MARKET_NARRATIVE.json) · **Rows:** 30<br>**One row is:** a market: its facts and implications paragraphs, in English and Russian<br>**Key columns:** market id, language (`en` / `ru`), `facts`, `implications`<br>**Written by:** by hand; checked by `tools/market_audit.py`, read by `tools/build_market_pages.py`
 
 ## Rebuilding
 
 The commands are the ones in the "Reproducing" section of the [methodology](../MARKET_METHODOLOGY.md#7-reproducing) page; run them from the repository root.
 
 ```
-python3 tools/market_data.py            # validate the registers
-python3 tools/market_derive.py          # recompute MARKET_DERIVED.csv
-python3 tools/gen_market_figures.py     # regenerate docs/assets/market/*.svg and *.png
-python3 tools/build_market_pages.py     # regenerate the market pages and hub tables
-python3 tools/market_matrix.py          # rebuild data/MARKET_MATRIX.csv (the cross-market evidence matrix)
-python3 tools/market_audit.py           # every number in the narrative and on figures maps to a register row
-python3 -m unittest discover -s tests   # includes tests/test_market.py
+# validate the registers
+python3 tools/market_data.py
+# recompute MARKET_DERIVED.csv
+python3 tools/market_derive.py
+# regenerate docs/assets/market/*.svg
+#   and *.png
+python3 tools/gen_market_figures.py
+# regenerate the market pages and hub
+#   tables
+python3 tools/build_market_pages.py
+# rebuild data/MARKET_MATRIX.csv (the
+#   cross-market evidence matrix)
+python3 tools/market_matrix.py
+# every number in the narrative and on
+#   figures maps to a register row
+python3 tools/market_audit.py
+# includes tests/test_market.py
+python3 -m unittest discover -s tests
 ```
 
 The cross-market matrix `MARKET_MATRIX.csv` is rebuilt separately: `python3 tools/market_matrix.py`.

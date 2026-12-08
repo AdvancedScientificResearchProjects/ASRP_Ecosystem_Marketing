@@ -152,11 +152,11 @@
 <defs><clipPath id='g201'><rect x='704' y='258' width='363.0' height='24'/></clipPath></defs>
 <g clip-path='url(#g201)'><rect data-decor='1' x='664' y='258' width='34' height='24' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='664' to='1073.5' dur='2.6s' repeatCount='indefinite'/></rect></g>
 <text x='1055.5' y='275' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='800'>$10–22 млн</text>
-<text x='402.0' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0M</text>
-<text x='553.2' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1M</text>
-<text x='704.5' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2M</text>
-<text x='855.8' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>3M</text>
-<text x='1007.0' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>4M</text>
+<text x='402.0' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0</text>
+<text x='553.2' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>5 млн</text>
+<text x='704.5' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>10 млн</text>
+<text x='855.8' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>15 млн</text>
+<text x='1007.0' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>20 млн</text>
 <defs><linearGradient id='g202' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#25356c'/><stop offset='1' stop-color='#747fa7'/></linearGradient></defs>
 <rect x='27' y='353' width='1152' height='356' rx='14' fill='#a78bfa' opacity='0.16' filter='url(#glow)'/>
 <rect x='24' y='350' width='1152' height='356' rx='14' fill='#0b1430' fill-opacity='0.55' stroke='url(#g202)' stroke-width='1.4'/>

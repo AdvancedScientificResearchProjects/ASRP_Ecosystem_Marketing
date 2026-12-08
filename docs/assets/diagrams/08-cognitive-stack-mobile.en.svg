@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 872" width="480" height="872" role="img" aria-labelledby="t d">
+<title id="t">Cognitive Enhancement Stack</title>
+<desc id="d">The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + feedback): DAAT Crystal (focusing element, worn on chest), Inspira-X (neuro-breath interface), Neurointerface (EEG + GSR) and Cognitive commands (mental commands, attention, focus). The ASRP.drift AI leads to three outcomes: Working memory up, Mental noise down, Attention control up.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='872' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='26' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · PRODUCTS</text>
+<text x='16' y='56' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Cognitive Enhancement Stack</text>
+<text x='16' y='78' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Outcomes are targets; full study results are pending</text>
+<rect x='36' y='113' width='408' height='47' rx='12' fill='#0b1430' stroke='#e6ecff' stroke-width='1.6'/>
+<text x='240.0' y='145.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>User</text>
+<rect x='36' y='184' width='408' height='93' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='50' y='216.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>DAAT Crystal</text>
+<text x='50' y='239.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>focusing element</text>
+<text x='50' y='262.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>(worn on chest)</text>
+<rect x='36' y='291' width='408' height='70' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='50' y='323.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Inspira-X</text>
+<text x='50' y='346.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>neuro-breath interface</text>
+<rect x='36' y='375' width='408' height='70' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='50' y='407.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Neurointerface</text>
+<text x='50' y='430.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>EEG + GSR</text>
+<rect x='36' y='459' width='408' height='93' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='50' y='491.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Cognitive commands</text>
+<text x='50' y='514.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>mental commands</text>
+<text x='50' y='537.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>attention · focus</text>
+<rect x='36' y='578' width='408' height='71' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='240.0' y='611.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>ASRP.drift AI</text>
+<text x='240.0' y='634.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>interpretation + feedback</text>
+<rect x='36' y='673' width='408' height='47' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='240.0' y='705.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Working memory ↑</text>
+<rect x='36' y='734' width='408' height='47' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='240.0' y='766.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Mental noise ↓</text>
+<rect x='36' y='795' width='408' height='47' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='240.0' y='827.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Attention control ↑</text>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M32.0,136.5 L18.0,136.5 L18.0,230.5 L32.0,230.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M32.0,136.5 L18.0,136.5 L18.0,326.0 L32.0,326.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M32.0,136.5 L18.0,136.5 L18.0,410.0 L32.0,410.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M32.0,136.5 L18.0,136.5 L18.0,505.5 L32.0,505.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M447.0,230.5 L462.0,230.5 L462.0,613.5 L448.0,613.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M447.0,326.0 L462.0,326.0 L462.0,613.5 L448.0,613.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M447.0,410.0 L462.0,410.0 L462.0,613.5 L448.0,613.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M447.0,505.5 L462.0,505.5 L462.0,613.5 L448.0,613.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M32.0,613.5 L18.0,613.5 L18.0,696.5 L32.0,696.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M32.0,613.5 L18.0,613.5 L18.0,757.5 L32.0,757.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M32.0,613.5 L18.0,613.5 L18.0,818.5 L32.0,818.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+</svg>

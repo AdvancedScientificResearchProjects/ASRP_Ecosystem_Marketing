@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1853" width="480" height="1853" role="img" aria-labelledby="t d">
+<title id="t">Заявления репозитория: статус и проверка</title>
+<desc id="d">Заявления репозитория по статусу в репозитории и по результату проверки. оценочное суждение: not_checked C10+C11+C12+C13+C18; модель: unconfirmed C07, not_checked C14+C15+C16+C19; представлено как подтверждённое источником: contradicted C04, unconfirmed C02+C06, consistent C03+C05; NOT VERIFIED (по собственной таблице доказательств страницы): contradicted C01, unconfirmed C17; заявлено владельцем: unconfirmed C08+C09. 19 заявлений репозитория: contradicted 2, unconfirmed 6, consistent 2, not_checked 9. Из 5 заявлений, представленных как подтверждённые источником, consistent - 2, unconfirmed - 2, contradicted - 1; суждения и модельные строки (9) имеют not_checked. Результат проверки сравнивает заявление со строками реестров и не оценивает проект.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1853' rx='18' fill='url(#bg)'/>
+<text x='16.0' y='31.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.2'>ПРОВЕРКА ЗАЯВЛЕНИЙ</text>
+<text x='16.0' y='64.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Заявления репозитория: статус и</text>
+<text x='16.0' y='92.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>проверка</text>
+<text x='16.0' y='116.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Id заявлений; карточка - repo_status, строки внутри -</text>
+<text x='16.0' y='135.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>check_result</text>
+<text x='16.0' y='163.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>19 заявлений репозитория: contradicted 2,</text>
+<text x='16.0' y='183.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>unconfirmed 6, consistent 2, not_checked 9. Из 5</text>
+<text x='16.0' y='203.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>заявлений, представленных как подтверждённые</text>
+<text x='16.0' y='223.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>источником, consistent - 2, unconfirmed - 2,</text>
+<text x='16.0' y='243.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>contradicted - 1; суждения и модельные строки</text>
+<text x='16.0' y='263.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>(9) имеют not_checked. Результат проверки</text>
+<text x='16.0' y='283.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>сравнивает заявление со строками реестров и не</text>
+<text x='16.0' y='303.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>оценивает проект.</text>
+<text x='16.0' y='333.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>статус в репозитории</text>
+<rect x='16' y='342.0' width='448' height='201.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
+<text x='28.0' y='372.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>оценочное суждение (5)</text>
+<rect x='30.0' y='388.0' width='12' height='12' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='52.0' y='399.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>contradicted</text>
+<text x='452.0' y='399.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='30.0' y='414.0' width='12' height='12' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='52.0' y='425.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>unconfirmed</text>
+<text x='452.0' y='425.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='30.0' y='440.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='52.0' y='451.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>consistent</text>
+<text x='452.0' y='451.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='30.0' y='466.0' width='12' height='12' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<text x='52.0' y='477.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>not_comparable</text>
+<text x='452.0' y='477.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='30.0' y='492.0' width='12' height='12' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='52.0' y='503.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>not_checked</text>
+<text x='452.0' y='505.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#8ea0d6' text-anchor='end' font-weight='800'>5</text>
+<text x='52.0' y='526.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>C10, C11, C12, C13, C18</text>
+<rect x='16' y='555.0' width='448' height='224.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
+<text x='28.0' y='585.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>модель (5)</text>
+<rect x='30.0' y='601.0' width='12' height='12' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='52.0' y='612.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>contradicted</text>
+<text x='452.0' y='612.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='30.0' y='627.0' width='12' height='12' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='52.0' y='638.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>unconfirmed</text>
+<text x='452.0' y='640.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='end' font-weight='800'>1</text>
+<text x='52.0' y='661.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>C07</text>
+<rect x='30.0' y='676.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='52.0' y='687.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>consistent</text>
+<text x='452.0' y='687.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='30.0' y='702.0' width='12' height='12' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<text x='52.0' y='713.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>not_comparable</text>
+<text x='452.0' y='713.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='30.0' y='728.0' width='12' height='12' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='52.0' y='739.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>not_checked</text>
+<text x='452.0' y='741.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#8ea0d6' text-anchor='end' font-weight='800'>4</text>
+<text x='52.0' y='762.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>C14, C15, C16, C19</text>
+<rect x='16' y='791.0' width='448' height='269.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
+<text x='28.0' y='821.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>представлено как подтверждённое</text>
+<text x='28.0' y='843.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>источником (5)</text>
+<rect x='30.0' y='859.0' width='12' height='12' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='52.0' y='870.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>contradicted</text>
+<text x='452.0' y='872.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#ffcf5c' text-anchor='end' font-weight='800'>1</text>
+<text x='52.0' y='893.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>C04</text>
+<rect x='30.0' y='908.0' width='12' height='12' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='52.0' y='919.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>unconfirmed</text>
+<text x='452.0' y='921.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='end' font-weight='800'>2</text>
+<text x='52.0' y='942.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>C02, C06</text>
+<rect x='30.0' y='957.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='52.0' y='968.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>consistent</text>
+<text x='452.0' y='970.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#34d399' text-anchor='end' font-weight='800'>2</text>
+<text x='52.0' y='991.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>C03, C05</text>
+<rect x='30.0' y='1006.0' width='12' height='12' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<text x='52.0' y='1017.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>not_comparable</text>
+<text x='452.0' y='1017.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='30.0' y='1032.0' width='12' height='12' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='52.0' y='1043.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>not_checked</text>
+<text x='452.0' y='1043.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='16' y='1072.0' width='448' height='246.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
+<text x='28.0' y='1102.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>NOT VERIFIED (по собственной таблице</text>
+<text x='28.0' y='1124.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>доказательств страницы) (2)</text>
+<rect x='30.0' y='1140.0' width='12' height='12' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='52.0' y='1151.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>contradicted</text>
+<text x='452.0' y='1153.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#ffcf5c' text-anchor='end' font-weight='800'>1</text>
+<text x='52.0' y='1174.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>C01</text>
+<rect x='30.0' y='1189.0' width='12' height='12' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='52.0' y='1200.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>unconfirmed</text>
+<text x='452.0' y='1202.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='end' font-weight='800'>1</text>
+<text x='52.0' y='1223.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>C17</text>
+<rect x='30.0' y='1238.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='52.0' y='1249.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>consistent</text>
+<text x='452.0' y='1249.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='30.0' y='1264.0' width='12' height='12' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<text x='52.0' y='1275.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>not_comparable</text>
+<text x='452.0' y='1275.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='30.0' y='1290.0' width='12' height='12' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='52.0' y='1301.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>not_checked</text>
+<text x='452.0' y='1301.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='16' y='1330.0' width='448' height='201.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
+<text x='28.0' y='1360.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>заявлено владельцем (2)</text>
+<rect x='30.0' y='1376.0' width='12' height='12' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='52.0' y='1387.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>contradicted</text>
+<text x='452.0' y='1387.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='30.0' y='1402.0' width='12' height='12' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='52.0' y='1413.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>unconfirmed</text>
+<text x='452.0' y='1415.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='end' font-weight='800'>2</text>
+<text x='52.0' y='1436.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>C08, C09</text>
+<rect x='30.0' y='1451.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='52.0' y='1462.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>consistent</text>
+<text x='452.0' y='1462.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='30.0' y='1477.0' width='12' height='12' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<text x='52.0' y='1488.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>not_comparable</text>
+<text x='452.0' y='1488.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<rect x='30.0' y='1503.0' width='12' height='12' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='52.0' y='1514.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>not_checked</text>
+<text x='452.0' y='1514.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='16.0' y1='1543.0' x2='464.0' y2='1543.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16.0' y='1568.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>все 19 заявлений</text>
+<rect x='18.0' y='1581.0' width='12' height='12' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='40.0' y='1592.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>contradicted</text>
+<text x='464.0' y='1594.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#ffcf5c' text-anchor='end' font-weight='800'>2</text>
+<rect x='18.0' y='1609.0' width='12' height='12' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='40.0' y='1620.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>unconfirmed</text>
+<text x='464.0' y='1622.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='end' font-weight='800'>6</text>
+<rect x='18.0' y='1637.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='40.0' y='1648.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>consistent</text>
+<text x='464.0' y='1650.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#34d399' text-anchor='end' font-weight='800'>2</text>
+<rect x='18.0' y='1665.0' width='12' height='12' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<text x='40.0' y='1676.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>not_comparable</text>
+<text x='464.0' y='1678.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#6f9bff' text-anchor='end' font-weight='800'>0</text>
+<rect x='18.0' y='1693.0' width='12' height='12' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='40.0' y='1704.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>not_checked</text>
+<text x='464.0' y='1706.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#8ea0d6' text-anchor='end' font-weight='800'>9</text>
+<line x1='16.0' y1='1717.0' x2='464.0' y2='1717.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16.0' y='1740.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: 19 строк MARKET_REPO_CLAIMS.csv по repo_status</text>
+<text x='16.0' y='1758.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>и check_result; реестры MARKET_REPO_CLAIMS.csv (id</text>
+<text x='16.0' y='1776.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>C01…C19); получено 2026-12-07 и 2026-12-08.</text>
+<text x='16.0' y='1798.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - repo_status и check_result даны словами</text>
+<text x='16.0' y='1816.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>реестра; проверка сравнивает заявление со строками</text>
+<text x='16.0' y='1834.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>реестров, а не оценивает стоимость.</text>
+</svg>

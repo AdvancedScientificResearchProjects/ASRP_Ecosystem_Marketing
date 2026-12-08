@@ -249,7 +249,7 @@ GFS = {
 
 def gfs(lang):
     c = GFS[lang]
-    H, cardh, fh = 716, 76, 96
+    H, cardh, fh = 746, 76, 96
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], None, c["tag"])
     # main chain
     bot = stage(cv, M, 100, 260, cardh, "1", c["bot"][0], c["bot"][1])
@@ -277,7 +277,7 @@ def gfs(lang):
         b = stage(cv, bx, by, bw, cardh, "5a" if k == 0 else "5b", t, l, final=True)
         bus = (fc[0] + fc[2] + bx) / 2
         cv.arrow([right(fc), (bus, cy), (bus, by + cardh / 2), (bx - 4, by + cardh / 2)])
-    legend(cv, lang, H - 22, [("dashed", AMBER, c["leg"])])
+    legend(cv, lang, H - 24, [("dashed", AMBER, c["leg"])])
     cv.save(OUT + "15-gfs-with-funding.%s.svg" % lang)
 
 

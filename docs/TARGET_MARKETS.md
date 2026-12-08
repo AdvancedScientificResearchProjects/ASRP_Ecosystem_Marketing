@@ -115,14 +115,14 @@ BFS stacks genetics + microbiome + biological-response modulation into an adapti
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
-| Statement on this page | Evidence | Status |
-|---|---|---|
-| The named companies are outreach targets (their websites are linked) | Of the linked company websites, upsidefoods.com, chr-hansen.com and mycotechnology.com gave no response (000) and cropscience.bayer.com returned 403 (bot blocking); the rest returned 200. This shows the sites exist, nothing about contact | **VERIFIED** |
-| Czech pizza-meat partner: "contacted" (entry via existing relationship) | none on this page; company unnamed | **NOT VERIFIED** |
-| Cortical Labs: "active negotiations" (Blood Plasma Study, LinkedIn inbound) | none on this page; corticallabs.com returned 200 (site exists only); the counterparty has not confirmed any negotiation publicly | **NOT VERIFIED** |
-| Gut-healing beverages: "initial partner overlap" with Nestlé Health Science and Danone | none on this page; no contact or agreement is documented | **NOT VERIFIED** |
-| Military wound healing: DARPA BAA proposal-portal access "already active" | none on this page; no portal record in this repository | **NOT VERIFIED** |
-| Third-party status of targets: UPSIDE Foods FDA-cleared; GOOD Meat first approval Singapore then USA; Meatly UK-approved; Promyc rebranded after a 2024 reorganisation | Only company home pages are linked, no regulator or registry source; not checked | **NOT VERIFIED** |
-| Pitch KPI: biological response modulation gives shorter doubling time and lower media cost per kg | none on this page; no data or study linked | **NOT VERIFIED** |
-| Sports nutrition: improved protein absorption, accelerated recovery, optimized metabolism | none on this page; no study linked | **NOT VERIFIED** |
-| BFS stacks genetics, microbiome and biological-response modulation into an adaptive nutrition layer | none on this page; the page marks the flagship product as "potential" and "subject to clinical validation" | **NOT VERIFIED** |
+| Statement on this page / Status | Evidence |
+|---|---|
+| The named companies are outreach targets (their websites are linked)<br>**VERIFIED** | Of the linked company websites, upsidefoods.com, chr-hansen.com and mycotechnology.com gave no response (000) and cropscience.bayer.com returned 403 (bot blocking); the rest returned 200. This shows the sites exist, nothing about contact |
+| Czech pizza-meat partner: "contacted" (entry via existing relationship)<br>**NOT VERIFIED** | none on this page; company unnamed |
+| Cortical Labs: "active negotiations" (Blood Plasma Study, LinkedIn inbound)<br>**NOT VERIFIED** | none on this page; corticallabs.com returned 200 (site exists only); the counterparty has not confirmed any negotiation publicly |
+| Gut-healing beverages: "initial partner overlap" with Nestlé Health Science and Danone<br>**NOT VERIFIED** | none on this page; no contact or agreement is documented |
+| Military wound healing: DARPA BAA proposal-portal access "already active"<br>**NOT VERIFIED** | none on this page; no portal record in this repository |
+| Third-party status of targets: UPSIDE Foods FDA-cleared; GOOD Meat first approval Singapore then USA; Meatly UK-approved; Promyc rebranded after a 2024 reorganisation<br>**NOT VERIFIED** | Only company home pages are linked, no regulator or registry source; not checked |
+| Pitch KPI: biological response modulation gives shorter doubling time and lower media cost per kg<br>**NOT VERIFIED** | none on this page; no data or study linked |
+| Sports nutrition: improved protein absorption, accelerated recovery, optimized metabolism<br>**NOT VERIFIED** | none on this page; no study linked |
+| BFS stacks genetics, microbiome and biological-response modulation into an adaptive nutrition layer<br>**NOT VERIFIED** | none on this page; the page marks the flagship product as "potential" and "subject to clinical validation" |

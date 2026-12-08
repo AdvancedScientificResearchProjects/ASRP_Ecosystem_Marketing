@@ -76,7 +76,7 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 **Every piece of content — article, interview, video, course — carries a targeted banner. Two kinds:**
 
-![Cross-promotion money path](assets/diagrams/11-cross-promo.en.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-mobile.en.svg"><img src="assets/diagrams/11-cross-promo.en.svg" alt="Cross-promotion money path"></picture>
 
 - 🟢 **Internal banner** — our own product (direct sale, 100% revenue). Examples:
   - ASRP.science article on Inspira-X → banner → purchase via ASRPshop.
@@ -129,9 +129,9 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 - **Channel:** Premium direct sales via `asrp.tech` + **ASRPshop** (🟡 domain reportedly acquired, final URL pending · B2C storefront for crystals and ASRP.fashion items) + Arcanum12th community + ASRP.media / ASRP.art content marketing.
 - **Strategic positioning:** As AI advances displace cognitive-routine labour, DAAT Crystal + Inspira-X + neurointerface becomes a **mass-market candidate for biological-intelligence amplification** — one of the highest-potential monetisable technologies inside ASRP's portfolio.
 
-![Cognitive Enhancement Stack](assets/diagrams/08-cognitive-stack.en.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/08-cognitive-stack-mobile.en.svg"><img src="assets/diagrams/08-cognitive-stack.en.svg" alt="Cognitive Enhancement Stack"></picture>
 
-![DAAT Crystal measurement loop](assets/diagrams/09-daat-loop.en.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-mobile.en.svg"><img src="assets/diagrams/09-daat-loop.en.svg" alt="DAAT Crystal measurement loop"></picture>
 
 ## GMS → Banchenko-Market
 
@@ -141,7 +141,7 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 
 **Concept.** *Banchenko-Market* — the internal name for the Global Market of Lucid Dreams and Other Transcendental States of Consciousness. Consciousness states are recorded via neurointerface, objectified as stable neural patterns (EEG / MEG / fMRI), classified by AI, tokenized on a quantum-resistant ledger and traded on the marketplace layer. **Naming.** `ASRP.exchange`, `ASRP Market` and `stock.asrp.*` are three public aliases used interchangeably for the **same product** (the CEO uses all three in conversation; unified branding to be fixed later). A Mental Object is framed as a **proposed new asset class** — conceptually analogous to tokenized real estate or securities, but with consciousness state as the underlying asset (priced similarly to how tokenized music or tokenized real estate is traded).
 
-![Banchenko-Market flow](assets/diagrams/10-banchenko-market.en.svg)
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/10-banchenko-market-mobile.en.svg"><img src="assets/diagrams/10-banchenko-market.en.svg" alt="Banchenko-Market flow"></picture>
 
 - **Client:** End-users (dreamers, artists, forecasters), platforms buying mental-state content, enterprises running GMS-based internal programs.
 - **Offer:** Unified marketplace (ASRP.exchange / ASRP Market) + crypto settlement layer (Kapusta.money, quantum-resistant) + education & certification (Arcanum12th) + forecast layer (GFS) + art certification (ASRP.art).
@@ -154,25 +154,23 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
-| Statement on this page | Evidence | Status |
-|---|---|---|
-| Global art market turnover is about $600 B / year | none on this page; no source cited | **NOT VERIFIED** |
-| ASRP.art is covered by Patent PCT 412362 | listed with its public patent repository (200) in RESEARCH_AND_IP.md, where the status is "Substantive exam"; no registry record is linked | **STATED** |
-| ASRP.art has a prototype platform, research base and bilingual podcast | asrp.tech project page returned 200; content not re-checked; the Axionetic_Sensing_Reactions_Platform_in_Art study repository returned 404 | **STATED** |
-| SPR yields objective, reproducible reaction metrics for artworks | none on this page; no data or protocol linked | **NOT VERIFIED** |
-| ASRP.drift: Patent KZ 413554 | listed in RESEARCH_AND_IP.md with a public patent repository (200) and status "Registration pending"; the page words it as a patent | **STATED** |
-| ASRP.drift has R&D prototypes | none on this page | **NOT VERIFIED** |
-| TikTok @asrp.media has 325 followers and 2.5K likes | tiktok.com/@asrp.media returned 200; counts not re-checked and can change | **STATED** |
-| Arcanum12th has about 10 courses in pilot, direct-sales infrastructure ready, listed price ranges | arcanum12th.education returned 200; courses and prices not re-checked | **STATED** |
-| A reader clicked an ASRP.media banner for a neurointerface device, bought it, and ASRP received the affiliate commission | none on this page; no commission statement or record | **NOT VERIFIED** |
-| ASRP.dance is at research-project stage with no published study; target is activation of normally inactive cortical areas | asrp.tech project page returned 200; the page itself says no study is published; activation is a target, not a result | **STATED** |
-| ASRP.fashion produces fully living biocompatible textiles grown from plants, bacteria and mycelium under hyperbolic and quantum fields | project page and YouTube @ASRPfashion returned 200; existence of the textiles not re-checked | **STATED** |
-| Synthetic garments strip charge from erythrocytes, raising thrombosis risk; living textiles preserve it ("anti-thrombosis apparel") | none on this page; the page says the supporting literature citation is pending and calls it a founder-stated mechanism | **NOT VERIFIED** |
-| Scientific base for ASRP.fashion is Patent KZ 2025/1095.1 (FBHFS) | listed in RESEARCH_AND_IP.md with a public patent repository (200), status "Formal exam done → Substantive" | **STATED** |
-| DAAT crystal is grown in about one month from copper sulfate in a non-stop hyperbolic-geometry field and preserves a "field signature" | none on this page; no protocol or measurement of a "field signature" | **NOT VERIFIED** |
-| DAAT crystal study (recruitment phase); target outcomes are working-memory expansion, noise reduction, cognitive-load capacity, results pending | Hyperbolic_Field_DAAT_Crystal_Study repository not publicly reachable (404); no results exist on this page | **NOT VERIFIED** |
-| Crystals already acquired by top management at a bank (testing phase, name undisclosed) | none on this page; institution unnamed, no purchase record | **NOT VERIFIED** |
-| Individual wearers include persons on the Forbes list (founder's Telegram post of 2026-04-20, 288 views, 2 forwards; names not disclosed) | no link to the post on this page; names withheld | **NOT VERIFIED** |
-| Scientific basis: neuroplasticity, neurogenesis (BDNF, NGF, IGF-1, VEGF), heart-brain coherence, neuroendocrine axes | none on this page; no citation links these mechanisms to the crystal | **NOT VERIFIED** |
-| ASRPshop domain reportedly acquired | none on this page; the page itself marks the URL as pending | **NOT VERIFIED** |
-| GMS: all 5 components are live or in active development | asrp.tech GMS page returned 200; component status not re-checked | **STATED** |
+- **NOT VERIFIED** · Global art market turnover is about $600 B / year<br>*Evidence:* none on this page; no source cited
+- **STATED** · ASRP.art is covered by Patent PCT 412362<br>*Evidence:* listed with its public patent repository (200) in RESEARCH_AND_IP.md, where the status is "Substantive exam"; no registry record is linked
+- **STATED** · ASRP.art has a prototype platform, research base and bilingual podcast<br>*Evidence:* asrp.tech project page returned 200; content not re-checked; the Axionetic_Sensing_Reactions_Platform_in_Art study repository returned 404
+- **NOT VERIFIED** · SPR yields objective, reproducible reaction metrics for artworks<br>*Evidence:* none on this page; no data or protocol linked
+- **STATED** · ASRP.drift: Patent KZ 413554<br>*Evidence:* listed in RESEARCH_AND_IP.md with a public patent repository (200) and status "Registration pending"; the page words it as a patent
+- **NOT VERIFIED** · ASRP.drift has R&D prototypes<br>*Evidence:* none on this page
+- **STATED** · TikTok @asrp.media has 325 followers and 2.5K likes<br>*Evidence:* tiktok.com/@asrp.media returned 200; counts not re-checked and can change
+- **STATED** · Arcanum12th has about 10 courses in pilot, direct-sales infrastructure ready, listed price ranges<br>*Evidence:* arcanum12th.education returned 200; courses and prices not re-checked
+- **NOT VERIFIED** · A reader clicked an ASRP.media banner for a neurointerface device, bought it, and ASRP received the affiliate commission<br>*Evidence:* none on this page; no commission statement or record
+- **STATED** · ASRP.dance is at research-project stage with no published study; target is activation of normally inactive cortical areas<br>*Evidence:* asrp.tech project page returned 200; the page itself says no study is published; activation is a target, not a result
+- **STATED** · ASRP.fashion produces fully living biocompatible textiles grown from plants, bacteria and mycelium under hyperbolic and quantum fields<br>*Evidence:* project page and YouTube @ASRPfashion returned 200; existence of the textiles not re-checked
+- **NOT VERIFIED** · Synthetic garments strip charge from erythrocytes, raising thrombosis risk; living textiles preserve it ("anti-thrombosis apparel")<br>*Evidence:* none on this page; the page says the supporting literature citation is pending and calls it a founder-stated mechanism
+- **STATED** · Scientific base for ASRP.fashion is Patent KZ 2025/1095.1 (FBHFS)<br>*Evidence:* listed in RESEARCH_AND_IP.md with a public patent repository (200), status "Formal exam done → Substantive"
+- **NOT VERIFIED** · DAAT crystal is grown in about one month from copper sulfate in a non-stop hyperbolic-geometry field and preserves a "field signature"<br>*Evidence:* none on this page; no protocol or measurement of a "field signature"
+- **NOT VERIFIED** · DAAT crystal study (recruitment phase); target outcomes are working-memory expansion, noise reduction, cognitive-load capacity, results pending<br>*Evidence:* Hyperbolic_Field_DAAT_Crystal_Study repository not publicly reachable (404); no results exist on this page
+- **NOT VERIFIED** · Crystals already acquired by top management at a bank (testing phase, name undisclosed)<br>*Evidence:* none on this page; institution unnamed, no purchase record
+- **NOT VERIFIED** · Individual wearers include persons on the Forbes list (founder's Telegram post of 2026-04-20, 288 views, 2 forwards; names not disclosed)<br>*Evidence:* no link to the post on this page; names withheld
+- **NOT VERIFIED** · Scientific basis: neuroplasticity, neurogenesis (BDNF, NGF, IGF-1, VEGF), heart-brain coherence, neuroendocrine axes<br>*Evidence:* none on this page; no citation links these mechanisms to the crystal
+- **NOT VERIFIED** · ASRPshop domain reportedly acquired<br>*Evidence:* none on this page; the page itself marks the URL as pending
+- **STATED** · GMS: all 5 components are live or in active development<br>*Evidence:* asrp.tech GMS page returned 200; component status not re-checked

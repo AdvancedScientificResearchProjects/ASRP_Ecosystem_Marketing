@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1022" width="480" height="1022" role="img" aria-labelledby="t d">
+<title id="t">Стек финансирования</title>
+<desc id="d">Семь источников финансирования: меценаты (~$165k накопленно), инвесторы (без долей), краудфандинг (Inspira-X), госзаказы, научные гранты, лицензирование, реклама и партнёрка. Все семь питают операции и R&amp;D, которые питают продукты и патенты. Пунктирная стрелка ведёт от продуктов и патентов обратно к меценатам.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1022' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='26' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · ФИН</text>
+<text x='16' y='56' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Стек финансирования</text>
+<text x='16' y='78' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Семь источников ведут в операции и R&amp;D, затем</text>
+<text x='16' y='97' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>продукты и патенты</text>
+<rect x='36' y='132' width='390' height='94' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='231.0' y='164.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Меценаты</text>
+<text x='231.0' y='187.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>(~$165k накоплено)</text>
+<text x='231.0' y='211.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='middle' font-weight='800'>● АКТИВНО</text>
+<rect x='36' y='238' width='390' height='94' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='231.0' y='270.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Инвесторы</text>
+<text x='231.0' y='293.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>(без долей)</text>
+<text x='231.0' y='317.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='middle' font-weight='800'>○ ОТКРЫТО</text>
+<rect x='36' y='344' width='390' height='94' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='231.0' y='376.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Краудфандинг</text>
+<text x='231.0' y='399.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>(Inspira-X)</text>
+<text x='231.0' y='423.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='middle' font-weight='800'>○ ПЛАНИРУЕТСЯ</text>
+<rect x='36' y='450' width='390' height='71' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='231.0' y='482.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Госзаказы</text>
+<text x='231.0' y='506.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='middle' font-weight='800'>○ ЦЕЛЬ</text>
+<rect x='36' y='533' width='390' height='71' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='231.0' y='565.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Научные гранты</text>
+<text x='231.0' y='589.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='middle' font-weight='800'>◐ В РАБОТЕ</text>
+<rect x='36' y='616' width='390' height='71' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='231.0' y='648.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Лицензирование</text>
+<text x='231.0' y='672.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='middle' font-weight='800'>◐ В РАБОТЕ</text>
+<rect x='36' y='699' width='390' height='71' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='231.0' y='731.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Реклама и партнёрка</text>
+<text x='231.0' y='755.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='middle' font-weight='800'>● АКТИВНО</text>
+<rect x='36' y='800' width='390' height='48' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='231.0' y='833.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>Операции и R&amp;D</text>
+<rect x='36' y='878' width='390' height='48' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='231.0' y='911.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>Продукты и патенты</text>
+<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
+<path d='M429.0,179.0 L456.0,179.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<path d='M429.0,285.0 L456.0,285.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<path d='M429.0,391.0 L456.0,391.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<path d='M429.0,485.5 L456.0,485.5' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<path d='M429.0,568.5 L456.0,568.5' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<path d='M429.0,651.5 L456.0,651.5' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<path d='M429.0,734.5 L456.0,734.5' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<line x1='456' y1='179.0' x2='456' y2='824.0' stroke='#8ea0d6' stroke-width='2'/>
+<path d='M456.0,824.0 L430.0,824.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<path d='M231.0,851.0 L231.0,874.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<defs><marker id='mffcf5c' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffcf5c'/></marker></defs>
+<path d='M32.0,902.0 L18.0,902.0 L18.0,179.0 L32.0,179.0' fill='none' stroke='#ffcf5c' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffcf5c)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<line x1='16' y1='955' x2='56' y2='955' stroke='#ffcf5c' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffcf5c)'/>
+<text x='66' y='960' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пунктирная стрелка: от продуктов и патентов</text>
+<text x='66' y='980' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>обратно к меценатам</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1007" width="480" height="1007" role="img" aria-labelledby="t d">
+<title id="t">Частотная лестница контента</title>
+<desc id="d">Частотная лестница контента. ASRP.science: Рецензируемая статья, 1K читателей; ASRP.media: Научпоп-статья, 100K читателей; YouTube @ASRPtech: Видео-разбор, 1M зрителей; TikTok / Shorts / Reels: 30-сек хук, 10M просмотров; Arcanum12th_BOT: Вход в воронку; Arcanum12th.education: Курс. Партнёрская продажа (Баннеры партнёров Amazon).</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1007' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='26' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · ЛЕСТНИЦА</text>
+<text x='16' y='56' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Частотная лестница контента</text>
+<text x='16' y='78' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>От статьи в журнале вниз до короткого видео, бота и</text>
+<text x='16' y='97' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>курса</text>
+<rect x='16' y='132' width='300' height='93' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='166.0' y='164.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>ASRP.science</text>
+<text x='166.0' y='187.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Рецензируемая статья</text>
+<text x='166.0' y='210.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1K читателей</text>
+<rect x='36' y='255' width='300' height='93' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='186.0' y='287.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>ASRP.media</text>
+<text x='186.0' y='310.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Научпоп-статья</text>
+<text x='186.0' y='333.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>100K читателей</text>
+<rect x='56' y='378' width='300' height='93' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='206.0' y='410.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>YouTube @ASRPtech</text>
+<text x='206.0' y='433.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Видео-разбор</text>
+<text x='206.0' y='456.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1M зрителей</text>
+<rect x='76' y='501' width='300' height='93' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='226.0' y='533.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>TikTok / Shorts / Reels</text>
+<text x='226.0' y='556.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>30-сек хук</text>
+<text x='226.0' y='579.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>10M просмотров</text>
+<rect x='96' y='624' width='300' height='70' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='246.0' y='656.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Arcanum12th_BOT</text>
+<text x='246.0' y='679.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Вход в воронку</text>
+<rect x='116' y='724' width='300' height='70' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='266.0' y='756.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Arcanum12th.education</text>
+<text x='266.0' y='779.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Курс</text>
+<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
+<path d='M76.0,228.0 L76.0,251.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<path d='M96.0,351.0 L96.0,374.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<path d='M116.0,474.0 L116.0,497.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<path d='M136.0,597.0 L136.0,620.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<path d='M156.0,697.0 L156.0,720.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
+<rect x='16' y='864' width='260' height='47' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='146.0' y='896.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Партнёрская продажа</text>
+<defs><marker id='mffcf5c' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffcf5c'/></marker></defs>
+<path d='M339.0,301.5 L466.0,301.5 L466.0,887.5 L280.0,887.5' fill='none' stroke='#ffcf5c' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffcf5c)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<text x='362' y='861.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>Баннеры партнёров</text>
+<text x='362' y='878.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>Amazon</text>
+<line x1='16' y1='940' x2='56' y2='940' stroke='#ffcf5c' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffcf5c)'/>
+<text x='66' y='945' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пунктир: партнёрские баннеры ведут к</text>
+<text x='66' y='965' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>партнёрской продаже</text>
+</svg>

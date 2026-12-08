@@ -67,10 +67,21 @@ def range_bar(o, y, lo, hi, vmax, tx0, tx1, color, label, sub, value_text):
         o.append(text("%.1f" % (x1 - 12), y + 28, value_text, 15, INK, "end", 800, 0, x1 - x0 - 24))
 
 
-def axis_ticks(o, y, vmax, tx0, tx1, unit, step):
+def _tick_label(val, ru=False):
+    """True tick value in USD as a short label: 0, 200K, 1M, 1.2M (RU: 200 тыс., 1,2 млн)."""
+    if val == 0:
+        return "0"
+    if val >= 1e6:
+        n, u = "%g" % round(val / 1e6, 3), (" млн" if ru else "M")
+    else:
+        n, u = "%g" % round(val / 1e3, 3), (" тыс." if ru else "K")
+    return (n.replace(".", ",") if ru else n) + u
+
+
+def axis_ticks(o, y, vmax, tx0, tx1, unit, step, ru=False):
     for v in range(0, int(vmax / step) + 1):
         x = tx0 + v * step * (tx1 - tx0) / vmax
-        lbl = ("%d" % int(v)) + unit
+        lbl = _tick_label(v * step, ru)
         o.append(text("%.1f" % x, y, lbl, FS_MIN, MUTED, "middle", 400, 0, 90))
 
 
@@ -276,7 +287,7 @@ def dashboard(lang):
         else:
             o.append(text("%.1f" % (x1 - 12), y + 31, val, 15, INK, "end", 800, 0, x1 - x0 - 24))
         y += 88
-    axis_ticks(o, y + 6, vmax, tx0, tx1, "M", 5e6)
+    axis_ticks(o, y + 6, vmax, tx0, tx1, "M", 5e6, lang == "ru")
 
     # computed core glass panel with 3D stacked segments
     py, ph = 470, 172
@@ -425,10 +436,13 @@ VAL_SUB = {
 
 def subsystems(lang):
     c = VAL_SUB[lang]
-    W, H = 1200, 1010
+    W = 1200
+    foot_lines = wrap(c["foot"], FS_MIN, W - 48)
+    # rows (40 px each from y=118) + the no-bar row, then legend (H-92) and footer (H-40...)
+    H = max(1010, 118 + 40 * len(c["rows"]) + 15 + 60 + 92 + 18 * (len(foot_lines) - 1))
     o = [svg_open(W, H, c["title"], c["desc"])]
     radial_glow(o, 1000, 90, 260, BLUE, 0.13)
-    radial_glow(o, 150, 880, 240, VIOLET, 0.12)
+    radial_glow(o, 150, H - 130, 240, VIOLET, 0.12)
     starfield(o, W, H, n=100, seed=11)
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
@@ -463,7 +477,8 @@ def subsystems(lang):
     lx = lx + 20 + int(text_width(c["legend"][0], FS_SMALL)) + 34
     o.append("<circle cx='%d' cy='%d' r='5' fill='%s'/>" % (lx + 6, ly - 4, GOLD))
     o.append(text(lx + 20, ly, c["legend"][1], FS_SMALL, MUTED, "start", 400, 0, 420))
-    o.append(text(24, H - 40, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
+    for j, ln in enumerate(foot_lines):
+        o.append(text(24, H - 40 - 18 * (len(foot_lines) - 1 - j), ln, FS_MIN, MUTED, "start", 400, 0, W - 48))
     credit(o, W, H, 1)
     o.append("</svg>\n")
     return "\n".join(o)
@@ -571,7 +586,7 @@ def scenarios(lang):
         else:
             o.append(text("%.1f" % (x1 - 12), y + 31, val, 15, INK, "end", 800, 0, x1 - x0 - 24))
         y += 66
-    axis_ticks(o, y + 6, vmax, tx0, tx1, "M", 5e6)
+    axis_ticks(o, y + 6, vmax, tx0, tx1, "M", 5e6, lang == "ru")
 
     # glass ladder panel
     py = 350
@@ -703,17 +718,30 @@ VAL_TENDERS = {
 
 def tenders(lang):
     c = VAL_TENDERS[lang]
-    W, H = 1200, 664
+    W = 1200
+    cw, gap = 272, 20
+    x0 = 24
+
+    def _card_lines(item, status):
+        return wrap(item, FS_SMALL, cw - 28, True), wrap(status, FS_MIN, cw - 28, True)
+
+    def _card_h(item, status):
+        a, b = _card_lines(item, status)
+        return max(88, 34 + 19 * len(a) + 18 * len(b))
+
+    nrows = max(len(col_items) for col_items in c["cols"])
+    row_h = [max([_card_h(*col_items[r]) for col_items in c["cols"] if r < len(col_items)] or [88])
+             for r in range(nrows)]
+    env_y = max(556, 196 + sum(row_h) + 16 * nrows + 16)
+    H = env_y + 108
     o = [svg_open(W, H, c["title"], c["desc"])]
     radial_glow(o, 950, 100, 260, GREEN, 0.12)
-    radial_glow(o, 170, 560, 240, GOLD, 0.11)
+    radial_glow(o, 170, H - 104, 240, GOLD, 0.11)
     starfield(o, W, H, n=90, seed=31)
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
 
-    cw, gap = 272, 20
-    x0 = 24
     for i, (name, note, col) in enumerate(c["stages"]):
         x = x0 + i * (cw + gap)
         glass(o, x, 104, cw, 64, col, 0.55, RADIUS, glow_col=col)
@@ -722,15 +750,15 @@ def tenders(lang):
         o.append(text(x + 14, 130, name, 15, INK, "start", 700, 0, cw - 28))
         o.append(text(x + 14, 154, note, FS_SMALL, MUTED, "start", 400, 0, cw - 28))
         yy = 196
-        for item, status in c["cols"][i]:
-            ih = 88
+        for r, (item, status) in enumerate(c["cols"][i]):
+            ih = row_h[r]
             glass(o, x, yy, cw, ih, col, 0.42, RADIUS)
-            lines = wrap(item, FS_SMALL, cw - 28, True)
+            lines, slines = _card_lines(item, status)
             ty = yy + 26
             for ln in lines:
                 o.append(text(x + 14, ty, ln, FS_SMALL, INK, "start", 600, 0, cw - 28))
                 ty += 19
-            for sl in wrap(status, FS_MIN, cw - 28, True):
+            for sl in slines:
                 o.append(text(x + 14, ty + 6, sl, FS_MIN, col, "start", 800, 0, cw - 28))
                 ty += 18
             yy += ih + 16
@@ -741,8 +769,8 @@ def tenders(lang):
                      % (x + cw + 2, x + cw + gap - 4, TEAL))
     o.append("<defs><marker id='vup' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' "
              "orient='auto'><path d='M0,0 L10,5 L0,10z' fill='%s'/></marker></defs>" % TEAL)
-    glass(o, 24, 556, 1148, 38, GOLD, 0.4, 19)
-    o.append(text(598, 580, c["envelope"], FS_SMALL, INK, "middle", 700, 0, 1114))
+    glass(o, 24, env_y, 1148, 38, GOLD, 0.4, 19)
+    o.append(text(598, env_y + 24, c["envelope"], FS_SMALL, INK, "middle", 700, 0, 1114))
     o.append(text(24, H - 38, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
     credit(o, W, H, 1)
     o.append("</svg>\n")
@@ -823,7 +851,7 @@ def crowdfunding(lang):
         else:
             o.append(text("%.1f" % (x1 - 12), y + 31, val, 15, INK, "end", 800, 0, x1 - x0 - 24))
         y += 68
-    axis_ticks(o, y + 6, vmax, tx0, tx1, "K", 200e3)
+    axis_ticks(o, y + 6, vmax, tx0, tx1, "K", 200e3, lang == "ru")
     rnd = _rnd.Random(5)
     for _ in range(14):
         px = rnd.uniform(430, 1140); py0 = rnd.uniform(300, 440)
@@ -930,20 +958,37 @@ VAL_MAP = {
 
 def comp_map(lang):
     c = VAL_MAP[lang]
-    W, H = 1200, 680
+    W = 1200
+    cw, gap = 372, 18
+
+    def _layout(title, lines, method):
+        """Wrapped text blocks of one card and the card height they need."""
+        tl = wrap(title, 15, cw - 32, True)
+        ty = max(30 + 22 * len(tl) + 2, 56)
+        body = [ln for line in lines for ln in wrap(line, FS_SMALL, cw - 32)]
+        ty += 19 * len(body)
+        ml = wrap(method, FS_SMALL, cw - 32, True)
+        ty += 18 * len(ml)
+        return tl, body, ml, ty + 4
+
+    lay = [_layout(t, ls, m) for (t, ls, m, _) in c["cards"]]
+    nrows = (len(lay) + 2) // 3
+    row_h = [max([lay[i][3] for i in range(r * 3, min(len(lay), r * 3 + 3))] + [152]) for r in range(nrows)]
+    row_y = [100 + sum(row_h[:r]) + 16 * r for r in range(nrows)]
+    H = max(680, row_y[-1] + row_h[-1] + 92)
     o = [svg_open(W, H, c["title"], c["desc"])]
     radial_glow(o, 980, 100, 260, TEAL, 0.13)
-    radial_glow(o, 160, 600, 250, VIOLET, 0.12)
+    radial_glow(o, 160, H - 80, 250, VIOLET, 0.12)
     starfield(o, W, H, n=95, seed=59)
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
 
-    cw, ch, gap = 372, 152, 18
     for i, (title, lines, method, col) in enumerate(c["cards"]):
         row, col_i = divmod(i, 3)
+        ch = row_h[row]
         x = 24 + col_i * (cw + gap)
-        y = 100 + row * (ch + 16)
+        y = row_y[row]
         glass(o, x, y, cw, ch, col, 0.5, RADIUS, glow_col=col if i < 3 else None)
         if i < 3:
             o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='none' stroke='%s' "
@@ -952,16 +997,16 @@ def comp_map(lang):
                      "</rect>" % (x + 3, y + 3, cw - 6, ch - 6, RADIUS - 2, col))
         o.append("<path d='M%d,%d L%d,%d L%d,%d L%d,%d Z' fill='%s' opacity='0.85'/>"
                  % (x, y, x + cw, y, x + cw + 8, y - 8, x + 8, y - 8, _shade(col, 1.5)))
+        tl, body, ml, _ = lay[i]
         ty = y + 30
-        for tl in wrap(title, 15, cw - 32, True):
-            o.append(text(x + 16, ty, tl, 15, INK, "start", 700, 0, cw - 32))
+        for t in tl:
+            o.append(text(x + 16, ty, t, 15, INK, "start", 700, 0, cw - 32))
             ty += 22
         ty = max(ty + 2, y + 56)
-        for line in lines:
-            for ln in wrap(line, FS_SMALL, cw - 32):
-                o.append(text(x + 16, ty, ln, FS_SMALL, MUTED, "start", 400, 0, cw - 32))
-                ty += 19
-        for ln in wrap(method, FS_SMALL, cw - 32, True):
+        for ln in body:
+            o.append(text(x + 16, ty, ln, FS_SMALL, MUTED, "start", 400, 0, cw - 32))
+            ty += 19
+        for ln in ml:
             o.append(text(x + 16, ty + 4, ln, FS_SMALL, col, "start", 800, 0, cw - 32))
             ty += 18
     o.append(text(24, H - 40, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
@@ -1122,7 +1167,7 @@ VAL_BRIDGE = {
             ("+ Образование", "$0,125 млн", GOLD),
             ("+ Тракция", "$0,082 млн", GREEN),
             ("Пол «как есть»", "≈$2,14 млн", GREEN),
-            ("База / Верх", "$4–6 · $10–22 м", VIOLET),
+            ("База / Верх", "$4–6 · $10–22 млн", VIOLET),
         ],
         "drivers_lbl": "Драйверы базы: выдан патент · контракт B2G/B2B · разгон магазина · индексация журнала",
         "foot": "Шаги моста — раскрытые середины разных линз; они объясняют пол, а не обещают его.",
@@ -1380,10 +1425,15 @@ VAL_FUNDING = {
 
 def funding(lang):
     c = VAL_FUNDING[lang]
-    W, H = 1200, 760
+    W = 1200
+    cal_lines = wrap(c["cal_lbl"], FS_MIN, 500)
+    foot_lines = wrap(c["foot"], FS_MIN, 500)
+    n_right = len(cal_lines) + len(foot_lines)
+    ph = max(118, 17 * n_right + 46)      # glass panel grows with the right-hand text
+    H = max(760, 122 + 36 * len(c["rows"]) + 16 + ph + 60)
     o = [svg_open(W, H, c["title"], c["desc"])]
     radial_glow(o, 980, 100, 270, BLUE, 0.13)
-    radial_glow(o, 160, 640, 240, GOLD, 0.12)
+    radial_glow(o, 160, H - 120, 240, GOLD, 0.12)
     starfield(o, W, H, n=100, seed=101)
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
@@ -1401,15 +1451,18 @@ def funding(lang):
         o.append(text(1016, y + 15, note, FS_MIN, MUTED, "start", 400, 0, 170))
         y += 36
 
-    glass(o, 24, y + 16, W - 48, 118, GOLD, 0.5, RADIUS + 2, glow_col=GOLD)
+    glass(o, 24, y + 16, W - 48, ph, GOLD, 0.5, RADIUS + 2, glow_col=GOLD)
     o.append(text(44, y + 48, c["total_lbl"], FS_KICKER, INK, "start", 800, 0.6, 520))
     glow_num(o, 44, y + 92, c["total_val"], 30, GREEN, "start", 800, 260)
     o.append(text(360, y + 92, c["total_range"], FS_SMALL, MUTED, "start", 400, 0, 300))
-    o.append(text(660, y + 52, c["cal_lbl"][:56], FS_MIN, MUTED, "start", 400, 0, 500))
-    o.append(text(660, y + 74, c["cal_lbl"][56:], FS_MIN, MUTED, "start", 400, 0, 500))
-    fl = wrap(c["foot"], FS_MIN, 500)
-    for j, ln in enumerate(fl[:4]):
-        o.append(text(660, y + 48 + j * 17, ln, FS_MIN, GOLD if j == 0 else MUTED, "start", 400, 0, 500))
+    ry = y + 48
+    for ln in cal_lines:
+        o.append(text(660, ry, ln, FS_MIN, MUTED, "start", 400, 0, 500))
+        ry += 17
+    ry += 6
+    for j, ln in enumerate(foot_lines):
+        o.append(text(660, ry, ln, FS_MIN, GOLD if j == 0 else MUTED, "start", 400, 0, 500))
+        ry += 17
     credit(o, W, H, 1)
     o.append("</svg>\n")
     return "\n".join(o)
@@ -1483,6 +1536,16 @@ VAL_BANCHENKO = {
     },
 }
 
+def _range_label(lo, hi, ru=False):
+    """Real range from the bars data: EN in billions ($0.1–0.5B); RU in the unit word of the bar label."""
+    if ru and hi < 1e9:
+        a, b, u = lo / 1e6, hi / 1e6, " млн"
+    else:
+        a, b, u = lo / 1e9, hi / 1e9, (" млрд" if ru else "B")
+    f = lambda v: ("%g" % round(v, 3)).replace(".", ",") if ru else "%g" % round(v, 3)
+    return "$%s–%s%s" % (f(a), f(b), u)
+
+
 def banchenko(lang):
     c = VAL_BANCHENKO[lang]
     W, H = 1200, 800
@@ -1502,8 +1565,11 @@ def banchenko(lang):
         o.append(text(24, y + 16, label, FS_SMALL, INK, "start", 600, 0, tx0 - 24 - 12))
         bw = max((tx1 - tx0) * hi / vmax, 4)
         bar3d_h(o, tx0, y, bw, 18, col, depth=6, shimmer=(bw > 100))
-        o.append(text("%.1f" % (tx0 + bw + 8), y + 15, "$%s–%s" % ("{:,.0f}".format(lo/1e9).rstrip('.0'), "{:,.0f}".format(hi/1e9).rstrip('.0')) + "B",
-                      FS_MIN, col, "start", 700, 0, 90))
+        rl = _range_label(lo, hi, lang == "ru")
+        if tx0 + bw + 8 + text_width(rl, FS_MIN, True) + 8 <= 996:
+            o.append(text("%.1f" % (tx0 + bw + 8), y + 15, rl, FS_MIN, col, "start", 700, 0, 996 - (tx0 + bw + 8)))
+        else:   # longest bar: the label would run into the note column, so it sits inside the bar end
+            o.append(text("%.1f" % (tx0 + bw - 12), y + 15, rl, FS_MIN, BG0, "end", 700, 0, bw - 24))
         o.append(text(996, y + 15, note, FS_MIN, MUTED, "start", 400, 0, 185))
         y += 36
 
@@ -1547,11 +1613,8 @@ def write_all():
     for lang in ("en", "ru"):
         for name, fn in charts.items():
             svg = fn(lang)
-            if not acceptance_gate(svg, 1200, {"dashboard": 800, "subsystems": 1010,
-                                               "scenarios": 820, "tenders": 664,
-                                               "crowdfunding": 520, "map": 680,
-                                               "lenses": 700, "bridge": 640, "store": 620, "funding": 760, "banchenko": 800}[name],
-                                  "%s.%s" % (name, lang)):
+            vb = _re.search(r'viewBox="0 0 (\d+) (\d+)"', svg)
+            if not acceptance_gate(svg, int(vb.group(1)), int(vb.group(2)), "%s.%s" % (name, lang)):
                 ok = False
                 continue
             write("docs/assets/infographics/valuation-%s.%s.svg" % (name, lang), svg)

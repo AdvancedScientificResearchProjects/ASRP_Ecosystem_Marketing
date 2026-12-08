@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2082" width="480" height="2082" role="img" aria-labelledby="t d">
+<title id="t">SCENARIO — not a fact: ASRP revenue lines</title>
+<desc id="d">SCENARIO, not a fact. Low / base / high outputs: S01 €21,080 / €105,398 / €421,592; S02 $54,817 / $219,269 / $1,096,346; S03 $450 / $4,500 / $22,500; S08 $47,500 / $237,500. Repository model lines for comparison: C15 $20 K to $100 K, C14 $10 K to $50 K per year.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='2082' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>SCENARIO</text>
+<text x='24' y='68' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>SCENARIO — not a fact: ASRP</text>
+<text x='24' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>revenue lines</text>
+<text x='24' y='124' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Low / base / high; each row has its own linear scale from</text>
+<text x='24' y='144' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>0</text>
+<g transform='translate(0,66)'>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='700'>Illustration only: outputs follow from the</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='700'>assumptions A01–A03 and registered inputs;</text>
+<text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='700'>no revenue is evidenced yet.</text>
+<rect x='24' y='178' width='432' height='327' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
+<text x='40' y='206' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>ASRP.science APC revenue at the OpenAPC</text>
+<text x='40' y='228' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>average, low / base / high article counts</text>
+<text x='40' y='250' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>EUR per year</text>
+<text x='40' y='273' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Assumption A01: paid articles per year, low / base /</text>
+<text x='40' y='294' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>high = 10 / 50 / 200.</text>
+<line x1='52.0' y1='337.0' x2='428.0' y2='337.0' stroke='#2a3b78' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='52.0' y1='331.0' x2='52.0' y2='343.0' stroke='#8ea0d6' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='68.8' y1='337.0' x2='387.7' y2='337.0' stroke='#ffa657' stroke-width='4' stroke-opacity='0.8'/>
+<circle cx='68.8' cy='337.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<path d='M135.9,328.0 L144.9,337.0 L135.9,346.0 L126.9,337.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<circle cx='387.7' cy='337.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<circle cx='52.0' cy='366.0' r='6' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='68' y='371' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='800'>low €21,080</text>
+<path d='M52.0,382.0 L60.0,390.0 L52.0,398.0 L44.0,390.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='68' y='395' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='800'>base €105,398</text>
+<circle cx='52.0' cy='414.0' r='6' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='68' y='419' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='800'>high €421,592</text>
+<text x='40' y='447' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Formula S01: [A01.lo * R7-070 / R7-069, A01.base</text>
+<text x='40' y='468' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>* R7-070 / R7-069, A01.hi * R7-070 / R7-069]</text>
+<rect x='24' y='517' width='432' height='452' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
+<text x='40' y='545' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Arcanum12th subscription revenue at Gaia's</text>
+<text x='40' y='567' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>revenue per member, low / base / high</text>
+<text x='40' y='589' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>member counts</text>
+<text x='40' y='611' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD per year</text>
+<text x='40' y='634' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Assumption A02: paying members, low / base / high =</text>
+<text x='40' y='655' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>500 / 2,000 / 10,000.</text>
+<line x1='52.0' y1='698.0' x2='428.0' y2='698.0' stroke='#2a3b78' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='52.0' y1='692.0' x2='52.0' y2='704.0' stroke='#8ea0d6' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='68.8' y1='698.0' x2='387.7' y2='698.0' stroke='#ffa657' stroke-width='4' stroke-opacity='0.8'/>
+<circle cx='68.8' cy='698.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<path d='M119.1,689.0 L128.1,698.0 L119.1,707.0 L110.1,698.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<circle cx='387.7' cy='698.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<circle cx='52.0' cy='727.0' r='6' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='68' y='732' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='800'>low $54,817</text>
+<path d='M52.0,743.0 L60.0,751.0 L52.0,759.0 L44.0,751.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='68' y='756' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='800'>base $219,269</text>
+<circle cx='52.0' cy='775.0' r='6' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='68' y='780' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='800'>high $1,096,346</text>
+<rect x='58.1' y='804.0' width='24.5' height='16.0' rx='8' fill='#a78bfa' fill-opacity='0.25' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='40' y='840' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>repository model C15 (education): $20 K – $100</text>
+<text x='40' y='861' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>K</text>
+<text x='40' y='890' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Formula S02: [A02.lo * R7-036 * 1e6 / R7-037,</text>
+<text x='40' y='911' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>A02.base * R7-036 * 1e6 / R7-037, A02.hi *</text>
+<text x='40' y='932' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R7-036 * 1e6 / R7-037]</text>
+<rect x='24' y='981' width='432' height='452' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
+<text x='40' y='1009' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Affiliate commission at the Amazon</text>
+<text x='40' y='1031' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Associates books rate, low / base / high</text>
+<text x='40' y='1053' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>driven sales</text>
+<text x='40' y='1075' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD per year</text>
+<text x='40' y='1098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Assumption A03: partner sales driven by ASRP links</text>
+<text x='40' y='1119' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>per year, low / base / high = 10,000 / 100,000 /</text>
+<text x='40' y='1140' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>500,000.</text>
+<line x1='52.0' y1='1183.0' x2='428.0' y2='1183.0' stroke='#2a3b78' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='52.0' y1='1177.0' x2='52.0' y2='1189.0' stroke='#8ea0d6' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='55.0' y1='1183.0' x2='203.1' y2='1183.0' stroke='#ffa657' stroke-width='4' stroke-opacity='0.8'/>
+<circle cx='55.0' cy='1183.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<path d='M82.2,1174.0 L91.2,1183.0 L82.2,1192.0 L73.2,1183.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<circle cx='203.1' cy='1183.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<circle cx='52.0' cy='1212.0' r='6' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='68' y='1217' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='800'>low $450</text>
+<path d='M52.0,1228.0 L60.0,1236.0 L52.0,1244.0 L44.0,1236.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='68' y='1241' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='800'>base $4,500</text>
+<circle cx='52.0' cy='1260.0' r='6' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='68' y='1265' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='800'>high $22,500</text>
+<rect x='119.1' y='1289.0' width='268.6' height='16.0' rx='8' fill='#a78bfa' fill-opacity='0.25' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='40' y='1325' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>repository model C14 (ads + affiliate): $10 K –</text>
+<text x='40' y='1346' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>$50 K</text>
+<text x='40' y='1375' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Formula S03: [A03.lo * R7-006 / 100, A03.base *</text>
+<text x='40' y='1396' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R7-006 / 100, A03.hi * R7-006 / 100]</text>
+<rect x='24' y='1445' width='432' height='325' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
+<text x='40' y='1473' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Net proceeds of the repository's base</text>
+<text x='40' y='1495' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>crowdfunding goal after the Kickstarter</text>
+<text x='40' y='1517' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>platform fee</text>
+<text x='40' y='1539' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD</text>
+<text x='40' y='1562' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Inputs: repository goal C07, low / high = 50,000 /</text>
+<text x='40' y='1583' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>250,000; platform fee R9-052 = 5%.</text>
+<line x1='52.0' y1='1626.0' x2='428.0' y2='1626.0' stroke='#2a3b78' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='52.0' y1='1620.0' x2='52.0' y2='1632.0' stroke='#8ea0d6' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='119.1' y1='1626.0' x2='387.7' y2='1626.0' stroke='#ffa657' stroke-width='4' stroke-opacity='0.8'/>
+<circle cx='119.1' cy='1626.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<circle cx='387.7' cy='1626.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<circle cx='52.0' cy='1655.0' r='6' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='68' y='1660' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='800'>low $47,500</text>
+<circle cx='52.0' cy='1679.0' r='6' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='68' y='1684' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='800'>high $237,500</text>
+<text x='40' y='1712' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Formula S08: [C07.lo * (1 - R9-052 / 100), C07.hi</text>
+<text x='40' y='1733' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>* (1 - R9-052 / 100)]</text>
+<line x1='24.0' y1='1782.0' x2='456.0' y2='1782.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1806' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: OpenAPC (institutional APC cost data); OpenAPC</text>
+<text x='24' y='1827' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(Bielefeld University Library et al.); Gaia, Inc. (8-K</text>
+<text x='24' y='1848' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Ex.99.1, SEC EDGAR); Amazon; Kickstarter, PBC</text>
+<text x='24' y='1869' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(company blog) (rows R7-006, R7-036, R7-037,</text>
+<text x='24' y='1890' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R7-069, R7-070, R9-052); repository claims C07, C14,</text>
+<text x='24' y='1911' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C15; assumptions A01…A03; derived S01…S03, S08;</text>
+<text x='24' y='1932' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>retrieved 2026-12-07 and 2026-12-08.</text>
+<text x='24' y='1953' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - SCENARIO: S01, S02, S03, S08 are</text>
+<text x='24' y='1974' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>computed from assumptions, not observed; C14, C15</text>
+<text x='24' y='1995' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>are the repository's own model lines.</text>
+</g>
+</svg>

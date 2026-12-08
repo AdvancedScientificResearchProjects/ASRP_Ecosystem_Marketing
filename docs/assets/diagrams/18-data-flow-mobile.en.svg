@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1701" width="480" height="1701" role="img" aria-labelledby="t d">
+<title id="t">ASRP data flow: raw biosignals → analytics → outputs</title>
+<desc id="d">Raw-data sources: Arcanum12th courses (extrasensory perception, expanded cognitive perception, TORO, bodybuilding, etc.; students upload on enrolment genetic analysis, EEG, electrodermal GSR, parasympathetic / ANS, medical workup) and Arcanum12th_BOT (dream journal, biosensor stream, geo-distributed, users worldwide). They send raw biological data and the dream and biosensor stream to the analytical layer (AI classification, pattern matching, Kapustin Dream Match Search AI Model, Banchenko Algorithm Extended). Downstream outputs: scientific publications (ResearchGate and journal articles, 8 canonical works), GFS forecasts (geopolitical, markets, geophysical events; sold B2G, B2B, B2C via ASRP Market) and GMS tokens (Mental Objects on QRL, stable neural patterns EEG / MEG / fMRI, tokenised consciousness states; traded on ASRP.exchange / ASRP Market / stock.asrp.*). Prediction outcomes go to the Kapusta rating substrate (motivation, stimulation, filtering), which feeds back: promotes contributors, filters low-quality forecasts, motivates biosensors. Documented in the GFS patent.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1701' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · DATA FLOW</text>
+<text x='16' y='66' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>ASRP data flow</text>
+<text x='16' y='88' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Raw biosignals → analytics → outputs</text>
+<rect x='12' y='118' width='428' height='344' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#34d399'/>
+<text x='28' y='146' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#34d399' text-anchor='start' font-weight='800' letter-spacing='0.6'>RAW DATA</text>
+<rect x='28' y='158' width='396' height='161' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='42' y='189.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Arcanum12th — courses</text>
+<text x='42' y='212.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Extrasensory perception · Expanded cognitive</text>
+<text x='42' y='235.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>perception · TORO · bodybuilding · etc.</text>
+<text x='42' y='258.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Students upload on enrolment:</text>
+<text x='42' y='281.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Genetic analysis · EEG · Electrodermal (GSR)</text>
+<text x='42' y='304.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>· Parasympathetic / ANS · Medical workup</text>
+<rect x='28' y='335' width='396' height='115' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='42' y='366.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Arcanum12th_BOT</text>
+<text x='42' y='389.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Dream journal · Biosensor stream ·</text>
+<text x='42' y='412.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Geo-distributed</text>
+<text x='42' y='435.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Users worldwide</text>
+<rect x='28' y='540' width='396' height='139' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='42' y='572.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Analytical layer</text>
+<text x='42' y='595.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>AI classification · patterns</text>
+<text x='42' y='618.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Pattern matching</text>
+<text x='42' y='641.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Kapustin Dream Match Search AI Model</text>
+<text x='42' y='664.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Banchenko Algorithm Extended</text>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M24.0,238.5 L20.0,238.5 L20.0,501.0 L60.0,501.0 L60.0,536.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='72' y='495.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>raw biological data</text>
+<path d='M300.0,453.0 L300.0,536.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='312' y='493.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>dream + biosensor</text>
+<text x='312' y='510.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>stream</text>
+<rect x='12' y='713' width='428' height='534' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffcf5c'/>
+<text x='28' y='741' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='800' letter-spacing='0.6'>OUTPUTS</text>
+<rect x='28' y='787' width='396' height='115' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='42' y='818.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Scientific publications</text>
+<text x='42' y='841.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ResearchGate + journal articles (see</text>
+<text x='42' y='864.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Complete publication list — 8 canonical</text>
+<text x='42' y='887.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>works)</text>
+<rect x='28' y='942' width='396' height='92' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='42' y='973.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>GFS forecasts</text>
+<text x='42' y='996.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Geopolitical · Markets · Geophysical events</text>
+<text x='42' y='1019.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Sold B2G, B2B, B2C via ASRP Market</text>
+<rect x='28' y='1074' width='396' height='161' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='42' y='1105.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>GMS tokens</text>
+<text x='42' y='1128.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Mental Objects on QRL · Stable neural</text>
+<text x='42' y='1151.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>patterns (EEG / MEG / fMRI) · Tokenised</text>
+<text x='42' y='1174.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>consciousness states</text>
+<text x='42' y='1197.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Traded on ASRP.exchange / ASRP Market /</text>
+<text x='42' y='1220.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>stock.asrp.*</text>
+<path d='M24.0,609.5 L20.0,609.5 L20.0,765.0 L90.0,765.0 L90.0,783.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='102' y='778' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>paper drafts</text>
+<path d='M24.0,609.5 L20.0,609.5 L20.0,920.0 L90.0,920.0 L90.0,938.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='102' y='933' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>forecast candidates</text>
+<path d='M24.0,609.5 L20.0,609.5 L20.0,1052.0 L90.0,1052.0 L90.0,1070.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='102' y='1065' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>objectified states</text>
+<rect x='12' y='1311' width='428' height='316' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#a78bfa'/>
+<text x='28' y='1339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#a78bfa' text-anchor='start' font-weight='800' letter-spacing='0.6'>KAPUSTA</text>
+<rect x='28' y='1355' width='396' height='160' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='42' y='1386.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Rating substrate: motivation + stimulation +</text>
+<text x='42' y='1408.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>filtering</text>
+<text x='42' y='1431.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Forecast accuracy ↑ → contributor status ↑,</text>
+<text x='42' y='1454.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>more Kapusta credited</text>
+<text x='42' y='1477.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Forecast accuracy ↓ → contributor status ↓</text>
+<text x='42' y='1500.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Documented in the GFS patent</text>
+<text x='28' y='1551' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='start' font-weight='600'>filters low-quality forecasts</text>
+<defs><marker id='ma78bfa' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a78bfa'/></marker></defs>
+<path d='M290.7,1546.0 L448.0,1546.0 L448.0,609.5 L428.0,609.5' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<text x='28' y='1581' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='start' font-weight='600'>motivates biosensors</text>
+<path d='M222.2,1576.0 L458.0,1576.0 L458.0,392.5 L428.0,392.5' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<text x='28' y='1611' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='start' font-weight='600'>promotes contributors</text>
+<path d='M236.2,1606.0 L468.0,1606.0 L468.0,238.5 L428.0,238.5' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<path d='M427.0,988.0 L434.0,988.0 L434.0,1279.0 L400.0,1279.0 L400.0,1351.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<text x='390' y='1272.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='end' font-weight='600'>prediction outcomes</text>
+<line x1='16' y1='1645' x2='56' y2='1645' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'/>
+<text x='66' y='1649' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>data and results</text>
+<line x1='16' y1='1671' x2='56' y2='1671' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'/>
+<text x='66' y='1675' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>rating feedback loop</text>
+</svg>

@@ -24,22 +24,22 @@ Each market has a page of its own; the table gives the anchor figure with its st
 
 ## Markets
 
-| Market | Depth | Anchor figure (as printed) | What it measures | Status | V / S / T / other | Gaps | Players | Page |
-|---|---|---|---|---|---|---|---|---|
-| [Cultured meat and cell-based nutrition](markets/cultured_meat.md) | core | $73.9 million (2025) `R1-001` | investment flow: GFI / global cultivated meat sector | **THIRD-PARTY ESTIMATE** | 65 / 6 / 14 / 0 | 18 | 23 | [open](markets/cultured_meat.md) |
-| [Agri-holdings: seeds, crop protection, biostimulants](markets/agri_inputs.md) | core | $28.4 billion (FY2025) `R1-016` | company revenue: Syngenta Group | **VERIFIED** | 51 / 4 / 17 / 1 | 11 | 10 | [open](markets/agri_inputs.md) |
-| [Vertical farming](markets/vertical_farming.md) | context | USD 6.27 billion (2025) `R10-022` | market size estimate: Mordor Intelligence / global vertical farming market | **THIRD-PARTY ESTIMATE** | 10 / 11 / 4 / 0 | 5 | 8 | [open](markets/vertical_farming.md) |
-| [Mushrooms and mycoprotein](markets/mushrooms_mycoprotein.md) | context | $922 million (2025-2026 season) `R1-026` | market size estimate: USDA NASS / US mushroom crop | **VERIFIED** | 30 / 3 / 4 / 0 | 8 | 8 | [open](markets/mushrooms_mycoprotein.md) |
-| [Bioreactors: spirulina, chlorella, microalgae](markets/microalgae.md) | core | approximately 64 000 tonnes (2020) `R2-007` | production: FAO / world microalgae cultivation | **VERIFIED** | 47 / 6 / 9 / 1 | 13 | 11 | [open](markets/microalgae.md) |
-| [Pharma and bioprocess](markets/pharma.md) | context | $2.6Tn (by 2030 (forecast)) `R3-001` | forecast: IQVIA Institute / global medicines | **VERIFIED** | 33 / 2 / 6 / 0 | 5 | 4 | [open](markets/pharma.md) |
-| [Dietary supplements and nutrition ingredients](markets/dietary_supplements.md) | core | USD 209.5 billion (2025) `R3-010` | market size estimate: Grand View Research / global dietary supplements | **THIRD-PARTY ESTIMATE** | 156 / 7 / 6 / 0 | 16 | 14 | [open](markets/dietary_supplements.md) |
-| [Probiotics](markets/probiotics.md) | core | USD 76.59 billion (2025) `R3-020` | market size estimate: MarketsandMarkets / global probiotics | **THIRD-PARTY ESTIMATE** | 93 / 12 / 2 / 1 | 14 | 17 | [open](markets/probiotics.md) |
-| [Neurotechnology, BCI and biohybrid compute](markets/neurotech_bci.md) | core | $7.3 billion (2020) `R5-001` | investment flow: UNESCO (counter not named) / global neurotech sector | **SECONDARY** | 94 / 10 / 10 / 3 | 19 | 28 | [open](markets/neurotech_bci.md) |
-| [Gut-health functional beverages](markets/gut_health_beverages.md) | core | USD 4.8 billion (2025) `R3-036` | market size estimate: Grand View Research / global kombucha | **THIRD-PARTY ESTIMATE** | 29 / 11 / 5 / 0 | 8 | 13 | [open](markets/gut_health_beverages.md) |
-| [Defense R&D funding](markets/defense_rd.md) | core | $143.7 billion (FY2025) `R6-001` | budget: US DoD (all components) | **VERIFIED** | 100 / 9 / 0 / 0 | 17 | 18 | [open](markets/defense_rd.md) |
-| [Wound care (military and civilian)](markets/wound_care.md) | core | 1,793 (FY2025 (year ended 31…) `R6-008` | segment revenue: Smith+Nephew plc | **VERIFIED** | 123 / 5 / 6 / 0 | 12 | 18 | [open](markets/wound_care.md) |
-| [Sports nutrition](markets/sports_nutrition.md) | core | USD 71.6 billion (2025) `R4-015` | market size estimate: Grand View Research | **THIRD-PARTY ESTIMATE** | 92 / 3 / 9 / 0 | 14 | 15 | [open](markets/sports_nutrition.md) |
-| [Personalised nutrition](markets/personalized_nutrition.md) | core | USD 16.32 billion (2025) `R4-032` | market size estimate: Mordor Intelligence | **THIRD-PARTY ESTIMATE** | 44 / 8 / 7 / 0 | 12 | 18 | [open](markets/personalized_nutrition.md) |
+| Market | Anchor figure, status and counts |
+|---|---|
+| [Cultured meat and cell-based nutrition](markets/cultured_meat.md)<br>core | $73.9 million (2025) `R1-001`<br>investment flow: GFI / global cultivated meat sector<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 18 · Players: 23<br>Rows: 65 verified · 6 secondary · 14 third-party · 0 other |
+| [Agri-holdings: seeds, crop protection, biostimulants](markets/agri_inputs.md)<br>core | $28.4 billion (FY2025) `R1-016`<br>company revenue: Syngenta Group<br>**VERIFIED**<br>Gaps: 11 · Players: 10<br>Rows: 51 verified · 4 secondary · 17 third-party · 1 other |
+| [Vertical farming](markets/vertical_farming.md)<br>context | USD 6.27 billion (2025) `R10-022`<br>market size estimate: Mordor Intelligence / global vertical farming market<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 5 · Players: 8<br>Rows: 10 verified · 11 secondary · 4 third-party · 0 other |
+| [Mushrooms and mycoprotein](markets/mushrooms_mycoprotein.md)<br>context | $922 million (2025-2026 season) `R1-026`<br>market size estimate: USDA NASS / US mushroom crop<br>**VERIFIED**<br>Gaps: 8 · Players: 8<br>Rows: 30 verified · 3 secondary · 4 third-party · 0 other |
+| [Bioreactors: spirulina, chlorella, microalgae](markets/microalgae.md)<br>core | approximately 64 000 tonnes (2020) `R2-007`<br>production: FAO / world microalgae cultivation<br>**VERIFIED**<br>Gaps: 13 · Players: 11<br>Rows: 47 verified · 6 secondary · 9 third-party · 1 other |
+| [Pharma and bioprocess](markets/pharma.md)<br>context | $2.6Tn (by 2030 (forecast)) `R3-001`<br>forecast: IQVIA Institute / global medicines<br>**VERIFIED**<br>Gaps: 5 · Players: 4<br>Rows: 33 verified · 2 secondary · 6 third-party · 0 other |
+| [Dietary supplements and nutrition ingredients](markets/dietary_supplements.md)<br>core | USD 209.5 billion (2025) `R3-010`<br>market size estimate: Grand View Research / global dietary supplements<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 16 · Players: 14<br>Rows: 156 verified · 7 secondary · 6 third-party · 0 other |
+| [Probiotics](markets/probiotics.md)<br>core | USD 76.59 billion (2025) `R3-020`<br>market size estimate: MarketsandMarkets / global probiotics<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 14 · Players: 17<br>Rows: 93 verified · 12 secondary · 2 third-party · 1 other |
+| [Neurotechnology, BCI and biohybrid compute](markets/neurotech_bci.md)<br>core | $7.3 billion (2020) `R5-001`<br>investment flow: UNESCO (counter not named) / global neurotech sector<br>**SECONDARY**<br>Gaps: 19 · Players: 28<br>Rows: 94 verified · 10 secondary · 10 third-party · 3 other |
+| [Gut-health functional beverages](markets/gut_health_beverages.md)<br>core | USD 4.8 billion (2025) `R3-036`<br>market size estimate: Grand View Research / global kombucha<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 8 · Players: 13<br>Rows: 29 verified · 11 secondary · 5 third-party · 0 other |
+| [Defense R&D funding](markets/defense_rd.md)<br>core | $143.7 billion (FY2025) `R6-001`<br>budget: US DoD (all components)<br>**VERIFIED**<br>Gaps: 17 · Players: 18<br>Rows: 100 verified · 9 secondary · 0 third-party · 0 other |
+| [Wound care (military and civilian)](markets/wound_care.md)<br>core | 1,793 (FY2025 (year ended 31…) `R6-008`<br>segment revenue: Smith+Nephew plc<br>**VERIFIED**<br>Gaps: 12 · Players: 18<br>Rows: 123 verified · 5 secondary · 6 third-party · 0 other |
+| [Sports nutrition](markets/sports_nutrition.md)<br>core | USD 71.6 billion (2025) `R4-015`<br>market size estimate: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 14 · Players: 15<br>Rows: 92 verified · 3 secondary · 9 third-party · 0 other |
+| [Personalised nutrition](markets/personalized_nutrition.md)<br>core | USD 16.32 billion (2025) `R4-032`<br>market size estimate: Mordor Intelligence<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 12 · Players: 18<br>Rows: 44 verified · 8 secondary · 7 third-party · 0 other |
 
 <!-- nav-footer:start -->
 

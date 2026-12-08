@@ -1,0 +1,188 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2033" width="480" height="2033" role="img" aria-labelledby="t d">
+<title id="t">Кто уже делает смежное</title>
+<desc id="d">Доли взрослых, которые уже делают смежное: принимали любую БАД за последние 30 дней 57,6 % (US adults 20+ (NCHS, NHANES 2017-2018), 2017-2018); используют носимое устройство для здоровья 41,1 % (US adults (NCI HINTS 2020, 2022, 2024; analysis in Eur Heart J Digit Health), 2024); имеют умные часы 37 % (Pew Research Center, 17-23 февраля 2026 г.); пользовались устройством для отслеживания сна 48 % (US adults (AASM Sleep Prioritization Survey 2025), 5-13 июня 2025 г.); трудно не просыпаться ночью - большинство дней или каждый день 18,1 % (US adults (NHIS 2024, NCHS Data Brief 559), 2024); трудно заснуть - большинство дней или каждый день 15,4 % (US adults (NHIS 2024, Health E-Stat 116), 2024); практиковали медитацию за последние 12 месяцев 17,3 % (US adults (NHIS via NCCIH), 2022); хотя бы раз видели осознанный сон 55 % (Saunders et al. 2016 meta-analysis (34 / 25 studies, 1966-2016), исследования 1966-2016); видят осознанные сны раз в месяц или чаще 23 % (Saunders et al. 2016 meta-analysis (34 / 25 studies, 1966-2016), исследования 1966-2016); так или иначе использовали криптовалюту за прошлый год 10 % (US adults (SHED), 2025); сейчас владеют криптоактивами 8 % (UK adults (FCA wave 6), 2025). Доли тех, кто уже делает, имеет или отмечает смежное, - от 8 % (Великобритания, R24-009) до 57,6 % (США, R24-113). Каждый столбец - свой опрос, страна, год и вопрос; общая у столбцов только ось 0-100 %, рынка они не составляют.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='2033' rx='18' fill='url(#bg)'/>
+<text x='16.0' y='31.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.2'>СМЕЖНЫЙ СПРОС</text>
+<text x='16.0' y='64.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Кто уже делает смежное</text>
+<text x='16.0' y='88.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Доля опрошенных по каждому опросу; ось 0-100 %, без</text>
+<text x='16.0' y='107.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>общего рынка</text>
+<text x='16.0' y='135.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Доли тех, кто уже делает, имеет или отмечает</text>
+<text x='16.0' y='155.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>смежное, - от 8 % (Великобритания, R24-009) до</text>
+<text x='16.0' y='175.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>57,6 % (США, R24-113). Каждый столбец - свой</text>
+<text x='16.0' y='195.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>опрос, страна, год и вопрос; общая у столбцов</text>
+<text x='16.0' y='215.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>только ось 0-100 %, рынка они не составляют.</text>
+<circle cx='24.0' cy='242.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='42.0' y='246.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='400'>VERIFIED</text>
+<text x='24.0' y='271.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 %</text>
+<text x='108.0' y='271.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>25 %</text>
+<text x='192.0' y='271.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>50 %</text>
+<text x='276.0' y='271.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>75 %</text>
+<text x='360.0' y='271.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>100 %</text>
+<text x='24.0' y='304.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>БАД</text>
+<text x='24.0' y='332.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Принимали любую БАД за последние 30 дней</text>
+<text x='24.0' y='350.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>США · взрослые США 20+ (NCHS, NHANES 2017-2018) ·</text>
+<text x='24.0' y='368.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2017-2018 · R24-113 · VERIFIED</text>
+<rect x='24.0' y='377.0' width='336.0' height='20.0' rx='3' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1'/>
+<line x1='108.0' y1='377.0' x2='108.0' y2='397.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='192.0' y1='377.0' x2='192.0' y2='397.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='276.0' y1='377.0' x2='276.0' y2='397.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<rect x='24.0' y='377.0' width='193.5' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='231.5' cy='387.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='245.5' y='392.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>57,6 %</text>
+<text x='24.0' y='419.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 %</text>
+<text x='108.0' y='419.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>25 %</text>
+<text x='192.0' y='419.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>50 %</text>
+<text x='276.0' y='419.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>75 %</text>
+<text x='360.0' y='419.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>100 %</text>
+<text x='24.0' y='452.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>НОСИМЫЕ УСТРОЙСТВА ДЛЯ ЗДОРОВЬЯ</text>
+<text x='24.0' y='480.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Используют носимое устройство для здоровья</text>
+<text x='24.0' y='498.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>США · взрослые США (NCI HINTS 2020, 2022, 2024; анализ</text>
+<text x='24.0' y='516.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>в Eur Heart J Digit Health) · 2024 · R24-190 · VERIFIED</text>
+<rect x='24.0' y='525.0' width='336.0' height='20.0' rx='3' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1'/>
+<line x1='108.0' y1='525.0' x2='108.0' y2='545.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='192.0' y1='525.0' x2='192.0' y2='545.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='276.0' y1='525.0' x2='276.0' y2='545.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<rect x='24.0' y='525.0' width='138.1' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='176.1' cy='535.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='190.1' y='540.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>41,1 %</text>
+<text x='24.0' y='574.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Имеют умные часы</text>
+<text x='24.0' y='592.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>США · Pew Research Center · 17-23 февраля 2026 г. ·</text>
+<text x='24.0' y='610.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R31-006 · VERIFIED</text>
+<rect x='24.0' y='619.0' width='336.0' height='20.0' rx='3' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1'/>
+<line x1='108.0' y1='619.0' x2='108.0' y2='639.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='192.0' y1='619.0' x2='192.0' y2='639.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='276.0' y1='619.0' x2='276.0' y2='639.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<rect x='24.0' y='619.0' width='124.3' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='162.3' cy='629.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='176.3' y='634.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>37 %</text>
+<text x='24.0' y='661.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 %</text>
+<text x='108.0' y='661.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>25 %</text>
+<text x='192.0' y='661.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>50 %</text>
+<text x='276.0' y='661.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>75 %</text>
+<text x='360.0' y='661.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>100 %</text>
+<text x='24.0' y='694.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>СОН</text>
+<text x='24.0' y='722.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Пользовались устройством для отслеживания</text>
+<text x='24.0' y='742.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>сна</text>
+<text x='24.0' y='760.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>США · взрослые США (AASM Sleep Prioritization Survey</text>
+<text x='24.0' y='778.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025) · 5-13 июня 2025 г. · R24-152 · VERIFIED</text>
+<rect x='24.0' y='787.0' width='336.0' height='20.0' rx='3' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1'/>
+<line x1='108.0' y1='787.0' x2='108.0' y2='807.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='192.0' y1='787.0' x2='192.0' y2='807.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='276.0' y1='787.0' x2='276.0' y2='807.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<rect x='24.0' y='787.0' width='161.3' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='199.3' cy='797.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='213.3' y='802.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>48 %</text>
+<text x='24.0' y='836.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Трудно не просыпаться ночью - большинство</text>
+<text x='24.0' y='856.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>дней или каждый день</text>
+<text x='24.0' y='874.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>США · взрослые США (NHIS 2024, NCHS Data Brief 559) ·</text>
+<text x='24.0' y='892.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2024 · R24-162 · VERIFIED</text>
+<rect x='24.0' y='901.0' width='336.0' height='20.0' rx='3' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1'/>
+<line x1='108.0' y1='901.0' x2='108.0' y2='921.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='192.0' y1='901.0' x2='192.0' y2='921.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='276.0' y1='901.0' x2='276.0' y2='921.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<rect x='24.0' y='901.0' width='60.8' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='98.8' cy='911.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='112.8' y='916.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>18,1 %</text>
+<text x='24.0' y='950.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Трудно заснуть - большинство дней или каждый</text>
+<text x='24.0' y='970.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>день</text>
+<text x='24.0' y='988.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>США · взрослые США (NHIS 2024, Health E-Stat 116) · 2024</text>
+<text x='24.0' y='1006.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>· R24-161 · VERIFIED</text>
+<rect x='24.0' y='1015.0' width='336.0' height='20.0' rx='3' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1'/>
+<line x1='108.0' y1='1015.0' x2='108.0' y2='1035.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='192.0' y1='1015.0' x2='192.0' y2='1035.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='276.0' y1='1015.0' x2='276.0' y2='1035.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<rect x='24.0' y='1015.0' width='51.7' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='89.7' cy='1025.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='103.7' y='1030.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>15,4 %</text>
+<text x='24.0' y='1057.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 %</text>
+<text x='108.0' y='1057.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>25 %</text>
+<text x='192.0' y='1057.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>50 %</text>
+<text x='276.0' y='1057.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>75 %</text>
+<text x='360.0' y='1057.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>100 %</text>
+<text x='24.0' y='1090.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>МЕДИТАЦИЯ</text>
+<text x='24.0' y='1118.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Практиковали медитацию за последние 12</text>
+<text x='24.0' y='1138.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>месяцев</text>
+<text x='24.0' y='1156.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>США · взрослые США (NHIS через NCCIH) · 2022 · R24-022 ·</text>
+<text x='24.0' y='1174.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='24.0' y='1183.0' width='336.0' height='20.0' rx='3' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1'/>
+<line x1='108.0' y1='1183.0' x2='108.0' y2='1203.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='192.0' y1='1183.0' x2='192.0' y2='1203.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='276.0' y1='1183.0' x2='276.0' y2='1203.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<rect x='24.0' y='1183.0' width='58.1' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='96.1' cy='1193.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='110.1' y='1198.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>17,3 %</text>
+<text x='24.0' y='1225.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 %</text>
+<text x='108.0' y='1225.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>25 %</text>
+<text x='192.0' y='1225.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>50 %</text>
+<text x='276.0' y='1225.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>75 %</text>
+<text x='360.0' y='1225.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>100 %</text>
+<text x='24.0' y='1258.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>ОСОЗНАННЫЕ СНОВИДЕНИЯ</text>
+<text x='24.0' y='1286.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Хотя бы раз видели осознанный сон</text>
+<text x='24.0' y='1304.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>несколько стран, сводно · Saunders et al. 2016 метаанализ</text>
+<text x='24.0' y='1322.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(34 / 25 исследований, 1966-2016) · исследования</text>
+<text x='24.0' y='1340.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>1966-2016 · R24-111 · VERIFIED</text>
+<rect x='24.0' y='1349.0' width='336.0' height='20.0' rx='3' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1'/>
+<line x1='108.0' y1='1349.0' x2='108.0' y2='1369.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='192.0' y1='1349.0' x2='192.0' y2='1369.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='276.0' y1='1349.0' x2='276.0' y2='1369.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<rect x='24.0' y='1349.0' width='184.8' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='222.8' cy='1359.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='236.8' y='1364.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>55 %</text>
+<text x='24.0' y='1398.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Видят осознанные сны раз в месяц или чаще</text>
+<text x='24.0' y='1416.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>несколько стран, сводно · Saunders et al. 2016 метаанализ</text>
+<text x='24.0' y='1434.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(34 / 25 исследований, 1966-2016) · исследования</text>
+<text x='24.0' y='1452.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>1966-2016 · R24-112 · VERIFIED</text>
+<rect x='24.0' y='1461.0' width='336.0' height='20.0' rx='3' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1'/>
+<line x1='108.0' y1='1461.0' x2='108.0' y2='1481.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='192.0' y1='1461.0' x2='192.0' y2='1481.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='276.0' y1='1461.0' x2='276.0' y2='1481.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<rect x='24.0' y='1461.0' width='77.3' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='115.3' cy='1471.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='129.3' y='1476.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>23 %</text>
+<text x='24.0' y='1503.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 %</text>
+<text x='108.0' y='1503.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>25 %</text>
+<text x='192.0' y='1503.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>50 %</text>
+<text x='276.0' y='1503.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>75 %</text>
+<text x='360.0' y='1503.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>100 %</text>
+<text x='24.0' y='1536.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>КРИПТОВАЛЮТА</text>
+<text x='24.0' y='1564.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Так или иначе использовали криптовалюту за</text>
+<text x='24.0' y='1584.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>прошлый год</text>
+<text x='24.0' y='1602.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>США · взрослые США (SHED) · 2025 · R24-109 · VERIFIED</text>
+<rect x='24.0' y='1611.0' width='336.0' height='20.0' rx='3' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1'/>
+<line x1='108.0' y1='1611.0' x2='108.0' y2='1631.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='192.0' y1='1611.0' x2='192.0' y2='1631.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='276.0' y1='1611.0' x2='276.0' y2='1631.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<rect x='24.0' y='1611.0' width='33.6' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='71.6' cy='1621.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='85.6' y='1626.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>10 %</text>
+<text x='24.0' y='1660.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Сейчас владеют криптоактивами</text>
+<text x='24.0' y='1678.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Великобритания · взрослые Великобритании (FCA волна 6) ·</text>
+<text x='24.0' y='1696.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025 · R24-009 · VERIFIED</text>
+<rect x='24.0' y='1705.0' width='336.0' height='20.0' rx='3' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1'/>
+<line x1='108.0' y1='1705.0' x2='108.0' y2='1725.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='192.0' y1='1705.0' x2='192.0' y2='1725.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='276.0' y1='1705.0' x2='276.0' y2='1725.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<rect x='24.0' y='1705.0' width='26.9' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='64.9' cy='1715.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='78.9' y='1720.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>8 %</text>
+<text x='24.0' y='1747.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0 %</text>
+<text x='108.0' y='1747.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>25 %</text>
+<text x='192.0' y='1747.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>50 %</text>
+<text x='276.0' y='1747.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>75 %</text>
+<text x='360.0' y='1747.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>100 %</text>
+<text x='16.0' y='1778.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Доли осознанных сновидений - средняя метаанализа по</text>
+<text x='16.0' y='1796.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>опубликованным исследованиям (много выборок студентов),</text>
+<text x='16.0' y='1814.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>а не опрос населения.</text>
+<line x1='16.0' y1='1825.0' x2='464.0' y2='1825.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16.0' y='1848.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: CDC / National Center for Health Statistics; European</text>
+<text x='16.0' y='1866.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Heart Journal - Digital Health; Pew Research Center; American</text>
+<text x='16.0' y='1884.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Academy of Sleep Medicine; NCCIH / NIH; University of</text>
+<text x='16.0' y='1902.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Northampton repository; Federal Reserve Board; Financial</text>
+<text x='16.0' y='1920.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Conduct Authority (строки R24-009, R24-022, R24-109,</text>
+<text x='16.0' y='1938.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R24-111…R24-113, R24-152, R24-161, R24-162, R24-190,</text>
+<text x='16.0' y='1956.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R31-006); получено 2026-12-08.</text>
+<text x='16.0' y='1978.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - по статусу строк: VERIFIED: R24-009, R24-022,</text>
+<text x='16.0' y='1996.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>R24-109, R24-111…R24-113, R24-152, R24-161,</text>
+<text x='16.0' y='2014.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>R24-162, R24-190, R31-006.</text>
+</svg>

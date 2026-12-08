@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1017" width="480" height="1017" role="img" aria-labelledby="t d">
+<title id="t">ASRP Money Engine — evidence-linked ecosystem</title>
+<desc id="d">Sources → research → products → revenue → reinvestment</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1017' rx='18' fill='url(#bg)'/>
+<text x='24' y='40' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.5'>EVIDENCE GRAPH</text>
+<text x='24' y='74' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='24' fill='#e6ecff' text-anchor='start' font-weight='700'>ASRP Money Engine —</text>
+<text x='24' y='104' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='24' fill='#e6ecff' text-anchor='start' font-weight='700'>evidence-linked ecosystem</text>
+<text x='24' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Sources → research → products → revenue → reinvestment</text>
+<line x1='40' y1='265' x2='40' y2='903' stroke='#f2c14e' stroke-width='2.4' stroke-opacity='0.8'/>
+<rect x='84' y='179' width='312' height='86' rx='43' fill='#15284c' stroke='#ffcf5c' stroke-width='3'/>
+<text x='240.0' y='217' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#ffffff' text-anchor='middle' font-weight='700'>ASRP</text>
+<text x='240.0' y='243' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>evidence hub</text>
+<line x1='40' y1='329' x2='64' y2='329' stroke='#f2c14e' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 295)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#f2c14e' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>School</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#f2c14e' text-anchor='start' font-weight='400'>select / inspect</text>
+</g>
+<line x1='40' y1='411' x2='64' y2='411' stroke='#55b8ff' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 377)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#55b8ff' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>Data</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#55b8ff' text-anchor='start' font-weight='400'>select / inspect</text>
+</g>
+<line x1='40' y1='493' x2='64' y2='493' stroke='#35d39a' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 459)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#35d39a' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>Research</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#35d39a' text-anchor='start' font-weight='400'>select / inspect</text>
+</g>
+<line x1='40' y1='575' x2='64' y2='575' stroke='#55b8ff' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 541)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#55b8ff' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>Media</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#55b8ff' text-anchor='start' font-weight='400'>select / inspect</text>
+</g>
+<line x1='40' y1='657' x2='64' y2='657' stroke='#ff9f43' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 623)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#ff9f43' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>ASRP.market</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ff9f43' text-anchor='start' font-weight='400'>select / inspect</text>
+</g>
+<line x1='40' y1='739' x2='64' y2='739' stroke='#7aa7ff' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 705)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#7aa7ff' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>Grants / tenders</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#7aa7ff' text-anchor='start' font-weight='400'>select / inspect</text>
+</g>
+<line x1='40' y1='821' x2='64' y2='821' stroke='#b28cff' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 787)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#b28cff' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>Graduates / roles</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#b28cff' text-anchor='start' font-weight='400'>select / inspect</text>
+</g>
+<line x1='40' y1='903' x2='64' y2='903' stroke='#35d39a' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 869)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#35d39a' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>Products</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#35d39a' text-anchor='start' font-weight='400'>select / inspect</text>
+</g>
+<text x='24' y='965' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>OWNER-STATED = NOT VERIFIED · MODELLED =</text>
+<text x='24' y='986' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>POTENTIAL · TARGET/CONCEPT ≠ RECEIVED CASH</text>
+</svg>

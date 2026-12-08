@@ -1,0 +1,1250 @@
+{
+ "summary": {
+  "schema": "asrp.mobile_audit.v1",
+  "viewport": [
+   390,
+   844
+  ],
+  "pages": 124,
+  "pages_with_issues": 2,
+  "issues_by_kind": {
+   "table_scroll": 31,
+   "picture_small_text": 22,
+   "table_tall_row": 1
+  },
+  "thresholds": {
+   "min_text_px": 9.0,
+   "max_table_screens": 1.0,
+   "tall_row_px": 400
+  },
+  "note": "Local approximation of GitHub Markdown rendering at phone width; not GitHub itself."
+ },
+ "pages": [
+  {
+   "page": "README.md",
+   "screens_tall": 67.7,
+   "tables": 10,
+   "pictures": 61,
+   "issues": []
+  },
+  {
+   "page": "README.ru.md",
+   "screens_tall": 73.2,
+   "tables": 10,
+   "pictures": 61,
+   "issues": []
+  },
+  {
+   "page": "docs/ECOSYSTEM.md",
+   "screens_tall": 16.2,
+   "tables": 0,
+   "pictures": 3,
+   "issues": []
+  },
+  {
+   "page": "docs/ECOSYSTEM.ru.md",
+   "screens_tall": 18.0,
+   "tables": 0,
+   "pictures": 3,
+   "issues": []
+  },
+  {
+   "page": "docs/FUNDING.md",
+   "screens_tall": 6.5,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/FUNDING.ru.md",
+   "screens_tall": 7.3,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/LEGAL_ENTITIES.md",
+   "screens_tall": 8.3,
+   "tables": 2,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/LEGAL_ENTITIES.ru.md",
+   "screens_tall": 9.7,
+   "tables": 2,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/MARKET_ANALYSIS.md",
+   "screens_tall": 97.7,
+   "tables": 4,
+   "pictures": 18,
+   "issues": []
+  },
+  {
+   "page": "docs/MARKET_ANALYSIS.ru.md",
+   "screens_tall": 110.3,
+   "tables": 4,
+   "pictures": 18,
+   "issues": []
+  },
+  {
+   "page": "docs/MEDIA_AND_CHANNELS.md",
+   "screens_tall": 16.8,
+   "tables": 1,
+   "pictures": 2,
+   "issues": []
+  },
+  {
+   "page": "docs/MEDIA_AND_CHANNELS.ru.md",
+   "screens_tall": 18.2,
+   "tables": 1,
+   "pictures": 2,
+   "issues": []
+  },
+  {
+   "page": "docs/MONEY_ENGINE_TZ.md",
+   "screens_tall": 10.8,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/MONEY_ENGINE_TZ.ru.md",
+   "screens_tall": 11.9,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/OUTREACH.md",
+   "screens_tall": 9.2,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/OUTREACH.ru.md",
+   "screens_tall": 10.5,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/PARTNERSHIPS_AND_TERMS.md",
+   "screens_tall": 4.4,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/PARTNERSHIPS_AND_TERMS.ru.md",
+   "screens_tall": 4.9,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS.md",
+   "screens_tall": 18.0,
+   "tables": 1,
+   "pictures": 4,
+   "issues": []
+  },
+  {
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS.ru.md",
+   "screens_tall": 21.2,
+   "tables": 1,
+   "pictures": 4,
+   "issues": []
+  },
+  {
+   "page": "docs/PATHS_TO_MONEY_RESEARCH.md",
+   "screens_tall": 14.6,
+   "tables": 1,
+   "pictures": 4,
+   "issues": []
+  },
+  {
+   "page": "docs/PATHS_TO_MONEY_RESEARCH.ru.md",
+   "screens_tall": 17.0,
+   "tables": 1,
+   "pictures": 4,
+   "issues": []
+  },
+  {
+   "page": "docs/README.md",
+   "screens_tall": 5.1,
+   "tables": 2,
+   "pictures": 20,
+   "issues": []
+  },
+  {
+   "page": "docs/README.ru.md",
+   "screens_tall": 6.0,
+   "tables": 2,
+   "pictures": 20,
+   "issues": []
+  },
+  {
+   "page": "docs/RECOMMENDATIONS.md",
+   "screens_tall": 6.4,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/RECOMMENDATIONS.ru.md",
+   "screens_tall": 7.1,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/RESEARCH_AND_IP.md",
+   "screens_tall": 11.3,
+   "tables": 2,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/RESEARCH_AND_IP.ru.md",
+   "screens_tall": 12.4,
+   "tables": 2,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/ROADMAP.md",
+   "screens_tall": 3.5,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/ROADMAP.ru.md",
+   "screens_tall": 4.0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/TARGET_MARKETS.md",
+   "screens_tall": 8.6,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/TARGET_MARKETS.ru.md",
+   "screens_tall": 9.2,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/TEAM.md",
+   "screens_tall": 3.9,
+   "tables": 2,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/TEAM.ru.md",
+   "screens_tall": 4.5,
+   "tables": 2,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/TRACK_RECORD.md",
+   "screens_tall": 8.3,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/TRACK_RECORD.ru.md",
+   "screens_tall": 9.7,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/TUTTLE_LETTER_DRAFT.md",
+   "screens_tall": 5.2,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/TUTTLE_LETTER_DRAFT.ru.md",
+   "screens_tall": 6.3,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/VALUATION.md",
+   "screens_tall": 44.7,
+   "tables": 24,
+   "pictures": 11,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 1,
+     "under": "Headline — what the ecosystem may be worth",
+     "columns": 3,
+     "screens": 1.49
+    },
+    {
+     "kind": "table_scroll",
+     "table": 2,
+     "under": "Stated product sales (owner disclosure)",
+     "columns": 4,
+     "screens": 1.27
+    },
+    {
+     "kind": "table_scroll",
+     "table": 7,
+     "under": "Subsystem valuation map",
+     "columns": 5,
+     "screens": 1.76
+    },
+    {
+     "kind": "table_scroll",
+     "table": 9,
+     "under": "Web properties (asrp.tech, asrp.science, asrp.media, arcanum12th.education)",
+     "columns": 5,
+     "screens": 1.53
+    },
+    {
+     "kind": "table_scroll",
+     "table": 12,
+     "under": "Potential annual revenue (model, not statements)",
+     "columns": 4,
+     "screens": 1.19
+    },
+    {
+     "kind": "table_scroll",
+     "table": 13,
+     "under": "Funding participation forecast — tenders, DARPA, Tesla, foundations",
+     "columns": 5,
+     "screens": 1.37
+    },
+    {
+     "kind": "table_scroll",
+     "table": 14,
+     "under": "Consciousness Economy — Banchenko Market, Kapusta & banner affiliate model",
+     "columns": 4,
+     "screens": 1.26
+    },
+    {
+     "kind": "table_scroll",
+     "table": 16,
+     "under": "ASRP.shop store potential (year-1 scenarios)",
+     "columns": 4,
+     "screens": 1.12
+    },
+    {
+     "kind": "table_scroll",
+     "table": 17,
+     "under": "Tenders and contract pipeline",
+     "columns": 4,
+     "screens": 1.52
+    },
+    {
+     "kind": "table_scroll",
+     "table": 20,
+     "under": "Validation uplift scenarios (hyperbolic medicine / medicine of time)",
+     "columns": 3,
+     "screens": 1.22
+    },
+    {
+     "kind": "table_scroll",
+     "table": 22,
+     "under": "Evidence status",
+     "columns": 3,
+     "screens": 1.54
+    },
+    {
+     "kind": "table_scroll",
+     "table": 23,
+     "under": "Machine-readable data (for AI analysis)",
+     "columns": 2,
+     "screens": 1.23
+    },
+    {
+     "kind": "table_scroll",
+     "table": 24,
+     "under": "Sources",
+     "columns": 3,
+     "screens": 1.65
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-dashboard.en.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-lenses.en.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/money-engine-v2.en.svg",
+     "text_px": 3.0,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-subsystems.en.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-scenarios.en.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-funding.en.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-banchenko.en.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-store.en.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-tenders.en.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-crowdfunding.en.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-bridge.en.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    }
+   ]
+  },
+  {
+   "page": "docs/VALUATION.ru.md",
+   "screens_tall": 47.0,
+   "tables": 24,
+   "pictures": 11,
+   "issues": [
+    {
+     "kind": "table_scroll",
+     "table": 1,
+     "under": "Главное — сколько может стоить экосистема",
+     "columns": 3,
+     "screens": 1.47
+    },
+    {
+     "kind": "table_scroll",
+     "table": 2,
+     "under": "Заявленные продажи (раскрытие владельца)",
+     "columns": 4,
+     "screens": 1.24
+    },
+    {
+     "kind": "table_scroll",
+     "table": 3,
+     "under": "Четыре линзы — стоимость ≠ исследования ≠ капитализация ≠ продажи",
+     "columns": 3,
+     "screens": 1.11
+    },
+    {
+     "kind": "table_scroll",
+     "table": 6,
+     "under": "Применённые методики",
+     "columns": 3,
+     "screens": 1.17
+    },
+    {
+     "kind": "table_scroll",
+     "table": 7,
+     "under": "Карта оценки подсистем",
+     "columns": 5,
+     "screens": 2.09
+    },
+    {
+     "kind": "table_scroll",
+     "table": 8,
+     "under": "Измеренная оценка по репозиториям",
+     "columns": 3,
+     "screens": 1.19
+    },
+    {
+     "kind": "table_scroll",
+     "table": 9,
+     "under": "Веб-имущество (asrp.tech, asrp.science, asrp.media, arcanum12th.education)",
+     "columns": 5,
+     "screens": 1.82
+    },
+    {
+     "kind": "table_tall_row",
+     "table": 11,
+     "under": "Сводные сценарии",
+     "columns": 3,
+     "row_px": 421
+    },
+    {
+     "kind": "table_scroll",
+     "table": 12,
+     "under": "Потенциальная годовая выручка (модель, а не утверждения)",
+     "columns": 4,
+     "screens": 1.28
+    },
+    {
+     "kind": "table_scroll",
+     "table": 13,
+     "under": "Прогноз участия в финансировании — тендеры, DARPA, Tesla, фонды",
+     "columns": 5,
+     "screens": 1.64
+    },
+    {
+     "kind": "table_scroll",
+     "table": 14,
+     "under": "Экономика сознания — Рынок Банченко, Капуста и баннерно-партнёрская модель",
+     "columns": 4,
+     "screens": 1.19
+    },
+    {
+     "kind": "table_scroll",
+     "table": 15,
+     "under": "Экономика сознания — Рынок Банченко, Капуста и баннерно-партнёрская модель",
+     "columns": 4,
+     "screens": 1.09
+    },
+    {
+     "kind": "table_scroll",
+     "table": 16,
+     "under": "Потенциал магазина ASRP.shop (сценарии года 1)",
+     "columns": 4,
+     "screens": 1.05
+    },
+    {
+     "kind": "table_scroll",
+     "table": 17,
+     "under": "Тендеры и контрактный конвейер",
+     "columns": 4,
+     "screens": 1.67
+    },
+    {
+     "kind": "table_scroll",
+     "table": 19,
+     "under": "Оценка журнала ASRP.science (отдельный взгляд)",
+     "columns": 3,
+     "screens": 1.07
+    },
+    {
+     "kind": "table_scroll",
+     "table": 20,
+     "under": "Сценарии подтверждения (гиперболическая медицина / медицина времени)",
+     "columns": 3,
+     "screens": 1.31
+    },
+    {
+     "kind": "table_scroll",
+     "table": 22,
+     "under": "Статус доказательств",
+     "columns": 3,
+     "screens": 1.73
+    },
+    {
+     "kind": "table_scroll",
+     "table": 23,
+     "under": "Машиночитаемые данные (для анализа ИИ)",
+     "columns": 2,
+     "screens": 1.33
+    },
+    {
+     "kind": "table_scroll",
+     "table": 24,
+     "under": "Источники",
+     "columns": 3,
+     "screens": 1.57
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-dashboard.ru.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-lenses.ru.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/money-engine-v2.ru.svg",
+     "text_px": 3.0,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-subsystems.ru.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-scenarios.ru.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-funding.ru.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-banchenko.ru.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-store.ru.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-tenders.ru.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-crowdfunding.ru.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    },
+    {
+     "kind": "picture_small_text",
+     "src": "assets/infographics/valuation-bridge.ru.svg",
+     "text_px": 4.5,
+     "phone_variant": false
+    }
+   ]
+  },
+  {
+   "page": "docs/market/BEYOND_MARKET_SIZE.md",
+   "screens_tall": 46.6,
+   "tables": 0,
+   "pictures": 6,
+   "issues": []
+  },
+  {
+   "page": "docs/market/BEYOND_MARKET_SIZE.ru.md",
+   "screens_tall": 54.4,
+   "tables": 0,
+   "pictures": 6,
+   "issues": []
+  },
+  {
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS.md",
+   "screens_tall": 50.4,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md",
+   "screens_tall": 56.0,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/DIRECTION_DEBATES.md",
+   "screens_tall": 63.2,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/DIRECTION_DEBATES.ru.md",
+   "screens_tall": 73.9,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/ECOSYSTEM_DIRECTIONS.md",
+   "screens_tall": 6.3,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/ECOSYSTEM_DIRECTIONS.ru.md",
+   "screens_tall": 7.5,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/FINDINGS.md",
+   "screens_tall": 11.1,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/FINDINGS.ru.md",
+   "screens_tall": 13.7,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/MARKET_METHODOLOGY.md",
+   "screens_tall": 16.8,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/MARKET_METHODOLOGY.ru.md",
+   "screens_tall": 20.0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/PRODUCT_SEGMENTS.md",
+   "screens_tall": 51.6,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/PRODUCT_SEGMENTS.ru.md",
+   "screens_tall": 61.5,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/README.md",
+   "screens_tall": 4.0,
+   "tables": 4,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/README.ru.md",
+   "screens_tall": 4.8,
+   "tables": 4,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/VALUATION_RECONCILIATION.md",
+   "screens_tall": 47.6,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/VALUATION_RECONCILIATION.ru.md",
+   "screens_tall": 55.3,
+   "tables": 0,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/VERTICALS.md",
+   "screens_tall": 5.7,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/VERTICALS.ru.md",
+   "screens_tall": 7.2,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/data/README.md",
+   "screens_tall": 5.0,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/data/README.ru.md",
+   "screens_tall": 5.6,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/README.md",
+   "screens_tall": 4.6,
+   "tables": 2,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/README.ru.md",
+   "screens_tall": 5.2,
+   "tables": 2,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/agri_inputs.md",
+   "screens_tall": 25.0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/agri_inputs.ru.md",
+   "screens_tall": 27.8,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/ai.md",
+   "screens_tall": 20.5,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/ai.ru.md",
+   "screens_tall": 22.5,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/aquaculture_caviar.md",
+   "screens_tall": 19.1,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/aquaculture_caviar.ru.md",
+   "screens_tall": 20.9,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/art_market.md",
+   "screens_tall": 18.4,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/art_market.ru.md",
+   "screens_tall": 20.3,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/biomaterials_fashion.md",
+   "screens_tall": 15.1,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/biomaterials_fashion.ru.md",
+   "screens_tall": 16.9,
+   "tables": 0,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/blood_plasma_biomed.md",
+   "screens_tall": 19.2,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/blood_plasma_biomed.ru.md",
+   "screens_tall": 20.9,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/cognitive_wearables_crystals.md",
+   "screens_tall": 64.9,
+   "tables": 1,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/cognitive_wearables_crystals.ru.md",
+   "screens_tall": 70.4,
+   "tables": 1,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/cultured_meat.md",
+   "screens_tall": 35.1,
+   "tables": 1,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/cultured_meat.ru.md",
+   "screens_tall": 38.9,
+   "tables": 1,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/defense_rd.md",
+   "screens_tall": 44.8,
+   "tables": 1,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/defense_rd.ru.md",
+   "screens_tall": 48.7,
+   "tables": 1,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/dietary_supplements.md",
+   "screens_tall": 53.9,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/dietary_supplements.ru.md",
+   "screens_tall": 57.1,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/digital_media_ads.md",
+   "screens_tall": 26.0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/digital_media_ads.ru.md",
+   "screens_tall": 28.4,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/ecommerce_crowdfunding.md",
+   "screens_tall": 41.1,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/ecommerce_crowdfunding.ru.md",
+   "screens_tall": 44.3,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/education_online.md",
+   "screens_tall": 62.4,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/education_online.ru.md",
+   "screens_tall": 66.0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/fermentation_yeast.md",
+   "screens_tall": 16.5,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/fermentation_yeast.ru.md",
+   "screens_tall": 18.5,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/forecasting_prediction.md",
+   "screens_tall": 22.0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/forecasting_prediction.ru.md",
+   "screens_tall": 24.6,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/gut_health_beverages.md",
+   "screens_tall": 19.7,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/gut_health_beverages.ru.md",
+   "screens_tall": 22.3,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/microalgae.md",
+   "screens_tall": 24.4,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/microalgae.ru.md",
+   "screens_tall": 26.9,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/mushrooms_mycoprotein.md",
+   "screens_tall": 16.8,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/mushrooms_mycoprotein.ru.md",
+   "screens_tall": 18.3,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/neurotech_bci.md",
+   "screens_tall": 37.5,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/neurotech_bci.ru.md",
+   "screens_tall": 40.7,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/personalized_nutrition.md",
+   "screens_tall": 23.7,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/personalized_nutrition.ru.md",
+   "screens_tall": 26.1,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/pharma.md",
+   "screens_tall": 15.4,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/pharma.ru.md",
+   "screens_tall": 17.3,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/premium_chocolate.md",
+   "screens_tall": 24.6,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/premium_chocolate.ru.md",
+   "screens_tall": 26.8,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/probiotics.md",
+   "screens_tall": 35.1,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/probiotics.ru.md",
+   "screens_tall": 38.3,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/scholarly_publishing.md",
+   "screens_tall": 34.8,
+   "tables": 1,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/scholarly_publishing.ru.md",
+   "screens_tall": 37.8,
+   "tables": 1,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/sleep_dream_economy.md",
+   "screens_tall": 48.7,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/sleep_dream_economy.ru.md",
+   "screens_tall": 52.0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/sports_nutrition.md",
+   "screens_tall": 30.6,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/sports_nutrition.ru.md",
+   "screens_tall": 33.0,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/tokens_nft_crypto.md",
+   "screens_tall": 53.8,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/tokens_nft_crypto.ru.md",
+   "screens_tall": 57.8,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/vertical_farming.md",
+   "screens_tall": 13.1,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/vertical_farming.ru.md",
+   "screens_tall": 14.7,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/wellness_corporate.md",
+   "screens_tall": 38.2,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/wellness_corporate.ru.md",
+   "screens_tall": 40.5,
+   "tables": 1,
+   "pictures": 0,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/wound_care.md",
+   "screens_tall": 42.5,
+   "tables": 1,
+   "pictures": 1,
+   "issues": []
+  },
+  {
+   "page": "docs/market/markets/wound_care.ru.md",
+   "screens_tall": 45.2,
+   "tables": 1,
+   "pictures": 1,
+   "issues": []
+  }
+ ]
+}

@@ -122,13 +122,13 @@
 <defs><clipPath id='g80'><rect x='553' y='268' width='453.8' height='24'/></clipPath></defs>
 <g clip-path='url(#g80)'><rect data-decor='1' x='513' y='268' width='34' height='24' fill='#ffffff' opacity='0.28'><animate attributeName='x' from='513' to='1013.0' dur='2.6s' repeatCount='indefinite'/></rect></g>
 <text x='1019.0' y='285' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='start' font-weight='800'>$250K–1M</text>
-<text x='402.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0K</text>
-<text x='523.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1K</text>
-<text x='644.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2K</text>
-<text x='765.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>3K</text>
-<text x='886.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>4K</text>
-<text x='1007.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>5K</text>
-<text x='1128.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>6K</text>
+<text x='402.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0</text>
+<text x='523.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>200K</text>
+<text x='644.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>400K</text>
+<text x='765.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>600K</text>
+<text x='886.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>800K</text>
+<text x='1007.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1M</text>
+<text x='1128.0' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1.2M</text>
 <circle data-decor="1" cx='872.3' cy='403.9' r='2.8' fill='#ffcf5c' opacity='0.5'><animate attributeName='cy' values='403.9;343.9' dur='5.4s' begin='3.8s' repeatCount='indefinite'/><animate attributeName='opacity' values='0.5;0' dur='5.4s' begin='3.8s' repeatCount='indefinite'/></circle>
 <circle data-decor="1" cx='892.9' cy='374.2' r='1.6' fill='#ffcf5c' opacity='0.5'><animate attributeName='cy' values='374.2;314.2' dur='5.5s' begin='3.1s' repeatCount='indefinite'/><animate attributeName='opacity' values='0.5;0' dur='5.5s' begin='3.1s' repeatCount='indefinite'/></circle>
 <circle data-decor="1" cx='890.8' cy='426.1' r='1.6' fill='#ffcf5c' opacity='0.5'><animate attributeName='cy' values='426.1;366.1' dur='3.3s' begin='1.9s' repeatCount='indefinite'/><animate attributeName='opacity' values='0.5;0' dur='3.3s' begin='1.9s' repeatCount='indefinite'/></circle>

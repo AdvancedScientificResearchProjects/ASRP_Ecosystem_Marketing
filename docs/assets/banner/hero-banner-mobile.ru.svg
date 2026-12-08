@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 811" width="480" height="811" role="img" aria-labelledby="t d">
+<title id="t">Экосистема ASRP</title>
+<desc id="d">Сгенерированная иллюстрация, не скриншот продукта. Шесть кластеров (образование, наука, медиа, R&amp;D и deep tech, технологии сознания, коммерция) связаны с одним узлом ASRP; заголовок; три числа из этого репозитория: 8 публикаций, 6 патентных заявок плюс 1 PCT, 4 открытых репозитория исследований.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='811' rx='18' fill='url(#bg)'/>
+<text x='240.0' y='44' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='700' letter-spacing='1.5'>ХАБ МАРКЕТИНГА И МОНЕТИЗАЦИИ</text>
+<text x='240.0' y='90' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='middle' font-weight='700' letter-spacing='1.2'>ADVANCED SCIENTIFIC RESEARCH PROJECTS</text>
+<text x='240.0' y='140' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='48' fill='#e6ecff' text-anchor='middle' font-weight='800'>Экосистема</text>
+<text x='240.0' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='48' fill='#e6ecff' text-anchor='middle' font-weight='800'>ASRP</text>
+<text x='240.0' y='246' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Исследования, образование, медиа и deep tech</text>
+<text x='240.0' y='269' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='middle' font-weight='400'>в одной связанной системе</text>
+<path d='M240.0,349.0 L350.9,405.0 L350.9,517.0 L240.0,573.0 L129.1,517.0 L129.1,405.0 Z' fill='none' stroke='#2a3b78' stroke-opacity='0.55'/>
+<line x1='240.0' y1='461.0' x2='240.0' y2='349.0' stroke='#ffcf5c' stroke-width='1.8' stroke-opacity='0.75' stroke-dasharray='5 7'/>
+<line x1='240.0' y1='461.0' x2='350.9' y2='405.0' stroke='#4ecdc4' stroke-width='1.8' stroke-opacity='0.75' stroke-dasharray='5 7'/>
+<line x1='240.0' y1='461.0' x2='350.9' y2='517.0' stroke='#a78bfa' stroke-width='1.8' stroke-opacity='0.75' stroke-dasharray='5 7'/>
+<line x1='240.0' y1='461.0' x2='240.0' y2='573.0' stroke='#34d399' stroke-width='1.8' stroke-opacity='0.75' stroke-dasharray='5 7'/>
+<line x1='240.0' y1='461.0' x2='129.1' y2='517.0' stroke='#6f9bff' stroke-width='1.8' stroke-opacity='0.75' stroke-dasharray='5 7'/>
+<line x1='240.0' y1='461.0' x2='129.1' y2='405.0' stroke='#ffa657' stroke-width='1.8' stroke-opacity='0.75' stroke-dasharray='5 7'/>
+<circle cx='240.0' cy='461.0' r='38' fill='#0b1430' stroke='#4ecdc4' stroke-width='2' filter='url(#glow)'/>
+<text x='240.0' y='468' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#e6ecff' text-anchor='middle' font-weight='800' letter-spacing='1'>ASRP</text>
+<circle cx='240.0' cy='349.0' r='9' fill='#070b18' stroke='#ffcf5c' stroke-width='2.4'/>
+<text x='240.0' y='331.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>Образование</text>
+<circle cx='350.9' cy='405.0' r='9' fill='#070b18' stroke='#4ecdc4' stroke-width='2.4'/>
+<text x='344.9' y='389.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Наука</text>
+<circle cx='350.9' cy='517.0' r='9' fill='#070b18' stroke='#a78bfa' stroke-width='2.4'/>
+<text x='344.9' y='545.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Медиа</text>
+<circle cx='240.0' cy='573.0' r='9' fill='#070b18' stroke='#34d399' stroke-width='2.4'/>
+<text x='240.0' y='601.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>R&amp;D · Deep Tech</text>
+<circle cx='129.1' cy='517.0' r='9' fill='#070b18' stroke='#6f9bff' stroke-width='2.4'/>
+<text x='135.1' y='545.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='600'>Сознание-тех</text>
+<circle cx='129.1' cy='405.0' r='9' fill='#070b18' stroke='#ffa657' stroke-width='2.4'/>
+<text x='135.1' y='389.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='600'>Коммерция</text>
+<rect x='156.5' y='643.0' width='167.0' height='40' rx='20' fill='#ffcf5c' fill-opacity='0.08' stroke='#ffcf5c'/>
+<text x='240.0' y='669.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>8 публикаций</text>
+<rect x='129.4' y='695.0' width='221.2' height='40' rx='20' fill='#4ecdc4' fill-opacity='0.08' stroke='#4ecdc4'/>
+<text x='240.0' y='721.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>6 патентов + 1 PCT</text>
+<rect x='137.4' y='747.0' width='205.2' height='40' rx='20' fill='#34d399' fill-opacity='0.08' stroke='#34d399'/>
+<text x='240.0' y='773.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>4 открытых репо</text>
+</svg>
