@@ -384,7 +384,7 @@ VAL_SUB = {
                  "across local clones (cost approach, COCOMO II "
                  "AI-calibrated code channel plus authored-pages channel, maturity-discounted): AION "
                  "739,287 P50 and Agents Hierarchy 425,308 P50 from their live models; hypercomplex "
-                 "numbers corpus 691,752 (raw, 16 commits); Arcanum12th school platform 122,400; "
+                 "numbers knowledge base 106,136 (corpus excluded); Arcanum12th school platform 109,455; "
                  "crowdfunding research 85,002; education and audience mid of 0 to 250 thousand = "
                  "125,000; DAAT Crystal study 44,496; patron traction mid 82,050; All Memory 28,173; "
                  "ASRP.art 27,885; IP portfolio mid 65,000; marketing hub 27,204; UAP course 64,000; "
@@ -426,7 +426,7 @@ VAL_SUB = {
                  "tools/ecosystem_valuation.py по локальным клонам (затратный подход: COCOMO II с "
                  "AI-калибровкой для кода плюс канал написанных страниц, со скидкой на зрелость): AION "
                  "739 287 P50 и иерархия агентов 425 308 P50 из их живых моделей; корпус «гиперкомплексные "
-                 "числа» 691 752 (сырой, 16 коммитов); платформа школы Arcanum12th 122 400; краудфандинг "
+                 "числа» 106 136 (без корпуса); платформа школы Arcanum12th 109 455; краудфандинг "
                  "85 002; образование и аудитория — середина 0–250 тыс. = 125 000; исследование DAAT "
                  "Crystal 44 496; меценатская тракция — середина 82 050; All Memory 28 173; ASRP.art "
                  "27 885; портфель ИС — середина 65 000; маркетинговый хаб 27 204; курс UAP 64 000; "
@@ -438,8 +438,8 @@ VAL_SUB = {
         "rows": [
             ("AION Command Center — как есть P50", AION[1], BLUE, True),
             ("Иерархия агентов ASRP — P50", HIER[1], TEAL, True),
-            ("Корпус «гиперкомплексные числа» (сырой)", 691752, VIOLET, True),
-            ("Платформа курса Arcanum12th (школа)", 122400, TEAL, True),
+            ("«Гиперкомплексные числа» (без корпуса)", 106136, VIOLET, True),
+            ("Платформа курса Arcanum12th (школа)", 109455, TEAL, True),
             ("Краудфандинг: исследования и инструменты", 85002, GOLD, True),
             ("Образование и аудитория (mid $0–250 т.)", 125000, GOLD, False),
             ("DAAT Crystal study (протоколы, анализ)", 44496, AMBER, True),
