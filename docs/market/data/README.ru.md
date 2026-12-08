@@ -34,7 +34,7 @@
 | [`MARKET_SECONDARY_RECHECK.csv`](MARKET_SECONDARY_RECHECK.csv) | строка цифры SECONDARY, которую не удалось подтвердить в первичном источнике | 270 | что пробовали и как не удалось | скрипты слияния в локальной папке черновиков (не в git) |
 | [`MARKET_REPO_CLAIMS.csv`](MARKET_REPO_CLAIMS.csv) | цифра, которую сам репозиторий приводит | 19 | файл, цитата, значение, рынок, результат проверки | вручную; проверяется `tools/market_data.py` |
 | [`MARKET_SCENARIO_ASSUMPTIONS.csv`](MARKET_SCENARIO_ASSUMPTIONS.csv) | допущение, используемое сценарием | 4 | low / base / high, основание | вручную; читается `tools/market_derive.py` |
-| [`MARKET_DERIVED.csv`](MARKET_DERIVED.csv) | вычисленная цифра | 119 | формула над идентификаторами реестров, входные данные, результат, статусы входных данных | `tools/market_derive.py` |
+| [`MARKET_DERIVED.csv`](MARKET_DERIVED.csv) | вычисленная цифра | 129 | формула над идентификаторами реестров, входные данные, результат, статусы входных данных | `tools/market_derive.py` |
 | [`MARKET_MATRIX.csv`](MARKET_MATRIX.csv) | рынок: счётчики и идентификаторы из других реестров | 30 | market_id, размер и статус опорной строки, число цифр по статусам, пробелы, игроки, события, заявления | `tools/market_matrix.py` |
 | [`MARKET_VERIFICATION_LOG.csv`](MARKET_VERIFICATION_LOG.csv) | одна независимая повторная проверка строки VERIFIED или противоположной точки зрения (два раунда) | 2600 | вердикт, предпринятое действие, фактически прочитанный URL, доказательство | скрипты слияния в локальной папке черновиков (не в git) |
 | [`MARKET_TRANSLATIONS_RU.csv`](MARKET_TRANSLATIONS_RU.csv) | русское представление описательной ячейки | 1828 | id, поле, текст (цитаты никогда не переводятся) | скрипты слияния в локальной папке черновиков (не в git) |
@@ -62,6 +62,8 @@ python3 -m unittest discover -s tests   # includes tests/test_market.py
 
 ---
 
-**Связанные страницы:** [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Шестнадцать выводов](../FINDINGS.ru.md) · [За пределами размера рынка](../BEYOND_MARKET_SIZE.ru.md) · [Методология](../MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](../DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](../PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](../VALUATION_RECONCILIATION.ru.md) · [Реестры данных](README.ru.md)
+**Связанные страницы:** [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Карта папки](../README.ru.md) · [Шестнадцать выводов](../FINDINGS.ru.md) · [За пределами размера рынка](../BEYOND_MARKET_SIZE.ru.md) · [Методология](../MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](../DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](../PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](../VALUATION_RECONCILIATION.ru.md) · [Реестры данных](README.ru.md)
+
+[↑ Наверх](#)
 
 <!-- nav-footer:end -->

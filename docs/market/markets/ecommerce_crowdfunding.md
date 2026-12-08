@@ -14,6 +14,8 @@ This page collects what the registers hold for this market: sourced figures with
 
 [← Previous: Bio-based materials and fashion](biomaterials_fashion.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Premium chocolate and cocoa →](premium_chocolate.md)
 
+**See also:** [Direction debates: 15. E-commerce and crowdfunding](../DIRECTION_DEBATES.md#15-e-commerce-and-crowdfunding) · [Folder map](../README.md) · [Market pages](README.md)
+
 **On this page**
 
 - [What the sources show](#what-the-sources-show)
@@ -204,6 +206,8 @@ Views on crowdfunding for devices are mixed. Kickstarter says its Design & Techn
 | D80 | Base store scenario year 1 as a multiple of stated sales: crystals (36 / 10) and bars (1,200 / 60) (SCENARIO) | **3.60 … 20.0 x** | `[36 / 10, 1200 / 60]` |  |
 | D81 | Base store year-1 units as a share of the assumed ~20,000 audience, each bar counted as an order (SCENARIO) | **6.18 %** | `(36 + 1200) / 20000 * 100` |  |
 | D88 | Share of a Kickstarter raise left after the 5% platform fee and 3% payment processing (before the $0.30 per pledge) (SCENARIO) | **92.0 %** | `(1 - R21-023 / 100 - R21-024 / 100) * 100` | VERIFIED |
+| D111 | Kickstarter base goal of the repository ($50,000-$250,000) net of the 5% platform fee and 3% payment processing (DERIVED) | **46,000 … 230,000 USD** | `[C07.lo * (1 - R21-023 / 100 - R21-024 / 100), C07.hi * (1 - R21-023 / 100 - R21-024 / 100)]` | REPOSITORY CLAIM; VERIFIED |
+| D112 | Kazakhstan domestic retail e-commerce, 2025 against 2022 (one series, marketplaces included in both years) (DERIVED) | **91.9 %** | `(R21-042 / R21-036 - 1) * 100` | VERIFIED |
 
 ## Opposing views — sourced positions, not this analysis's opinion
 
@@ -249,8 +253,10 @@ Views on crowdfunding for devices are mixed. Kickstarter says its Design & Techn
 
 ---
 
-**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Folder map](../README.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
 
 [← Previous: Bio-based materials and fashion](biomaterials_fashion.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Premium chocolate and cocoa →](premium_chocolate.md)
+
+[↑ Back to top](#)
 
 <!-- nav-footer:end -->

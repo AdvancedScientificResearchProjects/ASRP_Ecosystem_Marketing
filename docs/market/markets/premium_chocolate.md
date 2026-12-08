@@ -14,6 +14,8 @@ This page collects what the registers hold for this market: sourced figures with
 
 [← Previous: E-commerce and crowdfunding](ecommerce_crowdfunding.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · Next: none →
 
+**See also:** [Direction debates: 16. Premium chocolate and cocoa](../DIRECTION_DEBATES.md#16-premium-chocolate-and-cocoa) · [Folder map](../README.md) · [Market pages](README.md)
+
 **On this page**
 
 - [What the sources show](#what-the-sources-show)
@@ -172,8 +174,10 @@ Series kept in the register and shown on a figure, not listed here: 47 rows (R4-
 
 ---
 
-**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Folder map](../README.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
 
 [← Previous: E-commerce and crowdfunding](ecommerce_crowdfunding.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · Next: none →
+
+[↑ Back to top](#)
 
 <!-- nav-footer:end -->

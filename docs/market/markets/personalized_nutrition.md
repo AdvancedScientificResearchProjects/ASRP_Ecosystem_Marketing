@@ -14,6 +14,8 @@ This page collects what the registers hold for this market: sourced figures with
 
 [← Previous: Sports nutrition](sports_nutrition.md) · [All target verticals](../VERTICALS.md) · [Next: Online education →](education_online.md)
 
+**See also:** [Folder map](../README.md) · [Market pages](README.md)
+
 **On this page**
 
 - [What the sources show](#what-the-sources-show)
@@ -170,8 +172,10 @@ The register's opposing positions are evidence- or accounts-based. The ZOE METHO
 
 ---
 
-**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Folder map](../README.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
 
 [← Previous: Sports nutrition](sports_nutrition.md) · [All target verticals](../VERTICALS.md) · [Next: Online education →](education_online.md)
+
+[↑ Back to top](#)
 
 <!-- nav-footer:end -->

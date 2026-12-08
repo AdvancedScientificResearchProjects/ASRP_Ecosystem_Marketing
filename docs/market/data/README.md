@@ -34,7 +34,7 @@ Row counts are computed when the page is built. The descriptions of what one row
 | [`MARKET_SECONDARY_RECHECK.csv`](MARKET_SECONDARY_RECHECK.csv) | a SECONDARY figure row that could not be confirmed in its primary source | 270 | what was tried and how it failed | merge scripts in the local staging folder (not in git) |
 | [`MARKET_REPO_CLAIMS.csv`](MARKET_REPO_CLAIMS.csv) | a figure the repository itself states | 19 | file, quote, value, market, result of its check | by hand; validated by `tools/market_data.py` |
 | [`MARKET_SCENARIO_ASSUMPTIONS.csv`](MARKET_SCENARIO_ASSUMPTIONS.csv) | an assumption used by a scenario | 4 | low / base / high, basis | by hand; read by `tools/market_derive.py` |
-| [`MARKET_DERIVED.csv`](MARKET_DERIVED.csv) | a computed figure | 119 | formula over register ids, inputs, result, statuses of the inputs | `tools/market_derive.py` |
+| [`MARKET_DERIVED.csv`](MARKET_DERIVED.csv) | a computed figure | 129 | formula over register ids, inputs, result, statuses of the inputs | `tools/market_derive.py` |
 | [`MARKET_MATRIX.csv`](MARKET_MATRIX.csv) | a market: counts and ids taken from the other registers | 30 | market_id, size and status of the anchor row, counts of figures by status, gaps, players, events, claims | `tools/market_matrix.py` |
 | [`MARKET_VERIFICATION_LOG.csv`](MARKET_VERIFICATION_LOG.csv) | one independent re-check of a VERIFIED row or of an opposing view (two rounds) | 2600 | verdict, action taken, URL actually read, evidence | merge scripts in the local staging folder (not in git) |
 | [`MARKET_TRANSLATIONS_RU.csv`](MARKET_TRANSLATIONS_RU.csv) | a Russian rendering of a descriptive cell | 1828 | id, field, text (quotes are never translated) | merge scripts in the local staging folder (not in git) |
@@ -62,6 +62,8 @@ This page is generated too, by `python3 tools/build_market_pages.py`.
 
 ---
 
-**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](README.md)
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Folder map](../README.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](README.md)
+
+[↑ Back to top](#)
 
 <!-- nav-footer:end -->

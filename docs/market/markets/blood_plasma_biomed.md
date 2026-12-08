@@ -14,6 +14,8 @@ This page collects what the registers hold for this market: sourced figures with
 
 [← Previous: Forecasting and prediction markets](forecasting_prediction.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Yeast and industrial fermentation →](fermentation_yeast.md)
 
+**See also:** [Direction debates: 5. Blood plasma products and haemostasis](../DIRECTION_DEBATES.md#5-blood-plasma-products-and-haemostasis) · [Folder map](../README.md) · [Market pages](README.md)
+
 **On this page**
 
 - [What the sources show](#what-the-sources-show)
@@ -151,8 +153,10 @@ Only company-side views were found, and they diverge. Octapharma reports that it
 
 ---
 
-**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Folder map](../README.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
 
 [← Previous: Forecasting and prediction markets](forecasting_prediction.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Yeast and industrial fermentation →](fermentation_yeast.md)
+
+[↑ Back to top](#)
 
 <!-- nav-footer:end -->

@@ -14,6 +14,8 @@
 
 [← Назад: Научное издательство](scholarly_publishing.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · [Дальше: Прогнозирование и рынки предсказаний →](forecasting_prediction.ru.md)
 
+**См. также:** [Дебаты по направлениям: 3. Цифровые медиа и реклама](../DIRECTION_DEBATES.ru.md#3-цифровые-медиа-и-реклама) · [Карта папки](../README.ru.md) · [Страницы рынков](README.ru.md)
+
 **На этой странице**
 
 - [Что показывают источники](#что-показывают-источники)
@@ -187,8 +189,10 @@
 
 ---
 
-**Связанные страницы:** [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Шестнадцать выводов](../FINDINGS.ru.md) · [За пределами размера рынка](../BEYOND_MARKET_SIZE.ru.md) · [Методология](../MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](../DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](../PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](../VALUATION_RECONCILIATION.ru.md) · [Реестры данных](../data/README.ru.md)
+**Связанные страницы:** [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Карта папки](../README.ru.md) · [Шестнадцать выводов](../FINDINGS.ru.md) · [За пределами размера рынка](../BEYOND_MARKET_SIZE.ru.md) · [Методология](../MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](../DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](../PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](../VALUATION_RECONCILIATION.ru.md) · [Реестры данных](../data/README.ru.md)
 
 [← Назад: Научное издательство](scholarly_publishing.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · [Дальше: Прогнозирование и рынки предсказаний →](forecasting_prediction.ru.md)
+
+[↑ Наверх](#)
 
 <!-- nav-footer:end -->

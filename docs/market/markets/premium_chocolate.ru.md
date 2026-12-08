@@ -14,6 +14,8 @@
 
 [← Назад: Электронная коммерция и краудфандинг](ecommerce_crowdfunding.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · Дальше: нет →
 
+**См. также:** [Дебаты по направлениям: 16. Премиальный шоколад и какао](../DIRECTION_DEBATES.ru.md#16-премиальный-шоколад-и-какао) · [Карта папки](../README.ru.md) · [Страницы рынков](README.ru.md)
+
 **На этой странице**
 
 - [Что показывают источники](#что-показывают-источники)
@@ -172,8 +174,10 @@
 
 ---
 
-**Связанные страницы:** [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Шестнадцать выводов](../FINDINGS.ru.md) · [За пределами размера рынка](../BEYOND_MARKET_SIZE.ru.md) · [Методология](../MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](../DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](../PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](../VALUATION_RECONCILIATION.ru.md) · [Реестры данных](../data/README.ru.md)
+**Связанные страницы:** [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Карта папки](../README.ru.md) · [Шестнадцать выводов](../FINDINGS.ru.md) · [За пределами размера рынка](../BEYOND_MARKET_SIZE.ru.md) · [Методология](../MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](../DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](../PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](../VALUATION_RECONCILIATION.ru.md) · [Реестры данных](../data/README.ru.md)
 
 [← Назад: Электронная коммерция и краудфандинг](ecommerce_crowdfunding.ru.md) · [Все направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · Дальше: нет →
+
+[↑ Наверх](#)
 
 <!-- nav-footer:end -->

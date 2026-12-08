@@ -14,6 +14,8 @@ This page collects what the registers hold for this market: sourced figures with
 
 [← Previous: Scholarly publishing](scholarly_publishing.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Forecasting and prediction markets →](forecasting_prediction.md)
 
+**See also:** [Direction debates: 3. Digital media and advertising](../DIRECTION_DEBATES.md#3-digital-media-and-advertising) · [Folder map](../README.md) · [Market pages](README.md)
+
 **On this page**
 
 - [What the sources show](#what-the-sources-show)
@@ -187,8 +189,10 @@ Views are mostly favourable on platforms and mixed on Russia. YouTube's statemen
 
 ---
 
-**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Folder map](../README.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
 
 [← Previous: Scholarly publishing](scholarly_publishing.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Forecasting and prediction markets →](forecasting_prediction.md)
+
+[↑ Back to top](#)
 
 <!-- nav-footer:end -->

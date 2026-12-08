@@ -62,7 +62,7 @@ According to `docs/LEGAL_ENTITIES.md` (the project's own account), the group con
 
 ### A caution that applies to every debate
 
-The players register records, for each company, whether it is known to be profitable, loss-making, acquired, restructuring, wound down or bankrupt, or whether the outcome is unknown. Outcomes are now recorded for fewer than half of the rows (rows, not companies: several companies occupy more than one row); the rest are recorded as unknown. Failures leave court filings, press coverage and going-concern notes, while companies that quietly survive leave little, and companies that publish accounts are easier to classify than those that do not, so the recorded outcomes are not a sample of any market. Each direction says which outcomes are recorded for it, and the reading allows for this.
+The players register records, for each company, whether it is known to be profitable, loss-making, acquired, restructuring, wound down or bankrupt, or whether the outcome is unknown. Outcomes are now recorded for fewer than half of the rows (rows, not companies: several companies occupy more than one row) [D115, D119]; the rest are recorded as unknown. Failures leave court filings, press coverage and going-concern notes, while companies that quietly survive leave little, and companies that publish accounts are easier to classify than those that do not, so the recorded outcomes are not a sample of any market. Each direction says which outcomes are recorded for it, and the reading allows for this.
 
 ### Routes shared by several directions
 
@@ -656,6 +656,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ---
 
-**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Folder map](README.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+
+[↑ Back to top](#)
 
 <!-- nav-footer:end -->

@@ -14,6 +14,8 @@ This page collects what the registers hold for this market: sourced figures with
 
 [← Previous: Yeast and industrial fermentation](fermentation_yeast.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Artificial intelligence →](ai.md)
 
+**See also:** [Direction debates: 7. Aquaculture and caviar](../DIRECTION_DEBATES.md#7-aquaculture-and-caviar) · [Folder map](../README.md) · [Market pages](README.md)
+
 **On this page**
 
 - [What the sources show](#what-the-sources-show)
@@ -144,8 +146,10 @@ Both sides in the register come from the same prospectus. The issuer, using its 
 
 ---
 
-**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Folder map](../README.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
 
 [← Previous: Yeast and industrial fermentation](fermentation_yeast.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Artificial intelligence →](ai.md)
+
+[↑ Back to top](#)
 
 <!-- nav-footer:end -->

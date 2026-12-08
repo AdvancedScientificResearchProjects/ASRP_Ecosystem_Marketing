@@ -11,7 +11,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GENERATED = ["docs/market/VERTICALS.md", "docs/market/VERTICALS.ru.md", "docs/market/ECOSYSTEM_DIRECTIONS.md",
              "docs/market/ECOSYSTEM_DIRECTIONS.ru.md", "docs/market/CLAIM_CHECKS_AND_SCENARIOS.md",
              "docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md", "docs/MARKET_ANALYSIS.md", "docs/MARKET_ANALYSIS.ru.md",
-             "docs/market/data/MARKET_DERIVED.csv", "docs/market/data/README.md", "docs/market/data/README.ru.md"]
+             "docs/market/data/MARKET_DERIVED.csv", "docs/market/data/README.md", "docs/market/data/README.ru.md",
+             "docs/market/README.md", "docs/market/README.ru.md", "docs/market/markets/README.md", "docs/market/markets/README.ru.md"]
 
 
 def run(tool):

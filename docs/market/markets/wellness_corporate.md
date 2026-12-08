@@ -14,6 +14,8 @@ This page collects what the registers hold for this market: sourced figures with
 
 [← Previous: Sleep economy and lucid dreaming](sleep_dream_economy.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Wellness wearables and crystals →](cognitive_wearables_crystals.md)
 
+**See also:** [Direction debates: 11. Wellness economy, workplace wellness and neurofeedback](../DIRECTION_DEBATES.md#11-wellness-economy-workplace-wellness-and-neurofeedback) · [Folder map](../README.md) · [Market pages](README.md)
+
 **On this page**
 
 - [What the sources show](#what-the-sources-show)
@@ -247,8 +249,10 @@ The Global Wellness Institute argues the optimistic case, reporting that the wel
 
 ---
 
-**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Folder map](../README.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
 
 [← Previous: Sleep economy and lucid dreaming](sleep_dream_economy.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Wellness wearables and crystals →](cognitive_wearables_crystals.md)
+
+[↑ Back to top](#)
 
 <!-- nav-footer:end -->

@@ -34,24 +34,29 @@ BEYOND = "docs/market/BEYOND_MARKET_SIZE"
 VERT = "docs/market/VERTICALS"
 ECO = "docs/market/ECOSYSTEM_DIRECTIONS"
 DATA = "docs/market/data/README"
+MAP = "docs/market/README"
+MKTS = "docs/market/markets/README"
 ROOT_README = "README"
 DOCS_README = "docs/README"
 
 SHORT = {
     HUB: ("Market analysis hub", "Хаб анализа рынков"), METH: ("Methodology", "Методология"),
     DEB: ("Direction debates", "Дебаты по направлениям"), SEG: ("Product segments", "Сегменты продуктов"),
-    VAL: ("Valuation reconciliation", "Оценка стоимости и реестры"), CLAIMS: ("Claim checks and scenarios", "Проверка заявлений и сценарии"),
+    VAL: ("Valuation reconciliation", "Оценка стоимости и реестры"), CLAIMS: ("Claim checks and scenarios", "Проверка утверждений и сценарии"),
     VERT: ("Target verticals", "Целевые вертикали"), ECO: ("Ecosystem directions", "Направления экосистемы"),
     DATA: ("Data registers", "Реестры данных"),
+    MAP: ("Folder map", "Карта папки"), MKTS: ("Market pages", "Страницы рынков"),
     FIND: ("Sixteen findings", "Шестнадцать выводов"), BEYOND: ("Beyond market size", "За пределами размера рынка"),
 }
 S = {
     "en": dict(sw="**English | [Русский](%s)**", root="ASRP Ecosystem", docs="Documentation index", on="On this page",
                related="Related", prev="Previous", nxt="Next", allm="All markets", allv="All target verticals",
-               alle="All ecosystem directions", hub="Market analysis hub", missing="none"),
+               alle="All ecosystem directions", hub="Market analysis hub", missing="none",
+               see="See also", top="Back to top", deb="Direction debates"),
     "ru": dict(sw="**[English](%s) | Русский**", root="Экосистема ASRP", docs="Указатель документации", on="На этой странице",
                related="Связанные страницы", prev="Назад", nxt="Дальше", allm="Все рынки", allv="Все целевые вертикали",
-               alle="Все направления экосистемы", hub="Хаб анализа рынков", missing="нет"),
+               alle="Все направления экосистемы", hub="Хаб анализа рынков", missing="нет",
+               see="См. также", top="Наверх", deb="Дебаты по направлениям"),
 }
 
 
@@ -108,7 +113,13 @@ def headings(text):
 
 
 def h2_list(body):
-    return [(t, s) for lv, t, s in headings(strip_nav(body)) if lv == 2]
+    """[(text, slug)] of the H2 headings; a page with a single H2 (the parts of BEYOND_MARKET_SIZE sit under it) also lists
+    its H3 headings, as (text, slug, 1) which the header prints indented."""
+    hs = headings(strip_nav(body))
+    out = [(t, s) for lv, t, s in hs if lv == 2]
+    if len(out) == 1:
+        out += [(t, s, 1) for lv, t, s in hs if lv == 3]
+    return out
 
 
 # ---- header and footer --------------------------------------------------------------------------------------------
@@ -123,7 +134,7 @@ def prev_next_line(path, lang, parent, prev, nxt):
     return " · ".join(parts)
 
 
-def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note=None, crumb_name=None):
+def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note=None, crumb_name=None, see_also=None):
     """The header region (without a trailing newline). `path` is the root-relative page path in its own language;
     `parent` is the index stem for pages below VERTICALS / ECOSYSTEM_DIRECTIONS; `crumb_name` is the name shown for the page."""
     lang = lang_of(path)
@@ -141,8 +152,10 @@ def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note
         o += [note, ""]
     if prev is not None or nxt is not None:
         o += [prev_next_line(path, lang, parent, prev, nxt), ""]
+    if see_also:
+        o += ["**%s:** %s" % (s["see"], see_also), ""]
     if h2s:
-        o += ["**%s**" % s["on"], ""] + ["- [%s](#%s)" % (t, a) for t, a in h2s] + [""]
+        o += ["**%s**" % s["on"], ""] + ["%s- [%s](#%s)" % ("  " * (len(h) > 2 and h[2]), h[0], h[1]) for h in h2s] + [""]
     o.append(END)
     return "\n".join(o)
 
@@ -150,11 +163,11 @@ def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note
 def nav_footer(path, parent=None, prev=None, nxt=None):
     lang = lang_of(path)
     s = S[lang]
-    rel_ = [lnk(path, ext(k, lang), SHORT[k][lang == "ru"]) for k in (HUB, FIND, BEYOND, METH, DEB, SEG, VAL, DATA)]
+    rel_ = [lnk(path, ext(k, lang), SHORT[k][lang == "ru"]) for k in (HUB, MAP, FIND, BEYOND, METH, DEB, SEG, VAL, DATA)]
     o = [FSTART, "", "---", "", "**%s:** %s" % (s["related"], " · ".join(rel_)), ""]
     if prev is not None or nxt is not None:
         o += [prev_next_line(path, lang, parent, prev, nxt), ""]
-    o.append(FEND)
+    o += ["[↑ %s](#)" % s["top"], "", FEND]
     return "\n".join(o)
 
 

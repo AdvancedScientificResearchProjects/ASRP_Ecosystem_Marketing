@@ -175,7 +175,7 @@ SPECS = [
      "R9-043 * 1e6 / (R9-047 * 1e6)", "USD", "Consolidated GMS over Etsy-marketplace active sellers (same 10-K; slightly different perimeters).", "Консолидированный GMS к активным продавцам площадки Etsy (тот же 10-K; периметры слегка различаются)."),
     ("D59", "ecommerce_crowdfunding", "CLAIM CHECK", "Repository's base store scenario as a multiple of average Etsy GMS per active seller",
      "Базовый сценарий магазина из репозитория, кратность к среднему GMS активного продавца Etsy", "C16 / (R9-043 * 1e6 / (R9-047 * 1e6))", "x",
-     "The base year-1 store scenario assumes sales about 90 times an average active Etsy seller.", "Базовый сценарий первого года предполагает продажи примерно в 90 раз выше среднего активного продавца Etsy."),
+     "The base year-1 store scenario assumes sales about 90 times an average active Etsy seller. The numerator is consolidated Etsy GMS (R9-043: Etsy marketplace plus Depop plus Reverb, Reverb only until its sale on 2025-06-02) and the denominator counts active sellers of the Etsy marketplace only (R9-047), so the average is overstated.", "Базовый сценарий первого года предполагает продажи примерно в 90 раз выше среднего активного продавца Etsy. Числитель — консолидированный GMS Etsy (R9-043: маркетплейс Etsy плюс Depop плюс Reverb, Reverb только до его продажи 2025-06-02), а знаменатель считает активных продавцов только маркетплейса Etsy (R9-047), поэтому среднее завышено."),
     ("D60", "ecommerce_crowdfunding", "CLAIM CHECK", "Oura's 2015 Kickstarter raise as a multiple of the upper end of the repository's base goal",
      "Сбор Oura на Kickstarter (2015), кратность к верхней границе базовой цели из репозитория", "R9-055 / C07.hi", "x",
      "One successful comparable, not a distribution; the Kickstarter statistics by category could not be opened.", "Один успешный пример, не распределение; статистику Kickstarter по категориям открыть не удалось."),
@@ -286,8 +286,8 @@ SPECS = [
     ("D79", "ecommerce_crowdfunding", "CLAIM CHECK", "Stated product sales ($38,240, docs/VALUATION.md) as a multiple of average Etsy gross merchandise sales per active seller",
      "Заявленные продажи продуктов ($38,240, docs/VALUATION.md), кратность к средним GMS Etsy на активного продавца",
      "38240 / (R9-043 / R9-047)", "x",
-     "The $38,240 is owner-stated and not verified (docs/VALUATION.md); the Etsy average includes many hobby sellers, so the benchmark is weak in either direction.",
-     "$38,240 — заявлено владельцем и не проверено (docs/VALUATION.md); среднее по Etsy включает много хобби-продавцов, поэтому ориентир слаб в обе стороны."),
+     "The $38,240 is owner-stated and not verified (docs/VALUATION.md); the Etsy average includes many hobby sellers, so the benchmark is weak in either direction. The numerator is consolidated GMS including Depop and Reverb (R9-043) while the denominator counts Etsy marketplace sellers only (R9-047).",
+     "$38,240 — заявлено владельцем и не проверено (docs/VALUATION.md); среднее по Etsy включает много хобби-продавцов, поэтому ориентир слаб в обе стороны. Числитель — консолидированный GMS, включая Depop и Reverb (R9-043), а знаменатель считает только продавцов маркетплейса Etsy (R9-047)."),
     ("D80", "ecommerce_crowdfunding", "SCENARIO", "Base store scenario year 1 as a multiple of stated sales: crystals (36 / 10) and bars (1,200 / 60)",
      "Базовый сценарий магазина, год 1, кратность к заявленным продажам: кристаллы (36 / 10) и плитки (1,200 / 60)",
      "[36 / 10, 1200 / 60]", "x",
@@ -435,7 +435,74 @@ SPECS = [
      "R25-133 / R25-134 * 100", "%",
      "Same filing, same year; the expense line is the marketing-related line of the filing.",
      "Одна отчётность, один год; строка расходов — маркетинговая строка отчётности."),
+    ("D111", "ecommerce_crowdfunding", "DERIVED", "Kickstarter base goal of the repository ($50,000-$250,000) net of the 5% platform fee and 3% payment processing",
+     "Базовая цель Kickstarter из репозитория ($50,000-$250,000) за вычетом комиссии платформы 5% и платёжной комиссии 3%",
+     "[C07.lo * (1 - R21-023 / 100 - R21-024 / 100), C07.hi * (1 - R21-023 / 100 - R21-024 / 100)]", "USD",
+     "Percentage parts only (same arithmetic as D88): the fixed $0.30 per pledge printed by the same source (R21-024) is not included, so this is an upper bound; production, fulfilment and tax are not included.",
+     "Только процентные части (та же арифметика, что в D88): фиксированные $0.30 за платёж, которые печатает тот же источник (R21-024), не учтены, поэтому это верхняя граница; производство, доставка и налоги не учтены."),
+    ("D112", "ecommerce_crowdfunding", "DERIVED", "Kazakhstan domestic retail e-commerce, 2025 against 2022 (one series, marketplaces included in both years)",
+     "Розничная электронная торговля Казахстана (внутренний рынок), 2025 к 2022 (один ряд, маркетплейсы учтены в обоих годах)",
+     "(R21-042 / R21-036 - 1) * 100", "%",
+     "Same table of the Bureau of National Statistics, same unit (KZT million) and definition; the footnote says 2022-2025 include marketplaces, 2021 does not, so 2021 is not used. Tenge values as printed; no inflation adjustment is applied.",
+     "Одна таблица Бюро национальной статистики, та же единица (млн тенге) и определение; сноска: 2022-2025 включают маркетплейсы, 2021 нет, поэтому 2021 не используется. Значения в тенге как напечатаны; поправка на инфляцию не применяется."),
 ]
+
+
+# Counts over a column of MARKET_PLAYERS.csv. (id, label_en, label_ru, formula text, unit, kind-of-count, note_en, note_ru)
+# The formula text states exactly what is counted; the value is computed from the register, never typed.
+# kind-of-count: ("rows"|"players", predicate on the list of outcomes of the rows counted, "count"|"share")
+PL = "MARKET_PLAYERS.csv"
+COUNT_SPECS = [
+    ("D113", "Players register: rows with a recorded outcome (any outcome other than unknown)",
+     "Реестр игроков: строки с записанным исходом (любой исход, кроме unknown)",
+     "count(%s rows where outcome != unknown)" % PL, "rows", ("rows", "known", "n"),
+     "Counts rows, not companies: several companies occupy more than one row.",
+     "Считаются строки, а не компании: несколько компаний занимают больше одной строки."),
+    ("D114", "Players register: all rows", "Реестр игроков: все строки",
+     "count(%s rows)" % PL, "rows", ("rows", "all", "n"), "Counts rows, not companies.", "Считаются строки, а не компании."),
+    ("D115", "Players register: share of rows with a recorded outcome",
+     "Реестр игроков: доля строк с записанным исходом",
+     "count(%s rows where outcome != unknown) / count(%s rows) * 100" % (PL, PL), "%", ("rows", "known", "share"),
+     "Rows, not companies. Recorded outcomes are not a sample of any market (see the caution in the direction debates).",
+     "Строки, а не компании. Записанные исходы не являются выборкой ни одного рынка (см. оговорку в разборе направлений)."),
+    ("D116", "Players register: rows with outcome profitable",
+     "Реестр игроков: строки с исходом profitable",
+     "count(%s rows where outcome == profitable)" % PL, "rows", ("rows", "profitable", "n"),
+     "Rows, not companies.", "Строки, а не компании."),
+    ("D117", "Players register: distinct player names with at least one row whose outcome is not unknown",
+     "Реестр игроков: различные названия игроков, хотя бы одна строка которых имеет исход, отличный от unknown",
+     "count(distinct player in %s where any row of that player has outcome != unknown)" % PL, "players", ("players", "known", "n"),
+     "Distinct by the exact text of the `player` column.", "Различие по точному тексту столбца `player`."),
+    ("D118", "Players register: distinct player names in all rows",
+     "Реестр игроков: различные названия игроков во всех строках",
+     "count(distinct player in %s)" % PL, "players", ("players", "all", "n"),
+     "Distinct by the exact text of the `player` column.", "Различие по точному тексту столбца `player`."),
+    ("D119", "Players register: share of distinct player names with at least one recorded outcome",
+     "Реестр игроков: доля различных названий игроков с хотя бы одним записанным исходом",
+     "count(distinct player in %s where any row of that player has outcome != unknown) / count(distinct player in %s) * 100" % (PL, PL),
+     "%", ("players", "known", "share"),
+     "Distinct by the exact text of the `player` column; recorded outcomes are not a sample of any market.",
+     "Различие по точному тексту столбца `player`; записанные исходы не являются выборкой ни одного рынка."),
+    ("D120", "Players register: distinct player names with at least one row whose outcome is profitable",
+     "Реестр игроков: различные названия игроков, хотя бы одна строка которых имеет исход profitable",
+     "count(distinct player in %s where any row of that player has outcome == profitable)" % PL, "players", ("players", "profitable", "n"),
+     "Distinct by the exact text of the `player` column.", "Различие по точному тексту столбца `player`."),
+]
+
+
+def _count(spec):
+    """Value and input text of one COUNT_SPECS entry, computed from MARKET_PLAYERS.csv."""
+    unit, what, mode = spec
+    rows = md.load(PL)
+    groups = {}
+    for r in rows:
+        groups.setdefault(r["player"] if unit == "players" else r["id"], []).append(r["outcome"])
+    pick = {"all": lambda o: True, "known": lambda o: any(x != "unknown" for x in o),
+            "profitable": lambda o: "profitable" in o}[what]
+    n, total = sum(1 for o in groups.values() if pick(o)), len(groups)
+    if mode == "share":
+        return n / total * 100, "%s_counted=%d; %s_total=%d" % (unit, n, unit, total)
+    return n, "%s_counted=%d" % (unit, n)
 
 
 def _env():
@@ -493,6 +560,11 @@ def build():
         stat = "; ".join(sorted({st[t.split(".")[0]] for t in toks}))
         out.append(dict(id=sid, market_id=market, kind=kind, label_en=len_, label_ru=lru, formula=formula, inputs=inputs,
                         value=fmt(val), unit=unit, input_statuses=stat, note_en=nen, note_ru=nru))
+    for sid, len_, lru, formula, unit, spec, nen, nru in COUNT_SPECS:
+        val, inputs = _count(spec)
+        out.append(dict(id=sid, market_id="", kind="DERIVED", label_en=len_, label_ru=lru, formula=formula, inputs=inputs,
+                        value=fmt(val) if spec[2] == "share" else "%d" % val, unit=unit,
+                        input_statuses="REGISTER COUNT (%s)" % PL, note_en=nen, note_ru=nru))
     md.save("MARKET_DERIVED.csv", COLS, out)
     for sid, missing in skipped:
         print("SKIPPED %s: missing input %s" % (sid, ", ".join(missing)))

@@ -5,7 +5,8 @@
 
 Writes  docs/market/markets/<market_id>(.ru).md   one page per market (30 markets, both languages)
         docs/market/VERTICALS(.ru).md, docs/market/ECOSYSTEM_DIRECTIONS(.ru).md   index pages, one row per market
-        docs/market/CLAIM_CHECKS_AND_SCENARIOS(.ru).md, docs/market/data/README(.ru).md
+        docs/market/CLAIM_CHECKS_AND_SCENARIOS(.ru).md, docs/market/data/README(.ru).md,
+        docs/market/README(.ru).md (folder map), docs/market/markets/README(.ru).md (the market pages by group)
 and refreshes the blocks between `<!-- gen:NAME -->` and `<!-- /gen -->` in
         docs/MARKET_ANALYSIS(.ru).md
 and the navigation regions (`<!-- nav:start -->` ... `<!-- nav:end -->`, `<!-- nav-footer:start -->` ... `<!-- nav-footer:end -->`)
@@ -63,7 +64,7 @@ T = {
                e_intro="Одна страница на рынок. Здесь перечислены рынки-направления экосистемы из [README](../../README.ru.md) и [карты экосистемы](../ECOSYSTEM.ru.md).",
                roles={"asrp_target": "цель аутрича", "incumbent": "лидер рынка", "challenger": "претендент", "regulator": "регулятор", "funder": "источник финансирования", "platform": "платформа"},
                none="не зафиксировано", title_v="Экосистема ASRP — анализ рынков: целевые вертикали", title_e="Экосистема ASRP — анализ рынков: направления экосистемы",
-               title_c="Экосистема ASRP — анализ рынков: проверка заявлений и сценарии",
+               title_c="Экосистема ASRP — анализ рынков: проверка утверждений и сценарии",
                title_d="Экосистема ASRP — анализ рынков: реестры данных", title_m="Экосистема ASRP — анализ рынков: %s",
                markets="Рынки", open="открыть", players_n="Игроки",
                idx_note="У каждого рынка своя страница; в таблице — опорная цифра со статусом, как её печатает хаб, и ссылка на страницу рынка.",
@@ -322,10 +323,36 @@ def write(path, text):
     return old != text
 
 
+def debate_sections(reg, lang):
+    """market_id -> (heading, anchor) of its section on the direction-debates page, for the ecosystem directions.
+    The debates page has one numbered H2 ("1. Online education") per ecosystem direction, in registry order; the names differ in
+    wording between the two files, so the match is by position and is used only when the counts agree."""
+    p = os.path.join(md.ROOT, nav.ext(nav.DEB, lang))
+    if not os.path.exists(p):
+        return {}
+    secs = [(t, a) for t, a in nav.h2_list(open(p, encoding="utf-8").read()) if re.match(r"\d+\. ", t)]
+    eco = [m["market_id"] for m in reg if m["group"] != "vertical"]
+    if len(secs) != len(eco):
+        sys.exit("direction debates: %d numbered sections for %d ecosystem directions" % (len(secs), len(eco)))
+    return dict(zip(eco, secs))
+
+
+def see_also(m, lang, path, debates):
+    """The 'See also' line of a market page: its debates section (ecosystem directions), the folder map and the market list."""
+    parts = []
+    if m["market_id"] in debates:
+        t, a = debates[m["market_id"]]
+        parts.append("[%s: %s](%s#%s)" % (nav.S[lang]["deb"], t, nav.rel(path, nav.ext(nav.DEB, lang)), a))
+    parts.append(nav.lnk(path, nav.ext(nav.MAP, lang), nav.SHORT[nav.MAP][lang == "ru"]))
+    parts.append(nav.lnk(path, nav.ext(nav.MKTS, lang), nav.SHORT[nav.MKTS][lang == "ru"]))
+    return " · ".join(parts)
+
+
 def market_pages(lang, reg, figs, players, gaps, derived, narr, tm):
     """docs/market/markets/<market_id>(.ru).md for every market of the registry (previous / next in registry order)."""
     ru = lang == "ru"
     order = [(m["market_id"], m["name_ru"] if ru else m["name_en"]) for m in reg]
+    debates = debate_sections(reg, lang)
     n = 0
     for i, m in enumerate(reg):
         stem = "docs/market/markets/" + m["market_id"]
@@ -336,7 +363,7 @@ def market_pages(lang, reg, figs, players, gaps, derived, narr, tm):
         nxt = ("docs/market/markets/" + order[i + 1][0], order[i + 1][1]) if i + 1 < len(order) else None
         body = "\n".join(market_body(m, lang, path, figs, players, gaps, derived, narr, tm))
         head = nav.nav_header(path, T[lang]["title_m"] % name, PURPOSE_MARKET[lang], nav.h2_list(body), parent=parent, prev=prev, nxt=nxt,
-                              note=gen_note(path, lang), crumb_name=name)
+                              note=gen_note(path, lang), crumb_name=name, see_also=see_also(m, lang, path, debates))
         write(path, nav.assemble(path, head, body, nav.nav_footer(path, parent, prev, nxt)))
         n += 1
     print("wrote %d market pages (%s)" % (n, lang))
@@ -621,6 +648,94 @@ def data_readme(lang):
     print("wrote", path)
 
 
+# ---- folder landing pages: docs/market/README(.ru).md and docs/market/markets/README(.ru).md ---------------------------
+ENTRY = {
+    nav.HUB: ("The map of the analysis: what it covers, where to start, a table of every market.",
+              "Карта анализа: что он охватывает, с чего начать, таблица всех рынков."),
+    nav.FIND: ("Sixteen findings, each with the register ids behind it.", "Шестнадцать выводов, у каждого — идентификаторы строк реестров."),
+    nav.BEYOND: ("Six parts on demand, platform rules and channels, audiences, capital, legal risk and scheduled events to 2030.",
+                 "Шесть частей: спрос, правила платформ и каналы, аудитории, капитал, юридические риски и запланированные события до 2030 года."),
+    nav.VERT: ("Index of the %(v)d target verticals, one row per market, each linked to its page.",
+               "Указатель %(v)d целевых вертикалей: одна строка на рынок, у каждой ссылка на страницу."),
+    nav.ECO: ("Index of the %(e)d ecosystem directions, one row per market, each linked to its page.",
+              "Указатель %(e)d направлений экосистемы: одна строка на рынок, у каждой ссылка на страницу."),
+    nav.DEB: ("Arguments for and against each ecosystem direction, side by side, tied to register ids.",
+              "Доводы за и против каждого направления экосистемы рядом, с привязкой к идентификаторам реестров."),
+    nav.SEG: ("Each product or offer set beside adjacent buyers, lawful channels, price points and missing data.",
+              "Каждый продукт или предложение рядом со смежными покупателями, законными каналами, ценами и недостающими данными."),
+    nav.VAL: ("Market-facing assumptions of the valuation set beside the evidence registers.",
+              "Рыночные допущения оценки стоимости рядом с реестрами данных."),
+    nav.CLAIMS: ("Statements made in the repository set against sourced figures, and scenarios built on stated assumptions.",
+                 "Утверждения репозитория рядом с цифрами из источников и сценарии на заявленных допущениях."),
+    nav.METH: ("Evidence rule, register files, status vocabulary and the steps that rebuild every page.",
+               "Правило доказательности, файлы реестров, словарь статусов и шаги, которые пересобирают каждую страницу."),
+    nav.DATA: ("Each register file: what a row is, row count, key columns, writer script and rebuild commands.",
+               "Каждый файл реестра: что такое строка, число строк, ключевые столбцы, скрипт-автор и команды пересборки."),
+}
+PURPOSE_MAP = ("This page lists what the market-analysis folder holds and in which order to open it. It only points to pages; it does not summarise them. It is for readers who opened the folder on GitHub and want a route.",
+               "На этой странице перечислено, что лежит в папке анализа рынков и в каком порядке это открывать. Страница только указывает на другие страницы и их не пересказывает. Она для читателей, открывших папку на GitHub и ищущих маршрут.")
+PURPOSE_MKTS = ("This page lists the market pages of the folder, grouped into target verticals and ecosystem directions. Each row links to the market's page; ecosystem directions also link to their section of the direction debates. It is for readers who want one market and know its name.",
+                "На этой странице перечислены страницы рынков, сгруппированные в целевые вертикали и направления экосистемы. Каждая строка ведёт на страницу рынка; у направлений экосистемы есть ещё ссылка на их раздел в дебатах по направлениям. Страница для тех, кому нужен один рынок и известно его название.")
+LT = {"en": dict(page="Page", what="What it is", read="Read first", by="By market", cross="Cross-cutting", how="How it was made",
+                 title_f="ASRP Ecosystem — Market Analysis: Folder Map", title_k="ASRP Ecosystem — Market Analysis: Market Pages",
+                 by_intro="Two index pages list the markets as tables; the %(n)d market pages are also listed below, with %(v)d target verticals and %(e)d ecosystem directions.",
+                 market="Market", depth="Depth", comp="ASRP component", deb="Debates section", none="—",
+                 verts="Target verticals (%d)", ecos="Ecosystem directions (%d)", all_="All %d market pages: [list with depth and component](%s)."),
+      "ru": dict(page="Страница", what="Что это", read="Читать сначала", by="По рынкам", cross="Сквозные страницы", how="Как это сделано",
+                 title_f="Экосистема ASRP — анализ рынков: карта папки", title_k="Экосистема ASRP — анализ рынков: страницы рынков",
+                 by_intro="Два указателя перечисляют рынки таблицами; %(n)d страниц рынков перечислены и ниже: %(v)d целевых вертикалей и %(e)d направлений экосистемы.",
+                 market="Рынок", depth="Глубина", comp="Компонент ASRP", deb="Раздел дебатов", none="—",
+                 verts="Целевые вертикали (%d)", ecos="Направления экосистемы (%d)", all_="Все %d страниц рынков: [список с глубиной и компонентом](%s).")}
+
+
+def entry_table(path, lang, keys, counts):
+    ru, t = lang == "ru", LT[lang]
+    o = ["| %s | %s |" % (t["page"], t["what"]), "|---|---|"]
+    for k in keys:
+        o.append("| %s | %s |" % (nav.lnk(path, nav.ext(k, lang), nav.SHORT[k][ru]), ENTRY[k][ru] % counts if "%(" in ENTRY[k][ru] else ENTRY[k][ru]))
+    return o
+
+
+def folder_pages(lang, reg):
+    ru, t = lang == "ru", LT[lang]
+    vs = [m for m in reg if m["group"] == "vertical"]
+    es = [m for m in reg if m["group"] != "vertical"]
+    counts = dict(n=len(reg), v=len(vs), e=len(es))
+    # docs/market/README
+    path = nav.ext(nav.MAP, lang)
+    o = ["## " + t["read"], ""] + entry_table(path, lang, (nav.HUB, nav.FIND, nav.BEYOND), counts) + ["",
+         "## " + t["by"], "", t["by_intro"] % counts, ""] + entry_table(path, lang, (nav.VERT, nav.ECO), counts) + [""]
+    for title, group in ((t["verts"] % len(vs), vs), (t["ecos"] % len(es), es)):
+        o += ["**%s**" % title, ""]
+        o += ["- " + nav.lnk(path, nav.ext("docs/market/markets/" + m["market_id"], lang), m["name_ru"] if ru else m["name_en"]) for m in group] + [""]
+    o += [t["all_"] % (len(reg), nav.rel(path, nav.ext(nav.MKTS, lang))), "",
+          "## " + t["cross"], ""] + entry_table(path, lang, (nav.DEB, nav.SEG, nav.VAL, nav.CLAIMS), counts) + ["",
+          "## " + t["how"], ""] + entry_table(path, lang, (nav.METH, nav.DATA), counts)
+    body = "\n".join(o)
+    head = nav.nav_header(path, t["title_f"], PURPOSE_MAP[ru], nav.h2_list(body))
+    write(path, nav.assemble(path, head, body, nav.nav_footer(path)))
+    # docs/market/markets/README
+    path = nav.ext(nav.MKTS, lang)
+    debates = debate_sections(reg, lang)
+    o = []
+    for title, group, stem in ((T[lang]["verticals"], vs, nav.VERT), (T[lang]["eco"], es, nav.ECO)):
+        o += ["## %s (%d)" % (title, len(group)), "", "[%s](%s)" % (nav.SHORT[stem][ru], nav.rel(path, nav.ext(stem, lang))), ""]
+        cols = [t["market"], t["depth"], t["comp"]] + ([t["deb"]] if stem == nav.ECO else [])
+        o += ["| " + " | ".join(cols) + " |", "|" + "---|" * len(cols)]
+        for m in group:
+            row = [nav.lnk(path, nav.ext("docs/market/markets/" + m["market_id"], lang), m["name_ru"] if ru else m["name_en"]),
+                   T[lang][m["tier"]], cell(m["asrp_component"])]
+            if stem == nav.ECO:
+                tt, a = debates[m["market_id"]] if m["market_id"] in debates else (None, None)
+                row.append("[%s](%s#%s)" % (tt.split(".")[0], nav.rel(path, nav.ext(nav.DEB, lang)), a) if tt else t["none"])
+            o.append("| " + " | ".join(row) + " |")
+        o.append("")
+    body = "\n".join(o)
+    head = nav.nav_header(path, t["title_k"], PURPOSE_MKTS[ru], nav.h2_list(body), parent=nav.MAP)
+    write(path, nav.assemble(path, head, body, nav.nav_footer(path)))
+    print("wrote folder landing pages (%s)" % lang)
+
+
 VIEWS, MFIG = [], {}
 
 
@@ -642,6 +757,7 @@ def main():
     for lang in ("en", "ru"):
         refresh_handwritten(lang)
         data_readme(lang)
+        folder_pages(lang, reg)
     print("legacy section links rewritten: %d" % n)
 
 

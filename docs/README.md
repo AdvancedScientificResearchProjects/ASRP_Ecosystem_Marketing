@@ -28,7 +28,17 @@ Detail pages behind the [front-page README](../README.md). Statuses and figures 
 | <img src="assets/icons/funding.svg" width="30" alt="funding icon"> | [Funding sources and patrons](FUNDING.md) | Funding sources, funding stack, current patrons, support |
 | <img src="assets/icons/media.svg" width="30" alt="media icon"> | [Media strategy and distribution channels](MEDIA_AND_CHANNELS.md) | Frequency ladder, media strategy, distribution channels, press mentions |
 | <img src="assets/icons/markets.svg" width="30" alt="markets icon"> | [Target markets and outreach targets](TARGET_MARKETS.md) | Target markets and outreach |
-| <img src="assets/icons/markets.svg" width="30" alt="market analysis icon"> | [Market analysis](MARKET_ANALYSIS.md) | hub, 30 per-market pages (target verticals and ecosystem directions), direction debates, product segments, valuation reconciliation, methodology, claim checks and scenarios, data registers |
+| <img src="assets/icons/markets.svg" width="30" alt="market analysis icon"> | [Market analysis](MARKET_ANALYSIS.md) | hub with the entry points below, 30 per-market pages; all figures from external sources |
+| | ↳ [Findings](market/FINDINGS.md) | sixteen findings, each with the register ids behind it |
+| | ↳ [Beyond market size](market/BEYOND_MARKET_SIZE.md) | demand, platform rules and channels, audiences, capital, legal risk, scheduled events to 2030 |
+| | ↳ [Target verticals (index)](market/VERTICALS.md) | 14 vertical markets, one row each, linked to its page |
+| | ↳ [Ecosystem directions (index)](market/ECOSYSTEM_DIRECTIONS.md) | 16 ecosystem-direction markets, one row each, linked to its page |
+| | ↳ [Direction debates](market/DIRECTION_DEBATES.md) | arguments for and against each direction, side by side, with register ids |
+| | ↳ [Product segments](market/PRODUCT_SEGMENTS.md) | each product beside adjacent buyers, channels, price points and missing data |
+| | ↳ [Valuation reconciliation](market/VALUATION_RECONCILIATION.md) | market-facing assumptions of the valuation beside the evidence registers |
+| | ↳ [Methodology](market/MARKET_METHODOLOGY.md) | evidence rule, status vocabulary, rebuild steps |
+| | ↳ [Data registers](market/data/README.md) | register files: what a row is, row counts, key columns |
+| | ↳ [Folder map](market/README.md) | the pages of the folder in groups |
 | <img src="assets/icons/roadmap.svg" width="30" alt="roadmap icon"> | [Product and R&D rollout](ROADMAP.md) | Product and R&D rollout |
 | <img src="assets/icons/products.svg" width="30" alt="money engine TZ icon"> | [Interactive money engine](assets/interactive/money-engine/index.html) · [TZ](MONEY_ENGINE_TZ.md) | Evidence-linked WebGL graph: school, consent, neurodata, publications, media, products, graduates, UAP, temporal engineering, grants, contracts and separate financial statuses |
 | <img src="assets/icons/report.svg" width="30" alt="recommendations icon"> | [Agents sweep — repository recommendations](RECOMMENDATIONS.md) | per-repo findings, fixes and their valuation impact (17 repos, priorities) |

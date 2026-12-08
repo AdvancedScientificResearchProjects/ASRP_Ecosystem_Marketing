@@ -75,6 +75,29 @@ class LinkCheckerTest(unittest.TestCase):
         self.assertEqual(self.check("[x](../c.md#Part-Two)\n"), [])
 
 
+class FolderPagesTest(unittest.TestCase):
+    def test_landing_pages_list_every_market_and_every_debate_section(self):
+        import market_data as md
+        reg = md.load("MARKET_REGISTRY.csv")
+        eco = [m for m in reg if m["group"] != "vertical"]
+        for lang in ("en", "ru"):
+            for page in (nav.MAP, nav.MKTS):
+                text = open(os.path.join(ROOT, nav.ext(page, lang)), encoding="utf-8").read()
+                for m in reg:
+                    self.assertIn(m["market_id"] + (".ru.md" if lang == "ru" else ".md"), text, "%s lacks %s" % (page, m["market_id"]))
+            text = open(os.path.join(ROOT, nav.ext(nav.MKTS, lang)), encoding="utf-8").read()
+            self.assertEqual(text.count("DIRECTION_DEBATES" + (".ru.md#" if lang == "ru" else ".md#")), len(eco))
+            for m in eco:     # each ecosystem market page links its own debates section
+                page = open(os.path.join(ROOT, nav.ext("docs/market/markets/" + m["market_id"], lang)), encoding="utf-8").read()
+                self.assertIn("DIRECTION_DEBATES" + (".ru.md#" if lang == "ru" else ".md#"), page)
+
+    def test_root_readmes_state_the_number_of_markets(self):
+        import market_data as md
+        n = len(md.load("MARKET_REGISTRY.csv"))
+        for f, word in (("README.md", "%d markets"), ("README.ru.md", "%d рынкам")):
+            self.assertIn(word % n, open(os.path.join(ROOT, f), encoding="utf-8").read())
+
+
 class HeaderFooterTest(unittest.TestCase):
     def test_header_and_footer_for_a_market_page(self):
         path = "docs/market/markets/probiotics.md"
@@ -90,8 +113,19 @@ class HeaderFooterTest(unittest.TestCase):
         self.assertIn("- [Figures](#figures)", head)
         self.assertTrue(foot.startswith(nav.FSTART) and foot.endswith(nav.FEND))
         for target in ("../../MARKET_ANALYSIS.md", "../MARKET_METHODOLOGY.md", "../DIRECTION_DEBATES.md", "../PRODUCT_SEGMENTS.md",
-                       "../VALUATION_RECONCILIATION.md", "../data/README.md", "pharma.md", "neurotech_bci.md"):
+                       "../VALUATION_RECONCILIATION.md", "../data/README.md", "../README.md", "pharma.md", "neurotech_bci.md"):
             self.assertIn("](%s)" % target, foot)
+        self.assertIn("[↑ Back to top](#)", foot)
+
+    def test_see_also_line_is_printed_when_given(self):
+        head = nav.nav_header("docs/market/markets/art_market.md", "T", "Purpose.", [], parent=nav.ECO,
+                              see_also="[Direction debates: 9. Art market](../DIRECTION_DEBATES.md#9-art-market)")
+        self.assertIn("**See also:** [Direction debates: 9. Art market]", head)
+
+    def test_single_h2_page_lists_its_h3_headings_indented(self):
+        self.assertEqual(nav.h2_list("# T\n\n## Only\n\n### A. One\n"), [("Only", "only"), ("A. One", "a-one", 1)])
+        head = nav.nav_header("docs/market/P.md", "T", "Purpose.", nav.h2_list("## Only\n\n### A. One\n"))
+        self.assertIn("\n  - [A. One](#a-one)", head)
 
     def test_russian_header_links_stay_in_russian(self):
         head = nav.nav_header("docs/market/DIRECTION_DEBATES.ru.md", "T", "Цель.", [])

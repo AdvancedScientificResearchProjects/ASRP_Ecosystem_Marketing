@@ -13,6 +13,12 @@ This page holds six parts that go beyond market size: demand, platform rules and
 **On this page**
 
 - [Beyond market size — demand, channels, capital, law and the next four years](#beyond-market-size--demand-channels-capital-law-and-the-next-four-years)
+  - [A. Demand: what people already do and pay for](#a-demand-what-people-already-do-and-pay-for)
+  - [B. Reaching buyers: platform rules, marketplaces, crowdfunding and the cost of acquisition](#b-reaching-buyers-platform-rules-marketplaces-crowdfunding-and-the-cost-of-acquisition)
+  - [C. Audiences and communities](#c-audiences-and-communities)
+  - [D. Capital: grants, venture money, deal prices and unit economics](#d-capital-grants-venture-money-deal-prices-and-unit-economics)
+  - [E. Legal risk: enforcement precedents and selling rules](#e-legal-risk-enforcement-precedents-and-selling-rules)
+  - [F. Horizon 2027–2030: scheduled events and labelled forecasts](#f-horizon-20272030-scheduled-events-and-labelled-forecasts)
 
 <!-- nav:end -->
 
@@ -168,6 +174,8 @@ Not found: the application date of the Digital Services Act duties for small pla
 
 ---
 
-**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Folder map](README.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+
+[↑ Back to top](#)
 
 <!-- nav-footer:end -->
