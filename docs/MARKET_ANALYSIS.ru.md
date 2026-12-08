@@ -31,12 +31,12 @@ ASRP — центр экосистемы, поэтому у него много 
 <!-- gen:counts -->
 | Статус | Строк |
 |---|---|
-| VERIFIED | 1741 |
-| SECONDARY | 227 |
+| VERIFIED | 1737 |
+| SECONDARY | 229 |
 | THIRD-PARTY ESTIMATE | 186 |
 | PUBLIC BUT OLD | 15 |
 | NOT DISCLOSED | 7 |
-| **Всего цифр** | **2176** |
+| **Всего цифр** | **2174** |
 | Ключевые игроки | 418 |
 | Пробелы и непроверенные заявления | 350 |
 | Противоположные точки зрения (оптимистичных / смешанных / скептических: 61 / 27 / 76) | 164 |
@@ -77,7 +77,7 @@ ASRP — центр экосистемы, поэтому у него много 
 <!-- gen:summary_ecosystem -->
 | Рынок | Глубина | Опорная цифра (как в источнике) | Что это за величина | Статус | V / S / T / прочие | Пробелы |
 |---|---|---|---|---|---|---|
-| [Онлайн-образование](market/ECOSYSTEM_DIRECTIONS.ru.md#онлайн-образование) | основной | $757.5 million (FY2025) `R7-023` | выручка компании: Coursera, Inc. | **VERIFIED** | 118 / 20 / 14 / 3 | 19 |
+| [Онлайн-образование](market/ECOSYSTEM_DIRECTIONS.ru.md#онлайн-образование) | основной | $757.5 million (FY2025) `R7-023` | выручка компании: Coursera, Inc. | **VERIFIED** | 116 / 22 / 14 / 3 | 19 |
 | [Научное издательство](market/ECOSYSTEM_DIRECTIONS.ru.md#научное-издательство) | основной | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047` | выручка сегмента: RELX / Elsevier (STM segment) | **VERIFIED** | 54 / 26 / 0 / 0 | 11 |
 | [Цифровые медиа и реклама](market/ECOSYSTEM_DIRECTIONS.ru.md#цифровые-медиа-и-реклама) | основной | $294.6 billion (2025 calendar) `R7-007` | оценка размера рынка: IAB / PwC US internet advertising | **VERIFIED** | 57 / 4 / 5 / 1 | 10 |
 | [Прогнозирование и рынки предсказаний](market/ECOSYSTEM_DIRECTIONS.ru.md#прогнозирование-и-рынки-предсказаний) | основной | exceeded $40 billion (CY2025) `R6-029` | GMV / объём сделок: Kalshi + Polymarket (combined) | **THIRD-PARTY ESTIMATE** | 34 / 2 / 2 / 0 | 10 |
@@ -89,7 +89,7 @@ ASRP — центр экосистемы, поэтому у него много 
 | [Экономика сна и осознанные сновидения](market/ECOSYSTEM_DIRECTIONS.ru.md#экономика-сна-и-осознанные-сновидения) | основной | $120.3 billion (2025) `R8-034` | оценка размера рынка: Global Wellness Institute (Monitor 2026) - see well… | **VERIFIED** | 83 / 55 / 6 / 3 | 14 |
 | [Экономика велнеса, корпоративный велнес, нейрообратная связь](market/ECOSYSTEM_DIRECTIONS.ru.md#экономика-велнеса-корпоративный-велнес-нейрообратная-связь) | основной | $7.5 trillion (2025) `R8-013` | оценка размера рынка: Global Wellness Institute - Global Wellness Economy… | **VERIFIED** | 124 / 1 / 4 / 1 | 8 |
 | [Велнес-носимые устройства и кристаллы](market/ECOSYSTEM_DIRECTIONS.ru.md#велнес-носимые-устройства-и-кристаллы) | основной | 2,357,000 (fiscal year ended 202…) `R5-027` | выручка сегмента: Garmin Ltd. | **VERIFIED** | 117 / 3 / 10 / 2 | 13 |
-| [NFT, токенизированные активы и выпуск токенов](market/ECOSYSTEM_DIRECTIONS.ru.md#nft-токенизированные-активы-и-выпуск-токенов) | основной | about $5.63 billion (2025) `R9-005` | GMV / объём сделок: CryptoSlam / global NFT market | **SECONDARY** | 124 / 13 / 7 / 1 | 17 |
+| [NFT, токенизированные активы и выпуск токенов](market/ECOSYSTEM_DIRECTIONS.ru.md#nft-токенизированные-активы-и-выпуск-токенов) | основной | about $5.63 billion (2025) `R9-005` | GMV / объём сделок: CryptoSlam / global NFT market | **SECONDARY** | 122 / 13 / 7 / 1 | 17 |
 | [Биоматериалы и мода](market/ECOSYSTEM_DIRECTIONS.ru.md#биоматериалы-и-мода) | основной | €364 billion (2024) `R9-026` | оценка размера рынка: Bain & Company / Altagamma | **THIRD-PARTY ESTIMATE** | 15 / 4 / 8 / 0 | 11 |
 | [Электронная коммерция и краудфандинг](market/ECOSYSTEM_DIRECTIONS.ru.md#электронная-коммерция-и-краудфандинг) | основной | $378.4 billion (FY2025) `R9-039` | GMV / объём сделок: Shopify Inc. | **VERIFIED** | 81 / 2 / 0 / 4 | 15 |
 | [Премиальный шоколад и какао](market/ECOSYSTEM_DIRECTIONS.ru.md#премиальный-шоколад-и-какао) | контекстный | USD 32.9 billion (2025) `R4-110` | оценка размера рынка: Grand View Research | **THIRD-PARTY ESTIMATE** | 88 / 2 / 13 / 0 | 10 |

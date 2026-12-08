@@ -1860,8 +1860,6 @@
     "R18-019",
     "R18-020",
     "R18-021",
-    "R18-022",
-    "R18-023",
     "R18-024",
     "R18-025",
     "R18-026",
@@ -2181,8 +2179,8 @@
     "R29-136"
    ],
    "source_caption": {
-    "en": "Source: MARKET_SOURCE_CACHE.csv, all 2176 rows (the publisher is named in each row) and MARKET_REGISTRY.csv; retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: MARKET_SOURCE_CACHE.csv, все 2176 строк (издатель указан в каждой строке) и MARKET_REGISTRY.csv; получено 2026-12-07 и 2026-12-08."
+    "en": "Source: MARKET_SOURCE_CACHE.csv, all 2174 rows (the publisher is named in each row) and MARKET_REGISTRY.csv; retrieved 2026-12-07 and 2026-12-08.",
+    "ru": "Источник: MARKET_SOURCE_CACHE.csv, все 2174 строк (издатель указан в каждой строке) и MARKET_REGISTRY.csv; получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-evidence-coverage.en.svg",

@@ -31,12 +31,12 @@ Depth follows two criteria: how close a market is to something ASRP states it al
 <!-- gen:counts -->
 | Status | Rows |
 |---|---|
-| VERIFIED | 1741 |
-| SECONDARY | 227 |
+| VERIFIED | 1737 |
+| SECONDARY | 229 |
 | THIRD-PARTY ESTIMATE | 186 |
 | PUBLIC BUT OLD | 15 |
 | NOT DISCLOSED | 7 |
-| **Total figures** | **2176** |
+| **Total figures** | **2174** |
 | Key players | 418 |
 | Gaps and unconfirmed claims | 350 |
 | Opposing views (optimistic / mixed / sceptical: 61 / 27 / 76) | 164 |
@@ -77,7 +77,7 @@ The anchor figure is the single best-sourced number that frames the market. It i
 <!-- gen:summary_ecosystem -->
 | Market | Depth | Anchor figure (as printed) | What it measures | Status | V / S / T / other | Gaps |
 |---|---|---|---|---|---|---|
-| [Online education](market/ECOSYSTEM_DIRECTIONS.md#online-education) | core | $757.5 million (FY2025) `R7-023` | company revenue: Coursera, Inc. | **VERIFIED** | 118 / 20 / 14 / 3 | 19 |
+| [Online education](market/ECOSYSTEM_DIRECTIONS.md#online-education) | core | $757.5 million (FY2025) `R7-023` | company revenue: Coursera, Inc. | **VERIFIED** | 116 / 22 / 14 / 3 | 19 |
 | [Scholarly publishing](market/ECOSYSTEM_DIRECTIONS.md#scholarly-publishing) | core | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047` | segment revenue: RELX / Elsevier (STM segment) | **VERIFIED** | 54 / 26 / 0 / 0 | 11 |
 | [Digital media and advertising](market/ECOSYSTEM_DIRECTIONS.md#digital-media-and-advertising) | core | $294.6 billion (2025 calendar) `R7-007` | market size estimate: IAB / PwC US internet advertising | **VERIFIED** | 57 / 4 / 5 / 1 | 10 |
 | [Forecasting and prediction markets](market/ECOSYSTEM_DIRECTIONS.md#forecasting-and-prediction-markets) | core | exceeded $40 billion (CY2025) `R6-029` | GMV / traded volume: Kalshi + Polymarket (combined) | **THIRD-PARTY ESTIMATE** | 34 / 2 / 2 / 0 | 10 |
@@ -89,7 +89,7 @@ The anchor figure is the single best-sourced number that frames the market. It i
 | [Sleep economy and lucid dreaming](market/ECOSYSTEM_DIRECTIONS.md#sleep-economy-and-lucid-dreaming) | core | $120.3 billion (2025) `R8-034` | market size estimate: Global Wellness Institute (Monitor 2026) - see well… | **VERIFIED** | 83 / 55 / 6 / 3 | 14 |
 | [Wellness economy, workplace wellness, neurofeedback](market/ECOSYSTEM_DIRECTIONS.md#wellness-economy-workplace-wellness-neurofeedback) | core | $7.5 trillion (2025) `R8-013` | market size estimate: Global Wellness Institute - Global Wellness Economy… | **VERIFIED** | 124 / 1 / 4 / 1 | 8 |
 | [Wellness wearables and crystals](market/ECOSYSTEM_DIRECTIONS.md#wellness-wearables-and-crystals) | core | 2,357,000 (fiscal year ended 202…) `R5-027` | segment revenue: Garmin Ltd. | **VERIFIED** | 117 / 3 / 10 / 2 | 13 |
-| [NFTs, tokenised assets and token issuance](market/ECOSYSTEM_DIRECTIONS.md#nfts-tokenised-assets-and-token-issuance) | core | about $5.63 billion (2025) `R9-005` | GMV / traded volume: CryptoSlam / global NFT market | **SECONDARY** | 124 / 13 / 7 / 1 | 17 |
+| [NFTs, tokenised assets and token issuance](market/ECOSYSTEM_DIRECTIONS.md#nfts-tokenised-assets-and-token-issuance) | core | about $5.63 billion (2025) `R9-005` | GMV / traded volume: CryptoSlam / global NFT market | **SECONDARY** | 122 / 13 / 7 / 1 | 17 |
 | [Bio-based materials and fashion](market/ECOSYSTEM_DIRECTIONS.md#bio-based-materials-and-fashion) | core | €364 billion (2024) `R9-026` | market size estimate: Bain & Company / Altagamma | **THIRD-PARTY ESTIMATE** | 15 / 4 / 8 / 0 | 11 |
 | [E-commerce and crowdfunding](market/ECOSYSTEM_DIRECTIONS.md#e-commerce-and-crowdfunding) | core | $378.4 billion (FY2025) `R9-039` | GMV / traded volume: Shopify Inc. | **VERIFIED** | 81 / 2 / 0 / 4 | 15 |
 | [Premium chocolate and cocoa](market/ECOSYSTEM_DIRECTIONS.md#premium-chocolate-and-cocoa) | context | USD 32.9 billion (2025) `R4-110` | market size estimate: Grand View Research | **THIRD-PARTY ESTIMATE** | 88 / 2 / 13 / 0 | 10 |
