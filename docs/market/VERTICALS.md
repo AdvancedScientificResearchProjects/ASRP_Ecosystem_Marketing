@@ -20,7 +20,7 @@ This is the index of the 14 target verticals. Each row links to the market's own
 
 One page per market. The markets listed here are the verticals named in [Target markets](../TARGET_MARKETS.md); broad verticals are split so that each market has its own sources.
 
-Each market has a page of its own; the table gives the anchor figure with its status as the hub prints it, and links to the market's page.
+Each market has a page of its own; the table gives the anchor figure with its [status](MARKET_METHODOLOGY.md#3-status-vocabulary) as the hub prints it, and links to the market's page.
 
 ## Markets
 
@@ -37,7 +37,7 @@ Each market has a page of its own; the table gives the anchor figure with its st
 | [Neurotechnology, BCI and biohybrid compute](markets/neurotech_bci.md)<br>core<br>*Gaps:* 19 · *Players:* 28 | $7.3 billion (2020) `R5-001`<br>investment flow: UNESCO (counter not named) / global neurotech sector<br>**SECONDARY**<br>*Figure rows:* 94 verified · 10 secondary · 10 third-party · 3 other |
 | [Gut-health functional beverages](markets/gut_health_beverages.md)<br>core<br>*Gaps:* 8 · *Players:* 13 | USD 4.8 billion (2025) `R3-036`<br>market size estimate: Grand View Research / global kombucha<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 29 verified · 11 secondary · 5 third-party · 0 other |
 | [Defense R&D funding](markets/defense_rd.md)<br>core<br>*Gaps:* 17 · *Players:* 18 | $143.7 billion (FY2025) `R6-001`<br>budget: US DoD (all components)<br>**VERIFIED**<br>*Figure rows:* 100 verified · 9 secondary · 0 third-party · 0 other |
-| [Wound care (military and civilian)](markets/wound_care.md)<br>core<br>*Gaps:* 12 · *Players:* 18 | 1,793 (FY2025 (year ended 31…) `R6-008`<br>segment revenue: Smith+Nephew plc<br>**VERIFIED**<br>*Figure rows:* 123 verified · 5 secondary · 6 third-party · 0 other |
+| [Wound care (military and civilian)](markets/wound_care.md)<br>core<br>*Gaps:* 12 · *Players:* 18 | 1,793 million USD (FY2025 (year ended 31…) `R6-008`<br>segment revenue: Smith+Nephew plc<br>**VERIFIED**<br>*Figure rows:* 123 verified · 5 secondary · 6 third-party · 0 other |
 | [Sports nutrition](markets/sports_nutrition.md)<br>core<br>*Gaps:* 14 · *Players:* 15 | USD 71.6 billion (2025) `R4-015`<br>market size estimate: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 92 verified · 3 secondary · 9 third-party · 0 other |
 | [Personalised nutrition](markets/personalized_nutrition.md)<br>core<br>*Gaps:* 12 · *Players:* 18 | USD 16.32 billion (2025) `R4-032`<br>market size estimate: Mordor Intelligence<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 44 verified · 8 secondary · 7 third-party · 0 other |
 

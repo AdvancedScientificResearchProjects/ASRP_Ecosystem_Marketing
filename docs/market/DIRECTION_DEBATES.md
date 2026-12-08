@@ -75,6 +75,12 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 <picture><source media="(max-width: 600px)" srcset="../assets/market/market-direction-balance-mobile.en.svg"><img src="../assets/market/market-direction-balance.en.svg" alt="Register rows cited under For and Against for each of the sixteen ecosystem directions, with open items and player rows"></picture>
 
+<details><summary>Figure description</summary>
+
+Per direction, register rows cited under For, under Against and as open items. Online education: 30 / 24 / 4; Scholarly publishing: 22 / 12 / 2; Digital media and advertising: 23 / 13 / 3; Forecasting and prediction markets: 16 / 14 / 5; Blood plasma products and haemostasis: 25 / 13 / 2; Yeast and industrial fermentation: 19 / 7 / 1; Aquaculture and caviar: 11 / 8 / 2; Artificial intelligence: 16 / 9 / 3; Art market: 10 / 11 / 1; Sleep economy and lucid dreaming: 25 / 17 / 3; Wellness economy, workplace wellness and neurofeedback: 29 / 18 / 2; Wellness wearables and crystals: 20 / 16 / 3; NFTs, tokenised assets and token issuance: 28 / 23 / 4; Bio-based materials and fashion: 9 / 9 / 2; E-commerce and crowdfunding: 23 / 16 / 3; Premium chocolate and cocoa: 16 / 10 / 2. 16 directions: 322 register rows cited under For and 220 under Against (per direction, summed). For has more rows in 14 directions, Against in 1, equal in 1. A count of citations is not a measure of the strength of an argument.
+
+</details>
+
 *Distinct register ids cited per direction on this page; a count of citations is not a measure of the strength of an argument. Source: the figure's caption and `figures_manifest.json`.*
 
 ---

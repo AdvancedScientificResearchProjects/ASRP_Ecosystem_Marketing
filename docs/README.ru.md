@@ -16,19 +16,19 @@
 
 | | Страница |
 |---|---|
-| <img src="assets/icons/ecosystem.svg" width="30" alt=""> | [Карта экосистемы и статус компонентов](ECOSYSTEM.ru.md)<br>О проекте, стратегический тезис, ключевые кластеры, карта экосистемы, статус компонентов, мета-кластер GMS, исследовательские репозитории |
-| <img src="assets/icons/research.svg" width="30" alt=""> | [Исследования, патенты и аккредитации](RESEARCH_AND_IP.ru.md)<br>Научные статьи, портфель исследований и патентов, аккредитации и регистрации, хронология эпох |
-| <img src="assets/icons/team.svg" width="30" alt=""> | [Команда руководства](TEAM.ru.md)<br>Команда руководства |
-| <img src="assets/icons/legal.svg" width="30" alt=""> | [Юридические лица и публичная верификация](LEGAL_ENTITIES.ru.md)<br>Florida LLC, казахстанское ТОО, оговорка о владении и UBO |
-| <img src="assets/icons/money.svg" width="30" alt=""> | [Пути к деньгам: исследовательские направления](PATHS_TO_MONEY_RESEARCH.ru.md)<br>Реверс UAP, плазма крови и гиперболический биомед, агроисследование, GFS |
-| <img src="assets/icons/products.svg" width="30" alt=""> | [Пути к деньгам: продукты и платформы](PATHS_TO_MONEY_PRODUCTS.ru.md)<br>ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, паттерн кросс-промо, ASRP.dance, ASRP.fashion, DAAT-кристаллы, GMS → Banchenko-Market |
-| <img src="assets/icons/money.svg" width="30" alt=""> | [Потенциальная капитализация и прогноз сбора средств](VALUATION.ru.md)<br>главное: измерено $1,93 млн (репо $1,81 млн + веб $137 тыс.) · номинал команды $2,4 млн · база $4–6 млн / верх $10–22 млн, карта подсистем с учётом смежных репозиториев, методики, модель годовой выручки, тендерный конвейер, прогноз краудфандинга, лестница роста, пограничные опционы, оговорки, источники |
-| <img src="assets/icons/track.svg" width="30" alt=""> | [Кейсы и доказательства](TRACK_RECORD.ru.md)<br>Кейсы и доказательства (девять кейсов) |
-| <img src="assets/icons/outreach.svg" width="30" alt=""> | [Динамика аутрича](OUTREACH.ru.md)<br>Стратегия аутрича, NSWC IHD, Cortical Labs, Stanford / лаборатория Nolan, журнал аутрича к инвесторам |
-| <img src="assets/icons/funding.svg" width="30" alt=""> | [Источники финансирования и меценаты](FUNDING.ru.md)<br>Источники финансирования, стек финансирования, текущие меценаты, поддержать |
-| <img src="assets/icons/media.svg" width="30" alt=""> | [Медиа-стратегия и каналы дистрибуции](MEDIA_AND_CHANNELS.ru.md)<br>Частотная лестница, медиа-стратегия, каналы дистрибуции, упоминания в прессе |
-| <img src="assets/icons/markets.svg" width="30" alt=""> | [Целевые рынки и цели аутрича](TARGET_MARKETS.ru.md)<br>Целевые рынки и аутрич |
-| <img src="assets/icons/markets.svg" width="30" alt=""> | [Анализ рынков](MARKET_ANALYSIS.ru.md)<br>хаб с точками входа ниже, 30 страниц рынков; все цифры из внешних источников |
+| <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Карта экосистемы и статус компонентов](ECOSYSTEM.ru.md)<br>О проекте, стратегический тезис, ключевые кластеры, карта экосистемы, статус компонентов, мета-кластер GMS, исследовательские репозитории |
+| <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [Исследования, патенты и аккредитации](RESEARCH_AND_IP.ru.md)<br>Научные статьи, портфель исследований и патентов, аккредитации и регистрации, хронология эпох |
+| <picture><img src="assets/icons/team.svg" width="30" alt=""></picture> | [Команда руководства](TEAM.ru.md)<br>Команда руководства |
+| <picture><img src="assets/icons/legal.svg" width="30" alt=""></picture> | [Юридические лица и публичная верификация](LEGAL_ENTITIES.ru.md)<br>Florida LLC, казахстанское ТОО, оговорка о владении и UBO |
+| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Пути к деньгам: исследовательские направления](PATHS_TO_MONEY_RESEARCH.ru.md)<br>Реверс UAP, плазма крови и гиперболический биомед, агроисследование, GFS |
+| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Пути к деньгам: продукты и платформы](PATHS_TO_MONEY_PRODUCTS.ru.md)<br>ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, паттерн кросс-промо, ASRP.dance, ASRP.fashion, DAAT-кристаллы, GMS → Banchenko-Market |
+| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Потенциальная капитализация и прогноз сбора средств](VALUATION.ru.md)<br>главное: измерено $1,93 млн (репо $1,81 млн + веб $137 тыс.) · номинал команды $2,4 млн · база $4–6 млн / верх $10–22 млн, карта подсистем с учётом смежных репозиториев, методики, модель годовой выручки, тендерный конвейер, прогноз краудфандинга, лестница роста, пограничные опционы, оговорки, источники |
+| <picture><img src="assets/icons/track.svg" width="30" alt=""></picture> | [Кейсы и доказательства](TRACK_RECORD.ru.md)<br>Кейсы и доказательства (девять кейсов) |
+| <picture><img src="assets/icons/outreach.svg" width="30" alt=""></picture> | [Динамика аутрича](OUTREACH.ru.md)<br>Стратегия аутрича, NSWC IHD, Cortical Labs, Stanford / лаборатория Nolan, журнал аутрича к инвесторам |
+| <picture><img src="assets/icons/funding.svg" width="30" alt=""></picture> | [Источники финансирования и меценаты](FUNDING.ru.md)<br>Источники финансирования, стек финансирования, текущие меценаты, поддержать |
+| <picture><img src="assets/icons/media.svg" width="30" alt=""></picture> | [Медиа-стратегия и каналы дистрибуции](MEDIA_AND_CHANNELS.ru.md)<br>Частотная лестница, медиа-стратегия, каналы дистрибуции, упоминания в прессе |
+| <picture><img src="assets/icons/markets.svg" width="30" alt=""></picture> | [Целевые рынки и цели аутрича](TARGET_MARKETS.ru.md)<br>Целевые рынки и аутрич |
+| <picture><img src="assets/icons/markets.svg" width="30" alt=""></picture> | [Анализ рынков](MARKET_ANALYSIS.ru.md)<br>хаб с точками входа ниже, 30 страниц рынков; все цифры из внешних источников |
 | | ↳ [Выводы](market/FINDINGS.ru.md) · шестнадцать выводов, у каждого — идентификаторы строк реестров |
 | | ↳ [За пределами размера рынка](market/BEYOND_MARKET_SIZE.ru.md) · спрос, правила платформ и каналы, аудитории, капитал, юридические риски, события до 2030 года |
 | | ↳ [Целевые вертикали (указатель)](market/VERTICALS.ru.md) · 14 рынков-вертикалей, по строке на рынок, со ссылкой на страницу |
@@ -39,18 +39,18 @@
 | | ↳ [Методология](market/MARKET_METHODOLOGY.ru.md) · правило доказательности, словарь статусов, шаги пересборки |
 | | ↳ [Реестры данных](market/data/README.ru.md) · файлы реестров: что такое строка, число строк, ключевые столбцы |
 | | ↳ [Карта папки](market/README.ru.md) · страницы папки по группам |
-| <img src="assets/icons/roadmap.svg" width="30" alt=""> | [Продуктовая и R&D дорожная карта](ROADMAP.ru.md)<br>Продуктовая и R&D дорожная карта |
-| <img src="assets/icons/products.svg" width="30" alt=""> | [Интерактивный генератор денег](assets/interactive/money-engine/index.html) · [ТЗ](MONEY_ENGINE_TZ.ru.md)<br>Доказательный WebGL-граф: школа, согласия, нейроданные, публикации, медиа, продукты, выпускники, UAP, темпоральная инженерия, гранты, контракты и отдельные финансовые статусы |
-| <img src="assets/icons/report.svg" width="30" alt=""> | [Рейд агентов — рекомендации по репозиториям](RECOMMENDATIONS.ru.md)<br>находки по каждому репо, правки и их влияние на оценку (17 репо, приоритеты) |
-| <img src="assets/icons/terms.svg" width="30" alt=""> | [Партнёрство, контакты и условия](PARTNERSHIPS_AND_TERMS.ru.md)<br>Партнёрство и контакты, важные примечания, лицензия |
+| <picture><img src="assets/icons/roadmap.svg" width="30" alt=""></picture> | [Продуктовая и R&D дорожная карта](ROADMAP.ru.md)<br>Продуктовая и R&D дорожная карта |
+| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Интерактивный генератор денег](assets/interactive/money-engine/index.html) · [ТЗ](MONEY_ENGINE_TZ.ru.md)<br>Доказательный WebGL-граф: школа, согласия, нейроданные, публикации, медиа, продукты, выпускники, UAP, темпоральная инженерия, гранты, контракты и отдельные финансовые статусы |
+| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Рейд агентов — рекомендации по репозиториям](RECOMMENDATIONS.ru.md)<br>находки по каждому репо, правки и их влияние на оценку (17 репо, приоритеты) |
+| <picture><img src="assets/icons/terms.svg" width="30" alt=""></picture> | [Партнёрство, контакты и условия](PARTNERSHIPS_AND_TERMS.ru.md)<br>Партнёрство и контакты, важные примечания, лицензия |
 
 ## Связанные материалы
 
 | | Материал |
 |---|---|
-| <img src="assets/icons/whitepaper.svg" width="30" alt=""> | [whitepaper/README.ru.md](../whitepaper/README.ru.md)<br>полный список публикаций, аннотации, авторы, внешние научные ссылки |
-| <img src="assets/icons/graph.svg" width="30" alt=""> | [graph/README.ru.md](../graph/README.ru.md) · [graph/MONEY_FLOW.ru.md](../graph/MONEY_FLOW.ru.md)<br>интерактивный граф, его данные и генератор; заметки о потоках денег |
-| <img src="assets/icons/archive.svg" width="30" alt=""> | [archive/](../archive/README_2026-11-17_pre-marketing-update.md)<br>прежняя версия README, сохранена для истории |
+| <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [whitepaper/README.ru.md](../whitepaper/README.ru.md)<br>полный список публикаций, аннотации, авторы, внешние научные ссылки |
+| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [graph/README.ru.md](../graph/README.ru.md) · [graph/MONEY_FLOW.ru.md](../graph/MONEY_FLOW.ru.md)<br>интерактивный граф, его данные и генератор; заметки о потоках денег |
+| <picture><img src="assets/icons/archive.svg" width="30" alt=""></picture> | [archive/](../archive/README_2026-11-17_pre-marketing-update.md)<br>прежняя версия README, сохранена для истории |
 
 ## Графика
 

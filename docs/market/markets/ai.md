@@ -41,7 +41,7 @@ Stanford HAI argues that adoption is spreading faster than for earlier technolog
 
 ## Figures
 
-*Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
+*Each entry: register row id · value as printed in the source · period · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
 *By status: VERIFIED 50 · SECONDARY 2 · THIRD-PARTY ESTIMATE 13. The rest is folded below: tap to open.*
 
@@ -113,30 +113,30 @@ Stanford HAI argues that adoption is spreading faster than for earlier technolog
 - **R18-085** · $581.7 billion · 2025 · **VERIFIED**<br>Stanford HAI AI Index 2026 (Quid data) — global corporate AI investment · investment flow<br>[Stanford HAI](https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report) — "Inside the AI Index: 12 Takeaways", section The AI…
 - **R18-086** · $344.7 billion · 2025 · **VERIFIED**<br>Stanford HAI AI Index 2026 (Quid data) — global private investment in AI · investment flow<br>[Stanford HAI](https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report) — "Inside the AI Index: 12 Takeaways", section The AI…
 - **R31-043** · $211 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>Crunchbase — venture funding to AI sector, global · investment flow<br>[Crunchbase News](https://news.crunchbase.com/venture/funding-data-third-largest-year-2025/) — Global Venture Funding In 2025 Surged...
-- **R35-021** · 13 · announced 2025-09-02 · **VERIFIED**<br>Anthropic, PBC — Series F funding raised · other fact<br>[Anthropic (own news post)](https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation) — news post, first paragraph
+- **R35-021** · 13 billion USD · announced 2025-09-02 · **VERIFIED**<br>Anthropic, PBC — Series F funding raised · other fact<br>[Anthropic (own news post)](https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation) — news post, first paragraph
 
 </details>
 
 ## Key players
 
-*Each entry: player · country · role · status; then one sourced fact.*
+*Each entry: player · country · role · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then one sourced fact.*
 
-- **Anthropic** · US · platform · **VERIFIED**<br>Publishes API list prices per million tokens; top model price fell between Opus 4.1 and Opus 5.5 generations. ([source](https://platform.claude.com/docs/en/about-claude/pricing))
-- **Anthropic** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>AI developer, also the publisher of this analysis assistant; Series F 2025-09-02. See R20-1395. ([source](https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation))
-- **European Innovation Council (EIC Accelerator)** · EU · funder · **VERIFIED**<br>Grant up to EUR 2.5M plus equity for SMEs established in EU Member States or Associated Countries; non-associated-country applicants must intend to establish an SME in an eligible country. ([source](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en))
-- **SBIR/STTR (America's Seed Fund), 11 US agencies** · US · funder · **VERIFIED**<br>Non-dilutive awards limited to US-located, US-owned small businesses. ([source](https://www.sbir.gov/apply))
-- **NSF America's Seed Fund** · US · funder · **VERIFIED**<br>Funds about 400 companies each year, up to a stated seed amount, no equity taken. ([source](https://seedfund.nsf.gov/))
+- **Anthropic** · US · platform · **VERIFIED**<br>Publishes API list prices per million tokens; top model price fell between Opus 4.1 and Opus 5.5 generations. ([source: claude.com](https://platform.claude.com/docs/en/about-claude/pricing))
+- **Anthropic** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>AI developer, also the publisher of this analysis assistant; Series F 2025-09-02. See R20-1395. ([source: anthropic.com](https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation))
+- **European Innovation Council (EIC Accelerator)** · EU · funder · **VERIFIED**<br>Grant up to EUR 2.5M plus equity for SMEs established in EU Member States or Associated Countries; non-associated-country applicants must intend to establish an SME in an eligible country. ([source: europa.eu](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en))
+- **SBIR/STTR (America's Seed Fund), 11 US agencies** · US · funder · **VERIFIED**<br>Non-dilutive awards limited to US-located, US-owned small businesses. ([source: sbir.gov](https://www.sbir.gov/apply))
+- **NSF America's Seed Fund** · US · funder · **VERIFIED**<br>Funds about 400 companies each year, up to a stated seed amount, no equity taken. ([source: nsf.gov](https://seedfund.nsf.gov/))
 
 ## Opposing views — sourced positions, not this analysis's opinion
 
-*Each entry: id · stance (optimistic, mixed or sceptical) · who holds it · status; then the position and the quote in its original language.*
+*Each entry: id · stance (optimistic, mixed or sceptical) · who holds it · [status](../MARKET_METHODOLOGY.md#3-status-vocabulary); then the position and the quote in its original language.*
 
-- **R14-V17** · optimistic · Stanford HAI AI Index 2026 · **VERIFIED**<br>Generative AI adoption is spreading faster than earlier technologies and organisations have largely adopted AI.<br>“Generative AI reached 53% population adoption within three years, faster than the PC or the internet” ([source](https://hai.stanford.edu/ai-index/2026-ai-index-report))
-- **R22-V04** · optimistic · European Innovation Council · **VERIFIED**<br>The EIC states that its equity component often draws substantial additional private capital, frequently leveraging its contribution by a factor of three or more.<br>“frequently leveraging the EIC's contribution by a factor of three or more.” ([source](https://eic.ec.europa.eu/news/61-start-ups-and-smes-secure-eic-support-latest-round-eic-accelerator-2026-02-17_en))
-- **R18-V09** · optimistic · Stanford HAI AI Index 2026 · **VERIFIED**<br>Corporate AI investment more than doubled in 2025.<br>“Global corporate AI investment more than doubled in 2025.” ([source](https://hai.stanford.edu/ai-index/2026-ai-index-report/economy))
-- **R14-V18** · sceptical · Udemy, Inc. (annual report risk factors) · **VERIFIED**<br>Udemy lists the adoption of LLMs and generative AI as a risk that may reduce demand for online learning solutions.<br>“The emergence and increasing adoption of LLMs and other generative AI technologies may also impact demand for online learning solutions” ([source](https://www.sec.gov/Archives/edgar/data/1607939/000160793926000034/udmy-20251231.htm))
-- **R14-V19** · sceptical · Stanford HAI AI Index 2026 · **VERIFIED**<br>Responsible-AI practice lags capability and documented incidents are rising.<br>“Responsible AI is not keeping pace with AI capability, with safety benchmarks lagging and incidents rising sharply.” ([source](https://hai.stanford.edu/ai-index/2026-ai-index-report))
-- **R22-V05** · sceptical · European Innovation Council (own data) · **VERIFIED**<br>In this round 60 applications assessed positively by the EIC jury went unfunded for lack of budget and received a Seal of Excellence (61 were funded out of 121 interviewed).<br>“A further 60 applications that were assessed positively by the EIC jury," / "but for which there was insufficient funding available, will be awarded a Seal of Excellence.” ([source](https://eic.ec.europa.eu/news/61-start-ups-and-smes-secure-eic-support-latest-round-eic-accelerator-2026-02-17_en))
+- **R14-V17** · optimistic · Stanford HAI AI Index 2026 · **VERIFIED**<br>Generative AI adoption is spreading faster than earlier technologies and organisations have largely adopted AI.<br>“Generative AI reached 53% population adoption within three years, faster than the PC or the internet” ([source: stanford.edu](https://hai.stanford.edu/ai-index/2026-ai-index-report))
+- **R22-V04** · optimistic · European Innovation Council · **VERIFIED**<br>The EIC states that its equity component often draws substantial additional private capital, frequently leveraging its contribution by a factor of three or more.<br>“frequently leveraging the EIC's contribution by a factor of three or more.” ([source: europa.eu](https://eic.ec.europa.eu/news/61-start-ups-and-smes-secure-eic-support-latest-round-eic-accelerator-2026-02-17_en))
+- **R18-V09** · optimistic · Stanford HAI AI Index 2026 · **VERIFIED**<br>Corporate AI investment more than doubled in 2025.<br>“Global corporate AI investment more than doubled in 2025.” ([source: stanford.edu](https://hai.stanford.edu/ai-index/2026-ai-index-report/economy))
+- **R14-V18** · sceptical · Udemy, Inc. (annual report risk factors) · **VERIFIED**<br>Udemy lists the adoption of LLMs and generative AI as a risk that may reduce demand for online learning solutions.<br>“The emergence and increasing adoption of LLMs and other generative AI technologies may also impact demand for online learning solutions” ([source: sec.gov](https://www.sec.gov/Archives/edgar/data/1607939/000160793926000034/udmy-20251231.htm))
+- **R14-V19** · sceptical · Stanford HAI AI Index 2026 · **VERIFIED**<br>Responsible-AI practice lags capability and documented incidents are rising.<br>“Responsible AI is not keeping pace with AI capability, with safety benchmarks lagging and incidents rising sharply.” ([source: stanford.edu](https://hai.stanford.edu/ai-index/2026-ai-index-report))
+- **R22-V05** · sceptical · European Innovation Council (own data) · **VERIFIED**<br>In this round 60 applications assessed positively by the EIC jury went unfunded for lack of budget and received a Seal of Excellence (61 were funded out of 121 interviewed).<br>“A further 60 applications that were assessed positively by the EIC jury," / "but for which there was insufficient funding available, will be awarded a Seal of Excellence.” ([source: europa.eu](https://eic.ec.europa.eu/news/61-start-ups-and-smes-secure-eic-support-latest-round-eic-accelerator-2026-02-17_en))
 
 ## Data gaps
 

@@ -62,6 +62,45 @@ class MobileTest(unittest.TestCase):
         self.assertEqual(mobile_pictures.to_picture(once, page), once)
         self.assertEqual(mobile_pictures.to_picture("![x](assets/market/none.en.svg)", page), "![x](assets/market/none.en.svg)")
 
+    def test_figure_descriptions_equal_the_svg_desc(self):
+        """Each folded 'Figure description' block on a market page is the desktop SVG's <desc>, verbatim (that is why
+        tools/market_audit.py does not re-check its numbers), and each figure with a longer <desc> than its alt has one."""
+        pages = [p for p in mobile_pictures.pages() if mobile_pictures.described(p)]
+        blocks = missing = 0
+        for page in pages:
+            text = open(page, encoding="utf-8").read()
+            for line in text.split("\n"):
+                if not mobile_pictures.FIG_LINE.fullmatch(line):
+                    continue
+                src, alt = mobile_pictures.figure_of(line)
+                desc = mobile_pictures.svg_desc(os.path.join(os.path.dirname(page), src))
+                tail = text.split(line, 1)[1]
+                m = re.match(r"\n\n<details><summary>(Figure description|Описание рисунка)</summary>\n\n(.*?)\n\n</details>", tail, re.S)
+                if desc and len(desc) > len(alt):
+                    self.assertTrue(m, "no description under %s in %s" % (src, page))
+                    self.assertEqual(mobile_pictures.unescape_text(m.group(2)), desc, "%s in %s" % (src, page))
+                    self.assertEqual(m.group(1), "Описание рисунка" if src.endswith(".ru.svg") else "Figure description")
+                    blocks += 1
+                else:
+                    self.assertFalse(m, "description under %s although the desc is no longer than the alt" % src)
+                    missing += 1
+        self.assertGreater(blocks, 0)
+
+    def test_descriptions_are_idempotent_and_replace(self):
+        page = os.path.join(ROOT, "docs", "MARKET_ANALYSIS.md")
+        line = '<picture><source media="(max-width: 600px)" srcset="assets/market/market-anchor-figures-mobile.en.svg"><img src="assets/market/market-anchor-figures.en.svg" alt="x"></picture>'
+        once = mobile_pictures.add_descriptions(line + "\n\nnext", page)
+        self.assertIn("<summary>Figure description</summary>", once)
+        self.assertEqual(mobile_pictures.add_descriptions(once, page), once)
+        stale = once.replace("<details><summary>Figure description</summary>\n\n", "<details><summary>Figure description</summary>\n\nOLD ")
+        self.assertEqual(mobile_pictures.add_descriptions(stale, page), once)
+        # a page outside the market pages is left alone
+        self.assertEqual(mobile_pictures.add_descriptions(line, os.path.join(ROOT, "docs", "ECOSYSTEM.md")), line)
+
+    def test_icons_without_source_are_not_touched(self):
+        icon = '| <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **x** |'
+        self.assertEqual(mobile_pictures.to_picture(icon, os.path.join(ROOT, "README.md")), icon)
+
 
 if __name__ == "__main__":
     unittest.main()

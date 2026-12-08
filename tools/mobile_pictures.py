@@ -16,6 +16,21 @@ only where the twin exists. It is idempotent and never touches docs/VALUATION*.m
 Usage:  python3 tools/mobile_pictures.py            rewrite all reader-facing pages
         python3 tools/mobile_pictures.py --check    exit 1 if a page would change or a twin is missing on disk
 `to_picture(text, md_path)` is importable for page generators.
+
+Text equivalent of a figure (market pages only: docs/market/** and docs/MARKET_ANALYSIS*.md).  GitHub shows an SVG through
+<img>, so the SVG's own <desc> never reaches a screen reader.  `add_descriptions(text, md_path)` puts the desktop SVG's <desc>
+(in the language of the figure file) under each embedded figure in a folded block
+
+    <details><summary>Figure description</summary>        (RU: Описание рисунка)
+
+    text of the <desc>
+
+    </details>
+
+and skips a figure whose <desc> is absent or no longer than its alt.  It removes any block it wrote earlier before it writes
+again, so a re-run never duplicates; `--check` fails when a block is missing, stale or surplus.  Text is escaped for Markdown
+(`$`, `*`, `_` ... get a backslash, `<`, `>`, `&` become entities); `unescape_text()` reverses that.
+Pictures without a <source> (decorative icons, alt="") have no phone twin and are left as they are.
 """
 from pathlib import Path
 import html, re, sys
@@ -75,6 +90,60 @@ def to_picture(text, md_path):
     return '\n'.join(out)
 
 
+DESC_SUMMARY = {'en': 'Figure description', 'ru': 'Описание рисунка'}
+DESC_BLOCK = re.compile(r'\n\n<details><summary>(?:Figure description|Описание рисунка)</summary>\n\n.*?\n\n</details>', re.S)
+FIG_LINE = re.compile(r'(?m)^(?![ \t|>-])(?=.*(?:<img\b[^>]*\bsrc="[^"]+\.svg"|!\[[^\]]*\]\([^)\s]+\.svg\))).*$')
+MD_ESCAPE = re.compile(r'([\\`*_\[\]$~|])')
+
+
+def described(md_path):
+    """True for the pages that get figure descriptions: the market-analysis pages."""
+    rel = Path(md_path).resolve().relative_to(ROOT).as_posix()
+    return rel.startswith('docs/market/') or re.match(r'docs/MARKET_ANALYSIS(\.ru)?\.md$', rel) is not None
+
+
+def svg_desc(svg_path):
+    """The text of the figure's <desc> (entities decoded, white space collapsed); '' when there is none."""
+    m = re.search(r'<desc\b[^>]*>(.*?)</desc>', Path(svg_path).read_text(encoding='utf-8'), re.S)
+    return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', m.group(1)))).strip() if m else ''
+
+
+def escape_text(s):
+    return MD_ESCAPE.sub(r'\\\1', html.escape(s, quote=False))
+
+
+def unescape_text(s):
+    return html.unescape(re.sub(r'\\([\\`*_\[\]$~|])', r'\1', s))
+
+
+def figure_of(line):
+    """(desktop svg src, alt) of the figure on a page line."""
+    m = re.search(r'<img\b[^>]*\bsrc="([^"]+\.svg)"', line)
+    if m:
+        a = re.search(r'\balt="([^"]*)"', line)
+        return m.group(1), html.unescape(a.group(1)) if a else ''
+    m = MD_IMG.search(line)
+    return m.group(2), m.group(1)
+
+
+def description_block(src, alt, md_path):
+    """The folded block for one figure, or '' when its <desc> is missing or not longer than the alt."""
+    svg = Path(md_path).parent / src
+    desc = svg_desc(svg) if svg.is_file() else ''
+    if not desc or len(desc) <= len(alt):
+        return ''
+    lang = 'ru' if re.search(r'\.ru\.svg$', src) else 'en'
+    return f'\n\n<details><summary>{DESC_SUMMARY[lang]}</summary>\n\n{escape_text(desc)}\n\n</details>'
+
+
+def add_descriptions(text, md_path):
+    """Return text with a description block under each figure (market pages only; idempotent)."""
+    if not described(md_path):
+        return text
+    text = DESC_BLOCK.sub('', text)
+    return FIG_LINE.sub(lambda m: m.group(0) + description_block(*figure_of(m.group(0)), md_path), text)
+
+
 def pages():
     out = [ROOT / 'README.md', ROOT / 'README.ru.md'] + sorted((ROOT / 'docs').rglob('*.md'))
     return [p for p in out if '/qa/' not in p.as_posix() and p.relative_to(ROOT).as_posix() not in FROZEN]
@@ -90,7 +159,7 @@ def main():
     changed, missing = [], []
     for p in pages():
         old = p.read_text(encoding='utf-8')
-        new = to_picture(old, p)
+        new = add_descriptions(to_picture(old, p), p)
         missing += [f'{p.relative_to(ROOT)}: {s}' for s in missing_sources(new, p)]
         if new != old:
             changed.append(p.relative_to(ROOT).as_posix())

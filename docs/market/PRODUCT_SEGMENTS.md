@@ -38,6 +38,12 @@ This page takes the products and offers the project describes, one by one, and s
 
 <picture><source media="(max-width: 600px)" srcset="../assets/market/market-segment-outcomes-mobile.en.svg"><img src="../assets/market/market-segment-outcomes.en.svg" alt="Player rows by recorded outcome and gap rows by result, cited in each of the ten product segments"></picture>
 
+<details><summary>Figure description</summary>
+
+Per product segment: player rows cited by recorded outcome, and gap rows cited by result. DAAT Crystal (store item): 0 player rows, 9 gap rows; 19-channel irradiated chocolate, 80 g bar (store item): 0 player rows, 6 gap rows; ASRPshop storefront and ASRP.fashion items: 0 player rows, 5 gap rows; Arcanum12th school (courses, subscriptions, certificates, author revenue share): 1 player rows, 8 gap rows; ASRP.media (ads and affiliate): 1 player rows, 2 gap rows; ASRP.science journal: 6 player rows, 5 gap rows; Tokens, NFT, GMS marketplace (ASRP.exchange, Kapusta.money) and GFS forecasts: 4 player rows, 13 gap rows; ASRP.art (SPR certification for artworks): 0 player rows, 5 gap rows; ASRP.drift, ASRP.dance and corporate wellness (B2B neuro and movement offers): 4 player rows, 4 gap rows; Research services and B2B verticals from TARGET\_MARKETS.md: 37 player rows, 35 gap rows. 10 segments: 53 player rows are cited, 17 with a known outcome and 36 unknown; 4 segments cite no player row. The page also cites 92 gap rows, 51 of them UNKNOWN. Rows, not companies; the cited rows are not a sample of any segment.
+
+</details>
+
 *One mark per register row cited in the segment; rows, not companies; the cited rows are not a sample of any segment.*
 
 ---

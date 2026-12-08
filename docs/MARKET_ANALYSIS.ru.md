@@ -115,6 +115,12 @@ ASRP — центр экосистемы, поэтому у него много 
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-evidence-coverage-mobile.ru.svg"><img src="assets/market/market-evidence-coverage.ru.svg" alt="Охват рынков доказательствами"></picture>
 
+<details><summary>Описание рисунка</summary>
+
+Покрытие данными по 30 рынкам: всего 2801 цифр в реестре, из них 2322 со статусом VERIFIED. Больше всего данных по рынку «Онлайн-образование» (239), меньше всего — по рынку «Вертикальные фермы» (25); у каждого из 30 рынков есть хотя бы одна цифра со статусом VERIFIED.
+
+</details>
+
 ---
 
 ## Целевые вертикали одним взглядом
@@ -135,7 +141,7 @@ ASRP — центр экосистемы, поэтому у него много 
 | [Нейротехнологии, нейроинтерфейсы и биогибридные вычисления](market/markets/neurotech_bci.ru.md)<br>основной<br>*Пробелы:* 19 | $7.3 млрд (2020) `R5-001`<br>поток инвестиций: UNESCO (кто считал, не указано) / мировой сектор нейротехнологий<br>**SECONDARY**<br>*Строк с цифрами:* 94 VERIFIED · 10 SECONDARY · 10 THIRD-PARTY · 3 прочих |
 | [Функциональные напитки для ЖКТ](market/markets/gut_health_beverages.ru.md)<br>основной<br>*Пробелы:* 8 | USD 4.8 млрд (2025) `R3-036`<br>оценка размера рынка: Grand View Research / мировой рынок комбучи<br>**THIRD-PARTY ESTIMATE**<br>*Строк с цифрами:* 29 VERIFIED · 11 SECONDARY · 5 THIRD-PARTY · 0 прочих |
 | [Оборонные НИОКР](market/markets/defense_rd.ru.md)<br>основной<br>*Пробелы:* 17 | $143.7 млрд (FY2025) `R6-001`<br>бюджет: US DoD (all components)<br>**VERIFIED**<br>*Строк с цифрами:* 100 VERIFIED · 9 SECONDARY · 0 THIRD-PARTY · 0 прочих |
-| [Заживление ран (военное и гражданское)](market/markets/wound_care.ru.md)<br>основной<br>*Пробелы:* 12 | 1,793 (FY2025 (год, закончившийся 31 декабря…) `R6-008`<br>выручка сегмента: Smith+Nephew plc<br>**VERIFIED**<br>*Строк с цифрами:* 123 VERIFIED · 5 SECONDARY · 6 THIRD-PARTY · 0 прочих |
+| [Заживление ран (военное и гражданское)](market/markets/wound_care.ru.md)<br>основной<br>*Пробелы:* 12 | 1,793 млн долл. США (FY2025 (год, закончившийся 31 декабря…) `R6-008`<br>выручка сегмента: Smith+Nephew plc<br>**VERIFIED**<br>*Строк с цифрами:* 123 VERIFIED · 5 SECONDARY · 6 THIRD-PARTY · 0 прочих |
 | [Спортивное питание](market/markets/sports_nutrition.ru.md)<br>основной<br>*Пробелы:* 14 | USD 71.6 млрд (2025) `R4-015`<br>оценка размера рынка: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>*Строк с цифрами:* 92 VERIFIED · 3 SECONDARY · 9 THIRD-PARTY · 0 прочих |
 | [Персонализированное питание](market/markets/personalized_nutrition.ru.md)<br>основной<br>*Пробелы:* 12 | USD 16.32 млрд (2025) `R4-032`<br>оценка размера рынка: Mordor Intelligence<br>**THIRD-PARTY ESTIMATE**<br>*Строк с цифрами:* 44 VERIFIED · 8 SECONDARY · 7 THIRD-PARTY · 0 прочих |
 <!-- /gen -->
@@ -146,7 +152,7 @@ ASRP — центр экосистемы, поэтому у него много 
 | Рынок | Опорная цифра, статус и счётчики |
 |---|---|
 | [Онлайн-образование](market/markets/education_online.ru.md)<br>основной<br>*Пробелы:* 20 | $757.5 млн (FY2025) `R7-023`<br>выручка компании: Coursera, Inc.<br>**VERIFIED**<br>*Строк с цифрами:* 188 VERIFIED · 22 SECONDARY · 26 THIRD-PARTY · 3 прочих |
-| [Научное издательство](market/markets/scholarly_publishing.ru.md)<br>основной<br>*Пробелы:* 14 | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047`<br>выручка сегмента: RELX / Elsevier (STM segment)<br>**VERIFIED**<br>*Строк с цифрами:* 68 VERIFIED · 26 SECONDARY · 0 THIRD-PARTY · 0 прочих |
+| [Научное издательство](market/markets/scholarly_publishing.ru.md)<br>основной<br>*Пробелы:* 14 | Scientific, Technical & Medical 2,624 2,714… (FY2025) `R7-047`<br>выручка сегмента: RELX / Elsevier (STM segment)<br>**VERIFIED**<br>*Строк с цифрами:* 68 VERIFIED · 26 SECONDARY · 0 THIRD-PARTY · 0 прочих |
 | [Цифровые медиа и реклама](market/markets/digital_media_ads.ru.md)<br>основной<br>*Пробелы:* 12 | $294.6 млрд (календарный 2025 год) `R7-007`<br>оценка размера рынка: IAB / PwC US internet advertising<br>**VERIFIED**<br>*Строк с цифрами:* 66 VERIFIED · 4 SECONDARY · 5 THIRD-PARTY · 1 прочих |
 | [Прогнозирование и рынки предсказаний](market/markets/forecasting_prediction.ru.md)<br>основной<br>*Пробелы:* 11 | более $40 млрд (CY2025) `R6-029`<br>GMV / объём сделок: Kalshi + Polymarket (KPMG; источник не указан)<br>**SECONDARY**<br>*Строк с цифрами:* 37 VERIFIED · 6 SECONDARY · 1 THIRD-PARTY · 0 прочих |
 | [Препараты плазмы крови и гемостаз](market/markets/blood_plasma_biomed.ru.md)<br>основной<br>*Пробелы:* 13 | $11.4 млрд (финансовый год, закончившийся 2026-06-30) `R2-041`<br>выручка сегмента: CSL Limited - CSL Behring<br>**VERIFIED**<br>*Строк с цифрами:* 42 VERIFIED · 0 SECONDARY · 5 THIRD-PARTY · 1 прочих |
@@ -156,7 +162,7 @@ ASRP — центр экосистемы, поэтому у него много 
 | [Арт-рынок](market/markets/art_market.ru.md)<br>контекстный<br>*Пробелы:* 8 | $59.6 млрд (календарный 2025 год) `R8-001`<br>оценка размера рынка: Art Basel & UBS / Arts Economics - мировой рынок искусства и…<br>**VERIFIED**<br>*Строк с цифрами:* 46 VERIFIED · 0 SECONDARY · 0 THIRD-PARTY · 0 прочих |
 | [Экономика сна и осознанные сновидения](market/markets/sleep_dream_economy.ru.md)<br>основной<br>*Пробелы:* 16 | $120.3 млрд (2025) `R8-034`<br>оценка размера рынка: Global Wellness Institute (Monitor 2026) - see…<br>**VERIFIED**<br>*Строк с цифрами:* 118 VERIFIED · 55 SECONDARY · 6 THIRD-PARTY · 3 прочих |
 | [Экономика велнеса, корпоративный велнес, нейрообратная связь](market/markets/wellness_corporate.ru.md)<br>основной<br>*Пробелы:* 12 | $7.5 трлн (2025) `R8-013`<br>оценка размера рынка: Global Wellness Institute - Global Wellness Economy Monitor 2026<br>**VERIFIED**<br>*Строк с цифрами:* 134 VERIFIED · 1 SECONDARY · 4 THIRD-PARTY · 1 прочих |
-| [Велнес-носимые устройства и кристаллы](market/markets/cognitive_wearables_crystals.ru.md)<br>основной<br>*Пробелы:* 17 | 2,357,000 (финансовый год, закончившийся 2025-12-27) `R5-027`<br>выручка сегмента: Garmin Ltd.<br>**VERIFIED**<br>*Строк с цифрами:* 167 VERIFIED · 3 SECONDARY · 10 THIRD-PARTY · 3 прочих |
+| [Велнес-носимые устройства и кристаллы](market/markets/cognitive_wearables_crystals.ru.md)<br>основной<br>*Пробелы:* 17 | 2,357,000 млн долл. США (финансовый год, закончившийся 2025-12-27) `R5-027`<br>выручка сегмента: Garmin Ltd.<br>**VERIFIED**<br>*Строк с цифрами:* 167 VERIFIED · 3 SECONDARY · 10 THIRD-PARTY · 3 прочих |
 | [NFT, токенизированные активы и выпуск токенов](market/markets/tokens_nft_crypto.ru.md)<br>основной<br>*Пробелы:* 19 | около $5.63 млрд (2025) `R9-005`<br>GMV / объём сделок: CryptoSlam / мировой рынок NFT<br>**SECONDARY**<br>*Строк с цифрами:* 144 VERIFIED · 13 SECONDARY · 8 THIRD-PARTY · 1 прочих |
 | [Биоматериалы и мода](market/markets/biomaterials_fashion.ru.md)<br>основной<br>*Пробелы:* 11 | €364 млрд (2024) `R9-026`<br>оценка размера рынка: Bain & Company / Altagamma<br>**THIRD-PARTY ESTIMATE**<br>*Строк с цифрами:* 19 VERIFIED · 4 SECONDARY · 8 THIRD-PARTY · 0 прочих |
 | [Электронная коммерция и краудфандинг](market/markets/ecommerce_crowdfunding.ru.md)<br>основной<br>*Пробелы:* 19 | $378.4 млрд (FY2025) `R9-039`<br>GMV / объём сделок: Shopify Inc.<br>**VERIFIED**<br>*Строк с цифрами:* 116 VERIFIED · 2 SECONDARY · 0 THIRD-PARTY · 4 прочих |
@@ -278,39 +284,141 @@ ASRP — центр экосистемы, поэтому у него много 
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-claim-checks-mobile.ru.svg"><img src="assets/market/market-claim-checks.ru.svg" alt="Утверждения репозитория в сопоставлении с подтверждёнными источниками цифрами"></picture>
 
+<details><summary>Описание рисунка</summary>
+
+Заявления репозитория против цифр из источников. Арт-рынок: 600 млрд \$ против 59,6 млрд \$ у Art Basel/UBS, 10,1×. NFT сейчас: 10 млрд \$ против 5,63 млрд \$ в 2025 году, 1,78×. Экономика сна: нижняя граница 400 млрд \$ против сегмента GWI 120,3 млрд \$, 3,33×. Финансирование программ типа UAP: 40 млн \$ в год против 22,0 млн \$ документированных в сумме, 1,82×. Какао: заявление 90 % против 21,7 %, 182 % и 54,3 % в зависимости от окна.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-cocoa-price-mobile.ru.svg"><img src="assets/market/market-cocoa-price.ru.svg" alt="Цена какао, по месяцам"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Месячная цена какао, Pink Sheet Всемирного банка, янв. 2023 - ноя. 2026: 3,46 \$/кг в авг. 2023, максимум 10,75 \$/кг в янв. 2025, минимум после пика 3,24 \$/кг в мар. 2026, последнее значение 5,34 \$/кг в ноя. 2026.
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-nft-volume-mobile.ru.svg"><img src="assets/market/market-nft-volume.ru.svg" alt="Рынок NFT по годам"></picture>
 
+<details><summary>Описание рисунка</summary>
+
+Рынок NFT по годам. Объём продаж CryptoSlam: 15,7 млрд \$ в 2021, 23,7 млрд \$ в 2022, 8,7 млрд \$ в 2023, 8,83 млрд \$ в 2024, 5,63 млрд \$ в 2025. Торговый объём DappRadar: 25,1 млрд \$ в 2021, 25 млрд \$ в 2022, 16,8 млрд \$ в 2023, 13,7 млрд \$ в 2024. Заявления репозитория: пик 25 млрд \$ в 2021 и 10 млрд \$ сейчас.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-estimate-spread-mobile.ru.svg"><img src="assets/market/market-estimate-spread.ru.svg" alt="Где исследовательские агентства расходятся"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Где расходятся исследовательские агентства: оценки рынка 2025 года на логарифмической шкале. Лечение рубцов: Grand View Research 2,9 млрд \$ - Mordor Intelligence 24,78 млрд \$, 8,54×; Спортивное питание: Mordor Intelligence 33,33 млрд \$ - Grand View Research 71,6 млрд \$, 2,15×; Средства для сна: Grand View Research 49,1 млрд \$ - Mordor Intelligence 91,76 млрд \$, 1,87×; Комбуча: Mordor Intelligence 3,25 млрд \$ - Grand View Research 4,8 млрд \$, 1,48×; Астаксантин: Mordor Intelligence 445,28 млн \$ - Global Market Insights 585 млн \$, 1,31×; Премиальный шоколад: Mordor Intelligence 25,91 млрд \$ - Grand View Research 32,9 млрд \$, 1,27×; БАД: Precedence Research 196 млрд \$ - Grand View Research 209,5 млрд \$, 1,07×; Фракционирование плазмы: Global Market Insights 36,7 млрд \$ - Mordor Intelligence 38,88 млрд \$, 1,06×. Разброс больше примерно 2× означает разные определения рынка: лечение рубцов 8,54×, спортивное питание 2,15×.
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-lucid-dream-research-mobile.ru.svg"><img src="assets/market/market-lucid-dream-research.ru.svg" alt="Объём исследований осознанных сновидений"></picture>
 
+<details><summary>Описание рисунка</summary>
+
+Записи PubMed по lucid dream\* по годам. Записей PubMed: 5 в 2010 и 23 в 2025 (D51: 10,7 % в год, сложный процент), максимум - 29 в 2020; 97 записей за 2021–2025. Последний год 2026 неполный. Заявление C05 5,6 % в год несопоставимо.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-scenarios-mobile.ru.svg"><img src="assets/market/market-scenarios.ru.svg" alt="Сценарии"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+SCENARIO, не факт. Низкий / базовый / высокий результат: S01 21 080 € / 105 398 € / 421 592 €; S02 54 817 \$ / 219 269 \$ / 1 096 346 \$; S03 450 \$ / 4 500 \$ / 22 500 \$; S08 47 500 \$ / 237 500 \$. Для сравнения модельные строки репозитория: C15 от 20 тыс. \$ до 100 тыс. \$, C14 от 10 тыс. \$ до 50 тыс. \$ в год.
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-anchor-figures-mobile.ru.svg"><img src="assets/market/market-anchor-figures.ru.svg" alt="Одна опорная цифра на рынок"></picture>
 
+<details><summary>Описание рисунка</summary>
+
+Заголовочная цифра каждого из 30 рынков по реестру: Культивируемое мясо и клеточное питание 73,9 млн \$ (поток инвестиций, THIRD-PARTY ESTIMATE); Агрохолдинги: семена, защита растений, биостимуляторы 28,4 млрд \$ (выручка компании, VERIFIED); Вертикальные фермы 6,27 млрд \$ (размер рынка, THIRD-PARTY ESTIMATE); Грибы и микопротеин 922 млн \$ (размер рынка, VERIFIED); Биореакторы: спирулина, хлорелла, микроводоросли \~64 000 т (объём производства, VERIFIED); Фарма и биопроизводство 2,6 трлн \$ (прогноз, VERIFIED); БАД и нутриентные ингредиенты 209,5 млрд \$ (размер рынка, THIRD-PARTY ESTIMATE); Пробиотики 76,59 млрд \$ (размер рынка, THIRD-PARTY ESTIMATE); Нейротехнологии, нейроинтерфейсы и биогибридные вычисления 7,3 млрд \$ (поток инвестиций, SECONDARY); Функциональные напитки для ЖКТ 4,8 млрд \$ (размер рынка, THIRD-PARTY ESTIMATE); Оборонные НИОКР 143,7 млрд \$ (бюджет / расходы, VERIFIED); Заживление ран (военное и гражданское) 1 793 млн \$ (выручка сегмента, VERIFIED); Спортивное питание 71,6 млрд \$ (размер рынка, THIRD-PARTY ESTIMATE); Персонализированное питание 16,32 млрд \$ (размер рынка, THIRD-PARTY ESTIMATE); Онлайн-образование 757,5 млн \$ (выручка компании, VERIFIED); Научное издательство 2 714 млн £ (выручка сегмента, VERIFIED); Цифровые медиа и реклама 294,6 млрд \$ (размер рынка, VERIFIED); Прогнозирование и рынки предсказаний &gt;40 млрд \$ (объём продаж / GMV, SECONDARY); Препараты плазмы крови и гемостаз 11,4 млрд \$ (выручка сегмента, VERIFIED); Дрожжи и промышленная ферментация 5,83 млрд \$ (размер рынка, THIRD-PARTY ESTIMATE); Аквакультура и икра 313 млрд \$ (объём продаж / GMV, VERIFIED); Искусственный интеллект 344,7 млрд \$ (поток инвестиций, VERIFIED); Арт-рынок 59,6 млрд \$ (размер рынка, VERIFIED); Экономика сна и осознанные сновидения 120,3 млрд \$ (размер рынка, VERIFIED); Экономика велнеса, корпоративный велнес, нейрообратная связь 7,5 трлн \$ (размер рынка, VERIFIED); Велнес-носимые устройства и кристаллы 2 357 млн \$ (выручка сегмента, VERIFIED); NFT, токенизированные активы и выпуск токенов \~5,63 млрд \$ (объём продаж / GMV, SECONDARY); Биоматериалы и мода 364 млрд € (размер рынка, THIRD-PARTY ESTIMATE); Электронная коммерция и краудфандинг 378,4 млрд \$ (объём продаж / GMV, VERIFIED); Премиальный шоколад и какао 32,9 млрд \$ (размер рынка, THIRD-PARTY ESTIMATE). У 30 из 30 рынков есть заголовочная цифра: 17 VERIFIED, 10 THIRD-PARTY ESTIMATE, 3 SECONDARY. Цифры бывают 8 разных видов, поэтому их не ранжируют и не складывают.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-opposing-views-mobile.ru.svg"><img src="assets/market/market-opposing-views.ru.svg" alt="Противоположные точки зрения по рынкам"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Позиции из источников по рынкам: Велнес-носимые устройства и кристаллы: bull 3, mixed 4, bear 9; NFT, токенизированные активы и выпуск токенов: bull 5, mixed 2, bear 7; Оборонные НИОКР: bull 6, mixed 2, bear 6; Онлайн-образование: bull 1, mixed 1, bear 7; БАД и нутриентные ингредиенты: bull 1, mixed 1, bear 6; Культивируемое мясо и клеточное питание: bull 3, mixed 1, bear 4; Научное издательство: bull 2, mixed 1, bear 4; Прогнозирование и рынки предсказаний: bull 4, mixed 2, bear 1; Искусственный интеллект: bull 3, mixed 0, bear 3; Персонализированное питание: bull 2, mixed 0, bear 4; Экономика сна и осознанные сновидения: bull 3, mixed 2, bear 1; Электронная коммерция и краудфандинг: bull 2, mixed 3, bear 1; Арт-рынок: bull 1, mixed 1, bear 3; Вертикальные фермы: bull 2, mixed 1, bear 2; Заживление ран (военное и гражданское): bull 1, mixed 3, bear 1; Нейротехнологии, нейроинтерфейсы и биогибридные вычисления: bull 3, mixed 0, bear 2; Пробиотики: bull 2, mixed 1, bear 2; Цифровые медиа и реклама: bull 4, mixed 0, bear 1; Агрохолдинги: семена, защита растений, биостимуляторы: bull 1, mixed 1, bear 2; Биоматериалы и мода: bull 1, mixed 1, bear 2; Грибы и микопротеин: bull 1, mixed 1, bear 2; Спортивное питание: bull 2, mixed 0, bear 2; Экономика велнеса, корпоративный велнес, нейрообратная связь: bull 3, mixed 0, bear 1; Дрожжи и промышленная ферментация: bull 1, mixed 1, bear 1; Премиальный шоколад и какао: bull 1, mixed 1, bear 1; Фарма и биопроизводство: bull 2, mixed 0, bear 1; Функциональные напитки для ЖКТ: bull 1, mixed 0, bear 2; Аквакультура и икра: bull 1, mixed 0, bear 1; Биореакторы: спирулина, хлорелла, микроводоросли: bull 1, mixed 0, bear 1; Препараты плазмы крови и гемостаз: bull 1, mixed 0, bear 1. 175 позиций из источников по 30 рынкам: 64 бычьих, 30 смешанных, 81 медвежьих; медвежьих больше бычьих на 12 рынках. Больше позиций не значит, что рынок больше или лучше.
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-opposing-views-positions-mobile.ru.svg"><img src="assets/market/market-opposing-views-positions.ru.svg" alt="Одна оптимистичная и одна скептическая позиция по восьми рынкам"></picture>
 
+<details><summary>Описание рисунка</summary>
+
+Одна бычья и одна медвежья позиция по рынку. Культивируемое мясо и клеточное питание: Pasitka et al. (Nature Food; авторы из промышленности и науки) - R10-V02; Humbird (независимый технико-экономический анализ) - R10-V01; Пробиотики: BioGaia AB (отчёт по итогам года) - R27-V02; American Gastroenterological Association (группа по клиническим рекомендациям) - R13-V01; Велнес-носимые устройства и кристаллы: Oura Inc. (проспект S-1/A) - R20-V01; US FDA (CDRH), письмо-предупреждение компании WHOOP - R12-V01; NFT, токенизированные активы и выпуск токенов: Bank for International Settlements (Annual Economic Report 2025) - R15-V01; Galaxy Research (Galaxy Digital) - R26-V01; Персонализированное питание: Herbalife Ltd. - R19-V09; 23andMe Holding Co. (Form 8-K) - R20-V04; Вертикальные фермы: Local Bounti Corporation (MD&amp;A, 10-K FY2025) - R17-V07; Local Bounti Corporation (собственные факторы риска, 10-K FY2025) - R17-V06; Оборонные НИОКР: US National Academies of Sciences, Engineering, and Medicine (обзор комитетом программ DoD SBIR/STTR) - R23-V01; DoD All-domain Anomaly Resolution Office (AARO) - R17-V01; Онлайн-образование: Smart Ranking, отчёт за 3 кв. 2026 - R14-V02; Gaia, Inc. (годовой отчёт, факторы риска) - R25-V01. Для 8 рынков, важных для проекта, бычья и медвежья позиции стоят рядом: первая по id со статусом VERIFIED, а если такой нет - единственная; рынки не оцениваются, позиция - не одобрение.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-regulatory-gates-mobile.ru.svg"><img src="assets/market/market-regulatory-gates.ru.svg" alt="Регуляторные и квалификационные барьеры"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Регуляторные условия и допуск: Культивируемое мясо и клеточное питание - Одобрение клеточной перепёлки (Vow) (R10-037); Культивируемое мясо и клеточное питание - Одобрения в США в 2025 г. (Wildtype, Mission Barns, Believer) (R10-038); Культивируемое мясо и клеточное питание - Полученные заявки на продукты, полученные методом клеточных культур (R10-039); Культивируемое мясо и клеточное питание - Сроки рассмотрения клеточного мяса как нового продукта питания (R10-041); Агрохолдинги: семена, защита растений, биостимуляторы - Определение растительного биостимулятора (PFC 6) (R10-017); Агрохолдинги: семена, защита растений, биостимуляторы - Порядок оценки соответствия для PFC 6 (уполномоченный орган) (R10-018); Агрохолдинги: семена, защита растений, биостимуляторы - Биостимуляторы исключены из регулирования средств защиты растений (R10-019); БАД и нутриентные ингредиенты - Последствие заявления о болезни для БАД (текст регламента) (R13-003); Пробиотики - Определение живого биотерапевтического продукта (руководство FDA) (R13-012); Пробиотики - Число разрешённых в ЕС заявлений о пользе для здоровья для пробиотиков / пребиотиков (R13-013); Пробиотики - Позиция Еврокомиссии: слово "probiotic" на этикетке пищевого продукта является заявлением о пользе для здоровья (R13-014); Пробиотики - ЕС: разрешённые заявления о пользе для здоровья для пробиотиков (заявление национального регулятора) (R13-015); Функциональные напитки для ЖКТ - Предел заявлений о структуре/функции для обычных продуктов (напитков) в сравнении с БАД (R13-005); Оборонные НИОКР - Требование к владению и контролю над получателем SBIR (R11-003); Оборонные НИОКР - Определение коммерческой организации: место ведения бизнеса в США (R11-004); Оборонные НИОКР - Правило участия для организаций из неассоциированных третьих стран (R11-012); Заживление ран (военное и гражданское) - Класс гидрофильных раневых повязок и путь предрыночного допуска (R11-029); Заживление ран (военное и гражданское) - Критерии для тканевого продукта, регулируемого исключительно по разделу 361 (без предрыночного одобрения) (R11-030); Заживление ран (военное и гражданское) - Регуляторный путь, если критерии HCT/P не выполнены (R11-031); Научное издательство - Число критериев качества, которым должен соответствовать журнал (R14-034); Научное издательство - Новые заявки журналов оцениваются только по критериям качества (R14-035); Научное издательство - Минимальное число исследовательских статей в год для включения (R14-036); Научное издательство - Порог для нового журнала перед подачей заявки (R14-037); NFT, токенизированные активы и выпуск токенов - Сфера действия MiCA: уникальные невзаимозаменяемые криптоактивы (R15-006); NFT, токенизированные активы и выпуск токенов - Сфера действия MiCA: NFT в серии или коллекции (R15-007); NFT, токенизированные активы и выпуск токенов - DAA 3.12(3): лицензированные фирмы и utility / невзаимозаменяемые токены (R15-009). 26 правил и фактов о допуске по 9 рынкам определяют вход; 25 VERIFIED, 1 SECONDARY. Каждое показано так, как напечатано в реестре, с обрезкой только по границе фразы.
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-company-outcomes-mobile.ru.svg"><img src="assets/market/market-company-outcomes.ru.svg" alt="Что сообщили ближайшие аналоги"></picture>
 
+<details><summary>Описание рисунка</summary>
+
+Ближайшие аналоги: что они сообщили. Ближайшие аналоги по отчётности: выручка ZOE 34 070 тыс. £ в 2025 ф. г. против 66 108 тыс. £ в 2024 ф. г. (-48,5 %, D63), Oura 907,9 млн \$ в 2025 ф. г. против 406,8 млн \$ (+123 %, D64), у Marlow Foods операционный убыток 14,5 млн £ при выручке 184,5 млн £ (D69). У каждой панели своя валюта; компании между собой не сравниваются.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-outcome-coverage-mobile.ru.svg"><img src="assets/market/market-outcome-coverage.ru.svg" alt="Строки игроков по рынкам: известные и неизвестные записанные исходы"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Строки игроков по рынкам: известные и неизвестные исходы. Вертикальные фермы: известно 8 из 8; Грибы и микопротеин: известно 7 из 8; Биоматериалы и мода: известно 6 из 7; Аквакультура и икра: известно 4 из 5; БАД и нутриентные ингредиенты: известно 11 из 14; Пробиотики: известно 13 из 17; Биореакторы: спирулина, хлорелла, микроводоросли: известно 8 из 11; Спортивное питание: известно 10 из 15; Экономика сна и осознанные сновидения: известно 10 из 16; Премиальный шоколад и какао: известно 7 из 12; Цифровые медиа и реклама: известно 8 из 14; Персонализированное питание: известно 10 из 18; Дрожжи и промышленная ферментация: известно 5 из 9; Электронная коммерция и краудфандинг: известно 8 из 15; Арт-рынок: известно 4 из 8; Фарма и биопроизводство: известно 2 из 4; Функциональные напитки для ЖКТ: известно 6 из 13; Препараты плазмы крови и гемостаз: известно 5 из 12; Велнес-носимые устройства и кристаллы: известно 9 из 22; Агрохолдинги: семена, защита растений, биостимуляторы: известно 4 из 10; Заживление ран (военное и гражданское): известно 7 из 18; Онлайн-образование: известно 10 из 26; Научное издательство: известно 4 из 17; Прогнозирование и рынки предсказаний: известно 4 из 19; Экономика велнеса, корпоративный велнес, нейрообратная связь: известно 2 из 12; NFT, токенизированные активы и выпуск токенов: известно 2 из 16; Культивируемое мясо и клеточное питание: известно 2 из 23; Оборонные НИОКР: известно 1 из 18; Нейротехнологии, нейроинтерфейсы и биогибридные вычисления: известно 1 из 28; Искусственный интеллект: известно 0 из 5. У 178 из 420 строк игроков записан исход (30 рынков). Строки, а не компании: компания может занимать несколько строк. По рынкам известные исходы составляют от 0 % до 100 % строк рынка. Компании, публикующие отчётность, классифицировать легче, поэтому известные исходы - не выборка рынка.
+
+</details>
 
 *Строки, а не компании; компании, публикующие отчётность, классифицировать легче, поэтому известные исходы не выборка рынка.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-russian-market-mobile.ru.svg"><img src="assets/market/market-russian-market.ru.svg" alt="Русскоязычный рынок: реклама и EdTech"></picture>
 
+<details><summary>Описание рисунка</summary>
+
+Российский рынок: реклама и онлайн-образование. Интернет-сервисы - 52,0 % объёма медийной рекламы 2025 года по данным АКАР (D71: 510,1 млрд ₽ из 981,6 млрд ₽); выручка топ-100 российских компаний онлайн-образования - 43,5 млрд ₽ в III кв. 2026 (Smart Ranking, THIRD-PARTY ESTIMATE).
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-1-mobile.ru.svg"><img src="assets/market/market-target-companies-1.ru.svg" alt="Целевые компании: текущее состояние (1)"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Компании, названные в TARGET\_MARKETS, часть 1 из 3: UPSIDE Foods (VERIFIED) - UNCONFIRMED · R1-G11; GOOD Meat (Eat Just) (VERIFIED); BlueNalu (VERIFIED); Mosa Meat (VERIFIED); Aleph Farms (VERIFIED); Meatly (VERIFIED); MIRAI Foods AG (UNKNOWN); UPSIDE Foods (VERIFIED) - UNCONFIRMED · R1-G11; GOOD Meat (Eat Just) (VERIFIED); Aleph Farms (VERIFIED); Mosa Meat (VERIFIED) - UNCONFIRMED · R10-G05; Meatly (VERIFIED); MIRAI Foods AG (UNKNOWN); BlueNalu (UNKNOWN); Syngenta Group (VERIFIED); Bayer Crop Science (SECONDARY); Corteva Agriscience (SECONDARY) - состояние изменилось; Limagrain (VERIFIED); Bayer Crop Science (VERIFIED); Corteva Agriscience (SECONDARY); Limagrain / Vilmorin &amp; Cie (VERIFIED); Corteva, Inc. (VERIFIED). 59 строк реестра о 37 компаниях, названных в TARGET\_MARKETS; в 15 строках - изменившееся состояние либо опровергнутое или неподтверждённое утверждение (золотом). Статус строк: VERIFIED 41, SECONDARY 13, UNKNOWN 5.
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-2-mobile.ru.svg"><img src="assets/market/market-target-companies-2.ru.svg" alt="Целевые компании: текущее состояние (2)"></picture>
 
+<details><summary>Описание рисунка</summary>
+
+Компании, названные в TARGET\_MARKETS, часть 2 из 3: AeroFarms (SECONDARY) - состояние изменилось; AeroFarms (SECONDARY); Monterey Mushrooms (VERIFIED); Promyc (Naplasol, VEOS Group; ex-Mycorena) (SECONDARY) - CONTRADICTED · R1-G10; MycoTechnology (UNKNOWN); MycoTechnology (SECONDARY); Cyanotech Corporation (VERIFIED) - состояние изменилось; AlgaTechnologies (Algatech), Kibbutz Ketura, Israel (VERIFIED) - CONTRADICTED · R2-G25; DIC Corporation / Earthrise Nutritionals, LLC (VERIFIED); Cyanotech Corporation (VERIFIED); Algatech (AlgaTechnologies Ltd) / Solabia Group (VERIFIED); Earthrise Nutritionals (DIC Corporation) (VERIFIED); Cyanotech Corporation (VERIFIED); Cyanotech Corporation (VERIFIED); Nestlé Health Science (SECONDARY); Abbott Laboratories (Nutrition) (VERIFIED); dsm-firmenich (VERIFIED); BASF Nutrition &amp; Health (VERIFIED); Nestlé Health Science (VERIFIED). 59 строк реестра о 37 компаниях, названных в TARGET\_MARKETS; в 15 строках - изменившееся состояние либо опровергнутое или неподтверждённое утверждение (золотом). Статус строк: VERIFIED 41, SECONDARY 13, UNKNOWN 5.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-3-mobile.ru.svg"><img src="assets/market/market-target-companies-3.ru.svg" alt="Целевые компании: текущее состояние (3)"></picture>
 
+<details><summary>Описание рисунка</summary>
+
+Компании, названные в TARGET\_MARKETS, часть 3 из 3: Chr. Hansen (now Novonesis) (VERIFIED) - CONTRADICTED · R3-G20; Danone (VERIFIED); Nestlé Health Science (VERIFIED); Abbott Laboratories (Similac Probiotic Tri-Blend) (VERIFIED); Cortical Labs (VERIFIED) - UNCONFIRMED · R5-G01; Koniku (VERIFIED) - UNCONFIRMED · R5-G02; Neurable (VERIFIED); Paradromics (SECONDARY); Cortical Labs (VERIFIED) - UNCONFIRMED · R5-G01; Koniku (VERIFIED) - UNCONFIRMED · R5-G02; Neurable (SECONDARY); Paradromics (UNKNOWN); Danone (Actimel/Activia) (VERIFIED); DARPA (SECONDARY) - UNCONFIRMED · R11-G03; DARPA (SECONDARY) - UNCONFIRMED · R11-G03; Glanbia Performance Nutrition (VERIFIED); Abbott Laboratories (Nutrition) (SECONDARY); dsm-firmenich (Health, Nutrition &amp; Care) (VERIFIED). 59 строк реестра о 37 компаниях, названных в TARGET\_MARKETS; в 15 строках - изменившееся состояние либо опровергнутое или неподтверждённое утверждение (золотом). Статус строк: VERIFIED 41, SECONDARY 13, UNKNOWN 5.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-gaps-and-verification-mobile.ru.svg"><img src="assets/market/market-gaps-and-verification.ru.svg" alt="Пробелы по рынкам и вердикты проверки"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Открытые пробелы по рынкам и вердикты проверки по раундам. В реестре пробелов 393 строк (30 рынков и сквозные заявления): CONTRADICTED 9, UNCONFIRMED 33, только SECONDARY 56, NOT DISCLOSED 21, UNKNOWN 184, PARTLY CLOSED 28, CLOSED 58, прочее 4. Проверка шла в 3 раунда: из 2421 проверок цифр 1740 CONFIRMED; из 292 источников раунда 3, которые проверяющий не смог прочитать, 276 подтверждены при перечитывании в браузере; 45 строк исключено. 179 проверок позиций из источников посчитаны отдельно. CONFIRMED: 1824; CONFIRMED\_WITH\_CORRECTION: 428; SOURCE\_UNREACHABLE: 299; → перечитано: CONFIRMED: 229; → перечитано: CONFIRMED\_WITH\_CORRECTION: 47; → перечитано: SOURCE\_UNREACHABLE: 6; → перечитано: NOT\_PRIMARY: 1; → перечитано: VALUE\_MISMATCH: 3; → перечитано: SCOPE\_MISMATCH: 1; → перечитано: QUOTE\_NOT\_FOUND: 1; → перечитывание в браузере не записано: 11; NOT\_PRIMARY: 33; VALUE\_MISMATCH: 9; SCOPE\_MISMATCH: 4; QUOTE\_NOT\_FOUND: 3
+
+</details>
 
 Иллюстрации, относящиеся к одному рынку (культивируемое мясо, лечение ран, оборонные НИОКР, научные публикации, цены носимых устройств), показаны на странице этого рынка.
 

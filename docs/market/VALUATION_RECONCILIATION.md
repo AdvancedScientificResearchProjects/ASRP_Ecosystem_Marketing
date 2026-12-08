@@ -325,6 +325,12 @@ This section records, for each market-facing assumption, what the registers hold
 
 <picture><source media="(max-width: 600px)" srcset="../assets/market/market-valuation-assumptions-mobile.en.svg"><img src="../assets/market/market-valuation-assumptions.en.svg" alt="Assumption paragraphs of section 6 by group, by check result of the claim rows they cite and by opening verdict word"></picture>
 
+<details><summary>Figure description</summary>
+
+Assumption paragraphs by group, by claim-check result and by opening verdict word. Market sizes and growth rates: 10 (unconfirmed 2, consistent 1, not\_checked 3, more than one result 1, no repository-claim row 3; No evidence 4, opens otherwise 6); Prices and stated sales: 2 (unconfirmed 2; Partly supported 2); Volumes, conversion and revenue lines: 14 (unconfirmed 3, not\_checked 4, no repository-claim row 7; No evidence 11, Owner assumption 2, opens otherwise 1); Funding: probabilities and envelopes: 8 (unconfirmed 1, no repository-claim row 7; Contradicted 1, No evidence 3, opens otherwise 4); Methods, multiples and conditional envelopes: 2 (no repository-claim row 2; No evidence 1, Owner assumption 1). 36 assumption paragraphs in 5 groups. By check\_result of the repository-claim rows they cite: unconfirmed 8, consistent 1, not\_checked 7, more than one result 1; 19 cite none. By the verdict word the paragraph opens with: Partly supported 2, Contradicted 1, No evidence 19, Owner assumption 3, opens otherwise 11. Opening words and check\_result are two readings, and neither rates the valuation as a whole.
+
+</details>
+
 *Two readings of each assumption paragraph; neither rates the valuation as a whole.*
 
 ### 6.1 Market sizes and growth rates

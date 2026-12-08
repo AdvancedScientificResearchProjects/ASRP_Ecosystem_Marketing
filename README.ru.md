@@ -8,20 +8,20 @@
 
 **Advanced Scientific Research Projects (ASRP)** — единая экосистема исследований, образования, науки, медиа и глубоких технологий.
 
-![Статус](https://img.shields.io/badge/статус-ранняя_стадия-yellow?style=flat-square)
-![Содержание](https://img.shields.io/badge/содержание_на-2_кв._2026-ffa657?style=flat-square)
-![Структура](https://img.shields.io/badge/структура_обновлена-2026--12-2ea043?style=flat-square)
-![Капитализация](https://img.shields.io/badge/потенциальная_оценка-измерено_%241%2C93_млн_·_продажи_%2438K-ffcf5c?style=flat-square)
-![Языки](https://img.shields.io/badge/Language-EN%2FRU-brightgreen?style=flat-square)
-![Лицензия](https://img.shields.io/badge/лицензия-проприетарная-blue?style=flat-square)
+![Статус: ранняя стадия](https://img.shields.io/badge/статус-ранняя_стадия-yellow?style=flat-square)
+![Содержание на: 2 кв. 2026](https://img.shields.io/badge/содержание_на-2_кв._2026-ffa657?style=flat-square)
+![Структура обновлена: 2026-12](https://img.shields.io/badge/структура_обновлена-2026--12-2ea043?style=flat-square)
+![Потенциальная оценка: измерено $1,93 млн · продажи $38K](https://img.shields.io/badge/потенциальная_оценка-измерено_%241%2C93_млн_·_продажи_%2438K-ffcf5c?style=flat-square)
+![Language: EN/RU](https://img.shields.io/badge/Language-EN%2FRU-brightgreen?style=flat-square)
+![Лицензия: проприетарная](https://img.shields.io/badge/лицензия-проприетарная-blue?style=flat-square)
 
-![Публикации](https://img.shields.io/badge/Публикации-8_на_ResearchGate-34d399?style=flat-square)
-![ИС](https://img.shields.io/badge/ИС-6_заявок_KZ_·_1_PCT_·_1_авторское_США-1f6feb?style=flat-square)
-![Открытые исследования](https://img.shields.io/badge/Открытые_репозитории_исследований-4-8957e5?style=flat-square)
-[![ASRP](https://img.shields.io/badge/ASRP-Ecosystem-purple?style=flat-square)](https://asrp.tech)
-[![Интерактивный граф](https://img.shields.io/badge/Interactive%20Graph-asrp--graph.surge.sh-blue?logo=cytoscape&style=flat-square)](https://asrp-graph.surge.sh/preview.html)
+![Публикации: 8 на ResearchGate](https://img.shields.io/badge/Публикации-8_на_ResearchGate-34d399?style=flat-square)
+![ИС: 6 заявок KZ · 1 PCT · 1 авторское США](https://img.shields.io/badge/ИС-6_заявок_KZ_·_1_PCT_·_1_авторское_США-1f6feb?style=flat-square)
+![Открытые репозитории исследований: 4](https://img.shields.io/badge/Открытые_репозитории_исследований-4-8957e5?style=flat-square)
+[![ASRP: Ecosystem](https://img.shields.io/badge/ASRP-Ecosystem-purple?style=flat-square)](https://asrp.tech)
+[![Interactive Graph: asrp-graph.surge.sh](https://img.shields.io/badge/Interactive%20Graph-asrp--graph.surge.sh-blue?logo=cytoscape&style=flat-square)](https://asrp-graph.surge.sh/preview.html)
 
-[![💛 Поддержать нашу работу](https://img.shields.io/badge/💛%20Поддержать%20нашу%20работу-asrp.tech%2Fpatrons-FBBF24?style=for-the-badge)](https://asrp.tech/ru/patrons)
+[![Поддержать нашу работу: asrp.tech/patrons](https://img.shields.io/badge/💛%20Поддержать%20нашу%20работу-asrp.tech%2Fpatrons-FBBF24?style=for-the-badge)](https://asrp.tech/ru/patrons)
 
 </div>
 
@@ -147,23 +147,23 @@
 
 | | Страница |
 |---|---|
-| <img src="docs/assets/icons/ecosystem.svg" width="44" alt=""> | **[Экосистема](docs/ECOSYSTEM.ru.md)**<br>стратегический тезис, шесть кластеров, схемы таксономии, потоков данных и денег, статус каждого компонента |
-| <img src="docs/assets/icons/research.svg" width="44" alt=""> | **[Исследования и ИС](docs/RESEARCH_AND_IP.ru.md)**<br>флагманские статьи, патентные заявки с номерами и стадией экспертизы, аккредитации, хронология |
-| <img src="docs/assets/icons/whitepaper.svg" width="44" alt=""> | **[Научные статьи](whitepaper/README.ru.md)**<br>полный список публикаций, аннотации, авторы, внешние научные ссылки |
-| <img src="docs/assets/icons/money.svg" width="44" alt=""> | **[Пути к деньгам: исследования](docs/PATHS_TO_MONEY_RESEARCH.ru.md)**<br>реверс-инжиниринг UAP, плазма крови и гиперболический биомед, агроисследование, прогнозирование GFS |
-| <img src="docs/assets/icons/products.svg" width="44" alt=""> | **[Пути к деньгам: продукты](docs/PATHS_TO_MONEY_PRODUCTS.ru.md)**<br>ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, кросс-промо, ASRP.dance, ASRP.fashion, кристаллы DAAT, GMS |
-| <img src="docs/assets/icons/money.svg" width="44" alt=""> | **[Потенциальная капитализация и прогноз сбора средств](docs/VALUATION.ru.md)**<br>вычисленное ядро активов (иерархия агентов $425 тыс. P50 · AION $739 тыс. P50 · ядро $1,28 млн), карта подсистем, сводные сценарии ($1,5–2,2 млн / $4–6 млн / $10–22 млн — потенциал), измеренная карта репо, веб-имущество, номинал команды $2,4 млн, модель годовой выручки, тендерный конвейер, прогноз краудфандинга Inspira-X (базовая цель $50–250 тыс.), лестница роста, пограничные опционы, оговорки |
-| <img src="docs/assets/icons/track.svg" width="44" alt=""> | **[Кейсы](docs/TRACK_RECORD.ru.md)**<br>девять задокументированных случаев, включая те, что не получились |
-| <img src="docs/assets/icons/outreach.svg" width="44" alt=""> | **[Аутрич](docs/OUTREACH.ru.md)**<br>воронка взаимодействия и журнал внешних реакций |
-| <img src="docs/assets/icons/funding.svg" width="44" alt=""> | **[Финансирование и меценаты](docs/FUNDING.ru.md)**<br>семь потоков финансирования со статусом, уровни меценатства и текущие меценаты, как поддержать |
-| <img src="docs/assets/icons/media.svg" width="44" alt=""> | **[Медиа и каналы](docs/MEDIA_AND_CHANNELS.ru.md)**<br>частотная лестница, конвейер контент-завода, перечень каналов с охватом, темы в прессе |
-| <img src="docs/assets/icons/markets.svg" width="44" alt=""> | **[Целевые рынки](docs/TARGET_MARKETS.ru.md)**<br>компании, к которым ASRP намерена выходить, по вертикалям (цели, а не партнёры) |
-| <img src="docs/assets/icons/markets.svg" width="44" alt=""> | **[Анализ рынков](docs/MARKET_ANALYSIS.ru.md)**<br>цифры из источников по 30 рынкам и страницы за ними; точки входа — в разделе [Анализ рынков](#анализ-рынков) ниже |
-| <img src="docs/assets/icons/roadmap.svg" width="44" alt=""> | **[Дорожная карта](docs/ROADMAP.ru.md)**<br>пять этапов вывода продуктов и R&D |
-| <img src="docs/assets/icons/team.svg" width="44" alt=""> | **[Команда](docs/TEAM.ru.md)**<br>команда руководства и роли |
-| <img src="docs/assets/icons/legal.svg" width="44" alt=""> | **[Юридические лица](docs/LEGAL_ENTITIES.ru.md)**<br>данные реестров по Florida LLC и казахстанскому ТОО, примечание о владении и UBO |
-| <img src="docs/assets/icons/terms.svg" width="44" alt=""> | **[Партнёрство и условия](docs/PARTNERSHIPS_AND_TERMS.ru.md)**<br>что предлагаем и что ищем по типам партнёров, контакты, важные примечания, лицензия |
-| <img src="docs/assets/icons/graph.svg" width="44" alt=""> | **[Интерактивный граф](graph/README.ru.md)**<br>карта сущностей и связей в браузере, заметки о потоках денег, исходные данные |
+| <picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Экосистема](docs/ECOSYSTEM.ru.md)**<br>стратегический тезис, шесть кластеров, схемы таксономии, потоков данных и денег, статус каждого компонента |
+| <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **[Исследования и ИС](docs/RESEARCH_AND_IP.ru.md)**<br>флагманские статьи, патентные заявки с номерами и стадией экспертизы, аккредитации, хронология |
+| <picture><img src="docs/assets/icons/whitepaper.svg" width="44" alt=""></picture> | **[Научные статьи](whitepaper/README.ru.md)**<br>полный список публикаций, аннотации, авторы, внешние научные ссылки |
+| <picture><img src="docs/assets/icons/money.svg" width="44" alt=""></picture> | **[Пути к деньгам: исследования](docs/PATHS_TO_MONEY_RESEARCH.ru.md)**<br>реверс-инжиниринг UAP, плазма крови и гиперболический биомед, агроисследование, прогнозирование GFS |
+| <picture><img src="docs/assets/icons/products.svg" width="44" alt=""></picture> | **[Пути к деньгам: продукты](docs/PATHS_TO_MONEY_PRODUCTS.ru.md)**<br>ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, кросс-промо, ASRP.dance, ASRP.fashion, кристаллы DAAT, GMS |
+| <picture><img src="docs/assets/icons/money.svg" width="44" alt=""></picture> | **[Потенциальная капитализация и прогноз сбора средств](docs/VALUATION.ru.md)**<br>вычисленное ядро активов (иерархия агентов $425 тыс. P50 · AION $739 тыс. P50 · ядро $1,28 млн), карта подсистем, сводные сценарии ($1,5–2,2 млн / $4–6 млн / $10–22 млн — потенциал), измеренная карта репо, веб-имущество, номинал команды $2,4 млн, модель годовой выручки, тендерный конвейер, прогноз краудфандинга Inspira-X (базовая цель $50–250 тыс.), лестница роста, пограничные опционы, оговорки |
+| <picture><img src="docs/assets/icons/track.svg" width="44" alt=""></picture> | **[Кейсы](docs/TRACK_RECORD.ru.md)**<br>девять задокументированных случаев, включая те, что не получились |
+| <picture><img src="docs/assets/icons/outreach.svg" width="44" alt=""></picture> | **[Аутрич](docs/OUTREACH.ru.md)**<br>воронка взаимодействия и журнал внешних реакций |
+| <picture><img src="docs/assets/icons/funding.svg" width="44" alt=""></picture> | **[Финансирование и меценаты](docs/FUNDING.ru.md)**<br>семь потоков финансирования со статусом, уровни меценатства и текущие меценаты, как поддержать |
+| <picture><img src="docs/assets/icons/media.svg" width="44" alt=""></picture> | **[Медиа и каналы](docs/MEDIA_AND_CHANNELS.ru.md)**<br>частотная лестница, конвейер контент-завода, перечень каналов с охватом, темы в прессе |
+| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Целевые рынки](docs/TARGET_MARKETS.ru.md)**<br>компании, к которым ASRP намерена выходить, по вертикалям (цели, а не партнёры) |
+| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Анализ рынков](docs/MARKET_ANALYSIS.ru.md)**<br>цифры из источников по 30 рынкам и страницы за ними; точки входа — в разделе [Анализ рынков](#анализ-рынков) ниже |
+| <picture><img src="docs/assets/icons/roadmap.svg" width="44" alt=""></picture> | **[Дорожная карта](docs/ROADMAP.ru.md)**<br>пять этапов вывода продуктов и R&D |
+| <picture><img src="docs/assets/icons/team.svg" width="44" alt=""></picture> | **[Команда](docs/TEAM.ru.md)**<br>команда руководства и роли |
+| <picture><img src="docs/assets/icons/legal.svg" width="44" alt=""></picture> | **[Юридические лица](docs/LEGAL_ENTITIES.ru.md)**<br>данные реестров по Florida LLC и казахстанскому ТОО, примечание о владении и UBO |
+| <picture><img src="docs/assets/icons/terms.svg" width="44" alt=""></picture> | **[Партнёрство и условия](docs/PARTNERSHIPS_AND_TERMS.ru.md)**<br>что предлагаем и что ищем по типам партнёров, контакты, важные примечания, лицензия |
+| <picture><img src="docs/assets/icons/graph.svg" width="44" alt=""></picture> | **[Интерактивный граф](graph/README.ru.md)**<br>карта сущностей и связей в браузере, заметки о потоках денег, исходные данные |
 
 Полный список: [указатель документации](docs/README.ru.md).
 
@@ -629,16 +629,16 @@ YouTube-канал и программы на исследовательской
 
 | | Страница |
 |---|---|
-| <img src="docs/assets/icons/markets.svg" width="44" alt=""> | **[Хаб анализа рынков (начать здесь)](docs/MARKET_ANALYSIS.ru.md)**<br>карта анализа: что он охватывает, с чего начать, таблица всех рынков |
-| <img src="docs/assets/icons/report.svg" width="44" alt=""> | **[Выводы](docs/market/FINDINGS.ru.md)**<br>шестнадцать выводов, у каждого — идентификаторы строк реестров |
-| <img src="docs/assets/icons/research.svg" width="44" alt=""> | **[За пределами размера рынка](docs/market/BEYOND_MARKET_SIZE.ru.md)**<br>спрос, правила платформ и каналы, аудитории, капитал, юридические риски, события до 2030 года |
-| <img src="docs/assets/icons/markets.svg" width="44" alt=""> | **[Целевые вертикали (указатель)](docs/market/VERTICALS.ru.md)**<br>14 рынков-вертикалей, по строке на рынок, со ссылкой на страницу |
-| <img src="docs/assets/icons/ecosystem.svg" width="44" alt=""> | **[Направления экосистемы (указатель)](docs/market/ECOSYSTEM_DIRECTIONS.ru.md)**<br>16 рынков-направлений, по строке на рынок, со ссылкой на страницу |
-| <img src="docs/assets/icons/graph.svg" width="44" alt=""> | **[Дебаты по направлениям](docs/market/DIRECTION_DEBATES.ru.md)**<br>доводы за и против каждого направления рядом, с идентификаторами реестров |
-| <img src="docs/assets/icons/products.svg" width="44" alt=""> | **[Сегменты продуктов](docs/market/PRODUCT_SEGMENTS.ru.md)**<br>каждый продукт рядом со смежными покупателями, каналами, ценами и недостающими данными |
-| <img src="docs/assets/icons/money.svg" width="44" alt=""> | **[Сверка оценки стоимости](docs/market/VALUATION_RECONCILIATION.ru.md)**<br>рыночные допущения оценки стоимости рядом с реестрами данных |
-| <img src="docs/assets/icons/whitepaper.svg" width="44" alt=""> | **[Методология](docs/market/MARKET_METHODOLOGY.ru.md)**<br>правило доказательности, словарь статусов, шаги пересборки |
-| <img src="docs/assets/icons/archive.svg" width="44" alt=""> | **[Реестры данных](docs/market/data/README.ru.md)**<br>файлы реестров: что такое строка, число строк, ключевые столбцы |
+| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Хаб анализа рынков (начать здесь)](docs/MARKET_ANALYSIS.ru.md)**<br>карта анализа: что он охватывает, с чего начать, таблица всех рынков |
+| <picture><img src="docs/assets/icons/report.svg" width="44" alt=""></picture> | **[Выводы](docs/market/FINDINGS.ru.md)**<br>шестнадцать выводов, у каждого — идентификаторы строк реестров |
+| <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **[За пределами размера рынка](docs/market/BEYOND_MARKET_SIZE.ru.md)**<br>спрос, правила платформ и каналы, аудитории, капитал, юридические риски, события до 2030 года |
+| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Целевые вертикали (указатель)](docs/market/VERTICALS.ru.md)**<br>14 рынков-вертикалей, по строке на рынок, со ссылкой на страницу |
+| <picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Направления экосистемы (указатель)](docs/market/ECOSYSTEM_DIRECTIONS.ru.md)**<br>16 рынков-направлений, по строке на рынок, со ссылкой на страницу |
+| <picture><img src="docs/assets/icons/graph.svg" width="44" alt=""></picture> | **[Дебаты по направлениям](docs/market/DIRECTION_DEBATES.ru.md)**<br>доводы за и против каждого направления рядом, с идентификаторами реестров |
+| <picture><img src="docs/assets/icons/products.svg" width="44" alt=""></picture> | **[Сегменты продуктов](docs/market/PRODUCT_SEGMENTS.ru.md)**<br>каждый продукт рядом со смежными покупателями, каналами, ценами и недостающими данными |
+| <picture><img src="docs/assets/icons/money.svg" width="44" alt=""></picture> | **[Сверка оценки стоимости](docs/market/VALUATION_RECONCILIATION.ru.md)**<br>рыночные допущения оценки стоимости рядом с реестрами данных |
+| <picture><img src="docs/assets/icons/whitepaper.svg" width="44" alt=""></picture> | **[Методология](docs/market/MARKET_METHODOLOGY.ru.md)**<br>правило доказательности, словарь статусов, шаги пересборки |
+| <picture><img src="docs/assets/icons/archive.svg" width="44" alt=""></picture> | **[Реестры данных](docs/market/data/README.ru.md)**<br>файлы реестров: что такое строка, число строк, ключевые столбцы |
 
 Карта папки: [docs/market/](docs/market/README.ru.md).
 
