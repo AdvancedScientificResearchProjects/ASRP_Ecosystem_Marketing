@@ -18,9 +18,9 @@ This is the index of the 16 ecosystem directions. Each row links to the market's
 
 <!-- nav:end -->
 
-One section per direction of the ecosystem named in the [README](../../README.md) and the [ecosystem map](../ECOSYSTEM.md).
+One page per market. The markets listed here are the directions of the ecosystem named in the [README](../../README.md) and the [ecosystem map](../ECOSYSTEM.md).
 
-Each market's section has moved to a page of its own; the table gives the anchor figure with its status as the hub prints it, and links to the market's page.
+Each market has a page of its own; the table gives the anchor figure with its status as the hub prints it, and links to the market's page.
 
 ## Markets
 
@@ -47,6 +47,6 @@ Each market's section has moved to a page of its own; the table gives the anchor
 
 ---
 
-**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 <!-- nav-footer:end -->

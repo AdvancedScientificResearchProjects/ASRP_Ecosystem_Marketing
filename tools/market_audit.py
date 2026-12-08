@@ -65,7 +65,7 @@ def check_text(where, text, toks, errs):
         if i not in toks:
             errs.append("%s: cites unknown id %s" % (where, i))
     body = ID.sub(" ", text)
-    body = re.sub(r"\]\([^)]*\)|`[^`]*`|<!--.*?-->|https?://\S+", " ", body)
+    body = re.sub(r"\]\([^)]*\)|`[^`]*`|<!--.*?-->|<a (?:id|name)=\"[^\"]*\"></a>|https?://\S+", " ", body)
     allowed = set()
     for i in ids:
         allowed |= toks.get(i, set())
@@ -151,6 +151,8 @@ def main():
     else:
         errs.append("A3 MARKET_NARRATIVE.json missing")
     for name in ("MARKET_ANALYSIS.md", "MARKET_ANALYSIS.ru.md",
+                 "market/FINDINGS.md", "market/FINDINGS.ru.md",
+                 "market/BEYOND_MARKET_SIZE.md", "market/BEYOND_MARKET_SIZE.ru.md",
                  "market/VALUATION_RECONCILIATION.md", "market/VALUATION_RECONCILIATION.ru.md",
                  "market/DIRECTION_DEBATES.md", "market/DIRECTION_DEBATES.ru.md",
                  "market/PRODUCT_SEGMENTS.md", "market/PRODUCT_SEGMENTS.ru.md"):

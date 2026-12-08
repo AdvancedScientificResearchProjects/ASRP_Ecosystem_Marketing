@@ -247,7 +247,7 @@ Funding routes for a small applicant are narrow and depend on where it is incorp
 
 ---
 
-**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
 
 [← Previous: Probiotics](probiotics.md) · [All target verticals](../VERTICALS.md) · [Next: Gut-health functional beverages →](gut_health_beverages.md)
 

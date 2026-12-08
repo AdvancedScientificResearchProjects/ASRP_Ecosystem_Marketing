@@ -49,6 +49,7 @@ python3 tools/market_data.py            # validate the registers
 python3 tools/market_derive.py          # recompute MARKET_DERIVED.csv
 python3 tools/gen_market_figures.py     # regenerate docs/assets/market/*.svg and *.png
 python3 tools/build_market_pages.py     # regenerate the market pages and hub tables
+python3 tools/market_matrix.py          # rebuild data/MARKET_MATRIX.csv (the cross-market evidence matrix)
 python3 tools/market_audit.py           # every number in the narrative and on figures maps to a register row
 python3 -m unittest discover -s tests   # includes tests/test_market.py
 ```
@@ -61,6 +62,6 @@ This page is generated too, by `python3 tools/build_market_pages.py`.
 
 ---
 
-**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](README.md)
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](README.md)
 
 <!-- nav-footer:end -->

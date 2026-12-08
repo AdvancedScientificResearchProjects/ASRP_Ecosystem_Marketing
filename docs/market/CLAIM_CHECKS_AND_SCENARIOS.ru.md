@@ -49,6 +49,10 @@
 | C18 | `docs/valuation/data/banchenko_market.json` | lucid_dreaming_education: tam_usd_m [100, 500] | judgement |
 | C19 | `docs/VALUATION.md` | NFT publication-token sales — base $5–20K | model |
 
+![19 заявлений репозитория по статусу, который им даёт репозиторий, и по результату проверки](../assets/market/market-claim-check-results.ru.svg)
+
+*Результат проверки сравнивает заявление со строками реестров и не оценивает проект.*
+
 ## Проверка заявлений
 
 Каждая строка сопоставляет заявление репозитория с цифрой из источника. Расхождения показаны, существующие документы не переписаны.
@@ -303,6 +307,6 @@
 
 ---
 
-**Связанные страницы:** [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · [Методология](MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](VALUATION_RECONCILIATION.ru.md) · [Реестры данных](data/README.ru.md)
+**Связанные страницы:** [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · [Шестнадцать выводов](FINDINGS.ru.md) · [За пределами размера рынка](BEYOND_MARKET_SIZE.ru.md) · [Методология](MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](VALUATION_RECONCILIATION.ru.md) · [Реестры данных](data/README.ru.md)
 
 <!-- nav-footer:end -->

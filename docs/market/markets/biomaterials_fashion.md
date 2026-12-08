@@ -118,7 +118,7 @@ Positions in the registers lean sceptical. The only optimistic statement is Myco
 
 ---
 
-**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
 
 [← Previous: NFTs, tokenised assets and token issuance](tokens_nft_crypto.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: E-commerce and crowdfunding →](ecommerce_crowdfunding.md)
 

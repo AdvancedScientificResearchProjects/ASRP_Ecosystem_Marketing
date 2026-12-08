@@ -49,6 +49,7 @@ python3 tools/market_data.py            # validate the registers
 python3 tools/market_derive.py          # recompute MARKET_DERIVED.csv
 python3 tools/gen_market_figures.py     # regenerate docs/assets/market/*.svg and *.png
 python3 tools/build_market_pages.py     # regenerate the market pages and hub tables
+python3 tools/market_matrix.py          # rebuild data/MARKET_MATRIX.csv (the cross-market evidence matrix)
 python3 tools/market_audit.py           # every number in the narrative and on figures maps to a register row
 python3 -m unittest discover -s tests   # includes tests/test_market.py
 ```
@@ -61,6 +62,6 @@ python3 -m unittest discover -s tests   # includes tests/test_market.py
 
 ---
 
-**Связанные страницы:** [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Методология](../MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](../DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](../PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](../VALUATION_RECONCILIATION.ru.md) · [Реестры данных](README.ru.md)
+**Связанные страницы:** [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Шестнадцать выводов](../FINDINGS.ru.md) · [За пределами размера рынка](../BEYOND_MARKET_SIZE.ru.md) · [Методология](../MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](../DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](../PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](../VALUATION_RECONCILIATION.ru.md) · [Реестры данных](README.ru.md)
 
 <!-- nav-footer:end -->

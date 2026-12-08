@@ -206,6 +206,10 @@ Pairs that **cannot** be formed from the registers: Coloplast / Kerecis, enterpr
 
 This section records, for each market-facing assumption, what the registers hold, with the check result of [`MARKET_REPO_CLAIMS.csv`](data/MARKET_REPO_CLAIMS.csv) where there is one. Gaps are shown as a number only when both sides are numbers of the same kind. Assumptions with no row bearing on them are grouped at the end.
 
+![Assumption paragraphs of section 6 by group, by check result of the claim rows they cite and by opening verdict word](../assets/market/market-valuation-assumptions.en.svg)
+
+*Two readings of each assumption paragraph; neither rates the valuation as a whole.*
+
 ### 6.1 Market sizes and growth rates
 
 **Sleep economy (`VAL:327`).** The check result is `unconfirmed` [C02] [R8-G01]. The only figure with a published method is the Global Wellness Institute's "senses, spaces, and sleep" segment, $120.3 billion in 2025 [R8-034]; the lower end of the page's range is 3.33 x that figure [D50]. The definitions differ (the segment covers aromatherapy, sound, lighting, weighted blankets and related consumer spending; the page's range lists pillows, bedding, devices, pharma, food and services), so the gap is not a clean contradiction. A later gap records that the Statista page behind the one in-range figure, carried second-hand, does not show it [R19-G02]. The bull view [R19-V05] states that the sleep economy is "booming", not a size. This analysis agrees with `unconfirmed`, and notes that the later gap removes the only in-range number that existed.
@@ -296,6 +300,6 @@ In the terms of an investment analyst, every line in `VAL:295-307` is a non-dilu
 
 ---
 
-**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 <!-- nav-footer:end -->

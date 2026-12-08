@@ -242,7 +242,7 @@ The positions in the register are mixed. AARO states that it found no evidence t
 
 ---
 
-**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
 
 [← Previous: Gut-health functional beverages](gut_health_beverages.md) · [All target verticals](../VERTICALS.md) · [Next: Wound care (military and civilian) →](wound_care.md)
 

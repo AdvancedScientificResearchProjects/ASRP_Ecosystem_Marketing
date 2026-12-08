@@ -36,6 +36,10 @@ This page takes the products and offers the project describes, one by one, and s
 - The four geography columns are the United States, the United Kingdom, Kazakhstan and Russian-language markets. EU rows are named as EU where they are all the registers hold for Europe. A cell that says "no row" means the registers hold nothing for that geography.
 - Platform rules describe paid advertising and payment or marketplace terms. Organic posting rules are mostly not in the registers and are marked as not found. Nothing here is legal advice.
 
+![Player rows by recorded outcome and gap rows by result, cited in each of the ten product segments](../assets/market/market-segment-outcomes.en.svg)
+
+*One mark per register row cited in the segment; rows, not companies; the cited rows are not a sample of any segment.*
+
 ---
 
 ## 1. DAAT Crystal (store item)
@@ -255,6 +259,6 @@ Adjacent: ZOE revenue changed "-48.5" percent in the year to Aug 2025 [D63]; ZOE
 
 ---
 
-**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 <!-- nav-footer:end -->

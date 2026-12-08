@@ -582,7 +582,7 @@ Logged cases:
 ## Funding
 
 <!-- excerpt FUNDING 0 stop=^###\sCurrent -->
-> Sourced figures for funding routes: [Market analysis hub — capital: grants, venture money, deal prices](docs/MARKET_ANALYSIS.md#d-capital-grants-venture-money-deal-prices-and-unit-economics) · [Valuation reconciliation](docs/market/VALUATION_RECONCILIATION.md)
+> Sourced figures for funding routes: [Market analysis — capital: grants, venture money, deal prices](docs/market/BEYOND_MARKET_SIZE.md#d-capital-grants-venture-money-deal-prices-and-unit-economics) · [Valuation reconciliation](docs/market/VALUATION_RECONCILIATION.md)
 
 **ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent.**
 
@@ -655,7 +655,7 @@ Companies ASRP intends to approach, by vertical. These are outreach targets, not
 ## Roadmap
 
 <!-- excerpt ROADMAP 0 -->
-> Sourced figures on the horizon: [Market analysis hub — scheduled events and labelled forecasts, 2027–2030](docs/MARKET_ANALYSIS.md#f-horizon-20272030-scheduled-events-and-labelled-forecasts)
+> Sourced figures on the horizon: [Market analysis — scheduled events and labelled forecasts, 2027–2030](docs/market/BEYOND_MARKET_SIZE.md#f-horizon-20272030-scheduled-events-and-labelled-forecasts)
 
 **5 phases — from research proof-of-concept to pharma and defense-grade deployments.**
 

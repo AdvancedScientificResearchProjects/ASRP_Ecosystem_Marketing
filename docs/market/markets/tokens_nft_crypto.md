@@ -300,7 +300,7 @@ Positions differ by segment. The BIS calls tokenisation of money, securities and
 
 ---
 
-**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
 
 [← Previous: Wellness wearables and crystals](cognitive_wearables_crystals.md) · [All ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · [Next: Bio-based materials and fashion →](biomaterials_fashion.md)
 

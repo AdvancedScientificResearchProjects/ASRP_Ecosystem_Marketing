@@ -116,7 +116,7 @@ LinkedIn is the **highest-yield single channel** in the ASRP stack for three rea
 
 ## Distribution Channels
 
-> Sourced figures for channels and platform rules: [Market analysis hub — platform rules, marketplaces, crowdfunding and acquisition cost](MARKET_ANALYSIS.md#b-reaching-buyers-platform-rules-marketplaces-crowdfunding-and-the-cost-of-acquisition)
+> Sourced figures for channels and platform rules: [Market analysis — platform rules, marketplaces, crowdfunding and acquisition cost](market/BEYOND_MARKET_SIZE.md#b-reaching-buyers-platform-rules-marketplaces-crowdfunding-and-the-cost-of-acquisition)
 
 **Per-subproject social media matrix — each line of work has (or will have) its own voice.**
 

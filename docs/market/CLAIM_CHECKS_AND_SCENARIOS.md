@@ -49,6 +49,10 @@ These are the project's statements, not market data. Each gets an id `C…` so t
 | C18 | `docs/valuation/data/banchenko_market.json` | lucid_dreaming_education: tam_usd_m [100, 500] | judgement |
 | C19 | `docs/VALUATION.md` | NFT publication-token sales — base $5–20K | model |
 
+![The 19 repository claims by the status the repository gives them and by check result](../assets/market/market-claim-check-results.en.svg)
+
+*A check result compares a claim with register rows; it does not rate the project.*
+
 ## Claim checks
 
 Each row sets a repository claim against a sourced figure. Discrepancies are shown; the existing documents are not rewritten.
@@ -303,6 +307,6 @@ Every row uses at least one assumption (`A…`) or repository model input (`C…
 
 ---
 
-**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 <!-- nav-footer:end -->

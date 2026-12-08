@@ -14,7 +14,7 @@
 
 ## Funding Sources
 
-> Sourced figures for funding routes: [Market analysis hub — capital: grants, venture money, deal prices](MARKET_ANALYSIS.md#d-capital-grants-venture-money-deal-prices-and-unit-economics) · [Valuation reconciliation](market/VALUATION_RECONCILIATION.md)
+> Sourced figures for funding routes: [Market analysis — capital: grants, venture money, deal prices](market/BEYOND_MARKET_SIZE.md#d-capital-grants-venture-money-deal-prices-and-unit-economics) · [Valuation reconciliation](market/VALUATION_RECONCILIATION.md)
 
 **ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent.**
 

@@ -73,6 +73,10 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **Kazakhstan.** Science Committee grants require a resident project lead and work done in Kazakhstan [R22-113, R22-115]; it selected 27.7% of applications over 2022-2025 [R22-119]. The Science Fund offers up to 250 000 000 tenge per project [R29-030] but requires an accredited scientific applicant [R29-033], a technology readiness level of 6 or higher [R29-035] and co-financing of not less than 45% of grant amount for an existing company [R29-032]; its 2026-2028 window closed on January 10, 2026 [R29-031]. QazInnovations grants for commercialisation run up to 80 million tenge at stage 2 [R29-024]; stage 1 requires a completed incubation or acceleration programme and either completed research results, an experimental prototype or an initial design (MVP), together with a team, small-business status and at least 10% co-financing [R29-024, R29-025]; it signed 20 of 990 stage-1 applications in 2024 [R29-026]. Astana Hub participant status, which brings tax benefits, needs at least 90% of income from priority activities [R29-009] set by an order on information and communication technologies [R29-010].
 - **The group's own record** (project's claim, `docs/VALUATION.md`): 12 grant applications submitted, 0 awarded.
 
+![Register rows cited under For and Against for each of the sixteen ecosystem directions, with open items and player rows](../assets/market/market-direction-balance.en.svg)
+
+*Distinct register ids cited per direction on this page; a count of citations is not a measure of the strength of an argument. Source: the figure's caption and `figures_manifest.json`.*
+
 ---
 
 ## 1. Online education
@@ -652,6 +656,6 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ---
 
-**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 <!-- nav-footer:end -->

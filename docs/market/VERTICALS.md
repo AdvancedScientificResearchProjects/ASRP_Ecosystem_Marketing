@@ -18,9 +18,9 @@ This is the index of the 14 target verticals. Each row links to the market's own
 
 <!-- nav:end -->
 
-One section per vertical named in [Target markets](../TARGET_MARKETS.md). Broad verticals are split so that each market has its own sources.
+One page per market. The markets listed here are the verticals named in [Target markets](../TARGET_MARKETS.md); broad verticals are split so that each market has its own sources.
 
-Each market's section has moved to a page of its own; the table gives the anchor figure with its status as the hub prints it, and links to the market's page.
+Each market has a page of its own; the table gives the anchor figure with its status as the hub prints it, and links to the market's page.
 
 ## Markets
 
@@ -45,6 +45,6 @@ Each market's section has moved to a page of its own; the table gives the anchor
 
 ---
 
-**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Sixteen findings](FINDINGS.md) · [Beyond market size](BEYOND_MARKET_SIZE.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
 
 <!-- nav-footer:end -->

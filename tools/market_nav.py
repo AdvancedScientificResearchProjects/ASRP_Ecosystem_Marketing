@@ -29,6 +29,8 @@ DEB = "docs/market/DIRECTION_DEBATES"
 SEG = "docs/market/PRODUCT_SEGMENTS"
 VAL = "docs/market/VALUATION_RECONCILIATION"
 CLAIMS = "docs/market/CLAIM_CHECKS_AND_SCENARIOS"
+FIND = "docs/market/FINDINGS"
+BEYOND = "docs/market/BEYOND_MARKET_SIZE"
 VERT = "docs/market/VERTICALS"
 ECO = "docs/market/ECOSYSTEM_DIRECTIONS"
 DATA = "docs/market/data/README"
@@ -41,6 +43,7 @@ SHORT = {
     VAL: ("Valuation reconciliation", "Оценка стоимости и реестры"), CLAIMS: ("Claim checks and scenarios", "Проверка заявлений и сценарии"),
     VERT: ("Target verticals", "Целевые вертикали"), ECO: ("Ecosystem directions", "Направления экосистемы"),
     DATA: ("Data registers", "Реестры данных"),
+    FIND: ("Sixteen findings", "Шестнадцать выводов"), BEYOND: ("Beyond market size", "За пределами размера рынка"),
 }
 S = {
     "en": dict(sw="**English | [Русский](%s)**", root="ASRP Ecosystem", docs="Documentation index", on="On this page",
@@ -147,7 +150,7 @@ def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note
 def nav_footer(path, parent=None, prev=None, nxt=None):
     lang = lang_of(path)
     s = S[lang]
-    rel_ = [lnk(path, ext(k, lang), SHORT[k][lang == "ru"]) for k in (HUB, METH, DEB, SEG, VAL, DATA)]
+    rel_ = [lnk(path, ext(k, lang), SHORT[k][lang == "ru"]) for k in (HUB, FIND, BEYOND, METH, DEB, SEG, VAL, DATA)]
     o = [FSTART, "", "---", "", "**%s:** %s" % (s["related"], " · ".join(rel_)), ""]
     if prev is not None or nxt is not None:
         o += [prev_next_line(path, lang, parent, prev, nxt), ""]
