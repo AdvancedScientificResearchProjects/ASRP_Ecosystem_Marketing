@@ -14,11 +14,11 @@
 <text x='42' y='210' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Private investment in cultivated meat and seafood, per year</text>
 <text x='42' y='230' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD million; linear scale from 0</text>
 <text x='42' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2024</text>
-<text x='42' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-002 · 2024 · VERIFIED</text>
+<text x='42' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-002 · 2024 · THIRD-PARTY ESTIMATE</text>
 <rect x='42.0' y='314.0' width='641.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='693.8' y='332' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>$139 M</text>
 <text x='42' y='368' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2025</text>
-<text x='42' y='390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-001 · 2025 · VERIFIED</text>
+<text x='42' y='390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-001 · 2025 · THIRD-PARTY ESTIMATE</text>
 <rect x='42.0' y='411.0' width='341.2' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='393.2' y='429' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>$73.9 M</text>
 <text x='42' y='451' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Change 2025 vs 2024: -46.8% (D01)</text>
@@ -28,7 +28,8 @@
 <text x='814.0' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Cumulative capital invested in the</text>
 <text x='814.0' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>sector</text>
 <text x='814.0' y='343' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>$3.4 B</text>
-<text x='814.0' y='361' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-003 · 2016–2025 cumulative · VERIFIED</text>
+<text x='814.0' y='361' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-003 · 2016–2025 cumulative ·</text>
+<text x='814.0' y='382' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>THIRD-PARTY ESTIMATE</text>
 <rect x='24' y='496' width='376.0' height='344' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
 <text x='42' y='528' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Companies dedicated to cultivated</text>
 <text x='42' y='550' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>meat</text>
@@ -110,6 +111,6 @@
 <text x='24' y='1545' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(reporting SFA guidance); CE Delft (techno-economic assessment); Nature Food; CE Delft (techno-economic assessment, commissioned by GFI and</text>
 <text x='24' y='1566' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>others) (rows R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041, R10-046…R10-048); derived D01; retrieved 2026-12-07 and</text>
 <text x='24' y='1587' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08.</text>
-<text x='24' y='1608' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - by row status: VERIFIED: R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-040, R10-046…R10-048; SECONDARY:</text>
-<text x='24' y='1629' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R10-041; D01: VERIFIED inputs.</text>
+<text x='24' y='1608' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - by row status: VERIFIED: R1-005…R1-009, R10-035, R10-037…R10-040, R10-046…R10-048; SECONDARY: R10-041;</text>
+<text x='24' y='1629' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>THIRD-PARTY ESTIMATE: R1-001…R1-003; D01: THIRD-PARTY ESTIMATE inputs.</text>
 </svg>

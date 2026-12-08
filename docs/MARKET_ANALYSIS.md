@@ -66,12 +66,12 @@ Depth follows two criteria: how close a market is to something ASRP states it al
 <!-- gen:counts -->
 | Status | Rows |
 |---|---|
-| VERIFIED | 2264 |
+| VERIFIED | 2272 |
 | SECONDARY | 243 |
 | THIRD-PARTY ESTIMATE | 212 |
 | PUBLIC BUT OLD | 16 |
 | NOT DISCLOSED | 7 |
-| **Total figures** | **2742** |
+| **Total figures** | **2750** |
 | Key players | 420 |
 | Gaps and unconfirmed claims | 393 |
 | Opposing views (optimistic / mixed / sceptical: 64 / 30 / 81) | 175 |
@@ -97,10 +97,10 @@ The anchor figure is the single best-sourced number that frames the market. It i
 | [Mushrooms and mycoprotein](market/VERTICALS.md#mushrooms-and-mycoprotein) | context | $922 million (2025-2026 season) `R1-026` | market size estimate: USDA NASS / US mushroom crop | **VERIFIED** | 19 / 2 / 4 / 0 | 8 |
 | [Bioreactors: spirulina, chlorella, microalgae](market/VERTICALS.md#bioreactors-spirulina-chlorella-microalgae) | core | approximately 64 000 tonnes (2020) `R2-007` | production: FAO / world microalgae cultivation | **VERIFIED** | 42 / 6 / 9 / 1 | 13 |
 | [Pharma and bioprocess](market/VERTICALS.md#pharma-and-bioprocess) | context | $2.6Tn (by 2030 (forecast)) `R3-001` | forecast: IQVIA Institute / global medicines | **VERIFIED** | 24 / 2 / 6 / 0 | 5 |
-| [Dietary supplements and nutrition ingredients](market/VERTICALS.md#dietary-supplements-and-nutrition-ingredients) | core | USD 209.5 billion (2025) `R3-010` | market size estimate: Grand View Research / global dietary supplements | **THIRD-PARTY ESTIMATE** | 155 / 7 / 6 / 0 | 16 |
+| [Dietary supplements and nutrition ingredients](market/VERTICALS.md#dietary-supplements-and-nutrition-ingredients) | core | USD 209.5 billion (2025) `R3-010` | market size estimate: Grand View Research / global dietary supplements | **THIRD-PARTY ESTIMATE** | 156 / 7 / 6 / 0 | 16 |
 | [Probiotics](market/VERTICALS.md#probiotics) | core | USD 76.59 billion (2025) `R3-020` | market size estimate: MarketsandMarkets / global probiotics | **THIRD-PARTY ESTIMATE** | 93 / 12 / 2 / 1 | 14 |
 | [Neurotechnology, BCI and biohybrid compute](market/VERTICALS.md#neurotechnology-bci-and-biohybrid-compute) | core | $7.3 billion (2020) `R5-001` | investment flow: UNESCO (counter not named) / global neurotech sector | **SECONDARY** | 94 / 10 / 10 / 3 | 19 |
-| [Gut-health functional beverages](market/VERTICALS.md#gut-health-functional-beverages) | core | USD 4.8 billion (2025) `R3-036` | market size estimate: Grand View Research / global kombucha | **THIRD-PARTY ESTIMATE** | 27 / 11 / 5 / 0 | 8 |
+| [Gut-health functional beverages](market/VERTICALS.md#gut-health-functional-beverages) | core | USD 4.8 billion (2025) `R3-036` | market size estimate: Grand View Research / global kombucha | **THIRD-PARTY ESTIMATE** | 29 / 11 / 5 / 0 | 8 |
 | [Defense R&D funding](market/VERTICALS.md#defense-rd-funding) | core | $143.7 billion (FY2025) `R6-001` | budget: US DoD (all components) | **VERIFIED** | 100 / 9 / 0 / 0 | 17 |
 | [Wound care (military and civilian)](market/VERTICALS.md#wound-care-military-and-civilian) | core | 1,793 (FY2025 (year ended 31…) `R6-008` | segment revenue: Smith+Nephew plc | **VERIFIED** | 123 / 5 / 6 / 0 | 12 |
 | [Sports nutrition](market/VERTICALS.md#sports-nutrition) | core | USD 71.6 billion (2025) `R4-015` | market size estimate: Grand View Research | **THIRD-PARTY ESTIMATE** | 92 / 3 / 9 / 0 | 14 |
@@ -126,8 +126,8 @@ The anchor figure is the single best-sourced number that frames the market. It i
 | [Wellness wearables and crystals](market/ECOSYSTEM_DIRECTIONS.md#wellness-wearables-and-crystals) | core | 2,357,000 (fiscal year ended 202…) `R5-027` | segment revenue: Garmin Ltd. | **VERIFIED** | 167 / 3 / 10 / 3 | 17 |
 | [NFTs, tokenised assets and token issuance](market/ECOSYSTEM_DIRECTIONS.md#nfts-tokenised-assets-and-token-issuance) | core | about $5.63 billion (2025) `R9-005` | GMV / traded volume: CryptoSlam / global NFT market | **SECONDARY** | 144 / 13 / 8 / 1 | 19 |
 | [Bio-based materials and fashion](market/ECOSYSTEM_DIRECTIONS.md#bio-based-materials-and-fashion) | core | €364 billion (2024) `R9-026` | market size estimate: Bain & Company / Altagamma | **THIRD-PARTY ESTIMATE** | 15 / 4 / 8 / 0 | 11 |
-| [E-commerce and crowdfunding](market/ECOSYSTEM_DIRECTIONS.md#e-commerce-and-crowdfunding) | core | $378.4 billion (FY2025) `R9-039` | GMV / traded volume: Shopify Inc. | **VERIFIED** | 114 / 2 / 0 / 4 | 19 |
-| [Premium chocolate and cocoa](market/ECOSYSTEM_DIRECTIONS.md#premium-chocolate-and-cocoa) | context | USD 32.9 billion (2025) `R4-110` | market size estimate: Grand View Research | **THIRD-PARTY ESTIMATE** | 91 / 2 / 13 / 0 | 11 |
+| [E-commerce and crowdfunding](market/ECOSYSTEM_DIRECTIONS.md#e-commerce-and-crowdfunding) | core | $378.4 billion (FY2025) `R9-039` | GMV / traded volume: Shopify Inc. | **VERIFIED** | 116 / 2 / 0 / 4 | 19 |
+| [Premium chocolate and cocoa](market/ECOSYSTEM_DIRECTIONS.md#premium-chocolate-and-cocoa) | context | USD 32.9 billion (2025) `R4-110` | market size estimate: Grand View Research | **THIRD-PARTY ESTIMATE** | 94 / 2 / 13 / 0 | 11 |
 <!-- /gen -->
 
 ---
@@ -222,6 +222,8 @@ The section on what the evidence supports and the sixteen findings describe mark
 
 ### A. Demand: what people already do and pay for
 
+![Shares of adults who already do the adjacent thing](assets/market/market-adjacent-demand.en.svg)
+
 1. Sleep problems are common among US adults. In the 2024 National Health Interview Survey (NHIS, the federal household health survey), 30.5% of adults slept less than 7 hours on average and 18.1% had trouble staying asleep on most days or every day; 12.9% used a sleep aid most days or every day, and 5.7% used over-the-counter medications or supplements for this. The 2020 survey asked a narrower question (any medication, 8.4%), so the two years do not form a series. [R24-163, R24-162, R24-158, R24-159, R24-164]
 
 2. Most US adults report spending little on products to improve their sleep. Asked how much they had spent in the last year on such products excluding a mattress, 51% said $0-$100, 16% said $200-$500 and 6% said over $500, in an online survey commissioned by the American Academy of Sleep Medicine (a professional body; a commissioned survey, not an official statistic). The answers are self-reported spending bands, not prices paid for any one product. [R24-157, R24-156, R24-155]
@@ -243,6 +245,8 @@ The section on what the evidence supports and the sixteen findings describe mark
 Not found: official category sizes for probiotics, gut-health drinks, sports nutrition, chocolate, sleep products or wearables in the UK, US and Kazakhstan [R30-G07]; Kazakhstan supplement and wearable market figures [R23-G04, R23-G06]; Kazakhstan and Russian official statistics on supplements, chocolate, drinks and online education [R21-G08]; the UK supplement survey of the Health Food Manufacturers' Association [R30-G04].
 
 ### B. Reaching buyers: platform rules, marketplaces, crowdfunding and the cost of acquisition
+
+![Platform rules by product category](assets/market/market-platform-rules.en.svg)
 
 1. Every advertising platform read bars some claims that a product cures disease or has unproven effects, with different reach. Google Ads prohibits "miracle cures" and supplements marketed as preventing, curing or treating a disease without government approval; Meta bars claims, including those by health professionals, to cure, heal or eliminate the incurable diseases and terminal illnesses on an exhaustive list on its page, and the page does not cover treating or managing symptoms; Pinterest bars products that "purport to have magical properties"; Telegram Ads bars products with unverified healthful, curative or stimulating effects; and Yandex Direct does not accept non-medical products described as having a therapeutic effect. [R25-001, R25-006, R25-097, R25-121, R25-038, R25-150]
 
@@ -288,6 +292,12 @@ Not found: member counts of Reddit communities (not shown to visitors) and sever
 
 ### D. Capital: grants, venture money, deal prices and unit economics
 
+![Funding routes for the three entities](assets/market/market-funding-routes.en.svg)
+
+![Acquisition prices in the registers](assets/market/market-deals.en.svg)
+
+![Series from primary sources](assets/market/market-time-series.en.svg)
+
 1. The EU's main start-up grant accepts companies from countries associated to Horizon Europe, which includes the UK, and funds only some of the proposals it assesses. The EIC Accelerator offers grants of up to €2.5 million plus equity of EUR 1M up to EUR 10M; it received 923 full applications at its 1 October 2025 cut-off. In its latest evaluation round, announced on 17 February 2026 (the page does not print which cut-off it covers), it selected 61 companies out of 121 proposals that reached the interview stage, and a further 60 were assessed positively but left unfunded for lack of budget. A company established in an associated country is eligible on the same terms as one from a Member State, and one from a non-associated third country must prove its establishment in a Member State or an associated country when it submits the full proposal. The UK has been associated since 1 January 2024; the EIC pages read do not name the UK, so UK eligibility rests on that association, which narrows a question that the section on what the evidence supports left open. The 2027 budget is EUR 428 million for open calls and EUR 150 million for challenges. [R22-085, R30-107, R22-078, R22-081, R22-083, R22-084, R30-106, R30-109, R30-110, R29-021, R30-108]
 
 2. Success rates in the other grant routes vary widely. The NIH success rate for competing research project grants was 21.3% in FY2023 and 13% in FY2025, while applications reviewed rose from 51883 to 62592; QazInnovations signed 5 commercialisation contracts from 115 stage-2 applications in 2024 and 7 from 33 in 2023; and Kazakhstan's Science Committee approved 174 of 538 programme-targeted applications (32,3%) in 2022-2025. [R22-143, R22-151, R22-145, R22-153, R29-028, R29-029, R22-120, R22-121]
@@ -331,6 +341,8 @@ Not found: amounts of Kazakhstan science-grant competitions and the Science Fund
 Not found: product-liability and clinical-trial insurance prices [R26-G01]; Russian competition-authority fines for supplement advertising [R26-G04]; the official text of the Russian supplement law and of online-education licensing rules [R26-G03]; the Eurasian Economic Union and Kazakhstan medical-device registration route and fees [R21-G07]; the EU fertilising-products rules for biostimulants [R21-G01].
 
 ### F. Horizon 2027–2030: scheduled events and labelled forecasts
+
+![Dated rules and programme deadlines](assets/market/market-horizon.en.svg)
 
 1. The EU AI Act's rules for high-risk systems in areas including education and biometrics apply from 2 December 2027, and for systems integrated into products such as lifts or toys from 2 August 2028, after the amendment known as the "AI Omnibus" entered into force on 27 July 2026. [R26-002, R26-004, R26-005]
 

@@ -963,6 +963,7 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 | R32-068 | Haleon plc — profit after tax attributable to shareholders | 1,667 (2024: 1,442) | FY2025 | прочий факт | [Haleon plc Form 20-F for FY ended 31 Dec 2025](https://www.sec.gov/Archives/edgar/data/1900304/000110465926027443/hln-20251231x20f.htm) — Income statement summary | **VERIFIED** |
 | R32-069 | Haleon plc — revenue | Revenue 11,030 (2024: 11,233) | FY2025 | прочий факт | [Haleon plc Form 20-F for FY ended 31 Dec 2025](https://www.sec.gov/Archives/edgar/data/1900304/000110465926027443/hln-20251231x20f.htm) — Income statement summary | **VERIFIED** |
 | R32-070 | dsm-firmenich — net profit (loss), total Group | -€1,039 million (2024: +€280m by subtraction) | FY2025 | прочий факт | [dsm-firmenich Integrated Annual Report 2025](https://annualreport.dsm-firmenich.com/2025/our-performance/financial-performance/net-profit.html) — Financial performance > Net profit | **VERIFIED** |
+| R34-032 | Bureau of National Statistics (Kazakhstan) — retail sales of dietary supplements, Kazakhstan | 86,653,202 | 2025 | GMV / объём сделок | [Bureau of National Statistics of the Agency for…](https://stat.gov.kz/api/iblock/element/67878/file/en/) — Dynamic tables > Retail trade > "Structure of retail turnov… | **VERIFIED** |
 
 ### Ключевые игроки
 
@@ -1509,6 +1510,8 @@ Earthrise принадлежит DIC с 2005 года, и DIC называет �
 | R30-126 | Ocado Retail (UK online supermarket) functional drinks — health drinks sales growth on Ocado | 54% | 23.03.2024-23.04.2025 vs 23.03.2023-23.… | темп роста | [Ocado Retail Limited (press release)](https://ocadoretail.com/media-centre/press-releases/functional-drinks-boom-as-gen-z-swaps-out-coffee-and-alcohol-for-healthier-alternatives/) — Paragraphs 1 and 4 | **VERIFIED** |
 | R30-127 | Ocado Retail (UK online supermarket) functional drinks — kefir sales growth on Ocado | +30% year-on year | year-on-year, window not stated for thi… | темп роста | [Ocado Retail Limited (press release)](https://ocadoretail.com/media-centre/press-releases/functional-drinks-boom-as-gen-z-swaps-out-coffee-and-alcohol-for-healthier-alternatives/) — Paragraph 5 | **VERIFIED** |
 | R30-128 | Ocado Retail (UK online supermarket) functional drinks — share of UK adults buying functional drinks several times a month | Two in five (40%) | survey conducted May 2025 | прочий факт | [Ocado Retail Limited (press release)](https://ocadoretail.com/media-centre/press-releases/functional-drinks-boom-as-gen-z-swaps-out-coffee-and-alcohol-for-healthier-alternatives/) — Paragraph 4 | **VERIFIED** |
+| R34-036 | Bureau of National Statistics (Kazakhstan) — retail sales of mineral water, Kazakhstan | 61,605,716 | 2025 | GMV / объём сделок | [Bureau of National Statistics of the Agency for…](https://stat.gov.kz/api/iblock/element/67878/file/en/) — Dynamic tables > Retail trade > "Structure of retail turnov… | **VERIFIED** |
+| R34-037 | Bureau of National Statistics (Kazakhstan) — retail sales of other non-alcoholic beverages, Kazakhstan | 430,728,816 | 2025 | GMV / объём сделок | [Bureau of National Statistics of the Agency for…](https://stat.gov.kz/api/iblock/element/67878/file/en/) — Dynamic tables > Retail trade > "Structure of retail turnov… | **VERIFIED** |
 
 ### Ключевые игроки
 
