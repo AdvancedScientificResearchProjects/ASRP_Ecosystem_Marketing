@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1059" width="480" height="1059" role="img" aria-labelledby="t d">
+<title id="t">Генератор денег ASRP — доказательная экосистема</title>
+<desc id="d">Источники → исследования → продукты → доход → реинвест</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1059' rx='18' fill='url(#bg)'/>
+<text x='24' y='40' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.5'>ГРАФ ДОКАЗАТЕЛЬСТВ</text>
+<text x='24' y='74' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='24' fill='#e6ecff' text-anchor='start' font-weight='700'>Генератор денег ASRP —</text>
+<text x='24' y='104' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='24' fill='#e6ecff' text-anchor='start' font-weight='700'>доказательная экосистема</text>
+<text x='24' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источники → исследования → продукты → доход →</text>
+<text x='24' y='157' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>реинвест</text>
+<line x1='40' y1='286' x2='40' y2='924' stroke='#f2c14e' stroke-width='2.4' stroke-opacity='0.8'/>
+<rect x='84' y='200' width='312' height='86' rx='43' fill='#15284c' stroke='#ffcf5c' stroke-width='3'/>
+<text x='240.0' y='238' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#ffffff' text-anchor='middle' font-weight='700'>ASRP</text>
+<text x='240.0' y='264' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>доказательный хаб</text>
+<line x1='40' y1='350' x2='64' y2='350' stroke='#f2c14e' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 316)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#f2c14e' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>Школа</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#f2c14e' text-anchor='start' font-weight='400'>выбрать / изучить</text>
+</g>
+<line x1='40' y1='432' x2='64' y2='432' stroke='#55b8ff' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 398)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#55b8ff' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>Данные</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#55b8ff' text-anchor='start' font-weight='400'>выбрать / изучить</text>
+</g>
+<line x1='40' y1='514' x2='64' y2='514' stroke='#35d39a' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 480)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#35d39a' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>Исследования</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#35d39a' text-anchor='start' font-weight='400'>выбрать / изучить</text>
+</g>
+<line x1='40' y1='596' x2='64' y2='596' stroke='#55b8ff' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 562)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#55b8ff' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>Медиа</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#55b8ff' text-anchor='start' font-weight='400'>выбрать / изучить</text>
+</g>
+<line x1='40' y1='678' x2='64' y2='678' stroke='#ff9f43' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 644)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#ff9f43' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>ASRP.market</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ff9f43' text-anchor='start' font-weight='400'>выбрать / изучить</text>
+</g>
+<line x1='40' y1='760' x2='64' y2='760' stroke='#7aa7ff' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 726)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#7aa7ff' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>Гранты / тендеры</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#7aa7ff' text-anchor='start' font-weight='400'>выбрать / изучить</text>
+</g>
+<line x1='40' y1='842' x2='64' y2='842' stroke='#b28cff' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 808)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#b28cff' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>Выпускники / роли</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#b28cff' text-anchor='start' font-weight='400'>выбрать / изучить</text>
+</g>
+<line x1='40' y1='924' x2='64' y2='924' stroke='#35d39a' stroke-width='2.4' stroke-opacity='0.8' stroke-dasharray='9 8'/>
+<g transform='translate(64 890)'><rect width='392' height='68' rx='14' fill='#101c37' stroke='#35d39a' stroke-width='2'/>
+<text x='16' y='30' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#e6ecff' text-anchor='start' font-weight='700'>Продукты</text>
+<text x='16' y='54' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#35d39a' text-anchor='start' font-weight='400'>выбрать / изучить</text>
+</g>
+<text x='24' y='986' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>ЗАЯВЛЕНО ВЛАДЕЛЬЦЕМ = НЕ ПРОВЕРЕНО · МОДЕЛЬ =</text>
+<text x='24' y='1007' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>ПОТЕНЦИАЛ · ЦЕЛЬ/КОНЦЕПЦИЯ ≠ ПОЛУЧЕННЫЕ</text>
+<text x='24' y='1028' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>ДЕНЬГИ</text>
+</svg>

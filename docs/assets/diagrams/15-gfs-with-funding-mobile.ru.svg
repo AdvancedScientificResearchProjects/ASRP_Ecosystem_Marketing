@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1114" width="480" height="1114" role="img" aria-labelledby="t d">
+<title id="t">GFS — прогнозы и приток финансирования</title>
+<desc id="d">Основная цепочка: Arcanum12th_BOT (ингест снов) поставляет геодатасет биодатчиков, который питает модель GFS. Модель GFS выдаёт прогнозы, которые идут двум группам покупателей: госзаказчикам и частным покупателям. Приток финансирования — отдельная пунктирная группа — поступает в модель GFS: меценаты (asrp.tech/ru/patrons, накоплено около $165k), инвесторы без долей (asrp.tech/ru/investors), гранты и фонды (научные гранты), разовые донаты (asrp.tech/ru/donate/asrp).</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1114' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · ВОРОНКА</text>
+<text x='16' y='66' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>GFS — прогнозы и приток</text>
+<text x='16' y='94' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>финансирования</text>
+<rect x='16' y='136' width='432' height='69' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='232.0' y='167.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Arcanum12th_BOT</text>
+<text x='232.0' y='190.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>ингест снов</text>
+<circle cx='38' cy='136' r='13' fill='#070b18' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='38' y='141' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>1</text>
+<rect x='16' y='235' width='432' height='46' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='232.0' y='266.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Геодатасет биодатчиков</text>
+<circle cx='38' cy='235' r='13' fill='#070b18' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='38' y='240' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>2</text>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M232.0,208.0 L232.0,231.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='16' y='311' width='432' height='393' rx='14' fill='#0b1430' fill-opacity='1' stroke='#ffa657' stroke-dasharray='7 6'/>
+<text x='32' y='339' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='800' letter-spacing='0.6'>ПРИТОК ФИНАНСИРОВАНИЯ</text>
+<rect x='44' y='355' width='380' height='92' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='234.0' y='386.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Меценаты</text>
+<text x='234.0' y='409.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>asrp.tech/ru/patrons</text>
+<text x='234.0' y='432.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>(накоплено ~$165k)</text>
+<rect x='44' y='459' width='380' height='69' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='234.0' y='490.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Инвесторы (без долей)</text>
+<text x='234.0' y='513.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>asrp.tech/ru/investors</text>
+<rect x='44' y='540' width='380' height='69' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='234.0' y='571.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Гранты и фонды</text>
+<text x='234.0' y='594.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>научные гранты</text>
+<rect x='44' y='621' width='380' height='69' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='234.0' y='652.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Разовые донаты</text>
+<text x='234.0' y='675.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>asrp.tech/ru/donate/asrp</text>
+<rect x='16' y='740' width='432' height='46' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='232.0' y='771.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Модель GFS</text>
+<circle cx='38' cy='740' r='13' fill='#070b18' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='38' y='745' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>3</text>
+<defs><marker id='mffa657' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffa657'/></marker></defs>
+<path d='M30.0,401.0 L30.0,722.0 L110.0,722.0 L110.0,736.0' fill='none' stroke='#ffa657' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffa657)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<path d='M40.0,493.5 L30,493.5' fill='none' stroke='#ffa657' stroke-width='2' stroke-dasharray='7 6'/>
+<path d='M40.0,574.5 L30,574.5' fill='none' stroke='#ffa657' stroke-width='2' stroke-dasharray='7 6'/>
+<path d='M40.0,655.5 L30,655.5' fill='none' stroke='#ffa657' stroke-width='2' stroke-dasharray='7 6'/>
+<path d='M40.0,401.0 L30,401.0' fill='none' stroke='#ffa657' stroke-width='2' stroke-dasharray='7 6'/>
+<path d='M451.0,258.0 L464.0,258.0 L464.0,763.0 L452.0,763.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='16' y='816' width='432' height='46' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='232.0' y='847.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Прогнозы</text>
+<circle cx='38' cy='816' r='13' fill='#070b18' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='38' y='821' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>4</text>
+<path d='M232.0,789.0 L232.0,812.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='56' y='896' width='408' height='46' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='260.0' y='927.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Госзаказчики</text>
+<circle cx='78' cy='896' r='13' fill='#070b18' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='78' y='901' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>5a</text>
+<path d='M40.0,865.0 L40.0,919.0 L52.0,919.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='56' y='968' width='408' height='46' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='260.0' y='999.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Частные покупатели</text>
+<circle cx='78' cy='968' r='13' fill='#070b18' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='78' y='973' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>5b</text>
+<path d='M40.0,865.0 L40.0,991.0 L52.0,991.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<line x1='16' y1='1032' x2='56' y2='1032' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'/>
+<text x='66' y='1036' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>следующий шаг</text>
+<circle cx='22' cy='1058' r='5' fill='#ffcf5c'/>
+<text x='36' y='1062' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>финальная стадия (результат)</text>
+<line x1='16' y1='1084' x2='56' y2='1084' stroke='#ffa657' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffa657)'/>
+<text x='66' y='1088' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>приток финансирования в модель</text>
+</svg>

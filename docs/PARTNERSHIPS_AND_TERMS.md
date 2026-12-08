@@ -14,13 +14,13 @@
 
 ## Partnerships & Contacts
 
-| Partnership Type | We Offer | We Seek |
-|---|---|---|
-| 🎓 Course Authors | Audience, platform, promotion | Experts with unique knowledge |
-| 🔬 Researchers | Journal, peer review, indexing | Quality research, reviewers |
-| 💼 Business & Investors | Patents, tech, pilot projects | Funding, implementation, scale |
-| 📢 Media & Influencers | Exclusive content, topics | Reach, promotion, cross-collabs |
-| 🏛️ Government / Defense | Reverse engineering, forecasting, biomed | Contracts, grants, facility access |
+| Partnership Type | We Offer · We Seek |
+|---|---|
+| 🎓 Course Authors | *We Offer:* Audience, platform, promotion<br>*We Seek:* Experts with unique knowledge |
+| 🔬 Researchers | *We Offer:* Journal, peer review, indexing<br>*We Seek:* Quality research, reviewers |
+| 💼 Business & Investors | *We Offer:* Patents, tech, pilot projects<br>*We Seek:* Funding, implementation, scale |
+| 📢 Media & Influencers | *We Offer:* Exclusive content, topics<br>*We Seek:* Reach, promotion, cross-collabs |
+| 🏛️ Government / Defense | *We Offer:* Reverse engineering, forecasting, biomed<br>*We Seek:* Contracts, grants, facility access |
 
 **Contacts:**
 - 🌐 Website: [asrp.tech](https://asrp.tech)
@@ -55,16 +55,14 @@
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
-| Statement on this page | Evidence | Status |
-|---|---|---|
-| ASRP can offer a journal with peer review and indexing, patents, pilot projects, reverse engineering, forecasting and biomedical work | none on this page (an offer table without links) | **NOT VERIFIED** |
-| Website asrp.tech exists | URL returned 200 on 2026-11-17 | **VERIFIED** |
-| GitHub organisation AdvancedScientificResearchProjects is public | URL returned 200 on 2026-11-17 | **VERIFIED** |
-| Telegram bot @Arcanum12th_BOT exists | t.me/Arcanum12th_BOT returned 200 (page exists; the bot's replies were not tested) | **VERIFIED** |
-| Contact email info@asrp.tech is monitored | none on this page; the mailbox was not tested | **NOT VERIFIED** |
-| Contact route asrp.tech/contacts (in the Contributing note) | URL returned 404 on 2026-11-17; the page's only other named routes are the email and the Telegram bot | **NOT VERIFIED** |
-| ASRP LLC (US / Florida) is operational | Registry link is on LEGAL_ENTITIES.md, not on this page; search.sunbiz.org returned 403 to the automated request (bot blocking), not checked | **STATED** |
-| ТОО «Перспективные Научно-Исследовательские Разработки» (Baikonur, Kazakhstan) exists and is patent-holding | Registry links on LEGAL_ENTITIES.md are not reachable: kyc.kz returned 410, infostats.co gave no response (000); no patent record on this page | **NOT VERIFIED** |
-| A UK entity is in the reinstatement stage | none on this page; no registry link in this repository | **NOT VERIFIED** |
-| Practices: double opt-in for email, GDPR / 152-ФЗ handling of personal data, NDA tier for defense-facing materials | none on this page; no policy or process document linked | **NOT VERIFIED** |
-| Campaigns route through asrp.tech or arcanum12th.education | Both URLs returned 200 on 2026-11-17 (they exist); routing practice not checked | **STATED** |
+- **NOT VERIFIED** · ASRP can offer a journal with peer review and indexing, patents, pilot projects, reverse engineering, forecasting and biomedical work<br>*Evidence:* none on this page (an offer table without links)
+- **VERIFIED** · Website asrp.tech exists<br>*Evidence:* URL returned 200 on 2026-11-17
+- **VERIFIED** · GitHub organisation AdvancedScientificResearchProjects is public<br>*Evidence:* URL returned 200 on 2026-11-17
+- **VERIFIED** · Telegram bot @Arcanum12th_BOT exists<br>*Evidence:* t.me/Arcanum12th_BOT returned 200 (page exists; the bot's replies were not tested)
+- **NOT VERIFIED** · Contact email info@asrp.tech is monitored<br>*Evidence:* none on this page; the mailbox was not tested
+- **NOT VERIFIED** · Contact route asrp.tech/contacts (in the Contributing note)<br>*Evidence:* URL returned 404 on 2026-11-17; the page's only other named routes are the email and the Telegram bot
+- **STATED** · ASRP LLC (US / Florida) is operational<br>*Evidence:* Registry link is on LEGAL_ENTITIES.md, not on this page; search.sunbiz.org returned 403 to the automated request (bot blocking), not checked
+- **NOT VERIFIED** · ТОО «Перспективные Научно-Исследовательские Разработки» (Baikonur, Kazakhstan) exists and is patent-holding<br>*Evidence:* Registry links on LEGAL_ENTITIES.md are not reachable: kyc.kz returned 410, infostats.co gave no response (000); no patent record on this page
+- **NOT VERIFIED** · A UK entity is in the reinstatement stage<br>*Evidence:* none on this page; no registry link in this repository
+- **NOT VERIFIED** · Practices: double opt-in for email, GDPR / 152-ФЗ handling of personal data, NDA tier for defense-facing materials<br>*Evidence:* none on this page; no policy or process document linked
+- **STATED** · Campaigns route through asrp.tech or arcanum12th.education<br>*Evidence:* Both URLs returned 200 on 2026-11-17 (they exist); routing practice not checked

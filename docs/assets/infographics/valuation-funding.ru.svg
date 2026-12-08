@@ -198,18 +198,19 @@
 <text x='485.0' y='425' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='start' font-weight='800'>$1 624</text>
 <text x='1016' y='425' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>p 8–20% · $11,6 т</text>
 <defs><linearGradient id='g289' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
-<rect x='27' y='465' width='1152' height='118' rx='14' fill='#ffcf5c' opacity='0.16' filter='url(#glow)'/>
-<rect x='24' y='462' width='1152' height='118' rx='14' fill='#0b1430' fill-opacity='0.50' stroke='url(#g289)' stroke-width='1.4'/>
-<rect x='26' y='464' width='1148' height='18.9' rx='12' fill='#ffffff' opacity='0.05'/>
+<rect x='27' y='465' width='1152' height='165' rx='14' fill='#ffcf5c' opacity='0.16' filter='url(#glow)'/>
+<rect x='24' y='462' width='1152' height='165' rx='14' fill='#0b1430' fill-opacity='0.50' stroke='url(#g289)' stroke-width='1.4'/>
+<rect x='26' y='464' width='1148' height='26.4' rx='12' fill='#ffffff' opacity='0.05'/>
 <text x='44' y='494' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='800' letter-spacing='0.6'>Портфельное ожидание (цикл 12–24 мес)</text>
 <g opacity='0.85' filter='url(#glow)'><text x='44' y='538' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#34d399' text-anchor='start' font-weight='800'>$371 824</text></g>
 <text x='44' y='538' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#e6ecff' text-anchor='start' font-weight='800'>$371 824</text>
 <text x='360' y='538' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>диапазон $91–824 тыс.</text>
-<text x='660' y='498' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Калибровка: подано 12 · выиграно 0 · запрошено $6,3 млн </text>
-<text x='660' y='520' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(реестр DD-репо)</text>
-<text x='660' y='494' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>Концепт программы Temporal Engineering: $10 млн/3 года</text>
-<text x='660' y='511' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(лаборатория $2,5 млн · хронометрия $2 млн · персонал $2</text>
-<text x='660' y='528' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>млн · моделирование $1 млн · верификация $1,5 млн ·</text>
-<text x='660' y='545' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>патенты/прототипы $1 млн). Вероятности — суждения; EV —</text>
+<text x='660' y='494' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Калибровка: подано 12 · выиграно 0 · запрошено $6,3 млн</text>
+<text x='660' y='511' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(реестр DD-репо)</text>
+<text x='660' y='534' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='400'>Концепт программы Temporal Engineering: $10 млн/3 года</text>
+<text x='660' y='551' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(лаборатория $2,5 млн · хронометрия $2 млн · персонал</text>
+<text x='660' y='568' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>$2 млн · моделирование $1 млн · верификация $1,5 млн ·</text>
+<text x='660' y='585' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>патенты/прототипы $1 млн). Вероятности — суждения; EV —</text>
+<text x='660' y='602' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>планирование, не обещание.</text>
 <text x='1176' y='754' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>design: art-direction · UX/UI · motion agents</text>
 </svg>

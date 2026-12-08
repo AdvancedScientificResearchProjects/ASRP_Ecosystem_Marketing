@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1025" width="480" height="1025" role="img" aria-labelledby="t d">
+<title id="t">Cocoa price, monthly average</title>
+<desc id="d">Monthly cocoa price, World Bank Pink Sheet, Jan 2023 to Nov 2026: $3.46/kg in Aug 2023, peak $10.75/kg in Jan 2025, low after the peak $3.24/kg in Mar 2026, latest $5.34/kg in Nov 2026.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1025' rx='18' fill='url(#bg)'/>
+<text x='16.0' y='31.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.2'>VERIFIED</text>
+<text x='16.0' y='64.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Cocoa price, monthly average</text>
+<text x='16.0' y='88.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD per kg, Jan 2023 to Nov 2026</text>
+<text x='16.0' y='116.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>From $3.46/kg in Aug 2023 to $10.75/kg in Jan</text>
+<text x='16.0' y='136.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>2025, then down to $3.24/kg in Mar 2026.</text>
+<text x='16.0' y='169.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD per kg</text>
+<line x1='54.0' y1='433.0' x2='452.0' y2='433.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='46.0' y='438.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='54.0' y1='397.3' x2='452.0' y2='397.3' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='46.0' y='402.3' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>2</text>
+<line x1='54.0' y1='361.6' x2='452.0' y2='361.6' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='46.0' y='366.6' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>4</text>
+<line x1='54.0' y1='325.9' x2='452.0' y2='325.9' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='46.0' y='330.9' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>6</text>
+<line x1='54.0' y1='290.1' x2='452.0' y2='290.1' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='46.0' y='295.1' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>8</text>
+<line x1='54.0' y1='254.4' x2='452.0' y2='254.4' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='46.0' y='259.4' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>10</text>
+<line x1='54.0' y1='218.7' x2='452.0' y2='218.7' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='46.0' y='223.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>12</text>
+<line x1='54.0' y1='183.0' x2='452.0' y2='183.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='46.0' y='188.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='end' font-weight='400'>14</text>
+<line x1='54.0' y1='433.0' x2='54.0' y2='439.0' stroke='#8ea0d6' stroke-width='1' stroke-opacity='0.9'/>
+<text x='54.0' y='457.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2023</text>
+<line x1='54.0' y1='183.0' x2='54.0' y2='433.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.25'/>
+<line x1='157.8' y1='433.0' x2='157.8' y2='439.0' stroke='#8ea0d6' stroke-width='1' stroke-opacity='0.9'/>
+<text x='157.8' y='457.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2024</text>
+<line x1='157.8' y1='183.0' x2='157.8' y2='433.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.25'/>
+<line x1='261.7' y1='433.0' x2='261.7' y2='439.0' stroke='#8ea0d6' stroke-width='1' stroke-opacity='0.9'/>
+<text x='261.7' y='457.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2025</text>
+<line x1='261.7' y1='183.0' x2='261.7' y2='433.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.25'/>
+<line x1='365.5' y1='433.0' x2='365.5' y2='439.0' stroke='#8ea0d6' stroke-width='1' stroke-opacity='0.9'/>
+<text x='365.5' y='457.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2026</text>
+<line x1='365.5' y1='183.0' x2='365.5' y2='433.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.25'/>
+<polygon points='54.0,433.0 54.0,386.2 62.7,385.7 71.3,383.9 80.0,381.6 88.6,380.1 97.3,376.4 105.9,372.5 114.6,371.2 123.2,368.5 131.9,368.2 140.5,361.0 149.2,357.8 157.8,354.4 166.5,333.7 175.1,306.4 183.8,259.1 192.4,298.4 201.1,285.3 209.7,306.4 218.4,310.1 227.0,316.6 235.7,314.1 244.3,292.1 253.0,248.7 261.7,241.0 270.3,256.9 279.0,288.7 287.6,287.5 296.3,272.5 304.9,283.0 313.6,301.4 322.2,297.3 330.9,307.5 339.5,326.8 348.2,332.8 356.8,329.8 365.5,344.2 374.1,368.9 382.8,375.1 391.4,372.3 400.1,358.7 408.7,354.4 417.4,332.8 426.0,326.8 434.7,327.3 443.3,330.3 452.0,337.6 452.0,433.0' fill='#4ecdc4' fill-opacity='0.10'/>
+<polyline points='54.0,386.2 62.7,385.7 71.3,383.9 80.0,381.6 88.6,380.1 97.3,376.4 105.9,372.5 114.6,371.2 123.2,368.5 131.9,368.2 140.5,361.0 149.2,357.8 157.8,354.4 166.5,333.7 175.1,306.4 183.8,259.1 192.4,298.4 201.1,285.3 209.7,306.4 218.4,310.1 227.0,316.6 235.7,314.1 244.3,292.1 253.0,248.7 261.7,241.0 270.3,256.9 279.0,288.7 287.6,287.5 296.3,272.5 304.9,283.0 313.6,301.4 322.2,297.3 330.9,307.5 339.5,326.8 348.2,332.8 356.8,329.8 365.5,344.2 374.1,368.9 382.8,375.1 391.4,372.3 400.1,358.7 408.7,354.4 417.4,332.8 426.0,326.8 434.7,327.3 443.3,330.3 452.0,337.6' fill='none' stroke='#4ecdc4' stroke-width='2.6' stroke-linejoin='round'/>
+<line x1='114.6' y1='371.2' x2='102.6' y2='355.2' stroke='#ffcf5c' stroke-width='1.6' stroke-opacity='0.95'/>
+<circle cx='114.6' cy='371.2' r='4' fill='#ffcf5c' stroke='#070b18' stroke-width='1.5'/>
+<circle cx='96.6' cy='347.2' r='10' fill='#070b18' stroke='#ffcf5c' stroke-width='2'/>
+<text x='96.6' y='352.2' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='middle' font-weight='800'>1</text>
+<line x1='261.7' y1='241.0' x2='261.7' y2='225.0' stroke='#34d399' stroke-width='1.6' stroke-opacity='0.95'/>
+<circle cx='261.7' cy='241.0' r='4' fill='#34d399' stroke='#070b18' stroke-width='1.5'/>
+<circle cx='261.7' cy='215.0' r='10' fill='#070b18' stroke='#34d399' stroke-width='2'/>
+<text x='261.7' y='220.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='middle' font-weight='800'>2</text>
+<line x1='382.8' y1='375.1' x2='382.8' y2='393.1' stroke='#ffa657' stroke-width='1.6' stroke-opacity='0.95'/>
+<circle cx='382.8' cy='375.1' r='4' fill='#ffa657' stroke='#070b18' stroke-width='1.5'/>
+<circle cx='382.8' cy='403.1' r='10' fill='#070b18' stroke='#ffa657' stroke-width='2'/>
+<text x='382.8' y='408.1' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='middle' font-weight='800'>3</text>
+<line x1='452.0' y1='337.6' x2='448.2' y2='321.4' stroke='#4ecdc4' stroke-width='1.6' stroke-opacity='0.95'/>
+<circle cx='452.0' cy='337.6' r='4' fill='#4ecdc4' stroke='#070b18' stroke-width='1.5'/>
+<circle cx='446.0' cy='311.6' r='10' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='446.0' y='316.6' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='middle' font-weight='800'>4</text>
+<circle cx='27.0' cy='483.0' r='10' fill='#070b18' stroke='#ffcf5c' stroke-width='2'/>
+<text x='27.0' y='488.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='middle' font-weight='800'>1</text>
+<text x='46.0' y='488.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>Aug 2023: $3.46/kg</text>
+<text x='46.0' y='506.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2023 article (vol. 8 no. 8), claim C06</text>
+<text x='46.0' y='524.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>start of windows D21, D22, D24</text>
+<circle cx='27.0' cy='547.0' r='10' fill='#070b18' stroke='#34d399' stroke-width='2'/>
+<text x='27.0' y='552.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#34d399' text-anchor='middle' font-weight='800'>2</text>
+<text x='46.0' y='552.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>Jan 2025: $10.75/kg</text>
+<text x='46.0' y='570.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>series peak</text>
+<circle cx='27.0' cy='593.0' r='10' fill='#070b18' stroke='#ffa657' stroke-width='2'/>
+<text x='27.0' y='598.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffa657' text-anchor='middle' font-weight='800'>3</text>
+<text x='46.0' y='598.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>Mar 2026: $3.24/kg</text>
+<text x='46.0' y='616.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>low after the peak</text>
+<circle cx='27.0' cy='639.0' r='10' fill='#070b18' stroke='#4ecdc4' stroke-width='2'/>
+<text x='27.0' y='644.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='middle' font-weight='800'>4</text>
+<text x='46.0' y='644.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='800'>Nov 2026: $5.34/kg</text>
+<text x='46.0' y='662.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>latest month</text>
+<rect x='16' y='675.0' width='448' height='220.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
+<text x='28.0' y='702.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='800'>WHAT THE WORLD BANK STATES AS THE CAUSE</text>
+<text x='28.0' y='728.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Period: 2023Q4 - Feb 2024 (row R4-098):</text>
+<text x='28.0' y='748.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>“The surge has been fueled by lower-than-expected</text>
+<text x='28.0' y='768.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>production in Côte d’Ivoire, the world’s largest</text>
+<text x='28.0' y='788.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>supplier, attributed to heavy rains linked to El Niño.”</text>
+<text x='28.0' y='816.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Period: December 2024 (row R4-099):</text>
+<text x='28.0' y='836.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>“This sharp increase was driven by concerns over</text>
+<text x='28.0' y='856.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>poor weather conditions in West Africa, compounded</text>
+<text x='28.0' y='876.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>by strong seasonal demand.”</text>
+<line x1='16.0' y1='907.0' x2='464.0' y2='907.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16.0' y='930.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: World Bank (Commodity Markets Pink Sheet); World Bank</text>
+<text x='16.0' y='948.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(Prospects Group data blog) (rows R4-051…R4-099); repository</text>
+<text x='16.0' y='966.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>claims C06; derived D21, D22, D24; retrieved 2026-12-07.</text>
+<text x='16.0' y='988.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - World Bank monthly averages and its stated causes,</text>
+<text x='16.0' y='1006.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>by row status: VERIFIED: R4-051…R4-099.</text>
+</svg>

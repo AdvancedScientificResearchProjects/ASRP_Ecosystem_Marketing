@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3270" width="480" height="3270" role="img" aria-labelledby="t d">
+<title id="t">ASRP Media Strategy — Unified Content Factory</title>
+<desc id="d">Raw assets (1 research event, 1 shoot, 1 publication: research event, product release, milestone / shoot) are ingested by the AI production layer (Vidrush-class): text prompt, script, footage, voice + SFX, edit-via-chat timeline. It produces for the Multi-platform publisher (DOHOO-class): 1 source asset to about 11 platform-specific units (7 video-class plus 4 text-class, automated). Video-class fan-out, 7 units: Pinterest Video, YouTube Shorts, Instagram Reels, Threads Video, LinkedIn Video, Facebook Reels, TikTok. Text-class fan-out, 4 units via Video-to-Text and ChatGPT: Facebook posts and groups, Telegram, Threads text posts, WordPress project blogs. Parallel human-curated tracks, not part of the automated fan-out, are fed by the raw assets: YouTube and VK Video long-form video; Medium, ASRP.science, X (Twitter) and VK long-form text; LinkedIn long-form posts. Fan-out units and the parallel tracks feed the Discovery layer: Pinterest automation, Platform discovery, Classical SEO, AI-SEO (LLMs). Discovery leads to the Monetisation funnel: asrp.tech and project subdomains, ASRPshop (planned B2C storefront), Arcanum12th paid courses and certification, ASRP.media affiliate banners, ASRP.exchange / ASRP Market / stock.asrp.*, B2B / B2G direct pipelines. LinkedIn long-form posts also go to the funnel as B2B direct.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='3270' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='26' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · MEDIA</text>
+<text x='16' y='56' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>ASRP Media Strategy — Unified</text>
+<text x='16' y='84' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Content Factory</text>
+<rect x='52' y='126' width='384' height='165' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#8ea0d6'/>
+<text x='68' y='152' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800'>Raw assets (1 research event ·</text>
+<text x='68' y='170' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800'>1 shoot · 1 publication)</text>
+<rect x='64' y='184' width='360.0' height='93' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='216.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Research event</text>
+<text x='78' y='239.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Product release</text>
+<text x='78' y='262.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Milestone / shoot</text>
+<rect x='52' y='331' width='384' height='124' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#6f9bff'/>
+<text x='68' y='357' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#6f9bff' text-anchor='start' font-weight='800'>AI production layer (Vidrush-class)</text>
+<rect x='64' y='371' width='360.0' height='70' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='403.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Text prompt → script → footage → voice +</text>
+<text x='78' y='426.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>SFX → edit-via-chat timeline</text>
+<rect x='52' y='495' width='384' height='165' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
+<text x='68' y='521' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='800'>Multi-platform publisher</text>
+<text x='68' y='539' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='800'>(DOHOO-class)</text>
+<rect x='64' y='553' width='360.0' height='93' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='585.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>1 source asset → ≈11 platform-specific</text>
+<text x='78' y='608.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>units (7 video-class + 4 text-class,</text>
+<text x='78' y='631.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>automated)</text>
+<rect x='52' y='700' width='384' height='701' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#34d399'/>
+<text x='68' y='726' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#34d399' text-anchor='start' font-weight='800'>Video-class fan-out — 7 units</text>
+<rect x='64' y='740' width='360.0' height='69' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='771.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Pinterest Video</text>
+<text x='78' y='794.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@asrp.art · @asrp.fashion</text>
+<rect x='64' y='821' width='360.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='852.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>YouTube Shorts</text>
+<text x='78' y='875.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@ASRPtech · @ASRPart · @ASRPmedia ·</text>
+<text x='78' y='898.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@ASRPfashion · @Arcanum12th</text>
+<rect x='64' y='925' width='360.0' height='69' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='956.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Instagram Reels</text>
+<text x='78' y='979.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@asrp.media · per-project</text>
+<rect x='64' y='1006' width='360.0' height='69' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='1037.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Threads Video</text>
+<text x='78' y='1060.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>per-project</text>
+<rect x='64' y='1087' width='360.0' height='69' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='1118.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>LinkedIn Video</text>
+<text x='78' y='1141.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2 company pages + project groups</text>
+<rect x='64' y='1168' width='360.0' height='69' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='1199.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Facebook Reels</text>
+<text x='78' y='1222.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>per-project pages</text>
+<rect x='64' y='1249' width='360.0' height='138' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='1280.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>TikTok</text>
+<text x='78' y='1303.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@asrp.tech · @asrp.media ·</text>
+<text x='78' y='1326.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@asrp.science</text>
+<text x='78' y='1349.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@asrp.art · @arcanum12th ·</text>
+<text x='78' y='1372.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@ovseannikova</text>
+<rect x='52' y='1435' width='384' height='407' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
+<text x='68' y='1461' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='800'>Text-class fan-out — 4 units (via</text>
+<text x='68' y='1479' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='800'>Video-to-Text → ChatGPT)</text>
+<rect x='64' y='1493' width='360.0' height='69' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='1524.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Facebook</text>
+<text x='78' y='1547.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>posts + groups</text>
+<rect x='64' y='1574' width='360.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='1605.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Telegram</text>
+<text x='78' y='1628.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@ASRPtech · @electronics_MD ·</text>
+<text x='78' y='1651.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>per-project channels</text>
+<rect x='64' y='1678' width='360.0' height='69' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='1709.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Threads</text>
+<text x='78' y='1732.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>text posts</text>
+<rect x='64' y='1759' width='360.0' height='69' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='1790.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>WordPress</text>
+<text x='78' y='1813.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>project blogs</text>
+<rect x='52' y='1876' width='384' height='372' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#8ea0d6'/>
+<text x='68' y='1902' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800'>Parallel human-curated tracks (not</text>
+<text x='68' y='1920' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800'>part of automated fan-out)</text>
+<rect x='64' y='1934' width='360.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='1965.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>YouTube · VK Video</text>
+<text x='78' y='1988.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>long-form video</text>
+<text x='78' y='2011.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>(@ASRPtech and per-project)</text>
+<rect x='64' y='2038' width='360.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='2069.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Medium · ASRP.science</text>
+<text x='78' y='2092.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>X (Twitter) · VK</text>
+<text x='78' y='2115.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>long-form text</text>
+<rect x='64' y='2142' width='360.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='2173.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>LinkedIn long-form posts</text>
+<text x='78' y='2196.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2 companies + project groups</text>
+<text x='78' y='2219.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>(ASRP.art · ASRP.science · ...)</text>
+<rect x='52' y='2288' width='384' height='458' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#a78bfa'/>
+<text x='68' y='2314' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#a78bfa' text-anchor='start' font-weight='800'>Discovery layer</text>
+<rect x='64' y='2328' width='360.0' height='115' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='2359.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Pinterest automation</text>
+<text x='78' y='2382.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>hourly cron · SEO-keywords → AI image</text>
+<text x='78' y='2405.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>gen → 3 boards parallel</text>
+<text x='78' y='2428.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>≈15-day US-traffic ramp-up</text>
+<rect x='64' y='2455' width='360.0' height='69' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='2486.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Platform discovery</text>
+<text x='78' y='2509.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>TikTok FYP · YouTube recs</text>
+<rect x='64' y='2536' width='360.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='2567.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Classical SEO</text>
+<text x='78' y='2590.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Google · Yandex</text>
+<text x='78' y='2613.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>site-map + cross-links</text>
+<rect x='64' y='2640' width='360.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='78' y='2671.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>AI-SEO (LLMs)</text>
+<text x='78' y='2694.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ChatGPT · Perplexity · Gemini · Claude</text>
+<text x='78' y='2717.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>cite ASRP</text>
+<rect x='52' y='2786' width='384' height='356' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
+<text x='68' y='2812' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='800'>Monetisation funnel</text>
+<rect x='64' y='2826' width='360.0' height='302' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='244.0' y='2858.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>asrp.tech + project subdomains</text>
+<text x='244.0' y='2881.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Arcanum12th paid courses +</text>
+<text x='244.0' y='2904.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>certification</text>
+<text x='244.0' y='2927.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>ASRP.media affiliate banners (Amazon</text>
+<text x='244.0' y='2950.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>etc.)</text>
+<text x='244.0' y='2973.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>ASRP.exchange / ASRP Market /</text>
+<text x='244.0' y='2996.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>stock.asrp.*</text>
+<text x='244.0' y='3019.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>B2B / B2G direct pipelines</text>
+<text x='244.0' y='3042.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>(defense · pharma · corporate-wellness ·</text>
+<text x='244.0' y='3065.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>agri)</text>
+<text x='244.0' y='3089.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='middle' font-weight='800'>○ PLANNED: ASRPshop (B2C</text>
+<text x='244.0' y='3113.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='middle' font-weight='800'>storefront)</text>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M244.0,294.0 L244.0,327.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='256.0' y='316.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='600'>ingest</text>
+<path d='M244.0,458.0 L244.0,491.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='256.0' y='480.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='600'>produce</text>
+<path d='M244.0,663.0 L244.0,696.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M49.0,577.5 L22.0,577.5 L22.0,1638.5 L48.0,1638.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
+<path d='M49.0,166.0 L8.0,166.0 L8.0,1936.0 L48.0,1936.0' fill='none' stroke='#8ea0d6' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m8ea0d6)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<defs><marker id='ma78bfa' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a78bfa'/></marker></defs>
+<path d='M439.0,1050.5 L456.0,1050.5 L456.0,2517.0 L440.0,2517.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<path d='M439.0,1638.5 L456.0,1638.5 L456.0,2517.0 L440.0,2517.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<path d='M244.0,2251.0 L244.0,2284.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<defs><marker id='mffa657' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffa657'/></marker></defs>
+<path d='M244.0,2749.0 L244.0,2782.0' fill='none' stroke='#ffa657' stroke-width='2' marker-end='url(#mffa657)'></path>
+<path d='M60.0,2188.0 L22.0,2188.0 L22.0,2964.0 L48.0,2964.0' fill='none' stroke='#ffa657' stroke-width='2' marker-end='url(#mffa657)'></path>
+<g transform='translate(45 2916) rotate(-90)'><text x='0' y='0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='middle' font-weight='600'>B2B direct</text></g>
+<line x1='16' y1='3171' x2='56' y2='3171' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'/>
+<text x='66' y='3176' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>dashed: feeds the discovery layer</text>
+<line x1='16' y1='3197' x2='56' y2='3197' stroke='#8ea0d6' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m8ea0d6)'/>
+<text x='66' y='3202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>dashed: manual track, outside the fan-out</text>
+<line x1='16' y1='3223' x2='56' y2='3223' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'/>
+<text x='66' y='3228' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>solid: pipeline step</text>
+</svg>

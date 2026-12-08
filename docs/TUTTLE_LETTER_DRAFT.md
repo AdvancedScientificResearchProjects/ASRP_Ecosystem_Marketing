@@ -7,7 +7,7 @@
 **Date:** 20 November 2026 · **Status:** DRAFT — not sent · **Author position:** Founder & CEO, ASRP
 **Addressee:** Matthew Tuttle, CEO, Tuttle Capital Management · Fund: Tuttle Capital UFO Disclosure ETF (UFOD) — thetruthisoutthereufod.com
 
-> This is a draft prepared for the owner to send personally. It has not been sent. Verify the current contact address on the fund site before sending. Evidence status of every ASRP claim cited here: see the "Proof points" table in the repository README.
+> This is a draft prepared for the owner to send personally. It has not been sent. Verify the current contact address on the fund site before sending. Evidence status of every ASRP claim cited here: see the "Proof points" list in the repository README.
 
 ---
 
@@ -69,5 +69,5 @@ United States of America
 ## Owner notes before sending
 
 - The dictated draft contained the honorific "Lord Denis Banchenko". I recommend sending without the honorific unless it is a legally verified title; US institutional counterparties read it as a red flag.
-- Public evidence the recipient may check immediately: the four open study repositories, seven patent-documentation repositories, and this ecosystem hub. Anything marked NOT VERIFIED in the README "Proof points" table should not be presented as fact in follow-up materials.
+- Public evidence the recipient may check immediately: the four open study repositories, seven patent-documentation repositories, and this ecosystem hub. Anything marked NOT VERIFIED in the README "Proof points" list should not be presented as fact in follow-up materials.
 - UFOD is an ETF, not a venture fund: question 1 is the decisive one — the rest of the letter stays useful even if the answer is no.

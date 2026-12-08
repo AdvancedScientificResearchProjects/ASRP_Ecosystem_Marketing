@@ -16,22 +16,89 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 
 ## Priority findings
 
-| # | Repo | Finding | Recommendation | Valuation impact | Priority |
-|---|---|---|---|---|---|
-| 1 | **ASRP_Time_Machine** | Empty working folder — a declared direction with zero content | Init the repository: README, concept one-pager, preregistration of the research plan | $0 → measurable asset; directions with content are investable, empty ones are not | 🔴 |
-| 2 | **ASRP_Hiperbolic_Emitter_Generator** | Not a git repository: 101 files (3D models, photos, videos of devices) live unversioned | `git init` + commit; move large media to Git LFS or releases | Device evidence becomes citable/verifiable → strengthens the DAAT/chocolate product story | 🔴 |
-| 3 | **gfs-model (remote, private)** | The flagship forecasting system is invisible to this valuation because its code is private | Publish a sanitized public docs page (architecture, method, sample outputs) — code can stay private | A public GFS page converts the "not measurable" line into a measured asset | 🔴 |
-| 4 | **ASRP.shop / ASRP.market** | Store is planned but has no repository or product pages | Create the storefront repo: product pages for DAAT Crystal ($3,500) and chocolate (€50), units-sold counter, order flow | Store is the year-1 revenue engine ($61K–$595K scenarios); without a repo it does not exist for investors | 🔴 |
-| 5 | **Hypercomplexs repo** | 72 MB `corpus/` is extracted text of third-party PDFs mixed with 1,176 authored cards | Move the corpus to a separate `corpus` release/archive with clear third-party attribution; keep cards as the authored core | Clean separation could re-rate the authored core upward (currently $106K) | 🟡 |
-| 6 | **Arcanum12th course repo** | 301 MB `knowledge/research/` third-party archives inside the platform repo | Same: archive to releases/LFS with attribution; keep authored course text as the core | Same principle: authored core re-rating | 🟡 |
-| 7 | **ASRP.media Newsroom** | Single-commit draft workspace (180 files) — no history | Commit drafts regularly; add an editorial calendar file | Editorial discipline raises the media lens from $2.3K toward the platform analogy | 🟡 |
-| 8 | **asrp.science** | No editorial-board page, no ISSN number published, indexing pending | Add editorial board + ISSN + DOAJ/OpenAIRE applications; publish the Crossref DOI prefix 10.66082 on the site | Each step re-rates the journal platform analogy ($50K → $80–100K per the valuation) | 🟡 |
-| 9 | **ASRP_Crowdfunding_Research** | Campaign plans exist but Inspira-X is not launched | Ship the campaign: the research is done ($85K measured), the storefront is recommendation #4 | Launch converts research into the revenue-model base line ($50–250K goal) | 🟡 |
-| 10 | **ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields** | Only 16 commits for a 4 GB corpus — no version history | Commit incrementally (weekly snapshots); tag releases of the authored cards | Version history is what raises maturity from 0.5 → 0.7+ (measurable in dollars) | 🟢 |
-| 11 | **All repos** | No unified top-level navigation between the 17 repositories | One "ecosystem index" README page listing all repos with statuses (this hub is close — link the missing ones) | Investor onboarding time drops; nothing changes in dollars directly | 🟢 |
-| 12 | **CI** | `tools/ci/verify.yml` exists but CI has not been observed running | Enable the workflow on main; add the visual acceptance gate to CI | Prevents regressions like the mixed-style visuals incident | 🟢 |
-| 13 | **ASRP_Investment_Due_Diligence_and_Deal_Analysis** | Strong asset (19 canonical cases, FINANCIAL_LEDGER.csv, 14 DD agents) but the recorded learning shows only 2.5/10 lesson tests applied between cases; 12 submitted / 0 awarded | Enforce the repo's own NEXT_TIME_PLAYBOOK gates (calendar + second reviewer + pre-submission gate) before every new submission; keep the ledger as the calibration source for the [funding forecast](VALUATION.md#funding-participation-forecast--tenders-darpa-tesla-foundations) | Win-rate above 0/12 converts the forecast EV (~$372K/cycle) into real awards; every +5pp win rate ≈ +$100–150K EV | 🔴 |
-| 14 | **ASRP_Legal_Entities_and_Contracts_Registry** | Local clone has diverged from origin/main (owner commits ahead); origin/main adds a bilingual legal-dossier portal (14 sections × 2 langs, 2,083 files) that the local measure missed | Owner: reconcile local main with origin/main (merge/rebase); publish the portal build (GitHub Pages) — it is the single strongest due-diligence trust signal for the [funding forecast](VALUATION.md#funding-participation-forecast--tenders-darpa-tesla-foundations) | A public legal-dossier portal directly raises DD pass rates with Templeton/NSF/DARPA reviewers | 🔴 |
+**1.** **ASRP_Time_Machine** · Priority: 🔴
+
+- *Finding:* Empty working folder — a declared direction with zero content
+- *Recommendation:* Init the repository: README, concept one-pager, preregistration of the research plan
+- *Valuation impact:* $0 → measurable asset; directions with content are investable, empty ones are not
+
+**2.** **ASRP_Hiperbolic_Emitter_Generator** · Priority: 🔴
+
+- *Finding:* Not a git repository: 101 files (3D models, photos, videos of devices) live unversioned
+- *Recommendation:* `git init` + commit; move large media to Git LFS or releases
+- *Valuation impact:* Device evidence becomes citable/verifiable → strengthens the DAAT/chocolate product story
+
+**3.** **gfs-model (remote, private)** · Priority: 🔴
+
+- *Finding:* The flagship forecasting system is invisible to this valuation because its code is private
+- *Recommendation:* Publish a sanitized public docs page (architecture, method, sample outputs) — code can stay private
+- *Valuation impact:* A public GFS page converts the "not measurable" line into a measured asset
+
+**4.** **ASRP.shop / ASRP.market** · Priority: 🔴
+
+- *Finding:* Store is planned but has no repository or product pages
+- *Recommendation:* Create the storefront repo: product pages for DAAT Crystal ($3,500) and chocolate (€50), units-sold counter, order flow
+- *Valuation impact:* Store is the year-1 revenue engine ($61K–$595K scenarios); without a repo it does not exist for investors
+
+**5.** **Hypercomplexs repo** · Priority: 🟡
+
+- *Finding:* 72 MB `corpus/` is extracted text of third-party PDFs mixed with 1,176 authored cards
+- *Recommendation:* Move the corpus to a separate `corpus` release/archive with clear third-party attribution; keep cards as the authored core
+- *Valuation impact:* Clean separation could re-rate the authored core upward (currently $106K)
+
+**6.** **Arcanum12th course repo** · Priority: 🟡
+
+- *Finding:* 301 MB `knowledge/research/` third-party archives inside the platform repo
+- *Recommendation:* Same: archive to releases/LFS with attribution; keep authored course text as the core
+- *Valuation impact:* Same principle: authored core re-rating
+
+**7.** **ASRP.media Newsroom** · Priority: 🟡
+
+- *Finding:* Single-commit draft workspace (180 files) — no history
+- *Recommendation:* Commit drafts regularly; add an editorial calendar file
+- *Valuation impact:* Editorial discipline raises the media lens from $2.3K toward the platform analogy
+
+**8.** **asrp.science** · Priority: 🟡
+
+- *Finding:* No editorial-board page, no ISSN number published, indexing pending
+- *Recommendation:* Add editorial board + ISSN + DOAJ/OpenAIRE applications; publish the Crossref DOI prefix 10.66082 on the site
+- *Valuation impact:* Each step re-rates the journal platform analogy ($50K → $80–100K per the valuation)
+
+**9.** **ASRP_Crowdfunding_Research** · Priority: 🟡
+
+- *Finding:* Campaign plans exist but Inspira-X is not launched
+- *Recommendation:* Ship the campaign: the research is done ($85K measured), the storefront is recommendation #4
+- *Valuation impact:* Launch converts research into the revenue-model base line ($50–250K goal)
+
+**10.** **ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields** · Priority: 🟢
+
+- *Finding:* Only 16 commits for a 4 GB corpus — no version history
+- *Recommendation:* Commit incrementally (weekly snapshots); tag releases of the authored cards
+- *Valuation impact:* Version history is what raises maturity from 0.5 → 0.7+ (measurable in dollars)
+
+**11.** **All repos** · Priority: 🟢
+
+- *Finding:* No unified top-level navigation between the 17 repositories
+- *Recommendation:* One "ecosystem index" README page listing all repos with statuses (this hub is close — link the missing ones)
+- *Valuation impact:* Investor onboarding time drops; nothing changes in dollars directly
+
+**12.** **CI** · Priority: 🟢
+
+- *Finding:* `tools/ci/verify.yml` exists but CI has not been observed running
+- *Recommendation:* Enable the workflow on main; add the visual acceptance gate to CI
+- *Valuation impact:* Prevents regressions like the mixed-style visuals incident
+
+**13.** **ASRP_Investment_Due_Diligence_and_Deal_Analysis** · Priority: 🔴
+
+- *Finding:* Strong asset (19 canonical cases, FINANCIAL_LEDGER.csv, 14 DD agents) but the recorded learning shows only 2.5/10 lesson tests applied between cases; 12 submitted / 0 awarded
+- *Recommendation:* Enforce the repo's own NEXT_TIME_PLAYBOOK gates (calendar + second reviewer + pre-submission gate) before every new submission; keep the ledger as the calibration source for the [funding forecast](VALUATION.md#funding-participation-forecast--tenders-darpa-tesla-foundations)
+- *Valuation impact:* Win-rate above 0/12 converts the forecast EV (~$372K/cycle) into real awards; every +5pp win rate ≈ +$100–150K EV
+
+**14.** **ASRP_Legal_Entities_and_Contracts_Registry** · Priority: 🔴
+
+- *Finding:* Local clone has diverged from origin/main (owner commits ahead); origin/main adds a bilingual legal-dossier portal (14 sections × 2 langs, 2,083 files) that the local measure missed
+- *Recommendation:* Owner: reconcile local main with origin/main (merge/rebase); publish the portal build (GitHub Pages) — it is the single strongest due-diligence trust signal for the [funding forecast](VALUATION.md#funding-participation-forecast--tenders-darpa-tesla-foundations)
+- *Valuation impact:* A public legal-dossier portal directly raises DD pass rates with Templeton/NSF/DARPA reviewers
 
 ## Money engine implementation status
 
@@ -57,5 +124,5 @@ read as a realized-revenue statement.
 
 Sweep produced by the ASRP agents hierarchy: per-repository analysis corps walked the local clones
 (sizes, git history, structure, content classes), the valuation corps priced each finding's impact,
-and the review corps approved the table. The measurements behind every number live in
+and the review corps approved the list. The measurements behind every number live in
 [docs/valuation/data/](valuation/data/manifest.json).

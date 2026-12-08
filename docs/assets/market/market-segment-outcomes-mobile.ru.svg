@@ -1,0 +1,296 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3027" width="480" height="3027" role="img" aria-labelledby="t d">
+<title id="t">Сегменты: исходы игроков и пробелы</title>
+<desc id="d">По сегментам продуктов: процитированные строки игроков по исходу и строки пробелов по результату. DAAT Crystal (товар магазина): строк игроков 0, строк пробелов 9; 19-канальный облучённый шоколад, плитка 80 г (товар магазина): строк игроков 0, строк пробелов 6; Магазин ASRPshop и изделия ASRP.fashion: строк игроков 0, строк пробелов 5; Школа Arcanum12th (курсы, подписки, сертификаты, доля автора в выручке): строк игроков 1, строк пробелов 8; ASRP.media (реклама и партнёрские программы): строк игроков 1, строк пробелов 2; Журнал ASRP.science: строк игроков 6, строк пробелов 5; Токены, NFT, маркетплейс GMS (ASRP.exchange, Kapusta.money) и прогнозы GFS: строк игроков 4, строк пробелов 13; ASRP.art (сертификация SPR для произведений искусства): строк игроков 0, строк пробелов 5; ASRP.drift, ASRP.dance и корпоративное оздоровление (B2B-предложения по нейро и движению): строк игроков 4, строк пробелов 4; Исследовательские услуги и B2B-вертикали из TARGET_MARKETS.md: строк игроков 37, строк пробелов 35. 10 сегментов: процитировано 53 строк игроков, у 17 исход известен, у 36 неизвестен; в 4 сегментах нет ни одной строки игрока. Страница цитирует и 92 строк пробелов, из них 51 - UNKNOWN. Строки, а не компании; процитированные строки - не выборка сегмента.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='3027' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>СЕГМЕНТЫ</text>
+<text x='24' y='68' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Сегменты: исходы игроков и</text>
+<text x='24' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>пробелы</text>
+<text x='24' y='124' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Один знак на строку реестра, процитированную в</text>
+<text x='24' y='144' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>сегменте</text>
+<g transform='translate(0,66)'>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>10 сегментов: процитировано 53 строк</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>игроков, у 17 исход известен, у 36</text>
+<text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>неизвестен; в 4 сегментах нет ни одной</text>
+<text x='24' y='172' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>строки игрока. Страница цитирует и 92</text>
+<text x='24' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>строк пробелов, из них 51 - UNKNOWN.</text>
+<text x='24' y='216' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Строки, а не компании; процитированные</text>
+<text x='24' y='238' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>строки - не выборка сегмента.</text>
+<text x='24' y='280' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='700'>Строки игроков по исходу (цвет и форма; пустой =</text>
+<text x='24' y='301' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='700'>unknown)</text>
+<rect x='25.0' y='324.0' width='10' height='10' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='44' y='334' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>profitable: 8</text>
+<rect x='172.8' y='324.0' width='10' height='10' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='191.8' y='334' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>loss_making: 2</text>
+<rect x='25.0' y='348.0' width='10' height='10' fill='#ff6b6b' stroke='#ff6b6b' stroke-width='2'/>
+<text x='44' y='358' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>bankrupt_or_ch11: 2</text>
+<path d='M243.7,347.0 L249.7,353.0 L243.7,359.0 L237.7,353.0 Z' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<text x='257.7' y='358' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>acquired: 3</text>
+<rect x='25.0' y='372.0' width='10' height='10' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='44' y='382' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>restructuring: 2</text>
+<rect x='203.8' y='372.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='222.8' y='382' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>unknown: 36</text>
+<text x='24' y='412' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='700'>Строки пробелов по результату (цвет и форма;</text>
+<text x='24' y='433' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='700'>пустой = UNKNOWN)</text>
+<path d='M30.0,455.0 L36.0,461.0 L30.0,467.0 L24.0,461.0 Z' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='44' y='466' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>CONTRADICTED: 2</text>
+<path d='M227.0,455.0 L233.0,466.0 L221.0,466.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<text x='241.0' y='466' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>UNCONFIRMED: 16</text>
+<path d='M30.0,491.0 L36.0,480.0 L24.0,480.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<text x='44' y='490' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>только SECONDARY: 7</text>
+<rect x='251.8' y='480.0' width='10' height='10' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<text x='270.8' y='490' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>NOT DISCLOSED: 8</text>
+<circle cx='30.0' cy='509.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='44' y='514' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>UNKNOWN: 51</text>
+<circle cx='187.0' cy='509.0' r='5' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<text x='201.0' y='514' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>PARTLY CLOSED: 8</text>
+<text x='24' y='544' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>один знак = строка игрока или строка пробела</text>
+<rect x='24' y='571' width='432' height='147' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='40' y='597' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>1. DAAT Crystal</text>
+<text x='40' y='622' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>игроки: </text>
+<text x='107.0' y='622' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='700'>0</text>
+<text x='40' y='642' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>строк игроков не процитировано</text>
+<text x='40' y='668' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пробелы: </text>
+<text x='120.5' y='668' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>9</text>
+<path d='M45.0,675.0 L51.0,686.0 L39.0,686.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<path d='M60.0,675.0 L66.0,686.0 L54.0,686.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='75.0' cy='681.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='90.0' cy='681.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='105.0' cy='681.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='120.0' cy='681.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='135.0' cy='681.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='150.0' cy='681.0' r='5' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<circle cx='165.0' cy='681.0' r='5' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<rect x='24' y='726' width='432' height='168' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='40' y='752' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2. 19-канальный облучённый шоколад,</text>
+<text x='40' y='773' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>плитка 80 г</text>
+<text x='40' y='798' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>игроки: </text>
+<text x='107.0' y='798' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='700'>0</text>
+<text x='40' y='818' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>строк игроков не процитировано</text>
+<text x='40' y='844' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пробелы: </text>
+<text x='120.5' y='844' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>6</text>
+<path d='M45.0,851.0 L51.0,862.0 L39.0,862.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<path d='M60.0,851.0 L66.0,862.0 L54.0,862.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='75.0' cy='857.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='90.0' cy='857.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='105.0' cy='857.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='120.0' cy='857.0' r='5' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<rect x='24' y='902' width='432' height='168' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='40' y='928' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>3. Магазин ASRPshop и изделия</text>
+<text x='40' y='949' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>ASRP.fashion</text>
+<text x='40' y='974' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>игроки: </text>
+<text x='107.0' y='974' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='700'>0</text>
+<text x='40' y='994' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>строк игроков не процитировано</text>
+<text x='40' y='1020' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пробелы: </text>
+<text x='120.5' y='1020' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>5</text>
+<circle cx='45.0' cy='1033.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='60.0' cy='1033.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='75.0' cy='1033.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='90.0' cy='1033.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='105.0' cy='1033.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='24' y='1078' width='432' height='151' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='40' y='1104' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>4. Школа Arcanum12th</text>
+<text x='40' y='1129' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>игроки: </text>
+<text x='107.0' y='1129' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>1</text>
+<rect x='40.0' y='1141.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='40' y='1179' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пробелы: </text>
+<text x='120.5' y='1179' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>8</text>
+<path d='M45.0,1186.0 L51.0,1197.0 L39.0,1197.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<rect x='55.0' y='1187.0' width='10' height='10' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<rect x='70.0' y='1187.0' width='10' height='10' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<circle cx='90.0' cy='1192.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='105.0' cy='1192.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='120.0' cy='1192.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='135.0' cy='1192.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='150.0' cy='1192.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='24' y='1237' width='432' height='151' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='40' y='1263' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>5. ASRP.media</text>
+<text x='40' y='1288' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>игроки: </text>
+<text x='107.0' y='1288' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>1</text>
+<rect x='40.0' y='1300.0' width='10' height='10' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='40' y='1338' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пробелы: </text>
+<text x='120.5' y='1338' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2</text>
+<circle cx='45.0' cy='1351.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='60.0' cy='1351.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='24' y='1396' width='432' height='151' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='40' y='1422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>6. Журнал ASRP.science</text>
+<text x='40' y='1447' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>игроки: </text>
+<text x='107.0' y='1447' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>6</text>
+<rect x='40.0' y='1459.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='55.0' y='1459.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='70.0' y='1459.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='85.0' y='1459.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='100.0' y='1459.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='115.0' y='1459.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='40' y='1497' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пробелы: </text>
+<text x='120.5' y='1497' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>5</text>
+<path d='M45.0,1516.0 L51.0,1505.0 L39.0,1505.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<path d='M60.0,1516.0 L66.0,1505.0 L54.0,1505.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='75.0' cy='1510.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='90.0' cy='1510.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='105.0' cy='1510.0' r='5' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<rect x='24' y='1555' width='432' height='151' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='40' y='1581' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>7. Токены, NFT, маркетплейс GMS</text>
+<text x='40' y='1606' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>игроки: </text>
+<text x='107.0' y='1606' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>4</text>
+<rect x='40.0' y='1618.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='55.0' y='1618.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='70.0' y='1618.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='85.0' y='1618.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='40' y='1656' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пробелы: </text>
+<text x='120.5' y='1656' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>13</text>
+<path d='M45.0,1663.0 L51.0,1674.0 L39.0,1674.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<path d='M60.0,1663.0 L66.0,1674.0 L54.0,1674.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<path d='M75.0,1675.0 L81.0,1664.0 L69.0,1664.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<path d='M90.0,1675.0 L96.0,1664.0 L84.0,1664.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<path d='M105.0,1675.0 L111.0,1664.0 L99.0,1664.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<rect x='115.0' y='1664.0' width='10' height='10' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<circle cx='135.0' cy='1669.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='150.0' cy='1669.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='165.0' cy='1669.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='180.0' cy='1669.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='195.0' cy='1669.0' r='5' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<circle cx='210.0' cy='1669.0' r='5' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<circle cx='225.0' cy='1669.0' r='5' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<rect x='24' y='1714' width='432' height='147' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='40' y='1740' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>8. ASRP.art</text>
+<text x='40' y='1765' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>игроки: </text>
+<text x='107.0' y='1765' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='700'>0</text>
+<text x='40' y='1785' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>строк игроков не процитировано</text>
+<text x='40' y='1811' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пробелы: </text>
+<text x='120.5' y='1811' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>5</text>
+<path d='M45.0,1818.0 L51.0,1824.0 L45.0,1830.0 L39.0,1824.0 Z' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<path d='M60.0,1830.0 L66.0,1819.0 L54.0,1819.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<rect x='70.0' y='1819.0' width='10' height='10' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<circle cx='90.0' cy='1824.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='105.0' cy='1824.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='24' y='1869' width='432' height='172' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='40' y='1895' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>9. ASRP.drift, ASRP.dance и корпоративное</text>
+<text x='40' y='1916' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>оздоровление</text>
+<text x='40' y='1941' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>игроки: </text>
+<text x='107.0' y='1941' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>4</text>
+<rect x='40.0' y='1953.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='55.0' y='1953.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='70.0' y='1953.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='85.0' y='1953.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='40' y='1991' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пробелы: </text>
+<text x='120.5' y='1991' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>4</text>
+<rect x='40.0' y='1999.0' width='10' height='10' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<circle cx='60.0' cy='2004.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='75.0' cy='2004.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='90.0' cy='2004.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='24' y='2049' width='432' height='208' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='40' y='2075' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>10. Исследовательские услуги и</text>
+<text x='40' y='2096' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>B2B-вертикали из TARGET_MARKETS.md</text>
+<text x='40' y='2121' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>игроки: </text>
+<text x='107.0' y='2121' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>37</text>
+<rect x='40.0' y='2133.0' width='10' height='10' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<rect x='55.0' y='2133.0' width='10' height='10' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<rect x='70.0' y='2133.0' width='10' height='10' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<rect x='85.0' y='2133.0' width='10' height='10' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<rect x='100.0' y='2133.0' width='10' height='10' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<rect x='115.0' y='2133.0' width='10' height='10' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<rect x='130.0' y='2133.0' width='10' height='10' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<rect x='145.0' y='2133.0' width='10' height='10' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<rect x='160.0' y='2133.0' width='10' height='10' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<rect x='175.0' y='2133.0' width='10' height='10' fill='#ff6b6b' stroke='#ff6b6b' stroke-width='2'/>
+<rect x='190.0' y='2133.0' width='10' height='10' fill='#ff6b6b' stroke='#ff6b6b' stroke-width='2'/>
+<path d='M210.0,2132.0 L216.0,2138.0 L210.0,2144.0 L204.0,2138.0 Z' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<path d='M225.0,2132.0 L231.0,2138.0 L225.0,2144.0 L219.0,2138.0 Z' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<path d='M240.0,2132.0 L246.0,2138.0 L240.0,2144.0 L234.0,2138.0 Z' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<rect x='250.0' y='2133.0' width='10' height='10' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<rect x='265.0' y='2133.0' width='10' height='10' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<rect x='280.0' y='2133.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='295.0' y='2133.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='310.0' y='2133.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='325.0' y='2133.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='340.0' y='2133.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='355.0' y='2133.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='370.0' y='2133.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='385.0' y='2133.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='400.0' y='2133.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='415.0' y='2133.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='40.0' y='2151.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='55.0' y='2151.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='70.0' y='2151.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='85.0' y='2151.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='100.0' y='2151.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='115.0' y='2151.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='130.0' y='2151.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='145.0' y='2151.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='160.0' y='2151.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='175.0' y='2151.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<rect x='190.0' y='2151.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='40' y='2189' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пробелы: </text>
+<text x='120.5' y='2189' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>35</text>
+<path d='M45.0,2196.0 L51.0,2202.0 L45.0,2208.0 L39.0,2202.0 Z' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<path d='M60.0,2196.0 L66.0,2207.0 L54.0,2207.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<path d='M75.0,2196.0 L81.0,2207.0 L69.0,2207.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<path d='M90.0,2196.0 L96.0,2207.0 L84.0,2207.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<path d='M105.0,2196.0 L111.0,2207.0 L99.0,2207.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<path d='M120.0,2196.0 L126.0,2207.0 L114.0,2207.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<path d='M135.0,2196.0 L141.0,2207.0 L129.0,2207.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<path d='M150.0,2196.0 L156.0,2207.0 L144.0,2207.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<path d='M165.0,2196.0 L171.0,2207.0 L159.0,2207.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<path d='M180.0,2196.0 L186.0,2207.0 L174.0,2207.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2' stroke-linejoin='round'/>
+<path d='M195.0,2208.0 L201.0,2197.0 L189.0,2197.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<rect x='205.0' y='2197.0' width='10' height='10' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<rect x='220.0' y='2197.0' width='10' height='10' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<rect x='235.0' y='2197.0' width='10' height='10' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<circle cx='255.0' cy='2202.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='270.0' cy='2202.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='285.0' cy='2202.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='300.0' cy='2202.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='315.0' cy='2202.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='330.0' cy='2202.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='345.0' cy='2202.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='360.0' cy='2202.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='375.0' cy='2202.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='390.0' cy='2202.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='405.0' cy='2202.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='420.0' cy='2202.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='45.0' cy='2220.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='60.0' cy='2220.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='75.0' cy='2220.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='90.0' cy='2220.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='105.0' cy='2220.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='120.0' cy='2220.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='135.0' cy='2220.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='150.0' cy='2220.0' r='5' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<circle cx='165.0' cy='2220.0' r='5' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<line x1='24.0' y1='2265.0' x2='456.0' y2='2265.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='2289' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: строки игроков и пробелов,</text>
+<text x='24' y='2310' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>процитированные в каждом разделе</text>
+<text x='24' y='2331' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>PRODUCT_SEGMENTS.md, по записанному исходу и по</text>
+<text x='24' y='2352' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>результату пробела; реестры MARKET_GAPS.csv,</text>
+<text x='24' y='2373' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>MARKET_PLAYERS.csv (id R1-G01…R1-G04, R1-G06,</text>
+<text x='24' y='2394' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-G11, R1-P01…R1-P03, R1-P06, R1-P09…R1-P11,</text>
+<text x='24' y='2415' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-P14, R1-P18, R10-G01, R10-G03, R10-P02,</text>
+<text x='24' y='2436' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R11-G03, R11-G04, R11-G13, R11-G14, R11-P05,</text>
+<text x='24' y='2457' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R11-P11, R11-P13, R12-G08, R12-G09, R12-G14,</text>
+<text x='24' y='2478' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-G17, R13-G03, R13-G05, R13-G08, R13-G12,</text>
+<text x='24' y='2499' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R13-P03, R13-P08, R14-G02, R14-G05, R14-G06,</text>
+<text x='24' y='2520' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R14-G08, R14-G09, R14-P09, R15-G02, R15-G07,</text>
+<text x='24' y='2541' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R15-G08, R15-G10, R15-G12, R15-G15, R17-P02,</text>
+<text x='24' y='2562' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R18-G01, R18-P04, R18-P12, R18-P15, R2-G01,</text>
+<text x='24' y='2583' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R2-G03, R2-G25, R2-P01, R2-P03, R2-P04, R20-G06,</text>
+<text x='24' y='2604' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R21-G07…R21-G09, R22-P09, R22-P10,</text>
+<text x='24' y='2625' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R23-G02…R23-G04, R23-G06, R25-G04, R26-G06,</text>
+<text x='24' y='2646' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R27-G01, R27-P04, R28-G03, R29-G01, R29-G06,</text>
+<text x='24' y='2667' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-G07, R3-G15, R3-G19, R3-G21, R3-P01,</text>
+<text x='24' y='2688' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P03…R3-P08, R3-P14, R30-G07, R30-G09,</text>
+<text x='24' y='2709' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R31-G02, R31-G04, R4-G01, R4-G02, R4-G13, R4-G14,</text>
+<text x='24' y='2730' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R4-G21, R4-P01, R4-P07, R4-P18, R5-G01, R5-G07,</text>
+<text x='24' y='2751' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-G14, R5-G16, R5-P01, R5-P02, R5-P04, R6-G06,</text>
+<text x='24' y='2772' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R6-G10, R6-G13, R6-G14, R6-P01, R6-P03, R6-P04,</text>
+<text x='24' y='2793' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R6-P19, R7-G01, R7-G03, R7-G06, R7-G08, R7-G10,</text>
+<text x='24' y='2814' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R7-G14, R7-G16, R7-G23, R7-P04, R7-P16…R7-P18,</text>
+<text x='24' y='2835' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R7-P21, R8-G04, R8-G10, R8-G12, R8-G14, R8-G15,</text>
+<text x='24' y='2856' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R8-P10, R8-P16, R9-G08, R9-G10, R9-G11, R9-G14,</text>
+<text x='24' y='2877' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R9-G15, R9-P02); получено 2026-12-07 и</text>
+<text x='24' y='2898' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08.</text>
+<text x='24' y='2919' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - прочитанные строки по статусу:</text>
+<text x='24' y='2940' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>VERIFIED: 45; SECONDARY: 7.</text>
+</g>
+</svg>

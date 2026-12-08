@@ -60,23 +60,21 @@
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
-| Statement on this page | Evidence | Status |
-|---|---|---|
-| U.S. Department of Energy / Los Alamos was the first federal reader of the UAP repository, within hours of publication, from a tracked federal IP range | none on this page; GitHub does not expose reader IP addresses to repository owners, so the claim cannot be checked by a reader | **NOT VERIFIED** |
-| DoE / Los Alamos historically commissioned IBM-supercomputer simulations on UAP-adjacent research | none on this page; no source cited | **NOT VERIFIED** |
-| UAP_Reverse_Engineering_Study repository is published | GitHub URL returned 200 on 2026-11-17 | **VERIFIED** |
-| V. Ovseannicova reproduced the protocol on blood plasma; unified public repository | Hyperbolic_Field_BloodPlasma_Study returned 200 on 2026-11-17, so the repository exists; the reproduction itself is the project's statement | **STATED** |
-| Cortical Labs did not respond at first, then engaged after the LinkedIn post, and negotiations are ongoing (reviewing the study) | none on this page; no post URL, message or statement from Cortical Labs | **NOT VERIFIED** |
-| GFS early flag on tactical nuclear weapon use "matched subsequent public events" | none on this page; no dated forecast, no event named, gfs-model repository returned 404 | **NOT VERIFIED** |
-| Additional disclosure-class signals are under observation | none on this page; no signal named | **NOT VERIFIED** |
-| Agricultural Day-4 signal: double-blind activation, irradiated seeds show more volume and moisture than control | Hyperbolic_Field_Agricultural_Study returned 200; data and blinding not re-checked | **STATED** |
-| +10% soybean yield gives food for about 100 k more people per 1 M baseline (estimate) | none on this page; an estimate with no stated inputs | **NOT VERIFIED** |
-| `chernobrov-archive` inside the UAP study cross-references Chernobrov's field data and instrument measurements | UAP study repository public (200); archive contents not re-checked | **STATED** |
-| Lazar worked on intact UAP craft; Chernobrov documented time-dilation apparatus with measured deviations; the founder moved to Baikonur to continue the trail | none on this page; no source for Lazar's work or Chernobrov's measurements | **NOT VERIFIED** |
-| GFS presented at the Theta Network Hackathon, Berlin, 11 Sep 2025 | none on this page; no programme, photo or link | **NOT VERIFIED** |
-| GFS submitted to Industry 4.0 Pitch Battle (AstanaHub, Digital Bridge 2025) and did not pass selection; "application documented on project page" | none on this page; the project page is not linked | **NOT VERIFIED** |
-| Executives of a financial institution acquired DAAT crystals (testing phase, institution undisclosed) | none on this page | **NOT VERIFIED** |
-| Individual wearers include persons from the Forbes list (Telegram post of 2026-04-20, 288 views, 2 forwards; names not disclosed) | no link to the post on this page | **NOT VERIFIED** |
-| A reader bought a neurointerface device through an ASRP.media banner and ASRP received the affiliate commission | none on this page; no commission record | **NOT VERIFIED** |
-| On 22 Aug 2025 the CEO contacted NIH/NCI about NCI SBIR notice 75N91025R00005; eCPS registration completed 2 Oct 2025 ("screenshot on file") | the notice ID appears only in project files, not in a public source; no screenshot or letter in this repository | **NOT VERIFIED** |
-| NCI cancelled solicitation 75N91025R00005 system-wide in Oct 2025 after SBIR/STTR authorization expired on 1 Oct 2025, not on merit | none on this page; no link to the NCI notice or a public report | **NOT VERIFIED** |
+- **NOT VERIFIED** · U.S. Department of Energy / Los Alamos was the first federal reader of the UAP repository, within hours of publication, from a tracked federal IP range<br>*Evidence:* none on this page; GitHub does not expose reader IP addresses to repository owners, so the claim cannot be checked by a reader
+- **NOT VERIFIED** · DoE / Los Alamos historically commissioned IBM-supercomputer simulations on UAP-adjacent research<br>*Evidence:* none on this page; no source cited
+- **VERIFIED** · UAP_Reverse_Engineering_Study repository is published<br>*Evidence:* GitHub URL returned 200 on 2026-11-17
+- **STATED** · V. Ovseannicova reproduced the protocol on blood plasma; unified public repository<br>*Evidence:* Hyperbolic_Field_BloodPlasma_Study returned 200 on 2026-11-17, so the repository exists; the reproduction itself is the project's statement
+- **NOT VERIFIED** · Cortical Labs did not respond at first, then engaged after the LinkedIn post, and negotiations are ongoing (reviewing the study)<br>*Evidence:* none on this page; no post URL, message or statement from Cortical Labs
+- **NOT VERIFIED** · GFS early flag on tactical nuclear weapon use "matched subsequent public events"<br>*Evidence:* none on this page; no dated forecast, no event named, gfs-model repository returned 404
+- **NOT VERIFIED** · Additional disclosure-class signals are under observation<br>*Evidence:* none on this page; no signal named
+- **STATED** · Agricultural Day-4 signal: double-blind activation, irradiated seeds show more volume and moisture than control<br>*Evidence:* Hyperbolic_Field_Agricultural_Study returned 200; data and blinding not re-checked
+- **NOT VERIFIED** · +10% soybean yield gives food for about 100 k more people per 1 M baseline (estimate)<br>*Evidence:* none on this page; an estimate with no stated inputs
+- **STATED** · `chernobrov-archive` inside the UAP study cross-references Chernobrov's field data and instrument measurements<br>*Evidence:* UAP study repository public (200); archive contents not re-checked
+- **NOT VERIFIED** · Lazar worked on intact UAP craft; Chernobrov documented time-dilation apparatus with measured deviations; the founder moved to Baikonur to continue the trail<br>*Evidence:* none on this page; no source for Lazar's work or Chernobrov's measurements
+- **NOT VERIFIED** · GFS presented at the Theta Network Hackathon, Berlin, 11 Sep 2025<br>*Evidence:* none on this page; no programme, photo or link
+- **NOT VERIFIED** · GFS submitted to Industry 4.0 Pitch Battle (AstanaHub, Digital Bridge 2025) and did not pass selection; "application documented on project page"<br>*Evidence:* none on this page; the project page is not linked
+- **NOT VERIFIED** · Executives of a financial institution acquired DAAT crystals (testing phase, institution undisclosed)<br>*Evidence:* none on this page
+- **NOT VERIFIED** · Individual wearers include persons from the Forbes list (Telegram post of 2026-04-20, 288 views, 2 forwards; names not disclosed)<br>*Evidence:* no link to the post on this page
+- **NOT VERIFIED** · A reader bought a neurointerface device through an ASRP.media banner and ASRP received the affiliate commission<br>*Evidence:* none on this page; no commission record
+- **NOT VERIFIED** · On 22 Aug 2025 the CEO contacted NIH/NCI about NCI SBIR notice 75N91025R00005; eCPS registration completed 2 Oct 2025 ("screenshot on file")<br>*Evidence:* the notice ID appears only in project files, not in a public source; no screenshot or letter in this repository
+- **NOT VERIFIED** · NCI cancelled solicitation 75N91025R00005 system-wide in Oct 2025 after SBIR/STTR authorization expired on 1 Oct 2025, not on merit<br>*Evidence:* none on this page; no link to the NCI notice or a public report

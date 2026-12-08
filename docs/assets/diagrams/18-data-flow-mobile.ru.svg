@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1747" width="480" height="1747" role="img" aria-labelledby="t d">
+<title id="t">Поток данных ASRP: сырые биосигналы → аналитика → результаты</title>
+<desc id="d">Источники сырых данных: курсы Arcanum12th (экстрасенсорное восприятие, расширенное когнитивное восприятие, ТОРО, бодибилдинг и т. д.; студенты загружают при записи генетику, ЭЭГ, КГР, показатели ВНС, анализы) и Arcanum12th_BOT (дневник снов, биосенсорный поток, гео-распределённый, пользователи по всему миру). Сырые биоданные и поток снов и биосенсоров идут в аналитический слой (AI-классификация, поиск паттернов, Kapustin Dream Match Search AI Model, Banchenko Algorithm Extended). Результаты: научные публикации (ResearchGate и журнальные статьи, 8 канонических работ), прогнозы GFS (геополитика, рынки, геофизические события; продаются B2G, B2B, B2C через ASRP Market) и GMS-токены (ментальные объекты на QRL, устойчивые нейропаттерны ЭЭГ / МЭГ / фМРТ, токенизированные состояния сознания; торгуются на ASRP.exchange / ASRP Market / stock.asrp.*). Результаты прогнозов поступают в субстрат рейтингов Kapusta (мотивация, стимуляция, фильтрация), который даёт обратную связь: продвижение контрибьюторов, фильтрация прогнозов, мотивация биодатчиков. Документировано в патенте GFS.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1747' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · ПОТОК ДАННЫХ</text>
+<text x='16' y='66' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Поток данных ASRP</text>
+<text x='16' y='88' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Сырые биосигналы → аналитика → результаты</text>
+<rect x='12' y='118' width='428' height='344' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#34d399'/>
+<text x='28' y='146' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#34d399' text-anchor='start' font-weight='800' letter-spacing='0.6'>СЫРЫЕ ДАННЫЕ</text>
+<rect x='28' y='158' width='396' height='161' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='42' y='189.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Arcanum12th — курсы</text>
+<text x='42' y='212.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Экстрасенсорное восприятие ·</text>
+<text x='42' y='235.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Расширенное когнитивное восприятие ·</text>
+<text x='42' y='258.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ТОРО · бодибилдинг · и т. д.</text>
+<text x='42' y='281.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Студенты загружают при записи:</text>
+<text x='42' y='304.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Генетика · ЭЭГ · КГР · ВНС · Анализы</text>
+<rect x='28' y='335' width='396' height='115' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='42' y='366.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Arcanum12th_BOT</text>
+<text x='42' y='389.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Дневник снов · Биосенсорный поток ·</text>
+<text x='42' y='412.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Гео-распределённый</text>
+<text x='42' y='435.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Пользователи по всему миру</text>
+<rect x='28' y='540' width='396' height='116' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='42' y='572.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Аналитический слой</text>
+<text x='42' y='595.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>AI-классификация + поиск паттернов</text>
+<text x='42' y='618.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Kapustin Dream Match Search AI Model</text>
+<text x='42' y='641.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Banchenko Algorithm Extended</text>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M24.0,238.5 L20.0,238.5 L20.0,501.0 L60.0,501.0 L60.0,536.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='72' y='495.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>сырые биоданные</text>
+<path d='M300.0,453.0 L300.0,536.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='312' y='493.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>сны +</text>
+<text x='312' y='510.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>биосенсорный</text>
+<text x='312' y='527.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>поток</text>
+<rect x='12' y='690' width='428' height='580' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffcf5c'/>
+<text x='28' y='718' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='800' letter-spacing='0.6'>РЕЗУЛЬТАТЫ</text>
+<rect x='28' y='764' width='396' height='115' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='42' y='795.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Научные публикации</text>
+<text x='42' y='818.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ResearchGate + журнальные статьи (см.</text>
+<text x='42' y='841.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>полный список публикаций — 8</text>
+<text x='42' y='864.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>канонических работ)</text>
+<rect x='28' y='919' width='396' height='138' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='42' y='950.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Прогнозы GFS</text>
+<text x='42' y='973.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Геополитика · Рынки · Геофизические</text>
+<text x='42' y='996.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>события</text>
+<text x='42' y='1019.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Продаются B2G, B2B, B2C через ASRP</text>
+<text x='42' y='1042.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Market</text>
+<rect x='28' y='1097' width='396' height='161' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='42' y='1128.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>GMS-токены</text>
+<text x='42' y='1151.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Ментальные объекты на QRL · Устойчивые</text>
+<text x='42' y='1174.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>нейропаттерны (ЭЭГ / МЭГ / фМРТ) ·</text>
+<text x='42' y='1197.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Токенизированные состояния сознания</text>
+<text x='42' y='1220.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Торгуются на ASRP.exchange / ASRP Market</text>
+<text x='42' y='1243.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>/ stock.asrp.*</text>
+<path d='M24.0,598.0 L20.0,598.0 L20.0,742.0 L90.0,742.0 L90.0,760.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='102' y='755' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>черновики статей</text>
+<path d='M24.0,598.0 L20.0,598.0 L20.0,897.0 L90.0,897.0 L90.0,915.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='102' y='910' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>кандидаты в прогнозы</text>
+<path d='M24.0,598.0 L20.0,598.0 L20.0,1075.0 L90.0,1075.0 L90.0,1093.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='102' y='1088' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>объективные состояния</text>
+<rect x='12' y='1334' width='428' height='339' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#a78bfa'/>
+<text x='28' y='1362' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#a78bfa' text-anchor='start' font-weight='800' letter-spacing='0.6'>РЕЙТИНГИ</text>
+<rect x='28' y='1378' width='396' height='183' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='42' y='1409.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Субстрат рейтингов: мотивация,</text>
+<text x='42' y='1431.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>стимуляция, фильтрация</text>
+<text x='42' y='1454.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Точность прогноза ↑ → статус</text>
+<text x='42' y='1477.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>контрибьютора ↑, больше Kapusta</text>
+<text x='42' y='1500.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Точность прогноза ↓ → статус</text>
+<text x='42' y='1523.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>контрибьютора ↓</text>
+<text x='42' y='1546.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Документировано в патенте GFS</text>
+<text x='28' y='1597' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='start' font-weight='600'>фильтрация прогнозов</text>
+<defs><marker id='ma78bfa' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a78bfa'/></marker></defs>
+<path d='M238.3,1592.0 L448.0,1592.0 L448.0,598.0 L428.0,598.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<text x='28' y='1627' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='start' font-weight='600'>мотивация датчиков</text>
+<path d='M222.9,1622.0 L458.0,1622.0 L458.0,392.5 L428.0,392.5' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<text x='28' y='1657' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='start' font-weight='600'>продвижение контрибьюторов</text>
+<path d='M310.2,1652.0 L468.0,1652.0 L468.0,238.5 L428.0,238.5' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<path d='M427.0,988.0 L434.0,988.0 L434.0,1302.0 L400.0,1302.0 L400.0,1374.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<text x='390' y='1295.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='end' font-weight='600'>результаты прогнозов</text>
+<line x1='16' y1='1691' x2='56' y2='1691' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'/>
+<text x='66' y='1695' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>данные и результаты</text>
+<line x1='16' y1='1717' x2='56' y2='1717' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'/>
+<text x='66' y='1721' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>обратная связь рейтинга</text>
+</svg>

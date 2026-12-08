@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 983" width="480" height="983" role="img" aria-labelledby="t d">
+<title id="t">DAAT Crystal measurement loop</title>
+<desc id="d">DAAT Crystal (grown in hyperbolic field) is worn by user. The user is measured by four sensors: EEG (gamma / alpha ratio), HRV (heart-brain coherence), GSR (SNS / PNS balance) and Inspira-X (respiratory biosensor). All four go into the ASRP.drift AI (interpretation), which produces Metrics: plus working memory, minus mental noise, plus cognitive load. Metrics lead to Premium B2C + B2B (individuals, executives).</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='983' rx='18' fill='url(#bg)'/>
+
+<text x='16' y='26' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · PRODUCTS</text>
+<text x='16' y='56' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>DAAT Crystal measurement loop</text>
+<text x='16' y='78' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Metrics are target outcomes; full study results are</text>
+<text x='16' y='97' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>pending</text>
+<rect x='36' y='132' width='408' height='70' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='240.0' y='164.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>DAAT Crystal</text>
+<text x='240.0' y='187.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>grown in hyperbolic field</text>
+<rect x='36' y='232' width='408' height='47' rx='12' fill='#0b1430' stroke='#e6ecff' stroke-width='1.6'/>
+<text x='240.0' y='264.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Worn by user</text>
+<rect x='36' y='303' width='408' height='70' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='50' y='335.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>EEG</text>
+<text x='50' y='358.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>gamma / alpha ratio</text>
+<rect x='36' y='387' width='408' height='70' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='50' y='419.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>HRV</text>
+<text x='50' y='442.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>heart-brain coherence</text>
+<rect x='36' y='471' width='408' height='70' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
+<text x='50' y='503.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>GSR</text>
+<text x='50' y='526.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>SNS / PNS balance</text>
+<rect x='36' y='555' width='408' height='70' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='50' y='587.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Inspira-X</text>
+<text x='50' y='610.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>respiratory biosensor</text>
+<rect x='36' y='651' width='408' height='70' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='240.0' y='683.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>ASRP.drift AI</text>
+<text x='240.0' y='706.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>data readout</text>
+<rect x='36' y='751' width='408' height='116' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='240.0' y='783.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Metrics</text>
+<text x='240.0' y='806.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>+ working memory</text>
+<text x='240.0' y='829.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>− mental noise</text>
+<text x='240.0' y='852.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>+ cognitive load</text>
+<rect x='36' y='897' width='408' height='70' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='240.0' y='929.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Premium B2C + B2B</text>
+<text x='240.0' y='952.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>individuals · executives</text>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M240.0,205.0 L240.0,228.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M32.0,255.5 L18.0,255.5 L18.0,338.0 L32.0,338.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M32.0,255.5 L18.0,255.5 L18.0,422.0 L32.0,422.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M32.0,255.5 L18.0,255.5 L18.0,506.0 L32.0,506.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M32.0,255.5 L18.0,255.5 L18.0,590.0 L32.0,590.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M447.0,338.0 L462.0,338.0 L462.0,686.0 L448.0,686.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M447.0,422.0 L462.0,422.0 L462.0,686.0 L448.0,686.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M447.0,506.0 L462.0,506.0 L462.0,686.0 L448.0,686.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M447.0,590.0 L462.0,590.0 L462.0,686.0 L448.0,686.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M240.0,724.0 L240.0,747.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M240.0,870.0 L240.0,893.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+</svg>

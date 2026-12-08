@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3009" width="480" height="3009" role="img" aria-labelledby="t d">
+<title id="t">Funding routes for the three entities</title>
+<desc id="d">Funding routes for the three entities. Ceilings are printed in three currencies and are not converted: $2.24 M per SBIR Phase II award (US), an EIC grant component up to €2.5 M (UK route), KZT 250 M per Science Fund project (Kazakhstan). Success rates, printed or computed from printed counts, run from 2% (QazInnovations stage 1, 2024) to 27.7% (Science Committee grant competitions, 2022-2025).</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='3009' rx='18' fill='url(#bg)'/>
+
+<text x='16.0' y='26.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.2'>FUNDING ROUTES</text>
+<text x='16.0' y='57.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#e6ecff' text-anchor='start' font-weight='700'>Funding routes for the three entities</text>
+<text x='16.0' y='78.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Own-currency amounts; success rates printed or counted</text>
+<line x1='16.0' y1='91.0' x2='464.0' y2='91.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16.0' y='117.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Ceilings are printed in three currencies and are not</text>
+<text x='16.0' y='138.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>converted: $2.24 M per SBIR Phase II award (US), an</text>
+<text x='16.0' y='159.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>EIC grant component up to €2.5 M (UK route), KZT</text>
+<text x='16.0' y='180.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>250 M per Science Fund project (Kazakhstan).</text>
+<text x='16.0' y='201.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Success rates, printed or computed from printed</text>
+<text x='16.0' y='222.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>counts, run from 2% (QazInnovations stage 1, 2024)</text>
+<text x='16.0' y='243.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>to 27.7% (Science Committee grant competitions,</text>
+<text x='16.0' y='264.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>2022-2025).</text>
+<rect x='16.0' y='279.0' width='448.0' height='387.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1.4'/>
+<text x='28.0' y='313.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>US entity</text>
+<text x='28.0' y='332.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD (the joint call also in GBP, not converted); ceilings per</text>
+<text x='28.0' y='350.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>award or money per call; not budgets</text>
+<text x='28.0' y='377.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>SBIR/STTR Phase I: largest award without an SBA</text>
+<text x='28.0' y='398.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>waiver</text>
+<text x='28.0' y='429.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#4ecdc4' text-anchor='start' font-weight='800'>$335,937</text>
+<text x='28.0' y='452.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-122 · as of 2026-10-16 · VERIFIED</text>
+<text x='28.0' y='481.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>SBIR/STTR Phase II: largest award without an</text>
+<text x='28.0' y='502.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>SBA waiver</text>
+<text x='28.0' y='533.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#4ecdc4' text-anchor='start' font-weight='800'>$2.24 M</text>
+<text x='28.0' y='556.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-123 · as of 2026-10-16 · VERIFIED</text>
+<text x='28.0' y='585.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Space Florida + UK Space Agency joint call</text>
+<text x='28.0' y='606.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>$200,000 + £150,000 in total, up to two projects;</text>
+<text x='28.0' y='627.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>per project up to $100,000 + £75,000</text>
+<text x='28.0' y='645.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-037 · page read 2026-12-08 · VERIFIED</text>
+<rect x='16.0' y='678.0' width='448.0' height='627.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1.4'/>
+<text x='28.0' y='712.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>UK entity</text>
+<text x='28.0' y='731.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>GBP and EUR, not converted; caps of different kinds</text>
+<text x='28.0' y='758.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>SEIS: most a company may raise under the scheme</text>
+<text x='28.0' y='789.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#4ecdc4' text-anchor='start' font-weight='800'>£250,000</text>
+<text x='28.0' y='812.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-016 · page read 2026-12-08 · VERIFIED</text>
+<text x='28.0' y='841.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Innovate UK: minimal financial assistance cap,</text>
+<text x='28.0' y='862.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>rolling 3 financial years</text>
+<text x='28.0' y='893.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#4ecdc4' text-anchor='start' font-weight='800'>£315,000</text>
+<text x='28.0' y='916.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-018 · page read 2026-12-08 · VERIFIED</text>
+<text x='28.0' y='945.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>EIC Accelerator (UK via Horizon Europe</text>
+<text x='28.0' y='966.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>association): grant component, up to</text>
+<text x='28.0' y='997.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#4ecdc4' text-anchor='start' font-weight='800'>€2.5 M</text>
+<text x='28.0' y='1020.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-085 · 2026 · VERIFIED</text>
+<text x='28.0' y='1049.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>EIC Fund equity per company</text>
+<text x='28.0' y='1070.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>between €0.5 M and €10 M</text>
+<text x='28.0' y='1088.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-086 · 2026 · VERIFIED</text>
+<text x='28.0' y='1117.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>EIC Accelerator: applications and selections</text>
+<text x='28.0' y='1138.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>923 full applications for the Oct 2025 cut-off</text>
+<text x='28.0' y='1159.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>(R22-078). 61 companies selected in the round</text>
+<text x='28.0' y='1180.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>announced 17 Feb 2026, cut-off not printed</text>
+<text x='28.0' y='1201.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>(R22-081); they requested €467 M (R22-082).</text>
+<text x='28.0' y='1219.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-078, R22-081, R22-082 · VERIFIED</text>
+<text x='28.0' y='1246.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>No success rate is printed in the UK-route rows; the 923</text>
+<text x='28.0' y='1265.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>and the 61 come from different EIC pages and are not</text>
+<text x='28.0' y='1284.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>divided here.</text>
+<rect x='16.0' y='1317.0' width='448.0' height='342.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1.4'/>
+<text x='28.0' y='1351.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Kazakhstan entity</text>
+<text x='28.0' y='1370.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>KZT, not converted; ceilings per grant; per cent</text>
+<text x='28.0' y='1397.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>QazInnovations innovation grant, stage 2: up to</text>
+<text x='28.0' y='1428.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#4ecdc4' text-anchor='start' font-weight='800'>KZT 80 M</text>
+<text x='28.0' y='1451.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-024 · page read 2026-12-08 · VERIFIED</text>
+<text x='28.0' y='1480.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Science Fund: largest grant per project</text>
+<text x='28.0' y='1511.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#4ecdc4' text-anchor='start' font-weight='800'>KZT 250 M</text>
+<text x='28.0' y='1534.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-030 · 2026-2028 competition · VERIFIED</text>
+<text x='28.0' y='1563.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Science Fund: co-financing required from an existing</text>
+<text x='28.0' y='1584.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>company, at least</text>
+<text x='28.0' y='1615.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#4ecdc4' text-anchor='start' font-weight='800'>45%</text>
+<text x='28.0' y='1638.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-032 · 2026-2028 competition · VERIFIED</text>
+<rect x='16.0' y='1671.0' width='448.0' height='489.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1.4'/>
+<text x='28.0' y='1705.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>US: NIH research project grants, success</text>
+<text x='28.0' y='1729.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>rate</text>
+<text x='28.0' y='1748.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>% of competing applications funded, all NIH (not SBIR only);</text>
+<text x='28.0' y='1766.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>scale 0-100%</text>
+<text x='28.0' y='1793.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>FY2021</text>
+<text x='28.0' y='1811.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-135 · VERIFIED</text>
+<rect x='28.0' y='1818.0' width='69.8' height='20.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='105.8' y='1834.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>19.1%</text>
+<text x='28.0' y='1868.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>FY2022</text>
+<text x='28.0' y='1886.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-139 · VERIFIED</text>
+<rect x='28.0' y='1893.0' width='75.6' height='20.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='111.6' y='1909.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>20.7%</text>
+<text x='28.0' y='1943.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>FY2023</text>
+<text x='28.0' y='1961.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-143 · VERIFIED</text>
+<rect x='28.0' y='1968.0' width='77.8' height='20.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='113.8' y='1984.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>21.3%</text>
+<text x='28.0' y='2018.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>FY2024</text>
+<text x='28.0' y='2036.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-147 · VERIFIED</text>
+<rect x='28.0' y='2043.0' width='67.6' height='20.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='103.6' y='2059.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>18.5%</text>
+<text x='28.0' y='2093.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>FY2025</text>
+<text x='28.0' y='2111.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-151 · VERIFIED · whole per cent in the file</text>
+<rect x='28.0' y='2118.0' width='49.6' height='20.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='85.6' y='2134.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>13%</text>
+<rect x='16.0' y='2172.0' width='448.0' height='543.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78' stroke-width='1.4'/>
+<text x='28.0' y='2206.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Kazakhstan: share of applications that got</text>
+<text x='28.0' y='2230.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>money</text>
+<text x='28.0' y='2249.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>% of applications; QazInnovations shares are our division of the</text>
+<text x='28.0' y='2267.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>printed counts; stage-2 applicants have passed stage 1;</text>
+<text x='28.0' y='2285.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>programmes differ (named per bar); one 0-100% scale for</text>
+<text x='28.0' y='2303.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>reading only</text>
+<text x='28.0' y='2330.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>QazInnovations stage 1, 2023</text>
+<text x='28.0' y='2348.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>21 of 268 · R29-027 · VERIFIED</text>
+<rect x='28.0' y='2355.0' width='29.4' height='20.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='65.4' y='2371.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>7.8%</text>
+<text x='28.0' y='2405.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>QazInnovations stage 1, 2024</text>
+<text x='28.0' y='2423.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>20 of 990 · R29-026 · VERIFIED</text>
+<rect x='28.0' y='2430.0' width='7.8' height='20.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='43.8' y='2446.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>2%</text>
+<text x='28.0' y='2480.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>QazInnovations stage 2, 2023</text>
+<text x='28.0' y='2498.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>7 of 33 · R29-029 · VERIFIED</text>
+<rect x='28.0' y='2505.0' width='77.5' height='20.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='113.5' y='2521.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>21.2%</text>
+<text x='28.0' y='2555.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>QazInnovations stage 2, 2024</text>
+<text x='28.0' y='2573.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>5 of 115 · R29-028 · VERIFIED</text>
+<rect x='28.0' y='2580.0' width='16.2' height='20.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='52.2' y='2596.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>4.3%</text>
+<text x='28.0' y='2630.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Science Committee grant competitions, 2022-2025</text>
+<text x='28.0' y='2648.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2,121 of 7,659 projects · R22-117, R22-118, R22-119 ·</text>
+<text x='28.0' y='2666.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='28.0' y='2673.0' width='101.2' height='20.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='137.2' y='2689.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>27.7%</text>
+<line x1='16.0' y1='2729.0' x2='464.0' y2='2729.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16.0' y='2754.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: Space Florida; SBIR.gov (SBA); European Innovation</text>
+<text x='16.0' y='2772.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Council; HMRC / GOV.UK; UKRI; QazInnovations (KZ route); Science</text>
+<text x='16.0' y='2790.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Fund JSC, Competition documentation 2026-2028; NIH Office of</text>
+<text x='16.0' y='2808.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Extramural Research (RePORT); Committee of Science, Ministry of</text>
+<text x='16.0' y='2826.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Science and Higher Education of Kazakhstan (rows R22-078,</text>
+<text x='16.0' y='2844.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-081, R22-082, R22-085, R22-086, R22-117…R22-119,</text>
+<text x='16.0' y='2862.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-122, R22-123, R22-135, R22-139, R22-143, R22-147,</text>
+<text x='16.0' y='2880.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-151, R29-016, R29-018, R29-024, R29-026…R29-030,</text>
+<text x='16.0' y='2898.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-032, R29-037); retrieved 2026-12-08.</text>
+<text x='16.0' y='2920.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - by row status: VERIFIED: R22-078, R22-081,</text>
+<text x='16.0' y='2938.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>R22-082, R22-085, R22-086, R22-117…R22-119, R22-122,</text>
+<text x='16.0' y='2956.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>R22-123, R22-135, R22-139, R22-143, R22-147, R22-151,</text>
+<text x='16.0' y='2974.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>R29-016, R29-018, R29-024, R29-026…R29-030, R29-032,</text>
+<text x='16.0' y='2992.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>R29-037.</text>
+</svg>

@@ -51,28 +51,97 @@ The page is more careful than most pre-revenue valuations, and several of its po
 
 ## 2. Assumptions where a changed wording is proposed
 
-Proposed wording only. Each row lists the rows it rests on. Where a row of the registers is an agency estimate or a secondary copy, the proposed sentence says so.
+Proposed wording only. Each item lists the register rows it rests on. Where a row of the registers is an agency estimate or a secondary copy, the proposed sentence says so.
 
-| # | Line(s) | Currently printed | Proposed wording | Rows |
-|---|---|---|---|---|
-| `1` | `VAL:327` (`BM:4-7`) | `Global sleep economy: $400–600B (pillows, bedding, devices, pharma, food, services)` | "Global sleep economy: no source with a published method supports $400–600B. The only method-publishing figure found is the Global Wellness Institute's 'senses, spaces and sleep' consumer spending, $120.3 billion in 2025 — a different definition." | [R8-034] [D50] [C02] [R8-G01] [R19-G02] |
-| `2` | `VAL:328` (`BM:9-10`) | `NFT market: peaked at $25B (2021), now ~$10B` | "NFT trading volume: $25.1 billion in 2021 on DappRadar's organic-volume definition; CryptoSlam sales volume $8.83 billion in 2024 and about $5.63 billion in 2025 (all second-hand). These are traded values, not marketplace revenue; at a 1.0% platform fee the 2025 fee pool is $56,300,000." | [R9-006] [R9-004] [R9-005] [R9-013] [S07] [C03] [C04] [D54] |
-| `3` | `VAL:326` | `Lucid-dreaming research interest grows 5.6%/yr` | "Lucid-dreaming research publications grew on average 5.60 % a year in Scopus, 1966–2019 (Pepe 2020, read in a secondary copy). This measures research output, not consumer demand." | [R8-049] [C05] |
-| `4` | `VAL:329` | `TDI test 5/18 subjects dreamed the product` | Remove, or mark "not checked: no register row". | none |
-| `5` | `VAL:330` | `Cocoa stock rose ~90% after the Banchenko-Market article` | Remove. If a cocoa line is wanted: "Cocoa prices (World Bank monthly average) rose 21.7 % from Aug to Dec 2023 and 182 % by Apr 2024; no source links the rise to the article." | [D21] [D22] [R4-058] [R4-G01] [C06] |
-| `6` | `VAL:332-341` (`BM:13-85`) | the "ASRP-reachable slices" table | Retitle "Owner judgement — not evidence". Add a column "implied revenue per year": sleep comfort $3,000,000 … $100,000,000; lucid-dreaming education $1,000,000 … $25,000,000; NFT $50,000 … $125,000,000; consciousness tokens $1,000,000 … $200,000,000; GFS $500,000 … $250,000,000; stress $1,000,000 … $50,000,000. Add a sentence that these exceed the page's own revenue lines by one to three orders of magnitude. Replace the sleep-comfort TAM source with the two agency sleep-aids estimates and their caveat; mark the other TAMs "no sourced figure". | [S04] [S05] [D95] [D96] [D97] [D98] [D99] [R8-037] [R8-040] [D49] [R9-024] [C10] [C11] [C12] [C13] [C18] |
-| `7` | `VAL:297`; `FP:87-102` | `Templeton, p 2–5%, EV $96,250` | "John Templeton Foundation — generally does not grant to individuals or for-profit entities; reachable only through a non-profit partner or vehicle. EV $0 for an ASRP company applicant until such a route is named." Recompute the portfolio total. | [R30-117] [R30-118] [R30-116] [D90] [D91] |
-| `8` | `VAL:300` vs `VAL:394` | "pending" vs "systemically cancelled" | Make the two lines agree (an owner fact). Add: "SBIR requires more than 50 % ownership by US citizens or permanent residents and US performance of the work; the applicant's eligibility is not evidenced here." | [R11-003] [R29-012] [R11-001] [R26-019] |
-| `9` | `VAL:145`, `VAL:507`; `CAP:24` | `AAWSAP ~$10M/2yr` | "AAWSAP received $22 million in two appropriations (FY2008 $10M, FY2010 $12 million) and ended in 2012." | [R17-023] [R17-024] [R6-005] [R6-006] [D29] [D93] |
-| `10` | `VAL:36`, `146`, `282`, `388` | `$5–25M per program … AAWSAP-class` | Keep the envelope but add: "The only documented programme of this class totalled $22 million. Small-business routes are capped at $2.58 million (SBIR Phase I + II) and require US majority ownership; the EU Defence Fund excludes non-associated third countries; DARPA's DSO BAA accepts non-US proposers. AARO reported finding no UAP reverse-engineering programmes (second-hand)." | [R17-023] [D74] [R11-003] [R11-012] [R29-046] [R11-014] |
-| `11` | `VAL:401-408` | `median raise ~$30–150K … top decile $1–2M` | "No distribution of raises could be read. Two health / sleep-wearable campaigns raised $650,000 and $438,574 — known successes, not a median. Net of Kickstarter's 5 % fee and 3 % + $0.30 per-pledge processing." | [R9-G02] [R12-G04] [R9-055] [R12-039] [D60] [D68] [R21-023] [R21-024] [D88] |
-| `12` | `VAL:379`; `SM:44` | `Sanity check: base year-1 orders ≈6% of audience — plausible with active marketing` | "Base year-1 units equal about 6.18 % of an assumed 20K audience (owner figure, counting each bar as an order). No conversion benchmark is held in the registers. The base is 89.7 x average Etsy sales per active seller, on the register's mixed perimeter; ASRP's stated sales (owner-stated, not verified) would be 18.0 x that average if confirmed." | [D81] [D59] [D58] [D79] |
-| `13` | `VAL:270-283` | revenue table without costs | Add a note: "Comparable consumer companies spend 22.3 % to 41 % of revenue on sales and marketing; these lines are gross revenue before acquisition cost." Add an "evidence" column pointing to S02 (education), S03 (affiliate), S01 (APC). | [R25-079] [R25-081] [R25-077] [D107] [S01] [S02] [S03] |
-| `14` | `VAL:122` | `pre-seed comparables, fundability-corrected` | Add: "held in the sibling AION model; this repository's market registers contain no pre-seed or seed valuation." | none (see section 4) |
-| `15` | `VAL:348` | `The loop is running today (media is live, banners active …)` | "Media is live; affiliate terms and commission are not located and no affiliate revenue is recorded." (the repository's own money-engine files mark the commission rate UNKNOWN and the affiliate terms "not located") | none in the registers |
-| `16` | `VAL:427` | `first 25 paying subscriptions ≈ +$15–30K/yr` | State the implied $600 … $1,200 per subscription and mark it "assumption — no subscription price in the registers"; give article-fee levels with the indexed-journal caveat. | [D94] [D40] [D39] [R18-062] [S01] |
-| `17` | `VAL:80`, `VAL:280` | `$35K stated` | "`$35K` stated (contracts/prepayments, shipment pending; owner-stated, not verified)", as in `VAL:44`. | none (owner fact) |
-| `18` | `FP:19` | `"ev": 112500` | Correct to 93,750 or remove the stale field: p 0.075 on the midpoint of the envelope gives $93,750, which is the `ev_usd` field. | [D92] |
+**Item `1`** · Line(s): `VAL:327` (`BM:4-7`)
+
+- *Currently printed:* `Global sleep economy: $400–600B (pillows, bedding, devices, pharma, food, services)`
+- *Proposed wording:* "Global sleep economy: no source with a published method supports $400–600B. The only method-publishing figure found is the Global Wellness Institute's 'senses, spaces and sleep' consumer spending, $120.3 billion in 2025 — a different definition."<br>*Register rows it rests on:* [R8-034] [D50] [C02] [R8-G01] [R19-G02]
+
+**Item `2`** · Line(s): `VAL:328` (`BM:9-10`)
+
+- *Currently printed:* `NFT market: peaked at $25B (2021), now ~$10B`
+- *Proposed wording:* "NFT trading volume: $25.1 billion in 2021 on DappRadar's organic-volume definition; CryptoSlam sales volume $8.83 billion in 2024 and about $5.63 billion in 2025 (all second-hand). These are traded values, not marketplace revenue; at a 1.0% platform fee the 2025 fee pool is $56,300,000."<br>*Register rows it rests on:* [R9-006] [R9-004] [R9-005] [R9-013] [S07] [C03] [C04] [D54]
+
+**Item `3`** · Line(s): `VAL:326`
+
+- *Currently printed:* `Lucid-dreaming research interest grows 5.6%/yr`
+- *Proposed wording:* "Lucid-dreaming research publications grew on average 5.60 % a year in Scopus, 1966–2019 (Pepe 2020, read in a secondary copy). This measures research output, not consumer demand."<br>*Register rows it rests on:* [R8-049] [C05]
+
+**Item `4`** · Line(s): `VAL:329`
+
+- *Currently printed:* `TDI test 5/18 subjects dreamed the product`
+- *Proposed wording:* Remove, or mark "not checked: no register row".<br>*Register rows it rests on:* none
+
+**Item `5`** · Line(s): `VAL:330`
+
+- *Currently printed:* `Cocoa stock rose ~90% after the Banchenko-Market article`
+- *Proposed wording:* Remove. If a cocoa line is wanted: "Cocoa prices (World Bank monthly average) rose 21.7 % from Aug to Dec 2023 and 182 % by Apr 2024; no source links the rise to the article."<br>*Register rows it rests on:* [D21] [D22] [R4-058] [R4-G01] [C06]
+
+**Item `6`** · Line(s): `VAL:332-341` (`BM:13-85`)
+
+- *Currently printed:* the "ASRP-reachable slices" table
+- *Proposed wording:* Retitle "Owner judgement — not evidence". Add a column "implied revenue per year": sleep comfort $3,000,000 … $100,000,000; lucid-dreaming education $1,000,000 … $25,000,000; NFT $50,000 … $125,000,000; consciousness tokens $1,000,000 … $200,000,000; GFS $500,000 … $250,000,000; stress $1,000,000 … $50,000,000. Add a sentence that these exceed the page's own revenue lines by one to three orders of magnitude. Replace the sleep-comfort TAM source with the two agency sleep-aids estimates and their caveat; mark the other TAMs "no sourced figure".<br>*Register rows it rests on:* [S04] [S05] [D95] [D96] [D97] [D98] [D99] [R8-037] [R8-040] [D49] [R9-024] [C10] [C11] [C12] [C13] [C18]
+
+**Item `7`** · Line(s): `VAL:297`; `FP:87-102`
+
+- *Currently printed:* `Templeton, p 2–5%, EV $96,250`
+- *Proposed wording:* "John Templeton Foundation — generally does not grant to individuals or for-profit entities; reachable only through a non-profit partner or vehicle. EV $0 for an ASRP company applicant until such a route is named." Recompute the portfolio total.<br>*Register rows it rests on:* [R30-117] [R30-118] [R30-116] [D90] [D91]
+
+**Item `8`** · Line(s): `VAL:300` vs `VAL:394`
+
+- *Currently printed:* "pending" vs "systemically cancelled"
+- *Proposed wording:* Make the two lines agree (an owner fact). Add: "SBIR requires more than 50 % ownership by US citizens or permanent residents and US performance of the work; the applicant's eligibility is not evidenced here."<br>*Register rows it rests on:* [R11-003] [R29-012] [R11-001] [R26-019]
+
+**Item `9`** · Line(s): `VAL:145`, `VAL:507`; `CAP:24`
+
+- *Currently printed:* `AAWSAP ~$10M/2yr`
+- *Proposed wording:* "AAWSAP received $22 million in two appropriations (FY2008 $10M, FY2010 $12 million) and ended in 2012."<br>*Register rows it rests on:* [R17-023] [R17-024] [R6-005] [R6-006] [D29] [D93]
+
+**Item `10`** · Line(s): `VAL:36`, `146`, `282`, `388`
+
+- *Currently printed:* `$5–25M per program … AAWSAP-class`
+- *Proposed wording:* Keep the envelope but add: "The only documented programme of this class totalled $22 million. Small-business routes are capped at $2.58 million (SBIR Phase I + II) and require US majority ownership; the EU Defence Fund excludes non-associated third countries; DARPA's DSO BAA accepts non-US proposers. AARO reported finding no UAP reverse-engineering programmes (second-hand)."<br>*Register rows it rests on:* [R17-023] [D74] [R11-003] [R11-012] [R29-046] [R11-014]
+
+**Item `11`** · Line(s): `VAL:401-408`
+
+- *Currently printed:* `median raise ~$30–150K … top decile $1–2M`
+- *Proposed wording:* "No distribution of raises could be read. Two health / sleep-wearable campaigns raised $650,000 and $438,574 — known successes, not a median. Net of Kickstarter's 5 % fee and 3 % + $0.30 per-pledge processing."<br>*Register rows it rests on:* [R9-G02] [R12-G04] [R9-055] [R12-039] [D60] [D68] [R21-023] [R21-024] [D88]
+
+**Item `12`** · Line(s): `VAL:379`; `SM:44`
+
+- *Currently printed:* `Sanity check: base year-1 orders ≈6% of audience — plausible with active marketing`
+- *Proposed wording:* "Base year-1 units equal about 6.18 % of an assumed 20K audience (owner figure, counting each bar as an order). No conversion benchmark is held in the registers. The base is 89.7 x average Etsy sales per active seller, on the register's mixed perimeter; ASRP's stated sales (owner-stated, not verified) would be 18.0 x that average if confirmed."<br>*Register rows it rests on:* [D81] [D59] [D58] [D79]
+
+**Item `13`** · Line(s): `VAL:270-283`
+
+- *Currently printed:* revenue table without costs
+- *Proposed wording:* Add a note: "Comparable consumer companies spend 22.3 % to 41 % of revenue on sales and marketing; these lines are gross revenue before acquisition cost." Add an "evidence" column pointing to S02 (education), S03 (affiliate), S01 (APC).<br>*Register rows it rests on:* [R25-079] [R25-081] [R25-077] [D107] [S01] [S02] [S03]
+
+**Item `14`** · Line(s): `VAL:122`
+
+- *Currently printed:* `pre-seed comparables, fundability-corrected`
+- *Proposed wording:* Add: "held in the sibling AION model; this repository's market registers contain no pre-seed or seed valuation."<br>*Register rows it rests on:* none (see section 4)
+
+**Item `15`** · Line(s): `VAL:348`
+
+- *Currently printed:* `The loop is running today (media is live, banners active …)`
+- *Proposed wording:* "Media is live; affiliate terms and commission are not located and no affiliate revenue is recorded." (the repository's own money-engine files mark the commission rate UNKNOWN and the affiliate terms "not located")<br>*Register rows it rests on:* none in the registers
+
+**Item `16`** · Line(s): `VAL:427`
+
+- *Currently printed:* `first 25 paying subscriptions ≈ +$15–30K/yr`
+- *Proposed wording:* State the implied $600 … $1,200 per subscription and mark it "assumption — no subscription price in the registers"; give article-fee levels with the indexed-journal caveat.<br>*Register rows it rests on:* [D94] [D40] [D39] [R18-062] [S01]
+
+**Item `17`** · Line(s): `VAL:80`, `VAL:280`
+
+- *Currently printed:* `$35K stated`
+- *Proposed wording:* "`$35K` stated (contracts/prepayments, shipment pending; owner-stated, not verified)", as in `VAL:44`.<br>*Register rows it rests on:* none (owner fact)
+
+**Item `18`** · Line(s): `FP:19`
+
+- *Currently printed:* `"ev": 112500`
+- *Proposed wording:* Correct to 93,750 or remove the stale field: p 0.075 on the midpoint of the envelope gives $93,750, which is the `ev_usd` field.<br>*Register rows it rests on:* [D92]
 
 ## 3. Assumptions the evidence cannot settle
 
@@ -94,35 +163,83 @@ A *valuation* comparable needs a price (deal value or round valuation) and, to f
 
 ### 4.1 Price-to-revenue pairs that can be formed
 
-| Company (direction it might inform) | Price row | Revenue row | Multiple | Caveat |
-|---|---|---|---|---|
-| Oura (DAAT / Inspira-X wearables) | $11 billion, company statement, 2026-03-05 [R5-030] | FY2025 revenue $907.9 million [R12-014] | 12.1 x [D100] | Late-stage and profitable (nine-month net income $60.8 million [R12-019]); the valuation is the company's own statement; hardware plus subscription. Not transferable to a pre-revenue single-product seller. |
-| Calm (sleep / meditation media; education) | $1B valuation at Series B, 2019-02 [R19-003] (PUBLIC BUT OLD, company statement) | $150 million run rate, Feb 2019 [R19-002] (SECONDARY, company statement) | 6.67 x [D101] | Seven years old; run rate, not audited revenue; both figures self-reported. |
-| Kalshi (GFS forecasting, weakly) | Series F $22 billion, 2026-05-07 [R20-1392]; Series G $40 billion post-money, 2026-10-29 [R20-1388] | 2025 fee revenue $263.5 million [R6-028] (SECONDARY) | 83.5 x [D102] and 152 x [D103] | A regulated exchange [R6-034]; revenue from trading fees, not forecast sales; valuation dated after the revenue year; revenue second-hand. |
-| Olipop (none of ASRP's directions; gut-health beverage) | $1.85 billion Series C, 2025-02 [R3-031] | $400 million annual sales 2024 [R3-032] | 4.62 x [D104] | Consumer packaged goods; both rows SECONDARY; shown only because it is a complete pair. |
-| Corteva / Stoller (agri research direction) | $1.2 billion acquisition [R20-1310] | more than $400 million forecast 2022 revenues [R20-1311] (buyer forecast, a lower bound) | at most 3.00 x [D105] | An established global biostimulants company; strategic buyer; ASRP's agri study is lab-stage. |
-| Simply Good Foods / OWYN (none; sports nutrition) | $280 million [R20-1305] | $120 million expected 2024 net sales [R20-1306] (buyer estimate) | 2.33 x [D106] | Shown for completeness only. |
+*The parenthesis after the company name is the direction of the ecosystem it might inform.*
+
+**Oura (DAAT / Inspira-X wearables)**
+
+- *Price row:* $11 billion, company statement, 2026-03-05 [R5-030]
+- *Revenue row:* FY2025 revenue $907.9 million [R12-014]
+- *Multiple:* 12.1 x [D100]
+- *Caveat:* Late-stage and profitable (nine-month net income $60.8 million [R12-019]); the valuation is the company's own statement; hardware plus subscription. Not transferable to a pre-revenue single-product seller.
+
+**Calm (sleep / meditation media; education)**
+
+- *Price row:* $1B valuation at Series B, 2019-02 [R19-003] (PUBLIC BUT OLD, company statement)
+- *Revenue row:* $150 million run rate, Feb 2019 [R19-002] (SECONDARY, company statement)
+- *Multiple:* 6.67 x [D101]
+- *Caveat:* Seven years old; run rate, not audited revenue; both figures self-reported.
+
+**Kalshi (GFS forecasting, weakly)**
+
+- *Price row:* Series F $22 billion, 2026-05-07 [R20-1392]; Series G $40 billion post-money, 2026-10-29 [R20-1388]
+- *Revenue row:* 2025 fee revenue $263.5 million [R6-028] (SECONDARY)
+- *Multiple:* 83.5 x [D102] and 152 x [D103]
+- *Caveat:* A regulated exchange [R6-034]; revenue from trading fees, not forecast sales; valuation dated after the revenue year; revenue second-hand.
+
+**Olipop (none of ASRP's directions; gut-health beverage)**
+
+- *Price row:* $1.85 billion Series C, 2025-02 [R3-031]
+- *Revenue row:* $400 million annual sales 2024 [R3-032]
+- *Multiple:* 4.62 x [D104]
+- *Caveat:* Consumer packaged goods; both rows SECONDARY; shown only because it is a complete pair.
+
+**Corteva / Stoller (agri research direction)**
+
+- *Price row:* $1.2 billion acquisition [R20-1310]
+- *Revenue row:* more than $400 million forecast 2022 revenues [R20-1311] (buyer forecast, a lower bound)
+- *Multiple:* at most 3.00 x [D105]
+- *Caveat:* An established global biostimulants company; strategic buyer; ASRP's agri study is lab-stage.
+
+**Simply Good Foods / OWYN (none; sports nutrition)**
+
+- *Price row:* $280 million [R20-1305]
+- *Revenue row:* $120 million expected 2024 net sales [R20-1306] (buyer estimate)
+- *Multiple:* 2.33 x [D106]
+- *Caveat:* Shown for completeness only.
 
 Pairs that **cannot** be formed from the registers: Coloplast / Kerecis, enterprise value up to $1.3 billion [R20-1307] against revenue of DKK 510 million [R20-1308], with no FX row to convert; PepsiCo / poppi at $1.95 billion [R3-030] [R13-025], with no poppi revenue row; WHOOP at $10.1 billion [R20-1399], Polymarket at $8 billion pre-investment [R6-030], Neuralink at $9B pre-money [R5-015] (SECONDARY), Blackrock Neurotech's $200 million Tether investment [R11-042] (SECONDARY) and Anthropic at $183 billion [R20-1395] (the maker of the assistant that helped write this analysis, so a party to the market), with no revenue rows; Coursera / Udemy, where only the 0.800 share exchange ratio is printed and no USD price [R20-1303] [R20-G01].
 
 ### 4.2 Comparables by ecosystem direction
 
-| Direction (page line) | What could serve as a comparable | Caveat | Valuation comparable? |
-|---|---|---|---|
-| DAAT Crystal / Inspira-X (`VAL:280`, `441`) | Oura 12.1 x [D100]; list prices: Healy Pro $4,049 [R12-007], Sens.ai $1,500 [R12-004], Muse S Athena $474.99 [R19-027], Prophetic headbands [R19-032] [R19-033]; Oura sales and marketing 22.3 % of FY2025 revenue [D107]; crowdfunding raises Oura $650,000 [R9-055], Neuroon $438,574 [R12-039] | Oura is a profitable late-stage hardware and subscription company; list prices are of different products [D66] [D67]; the raises are known successes | Only Oura, and not transferable. **No comparable for a $3,500 crystal.** |
-| 19-channel chocolate (`VAL:281`) | To'ak $55 per bar [R4-108], $240 per 50 g [R17-114], $19 entry bar [R17-115]; Lindt EBIT CHF 971.0m on sales CHF 5.92bn [R12-P22]; Hershey advertising 5.23 % of net sales [D109] | Price rows are one maker's list prices; Lindt and Hershey are global incumbents | **No valuation comparable.** |
-| Arcanum12th education (`VAL:276`) | Gaia $110 revenue per member [D37], net loss $4.5 million [R18-084], selling and operating expenses 82.7 % of revenue [D110]; Mindvalley $299 [R19-007] and $499 [R7-071] a year, revenue "$150 million" undated [R19-004] (SECONDARY, said by a company manager); Thinkific take rate 15.9 % of creator GMV [D38]; Kajabi median lifetime $3,653 [R18-058]; Udemy sales and marketing 41 % [R25-079], Coursera 33.8 % [R25-081]; Russian lucid-dreaming courses 9,999 RUB [R28-035], 11,800 RUB [R28-033] and 19,800 RUB [R28-034]; Calm 6.67 x [D101] (2019) | Listed companies are 100 to 1,000 times ASRP's stated scale; the Kajabi median is lifetime, not annual | **No current valuation comparable** (Calm only, 2019, self-reported). |
-| ASRP.science journal (`VAL:424-428`) | PLOS total revenues $49.2 million [R18-064] and gross publication fees $44,871 thousand [R18-065]; article fees: OpenAPC 2,108 EUR [D40], PLOS ONE $2,477 [R18-062], Nature Communications $7,350 [R7-057], Frontiers $2,511 [R7-058] (self-reported); margins: Wiley Research adjusted EBITDA 33.2 % [R7-061], RELX STM adjusted operating margin 38.1 % [R7-P12]; Crossref fees [R14-031] [R14-032] | Indexed journals with long publication records; PLOS is a non-profit | **No valuation comparable.** |
-| ASRP.media / YouTube / affiliate (`VAL:275`) | YouTube 55 % long-form share [R7-017] and the 1,000-subscriber threshold [R7-019]; Amazon 4.50 % on physical books [R7-006]; YouTube ads $40,367 million [R25-139] | Rates are platform terms, not outcomes for a small channel | **No valuation comparable.** |
-| ASRPshop + Inspira-X crowdfunding (`VAL:371-379`, `401-408`) | Etsy gross merchandise sales per active seller $2,128 [D58]; Etsy marketing 31.7 % of revenue [R25-088]; Shopify revenue 3.07 % of GMV [D56]; Kickstarter 5 % [R21-023] plus 3 % + $0.30 [R21-024]; raises as in the first row | The Etsy average includes many hobby sellers; fee rows are platform terms | **No valuation comparable.** |
-| GFS forecasting (`VAL:279`, `340`) | Kalshi 83.5 x [D102] and 152 x [D103]; Polymarket $8 billion pre-investment [R6-030]; Robinhood event-contracts revenue $156 million in Q2 2026 [R6-031]; Metaculus grants $2,750,000 [R18-031] to $3,296,000 [R18-030] | Exchanges earn trading fees; ASRP plans to sell forecasts; Metaculus shows the grant route, not a sales market | **No comparable for selling forecasts.** |
-| Kapusta.money / ASRP.exchange tokens and NFT (`VAL:338-339`, `357-359`) | OpenSea fees 1.0 % [R9-013] and 10 % [R15-005]; AFSA licence costs $98,000 [R21-028] plus $30,000 a year [R21-030]; Coinbase sales and marketing $1,058.6 million [R25-089]; crypto venture investment $20 billion in 2025 with NFT interest waning [R26-085] [R26-V01] | No NFT-platform deal or revenue pair; the largest crypto rounds went to exchanges and payments [R26-089] | **No comparable.** |
-| ASRP.art (`VAL:172`, `12`) | Artnet AG revenue 22,242 k [R20-1383] and Marketplace segment 7,752 k [R20-1384] (currency symbol lost in the PDF); Auction Technology Group revenue $190,151 thousand [R27-023]; Art Basel / UBS global art sales $59.6 billion [R8-001], behind the art-market check [D44] | Listed incumbents; no deal price | **No valuation comparable.** |
-| Research licensing: plasma, agri, yeast, wound healing (`VAL:278`, `438-440`) | Stoller at most 3.00 x [D105]; Kerecis enterprise value up to $1.3 billion [R20-1307], revenue in DKK only; Biotest revenue EUR 648.9 million with negative EBIT [R15-P10]; drug development cost $172.7 million and $879.3 million with failures [R13-019] [R13-021] | All are commercial companies or industry averages; no licence or royalty row | **No comparable for licensing unreplicated protocols.** |
-| UAP / defence programme (`VAL:36`, `146`, `282`) | AAWSAP $22 million, FY2008 + FY2010, ended 2012 [R17-023] [R17-024]; DARPA BEST $16.725 million [R17-022]; CDMRP lines $10.0 million [R6-004] to $370 million [R6-003]; SBIR Phase I + II $2.58 million [D74]; EDF small-business sub-call up to €60,000 [R22-109] | Government programme budgets, not private valuations (the page says so at `VAL:507`) | Programme-cost comparable only; **no valuation comparable.** |
-| Grants and foundations (`VAL:295-307`) | NIH success 13 % [R22-151] to 21.3 % [R22-143]; EIC 61 selected [R22-081] against 923 full applications at the 1 October 2025 cut-off [R22-078], 6.61 % [D89] only if both refer to the same cut-off, and a grant ceiling of EUR 2.5M [R30-107]; NSF Seed Fund up to $2 million, about 400 companies a year [R22-127] [R22-128]; Kazakhstan science grants 27.7 % [R22-119] and Science Fund cap 250 000 000 tenge [R29-030]; QazInnovations 20 of 990 [R29-026] to 7 of 33 [R29-029]; Space Florida $200,000 [R29-037] | Each has eligibility rules: US ownership [R11-003]; EU establishment [R30-106]; Kazakhstan residency [R22-113]; Templeton excludes for-profits [R30-117] | Funding comparables, not valuation comparables. |
-| AION / Agents Hierarchy (AI) (`VAL:122`, `136-137`) | Macro flows only: global private AI investment $344.7 billion [R18-086], AI venture funding $211 billion [R31-043]; Anthropic $183 billion [R20-1395] (a party to the market) | No pre-seed or seed AI valuation in the registers; the AION model's own comparables live in a sibling repository and were not checked here | **No comparable.** |
-| Patron traction (`VAL:144`, `277`) | Patreon cumulative creator payouts $10 billion [R7-046] (SECONDARY) | A platform total | **No comparable.** |
+*`VAL:280`-type references are line numbers of the valuation page, [`docs/VALUATION.md`](../VALUATION.md).*
+
+- **DAAT Crystal / Inspira-X (`VAL:280`, `441`)**<br>*What could serve as a comparable:* Oura 12.1 x [D100]; list prices: Healy Pro $4,049 [R12-007], Sens.ai $1,500 [R12-004], Muse S Athena $474.99 [R19-027], Prophetic headbands [R19-032] [R19-033]; Oura sales and marketing 22.3 % of FY2025 revenue [D107]; crowdfunding raises Oura $650,000 [R9-055], Neuroon $438,574 [R12-039]<br>*Caveat:* Oura is a profitable late-stage hardware and subscription company; list prices are of different products [D66] [D67]; the raises are known successes<br>*Valuation comparable:* Only Oura, and not transferable. **No comparable for a $3,500 crystal.**
+
+- **19-channel chocolate (`VAL:281`)**<br>*What could serve as a comparable:* To'ak $55 per bar [R4-108], $240 per 50 g [R17-114], $19 entry bar [R17-115]; Lindt EBIT CHF 971.0m on sales CHF 5.92bn [R12-P22]; Hershey advertising 5.23 % of net sales [D109]<br>*Caveat:* Price rows are one maker's list prices; Lindt and Hershey are global incumbents<br>*Valuation comparable:* **No valuation comparable.**
+
+- **Arcanum12th education (`VAL:276`)**<br>*What could serve as a comparable:* Gaia $110 revenue per member [D37], net loss $4.5 million [R18-084], selling and operating expenses 82.7 % of revenue [D110]; Mindvalley $299 [R19-007] and $499 [R7-071] a year, revenue "$150 million" undated [R19-004] (SECONDARY, said by a company manager); Thinkific take rate 15.9 % of creator GMV [D38]; Kajabi median lifetime $3,653 [R18-058]; Udemy sales and marketing 41 % [R25-079], Coursera 33.8 % [R25-081]; Russian lucid-dreaming courses 9,999 RUB [R28-035], 11,800 RUB [R28-033] and 19,800 RUB [R28-034]; Calm 6.67 x [D101] (2019)<br>*Caveat:* Listed companies are 100 to 1,000 times ASRP's stated scale; the Kajabi median is lifetime, not annual<br>*Valuation comparable:* **No current valuation comparable** (Calm only, 2019, self-reported).
+
+- **ASRP.science journal (`VAL:424-428`)**<br>*What could serve as a comparable:* PLOS total revenues $49.2 million [R18-064] and gross publication fees $44,871 thousand [R18-065]; article fees: OpenAPC 2,108 EUR [D40], PLOS ONE $2,477 [R18-062], Nature Communications $7,350 [R7-057], Frontiers $2,511 [R7-058] (self-reported); margins: Wiley Research adjusted EBITDA 33.2 % [R7-061], RELX STM adjusted operating margin 38.1 % [R7-P12]; Crossref fees [R14-031] [R14-032]<br>*Caveat:* Indexed journals with long publication records; PLOS is a non-profit<br>*Valuation comparable:* **No valuation comparable.**
+
+- **ASRP.media / YouTube / affiliate (`VAL:275`)**<br>*What could serve as a comparable:* YouTube 55 % long-form share [R7-017] and the 1,000-subscriber threshold [R7-019]; Amazon 4.50 % on physical books [R7-006]; YouTube ads $40,367 million [R25-139]<br>*Caveat:* Rates are platform terms, not outcomes for a small channel<br>*Valuation comparable:* **No valuation comparable.**
+
+- **ASRPshop + Inspira-X crowdfunding (`VAL:371-379`, `401-408`)**<br>*What could serve as a comparable:* Etsy gross merchandise sales per active seller $2,128 [D58]; Etsy marketing 31.7 % of revenue [R25-088]; Shopify revenue 3.07 % of GMV [D56]; Kickstarter 5 % [R21-023] plus 3 % + $0.30 [R21-024]; raises as in the first row<br>*Caveat:* The Etsy average includes many hobby sellers; fee rows are platform terms<br>*Valuation comparable:* **No valuation comparable.**
+
+- **GFS forecasting (`VAL:279`, `340`)**<br>*What could serve as a comparable:* Kalshi 83.5 x [D102] and 152 x [D103]; Polymarket $8 billion pre-investment [R6-030]; Robinhood event-contracts revenue $156 million in Q2 2026 [R6-031]; Metaculus grants $2,750,000 [R18-031] to $3,296,000 [R18-030]<br>*Caveat:* Exchanges earn trading fees; ASRP plans to sell forecasts; Metaculus shows the grant route, not a sales market<br>*Valuation comparable:* **No comparable for selling forecasts.**
+
+- **Kapusta.money / ASRP.exchange tokens and NFT (`VAL:338-339`, `357-359`)**<br>*What could serve as a comparable:* OpenSea fees 1.0 % [R9-013] and 10 % [R15-005]; AFSA licence costs $98,000 [R21-028] plus $30,000 a year [R21-030]; Coinbase sales and marketing $1,058.6 million [R25-089]; crypto venture investment $20 billion in 2025 with NFT interest waning [R26-085] [R26-V01]<br>*Caveat:* No NFT-platform deal or revenue pair; the largest crypto rounds went to exchanges and payments [R26-089]<br>*Valuation comparable:* **No comparable.**
+
+- **ASRP.art (`VAL:172`, `12`)**<br>*What could serve as a comparable:* Artnet AG revenue 22,242 k [R20-1383] and Marketplace segment 7,752 k [R20-1384] (currency symbol lost in the PDF); Auction Technology Group revenue $190,151 thousand [R27-023]; Art Basel / UBS global art sales $59.6 billion [R8-001], behind the art-market check [D44]<br>*Caveat:* Listed incumbents; no deal price<br>*Valuation comparable:* **No valuation comparable.**
+
+- **Research licensing: plasma, agri, yeast, wound healing (`VAL:278`, `438-440`)**<br>*What could serve as a comparable:* Stoller at most 3.00 x [D105]; Kerecis enterprise value up to $1.3 billion [R20-1307], revenue in DKK only; Biotest revenue EUR 648.9 million with negative EBIT [R15-P10]; drug development cost $172.7 million and $879.3 million with failures [R13-019] [R13-021]<br>*Caveat:* All are commercial companies or industry averages; no licence or royalty row<br>*Valuation comparable:* **No comparable for licensing unreplicated protocols.**
+
+- **UAP / defence programme (`VAL:36`, `146`, `282`)**<br>*What could serve as a comparable:* AAWSAP $22 million, FY2008 + FY2010, ended 2012 [R17-023] [R17-024]; DARPA BEST $16.725 million [R17-022]; CDMRP lines $10.0 million [R6-004] to $370 million [R6-003]; SBIR Phase I + II $2.58 million [D74]; EDF small-business sub-call up to €60,000 [R22-109]<br>*Caveat:* Government programme budgets, not private valuations (the page says so at `VAL:507`)<br>*Valuation comparable:* Programme-cost comparable only; **no valuation comparable.**
+
+- **Grants and foundations (`VAL:295-307`)**<br>*What could serve as a comparable:* NIH success 13 % [R22-151] to 21.3 % [R22-143]; EIC 61 selected [R22-081] against 923 full applications at the 1 October 2025 cut-off [R22-078], 6.61 % [D89] only if both refer to the same cut-off, and a grant ceiling of EUR 2.5M [R30-107]; NSF Seed Fund up to $2 million, about 400 companies a year [R22-127] [R22-128]; Kazakhstan science grants 27.7 % [R22-119] and Science Fund cap 250 000 000 tenge [R29-030]; QazInnovations 20 of 990 [R29-026] to 7 of 33 [R29-029]; Space Florida $200,000 [R29-037]<br>*Caveat:* Each has eligibility rules: US ownership [R11-003]; EU establishment [R30-106]; Kazakhstan residency [R22-113]; Templeton excludes for-profits [R30-117]<br>*Valuation comparable:* Funding comparables, not valuation comparables.
+
+- **AION / Agents Hierarchy (AI) (`VAL:122`, `136-137`)**<br>*What could serve as a comparable:* Macro flows only: global private AI investment $344.7 billion [R18-086], AI venture funding $211 billion [R31-043]; Anthropic $183 billion [R20-1395] (a party to the market)<br>*Caveat:* No pre-seed or seed AI valuation in the registers; the AION model's own comparables live in a sibling repository and were not checked here<br>*Valuation comparable:* **No comparable.**
+
+- **Patron traction (`VAL:144`, `277`)**<br>*What could serve as a comparable:* Patreon cumulative creator payouts $10 billion [R7-046] (SECONDARY)<br>*Caveat:* A platform total<br>*Valuation comparable:* **No comparable.**
 
 **Marketing share of revenue — a cross-direction comparable the page does not use.** The revenue lines in `VAL:273-283` and the store model carry no customer-acquisition cost apart from a store build. The registers hold: Udemy 41 % [R25-079], Hims & Hers 39 % [R25-077], Beachbody 37.2 % [R25-084], Coursera 33.8 % [R25-081], Etsy 31.7 % of a fee-based revenue [R25-088], Teladoc 25.8 % [D108], Oura 22.3 % [D107] and Hershey advertising 5.23 % [D109]; Gaia's selling and operating expenses are 82.7 % of revenue [D110]. Dollar customer-acquisition cost is not disclosed by the consumer-subscription comparables [R25-G02].
 
@@ -206,7 +323,7 @@ Pairs that **cannot** be formed from the registers: Coloplast / Kerecis, enterpr
 
 This section records, for each market-facing assumption, what the registers hold, with the check result of [`MARKET_REPO_CLAIMS.csv`](data/MARKET_REPO_CLAIMS.csv) where there is one. Gaps are shown as a number only when both sides are numbers of the same kind. Assumptions with no row bearing on them are grouped at the end.
 
-![Assumption paragraphs of section 6 by group, by check result of the claim rows they cite and by opening verdict word](../assets/market/market-valuation-assumptions.en.svg)
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-valuation-assumptions-mobile.en.svg"><img src="../assets/market/market-valuation-assumptions.en.svg" alt="Assumption paragraphs of section 6 by group, by check result of the claim rows they cite and by opening verdict word"></picture>
 
 *Two readings of each assumption paragraph; neither rates the valuation as a whole.*
 
