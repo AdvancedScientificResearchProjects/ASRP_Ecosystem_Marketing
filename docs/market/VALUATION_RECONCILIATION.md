@@ -36,6 +36,8 @@ This page sets the market-facing assumptions of [`docs/VALUATION.md`](../VALUATI
 
 **Statuses move.** Several rows were corrected after the first reading of this material. The statuses printed here are the current ones: for example the 5.6 % growth figure [R8-049] and the Kalshi fee revenue [R6-028] are SECONDARY rows, and the derived figures that rest on them inherit that.
 
+[↑ Back to top](#)
+
 ## 1. What the evidence supports in the valuation
 
 The page is more careful than most pre-revenue valuations, and several of its positions hold up against the registers.
@@ -49,9 +51,13 @@ The page is more careful than most pre-revenue valuations, and several of its po
 - **The journal mechanism is real at the infrastructure level.** A DOI prefix is cheap to hold: $275 a year [R14-031] and $1.00 per current article [R14-032]; routes for new journals to be indexed exist [R14-V07] [R14-V09]; and article-fee levels for indexed journals are well documented: the average actually paid in OpenAPC is 2,108 EUR [D40], PLOS ONE charges $2,477 [R18-062].
 - **Its revenue lines are small next to its own TAM arithmetic.** The page's revenue lines are two to three orders of magnitude below what its reachable-share table implies (section 2, item 6) [S04]; the registers cannot say which of the two is right, and the table's percentages are owner judgement.
 
+[↑ Back to top](#)
+
 ## 2. Assumptions where a changed wording is proposed
 
 Proposed wording only. Each item lists the register rows it rests on. Where a row of the registers is an agency estimate or a secondary copy, the proposed sentence says so.
+
+<details><summary><b>Items 1–18 — printed and proposed wording, with the register rows</b></summary>
 
 **Item `1`** · Line(s): `VAL:327` (`BM:4-7`)
 
@@ -143,6 +149,10 @@ Proposed wording only. Each item lists the register rows it rests on. Where a ro
 - *Currently printed:* `"ev": 112500`
 - *Proposed wording:* Correct to 93,750 or remove the stale field: p 0.075 on the midpoint of the envelope gives $93,750, which is the `ev_usd` field.<br>*Register rows it rests on:* [D92]
 
+</details>
+
+[↑ Back to top](#)
+
 ## 3. Assumptions the evidence cannot settle
 
 These are owner assumptions or owner facts. They should stay in the valuation, labelled as owner judgement; the registers neither support nor contradict them, and this is a neutral finding, not a criticism.
@@ -157,6 +167,8 @@ These are owner assumptions or owner facts. They should stay in the valuation, l
 - **Programme budgets.** The Temporal Engineering Initiative budget.
 - **Model consistency.** `VAL:493` against `VAL:261` and `CAP:46-49` print different conservative ranges (`$1.2–2M` against `$1.5–2.2M`); making the two agree is an owner model choice.
 
+[↑ Back to top](#)
+
 ## 4. Comparables the registers hold
 
 A *valuation* comparable needs a price (deal value or round valuation) and, to form a multiple, a business measure of the same company for a comparable period. The registers hold a handful of such pairs, all for companies far larger and later-stage than any ASRP direction. They also hold many *operating* comparables (revenue per member, take rates, marketing share of revenue) and *funding* comparables (grant ceilings, success rates), which are more useful at ASRP's stage. The multiples below are derived rows and mix the statuses of their inputs.
@@ -164,6 +176,8 @@ A *valuation* comparable needs a price (deal value or round valuation) and, to f
 ### 4.1 Price-to-revenue pairs that can be formed
 
 *The parenthesis after the company name is the direction of the ecosystem it might inform.*
+
+<details><summary><b>Price-to-revenue pairs — 6 pairs: price, revenue, multiple, caveat</b></summary>
 
 **Oura (DAAT / Inspira-X wearables)**
 
@@ -207,11 +221,15 @@ A *valuation* comparable needs a price (deal value or round valuation) and, to f
 - *Multiple:* 2.33 x [D106]
 - *Caveat:* Shown for completeness only.
 
+</details>
+
 Pairs that **cannot** be formed from the registers: Coloplast / Kerecis, enterprise value up to $1.3 billion [R20-1307] against revenue of DKK 510 million [R20-1308], with no FX row to convert; PepsiCo / poppi at $1.95 billion [R3-030] [R13-025], with no poppi revenue row; WHOOP at $10.1 billion [R20-1399], Polymarket at $8 billion pre-investment [R6-030], Neuralink at $9B pre-money [R5-015] (SECONDARY), Blackrock Neurotech's $200 million Tether investment [R11-042] (SECONDARY) and Anthropic at $183 billion [R20-1395] (the maker of the assistant that helped write this analysis, so a party to the market), with no revenue rows; Coursera / Udemy, where only the 0.800 share exchange ratio is printed and no USD price [R20-1303] [R20-G01].
 
 ### 4.2 Comparables by ecosystem direction
 
 *`VAL:280`-type references are line numbers of the valuation page, [`docs/VALUATION.md`](../VALUATION.md).*
+
+<details><summary><b>Comparables by direction — 14 directions</b></summary>
 
 - **DAAT Crystal / Inspira-X (`VAL:280`, `441`)**<br>*What could serve as a comparable:* Oura 12.1 x [D100]; list prices: Healy Pro $4,049 [R12-007], Sens.ai $1,500 [R12-004], Muse S Athena $474.99 [R19-027], Prophetic headbands [R19-032] [R19-033]; Oura sales and marketing 22.3 % of FY2025 revenue [D107]; crowdfunding raises Oura $650,000 [R9-055], Neuroon $438,574 [R12-039]<br>*Caveat:* Oura is a profitable late-stage hardware and subscription company; list prices are of different products [D66] [D67]; the raises are known successes<br>*Valuation comparable:* Only Oura, and not transferable. **No comparable for a $3,500 crystal.**
 
@@ -241,13 +259,19 @@ Pairs that **cannot** be formed from the registers: Coloplast / Kerecis, enterpr
 
 - **Patron traction (`VAL:144`, `277`)**<br>*What could serve as a comparable:* Patreon cumulative creator payouts $10 billion [R7-046] (SECONDARY)<br>*Caveat:* A platform total<br>*Valuation comparable:* **No comparable.**
 
+</details>
+
 **Marketing share of revenue — a cross-direction comparable the page does not use.** The revenue lines in `VAL:273-283` and the store model carry no customer-acquisition cost apart from a store build. The registers hold: Udemy 41 % [R25-079], Hims & Hers 39 % [R25-077], Beachbody 37.2 % [R25-084], Coursera 33.8 % [R25-081], Etsy 31.7 % of a fee-based revenue [R25-088], Teladoc 25.8 % [D108], Oura 22.3 % [D107] and Hershey advertising 5.23 % [D109]; Gaia's selling and operating expenses are 82.7 % of revenue [D110]. Dollar customer-acquisition cost is not disclosed by the consumer-subscription comparables [R25-G02].
 
 **Operating comparables (not valuation comparables).** The company-accounts register shows listed companies in the page's fields with operating profit in 2025 or their latest fiscal year: education — Duolingo, operating income 135.57 USD million on revenue of 1037.589 USD million [R20-584] [R20-569]; journal — Wiley, operating income 276.859 USD million on revenue of 1676.528 USD million in the fiscal year to April 2026 [R20-649] [R20-640]; media — Pinterest, operating income 319.883 USD million on revenue of 4221.767 USD million [R20-716] [R20-704]; shop — Etsy, operating income 266.21 USD million [R20-898], and Shopify, 1468 USD million [R20-876]; tokens — Coinbase, operating income 1435.441 USD million on revenue of 7181.325 USD million [R20-840] [R20-831]; research licensing — ADMA Biologics, operating income 191.443 USD million on revenue of 510.173 USD million [R20-442] [R20-427]. They are large listed companies, and the same register records 2025 operating losses at Gaia, Coursera and Chegg [R20-618] [R20-563] [R20-601]; they show that these fields can carry operating profit, not that the page's lines are reachable.
 
+[↑ Back to top](#)
+
 ## 5. Scenario design: inputs a bottom-up revenue scenario would need
 
 **This section is scenario design only. It lists inputs and where they could come from; it builds no result and states no expected revenue.** "Have" means a register row exists that could serve as the input or as a bound on it, with its caveat; "Missing" means no row exists and the input would be an owner assumption or would need new research.
+
+<details><summary><b>Inputs by product line — 10 lines</b></summary>
 
 **DAAT Crystal / Inspira-X**
 - Unit price — have: the owner-stated price [C09], with positioning [D28] [D66] [D67].
@@ -319,6 +343,10 @@ Pairs that **cannot** be formed from the registers: Coloplast / Kerecis, enterpr
 - Success rates — have for NIH [R22-135] to [R22-151], EIC [R22-078] [R22-081] and Kazakhstan [R22-119] [R29-026] to [R29-029]; missing for DARPA [R6-G05], NSF, FQxI and Templeton.
 - Cycle timing — have: Templeton [R30-116]; DARPA DSO rolling to 2027-08-27 [R29-046]; Innovate UK competitions [R30-100] [R30-105].
 
+</details>
+
+[↑ Back to top](#)
+
 ## 6. Detail by assumption
 
 This section records, for each market-facing assumption, what the registers hold, with the check result of [`MARKET_REPO_CLAIMS.csv`](data/MARKET_REPO_CLAIMS.csv) where there is one. Gaps are shown as a number only when both sides are numbers of the same kind. Assumptions with no row bearing on them are grouped at the end.
@@ -355,11 +383,13 @@ Assumption paragraphs by group, by claim-check result and by opening verdict wor
 
 **Stress correction TAM (`VAL:341`).** No evidence. No row sizes this slice; the Global Wellness Institute's mental wellness sector, $300.7 billion in 2025 [R8-015], is a far wider category and cannot be cut down to "stress correction" without an assumption. On the page's own inputs the slice implies $1,000,000 … $50,000,000 a year [D99].
 
+
 ### 6.2 Prices and stated sales
 
 **DAAT Crystal price (`VAL:371`).** Partly supported, as price positioning only. The check result is `unconfirmed` [C09] [R12-G08]. The price sits at 8.77 x an Oura Ring 5 [D28], 2.33 x a Sens.ai headset [D66] and 0.86 x a Healy Pro [D67] with its "from" price of $4,049 [R12-007]. A frequency "energy" device at a similar price exists; no like-for-like product was found. Bear views on the product class: FTC action against unproven cognitive claims [R12-V04]; a suggestion explanation for crystal sensations [R12-V05] (SECONDARY). Bull view: FDA's general-wellness policy lists relaxation and stress claims as low-risk [R21-V01], limited to genuinely low-risk products [R21-V02].
 
 **Chocolate price (`VAL:371`).** Partly supported as price positioning; the FX rate is an owner assumption. The check result is `unconfirmed` [C08] [S09] [R12-G17]. The bar is 0.61 x To'ak's Signature bar per 100 g [S09]; To'ak's aged reserve bar sells at $240 per 50 g [R17-114], so ASRP's price per 100 g is 0.14 x that top edition [D78]. No product with the same claim was found [R12-G17]. The `1.08` USD/EUR rate has no register row.
+
 
 ### 6.3 Volumes, conversion and revenue lines
 
@@ -391,6 +421,7 @@ Assumption paragraphs by group, by claim-check result and by opening verdict wor
 
 **Crowdfunding (`VAL:37`, `401-408`).** No evidence for the median; partial support that raises of this size happen. The check result is `unconfirmed` [C07] [D60] [D68] [R9-G02] [R12-G04]. The distribution of raises by category could not be read [R9-G02] [R12-G01]. The two health / sleep-wearable campaigns that could be read raised $650,000 (Oura 2015 [R9-055], company page) and $438,574 (Neuroon [R12-039], maker release), 2.60 x and 1.75 x the top of the base goal [D60] [D68], but they were readable because they succeeded [R12-G04]. One correction to the net-proceeds scenario [S08]: it deducts only Kickstarter's 5 % platform fee [R9-052]; payment processing of 3 % + $0.30 per pledge [R21-024] also applies, so net proceeds are at most 92.0 % of the raise before the fixed per-pledge charge [D88]. Delivery risk: over 75 % of funded projects delivered late in a dataset that is now old [R9-056] (PUBLIC BUT OLD); 37 % went over budget [R12-041] (PUBLIC BUT OLD); Neuroon shipped about two years after its campaign [R12-040]. Bull views: Kickstarter's Design & Technology category had its best year in 2025 [R12-V11]; lucid-dream wearables raised money easily on Kickstarter [R12-V14] (SECONDARY).
 
+
 ### 6.4 Funding: probabilities and envelopes
 
 In the terms of an investment analyst, every line in `VAL:295-307` is a non-dilutive grant or contract (no equity), except UFOD / Tuttle, which is an investor introduction that would lead to an equity discussion the page excludes.
@@ -413,11 +444,13 @@ In the terms of an investment analyst, every line in `VAL:295-307` is a non-dilu
 
 **No evidence either way** (no register row bears on them): FQxI (`VAL:301`); the Tesla Business Program, Time Travel / Temporal Sciences Foundations and UFOD / Tuttle (`VAL:303`, `304`, `306`); the Temporal Engineering Initiative budget (`VAL:309`).
 
+
 ### 6.5 Methods, multiples and conditional envelopes
 
 **Pre-seed comparables (`VAL:122`).** No evidence in these registers. The registers hold no pre-seed or seed valuation of any company. The valuation rows that exist are late-stage rounds of companies with hundreds of millions in revenue or billions in valuation (Kalshi, Oura, WHOOP, Neuralink, Anthropic; section 4) and macro venture flows: US venture deal value $339.4 billion in 2025 [R26-059] and global venture funding $425 billion [R31-045], both THIRD-PARTY ESTIMATE. The AION model's comparables live in a sibling repository and were not checked here.
 
 **Scorecard, VC method, traction, IP, audience, validation envelopes, discount rates, FX (`VAL:122-127`, `142-144`, `436-445`, `472-474`).** Owner assumptions; no register row bears on the scorecard weights, the exit multiple, the traction multiplier, the IP value, the audience value, the validation envelopes, the replication probability or the discount rate. The deal rows in section 4 (Kerecis, Stoller) value commercial companies with revenue, not unreplicated protocols.
+
 
 <!-- nav-footer:start -->
 

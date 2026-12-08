@@ -109,7 +109,8 @@ def render(page, index, opts, ru):
             out.pop()
         while out and not out[0].strip():
             out.pop(0)
-    return "\n".join(out)
+    # the copied source may already carry description blocks; add_descriptions drops them and writes its own
+    return mobile_pictures.add_descriptions("\n".join(out), os.path.join(ROOT_DIR, "README.md"))
 
 
 LONG_WORD = 24  # characters; longer unbreakable words do not fit the second column at 390 px

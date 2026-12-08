@@ -17,7 +17,8 @@ Usage:  python3 tools/mobile_pictures.py            rewrite all reader-facing pa
         python3 tools/mobile_pictures.py --check    exit 1 if a page would change or a twin is missing on disk
 `to_picture(text, md_path)` is importable for page generators.
 
-Text equivalent of a figure (market pages only: docs/market/** and docs/MARKET_ANALYSIS*.md).  GitHub shows an SVG through
+Text equivalent of a figure (every reader-facing page except the two VALUATION pages and docs/qa; figures inside table cells,
+list items, quotes or indented lines are skipped, because a block-level <details> would break them).  GitHub shows an SVG through
 <img>, so the SVG's own <desc> never reaches a screen reader.  `add_descriptions(text, md_path)` puts the desktop SVG's <desc>
 (in the language of the figure file) under each embedded figure in a folded block
 
@@ -97,9 +98,9 @@ MD_ESCAPE = re.compile(r'([\\`*_\[\]$~|])')
 
 
 def described(md_path):
-    """True for the pages that get figure descriptions: the market-analysis pages."""
+    """True for the pages that get figure descriptions: all reader-facing pages (the VALUATION pages stay frozen)."""
     rel = Path(md_path).resolve().relative_to(ROOT).as_posix()
-    return rel.startswith('docs/market/') or re.match(r'docs/MARKET_ANALYSIS(\.ru)?\.md$', rel) is not None
+    return rel not in FROZEN and not rel.startswith('docs/qa/')
 
 
 def svg_desc(svg_path):
@@ -137,7 +138,7 @@ def description_block(src, alt, md_path):
 
 
 def add_descriptions(text, md_path):
-    """Return text with a description block under each figure (market pages only; idempotent)."""
+    """Return text with a description block under each figure (idempotent)."""
     if not described(md_path):
         return text
     text = DESC_BLOCK.sub('', text)

@@ -7,6 +7,12 @@
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/banner/hero-banner-mobile.en.svg"><img src="docs/assets/banner/hero-banner.en.svg" width="100%" alt="ASRP Ecosystem: six clusters linked to one hub (generated illustration)"></picture>
 
+<details><summary>Figure description</summary>
+
+Generated illustration, not a product screenshot. Six clusters (Education, Science, Media, R&amp;D and Deep Tech, Consciousness Tech, Commerce) linked to one ASRP hub; headline; three figures taken from this repository: 8 publications, 6 patent applications plus 1 PCT, 4 open study repositories.
+
+</details>
+
 # ASRP Ecosystem — Marketing & Monetization Hub
 
 **Advanced Scientific Research Projects (ASRP)** — Unified research, education, science, media & deep-tech ecosystem.
@@ -60,6 +66,12 @@
 
 <div align="center">
 <picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/ecosystem-flow-mobile.en.svg"><img src="docs/assets/infographics/ecosystem-flow.en.svg" width="100%" alt="Flow diagram: education and audience feed R&amp;D, R&amp;D results go to science and media; trust and reach to commerce and revenue back to R&amp;D are dashed target arrows; funding from patrons, grants and investors flows into R&amp;D. Every box states its status in words"></picture>
+
+<details><summary>Figure description</summary>
+
+Flow diagram with a text status in every box. Education and audience (Telegram bot: live; Arcanum12th courses: pilot) sends data and attention to R&amp;D and deep tech (studies, patent applications: in development), which sends results to Science and media (papers, open repos, ASRP.media: live). Dashed target arrows: trust and reach from Science and media to Commerce (B2B / B2G, products, licensing: planned) and revenue from Commerce back to R&amp;D. Funding (patrons: active; grants: in pipeline; investors: open) flows into R&amp;D.
+
+</details>
 </div>
 
 *How the pieces fit, as the project describes its own model.* Each box carries its status in words. Solid
@@ -85,6 +97,12 @@ sales** (10 DAAT crystals at $3,500 as contracts/prepayments — three below ful
 plus 60 bars of 19-channel irradiated chocolate at €50). See [Stated product sales](docs/VALUATION.md#stated-product-sales-owner-disclosure).
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/valuation-dashboard-mobile.en.svg"><img src="docs/assets/infographics/valuation-dashboard.en.svg" alt="Ecosystem valuation dashboard"></picture>
+
+<details><summary>Figure description</summary>
+
+Valuation dashboard. Aggregate scenario ranges: conservative 0.8 to 1.5 million dollars (cost floor: computed core at P10 plus this repository's items at cost), base 3 to 5 million (scorecard mid plus computed core P50 plus patron validation), upside 10 to 22 million (only if patents are granted and B2G/B2B contracts are signed). Computed asset core from sibling repositories' live models, 2026-12-01: AION 739,287 dollars, Agents Hierarchy 425,308 dollars, other assets 118,000 dollars, total 1,282,595 dollars at P50; range 485,484 to 2,224,216 dollars P10 to P90. Reference strips: tender envelope 5 to 25 million dollars per program if contracted; crowdfunding base goal 50 to 250 thousand dollars, planned; staffing equivalent 114.7 million dollars per year is a reference metric, never added to value.
+
+</details>
 
 *Two disclosed cost bases. The market basis (AI-calibrated) is what a market participant would pay
 today; the human-team nominal basis is what the same assets would have cost a human team without AI
@@ -115,6 +133,12 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 ### Four lenses — cost ≠ research ≠ capitalization ≠ sales
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/valuation-lenses-mobile.en.svg"><img src="docs/assets/infographics/valuation-lenses.en.svg" alt="Four lenses"></picture>
+
+<details><summary>Figure description</summary>
+
+The valuation answers four different questions and keeps them separate. Lens 1 project cost: what has been built — measured grand 1.87 million dollars, human-team nominal 2.4 million, staffing equivalent 114.7 million per year. Lens 2 research programs: measured analysis costs 54 thousand dollars, program envelope 5 to 25 million if contracted, validation envelopes up to 100 million. Lens 3 capitalization: potential scenarios 1.5 to 2.2, 4 to 6, 10 to 22 million. Lens 4 sales forecast: stated 38,240 dollars to date, store year-1 scenarios 61 to 595 thousand dollars, plus media, education, licensing lines. The lenses are never summed with each other; each names its own method and status.
+
+</details>
 
 **These are four different questions and four different numbers; the lenses are never summed with
 each other.** This page is organized so each section answers exactly one lens:
@@ -256,15 +280,33 @@ Two separate views for clarity: **what we have** (taxonomy) and **how money move
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/01-taxonomy-mobile.en.svg"><img src="docs/assets/diagrams/01-taxonomy.en.svg" alt="ASRP Ecosystem Taxonomy"></picture>
 
+<details><summary>Figure description</summary>
+
+Single Sign-On (asrp.tech, arcanum12th) on top, linked to five clusters. Edu and Audience: Arcanum12th (school, bot), YouTube @ASRPtech. Content and Media: ASRP.science (journal), ASRP.media (news and ads). R&amp;D and Patents: UAP reverse engineering, ASRP.drift (PlayOne), ASRP.dance, Hyperbolic Field Studies (plasma, agri, yeast, crystals), Inspira-X, Biophotonic, Body Food System. GMS meta-cluster: GFS, Arcanum12th, ASRP.art, ASRP.exchange / ASRP Market (/stock planned), Kapusta.money. Commerce and Lifestyle: ASRP.fashion, DAAT Crystal (product), ASRPshop planned B2C storefront.
+
+</details>
+
 > **Edu & Audience is also a raw-data source for the ecosystem.** Arcanum12th courses (extrasensory perception, expanded cognitive perception, TORO, bodybuilding, etc.) collect **raw biological data** from enrolled students: genetic analysis, EEG, electrodermal / skin-galvanic response, parasympathetic / autonomic nervous-system metrics, medical workup. Together with the Arcanum12th_BOT dream-and-biosensor stream, these flows feed the analytical layer that produces **scientific publications, GFS forecasts, and GMS consciousness-state tokens**. The clusters are not isolated silos — Edu → R&D → Content & Media → Commerce is a single data-and-revenue pipeline.
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/18-data-flow-mobile.en.svg"><img src="docs/assets/diagrams/18-data-flow.en.svg" alt="ASRP Data Flow — Raw Biosignals → Analytics → Outputs"></picture>
+
+<details><summary>Figure description</summary>
+
+Raw-data sources: Arcanum12th courses (extrasensory perception, expanded cognitive perception, TORO, bodybuilding, etc.; students upload on enrolment genetic analysis, EEG, electrodermal GSR, parasympathetic / ANS, medical workup) and Arcanum12th\_BOT (dream journal, biosensor stream, geo-distributed, users worldwide). They send raw biological data and the dream and biosensor stream to the analytical layer (AI classification, pattern matching, Kapustin Dream Match Search AI Model, Banchenko Algorithm Extended). Downstream outputs: scientific publications (ResearchGate and journal articles, 8 canonical works), GFS forecasts (geopolitical, markets, geophysical events; sold B2G, B2B, B2C via ASRP Market) and GMS tokens (Mental Objects on QRL, stable neural patterns EEG / MEG / fMRI, tokenised consciousness states; traded on ASRP.exchange / ASRP Market / stock.asrp.\*). Prediction outcomes go to the Kapusta rating substrate (motivation, stimulation, filtering), which feeds back: promotes contributors, filters low-quality forecasts, motivates biosensors. Documented in the GFS patent.
+
+</details>
 
 > The diagram above shows the **data semantics the taxonomy above does not**: Arcanum12 courses + Arcanum12th_BOT feed the analytical layer → three downstream outputs (publications, GFS forecasts, GMS tokens) → the **Kapusta rating substrate** closes the loop by filtering low-quality forecasts, promoting accurate contributors, and motivating biological sensors (documented in the GFS patent).
 
 ### B. Money flow — who pays for what
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/02-money-flow-mobile.en.svg"><img src="docs/assets/diagrams/02-money-flow.en.svg" alt="Money flow"></picture>
+
+<details><summary>Figure description</summary>
+
+Left: clusters that generate value. Right: who pays. R&amp;D and Patents is paid by B2B (licensing, R&amp;D contracts) and B2G / Defense (DoD, VA, government forecasts). GMS meta-cluster is paid by B2G / Defense and by transaction fees (Kapusta.money). Content and Media is paid by Ads and Affiliate (CPM, CPC, Amazon). Edu and Audience and Commerce and Lifestyle are paid by B2C (courses, subscriptions, products). One dashed data flow: Arcanum12th\_BOT (dream data) feeds biosensor data into GMS.
+
+</details>
 
 > One dashed flow is shown explicitly: the bot supplies biosensor data to R&D (feeding GFS). The full flow chain from research to media and audience lives in the separate [Frequency Ladder](docs/MEDIA_AND_CHANNELS.md) diagram below.
 <!-- /excerpt -->
@@ -278,6 +320,12 @@ Full page: [Ecosystem map and component status](docs/ECOSYSTEM.md).
 
 <div align="center">
 <picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/maturity-map-mobile.en.svg"><img src="docs/assets/infographics/maturity-map.en.svg" width="100%" alt="Four columns: Live 4, Active development 12, Planned 3, Research studies 7, each listing component names with a text status"></picture>
+
+<details><summary>Figure description</summary>
+
+Four columns with text status labels. Live (4): Arcanum12th\_BOT, ASRP.media, ASRP.science, asrp.tech. Active development (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Planned (3): ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding. Research studies (7): UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast, DAAT Crystal Study, Plants Study, Fish Caviar Study, each with its stage as stated in the repository.
+
+</details>
 </div>
 
 "Live" means a public service that is online. "Active development" is the project's own label for components
@@ -414,6 +462,12 @@ Complete publication list: [whitepaper/README.md](whitepaper/README.md).
 > The timeline below tracks **five event classes** — company registrations and re-instatements (SunBiz/KZ registries), patent filings and copyright registrations, scientific publications and preregistrations, accreditations (DARPA · Tesla · OSF), and public events (hackathons, pitch battles).
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/03-accreditations-timeline-mobile.en.svg"><img src="docs/assets/diagrams/03-accreditations-timeline.en.svg" alt="Accreditations &amp; epochs timeline"></picture>
+
+<details><summary>Figure description</summary>
+
+ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) \| 28 Feb 2018, FL LLC name change \| 27 Jan 2024, KZ TOO filed (Baikonur) \| 10 Jun 2025, FL LLC reinstated \| 28 Feb 2026, FL LLC 2026 report + address change. Patent / Copyright: 2024, US Copyright · BFS \| 27 Nov 2024, Kazpatent · GFS \| 20 Sep 2025, Kazpatent · Inspira-X \| 8 Nov 2025, Kazpatent · Fractal + Biophotonic \| 2026, Kazpatent · ASRP.art PCT \| 24 Mar 2026, Kazpatent · ASRP.drift. Paper / preprint: Jan 2024, Preprint · Dream Sync \| 2024, Peer-review · ASRP.drift \| Oct 2024, Whitepaper · GMS/GFS \| Jan 2025, Journal pub. · JIBF. Accreditation: 22 Aug 2025, Tesla Business Program \| 16 Sep 2025, DARPA BAA accredited. Event: 11 Sep 2025, Theta Hackathon · Berlin \| Nov 2025, AstanaHub · Industry 4.0 Pitch. OSF preregistration: Apr 2026, OSF · Yeast preregistration.
+
+</details>
 <!-- /excerpt -->
 
 ---
@@ -425,6 +479,12 @@ Complete publication list: [whitepaper/README.md](whitepaper/README.md).
 **ASRP operates as a multi-jurisdiction group.** The three legal entities currently in scope are: the U.S. operational **ASRP LLC** (Florida, active since 2017), the Kazakhstan research-and-patent **ТОО** (Baikonur, 2024), and a **United Kingdom entity** (currently on corporate-status reinstatement). The Florida and Kazakhstan entities are verifiable through public registries; the UK entity is in the reinstatement stage and is documented here as part of the group's ongoing legal consolidation (see UBO note below).
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/12-company-epochs-mobile.en.svg"><img src="docs/assets/diagrams/12-company-epochs.en.svg" alt="Legal entities epochs"></picture>
+
+<details><summary>Figure description</summary>
+
+Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): ■ Filed, 27 Jan 2024 · Baikonur \| ★ Kazpatent filing, GFS · Nov 2024 \| ★ Kazpatent filing, Inspira-X · Sep 2025 \| ★ Kazpatent filings, Fractal + Biophotonic · Nov 2025 \| ★ Kazpatent, ASRP.art PCT 412362 · 2026 \| ★ Kazpatent filing, ASRP.drift KZ 413554 · Mar 2026. ASRP LLC (Florida): ■ Filed, 10 Oct 2017 \| ◆ Name change, 28 Feb 2018 \| ▲ Reinstatement, 10 Jun 2025 \| ● Annual report, 2024 · filed 10 Jun 2025 \| ● Annual report, 2025 · filed 10 Jun 2025 \| ● Annual report, 2026 · filed 28 Feb 2026 \| ◐ Address change, 28 Feb 2026 · St. Petersburg, FL.
+
+</details>
 
 ### Advanced Scientific Research Projects LLC (Florida, USA)
 
@@ -475,11 +535,35 @@ one to open the section with client, offer, proof and channel. Research tracks:
 <!-- excerpt PATHS_TO_MONEY_RESEARCH 0 mode=images -->
 <a href="docs/PATHS_TO_MONEY_RESEARCH.md#uap-reverse-engineering--defense-contracts"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/04-uap-funnel-mobile.en.svg"><img src="docs/assets/diagrams/04-uap-funnel.en.svg" width="100%" alt="UAP → Defense Contracts funnel"></picture></a>
 
+<details><summary>Figure description</summary>
+
+Five-step funnel. 1 Open reverse-engineering on GitHub. 2 Scientific publication (ASRP.science). 3 LinkedIn visibility. 4 Prime-contractor inbound. 5 Sub-contract / R&amp;D grant (DoD, VA, DARPA-class), the final stage.
+
+</details>
+
 <a href="docs/PATHS_TO_MONEY_RESEARCH.md#blood-plasma--hyperbolic-biomed--medical-centers"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/13-plasma-funnel-mobile.en.svg"><img src="docs/assets/diagrams/13-plasma-funnel.en.svg" width="100%" alt="Blood Plasma funnel"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Three steps in a row, then three parallel outcomes. 1 Blood plasma study (reproduced by V. Ovseannicova). 2 Open repo + analysis (ASRP.science, LinkedIn). 3 LinkedIn content in hype peaks. Step 3 leads to three outcomes: 4a Cortical Labs engaged (status: active negotiations), 4b Stanford-class medical centers (top-tier medical centers, pharma), 4c Biocomputing companies.
+
+</details>
 
 <a href="docs/PATHS_TO_MONEY_RESEARCH.md#agricultural-study--agri-grants--food-security"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/14-agri-funnel-mobile.en.svg"><img src="docs/assets/diagrams/14-agri-funnel.en.svg" width="100%" alt="Agri funnel"></picture></a>
 
+<details><summary>Figure description</summary>
+
+Six-step funnel in two rows. 1 Field trials (double-blind activation). 2 Day-4+ volume delta vs control. 3 Grant proposals (UA / MD post-conflict soil restoration). 4 Pilot with agri-holding. 5 Agri-holdings &amp; food-security funds. 6 Royalty model, the final stage.
+
+</details>
+
 <a href="docs/PATHS_TO_MONEY_RESEARCH.md#gfs--global-forecasting-system--forecast-sales"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/15-gfs-with-funding-mobile.en.svg"><img src="docs/assets/diagrams/15-gfs-with-funding.en.svg" width="100%" alt="GFS — forecasts + funding inflows"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Main chain: Arcanum12th\_BOT (dream ingest) feeds the geo-tagged biosensor dataset, which feeds the GFS model. The GFS model produces forecasts, which go to two buyer groups: government buyers and private buyers. Funding inflows, shown as a separate dashed group, flow into the GFS model: patrons (asrp.tech/ru/patrons, about \$165k cumulative), investors, non-equity (asrp.tech/ru/investors), grants and foundations (research grants), occasional donations (asrp.tech/ru/donate/asrp).
+
+</details>
 
 <!-- /excerpt -->
 
@@ -495,15 +579,39 @@ Products and platforms:
 <!-- excerpt PATHS_TO_MONEY_PRODUCTS 4 mode=images -->
 <a href="docs/PATHS_TO_MONEY_PRODUCTS.md#cross-promotion-pattern"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/11-cross-promo-mobile.en.svg"><img src="docs/assets/diagrams/11-cross-promo.en.svg" width="100%" alt="Cross-promotion money path"></picture></a>
 
+<details><summary>Figure description</summary>
+
+Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th) carries a banner from the Banner layer, which has two kinds. Internal banner: our product (direct sale; ASRPshop, Inspira-X, DAAT, courses), leading to Direct purchase and then to 100% revenue. External affiliate: partner product (% commission; Amazon, protein, equipment), leading to Partner purchase and then to a % affiliate fee.
+
+</details>
+
 <!-- /excerpt -->
 <!-- excerpt PATHS_TO_MONEY_PRODUCTS 7 mode=images -->
 <a href="docs/PATHS_TO_MONEY_PRODUCTS.md#daat-crystals--premium-cognitive-enhancement"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/08-cognitive-stack-mobile.en.svg"><img src="docs/assets/diagrams/08-cognitive-stack.en.svg" width="100%" alt="Cognitive Enhancement Stack"></picture></a>
 
+<details><summary>Figure description</summary>
+
+The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + feedback): DAAT Crystal (focusing element, worn on chest), Inspira-X (neuro-breath interface), Neurointerface (EEG + GSR) and Cognitive commands (mental commands, attention, focus). The ASRP.drift AI leads to three outcomes: Working memory up, Mental noise down, Attention control up.
+
+</details>
+
 <a href="docs/PATHS_TO_MONEY_PRODUCTS.md#daat-crystals--premium-cognitive-enhancement"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/09-daat-loop-mobile.en.svg"><img src="docs/assets/diagrams/09-daat-loop.en.svg" width="100%" alt="DAAT Crystal measurement loop"></picture></a>
+
+<details><summary>Figure description</summary>
+
+DAAT Crystal (grown in hyperbolic field) is worn by user. The user is measured by four sensors: EEG (gamma / alpha ratio), HRV (heart-brain coherence), GSR (SNS / PNS balance) and Inspira-X (respiratory biosensor). All four go into the ASRP.drift AI (interpretation), which produces Metrics: plus working memory, minus mental noise, plus cognitive load. Metrics lead to Premium B2C + B2B (individuals, executives).
+
+</details>
 
 <!-- /excerpt -->
 <!-- excerpt PATHS_TO_MONEY_PRODUCTS 8 mode=images -->
 <a href="docs/PATHS_TO_MONEY_PRODUCTS.md#gms--banchenko-market"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/10-banchenko-market-mobile.en.svg"><img src="docs/assets/diagrams/10-banchenko-market.en.svg" width="100%" alt="Banchenko-Market flow"></picture></a>
+
+<details><summary>Figure description</summary>
+
+A linear eight-step flow. 1: User in Arcanum12th. 2: Consciousness content (dreams, art, forecasts). 3: Objectification (EEG / MEG / fMRI patterns). 4: AI classification (stable pattern extraction). 5: Mental Object (new asset class). 6: Tokenization (Kapusta.money (QRL), quantum-resistant ledger). 7: ASRP.exchange / ASRP Market (marketplace + /stock DB). 8: Revenue (TX fees, commissions, premium subs).
+
+</details>
 
 <!-- /excerpt -->
 
@@ -550,6 +658,12 @@ them publicly; see [Proof points](#proof-points).
 **The same funnel drives every contact — reverse-engineering competence → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, Stanford / Nolan Lab) are instances of this pipeline at different stages.
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/16-engagement-funnel-mobile.en.svg"><img src="docs/assets/diagrams/16-engagement-funnel.en.svg" alt="Engagement funnel"></picture>
+
+<details><summary>Figure description</summary>
+
+Eight-step funnel in two rows. 1 Reverse engineering (internal competence). 2 Open scientific repo (GitHub + ResearchGate). 3 Peer-preprint publication (preprint / journal). 4 LinkedIn content wave (aligned with target hype). 5 Comment / direct outreach (on target's post). 6 Feedback / inbound (visible signal). 7 Bilateral messaging. 8 Negotiation / contract, the final stage. Two logged cases sit at their current stage, shown as dashed links. Case NSWC IHD (Cardillo), April 2026, LinkedIn comment, feedback pending, at step 6. Case Cortical Labs, 2025-2026, Blood Plasma study, active negotiations, at step 7.
+
+</details>
 <!-- /excerpt -->
 
 Logged cases:
@@ -585,6 +699,12 @@ Logged cases:
 ### Funding stack
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/06-funding-stack-mobile.en.svg"><img src="docs/assets/diagrams/06-funding-stack.en.svg" alt="Funding Stack"></picture>
+
+<details><summary>Figure description</summary>
+
+Seven funding sources: Patrons (\~\$165k cumulative), Investors (non-equity), Crowdfunding (Inspira-X), Government, Research grants, B2B licensing, Ads and Affiliate. All seven feed Operations and R&amp;D, which feeds Products and Patents. A dashed arrow leads from Products and Patents back to Patrons.
+
+</details>
 <!-- /excerpt -->
 
 Patron tiers, current patrons and ways to support: [Funding sources and patrons](docs/FUNDING.md#current-patrons).
@@ -599,6 +719,12 @@ Patron tiers, current patrons and ways to support: [Funding sources and patrons]
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/07-frequency-ladder-mobile.en.svg"><img src="docs/assets/diagrams/07-frequency-ladder.en.svg" alt="Frequency Ladder"></picture>
 
+<details><summary>Figure description</summary>
+
+Frequency ladder of content. ASRP.science: Peer-reviewed paper, \~1K readers; ASRP.media: Science-popularising article, \~100K readers; YouTube @ASRPtech: Explainer video, \~1M viewers; TikTok / Shorts / Reels: 30-sec hook, \~10M views; Arcanum12th\_BOT: Funnel entry; Arcanum12th.education: Course. Affiliate sale (Amazon affiliate banners).
+
+</details>
+
 - Journal builds credibility.
 - Media translates for general audience.
 - YouTube gives depth + monetization.
@@ -608,6 +734,12 @@ Patron tiers, current patrons and ways to support: [Funding sources and patrons]
 
 <!-- excerpt MEDIA_AND_CHANNELS 1 mode=images -->
 <a href="docs/MEDIA_AND_CHANNELS.md#media-strategy--unified-content-factory"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/17-media-strategy-mobile.en.svg"><img src="docs/assets/diagrams/17-media-strategy.en.svg" width="100%" alt="ASRP Media Strategy — Unified Content Factory"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Raw assets (1 research event, 1 shoot, 1 publication: research event, product release, milestone / shoot) are ingested by the AI production layer (Vidrush-class): text prompt, script, footage, voice + SFX, edit-via-chat timeline. It produces for the Multi-platform publisher (DOHOO-class): 1 source asset to about 11 platform-specific units (7 video-class plus 4 text-class, automated). Video-class fan-out, 7 units: Pinterest Video, YouTube Shorts, Instagram Reels, Threads Video, LinkedIn Video, Facebook Reels, TikTok. Text-class fan-out, 4 units via Video-to-Text and ChatGPT: Facebook posts and groups, Telegram, Threads text posts, WordPress project blogs. Parallel human-curated tracks, not part of the automated fan-out, are fed by the raw assets: YouTube and VK Video long-form video; Medium, ASRP.science, X (Twitter) and VK long-form text; LinkedIn long-form posts. Fan-out units and the parallel tracks feed the Discovery layer: Pinterest automation, Platform discovery, Classical SEO, AI-SEO (LLMs). Discovery leads to the Monetisation funnel: asrp.tech and project subdomains, ASRPshop (planned B2C storefront), Arcanum12th paid courses and certification, ASRP.media affiliate banners, ASRP.exchange / ASRP Market / stock.asrp.\*, B2B / B2G direct pipelines. LinkedIn long-form posts also go to the funnel as B2B direct.
+
+</details>
 
 <!-- /excerpt -->
 

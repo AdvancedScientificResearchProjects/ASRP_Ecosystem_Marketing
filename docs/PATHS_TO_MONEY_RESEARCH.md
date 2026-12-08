@@ -24,6 +24,12 @@ Product and platform paths (ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/04-uap-funnel-mobile.en.svg"><img src="assets/diagrams/04-uap-funnel.en.svg" alt="UAP → Defense Contracts funnel"></picture>
 
+<details><summary>Figure description</summary>
+
+Five-step funnel. 1 Open reverse-engineering on GitHub. 2 Scientific publication (ASRP.science). 3 LinkedIn visibility. 4 Prime-contractor inbound. 5 Sub-contract / R&amp;D grant (DoD, VA, DARPA-class), the final stage.
+
+</details>
+
 - **Client:** DoD primes — named engagement tracks: **Boeing** (reverse-engineering patents and DoD reverse-engineering spend under congressional scrutiny), **Stanford (Nolan Lab)** for Gulf War Syndrome veterans treatment, **DoE / Los Alamos National Laboratory** (UAP-adjacent reverse-engineering side that funded IBM-supercomputer simulations), plus DARPA-class R&D funds and VA (Gulf War Syndrome programs).
 
   > ⚠️ The English and Russian versions of this passage differ in the source.
@@ -37,6 +43,12 @@ Product and platform paths (ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross
 > Sourced figures for this market: [Blood plasma products and haemostasis](market/markets/blood_plasma_biomed.md)
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/13-plasma-funnel-mobile.en.svg"><img src="assets/diagrams/13-plasma-funnel.en.svg" alt="Blood Plasma funnel"></picture>
+
+<details><summary>Figure description</summary>
+
+Three steps in a row, then three parallel outcomes. 1 Blood plasma study (reproduced by V. Ovseannicova). 2 Open repo + analysis (ASRP.science, LinkedIn). 3 LinkedIn content in hype peaks. Step 3 leads to three outcomes: 4a Cortical Labs engaged (status: active negotiations), 4b Stanford-class medical centers (top-tier medical centers, pharma), 4c Biocomputing companies.
+
+</details>
 
 - **Client:** Biocomputing companies (**Cortical Labs — active negotiations, 2026-Q2 under review** · contact: Natasha), top-tier medical centers, pharma.
 - **Offer:** Hyperbolic-field modulation protocols for coagulation and regeneration research (acceleration / deceleration kinetics tracks), plus bio-signal layer for neural compute platforms.
@@ -69,6 +81,12 @@ Product and platform paths (ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/14-agri-funnel-mobile.en.svg"><img src="assets/diagrams/14-agri-funnel.en.svg" alt="Agri funnel"></picture>
 
+<details><summary>Figure description</summary>
+
+Six-step funnel in two rows. 1 Field trials (double-blind activation). 2 Day-4+ volume delta vs control. 3 Grant proposals (UA / MD post-conflict soil restoration). 4 Pilot with agri-holding. 5 Agri-holdings &amp; food-security funds. 6 Royalty model, the final stage.
+
+</details>
+
 - **Client:** UA/MD post-conflict soil-restoration grants, agri-holdings, food-security funds.
 - **Offer:** Hyperbolic-field treatment increases germination and yield (early data: Day-4 volume delta vs control).
 - **Proof:** `Hyperbolic_Field_Agricultural_Study` field trials (ongoing, double-blind activation).
@@ -80,6 +98,12 @@ Product and platform paths (ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross
 > Sourced figures for this market: [Forecasting and prediction markets](market/markets/forecasting_prediction.md)
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/15-gfs-with-funding-mobile.en.svg"><img src="assets/diagrams/15-gfs-with-funding.en.svg" alt="GFS — forecasts + funding inflows"></picture>
+
+<details><summary>Figure description</summary>
+
+Main chain: Arcanum12th\_BOT (dream ingest) feeds the geo-tagged biosensor dataset, which feeds the GFS model. The GFS model produces forecasts, which go to two buyer groups: government buyers and private buyers. Funding inflows, shown as a separate dashed group, flow into the GFS model: patrons (asrp.tech/ru/patrons, about \$165k cumulative), investors, non-equity (asrp.tech/ru/investors), grants and foundations (research grants), occasional donations (asrp.tech/ru/donate/asrp).
+
+</details>
 
 > Extended funnel: GFS forecasts flow right to buyers; patrons, investors, grants and occasional donations flow into the model itself (left, dashed).
 

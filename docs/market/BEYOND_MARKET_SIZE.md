@@ -56,6 +56,8 @@ Shares of adults who already do adjacent things: used any dietary supplement in 
 
 Not found: official category sizes for probiotics, gut-health drinks, sports nutrition, chocolate, sleep products or wearables in the UK, US and Kazakhstan [R30-G07]; Kazakhstan supplement and wearable market figures [R23-G04, R23-G06]; Kazakhstan and Russian official statistics on supplements, chocolate, drinks and online education [R21-G08]; the UK supplement survey of the Health Food Manufacturers' Association [R30-G04].
 
+[↑ Back to top](#)
+
 ### B. Reaching buyers: platform rules, marketplaces, crowdfunding and the cost of acquisition
 
 <picture><source media="(max-width: 600px)" srcset="../assets/market/market-platform-rules-mobile.en.svg"><img src="../assets/market/market-platform-rules.en.svg" alt="Platform rules by product category"></picture>
@@ -86,6 +88,8 @@ Platform rules by category: Google Ads - Supplements: with conditions (R25-006, 
 
 Not found: platform-published ad prices by vertical [R25-G01]; a dollar customer-acquisition cost or payback period in any filing [R25-G02]; Ozon's commission schedule and Indiegogo's fee page [R21-G03, R21-G05]; rules of the Russian crowdfunding sites Boomstarter and Planeta [R29-G03].
 
+[↑ Back to top](#)
+
 ### C. Audiences and communities
 
 1. Four English-language channels in meditation, self-development and health science count their audiences in millions. On their YouTube pages, Huberman Lab showed 8.07M subscribers, Mindvalley 2.47M, Calm 1.33M and Headspace 1.17M; these are live counts that YouTube rounds and that change daily. [R28-001, R28-004, R28-003, R28-002]
@@ -107,6 +111,8 @@ Not found: platform-published ad prices by vertical [R25-G01]; a dollar customer
 **What this means for ASRP.** English-language audiences for meditation, self-improvement and health science are large and reachable on YouTube, where the leading channels each have millions of subscribers; the Russian-language audience that ASRP's school addresses directly — lucid dreaming — is small on Telegram, while the adjacent biohacking audience is large. The step from audience to payer is steep in every filing read, so audience size is not a revenue estimate. Russian-language lucid-dreaming courses sell at prices far below the Western events and memberships, and the best-known school gives its methods away; a paid Russian-language offer would have to compete on guidance rather than content. The fall in NFT.NYC attendance matches the falling interest in NFTs recorded elsewhere in this analysis.
 
 Not found: member counts of Reddit communities (not shown to visitors) and several channel counts [R28-G01]; UK audience statistics from Ofcom [R30-G05]; own user or sales numbers of Healy and other device makers [R28-G03, R29-G07].
+
+[↑ Back to top](#)
 
 ### D. Capital: grants, venture money, deal prices and unit economics
 
@@ -154,6 +160,8 @@ Annual series from round 3, one panel each: NIH: Sleep Research: 2021 \$493 M, 2
 
 Not found: amounts of Kazakhstan science-grant competitions and the Science Fund's success rate [R22-G03, R29-G06]; Templeton, XPRIZE, NATO DIANA and EBRD/IsDB Central Asia programmes (the gap is partly closed: Wellcome was read later) [R29-G05]; defence-tech venture totals from the originator (only secondary figures exist, not recorded) [R26-G07]; crowdfunding totals by year [R26-G05]; outcome documents for most cultivated-meat companies [R27-G06].
 
+[↑ Back to top](#)
+
 ### E. Legal risk: enforcement precedents and selling rules
 
 1. In the US, the deciding question in supplement cases has been whether the claims were backed by competent and reliable scientific evidence. A jury found that none of the eight challenged memory and cognition statements for the supplement Prevagen was supported by competent and reliable scientific evidence, and the judgment ordered the statements removed; the document records no money judgment (court document; SECONDARY, because it could not be re-read); the FTC's final order against TruHeight over height-growth supplement claims for children required a $750,000 payment and imposed a $4 million judgment, partly suspended after the $750,000 is paid. Earlier cases on brain training, a pain-relief wearable and a gut-health drink are in the findings above. [R26-034, R26-035, R26-072]
@@ -175,6 +183,8 @@ Not found: amounts of Kazakhstan science-grant competitions and the Science Fund
 **What this means for ASRP.** Across the US, the UK and the platforms in section B, the precedents turn on what is claimed, not on the product category: claims of memory, cognition, healing or measurement without evidence or device approval drew orders, payments or bans, while the same product classes remain on sale. For the school, the risk on record is promising income, not teaching a practice. For tokens, US penalties followed sales structured as investments. For a small business, FDA's user fees are $7,163 for a 510(k) and $47,755 for a De Novo request, while the cost of the evidence a submission needs is not in the registers; it is a route ASRP's wellness products need only if they make medical claims. In Kazakhstan, a search excerpt of the government portal shows the product state-registration service as free of charge with 13 working days (SECONDARY), though it does not name supplements and excludes laboratory and consultant costs; any token activity now falls under either the National Bank or the AIFC. [R21-001, R21-002, R21-031, R21-032]
 
 Not found: product-liability and clinical-trial insurance prices [R26-G01]; Russian competition-authority fines for supplement advertising [R26-G04]; the official text of the Russian supplement law and of online-education licensing rules [R26-G03]; the Eurasian Economic Union and Kazakhstan medical-device registration route and fees [R21-G07]; the EU fertilising-products rules for biostimulants [R21-G01].
+
+[↑ Back to top](#)
 
 ### F. Horizon 2027–2030: scheduled events and labelled forecasts
 

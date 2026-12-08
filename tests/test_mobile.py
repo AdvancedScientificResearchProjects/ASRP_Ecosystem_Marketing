@@ -94,8 +94,9 @@ class MobileTest(unittest.TestCase):
         self.assertEqual(mobile_pictures.add_descriptions(once, page), once)
         stale = once.replace("<details><summary>Figure description</summary>\n\n", "<details><summary>Figure description</summary>\n\nOLD ")
         self.assertEqual(mobile_pictures.add_descriptions(stale, page), once)
-        # a page outside the market pages is left alone
-        self.assertEqual(mobile_pictures.add_descriptions(line, os.path.join(ROOT, "docs", "ECOSYSTEM.md")), line)
+        # the VALUATION pages are never touched
+        self.assertEqual(mobile_pictures.add_descriptions(line, os.path.join(ROOT, "docs", "VALUATION.md")), line)
+        self.assertEqual(mobile_pictures.add_descriptions(line, os.path.join(ROOT, "docs", "VALUATION.ru.md")), line)
 
     def test_icons_without_source_are_not_touched(self):
         icon = '| <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **x** |'

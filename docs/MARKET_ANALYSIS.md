@@ -63,6 +63,8 @@ The statements below summarise the page in the order in which the evidence is be
 
 What this analysis cannot tell: it does not test whether the project's products or technology work, because it reads markets, rules and companies, not laboratory or user results. Outcomes are recorded for fewer than half of the rows of the players register (rows, not companies: several companies occupy more than one row), so how often companies in these fields succeed or fail is not known from it. [D115, D119]
 
+[↑ Back to top](#)
+
 ---
 
 ## Where to start
@@ -72,6 +74,8 @@ Three routes through this page and the pages behind it. Each step is a link; rea
 - **Investor:** [In brief](#in-brief) → [What the evidence supports](#what-the-evidence-supports-in-the-projects-favour-and-which-routes-are-open) → [Valuation reconciliation](market/VALUATION_RECONCILIATION.md) → [funding routes: capital, grants and deal prices](market/BEYOND_MARKET_SIZE.md#d-capital-grants-venture-money-deal-prices-and-unit-economics)
 - **Partner:** the market page of your field, found through the two indexes, [Target verticals](market/VERTICALS.md) and [Ecosystem directions](market/ECOSYSTEM_DIRECTIONS.md) (the same thirty markets are in the two tables [of verticals](#target-verticals-at-a-glance) and [of directions](#ecosystem-directions-at-a-glance) below) → [Direction debates](market/DIRECTION_DEBATES.md)
 - **Team:** [next steps](#next-steps) → [sixteen findings](market/FINDINGS.md) → [gaps](#gaps) → [methodology](market/MARKET_METHODOLOGY.md) and [data README](market/data/README.md)
+
+[↑ Back to top](#)
 
 ---
 
@@ -121,6 +125,8 @@ Evidence coverage for 30 markets: 2801 register figures in total, of which 2322 
 
 </details>
 
+[↑ Back to top](#)
+
 ---
 
 ## Target verticals at a glance
@@ -146,6 +152,8 @@ The anchor figure is the single best-sourced number that frames the market. It i
 | [Personalised nutrition](market/markets/personalized_nutrition.md)<br>core<br>*Gaps:* 12 | USD 16.32 billion (2025) `R4-032`<br>market size estimate: Mordor Intelligence<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 44 verified · 8 secondary · 7 third-party · 0 other |
 <!-- /gen -->
 
+[↑ Back to top](#)
+
 ## Ecosystem directions at a glance
 
 <!-- gen:summary_ecosystem -->
@@ -168,6 +176,8 @@ The anchor figure is the single best-sourced number that frames the market. It i
 | [E-commerce and crowdfunding](market/markets/ecommerce_crowdfunding.md)<br>core<br>*Gaps:* 19 | $378.4 billion (FY2025) `R9-039`<br>GMV / traded volume: Shopify Inc.<br>**VERIFIED**<br>*Figure rows:* 116 verified · 2 secondary · 0 third-party · 4 other |
 | [Premium chocolate and cocoa](market/markets/premium_chocolate.md)<br>context<br>*Gaps:* 11 | USD 32.9 billion (2025) `R4-110`<br>market size estimate: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 94 verified · 2 secondary · 13 third-party · 0 other |
 <!-- /gen -->
+
+[↑ Back to top](#)
 
 ---
 
@@ -236,6 +246,8 @@ This section records what the registers show in the project's favour; the sixtee
 - E-commerce and crowdfunding: sleep and neuro devices have raised sums at or above the project's goal — Oura $650,000, Sleep Shepherd Blue $675,184, Hapbee 421 401,00 $ and Muse 287 677 $ — though these campaigns were found because they succeeded. Condition: a working product, no disease claims, and a success rate by category, which could not be read. [R9-055, R28-045, R28-043, R28-044, R9-053, R12-G01]
 - Premium chocolate: Lindt grew 12.4 % organically on price increases of 19.0 % and earned EBIT of CHF 971.0m, and top-end bars list at $55.00 per 50 g and $240.00; the project's price sits inside that range, though no bar carries the same claim. Condition: no effect claim without authorisation in the UK, and unit cost at a cocoa price of 5.34 USD per kg in November 2026. [R4-107, R12-030, R12-029, R4-108, R17-114, R12-G17, R31-056, R4-097]
 
+[↑ Back to top](#)
+
 ---
 
 ## What the sources say about the repository's figures and the conditions that apply — sixteen findings
@@ -259,6 +271,8 @@ The sixteen findings set what the sources show against the repository's own figu
 15. [**The closest comparables with public accounts include both losses and profits, and outcomes are now recorded for fewer than half of the rows of the players register.**](market/FINDINGS.md#finding-15) [D115, D119]
 16. [**The Russian-language market now has numbers.**](market/FINDINGS.md#finding-16)
 
+[↑ Back to top](#)
+
 ---
 
 ## Beyond market size — demand, channels, capital, law and the next four years
@@ -272,11 +286,15 @@ Six further questions, each a part of the [page beyond market size](market/BEYON
 - [E. Legal risk: enforcement precedents and selling rules](market/BEYOND_MARKET_SIZE.md#e-legal-risk-enforcement-precedents-and-selling-rules) — In the US, the deciding question in supplement cases has been whether the claims were backed by competent and reliable scientific evidence. [R26-034, R26-035, R26-072]
 - [F. Horizon 2027–2030: scheduled events and labelled forecasts](market/BEYOND_MARKET_SIZE.md#f-horizon-20272030-scheduled-events-and-labelled-forecasts) — The EU AI Act's rules for high-risk systems in areas including education and biometrics apply from 2 December 2027, and for systems integrated into products such as lifts or toys from 2 August 2028, after the amendment known as the "AI Omnibus" entered into force on 27 July 2026. [R26-002, R26-004, R26-005]
 
+[↑ Back to top](#)
+
 ---
 
 ## Opposing views
 
 The second round collected sourced positions that disagree about where each market is going — more of them sceptical than optimistic — from regulators, peer-reviewed reviews, company filings and industry bodies. Every market's section sets them side by side and the narrative's last fact paragraph summarises them. Three patterns recur. Where an industry body is optimistic, the sceptical side is usually a regulator or a systematic review (probiotics, supplements, personalised nutrition, lucid-dream induction). Where a company is optimistic, the sceptical side is often the same company's risk disclosure or accounts (plasma, caviar, bio-materials). And in several markets only one side was found; the section says so.
+
+[↑ Back to top](#)
 
 ## Figures
 
@@ -422,6 +440,8 @@ Open gaps per market and verification verdicts by round. The gap register holds 
 
 Figures that belong to one market (cultivated meat, wound care, defence R&D, scholarly publishing, wearable prices) are shown on that market's page.
 
+[↑ Back to top](#)
+
 ---
 
 ## Discrepancies with existing documents
@@ -455,6 +475,8 @@ Further points that are not arithmetic:
 - **[Valuation data](valuation/data/banchenko_market.json)**: the "ASRP-reachable" percentages, applied to the file's own TAM range, imply 3,000,000 … 100,000,000 USD per year [S04] for sleep retail alone, while the revenue model in the same document puts media and affiliate at $10–50K in the base year [C14]. The two cannot both describe the same business.
 - **[Paths to money: research](PATHS_TO_MONEY_RESEARCH.md)**: no public source was found for the "~$40 M / year" figure [C17]; the documented AAWSAP amounts total 22.0 USD million [D29], and they come from a third-party copy of a DIA document (SECONDARY).
 
+[↑ Back to top](#)
+
 ---
 
 ## Scenarios (not facts)
@@ -465,6 +487,8 @@ A serviceable or obtainable market is computed only where the registers hold a s
 - Publication fees at the average paid fee give 21,080 … 105,398 … 421,592 EUR per year for the assumed article counts [S01] [A01] — an upper bound on price for a journal that is not indexed.
 - Affiliate commission at the Amazon books rate gives 450 … 4,500 … 22,500 USD per year for the assumed driven sales [S03] [A03].
 - For the B2B verticals (cultured meat, agri inputs, microalgae, probiotics, wound care and the rest) **SAM and SOM are not computable**: there is no price, no pilot and no independent validation of the technology to anchor them.
+
+[↑ Back to top](#)
 
 ---
 
@@ -495,9 +519,13 @@ Gaps are listed per market on the market pages (listed in the two indexes) and i
 11. Before an Inspira-X campaign, read Kickstarter's own success rate for technology projects and set the goal against the device campaigns on record (Muse, Hapbee, Sleep Shepherd Blue). [R12-G01, R9-G02, R28-044, R28-043, R28-045]
 12. Size the markets the school and store sell into from primary sources: the Russian esoteric and self-development course segment, Kazakhstan supplements and UK category sizes. [R14-G02, R7-G06, R23-G04, R30-G07]
 
+[↑ Back to top](#)
+
 ---
 
 ## Assumptions made in this work
+
+<details><summary><b>Assumptions in full — 12 items</b></summary>
 
 1. Thirty markets: broad verticals in TARGET_MARKETS were split by buyer and source; ecosystem directions were mapped to the nearest external market (for example ASRP.exchange and Kapusta.money to NFTs and tokenised assets, GFS to prediction markets and paid forecasting).
 2. Registers live in `docs/market/data/`, mirroring `docs/valuation/data/`, not in a root `data/` folder as in the reference repository.
@@ -511,6 +539,8 @@ Gaps are listed per market on the market pages (listed in the two indexes) and i
 10. Figures on live pages (price lists, the tokenised-asset tracker, PubMed counts) drift; the row holds what the page showed on its retrieval date.
 11. Two company accounts were scanned filings read by OCR (Marlow Foods, ZOE); the rows say so.
 12. A site that refused automated requests was left alone; the figure stays SECONDARY or becomes a gap.
+
+</details>
 
 <!-- nav-footer:start -->
 

@@ -46,11 +46,15 @@ Per product segment: player rows cited by recorded outcome, and gap rows cited b
 
 *One mark per register row cited in the segment; rows, not companies; the cited rows are not a sample of any segment.*
 
+[↑ Back to top](#)
+
 ---
 
 ## 1. DAAT Crystal (store item)
 
 Project statement: unit price USD 3500 (owner-stated) [C09 (project statement)]; "premium tier"; clients are premium consumers and corporate executive-wellness buyers; 10 units stated as sold on contracts or prepayments, shipping pending (`docs/valuation/data/store_model.json`, owner-stated, not verified). Claimed outcomes (working-memory expansion and similar) are listed as pending study results in `docs/PATHS_TO_MONEY_PRODUCTS.md`, where the project's own evidence table marks the crystal protocol, the study and the bank pilot NOT VERIFIED.
+
+<details><summary><b>Steps by geography — 4 steps × 3 geographies</b></summary>
 
 **1. Who already buys or does something adjacent**
 
@@ -76,15 +80,21 @@ Project statement: unit price USD 3500 (owner-stated) [C09 (project statement)];
 - *UK:* UK category size [R30-G07 (UNKNOWN)].
 - *Kazakhstan / Russian-language:* Kazakhstan wearables market [R23-G06 (UNKNOWN)]; Kazakhstan medical-device registration route and fees [R21-G07 (UNKNOWN), R31-G04 (PARTLY CLOSED)].
 
+</details>
+
 Best-evidenced segment and channel: US adults who already use wearables for health, a group with VERIFIED survey rows and a visible price ladder up to USD 4599 [R24-190, R12-008]; the lawful path in the registers is direct sales with general-wellness wording only [R31-080, R31-084]. Weakest link: nothing in the registers shows anyone buying a crystal as a cognitive tool, no comparable exists [R12-G08 (UNCONFIRMED)], and an unpublished 2001 experiment attributed crystal sensations to suggestion [R12-V05 (SECONDARY)]. The project's cognitive outcome claims would sit outside the general-wellness lane and the FTC rows show what happens to unsupported cognition claims [R12-045]. The documented sellers into this segment include two growing, profitable makers: Garmin's revenue rose from 5228.252 to 7245.519 USD million between 2023 and 2025, with operating income of 1876.076 USD million in 2025, and Oura's revenue was $907.9 million in fiscal 2025, with net income of $60.8 million in nine months and about 85% company-defined twelve-month paid-member retention [R20-774, R20-772, R20-787, R12-014, R12-019, R20-1293]; both sell measuring devices, not crystals.
 
 **Next steps:** (1) look for any sale of a crystal or frequency device offered with a cognitive claim [R12-G08] and for crystal trade data [R5-G14]; (2) obtain the project's own study results before any claim beyond general wellness is made (not in the registers); (3) close the UK category size [R30-G07], the Kazakhstan wearables market [R23-G06] and the Kazakhstan device registration route [R21-G07, R31-G04]; (4) find Healy's own sales numbers as the nearest priced comparable [R28-G03].
+
+[↑ Back to top](#)
 
 ---
 
 ## 2. 19-channel irradiated chocolate, 80 g bar (store item)
 
 Project statement: EUR 50 per bar, USD 54 at an assumed exchange rate, bars stated sold, aimed at lucid-dreaming practitioners (`docs/valuation/data/store_model.json`, `sales_forecast.json`; owner-stated, not verified) [C08 (project statement)]. The "cocoa stock rose ~90%" line is a project claim [C06 (project statement)].
+
+<details><summary><b>Steps by geography — 4 steps × 3 geographies</b></summary>
 
 **1. Who already buys or does something adjacent**
 
@@ -110,15 +120,21 @@ Project statement: EUR 50 per bar, USD 54 at an assumed exchange rate, bars stat
 - *UK:* UK chocolate market [R30-G09 (UNKNOWN)].
 - *Kazakhstan / Russian-language:* Kazakhstan and Russian official statistics for chocolate [R21-G08 (UNKNOWN)].
 
+</details>
+
 Best-evidenced segment and channel: no buyer row exists for a functional chocolate; the nearest rows are US supplement users (60.2 % of adults) and the aged-bar prices that anchor the top of bean-to-bar chocolate, with sales through the project's own store and no health claims [R24-172, R4-108, R13-006]. Weakest link: nobody was found selling a chocolate with this claim [R12-G17 (UNCONFIRMED)], so the price is checked only against aged bars, and any lucid-dreaming or "irradiated" benefit wording runs into Google, Meta and CAP rules [R25-002, R31-056]. The bars stated as sold are owner-stated.
 
 **Next steps:** (1) look for any bar sold with the same claim [R12-G17]; (2) close the UK chocolate market [R30-G09] and the Kazakhstan and Russian official statistics [R21-G08]; (3) confirm or drop the cocoa-stock line [R4-G01]; (4) establish the bar's unit cost and repeat-purchase rate (not in the registers).
+
+[↑ Back to top](#)
 
 ---
 
 ## 3. ASRPshop storefront and ASRP.fashion items
 
 Project statement: ASRPshop is a B2C storefront for crystals and ASRP.fashion items, domain "reportedly acquired", URL pending (`docs/PATHS_TO_MONEY_PRODUCTS.md`, NOT VERIFIED there). ASRP.fashion plans pilot collections with independent designers and bio-fabric licensing; no price is stated. The year-one store scenarios are the project's model [C16 (project statement)].
+
+<details><summary><b>Steps by geography — 4 steps × 3 geographies</b></summary>
 
 **1. Who already buys or does something adjacent**
 
@@ -144,15 +160,21 @@ Project statement: ASRPshop is a B2C storefront for crystals and ASRP.fashion it
 - *UK:* UK textile category rows.
 - *Kazakhstan / Russian-language:* Kazakhstan category rows beyond e-commerce totals.
 
+</details>
+
 Best-evidenced segment and channel: general online shoppers, reached by marketplaces and an own store, because Kazakhstan and Great Britain e-commerce rows are VERIFIED; Etsy's average gross merchandise sales per active seller is a scale reference for a one-seller store, not a ceiling, and the register's ratio mixes group sales with marketplace sellers [D58, D59, R9-047, R30-017]. Weakest link: for fashion there is no buyer or price evidence at all, and the bio-textile players the registers do show are failing or closing [R15-V08, R15-V10 (SECONDARY)].
 
 **Next steps:** (1) establish the funding and status of the main bio-material makers [R9-G14, R15-G12]; (2) close the luxury and medical-textile segment revenues [R9-G15, R15-G15]; (3) find any price or buyer row for living or bio-textile garments, of which the registers hold none.
+
+[↑ Back to top](#)
 
 ---
 
 ## 4. Arcanum12th school (courses, subscriptions, certificates, author revenue share)
 
 Project statement: paid courses, premium subscriptions, certificates and an author revenue share, with about 10 courses in pilot (prices and shares are given in `docs/PATHS_TO_MONEY_PRODUCTS.md`; not re-checked there; register status of the price streams is unconfirmed [R7-G23 (UNCONFIRMED)]). The base-year revenue line USD 20000 to 100000 is the project's model [C15 (project statement)].
+
+<details><summary><b>Steps by geography — 4 steps × 3 geographies</b></summary>
 
 **1. Who already buys or does something adjacent**
 
@@ -178,15 +200,21 @@ Project statement: paid courses, premium subscriptions, certificates and an auth
 - *UK:* none recorded.
 - *Kazakhstan / Russian-language:* Size of the Russian esoteric and self-development course segment [R14-G02 (UNKNOWN), R7-G06 (UNKNOWN)]; Telegram creator economics [R14-G05 (UNKNOWN)]; lucid-dreaming course price points from official pages [R8-G10 (UNKNOWN)].
 
+</details>
+
 Best-evidenced segment and channel: Russian-language lucid-dreaming learners, who have three posted course prices and two named Telegram communities of 12.1K to 24.4K [R28-033, R28-035, R28-005, R28-006]; reached organically through Telegram and YouTube rather than paid VK ads, which bar esoteric services [R25-054]. Weakest link: no row sizes this segment [R14-G02 (UNKNOWN), R7-G06 (UNKNOWN)], Russian edtech is reported as stagnating [R14-V01 (SECONDARY)], and the paid-ad channels for Russia are restricted. The project's course and subscription prices (see the file above) can be set against the Mindvalley and Headspace subscriptions, but setting them against the ruble course anchors needs a currency choice the registers do not make. Paid consumer learning grows in filed accounts: Duolingo's revenue reached 1037.589 USD million in 2025 with operating income of 135.57 USD million, and Udemy reported net income of 3807 thousand USD in FY2025, with paid consumer subscribers rising from 118 to 343 thousand between December 2023 and December 2025 [R20-569, R20-584, R30-071, R30-079, R30-077]; these are global platforms, not a niche school.
 
 **Next steps:** (1) locate a paid-enrolment count for Arcanum12th (the project's own assumption A02 stands in for it); (2) size the Russian esoteric and self-development course segment from a primary source [R14-G02, R7-G06]; (3) find completion and conversion benchmarks [R7-G08], Telegram creator economics [R14-G05] and lucid-dreaming course prices from official pages [R8-G10].
+
+[↑ Back to top](#)
 
 ---
 
 ## 5. ASRP.media (ads and affiliate)
 
 Project statement: direct ads (CPM/CPC), native posts, Amazon-affiliate links; own TikTok channel and two YouTube channels, with follower and subscriber counts stated in `docs/MEDIA_AND_CHANNELS.md` (STATED, not re-measured). No CPM or CPC price is stated. Base-year line USD 10000 to 50000 is the project's model [C14 (project statement)]. An affiliate sale is described but marked NOT VERIFIED in the project's table.
+
+<details><summary><b>Steps by geography — 4 steps × 3 geographies</b></summary>
 
 **1. Who already buys or does something adjacent**
 
@@ -212,15 +240,21 @@ Project statement: direct ads (CPM/CPC), native posts, Amazon-affiliate links; o
 - *UK:* none recorded.
 - *Kazakhstan / Russian-language:* Kazakhstan media audiences and ad prices: no gap id records this.
 
+</details>
+
 Best-evidenced segment and channel: US sleep and wellness viewers on YouTube, where the audience and the revenue-share terms are VERIFIED [R24-186, R7-017]. Weakest link: the project's own channels, at the subscriber counts stated in `docs/MEDIA_AND_CHANNELS.md`, are below the posted threshold of "1,000 subscribers with 4,000 qualified watch hours" [R7-019], and the unproven-remedy rule can switch off ad income on sleep-science content [R31-105].
 
 **Next steps:** (1) measure the project's own channels' audiences and earnings (not in the registers); (2) find science-popular media audiences in Russia [R14-G06] and Telegram channel economics [R14-G05]; (3) record any affiliate sales (the project's assumption A03 stands in for them); (4) Kazakhstan media audiences and ad prices have no gap id yet and would need one.
+
+[↑ Back to top](#)
 
 ---
 
 ## 6. ASRP.science journal
 
 Project statement: a peer-review journal with ISSN running and a Crossref DOI prefix held; revenue potential is subscriptions, publication fees and institutional access, as a modelled yearly line (`docs/VALUATION.md`, model, not statements). The project's own table says no review process, issues or editorial board is shown on the page. No paid article is evidenced (project assumption A01).
+
+<details><summary><b>Steps by geography — 4 steps × 3 geographies</b></summary>
 
 **1. Who already buys or does something adjacent**
 
@@ -246,15 +280,21 @@ Project statement: a peer-review journal with ISSN running and a Crossref DOI pr
 - *UK:* none recorded.
 - *Kazakhstan / Russian-language:* no gap id records Kazakhstan or Russian journal buyers.
 
+</details>
+
 Best-evidenced segment and channel: authors paying open-access charges, whose price band is clear (CHF 2600 to £5490.00 on named journals, "2,108" EUR average paid) and whose route runs through indexing gates [R7-059, R7-057, D40, R7-P17]. Weakest link: no paid article exists in the project, and 62.4 percent of DOAJ journals charge nothing [D39], so a new unindexed journal has no evidence of a paying buyer.
 
 **Next steps:** (1) find what a new independent journal typically publishes per year [R14-G09]; (2) read the full Scopus and Web of Science criteria [R14-G08, R7-G14]; (3) close the STM market size [R7-G10] and article charges beyond one title per publisher [R7-G16]; (4) record a first paid article (the project's assumption A01 stands in for it).
+
+[↑ Back to top](#)
 
 ---
 
 ## 7. Tokens, NFT, GMS marketplace (ASRP.exchange, Kapusta.money) and GFS forecasts
 
 Project statement: NFT publication tokens and a Kapusta token sale are "launch-scenario only; no token is issued, no exchange is live" (`docs/VALUATION.md`). Year-one lines are the project's model, not prices: NFT publication tokens USD 5-20K base [C19 (project statement)]. Slice TAM inputs are the project's judgement [C12 (project statement), C13 (project statement)]. GFS "cannot be measured here" (analysis code private); the base-year forecast sales line is a model.
+
+<details><summary><b>Steps by geography — 4 steps × 3 geographies</b></summary>
 
 **1. Who already buys or does something adjacent**
 
@@ -280,15 +320,21 @@ Project statement: NFT publication tokens and a Kapusta token sale are "launch-s
 - *UK:* UK treatment of NFTs in the promotions regime [R31-G02 (PARTLY CLOSED)].
 - *Kazakhstan / Russian-language:* Token offering rules under AIFC for a utility or author token [R15-G07 (UNCONFIRMED), R9-G10 (PARTLY CLOSED), R29-G01 (UNKNOWN)]; no Kazakhstan or Russian crypto survey: no gap id.
 
+</details>
+
 Best-evidenced segment and channel: US adults who already hold crypto ("9 percent" investing, 2025 [R24-108]), reached with education-framed content, which Google and Meta allow, and not with token-sale ads [R31-101, R31-039]. Weakest link: Kazakhstan, the project's home jurisdiction, bars authorised firms from utility-token and NFT activity and the issuer route is not found [R15-009, R15-G07 (UNCONFIRMED)], and the NFT market has fallen from the 2022 peak [D53 (SECONDARY)]. GFS forecasts add a second weak link, because ad and payment rules treat forecast selling as gambling-adjacent [R31-114, R25-025].
 
 **Next steps:** (1) obtain a legal answer on the issuer route under the Kazakhstan financial-centre rules [R15-G07, R9-G10, R29-G01] and on the UK treatment of NFTs [R31-G02]; (2) establish how the SEC treats an author-token sale [R15-G08, R9-G11]; (3) find NFT annual volume from the originator [R26-G06, R9-G08] and the wash-trading share [R15-G02]; (4) for GFS, find the size of paid foresight and evidence on forecasts sourced from dream or biosensor data [R6-G13, R6-G14] and Good Judgment's prices [R18-G01]; (5) confirm Meta's treatment of NFT ads [R25-G04].
+
+[↑ Back to top](#)
 
 ---
 
 ## 8. ASRP.art (SPR certification for artworks)
 
 Project statement: paid SPR certification after 3-6 months, a pilot of 5-10 works in auction flow; clients are artists, galleries, collectors, later auction houses; no certification price stated. The page's "$600 B / year" art-market figure is contradicted by the registers [C01 (project statement), R8-G04 (CONTRADICTED)].
+
+<details><summary><b>Steps by geography — 4 steps × 3 geographies</b></summary>
 
 **1. Who already buys or does something adjacent**
 
@@ -314,15 +360,21 @@ Project statement: paid SPR certification after 3-6 months, a pilot of 5-10 work
 - *UK:* UK art buyers.
 - *Kazakhstan / Russian-language:* Kazakhstan art buyers.
 
+</details>
+
 Best-evidenced segment and channel: US dealers and galleries, the largest sales channel with a VERIFIED row, reached by direct pilots [R8-003, R8-008]. Weakest link: no certification price or competitor service is found [R8-G15 (SECONDARY only)], and the art market is reported as recovering only moderately [R18-V01].
 
 **Next steps:** (1) find authentication comparators and their prices [R8-G15]; (2) find digital or NFT art as a separate auction figure [R15-G10]; (3) close auction-house deals and accounts [R20-G06, R27-G01]; (4) obtain a priced pilot with a gallery (not in the registers).
+
+[↑ Back to top](#)
 
 ---
 
 ## 9. ASRP.drift, ASRP.dance and corporate wellness (B2B neuro and movement offers)
 
 Project statement: ASRP.drift targets clinical research, sports science and defense after clinical validation; ASRP.dance targets neurology and rehab clinics, sports teams, wellness studios and labs; DAAT corporate programmes target executives. No prices are stated. R&D prototypes and the dance mechanism are NOT VERIFIED or "no published study" in the project's own tables.
+
+<details><summary><b>Steps by geography — 4 steps × 3 geographies</b></summary>
 
 **1. Who already buys or does something adjacent**
 
@@ -348,9 +400,13 @@ Project statement: ASRP.drift targets clinical research, sports science and defe
 - *UK:* none recorded.
 - *Kazakhstan / Russian-language:* same as US.
 
+</details>
+
 Best-evidenced segment and channel: Kazakhstan grant programmes as a funding route in place of customers, each with printed conditions: QazInnovations needs a completed accelerator programme and research results, a prototype or an MVP, and signed 20 of 990 stage-1 applications in 2024; the Science Fund needs accreditation, TRL 6 and 45 % cash co-financing, and its last window closed on 10 January 2026; Science Committee applied-research grants need a resident project lead, work done in Kazakhstan and a private partner's contribution of at least 1 % [R29-024, R29-025, R29-026, R29-030, R29-031, R29-032, R29-033, R29-035, R22-113, R22-115, R22-114]. The EBRD's Business Advisory Services programme co-finances consultants for enterprises at least two years in business that pay 10 to 75 % of the cost [R30-122, R30-123]. Weakest link: no row shows a paying clinic, team or studio for this offer, and workplace-wellness evidence leans negative [R12-V19].
 
 **Next steps:** (1) establish the FDA status of neurofeedback and the certifying body's facts [R8-G14]; (2) find employer stress-programme shares [R8-G12] and wellness precedents such as Healy, Apollo and Muse [R29-G07]; (3) find the Science Fund's success rate [R29-G06]; (4) obtain pilot data with outcome measures from a clinic, team or studio (not in the registers).
+
+[↑ Back to top](#)
 
 ---
 
@@ -359,6 +415,8 @@ Best-evidenced segment and channel: Kazakhstan grant programmes as a funding rou
 Project statement: outreach targets for the hyperbolic-field "biological response modulation" platform; the project's evidence table marks every pitch KPI, "contacted", "active negotiations", "initial partner overlap" and "DARPA portal active" NOT VERIFIED. No research-service price is stated anywhere. Adjacent price anchors are programme ceilings: SBIR Phase I "$335,937" and Phase II "$2,239,578" [R11-001, R11-002]; EIC grant "up to EUR 2.5M" [R30-107]; NATO DIANA "€100,000" per innovator in one challenge [R11-009]; QazInnovations and Science Fund ceilings in section 9.
 
 ### 10a. Cultured meat and cell-based nutrition
+
+<details><summary><b>Steps by geography — 4 steps × 3 geographies</b></summary>
 
 **Who**
 
@@ -382,6 +440,8 @@ Project statement: outreach targets for the hyperbolic-field "biological respons
 
 - *US:* Sector revenue and sales [R1-G01 (UNKNOWN), R10-G01 (NOT DISCLOSED)]; MIRAI status [R1-G02 (UNKNOWN), R10-G03 (UNKNOWN)]; UPSIDE status [R1-G03 (UNKNOWN)]; the "FDA-cleared" claim [R1-G11 (UNCONFIRMED)].
 
+</details>
+
 Best-evidenced segment: funded EU and UK cultivated-meat companies with approvals; weakest link: sector contraction and missing sales data [D01 (THIRD-PARTY ESTIMATE), R10-G01 (NOT DISCLOSED)].
 
 **Next steps:** (1) find a sector revenue or sales figure from a primary source [R1-G01, R10-G01]; (2) establish the current status of MIRAI and UPSIDE [R1-G02, R10-G03, R1-G03]; (3) settle the "FDA-cleared" wording against the FDA's own description of its consultation [R1-G11].
@@ -399,6 +459,8 @@ Players: Cyanotech filed Form 15 on 2026-02-13 and no longer files 10-K [R2-P01]
 **Next steps:** (1) establish the novel-food dossier time and cost [R13-G05]; (2) find DIC and Earthrise revenue [R2-G01]; (3) seek independent confirmation of the "largest spirulina farm" statement [R2-G03].
 
 ### 10d. Pharma, supplements, probiotics, gut-health drinks, sports nutrition
+
+<details><summary><b>Steps by geography — 4 steps × 3 geographies</b></summary>
 
 **Who**
 
@@ -423,6 +485,8 @@ Players: Cyanotech filed Form 15 on 2026-02-13 and no longer files 10-K [R2-P01]
 - *US:* Partner overlap with Nestlé and Danone [R3-G21 (UNCONFIRMED)]; protein-absorption claim [R4-G02 (UNCONFIRMED), R13-G08 (UNCONFIRMED)]; scar, oncology adjunct and process entries [R3-G19 (UNCONFIRMED)]; clinical-validation duration [R13-G03 (UNKNOWN)].
 - *UK:* UK category sizes [R30-G07 (UNKNOWN)]
 - *Kazakhstan / Russian-language:* Supplement sales series [R21-G08 (UNKNOWN), R23-G03 (UNKNOWN)]
+
+</details>
 
 Best-evidenced segment: US and UK supplement consumers, reached through ingredient houses that already hold the claim substantiation. Weakest link: every claim the project makes (absorption, recovery, probiotic potentiation) is unconfirmed [R4-G02 (UNCONFIRMED), R3-G19 (UNCONFIRMED)] and one ingredient buyer, Nestlé Health Science, is restructuring [R3-P04], while BioGaia, Novonesis, Yakult and Danone are recorded as profitable [R3-P14, R17-P02, R27-P04, R3-P03]: BioGaia's net sales were SEK 1,538.2 million in 2025 with organic growth of 14% and profit after tax of SEK 332.8 million [R32-073, R27-095], and Danone's recurring operating income was €3,665m at a 13.4% margin [R32-088].
 

@@ -78,6 +78,12 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-mobile.en.svg"><img src="assets/diagrams/11-cross-promo.en.svg" alt="Cross-promotion money path"></picture>
 
+<details><summary>Figure description</summary>
+
+Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th) carries a banner from the Banner layer, which has two kinds. Internal banner: our product (direct sale; ASRPshop, Inspira-X, DAAT, courses), leading to Direct purchase and then to 100% revenue. External affiliate: partner product (% commission; Amazon, protein, equipment), leading to Partner purchase and then to a % affiliate fee.
+
+</details>
+
 - 🟢 **Internal banner** — our own product (direct sale, 100% revenue). Examples:
   - ASRP.science article on Inspira-X → banner → purchase via ASRPshop.
   - Arcanum12th course on lucid dreaming → banner → DAAT Crystal purchase.
@@ -131,7 +137,19 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/08-cognitive-stack-mobile.en.svg"><img src="assets/diagrams/08-cognitive-stack.en.svg" alt="Cognitive Enhancement Stack"></picture>
 
+<details><summary>Figure description</summary>
+
+The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + feedback): DAAT Crystal (focusing element, worn on chest), Inspira-X (neuro-breath interface), Neurointerface (EEG + GSR) and Cognitive commands (mental commands, attention, focus). The ASRP.drift AI leads to three outcomes: Working memory up, Mental noise down, Attention control up.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-mobile.en.svg"><img src="assets/diagrams/09-daat-loop.en.svg" alt="DAAT Crystal measurement loop"></picture>
+
+<details><summary>Figure description</summary>
+
+DAAT Crystal (grown in hyperbolic field) is worn by user. The user is measured by four sensors: EEG (gamma / alpha ratio), HRV (heart-brain coherence), GSR (SNS / PNS balance) and Inspira-X (respiratory biosensor). All four go into the ASRP.drift AI (interpretation), which produces Metrics: plus working memory, minus mental noise, plus cognitive load. Metrics lead to Premium B2C + B2B (individuals, executives).
+
+</details>
 
 ## GMS → Banchenko-Market
 
@@ -142,6 +160,12 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 **Concept.** *Banchenko-Market* — the internal name for the Global Market of Lucid Dreams and Other Transcendental States of Consciousness. Consciousness states are recorded via neurointerface, objectified as stable neural patterns (EEG / MEG / fMRI), classified by AI, tokenized on a quantum-resistant ledger and traded on the marketplace layer. **Naming.** `ASRP.exchange`, `ASRP Market` and `stock.asrp.*` are three public aliases used interchangeably for the **same product** (the CEO uses all three in conversation; unified branding to be fixed later). A Mental Object is framed as a **proposed new asset class** — conceptually analogous to tokenized real estate or securities, but with consciousness state as the underlying asset (priced similarly to how tokenized music or tokenized real estate is traded).
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/10-banchenko-market-mobile.en.svg"><img src="assets/diagrams/10-banchenko-market.en.svg" alt="Banchenko-Market flow"></picture>
+
+<details><summary>Figure description</summary>
+
+A linear eight-step flow. 1: User in Arcanum12th. 2: Consciousness content (dreams, art, forecasts). 3: Objectification (EEG / MEG / fMRI patterns). 4: AI classification (stable pattern extraction). 5: Mental Object (new asset class). 6: Tokenization (Kapusta.money (QRL), quantum-resistant ledger). 7: ASRP.exchange / ASRP Market (marketplace + /stock DB). 8: Revenue (TX fees, commissions, premium subs).
+
+</details>
 
 - **Client:** End-users (dreamers, artists, forecasters), platforms buying mental-state content, enterprises running GMS-based internal programs.
 - **Offer:** Unified marketplace (ASRP.exchange / ASRP Market) + crypto settlement layer (Kapusta.money, quantum-resistant) + education & certification (Arcanum12th) + forecast layer (GFS) + art certification (ASRP.art).
