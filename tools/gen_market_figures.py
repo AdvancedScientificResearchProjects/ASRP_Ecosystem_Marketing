@@ -3997,6 +3997,611 @@ def fig_series(lang):
 
 
 # ===================================================================================================
+# 11. round-4 figures: figures for the four pages that argue in prose (direction debates, product segments,
+#     valuation reconciliation, claim checks). Counts come from the registers and from the structure of the
+#     page (headings, "### For" blocks, bracketed ids); a page that does not have that structure aborts the run.
+PAGE_ID = re.compile(r"R\d+-[PGV]?\d+|[CDSA]\d+")
+OUTCOME_ORDER = ["profitable", "loss_making", "bankrupt_or_ch11", "wound_down", "acquired", "acquisition_agreed",
+                 "restructuring", "write_down", "operating_no_accounts", "unknown"]
+if set(OUTCOME_ORDER) != set(md.OUTCOMES):
+    raise SystemExit("outcome vocabulary changed in market_data.py: update OUTCOME_ORDER")
+PINK = "#f78fb3"
+# one colour per outcome, used by every figure that shows outcomes; unknown is always drawn hollow
+OUT_COL = {"profitable": GREEN, "loss_making": GOLD, "bankrupt_or_ch11": RED, "wound_down": PINK, "acquired": TEAL,
+           "acquisition_agreed": BLUE, "restructuring": VIOLET, "write_down": AMBER, "operating_no_accounts": OTHER_COL,
+           "unknown": MUTED}
+CHECK_COL = {"contradicted": GOLD, "unconfirmed": VIOLET, "consistent": GREEN, "not_comparable": BLUE, "not_checked": MUTED}
+if set(CHECK_COL) != set(md.CHECK_RESULTS):
+    raise SystemExit("check_result vocabulary changed in market_data.py: update CHECK_COL")
+REGFILE = [(re.compile(r"R\d+-P\d+$"), "MARKET_PLAYERS.csv"), (re.compile(r"R\d+-G\d+$"), "MARKET_GAPS.csv"),
+           (re.compile(r"R\d+-V\d+$"), "MARKET_VIEWS.csv"), (re.compile(r"R\d+-\d+$"), "MARKET_SOURCE_CACHE.csv"),
+           (re.compile(r"C\d+$"), "MARKET_REPO_CLAIMS.csv"), (re.compile(r"[DS]\d+$"), "MARKET_DERIVED.csv"),
+           (re.compile(r"A\d+$"), "MARKET_SCENARIO_ASSUMPTIONS.csv")]
+
+
+def page_body(name, lang):
+    fn = name + (".md" if lang == "en" else ".ru.md")
+    p = os.path.join(ROOT, "docs", "market", fn)
+    if not os.path.exists(p):
+        raise SystemExit("PAGE NOT FOUND: %s" % fn)
+    s = open(p, encoding="utf-8").read()
+    return s[:s.index("<!-- nav-footer")] if "<!-- nav-footer" in s else s
+
+
+def page_sections(name, lang, level="##", pat=r"\d+\."):
+    """[(number-label, title, body)] of the numbered headings of a page; aborts when there are none."""
+    t = page_body(name, lang)
+    rx = re.compile(r"^%s (%s) (.+)$" % (level, pat), re.M)
+    ms = list(rx.finditer(t))
+    if not ms:
+        raise SystemExit("PAGE STRUCTURE NOT FOUND: no %r headings in %s (%s)" % (level, name, lang))
+    out = []
+    for k, m in enumerate(ms):
+        end = ms[k + 1].start() if k + 1 < len(ms) else len(t)
+        nxt = re.search(r"^## ", t[m.end():end], re.M) if level == "###" else None
+        out.append((m.group(1), m.group(2).strip(), t[m.end():end if not nxt else m.end() + nxt.start()]))
+    return out
+
+
+ACC_IDS = {r["id"] for r in md.accounts()}
+
+
+def cited_ids(ctx, s):
+    """Distinct register ids written inside square brackets in `s`; each is read through ctx. An id the
+    registers do not hold aborts the run."""
+    out = []
+    for br in re.findall(r"\[([^\]]*)\]", s):
+        for i in PAGE_ID.findall(br):
+            tab = table_of(i)
+            if i in ACC_IDS:
+                if i not in out:
+                    out.append(i)
+                continue
+            if tab is None or i not in tab:
+                raise SystemExit("PAGE CITES AN ID THAT IS NOT IN THE REGISTERS: %s" % i)
+            if i not in out:
+                out.append(i)
+    for i in out:
+        if i in ACC_IDS:      # a row of MARKET_COMPANY_ACCOUNTS.csv: counted, but not part of the figure-row table
+            ctx.acc = getattr(ctx, "acc", set()) | {i}
+        else:
+            ctx.g(i)
+    return out
+
+
+def cut_name(s, size, box):
+    s = re.sub(r"`", "", s).split(" (")[0].strip()
+    return shorten(s, size, box)
+
+
+def source_files(ctx, only=None):
+    files = []
+    for i in ctx.ids:
+        if only and not only(i):
+            continue
+        for rx, f in REGFILE:
+            if rx.match(i):
+                if f not in files:
+                    files.append(f)
+                break
+    if getattr(ctx, "acc", None) and not only:
+        files.append(md.ACCOUNTS)
+    return files
+
+
+def ctx_dates(ctx):
+    d = {PLY[i]["retrieved_date"] for i in ctx.ids if i in PLY} | {FIG[i]["retrieved_date"] for i in ctx.ids if FIG_ID.match(i)} | \
+        {VIEW[i]["retrieved_date"] for i in ctx.ids if i in VIEW}
+    return sorted(d) or [PUBDATE]
+
+
+def cap4(ctx, lang, what_en, what_ru, ids_en=None, all_files=False):
+    """Source caption of a round-4 figure: what was counted, in which registers, the id ranges named, the dates."""
+    files = ", ".join(source_files(ctx, None if all_files else ids_en))
+    ids = idspan([i for i in ctx.ids if ids_en is None or ids_en(i)])
+    dt = fmt_dates(ctx_dates(ctx), lang)
+    return {"en": "Source: %s; registers %s (ids %s); retrieved %s." % (what_en, files, ids, dt),
+            "ru": "Источник: %s; реестры %s (id %s); получено %s." % (what_ru, files, ids, dt)}
+
+
+def status_counts(ctx, lang, only=None):
+    by = Counter(table_of(i)[i].get("status", "") for i in ctx.ids if (i in PLY or FIG_ID.match(i) or i in VIEW) and (not only or only(i)))
+    by.pop("", None)
+    if not by:
+        return ("Status - counts of register rows; ids and statuses are in the registers." if lang == "en" else
+                "Статус - счёт строк реестров; id и статусы указаны в реестрах.")
+    parts = ["%s: %d" % (sword(k, lang), by[k]) for k in STATUS_WORD if k in by]
+    return ("Status - rows read by status: " if lang == "en" else "Статус - прочитанные строки по статусу: ") + "; ".join(parts) + "."
+
+
+def swatch(c, x, y, col, hollow=False, shape="square", r=6):
+    """A small legend / strip mark: filled, or hollow for unknown. y is the vertical centre."""
+    if shape == "circle":
+        c.add(glyph("circle", x, y, col, r - 1, hollow))
+    else:
+        c.add(glyph("square", x, y, col, r - 1, hollow))
+
+
+def legend_block(c, x, y, items, width, shape="square", adv=24):
+    """items: [(colour, hollow, label)]; wraps over lines, returns the y after the last line."""
+    cx = x
+    for col, hollow, lab in items:
+        w = 20 + text_width(lab, FS_SMALL) + 26
+        if cx > x and cx + w > x + width:
+            cx = x
+            y += adv
+        swatch(c, cx + 6, y - 5, col, hollow, shape)
+        put(c, cx + 20, y, lab, FS_SMALL, INK, box=width)
+        cx += w
+    return y + adv
+
+
+# ---------------------------------------------------------------------------------------------------
+# 11a. direction debates: rows cited on each side
+def fig_balance(lang):
+    T = tt(lang)
+    ctx = Ctx()
+    en = page_sections("DIRECTION_DEBATES", "en")
+    ru = page_sections("DIRECTION_DEBATES", lang) if lang == "ru" else en
+    if [s[0] for s in en] != [s[0] for s in ru]:
+        raise SystemExit("DIRECTION_DEBATES: EN and RU headings differ")
+    rows = []
+    for (num, _, body), (_, title, _) in zip(en, ru):
+        parts = {}
+        for blk in re.split(r"^### ", body, flags=re.M)[1:]:
+            parts[blk.split("\n")[0].strip()] = blk
+        if not {"For", "Against", "Reading"} <= set(parts):
+            raise SystemExit("DIRECTION_DEBATES section %s lacks For / Against / Reading" % num)
+        op = "\n".join(l for l in parts["Reading"].split("\n") if re.match(r"- \*\*(The rows cannot decide|Next steps):\*\*", l))
+        if not op:
+            raise SystemExit("DIRECTION_DEBATES section %s: no 'The rows cannot decide' / 'Next steps' lines" % num)
+        f, a, o = (cited_ids(ctx, parts["For"]), cited_ids(ctx, parts["Against"]), cited_ids(ctx, op))
+        pl = [i for i in cited_ids(ctx, body) if i in PLY]
+        rows.append(dict(num=num.rstrip("."), name=title, f=len(f), a=len(a), o=len(o), pl=len(pl),
+                         kn=sum(PLY[i]["outcome"] != "unknown" for i in pl)))
+    nf, na = sum(r["f"] for r in rows), sum(r["a"] for r in rows)
+    more_f = sum(r["f"] > r["a"] for r in rows)
+    more_a = sum(r["a"] > r["f"] for r in rows)
+    even = len(rows) - more_f - more_a
+    plt, pkn = sum(r["pl"] for r in rows), sum(r["kn"] for r in rows)
+    take = T("%d directions: %d register rows cited under For and %d under Against (per direction, summed). For has more rows in %d directions, Against in %d, equal in %d. A count of citations is not a measure of the strength of an argument.",
+             "%d направлений: под «За» процитировано %d строк реестров, под «Против» - %d (по направлениям, суммой). Больше строк у «За» в %d направлениях, у «Против» - в %d, поровну - в %d. Число ссылок не мера силы довода.") % (
+        len(rows), nf, na, more_f, more_a, even)
+    th = block_h(take, W - 48, FS_BODY, 700, 22)
+    RH, CX, SC = 46, 614, None
+    mx = max(max(r["f"], r["a"], r["o"]) for r in rows)
+    SC = 170.0 / mx
+    y_leg = 96 + th + 16
+    y_col = y_leg + 34
+    y0 = y_col + 26
+    ch = y0 + len(rows) * RH + 12
+    cap = cap4(ctx, lang, "register ids cited on DIRECTION_DEBATES.md under For, Against and in the rows-cannot-decide and next-steps lines of Reading, counted once per direction and side",
+               "id строк реестров, процитированные в DIRECTION_DEBATES.md в блоках «За», «Против» и в строках «Что строки решить не позволяют» и «Следующие шаги» раздела «Разбор», по одному разу на направление и сторону",
+               lambda i: i in PLY, True)
+    cap = {k: v.replace("(ids ", "(player rows ").replace("(id ", "(строки игроков ") for k, v in cap.items()}
+    fl = footer_lines(cap, status_counts(ctx, lang), lang)
+    H = ch + foot_h(fl)
+    desc = T("Per direction, register rows cited under For, under Against and as open items. ", "По направлениям: строки реестров под «За», под «Против» и среди открытых вопросов. ") + "; ".join(
+        "%s: %d / %d / %d" % (r["name"], r["f"], r["a"], r["o"]) for r in rows) + ". " + take
+    c = make_canvas(H, T("Direction debates: register rows cited per side", "Дебаты: строки реестров по сторонам"),
+                    T("Distinct ids cited per direction on the debates page (rows)", "Разные id, процитированные по направлениям (строк)"),
+                    T("DEBATES", "ДЕБАТЫ"), desc)
+    banner(c, 106, take, GOLD)
+    legend = [("bull", T("For: rows cited", "За: процитировано строк"), GREEN, "triangle"),
+              ("bear", T("Against: rows cited", "Против: процитировано строк"), AMBER, "tri_down"),
+              ("mixed", T("Open: rows named in cannot-decide and next steps", "Открыто: строки в «не позволяют решить» и «шагах»"), BLUE, "diamond")]
+    x = 24
+    for k, lab, col, sh in legend:
+        c.add(glyph(sh, x + 8, y_leg - 5, col))
+        put(c, x + 24, y_leg, lab, FS_SMALL, INK, box=W - 48 - x)
+        x += 24 + text_width(lab, FS_SMALL) + 32
+    put(c, 24, y_col + 12, T("direction", "направление"), FS_MIN, MUTED, box=250)
+    put(c, CX, y_col + 12, T("◄ For | Against ►", "◄ За | Против ►"), FS_MIN, MUTED, "middle", box=240)
+    put(c, 836, y_col + 12, T("open", "открыто"), FS_MIN, MUTED, box=90)
+    put(c, 960, y_col + 12, T("player rows", "строк игроков"), FS_MIN, MUTED, "middle", box=140)
+    put(c, 1108, y_col + 12, T("outcome known", "исход известен"), FS_MIN, MUTED, "middle", box=136)
+    y = y0
+    for k, r in enumerate(rows):
+        if k % 2 == 0:
+            rect(c, 20, y - 3, W - 40, RH, "#ffffff", 0.035, rx=4)
+        nm = wrap("%s. %s" % (r["num"], r["name"]), FS_MIN, 372)
+        if len(nm) > 2:
+            raise SystemExit("direction name needs more than two lines: %r" % r["name"])
+        ty = y + 20 - 9 * (len(nm) - 1)
+        for ln in nm:
+            put(c, 24, ty, ln, FS_MIN, INK, box=372)
+            ty += 19
+        cy = y + RH / 2 - 3
+        wf, wa, wo = r["f"] * SC, r["a"] * SC, r["o"] * SC
+        rect(c, CX - wf, cy - 9, wf, 18, GREEN, 0.9, rx=2)
+        rect(c, CX, cy - 9, wa, 18, AMBER, 0.9, rx=2)
+        put(c, CX - wf - 6, cy + 6, str(r["f"]), FS_SMALL, INK, "end", 700, box=60)
+        put(c, CX + wa + 6, cy + 6, str(r["a"]), FS_SMALL, INK, "start", 700, box=60)
+        rect(c, 836, cy - 9, wo, 18, BLUE, 0.9, rx=2)
+        put(c, 836 + wo + 6, cy + 6, str(r["o"]), FS_SMALL, INK, "start", 700, box=60)
+        put(c, 960, cy + 6, str(r["pl"]) if r["pl"] else "0", FS_SMALL, INK if r["pl"] else MUTED, "middle", 700, box=60)
+        put(c, 1108, cy + 6, str(r["kn"]) if r["pl"] else "-", FS_SMALL, INK if r["pl"] else MUTED, "middle", 700, box=60)
+        y += RH
+    line(c, CX, y0 - 4, CX, y0 + len(rows) * RH - 4, LINE, 1, 0.9)
+    draw_footer(c, ch, fl)
+    return c, ctx, cap
+
+
+# ---------------------------------------------------------------------------------------------------
+# 11b. product segments: outcomes of the player rows cited, and the gap rows cited
+def fig_segments(lang):
+    T = tt(lang)
+    ctx = Ctx()
+    en = page_sections("PRODUCT_SEGMENTS", "en")
+    ru = page_sections("PRODUCT_SEGMENTS", lang) if lang == "ru" else en
+    if [s[0] for s in en] != [s[0] for s in ru]:
+        raise SystemExit("PRODUCT_SEGMENTS: EN and RU headings differ")
+    rows = []
+    for (num, _, body), (_, title, _) in zip(en, ru):
+        ids = cited_ids(ctx, body)
+        pl = sorted((i for i in ids if i in PLY), key=lambda i: (OUTCOME_ORDER.index(PLY[i]["outcome"]), i))
+        gp = sorted((i for i in ids if i in GAP), key=lambda i: ([c for c, _ in GAP_CLASSES].index(gap_class(GAP[i]["result"])), i))
+        rows.append(dict(num=num.rstrip("."), name=title, pl=pl, gp=gp))
+    allp = [i for r in rows for i in r["pl"]]
+    allg = [i for r in rows for i in r["gp"]]
+    oc, gc = Counter(PLY[i]["outcome"] for i in allp), Counter(gap_class(GAP[i]["result"]) for i in allg)
+    none_p = sum(1 for r in rows if not r["pl"])
+    known = len(allp) - oc["unknown"]
+    take = T("%d segments: %d player rows are cited, %d with a known outcome and %d unknown; %d segments cite no player row. The page also cites %d gap rows, %d of them UNKNOWN. Rows, not companies; the cited rows are not a sample of any segment.",
+             "%d сегментов: процитировано %d строк игроков, у %d исход известен, у %d неизвестен; в %d сегментах нет ни одной строки игрока. Страница цитирует и %d строк пробелов, из них %d - UNKNOWN. Строки, а не компании; процитированные строки - не выборка сегмента.") % (
+        len(rows), len(allp), known, oc["unknown"], none_p, len(allg), gc["UNKNOWN"])
+    th = block_h(take, W - 48, FS_BODY, 700, 22)
+    y_leg = 96 + th + 16
+    legA = [(OUT_COL[o], o == "unknown", "%s: %d" % (o, oc[o])) for o in OUTCOME_ORDER if oc[o]]
+    legB = [(col, False, "%s: %d" % (gap_word(k, lang), gc[k])) for k, col in GAP_CLASSES if gc[k]]
+    # measure legends on a throw-away canvas
+    probe = Canvas(W, 100, "p", "p")
+    yL = legend_block(probe, 24, y_leg + 24, legA, W - 48)
+    yL = legend_block(probe, 24, yL + 24, legB, W - 48, "circle")
+    y_col = yL + 18
+    RH = 44
+    for r in rows:
+        if len(wrap("%s. %s" % (r["num"], cut_name(r["name"], FS_MIN, 10 ** 4)), FS_MIN, 290)) > 2:
+            RH = 62
+    y0 = y_col + 28
+    ch = y0 + len(rows) * RH + 12
+    cap = cap4(ctx, lang, "player rows and gap rows cited in each section of PRODUCT_SEGMENTS.md, by recorded outcome and by gap result",
+               "строки игроков и пробелов, процитированные в каждом разделе PRODUCT_SEGMENTS.md, по записанному исходу и по результату пробела",
+               lambda i: i in PLY or i in GAP)
+    fl = footer_lines(cap, status_counts(ctx, lang, lambda i: i in PLY), lang)
+    H = ch + foot_h(fl)
+    desc = T("Per product segment: player rows cited by recorded outcome, and gap rows cited by result. ", "По сегментам продуктов: процитированные строки игроков по исходу и строки пробелов по результату. ") + "; ".join(
+        "%s: %d player rows, %d gap rows" % (r["name"], len(r["pl"]), len(r["gp"])) if lang == "en" else
+        "%s: строк игроков %d, строк пробелов %d" % (r["name"], len(r["pl"]), len(r["gp"])) for r in rows) + ". " + take
+    c = make_canvas(H, T("Product segments: recorded outcomes and open gaps", "Сегменты: исходы игроков и пробелы"),
+                    T("One mark per register row the page cites in each segment", "Один знак на строку реестра, процитированную в сегменте"),
+                    T("SEGMENTS", "СЕГМЕНТЫ"), desc)
+    banner(c, 106, take, GOLD)
+    yy = y_leg + 24
+    put(c, 24, y_leg + 2, T("Player rows by outcome (square; hollow = unknown)", "Строки игроков по исходу (квадрат; пустой = unknown)"), FS_MIN, MUTED, "start", 700, box=W - 48)
+    yy = legend_block(c, 24, y_leg + 24 + 4, legA, W - 48)
+    put(c, 24, yy - 2 + 2, T("Gap rows by result (circle)", "Строки пробелов по результату (круг)"), FS_MIN, MUTED, "start", 700, box=W - 48)
+    legend_block(c, 24, yy + 24, legB, W - 48, "circle")
+    AX, BX, P = 332, 772, 10
+    put(c, 24, y_col + 12, T("segment", "сегмент"), FS_MIN, MUTED, box=250)
+    put(c, AX - 12, y_col + 12, T("players", "игроки"), FS_MIN, MUTED, "end", box=100)
+    put(c, AX, y_col + 12, T("one square per player row", "квадрат = строка игрока"), FS_MIN, MUTED, box=380)
+    put(c, BX - 12, y_col + 12, T("gaps", "пробелы"), FS_MIN, MUTED, "end", box=100)
+    put(c, BX, y_col + 12, T("one circle per gap row", "круг = строка пробела"), FS_MIN, MUTED, box=380)
+    y = y0
+    for k, r in enumerate(rows):
+        if k % 2 == 0:
+            rect(c, 20, y - 3, W - 40, RH, "#ffffff", 0.035, rx=4)
+        nm = wrap("%s. %s" % (r["num"], cut_name(r["name"], FS_MIN, 10 ** 4)), FS_MIN, 290)
+        ty = y + RH / 2 - 3 + 5 - 9.5 * (len(nm) - 1) - 3
+        for ln in nm:
+            put(c, 24, ty, ln, FS_MIN, INK, box=290)
+            ty += 19
+        cy = y + RH / 2 - 3
+        put(c, AX - 12, cy + 6, str(len(r["pl"])), FS_SMALL, INK if r["pl"] else MUTED, "end", 700, box=60)
+        put(c, BX - 12, cy + 6, str(len(r["gp"])), FS_SMALL, INK if r["gp"] else MUTED, "end", 700, box=60)
+        if not r["pl"]:
+            put(c, AX, cy + 6, T("no player row cited", "строк игроков не процитировано"), FS_MIN, MUTED, box=380)
+        for j, i in enumerate(r["pl"]):
+            o = PLY[i]["outcome"]
+            rect(c, AX + j * P, cy - 5, 8, 10, OUT_COL[o], 0.0 if o == "unknown" else 0.95, OUT_COL[o], 1.4, 1)
+        for j, i in enumerate(r["gp"]):
+            col = dict(GAP_CLASSES)[gap_class(GAP[i]["result"])]
+            c.add(glyph("circle", BX + j * P + 4, cy, col, 4))
+        y += RH
+    draw_footer(c, ch, fl)
+    return c, ctx, cap
+
+
+# ---------------------------------------------------------------------------------------------------
+# 11c. valuation reconciliation: assumption paragraphs by group and by repository-claim check result
+MIXED = "mixed"
+NOCLAIM = "none"
+OTHER_OPEN = "other"
+VERDICT_COL = [GREEN, TEAL, GOLD, AMBER, BLUE]      # in the page's own order of verdict words
+
+
+def verdict_words(name, lang, lead):
+    """The page's own verdict vocabulary: the italic words of its 'Verdict words' paragraph, in order."""
+    t = page_body(name, lang)
+    m = re.search(r"^\*\*%s\.\*\*(.*)$" % re.escape(lead), t, re.M)
+    words = re.findall(r"\*([^*]+)\*:", m.group(1)) if m else []
+    if len(words) != len(VERDICT_COL):
+        raise SystemExit("VERDICT WORDS NOT FOUND in %s (%s): expected %d italic words, found %r" % (name, lang, len(VERDICT_COL), words))
+    return words
+
+
+def fig_valuation(lang):
+    T = tt(lang)
+    ctx = Ctx()
+    en = page_sections("VALUATION_RECONCILIATION", "en", "###", r"6\.\d")
+    ru = page_sections("VALUATION_RECONCILIATION", lang, "###", r"6\.\d") if lang == "ru" else en
+    if [s[0] for s in en] != [s[0] for s in ru]:
+        raise SystemExit("VALUATION_RECONCILIATION: EN and RU section 6 headings differ")
+    vw_en = verdict_words("VALUATION_RECONCILIATION", "en", "Verdict words")
+    vw = verdict_words("VALUATION_RECONCILIATION", lang, "Verdict words" if lang == "en" else "Слова вердикта")
+    by_len = sorted(range(len(vw_en)), key=lambda k: -len(vw_en[k]))
+    groups = []
+    for (num, _, body), (_, title, _) in zip(en, ru):
+        paras = [m for m in re.finditer(r"^\*\*(.+?)\*\*(.*)$", body, re.M) if "VAL:" in m.group(1)]
+        if not paras:
+            raise SystemExit("VALUATION_RECONCILIATION %s: no assumption paragraphs found" % num)
+        cnt, opn = Counter(), Counter()
+        for m in paras:
+            ids = [i for i in cited_ids(ctx, m.group(0)) if i in CLM]
+            res = {CLM[i]["check_result"] for i in ids}
+            bad = res - set(md.CHECK_RESULTS)
+            if bad:
+                raise SystemExit("unknown check_result %s" % bad)
+            cnt[NOCLAIM if not res else MIXED if len(res) > 1 else next(iter(res))] += 1
+            lead = m.group(2).strip().lower()
+            hit = next((k for k in by_len if lead.startswith(vw_en[k].lower())), None)
+            opn[OTHER_OPEN if hit is None else hit] += 1
+        groups.append(dict(num=num, name=title, n=len(paras), cnt=cnt, opn=opn))
+    tot, otot = Counter(), Counter()
+    for g_ in groups:
+        tot.update(g_["cnt"])
+        otot.update(g_["opn"])
+    n_all = sum(g_["n"] for g_ in groups)
+    order = list(md.CHECK_RESULTS) + [MIXED, NOCLAIM]
+    col = dict(CHECK_COL, **{MIXED: TEAL, NOCLAIM: OTHER_COL})
+    word = lambda k: {MIXED: T("more than one result", "несколько результатов"), NOCLAIM: T("no repository-claim row", "нет строки заявления репозитория")}.get(k, k)
+    oorder = list(range(len(vw))) + [OTHER_OPEN]
+    ocol = lambda k: MUTED if k == OTHER_OPEN else VERDICT_COL[k]
+    oword = lambda k: T("opens otherwise", "иное начало") if k == OTHER_OPEN else vw[k]
+    legA = [(col[k], False, "%s: %d" % (word(k), tot[k])) for k in order]
+    legB = [(ocol(k), k == OTHER_OPEN, "%s: %d" % (oword(k), otot[k])) for k in oorder]
+    take = T("%d assumption paragraphs in %d groups. By check_result of the repository-claim rows they cite: %s; %d cite none. By the verdict word the paragraph opens with: %s. Opening words and check_result are two readings, and neither rates the valuation as a whole.",
+             "%d абзацев о допущениях в %d группах. По check_result цитируемых строк заявлений: %s; %d не цитируют ни одной. По слову вердикта в начале абзаца: %s. Начальное слово и check_result - два разных прочтения; ни одно не выносит вердикт по оценке стоимости в целом.") % (
+        n_all, len(groups), ", ".join("%s %d" % (word(k), tot[k]) for k in order if tot[k] and k != NOCLAIM), tot[NOCLAIM],
+        ", ".join("%s %d" % (oword(k), otot[k]) for k in oorder if otot[k]))
+    th = block_h(take, W - 48, FS_BODY, 700, 22)
+    y_leg = 96 + th + 16
+    probe = Canvas(W, 100, "p", "p")
+    yL = legend_block(probe, 24, y_leg + 24, legA, W - 48)
+    yL = legend_block(probe, 24, yL + 24, legB, W - 48)
+    y_col = yL + 6
+    RH = 66
+    y0 = y_col + 30
+    ch = y0 + (len(groups) + 1) * RH + 12
+    cap = cap4(ctx, lang, "assumption paragraphs of section 6 of VALUATION_RECONCILIATION.md (paragraphs that name a VAL line), classed by the check_result of the repository-claim rows they cite and by the verdict word they open with",
+               "абзацы о допущениях раздела 6 VALUATION_RECONCILIATION.md (абзацы, называющие строку VAL), по check_result цитируемых ими строк заявлений репозитория и по слову вердикта в начале",
+               lambda i: i in CLM)
+    cap = {k: v.replace("(ids ", "(claim rows ").replace("(id ", "(строки заявлений ") for k, v in cap.items()}
+    st = ("Status - the registers' check_result words and the page's verdict words are shown as written; neither is a valuation."
+          if lang == "en" else "Статус - слова check_result реестра и слова вердикта страницы даны как написаны; ни те, ни другие не являются оценкой стоимости.")
+    fl = footer_lines(cap, st, lang)
+    H = ch + foot_h(fl)
+    desc = T("Assumption paragraphs by group, by claim-check result and by opening verdict word. ", "Абзацы о допущениях по группам, по результату проверки заявлений и по начальному слову вердикта. ") + "; ".join(
+        "%s: %d (%s; %s)" % (g_["name"], g_["n"], ", ".join("%s %d" % (word(k), g_["cnt"][k]) for k in order if g_["cnt"][k]),
+                              ", ".join("%s %d" % (oword(k), g_["opn"][k]) for k in oorder if g_["opn"][k])) for g_ in groups) + ". " + take
+    c = make_canvas(H, T("Valuation assumptions: check result and verdict word", "Допущения оценки: проверка и слово вердикта"),
+                    T("Assumption paragraphs of section 6, two readings of each", "Абзацы о допущениях раздела 6, два прочтения каждого"),
+                    T("ASSUMPTIONS", "ДОПУЩЕНИЯ"), desc)
+    banner(c, 106, take, GOLD)
+    put(c, 24, y_leg + 2, T("Bar 1 - check_result of the claim rows cited", "Столбик 1 - check_result цитируемых строк заявлений"), FS_MIN, MUTED, "start", 700, box=W - 48)
+    yy = legend_block(c, 24, y_leg + 26, legA, W - 48)
+    put(c, 24, yy - 2, T("Bar 2 - verdict word the paragraph opens with (page vocabulary)", "Столбик 2 - слово вердикта в начале абзаца (словарь страницы)"), FS_MIN, MUTED, "start", 700, box=W - 48)
+    legend_block(c, 24, yy + 22, legB, W - 48)
+    BX = 420
+    mx = max(g_["n"] for g_ in groups)
+    UNIT = 560.0 / mx
+    put(c, 24, y_col + 14, T("group (page heading)", "группа (заголовок страницы)"), FS_MIN, MUTED, box=380)
+    put(c, BX, y_col + 14, T("paragraphs (bar 1 above, bar 2 below)", "абзацы (сверху столбик 1, снизу столбик 2)"), FS_MIN, MUTED, box=560)
+    put(c, W - 40, y_col + 14, T("total", "всего"), FS_MIN, MUTED, "end", box=60)
+    y = y0
+    allrow = dict(num="", name=T("All of section 6", "Весь раздел 6"), n=n_all, cnt=tot, opn=otot)
+    for k, g_ in enumerate(groups + [allrow]):
+        last = k == len(groups)
+        if k % 2 == 0:
+            rect(c, 20, y - 3, W - 40, RH, "#ffffff", 0.035, rx=4)
+        lab = ("%s %s" % (g_["num"], g_["name"])).strip()
+        nm = wrap(lab, FS_SMALL, 380, last)
+        if len(nm) > 2:
+            raise SystemExit("group name needs more than two lines: %r" % lab)
+        ty = y + 28 - 9 * (len(nm) - 1)
+        for ln in nm:
+            put(c, 24, ty, ln, FS_SMALL, INK, "start", 700 if last else 400, box=380)
+            ty += 19
+        sc = 560.0 / n_all if last else UNIT
+        for yb, keys, cnts, cf, hol in ((y + 2, order, g_["cnt"], lambda q: col[q], False), (y + 32, oorder, g_["opn"], ocol, True)):
+            x = BX
+            for key in keys:
+                n_ = cnts[key]
+                if not n_:
+                    continue
+                w_ = n_ * sc
+                bar_hollow = hol and key == OTHER_OPEN
+                rect(c, x, yb, w_, 26, cf(key), 0.0 if bar_hollow else 0.9, cf(key) if hol else "none", 1.4, 2)
+                if w_ >= 22:
+                    put(c, x + w_ / 2, yb + 19, str(n_), FS_SMALL, INK if bar_hollow else BG_LINE, "middle", 800, box=max(w_, 22))
+                x += w_
+        put(c, W - 40, y + 32, str(g_["n"]), FS_SMALL, INK, "end", 700, box=60)
+        y += RH
+    draw_footer(c, ch, fl)
+    return c, ctx, cap
+
+
+# ---------------------------------------------------------------------------------------------------
+# 11d. claim checks: what the repository called each claim, against the check result
+STATUS_RU = {"NOT VERIFIED (per the page's own evidence table)": "NOT VERIFIED (по собственной таблице доказательств страницы)",
+             "presented as sourced": "представлено как подтверждённое источником", "model": "модель", "owner-stated": "заявлено владельцем",
+             "judgement": "оценочное суждение"}
+STATUS_EN = {"NOT VERIFIED (per the page's own evidence table)": "NOT VERIFIED (per the page's own evidence table)"}
+
+
+def fig_claim_matrix(lang):
+    T = tt(lang)
+    ctx = Ctx()
+    for i in CLM:
+        ctx.g(i)
+    for r in CLM.values():       # the rows each check rests on (they are the same ones the existing claim-checks figure draws from)
+        for j in re.findall(r"R\d+-[PGV]?\d+|D\d+|S\d+", r["check_rows"]):
+            ctx.g(j)
+    stats = []
+    for r in CLM.values():
+        if r["repo_status"] not in stats:
+            stats.append(r["repo_status"])
+    for s in stats:
+        if s not in STATUS_RU:
+            raise SystemExit("repo_status %r has no Russian wording in STATUS_RU" % s)
+    stats.sort(key=lambda s: (-len([1 for r in CLM.values() if r["repo_status"] == s]), s))
+    cell = {(s, k): [i for i, r in CLM.items() if r["repo_status"] == s and r["check_result"] == k] for s in stats for k in md.CHECK_RESULTS}
+    colsum = {k: sum(len(cell[(s, k)]) for s in stats) for k in md.CHECK_RESULTS}
+    n = len(CLM)
+    take = T("%d repository claims: %s. Of the %d claims the repository presents as sourced, %d are consistent, %d unconfirmed and %d contradicted; %d judgement and model claims are not_checked. A check result compares a claim with register rows; it does not rate the project.",
+             "%d заявлений репозитория: %s. Из %d заявлений, представленных как подтверждённые источником, consistent - %d, unconfirmed - %d, contradicted - %d; суждения и модельные строки (%d) имеют not_checked. Результат проверки сравнивает заявление со строками реестров и не оценивает проект.") % (
+        n, ", ".join("%s %d" % (k, colsum[k]) for k in md.CHECK_RESULTS if colsum[k]),
+        len([i for i, r in CLM.items() if r["repo_status"] == "presented as sourced"]),
+        len(cell[("presented as sourced", "consistent")]), len(cell[("presented as sourced", "unconfirmed")]), len(cell[("presented as sourced", "contradicted")]),
+        sum(len(cell[(s, "not_checked")]) for s in stats if s in ("judgement", "model")))
+    th = block_h(take, W - 48, FS_BODY, 700, 22)
+    LW, CW = 280, 172
+    cols = list(md.CHECK_RESULTS)
+    x0 = 24 + LW
+    y_head = 96 + th + 22
+    rowh = []
+    for s in stats:
+        mh = max(len(wrap(", ".join(cell[(s, k)]), FS_SMALL, CW - 16)) for k in cols)
+        lh = len(wrap(STATUS_EN.get(s, s) if lang == "en" else STATUS_RU[s], FS_SMALL, LW - 16, True))
+        rowh.append(max(52 + 0, 14 + 40 + (mh - 1) * 20 if mh else 52, 14 + 20 * lh) )
+    y0 = y_head + 40
+    ch = y0 + sum(rowh) + 12 + 40
+    cap = cap4(ctx, lang, "the %d rows of MARKET_REPO_CLAIMS.csv, by repo_status and check_result" % n,
+               "%d строк MARKET_REPO_CLAIMS.csv по repo_status и check_result" % n, lambda i: i in CLM)
+    fl = footer_lines(cap, ("Status - repo_status and check_result are the registers' own words; a check compares a claim with register rows, it is not a valuation."
+                            if lang == "en" else "Статус - repo_status и check_result даны словами реестра; проверка сравнивает заявление со строками реестров, а не оценивает стоимость."), lang)
+    H = ch + foot_h(fl)
+    desc = T("Repository claims by status in the repository and by check result. ", "Заявления репозитория по статусу в репозитории и по результату проверки. ") + "; ".join(
+        "%s: %s" % (s if lang == "en" else STATUS_RU[s], ", ".join("%s %s" % (k, "+".join(cell[(s, k)])) for k in cols if cell[(s, k)])) for s in stats) + ". " + take
+    c = make_canvas(H, T("Repository claims: status stated against check result", "Заявления репозитория: статус и проверка"),
+                    T("Claim ids by repo_status (rows) and check_result (columns)", "Id заявлений: repo_status (строки), check_result (столбцы)"),
+                    T("CLAIM CHECKS", "ПРОВЕРКА ЗАЯВЛЕНИЙ"), desc)
+    banner(c, 106, take, GOLD)
+    put(c, 24, y_head + 18, T("repository's own status", "статус в репозитории"), FS_MIN, MUTED, box=LW - 10)
+    for j, k in enumerate(cols):
+        cx = x0 + j * CW
+        c.add(glyph("square", cx + 14, y_head + 12, CHECK_COL[k], 6, k == "not_checked"))
+        put(c, cx + 28, y_head + 18, k, FS_MIN, INK, "start", 700, box=CW - 30)
+    y = y0
+    for r_, s in enumerate(stats):
+        h = rowh[r_]
+        if r_ % 2 == 0:
+            rect(c, 20, y - 6, W - 40, h, "#ffffff", 0.035, rx=4)
+        yy = y + 14
+        for ln in wrap(STATUS_EN.get(s, s) if lang == "en" else STATUS_RU[s], FS_SMALL, LW - 16, True):
+            put(c, 24, yy, ln, FS_SMALL, INK, "start", 700, box=LW - 16)
+            yy += 20
+        for j, k in enumerate(cols):
+            ids = cell[(s, k)]
+            cx = x0 + j * CW
+            if not ids:
+                put(c, cx + 14, y + 16, "0", FS_SMALL, MUTED, box=CW - 20)
+                continue
+            put(c, cx + 14, y + 16, str(len(ids)), FS_KICKER, CHECK_COL[k], "start", 800, box=CW - 20)
+            yy = y + 38
+            for ln in wrap(", ".join(ids), FS_SMALL, CW - 16):
+                put(c, cx + 14, yy, ln, FS_SMALL, MUTED, box=CW - 16)
+                yy += 20
+        y += h
+    line(c, 24, y - 2, W - 24, y - 2, LINE, 1, 0.9)
+    put(c, 24, y + 24, T("all %d claims" % n, "все %d заявлений" % n), FS_SMALL, INK, "start", 700, box=LW - 16)
+    for j, k in enumerate(cols):
+        put(c, x0 + j * 172 + 14, y + 24, str(colsum[k]), FS_KICKER, CHECK_COL[k], "start", 800, box=CW - 20)
+    draw_footer(c, ch, fl)
+    return c, ctx, cap
+
+
+# ---------------------------------------------------------------------------------------------------
+# 11e. the hub: known and unknown outcomes per market
+def fig_outcome_cover(lang):
+    T = tt(lang)
+    ctx = Ctx()
+    per = {}
+    for i in PLY:
+        r = ctx.g(i)
+        per.setdefault(r["market_id"], Counter())[r["outcome"]] += 1
+    for m in per:
+        if m not in REG_BY:
+            raise SystemExit("player market %s is not in the registry" % m)
+    tot = {m: sum(c_.values()) for m, c_ in per.items()}
+    kn = {m: tot[m] - per[m]["unknown"] for m in per}
+    order = sorted(per, key=lambda m: (-kn[m] / tot[m], -tot[m], rname(m, "en")))
+    allk, alln = sum(kn.values()), sum(tot.values())
+    allc = Counter()
+    for c_ in per.values():
+        allc.update(c_)
+    nm0 = [m for m in per if kn[m] == 0]
+    lo, hi = min(100.0 * kn[m] / tot[m] for m in per), max(100.0 * kn[m] / tot[m] for m in per)
+    take = T("%d of %d player rows have a recorded outcome (%d markets). Rows, not companies: a company can occupy several rows. Per market, the known outcomes are %s to %s of its rows. Companies that publish accounts are easier to classify, so the known outcomes are not a sample of any market.",
+             "У %d из %d строк игроков записан исход (%d рынков). Строки, а не компании: компания может занимать несколько строк. По рынкам известные исходы составляют от %s до %s строк рынка. Компании, публикующие отчётность, классифицировать легче, поэтому известные исходы - не выборка рынка.") % (
+        allk, alln, len(per), pct(lo, lang), pct(hi, lang))
+    th = block_h(take, W - 48, FS_BODY, 700, 22)
+    y_leg = 96 + th + 16
+    probe = Canvas(W, 100, "p", "p")
+    yL = legend_block(probe, 24, y_leg + 24, [(OUT_COL[o], o == "unknown", "%s: %d" % (o, allc[o])) for o in OUTCOME_ORDER if allc[o]], W - 48)
+    y_col = yL + 6
+    RH = 29
+    y0 = y_col + 30
+    ch = y0 + len(order) * RH + 12
+    cap = cap4(ctx, lang, "the outcome column of every row of MARKET_PLAYERS.csv, per market", "столбец outcome каждой строки MARKET_PLAYERS.csv по рынкам",
+               lambda i: True)
+    cap = {k: v.replace("(ids ", "(player rows ").replace("(id ", "(строки игроков ") for k, v in cap.items()}
+    fl = footer_lines(cap, status_counts(ctx, lang), lang)
+    H = ch + foot_h(fl)
+    desc = T("Player rows per market by recorded outcome, known and unknown. ", "Строки игроков по рынкам: известные и неизвестные исходы. ") + "; ".join(
+        "%s: %d of %d known" % (rname(m, lang), kn[m], tot[m]) if lang == "en" else "%s: известно %d из %d" % (rname(m, lang), kn[m], tot[m]) for m in order) + ". " + take
+    c = make_canvas(H, T("Recorded outcomes: %d of %d player rows", "Записанные исходы: %d из %d строк игроков") % (allk, alln),
+                    T("Player rows per market, known outcome against unknown (rows)", "Строки игроков по рынкам: известный и неизвестный исход"),
+                    T("OUTCOME COVERAGE", "ПОКРЫТИЕ ИСХОДАМИ"), desc)
+    banner(c, 106, take, GOLD)
+    legend_block(c, 24, y_leg + 24, [(OUT_COL[o], o == "unknown", "%s: %d" % (o, allc[o])) for o in OUTCOME_ORDER if allc[o]], W - 48)
+    BX = 470
+    mxr = max(tot.values())
+    UNIT = 560.0 / mxr
+    put(c, 24, y_col + 14, T("market (sorted by share of known outcomes)", "рынок (по доле известных исходов)"), FS_MIN, MUTED, box=440)
+    put(c, BX, y_col + 14, T("player rows by outcome", "строки игроков по исходу"), FS_MIN, MUTED, box=400)
+    put(c, W - 24, y_col + 14, T("known / rows", "известно / строк"), FS_MIN, MUTED, "end", box=170)
+    y = y0
+    for k, m in enumerate(order):
+        if k % 2 == 0:
+            rect(c, 20, y - 3, W - 40, RH, "#ffffff", 0.035, rx=4)
+        put(c, 24, y + 17, short_name(rname(m, lang), FS_SMALL, 430), FS_SMALL, INK, box=430)
+        x = BX
+        for o in OUTCOME_ORDER:
+            n_ = per[m][o]
+            if not n_:
+                continue
+            w_ = n_ * UNIT
+            rect(c, x, y + 3, w_, 16, OUT_COL[o], 0.0 if o == "unknown" else 0.92, OUT_COL[o], 1.4, 2)
+            x += w_
+        put(c, W - 24, y + 17, "%d / %d" % (kn[m], tot[m]), FS_SMALL, INK, "end", 700, box=120)
+        y += RH
+    draw_footer(c, ch, fl)
+    return c, ctx, cap
+
+
+# ===================================================================================================
 FIGURES = [("market-evidence-coverage", fig_coverage), ("market-claim-checks", fig_claims),
            ("market-cocoa-price", fig_cocoa), ("market-nft-volume", fig_nft),
            ("market-estimate-spread", fig_spread), ("market-scenarios", fig_scen),
@@ -4012,7 +4617,10 @@ FIGURES = [("market-evidence-coverage", fig_coverage), ("market-claim-checks", f
            ("market-company-outcomes", fig_outcomes),
            ("market-funding-routes", fig_funding), ("market-adjacent-demand", fig_demand),
            ("market-platform-rules", fig_platforms), ("market-deals", fig_deals),
-           ("market-horizon", fig_horizon), ("market-time-series", fig_series)]
+           ("market-horizon", fig_horizon), ("market-time-series", fig_series),
+           ("market-direction-balance", fig_balance), ("market-segment-outcomes", fig_segments),
+           ("market-valuation-assumptions", fig_valuation), ("market-claim-check-results", fig_claim_matrix),
+           ("market-outcome-coverage", fig_outcome_cover)]
 # the registry market a new figure belongs to (None = cross-market); the first seven figures carry no such key
 NEW_MARKET = {"market-anchor-figures": None, "market-cultured-meat": "cultured_meat", "market-wound-care": "wound_care",
               "market-scholarly-publishing": "scholarly_publishing", "market-defense-rd": "defense_rd",
@@ -4020,7 +4628,9 @@ NEW_MARKET = {"market-anchor-figures": None, "market-cultured-meat": "cultured_m
               "market-opposing-views": None, "market-opposing-views-positions": None, "market-regulatory-gates": None,
               "market-russian-market": None, "market-company-outcomes": None,
               "market-funding-routes": None, "market-adjacent-demand": None, "market-platform-rules": None,
-              "market-deals": None, "market-horizon": None, "market-time-series": None}
+              "market-deals": None, "market-horizon": None, "market-time-series": None,
+              "market-direction-balance": None, "market-segment-outcomes": None, "market-valuation-assumptions": None,
+              "market-claim-check-results": None, "market-outcome-coverage": None}
 
 
 def main():

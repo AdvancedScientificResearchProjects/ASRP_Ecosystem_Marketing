@@ -47,6 +47,8 @@ ASRP's public surface is fragmented across sites, repos, papers and social chann
 
 ## Ecosystem Map
 
+> Sourced figures for the ecosystem directions: [Ecosystem directions — index](market/ECOSYSTEM_DIRECTIONS.md)
+
 Two separate views for clarity: **what we have** (taxonomy) and **how money moves** (flow).
 
 ### A. Taxonomy — main clusters

@@ -16,6 +16,8 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 ## ASRP.art → Objective Art Valuation
 
+> Sourced figures for this market: [Art market](market/markets/art_market.md)
+
 **Market context.** Global art market turnover ≈ **$600 B / year**. ASRP.art introduces a new measurable layer — *Sensing Platform of Reactions* (SPR) — producing objective, reproducible reaction metrics for artworks. Mental-state imprinting becomes a quantifiable attribute, complementing provenance.
 
 - **Client:** mid-tier artists (fastest entry), galleries (key multiplier), collectors (risk reduction), top-tier international auction houses (later stage; names withheld pre-contact).
@@ -47,6 +49,8 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 ## ASRP.drift → Neurointegrative Platform
 
+> Sourced figures for this market: [Wellness economy, workplace wellness, neurofeedback](market/markets/wellness_corporate.md)
+
 - **Client:** Clinical research, sports science, defense (augmentation programs).
 - **Offer:** Deep resonant integration of fielded thought — for high-performance teams.
 - **Proof:** Patent KZ 413554, R&D prototypes.
@@ -54,11 +58,15 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 ## ASRP.media → Ads + Affiliate
 
+> Sourced figures for this market: [Digital media and advertising](market/markets/digital_media_ads.md)
+
 - **Streams:** Direct ads (CPM/CPC), native/sponsored posts, Amazon-affiliate deep links (sleep masks, neurointerfaces, supplements).
 - **Proof:** Own TikTok channel (`@asrp.media` — 325 followers, 2.5K likes) + active content pipeline.
 - **Channel:** Organic traffic from journal + YouTube + Telegram funnel.
 
 ## Arcanum12th → B2C Learning
+
+> Sourced figures for this market: [Online education](market/markets/education_online.md)
 
 - **Streams:** Paid courses ($9–499), premium subs ($5–50/mo), certificates ($29–99), author revenue-share (30–70%).
 - **Proof:** ~10 courses in pilot, direct-sales infrastructure ready.
@@ -85,6 +93,8 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 
 ## ASRP.dance → Movement Neuroscience
 
+> Sourced figures for this market: [Wellness economy, workplace wellness, neurofeedback](market/markets/wellness_corporate.md)
+
 **Concept.** Each body part — fingers, limbs, specific articulations — maps to a distinct cortical representation area; executing complex, algorithmic movement sequences selectively activates those cortical regions and recruits inter-area blood flow. ASRP.dance is a research programme that investigates whether **complex choreographic dynamics and algorithmic movement sequences** can be used to expand and strengthen human cognitive capacity — operating in parallel to the DAAT Crystal pathway: **both target cognitive enhancement, but through different routes** (dance = motor-cortex-mediated activation of otherwise-dormant regions; crystal = field-signature-mediated EEG/autonomic modulation).
 
 - **Client:** Neurology & rehab clinics, high-performance sports teams, wellness studios, cognitive-neuroscience labs.
@@ -93,6 +103,8 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 - **Channel:** Institutional pilots → whitelabel protocols → certification via Arcanum12th.
 
 ## ASRP.fashion → Living Biocompatible Textiles
+
+> Sourced figures for this market: [Bio-based materials and fashion](market/markets/biomaterials_fashion.md)
 
 **Concept.** ASRP.fashion produces **fully-living biocompatible textiles** — not biodegradable, but *actively alive* — grown from plants, bacteria and fungal mycelium under hyperbolic- and quantum-field exposure. Garments retain the "field signature" imprint and interact with the wearer's body throughout use; dedicated designers handle the aesthetic layer.
 
@@ -103,6 +115,8 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 - **Channel:** Pilot collections with independent designers → bio-fabric technology licensing.
 
 ## DAAT Crystals → Premium Cognitive Enhancement
+
+> Sourced figures for this market: [Wellness wearables and crystals](market/markets/cognitive_wearables_crystals.md)
 
 **Positioning.** DAAT crystals are **not** an optical or aesthetic product — they are the focusing element of a cognitive-enhancement stack (crystal + Inspira-X neurobreath + neurointerface + ASRP.drift AI).
 
@@ -120,6 +134,8 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 ![DAAT Crystal measurement loop](assets/diagrams/09-daat-loop.en.svg)
 
 ## GMS → Banchenko-Market
+
+> Sourced figures for these markets: [NFTs, tokenised assets and token issuance](market/markets/tokens_nft_crypto.md) · [Sleep economy and lucid dreaming](market/markets/sleep_dream_economy.md)
 
 **Driver.** As AI and robotics progressively displace mid-skill labour, cognitive and consciousness states become the new scarcity-anchored value class. GMS is ASRP's infrastructure bet on that shift.
 

@@ -1,0 +1,190 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1198" width="1200" height="1198" role="img" aria-labelledby="t d">
+<title id="t">Дебаты: строки реестров по сторонам</title>
+<desc id="d">По направлениям: строки реестров под «За», под «Против» и среди открытых вопросов. Онлайн-образование: 30 / 24 / 4; Научное издательство: 22 / 12 / 2; Цифровые медиа и реклама: 23 / 13 / 3; Прогнозирование и рынки предсказаний: 16 / 14 / 5; Препараты плазмы крови и гемостаз: 25 / 13 / 2; Дрожжи и промышленная ферментация: 19 / 7 / 1; Аквакультура и икра: 11 / 8 / 2; Искусственный интеллект: 16 / 9 / 3; Рынок искусства: 10 / 11 / 1; Экономика сна и осознанные сновидения: 25 / 17 / 3; Экономика оздоровления, корпоративное оздоровление и нейрофидбек: 29 / 18 / 2; Носимые устройства для оздоровления и кристаллы: 20 / 16 / 3; NFT, токенизированные активы и выпуск токенов: 28 / 23 / 4; Биоматериалы и мода: 9 / 9 / 2; Электронная коммерция и краудфандинг: 23 / 16 / 3; Премиальный шоколад и какао: 16 / 10 / 2. 16 направлений: под «За» процитировано 322 строк реестров, под «Против» - 220 (по направлениям, суммой). Больше строк у «За» в 14 направлениях, у «Против» - в 1, поровну - в 1. Число ссылок не мера силы довода.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='1198' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Дебаты: строки реестров по сторонам</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Разные id, процитированные по направлениям (строк)</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>ДЕБАТЫ</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>16 направлений: под «За» процитировано 322 строк реестров, под «Против» - 220 (по направлениям, суммой). Больше</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>строк у «За» в 14 направлениях, у «Против» - в 1, поровну - в 1. Число ссылок не мера силы довода.</text>
+<path d='M32.0,144.0 L39.0,157.0 L25.0,157.0 Z' fill='#34d399' stroke='#34d399' stroke-width='2' stroke-linejoin='round'/>
+<text x='48' y='156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>За: процитировано строк</text>
+<path d='M295.7,158.0 L302.7,145.0 L288.7,145.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<text x='311.7' y='156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Против: процитировано строк</text>
+<path d='M597.8,143.0 L605.8,151.0 L597.8,159.0 L589.8,151.0 Z' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<text x='613.8' y='156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Открыто: строки в «не позволяют решить» и «шагах»</text>
+<text x='24' y='202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>направление</text>
+<text x='614' y='202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>◄ За | Против ►</text>
+<text x='836' y='202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>открыто</text>
+<text x='960' y='202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>строк игроков</text>
+<text x='1108' y='202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>исход известен</text>
+<rect x='20.0' y='213.0' width='1160.0' height='46.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>1. Онлайн-образование</text>
+<rect x='444.0' y='227.0' width='170.0' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='227.0' width='136.0' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='438.0' y='242.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>30</text>
+<text x='756.0' y='242.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>24</text>
+<rect x='836.0' y='227.0' width='22.7' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='864.7' y='242.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>4</text>
+<text x='960' y='242.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>7</text>
+<text x='1108' y='242.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>7</text>
+<text x='24' y='282' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>2. Научное издательство</text>
+<rect x='489.3' y='273.0' width='124.7' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='273.0' width='68.0' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='483.3' y='288.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>22</text>
+<text x='688.0' y='288.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>12</text>
+<rect x='836.0' y='273.0' width='11.3' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='853.3' y='288.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2</text>
+<text x='960' y='288.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>4</text>
+<text x='1108' y='288.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>4</text>
+<rect x='20.0' y='305.0' width='1160.0' height='46.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>3. Цифровые медиа и реклама</text>
+<rect x='483.7' y='319.0' width='130.3' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='319.0' width='73.7' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='477.7' y='334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>23</text>
+<text x='693.7' y='334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>13</text>
+<rect x='836.0' y='319.0' width='17.0' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='859.0' y='334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>3</text>
+<text x='960' y='334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>3</text>
+<text x='1108' y='334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>3</text>
+<text x='24' y='374' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>4. Прогнозирование и рынки предсказаний</text>
+<rect x='523.3' y='365.0' width='90.7' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='365.0' width='79.3' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='517.3' y='380.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>16</text>
+<text x='699.3' y='380.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>14</text>
+<rect x='836.0' y='365.0' width='28.3' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='870.3' y='380.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>5</text>
+<text x='960' y='380.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>4</text>
+<text x='1108' y='380.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>3</text>
+<rect x='20.0' y='397.0' width='1160.0' height='46.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='420' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>5. Препараты плазмы крови и гемостаз</text>
+<rect x='472.3' y='411.0' width='141.7' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='411.0' width='73.7' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='466.3' y='426.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>25</text>
+<text x='693.7' y='426.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>13</text>
+<rect x='836.0' y='411.0' width='11.3' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='853.3' y='426.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2</text>
+<text x='960' y='426.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>5</text>
+<text x='1108' y='426.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>5</text>
+<text x='24' y='466' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>6. Дрожжи и промышленная ферментация</text>
+<rect x='506.3' y='457.0' width='107.7' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='457.0' width='39.7' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='500.3' y='472.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>19</text>
+<text x='659.7' y='472.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>7</text>
+<rect x='836.0' y='457.0' width='5.7' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='847.7' y='472.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>1</text>
+<text x='960' y='472.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>5</text>
+<text x='1108' y='472.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>5</text>
+<rect x='20.0' y='489.0' width='1160.0' height='46.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='512' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>7. Аквакультура и икра</text>
+<rect x='551.7' y='503.0' width='62.3' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='503.0' width='45.3' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='545.7' y='518.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>11</text>
+<text x='665.3' y='518.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>8</text>
+<rect x='836.0' y='503.0' width='11.3' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='853.3' y='518.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2</text>
+<text x='960' y='518.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>5</text>
+<text x='1108' y='518.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>4</text>
+<text x='24' y='558' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>8. Искусственный интеллект</text>
+<rect x='523.3' y='549.0' width='90.7' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='549.0' width='51.0' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='517.3' y='564.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>16</text>
+<text x='671.0' y='564.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>9</text>
+<rect x='836.0' y='549.0' width='17.0' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='859.0' y='564.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>3</text>
+<text x='960' y='564.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='700'>0</text>
+<text x='1108' y='564.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='700'>-</text>
+<rect x='20.0' y='581.0' width='1160.0' height='46.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='604' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>9. Рынок искусства</text>
+<rect x='557.3' y='595.0' width='56.7' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='595.0' width='62.3' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='551.3' y='610.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>10</text>
+<text x='682.3' y='610.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>11</text>
+<rect x='836.0' y='595.0' width='5.7' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='847.7' y='610.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>1</text>
+<text x='960' y='610.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>5</text>
+<text x='1108' y='610.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>4</text>
+<text x='24' y='650' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>10. Экономика сна и осознанные сновидения</text>
+<rect x='472.3' y='641.0' width='141.7' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='641.0' width='96.3' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='466.3' y='656.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>25</text>
+<text x='716.3' y='656.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>17</text>
+<rect x='836.0' y='641.0' width='17.0' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='859.0' y='656.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>3</text>
+<text x='960' y='656.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>8</text>
+<text x='1108' y='656.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>6</text>
+<rect x='20.0' y='673.0' width='1160.0' height='46.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='687' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>11. Экономика оздоровления, корпоративное</text>
+<text x='24' y='706' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>оздоровление и нейрофидбек</text>
+<rect x='449.7' y='687.0' width='164.3' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='687.0' width='102.0' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='443.7' y='702.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>29</text>
+<text x='722.0' y='702.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>18</text>
+<rect x='836.0' y='687.0' width='11.3' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='853.3' y='702.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2</text>
+<text x='960' y='702.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2</text>
+<text x='1108' y='702.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2</text>
+<text x='24' y='733' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>12. Носимые устройства для оздоровления и</text>
+<text x='24' y='752' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>кристаллы</text>
+<rect x='500.7' y='733.0' width='113.3' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='733.0' width='90.7' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='494.7' y='748.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>20</text>
+<text x='710.7' y='748.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>16</text>
+<rect x='836.0' y='733.0' width='17.0' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='859.0' y='748.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>3</text>
+<text x='960' y='748.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>4</text>
+<text x='1108' y='748.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>4</text>
+<rect x='20.0' y='765.0' width='1160.0' height='46.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='779' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>13. NFT, токенизированные активы и выпуск</text>
+<text x='24' y='798' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>токенов</text>
+<rect x='455.3' y='779.0' width='158.7' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='779.0' width='130.3' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='449.3' y='794.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>28</text>
+<text x='750.3' y='794.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>23</text>
+<rect x='836.0' y='779.0' width='22.7' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='864.7' y='794.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>4</text>
+<text x='960' y='794.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2</text>
+<text x='1108' y='794.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2</text>
+<text x='24' y='834' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>14. Биоматериалы и мода</text>
+<rect x='563.0' y='825.0' width='51.0' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='825.0' width='51.0' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='557.0' y='840.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>9</text>
+<text x='671.0' y='840.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>9</text>
+<rect x='836.0' y='825.0' width='11.3' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='853.3' y='840.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2</text>
+<text x='960' y='840.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>7</text>
+<text x='1108' y='840.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>6</text>
+<rect x='20.0' y='857.0' width='1160.0' height='46.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='880' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>15. Электронная коммерция и краудфандинг</text>
+<rect x='483.7' y='871.0' width='130.3' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='871.0' width='90.7' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='477.7' y='886.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>23</text>
+<text x='710.7' y='886.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>16</text>
+<rect x='836.0' y='871.0' width='17.0' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='859.0' y='886.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>3</text>
+<text x='960' y='886.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>7</text>
+<text x='1108' y='886.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>7</text>
+<text x='24' y='926' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>16. Премиальный шоколад и какао</text>
+<rect x='523.3' y='917.0' width='90.7' height='18.0' rx='2' fill='#34d399' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<rect x='614.0' y='917.0' width='56.7' height='18.0' rx='2' fill='#ffa657' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='517.3' y='932.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>16</text>
+<text x='676.7' y='932.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>10</text>
+<rect x='836.0' y='917.0' width='11.3' height='18.0' rx='2' fill='#6f9bff' fill-opacity='0.9' stroke='none' stroke-width='1.6'/>
+<text x='853.3' y='932.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2</text>
+<text x='960' y='932.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>4</text>
+<text x='1108' y='932.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>4</text>
+<line x1='614.0' y1='212.0' x2='614.0' y2='948.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<line x1='24.0' y1='964.0' x2='1176.0' y2='964.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='988' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: id строк реестров, процитированные в DIRECTION_DEBATES.md в блоках «За», «Против» и в строках «Что строки решить не</text>
+<text x='24' y='1009' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>позволяют» и «Следующие шаги» раздела «Разбор», по одному разу на направление и сторону; реестры MARKET_SOURCE_CACHE.csv,</text>
+<text x='24' y='1030' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>MARKET_DERIVED.csv, MARKET_REPO_CLAIMS.csv, MARKET_VIEWS.csv, MARKET_GAPS.csv, MARKET_PLAYERS.csv,</text>
+<text x='24' y='1051' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>MARKET_COMPANY_ACCOUNTS.csv (строки игроков R12-P02, R12-P06, R12-P19, R12-P20, R12-P22, R14-P07, R15-P05…R15-P10, R15-P12,</text>
+<text x='24' y='1072' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R15-P13, R18-P01, R18-P04, R18-P05, R19-P07, R2-P07…R2-P09, R2-P11, R2-P12, R2-P14, R2-P17, R20-P15, R20-P18, R20-P20, R20-P21,</text>
+<text x='24' y='1093' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R20-P24, R20-P26, R20-P27, R20-P29, R20-P30, R20-P37, R20-P40, R21-P05, R21-P07, R21-P08, R25-P05, R27-P07, R27-P08, R4-P30,</text>
+<text x='24' y='1114' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-P11, R5-P12, R6-P22, R7-P02, R7-P03, R7-P07, R7-P11…R7-P13, R7-P19…R7-P21, R8-P01…R8-P06, R8-P08, R8-P18, R8-P20,</text>
+<text x='24' y='1135' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R9-P07…R9-P10, R9-P12…R9-P15); получено 2026-12-07 и 2026-12-08.</text>
+<text x='24' y='1156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - прочитанные строки по статусу: VERIFIED: 410; SECONDARY: 33; THIRD-PARTY ESTIMATE: 18; PUBLIC BUT OLD: 2; UNKNOWN:</text>
+<text x='24' y='1177' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>4.</text>
+</svg>

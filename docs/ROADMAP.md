@@ -14,6 +14,8 @@
 
 ## Product & R&D Rollout
 
+> Sourced figures on the horizon: [Market analysis hub — scheduled events and labelled forecasts, 2027–2030](MARKET_ANALYSIS.md#f-horizon-20272030-scheduled-events-and-labelled-forecasts)
+
 **5 phases — from research proof-of-concept to pharma and defense-grade deployments.**
 
 ```text

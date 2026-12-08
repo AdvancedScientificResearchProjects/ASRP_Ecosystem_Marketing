@@ -20,6 +20,8 @@ Product and platform paths (ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross
 
 ### UAP Reverse Engineering → Defense Contracts
 
+> Sourced figures for this market: [Defense R&D funding](market/markets/defense_rd.md)
+
 ![UAP → Defense Contracts funnel](assets/diagrams/04-uap-funnel.en.svg)
 
 - **Client:** DoD primes — named engagement tracks: **Boeing** (reverse-engineering patents and DoD reverse-engineering spend under congressional scrutiny), **Stanford (Nolan Lab)** for Gulf War Syndrome veterans treatment, **DoE / Los Alamos National Laboratory** (UAP-adjacent reverse-engineering side that funded IBM-supercomputer simulations), plus DARPA-class R&D funds and VA (Gulf War Syndrome programs).
@@ -31,6 +33,8 @@ Product and platform paths (ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross
 - **Scale context (illustrative, per founder):** Boeing-class DoD reverse-engineering spend is tracked to **~$40 M / year** on single technology lines (per congressional disclosure patterns); a first-tier subcontractor in the same flow can realistically target **~$2 M / year** on entry-level R&D subcontracts. Figures are order-of-magnitude indicators, not committed amounts.
 
 ### Blood Plasma / Hyperbolic Biomed → Medical Centers
+
+> Sourced figures for this market: [Blood plasma products and haemostasis](market/markets/blood_plasma_biomed.md)
 
 ![Blood Plasma funnel](assets/diagrams/13-plasma-funnel.en.svg)
 
@@ -61,6 +65,8 @@ Product and platform paths (ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross
 
 ### Agricultural Study → Agri Grants & Food Security
 
+> Sourced figures for this market: [Agri-holdings: seeds, crop protection, biostimulants](market/markets/agri_inputs.md)
+
 ![Agri funnel](assets/diagrams/14-agri-funnel.en.svg)
 
 - **Client:** UA/MD post-conflict soil-restoration grants, agri-holdings, food-security funds.
@@ -70,6 +76,8 @@ Product and platform paths (ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross
 - **Scale example (projected):** +10% soy yield on a 1 M-person food base = projected extra supply for ~100 k people (city-district scale).
 
 ### GFS — Global Forecasting System → Forecast Sales
+
+> Sourced figures for this market: [Forecasting and prediction markets](market/markets/forecasting_prediction.md)
 
 ![GFS — forecasts + funding inflows](assets/diagrams/15-gfs-with-funding.en.svg)
 

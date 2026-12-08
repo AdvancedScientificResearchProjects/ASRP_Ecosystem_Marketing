@@ -159,7 +159,7 @@ Quick navigation inside this page: [Scope and reading](docs/VALUATION.md#scope-s
 | <img src="docs/assets/icons/funding.svg" width="44" alt="funding icon"> | **[Funding and patrons](docs/FUNDING.md)** | seven funding streams with status, patron tiers and current patrons, how to support |
 | <img src="docs/assets/icons/media.svg" width="44" alt="media icon"> | **[Media and channels](docs/MEDIA_AND_CHANNELS.md)** | frequency ladder, content-factory pipeline, channel inventory with reach, press topics |
 | <img src="docs/assets/icons/markets.svg" width="44" alt="markets icon"> | **[Target markets](docs/TARGET_MARKETS.md)** | companies ASRP intends to approach, by vertical (targets, not partners) |
-| <img src="docs/assets/icons/markets.svg" width="44" alt="market analysis icon"> | **[Market analysis](docs/MARKET_ANALYSIS.md)** | external, sourced figures for every target vertical and ecosystem direction; where they contradict the project's own claims |
+| <img src="docs/assets/icons/markets.svg" width="44" alt="market analysis icon"> | **[Market analysis](docs/MARKET_ANALYSIS.md)** | hub, 30 per-market pages (target verticals and ecosystem directions), direction debates, product segments, valuation reconciliation, methodology and data registers; all figures from external sources |
 | <img src="docs/assets/icons/roadmap.svg" width="44" alt="roadmap icon"> | **[Roadmap](docs/ROADMAP.md)** | five-phase product and R&D rollout |
 | <img src="docs/assets/icons/team.svg" width="44" alt="team icon"> | **[Team](docs/TEAM.md)** | leadership team and roles |
 | <img src="docs/assets/icons/legal.svg" width="44" alt="legal icon"> | **[Legal entities](docs/LEGAL_ENTITIES.md)** | Florida LLC and Kazakhstan LLP registry data, ownership and UBO note |
@@ -252,6 +252,8 @@ ASRP's public surface is fragmented across sites, repos, papers and social chann
 ## Ecosystem map
 
 <!-- excerpt ECOSYSTEM 1 -->
+> Sourced figures for the ecosystem directions: [Ecosystem directions — index](docs/market/ECOSYSTEM_DIRECTIONS.md)
+
 Two separate views for clarity: **what we have** (taxonomy) and **how money moves** (flow).
 
 ### A. Taxonomy — main clusters
@@ -580,6 +582,8 @@ Logged cases:
 ## Funding
 
 <!-- excerpt FUNDING 0 stop=^###\sCurrent -->
+> Sourced figures for funding routes: [Market analysis hub — capital: grants, venture money, deal prices](docs/MARKET_ANALYSIS.md#d-capital-grants-venture-money-deal-prices-and-unit-economics) · [Valuation reconciliation](docs/market/VALUATION_RECONCILIATION.md)
+
 **ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent.**
 
 | Source | Status | Notes |
@@ -651,6 +655,8 @@ Companies ASRP intends to approach, by vertical. These are outreach targets, not
 ## Roadmap
 
 <!-- excerpt ROADMAP 0 -->
+> Sourced figures on the horizon: [Market analysis hub — scheduled events and labelled forecasts, 2027–2030](docs/MARKET_ANALYSIS.md#f-horizon-20272030-scheduled-events-and-labelled-forecasts)
+
 **5 phases — from research proof-of-concept to pharma and defense-grade deployments.**
 
 ```text

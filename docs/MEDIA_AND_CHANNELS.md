@@ -28,6 +28,8 @@
 
 ## Media Strategy — Unified Content Factory
 
+> Sourced figures for this market: [Digital media and advertising](market/markets/digital_media_ads.md)
+
 **Not one channel — one system.** ASRP's media surface is not a collection of independent accounts; it is a **cross-platform content factory** in which every project (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money, BFS) has its own presence on every available channel, and the channels are orchestrated to feed a single discovery-and-monetisation funnel.
 
 ![ASRP Media Strategy — Unified Content Factory](assets/diagrams/17-media-strategy.en.svg)
@@ -113,6 +115,8 @@ LinkedIn is the **highest-yield single channel** in the ASRP stack for three rea
 ---
 
 ## Distribution Channels
+
+> Sourced figures for channels and platform rules: [Market analysis hub — platform rules, marketplaces, crowdfunding and acquisition cost](MARKET_ANALYSIS.md#b-reaching-buyers-platform-rules-marketplaces-crowdfunding-and-the-cost-of-acquisition)
 
 **Per-subproject social media matrix — each line of work has (or will have) its own voice.**
 

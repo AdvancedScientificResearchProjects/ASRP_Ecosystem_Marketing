@@ -1,0 +1,214 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1318" width="1200" height="1318" role="img" aria-labelledby="t d">
+<title id="t">Recorded outcomes: 178 of 420 player rows</title>
+<desc id="d">Player rows per market by recorded outcome, known and unknown. Vertical farming: 8 of 8 known; Mushrooms and mycoprotein: 7 of 8 known; Bio-based materials and fashion: 6 of 7 known; Aquaculture and caviar: 4 of 5 known; Dietary supplements and nutrition ingredients: 11 of 14 known; Probiotics: 13 of 17 known; Bioreactors: spirulina, chlorella, microalgae: 8 of 11 known; Sports nutrition: 10 of 15 known; Sleep economy and lucid dreaming: 10 of 16 known; Premium chocolate and cocoa: 7 of 12 known; Digital media and advertising: 8 of 14 known; Personalised nutrition: 10 of 18 known; Yeast and industrial fermentation: 5 of 9 known; E-commerce and crowdfunding: 8 of 15 known; Art market: 4 of 8 known; Pharma and bioprocess: 2 of 4 known; Gut-health functional beverages: 6 of 13 known; Blood plasma products and haemostasis: 5 of 12 known; Wellness wearables and crystals: 9 of 22 known; Agri-holdings: seeds, crop protection, biostimulants: 4 of 10 known; Wound care (military and civilian): 7 of 18 known; Online education: 10 of 26 known; Scholarly publishing: 4 of 17 known; Forecasting and prediction markets: 4 of 19 known; Wellness economy, workplace wellness, neurofeedback: 2 of 12 known; NFTs, tokenised assets and token issuance: 2 of 16 known; Cultured meat and cell-based nutrition: 2 of 23 known; Defense R&amp;D funding: 1 of 18 known; Neurotechnology, BCI and biohybrid compute: 1 of 28 known; Artificial intelligence: 0 of 5 known. 178 of 420 player rows have a recorded outcome (30 markets). Rows, not companies: a company can occupy several rows. Per market, the known outcomes are 0% to 100% of its rows. Companies that publish accounts are easier to classify, so the known outcomes are not a sample of any market.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='1318' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Recorded outcomes: 178 of 420 player rows</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Player rows per market, known outcome against unknown (rows)</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>OUTCOME COVERAGE</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>178 of 420 player rows have a recorded outcome (30 markets). Rows, not companies: a company can occupy several rows.</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Per market, the known outcomes are 0% to 100% of its rows. Companies that publish accounts are easier to classify, so the</text>
+<text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>known outcomes are not a sample of any market.</text>
+<rect x='25.0' y='192.0' width='10' height='10' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='44' y='202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>profitable: 99</text>
+<rect x='183.6' y='192.0' width='10' height='10' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
+<text x='202.6' y='202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>loss_making: 30</text>
+<rect x='356.7' y='192.0' width='10' height='10' fill='#ff6b6b' stroke='#ff6b6b' stroke-width='2'/>
+<text x='375.7' y='202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>bankrupt_or_ch11: 11</text>
+<rect x='581.2' y='192.0' width='10' height='10' fill='#f78fb3' stroke='#f78fb3' stroke-width='2'/>
+<text x='600.2' y='202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>wound_down: 5</text>
+<rect x='748.2' y='192.0' width='10' height='10' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
+<text x='767.2' y='202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>acquired: 14</text>
+<rect x='893.1' y='192.0' width='10' height='10' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
+<text x='912.1' y='202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>acquisition_agreed: 2</text>
+<rect x='25.0' y='216.0' width='10' height='10' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='44' y='226' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>restructuring: 6</text>
+<rect x='203.8' y='216.0' width='10' height='10' fill='#d9def5' stroke='#d9def5' stroke-width='2'/>
+<text x='222.8' y='226' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>operating_no_accounts: 11</text>
+<rect x='465.2' y='216.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
+<text x='484.2' y='226' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>unknown: 242</text>
+<text x='24' y='270' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>market (sorted by share of known outcomes)</text>
+<text x='470' y='270' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>player rows by outcome</text>
+<text x='1176' y='270' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>known / rows</text>
+<rect x='20.0' y='283.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='303' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Vertical farming</text>
+<rect x='470.0' y='289.0' width='120.0' height='16.0' rx='2' fill='#ff6b6b' fill-opacity='0.92' stroke='#ff6b6b' stroke-width='1.4'/>
+<rect x='590.0' y='289.0' width='40.0' height='16.0' rx='2' fill='#f78fb3' fill-opacity='0.92' stroke='#f78fb3' stroke-width='1.4'/>
+<text x='1176' y='303' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>8 / 8</text>
+<text x='24' y='332' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Mushrooms and mycoprotein</text>
+<rect x='470.0' y='318.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='490.0' y='318.0' width='60.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='550.0' y='318.0' width='20.0' height='16.0' rx='2' fill='#ff6b6b' fill-opacity='0.92' stroke='#ff6b6b' stroke-width='1.4'/>
+<rect x='570.0' y='318.0' width='40.0' height='16.0' rx='2' fill='#d9def5' fill-opacity='0.92' stroke='#d9def5' stroke-width='1.4'/>
+<rect x='610.0' y='318.0' width='20.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='332' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>7 / 8</text>
+<rect x='20.0' y='341.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='361' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Bio-based materials and fashion</text>
+<rect x='470.0' y='347.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='490.0' y='347.0' width='20.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='510.0' y='347.0' width='40.0' height='16.0' rx='2' fill='#ff6b6b' fill-opacity='0.92' stroke='#ff6b6b' stroke-width='1.4'/>
+<rect x='550.0' y='347.0' width='40.0' height='16.0' rx='2' fill='#4ecdc4' fill-opacity='0.92' stroke='#4ecdc4' stroke-width='1.4'/>
+<rect x='590.0' y='347.0' width='20.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='361' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>6 / 7</text>
+<text x='24' y='390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Aquaculture and caviar</text>
+<rect x='470.0' y='376.0' width='60.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='530.0' y='376.0' width='20.0' height='16.0' rx='2' fill='#4ecdc4' fill-opacity='0.92' stroke='#4ecdc4' stroke-width='1.4'/>
+<rect x='550.0' y='376.0' width='20.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>4 / 5</text>
+<rect x='20.0' y='399.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='419' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Dietary supplements and nutrition ingredients</text>
+<rect x='470.0' y='405.0' width='160.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='630.0' y='405.0' width='20.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='650.0' y='405.0' width='40.0' height='16.0' rx='2' fill='#a78bfa' fill-opacity='0.92' stroke='#a78bfa' stroke-width='1.4'/>
+<rect x='690.0' y='405.0' width='60.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='419' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>11 / 14</text>
+<text x='24' y='448' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Probiotics</text>
+<rect x='470.0' y='434.0' width='220.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='690.0' y='434.0' width='20.0' height='16.0' rx='2' fill='#4ecdc4' fill-opacity='0.92' stroke='#4ecdc4' stroke-width='1.4'/>
+<rect x='710.0' y='434.0' width='20.0' height='16.0' rx='2' fill='#a78bfa' fill-opacity='0.92' stroke='#a78bfa' stroke-width='1.4'/>
+<rect x='730.0' y='434.0' width='80.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='448' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>13 / 17</text>
+<rect x='20.0' y='457.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='477' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Bioreactors: spirulina, chlorella, microalgae</text>
+<rect x='470.0' y='463.0' width='80.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='550.0' y='463.0' width='80.0' height='16.0' rx='2' fill='#4ecdc4' fill-opacity='0.92' stroke='#4ecdc4' stroke-width='1.4'/>
+<rect x='630.0' y='463.0' width='60.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='477' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>8 / 11</text>
+<text x='24' y='506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Sports nutrition</text>
+<rect x='470.0' y='492.0' width='120.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='590.0' y='492.0' width='40.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='630.0' y='492.0' width='20.0' height='16.0' rx='2' fill='#4ecdc4' fill-opacity='0.92' stroke='#4ecdc4' stroke-width='1.4'/>
+<rect x='650.0' y='492.0' width='20.0' height='16.0' rx='2' fill='#a78bfa' fill-opacity='0.92' stroke='#a78bfa' stroke-width='1.4'/>
+<rect x='670.0' y='492.0' width='100.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>10 / 15</text>
+<rect x='20.0' y='515.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='535' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Sleep economy and lucid dreaming</text>
+<rect x='470.0' y='521.0' width='100.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='570.0' y='521.0' width='20.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='590.0' y='521.0' width='20.0' height='16.0' rx='2' fill='#6f9bff' fill-opacity='0.92' stroke='#6f9bff' stroke-width='1.4'/>
+<rect x='610.0' y='521.0' width='60.0' height='16.0' rx='2' fill='#d9def5' fill-opacity='0.92' stroke='#d9def5' stroke-width='1.4'/>
+<rect x='670.0' y='521.0' width='120.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='535' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>10 / 16</text>
+<text x='24' y='564' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Premium chocolate and cocoa</text>
+<rect x='470.0' y='550.0' width='120.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='590.0' y='550.0' width='20.0' height='16.0' rx='2' fill='#d9def5' fill-opacity='0.92' stroke='#d9def5' stroke-width='1.4'/>
+<rect x='610.0' y='550.0' width='100.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='564' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>7 / 12</text>
+<rect x='20.0' y='573.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='593' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Digital media and advertising</text>
+<rect x='470.0' y='579.0' width='160.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='630.0' y='579.0' width='120.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='593' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>8 / 14</text>
+<text x='24' y='622' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Personalised nutrition</text>
+<rect x='470.0' y='608.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='490.0' y='608.0' width='40.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='530.0' y='608.0' width='40.0' height='16.0' rx='2' fill='#ff6b6b' fill-opacity='0.92' stroke='#ff6b6b' stroke-width='1.4'/>
+<rect x='570.0' y='608.0' width='60.0' height='16.0' rx='2' fill='#f78fb3' fill-opacity='0.92' stroke='#f78fb3' stroke-width='1.4'/>
+<rect x='630.0' y='608.0' width='20.0' height='16.0' rx='2' fill='#4ecdc4' fill-opacity='0.92' stroke='#4ecdc4' stroke-width='1.4'/>
+<rect x='650.0' y='608.0' width='20.0' height='16.0' rx='2' fill='#d9def5' fill-opacity='0.92' stroke='#d9def5' stroke-width='1.4'/>
+<rect x='670.0' y='608.0' width='160.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='622' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>10 / 18</text>
+<rect x='20.0' y='631.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='651' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Yeast and industrial fermentation</text>
+<rect x='470.0' y='637.0' width='80.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='550.0' y='637.0' width='20.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='570.0' y='637.0' width='80.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='651' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>5 / 9</text>
+<text x='24' y='680' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>E-commerce and crowdfunding</text>
+<rect x='470.0' y='666.0' width='120.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='590.0' y='666.0' width='20.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='610.0' y='666.0' width='20.0' height='16.0' rx='2' fill='#4ecdc4' fill-opacity='0.92' stroke='#4ecdc4' stroke-width='1.4'/>
+<rect x='630.0' y='666.0' width='140.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='680' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>8 / 15</text>
+<rect x='20.0' y='689.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='709' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Art market</text>
+<rect x='470.0' y='695.0' width='40.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='510.0' y='695.0' width='20.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='530.0' y='695.0' width='20.0' height='16.0' rx='2' fill='#6f9bff' fill-opacity='0.92' stroke='#6f9bff' stroke-width='1.4'/>
+<rect x='550.0' y='695.0' width='80.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='709' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>4 / 8</text>
+<text x='24' y='738' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Pharma and bioprocess</text>
+<rect x='470.0' y='724.0' width='40.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='510.0' y='724.0' width='40.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='738' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>2 / 4</text>
+<rect x='20.0' y='747.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='767' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Gut-health functional beverages</text>
+<rect x='470.0' y='753.0' width='80.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='550.0' y='753.0' width='20.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='570.0' y='753.0' width='20.0' height='16.0' rx='2' fill='#4ecdc4' fill-opacity='0.92' stroke='#4ecdc4' stroke-width='1.4'/>
+<rect x='590.0' y='753.0' width='140.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='767' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>6 / 13</text>
+<text x='24' y='796' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Blood plasma products and haemostasis</text>
+<rect x='470.0' y='782.0' width='80.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='550.0' y='782.0' width='20.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='570.0' y='782.0' width='140.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='796' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>5 / 12</text>
+<rect x='20.0' y='805.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='825' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Wellness wearables and crystals</text>
+<rect x='470.0' y='811.0' width='100.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='570.0' y='811.0' width='80.0' height='16.0' rx='2' fill='#d9def5' fill-opacity='0.92' stroke='#d9def5' stroke-width='1.4'/>
+<rect x='650.0' y='811.0' width='260.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='825' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>9 / 22</text>
+<text x='24' y='854' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Agri-holdings: seeds, crop protection, biostimulants</text>
+<rect x='470.0' y='840.0' width='60.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='530.0' y='840.0' width='20.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='550.0' y='840.0' width='120.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='854' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>4 / 10</text>
+<rect x='20.0' y='863.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='883' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Wound care (military and civilian)</text>
+<rect x='470.0' y='869.0' width='120.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='590.0' y='869.0' width='20.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='610.0' y='869.0' width='220.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='883' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>7 / 18</text>
+<text x='24' y='912' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Online education</text>
+<rect x='470.0' y='898.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='490.0' y='898.0' width='100.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='590.0' y='898.0' width='40.0' height='16.0' rx='2' fill='#4ecdc4' fill-opacity='0.92' stroke='#4ecdc4' stroke-width='1.4'/>
+<rect x='630.0' y='898.0' width='40.0' height='16.0' rx='2' fill='#a78bfa' fill-opacity='0.92' stroke='#a78bfa' stroke-width='1.4'/>
+<rect x='670.0' y='898.0' width='320.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='912' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>10 / 26</text>
+<rect x='20.0' y='921.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='941' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Scholarly publishing</text>
+<rect x='470.0' y='927.0' width='80.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='550.0' y='927.0' width='260.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='941' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>4 / 17</text>
+<text x='24' y='970' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Forecasting and prediction markets</text>
+<rect x='470.0' y='956.0' width='80.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='550.0' y='956.0' width='300.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='970' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>4 / 19</text>
+<rect x='20.0' y='979.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='999' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Wellness economy</text>
+<rect x='470.0' y='985.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='490.0' y='985.0' width='20.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='510.0' y='985.0' width='200.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='999' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>2 / 12</text>
+<text x='24' y='1028' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>NFTs, tokenised assets and token issuance</text>
+<rect x='470.0' y='1014.0' width='40.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='510.0' y='1014.0' width='280.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='1028' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>2 / 16</text>
+<rect x='20.0' y='1037.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='1057' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Cultured meat and cell-based nutrition</text>
+<rect x='470.0' y='1043.0' width='40.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='510.0' y='1043.0' width='420.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='1057' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>2 / 23</text>
+<text x='24' y='1086' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Defense R&amp;D funding</text>
+<rect x='470.0' y='1072.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.92' stroke='#34d399' stroke-width='1.4'/>
+<rect x='490.0' y='1072.0' width='340.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='1086' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>1 / 18</text>
+<rect x='20.0' y='1095.0' width='1160.0' height='29.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='24' y='1115' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Neurotechnology, BCI and biohybrid compute</text>
+<rect x='470.0' y='1101.0' width='20.0' height='16.0' rx='2' fill='#ffcf5c' fill-opacity='0.92' stroke='#ffcf5c' stroke-width='1.4'/>
+<rect x='490.0' y='1101.0' width='540.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='1115' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>1 / 28</text>
+<text x='24' y='1144' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>Artificial intelligence</text>
+<rect x='470.0' y='1130.0' width='100.0' height='16.0' rx='2' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
+<text x='1176' y='1144' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>0 / 5</text>
+<line x1='24.0' y1='1168.0' x2='1176.0' y2='1168.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1192' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: the outcome column of every row of MARKET_PLAYERS.csv, per market; registers MARKET_PLAYERS.csv (player rows R1-P01…R1-P19,</text>
+<text x='24' y='1213' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-P01…R10-P23, R11-P01…R11-P21, R12-P01…R12-P24, R13-P01…R13-P14, R14-P01…R14-P20, R15-P01…R15-P13, R17-P01…R17-P03,</text>
+<text x='24' y='1234' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R18-P01…R18-P16, R19-P01…R19-P18, R2-P01…R2-P21, R20-P01…R20-P41, R21-P01…R21-P09, R22-P01…R22-P11, R25-P01…R25-P08,</text>
+<text x='24' y='1255' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R27-P01…R27-P08, R3-P01…R3-P23, R34-P01, R34-P02, R4-P01…R4-P30, R5-P01…R5-P15, R6-P01…R6-P24, R7-P01…R7-P22, R8-P01…R8-P20,</text>
+<text x='24' y='1276' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R9-P01…R9-P15); retrieved 2026-12-07 and 2026-12-08.</text>
+<text x='24' y='1297' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - rows read by status: VERIFIED: 317; SECONDARY: 69; UNKNOWN: 34.</text>
+</svg>
