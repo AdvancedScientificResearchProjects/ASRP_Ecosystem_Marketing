@@ -119,11 +119,6 @@ The anchor figure is the single best-sourced number that frames the market. It i
 
 **10. ASRP's own price points sit far from the nearest mass comparables.** The stated DAAT Crystal price [C09] is 8.77 x the Oura Ring 5 [D28]; the base year-1 store scenario [C16] is 89.7 x the average sales of an active Etsy seller [D59]. Gaia, the closest listed company in consciousness media, earns about 110 USD per member per year [D37].
 
-## Opposing views
-
-The second round collected sourced positions that disagree about where each market is going — more of them sceptical than optimistic — from regulators, peer-reviewed reviews, company filings and industry bodies. Every market's section sets them side by side and the narrative's last fact paragraph summarises them. Three patterns recur. Where an industry body is optimistic, the sceptical side is usually a regulator or a systematic review (probiotics, supplements, personalised nutrition, lucid-dream induction). Where a company is optimistic, the sceptical side is often the same company's risk disclosure or accounts (plasma, caviar, bio-materials). And in several markets only one side was found; the section says so.
-
-
 **11. US defence grants are closed to a company that is not US-owned.** SBIR/STTR awards run up to $335,937 for Phase I [R11-001] and $2,239,578 for Phase II [R11-002], but the awardee must be more than 50% owned and controlled by US citizens or permanent residents [R11-003] and have a place of business in the United States [R11-004]. The European Defence Fund lets entities from non-associated third countries take part only without receiving funding [R11-012]. No public source supports the repository's statement that DARPA proposal-portal access is "already active" [R6-G03].
 
 **12. The planned jurisdiction restricts the planned token business.** The AIFC rules on digital-asset activities say an authorised firm may not carry on an activity related to a utility token or non-fungible token [R15-009]; no rule on a token offering was found in the text read [R9-G10]. In the EU, NFTs that are part of a series or collection may fall within MiCA [R15-007]. Chainalysis identified 262 users who repeatedly sold NFTs to addresses they financed themselves [R15-001].
@@ -137,6 +132,10 @@ The second round collected sourced positions that disagree about where each mark
 **16. The Russian-language market now has numbers.** AKAR puts 2025 advertising at 981.6 billion RUB [R14-001], of which internet services are 510.1 billion [R14-002], or 52.0 % [D71]. Smart Ranking, an agency, puts the top-100 EdTech companies' third-quarter 2026 revenue at 43,5 billion RUB [R14-010]. No current size exists for the esoteric and self-development course segment that the school sells into [R14-G02].
 
 ---
+
+## Opposing views
+
+The second round collected sourced positions that disagree about where each market is going — more of them sceptical than optimistic — from regulators, peer-reviewed reviews, company filings and industry bodies. Every market's section sets them side by side and the narrative's last fact paragraph summarises them. Three patterns recur. Where an industry body is optimistic, the sceptical side is usually a regulator or a systematic review (probiotics, supplements, personalised nutrition, lucid-dream induction). Where a company is optimistic, the sceptical side is often the same company's risk disclosure or accounts (plasma, caviar, bio-materials). And in several markets only one side was found; the section says so.
 
 ## Figures
 
