@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1339" width="1200" height="1339" role="img" aria-labelledby="t d">
+<title id="t">Сделки и аналоги: сколько заплатили</title>
+<desc id="d">Цены приобретений на логарифмической оси: Danaher Corporation → Abcam plc ~5,6 млрд $ (R27-002, VERIFIED); PepsiCo → poppi 1,95 млрд $ (нетто 1,65 млрд $) (R20-1301, VERIFIED); Celsius Holdings → Alani Nu 1,8 млрд $ (нетто 1,65 млрд $) (R20-1299, VERIFIED); Coloplast → Kerecis 1,3 млрд $ (R20-1307, VERIFIED); Corteva → Stoller Group 1,2 млрд $ (R20-1310, VERIFIED); Hershey Company → LesserEvil, LLC 815,2 млн $ (R27-001, VERIFIED); TTAM Research Institute → 23andMe 305 млн $ (R20-1397, VERIFIED); Simply Good Foods → OWYN 280 млн $ (R20-1305, VERIFIED); Hims &amp; Hers Health → Zava 258 млн $ (R20-1304, VERIFIED); Bayer → Care/of 225 млн $ (R4-045, SECONDARY); Herbalife → Bioniq 55 млн $ (R4-044, VERIFIED). Сделки-аналоги в реестре - от 55 млн $ (Herbalife → Bioniq) до ~5,6 млрд $ (Danaher Corporation → Abcam plc), разница 2,0 порядка на логарифмической оси; 10 из 11 - VERIFIED по отчётности или релизам компаний. Не на оси в долларах (другая валюта, без пересчёта): Novonesis → доля dsm-firmenich в Feed Enzymes Alliance, 1 500 млн € (завершено 2025-06-02, R20-1403, VERIFIED). Цены разного рода (денежная цена, вознаграждение, стоимость компании «до», активы из процедуры Chapter 11); ось сравнивает только размер.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='1339' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Сделки и аналоги: сколько заплатили</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Доллары, лог. ось: шаг сетки - постоянный множитель</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>ЛОГ. ШКАЛА</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Сделки-аналоги в реестре - от 55 млн $ (Herbalife → Bioniq) до ~5,6 млрд $ (Danaher Corporation → Abcam plc), разница</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>2,0 порядка на логарифмической оси; 10 из 11 - VERIFIED по отчётности или релизам компаний.</text>
+<circle cx='32.0' cy='149.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='163.0' y='143.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='183.0' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>SECONDARY</text>
+<circle cx='317.0' cy='149.0' r='6' fill='none' stroke='#4ecdc4' stroke-width='2'/>
+<text x='331.0' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>нетто-цена, где напечатана</text>
+<line x1='568.9' y1='180.0' x2='568.9' y2='1058.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.75'/>
+<text x='568.9' y='1080' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>100 млн $</text>
+<line x1='743.3' y1='180.0' x2='743.3' y2='1058.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.75'/>
+<text x='743.3' y='1080' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>1 млрд $</text>
+<line x1='516.4' y1='180.0' x2='516.4' y2='1058.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.35'/>
+<line x1='621.4' y1='180.0' x2='621.4' y2='1058.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.35'/>
+<line x1='690.8' y1='180.0' x2='690.8' y2='1058.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.35'/>
+<line x1='795.8' y1='180.0' x2='795.8' y2='1058.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.35'/>
+<line x1='865.3' y1='180.0' x2='865.3' y2='1058.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.35'/>
+<text x='865.3' y='1080' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>5 млрд $</text>
+<text x='480' y='1102' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>логарифмическая ось, долл. США</text>
+<rect x='20.0' y='182.0' width='1160.0' height='74.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='30' y='204' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Danaher Corporation → Abcam plc</text>
+<text x='30' y='224' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Денежная цена покупки Abcam · завершено</text>
+<text x='30' y='244' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2023-12-06 · R27-002 · VERIFIED</text>
+<line x1='480.0' y1='220.0' x2='873.8' y2='220.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5' stroke-dasharray='2 4'/>
+<circle cx='873.8' cy='220.0' r='7' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='889.8' y='225.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>~5,6 млрд $</text>
+<text x='30' y='278' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>PepsiCo → poppi</text>
+<text x='30' y='298' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена покупки (заголовочная, с ожидаемыми</text>
+<text x='30' y='318' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>налоговыми выгодами) · объявлено 2025-03-17 ·</text>
+<text x='30' y='338' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R20-1301 · VERIFIED; нетто-цена R20-1302</text>
+<line x1='480.0' y1='304.0' x2='793.9' y2='304.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5' stroke-dasharray='2 4'/>
+<circle cx='781.3' cy='304.0' r='6' fill='none' stroke='#4ecdc4' stroke-width='2'/>
+<circle cx='793.9' cy='304.0' r='7' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='809.9' y='309.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>1,95 млрд $ (нетто 1,65 млрд $)</text>
+<rect x='20.0' y='350.0' width='1160.0' height='94.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='30' y='372' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Celsius Holdings → Alani Nu</text>
+<text x='30' y='392' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена покупки (заголовочная, с налоговыми активами)</text>
+<text x='30' y='412' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>· закрыто 2025-04-01 · R20-1299 · VERIFIED;</text>
+<text x='30' y='432' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>нетто-цена R20-1300</text>
+<line x1='480.0' y1='398.0' x2='787.9' y2='398.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5' stroke-dasharray='2 4'/>
+<circle cx='781.3' cy='398.0' r='6' fill='none' stroke='#4ecdc4' stroke-width='2'/>
+<circle cx='787.9' cy='398.0' r='7' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='803.9' y='403.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>1,8 млрд $ (нетто 1,65 млрд $)</text>
+<text x='30' y='466' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Coloplast → Kerecis</text>
+<text x='30' y='486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Стоимость 100% компании (до) · объявлено</text>
+<text x='30' y='506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2023-07-07 · R20-1307 · VERIFIED</text>
+<line x1='480.0' y1='482.0' x2='763.2' y2='482.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5' stroke-dasharray='2 4'/>
+<circle cx='763.2' cy='482.0' r='7' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='779.2' y='487.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>1,3 млрд $</text>
+<rect x='20.0' y='518.0' width='1160.0' height='74.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='30' y='540' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Corteva → Stoller Group</text>
+<text x='30' y='560' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена покупки · объявлено 2022-11-30 · R20-1310 ·</text>
+<text x='30' y='580' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<line x1='480.0' y1='556.0' x2='757.1' y2='556.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5' stroke-dasharray='2 4'/>
+<circle cx='757.1' cy='556.0' r='7' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='773.1' y='561.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>1,2 млрд $</text>
+<text x='30' y='614' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Hershey Company → LesserEvil, LLC</text>
+<text x='30' y='634' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Вознаграждение за покупку LesserEvil · завершено</text>
+<text x='30' y='654' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025-11-18 · R27-001 · VERIFIED</text>
+<line x1='480.0' y1='630.0' x2='727.8' y2='630.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5' stroke-dasharray='2 4'/>
+<circle cx='727.8' cy='630.0' r='7' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='743.8' y='635.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>815,2 млн $</text>
+<rect x='20.0' y='666.0' width='1160.0' height='74.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='30' y='688' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>TTAM Research Institute → 23andMe</text>
+<text x='30' y='708' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена покупки почти всех активов в процедуре Chapter</text>
+<text x='30' y='728' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>11 · соглашение 2025-06-13 · R20-1397 · VERIFIED</text>
+<line x1='480.0' y1='704.0' x2='653.4' y2='704.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5' stroke-dasharray='2 4'/>
+<circle cx='653.4' cy='704.0' r='7' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='669.4' y='709.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>305 млн $</text>
+<text x='30' y='762' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Simply Good Foods → OWYN</text>
+<text x='30' y='782' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена покупки · объявлено 2024-04-29 · R20-1305 ·</text>
+<text x='30' y='802' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<line x1='480.0' y1='778.0' x2='646.9' y2='778.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5' stroke-dasharray='2 4'/>
+<circle cx='646.9' cy='778.0' r='7' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='662.9' y='783.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>280 млн $</text>
+<rect x='20.0' y='814.0' width='1160.0' height='74.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='30' y='836' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Hims &amp; Hers Health → Zava</text>
+<text x='30' y='856' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена покупки для целей учёта · приобретено в июле</text>
+<text x='30' y='876' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025 г. · R20-1304 · VERIFIED</text>
+<line x1='480.0' y1='852.0' x2='640.7' y2='852.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5' stroke-dasharray='2 4'/>
+<circle cx='640.7' cy='852.0' r='7' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='656.7' y='857.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>258 млн $</text>
+<text x='30' y='910' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Bayer → Care/of</text>
+<text x='30' y='930' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена покупки, выплаченная Bayer в 2020 году · 2020 ·</text>
+<text x='30' y='950' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R4-045 · SECONDARY</text>
+<line x1='480.0' y1='926.0' x2='630.3' y2='926.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5' stroke-dasharray='2 4'/>
+<rect x='623.3' y='919.0' width='14' height='14' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='646.3' y='931.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='start' font-weight='700'>225 млн $</text>
+<rect x='20.0' y='962.0' width='1160.0' height='94.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='30' y='984' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Herbalife → Bioniq</text>
+<text x='30' y='1004' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Базовое вознаграждение за покупку (без условной</text>
+<text x='30' y='1024' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>части до 95 млн $) · закрыто 2026-04-30 · R4-044 ·</text>
+<text x='30' y='1044' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<line x1='480.0' y1='1010.0' x2='523.6' y2='1010.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5' stroke-dasharray='2 4'/>
+<circle cx='523.6' cy='1010.0' r='7' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='539.6' y='1015.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>55 млн $</text>
+<text x='24' y='1130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Не на оси в долларах (другая валюта, без пересчёта): Novonesis → доля dsm-firmenich в Feed Enzymes Alliance, 1 500 млн € (завершено</text>
+<text x='24' y='1151' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025-06-02, R20-1403, VERIFIED). Цены разного рода (денежная цена, вознаграждение, стоимость компании «до», активы из процедуры</text>
+<text x='24' y='1172' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Chapter 11); ось сравнивает только размер.</text>
+<line x1='24.0' y1='1189.0' x2='1176.0' y2='1189.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1213' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: Danaher Corporation; PepsiCo, Inc. (пресс-релиз); Celsius Holdings, Inc.; Kerecis; Corteva, Inc. (пресс-релиз); The Hershey Company;</text>
+<text x='24' y='1234' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>23andMe Holding Co.; The Simply Good Foods Company (пресс-релиз); Hims &amp; Hers Health, Inc.; NutraIngredients; Herbalife Ltd.; dsm-firmenich</text>
+<text x='24' y='1255' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(пресс-релиз) (строки R20-1299…R20-1302, R20-1304, R20-1305, R20-1307, R20-1310, R20-1397, R20-1403, R27-001, R27-002, R4-044,</text>
+<text x='24' y='1276' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R4-045); получено 2026-12-07 и 2026-12-08.</text>
+<text x='24' y='1297' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - у каждой сделки форма маркера и слово: VERIFIED: R20-1299…R20-1302, R20-1304, R20-1305, R20-1307, R20-1310,</text>
+<text x='24' y='1318' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R20-1397, R20-1403, R27-001, R27-002, R4-044; SECONDARY: R4-045.</text>
+</svg>

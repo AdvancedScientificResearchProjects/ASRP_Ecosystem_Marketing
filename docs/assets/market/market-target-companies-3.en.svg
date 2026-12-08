@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1796" width="1200" height="1796" role="img" aria-labelledby="t d">
+<title id="t">Target companies: current state (3 of 3)</title>
+<desc id="d">Companies named in TARGET_MARKETS, part 3 of 3: Chr. Hansen (now Novonesis) (VERIFIED) - CONTRADICTED · R3-G20; Danone (VERIFIED); Nestlé Health Science (VERIFIED); Abbott Laboratories (Similac Probiotic Tri-Blend) (VERIFIED); Cortical Labs (VERIFIED) - UNCONFIRMED · R5-G01; Koniku (VERIFIED) - UNCONFIRMED · R5-G02; Neurable (VERIFIED); Paradromics (SECONDARY); Cortical Labs (VERIFIED) - UNCONFIRMED · R5-G01; Koniku (VERIFIED) - UNCONFIRMED · R5-G02; Neurable (SECONDARY); Paradromics (UNKNOWN); Danone (Actimel/Activia) (VERIFIED); DARPA (SECONDARY) - UNCONFIRMED · R11-G03; DARPA (SECONDARY) - UNCONFIRMED · R11-G03; Glanbia Performance Nutrition (VERIFIED); Abbott Laboratories (Nutrition) (SECONDARY); dsm-firmenich (Health, Nutrition &amp; Care) (VERIFIED). 59 register rows on 37 companies named in TARGET_MARKETS; 15 of the rows show a changed state or a contradicted or unconfirmed claim (gold). Row status: VERIFIED 41, SECONDARY 13, UNKNOWN 5.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='1796' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Target companies: current state (3 of 3)</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Register fact per company; gold = changed or contradicted</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>TARGET COMPANIES</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>59 register rows on 37 companies named in TARGET_MARKETS; 15 of the rows show a changed state or a contradicted or</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>unconfirmed claim (gold). Row status: VERIFIED 41, SECONDARY 13, UNKNOWN 5.</text>
+<text x='24' y='166' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>company</text>
+<text x='320' y='166' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>current state, as registered</text>
+<text x='866' y='166' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>row status</text>
+<text x='24' y='204' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Probiotics (4)</text>
+<rect x='20.0' y='214.0' width='1160.0' height='96.0' rx='4' fill='#ffcf5c' fill-opacity='0.11' stroke='#ffcf5c' stroke-width='1.2'/>
+<rect x='20.0' y='214.0' width='5.0' height='96.0' rx='2' fill='#ffcf5c' fill-opacity='1' stroke='none' stroke-width='1'/>
+<text x='36' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>Chr. Hansen (now Novonesis)</text>
+<text x='320' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Chr. Hansen no longer exists as an independent company: it combined</text>
+<text x='320' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>with Novozymes into Novonesis (merger completed 29 Jan 2024 per</text>
+<text x='320' y='272' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>search excerpt); chr-hansen.com sits behind a Cloudflare challenge</text>
+<text x='320' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>(HTTP 403 to curl).</text>
+<circle cx='873.0' cy='226.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P01</text>
+<text x='866' y='272' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>CONTRADICTED · R3-G20</text>
+<text x='36' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Danone</text>
+<text x='320' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Operates Activia and Actimel (Essential Dairy &amp; Plant-Based);</text>
+<text x='320' y='348' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>FY2025 sales EUR 27,283m. Activia (Bio) cited as growth driver in</text>
+<text x='320' y='368' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Japan.</text>
+<circle cx='873.0' cy='322.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='328' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='348' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P03</text>
+<rect x='20.0' y='386.0' width='1160.0' height='56.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='404' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Nestlé Health Science</text>
+<text x='320' y='404' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>NHS is being integrated into a single Nutrition business; NHS CEO</text>
+<text x='320' y='424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>leaving executive board 28 Feb 2026 (per press).</text>
+<circle cx='873.0' cy='398.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='404' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P04</text>
+<text x='36' y='460' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Abbott Laboratories (Similac</text>
+<text x='36' y='480' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Probiotic Tri-Blend)</text>
+<text x='320' y='460' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Received an FDA warning letter on 2023-10-24 saying its infant</text>
+<text x='320' y='480' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>probiotic was an unapproved drug and unlicensed biological product;</text>
+<text x='320' y='500' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>press says it stopped sales.</text>
+<circle cx='873.0' cy='454.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='460' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='480' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R13-P07</text>
+<text x='24' y='546' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Neurotechnology, BCI and biohybrid compute (8)</text>
+<rect x='20.0' y='556.0' width='1160.0' height='76.0' rx='4' fill='#ffcf5c' fill-opacity='0.11' stroke='#ffcf5c' stroke-width='1.2'/>
+<rect x='20.0' y='556.0' width='5.0' height='76.0' rx='2' fill='#ffcf5c' fill-opacity='1' stroke='none' stroke-width='1'/>
+<text x='36' y='574' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>Cortical Labs</text>
+<text x='320' y='574' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Operating; sells CL1 biological computer and Cortical Cloud access;</text>
+<text x='320' y='594' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>took investment from Gobi Partners in March 2026 (amount not</text>
+<text x='320' y='614' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>stated).</text>
+<circle cx='873.0' cy='568.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='574' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='594' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-P01</text>
+<text x='866' y='614' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>UNCONFIRMED · R5-G01</text>
+<rect x='20.0' y='632.0' width='1160.0' height='76.0' rx='4' fill='#ffcf5c' fill-opacity='0.11' stroke='#ffcf5c' stroke-width='1.2'/>
+<rect x='20.0' y='632.0' width='5.0' height='76.0' rx='2' fill='#ffcf5c' fill-opacity='1' stroke='none' stroke-width='1'/>
+<text x='36' y='650' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>Koniku</text>
+<text x='320' y='650' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Operating website selling "Biological Processing Units"; first</text>
+<text x='320' y='670' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>product is a smell processor using living neurons on silicon; site</text>
+<text x='320' y='690' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>states it does not ship human cells.</text>
+<circle cx='873.0' cy='644.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='650' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='670' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-P02</text>
+<text x='866' y='690' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>UNCONFIRMED · R5-G02</text>
+<rect x='20.0' y='708.0' width='1160.0' height='56.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='726' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Neurable</text>
+<text x='320' y='726' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Operating; sells Neurable One EEG headphones ($499) and licenses</text>
+<text x='320' y='746' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Neurable AI; raised $35M Series A in Dec 2025 (press).</text>
+<circle cx='873.0' cy='720.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='726' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='746' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-P03</text>
+<text x='36' y='782' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Paradromics</text>
+<text x='320' y='782' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>FDA IDE granted Nov 2025 for Connect-One study of Connexus fully</text>
+<text x='320' y='802' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>implantable BCI; first human implantation reported in 2026.</text>
+<rect x='867.0' y='770.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='888' y='782' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='700'>SECONDARY</text>
+<text x='888' y='802' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-P04</text>
+<rect x='20.0' y='820.0' width='1160.0' height='76.0' rx='4' fill='#ffcf5c' fill-opacity='0.11' stroke='#ffcf5c' stroke-width='1.2'/>
+<rect x='20.0' y='820.0' width='5.0' height='76.0' rx='2' fill='#ffcf5c' fill-opacity='1' stroke='none' stroke-width='1'/>
+<text x='36' y='838' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>Cortical Labs</text>
+<text x='320' y='838' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Round led by Horizon Ventures and 3C (March 2026), amount</text>
+<text x='320' y='858' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>undisclosed; no public sign of the 'active negotiations' claimed in the</text>
+<text x='320' y='878' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>repository.</text>
+<circle cx='873.0' cy='832.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='838' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='858' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R11-P13</text>
+<text x='866' y='878' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>UNCONFIRMED · R5-G01</text>
+<rect x='20.0' y='896.0' width='1160.0' height='76.0' rx='4' fill='#ffcf5c' fill-opacity='0.11' stroke='#ffcf5c' stroke-width='1.2'/>
+<rect x='20.0' y='896.0' width='5.0' height='76.0' rx='2' fill='#ffcf5c' fill-opacity='1' stroke='none' stroke-width='1'/>
+<text x='36' y='914' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>Koniku</text>
+<text x='320' y='914' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Site sells Biological Processing Units, first is a smell processor;</text>
+<text x='320' y='934' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>states it does not ship human cells; funding not on the page; 'New</text>
+<text x='320' y='954' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Website Coming Soon' banner.</text>
+<circle cx='873.0' cy='908.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='914' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='934' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R11-P14</text>
+<text x='866' y='954' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>UNCONFIRMED · R5-G02</text>
+<rect x='20.0' y='972.0' width='1160.0' height='56.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='990' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Neurable</text>
+<text x='320' y='990' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>$35M Series A, total $65M (Dec 2025, Built In); consumer product,</text>
+<text x='320' y='1010' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>no FDA status.</text>
+<rect x='867.0' y='978.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='888' y='990' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='700'>SECONDARY</text>
+<text x='888' y='1010' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R11-P15</text>
+<text x='36' y='1046' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Paradromics</text>
+<text x='320' y='1046' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>IDE for Connect-One granted Nov 2025; first implant reported</text>
+<text x='320' y='1066' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>2026 (search summaries; primary pages 403) [R11-045].</text>
+<path d='M873.0,1032.0 L881.0,1040.0 L873.0,1048.0 L865.0,1040.0 Z' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
+<text x='888' y='1046' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='700'>UNKNOWN</text>
+<text x='888' y='1066' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R11-P16</text>
+<text x='24' y='1112' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Gut-health functional beverages (1)</text>
+<rect x='20.0' y='1122.0' width='1160.0' height='56.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1140' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Danone (Actimel/Activia)</text>
+<text x='320' y='1140' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Listed on danone.com as Essential Dairy &amp; Plant-Based brands:</text>
+<text x='320' y='1160' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Actimel, Activia.</text>
+<circle cx='873.0' cy='1134.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='1140' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='1160' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P20</text>
+<text x='24' y='1206' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Defense R&amp;D funding (2)</text>
+<rect x='20.0' y='1216.0' width='1160.0' height='76.0' rx='4' fill='#ffcf5c' fill-opacity='0.11' stroke='#ffcf5c' stroke-width='1.2'/>
+<rect x='20.0' y='1216.0' width='5.0' height='76.0' rx='2' fill='#ffcf5c' fill-opacity='1' stroke='none' stroke-width='1'/>
+<text x='36' y='1234' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>DARPA</text>
+<text x='320' y='1234' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Programme owner of BETR; repository claims DARPA BAA portal</text>
+<text x='320' y='1254' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>access is 'already active' (not evidenced).</text>
+<rect x='867.0' y='1222.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='888' y='1234' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='700'>SECONDARY</text>
+<text x='888' y='1254' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R6-P01</text>
+<text x='866' y='1274' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>UNCONFIRMED · R11-G03</text>
+<rect x='20.0' y='1292.0' width='1160.0' height='76.0' rx='4' fill='#ffcf5c' fill-opacity='0.11' stroke='#ffcf5c' stroke-width='1.2'/>
+<rect x='20.0' y='1292.0' width='5.0' height='76.0' rx='2' fill='#ffcf5c' fill-opacity='1' stroke='none' stroke-width='1'/>
+<text x='36' y='1310' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>DARPA</text>
+<text x='320' y='1310' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Programme owner for BAAs; darpa.mil unreachable here, FY2026</text>
+<text x='320' y='1330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>enacted/FY2027 request only via search summary [R11-007,</text>
+<text x='320' y='1350' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>R11-008].</text>
+<rect x='867.0' y='1298.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='888' y='1310' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='700'>SECONDARY</text>
+<text x='888' y='1330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R11-P01</text>
+<text x='866' y='1350' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>UNCONFIRMED · R11-G03</text>
+<text x='24' y='1396' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Sports nutrition (3)</text>
+<rect x='20.0' y='1406.0' width='1160.0' height='76.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Glanbia Performance Nutrition</text>
+<text x='320' y='1424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Glanbia's Performance Nutrition segment is still operating and</text>
+<text x='320' y='1444' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>reports FY2025 revenue and a margin cut by record whey costs; it</text>
+<text x='320' y='1464' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>sold non-core brands SlimFast and Body &amp; Fit.</text>
+<circle cx='873.0' cy='1418.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='1424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='1444' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R4-P01</text>
+<text x='36' y='1500' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Abbott Laboratories</text>
+<text x='36' y='1520' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(Nutrition)</text>
+<text x='320' y='1500' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Abbott Nutrition is a large, mostly paediatric and adult</text>
+<text x='320' y='1520' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>medical/consumer nutrition business, shrinking in Q4 2025; it is not</text>
+<text x='320' y='1540' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>a sports-nutrition specialist.</text>
+<rect x='867.0' y='1488.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='888' y='1500' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='700'>SECONDARY</text>
+<text x='888' y='1520' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R4-P02</text>
+<rect x='20.0' y='1558.0' width='1160.0' height='76.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1576' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>dsm-firmenich (Health,</text>
+<text x='36' y='1596' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Nutrition &amp; Care)</text>
+<text x='320' y='1576' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>dsm-firmenich remains an ingredient supplier; HNC contains dietary</text>
+<text x='320' y='1596' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>supplements and early life nutrition; Animal Nutrition &amp; Health is</text>
+<text x='320' y='1616' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>being divested (reported by search summary).</text>
+<circle cx='873.0' cy='1570.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='1576' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='1596' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R4-P03</text>
+<line x1='24.0' y1='1646.0' x2='1176.0' y2='1646.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1670' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: company, regulator and press pages named in MARKET_PLAYERS.csv rows R11-P01, R11-P13…R11-P16, R13-P07, R3-P01, R3-P03, R3-P04,</text>
+<text x='24' y='1691' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P20, R4-P01…R4-P03, R5-P01…R5-P04, R6-P01; MARKET_GAPS.csv rows R11-G03, R3-G20, R5-G01, R5-G02; retrieved 2026-12-07 and</text>
+<text x='24' y='1712' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08.</text>
+<text x='24' y='1733' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - row status of each company in MARKET_PLAYERS.csv: VERIFIED: R11-P13, R11-P14, R13-P07, R3-P01, R3-P03, R3-P04,</text>
+<text x='24' y='1754' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R3-P20, R4-P01, R4-P03, R5-P01…R5-P03; SECONDARY: R11-P01, R11-P15, R4-P02, R5-P04, R6-P01; UNKNOWN: R11-P16; gold = state</text>
+<text x='24' y='1775' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>changed, or gap result CONTRADICTED / UNCONFIRMED.</text>
+</svg>

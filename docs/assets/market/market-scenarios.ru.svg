@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1138" width="1200" height="1138" role="img" aria-labelledby="t d">
+<title id="t">SCENARIO — не факт: линии выручки ASRP</title>
+<desc id="d">SCENARIO, не факт. Низкий / базовый / высокий результат: S01 21 080 € / 105 398 € / 421 592 €; S02 54 817 $ / 219 269 $ / 1 096 346 $; S03 450 $ / 4 500 $ / 22 500 $; S08 47 500 $ / 237 500 $. Для сравнения модельные строки репозитория: C15 от 20 тыс. $ до 100 тыс. $, C14 от 10 тыс. $ до 50 тыс. $ в год.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='1138' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>SCENARIO — не факт: линии выручки ASRP</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Низкий / базовый / высокий; у каждой строки своя шкала от 0</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>SCENARIO</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='700'>Только иллюстрация: результаты следуют из допущений A01–A03 и зарегистрированных входных данных; выручка не</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='700'>подтверждена.</text>
+<rect x='24' y='156' width='1152' height='173' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
+<text x='44' y='184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка ASRP.science от APC по</text>
+<text x='44' y='206' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>среднему OpenAPC при низком / базовом</text>
+<text x='44' y='228' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>/ высоком числе статей</text>
+<text x='44' y='254' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Допущение A01: платных статей в год, низкое /</text>
+<text x='44' y='275' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>базовое / высокое = 10 / 50 / 200.</text>
+<text x='1160' y='182' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>евро в год</text>
+<line x1='450.0' y1='232.0' x2='1010.0' y2='232.0' stroke='#2a3b78' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='450.0' y1='226.0' x2='450.0' y2='238.0' stroke='#8ea0d6' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='475.0' y1='232.0' x2='950.0' y2='232.0' stroke='#ffa657' stroke-width='4' stroke-opacity='0.8'/>
+<circle cx='475.0' cy='232.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='475.0' y='212' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>низкий 21 080 €</text>
+<path d='M575.0,223.0 L584.0,232.0 L575.0,241.0 L566.0,232.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='575.0' y='262' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>базовый 105 398 €</text>
+<circle cx='950.0' cy='232.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='950.0' y='212' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>высокий 421 592 €</text>
+<text x='44' y='306' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Формула S01: [A01.lo * R7-070 / R7-069, A01.base * R7-070 / R7-069, A01.hi * R7-070 / R7-069]</text>
+<rect x='24' y='341' width='1152' height='219' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
+<text x='44' y='369' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка Arcanum12th от подписки при</text>
+<text x='44' y='391' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>выручке Gaia на подписчика, низкое /</text>
+<text x='44' y='413' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>базовое / высокое число участников</text>
+<text x='44' y='439' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Допущение A02: платящих участников, низкое /</text>
+<text x='44' y='460' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>базовое / высокое = 500 / 2 000 / 10 000.</text>
+<text x='1160' y='367' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>долл. США в год</text>
+<line x1='450.0' y1='417.0' x2='1010.0' y2='417.0' stroke='#2a3b78' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='450.0' y1='411.0' x2='450.0' y2='423.0' stroke='#8ea0d6' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='475.0' y1='417.0' x2='950.0' y2='417.0' stroke='#ffa657' stroke-width='4' stroke-opacity='0.8'/>
+<circle cx='475.0' cy='417.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='475.0' y='397' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>низкий 54 817 $</text>
+<path d='M550.0,408.0 L559.0,417.0 L550.0,426.0 L541.0,417.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='550.0' y='447' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>базовый 219 269 $</text>
+<circle cx='950.0' cy='417.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='950.0' y='397' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>высокий 1 096 346 $</text>
+<rect x='459.1' y='461.0' width='36.5' height='16.0' rx='8' fill='#a78bfa' fill-opacity='0.25' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='450' y='499' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>модель репозитория C15 (образование): 20 тыс. $ – 100 тыс. $</text>
+<text x='44' y='537' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Формула S02: [A02.lo * R7-036 * 1e6 / R7-037, A02.base * R7-036 * 1e6 / R7-037, A02.hi * R7-036 * 1e6 / R7-037]</text>
+<rect x='24' y='572' width='1152' height='219' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
+<text x='44' y='600' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Партнёрская комиссия по ставке Amazon</text>
+<text x='44' y='622' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Associates для книг при низком /</text>
+<text x='44' y='644' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>базовом / высоком объёме продаж</text>
+<text x='44' y='670' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Допущение A03: продажи по партнёрским</text>
+<text x='44' y='691' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>ссылкам ASRP в год, $, низкое / базовое /</text>
+<text x='44' y='712' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>высокое = 10 000 / 100 000 / 500 000.</text>
+<text x='1160' y='598' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>долл. США в год</text>
+<line x1='450.0' y1='648.0' x2='1010.0' y2='648.0' stroke='#2a3b78' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='450.0' y1='642.0' x2='450.0' y2='654.0' stroke='#8ea0d6' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='454.5' y1='648.0' x2='675.0' y2='648.0' stroke='#ffa657' stroke-width='4' stroke-opacity='0.8'/>
+<circle cx='454.5' cy='648.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='454.5' y='628' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>низкий 450 $</text>
+<path d='M495.0,639.0 L504.0,648.0 L495.0,657.0 L486.0,648.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='495.0' y='678' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>базовый 4 500 $</text>
+<circle cx='675.0' cy='648.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='675.0' y='628' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>высокий 22 500 $</text>
+<rect x='550.0' y='692.0' width='400.0' height='16.0' rx='8' fill='#a78bfa' fill-opacity='0.25' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='450' y='730' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>модель репозитория C14 (реклама + партнёрки): 10 тыс. $ – 50 тыс. $</text>
+<text x='44' y='768' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Формула S03: [A03.lo * R7-006 / 100, A03.base * R7-006 / 100, A03.hi * R7-006 / 100]</text>
+<rect x='24' y='803' width='1152' height='194' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
+<text x='44' y='831' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Чистые поступления по базовой цели</text>
+<text x='44' y='853' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>краудфандинга из репозитория после</text>
+<text x='44' y='875' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>комиссии Kickstarter</text>
+<text x='44' y='901' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Входные данные: цель из репозитория C07,</text>
+<text x='44' y='922' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>низкая / высокая = 50 000 / 250 000;</text>
+<text x='44' y='943' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>комиссия платформы R9-052 = 5 %.</text>
+<text x='1160' y='829' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>долл. США</text>
+<line x1='450.0' y1='879.0' x2='1010.0' y2='879.0' stroke='#2a3b78' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='450.0' y1='873.0' x2='450.0' y2='885.0' stroke='#8ea0d6' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='550.0' y1='879.0' x2='950.0' y2='879.0' stroke='#ffa657' stroke-width='4' stroke-opacity='0.8'/>
+<circle cx='550.0' cy='879.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='550.0' y='859' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>низкий 47 500 $</text>
+<circle cx='950.0' cy='879.0' r='7' fill='none' stroke='#ffa657' stroke-width='2'/>
+<text x='950.0' y='859' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>высокий 237 500 $</text>
+<text x='44' y='974' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Формула S08: [C07.lo * (1 - R9-052 / 100), C07.hi * (1 - R9-052 / 100)]</text>
+<line x1='24.0' y1='1009.0' x2='1176.0' y2='1009.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1033' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: OpenAPC (данные о затратах учреждений на APC); OpenAPC (Bielefeld University Library et al.); Gaia, Inc. (8-K Ex.99.1, SEC EDGAR);</text>
+<text x='24' y='1054' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Amazon; Kickstarter, PBC (блог компании) (строки R7-006, R7-036, R7-037, R7-069, R7-070, R9-052); заявления репозитория C07, C14, C15;</text>
+<text x='24' y='1075' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>допущения A01…A03; расчёт S01…S03, S08; получено 2026-12-07 и 2026-12-08.</text>
+<text x='24' y='1096' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - SCENARIO: S01, S02, S03, S08 рассчитаны из допущений, а не наблюдаются; C14, C15 - собственные модельные строки</text>
+<text x='24' y='1117' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>репозитория.</text>
+</svg>

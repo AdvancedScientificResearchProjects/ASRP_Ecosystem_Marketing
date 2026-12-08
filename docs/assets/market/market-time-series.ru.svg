@@ -1,0 +1,358 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1698" width="1200" height="1698" role="img" aria-labelledby="t d">
+<title id="t">Ряды из трёх и более лет</title>
+<desc id="d">Годовые ряды раунда 3, по панели на ряд: NIH: исследования сна: 2021 493 млн $, 2022 520 млн $, 2023 580 млн $, 2024 573 млн $, 2025 614 млн $; NIH: нейронауки: 2021 10,7 млрд $, 2022 11,3 млрд $, 2023 11,9 млрд $, 2024 11,8 млрд $, 2025 11,9 млрд $; NIH: комплементарная и интегративная медицина: 2021 551 млн $, 2022 577 млн $, 2023 608 млн $, 2024 672 млн $, 2025 696 млн $; NIH: микробиом: 2021 864 млн $, 2022 917 млн $, 2023 957 млн $, 2024 1,00 млрд $, 2025 1,09 млрд $; NIH: БАД: 2021 284 млн $, 2022 270 млн $, 2023 286 млн $, 2024 263 млн $, 2025 250 млн $; NIH: регенеративная медицина: 2021 1,09 млрд $, 2022 1,06 млрд $, 2023 1,13 млрд $, 2024 1,09 млрд $, 2025 1,09 млрд $; Гранты NIH: доля успеха: 2021 19,1 %, 2022 20,7 %, 2023 21,3 %, 2024 18,5 %, 2025 13 %; Бюджет NIH BRAIN Initiative: 2023 680 млн $, 2024 402 млн $, 2025 321 млн $, 2026 429 млн $; Apple: носимые, дом и аксессуары: 2022 41,2 млрд $, 2023 39,8 млрд $, 2024 37,0 млрд $, 2025 35,7 млрд $, 2026 35,6 млрд $; Казахстан: доля онлайна в рознице: 2021 3,6 %, 2022 12,5 %, 2023 12,7 %, 2024 14,1 %, 2025 14,3 %; IONS (некоммерческая): общий доход: 2019 5,71 млн $, 2020 5,36 млн $, 2021 4,2 млн $, 2022 12,87 млн $, 2023 5,36 млн $, 2024 4,32 млн $; IASD (некоммерческая): общий доход: 2019 375 тыс. $, 2020 245 тыс. $, 2021 324 тыс. $, 2022 266 тыс. $, 2023 324 тыс. $, 2024 295 тыс. $. NIH: микробиом: 864 млн $ (2021) → 1,09 млрд $ (2025); NIH: БАД: 284 млн $ (2021) → 250 млн $ (2025); Казахстан: доля онлайна в рознице: 12,5 % (2022) → 14,3 % (2025) с учётом маркетплейсов; 3,6 % (2021) - без них (R34-038). У каждой панели своя ось и единица.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='1698' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Ряды из трёх и более лет</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Малые панели: у каждой своя ось и единица</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>МАЛЫЕ ПАНЕЛИ</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>NIH: микробиом: 864 млн $ (2021) → 1,09 млрд $ (2025); NIH: БАД: 284 млн $ (2021) → 250 млн $ (2025);</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Казахстан: доля онлайна в рознице: 12,5 % (2022) → 14,3 % (2025) с учётом маркетплейсов; 3,6 % (2021) - без них</text>
+<text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>(R34-038). У каждой панели своя ось и единица.</text>
+<circle cx='32.0' cy='171.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46' y='176' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='163.0' y='165.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='183.0' y='176' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>SECONDARY</text>
+<rect x='24.0' y='200' width='376.0' height='298' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='42.0' y='230' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>NIH: исследования сна</text>
+<text x='42.0' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
+<line x1='142.0' y1='443.0' x2='362.0' y2='443.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='134.0' y='448.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='142.0' y1='393.0' x2='362.0' y2='393.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='134.0' y='398.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>250 млн $</text>
+<line x1='142.0' y1='343.0' x2='362.0' y2='343.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='134.0' y='348.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>500 млн $</text>
+<line x1='142.0' y1='293.0' x2='362.0' y2='293.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='134.0' y='298.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>750 млн $</text>
+<polyline points='152.0,344.4 202.0,339.0 252.0,327.0 302.0,328.4 352.0,320.2' fill='none' stroke='#4ecdc4' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='152.0' cy='344.4' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='152.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2021</text>
+<circle cx='202.0' cy='339.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='202.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2022</text>
+<circle cx='252.0' cy='327.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='252.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2023</text>
+<circle cx='302.0' cy='328.4' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='302.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2024</text>
+<circle cx='352.0' cy='320.2' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='352.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2025</text>
+<text x='146.0' y='332.4' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>493 млн $</text>
+<text x='358.0' y='308.2' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='700'>614 млн $</text>
+<text x='42.0' y='486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R23-001…R23-005</text>
+<rect x='412.0' y='200' width='376.0' height='298' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='430.0' y='230' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>NIH: нейронауки</text>
+<text x='430.0' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
+<line x1='530.0' y1='443.0' x2='750.0' y2='443.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='522.0' y='448.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='530.0' y1='393.0' x2='750.0' y2='393.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='398.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>5 млрд $</text>
+<line x1='530.0' y1='343.0' x2='750.0' y2='343.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='348.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>10 млрд $</text>
+<line x1='530.0' y1='293.0' x2='750.0' y2='293.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='298.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>15 млрд $</text>
+<polyline points='540.0,335.8 590.0,330.1 640.0,324.3 690.0,324.9 740.0,324.0' fill='none' stroke='#4ecdc4' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='540.0' cy='335.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='540.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2021</text>
+<circle cx='590.0' cy='330.1' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='590.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2022</text>
+<circle cx='640.0' cy='324.3' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='640.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2023</text>
+<circle cx='690.0' cy='324.9' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='690.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2024</text>
+<circle cx='740.0' cy='324.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='740.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2025</text>
+<text x='534.0' y='323.8' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>10,7 млрд $</text>
+<text x='746.0' y='348.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='700'>11,9 млрд $</text>
+<text x='430.0' y='486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R23-006…R23-010</text>
+<rect x='800.0' y='200' width='376.0' height='298' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='818.0' y='230' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>NIH: комплементарная и</text>
+<text x='818.0' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>интегративная медицина</text>
+<text x='818.0' y='274' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
+<line x1='918.0' y1='443.0' x2='1138.0' y2='443.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='910.0' y='448.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='918.0' y1='405.5' x2='1138.0' y2='405.5' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='910.0' y='410.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>250 млн $</text>
+<line x1='918.0' y1='368.0' x2='1138.0' y2='368.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='910.0' y='373.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>500 млн $</text>
+<line x1='918.0' y1='330.5' x2='1138.0' y2='330.5' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='910.0' y='335.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>750 млн $</text>
+<line x1='918.0' y1='293.0' x2='1138.0' y2='293.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='910.0' y='298.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>1 млрд $</text>
+<polyline points='928.0,360.4 978.0,356.4 1028.0,351.8 1078.0,342.2 1128.0,338.6' fill='none' stroke='#4ecdc4' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='928.0' cy='360.4' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='928.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2021</text>
+<circle cx='978.0' cy='356.4' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='978.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2022</text>
+<circle cx='1028.0' cy='351.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='1028.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2023</text>
+<circle cx='1078.0' cy='342.2' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='1078.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2024</text>
+<circle cx='1128.0' cy='338.6' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='1128.0' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2025</text>
+<text x='922.0' y='348.4' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>551 млн $</text>
+<text x='1134.0' y='326.6' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='700'>696 млн $</text>
+<text x='818.0' y='486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R23-011…R23-015</text>
+<rect x='24.0' y='510' width='376.0' height='276' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='42.0' y='540' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>NIH: микробиом</text>
+<text x='42.0' y='562' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
+<line x1='142.0' y1='731.0' x2='362.0' y2='731.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='134.0' y='736.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='142.0' y1='681.0' x2='362.0' y2='681.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='134.0' y='686.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>500 млн $</text>
+<line x1='142.0' y1='631.0' x2='362.0' y2='631.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='134.0' y='636.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>1 млрд $</text>
+<line x1='142.0' y1='581.0' x2='362.0' y2='581.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='134.0' y='586.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>1,5 млрд $</text>
+<polyline points='152.0,644.6 202.0,639.3 252.0,635.3 302.0,630.6 352.0,621.5' fill='none' stroke='#4ecdc4' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='152.0' cy='644.6' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='152.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2021</text>
+<circle cx='202.0' cy='639.3' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='202.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2022</text>
+<circle cx='252.0' cy='635.3' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='252.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2023</text>
+<circle cx='302.0' cy='630.6' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='302.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2024</text>
+<circle cx='352.0' cy='621.5' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='352.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2025</text>
+<text x='146.0' y='632.6' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>864 млн $</text>
+<text x='358.0' y='609.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='700'>1,09 млрд $</text>
+<text x='42.0' y='774' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R23-016…R23-020</text>
+<rect x='412.0' y='510' width='376.0' height='276' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='430.0' y='540' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>NIH: БАД</text>
+<text x='430.0' y='562' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
+<line x1='530.0' y1='731.0' x2='750.0' y2='731.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='522.0' y='736.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='530.0' y1='693.5' x2='750.0' y2='693.5' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='698.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>100 млн $</text>
+<line x1='530.0' y1='656.0' x2='750.0' y2='656.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='661.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>200 млн $</text>
+<line x1='530.0' y1='618.5' x2='750.0' y2='618.5' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='623.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>300 млн $</text>
+<line x1='530.0' y1='581.0' x2='750.0' y2='581.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='586.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>400 млн $</text>
+<polyline points='540.0,624.5 590.0,629.8 640.0,623.8 690.0,632.4 740.0,637.2' fill='none' stroke='#4ecdc4' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='540.0' cy='624.5' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='540.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2021</text>
+<circle cx='590.0' cy='629.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='590.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2022</text>
+<circle cx='640.0' cy='623.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='640.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2023</text>
+<circle cx='690.0' cy='632.4' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='690.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2024</text>
+<circle cx='740.0' cy='637.2' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='740.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2025</text>
+<text x='534.0' y='612.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>284 млн $</text>
+<text x='746.0' y='625.2' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='700'>250 млн $</text>
+<text x='640.0' y='647.8' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>286 млн $</text>
+<text x='430.0' y='774' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R23-021…R23-025</text>
+<rect x='800.0' y='510' width='376.0' height='276' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='818.0' y='540' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>NIH: регенеративная медицина</text>
+<text x='818.0' y='562' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
+<line x1='918.0' y1='731.0' x2='1138.0' y2='731.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='910.0' y='736.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='918.0' y1='681.0' x2='1138.0' y2='681.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='910.0' y='686.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>500 млн $</text>
+<line x1='918.0' y1='631.0' x2='1138.0' y2='631.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='910.0' y='636.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>1 млрд $</text>
+<line x1='918.0' y1='581.0' x2='1138.0' y2='581.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='910.0' y='586.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>1,5 млрд $</text>
+<polyline points='928.0,621.5 978.0,625.2 1028.0,617.9 1078.0,622.1 1128.0,622.3' fill='none' stroke='#4ecdc4' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='928.0' cy='621.5' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='928.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2021</text>
+<circle cx='978.0' cy='625.2' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='978.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2022</text>
+<circle cx='1028.0' cy='617.9' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='1028.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2023</text>
+<circle cx='1078.0' cy='622.1' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='1078.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2024</text>
+<circle cx='1128.0' cy='622.3' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='1128.0' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2025</text>
+<text x='922.0' y='609.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>1,09 млрд $</text>
+<text x='1134.0' y='646.3' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='700'>1,09 млрд $</text>
+<text x='818.0' y='774' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R23-026…R23-030</text>
+<rect x='24.0' y='798' width='376.0' height='333' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='42.0' y='828' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Гранты NIH: доля успеха</text>
+<text x='42.0' y='850' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>проценты; ось от 0; 2025 ф. г. - до целого</text>
+<text x='42.0' y='869' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>процента</text>
+<line x1='142.0' y1='1057.0' x2='362.0' y2='1057.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='134.0' y='1062.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='142.0' y1='1007.0' x2='362.0' y2='1007.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='134.0' y='1012.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>10 %</text>
+<line x1='142.0' y1='957.0' x2='362.0' y2='957.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='134.0' y='962.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>20 %</text>
+<line x1='142.0' y1='907.0' x2='362.0' y2='907.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='134.0' y='912.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>30 %</text>
+<polyline points='152.0,961.5 202.0,953.5 252.0,950.5 302.0,964.5 352.0,992.0' fill='none' stroke='#4ecdc4' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='152.0' cy='961.5' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='152.0' y='1079' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2021</text>
+<circle cx='202.0' cy='953.5' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='202.0' y='1079' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2022</text>
+<circle cx='252.0' cy='950.5' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='252.0' y='1079' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2023</text>
+<circle cx='302.0' cy='964.5' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='302.0' y='1079' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2024</text>
+<circle cx='352.0' cy='992.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='352.0' y='1079' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2025</text>
+<text x='146.0' y='949.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>19,1 %</text>
+<text x='358.0' y='1016.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='700'>13 %</text>
+<text x='252.0' y='938.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>21,3 %</text>
+<text x='42.0' y='1100' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-135, R22-139, R22-143, R22-147,</text>
+<text x='42.0' y='1119' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-151</text>
+<rect x='412.0' y='798' width='376.0' height='333' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='430.0' y='828' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Бюджет NIH BRAIN Initiative</text>
+<text x='430.0' y='850' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0;</text>
+<text x='430.0' y='869' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2023-24 ф. г. - «распределение», 2025-26</text>
+<text x='430.0' y='888' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>ф. г. - «утверждённый бюджет», как</text>
+<text x='430.0' y='907' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>напечатано</text>
+<line x1='530.0' y1='1076.0' x2='750.0' y2='1076.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='522.0' y='1081.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='530.0' y1='1038.5' x2='750.0' y2='1038.5' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='1043.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>250 млн $</text>
+<line x1='530.0' y1='1001.0' x2='750.0' y2='1001.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='1006.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>500 млн $</text>
+<line x1='530.0' y1='963.5' x2='750.0' y2='963.5' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='968.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>750 млн $</text>
+<line x1='530.0' y1='926.0' x2='750.0' y2='926.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='931.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>1 млрд $</text>
+<polyline points='540.0,974.0 606.7,1015.7 673.3,1027.8 740.0,1011.6' fill='none' stroke='#4ecdc4' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='540.0' cy='974.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='540.0' y='1098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2023</text>
+<circle cx='606.7' cy='1015.7' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='606.7' y='1098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2024</text>
+<circle cx='673.3' cy='1027.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='673.3' y='1098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2025</text>
+<circle cx='740.0' cy='1011.6' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='740.0' y='1098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2026</text>
+<text x='534.0' y='962.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>680 млн $</text>
+<text x='746.0' y='999.6' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='700'>429 млн $</text>
+<text x='430.0' y='1119' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-012…R19-015</text>
+<rect x='800.0' y='798' width='376.0' height='333' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='818.0' y='828' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Apple: носимые, дом и аксессуары</text>
+<text x='818.0' y='850' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
+<line x1='918.0' y1='1076.0' x2='1138.0' y2='1076.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='910.0' y='1081.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='918.0' y1='1026.0' x2='1138.0' y2='1026.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='910.0' y='1031.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>20 млрд $</text>
+<line x1='918.0' y1='976.0' x2='1138.0' y2='976.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='910.0' y='981.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>40 млрд $</text>
+<line x1='918.0' y1='926.0' x2='1138.0' y2='926.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='910.0' y='931.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>60 млрд $</text>
+<polyline points='928.0,972.9 978.0,976.4 1028.0,983.5 1078.0,986.8 1128.0,987.1' fill='none' stroke='#4ecdc4' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='928.0' cy='972.9' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='928.0' y='1098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2022</text>
+<circle cx='978.0' cy='976.4' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='978.0' y='1098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2023</text>
+<circle cx='1028.0' cy='983.5' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='1028.0' y='1098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2024</text>
+<circle cx='1078.0' cy='986.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='1078.0' y='1098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2025</text>
+<circle cx='1128.0' cy='987.1' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='1128.0' y='1098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2026</text>
+<text x='922.0' y='960.9' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>41,2 млрд $</text>
+<text x='1134.0' y='1011.1' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='700'>35,6 млрд $</text>
+<text x='818.0' y='1119' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-022…R19-026</text>
+<rect x='24.0' y='1143' width='376.0' height='355' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='42.0' y='1173' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Казахстан: доля онлайна в рознице</text>
+<text x='42.0' y='1195' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>проценты; ось от 0; маркетплейсы учтены</text>
+<text x='42.0' y='1214' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>с 2022 г. (R34-038); ранние годы</text>
+<text x='42.0' y='1233' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>несопоставимы</text>
+<line x1='142.0' y1='1424.0' x2='362.0' y2='1424.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='134.0' y='1429.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='142.0' y1='1386.5' x2='362.0' y2='1386.5' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='134.0' y='1391.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>5 %</text>
+<line x1='142.0' y1='1349.0' x2='362.0' y2='1349.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='134.0' y='1354.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>10 %</text>
+<line x1='142.0' y1='1311.5' x2='362.0' y2='1311.5' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='134.0' y='1316.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>15 %</text>
+<line x1='142.0' y1='1274.0' x2='362.0' y2='1274.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='134.0' y='1279.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>20 %</text>
+<polyline points='202.0,1330.2 252.0,1328.8 302.0,1318.2 352.0,1316.8' fill='none' stroke='#4ecdc4' stroke-width='2.4' stroke-linejoin='round'/>
+<line x1='177.0' y1='1274.0' x2='177.0' y2='1424.0' stroke='#ffcf5c' stroke-width='1.4' stroke-opacity='0.9' stroke-dasharray='4 4'/>
+<text x='181.0' y='1278' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>смена метода</text>
+<circle cx='152.0' cy='1397.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='152.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2021</text>
+<circle cx='202.0' cy='1330.2' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='202.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2022</text>
+<circle cx='252.0' cy='1328.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='252.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2023</text>
+<circle cx='302.0' cy='1318.2' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='302.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2024</text>
+<circle cx='352.0' cy='1316.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='352.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2025</text>
+<text x='146.0' y='1385.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>3,6 %</text>
+<text x='358.0' y='1304.8' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='700'>14,3 %</text>
+<text x='42.0' y='1467' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R21-035, R21-037, R21-039, R21-041,</text>
+<text x='42.0' y='1486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R21-043</text>
+<rect x='412.0' y='1143' width='376.0' height='355' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='430.0' y='1173' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>IONS (некоммерческая): общий</text>
+<text x='430.0' y='1195' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>доход</text>
+<text x='430.0' y='1217' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>доллары, налоговые годы; ось от 0; IRS</text>
+<text x='430.0' y='1236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Form 990 через ProPublica; налоговый год</text>
+<text x='430.0' y='1255' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>до июня</text>
+<line x1='530.0' y1='1424.0' x2='750.0' y2='1424.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='522.0' y='1429.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='530.0' y1='1374.0' x2='750.0' y2='1374.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='1379.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>5 млн $</text>
+<line x1='530.0' y1='1324.0' x2='750.0' y2='1324.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='1329.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>10 млн $</text>
+<line x1='530.0' y1='1274.0' x2='750.0' y2='1274.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='522.0' y='1279.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>15 млн $</text>
+<polyline points='540.0,1366.9 580.0,1370.4 620.0,1382.0 660.0,1295.3 700.0,1370.4 740.0,1380.8' fill='none' stroke='#4ecdc4' stroke-width='2.4' stroke-linejoin='round'/>
+<rect x='535.0' y='1361.9' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='540.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>'19</text>
+<rect x='575.0' y='1365.4' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='580.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>'20</text>
+<rect x='615.0' y='1377.0' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='620.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>'21</text>
+<rect x='655.0' y='1290.3' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='660.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>'22</text>
+<rect x='695.0' y='1365.4' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='700.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>'23</text>
+<rect x='735.0' y='1375.8' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='740.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>'24</text>
+<text x='534.0' y='1354.9' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>5,71 млн $</text>
+<text x='746.0' y='1404.8' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='700'>4,32 млн $</text>
+<text x='660.0' y='1283.3' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>12,87 млн $</text>
+<text x='430.0' y='1467' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-051, R29-055, R29-059, R29-063,</text>
+<text x='430.0' y='1486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-067, R29-071</text>
+<rect x='800.0' y='1143' width='376.0' height='355' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='818.0' y='1173' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>IASD (некоммерческая): общий</text>
+<text x='818.0' y='1195' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>доход</text>
+<text x='818.0' y='1217' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>доллары, налоговые годы; ось от 0; IRS</text>
+<text x='818.0' y='1236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Form 990 через ProPublica; календарный</text>
+<text x='818.0' y='1255' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>налоговый год</text>
+<line x1='918.0' y1='1424.0' x2='1138.0' y2='1424.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='910.0' y='1429.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='918.0' y1='1374.0' x2='1138.0' y2='1374.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='910.0' y='1379.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>200 тыс. $</text>
+<line x1='918.0' y1='1324.0' x2='1138.0' y2='1324.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='910.0' y='1329.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>400 тыс. $</text>
+<line x1='918.0' y1='1274.0' x2='1138.0' y2='1274.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.45'/>
+<text x='910.0' y='1279.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>600 тыс. $</text>
+<polyline points='928.0,1330.4 968.0,1362.7 1008.0,1343.1 1048.0,1357.4 1088.0,1343.1 1128.0,1350.4' fill='none' stroke='#4ecdc4' stroke-width='2.4' stroke-linejoin='round'/>
+<rect x='923.0' y='1325.4' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='928.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>'19</text>
+<rect x='963.0' y='1357.7' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='968.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>'20</text>
+<rect x='1003.0' y='1338.1' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='1008.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>'21</text>
+<rect x='1043.0' y='1352.4' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='1048.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>'22</text>
+<rect x='1083.0' y='1338.1' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='1088.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>'23</text>
+<rect x='1123.0' y='1345.4' width='10' height='10' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='1128.0' y='1446' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>'24</text>
+<text x='922.0' y='1318.4' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>375 тыс. $</text>
+<text x='1134.0' y='1338.4' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='end' font-weight='700'>295 тыс. $</text>
+<text x='818.0' y='1467' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-099, R29-103, R29-107, R29-111,</text>
+<text x='818.0' y='1486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-115, R29-119</text>
+<line x1='24.0' y1='1506.0' x2='1176.0' y2='1506.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1530' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: US National Institutes of Health (RePORT); NIH Office of Extramural Research (RePORT); NIH BRAIN Initiative; Apple Inc. (SEC Form</text>
+<text x='24' y='1551' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>10-K); Bureau of National Statistics, Agency for Strategic Planning and Reforms of Kazakhstan; Bureau of National Statistics (Kazakhstan); ProPublica</text>
+<text x='24' y='1572' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Nonprofit Explorer (строки R19-012…R19-015, R19-022…R19-026, R21-035, R21-037, R21-039, R21-041, R21-043, R22-135, R22-139,</text>
+<text x='24' y='1593' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R22-143, R22-147, R22-151, R23-001…R23-030, R29-051, R29-055, R29-059, R29-063, R29-067, R29-071, R29-099, R29-103, R29-107,</text>
+<text x='24' y='1614' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-111, R29-115, R29-119, R34-038); получено 2026-12-08.</text>
+<text x='24' y='1635' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - у каждой точки форма маркера и слово: VERIFIED: R19-012…R19-015, R19-022…R19-026, R21-035, R21-037, R21-039,</text>
+<text x='24' y='1656' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R21-041, R21-043, R22-135, R22-139, R22-143, R22-147, R22-151, R23-001…R23-030, R34-038; SECONDARY: R29-051, R29-055,</text>
+<text x='24' y='1677' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R29-059, R29-063, R29-067, R29-071, R29-099, R29-103, R29-107, R29-111, R29-115, R29-119.</text>
+</svg>

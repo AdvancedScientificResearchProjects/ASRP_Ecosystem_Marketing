@@ -1,0 +1,141 @@
+**[English](mushrooms_mycoprotein.md) | Русский** <!-- nav:start -->
+
+[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **Грибы и микопротеин**
+
+<div align="center">
+
+# Экосистема ASRP — анализ рынков: Грибы и микопротеин
+
+</div>
+
+На этой странице собрано то, что реестры содержат по этому рынку: цифры из источников со статусом, ключевые игроки, противоположные точки зрения, зафиксированные пробелы в данных и, где они написаны, выводы для ASRP, помеченные как суждение, а не данные. Страница для тех, кому нужны данные по одному рынку в одном месте; у каждой цифры есть идентификатор строки реестра.
+
+> Сгенерировано скриптом [`tools/build_market_pages.py`](../../../tools/build_market_pages.py) из [`data/`](../data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
+
+[← Назад: Вертикальные фермы](vertical_farming.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: Биореакторы: спирулина, хлорелла, микроводоросли →](microalgae.ru.md)
+
+**См. также:** [Карта папки](../README.ru.md) · [Страницы рынков](README.ru.md)
+
+**На этой странице**
+
+- [Что показывают источники](#что-показывают-источники)
+- [Цифры](#цифры)
+- [Ключевые игроки](#ключевые-игроки)
+- [Рассчитано скриптом](#рассчитано-скриптом)
+- [Противоположные точки зрения — позиции из источников, не мнение этого анализа](#противоположные-точки-зрения--позиции-из-источников-не-мнение-этого-анализа)
+- [Пробелы в данных](#пробелы-в-данных)
+- [Выводы для ASRP — суждение, не данные](#выводы-для-asrp--суждение-не-данные)
+
+<!-- nav:end -->
+
+*Компонент ASRP: Hyperbolic-field modulation platform · Глубина: контекстный · Назван в: `docs/TARGET_MARKETS.md`*
+
+## Что показывают источники
+
+Под этим заголовком находятся два разных рынка. По выращиванию USDA NASS сообщает о продажах в США урожая 2025-2026 годов на $922 млн [R1-026], 636 млн фунтов [R1-027], при средней цене $1.45 за фунт [R1-028]; специальные грибы, такие как шиитаке и вёшенки, составили $75.0 млн [R1-029], или 8.13% стоимости урожая [D04]. Это стоимость первой продажи у производителей по данным обследования. ФАО фиксирует мировое производство грибов и трюфелей в 51,595,327 тонн в 2024 году [R10-050], из которых на Китай приходится 48,614,558 тонн [R10-051]; стоимость мирового рынка за пределами США не извлечена [R10-G18].
+
+По микопротеину свидетельства — это один бренд и череда неудач. Выручка Marlow Foods (Quorn) за 2025 год составила 184.5 млн GBP [R10-052] против 186.7 [R10-053], с розничными продажами 145.5 [R10-055] и 31.2% британской розничной стоимости безмясных продуктов, это утверждение компании [R10-056]. Операционный убыток составил 14.5, из них базовый операционный убыток £6.0m и чрезвычайные расходы £8.5m, и в реестре она записана как убыточная [R10-P21] [R10-054], маржа -7.86% [D69]; компания говорит, что базовый убыток в 2024 году составил £12m и что она погасила займы на £30m [R27-117] [R27-118] [R27-119]. Её владелец Monde Nissin отразил обесценение, главным образом по бизнесу заменителей мяса, в размере P=13,272 млн за FY2023 и P=6,796 млн за FY2024 [R20-1387] [R20-1386]. Разбивка между микопротеином и другими линейками не раскрывается [R10-G17].
+
+Другие названные компании: ENOUGH привлекла свыше $120 млн, по сообщениям прессы [R10-057], а в ноябре 2026 года после трёх лет операционных проблем рассматривала варианты, включая продажу завода в Sas van Gent [R10-P22] [R30-G03]. Операционная компания Meati подала 29 апреля 2025 года заявление об общей уступке имущества в пользу кредиторов, а её активы перешли к новому владельцу по состоянию на 31 октября 2025 года, по заявлению покупателя [R30-099] [R30-098]. Promyc (ранее Mycorena) обанкротилась в 2024 году и была приобретена Naplasol; docs/TARGET_MARKETS.md называет это реорганизацией, чему источники противоречат [R1-P18] [R1-G10]. MycoTechnology привлекла свыше $200 млн к марту 2022 года, по сообщениям прессы, а новостей за 2025-2026 годы не найдено [R10-058] [R10-G16]. Monterey Mushrooms называет себя ведущим североамериканским производителем; «лидер вертикального выращивания грибов» — не её формулировка [R1-P17]. Компании, ориентированные на ферментацию, привлекли в 2025 году $357 млн; это финансирование, а не продажи, в составе $881 млн для всех альтернативных белков [R10-059] [R26-084]; это тот же подсчёт GFI по данным Net Zero Insights, который приводится в разделах о ферментации и культивируемом мясе, а не отдельный источник.
+
+Мнения о микопротеине в основном предостерегающие, одно благоприятное. Сооснователь ENOUGH говорит, что завод с трудом выходил на проектную мощность из-за трудностей с достижением целевого числа дней непрерывной работы, как сообщает AgFunderNews [R10-V12]. Поданная отчётность Marlow Foods показывает снижение выручки на 1.2% в сокращающейся категории безмясных продуктов и убыток, но при этом положительный денежный поток от операций и рост доли рынка [R10-V13]; годовой отчёт Monde Nissin показывает упомянутое выше обесценение [R20-V05]. GFI утверждает, что государственные инвестиции в ферментацию растут, а объёмы производства увеличиваются, хотя частное финансирование сократилось [R10-V14].
+
+## Цифры
+
+| id | Показатель | Значение как в источнике | Период | Тип величины | Источник | Статус |
+|---|---|---|---|---|---|---|
+| R1-026 | USDA NASS / урожай грибов в США — стоимость продаж, все грибы | $922 млн | 2025-2026 сезон | оценка размера рынка | [USDA National Agricultural Statistics Service](https://esmis.nal.usda.gov/sites/default/release-files/796023/mush0826.txt) — Mushrooms report, released 2026-08-19 | **VERIFIED** |
+| R1-027 | USDA NASS / урожай грибов в США — объём продаж, все грибы | 636 млн pounds | 2025-2026 сезон | производство | [USDA National Agricultural Statistics Service](https://esmis.nal.usda.gov/sites/default/release-files/796023/mush0826.txt) — Mushrooms report, released 2026-08-19 | **VERIFIED** |
+| R1-028 | USDA NASS / урожай грибов в США — средняя цена | $1.45 per pound | 2025-2026 сезон | цена | [USDA National Agricultural Statistics Service](https://esmis.nal.usda.gov/sites/default/release-files/796023/mush0826.txt) — Mushrooms report, released 2026-08-19 | **VERIFIED** |
+| R1-029 | USDA NASS / US specialty mushrooms — стоимость продаж, специальные виды грибов | $75.0 млн | 2025-2026 сезон | оценка размера рынка | [USDA National Agricultural Statistics Service](https://esmis.nal.usda.gov/sites/default/release-files/796023/mush0826.txt) — Mushrooms report, released 2026-08-19 | **VERIFIED** |
+| R10-050 | FAO / world mushrooms and truffles production — объём производства, мир | 51595327.300000 | 2024 | производство | [FAO (FAOSTAT)](https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip) — Production_Crops_Livestock_E_All_Data_(Normalized).csv, Are… | **VERIFIED** |
+| R10-051 | FAO / China mushrooms and truffles production — объём производства, Китай | 48614558.190000 | 2024 | производство | [FAO (FAOSTAT)](https://bulks-faostat.fao.org/production/Production_Crops_Livestock_E_All_Data_(Normalized).zip) — same file, Area=China | **VERIFIED** |
+| R10-052 | Marlow Foods Limited (Quorn, Cauldron) — выручка группы | 184.5 | FY2025 (календарный 2025 год) | выручка компании | [Companies House (filed group accounts)](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 4, Strategic Report, "Trading" | **VERIFIED** |
+| R10-053 | Marlow Foods Limited (Quorn, Cauldron) — выручка группы за предыдущий год | 186.7 | FY2024 | выручка компании | [Companies House (filed group accounts)](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 12, Strategic Report summary table | **VERIFIED** |
+| R10-054 | Marlow Foods Limited (Quorn, Cauldron) — операционный убыток группы | (14.5) | FY2025 | прочий факт | [Companies House (filed group accounts)](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 5, Strategic Report (also p. 12 table) | **VERIFIED** |
+| R10-055 | Marlow Foods Limited (Quorn, Cauldron) — выручка по каналам: розница | 145.5 | FY2025 | выручка сегмента | [Companies House (filed group accounts)](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 4, table "Revenue" | **VERIFIED** |
+| R10-056 | Marlow Foods Limited (Quorn) — доля Великобритании на розничном рынке продуктов без мяса | 31.2% | 52 weeks ending 2025-12-27 | доля | [Companies House (filed group accounts)](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 4 | **VERIFIED** |
+| R10-057 | ENOUGH (ABUNDA mycoprotein) — привлечённое финансирование (гранты и акционерный капитал) | более $120 млн | to 2026 | привлечённое финансирование | [AgFunderNews](https://agfundernews.com/exclusive-enough-food-weighs-future-of-mycoprotein-plant-as-production-challenges-force-rethink) — article body, "Operational challenges" | **SECONDARY** |
+| R10-058 | MycoTechnology, Inc. — общий объём привлечённого финансирования | более $200 млн | to March 2022 | привлечённое финансирование | [vegconomist](https://vegconomist.com/fungi-mushrooms-mycelium/mycotechnology-closes-85m-series-e/) — article lead | **SECONDARY** |
+| R10-059 | GFI / fermentation sector (incl. mycoprotein) — инвестиции, привлечённые компаниями, ориентированными на ферментацию | $357 млн | 2025 | поток инвестиций | [Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/2026-State-of-the-Industry-report-Fermentation-for-meat-seafood-eggs-dairy-and-ingredients.pdf) — p. 6 Executive summary and p. 15 Investments overview | **THIRD-PARTY ESTIMATE** |
+| R20-1386 | Monde Nissin (Quorn / Meat Alternative) — impairment loss before tax FY2024 | P=6,796 млн | FY2024 | прочий факт | [Monde Nissin Corporation (Annual Report 2024, S…](https://mondenissin.com/wp-content/uploads/2025/04/Monde-Nissin-Corporation_2024-Annual-Report-17A-with-Annexes_15April2025-1.pdf) — p. 39 (PDF page), Impairment Loss (before tax) | **VERIFIED** |
+| R20-1387 | Monde Nissin (Quorn / Meat Alternative) — impairment loss before tax FY2023 | P=13,272 млн | FY2023 | прочий факт | [Monde Nissin Corporation (Annual Report 2024, S…](https://mondenissin.com/wp-content/uploads/2025/04/Monde-Nissin-Corporation_2024-Annual-Report-17A-with-Annexes_15April2025-1.pdf) — p. 39 (PDF page), Impairment Loss (before tax) | **VERIFIED** |
+| R26-051 | GFI / fermentation ecosystem — private capital raised by fermentation-primary companies (includes mycoprotein / biomass) | $357 млн (2025) | 2025 | поток инвестиций | [Good Food Institute (analysis of Net Zero Insig…](https://gfi.org/ferm-summary-2026) — Executive summary | **THIRD-PARTY ESTIMATE** |
+| R26-084 | GFI / сектор альтернативных белков — 2025 alternative protein private capital by category: plant-based, fermentation, cultivated | all alternative proteins $881 млн; plant-based $450 млн; fermentation $357 млн; cultivate… | 2025 | поток инвестиций | [Good Food Institute](https://gfi.org/investment/) — GFI investment page (text read through page reader) | **THIRD-PARTY ESTIMATE** |
+| R26-115 | FDA openFDA food enforcement reports — food recall enforcement records whose product_description contains 'mushroom' (2021-2025 by report year) | 2021: 8; 2022: 7; 2023: 6; 2024: 8; 2025: 10 | 2025 (value); 2021-2025 series in value_text | количество | [US FDA (openFDA)](https://api.fda.gov/food/enforcement.json?search=report_date:[YYYY0101+TO+YYYY1231]+AND+product_description:mushroom&limit=1) — openFDA food/enforcement, meta.results.total per report_dat… | **VERIFIED** |
+| R27-117 | Marlow Foods Limited (Quorn) — underlying operating loss (outcome: loss-making) | £12m | 2024 | прочий факт | [Marlow Foods / Quorn (company press page on 202…](https://www.quorn.co.uk/company/press/marlow-foods-2025-accounts) — Press page 'Marlow Foods Limited 2025 Accounts' (28 April 2… | **VERIFIED** |
+| R27-118 | Marlow Foods Limited (Quorn) — underlying operating loss (outcome: loss-making) | £6m | 2025 | прочий факт | [Marlow Foods / Quorn (company press page on 202…](https://www.quorn.co.uk/company/press/marlow-foods-2025-accounts) — Press page 'Marlow Foods Limited 2025 Accounts' (28 April 2… | **VERIFIED** |
+| R27-119 | Marlow Foods Limited (Quorn) — external borrowing repaid | £30m | 2025 | прочий факт | [Marlow Foods / Quorn (company press page on 202…](https://www.quorn.co.uk/company/press/marlow-foods-2025-accounts) — Press page 'Marlow Foods Limited 2025 Accounts' (28 April 2… | **VERIFIED** |
+| R30-098 | Meati Foods (Emergy, Inc.) — outcome: asset purchase completed (acquisition) | ownership of all Meati assets transferred to Meati Holdings, Inc. as of October 31, 2025 | 2025-10-31 | прочий факт | [Meati Holdings, Inc. (company press statement)](https://www.meati.com/blogs/news/meati-holdings-announces-strategic-revival-and-market-expansion) — Press statement, paragraphs 1-2 | **VERIFIED** |
+| R30-099 | Meati Foods (Emergy, Inc.) — outcome: assignment for the benefit of creditors filed | Emergy, Inc. filed an ABC on April 29, 2025, transferred to Adams County, Colorado on May… | 2025-04-29 | прочий факт | [Meati Holdings, Inc. (company press statement)](https://www.meati.com/blogs/news/meati-holdings-announces-strategic-revival-and-market-expansion) — Press statement, paragraphs 1-2 | **VERIFIED** |
+| R31-049 | GFI (Net Zero Insights) — all alternative-protein investment raised in 2025 (plant-based $450m, fermentation $357m, cultivated $74m) | $881 млн (2025); $466 млн Q1-3 2026; более $19.6 млрд since 2017 | 2025 | поток инвестиций | [The Good Food Institute](https://gfi.org/investment/) — Investment resources (2026), headline panel | **THIRD-PARTY ESTIMATE** |
+| R35-012 | Marlow Foods Limited (Quorn) — operating loss | -14518 | FY2025 | прочий факт | [Marlow Foods Limited (Companies House no. 01752…](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 20 of 61, Consolidated Income Statement | **VERIFIED** |
+| R35-013 | Marlow Foods Limited (Quorn) — operating loss | -24416 | FY2024 | прочий факт | [Marlow Foods Limited (Companies House no. 01752…](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 20 of 61, Consolidated Income Statement | **VERIFIED** |
+| R35-014 | Marlow Foods Limited (Quorn) — revenue | 184516 | FY2025 | выручка компании | [Marlow Foods Limited (Companies House no. 01752…](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 20 of 61, Consolidated Income Statement | **VERIFIED** |
+| R35-015 | Marlow Foods Limited (Quorn) — revenue | 186681 | FY2024 | выручка компании | [Marlow Foods Limited (Companies House no. 01752…](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 20 of 61, Consolidated Income Statement | **VERIFIED** |
+| R35-017 | 3F Bio Ltd (ENOUGH) — loss for the year | -15741021 | FY2024 | прочий факт | [3F Bio Ltd (Companies House SC496410), Consolid…](https://find-and-update.company-information.service.gov.uk/company/SC496410/filing-history/MzUwMDkzNjIyN2FkaXF6a2N4/document?format=pdf&download=0) — PDF p. 14 of 34, Consolidated Statement of Comprehensive In… | **VERIFIED** |
+| R35-018 | 3F Bio Ltd (ENOUGH) — loss for the year | -11752497 | FY2023 | прочий факт | [3F Bio Ltd (Companies House SC496410), Consolid…](https://find-and-update.company-information.service.gov.uk/company/SC496410/filing-history/MzUwMDkzNjIyN2FkaXF6a2N4/document?format=pdf&download=0) — PDF p. 14 of 34, Consolidated Statement of Comprehensive In… | **VERIFIED** |
+| R35-019 | 3F Bio Ltd (ENOUGH) — operating loss | -15809193 | FY2024 | прочий факт | [3F Bio Ltd (Companies House SC496410), Consolid…](https://find-and-update.company-information.service.gov.uk/company/SC496410/filing-history/MzUwMDkzNjIyN2FkaXF6a2N4/document?format=pdf&download=0) — PDF p. 14 of 34, Consolidated Statement of Comprehensive In… | **VERIFIED** |
+| R35-020 | 3F Bio Ltd (ENOUGH) — turnover | 76345 | FY2023 | выручка компании | [3F Bio Ltd (Companies House SC496410), Consolid…](https://find-and-update.company-information.service.gov.uk/company/SC496410/filing-history/MzUwMDkzNjIyN2FkaXF6a2N4/document?format=pdf&download=0) — PDF p. 14 of 34, Consolidated Statement of Comprehensive In… | **VERIFIED** |
+| R35-038 | Monde Nissin Corporation — reported net income, Q4 2025 | 1.9 | Q4 2025 | прочий факт | [Monde Nissin Corporation, Full Year 2025 earnin…](https://mondenissin.com/wp-content/uploads/2026/03/Monde-Nissin-Corporation-MONDE-FY-2025-Earnings-Call.pdf) — PDF p. 3, CFO remarks | **VERIFIED** |
+| R35-039 | Monde Nissin Corporation — meat alternative EBITDA | 495 | FY2025 | прочий факт | [Monde Nissin Corporation, Full Year 2025 earnin…](https://mondenissin.com/wp-content/uploads/2026/03/Monde-Nissin-Corporation-MONDE-FY-2025-Earnings-Call.pdf) — PDF p. 2, remarks on meat alternative business | **SECONDARY** |
+| R35-048 | Monterey Mushrooms — delivery footprint (states served + Mexico) | 48 | 2026-12-08 | прочий факт | [Monterey Mushrooms (own About page)](https://www.montereymushrooms.com/about-monterey-mushrooms) — About page, Our Logistics | **VERIFIED** |
+| R35-049 | MycoTechnology, Inc. — operating status: press release (US commercial-scale entry) | MycoTechnology’s Honey Truffle Sweet Protein Achieves Regulatory Milestone, Enters U.S. M… | 2026-03-03 | прочий факт | [MycoTechnology (own press release archive)](https://www.mycoiq.com/category/press-release/) — press release list | **VERIFIED** |
+
+## Ключевые игроки
+
+| Игрок | Страна | Роль | Факт с источником | Статус |
+|---|---|---|---|---|
+| Monterey Mushrooms | US | цель аутрича | Называет себя «a leading mushroom grower in North America»; «vertical mushroom leader» не является формулировкой компании. ([источник](https://www.montereymushrooms.com/about-monterey-mushrooms)) | **VERIFIED** |
+| Promyc (Naplasol, VEOS Group; ex-Mycorena) | BE | цель аутрича | Mycorena обанкротилась в 2024 г. и была приобретена Naplasol (VEOS Group); Promyc теперь производится в Bree, Бельгия. В TARGET_MARKETS это названо «reorganisation». ([источник](https://vegconomist.com/company-news/mycorena-acquired-by-naplasol-member-veos-group/)) | **SECONDARY** |
+| MycoTechnology | US | цель аутрича | Текущий статус в рамках этой работы по источнику не проверялся. | **UNKNOWN** |
+| Marlow Foods (Quorn) | UK | лидер рынка | Крупнейший в Великобритании владелец бренда продуктов без мяса; выручка группы 2025 г. 184.5 GBP млн, операционный убыток 14.5 GBP млн; дочерняя компания Monde Nissin. ([источник](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0)) | **VERIFIED** |
+| ENOUGH (ABUNDA) | UK/Netherlands | претендент | Рассматривает стратегические варианты, включая продажу завода в Sas van Gent после трёх лет операционных проблем (ноя 2026 г.). ([источник](https://agfundernews.com/exclusive-enough-food-weighs-future-of-mycoprotein-plant-as-production-challenges-force-rethink)) | **SECONDARY** |
+| MycoTechnology | US | цель аутрича | Series E на $85M закрыт в марте 2022 г. (всего более $200M); новостей за 2025-2026 гг. не найдено; сайт компании не ответил. ([источник](https://vegconomist.com/fungi-mushrooms-mycelium/mycotechnology-closes-85m-series-e/)) | **SECONDARY** |
+| Monde Nissin (Quorn) | PH | лидер рынка (назван в TARGET_MARKETS) | Owner of Quorn mycoprotein brand; reports impairments mainly on Meat Alternative business. See R20-1386. ([источник](https://mondenissin.com/wp-content/uploads/2025/04/Monde-Nissin-Corporation_2024-Annual-Report-17A-with-Annexes_15April2025-1.pdf)) | **VERIFIED** |
+| Marlow Foods Limited (Quorn) | GB | лидер рынка (назван в TARGET_MARKETS) | Quorn owner; company states underlying operating loss halved in 2025 and £30m borrowing repaid; outcome loss_making. See R27-117. ([источник](https://www.quorn.co.uk/company/press/marlow-foods-2025-accounts)) | **VERIFIED** |
+
+## Рассчитано скриптом
+
+| id | Показатель | Результат | Формула | Статус вводных |
+|---|---|---|---|---|
+| D04 | Доля экзотических грибов в стоимости урожая грибов США, 2025-26 (DERIVED) | **8.13 %** | `R1-029 / R1-026 * 100` | VERIFIED |
+| D69 | Операционная маржа Marlow Foods (Quorn), 2025 (DERIVED) | **-7.86 %** | `R10-054 / R10-052 * 100` | VERIFIED |
+
+## Противоположные точки зрения — позиции из источников, не мнение этого анализа
+
+| id | Позиция | Кто | Суть | Цитата (на языке оригинала) | Статус |
+|---|---|---|---|---|---|
+| R10-V14 | оптимистичная | Good Food Institute (fermentation report) | Государственные инвестиции в ферментацию растут и объёмы производства увеличиваются, хотя частное финансирование упало. | “Production quantities are increasing and food biomanufacturing is scaling.” ([источник](https://gfi.org/wp-content/uploads/2026/04/2026-State-of-the-Industry-report-Fermentation-for-meat-seafood-eggs-dairy-and-ingredients.pdf)) | **VERIFIED** |
+| R10-V13 | смешанная | Marlow Foods Limited (Quorn) in filed accounts | Выручка Quorn стагнирует или снижается, компания по-прежнему убыточна, но сообщает о положительном денежном потоке от операций и росте доли рынка в сокращающейся категории продуктов без мяса. | “The Group’s 2025 revenue decreased by 1.2% to £184.5m driven by a continued decline in the meat free retail category in the UK and US markets and lower sales in the out-of-home division.” ([источник](https://find-and-update.company-information.service.gov.uk/company/01752242/filing-history/MzUxNzUwMTc0NWFkaXF6a2N4/document?format=pdf&download=0)) | **VERIFIED** |
+| R10-V12 | скептическая | ENOUGH (cofounder Jim Laird), as reported by AgFunderNews | Первый в своём роде промышленный завод микопротеина ENOUGH не вышел на проектную мощность, и компания рассматривает варианты, включая продажу, партнёрство или иное использование активов. | “We struggled to achieve the facility’s design capacity, primarily due to difficulty in reaching our target number of days of continuous operation.” ([источник](https://agfundernews.com/exclusive-enough-food-weighs-future-of-mycoprotein-plant-as-production-challenges-force-rethink)) | **SECONDARY** |
+| R20-V05 | скептическая | Monde Nissin Corporation (annual report) | The owner of the Quorn mycoprotein brand booked large impairments mainly on that business in two successive years. | “The Group recorded an impairment loss (before tax) amounting to P=6,796 million in FY 2024 compared to P=13,272 million in FY 2023 as a result of the annual impairment assessment. The impairments were made primarily on its Meat Alternative business following a review of the performance of the business, its future expectations, and overall current economic conditions in MNUK.” ([источник](https://mondenissin.com/wp-content/uploads/2025/04/Monde-Nissin-Corporation_2024-Annual-Report-17A-with-Annexes_15April2025-1.pdf)) | **VERIFIED** |
+
+## Пробелы в данных
+
+- **Мировое производство грибов (FAOSTAT); выручка Quorn; инвестиции GFI в ферментацию; статус MycoTechnology** (PARTLY CLOSED) — Раунд 2: частично закрыт R10-050, R10-051, R10-052, R10-057, R10-059. Частично закрыт: записаны мировое производство грибов по FAOSTAT, отчётность Marlow Foods (Quorn), финансирование ENOUGH и инвестиции GFI в ферментацию; статус MycoTechnology остаётся UNKNOWN (см. пробелы R10). \| Результат раунд…
+- **TARGET_MARKETS: Promyc «rebranded after 2024 reorganisation»** (CONTRADICTED) — Это было банкротство с последующим приобретением Naplasol (VEOS Group), а не реорганизация.
+- **Текущий статус MycoTechnology и первичное раскрытие финансирования** (UNKNOWN) — сайт компании не ответил; найдена только пресса 2022 г.
+- **Разбивка выручки Quorn между микопротеином и прочими линиями; сегмент Monde Nissin** (NOT DISCLOSED) — Только выручка группы.
+- **Monterey Mushrooms "лидер вертикального выращивания грибов" и рынок грибов в стоимостном выражении вне США** (UNKNOWN) — Стоимость производства по FAOSTAT не извлечена.
+- **Revenue/gross margin of a mushroom or mycoprotein comparable with SEC-style accounts** (UNKNOWN) — Monde Nissin Meat Alternative segment revenue not extracted.
+- **Outcome documents for Monterey Mushrooms, MycoTechnology, ENOUGH, Promyc/Mycorena** (UNKNOWN) — Not reached
+- **ENOUGH Food outcome (strategic review of Dutch plant) and Companies House SC496410 accounts** (UNKNOWN) — Only trade-press articles found; company statement page not opened
+
+## Выводы для ASRP — суждение, не данные
+
+- Выращивание грибов — товарный бизнес при цене $1.45 за фунт [R1-028]; утверждение о модуляции урожайности будут оценивать по испытаниям у производителей, которых у ASRP нет. Микопротеин подходит больше, но его ведущий завод испытывал трудности с непрерывной работой [R10-V12] — это проблема стабильности процесса, которую ASRP могла бы решать лишь при наличии независимых данных по ферментации.
+- Качество партнёров низкое: производитель Quorn убыточен, а его владелец отразил обесценение [R10-054] [R20-V05], ENOUGH пересматривает судьбу своего завода [R10-P22], операционная компания Meati совершила общую уступку имущества в пользу кредиторов [R30-099], а Promyc — это банкротство и поглощение [R1-G10]. docs/TARGET_MARKETS.md следует исправить в части Promyc, а формулировку по Monterey привести в соответствие с формулировкой самой компании [R1-P17].
+- Благоприятное свидетельство состоит в том, что Marlow сообщает о положительном денежном потоке от операций и росте доли [R10-V13], а также о базовом убытке, сократившемся вдвое до £6m [R27-118]. SAM и SOM указать нельзя: у рынка микопротеина нет итога из источников, а выручка Quorn [R10-052] — это одна компания, а не размер рынка.
+
+<!-- nav-footer:start -->
+
+---
+
+**Связанные страницы:** [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Карта папки](../README.ru.md) · [Шестнадцать выводов](../FINDINGS.ru.md) · [За пределами размера рынка](../BEYOND_MARKET_SIZE.ru.md) · [Методология](../MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](../DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](../PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](../VALUATION_RECONCILIATION.ru.md) · [Реестры данных](../data/README.ru.md)
+
+[← Назад: Вертикальные фермы](vertical_farming.ru.md) · [Все целевые вертикали](../VERTICALS.ru.md) · [Дальше: Биореакторы: спирулина, хлорелла, микроводоросли →](microalgae.ru.md)
+
+[↑ Наверх](#)
+
+<!-- nav-footer:end -->

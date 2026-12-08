@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1980" width="1200" height="1980" role="img" aria-labelledby="t d">
+<title id="t">Бычья и медвежья позиции по рынкам</title>
+<desc id="d">Одна бычья и одна медвежья позиция по рынку. Культивируемое мясо и клеточное питание: Pasitka et al. (Nature Food; authors from industry and academia) - R10-V02; Humbird (independent techno-economic analysis) - R10-V01; Пробиотики: BioGaia AB (year-end report) - R27-V02; American Gastroenterological Association (clinical practice guideline panel) - R13-V01; Велнес-носимые устройства и кристаллы: Oura Inc. (S-1/A prospectus) - R20-V01; US FDA (CDRH), warning letter to WHOOP - R12-V01; NFT, токенизированные активы и выпуск токенов: Bank for International Settlements (Annual Economic Report 2025) - R15-V01; Galaxy Research (Galaxy Digital) - R26-V01; Персонализированное питание: Herbalife Ltd. - R19-V09; 23andMe Holding Co. (Form 8-K) - R20-V04; Вертикальные фермы: Local Bounti Corporation (MD&amp;A, 10-K FY2025) - R17-V07; Local Bounti Corporation (own risk factors, 10-K FY2025) - R17-V06; Оборонные НИОКР: US National Academies of Sciences, Engineering, and Medicine (committee review of DoD SBIR/STTR) - R23-V01; DoD All-domain Anomaly Resolution Office (AARO) - R17-V01; Онлайн-образование: Smart Ranking Q3 2026 report - R14-V02; Gaia, Inc. (annual report risk factors) - R25-V01. Для 8 рынков, важных для проекта, бычья и медвежья позиции стоят рядом: первая по id со статусом VERIFIED, а если такой нет - единственная; рынки не оцениваются, позиция - не одобрение.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='1980' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Бычья и медвежья позиции по рынкам</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Кто говорит, в чём утверждение, и id строки</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>БЫЧЬИ И МЕДВЕЖЬИ</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Для 8 рынков, важных для проекта, бычья и медвежья позиции стоят рядом: первая по id со статусом VERIFIED, а</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>если такой нет - единственная; рынки не оцениваются, позиция - не одобрение.</text>
+<text x='24' y='180' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Культивируемое мясо и клеточное питание</text>
+<rect x='24.0' y='190.0' width='560.0' height='174.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#34d399' stroke-width='1.6'/>
+<path d='M42.0,203.0 L49.0,216.0 L35.0,216.0 Z' fill='#34d399' stroke='#34d399' stroke-width='2' stroke-linejoin='round'/>
+<text x='58' y='210' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>БЫЧЬЯ</text>
+<text x='38' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Pasitka et al. (Nature Food; authors from industry and</text>
+<text x='38' y='256' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>academia)</text>
+<text x='38' y='276' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Перфузионный объект на 50 000 литров мог бы довести</text>
+<text x='38' y='296' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>себестоимость клеточной курицы до диапазона органической</text>
+<text x='38' y='316' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>курицы.</text>
+<text x='38' y='352' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R10-V02 · VERIFIED</text>
+<rect x='616.0' y='190.0' width='560.0' height='174.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#ffa657' stroke-width='1.6'/>
+<path d='M634.0,217.0 L641.0,204.0 L627.0,204.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<text x='650' y='210' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>МЕДВЕЖЬЯ</text>
+<text x='630' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Humbird (independent techno-economic analysis)</text>
+<text x='630' y='256' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Капитальные и операционные затраты концептуальных заводов</text>
+<text x='630' y='276' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>клеточного мяса, вероятно, сделают продукт слишком дорогим,</text>
+<text x='630' y='296' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>чтобы вытеснить обычное мясо как пищу.</text>
+<text x='630' y='352' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R10-V01 · VERIFIED</text>
+<text x='24' y='402' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Пробиотики</text>
+<rect x='24.0' y='412.0' width='560.0' height='194.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#34d399' stroke-width='1.6'/>
+<path d='M42.0,425.0 L49.0,438.0 L35.0,438.0 Z' fill='#34d399' stroke='#34d399' stroke-width='2' stroke-linejoin='round'/>
+<text x='58' y='432' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>БЫЧЬЯ</text>
+<text x='38' y='458' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>BioGaia AB (year-end report)</text>
+<text x='38' y='478' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>A probiotics specialist reports organic sales growth and profit in</text>
+<text x='38' y='498' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025.</text>
+<text x='38' y='594' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R27-V02 · VERIFIED</text>
+<rect x='616.0' y='412.0' width='560.0' height='194.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#ffa657' stroke-width='1.6'/>
+<path d='M634.0,439.0 L641.0,426.0 L627.0,426.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<text x='650' y='432' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>МЕДВЕЖЬЯ</text>
+<text x='630' y='458' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>American Gastroenterological Association (clinical practice</text>
+<text x='630' y='478' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>guideline panel)</text>
+<text x='630' y='498' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Профессиональное общество гастроэнтерологов сочло</text>
+<text x='630' y='518' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>доказательств недостаточно, чтобы рекомендовать пробиотики</text>
+<text x='630' y='538' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>для лечения болезни Крона, язвенного колита, IBS или инфекции C.</text>
+<text x='630' y='558' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>difficile.</text>
+<text x='630' y='594' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R13-V01 · VERIFIED</text>
+<text x='24' y='644' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Велнес-носимые устройства и кристаллы</text>
+<rect x='24.0' y='654.0' width='560.0' height='154.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#34d399' stroke-width='1.6'/>
+<path d='M42.0,667.0 L49.0,680.0 L35.0,680.0 Z' fill='#34d399' stroke='#34d399' stroke-width='2' stroke-linejoin='round'/>
+<text x='58' y='674' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>БЫЧЬЯ</text>
+<text x='38' y='700' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura Inc. (S-1/A prospectus)</text>
+<text x='38' y='720' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>The issuer argues that the ring hardware recovers acquisition cost at</text>
+<text x='38' y='740' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>sale and that a retentive subscription follows.</text>
+<text x='38' y='796' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R20-V01 · VERIFIED</text>
+<rect x='616.0' y='654.0' width='560.0' height='154.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#ffa657' stroke-width='1.6'/>
+<path d='M634.0,681.0 L641.0,668.0 L627.0,668.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<text x='650' y='674' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>МЕДВЕЖЬЯ</text>
+<text x='630' y='700' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>US FDA (CDRH), warning letter to WHOOP</text>
+<text x='630' y='720' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>FDA сочла, что функция носимого устройства, оценивающая</text>
+<text x='630' y='740' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>показатель здоровья, является устройством, требующим</text>
+<text x='630' y='760' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>разрешения, несмотря на wellness-маркетинг.</text>
+<text x='630' y='796' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R12-V01 · VERIFIED</text>
+<text x='24' y='846' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>NFT, токенизированные активы и выпуск токенов</text>
+<rect x='24.0' y='856.0' width='560.0' height='174.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#34d399' stroke-width='1.6'/>
+<path d='M42.0,869.0 L49.0,882.0 L35.0,882.0 Z' fill='#34d399' stroke='#34d399' stroke-width='2' stroke-linejoin='round'/>
+<text x='58' y='876' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>БЫЧЬЯ</text>
+<text x='38' y='902' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Bank for International Settlements (Annual Economic Report</text>
+<text x='38' y='922' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2025)</text>
+<text x='38' y='942' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Токенизация денег, ценных бумаг и государственных облигаций</text>
+<text x='38' y='962' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>на общих платформах представлена как преобразующее</text>
+<text x='38' y='982' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>улучшение финансовой системы.</text>
+<text x='38' y='1018' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R15-V01 · VERIFIED</text>
+<rect x='616.0' y='856.0' width='560.0' height='174.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#ffa657' stroke-width='1.6'/>
+<path d='M634.0,883.0 L641.0,870.0 L627.0,870.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<text x='650' y='876' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>МЕДВЕЖЬЯ</text>
+<text x='630' y='902' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Galaxy Research (Galaxy Digital)</text>
+<text x='630' y='922' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Galaxy attributes subdued crypto venture activity partly to waning</text>
+<text x='630' y='942' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>investor interest in gaming, NFTs and Web3, competition from AI</text>
+<text x='630' y='962' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>startups for capital, and higher interest rates.</text>
+<text x='630' y='1018' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R26-V01 · VERIFIED</text>
+<text x='24' y='1068' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Персонализированное питание</text>
+<rect x='24.0' y='1078.0' width='560.0' height='154.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#34d399' stroke-width='1.6'/>
+<path d='M42.0,1091.0 L49.0,1104.0 L35.0,1104.0 Z' fill='#34d399' stroke='#34d399' stroke-width='2' stroke-linejoin='round'/>
+<text x='58' y='1098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>БЫЧЬЯ</text>
+<text x='38' y='1124' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Herbalife Ltd.</text>
+<text x='38' y='1144' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Herbalife says combining Bioniq's offering with its global</text>
+<text x='38' y='1164' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>manufacturing will let it expand personalized nutrition at scale and</text>
+<text x='38' y='1184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>speed.</text>
+<text x='38' y='1220' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R19-V09 · VERIFIED</text>
+<rect x='616.0' y='1078.0' width='560.0' height='154.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#ffa657' stroke-width='1.6'/>
+<path d='M634.0,1105.0 L641.0,1092.0 L627.0,1092.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<text x='650' y='1098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>МЕДВЕЖЬЯ</text>
+<text x='630' y='1124' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>23andMe Holding Co. (Form 8-K)</text>
+<text x='630' y='1144' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>A consumer genetics/personal-health company ended in a bankruptcy</text>
+<text x='630' y='1164' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>asset sale.</text>
+<text x='630' y='1220' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R20-V04 · VERIFIED</text>
+<text x='24' y='1270' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Вертикальные фермы</text>
+<rect x='24.0' y='1280.0' width='560.0' height='154.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#34d399' stroke-width='1.6'/>
+<path d='M42.0,1293.0 L49.0,1306.0 L35.0,1306.0 Z' fill='#34d399' stroke='#34d399' stroke-width='2' stroke-linejoin='round'/>
+<text x='58' y='1300' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>БЫЧЬЯ</text>
+<text x='38' y='1326' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Local Bounti Corporation (MD&amp;A, 10-K FY2025)</text>
+<text x='38' y='1346' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>The same grower reports rising sales and gross profit year on year.</text>
+<text x='38' y='1422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R17-V07 · VERIFIED</text>
+<rect x='616.0' y='1280.0' width='560.0' height='154.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#ffa657' stroke-width='1.6'/>
+<path d='M634.0,1307.0 L641.0,1294.0 L627.0,1294.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<text x='650' y='1300' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>МЕДВЕЖЬЯ</text>
+<text x='630' y='1326' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Local Bounti Corporation (own risk factors, 10-K FY2025)</text>
+<text x='630' y='1346' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>A listed controlled-environment grower states in its filing that it has</text>
+<text x='630' y='1366' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>a history of losses, uncertain ability to generate revenue and may</text>
+<text x='630' y='1386' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>never reach profitability.</text>
+<text x='630' y='1422' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R17-V06 · VERIFIED</text>
+<text x='24' y='1472' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Оборонные НИОКР</text>
+<rect x='24.0' y='1482.0' width='560.0' height='174.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#34d399' stroke-width='1.6'/>
+<path d='M42.0,1495.0 L49.0,1508.0 L35.0,1508.0 Z' fill='#34d399' stroke='#34d399' stroke-width='2' stroke-linejoin='round'/>
+<text x='58' y='1502' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>БЫЧЬЯ</text>
+<text x='38' y='1528' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>US National Academies of Sciences, Engineering, and Medicine</text>
+<text x='38' y='1548' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(committee review of DoD SBIR/STTR)</text>
+<text x='38' y='1568' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>The review concludes the DoD SBIR/STTR programme has met its</text>
+<text x='38' y='1588' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>goals and bridges small firms and defence R&amp;D, and that firms with</text>
+<text x='38' y='1608' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>several awards perform better.</text>
+<text x='38' y='1644' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R23-V01 · VERIFIED</text>
+<rect x='616.0' y='1482.0' width='560.0' height='174.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#ffa657' stroke-width='1.6'/>
+<path d='M634.0,1509.0 L641.0,1496.0 L627.0,1496.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<text x='650' y='1502' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>МЕДВЕЖЬЯ</text>
+<text x='630' y='1528' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>DoD All-domain Anomaly Resolution Office (AARO)</text>
+<text x='630' y='1548' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>AARO found no evidence that any US government investigation,</text>
+<text x='630' y='1568' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>academic-sponsored research or official review panel has confirmed</text>
+<text x='630' y='1588' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>that any UAP sighting represented extraterrestrial technology.</text>
+<text x='630' y='1644' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R17-V01 · VERIFIED</text>
+<text x='24' y='1694' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Онлайн-образование</text>
+<rect x='24.0' y='1704.0' width='560.0' height='154.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#34d399' stroke-width='1.6'/>
+<path d='M42.0,1717.0 L49.0,1730.0 L35.0,1730.0 Z' fill='#34d399' stroke='#34d399' stroke-width='2' stroke-linejoin='round'/>
+<text x='58' y='1724' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>БЫЧЬЯ</text>
+<text x='38' y='1750' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Smart Ranking Q3 2026 report</text>
+<text x='38' y='1770' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Российский edtech продолжает расти теми же темпами, что и в</text>
+<text x='38' y='1790' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>прошлом году, за счёт детских платформ, при этом растёт</text>
+<text x='38' y='1810' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>заработок на удержании.</text>
+<text x='38' y='1846' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R14-V02 · SECONDARY</text>
+<rect x='616.0' y='1704.0' width='560.0' height='154.0' rx='8' fill='#0b1430' fill-opacity='1' stroke='#ffa657' stroke-width='1.6'/>
+<path d='M634.0,1731.0 L641.0,1718.0 L627.0,1718.0 Z' fill='#ffa657' stroke='#ffa657' stroke-width='2' stroke-linejoin='round'/>
+<text x='650' y='1724' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>МЕДВЕЖЬЯ</text>
+<text x='630' y='1750' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Gaia, Inc. (annual report risk factors)</text>
+<text x='630' y='1770' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Gaia warns it may need to spend significantly more on marketing than</text>
+<text x='630' y='1790' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>anticipated if members cancel in excessive numbers.</text>
+<text x='630' y='1846' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R25-V01 · VERIFIED</text>
+<line x1='24.0' y1='1872.0' x2='1176.0' y2='1872.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1896' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: позиции из источников в MARKET_VIEWS.csv, строки R10-V01, R10-V02, R12-V01, R13-V01, R14-V02, R15-V01, R17-V01, R17-V06,</text>
+<text x='24' y='1917' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R17-V07, R19-V09, R20-V01, R20-V04, R23-V01, R25-V01, R26-V01, R27-V02; получено 2026-12-08.</text>
+<text x='24' y='1938' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - позиции по статусу строк: VERIFIED: R10-V01, R10-V02, R12-V01, R13-V01, R15-V01, R17-V01, R17-V06, R17-V07,</text>
+<text x='24' y='1959' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R19-V09, R20-V01, R20-V04, R23-V01, R25-V01, R26-V01, R27-V02; SECONDARY: R14-V02.</text>
+</svg>

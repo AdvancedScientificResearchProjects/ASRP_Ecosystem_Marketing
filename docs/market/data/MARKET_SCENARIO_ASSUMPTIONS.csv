@@ -1,0 +1,5 @@
+id,scenario,parameter,value_low,value_base,value_high,unit,basis
+A01,ASRP.science APC revenue,paid articles per year,10,50,200,articles per year,ASSUMPTION — no paid article is evidenced in the repository
+A02,Arcanum12th subscription revenue,paying members,500,2000,10000,members,ASSUMPTION — paid enrolment count is not located (money_engine_financial_edges.json F003)
+A03,Affiliate revenue,partner sales driven by ASRP links per year,10000,100000,500000,USD per year,ASSUMPTION — no affiliate sales record in the repository
+A04,ASRPshop,active storefronts equivalent,1,1,1,sellers,ASSUMPTION — one seller compared with the average active seller

@@ -1,0 +1,72 @@
+**English | [Русский](README.ru.md)** <!-- nav:start -->
+
+[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Folder map](../README.md) · **Market pages**
+
+<div align="center">
+
+# ASRP Ecosystem — Market Analysis: Market Pages
+
+</div>
+
+This page lists the market pages of the folder, grouped into target verticals and ecosystem directions. Each row links to the market's page; ecosystem directions also link to their section of the direction debates. It is for readers who want one market and know its name.
+
+**On this page**
+
+- [Target verticals (14)](#target-verticals-14)
+- [Ecosystem directions (16)](#ecosystem-directions-16)
+
+<!-- nav:end -->
+
+## Target verticals (14)
+
+[Target verticals](../VERTICALS.md)
+
+| Market | Depth | ASRP component |
+|---|---|---|
+| [Cultured meat and cell-based nutrition](cultured_meat.md) | core | Hyperbolic-field modulation platform (acceleration track) |
+| [Agri-holdings: seeds, crop protection, biostimulants](agri_inputs.md) | core | Hyperbolic Field Agricultural / Plants studies |
+| [Vertical farming](vertical_farming.md) | context | Hyperbolic Field Agricultural study |
+| [Mushrooms and mycoprotein](mushrooms_mycoprotein.md) | context | Hyperbolic-field modulation platform |
+| [Bioreactors: spirulina, chlorella, microalgae](microalgae.md) | core | Hyperbolic-field modulation platform |
+| [Pharma and bioprocess](pharma.md) | context | Hyperbolic-field modulation platform (deceleration / healing tracks) |
+| [Dietary supplements and nutrition ingredients](dietary_supplements.md) | core | Hyperbolic-field modulation platform |
+| [Probiotics](probiotics.md) | core | Hyperbolic-field modulation platform (probiotic potentiation) |
+| [Neurotechnology, BCI and biohybrid compute](neurotech_bci.md) | core | DAAT Crystal + Inspira-X + neurointerface stack; ASRP.drift |
+| [Gut-health functional beverages](gut_health_beverages.md) | core | Hyperbolic-field modulation platform (healing-kinetics track) |
+| [Defense R&D funding](defense_rd.md) | core | UAP Reverse Engineering study; military wound-healing track |
+| [Wound care (military and civilian)](wound_care.md) | core | Hyperbolic-field modulation platform (healing track) |
+| [Sports nutrition](sports_nutrition.md) | core | Hyperbolic-field modulation platform; ASRPshop |
+| [Personalised nutrition](personalized_nutrition.md) | core | Body Food System |
+
+## Ecosystem directions (16)
+
+[Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md)
+
+| Market | Depth | ASRP component | Debates section |
+|---|---|---|---|
+| [Online education](education_online.md) | core | Arcanum12th; Arcanum12th_BOT | [1](../DIRECTION_DEBATES.md#1-online-education) |
+| [Scholarly publishing](scholarly_publishing.md) | core | ASRP.science | [2](../DIRECTION_DEBATES.md#2-scholarly-publishing) |
+| [Digital media and advertising](digital_media_ads.md) | core | ASRP.media; YouTube @ASRPtech | [3](../DIRECTION_DEBATES.md#3-digital-media-and-advertising) |
+| [Forecasting and prediction markets](forecasting_prediction.md) | core | GFS — Global Forecasting System | [4](../DIRECTION_DEBATES.md#4-forecasting-and-prediction-markets) |
+| [Blood plasma products and haemostasis](blood_plasma_biomed.md) | core | Hyperbolic Field Blood Plasma study | [5](../DIRECTION_DEBATES.md#5-blood-plasma-products-and-haemostasis) |
+| [Yeast and industrial fermentation](fermentation_yeast.md) | context | Hyperbolic Field Yeast study | [6](../DIRECTION_DEBATES.md#6-yeast-and-industrial-fermentation) |
+| [Aquaculture and caviar](aquaculture_caviar.md) | context | Hyperbolic Field Fish Caviar study (planned) | [7](../DIRECTION_DEBATES.md#7-aquaculture-and-caviar) |
+| [Artificial intelligence](ai.md) | context | AI direction of the R&D cluster | [8](../DIRECTION_DEBATES.md#8-artificial-intelligence) |
+| [Art market](art_market.md) | context | ASRP.art | [9](../DIRECTION_DEBATES.md#9-art-market) |
+| [Sleep economy and lucid dreaming](sleep_dream_economy.md) | core | GMS / Banchenko Market; Arcanum12th | [10](../DIRECTION_DEBATES.md#10-sleep-economy-and-lucid-dreaming) |
+| [Wellness economy, workplace wellness, neurofeedback](wellness_corporate.md) | core | ASRP.drift; GMS; ASRP.dance | [11](../DIRECTION_DEBATES.md#11-wellness-economy-workplace-wellness-and-neurofeedback) |
+| [Wellness wearables and crystals](cognitive_wearables_crystals.md) | core | DAAT Crystal; Inspira-X | [12](../DIRECTION_DEBATES.md#12-wellness-wearables-and-crystals) |
+| [NFTs, tokenised assets and token issuance](tokens_nft_crypto.md) | core | ASRP.exchange; Kapusta.money | [13](../DIRECTION_DEBATES.md#13-nfts-tokenised-assets-and-token-issuance) |
+| [Bio-based materials and fashion](biomaterials_fashion.md) | core | ASRP.fashion | [14](../DIRECTION_DEBATES.md#14-bio-based-materials-and-fashion) |
+| [E-commerce and crowdfunding](ecommerce_crowdfunding.md) | core | ASRPshop; Inspira-X crowdfunding | [15](../DIRECTION_DEBATES.md#15-e-commerce-and-crowdfunding) |
+| [Premium chocolate and cocoa](premium_chocolate.md) | context | 19-channel chocolate (stated product sales) | [16](../DIRECTION_DEBATES.md#16-premium-chocolate-and-cocoa) |
+
+<!-- nav-footer:start -->
+
+---
+
+**Related:** [Market analysis hub](../../MARKET_ANALYSIS.md) · [Folder map](../README.md) · [Sixteen findings](../FINDINGS.md) · [Beyond market size](../BEYOND_MARKET_SIZE.md) · [Methodology](../MARKET_METHODOLOGY.md) · [Direction debates](../DIRECTION_DEBATES.md) · [Product segments](../PRODUCT_SEGMENTS.md) · [Valuation reconciliation](../VALUATION_RECONCILIATION.md) · [Data registers](../data/README.md)
+
+[↑ Back to top](#)
+
+<!-- nav-footer:end -->

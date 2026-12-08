@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 805" width="1200" height="805" role="img" aria-labelledby="t d">
+<title id="t">NFT market by year</title>
+<desc id="d">NFT market by year. CryptoSlam sales volume: $15.7 B in 2021, $23.7 B in 2022, $8.7 B in 2023, $8.83 B in 2024, $5.63 B in 2025. DappRadar trading volume: $25.1 B in 2021, $25 B in 2022, $16.8 B in 2023, $13.7 B in 2024. Repository claims: peak $25 B in 2021 and $10 B now.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='805' rx='18' fill='url(#bg)'/>
+
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>NFT market by year</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Annual volume, USD billion; two trackers, two definitions</text>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>SECONDARY</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Two trackers define “NFT volume” differently and give different totals; the repository’s two figures match neither.</text>
+<rect x='24.0' y='134.0' width='22.0' height='14.0' rx='2' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='56' y='146' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>CryptoSlam: sales volume (bars)</text>
+<path d='M361.4,133.0 L369.4,141.0 L361.4,149.0 L353.4,141.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='379.4' y='146' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>DappRadar: trading volume (diamonds)</text>
+<line x1='721.5' y1='141.0' x2='755.5' y2='141.0' stroke='#ffa657' stroke-width='2.4' stroke-opacity='1' stroke-dasharray='6 4'/>
+<text x='765.5' y='146' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>repository claim (dashed)</text>
+<line x1='100.0' y1='606.0' x2='1130.0' y2='606.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='90' y='611.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>0</text>
+<line x1='100.0' y1='539.3' x2='1130.0' y2='539.3' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='90' y='544.3' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>5</text>
+<line x1='100.0' y1='472.7' x2='1130.0' y2='472.7' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='90' y='477.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>10</text>
+<line x1='100.0' y1='406.0' x2='1130.0' y2='406.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='90' y='411.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>15</text>
+<line x1='100.0' y1='339.3' x2='1130.0' y2='339.3' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='90' y='344.3' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>20</text>
+<line x1='100.0' y1='272.7' x2='1130.0' y2='272.7' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='90' y='277.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>25</text>
+<line x1='100.0' y1='206.0' x2='1130.0' y2='206.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.55'/>
+<text x='90' y='211.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>30</text>
+<text x='90' y='180' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>USD billion</text>
+<text x='203.0' y='632' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2021</text>
+<rect x='134.0' y='396.7' width='72.0' height='209.3' rx='3' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='170.0' y='388.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='middle' font-weight='800'>15.7</text>
+<path d='M250.0,262.3 L259.0,271.3 L250.0,280.3 L241.0,271.3 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='250.0' y='251.3' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='middle' font-weight='800'>25.1</text>
+<text x='409.0' y='632' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2022</text>
+<rect x='340.0' y='290.0' width='72.0' height='316.0' rx='3' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='376.0' y='282.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='middle' font-weight='800'>23.7</text>
+<path d='M456.0,263.7 L465.0,272.7 L456.0,281.7 L447.0,272.7 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='456.0' y='252.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='middle' font-weight='800'>25</text>
+<text x='615.0' y='632' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2023</text>
+<rect x='546.0' y='490.0' width='72.0' height='116.0' rx='3' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='582.0' y='482.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='middle' font-weight='800'>8.7</text>
+<path d='M662.0,373.0 L671.0,382.0 L662.0,391.0 L653.0,382.0 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='662.0' y='362.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='middle' font-weight='800'>16.8</text>
+<text x='821.0' y='632' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2024</text>
+<rect x='752.0' y='488.3' width='72.0' height='117.7' rx='3' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='788.0' y='480.3' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='middle' font-weight='800'>8.83</text>
+<path d='M868.0,414.3 L877.0,423.3 L868.0,432.3 L859.0,423.3 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='868.0' y='403.3' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='middle' font-weight='800'>13.7</text>
+<text x='1027.0' y='632' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2025</text>
+<rect x='958.0' y='530.9' width='72.0' height='75.1' rx='3' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='994.0' y='522.9' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='middle' font-weight='800'>5.63</text>
+<text x='1124.0' y='228' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='end' font-weight='700'>no DappRadar</text>
+<text x='1124.0' y='248' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='end' font-weight='700'>figure for 2025</text>
+<line x1='104.0' y1='272.7' x2='302.0' y2='272.7' stroke='#ffa657' stroke-width='2.4' stroke-opacity='1' stroke-dasharray='6 4'/>
+<text x='108.0' y='294.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>C03: peak</text>
+<text x='108.0' y='313.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>$25 B</text>
+<line x1='928.0' y1='472.7' x2='1126.0' y2='472.7' stroke='#ffa657' stroke-width='2.4' stroke-opacity='1' stroke-dasharray='6 4'/>
+<text x='932.0' y='441.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>C04: “now”</text>
+<text x='932.0' y='460.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>~$10 B</text>
+<text x='24' y='672' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>DappRadar later restated 2022 to $57.2 B (R9-008, SECONDARY); not drawn: the definition changed.</text>
+<line x1='24.0' y1='697.0' x2='1176.0' y2='697.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='721' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: Cointelegraph (citing CryptoSlam); Decrypt (citing DappRadar); DappRadar; The Block (citing DappRadar) (rows R9-001…R9-010); repository</text>
+<text x='24' y='742' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>claims C03, C04; retrieved 2026-12-07 and 2026-12-08.</text>
+<text x='24' y='763' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - tracker figures by row status: VERIFIED: R9-007; SECONDARY: R9-001…R9-006, R9-008…R9-010; repository claims C03, C04</text>
+<text x='24' y='784' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>are not sourced.</text>
+</svg>

@@ -16,7 +16,11 @@
 
 **Concrete outreach targets for the core hyperbolic-field modulation platform** (commercial framing: *biological response modulation / kinetics* — acceleration / deceleration / tissue-healing tracks).
 
+> Market analysis: [hub](MARKET_ANALYSIS.md) · [Target verticals](market/VERTICALS.md) · [Ecosystem directions](market/ECOSYSTEM_DIRECTIONS.md)
+
 ### Cultured meat & cell-based nutrition
+
+> Sourced figures for this market: [Cultured meat and cell-based nutrition](market/markets/cultured_meat.md)
 
 Target companies — FDA/EU-accredited or rapidly scaling cultured-meat producers, including for animal nutrition.
 
@@ -33,6 +37,8 @@ Target companies — FDA/EU-accredited or rapidly scaling cultured-meat producer
 
 ### Agri-holdings, seeds & mushroom verticals
 
+> Sourced figures for these markets: [Agri-holdings: seeds, crop protection, biostimulants](market/markets/agri_inputs.md) · [Mushrooms and mycoprotein](market/markets/mushrooms_mycoprotein.md) · [Vertical farming](market/markets/vertical_farming.md)
+
 - **Syngenta** ([syngenta.com](https://www.syngenta.com)) — seeds + crop protection
 - **Bayer Crop Science** ([cropscience.bayer.com](https://www.cropscience.bayer.com)) — seeds, traits, crop protection
 - **Corteva Agriscience** ([corteva.com](https://www.corteva.com)) — seeds + agrochemicals
@@ -44,11 +50,15 @@ Target companies — FDA/EU-accredited or rapidly scaling cultured-meat producer
 
 ### Bioreactors — spirulina, chlorella, microalgae
 
+> Sourced figures for this market: [Bioreactors: spirulina, chlorella, microalgae](market/markets/microalgae.md)
+
 - **AlgaTechnologies (AlgaTech)** ([algatech.com](https://www.algatech.com)) — astaxanthin & microalgae nutraceuticals
 - **Cyanotech** ([cyanotech.com](https://cyanotech.com)) — spirulina + astaxanthin
 - **DIC Corporation / Earthrise Nutritionals** ([earthrise.com](https://www.earthrise.com)) — world's largest spirulina farm
 
 ### Pharma, supplements & probiotics
+
+> Sourced figures for these markets: [Pharma and bioprocess](market/markets/pharma.md) · [Dietary supplements and nutrition ingredients](market/markets/dietary_supplements.md) · [Probiotics](market/markets/probiotics.md)
 
 Potential directions (each requires case-by-case IRB/regulatory design): scar-resorption ointments, probiotic potentiation, oncology-adjunct protocols (deceleration of pathological cell growth — **biological response modulation, deceleration kinetics**), drug manufacturing process optimization.
 
@@ -61,6 +71,8 @@ Potential directions (each requires case-by-case IRB/regulatory design): scar-re
 
 ### Neurogenesis & biohybrid compute
 
+> Sourced figures for this market: [Neurotechnology, BCI and biohybrid compute](market/markets/neurotech_bci.md)
+
 Strategic tech partners for the cognitive-enhancement stack (DAAT Crystal + Inspira-X + neurointerface).
 
 - **Cortical Labs** ([corticallabs.com](https://corticallabs.com)) — active negotiations (Blood Plasma Study → LinkedIn inbound)
@@ -70,13 +82,19 @@ Strategic tech partners for the cognitive-enhancement stack (DAAT Crystal + Insp
 
 ### Gut-healing functional beverages
 
+> Sourced figures for this market: [Gut-health functional beverages](market/markets/gut_health_beverages.md)
+
 Tissue-healing **biological response (healing-kinetics track)** applied to beverages for gastrointestinal recovery (ulcers, inflammatory bowel conditions). Initial partner overlap with the pharma list above (Nestlé Health Science, Danone).
 
 ### Military & defense wound-healing
 
+> Sourced figures for these markets: [Defense R&D funding](market/markets/defense_rd.md) · [Wound care (military and civilian)](market/markets/wound_care.md)
+
 Target: accelerated wound healing for service personnel, leveraging the acceleration-kinetics response. Entry through DARPA BAA pipeline (proposal-portal access already active), VA Gulf War Syndrome adjacency.
 
 ### Sports nutrition — protein + recovery
+
+> Sourced figures for this market: [Sports nutrition](market/markets/sports_nutrition.md)
 
 Positioning: **not** «direct muscle-mass boost» — framed as **improved protein absorption, accelerated recovery, optimized metabolism**.
 
@@ -84,6 +102,8 @@ Positioning: **not** «direct muscle-mass boost» — framed as **improved prote
 - Direct-to-consumer channels via ASRPshop (🟡 planned) + ASRP.media content.
 
 ### Body Food System synergy
+
+> Sourced figures for this market: [Personalised nutrition](market/markets/personalized_nutrition.md)
 
 BFS stacks genetics + microbiome + biological-response modulation into an adaptive, personalized nutrition layer.
 

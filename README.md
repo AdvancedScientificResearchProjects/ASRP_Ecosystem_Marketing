@@ -159,6 +159,7 @@ Quick navigation inside this page: [Scope and reading](docs/VALUATION.md#scope-s
 | <img src="docs/assets/icons/funding.svg" width="44" alt="funding icon"> | **[Funding and patrons](docs/FUNDING.md)** | seven funding streams with status, patron tiers and current patrons, how to support |
 | <img src="docs/assets/icons/media.svg" width="44" alt="media icon"> | **[Media and channels](docs/MEDIA_AND_CHANNELS.md)** | frequency ladder, content-factory pipeline, channel inventory with reach, press topics |
 | <img src="docs/assets/icons/markets.svg" width="44" alt="markets icon"> | **[Target markets](docs/TARGET_MARKETS.md)** | companies ASRP intends to approach, by vertical (targets, not partners) |
+| <img src="docs/assets/icons/markets.svg" width="44" alt="market analysis icon"> | **[Market analysis](docs/MARKET_ANALYSIS.md)** | sourced figures for 30 markets and the pages behind them; entry points in [Market analysis](#market-analysis) below |
 | <img src="docs/assets/icons/roadmap.svg" width="44" alt="roadmap icon"> | **[Roadmap](docs/ROADMAP.md)** | five-phase product and R&D rollout |
 | <img src="docs/assets/icons/team.svg" width="44" alt="team icon"> | **[Team](docs/TEAM.md)** | leadership team and roles |
 | <img src="docs/assets/icons/legal.svg" width="44" alt="legal icon"> | **[Legal entities](docs/LEGAL_ENTITIES.md)** | Florida LLC and Kazakhstan LLP registry data, ownership and UBO note |
@@ -171,7 +172,7 @@ Full list: [documentation index](docs/README.md).
 [Research and patents](#research-and-patents) · [Accreditations and timeline](#accreditations-and-timeline) ·
 [Legal entities](#legal-entities) · [Paths to money](#paths-to-money) · [Track record](#track-record) ·
 [Outreach](#outreach) · [Funding](#funding) · [Media and channels](#media-and-channels) ·
-[Target markets](#target-markets) · [Roadmap](#roadmap) · [Team](#team) · [Partnerships](#partnerships) ·
+[Target markets](#target-markets) · [Market analysis](#market-analysis) · [Roadmap](#roadmap) · [Team](#team) · [Partnerships](#partnerships) ·
 [Interactive graph](#interactive-graph) · [Contact](#contact)
 
 ---
@@ -251,6 +252,8 @@ ASRP's public surface is fragmented across sites, repos, papers and social chann
 ## Ecosystem map
 
 <!-- excerpt ECOSYSTEM 1 -->
+> Sourced figures for the ecosystem directions: [Ecosystem directions — index](docs/market/ECOSYSTEM_DIRECTIONS.md)
+
 Two separate views for clarity: **what we have** (taxonomy) and **how money moves** (flow).
 
 ### A. Taxonomy — main clusters
@@ -579,6 +582,8 @@ Logged cases:
 ## Funding
 
 <!-- excerpt FUNDING 0 stop=^###\sCurrent -->
+> Sourced figures for funding routes: [Market analysis — capital: grants, venture money, deal prices](docs/market/BEYOND_MARKET_SIZE.md#d-capital-grants-venture-money-deal-prices-and-unit-economics) · [Valuation reconciliation](docs/market/VALUATION_RECONCILIATION.md)
+
 **ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent.**
 
 | Source | Status | Notes |
@@ -646,10 +651,33 @@ Companies ASRP intends to approach, by vertical. These are outreach targets, not
 
 ---
 
+## Market analysis
+
+Sourced figures for 30 markets; every figure has a quote in a register. This block only points to the pages and says nothing about their conclusions.
+
+| &nbsp;&nbsp;Icon&nbsp;&nbsp; | Page | What is inside |
+|:---:|---|---|
+| <img src="docs/assets/icons/markets.svg" width="44" alt="markets icon"> | **[Market analysis hub (start here)](docs/MARKET_ANALYSIS.md)** | map of the analysis: what it covers, where to start, a table of every market |
+| <img src="docs/assets/icons/report.svg" width="44" alt="report icon"> | **[Findings](docs/market/FINDINGS.md)** | sixteen findings, each with the register ids behind it |
+| <img src="docs/assets/icons/research.svg" width="44" alt="research icon"> | **[Beyond market size](docs/market/BEYOND_MARKET_SIZE.md)** | demand, platform rules and channels, audiences, capital, legal risk, scheduled events to 2030 |
+| <img src="docs/assets/icons/markets.svg" width="44" alt="markets icon"> | **[Target verticals (index)](docs/market/VERTICALS.md)** | 14 vertical markets, one row each, linked to its page |
+| <img src="docs/assets/icons/ecosystem.svg" width="44" alt="ecosystem icon"> | **[Ecosystem directions (index)](docs/market/ECOSYSTEM_DIRECTIONS.md)** | 16 ecosystem-direction markets, one row each, linked to its page |
+| <img src="docs/assets/icons/graph.svg" width="44" alt="graph icon"> | **[Direction debates](docs/market/DIRECTION_DEBATES.md)** | arguments for and against each direction, side by side, with register ids |
+| <img src="docs/assets/icons/products.svg" width="44" alt="products icon"> | **[Product segments](docs/market/PRODUCT_SEGMENTS.md)** | each product beside adjacent buyers, channels, price points and missing data |
+| <img src="docs/assets/icons/money.svg" width="44" alt="money icon"> | **[Valuation reconciliation](docs/market/VALUATION_RECONCILIATION.md)** | market-facing assumptions of the valuation beside the evidence registers |
+| <img src="docs/assets/icons/whitepaper.svg" width="44" alt="whitepaper icon"> | **[Methodology](docs/market/MARKET_METHODOLOGY.md)** | evidence rule, status vocabulary, rebuild steps |
+| <img src="docs/assets/icons/archive.svg" width="44" alt="archive icon"> | **[Data registers](docs/market/data/README.md)** | register files: what a row is, row counts, key columns |
+
+Folder map: [docs/market/](docs/market/README.md).
+
+---
+
 <!-- legacy-anchors --><a name="️-product--rd-rollout--продуктовая-и-rd-дорожная-карта"></a>
 ## Roadmap
 
 <!-- excerpt ROADMAP 0 -->
+> Sourced figures on the horizon: [Market analysis — scheduled events and labelled forecasts, 2027–2030](docs/market/BEYOND_MARKET_SIZE.md#f-horizon-20272030-scheduled-events-and-labelled-forecasts)
+
 **5 phases — from research proof-of-concept to pharma and defense-grade deployments.**
 
 ```text
