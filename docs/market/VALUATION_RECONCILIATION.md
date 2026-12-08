@@ -1,12 +1,26 @@
-**English | [Русский](VALUATION_RECONCILIATION.ru.md)**
+**English | [Русский](VALUATION_RECONCILIATION.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md)
+[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Valuation reconciliation**
 
 <div align="center">
 
 # ASRP Ecosystem — Market Analysis: the Valuation Against the Evidence Registers
 
 </div>
+
+This page sets the market-facing assumptions of the project's valuation against the evidence registers. It is for readers of the valuation who want to know what the registers support and what they cannot settle.
+
+**On this page**
+
+- [0. How to read this page](#0-how-to-read-this-page)
+- [1. What the evidence supports in the valuation](#1-what-the-evidence-supports-in-the-valuation)
+- [2. Assumptions where a changed wording is proposed](#2-assumptions-where-a-changed-wording-is-proposed)
+- [3. Assumptions the evidence cannot settle](#3-assumptions-the-evidence-cannot-settle)
+- [4. Comparables the registers hold](#4-comparables-the-registers-hold)
+- [5. Scenario design: inputs a bottom-up revenue scenario would need](#5-scenario-design-inputs-a-bottom-up-revenue-scenario-would-need)
+- [6. Detail by assumption](#6-detail-by-assumption)
+
+<!-- nav:end -->
 
 This page sets the market-facing assumptions of [`docs/VALUATION.md`](../VALUATION.md) against the evidence registers in [`data/`](data/). `docs/VALUATION.md` and its model files are not changed by this page; every proposed wording below is a proposal for the owner to accept, adapt or decline. The page was reconciled on 2026-12-08, against the rows as they stood that day. Row ids are cited in square brackets; each derived figure carries the id of its row in [`MARKET_DERIVED.csv`](data/MARKET_DERIVED.csv), where the formula and the inputs are stored.
 
@@ -275,3 +289,11 @@ In the terms of an investment analyst, every line in `VAL:295-307` is a non-dilu
 **Pre-seed comparables (`VAL:122`).** No evidence in these registers. The registers hold no pre-seed or seed valuation of any company. The valuation rows that exist are late-stage rounds of companies with hundreds of millions in revenue or billions in valuation (Kalshi, Oura, WHOOP, Neuralink, Anthropic; section 4) and macro venture flows: US venture deal value $339.4 billion in 2025 [R26-059] and global venture funding $425 billion [R31-045], both THIRD-PARTY ESTIMATE. The AION model's comparables live in a sibling repository and were not checked here.
 
 **Scorecard, VC method, traction, IP, audience, validation envelopes, discount rates, FX (`VAL:122-127`, `142-144`, `436-445`, `472-474`).** Owner assumptions; no register row bears on the scorecard weights, the exit multiple, the traction multiplier, the IP value, the audience value, the validation envelopes, the replication probability or the discount rate. The deal rows in section 4 (Kerecis, Stoller) value commercial companies with revenue, not unreplicated protocols.
+
+<!-- nav-footer:start -->
+
+---
+
+**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+
+<!-- nav-footer:end -->

@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 GENERATED = ["docs/market/VERTICALS.md", "docs/market/VERTICALS.ru.md", "docs/market/ECOSYSTEM_DIRECTIONS.md",
              "docs/market/ECOSYSTEM_DIRECTIONS.ru.md", "docs/market/CLAIM_CHECKS_AND_SCENARIOS.md",
              "docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md", "docs/MARKET_ANALYSIS.md", "docs/MARKET_ANALYSIS.ru.md",
-             "docs/market/data/MARKET_DERIVED.csv"]
+             "docs/market/data/MARKET_DERIVED.csv", "docs/market/data/README.md", "docs/market/data/README.ru.md"]
 
 
 def run(tool):
@@ -28,7 +28,10 @@ class MarketTest(unittest.TestCase):
         self.assertEqual(r.returncode, 0, r.stdout[-3000:])
 
     def test_generated_pages_and_derived_rows_are_committed_as_built(self):
-        before = {f: read(f) for f in GENERATED}
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import market_data as md
+        pages = ["docs/market/markets/%s%s" % (m["market_id"], x) for m in md.load("MARKET_REGISTRY.csv") for x in (".md", ".ru.md")]
+        before = {f: read(f) for f in GENERATED + pages}
         for tool in ("tools/market_derive.py", "tools/build_market_pages.py"):
             r = run(tool)
             self.assertEqual(r.returncode, 0, tool + ": " + r.stdout[-2000:] + r.stderr[-2000:])

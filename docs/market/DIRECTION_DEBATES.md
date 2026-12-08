@@ -1,12 +1,36 @@
-**English | [Русский](DIRECTION_DEBATES.ru.md)**
+**English | [Русский](DIRECTION_DEBATES.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md)
+[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Direction debates**
 
 <div align="center">
 
 # ASRP Ecosystem — Market Analysis: Direction Debates
 
 </div>
+
+This page sets the strongest arguments for and against each ecosystem direction side by side, each tied to register ids. It is for readers who want to see both sides before deciding what to pursue.
+
+**On this page**
+
+- [How the debates are built](#how-the-debates-are-built)
+- [1. Online education](#1-online-education)
+- [2. Scholarly publishing](#2-scholarly-publishing)
+- [3. Digital media and advertising](#3-digital-media-and-advertising)
+- [4. Forecasting and prediction markets](#4-forecasting-and-prediction-markets)
+- [5. Blood plasma products and haemostasis](#5-blood-plasma-products-and-haemostasis)
+- [6. Yeast and industrial fermentation](#6-yeast-and-industrial-fermentation)
+- [7. Aquaculture and caviar](#7-aquaculture-and-caviar)
+- [8. Artificial intelligence](#8-artificial-intelligence)
+- [9. Art market](#9-art-market)
+- [10. Sleep economy and lucid dreaming](#10-sleep-economy-and-lucid-dreaming)
+- [11. Wellness economy, workplace wellness and neurofeedback](#11-wellness-economy-workplace-wellness-and-neurofeedback)
+- [12. Wellness wearables and crystals](#12-wellness-wearables-and-crystals)
+- [13. NFTs, tokenised assets and token issuance](#13-nfts-tokenised-assets-and-token-issuance)
+- [14. Bio-based materials and fashion](#14-bio-based-materials-and-fashion)
+- [15. E-commerce and crowdfunding](#15-e-commerce-and-crowdfunding)
+- [16. Premium chocolate and cocoa](#16-premium-chocolate-and-cocoa)
+
+<!-- nav:end -->
 
 This page takes the sixteen directions of the ecosystem listed in [Ecosystem directions](ECOSYSTEM_DIRECTIONS.md) one by one. For each direction it sets out the three strongest arguments for pursuing it and the three strongest against, one answer from each side to the other, and then a reading of what holds up on each side, what the evidence cannot decide and which facts would have to be established next. The sides get the same care: both are built only from rows of the registers in [`data/`](data/), cited by id in square brackets, so that the reader can open every row. The page does not test whether the group's products work, and it gives no verdict, score or recommendation to invest; where the rows are silent it says so.
 
@@ -623,3 +647,11 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **Holds up on the against side:** cocoa volatility [D24]; strict claim rules [R31-056].
 - **The rows cannot decide:** the unit economics of the bar at current cocoa prices, and repeat demand.
 - **Next steps:** (1) the bar's unit cost and repeat-purchase rate (not in the registers); (2) the 2025/26 cocoa balance [R12-G15]; (3) whether any comparable claimed product exists [R12-G17].
+
+<!-- nav-footer:start -->
+
+---
+
+**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+
+<!-- nav-footer:end -->

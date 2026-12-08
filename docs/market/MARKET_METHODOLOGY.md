@@ -1,12 +1,27 @@
-**English | [Русский](MARKET_METHODOLOGY.ru.md)**
+**English | [Русский](MARKET_METHODOLOGY.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md)
+[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Methodology**
 
 <div align="center">
 
 # ASRP Ecosystem — Market Analysis: Methodology and Comparability Rules
 
 </div>
+
+This page states the rules of the analysis: the evidence rule, the register files, the status vocabulary and the steps that rebuild every page. It is for reviewers who want to check how a figure reached a page. Each register file is described in [data/README.md](data/README.md).
+
+**On this page**
+
+- [1. The evidence rule](#1-the-evidence-rule)
+- [2. Registers](#2-registers)
+- [3. Status vocabulary](#3-status-vocabulary)
+- [4. What must not be compared](#4-what-must-not-be-compared)
+- [5. Facts and scenarios](#5-facts-and-scenarios)
+- [6. Depth](#6-depth)
+- [7. Reproducing](#7-reproducing)
+- [8. Known limits](#8-known-limits)
+
+<!-- nav:end -->
 
 ## 1. The evidence rule
 
@@ -120,3 +135,11 @@ python3 -m unittest discover -s tests   # includes tests/test_market.py
 - Two company accounts (Marlow Foods, ZOE) are scanned filings read by OCR, and some long quotes from sec.gov were read in fragments; the rows say so.
 - Live pages (prices, platform dashboards, PubMed counts, crypto market data) are snapshots of their retrieval date and will drift.
 - Research agencies do not publish their methods; their figures are shown as ranges and never used as the base of a scenario without saying so.
+
+<!-- nav-footer:start -->
+
+---
+
+**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+
+<!-- nav-footer:end -->

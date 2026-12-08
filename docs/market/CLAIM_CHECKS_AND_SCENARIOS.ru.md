@@ -1,6 +1,6 @@
-**[English](CLAIM_CHECKS_AND_SCENARIOS.md) | Русский**
+**[English](CLAIM_CHECKS_AND_SCENARIOS.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../README.ru.md) · [Указатель документации](../README.ru.md) · [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md)
+[← Экосистема ASRP](../../README.ru.md) · [Указатель документации](../README.ru.md) · [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · **Проверка заявлений и сценарии**
 
 <div align="center">
 
@@ -8,7 +8,20 @@
 
 </div>
 
+На этой странице заявления из репозитория сопоставлены с цифрами из источников, а также перечислены сценарии на явных допущениях. Сценарии показывают масштаб, это не прогнозы. Страница для тех, кто хочет увидеть, где цифры репозитория встречаются с реестрами.
+
 > Сгенерировано скриптом [`tools/build_market_pages.py`](../../tools/build_market_pages.py) из [`data/`](data/). Вручную не редактировать. Дата обращения записана в каждой строке (2026-12-07 и 2026-12-08).
+
+**На этой странице**
+
+- [Заявления репозитория, использованные как вводные](#заявления-репозитория-использованные-как-вводные)
+- [Проверка заявлений](#проверка-заявлений)
+- [Сценарии (не факты)](#сценарии-не-факты)
+- [Допущения сценариев](#допущения-сценариев)
+- [Компании из TARGET_MARKETS: текущее состояние](#компании-из-target_markets-текущее-состояние)
+- [Заявления репозитория: опровергнуто или не подтверждено](#заявления-репозитория-опровергнуто-или-не-подтверждено)
+
+<!-- nav:end -->
 
 ## Заявления репозитория, использованные как вводные
 
@@ -285,3 +298,11 @@
 | R19-G02 | Экономика сна и осознанные сновидения | Source of $585B sleep economy figure | **CONTRADICTED** | Repo claim $400-600B stays unconfirmed; the cited Statista page does not show 585 |
 | R20-G08 | Биоматериалы и мода | Bolt Projects FY2022 XBRL rows | **UNCONFIRMED** | Treat Bolt Projects rows dated FY2022 as the shell company; FY2023 and FY2024 post-merger statements are the operating company's (merger closed 2024-08-13 per 10-K excerpt). |
 | R25-G04 | NFT, токенизированные активы и выпуск токенов | Meta rule on NFT ads: whether NFTs sit in the 'permission needed' or 'no permission' list | **UNCONFIRMED** | R25-093 is marked SECONDARY for that reason; needs a browser read. |
+
+<!-- nav-footer:start -->
+
+---
+
+**Связанные страницы:** [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · [Методология](MARKET_METHODOLOGY.ru.md) · [Дебаты по направлениям](DIRECTION_DEBATES.ru.md) · [Сегменты продуктов](PRODUCT_SEGMENTS.ru.md) · [Оценка стоимости и реестры](VALUATION_RECONCILIATION.ru.md) · [Реестры данных](data/README.ru.md)
+
+<!-- nav-footer:end -->

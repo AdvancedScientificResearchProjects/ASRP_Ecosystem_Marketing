@@ -1,12 +1,30 @@
-**English | [Русский](PRODUCT_SEGMENTS.ru.md)**
+**English | [Русский](PRODUCT_SEGMENTS.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md)
+[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Product segments**
 
 <div align="center">
 
 # ASRP Ecosystem — Market Analysis: Product Segments
 
 </div>
+
+This page takes each product or offer the project describes and sets beside it what the registers record about adjacent buyers, lawful channels, price points and missing data. It is for readers who ask who might buy what ASRP sells.
+
+**On this page**
+
+- [How to read this page](#how-to-read-this-page)
+- [1. DAAT Crystal (store item)](#1-daat-crystal-store-item)
+- [2. 19-channel irradiated chocolate, 80 g bar (store item)](#2-19-channel-irradiated-chocolate-80-g-bar-store-item)
+- [3. ASRPshop storefront and ASRP.fashion items](#3-asrpshop-storefront-and-asrpfashion-items)
+- [4. Arcanum12th school (courses, subscriptions, certificates, author revenue share)](#4-arcanum12th-school-courses-subscriptions-certificates-author-revenue-share)
+- [5. ASRP.media (ads and affiliate)](#5-asrpmedia-ads-and-affiliate)
+- [6. ASRP.science journal](#6-asrpscience-journal)
+- [7. Tokens, NFT, GMS marketplace (ASRP.exchange, Kapusta.money) and GFS forecasts](#7-tokens-nft-gms-marketplace-asrpexchange-kapustamoney-and-gfs-forecasts)
+- [8. ASRP.art (SPR certification for artworks)](#8-asrpart-spr-certification-for-artworks)
+- [9. ASRP.drift, ASRP.dance and corporate wellness (B2B neuro and movement offers)](#9-asrpdrift-asrpdance-and-corporate-wellness-b2b-neuro-and-movement-offers)
+- [10. Research services and B2B verticals from TARGET_MARKETS.md](#10-research-services-and-b2b-verticals-from-target_marketsmd)
+
+<!-- nav:end -->
 
 This page takes the products and offers the project describes, one by one, and sets beside each what the registers record about four things: who already buys something adjacent, which lawful channels reach those buyers, what adjacent things cost, and what could not be found. Each product has a table of four steps across four geographies, then the best-evidenced segment and channel, the weakest link, and the next steps to establish, with gap ids. Read the best-evidenced segment and the weakest link as two halves of one picture: the first shows where adjacent demand, rules and prices are on record, the second where the record stops. The page does not test whether any of the products works or whether anyone would buy it, and it makes no sales forecast.
 
@@ -232,3 +250,11 @@ Buyers: DARPA is the programme owner, the repo's "portal access already active" 
 Adjacent: ZOE revenue changed "-48.5" percent in the year to Aug 2025 [D63]; ZOE sells a "£149" test only with membership [R19-040]; "57%" of US adults followed a specific eating pattern [R24-147]; FDA's lab-developed-test rule was vacated, so no FDA premarket regime for such tests is in force [R4-P18]. Not found: Viome and peer status [R4-G13 (UNKNOWN), R4-G14 (UNKNOWN)]; ZOE membership numbers [R13-G12 (UNKNOWN)]. Best-evidenced segment: UK app-plus-test subscribers, with a posted price; weakest link: the leading UK player's revenue fell by half [D63].
 
 **Next steps:** (1) establish the status of Viome and other peers [R4-G13, R4-G14]; (2) find ZOE's membership numbers [R13-G12].
+
+<!-- nav-footer:start -->
+
+---
+
+**Related:** [Market analysis hub](../MARKET_ANALYSIS.md) · [Methodology](MARKET_METHODOLOGY.md) · [Direction debates](DIRECTION_DEBATES.md) · [Product segments](PRODUCT_SEGMENTS.md) · [Valuation reconciliation](VALUATION_RECONCILIATION.md) · [Data registers](data/README.md)
+
+<!-- nav-footer:end -->

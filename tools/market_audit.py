@@ -12,6 +12,11 @@ Checks
   A5  a hub or narrative paragraph that carries a checked number cites at least one id
   A6  every id in docs/assets/market/figures_manifest.json exists, every figure has EN + RU SVG and PNG,
       and each SVG contains its source caption
+  N1  every relative link and #anchor in the market-analysis pages resolves (GitHub slug rules, Cyrillic headings included);
+      no link in docs/ or README*.md still points to a section anchor of the old VERTICALS / ECOSYSTEM_DIRECTIONS pages
+  N2  every market-analysis page has an EN / RU twin
+  N3  every market-analysis page has the header and footer markers (tools/market_nav.py)
+  N4  every market of the registry has an EN and a RU page, linked from its index page in the same language
 """
 import csv
 import io
@@ -23,6 +28,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import market_data as md  # noqa: E402
 import market_derive  # noqa: E402
+import market_nav as nav  # noqa: E402
 
 ID = re.compile(r"\b(R\d{1,2}-\d{3,4}|[DSCA]\d{2,3}|R\d{1,2}-[PGV]\d{2,3})\b")
 NUMTOK = re.compile(r"\d[\d.,  ]*\d|\d")
@@ -77,6 +83,51 @@ def check_text(where, text, toks, errs):
             errs.append("%s: number %r is not printed in the cited rows %s" % (where, t.strip(), sorted(set(ids))))
 
 
+def market_pages():
+    """Root-relative paths of every market-analysis page (both languages)."""
+    out = [f for f in ("docs/MARKET_ANALYSIS.md", "docs/MARKET_ANALYSIS.ru.md")]
+    for d in ("docs/market", "docs/market/markets", "docs/market/data"):
+        full = os.path.join(md.ROOT, d)
+        if os.path.isdir(full):
+            out += [d + "/" + f for f in sorted(os.listdir(full)) if f.endswith(".md")]
+    return out
+
+
+def nav_checks(errs):
+    pages = market_pages()
+    for f in nav.check_links(md.ROOT, pages):
+        errs.append("N1 " + f)
+    # links elsewhere that still use the old section anchors of the two index pages
+    other = [f for f in os.listdir(md.ROOT) if re.match(r"README.*\.md$", f)]
+    for d, _, fs in os.walk(os.path.join(md.ROOT, "docs")):
+        other += [os.path.relpath(os.path.join(d, f), md.ROOT) for f in fs if f.endswith(".md")]
+    for f in nav.check_links(md.ROOT, sorted(set(other) - set(pages))):
+        if re.search(r"(VERTICALS|ECOSYSTEM_DIRECTIONS)|market/markets", f):
+            errs.append("N1 " + f)
+    have = set(pages)
+    for f in pages:
+        t = nav.twin(f)
+        if t not in have:
+            errs.append("N2 %s has no language twin %s" % (f, t))
+        text = open(os.path.join(md.ROOT, f), encoding="utf-8").read()
+        for mark in (nav.START, nav.END, nav.FSTART, nav.FEND):
+            if mark not in text:
+                errs.append("N3 %s lacks the marker %s" % (f, mark))
+    reg = md.load("MARKET_REGISTRY.csv")
+    for m in reg:
+        for lang in ("en", "ru"):
+            page = nav.ext("docs/market/markets/" + m["market_id"], lang)
+            idx = nav.ext(nav.VERT if m["group"] == "vertical" else nav.ECO, lang)
+            if page not in have:
+                errs.append("N4 market %s has no %s page %s" % (m["market_id"], lang.upper(), page))
+                continue
+            link = nav.rel(idx, page)
+            idx_text = open(os.path.join(md.ROOT, idx), encoding="utf-8").read() if os.path.exists(os.path.join(md.ROOT, idx)) else ""
+            if "](%s)" % link not in idx_text:
+                errs.append("N4 market %s is not linked from %s" % (m["market_id"], idx))
+    return len(pages)
+
+
 def main():
     errs = []
     errs += ["A1 " + e for e in md.validate(verbose=False)]
@@ -107,7 +158,7 @@ def main():
         if not os.path.exists(p):
             errs.append("hub page missing: " + name)
             continue
-        s = re.sub(r"<!-- gen:\w+ -->.*?<!-- /gen -->", "", open(p, encoding="utf-8").read(), flags=re.S)
+        s = nav.strip_nav(re.sub(r"<!-- gen:\w+ -->.*?<!-- /gen -->", "", open(p, encoding="utf-8").read(), flags=re.S))
         for n, line in enumerate(s.split("\n"), 1):
             if line.strip() and not line.startswith(("#", "![", "[←", "**English", "**[English")):
                 check_text("%s:%d" % (name, n), re.sub(r"^(\*\*)?\d+\. ", r"\1", line), toks, errs)
@@ -128,9 +179,10 @@ def main():
                     errs.append("A6 %s.%s.svg has no source caption with the retrieval date" % (stem, lang))
     else:
         errs.append("A6 figures_manifest.json missing")
+    npages = nav_checks(errs)
     for e in errs:
         print("ERROR", e)
-    print("market audit: %d errors" % len(errs))
+    print("market audit: %d errors (navigation checked on %d pages)" % (len(errs), npages))
     return 1 if errs else 0
 
 
