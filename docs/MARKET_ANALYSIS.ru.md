@@ -31,8 +31,8 @@ ASRP — центр экосистемы, поэтому у него много 
 <!-- gen:counts -->
 | Статус | Строк |
 |---|---|
-| VERIFIED | 1688 |
-| SECONDARY | 154 |
+| VERIFIED | 1687 |
+| SECONDARY | 155 |
 | THIRD-PARTY ESTIMATE | 186 |
 | PUBLIC BUT OLD | 15 |
 | NOT DISCLOSED | 7 |
@@ -86,7 +86,7 @@ ASRP — центр экосистемы, поэтому у него много 
 | [Аквакультура и икра](market/ECOSYSTEM_DIRECTIONS.ru.md#аквакультура-и-икра) | контекстный | USD 313 billion (2022) `R2-031` | GMV / объём сделок: FAO SOFIA 2024 | **VERIFIED** | 38 / 4 / 6 / 0 | 12 |
 | [Искусственный интеллект](market/ECOSYSTEM_DIRECTIONS.ru.md#искусственный-интеллект) | контекстный | $344.7 billion (2025) `R5-046` | поток инвестиций: Stanford HAI AI Index 2026 | **VERIFIED** | 49 / 2 / 12 / 0 | 11 |
 | [Арт-рынок](market/ECOSYSTEM_DIRECTIONS.ru.md#арт-рынок) | контекстный | $59.6 billion (calendar 2025) `R8-001` | оценка размера рынка: Art Basel & UBS / Arts Economics - global art and a… | **VERIFIED** | 34 / 0 / 0 / 0 | 8 |
-| [Экономика сна и осознанные сновидения](market/ECOSYSTEM_DIRECTIONS.ru.md#экономика-сна-и-осознанные-сновидения) | основной | $120.3 billion (2025) `R8-034` | оценка размера рынка: Global Wellness Institute (Monitor 2026) - see well… | **VERIFIED** | 82 / 6 / 6 / 3 | 13 |
+| [Экономика сна и осознанные сновидения](market/ECOSYSTEM_DIRECTIONS.ru.md#экономика-сна-и-осознанные-сновидения) | основной | $120.3 billion (2025) `R8-034` | оценка размера рынка: Global Wellness Institute (Monitor 2026) - see well… | **VERIFIED** | 81 / 7 / 6 / 3 | 13 |
 | [Экономика велнеса, корпоративный велнес, нейрообратная связь](market/ECOSYSTEM_DIRECTIONS.ru.md#экономика-велнеса-корпоративный-велнес-нейрообратная-связь) | основной | $7.5 trillion (2025) `R8-013` | оценка размера рынка: Global Wellness Institute - Global Wellness Economy… | **VERIFIED** | 105 / 1 / 4 / 1 | 5 |
 | [Велнес-носимые устройства и кристаллы](market/ECOSYSTEM_DIRECTIONS.ru.md#велнес-носимые-устройства-и-кристаллы) | основной | 2,357,000 (fiscal year ended 202…) `R5-027` | выручка сегмента: Garmin Ltd. | **VERIFIED** | 117 / 3 / 10 / 2 | 13 |
 | [NFT, токенизированные активы и выпуск токенов](market/ECOSYSTEM_DIRECTIONS.ru.md#nft-токенизированные-активы-и-выпуск-токенов) | основной | about $5.63 billion (2025) `R9-005` | GMV / объём сделок: CryptoSlam / global NFT market | **SECONDARY** | 114 / 13 / 7 / 1 | 16 |

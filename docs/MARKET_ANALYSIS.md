@@ -31,8 +31,8 @@ Depth follows two criteria: how close a market is to something ASRP states it al
 <!-- gen:counts -->
 | Status | Rows |
 |---|---|
-| VERIFIED | 1688 |
-| SECONDARY | 154 |
+| VERIFIED | 1687 |
+| SECONDARY | 155 |
 | THIRD-PARTY ESTIMATE | 186 |
 | PUBLIC BUT OLD | 15 |
 | NOT DISCLOSED | 7 |
@@ -86,7 +86,7 @@ The anchor figure is the single best-sourced number that frames the market. It i
 | [Aquaculture and caviar](market/ECOSYSTEM_DIRECTIONS.md#aquaculture-and-caviar) | context | USD 313 billion (2022) `R2-031` | GMV / traded volume: FAO SOFIA 2024 | **VERIFIED** | 38 / 4 / 6 / 0 | 12 |
 | [Artificial intelligence](market/ECOSYSTEM_DIRECTIONS.md#artificial-intelligence) | context | $344.7 billion (2025) `R5-046` | investment flow: Stanford HAI AI Index 2026 | **VERIFIED** | 49 / 2 / 12 / 0 | 11 |
 | [Art market](market/ECOSYSTEM_DIRECTIONS.md#art-market) | context | $59.6 billion (calendar 2025) `R8-001` | market size estimate: Art Basel & UBS / Arts Economics - global art and a… | **VERIFIED** | 34 / 0 / 0 / 0 | 8 |
-| [Sleep economy and lucid dreaming](market/ECOSYSTEM_DIRECTIONS.md#sleep-economy-and-lucid-dreaming) | core | $120.3 billion (2025) `R8-034` | market size estimate: Global Wellness Institute (Monitor 2026) - see well… | **VERIFIED** | 82 / 6 / 6 / 3 | 13 |
+| [Sleep economy and lucid dreaming](market/ECOSYSTEM_DIRECTIONS.md#sleep-economy-and-lucid-dreaming) | core | $120.3 billion (2025) `R8-034` | market size estimate: Global Wellness Institute (Monitor 2026) - see well… | **VERIFIED** | 81 / 7 / 6 / 3 | 13 |
 | [Wellness economy, workplace wellness, neurofeedback](market/ECOSYSTEM_DIRECTIONS.md#wellness-economy-workplace-wellness-neurofeedback) | core | $7.5 trillion (2025) `R8-013` | market size estimate: Global Wellness Institute - Global Wellness Economy… | **VERIFIED** | 105 / 1 / 4 / 1 | 5 |
 | [Wellness wearables and crystals](market/ECOSYSTEM_DIRECTIONS.md#wellness-wearables-and-crystals) | core | 2,357,000 (fiscal year ended 202…) `R5-027` | segment revenue: Garmin Ltd. | **VERIFIED** | 117 / 3 / 10 / 2 | 13 |
 | [NFTs, tokenised assets and token issuance](market/ECOSYSTEM_DIRECTIONS.md#nfts-tokenised-assets-and-token-issuance) | core | about $5.63 billion (2025) `R9-005` | GMV / traded volume: CryptoSlam / global NFT market | **SECONDARY** | 114 / 13 / 7 / 1 | 16 |
