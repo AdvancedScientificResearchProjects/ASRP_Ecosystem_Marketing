@@ -1789,7 +1789,7 @@ Global Wellness Institute излагает оптимистичный случа
 - **Показатели секторов GWI: рынок, специфичный для танцевально-двигательной терапии** (NOT DISCLOSED) — GWI Physical Activity ($1,232.6b) и Mental Wellness ($300.7b) включают танцы/нейрофидбэк, но отдельного показателя нет.
 - **Факты о регуляторном статусе нейрофидбэка/FDA и годе основания BCIA** (NOT DISCLOSED) — Страница BCIA не указывает год основания; страница NeurOptimal не указывает статус FDA.
 - **Выручка Whoop, Calm, Headspace, Mindvalley** (NOT DISCLOSED) — ZOE (Companies House) и Oura (SEC S-1) - единственная выручка частных компаний, прочитанная в этом проходе.
-- **Innovate UK competitions currently open to a UK SME; EIC Accelerator grant eligibility of UK companies; Seedrs/Republic Europe; SEIS UK-establishment condition** (UNKNOWN) — Next pass.
+- **Innovate UK competitions currently open to a UK SME; EIC Accelerator grant eligibility of UK companies; Seedrs/Republic Europe; SEIS UK-establishment condition** (PARTLY CLOSED) — Next pass. R30-110 records that companies established in associated countries are eligible; R29-021 records the UK association. The page sentence on the UK itself could not be opened.
 - **Science Fund success rate and Science Committee competitions for legal entities; Baikonur status** (UNKNOWN) — Competition document read; no success rate printed; Science Committee and Baikonur not opened.
 - **Precedents: Healy World, Apollo Neuro, NeuroSky, Muse, Therabody, Sensate, To'ak (R17 has To'ak prices), Insight Timer revenue (only third-party figures seen), Yakult/Calm** (UNKNOWN) — Insight Timer: TechCrunch says ~$20M 2023 subscription revenue (excerpt only).
 - **UK fitness market value and members (ukactive / Leisure DB 2026 report)** (UNKNOWN) — ukactive page is login-gated; flippingbook report page renders no text
@@ -1963,7 +1963,6 @@ Global Wellness Institute излагает оптимистичный случа
 | R28-037 | BEYOND Conference (Dave Asprey), Austin 2-4 June 2027 — general-admission ticket price, 2027 full price vs early bird | Early Bird (Jun 6-Nov 30) $1,199; Tier 1 (Dec 1-Jan 30) $1,299; Full… | 2027 event, prices at 2026-12-08 | цена | [BEYOND Conference](https://beyondconference.com/) — 'At A Glance' counters and ticket tier table | **VERIFIED** |
 | R28-043 | Hapbee (Indiegogo) — crowdfunding campaign total funded | 551 576 $ total funded by 1188 backers | campaign finished; page read 2026-12-08 | прочий факт | [Indiegogo (campaign page)](https://www.indiegogo.com/en/projects/izabela/hapbee-choose-how-you-feel) — campaign header | **VERIFIED** |
 | R28-048 | Apollo Neuro — real-world sleep study size (company claim) | NIGHTS 474,852 / PEOPLE 935 / YEARS 3 — 'Nearly Half a Million Nights… | 3 years | количество | [Apollo Neuro](https://apolloneuro.com/) — home page 'The Apollo and Oura sleep study' | **VERIFIED** |
-| R28-049 | Apollo Neuro — product page review count and price | 5726 Reviews; Apollo Wearable + SmartVibes AI Membership $348, was $4… | 2026-12-08 | количество | [Apollo Neuro](https://apolloneuro.com/) — home page product block | **VERIFIED** |
 | R28-050 | Therabody SleepMask — selling price (sale / regular) | Regular price $89.99 $109.99 | holiday sale prices read 2026-12-08 | цена | [Therabody](https://www.therabody.com/us/en-us/) — home page product cards (shop page served as US) | **VERIFIED** |
 | R28-051 | Therabody Smart Goggles 2nd gen — selling price (sale / regular) | Regular price $169.99 $219.99 | holiday sale prices read 2026-12-08 | цена | [Therabody](https://www.therabody.com/us/en-us/) — home page product cards (shop page served as US) | **VERIFIED** |
 | R28-054 | Sensate (getsensate.com) — own-site review count and score (company claim) | ★★★★★ 4.6 from 5,000+ reviews · HSA/FSA eligible | page read 2026-12-08 | количество | [Sensate](https://www.getsensate.com/) — home page rating strip (served as /en-in) | **VERIFIED** |
@@ -2620,7 +2619,7 @@ docs/VALUATION.md утверждает, что рынок NFT достиг пи�
 - **Ozon seller commission schedule** (UNKNOWN) — seller-edu.ozon.ru: ERR_CONNECTION_CLOSED
 - **Wildberries commission table on seller.wildberries.ru** (SECONDARY only) — One aggregator row recorded as SECONDARY.
 - **Indiegogo fee page** (UNKNOWN) — support.indiegogo.com article opened as a 140-character stub (bot protection); not bypassed
-- **PayPal restricted-activities text, Patreon and Indiegogo prohibited lists** (UNKNOWN) — 403 / bot checks; see still_blocked.
+- **PayPal restricted-activities text, Patreon and Indiegogo prohibited lists** (PARTLY CLOSED) — 403 / bot checks; see still_blocked. Later row R28-V01 covers the PayPal list.
 - **Indiegogo / Boomstarter / Planeta rules for wellness devices and food; Stripe/Shopify prohibited-business lists** (UNKNOWN) — Next pass.
 - **ONS internet sales share of retail (series J4MC) level** (UNKNOWN) — Only growth in the retail bulletin recorded.
 

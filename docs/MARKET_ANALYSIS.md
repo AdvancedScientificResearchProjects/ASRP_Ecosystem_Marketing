@@ -31,12 +31,12 @@ Depth follows two criteria: how close a market is to something ASRP states it al
 <!-- gen:counts -->
 | Status | Rows |
 |---|---|
-| VERIFIED | 2001 |
+| VERIFIED | 2000 |
 | SECONDARY | 235 |
 | THIRD-PARTY ESTIMATE | 193 |
 | PUBLIC BUT OLD | 15 |
 | NOT DISCLOSED | 7 |
-| **Total figures** | **2451** |
+| **Total figures** | **2450** |
 | Key players | 418 |
 | Gaps and unconfirmed claims | 368 |
 | Opposing views (optimistic / mixed / sceptical: 63 / 29 / 80) | 172 |
@@ -88,7 +88,7 @@ The anchor figure is the single best-sourced number that frames the market. It i
 | [Art market](market/ECOSYSTEM_DIRECTIONS.md#art-market) | context | $59.6 billion (calendar 2025) `R8-001` | market size estimate: Art Basel & UBS / Arts Economics - global art and a… | **VERIFIED** | 34 / 0 / 0 / 0 | 8 |
 | [Sleep economy and lucid dreaming](market/ECOSYSTEM_DIRECTIONS.md#sleep-economy-and-lucid-dreaming) | core | $120.3 billion (2025) `R8-034` | market size estimate: Global Wellness Institute (Monitor 2026) - see well… | **VERIFIED** | 109 / 55 / 6 / 3 | 16 |
 | [Wellness economy, workplace wellness, neurofeedback](market/ECOSYSTEM_DIRECTIONS.md#wellness-economy-workplace-wellness-neurofeedback) | core | $7.5 trillion (2025) `R8-013` | market size estimate: Global Wellness Institute - Global Wellness Economy… | **VERIFIED** | 127 / 1 / 4 / 1 | 9 |
-| [Wellness wearables and crystals](market/ECOSYSTEM_DIRECTIONS.md#wellness-wearables-and-crystals) | core | 2,357,000 (fiscal year ended 202…) `R5-027` | segment revenue: Garmin Ltd. | **VERIFIED** | 162 / 3 / 10 / 2 | 17 |
+| [Wellness wearables and crystals](market/ECOSYSTEM_DIRECTIONS.md#wellness-wearables-and-crystals) | core | 2,357,000 (fiscal year ended 202…) `R5-027` | segment revenue: Garmin Ltd. | **VERIFIED** | 161 / 3 / 10 / 2 | 17 |
 | [NFTs, tokenised assets and token issuance](market/ECOSYSTEM_DIRECTIONS.md#nfts-tokenised-assets-and-token-issuance) | core | about $5.63 billion (2025) `R9-005` | GMV / traded volume: CryptoSlam / global NFT market | **SECONDARY** | 138 / 13 / 8 / 1 | 19 |
 | [Bio-based materials and fashion](market/ECOSYSTEM_DIRECTIONS.md#bio-based-materials-and-fashion) | core | €364 billion (2024) `R9-026` | market size estimate: Bain & Company / Altagamma | **THIRD-PARTY ESTIMATE** | 15 / 4 / 8 / 0 | 11 |
 | [E-commerce and crowdfunding](market/ECOSYSTEM_DIRECTIONS.md#e-commerce-and-crowdfunding) | core | $378.4 billion (FY2025) `R9-039` | GMV / traded volume: Shopify Inc. | **VERIFIED** | 96 / 2 / 0 / 4 | 16 |

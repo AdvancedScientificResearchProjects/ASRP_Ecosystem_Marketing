@@ -2321,7 +2321,6 @@
     "R28-046",
     "R28-047",
     "R28-048",
-    "R28-049",
     "R28-050",
     "R28-051",
     "R28-052",
@@ -2456,8 +2455,8 @@
     "R31-098"
    ],
    "source_caption": {
-    "en": "Source: MARKET_SOURCE_CACHE.csv, all 2451 rows (the publisher is named in each row) and MARKET_REGISTRY.csv; retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: MARKET_SOURCE_CACHE.csv, все 2451 строк (издатель указан в каждой строке) и MARKET_REGISTRY.csv; получено 2026-12-07 и 2026-12-08."
+    "en": "Source: MARKET_SOURCE_CACHE.csv, all 2450 rows (the publisher is named in each row) and MARKET_REGISTRY.csv; retrieved 2026-12-07 and 2026-12-08.",
+    "ru": "Источник: MARKET_SOURCE_CACHE.csv, все 2450 строк (издатель указан в каждой строке) и MARKET_REGISTRY.csv; получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-evidence-coverage.en.svg",

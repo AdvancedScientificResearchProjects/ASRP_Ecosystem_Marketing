@@ -31,12 +31,12 @@ ASRP — центр экосистемы, поэтому у него много 
 <!-- gen:counts -->
 | Статус | Строк |
 |---|---|
-| VERIFIED | 2001 |
+| VERIFIED | 2000 |
 | SECONDARY | 235 |
 | THIRD-PARTY ESTIMATE | 193 |
 | PUBLIC BUT OLD | 15 |
 | NOT DISCLOSED | 7 |
-| **Всего цифр** | **2451** |
+| **Всего цифр** | **2450** |
 | Ключевые игроки | 418 |
 | Пробелы и непроверенные заявления | 368 |
 | Противоположные точки зрения (оптимистичных / смешанных / скептических: 63 / 29 / 80) | 172 |
@@ -88,7 +88,7 @@ ASRP — центр экосистемы, поэтому у него много 
 | [Арт-рынок](market/ECOSYSTEM_DIRECTIONS.ru.md#арт-рынок) | контекстный | $59.6 billion (calendar 2025) `R8-001` | оценка размера рынка: Art Basel & UBS / Arts Economics - global art and a… | **VERIFIED** | 34 / 0 / 0 / 0 | 8 |
 | [Экономика сна и осознанные сновидения](market/ECOSYSTEM_DIRECTIONS.ru.md#экономика-сна-и-осознанные-сновидения) | основной | $120.3 billion (2025) `R8-034` | оценка размера рынка: Global Wellness Institute (Monitor 2026) - see well… | **VERIFIED** | 109 / 55 / 6 / 3 | 16 |
 | [Экономика велнеса, корпоративный велнес, нейрообратная связь](market/ECOSYSTEM_DIRECTIONS.ru.md#экономика-велнеса-корпоративный-велнес-нейрообратная-связь) | основной | $7.5 trillion (2025) `R8-013` | оценка размера рынка: Global Wellness Institute - Global Wellness Economy… | **VERIFIED** | 127 / 1 / 4 / 1 | 9 |
-| [Велнес-носимые устройства и кристаллы](market/ECOSYSTEM_DIRECTIONS.ru.md#велнес-носимые-устройства-и-кристаллы) | основной | 2,357,000 (fiscal year ended 202…) `R5-027` | выручка сегмента: Garmin Ltd. | **VERIFIED** | 162 / 3 / 10 / 2 | 17 |
+| [Велнес-носимые устройства и кристаллы](market/ECOSYSTEM_DIRECTIONS.ru.md#велнес-носимые-устройства-и-кристаллы) | основной | 2,357,000 (fiscal year ended 202…) `R5-027` | выручка сегмента: Garmin Ltd. | **VERIFIED** | 161 / 3 / 10 / 2 | 17 |
 | [NFT, токенизированные активы и выпуск токенов](market/ECOSYSTEM_DIRECTIONS.ru.md#nft-токенизированные-активы-и-выпуск-токенов) | основной | about $5.63 billion (2025) `R9-005` | GMV / объём сделок: CryptoSlam / global NFT market | **SECONDARY** | 138 / 13 / 8 / 1 | 19 |
 | [Биоматериалы и мода](market/ECOSYSTEM_DIRECTIONS.ru.md#биоматериалы-и-мода) | основной | €364 billion (2024) `R9-026` | оценка размера рынка: Bain & Company / Altagamma | **THIRD-PARTY ESTIMATE** | 15 / 4 / 8 / 0 | 11 |
 | [Электронная коммерция и краудфандинг](market/ECOSYSTEM_DIRECTIONS.ru.md#электронная-коммерция-и-краудфандинг) | основной | $378.4 billion (FY2025) `R9-039` | GMV / объём сделок: Shopify Inc. | **VERIFIED** | 96 / 2 / 0 / 4 | 16 |
