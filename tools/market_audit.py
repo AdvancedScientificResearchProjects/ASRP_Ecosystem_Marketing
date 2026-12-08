@@ -24,7 +24,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import market_data as md  # noqa: E402
 import market_derive  # noqa: E402
 
-ID = re.compile(r"\b(R\d{1,2}-\d{3}|[DSCA]\d{2}|R\d{1,2}-[PGV]\d{2,3})\b")
+ID = re.compile(r"\b(R\d{1,2}-\d{3,4}|[DSCA]\d{2}|R\d{1,2}-[PGV]\d{2,3})\b")
 NUMTOK = re.compile(r"\d[\d.,  ]*\d|\d")
 
 
