@@ -1,0 +1,1024 @@
+# External link check
+
+Run date: 2026-12-08
+
+**What this can and cannot tell.**
+
+- `ok` means the address answers. It does not
+  mean the cited number is still on the page.
+- `refused` and `timeout` are not dead links:
+  the site blocks robots or is slow. A human
+  with a browser must look.
+- `gone` (404/410) is the strongest signal;
+  a redirect to a home page may hide one.
+- Polite run: honest generic client name,
+  no cookies, no workarounds for blocks.
+
+## Totals
+
+- ok: 832
+- redirected: 83
+- refused: 480
+- gone: 61
+- server_error: 10
+- dns_or_connect_failure: 62
+- timeout: 13
+- other: 21
+- not checked yet: 0
+- unique URLs: 1562
+
+## Gone (404/410): 61
+
+- <https://asrp.tech/contacts>
+  - `docs/PARTNERSHIPS_AND_TERMS.md:50`
+  - `docs/PARTNERSHIPS_AND_TERMS.ru.md:50`
+- <https://business.reddithelp.com/s/article/Reddit-Advertising-Policy-Health-and-Pharmaceuticals>
+  - `MARKET_SECONDARY_RECHECK.csv:Reddit ads health policy:tried`
+- <https://doi.org/10.1002/jbm.a.70116~Edible>
+  - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://doi.org/10.1002/jbm.a.70162~Scalable>
+  - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://doi.org/10.1002/jsfa.14273~Characterization>
+  - `MARKET_SOURCE_CACHE.csv:R22-042:quote`
+- <https://doi.org/10.1002/sfp2.70079~Upcycling>
+  - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://doi.org/10.1016/j.cofs.2026.101444~Bovine>
+  - `MARKET_SOURCE_CACHE.csv:R22-045:quote`
+- <https://doi.org/10.1016/j.jafr.2025.101869~Astaxanthin>
+  - `MARKET_SOURCE_CACHE.csv:R22-042:quote`
+- <https://doi.org/10.1021/acsanm.5c04994~Synthetic>
+  - `MARKET_SOURCE_CACHE.csv:R22-049:quote`
+- <https://doi.org/10.1021/acsbiomaterials.3c01078~Skeletal>
+  - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://doi.org/10.1021/acsfoodscitech.4c00281~Environmental>
+  - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://doi.org/10.1038/s41538-024-00263-0~Edible>
+  - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://doi.org/10.1038/s41538-026-00994-2~Rapid>
+  - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://doi.org/10.1038/s43016-023-00857-z~Stem>
+  - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://doi.org/10.1080/19490976.2026.2677948~Myco-foods>
+  - `MARKET_SOURCE_CACHE.csv:R22-045:quote`
+- <https://doi.org/10.1093/jas/skaf300.444~PSIII-17>
+  - `MARKET_SOURCE_CACHE.csv:R22-045:quote`
+- <https://doi.org/10.1093/jas/skaf300.584~PSVII-11>
+  - `MARKET_SOURCE_CACHE.csv:R22-045:quote`
+- <https://doi.org/10.14814/phy2.70283~The>
+  - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://doi.org/10.21769/BioProtoc.5647~Isolation>
+  - `MARKET_SOURCE_CACHE.csv:R22-045:quote`
+  - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://ftc.gov/news-events/news/press-releases/2025/06/ftc-case-leads-order-banning-ascend-ecom-its-owners-business-opportunity-marketing>
+  - `MARKET_SOURCE_CACHE.csv:R26-039:source_url`
+  - `docs/market/markets/education_online.md:165`
+  - `docs/market/markets/education_online.ru.md:165`
+- <https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-Report-Alternative-Proteins.pdf>
+  - `MARKET_SECONDARY_RECHECK.csv:GFI report PDFs (direct):tried`
+  - `MARKET_SECONDARY_RECHECK.csv:GFI report PDF (direct URL):tried`
+- <https://github.com/AdvancedScientificResearchProjects/ASRP_Investment_Due_Diligence_and_Deal_Analysis>
+  - `docs/VALUATION.md:289`
+  - `docs/VALUATION.ru.md:288`
+- <https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art>
+  - `README.md:305`
+  - `README.ru.md:301`
+  - `docs/ECOSYSTEM.md:89`
+  - `docs/ECOSYSTEM.ru.md:89`
+- <https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study>
+  - `README.md:313`
+  - `README.md:340`
+  - `README.ru.md:309`
+  - `README.ru.md:336`
+  - `docs/ECOSYSTEM.md:97`
+  - `docs/ECOSYSTEM.md:124`
+  - `docs/ECOSYSTEM.ru.md:97`
+  - `docs/ECOSYSTEM.ru.md:124`
+  - and 2 more
+- <https://github.com/AdvancedScientificResearchProjects/asrp.memory>
+  - `README.md:4`
+- <https://github.com/AdvancedScientificResearchProjects/gfs-model>
+  - `README.md:307`
+  - `README.ru.md:303`
+  - `docs/ECOSYSTEM.md:91`
+  - `docs/ECOSYSTEM.ru.md:91`
+- <https://old.adilet.zan.kz/rus/docs/Z030000508>
+  - `MARKET_VERIFICATION_LOG.csv:R31-095:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R31-096:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R31-097:checked_url`
+- <https://support.google.com/admob/answer/3150953>
+  - `MARKET_SOURCE_CACHE.csv:R31-106:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R31-106:checked_url`
+  - `docs/market/markets/sleep_dream_economy.md:207`
+  - `docs/market/markets/sleep_dream_economy.ru.md:207`
+- <https://support.google.com/adspolicy/answer/14009787>
+  - `MARKET_SOURCE_CACHE.csv:R25-009:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-010:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-011:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-012:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-013:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-009:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-010:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-011:checked_url`
+  - and 12 more
+- <https://support.google.com/adspolicy/answer/14009787?hl=en>
+  - `MARKET_SOURCE_CACHE.csv:R31-101:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R31-102:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R31-101:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R31-102:checked_url`
+  - `docs/market/markets/tokens_nft_crypto.md:217`
+  - `docs/market/markets/tokens_nft_crypto.md:218`
+  - `docs/market/markets/tokens_nft_crypto.ru.md:217`
+  - `docs/market/markets/tokens_nft_crypto.ru.md:218`
+- <https://support.google.com/adspolicy/answer/15595718>
+  - `MARKET_PLAYERS.csv:R25-P02:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-006:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-007:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-006:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-007:checked_url`
+  - `docs/market/markets/dietary_supplements.md:132`
+  - `docs/market/markets/dietary_supplements.md:133`
+  - `docs/market/markets/dietary_supplements.ru.md:132`
+  - and 3 more
+- <https://support.google.com/adspolicy/answer/15596627>
+  - `MARKET_SOURCE_CACHE.csv:R25-008:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-008:checked_url`
+  - `docs/market/markets/cognitive_wearables_crystals.md:152`
+  - `docs/market/markets/cognitive_wearables_crystals.ru.md:152`
+- <https://support.google.com/adspolicy/answer/15936857>
+  - `MARKET_SOURCE_CACHE.csv:R25-001:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-002:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-003:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-004:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-005:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-001:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-002:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-003:checked_url`
+  - and 12 more
+- <https://support.google.com/adspolicy/answer/15936857?hl=en>
+  - `MARKET_SOURCE_CACHE.csv:R31-099:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R31-100:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R31-099:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R31-100:checked_url`
+  - `docs/market/markets/dietary_supplements.md:214`
+  - `docs/market/markets/dietary_supplements.ru.md:214`
+  - `docs/market/markets/education_online.md:288`
+  - `docs/market/markets/education_online.ru.md:288`
+- <https://support.google.com/adspolicy/answer/16757872>
+  - `MARKET_SOURCE_CACHE.csv:R25-014:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-014:checked_url`
+  - `docs/market/markets/forecasting_prediction.md:75`
+  - `docs/market/markets/forecasting_prediction.ru.md:75`
+- <https://support.google.com/adspolicy/answer/176031?hl=en>
+  - `MARKET_SOURCE_CACHE.csv:R31-103:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R31-104:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R31-103:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R31-104:checked_url`
+  - `docs/market/markets/dietary_supplements.md:215`
+  - `docs/market/markets/dietary_supplements.ru.md:215`
+  - `docs/market/markets/wound_care.md:143`
+  - `docs/market/markets/wound_care.ru.md:143`
+- <https://support.google.com/googleplay/android-developer/answer/13607354?hl=en>
+  - `MARKET_SOURCE_CACHE.csv:R25-156:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-157:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-158:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-156:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-157:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-158:checked_url`
+  - `docs/market/markets/tokens_nft_crypto.md:160`
+  - `docs/market/markets/tokens_nft_crypto.md:161`
+  - and 4 more
+- <https://support.google.com/googleplay/android-developer/answer/16679511?hl=en>
+  - `MARKET_SOURCE_CACHE.csv:R25-063:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-064:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-065:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-066:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-063:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-064:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-065:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-066:checked_url`
+  - and 8 more
+- <https://support.google.com/youtube/answer/12504220?hl=en>
+  - `MARKET_SOURCE_CACHE.csv:R7-018:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R7-018:checked_url`
+  - `docs/market/markets/digital_media_ads.md:74`
+  - `docs/market/markets/digital_media_ads.ru.md:74`
+- <https://support.google.com/youtube/answer/13813322>
+  - `MARKET_SOURCE_CACHE.csv:R25-129:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R25-129:checked_url`
+  - `docs/market/markets/dietary_supplements.md:159`
+  - `docs/market/markets/dietary_supplements.ru.md:159`
+- <https://support.google.com/youtube/answer/6162278?hl=en>
+  - `MARKET_SOURCE_CACHE.csv:R31-105:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R31-105:checked_url`
+  - `docs/market/markets/sleep_dream_economy.md:206`
+  - `docs/market/markets/sleep_dream_economy.ru.md:206`
+- <https://support.google.com/youtube/answer/72851>
+  - `MARKET_SOURCE_CACHE.csv:R7-019:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R7-019:checked_url`
+  - `docs/market/markets/digital_media_ads.md:75`
+  - `docs/market/markets/digital_media_ads.ru.md:75`
+- <https://support.google.com/youtube/answer/72902?hl=en>
+  - `MARKET_PLAYERS.csv:R7-P19:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R7-017:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R7-017:checked_url`
+  - `docs/market/markets/digital_media_ads.md:73`
+  - `docs/market/markets/digital_media_ads.md:142`
+  - `docs/market/markets/digital_media_ads.ru.md:73`
+  - `docs/market/markets/digital_media_ads.ru.md:142`
+- <https://thenextweb.com/news/herbalife-acquires-bioniq-150m>
+  - `MARKET_PLAYERS.csv:R4-P15:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R4-044:notes`
+  - `docs/market/markets/personalized_nutrition.md:126`
+  - `docs/market/markets/personalized_nutrition.ru.md:126`
+- <https://transparency.meta.com/policies/ad-standards/unsafe-substances/unsafe-supplements>
+  - `MARKET_SECONDARY_RECHECK.csv:TikTok cryptocurrency and a guessed healthcare policy slug; Meta unsafe-supplements, unrealistic-outcomes, personal-health-and-appearance, misleading-claims pages:tried`
+- <https://www.ams.usda.gov/market-news/dairy-market-news>
+  - `MARKET_SECONDARY_RECHECK.csv:R4-022:tried`
+  - `MARKET_SECONDARY_RECHECK.csv:R4-023:tried`
+  - `MARKET_SECONDARY_RECHECK.csv:R4-G10:tried`
+  - `MARKET_SECONDARY_RECHECK.csv:R4-024:tried`
+- <https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance>
+  - `MARKET_SOURCE_CACHE.csv:R31-086:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R31-087:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R31-088:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R31-086:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R31-087:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R31-088:checked_url`
+  - `docs/market/markets/dietary_supplements.md:207`
+  - `docs/market/markets/dietary_supplements.md:208`
+  - and 4 more
+- <https://www.ftc.gov/news-events/news/press-releases/2015/06/crowdfunding-project-creator-settles-ftc-charges-deception>
+  - `MARKET_PLAYERS.csv:R12-P15:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R12-043:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R12-044:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R12-043:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R12-044:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R12-V12:checked_url`
+  - `MARKET_VIEWS.csv:R12-V12:source_url`
+  - `docs/market/markets/ecommerce_crowdfunding.md:81`
+  - and 7 more
+- <https://www.ftc.gov/news-events/news/press-releases/2016/01/lumosity-pay-2-million-settle-ftc-deceptive-advertising-charges-its-brain-training-program>
+  - `MARKET_PLAYERS.csv:R12-P12:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R12-045:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R12-045:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R12-V04:checked_url`
+  - `MARKET_VIEWS.csv:R12-V04:source_url`
+  - `docs/market/markets/cognitive_wearables_crystals.md:96`
+  - `docs/market/markets/cognitive_wearables_crystals.md:271`
+  - `docs/market/markets/cognitive_wearables_crystals.md:314`
+  - and 3 more
+- <https://www.ftc.gov/news-events/news/press-releases/2020/03/marketers-pain-relief-device-settle-ftc-false-advertising-complaint>
+  - `MARKET_SOURCE_CACHE.csv:R12-046:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R12-046:checked_url`
+  - `docs/market/markets/cognitive_wearables_crystals.md:97`
+  - `docs/market/markets/cognitive_wearables_crystals.ru.md:97`
+- <https://www.ftc.gov/news-events/news/press-releases/2025/06/ftc-case-leads-order-banning-ascend-ecom-its-owners-business-opportunity-marketing>
+  - `MARKET_VERIFICATION_LOG.csv:R26-039:checked_url`
+- <https://www.ftc.gov/news-events/news/press-releases/2026/04/ftc-takes-action-against-truheight-deceptive-unsubstantiated-advertising-supposed-height-enhancing>
+  - `MARKET_SOURCE_CACHE.csv:R19-056:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R19-056:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R19-V02:checked_url`
+  - `MARKET_VIEWS.csv:R19-V02:source_url`
+  - `docs/market/markets/dietary_supplements.md:88`
+  - `docs/market/markets/dietary_supplements.md:268`
+  - `docs/market/markets/dietary_supplements.ru.md:88`
+  - `docs/market/markets/dietary_supplements.ru.md:268`
+- <https://www.ftc.gov/news-events/news/press-releases/2026/04/publishingcom-pay-15-million-misleading-consumers-about-how-much-income-they-could-earn-using>
+  - `MARKET_SOURCE_CACHE.csv:R26-038:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-038:checked_url`
+  - `docs/market/markets/education_online.md:164`
+  - `docs/market/markets/education_online.ru.md:164`
+- <https://www.ftc.gov/news-events/news/press-releases/2026/07/ftc-approves-final-order-against-truheight-deceptive-unsubstantiated-advertising-supplements-kids>
+  - `MARKET_SOURCE_CACHE.csv:R26-072:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-072:checked_url`
+  - `docs/market/markets/dietary_supplements.md:173`
+  - `docs/market/markets/dietary_supplements.ru.md:173`
+- <https://www.gov.kz/uploads/2025/9/23/7df6e917a7a975abb0f95bc6300a9cfb_original.134904.docx> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
+  - `MARKET_PLAYERS.csv:R22-P10:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R22-110:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R22-111:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R22-112:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R22-113:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R22-114:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R22-115:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R22-110:checked_url`
+  - and 19 more
+- <https://www.gov.kz/uploads/2025/9/25/c1f76fb4773a5f4df0f0537868e92792_original.128872.docx>
+  - `MARKET_SOURCE_CACHE.csv:R22-116:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R22-116:checked_url`
+  - `docs/market/markets/defense_rd.md:95`
+  - `docs/market/markets/defense_rd.ru.md:95`
+- <https://www.mdpi.com/2673-7116/2/3/19/htm>
+  - `MARKET_SOURCE_CACHE.csv:R2-036:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R2-036 (re-check):checked_url`
+  - `docs/market/markets/aquaculture_caviar.md:61`
+  - `docs/market/markets/aquaculture_caviar.ru.md:61`
+- <https://www.paypal.com/us/legalhub/paypal/acceptableusepolicy-full>
+  - `MARKET_SECONDARY_RECHECK.csv:PayPal acceptable use / restricted activities (plane B3):tried`
+- <https://www.pewresearch.org/short-reads/2024/10/10/americans-use-of-wearable-fitness-trackers/>
+  - `MARKET_SECONDARY_RECHECK.csv:Pew Research short read on wearable fitness trackers:tried`
+  - `MARKET_SECONDARY_RECHECK.csv:Pew 2024 short read (guessed slug):tried`
+- <https://www.youtube.com/@DaveAsprey/about>
+  - `MARKET_SECONDARY_RECHECK.csv:Dave Asprey YouTube About:tried`
+- <https://zoe.com/press>
+  - `MARKET_SECONDARY_RECHECK.csv:R4-038:tried`
+  - `MARKET_SECONDARY_RECHECK.csv:R4-039:tried`
+  - `MARKET_SECONDARY_RECHECK.csv:R4-040:tried`
+  - `MARKET_SECONDARY_RECHECK.csv:R4-041:tried`
+
+## DNS or connection failure: 62
+
+- <https://arcanum.pro/lucid_dreams> (dns: [Errno 8] nodename nor servname provided, or not known)
+  - `MARKET_SECONDARY_RECHECK.csv:Arcanum lucid-dream course (arcanum.pro/lucid_dreams):tried`
+- <https://b1.ru/local/assets/surveys/b1-beone-confectionery-market-in-kazakhstan-overview.pdf> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R23-058:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R23-059:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R23-060:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R23-061:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R23-062:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R23-063:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R23-064:source_url`
+  - `docs/market/markets/premium_chocolate.md:83`
+  - and 13 more
+- <https://cdmrp.health.mil/gwirp/default> (dns: [Errno 8] nodename nor servname provided, or not known)
+  - `MARKET_SECONDARY_RECHECK.csv:R11-G04:tried`
+- <https://cdmrp.health.mil/pubs/press/2026/FY26_Appropriations.aspx> (dns: [Errno 8] nodename nor servname provided, or not known)
+  - `MARKET_SOURCE_CACHE.csv:R11-006:source_url`
+  - `docs/market/markets/defense_rd.md:69`
+  - `docs/market/markets/defense_rd.ru.md:69`
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_ac_i?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&indic_is=I_IUOLC&unit=PC_IND> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-027:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-028:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-029:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-030:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-031:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-032:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-033:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-027:checked_url`
+  - and 20 more
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_ac_i?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_IHIF&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-088:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-089:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-090:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-091:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-092:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-093:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-094:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-088:checked_url`
+  - and 20 more
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_ac_i?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&unit=PC_IND&sinceTimePeriod=2019&indic_is=I_IHIFMH> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-040:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-040:checked_url`
+  - `docs/market/markets/wellness_corporate.md:103`
+  - `docs/market/markets/wellness_corporate.ru.md:103`
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_ac_i?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&unit=PC_IND&sinceTimePeriod=2019&indic_is=I_IHIFPH> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-041:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-041:checked_url`
+  - `docs/market/markets/dietary_supplements.md:107`
+  - `docs/market/markets/dietary_supplements.ru.md:107`
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_ac_i?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&unit=PC_IND&sinceTimePeriod=2019&indic_is=I_IUOLM> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-051:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-052:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-053:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-054:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-055:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-056:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-057:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-051:checked_url`
+  - and 20 more
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_ac_i?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&unit=PC_IND&sinceTimePeriod=2019&indic_is=I_IUPCAST> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-042:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-043:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-042:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-043:checked_url`
+  - `docs/market/markets/digital_media_ads.md:90`
+  - `docs/market/markets/digital_media_ads.md:91`
+  - `docs/market/markets/digital_media_ads.ru.md:90`
+  - `docs/market/markets/digital_media_ads.ru.md:91`
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_ac_i?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&unit=PC_IND&sinceTimePeriod=2019&indic_is=I_IUSNET> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-044:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-045:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-046:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-047:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-048:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-049:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-050:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-044:checked_url`
+  - and 20 more
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ci_ac_i?format=JSON&lang=en&geo=EU27_2020&ind_type=Y16_24&indic_is=I_IUOLC&unit=PC_IND&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-058:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-059:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-060:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-061:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-062:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-063:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-064:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-058:checked_url`
+  - and 20 more
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ec_ib20?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&unit=PC_IND&sinceTimePeriod=2019&indic_is=I_BLT12> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-034:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-035:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-036:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-037:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-038:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-039:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-034:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-035:checked_url`
+  - and 16 more
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ec_ibgs?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_BBOOKNLS2&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-086:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-087:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-086:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-087:checked_url`
+  - `docs/market/markets/digital_media_ads.md:99`
+  - `docs/market/markets/digital_media_ads.md:100`
+  - `docs/market/markets/digital_media_ads.ru.md:99`
+  - `docs/market/markets/digital_media_ads.ru.md:100`
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ec_ibgs?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_BCBW&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-075:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-076:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-077:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-078:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-079:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-075:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-076:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-077:checked_url`
+  - and 12 more
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ec_ibgs?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_BFDS&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-070:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-071:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-072:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-073:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-074:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-070:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-071:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-072:checked_url`
+  - and 12 more
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ec_ibgs?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_BHLFTS&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-082:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-083:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-084:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-085:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-082:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-083:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-084:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-085:checked_url`
+  - and 8 more
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ec_ibgs?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_BHLFTS2&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-080:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-081:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-080:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-081:checked_url`
+  - `docs/market/markets/wellness_corporate.md:109`
+  - `docs/market/markets/wellness_corporate.md:110`
+  - `docs/market/markets/wellness_corporate.ru.md:109`
+  - `docs/market/markets/wellness_corporate.ru.md:110`
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ec_ibgs?format=JSON&lang=en&geo=EU27_2020&ind_type=IND_TOTAL&unit=PC_IND&indic_is=I_BMED1&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-065:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-066:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-067:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-068:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-069:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-065:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-066:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-067:checked_url`
+  - and 12 more
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ec_ibgs?format=JSON&lang=en&geo=EU27_2020&ind_type=Y16_24&unit=PC_IND&indic_is=I_BMED1&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-095:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-095:checked_url`
+  - `docs/market/markets/dietary_supplements.md:113`
+  - `docs/market/markets/dietary_supplements.ru.md:113`
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ec_ibgs?format=JSON&lang=en&geo=EU27_2020&ind_type=Y25_34&unit=PC_IND&indic_is=I_BMED1&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-096:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-096:checked_url`
+  - `docs/market/markets/dietary_supplements.md:114`
+  - `docs/market/markets/dietary_supplements.ru.md:114`
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/isoc_ec_ibgs?format=JSON&lang=en&geo=EU27_2020&ind_type=Y55_74&unit=PC_IND&indic_is=I_BMED1&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-097:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-097:checked_url`
+  - `docs/market/markets/dietary_supplements.md:115`
+  - `docs/market/markets/dietary_supplements.ru.md:115`
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_co3_p3?format=JSON&lang=en&geo=EU27_2020&unit=CP_MEUR&coicop=CP012&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-100:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-101:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-100:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-101:checked_url`
+  - `docs/market/markets/gut_health_beverages.md:88`
+  - `docs/market/markets/gut_health_beverages.md:89`
+  - `docs/market/markets/gut_health_beverages.ru.md:88`
+  - `docs/market/markets/gut_health_beverages.ru.md:89`
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_co3_p3?format=JSON&lang=en&geo=EU27_2020&unit=CP_MEUR&coicop=CP061&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-098:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-099:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-098:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-099:checked_url`
+  - `docs/market/markets/dietary_supplements.md:116`
+  - `docs/market/markets/dietary_supplements.md:117`
+  - `docs/market/markets/dietary_supplements.ru.md:116`
+  - `docs/market/markets/dietary_supplements.ru.md:117`
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_co3_p3?format=JSON&lang=en&geo=EU27_2020&unit=CP_MEUR&coicop=CP094&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-106:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-107:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-106:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-107:checked_url`
+  - `docs/market/markets/digital_media_ads.md:101`
+  - `docs/market/markets/digital_media_ads.md:102`
+  - `docs/market/markets/digital_media_ads.ru.md:101`
+  - `docs/market/markets/digital_media_ads.ru.md:102`
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_co3_p3?format=JSON&lang=en&geo=EU27_2020&unit=CP_MEUR&coicop=CP10&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-104:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-105:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-104:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-105:checked_url`
+  - `docs/market/markets/education_online.md:135`
+  - `docs/market/markets/education_online.md:136`
+  - `docs/market/markets/education_online.ru.md:135`
+  - `docs/market/markets/education_online.ru.md:136`
+- <https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nama_10_co3_p3?format=JSON&lang=en&geo=EU27_2020&unit=CP_MEUR&coicop=CP121&sinceTimePeriod=2019> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-102:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-103:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-102:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-103:checked_url`
+  - `docs/market/markets/wellness_corporate.md:122`
+  - `docs/market/markets/wellness_corporate.md:123`
+  - `docs/market/markets/wellness_corporate.ru.md:122`
+  - `docs/market/markets/wellness_corporate.ru.md:123`
+- <https://ecb.europa.eu/press/economic-bulletin/focus/2026/html/ecb.ebbox202607_08~f4ddf0117c.en.html> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-166:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-167:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R24-168:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-166:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-167:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-168:checked_url`
+  - `docs/market/markets/tokens_nft_crypto.md:124`
+  - `docs/market/markets/tokens_nft_crypto.md:125`
+  - and 4 more
+- <https://iasdconferences.org/2027/registration/> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
+  - `MARKET_SOURCE_CACHE.csv:R28-027:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R28-027:checked_url`
+  - `docs/market/markets/sleep_dream_economy.md:195`
+  - `docs/market/markets/sleep_dream_economy.ru.md:195`
+- <https://kyc.kz/search/bin/240140033296> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `README.md:457`
+  - `README.ru.md:450`
+  - `docs/LEGAL_ENTITIES.md:49`
+  - `docs/LEGAL_ENTITIES.ru.md:49`
+- <https://lab-marketing.com/spec/rossijskij-ryinok-bezalkogolnyix-napitkov> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
+  - `MARKET_SECONDARY_RECHECK.csv:Part3 MarketingLab soft-drinks study:tried`
+- <https://leeds-faculty.colorado.edu/bhagat/AfterCampaignCrowdfunding.pdf> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R12-041:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R12-042:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R12-V13:checked_url`
+  - `MARKET_VIEWS.csv:R12-V13:source_url`
+  - `docs/market/markets/ecommerce_crowdfunding.md:79`
+  - `docs/market/markets/ecommerce_crowdfunding.md:80`
+  - `docs/market/markets/ecommerce_crowdfunding.md:234`
+  - `docs/market/markets/ecommerce_crowdfunding.ru.md:79`
+  - and 2 more
+- <https://links.sgx.com/1.0.0/corporate-announcements/JX40DSPFWE3XG83V/873318_20260128_News%20Release_Lonza%20Full-Year%20Results%202025_FINAL_SGX.pdf> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_PLAYERS.csv:R3-P22:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R3-003:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R35-026:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R35-027:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R35-028:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R3-003:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R35-026:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R35-027:checked_url`
+  - and 11 more
+- <https://ocadoretail.com/media-centre/press-releases/functional-drinks-boom-as-gen-z-swaps-out-coffee-and-alcohol-for-healthier-alternatives/> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
+  - `MARKET_SOURCE_CACHE.csv:R30-126:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R30-127:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R30-128:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R30-126:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R30-127:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R30-128:checked_url`
+  - `docs/market/markets/gut_health_beverages.md:95`
+  - `docs/market/markets/gut_health_beverages.md:96`
+  - and 4 more
+- <https://probioticassociation.org/> (dns: [Errno 8] nodename nor servname provided, or not known)
+  - `MARKET_SECONDARY_RECHECK.csv:R3-018:tried`
+  - `MARKET_SECONDARY_RECHECK.csv:R3-019:tried`
+- <https://publications.jrc.ec.europa.eu/repository/handle/JRC122250> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R17-099:source_url`
+  - `docs/market/markets/microalgae.md:99`
+  - `docs/market/markets/microalgae.ru.md:99`
+- <https://rosstat.gov.ru/folder/13397> (dns: [Errno 8] nodename nor servname provided, or not known)
+  - `MARKET_SECONDARY_RECHECK.csv:Rosstat national household consumption structure (RU):tried`
+  - `MARKET_SECONDARY_RECHECK.csv:R24 Rosstat consumption structure:tried`
+  - `MARKET_SECONDARY_RECHECK.csv:Rosstat folder/13397:tried`
+- <https://s27.q4cdn.com/928340662/files/doc_financials/2025/ar/COURSERA_10K_2026.pdf> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_VERIFICATION_LOG.csv:R30-026:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R30-027:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R30-028:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R30-029:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R30-030:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R30-031:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R30-032:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R30-033:checked_url`
+  - and 22 more
+- <https://tenchat.ru/media/2155871-keep-mindful-ring-koltso-sokhraneniya-osoznannosti-na-boomstarter> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
+  - `MARKET_SECONDARY_RECHECK.csv:Boomstarter 'Keep Mindful Ring' campaign:tried`
+- <https://ww> (dns: [Errno 8] nodename nor servname provided, or not known)
+  - `MARKET_VERIFICATION_LOG.csv:R28-012:evidence`
+- <https://www.darpa.mil/> (dns: [Errno 8] nodename nor servname provided, or not known)
+  - `MARKET_SECONDARY_RECHECK.csv:R6-G03:tried`
+  - `MARKET_SECONDARY_RECHECK.csv:R11-G03:tried`
+- <https://www.darpa.mil/about-us/mission> (dns: [Errno 8] nodename nor servname provided, or not known)
+  - `MARKET_PLAYERS.csv:R11-P01:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R11-007:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R11-008:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R11-V03:checked_url`
+  - `MARKET_VIEWS.csv:R11-V03:source_url`
+  - `docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:198`
+  - `docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md:198`
+  - `docs/market/markets/defense_rd.md:70`
+  - and 7 more
+- <https://www.darpa.mil/research/programs/bioelectronics-for-tissue-regeneration> (dns: [Errno 8] nodename nor servname provided, or not known)
+  - `MARKET_PLAYERS.csv:R6-P01:source_url`
+  - `docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:183`
+  - `docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md:183`
+  - `docs/market/markets/defense_rd.md:175`
+  - `docs/market/markets/defense_rd.ru.md:175`
+- <https://www.dia.mil/FOIA/FOIA-Electronic-Reading-Room/FileId/170052/> (dns: [Errno 8] nodename nor servname provided, or not known)
+  - `MARKET_SECONDARY_RECHECK.csv:R6-005:tried`
+  - `MARKET_SECONDARY_RECHECK.csv:R6-006:tried`
+- <https://www.dodig.mil/In-the-Spotlight/Article/3656428/> (dns: [Errno 8] nodename nor servname provided, or not known)
+  - `MARKET_PLAYERS.csv:R11-P04:source_url`
+  - `docs/market/markets/defense_rd.md:189`
+  - `docs/market/markets/defense_rd.ru.md:189`
+- <https://www.dtnpf.com/agriculture/web/ag/news/article/2026/03/26/11th-circuit-floridas-lab-meat-ban> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certific)
+  - `MARKET_SOURCE_CACHE.csv:R26-047:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-V03:checked_url`
+  - `MARKET_VIEWS.csv:R26-V03:source_url`
+  - `docs/market/markets/cultured_meat.md:92`
+  - `docs/market/markets/cultured_meat.md:201`
+  - `docs/market/markets/cultured_meat.ru.md:92`
+  - `docs/market/markets/cultured_meat.ru.md:201`
+- <https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202505_01~62255f2625.en.html> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R24-165:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R24-165:checked_url`
+  - `docs/market/markets/tokens_nft_crypto.md:123`
+  - `docs/market/markets/tokens_nft_crypto.ru.md:123`
+- <https://www.gov.kz/memleket/entities/ksek/press/news/details/1135507?lang=ru> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
+  - `MARKET_SECONDARY_RECHECK.csv:gov.kz ksek news 1135507 (how to get СГР):tried`
+- <https://www.icmr.ru/news/icmr-gfk-news-rynok-smart-chasov-2025/> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
+  - `MARKET_SECONDARY_RECHECK.csv:Part3 ICMR smart-watch release:tried`
+  - `MARKET_SOURCE_CACHE.csv:R23-080:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R23-081:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R23-082:source_url`
+  - `docs/market/markets/cognitive_wearables_crystals.md:143`
+  - `docs/market/markets/cognitive_wearables_crystals.md:144`
+  - `docs/market/markets/cognitive_wearables_crystals.md:145`
+  - `docs/market/markets/cognitive_wearables_crystals.ru.md:143`
+  - and 2 more
+- <https://www.law.cornell.edu/cfr/text/13/121.702> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_VERIFICATION_LOG.csv:R11-V02:checked_url`
+  - `MARKET_VIEWS.csv:R11-V02:source_url`
+  - `docs/market/markets/defense_rd.md:232`
+  - `docs/market/markets/defense_rd.ru.md:232`
+- <https://www.law.cornell.edu/cfr/text/32/117.11> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_PLAYERS.csv:R6-P04:source_url`
+  - `docs/market/markets/defense_rd.md:178`
+  - `docs/market/markets/defense_rd.ru.md:178`
+- <https://www.mycotechnology.com> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
+  - `docs/TARGET_MARKETS.md:49`
+  - `docs/TARGET_MARKETS.ru.md:49`
+- <https://www.probioticassociation.org/> (dns: [Errno 8] nodename nor servname provided, or not known)
+  - `MARKET_SECONDARY_RECHECK.csv:R3-018:tried`
+  - `MARKET_SECONDARY_RECHECK.csv:R3-019:tried`
+- <https://www.renaissancecapital.com/review/2024USReview_Press.pdf> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R26-120:source_url`
+  - `docs/market/markets/ai.md:112`
+  - `docs/market/markets/ai.ru.md:112`
+- <https://www.renaissancecapital.com/review/2025USReview_Public.pdf> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SOURCE_CACHE.csv:R26-111:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R26-112:source_url`
+  - `docs/market/markets/ai.md:110`
+  - `docs/market/markets/ai.md:111`
+  - `docs/market/markets/ai.ru.md:110`
+  - `docs/market/markets/ai.ru.md:111`
+- <https://www.rootsanalysis.com/reports/sleep-apnea-devices-market.html> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_SECONDARY_RECHECK.csv:R8-036:tried`
+- <https://www.rscf.ru/fondfiles/documents/otchet-RSF-2024.pdf> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
+  - `MARKET_PLAYERS.csv:R22-P11:source_url`
+  - `docs/market/markets/defense_rd.md:195`
+  - `docs/market/markets/defense_rd.ru.md:195`
+- <https://www.rttnews.com/3609831/lindt-spr-ngli-2025-organic-sales-growth-at-12-4.aspx> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
+  - `MARKET_PLAYERS.csv:R4-P25:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R4-106:notes`
+  - `MARKET_SOURCE_CACHE.csv:R4-107:notes`
+  - `docs/market/markets/premium_chocolate.md:127`
+  - `docs/market/markets/premium_chocolate.ru.md:127`
+- <https://www.sostav.ru/> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certific)
+  - `MARKET_SECONDARY_RECHECK.csv:R7-073:tried`
+- <https://www.sostav.ru/publication/obem-rossijskogo-rynka-internet-reklamy-83008.html> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certific)
+  - `MARKET_SOURCE_CACHE.csv:R7-073:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R7-073:notes`
+  - `MARKET_SOURCE_CACHE.csv:R18-090:source_url`
+  - `docs/market/markets/digital_media_ads.md:76`
+  - `docs/market/markets/digital_media_ads.md:123`
+  - `docs/market/markets/digital_media_ads.ru.md:76`
+  - `docs/market/markets/digital_media_ads.ru.md:123`
+- <https://www.sostav.ru/publication/rossijskij-rynok-onlajn-obrazovaniya-v-pervom-kvartale-sostavil-35-5-mlrd-rublej-83635.html> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certific)
+  - `MARKET_SOURCE_CACHE.csv:R7-075:notes`
+- <https://www.tmc.edu/news/2020/03/smart-wound-healing-patch-darpa-awards-22-million-grant/> (dns: [Errno 8] nodename nor servname provided, or not known)
+  - `MARKET_SOURCE_CACHE.csv:R6-036:notes`
+
+## Server error (5xx): 10
+
+- <https://api.fda.gov/device/enforcement.json?search=report_date:[20250101+TO+20251231>
+  - `MARKET_VERIFICATION_LOG.csv:R26-117:checked_url`
+- <https://api.fda.gov/device/enforcement.json?search=report_date:[YYYY0101+TO+YYYY1231>
+  - `MARKET_SOURCE_CACHE.csv:R26-117:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R26-118:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-118:checked_url`
+  - `docs/market/markets/wound_care.md:132`
+  - `docs/market/markets/wound_care.md:133`
+  - `docs/market/markets/wound_care.ru.md:132`
+  - `docs/market/markets/wound_care.ru.md:133`
+- <https://api.fda.gov/drug/enforcement.json?search=report_date:[YYYY0101+TO+YYYY1231>
+  - `MARKET_SOURCE_CACHE.csv:R26-070:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-070:checked_url`
+  - `docs/market/markets/dietary_supplements.md:172`
+  - `docs/market/markets/dietary_supplements.ru.md:172`
+- <https://api.fda.gov/food/enforcement.json?search=report_date:[20210101+TO+20211231>
+  - `MARKET_SOURCE_CACHE.csv:R26-064:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-064:checked_url`
+  - `docs/market/markets/dietary_supplements.md:166`
+  - `docs/market/markets/dietary_supplements.ru.md:166`
+- <https://api.fda.gov/food/enforcement.json?search=report_date:[20220101+TO+20221231>
+  - `MARKET_SOURCE_CACHE.csv:R26-065:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-065:checked_url`
+  - `docs/market/markets/dietary_supplements.md:167`
+  - `docs/market/markets/dietary_supplements.ru.md:167`
+- <https://api.fda.gov/food/enforcement.json?search=report_date:[20230101+TO+20231231>
+  - `MARKET_SOURCE_CACHE.csv:R26-066:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-066:checked_url`
+  - `docs/market/markets/dietary_supplements.md:168`
+  - `docs/market/markets/dietary_supplements.ru.md:168`
+- <https://api.fda.gov/food/enforcement.json?search=report_date:[20240101+TO+20241231>
+  - `MARKET_SOURCE_CACHE.csv:R26-067:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-067:checked_url`
+  - `docs/market/markets/dietary_supplements.md:169`
+  - `docs/market/markets/dietary_supplements.ru.md:169`
+- <https://api.fda.gov/food/enforcement.json?search=report_date:[20250101+TO+20251231>
+  - `MARKET_SOURCE_CACHE.csv:R26-068:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-068:checked_url`
+  - `docs/market/markets/dietary_supplements.md:170`
+  - `docs/market/markets/dietary_supplements.ru.md:170`
+- <https://api.fda.gov/food/enforcement.json?search=report_date:[YYYY0101+TO+YYYY1231>
+  - `MARKET_SOURCE_CACHE.csv:R26-069:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R26-071:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R26-115:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R26-116:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-071:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-115:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-069:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R26-116:checked_url`
+  - and 8 more
+- <https://ipa.co.uk/knowledge/publications-reports/q3-2026-bellwether-report>
+  - `MARKET_VERIFICATION_LOG.csv:R30-V01:checked_url`
+  - `MARKET_VIEWS.csv:R30-V01:source_url`
+  - `docs/market/markets/digital_media_ads.md:180`
+  - `docs/market/markets/digital_media_ads.ru.md:180`
+
+## Redirected to another host or to a root path: 24
+
+(All redirected: 83; the rest changed only the path.)
+
+- <https://ads.vk.com/help/articles/moderation>
+  - now: <https://ads.vk.ru:443/help/articles/moderation>
+  - `MARKET_SOURCE_CACHE.csv:R25-049:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-050:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R25-051:source_url`
+- <https://doi.org/10.1016/j.cofs.2026.101444>
+  - now: <https://linkinghub.elsevier.com/retrieve/pii/S2214799326000676>
+  - `MARKET_SOURCE_CACHE.csv:R22-045:quote`
+- <https://doi.org/10.1016/j.jafr.2025.101869>
+  - now: <https://linkinghub.elsevier.com/retrieve/pii/S2666154325002406>
+  - `MARKET_SOURCE_CACHE.csv:R22-042:quote`
+- <https://doi.org/10.1038/s41538-024-00263-0>
+  - now: <https://www.nature.com/articles/s41538-024-00263-0?error=cookies_not_supported&code=906f3be7-c9da-4936-8282-11ed61ee7cd8>
+  - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://doi.org/10.1038/s41538-026-00994-2>
+  - now: <https://www.nature.com/articles/s41538-026-00994-2?error=cookies_not_supported&code=eac97874-d9eb-42fb-90d8-e8db60fcfbf8>
+  - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://doi.org/10.1038/s43016-023-00857-z>
+  - now: <https://www.nature.com/articles/s43016-023-00857-z?error=cookies_not_supported&code=4a117214-48e4-443d-8ab0-07f9e4ae4405>
+  - `MARKET_SOURCE_CACHE.csv:R22-046:quote`
+- <https://doi.org/10.17605/OSF.IO/P9KHU>
+  - now: <https://osf.io/p9khu/>
+  - `README.md:360`
+  - `README.ru.md:355`
+  - `docs/RESEARCH_AND_IP.md:20`
+- <https://eumofa.eu/documents/20178/432372/Sturgeon+meat.pdf/>
+  - now: <https://fishery-aquaculture-market-observatory.ec.europa.eu/en/publications/other-publications/sturgeon-meat-and-other-by-products-of-caviar>
+  - `MARKET_SOURCE_CACHE.csv:R2-033:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R2-034:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R2-035:source_url`
+- <https://goszakup.gov.kz/ru/search/announce>
+  - now: <https://old.goszakup.gov.kz/ru/search/announce>
+  - `MARKET_SECONDARY_RECHECK.csv:Part1 Goszakup award amounts for large wound-care tenders:tried`
+- <https://investors.thinkific.com/image/Q4_2025_Press_Release_FINAL.pdf>
+  - now: <https://filecache.investorroom.com/mr5ir_thinkific/288/Q4_2025_Press_Release_FINAL.pdf>
+  - `MARKET_VERIFICATION_LOG.csv:R7-035:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R18-034:checked_url`
+  - `MARKET_VERIFICATION_LOG.csv:R18-035:checked_url`
+- <https://investors.thinkific.com/image/Thinkific_Q4_2025_Transcript.pdf>
+  - now: <https://filecache.investorroom.com/mr5ir_thinkific/294/Thinkific_Q4_2025_Transcript.pdf>
+  - `MARKET_SOURCE_CACHE.csv:R7-033:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R7-034:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R7-033:checked_url`
+- <https://www.ecfr.gov/current/title-13/chapter-I/part-121/subpart-A/section-121.105>
+  - now: <https://unblock.federalregister.gov/>
+  - note: lands on root path (possible soft-404)
+  - `MARKET_SOURCE_CACHE.csv:R11-004:source_url`
+  - `docs/market/markets/defense_rd.md:67`
+  - `docs/market/markets/defense_rd.ru.md:67`
+- <https://www.ecfr.gov/current/title-13/chapter-I/part-121/subpart-A/section-121.702>
+  - now: <https://unblock.federalregister.gov/>
+  - note: lands on root path (possible soft-404)
+  - `MARKET_SOURCE_CACHE.csv:R11-003:source_url`
+  - `docs/market/markets/defense_rd.md:66`
+  - `docs/market/markets/defense_rd.ru.md:66`
+- <https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-F/section-101.93>
+  - now: <https://unblock.federalregister.gov/>
+  - note: lands on root path (possible soft-404)
+  - `MARKET_SOURCE_CACHE.csv:R13-001:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R13-002:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R13-003:source_url`
+- <https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-170/subpart-E/section-170.265>
+  - now: <https://unblock.federalregister.gov/>
+  - note: lands on root path (possible soft-404)
+  - `MARKET_SOURCE_CACHE.csv:R21-013:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R21-013:checked_url`
+  - `docs/market/markets/dietary_supplements.md:91`
+- <https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-864/subpart-F/section-864.5400>
+  - now: <https://unblock.federalregister.gov/>
+  - note: lands on root path (possible soft-404)
+  - `MARKET_SOURCE_CACHE.csv:R2-056:source_url`
+  - `docs/market/markets/blood_plasma_biomed.md:70`
+  - `docs/market/markets/blood_plasma_biomed.ru.md:70`
+- <https://www.fao.org/3/cc5728en/cc5728en.pdf>
+  - now: <https://openknowledge.fao.org/server/api/core/bitstreams/85e6fa29-3936-48ab-96c2-b0847cb780a2/content>
+  - `MARKET_SOURCE_CACHE.csv:R2-007:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R2-008:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R2-007:checked_url`
+- <https://www.federalregister.gov/documents/2026/08/11/2026-16296/substances-generally-recognized-as-safe>
+  - now: <https://unblock.federalregister.gov/>
+  - note: lands on root path (possible soft-404)
+  - `MARKET_SOURCE_CACHE.csv:R13-018:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R13-018:checked_url`
+  - `docs/market/markets/microalgae.md:78`
+- <https://www.gov.kz/memleket/entities/sci/press/news/details/1181195?lang=ru>
+  - now: <https://www.gov.kz/org/sci/press/news/details/1181195?lang=ru>
+  - note: tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.
+  - `MARKET_SOURCE_CACHE.csv:R22-117:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R22-118:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R22-119:source_url`
+- <https://www.kickstarter.com/help/stats>
+  - now: <https://updates.kickstarter.com/a-year-in-review-2025-kickstarter-highlights/>
+  - `MARKET_SECONDARY_RECHECK.csv:R9-051:tried`
+  - `MARKET_SECONDARY_RECHECK.csv:R9-G03 / R12-G01:tried`
+  - `MARKET_SOURCE_CACHE.csv:R9-051:source_url`
+- <https://www.miraifoods.com>
+  - now: <https://www.miraiint.com/>
+  - `docs/TARGET_MARKETS.md:33`
+  - `docs/TARGET_MARKETS.ru.md:33`
+- <https://www.nutraingredients-usa.com/Article/2024/06/28/The-rise-and-fall-of-Care-of-A-financial-perspective>
+  - now: <https://www.nutraingredients.com/Article/2024/06/28/The-rise-and-fall-of-Care-of-A-financial-perspective/>
+  - `MARKET_SOURCE_CACHE.csv:R13-053:source_url`
+  - `docs/market/markets/personalized_nutrition.md:83`
+  - `docs/market/markets/personalized_nutrition.ru.md:83`
+- <https://www.sysmex.com>
+  - now: <https://www.sysmex.co.jp/en/>
+  - `MARKET_PLAYERS.csv:R2-P19:source_url`
+  - `docs/market/markets/blood_plasma_biomed.md:122`
+  - `docs/market/markets/blood_plasma_biomed.ru.md:122`
+- <https://www.therabody.com/us/en-us/>
+  - now: <https://www.therabody.com/>
+  - note: lands on root path (possible soft-404)
+  - `MARKET_SOURCE_CACHE.csv:R28-050:source_url`
+  - `MARKET_SOURCE_CACHE.csv:R28-051:source_url`
+  - `MARKET_VERIFICATION_LOG.csv:R28-050:checked_url`
+
+## Refused automated client: 480
+
+Need a human with a browser. Count per host:
+
+- www.sec.gov: 214
+- data.sec.gov: 75
+- www.grandviewresearch.com: 13
+- doi.org: 11
+- pubmed.ncbi.nlm.nih.gov: 11
+- www.indiegogo.com: 7
+- www.researchgate.net: 7
+- find-and-update.company-information.service.gov.uk: 6
+- www.kickstarter.com: 5
+- www.fortunebusinessinsights.com: 4
+- www.marketsandmarkets.com: 4
+- www.theblock.co: 4
+- www.whoop.com: 4
+- commission.europa.eu: 3
+- dappradar.com: 3
+- help.crowdcube.com: 3
+- investors.robinhood.com: 3
+- ted.europa.eu: 3
+- wciom.ru: 3
+- www.cdc.gov: 3
+- www.patreon.com: 3
+- www.toakchocolate.com: 3
+- business.x.com: 2
+- cardinalnews.org: 2
+- cdc.gov: 2
+- choosemuse.com: 2
+- eic.ec.europa.eu: 2
+- plos.org: 2
+- textileexchange.org: 2
+- www.barry-callebaut.com: 2
+- www.bls.gov: 2
+- www.efsa.europa.eu: 2
+- www.etsy.com: 2
+- www.massdevice.com: 2
+- www.metaculus.com: 2
+- www.nih.gov: 2
+- adilet.kz: 1
+- apolloneuro.com: 1
+- asdreams.org: 1
+- astanahub.com: 1
+- cases.stretto.com: 1
+- coefficientgiving.org: 1
+- comptroller.war.gov: 1
+- files.pitchbook.com: 1
+- goodjudgment.com: 1
+- grandviewresearch.com: 1
+- grants.nih.gov: 1
+- investor.gartner.com: 1
+- investors.organogenesis.com: 1
+- materialinnovation.org: 1
+- mimedx.gcs-web.com: 1
+- nap.nationalacademies.org: 1
+- search.sunbiz.org: 1
+- sec.gov: 1
+- seed.nih.gov: 1
+- seekingalpha.com: 1
+- single-market-economy.ec.europa.eu: 1
+- squareup.com: 1
+- store.heartmath.com: 1
+- sword.com: 1
+- trends.google.com: 1
+- unctadstat.unctad.org: 1
+- worldseed.org: 1
+- www.calm.com: 1
+- www.census.gov: 1
+- www.chr-hansen.com: 1
+- www.coingecko.com: 1
+- www.courtlistener.com: 1
+- www.cropscience.bayer.com: 1
+- www.dairyherd.com: 1
+- www.forbes.com: 1
+- www.gao.gov: 1
+- www.gartner.com: 1
+- www.globenewswire.com: 1
+- www.iarpa.gov: 1
+- www.kedrion.com: 1
+- www.lallemand.com: 1
+- www.masterclass.com: 1
+- www.mddionline.com: 1
+- www.michiganmedicine.org: 1
+- www.nasdaq.com: 1
+- www.nationalacademies.org: 1
+- www.nestle.com: 1
+- www.oecd.org: 1
+- www.ofcom.org.uk: 1
+- www.openphilanthropy.org: 1
+- www.perseus-strategies.com: 1
+- www.prweb.com: 1
+- www.rand.org: 1
+- www.sleepfoundation.org: 1
+- www.thepacker.com: 1
+- www.thesimplygoodfoodscompany.com: 1
+- www.worldscientific.com: 1
+- www.worldseed.org: 1
+- www150.statcan.gc.ca: 1
+- www2.census.gov: 1
+
+## Timeout or other: 34
+
+Not evidence of a dead link. Count per host:
+
+- img.shields.io: 12
+- fred.stlouisfed.org: 4
+- www.businesswire.com: 4
+- www.mckinsey.com: 2
+- www.sartorius.com: 2
+- api.reporter.nih.gov: 1
+- businesswire.com: 1
+- doi.org: 1
+- goszakup.gov.kz: 1
+- journals.ub.uni-heidelberg.de: 1
+- news.rice.edu: 1
+- planeta.ru: 1
+- time.com: 1
+- wordstat.yandex.ru: 1
+- www.nber.org: 1

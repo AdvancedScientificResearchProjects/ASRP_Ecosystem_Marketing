@@ -61,7 +61,7 @@
 
 </details>
 
-> **Edu & Audience — это также источник сырых данных для экосистемы.** Курсы Arcanum12th (экстрасенсорное восприятие, расширенное когнитивное восприятие, ТОРО, бодибилдинг и т.д.) собирают **сырые биологические данные** со студентов: генетический анализ, ЭЭГ, кожно-гальваническая реакция, показатели парасимпатической и автономной нервной системы, медицинское обследование. Вместе с потоком снов и биосенсоров из Arcanum12th_BOT эти данные питают аналитический слой, производящий **научные публикации, прогнозы GFS и токены состояний сознания GMS**. Кластеры не изолированы — Edu → R&D → Content & Media → Commerce — это единый data-and-revenue конвейер.
+> **Edu & Audience — это также источник сырых данных для экосистемы.** Курсы Arcanum12th (экстрасенсорное восприятие, расширенное когнитивное восприятие, ТОРО, бодибилдинг и т.д.) собирают **сырые биологические данные** со студентов: генетический анализ, ЭЭГ, кожно-гальваническая реакция, показатели парасимпатической и автономной нервной системы, медицинское обследование. Вместе с потоком снов и биосенсоров из Arcanum12th_BOT эти данные питают аналитический слой, производящий **научные публикации, прогнозы GFS и токены состояний сознания GMS**. Кластеры не изолированы — Edu → R&D → Content & Media → Commerce — это единый конвейер данных и выручки.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/18-data-flow-mobile.ru.svg"><img src="assets/diagrams/18-data-flow.ru.svg" alt="Поток данных ASRP — сырые биосигналы → аналитика → результаты"></picture>
 
@@ -83,7 +83,7 @@
 
 </details>
 
-> Пунктиром показан единственный кросс-поток: бот кормит R&D-блок биосенсорными данными (для GFS). Полная цепочка от исследования к медиа и аудитории — в отдельной схеме [Frequency Ladder](MEDIA_AND_CHANNELS.ru.md) ниже.
+> Пунктиром показан единственный кросс-поток: бот кормит R&D-блок биосенсорными данными (для GFS). Полная цепочка от исследования к медиа и аудитории — в отдельной схеме [Частотная лестница контента](MEDIA_AND_CHANNELS.ru.md) ниже.
 
 ---
 
@@ -104,16 +104,16 @@
 
 - 🎓 **Arcanum12th.education** — [arcanum12th.education](https://arcanum12th.education)<br>*Фокус:* Образовательная платформа<br>*Цель монетизации:* Продажа курсов, сертификация
 - ▶️ **YouTube @ASRPtech** — [@ASRPtech](https://www.youtube.com/@ASRPtech)<br>*Фокус:* Видео о науке<br>*Цель монетизации:* AdSense, спонсорство
-- 🎨 **ASRP.art** — [asrp.tech/projects](https://asrp.tech/ru/projects) · [репозиторий](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)<br>*Фокус:* Нейрофизиологическая оценка искусства<br>*Цель монетизации:* Арт-площадки, галереи
+- 🎨 **ASRP.art** — [asrp.tech/projects](https://asrp.tech/ru/projects) · [репозиторий](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)<br>*Фокус:* Нейрофизиологическая оценка искусства<br>*Цель монетизации:* Арт-маркетплейсы, галереи
 - 🧠 **ASRP.drift (PlayOne)** — [asrp.tech/projects](https://asrp.tech/ru/projects)<br>*Фокус:* Нейроинтеграция для синхронизации команд<br>*Цель монетизации:* B2B клиника, оборонка, спорт
 - 🌐 **GFS — Global Forecasting System** — [asrp.tech/projects](https://asrp.tech/ru/projects) · [репозиторий (код закрыт)](https://github.com/AdvancedScientificResearchProjects/gfs-model)<br>*Фокус:* Сны + биосенсоры → прогнозы · **продуктовый нарратив полностью публичен** (см. [путь к деньгам GFS](PATHS_TO_MONEY_RESEARCH.ru.md)) · исходный код закрыт по соображениям безопасности<br>*Цель монетизации:* B2G, B2B прогнозы + пользовательские ставки с начислением Kapusta
-- 🧘 **Global Mental System** — [asrp.tech/projects](https://asrp.tech/ru/projects)<br>*Фокус:* Синхронизация когнитивных процессов<br>*Цель монетизации:* Корпоративные программы, wellness
+- 🧘 **Global Mental System** — [asrp.tech/projects](https://asrp.tech/ru/projects)<br>*Фокус:* Синхронизация когнитивных процессов<br>*Цель монетизации:* Корпоративные программы, велнес
 - 🥗 **Body Food System** — [репозиторий патента](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent)<br>*Фокус:* Персональное питание по генетике (Авторское право США TXu002116250)<br>*Цель монетизации:* B2C, лицензирование
 - 💓 **Inspira-X** — [репозиторий патента](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) · [asrp.tech](https://asrp.tech/ru/projects/inspira-x)<br>*Фокус:* Двухканальный пневмограф + ЭКГ, 22 дыхательные методики · **основное место в стеке DAAT Crystal** (респираторный биосенсор) · также используется как модуль ASRP.drift<br>*Цель монетизации:* Бандл с DAAT Crystal + медицинский B2B + краудфандинг планируется
-- 💃 **ASRP.dance** — [asrp.tech](https://asrp.tech/ru/projects/asrp.dance)<br>*Фокус:* Нейронаука движений — активация коры через сложные / ритуальные последовательности<br>*Цель монетизации:* B2B клиники, спорт, wellness
+- 💃 **ASRP.dance** — [asrp.tech](https://asrp.tech/ru/projects/asrp.dance)<br>*Фокус:* Нейронаука движений — активация коры через сложные / ритуальные последовательности<br>*Цель монетизации:* B2B клиники, спорт, велнес
 - 👗 **ASRP.fashion** — [asrp.tech](https://asrp.tech/ru/projects/asrp.fashion) · [YouTube @ASRPfashion](https://www.youtube.com/@ASRPfashion)<br>*Фокус:* Живые биосовместимые ткани из растений/бактерий/грибов под гиперболическими и квантовыми полями<br>*Цель монетизации:* Премиум-мода, медицинский текстиль, лицензирование
 - 💎 **DAAT Crystal** (продукт) — [репозиторий](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) · [asrp.tech](https://asrp.tech/ru/projects)<br>*Фокус:* Премиум-устройство когнитивного усиления (кристалл + Inspira-X + нейроинтерфейс)<br>*Цель монетизации:* Премиум B2C + B2B для топ-менеджмента
-- 🔄 **ASRP.exchange / ASRP Market** — [asrp.tech](https://asrp.tech/ru/projects/asrp.exchange)<br>*Фокус:* Биржа состояний сознания (субдомен `/stock` = БД ментальных объектов)<br>*Цель монетизации:* Комиссии биржи, TX-комиссии Kapusta.money
+- 🔄 **ASRP.exchange / ASRP Market** — [asrp.tech](https://asrp.tech/ru/projects/asrp.exchange)<br>*Фокус:* Маркетплейс состояний сознания (субдомен `/stock` = БД ментальных объектов)<br>*Цель монетизации:* Комиссии биржи, TX-комиссии Kapusta.money
 
 ### Планируется
 
@@ -139,7 +139,7 @@
 - [Плазма крови в гиперболическом поле](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)<br>*Направление:* Свёртывание плазмы<br>*Стадия:* 🧪 Опубликованы<br>*Клиент:* Фарма, центры уровня Стэнфорда
 - [Агро-исследование в гиперболическом поле](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)<br>*Направление:* Прорастание, урожайность<br>*Стадия:* 🧪 Полевые (день 4+)<br>*Клиент:* Агрохолдинги, гранты UA/MD
 - [Дрожжи в гиперболическом поле](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study)<br>*Направление:* Кинетика ферментации<br>*Стадия:* 🧪 OSF зарегистрировано<br>*Клиент:* Пищевая промышленность, биофарма
-- [Исследование DAAT-кристалла](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)<br>*Направление:* Взаимодействие кристалл-человек, исследование когнитивного усиления<br>*Стадия:* 🧪 Набор участников<br>*Клиент:* Премиум B2C + B2B — см. [Path to Money](PATHS_TO_MONEY_PRODUCTS.ru.md)
+- [Исследование DAAT-кристалла](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)<br>*Направление:* Взаимодействие кристалл-человек, исследование когнитивного усиления<br>*Стадия:* 🧪 Набор участников<br>*Клиент:* Премиум B2C + B2B — см. [Пути к деньгам](PATHS_TO_MONEY_PRODUCTS.ru.md)
 - Исследование растений в гиперболическом поле<br>*Направление:* Прорастание, кинетика роста, модуляция урожайности на расширенном списке видов<br>*Стадия:* 🟡 Предрегистрация OSF планируется (22.04.2026)<br>*Клиент:* Агрохолдинги, гранты по продовольственной безопасности
 - Исследование икры рыбы в гиперболическом поле<br>*Направление:* Кинетика эмбрионального развития в аквакультуре под воздействием гиперболического поля<br>*Стадия:* 🟡 Предрегистрация OSF планируется (22.04.2026)<br>*Клиент:* Аквакультура, биофарма
 
