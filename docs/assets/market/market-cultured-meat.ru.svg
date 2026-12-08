@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1694" width="1200" height="1694" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1715" width="1200" height="1715" role="img" aria-labelledby="t d">
 <title id="t">Клеточное мясо: инвестиции, допуск, затраты</title>
-<desc id="d">Клеточное мясо: инвестиции, допуск, затраты. Частные инвестиции снизились на 46,8 %: с 139 млн $ в 2024 до 73,9 млн $ в 2025 (D01); число компаний изменилось с 155 до 142; разрешение на продажу есть у 7 компаний, устойчиво продают 3. Модельная себестоимость: 6,43 $/кг (SECONDARY) и 6,2 $/фунт (VERIFIED). </desc>
+<desc id="d">Клеточное мясо: инвестиции, допуск, затраты. Частные инвестиции снизились на 46,8 %: с 139 млн $ в 2024 до 73,9 млн $ в 2025 (D01); число компаний изменилось с 155 до 142; разрешение на продажу есть у 7 компаний, устойчиво продают 3. Модельная себестоимость: 6,43 $/кг (VERIFIED) и 6,2 $/фунт (VERIFIED). </desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1694' rx='18' fill='url(#bg)'/>
+<rect width='1200' height='1715' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Клеточное мясо: инвестиции, допуск, затраты</text>
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>У каждой панели своя единица и своя шкала</text>
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>ЦИФРЫ ИЗ ИСТОЧНИКОВ</text>
 <text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Частные инвестиции снизились на 46,8 %: с 139 млн $ в 2024 до 73,9 млн $ в 2025 (D01); число компаний</text>
 <text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>изменилось с 155 до 142; разрешение на продажу есть у 7 компаний, устойчиво продают 3. Модельная</text>
-<text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>себестоимость: 6,43 $/кг (SECONDARY) и 6,2 $/фунт (VERIFIED).</text>
+<text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>себестоимость: 6,43 $/кг (VERIFIED) и 6,2 $/фунт (VERIFIED).</text>
 <rect x='24' y='178' width='760.0' height='306' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
 <text x='42' y='210' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Частные инвестиции в клеточное мясо и морепродукты, за год</text>
 <text x='42' y='230' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>млн $; линейная шкала от 0</text>
@@ -97,7 +97,7 @@
 <text x='814.0' y='1032' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>сценарий</text>
 <text x='814.0' y='1082' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>6,43 $/кг</text>
 <text x='814.0' y='1100' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-047 · 2030-е, завод полного</text>
-<text x='814.0' y='1121' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>масштаба · SECONDARY</text>
+<text x='814.0' y='1121' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>масштаба · VERIFIED</text>
 <text x='814.0' y='1166' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Pasitka и др., перфузионный завод на</text>
 <text x='814.0' y='1188' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>50 000 л</text>
 <text x='814.0' y='1238' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>6,2 $/фунт</text>
@@ -110,11 +110,12 @@
 <text x='814.0' y='1410' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Доля среды для клеточных культур в</text>
 <text x='814.0' y='1431' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>себестоимости клеточного мяса (базовый</text>
 <text x='814.0' y='1452' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>сценарий) · R10-046 · базовый сценарий,</text>
-<text x='814.0' y='1473' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>текущие технологии · SECONDARY</text>
+<text x='814.0' y='1473' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>текущие технологии · VERIFIED</text>
 <line x1='24.0' y1='1565.0' x2='1176.0' y2='1565.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
 <text x='24' y='1589' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: Good Food Institute; Food Standards Australia New Zealand; European Food Safety Authority; UK Food Standards Agency; Good Food</text>
-<text x='24' y='1610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Institute (о руководстве SFA); CE Delft; Nature Food (строки R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041,</text>
-<text x='24' y='1631' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-046…R10-048); расчёт D01; получено 2026-12-07 и 2026-12-08.</text>
-<text x='24' y='1652' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - по статусу строк: VERIFIED: R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-040, R10-048; SECONDARY: R10-041,</text>
-<text x='24' y='1673' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R10-046, R10-047; D01: VERIFIED исходные данные.</text>
+<text x='24' y='1610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Institute (о руководстве SFA); CE Delft (techno-economic assessment); Nature Food; CE Delft (techno-economic assessment, commissioned by GFI</text>
+<text x='24' y='1631' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>and others) (строки R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041, R10-046…R10-048); расчёт D01; получено 2026-12-07 и</text>
+<text x='24' y='1652' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08.</text>
+<text x='24' y='1673' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - по статусу строк: VERIFIED: R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-040, R10-046…R10-048; SECONDARY:</text>
+<text x='24' y='1694' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R10-041; D01: VERIFIED исходные данные.</text>
 </svg>

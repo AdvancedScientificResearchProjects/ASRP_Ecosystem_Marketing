@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1641" width="1200" height="1641" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1794" width="1200" height="1794" role="img" aria-labelledby="t d">
 <title id="t">Target companies: current state (2 of 3)</title>
-<desc id="d">Companies named in TARGET_MARKETS, part 2 of 3: AeroFarms (SECONDARY) - state changed; AeroFarms (SECONDARY); Monterey Mushrooms (VERIFIED); Promyc (Naplasol, VEOS Group; ex-Mycorena) (SECONDARY) - CONTRADICTED · R1-G10; MycoTechnology (UNKNOWN); MycoTechnology (SECONDARY); Cyanotech Corporation (VERIFIED) - state changed; AlgaTechnologies (Algatech), Kibbutz Ketura, Israel (VERIFIED) - CONTRADICTED · R2-G25; DIC Corporation / Earthrise Nutritionals, LLC (VERIFIED); Cyanotech Corporation (VERIFIED); Algatech (AlgaTechnologies Ltd) / Solabia Group (VERIFIED); Earthrise Nutritionals (DIC Corporation) (VERIFIED); Nestlé Health Science (SECONDARY); Abbott Laboratories (Nutrition) (VERIFIED); dsm-firmenich (VERIFIED); BASF Nutrition &amp; Health (VERIFIED); Nestlé Health Science (VERIFIED). 56 register rows on 36 companies named in TARGET_MARKETS; 15 of the rows show a changed state or a contradicted or unconfirmed claim (gold). Row status: VERIFIED 38, SECONDARY 13, UNKNOWN 5.</desc>
+<desc id="d">Companies named in TARGET_MARKETS, part 2 of 3: AeroFarms (SECONDARY) - state changed; AeroFarms (SECONDARY); Monterey Mushrooms (VERIFIED); Promyc (Naplasol, VEOS Group; ex-Mycorena) (SECONDARY) - CONTRADICTED · R1-G10; MycoTechnology (UNKNOWN); MycoTechnology (SECONDARY); Cyanotech Corporation (VERIFIED) - state changed; AlgaTechnologies (Algatech), Kibbutz Ketura, Israel (VERIFIED) - CONTRADICTED · R2-G25; DIC Corporation / Earthrise Nutritionals, LLC (VERIFIED); Cyanotech Corporation (VERIFIED); Algatech (AlgaTechnologies Ltd) / Solabia Group (VERIFIED); Earthrise Nutritionals (DIC Corporation) (VERIFIED); Cyanotech Corporation (VERIFIED); Cyanotech Corporation (VERIFIED); Nestlé Health Science (SECONDARY); Abbott Laboratories (Nutrition) (VERIFIED); dsm-firmenich (VERIFIED); BASF Nutrition &amp; Health (VERIFIED); Nestlé Health Science (VERIFIED). 59 register rows on 37 companies named in TARGET_MARKETS; 15 of the rows show a changed state or a contradicted or unconfirmed claim (gold). Row status: VERIFIED 41, SECONDARY 13, UNKNOWN 5.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1641' rx='18' fill='url(#bg)'/>
+<rect width='1200' height='1794' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Target companies: current state (2 of 3)</text>
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Register fact per company; gold = changed or contradicted</text>
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>TARGET COMPANIES</text>
-<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>56 register rows on 36 companies named in TARGET_MARKETS; 15 of the rows show a changed state or a contradicted or</text>
-<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>unconfirmed claim (gold). Row status: VERIFIED 38, SECONDARY 13, UNKNOWN 5.</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>59 register rows on 37 companies named in TARGET_MARKETS; 15 of the rows show a changed state or a contradicted or</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>unconfirmed claim (gold). Row status: VERIFIED 41, SECONDARY 13, UNKNOWN 5.</text>
 <text x='24' y='166' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>company</text>
 <text x='320' y='166' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>current state, as registered</text>
 <text x='866' y='166' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>row status</text>
@@ -60,7 +60,7 @@
 <rect x='867.0' y='598.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
 <text x='888' y='610' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='700'>SECONDARY</text>
 <text x='888' y='630' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-P23</text>
-<text x='24' y='676' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Bioreactors: spirulina, chlorella, microalgae (6)</text>
+<text x='24' y='676' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Bioreactors: spirulina, chlorella, microalgae (8)</text>
 <rect x='20.0' y='686.0' width='1160.0' height='96.0' rx='4' fill='#ffcf5c' fill-opacity='0.11' stroke='#ffcf5c' stroke-width='1.2'/>
 <rect x='20.0' y='686.0' width='5.0' height='96.0' rx='2' fill='#ffcf5c' fill-opacity='1' stroke='none' stroke-width='1'/>
 <text x='36' y='704' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='700'>Cyanotech Corporation</text>
@@ -114,47 +114,62 @@
 <circle cx='873.0' cy='1078.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='888' y='1084' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='888' y='1104' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R13-P04</text>
-<text x='24' y='1170' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Dietary supplements and nutrition ingredients (5)</text>
-<rect x='20.0' y='1180.0' width='1160.0' height='76.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1198' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Nestlé Health Science</text>
-<text x='320' y='1198' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Same as probiotics row: segment folded into integrated Nutrition</text>
-<text x='320' y='1218' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>business; Orgain and Pure Encapsulations cited as strong</text>
-<text x='320' y='1238' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>performers.</text>
-<rect x='867.0' y='1186.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
-<text x='888' y='1198' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='700'>SECONDARY</text>
-<text x='888' y='1218' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P05</text>
-<text x='36' y='1274' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Abbott Laboratories</text>
-<text x='36' y='1294' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(Nutrition)</text>
-<text x='320' y='1274' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Nutrition is one of four segments; FY2025 Nutrition net sales USD</text>
-<text x='320' y='1294' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>8,451 m, approx flat vs 2024.</text>
-<circle cx='873.0' cy='1268.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='888' y='1274' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
-<text x='888' y='1294' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P06</text>
-<rect x='20.0' y='1312.0' width='1160.0' height='56.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>dsm-firmenich</text>
-<text x='320' y='1330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>HNC segment net sales EUR 2,102 m in 2025; Animal Nutrition &amp;</text>
-<text x='320' y='1350' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Health being divested (discontinued ops).</text>
-<circle cx='873.0' cy='1324.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='888' y='1330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
-<text x='888' y='1350' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P07</text>
-<text x='36' y='1386' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>BASF Nutrition &amp; Health</text>
-<text x='320' y='1386' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>A division inside BASF's Nutrition &amp; Care segment (not a standalone</text>
-<text x='320' y='1406' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>segment); sales to third parties EUR 1,744 m in 2025, -11.8%.</text>
-<circle cx='873.0' cy='1380.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='888' y='1386' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
-<text x='888' y='1406' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P08</text>
-<rect x='20.0' y='1424.0' width='1160.0' height='76.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1442' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Nestlé Health Science</text>
-<text x='320' y='1442' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Sales CHF 6,551 million in 2025; Nestlé is integrating it with</text>
-<text x='320' y='1462' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Nutrition into one business and removing its globally managed</text>
-<text x='320' y='1482' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>structure.</text>
-<circle cx='873.0' cy='1436.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='888' y='1442' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
-<text x='888' y='1462' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R13-P13</text>
-<line x1='24.0' y1='1512.0' x2='1176.0' y2='1512.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='1536' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: company, regulator and press pages named in MARKET_PLAYERS.csv rows R1-P14, R1-P17…R1-P19, R10-P16, R10-P23, R13-P02…R13-P04,</text>
-<text x='24' y='1557' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R13-P13, R2-P01, R2-P03, R2-P04, R3-P05…R3-P08; MARKET_GAPS.csv rows R1-G10, R2-G25; retrieved 2026-12-07 and 2026-12-08.</text>
-<text x='24' y='1578' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - row status of each company in MARKET_PLAYERS.csv: VERIFIED: R1-P17, R13-P02…R13-P04, R13-P13, R2-P01, R2-P03,</text>
-<text x='24' y='1599' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R2-P04, R3-P06…R3-P08; SECONDARY: R1-P14, R1-P18, R10-P16, R10-P23, R3-P05; UNKNOWN: R1-P19; gold = state changed, or gap</text>
-<text x='24' y='1620' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>result CONTRADICTED / UNCONFIRMED.</text>
+<rect x='20.0' y='1142.0' width='1160.0' height='76.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1160' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Cyanotech Corporation</text>
+<text x='320' y='1160' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Spirulina / astaxanthin producer; files 10-K, latest XBRL fiscal year</text>
+<text x='320' y='1180' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>ended 2025-03-31 in SEC data. Latest revenue row in R20 figures:</text>
+<text x='320' y='1200' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>R20-001.</text>
+<circle cx='873.0' cy='1154.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='1160' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='1180' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R20-P01</text>
+<text x='36' y='1236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Cyanotech Corporation</text>
+<text x='320' y='1236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Spirulina and astaxanthin producer; net loss in FY2025 and FY2024;</text>
+<text x='320' y='1256' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>outcome loss_making. See R27-106.</text>
+<circle cx='873.0' cy='1230.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='1236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='1256' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R27-P02</text>
+<text x='24' y='1302' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800'>Dietary supplements and nutrition ingredients (5)</text>
+<rect x='20.0' y='1312.0' width='1160.0' height='76.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Nestlé Health Science</text>
+<text x='320' y='1330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Same as probiotics row: segment folded into integrated Nutrition</text>
+<text x='320' y='1350' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>business; Orgain and Pure Encapsulations cited as strong</text>
+<text x='320' y='1370' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>performers.</text>
+<rect x='867.0' y='1318.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
+<text x='888' y='1330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='700'>SECONDARY</text>
+<text x='888' y='1350' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P05</text>
+<text x='36' y='1406' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Abbott Laboratories</text>
+<text x='36' y='1426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(Nutrition)</text>
+<text x='320' y='1406' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Nutrition is one of four segments; FY2025 Nutrition net sales USD</text>
+<text x='320' y='1426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>8,451 m, approx flat vs 2024.</text>
+<circle cx='873.0' cy='1400.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='1406' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='1426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P06</text>
+<rect x='20.0' y='1444.0' width='1160.0' height='56.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1462' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>dsm-firmenich</text>
+<text x='320' y='1462' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>HNC segment net sales EUR 2,102 m in 2025; Animal Nutrition &amp;</text>
+<text x='320' y='1482' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Health being divested (discontinued ops).</text>
+<circle cx='873.0' cy='1456.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='1462' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='1482' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P07</text>
+<text x='36' y='1518' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>BASF Nutrition &amp; Health</text>
+<text x='320' y='1518' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>A division inside BASF's Nutrition &amp; Care segment (not a standalone</text>
+<text x='320' y='1538' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>segment); sales to third parties EUR 1,744 m in 2025, -11.8%.</text>
+<circle cx='873.0' cy='1512.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='1518' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='1538' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R3-P08</text>
+<rect x='20.0' y='1556.0' width='1160.0' height='76.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1574' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Nestlé Health Science</text>
+<text x='320' y='1574' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Sales CHF 6,551 million in 2025; Nestlé is integrating it with</text>
+<text x='320' y='1594' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Nutrition into one business and removing its globally managed</text>
+<text x='320' y='1614' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>structure.</text>
+<circle cx='873.0' cy='1568.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='888' y='1574' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='888' y='1594' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R13-P13</text>
+<line x1='24.0' y1='1644.0' x2='1176.0' y2='1644.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1668' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: company, regulator and press pages named in MARKET_PLAYERS.csv rows R1-P14, R1-P17…R1-P19, R10-P16, R10-P23, R13-P02…R13-P04,</text>
+<text x='24' y='1689' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R13-P13, R2-P01, R2-P03, R2-P04, R20-P01, R27-P02, R3-P05…R3-P08; MARKET_GAPS.csv rows R1-G10, R2-G25; retrieved 2026-12-07 and</text>
+<text x='24' y='1710' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08.</text>
+<text x='24' y='1731' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - row status of each company in MARKET_PLAYERS.csv: VERIFIED: R1-P17, R13-P02…R13-P04, R13-P13, R2-P01, R2-P03,</text>
+<text x='24' y='1752' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R2-P04, R20-P01, R27-P02, R3-P06…R3-P08; SECONDARY: R1-P14, R1-P18, R10-P16, R10-P23, R3-P05; UNKNOWN: R1-P19; gold = state</text>
+<text x='24' y='1773' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>changed, or gap result CONTRADICTED / UNCONFIRMED.</text>
 </svg>

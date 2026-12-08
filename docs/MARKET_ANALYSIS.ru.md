@@ -31,15 +31,15 @@ ASRP — центр экосистемы, поэтому у него много 
 <!-- gen:counts -->
 | Статус | Строк |
 |---|---|
-| VERIFIED | 1701 |
-| SECONDARY | 146 |
+| VERIFIED | 1688 |
+| SECONDARY | 154 |
 | THIRD-PARTY ESTIMATE | 186 |
 | PUBLIC BUT OLD | 15 |
 | NOT DISCLOSED | 7 |
-| **Всего цифр** | **2055** |
+| **Всего цифр** | **2050** |
 | Ключевые игроки | 418 |
 | Пробелы и непроверенные заявления | 342 |
-| Противоположные точки зрения (оптимистичных / смешанных / скептических: 53 / 27 / 76) | 156 |
+| Противоположные точки зрения (оптимистичных / смешанных / скептических: 52 / 27 / 76) | 155 |
 | Производные строки (скрипт) | 83 |
 <!-- /gen -->
 
@@ -62,7 +62,7 @@ ASRP — центр экосистемы, поэтому у него много 
 | [Грибы и микопротеин](market/VERTICALS.ru.md#грибы-и-микопротеин) | контекстный | $922 million (2025-2026 season) `R1-026` | оценка размера рынка: USDA NASS / US mushroom crop | **VERIFIED** | 18 / 2 / 2 / 0 | 7 |
 | [Биореакторы: спирулина, хлорелла, микроводоросли](market/VERTICALS.ru.md#биореакторы-спирулина-хлорелла-микроводоросли) | основной | approximately 64 000 tonnes (2020) `R2-007` | производство: FAO / world microalgae cultivation | **VERIFIED** | 42 / 6 / 9 / 1 | 13 |
 | [Фарма и биопроизводство](market/VERTICALS.ru.md#фарма-и-биопроизводство) | контекстный | $2.6Tn (by 2030 (forecast)) `R3-001` | прогноз: IQVIA Institute / global medicines | **VERIFIED** | 22 / 2 / 5 / 0 | 5 |
-| [БАД и нутриентные ингредиенты](market/VERTICALS.ru.md#бад-и-нутриентные-ингредиенты) | основной | USD 209.5 billion (2025) `R3-010` | оценка размера рынка: Grand View Research / global dietary supplements | **THIRD-PARTY ESTIMATE** | 111 / 5 / 6 / 0 | 13 |
+| [БАД и нутриентные ингредиенты](market/VERTICALS.ru.md#бад-и-нутриентные-ингредиенты) | основной | USD 209.5 billion (2025) `R3-010` | оценка размера рынка: Grand View Research / global dietary supplements | **THIRD-PARTY ESTIMATE** | 109 / 7 / 6 / 0 | 13 |
 | [Пробиотики](market/VERTICALS.ru.md#пробиотики) | основной | USD 76.59 billion (2025) `R3-020` | оценка размера рынка: MarketsandMarkets / global probiotics | **THIRD-PARTY ESTIMATE** | 82 / 7 / 2 / 1 | 13 |
 | [Нейротехнологии, нейроинтерфейсы и биогибридные вычисления](market/VERTICALS.ru.md#нейротехнологии-нейроинтерфейсы-и-биогибридные-вычисления) | основной | $7.3 billion (2020) `R5-001` | поток инвестиций: UNESCO / global neurotechnology sector | **VERIFIED** | 74 / 7 / 10 / 3 | 17 |
 | [Функциональные напитки для ЖКТ](market/VERTICALS.ru.md#функциональные-напитки-для-жкт) | основной | USD 4.8 billion (2025) `R3-036` | оценка размера рынка: Grand View Research / global kombucha | **THIRD-PARTY ESTIMATE** | 24 / 11 / 5 / 0 | 7 |
@@ -77,7 +77,7 @@ ASRP — центр экосистемы, поэтому у него много 
 <!-- gen:summary_ecosystem -->
 | Рынок | Глубина | Опорная цифра (как в источнике) | Что это за величина | Статус | V / S / T / прочие | Пробелы |
 |---|---|---|---|---|---|---|
-| [Онлайн-образование](market/ECOSYSTEM_DIRECTIONS.ru.md#онлайн-образование) | основной | $757.5 million (FY2025) `R7-023` | выручка компании: Coursera, Inc. | **VERIFIED** | 124 / 14 / 14 / 3 | 19 |
+| [Онлайн-образование](market/ECOSYSTEM_DIRECTIONS.ru.md#онлайн-образование) | основной | $757.5 million (FY2025) `R7-023` | выручка компании: Coursera, Inc. | **VERIFIED** | 115 / 20 / 14 / 3 | 19 |
 | [Научное издательство](market/ECOSYSTEM_DIRECTIONS.ru.md#научное-издательство) | основной | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047` | выручка сегмента: RELX / Elsevier (STM segment) | **VERIFIED** | 54 / 2 / 0 / 0 | 11 |
 | [Цифровые медиа и реклама](market/ECOSYSTEM_DIRECTIONS.ru.md#цифровые-медиа-и-реклама) | основной | $294.6 billion (2025 calendar) `R7-007` | оценка размера рынка: IAB / PwC US internet advertising | **VERIFIED** | 57 / 4 / 5 / 1 | 10 |
 | [Прогнозирование и рынки предсказаний](market/ECOSYSTEM_DIRECTIONS.ru.md#прогнозирование-и-рынки-предсказаний) | основной | exceeded $40 billion (CY2025) `R6-029` | GMV / объём сделок: Kalshi + Polymarket (combined) | **THIRD-PARTY ESTIMATE** | 34 / 2 / 2 / 0 | 10 |
@@ -91,7 +91,7 @@ ASRP — центр экосистемы, поэтому у него много 
 | [Велнес-носимые устройства и кристаллы](market/ECOSYSTEM_DIRECTIONS.ru.md#велнес-носимые-устройства-и-кристаллы) | основной | 2,357,000 (fiscal year ended 202…) `R5-027` | выручка сегмента: Garmin Ltd. | **VERIFIED** | 117 / 3 / 10 / 2 | 13 |
 | [NFT, токенизированные активы и выпуск токенов](market/ECOSYSTEM_DIRECTIONS.ru.md#nft-токенизированные-активы-и-выпуск-токенов) | основной | about $5.63 billion (2025) `R9-005` | GMV / объём сделок: CryptoSlam / global NFT market | **SECONDARY** | 114 / 13 / 7 / 1 | 16 |
 | [Биоматериалы и мода](market/ECOSYSTEM_DIRECTIONS.ru.md#биоматериалы-и-мода) | основной | €364 billion (2024) `R9-026` | оценка размера рынка: Bain & Company / Altagamma | **THIRD-PARTY ESTIMATE** | 15 / 4 / 8 / 0 | 11 |
-| [Электронная коммерция и краудфандинг](market/ECOSYSTEM_DIRECTIONS.ru.md#электронная-коммерция-и-краудфандинг) | основной | $378.4 billion (FY2025) `R9-039` | GMV / объём сделок: Shopify Inc. | **VERIFIED** | 80 / 2 / 0 / 4 | 14 |
+| [Электронная коммерция и краудфандинг](market/ECOSYSTEM_DIRECTIONS.ru.md#электронная-коммерция-и-краудфандинг) | основной | $378.4 billion (FY2025) `R9-039` | GMV / объём сделок: Shopify Inc. | **VERIFIED** | 78 / 2 / 0 / 4 | 14 |
 | [Премиальный шоколад и какао](market/ECOSYSTEM_DIRECTIONS.ru.md#премиальный-шоколад-и-какао) | контекстный | USD 32.9 billion (2025) `R4-110` | оценка размера рынка: Grand View Research | **THIRD-PARTY ESTIMATE** | 88 / 2 / 13 / 0 | 10 |
 <!-- /gen -->
 

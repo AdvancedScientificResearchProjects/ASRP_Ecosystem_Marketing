@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1629" width="1200" height="1629" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1650" width="1200" height="1650" role="img" aria-labelledby="t d">
 <title id="t">Cultivated meat: investment, approvals, cost</title>
-<desc id="d">Cultivated meat: investment, approvals, cost. Private investment fell 46.8%, from $139 M in 2024 to $73.9 M in 2025 (D01), and the company count went from 155 to 142; 7 companies are cleared to sell and 3 sell consistently. Modelled production cost: $6.43/kg (SECONDARY) and $6.2/lb (VERIFIED). </desc>
+<desc id="d">Cultivated meat: investment, approvals, cost. Private investment fell 46.8%, from $139 M in 2024 to $73.9 M in 2025 (D01), and the company count went from 155 to 142; 7 companies are cleared to sell and 3 sell consistently. Modelled production cost: $6.43/kg (VERIFIED) and $6.2/lb (VERIFIED). </desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1629' rx='18' fill='url(#bg)'/>
+<rect width='1200' height='1650' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Cultivated meat: investment, approvals, cost</text>
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Each panel has its own unit and its own scale</text>
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>SOURCED FIGURES</text>
 <text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Private investment fell 46.8%, from $139 M in 2024 to $73.9 M in 2025 (D01), and the company count went from 155 to</text>
-<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>142; 7 companies are cleared to sell and 3 sell consistently. Modelled production cost: $6.43/kg (SECONDARY) and $6.2/lb</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>142; 7 companies are cleared to sell and 3 sell consistently. Modelled production cost: $6.43/kg (VERIFIED) and $6.2/lb</text>
 <text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>(VERIFIED).</text>
 <rect x='24' y='178' width='760.0' height='306' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
 <text x='42' y='210' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Private investment in cultivated meat and seafood, per year</text>
@@ -93,7 +93,7 @@
 <text x='814.0' y='966' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>CE Delft model, lowest scenario</text>
 <text x='814.0' y='1016' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>$6.43/kg</text>
 <text x='814.0' y='1034' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-047 · 2030s, full-scale plant ·</text>
-<text x='814.0' y='1055' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>SECONDARY</text>
+<text x='814.0' y='1055' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <text x='814.0' y='1100' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Pasitka et al., 50,000 L perfusion plant</text>
 <text x='814.0' y='1150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>$6.2/lb</text>
 <text x='814.0' y='1168' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-048 · theoretical facility · VERIFIED</text>
@@ -104,11 +104,12 @@
 <text x='814.0' y='1301' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Share of cultivated-meat production cost</text>
 <text x='814.0' y='1322' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>from cell culture medium (baseline) ·</text>
 <text x='814.0' y='1343' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-046 · baseline, current technology ·</text>
-<text x='814.0' y='1364' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>SECONDARY</text>
+<text x='814.0' y='1364' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <line x1='24.0' y1='1500.0' x2='1176.0' y2='1500.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
 <text x='24' y='1524' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: Good Food Institute; Food Standards Australia New Zealand; European Food Safety Authority; UK Food Standards Agency; Good Food Institute</text>
-<text x='24' y='1545' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(reporting SFA guidance); CE Delft; Nature Food (rows R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041, R10-046…R10-048); derived</text>
-<text x='24' y='1566' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>D01; retrieved 2026-12-07 and 2026-12-08.</text>
-<text x='24' y='1587' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - by row status: VERIFIED: R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-040, R10-048; SECONDARY: R10-041,</text>
-<text x='24' y='1608' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R10-046, R10-047; D01: VERIFIED inputs.</text>
+<text x='24' y='1545' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(reporting SFA guidance); CE Delft (techno-economic assessment); Nature Food; CE Delft (techno-economic assessment, commissioned by GFI and</text>
+<text x='24' y='1566' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>others) (rows R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041, R10-046…R10-048); derived D01; retrieved 2026-12-07 and</text>
+<text x='24' y='1587' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08.</text>
+<text x='24' y='1608' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - by row status: VERIFIED: R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-040, R10-046…R10-048; SECONDARY:</text>
+<text x='24' y='1629' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R10-041; D01: VERIFIED inputs.</text>
 </svg>

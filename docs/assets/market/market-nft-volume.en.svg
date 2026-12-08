@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 784" width="1200" height="784" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 805" width="1200" height="805" role="img" aria-labelledby="t d">
 <title id="t">NFT market by year</title>
-<desc id="d">NFT market by year. CryptoSlam sales volume: $15.7 B in 2021, $23.7 B in 2022, $8.7 B in 2023, $8.83 B in 2024, $5.63 B in 2025. DappRadar trading volume: $25.1 B in 2021, $24.7 B in 2022, $16.8 B in 2023, $13.7 B in 2024. Repository claims: peak $25 B in 2021 and $10 B now.</desc>
+<desc id="d">NFT market by year. CryptoSlam sales volume: $15.7 B in 2021, $23.7 B in 2022, $8.7 B in 2023, $8.83 B in 2024, $5.63 B in 2025. DappRadar trading volume: $25.1 B in 2021, $25 B in 2022, $16.8 B in 2023, $13.7 B in 2024. Repository claims: peak $25 B in 2021 and $10 B now.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='784' rx='18' fill='url(#bg)'/>
+<rect width='1200' height='805' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>NFT market by year</text>
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Annual volume, USD billion; two trackers, two definitions</text>
@@ -37,8 +37,8 @@
 <text x='409.0' y='632' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2022</text>
 <rect x='340.0' y='290.0' width='72.0' height='316.0' rx='3' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='376.0' y='282.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='middle' font-weight='800'>23.7</text>
-<path d='M456.0,267.7 L465.0,276.7 L456.0,285.7 L447.0,276.7 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<text x='456.0' y='256.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='middle' font-weight='800'>24.7</text>
+<path d='M456.0,263.7 L465.0,272.7 L456.0,281.7 L447.0,272.7 Z' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
+<text x='456.0' y='252.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='middle' font-weight='800'>25</text>
 <text x='615.0' y='632' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>2023</text>
 <rect x='546.0' y='490.0' width='72.0' height='116.0' rx='3' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='582.0' y='482.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='middle' font-weight='800'>8.7</text>
@@ -62,7 +62,8 @@
 <text x='932.0' y='460.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>~$10 B</text>
 <text x='24' y='672' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>DappRadar later restated 2022 to $57.2 B (R9-008, SECONDARY); not drawn: the definition changed.</text>
 <line x1='24.0' y1='697.0' x2='1176.0' y2='697.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='721' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: Cointelegraph (citing CryptoSlam); Decrypt (citing DappRadar); The Block (citing DappRadar) (rows R9-001…R9-010); repository claims C03,</text>
-<text x='24' y='742' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C04; retrieved 2026-12-07.</text>
-<text x='24' y='763' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - tracker figures by row status: SECONDARY: R9-001…R9-010; repository claims C03, C04 are not sourced.</text>
+<text x='24' y='721' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: Cointelegraph (citing CryptoSlam); Decrypt (citing DappRadar); DappRadar; The Block (citing DappRadar) (rows R9-001…R9-010); repository</text>
+<text x='24' y='742' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>claims C03, C04; retrieved 2026-12-07 and 2026-12-08.</text>
+<text x='24' y='763' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - tracker figures by row status: VERIFIED: R9-007; SECONDARY: R9-001…R9-006, R9-008…R9-010; repository claims C03, C04</text>
+<text x='24' y='784' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>are not sourced.</text>
 </svg>

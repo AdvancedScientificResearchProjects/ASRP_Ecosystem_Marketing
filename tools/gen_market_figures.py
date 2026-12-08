@@ -2152,7 +2152,9 @@ def fig_wearables(lang):
     ctx = Ctx()
     g = ctx.g
     mk = "cognitive_wearables_crystals"
-    prices = [r for r in FIG.values() if r["market_id"] == mk and r["basis"] == "price"]
+    # rows of the browser round (R17 and later) are not drawn here yet: this figure is rebuilt with the round-3 texts
+    prices = [r for r in FIG.values() if r["market_id"] == mk and r["basis"] == "price"
+              and int(r["id"].split("-")[0][1:]) <= 16]
     if not prices:
         raise SystemExit("no price rows in %s" % mk)
     monthly = [r for r in prices if r["unit"].endswith(" per month")]
@@ -2469,7 +2471,8 @@ def fig_gaps(lang):
     for c_ in per.values():
         allc.update(c_)
     others = sorted({r["result"] for r in GAP.values() if gap_class(r["result"]) == "other"})
-    VL = md.load("MARKET_VERIFICATION_LOG.csv")
+    # round-3 verdicts are not drawn here yet: this figure is rebuilt with the round-3 texts
+    VL = [r for r in md.load("MARKET_VERIFICATION_LOG.csv") if not r["note"].startswith("[round 3]")]
     for r in VL:
         r["rnd"] = 2 if r["note"].startswith("[round 2]") else 1
         r["kind"] = "view" if VIEW_ID.match(r["id"]) else "fig"

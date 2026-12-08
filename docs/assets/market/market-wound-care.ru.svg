@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1794" width="1200" height="1794" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1773" width="1200" height="1773" role="img" aria-labelledby="t d">
 <title id="t">Уход за ранами: выручка лидеров и расходы Medicare</title>
 <desc id="d">Уход за ранами: выручка лидеров и расходы Medicare. Выручка сегментов: Solventum (ex-3M Health Care) 1 883 млн $, Smith+Nephew plc 1 793 млн $, Convatec Group 753 млн $; середина собственного прогноза Organogenesis на 2026 год на 31,6 % ниже выручки 2025 года, у MiMedx - на 16,5 % (D33, D34); агентства оценивают рынок современных перевязочных средств от 11,7 млрд $ до 12,1 млрд $ - это сегменты и оценки, а не размер рынка. </desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1794' rx='18' fill='url(#bg)'/>
+<rect width='1200' height='1773' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Уход за ранами: выручка лидеров и расходы Medicare</text>
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Сегменты, оценки и бюджет плательщика; не размер рынка</text>
@@ -30,20 +30,20 @@
 <text x='624.0' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка компаний и их собственный прогноз</text>
 <text x='624.0' y='252' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>млн $; выручка компании целиком; своя шкала</text>
 <text x='624.0' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Organogenesis Holdings</text>
-<text x='624.0' y='315' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R6-018 · 2025 ф. г. · SECONDARY</text>
+<text x='624.0' y='315' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R6-018 · 2025 ф. г. · VERIFIED</text>
 <rect x='624.0' y='336.0' width='377.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='1011.8' y='354' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>563 млн $</text>
 <text x='624.0' y='390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Organogenesis Holdings: прогноз на 2026</text>
-<text x='624.0' y='412' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R6-019 · прогноз компании на 2026 ф. г. · SECONDARY</text>
+<text x='624.0' y='412' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R6-019 · прогноз компании на 2026 ф. г. · VERIFIED</text>
 <rect x='858.9' y='433.0' width='47.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.22' stroke='#4ecdc4' stroke-width='1.6'/>
 <text x='915.9' y='451' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>350–420 млн $</text>
 <text x='624.0' y='473' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Середина прогноза к 2025: -31,6 % (D33)</text>
 <text x='624.0' y='514' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>MiMedx Group</text>
-<text x='624.0' y='536' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R6-020 · 2025 ф. г. · SECONDARY</text>
+<text x='624.0' y='536' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R6-020 · 2025 ф. г. · VERIFIED</text>
 <rect x='624.0' y='557.0' width='281.2' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='915.2' y='575' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>419 млн $</text>
 <text x='624.0' y='611' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>MiMedx Group: прогноз на 2026</text>
-<text x='624.0' y='633' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R6-021 · прогноз компании на 2026 ф. г. · SECONDARY</text>
+<text x='624.0' y='633' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R6-021 · прогноз компании на 2026 ф. г. · VERIFIED</text>
 <rect x='852.2' y='654.0' width='13.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.22' stroke='#4ecdc4' stroke-width='1.6'/>
 <text x='875.6' y='672' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>340–360 млн $</text>
 <text x='624.0' y='694' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Середина прогноза к 2025: -16,5 % (D34)</text>
@@ -129,11 +129,10 @@
 <text x='818.0' y='1429' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>панель не даёт размер рынка ухода за</text>
 <text x='818.0' y='1450' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>ранами, и панели не суммируются.</text>
 <line x1='24.0' y1='1623.0' x2='1176.0' y2='1623.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='1647' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: Smith+Nephew plc; Solventum Corp.; Convatec Group plc; Organogenesis Holdings Inc.; Organogenesis Holdings Inc. (перепечатка); MiMedx</text>
-<text x='24' y='1668' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Group; MiMedx Group (перепечатка); Centers for Medicare &amp; Medicaid Services; Mölnlycke Health Care; Coloplast A/S; IMARC Group; P&amp;S Intelligence;</text>
-<text x='24' y='1689' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Grand View Research (сводка результатов поиска) (строки R11-015, R11-018, R11-021…R11-024, R11-026…R11-028, R6-008, R6-013, R6-015,</text>
-<text x='24' y='1710' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R6-018…R6-021, R6-023); расчёт D33, D34, D72; получено 2026-12-07 и 2026-12-08.</text>
-<text x='24' y='1731' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - по статусу строк: VERIFIED: R11-022…R11-024, R11-026…R11-028, R6-008, R6-013, R6-015, R6-023; SECONDARY: R11-021,</text>
-<text x='24' y='1752' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R6-018…R6-021; THIRD-PARTY ESTIMATE: R11-015, R11-018; D33, D34: SECONDARY исходные данные; D72: VERIFIED исходные</text>
-<text x='24' y='1773' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>данные.</text>
+<text x='24' y='1647' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: Smith+Nephew plc; Solventum Corp.; Convatec Group plc; Organogenesis Holdings Inc.; MIMEDX Group, Inc.; Centers for Medicare &amp; Medicaid</text>
+<text x='24' y='1668' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Services; Mölnlycke Health Care; Coloplast A/S; IMARC Group; P&amp;S Intelligence; Grand View Research (сводка результатов поиска) (строки R11-015,</text>
+<text x='24' y='1689' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R11-018, R11-021…R11-024, R11-026…R11-028, R6-008, R6-013, R6-015, R6-018…R6-021, R6-023); расчёт D33, D34, D72; получено</text>
+<text x='24' y='1710' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-07 и 2026-12-08.</text>
+<text x='24' y='1731' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - по статусу строк: VERIFIED: R11-022…R11-024, R11-026…R11-028, R6-008, R6-013, R6-015, R6-018…R6-021, R6-023;</text>
+<text x='24' y='1752' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>SECONDARY: R11-021; THIRD-PARTY ESTIMATE: R11-015, R11-018; D33, D34, D72: VERIFIED исходные данные.</text>
 </svg>
