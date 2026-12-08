@@ -68,14 +68,26 @@ The players register records, for each company, whether it is known to be profit
 
 Several debates draw on the same funding and market-entry rules. They are listed once here and referred to below.
 
+<details><summary><b>Routes by jurisdiction — 4 entries</b></summary>
+
 - **United States.** Small-business research grants (the SBIR and STTR programmes) pay up to $335,937 in Phase I [R11-001] and $2,239,578 in Phase II [R11-002], but the company must be owned and controlled by US citizens or permanent residents [R22-125] and the work must be done in the United States [R29-012]. Whether the Florida company meets the ownership test was not established. Two routes do not depend on US ownership: DARPA's Defense Sciences Office accepts proposals from non-US sources [R29-046, R29-V01], and the NIH treats foreign organisations like domestic ones for its general grants [R29-045]. In FY2025, 0.13 of competing NIH research project grant applications were funded [R22-151].
 - **United Kingdom.** Innovate UK funding requires a Companies House registration number [R29-017], so it depends on the UK entity's reinstatement; its usual "Smart" grants are closed to new applications [R29-019]. UK entities can take part in Horizon Europe, the EU research programme [R29-021]. Research and development tax relief is 20% for a trading company [R29-040]. The Seed Enterprise Investment Scheme allows up to £250,000 of investor-relieved equity [R29-016]. The EU's flagship start-up grant, the EIC Accelerator, received 923 full applications at its 1 October 2025 cut-off [R22-078] and, in an evaluation round announced on 17 February 2026 whose cut-off the page does not print, selected 61 companies [R22-081]; the EIC prints no funding rate. A company established in an associated country is eligible on the same terms as one from a Member State [R30-110], and the UK has been associated to Horizon Europe since 1 January 2024 [R29-021]; the EIC page sentence about the UK itself could not be opened [R29-G04].
 - **Kazakhstan.** Science Committee grants require a resident project lead and work done in Kazakhstan [R22-113, R22-115]; it selected 27.7% of applications over 2022-2025 [R22-119]. The Science Fund offers up to 250 000 000 tenge per project [R29-030] but requires an accredited scientific applicant [R29-033], a technology readiness level of 6 or higher [R29-035] and co-financing of not less than 45% of grant amount for an existing company [R29-032]; its 2026-2028 window closed on January 10, 2026 [R29-031]. QazInnovations grants for commercialisation run up to 80 million tenge at stage 2 [R29-024]; stage 1 requires a completed incubation or acceleration programme and either completed research results, an experimental prototype or an initial design (MVP), together with a team, small-business status and at least 10% co-financing [R29-024, R29-025]; it signed 20 of 990 stage-1 applications in 2024 [R29-026]. Astana Hub participant status, which brings tax benefits, needs at least 90% of income from priority activities [R29-009] set by an order on information and communication technologies [R29-010].
 - **The group's own record** (project's claim, `docs/VALUATION.md`): 12 grant applications submitted, 0 awarded.
 
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="../assets/market/market-direction-balance-mobile.en.svg"><img src="../assets/market/market-direction-balance.en.svg" alt="Register rows cited under For and Against for each of the sixteen ecosystem directions, with open items and player rows"></picture>
 
+<details><summary>Figure description</summary>
+
+Per direction, register rows cited under For, under Against and as open items. Online education: 30 / 24 / 4; Scholarly publishing: 22 / 12 / 2; Digital media and advertising: 23 / 13 / 3; Forecasting and prediction markets: 16 / 14 / 5; Blood plasma products and haemostasis: 25 / 13 / 2; Yeast and industrial fermentation: 19 / 7 / 1; Aquaculture and caviar: 11 / 8 / 2; Artificial intelligence: 16 / 9 / 3; Art market: 10 / 11 / 1; Sleep economy and lucid dreaming: 25 / 17 / 3; Wellness economy, workplace wellness and neurofeedback: 29 / 18 / 2; Wellness wearables and crystals: 20 / 16 / 3; NFTs, tokenised assets and token issuance: 28 / 23 / 4; Bio-based materials and fashion: 9 / 9 / 2; E-commerce and crowdfunding: 23 / 16 / 3; Premium chocolate and cocoa: 16 / 10 / 2. 16 directions: 322 register rows cited under For and 220 under Against (per direction, summed). For has more rows in 14 directions, Against in 1, equal in 1. A count of citations is not a measure of the strength of an argument.
+
+</details>
+
 *Distinct register ids cited per direction on this page; a count of citations is not a measure of the strength of an argument. Source: the figure's caption and `figures_manifest.json`.*
+
+[↑ Back to top](#)
 
 ---
 
@@ -113,6 +125,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **Next steps:** (1) record the school's own paid enrolment and 12-month retention, which the registers lack; (2) find a current size for the Russian esoteric and self-development course segment from a primary source [R14-G02]; (3) find a primary benchmark for course completion and conversion [R7-G08].
 
 
+[↑ Back to top](#)
+
 ---
 
 ## 2. Scholarly publishing
@@ -148,6 +162,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **The rows cannot decide:** whether the journal can earn anything. The question here turns on whether "pursuing" means building a credibility layer or a revenue line, and the registers cannot choose between them. No row links fee levels to a journal's age or indexing status, and no route specific to journals was found for any of the three entities.
 - **Next steps:** (1) acceptance into DOAJ or the Web of Science emerging-sources index (the full criteria text is itself only partly read [R14-G08]); (2) a count of external authors willing to pay a fee, which the registers lack; (3) typical output and survival of new independent journals [R14-G09].
 
+
+[↑ Back to top](#)
 
 ---
 
@@ -185,6 +201,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **Next steps:** (1) the channels' own audited statistics and earnings; (2) science-media comparables [R7-G19]; (3) official confirmation of YouTube's monetisation status for Russia [R7-G17] and of Telegram creator economics [R14-G05].
 
 
+[↑ Back to top](#)
+
 ---
 
 ## 4. Forecasting and prediction markets
@@ -220,6 +238,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **The rows cannot decide:** whether GFS forecasts are accurate, which every buyer named in the registers tests first. The question turns on this single fact.
 - **Next steps:** (1) a benchmarked accuracy record for forecasts built on the group's data source [R6-G14]; (2) the size and prices of paid foresight [R6-G13, R14-G14, R18-G01]; (3) the CFTC's final rule, whose comment period closed on July 27, 2026 [R14-045] but whose outcome is not recorded.
 
+
+[↑ Back to top](#)
 
 ---
 
@@ -257,6 +277,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **Next steps:** (1) an independent replication of the coagulation result (no gap row; not sought by the registers); (2) public confirmation from the named partner [R2-G24]; (3) the size of the haemostasis diagnostics segment beyond Sysmex [R15-G17].
 
 
+[↑ Back to top](#)
+
 ---
 
 ## 6. Yeast and industrial fermentation
@@ -292,6 +314,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **The rows cannot decide:** whether the study's effect holds outside a laboratory.
 - **Next steps:** (1) independent replication at pilot scale (not in the registers); (2) one named producer's price or trial terms; (3) a precision-fermentation market size [R15-G23].
 
+
+[↑ Back to top](#)
 
 ---
 
@@ -329,6 +353,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **Next steps:** (1) a hatchery-level result on egg or embryo development (not in the registers); (2) independent production and trade data [R15-G26, R15-G25].
 
 
+[↑ Back to top](#)
+
 ---
 
 ## 8. Artificial intelligence
@@ -364,6 +390,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **The rows cannot decide:** anything about the group's AI work, because it is not specified.
 - **Next steps:** (1) state an AI product, customer and price; (2) confirm on the EIC's own page that UK-established companies are eligible, which the association rule implies [R30-110, R29-021, R29-G04].
 
+
+[↑ Back to top](#)
 
 ---
 
@@ -401,6 +429,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **Next steps:** (1) a validation study comparing scores with sale outcomes (not in the registers); (2) a priced pilot with a gallery; (3) the authentication comparators' pricing [R8-G15].
 
 
+[↑ Back to top](#)
+
 ---
 
 ## 10. Sleep economy and lucid dreaming
@@ -436,6 +466,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **The rows cannot decide:** whether a paid lucid-dreaming offer earns more than free methods, and at what price.
 - **Next steps:** (1) price points and sales of lucid-dreaming apps and courses [R8-G10]; (2) outcomes of earlier dream devices [R8-G08]; (3) a second method-publishing sleep-economy figure [R12-G10].
 
+
+[↑ Back to top](#)
 
 ---
 
@@ -473,6 +505,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **Next steps:** (1) pilot data with outcome measures (not in the registers); (2) the Science Fund's success rate and competitions open to legal entities [R29-G06]; (3) neurofeedback's regulatory status [R8-G14].
 
 
+[↑ Back to top](#)
+
 ---
 
 ## 12. Wellness wearables and crystals
@@ -508,6 +542,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **The rows cannot decide:** whether the stated sales occurred, and whether the crystal has any measurable effect.
 - **Next steps:** (1) results of the crystal study, which the project says is recruiting; (2) sales data for comparable crystal or energy devices [R5-G14, R12-G08]; (3) Kazakhstan's device registration route [R31-G04].
 
+
+[↑ Back to top](#)
 
 ---
 
@@ -545,6 +581,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **Next steps:** (1) a legal opinion or regulator answer on issuance outside an authorised firm [R29-G01, R15-G07]; (2) the share of NFT volume that is wash trading [R15-G02]; (3) Meta's treatment of NFT ads confirmed by a browser read [R25-G04].
 
 
+[↑ Back to top](#)
+
 ---
 
 ## 14. Bio-based materials and fashion
@@ -581,6 +619,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **Next steps:** (1) an independent wear-and-wash test of the material (not in the registers); (2) one designer's sampling agreement; (3) sector funding by year [R15-G11, R9-G12].
 
 
+[↑ Back to top](#)
+
 ---
 
 ## 15. E-commerce and crowdfunding
@@ -616,6 +656,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **The rows cannot decide:** whether Inspira-X is a working product with an audience.
 - **Next steps:** (1) Kickstarter's success distribution for technology projects [R12-G01, R9-G03]; (2) current delivery-failure rates [R12-G03]; (3) a working prototype and a pre-launch audience count (not in the registers).
 
+
+[↑ Back to top](#)
 
 ---
 

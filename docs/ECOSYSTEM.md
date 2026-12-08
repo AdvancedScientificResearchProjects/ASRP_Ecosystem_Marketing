@@ -55,15 +55,33 @@ Two separate views for clarity: **what we have** (taxonomy) and **how money move
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/01-taxonomy-mobile.en.svg"><img src="assets/diagrams/01-taxonomy.en.svg" alt="ASRP Ecosystem Taxonomy"></picture>
 
+<details><summary>Figure description</summary>
+
+Single Sign-On (asrp.tech, arcanum12th) on top, linked to five clusters. Edu and Audience: Arcanum12th (school, bot), YouTube @ASRPtech. Content and Media: ASRP.science (journal), ASRP.media (news and ads). R&amp;D and Patents: UAP reverse engineering, ASRP.drift (PlayOne), ASRP.dance, Hyperbolic Field Studies (plasma, agri, yeast, crystals), Inspira-X, Biophotonic, Body Food System. GMS meta-cluster: GFS, Arcanum12th, ASRP.art, ASRP.exchange / ASRP Market (/stock planned), Kapusta.money. Commerce and Lifestyle: ASRP.fashion, DAAT Crystal (product), ASRPshop planned B2C storefront.
+
+</details>
+
 > **Edu & Audience is also a raw-data source for the ecosystem.** Arcanum12th courses (extrasensory perception, expanded cognitive perception, TORO, bodybuilding, etc.) collect **raw biological data** from enrolled students: genetic analysis, EEG, electrodermal / skin-galvanic response, parasympathetic / autonomic nervous-system metrics, medical workup. Together with the Arcanum12th_BOT dream-and-biosensor stream, these flows feed the analytical layer that produces **scientific publications, GFS forecasts, and GMS consciousness-state tokens**. The clusters are not isolated silos — Edu → R&D → Content & Media → Commerce is a single data-and-revenue pipeline.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/18-data-flow-mobile.en.svg"><img src="assets/diagrams/18-data-flow.en.svg" alt="ASRP Data Flow — Raw Biosignals → Analytics → Outputs"></picture>
+
+<details><summary>Figure description</summary>
+
+Raw-data sources: Arcanum12th courses (extrasensory perception, expanded cognitive perception, TORO, bodybuilding, etc.; students upload on enrolment genetic analysis, EEG, electrodermal GSR, parasympathetic / ANS, medical workup) and Arcanum12th\_BOT (dream journal, biosensor stream, geo-distributed, users worldwide). They send raw biological data and the dream and biosensor stream to the analytical layer (AI classification, pattern matching, Kapustin Dream Match Search AI Model, Banchenko Algorithm Extended). Downstream outputs: scientific publications (ResearchGate and journal articles, 8 canonical works), GFS forecasts (geopolitical, markets, geophysical events; sold B2G, B2B, B2C via ASRP Market) and GMS tokens (Mental Objects on QRL, stable neural patterns EEG / MEG / fMRI, tokenised consciousness states; traded on ASRP.exchange / ASRP Market / stock.asrp.\*). Prediction outcomes go to the Kapusta rating substrate (motivation, stimulation, filtering), which feeds back: promotes contributors, filters low-quality forecasts, motivates biosensors. Documented in the GFS patent.
+
+</details>
 
 > The diagram above shows the **data semantics the taxonomy above does not**: Arcanum12 courses + Arcanum12th_BOT feed the analytical layer → three downstream outputs (publications, GFS forecasts, GMS tokens) → the **Kapusta rating substrate** closes the loop by filtering low-quality forecasts, promoting accurate contributors, and motivating biological sensors (documented in the GFS patent).
 
 ### B. Money flow — who pays for what
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/02-money-flow-mobile.en.svg"><img src="assets/diagrams/02-money-flow.en.svg" alt="Money flow"></picture>
+
+<details><summary>Figure description</summary>
+
+Left: clusters that generate value. Right: who pays. R&amp;D and Patents is paid by B2B (licensing, R&amp;D contracts) and B2G / Defense (DoD, VA, government forecasts). GMS meta-cluster is paid by B2G / Defense and by transaction fees (Kapusta.money). Content and Media is paid by Ads and Affiliate (CPM, CPC, Amazon). Edu and Audience and Commerce and Lifestyle are paid by B2C (courses, subscriptions, products). One dashed data flow: Arcanum12th\_BOT (dream data) feeds biosensor data into GMS.
+
+</details>
 
 > One dashed flow is shown explicitly: the bot supplies biosensor data to R&D (feeding GFS). The full flow chain from research to media and audience lives in the separate [Frequency Ladder](MEDIA_AND_CHANNELS.md) diagram below.
 

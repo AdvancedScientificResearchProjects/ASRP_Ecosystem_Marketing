@@ -22,6 +22,12 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/16-engagement-funnel-mobile.en.svg"><img src="assets/diagrams/16-engagement-funnel.en.svg" alt="Engagement funnel"></picture>
 
+<details><summary>Figure description</summary>
+
+Eight-step funnel in two rows. 1 Reverse engineering (internal competence). 2 Open scientific repo (GitHub + ResearchGate). 3 Peer-preprint publication (preprint / journal). 4 LinkedIn content wave (aligned with target hype). 5 Comment / direct outreach (on target's post). 6 Feedback / inbound (visible signal). 7 Bilateral messaging. 8 Negotiation / contract, the final stage. Two logged cases sit at their current stage, shown as dashed links. Case NSWC IHD (Cardillo), April 2026, LinkedIn comment, feedback pending, at step 6. Case Cortical Labs, 2025-2026, Blood Plasma study, active negotiations, at step 7.
+
+</details>
+
 ### 1. NSWCIHD (U.S. Navy) — April 2026
 
 - *Date observed:* 22 April 2026

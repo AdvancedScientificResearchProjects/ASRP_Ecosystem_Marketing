@@ -160,7 +160,11 @@ def main():
         if not os.path.exists(p):
             errs.append("hub page missing: " + name)
             continue
-        s = nav.strip_nav(re.sub(r"<!-- gen:\w+ -->.*?<!-- /gen -->", "", open(p, encoding="utf-8").read(), flags=re.S))
+        s = open(p, encoding="utf-8").read()
+        # "Figure description" blocks (tools/mobile_pictures.py) hold the text of the figure's own <desc>, copied verbatim from
+        # the SVG; the SVG's numbers are checked where the figure is built (A6, tests/test_mobile.py), so they are left out here
+        s = re.sub(r"\n\n<details><summary>(?:Figure description|Описание рисунка)</summary>\n\n.*?\n\n</details>", "", s, flags=re.S)
+        s = nav.strip_nav(re.sub(r"<!-- gen:\w+ -->.*?<!-- /gen -->", "", s, flags=re.S))
         for n, line in enumerate(s.split("\n"), 1):
             if line.strip() and not line.startswith(("#", "![", "<picture", "<details", "</details", "<summary", "[←", "**English", "**[English")):
                 check_text("%s:%d" % (name, n), re.sub(r"^(\*\*)?\d+\. ", r"\1", line), toks, errs)

@@ -20,14 +20,14 @@ This is the index of the 16 ecosystem directions. Each row links to the market's
 
 One page per market. The markets listed here are the directions of the ecosystem named in the [README](../../README.md) and the [ecosystem map](../ECOSYSTEM.md).
 
-Each market has a page of its own; the table gives the anchor figure with its status as the hub prints it, and links to the market's page.
+Each market has a page of its own; the table gives the anchor figure with its [status](MARKET_METHODOLOGY.md#3-status-vocabulary) as the hub prints it, and links to the market's page.
 
 ## Markets
 
 | Market | Anchor figure, status and counts |
 |---|---|
 | [Online education](markets/education_online.md)<br>core<br>*Gaps:* 20 · *Players:* 26 | $757.5 million (FY2025) `R7-023`<br>company revenue: Coursera, Inc.<br>**VERIFIED**<br>*Figure rows:* 188 verified · 22 secondary · 26 third-party · 3 other |
-| [Scholarly publishing](markets/scholarly_publishing.md)<br>core<br>*Gaps:* 14 · *Players:* 17 | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047`<br>segment revenue: RELX / Elsevier (STM segment)<br>**VERIFIED**<br>*Figure rows:* 68 verified · 26 secondary · 0 third-party · 0 other |
+| [Scholarly publishing](markets/scholarly_publishing.md)<br>core<br>*Gaps:* 14 · *Players:* 17 | Scientific, Technical & Medical 2,624 2,714… (FY2025) `R7-047`<br>segment revenue: RELX / Elsevier (STM segment)<br>**VERIFIED**<br>*Figure rows:* 68 verified · 26 secondary · 0 third-party · 0 other |
 | [Digital media and advertising](markets/digital_media_ads.md)<br>core<br>*Gaps:* 12 · *Players:* 14 | $294.6 billion (2025 calendar) `R7-007`<br>market size estimate: IAB / PwC US internet advertising<br>**VERIFIED**<br>*Figure rows:* 66 verified · 4 secondary · 5 third-party · 1 other |
 | [Forecasting and prediction markets](markets/forecasting_prediction.md)<br>core<br>*Gaps:* 11 · *Players:* 19 | exceeded $40 billion (CY2025) `R6-029`<br>GMV / traded volume: Kalshi + Polymarket (KPMG; origin not stated)<br>**SECONDARY**<br>*Figure rows:* 37 verified · 6 secondary · 1 third-party · 0 other |
 | [Blood plasma products and haemostasis](markets/blood_plasma_biomed.md)<br>core<br>*Gaps:* 13 · *Players:* 12 | $11.4 billion (fiscal year ended…) `R2-041`<br>segment revenue: CSL Limited - CSL Behring<br>**VERIFIED**<br>*Figure rows:* 42 verified · 0 secondary · 5 third-party · 1 other |
@@ -37,7 +37,7 @@ Each market has a page of its own; the table gives the anchor figure with its st
 | [Art market](markets/art_market.md)<br>context<br>*Gaps:* 8 · *Players:* 8 | $59.6 billion (calendar 2025) `R8-001`<br>market size estimate: Art Basel & UBS / Arts Economics - global art and…<br>**VERIFIED**<br>*Figure rows:* 46 verified · 0 secondary · 0 third-party · 0 other |
 | [Sleep economy and lucid dreaming](markets/sleep_dream_economy.md)<br>core<br>*Gaps:* 16 · *Players:* 16 | $120.3 billion (2025) `R8-034`<br>market size estimate: Global Wellness Institute (Monitor 2026) - see…<br>**VERIFIED**<br>*Figure rows:* 118 verified · 55 secondary · 6 third-party · 3 other |
 | [Wellness economy, workplace wellness, neurofeedback](markets/wellness_corporate.md)<br>core<br>*Gaps:* 12 · *Players:* 12 | $7.5 trillion (2025) `R8-013`<br>market size estimate: Global Wellness Institute - Global Wellness Economy…<br>**VERIFIED**<br>*Figure rows:* 134 verified · 1 secondary · 4 third-party · 1 other |
-| [Wellness wearables and crystals](markets/cognitive_wearables_crystals.md)<br>core<br>*Gaps:* 17 · *Players:* 22 | 2,357,000 (fiscal year ended…) `R5-027`<br>segment revenue: Garmin Ltd.<br>**VERIFIED**<br>*Figure rows:* 167 verified · 3 secondary · 10 third-party · 3 other |
+| [Wellness wearables and crystals](markets/cognitive_wearables_crystals.md)<br>core<br>*Gaps:* 17 · *Players:* 22 | 2,357,000 million USD (fiscal year ended…) `R5-027`<br>segment revenue: Garmin Ltd.<br>**VERIFIED**<br>*Figure rows:* 167 verified · 3 secondary · 10 third-party · 3 other |
 | [NFTs, tokenised assets and token issuance](markets/tokens_nft_crypto.md)<br>core<br>*Gaps:* 19 · *Players:* 16 | about $5.63 billion (2025) `R9-005`<br>GMV / traded volume: CryptoSlam / global NFT market<br>**SECONDARY**<br>*Figure rows:* 144 verified · 13 secondary · 8 third-party · 1 other |
 | [Bio-based materials and fashion](markets/biomaterials_fashion.md)<br>core<br>*Gaps:* 11 · *Players:* 7 | €364 billion (2024) `R9-026`<br>market size estimate: Bain & Company / Altagamma<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 19 verified · 4 secondary · 8 third-party · 0 other |
 | [E-commerce and crowdfunding](markets/ecommerce_crowdfunding.md)<br>core<br>*Gaps:* 19 · *Players:* 15 | $378.4 billion (FY2025) `R9-039`<br>GMV / traded volume: Shopify Inc.<br>**VERIFIED**<br>*Figure rows:* 116 verified · 2 secondary · 0 third-party · 4 other |

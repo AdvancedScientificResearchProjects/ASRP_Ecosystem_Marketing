@@ -70,6 +70,12 @@ See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publica
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/03-accreditations-timeline-mobile.en.svg"><img src="assets/diagrams/03-accreditations-timeline.en.svg" alt="Accreditations &amp; epochs timeline"></picture>
 
+<details><summary>Figure description</summary>
+
+ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) \| 28 Feb 2018, FL LLC name change \| 27 Jan 2024, KZ TOO filed (Baikonur) \| 10 Jun 2025, FL LLC reinstated \| 28 Feb 2026, FL LLC 2026 report + address change. Patent / Copyright: 2024, US Copyright · BFS \| 27 Nov 2024, Kazpatent · GFS \| 20 Sep 2025, Kazpatent · Inspira-X \| 8 Nov 2025, Kazpatent · Fractal + Biophotonic \| 2026, Kazpatent · ASRP.art PCT \| 24 Mar 2026, Kazpatent · ASRP.drift. Paper / preprint: Jan 2024, Preprint · Dream Sync \| 2024, Peer-review · ASRP.drift \| Oct 2024, Whitepaper · GMS/GFS \| Jan 2025, Journal pub. · JIBF. Accreditation: 22 Aug 2025, Tesla Business Program \| 16 Sep 2025, DARPA BAA accredited. Event: 11 Sep 2025, Theta Hackathon · Berlin \| Nov 2025, AstanaHub · Industry 4.0 Pitch. OSF preregistration: Apr 2026, OSF · Yeast preregistration.
+
+</details>
+
 ---
 
 ## Evidence status

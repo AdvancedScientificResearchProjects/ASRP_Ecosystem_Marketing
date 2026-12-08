@@ -18,6 +18,12 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-mobile.ru.svg"><img src="assets/diagrams/07-frequency-ladder.ru.svg" alt="Частотная лестница контента"></picture>
 
+<details><summary>Описание рисунка</summary>
+
+Частотная лестница контента. ASRP.science: Рецензируемая статья, 1K читателей; ASRP.media: Научпоп-статья, 100K читателей; YouTube @ASRPtech: Видео-разбор, 1M зрителей; TikTok / Shorts / Reels: 30-сек хук, 10M просмотров; Arcanum12th\_BOT: Вход в воронку; Arcanum12th.education: Курс. Партнёрская продажа (Баннеры партнёров Amazon).
+
+</details>
+
 - Журнал строит доверие.
 - Медиа переводит для массовой аудитории.
 - YouTube даёт глубину + монетизацию.
@@ -33,6 +39,12 @@
 **Не один канал — одна система.** Медиа-поверхность ASRP — это не набор независимых аккаунтов, а **кросс-платформенный контент-завод**, в котором у каждого проекта (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money, BFS) своё присутствие на каждой доступной платформе, а каналы оркестрированы под общую воронку открытия и монетизации.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/17-media-strategy-mobile.ru.svg"><img src="assets/diagrams/17-media-strategy.ru.svg" alt="Медиа-стратегия ASRP — единый контент-завод"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Исходные ассеты (1 исследовательское событие, 1 съёмка, 1 публикация: исследовательское событие, релиз продукта, веха / съёмка) поступают в слой AI-производства (класс Vidrush): текстовый промпт, сценарий, футаж, голос + SFX, таймлайн монтажа через чат. Он передаёт результат мультиплатформенному паблишеру (класс DOHOO): 1 исходный ассет превращается в ≈11 платформенных единиц (7 видеокласса + 4 текстового, автоматически). Видеоединицы, 7 штук: Pinterest Video, YouTube Shorts, Instagram Reels, Threads Video, LinkedIn Video, Facebook Reels, TikTok. Текстовые, 4 штуки через Video-to-Text и ChatGPT: посты и группы Facebook, Telegram, текстовые посты Threads, блоги проектов на WordPress. Параллельные треки с ручной курацией, не входящие в автоматический веер, получают исходные ассеты: длинное видео на YouTube и VK Video; длинные тексты на Medium, ASRP.science, X (Twitter) и VK; длинные посты LinkedIn. Единицы веера и параллельные треки питают слой открытия: автоматизация Pinterest, открытие на платформах, классическое SEO, AI-SEO (LLM). Открытие ведёт в воронку монетизации: asrp.tech и поддомены проектов, ASRPshop (планируемая B2C-витрина), платные курсы Arcanum12th и сертификация, партнёрские баннеры ASRP.media, ASRP.exchange / ASRP Market / stock.asrp.\*, прямые B2B / B2G-каналы. Длинные посты LinkedIn идут в воронку и напрямую как B2B direct.
+
+</details>
 
 ### Конвейер контент-завода
 

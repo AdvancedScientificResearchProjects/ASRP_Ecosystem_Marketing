@@ -127,6 +127,28 @@ class MarketTest(unittest.TestCase):
                 self.assertTrue(os.path.exists(os.path.join(d, twin)), "missing language twin for " + name)
                 self.assertIn(twin, read("docs/market/" + name).split("\n")[0], "no language switch on line 1 of " + name)
 
+    def test_unit_is_added_only_where_the_value_text_lacks_it(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import market_units as mu
+        row = lambda vt, unit: {"value_text": vt, "unit": unit}
+        self.assertEqual(mu.unit_suffix(row("13", "USD billion"), "en"), " billion USD")
+        self.assertEqual(mu.unit_suffix(row("13", "USD billion"), "ru"), " млрд долл. США")
+        self.assertEqual(mu.unit_suffix(row("$17,401", "USD million"), "en"), " million")
+        self.assertEqual(mu.unit_suffix(row("$17.4 billion", "USD billion"), "en"), "")
+        self.assertEqual(mu.unit_suffix(row("790.6B", "JPY billion"), "en"), " JPY")
+        self.assertEqual(mu.unit_suffix(row("167.29 亿元", "CNY hundred million (= CNY 16.729 billion)"), "en"), "")
+        self.assertEqual(mu.unit_suffix(row("2.62", "USD per kg"), "ru"), " долл. США за кг")
+        self.assertEqual(mu.unit_suffix(row("46", "count"), "en"), "")
+        self.assertEqual(mu.unit_suffix(row("a rule", "text"), "en"), "")
+
+    def test_added_units_bring_no_digit(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import market_data as md
+        import market_units as mu
+        for r in md.load("MARKET_SOURCE_CACHE.csv"):
+            for lang in ("en", "ru"):
+                self.assertNotRegex(mu.unit_suffix(r, lang), r"\d", r["id"])
+
 
 if __name__ == "__main__":
     unittest.main()

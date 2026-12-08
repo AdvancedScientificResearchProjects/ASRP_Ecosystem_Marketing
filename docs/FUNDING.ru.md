@@ -32,6 +32,12 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/06-funding-stack-mobile.ru.svg"><img src="assets/diagrams/06-funding-stack.ru.svg" alt="Стек финансирования"></picture>
 
+<details><summary>Описание рисунка</summary>
+
+Семь источников финансирования: меценаты (\~\$165k накопленно), инвесторы (без долей), краудфандинг (Inspira-X), госзаказы, научные гранты, лицензирование, реклама и партнёрка. Все семь питают операции и R&amp;D, которые питают продукты и патенты. Пунктирная стрелка ведёт от продуктов и патентов обратно к меценатам.
+
+</details>
+
 ### Текущие меценаты
 
 **Полный актуальный список с фото на [/ru/patrons](https://asrp.tech/ru/patrons).**

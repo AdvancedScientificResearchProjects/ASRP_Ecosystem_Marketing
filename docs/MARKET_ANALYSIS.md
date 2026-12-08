@@ -63,6 +63,8 @@ The statements below summarise the page in the order in which the evidence is be
 
 What this analysis cannot tell: it does not test whether the project's products or technology work, because it reads markets, rules and companies, not laboratory or user results. Outcomes are recorded for fewer than half of the rows of the players register (rows, not companies: several companies occupy more than one row), so how often companies in these fields succeed or fail is not known from it. [D115, D119]
 
+[↑ Back to top](#)
+
 ---
 
 ## Where to start
@@ -72,6 +74,8 @@ Three routes through this page and the pages behind it. Each step is a link; rea
 - **Investor:** [In brief](#in-brief) → [What the evidence supports](#what-the-evidence-supports-in-the-projects-favour-and-which-routes-are-open) → [Valuation reconciliation](market/VALUATION_RECONCILIATION.md) → [funding routes: capital, grants and deal prices](market/BEYOND_MARKET_SIZE.md#d-capital-grants-venture-money-deal-prices-and-unit-economics)
 - **Partner:** the market page of your field, found through the two indexes, [Target verticals](market/VERTICALS.md) and [Ecosystem directions](market/ECOSYSTEM_DIRECTIONS.md) (the same thirty markets are in the two tables [of verticals](#target-verticals-at-a-glance) and [of directions](#ecosystem-directions-at-a-glance) below) → [Direction debates](market/DIRECTION_DEBATES.md)
 - **Team:** [next steps](#next-steps) → [sixteen findings](market/FINDINGS.md) → [gaps](#gaps) → [methodology](market/MARKET_METHODOLOGY.md) and [data README](market/data/README.md)
+
+[↑ Back to top](#)
 
 ---
 
@@ -115,6 +119,14 @@ Every row marked VERIFIED, in both rounds, was re-opened by an independent verif
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-evidence-coverage-mobile.en.svg"><img src="assets/market/market-evidence-coverage.en.svg" alt="Evidence coverage by market"></picture>
 
+<details><summary>Figure description</summary>
+
+Evidence coverage for 30 markets: 2801 register figures in total, of which 2322 VERIFIED. Evidence is thickest for online education (239 figures) and thinnest for vertical farming (25); every one of the 30 markets has at least one VERIFIED figure.
+
+</details>
+
+[↑ Back to top](#)
+
 ---
 
 ## Target verticals at a glance
@@ -135,10 +147,12 @@ The anchor figure is the single best-sourced number that frames the market. It i
 | [Neurotechnology, BCI and biohybrid compute](market/markets/neurotech_bci.md)<br>core<br>*Gaps:* 19 | $7.3 billion (2020) `R5-001`<br>investment flow: UNESCO (counter not named) / global neurotech sector<br>**SECONDARY**<br>*Figure rows:* 94 verified · 10 secondary · 10 third-party · 3 other |
 | [Gut-health functional beverages](market/markets/gut_health_beverages.md)<br>core<br>*Gaps:* 8 | USD 4.8 billion (2025) `R3-036`<br>market size estimate: Grand View Research / global kombucha<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 29 verified · 11 secondary · 5 third-party · 0 other |
 | [Defense R&D funding](market/markets/defense_rd.md)<br>core<br>*Gaps:* 17 | $143.7 billion (FY2025) `R6-001`<br>budget: US DoD (all components)<br>**VERIFIED**<br>*Figure rows:* 100 verified · 9 secondary · 0 third-party · 0 other |
-| [Wound care (military and civilian)](market/markets/wound_care.md)<br>core<br>*Gaps:* 12 | 1,793 (FY2025 (year ended 31…) `R6-008`<br>segment revenue: Smith+Nephew plc<br>**VERIFIED**<br>*Figure rows:* 123 verified · 5 secondary · 6 third-party · 0 other |
+| [Wound care (military and civilian)](market/markets/wound_care.md)<br>core<br>*Gaps:* 12 | 1,793 million USD (FY2025 (year ended 31…) `R6-008`<br>segment revenue: Smith+Nephew plc<br>**VERIFIED**<br>*Figure rows:* 123 verified · 5 secondary · 6 third-party · 0 other |
 | [Sports nutrition](market/markets/sports_nutrition.md)<br>core<br>*Gaps:* 14 | USD 71.6 billion (2025) `R4-015`<br>market size estimate: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 92 verified · 3 secondary · 9 third-party · 0 other |
 | [Personalised nutrition](market/markets/personalized_nutrition.md)<br>core<br>*Gaps:* 12 | USD 16.32 billion (2025) `R4-032`<br>market size estimate: Mordor Intelligence<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 44 verified · 8 secondary · 7 third-party · 0 other |
 <!-- /gen -->
+
+[↑ Back to top](#)
 
 ## Ecosystem directions at a glance
 
@@ -146,7 +160,7 @@ The anchor figure is the single best-sourced number that frames the market. It i
 | Market | Anchor figure, status and counts |
 |---|---|
 | [Online education](market/markets/education_online.md)<br>core<br>*Gaps:* 20 | $757.5 million (FY2025) `R7-023`<br>company revenue: Coursera, Inc.<br>**VERIFIED**<br>*Figure rows:* 188 verified · 22 secondary · 26 third-party · 3 other |
-| [Scholarly publishing](market/markets/scholarly_publishing.md)<br>core<br>*Gaps:* 14 | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047`<br>segment revenue: RELX / Elsevier (STM segment)<br>**VERIFIED**<br>*Figure rows:* 68 verified · 26 secondary · 0 third-party · 0 other |
+| [Scholarly publishing](market/markets/scholarly_publishing.md)<br>core<br>*Gaps:* 14 | Scientific, Technical & Medical 2,624 2,714… (FY2025) `R7-047`<br>segment revenue: RELX / Elsevier (STM segment)<br>**VERIFIED**<br>*Figure rows:* 68 verified · 26 secondary · 0 third-party · 0 other |
 | [Digital media and advertising](market/markets/digital_media_ads.md)<br>core<br>*Gaps:* 12 | $294.6 billion (2025 calendar) `R7-007`<br>market size estimate: IAB / PwC US internet advertising<br>**VERIFIED**<br>*Figure rows:* 66 verified · 4 secondary · 5 third-party · 1 other |
 | [Forecasting and prediction markets](market/markets/forecasting_prediction.md)<br>core<br>*Gaps:* 11 | exceeded $40 billion (CY2025) `R6-029`<br>GMV / traded volume: Kalshi + Polymarket (KPMG; origin not stated)<br>**SECONDARY**<br>*Figure rows:* 37 verified · 6 secondary · 1 third-party · 0 other |
 | [Blood plasma products and haemostasis](market/markets/blood_plasma_biomed.md)<br>core<br>*Gaps:* 13 | $11.4 billion (fiscal year ended…) `R2-041`<br>segment revenue: CSL Limited - CSL Behring<br>**VERIFIED**<br>*Figure rows:* 42 verified · 0 secondary · 5 third-party · 1 other |
@@ -156,12 +170,14 @@ The anchor figure is the single best-sourced number that frames the market. It i
 | [Art market](market/markets/art_market.md)<br>context<br>*Gaps:* 8 | $59.6 billion (calendar 2025) `R8-001`<br>market size estimate: Art Basel & UBS / Arts Economics - global art and…<br>**VERIFIED**<br>*Figure rows:* 46 verified · 0 secondary · 0 third-party · 0 other |
 | [Sleep economy and lucid dreaming](market/markets/sleep_dream_economy.md)<br>core<br>*Gaps:* 16 | $120.3 billion (2025) `R8-034`<br>market size estimate: Global Wellness Institute (Monitor 2026) - see…<br>**VERIFIED**<br>*Figure rows:* 118 verified · 55 secondary · 6 third-party · 3 other |
 | [Wellness economy, workplace wellness, neurofeedback](market/markets/wellness_corporate.md)<br>core<br>*Gaps:* 12 | $7.5 trillion (2025) `R8-013`<br>market size estimate: Global Wellness Institute - Global Wellness Economy…<br>**VERIFIED**<br>*Figure rows:* 134 verified · 1 secondary · 4 third-party · 1 other |
-| [Wellness wearables and crystals](market/markets/cognitive_wearables_crystals.md)<br>core<br>*Gaps:* 17 | 2,357,000 (fiscal year ended…) `R5-027`<br>segment revenue: Garmin Ltd.<br>**VERIFIED**<br>*Figure rows:* 167 verified · 3 secondary · 10 third-party · 3 other |
+| [Wellness wearables and crystals](market/markets/cognitive_wearables_crystals.md)<br>core<br>*Gaps:* 17 | 2,357,000 million USD (fiscal year ended…) `R5-027`<br>segment revenue: Garmin Ltd.<br>**VERIFIED**<br>*Figure rows:* 167 verified · 3 secondary · 10 third-party · 3 other |
 | [NFTs, tokenised assets and token issuance](market/markets/tokens_nft_crypto.md)<br>core<br>*Gaps:* 19 | about $5.63 billion (2025) `R9-005`<br>GMV / traded volume: CryptoSlam / global NFT market<br>**SECONDARY**<br>*Figure rows:* 144 verified · 13 secondary · 8 third-party · 1 other |
 | [Bio-based materials and fashion](market/markets/biomaterials_fashion.md)<br>core<br>*Gaps:* 11 | €364 billion (2024) `R9-026`<br>market size estimate: Bain & Company / Altagamma<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 19 verified · 4 secondary · 8 third-party · 0 other |
 | [E-commerce and crowdfunding](market/markets/ecommerce_crowdfunding.md)<br>core<br>*Gaps:* 19 | $378.4 billion (FY2025) `R9-039`<br>GMV / traded volume: Shopify Inc.<br>**VERIFIED**<br>*Figure rows:* 116 verified · 2 secondary · 0 third-party · 4 other |
 | [Premium chocolate and cocoa](market/markets/premium_chocolate.md)<br>context<br>*Gaps:* 11 | USD 32.9 billion (2025) `R4-110`<br>market size estimate: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 94 verified · 2 secondary · 13 third-party · 0 other |
 <!-- /gen -->
+
+[↑ Back to top](#)
 
 ---
 
@@ -230,6 +246,8 @@ This section records what the registers show in the project's favour; the sixtee
 - E-commerce and crowdfunding: sleep and neuro devices have raised sums at or above the project's goal — Oura $650,000, Sleep Shepherd Blue $675,184, Hapbee 421 401,00 $ and Muse 287 677 $ — though these campaigns were found because they succeeded. Condition: a working product, no disease claims, and a success rate by category, which could not be read. [R9-055, R28-045, R28-043, R28-044, R9-053, R12-G01]
 - Premium chocolate: Lindt grew 12.4 % organically on price increases of 19.0 % and earned EBIT of CHF 971.0m, and top-end bars list at $55.00 per 50 g and $240.00; the project's price sits inside that range, though no bar carries the same claim. Condition: no effect claim without authorisation in the UK, and unit cost at a cocoa price of 5.34 USD per kg in November 2026. [R4-107, R12-030, R12-029, R4-108, R17-114, R12-G17, R31-056, R4-097]
 
+[↑ Back to top](#)
+
 ---
 
 ## What the sources say about the repository's figures and the conditions that apply — sixteen findings
@@ -253,6 +271,8 @@ The sixteen findings set what the sources show against the repository's own figu
 15. [**The closest comparables with public accounts include both losses and profits, and outcomes are now recorded for fewer than half of the rows of the players register.**](market/FINDINGS.md#finding-15) [D115, D119]
 16. [**The Russian-language market now has numbers.**](market/FINDINGS.md#finding-16)
 
+[↑ Back to top](#)
+
 ---
 
 ## Beyond market size — demand, channels, capital, law and the next four years
@@ -266,11 +286,15 @@ Six further questions, each a part of the [page beyond market size](market/BEYON
 - [E. Legal risk: enforcement precedents and selling rules](market/BEYOND_MARKET_SIZE.md#e-legal-risk-enforcement-precedents-and-selling-rules) — In the US, the deciding question in supplement cases has been whether the claims were backed by competent and reliable scientific evidence. [R26-034, R26-035, R26-072]
 - [F. Horizon 2027–2030: scheduled events and labelled forecasts](market/BEYOND_MARKET_SIZE.md#f-horizon-20272030-scheduled-events-and-labelled-forecasts) — The EU AI Act's rules for high-risk systems in areas including education and biometrics apply from 2 December 2027, and for systems integrated into products such as lifts or toys from 2 August 2028, after the amendment known as the "AI Omnibus" entered into force on 27 July 2026. [R26-002, R26-004, R26-005]
 
+[↑ Back to top](#)
+
 ---
 
 ## Opposing views
 
 The second round collected sourced positions that disagree about where each market is going — more of them sceptical than optimistic — from regulators, peer-reviewed reviews, company filings and industry bodies. Every market's section sets them side by side and the narrative's last fact paragraph summarises them. Three patterns recur. Where an industry body is optimistic, the sceptical side is usually a regulator or a systematic review (probiotics, supplements, personalised nutrition, lucid-dream induction). Where a company is optimistic, the sceptical side is often the same company's risk disclosure or accounts (plasma, caviar, bio-materials). And in several markets only one side was found; the section says so.
+
+[↑ Back to top](#)
 
 ## Figures
 
@@ -278,41 +302,145 @@ All figures are generated by [`tools/gen_market_figures.py`](../tools/gen_market
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-claim-checks-mobile.en.svg"><img src="assets/market/market-claim-checks.en.svg" alt="Repository claims against sourced figures"></picture>
 
+<details><summary>Figure description</summary>
+
+Repository claims against sourced figures. Art market: repository \$600 B vs Art Basel/UBS \$59.6 B, 10.1×. NFT now: \$10 B vs \$5.63 B in 2025, 1.78×. Sleep economy: lower end \$400 B vs GWI segment \$120.3 B, 3.33×. UAP-type funding: \$40 M per year vs \$22.0 M documented in total, 1.82×. Cocoa: claim 90% vs 21.7%, 182% and 54.3% depending on the window.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-cocoa-price-mobile.en.svg"><img src="assets/market/market-cocoa-price.en.svg" alt="Cocoa price, monthly"></picture>
+
+<details><summary>Figure description</summary>
+
+Monthly cocoa price, World Bank Pink Sheet, Jan 2023 to Nov 2026: \$3.46/kg in Aug 2023, peak \$10.75/kg in Jan 2025, low after the peak \$3.24/kg in Mar 2026, latest \$5.34/kg in Nov 2026.
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-nft-volume-mobile.en.svg"><img src="assets/market/market-nft-volume.en.svg" alt="NFT market by year"></picture>
 
+<details><summary>Figure description</summary>
+
+NFT market by year. CryptoSlam sales volume: \$15.7 B in 2021, \$23.7 B in 2022, \$8.7 B in 2023, \$8.83 B in 2024, \$5.63 B in 2025. DappRadar trading volume: \$25.1 B in 2021, \$25 B in 2022, \$16.8 B in 2023, \$13.7 B in 2024. Repository claims: peak \$25 B in 2021 and \$10 B now.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-estimate-spread-mobile.en.svg"><img src="assets/market/market-estimate-spread.en.svg" alt="Where research agencies disagree"></picture>
+
+<details><summary>Figure description</summary>
+
+Where research agencies disagree, 2025 market size estimates on a logarithmic axis. Scar treatment: Grand View Research \$2.9 B - Mordor Intelligence \$24.78 B, 8.54×; Sports nutrition: Mordor Intelligence \$33.33 B - Grand View Research \$71.6 B, 2.15×; Sleep aids: Grand View Research \$49.1 B - Mordor Intelligence \$91.76 B, 1.87×; Kombucha: Mordor Intelligence \$3.25 B - Grand View Research \$4.8 B, 1.48×; Astaxanthin: Mordor Intelligence \$445.28 M - Global Market Insights \$585 M, 1.31×; Premium chocolate: Mordor Intelligence \$25.91 B - Grand View Research \$32.9 B, 1.27×; Dietary supplements: Precedence Research \$196 B - Grand View Research \$209.5 B, 1.07×; Plasma fractionation: Global Market Insights \$36.7 B - Mordor Intelligence \$38.88 B, 1.06×. A spread above about 2× means the definitions differ: scar treatment 8.54×, sports nutrition 2.15×.
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-lucid-dream-research-mobile.en.svg"><img src="assets/market/market-lucid-dream-research.en.svg" alt="Lucid-dreaming research output"></picture>
 
+<details><summary>Figure description</summary>
+
+PubMed records for lucid dream\* per year. PubMed records went from 5 in 2010 to 23 in 2025 (D51: 10.7% a year, compound), peaking at 29 in 2020; 97 records in 2021–2025. Last year 2026 is partial. Claim C05 5.6% per year is not comparable.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-scenarios-mobile.en.svg"><img src="assets/market/market-scenarios.en.svg" alt="Scenarios"></picture>
+
+<details><summary>Figure description</summary>
+
+SCENARIO, not a fact. Low / base / high outputs: S01 €21,080 / €105,398 / €421,592; S02 \$54,817 / \$219,269 / \$1,096,346; S03 \$450 / \$4,500 / \$22,500; S08 \$47,500 / \$237,500. Repository model lines for comparison: C15 \$20 K to \$100 K, C14 \$10 K to \$50 K per year.
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-anchor-figures-mobile.en.svg"><img src="assets/market/market-anchor-figures.en.svg" alt="One anchor figure per market"></picture>
 
+<details><summary>Figure description</summary>
+
+Headline figure of each of 30 markets as registered: Cultured meat and cell-based nutrition \$73.9 M (investment flow, THIRD-PARTY ESTIMATE); Agri-holdings: seeds, crop protection, biostimulants \$28.4 B (company revenue, VERIFIED); Vertical farming \$6.27 B (market size, THIRD-PARTY ESTIMATE); Mushrooms and mycoprotein \$922 M (market size, VERIFIED); Bioreactors: spirulina, chlorella, microalgae \~64,000 t (production volume, VERIFIED); Pharma and bioprocess \$2.6 T (forecast, VERIFIED); Dietary supplements and nutrition ingredients \$209.5 B (market size, THIRD-PARTY ESTIMATE); Probiotics \$76.59 B (market size, THIRD-PARTY ESTIMATE); Neurotechnology, BCI and biohybrid compute \$7.3 B (investment flow, SECONDARY); Gut-health functional beverages \$4.8 B (market size, THIRD-PARTY ESTIMATE); Defense R&amp;D funding \$143.7 B (budget / spending, VERIFIED); Wound care (military and civilian) \$1,793 M (segment revenue, VERIFIED); Sports nutrition \$71.6 B (market size, THIRD-PARTY ESTIMATE); Personalised nutrition \$16.32 B (market size, THIRD-PARTY ESTIMATE); Online education \$757.5 M (company revenue, VERIFIED); Scholarly publishing £2,714 M (segment revenue, VERIFIED); Digital media and advertising \$294.6 B (market size, VERIFIED); Forecasting and prediction markets &gt;\$40 B (sales volume / GMV, SECONDARY); Blood plasma products and haemostasis \$11.4 B (segment revenue, VERIFIED); Yeast and industrial fermentation \$5.83 B (market size, THIRD-PARTY ESTIMATE); Aquaculture and caviar \$313 B (sales volume / GMV, VERIFIED); Artificial intelligence \$344.7 B (investment flow, VERIFIED); Art market \$59.6 B (market size, VERIFIED); Sleep economy and lucid dreaming \$120.3 B (market size, VERIFIED); Wellness economy, workplace wellness, neurofeedback \$7.5 T (market size, VERIFIED); Wellness wearables and crystals \$2,357 M (segment revenue, VERIFIED); NFTs, tokenised assets and token issuance \~\$5.63 B (sales volume / GMV, SECONDARY); Bio-based materials and fashion €364 B (market size, THIRD-PARTY ESTIMATE); E-commerce and crowdfunding \$378.4 B (sales volume / GMV, VERIFIED); Premium chocolate and cocoa \$32.9 B (market size, THIRD-PARTY ESTIMATE). 30 of 30 markets have a headline figure: 17 VERIFIED, 10 THIRD-PARTY ESTIMATE, 3 SECONDARY. The figures are of 8 different kinds, so they are not ranked or summed.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-opposing-views-mobile.en.svg"><img src="assets/market/market-opposing-views.en.svg" alt="Opposing views by market"></picture>
+
+<details><summary>Figure description</summary>
+
+Sourced opposing positions per market: Wellness wearables and crystals: bull 3, mixed 4, bear 9; Defense R&amp;D funding: bull 6, mixed 2, bear 6; NFTs, tokenised assets and token issuance: bull 5, mixed 2, bear 7; Online education: bull 1, mixed 1, bear 7; Cultured meat and cell-based nutrition: bull 3, mixed 1, bear 4; Dietary supplements and nutrition ingredients: bull 1, mixed 1, bear 6; Forecasting and prediction markets: bull 4, mixed 2, bear 1; Scholarly publishing: bull 2, mixed 1, bear 4; Artificial intelligence: bull 3, mixed 0, bear 3; E-commerce and crowdfunding: bull 2, mixed 3, bear 1; Personalised nutrition: bull 2, mixed 0, bear 4; Sleep economy and lucid dreaming: bull 3, mixed 2, bear 1; Art market: bull 1, mixed 1, bear 3; Digital media and advertising: bull 4, mixed 0, bear 1; Neurotechnology, BCI and biohybrid compute: bull 3, mixed 0, bear 2; Probiotics: bull 2, mixed 1, bear 2; Vertical farming: bull 2, mixed 1, bear 2; Wound care (military and civilian): bull 1, mixed 3, bear 1; Agri-holdings: seeds, crop protection, biostimulants: bull 1, mixed 1, bear 2; Bio-based materials and fashion: bull 1, mixed 1, bear 2; Mushrooms and mycoprotein: bull 1, mixed 1, bear 2; Sports nutrition: bull 2, mixed 0, bear 2; Wellness economy, workplace wellness, neurofeedback: bull 3, mixed 0, bear 1; Gut-health functional beverages: bull 1, mixed 0, bear 2; Pharma and bioprocess: bull 2, mixed 0, bear 1; Premium chocolate and cocoa: bull 1, mixed 1, bear 1; Yeast and industrial fermentation: bull 1, mixed 1, bear 1; Aquaculture and caviar: bull 1, mixed 0, bear 1; Bioreactors: spirulina, chlorella, microalgae: bull 1, mixed 0, bear 1; Blood plasma products and haemostasis: bull 1, mixed 0, bear 1. 175 sourced positions in 30 markets: 64 bull, 30 mixed, 81 bear; bear outnumbers bull in 12 markets. A market with more positions is not a bigger or better market.
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-opposing-views-positions-mobile.en.svg"><img src="assets/market/market-opposing-views-positions.en.svg" alt="One optimistic and one sceptical position for eight markets"></picture>
 
+<details><summary>Figure description</summary>
+
+One bull and one bear position per market. Cultured meat and cell-based nutrition: Pasitka et al. (Nature Food; authors from industry and academia) - R10-V02; Humbird (independent techno-economic analysis) - R10-V01; Probiotics: BioGaia AB (year-end report) - R27-V02; American Gastroenterological Association (clinical practice guideline panel) - R13-V01; Wellness wearables and crystals: Oura Inc. (S-1/A prospectus) - R20-V01; US FDA (CDRH), warning letter to WHOOP - R12-V01; NFTs, tokenised assets and token issuance: Bank for International Settlements (Annual Economic Report 2025) - R15-V01; Galaxy Research (Galaxy Digital) - R26-V01; Personalised nutrition: Herbalife Ltd. - R19-V09; 23andMe Holding Co. (Form 8-K) - R20-V04; Vertical farming: Local Bounti Corporation (MD&amp;A, 10-K FY2025) - R17-V07; Local Bounti Corporation (own risk factors, 10-K FY2025) - R17-V06; Defense R&amp;D funding: US National Academies of Sciences, Engineering, and Medicine (committee review of DoD SBIR/STTR) - R23-V01; DoD All-domain Anomaly Resolution Office (AARO) - R17-V01; Online education: Smart Ranking Q3 2026 report - R14-V02; Gaia, Inc. (annual report risk factors) - R25-V01. For 8 markets that matter to the project, a bull and a bear position side by side: the first VERIFIED one by id, or the only one when none is VERIFIED; markets are not scored, and a position is not an endorsement.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-regulatory-gates-mobile.en.svg"><img src="assets/market/market-regulatory-gates.en.svg" alt="Regulatory and eligibility gates"></picture>
+
+<details><summary>Figure description</summary>
+
+Regulatory and eligibility gates: Cultured meat and cell-based nutrition - Approval of cell-cultured quail (Vow) (R10-037); Cultured meat and cell-based nutrition - US approvals in 2025 (Wildtype, Mission Barns, Believer) (R10-038); Cultured meat and cell-based nutrition - Cell-culture-derived food applications received (R10-039); Cultured meat and cell-based nutrition - Novel-food review timeline for cultivated meat (R10-041); Agri-holdings: seeds, crop protection, biostimulants - Definition of plant biostimulant (PFC 6) (R10-017); Agri-holdings: seeds, crop protection, biostimulants - Conformity assessment route for PFC 6 (notified body) (R10-018); Agri-holdings: seeds, crop protection, biostimulants - Biostimulants removed from plant protection products regulation (R10-019); Dietary supplements and nutrition ingredients - Consequence of a disease claim on a supplement (regulatory text) (R13-003); Probiotics - Definition of live biotherapeutic product (FDA guidance) (R13-012); Probiotics - Number of EU authorised health claims on probiotics / prebiotics (R13-013); Probiotics - Commission position that the word "probiotic" on a food label is a health claim (R13-014); Probiotics - EU: authorised health claims on probiotics (national regulator statement) (R13-015); Gut-health functional beverages - Limit of structure/function claims for conventional foods (beverages) versus supplements (R13-005); Defense R&amp;D funding - SBIR awardee ownership and control requirement (R11-003); Defense R&amp;D funding - Definition of business concern: place of business in the US (R11-004); Defense R&amp;D funding - Participation rule for entities from non-associated third countries (R11-012); Wound care (military and civilian) - Hydrophilic wound dressing class and premarket route (R11-029); Wound care (military and civilian) - Criteria for a tissue product regulated solely under section 361 (no premarket approval) (R11-030); Wound care (military and civilian) - Regulatory route when HCT/P criteria are not met (R11-031); Scholarly publishing - Number of quality criteria a journal must meet (R14-034); Scholarly publishing - New journal submissions evaluated on quality criteria only (R14-035); Scholarly publishing - Minimum number of research articles per year for inclusion (R14-036); Scholarly publishing - New journal threshold before applying (R14-037); NFTs, tokenised assets and token issuance - MiCA scope: unique non-fungible crypto-assets (R15-006); NFTs, tokenised assets and token issuance - MiCA scope: NFTs in a series or collection (R15-007); NFTs, tokenised assets and token issuance - DAA 3.12(3): authorised firms and utility / non-fungible tokens (R15-009). 26 rules and gate facts across 9 markets decide entry; 25 VERIFIED, 1 SECONDARY. Each is shown as the register prints it, cut only at a clause boundary.
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-company-outcomes-mobile.en.svg"><img src="assets/market/market-company-outcomes.en.svg" alt="What the closest comparables reported"></picture>
 
+<details><summary>Figure description</summary>
+
+Closest comparables: what they reported. Closest comparables, as filed: ZOE revenue £34,070 K in FY2025 vs £66,108 K in FY2024 (-48.5%, D63), Oura \$907.9 M in fiscal 2025 vs \$406.8 M (+123%, D64), Marlow Foods £14.5 M operating loss on £184.5 M revenue (D69). Each panel has its own currency; no comparison across companies.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-outcome-coverage-mobile.en.svg"><img src="assets/market/market-outcome-coverage.en.svg" alt="Player rows per market: known and unknown recorded outcomes"></picture>
+
+<details><summary>Figure description</summary>
+
+Player rows per market by recorded outcome, known and unknown. Vertical farming: 8 of 8 known; Mushrooms and mycoprotein: 7 of 8 known; Bio-based materials and fashion: 6 of 7 known; Aquaculture and caviar: 4 of 5 known; Dietary supplements and nutrition ingredients: 11 of 14 known; Probiotics: 13 of 17 known; Bioreactors: spirulina, chlorella, microalgae: 8 of 11 known; Sports nutrition: 10 of 15 known; Sleep economy and lucid dreaming: 10 of 16 known; Premium chocolate and cocoa: 7 of 12 known; Digital media and advertising: 8 of 14 known; Personalised nutrition: 10 of 18 known; Yeast and industrial fermentation: 5 of 9 known; E-commerce and crowdfunding: 8 of 15 known; Art market: 4 of 8 known; Pharma and bioprocess: 2 of 4 known; Gut-health functional beverages: 6 of 13 known; Blood plasma products and haemostasis: 5 of 12 known; Wellness wearables and crystals: 9 of 22 known; Agri-holdings: seeds, crop protection, biostimulants: 4 of 10 known; Wound care (military and civilian): 7 of 18 known; Online education: 10 of 26 known; Scholarly publishing: 4 of 17 known; Forecasting and prediction markets: 4 of 19 known; Wellness economy, workplace wellness, neurofeedback: 2 of 12 known; NFTs, tokenised assets and token issuance: 2 of 16 known; Cultured meat and cell-based nutrition: 2 of 23 known; Defense R&amp;D funding: 1 of 18 known; Neurotechnology, BCI and biohybrid compute: 1 of 28 known; Artificial intelligence: 0 of 5 known. 178 of 420 player rows have a recorded outcome (30 markets). Rows, not companies: a company can occupy several rows. Per market, the known outcomes are 0% to 100% of its rows. Companies that publish accounts are easier to classify, so the known outcomes are not a sample of any market.
+
+</details>
 
 *Rows, not companies; companies that publish accounts are easier to classify, so known outcomes are not a sample of any market.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-russian-market-mobile.en.svg"><img src="assets/market/market-russian-market.en.svg" alt="Russian-language market: advertising and EdTech"></picture>
 
+<details><summary>Figure description</summary>
+
+The Russian market: advertising and online education. Internet services are 52.0% of AKAR's 2025 media-advertising volume (D71: ₽510.1 B of ₽981.6 B); the revenue of the top-100 Russian online-education companies was ₽43.5 B in Q3 2026 (Smart Ranking, THIRD-PARTY ESTIMATE).
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-1-mobile.en.svg"><img src="assets/market/market-target-companies-1.en.svg" alt="Target companies: current state (1)"></picture>
+
+<details><summary>Figure description</summary>
+
+Companies named in TARGET\_MARKETS, part 1 of 3: UPSIDE Foods (VERIFIED) - UNCONFIRMED · R1-G11; GOOD Meat (Eat Just) (VERIFIED); BlueNalu (VERIFIED); Mosa Meat (VERIFIED); Aleph Farms (VERIFIED); Meatly (VERIFIED); MIRAI Foods AG (UNKNOWN); UPSIDE Foods (VERIFIED) - UNCONFIRMED · R1-G11; GOOD Meat (Eat Just) (VERIFIED); Aleph Farms (VERIFIED); Mosa Meat (VERIFIED) - UNCONFIRMED · R10-G05; Meatly (VERIFIED); MIRAI Foods AG (UNKNOWN); BlueNalu (UNKNOWN); Syngenta Group (VERIFIED); Bayer Crop Science (SECONDARY); Corteva Agriscience (SECONDARY) - state changed; Limagrain (VERIFIED); Bayer Crop Science (VERIFIED); Corteva Agriscience (SECONDARY); Limagrain / Vilmorin &amp; Cie (VERIFIED); Corteva, Inc. (VERIFIED). 59 register rows on 37 companies named in TARGET\_MARKETS; 15 of the rows show a changed state or a contradicted or unconfirmed claim (gold). Row status: VERIFIED 41, SECONDARY 13, UNKNOWN 5.
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-2-mobile.en.svg"><img src="assets/market/market-target-companies-2.en.svg" alt="Target companies: current state (2)"></picture>
 
+<details><summary>Figure description</summary>
+
+Companies named in TARGET\_MARKETS, part 2 of 3: AeroFarms (SECONDARY) - state changed; AeroFarms (SECONDARY); Monterey Mushrooms (VERIFIED); Promyc (Naplasol, VEOS Group; ex-Mycorena) (SECONDARY) - CONTRADICTED · R1-G10; MycoTechnology (UNKNOWN); MycoTechnology (SECONDARY); Cyanotech Corporation (VERIFIED) - state changed; AlgaTechnologies (Algatech), Kibbutz Ketura, Israel (VERIFIED) - CONTRADICTED · R2-G25; DIC Corporation / Earthrise Nutritionals, LLC (VERIFIED); Cyanotech Corporation (VERIFIED); Algatech (AlgaTechnologies Ltd) / Solabia Group (VERIFIED); Earthrise Nutritionals (DIC Corporation) (VERIFIED); Cyanotech Corporation (VERIFIED); Cyanotech Corporation (VERIFIED); Nestlé Health Science (SECONDARY); Abbott Laboratories (Nutrition) (VERIFIED); dsm-firmenich (VERIFIED); BASF Nutrition &amp; Health (VERIFIED); Nestlé Health Science (VERIFIED). 59 register rows on 37 companies named in TARGET\_MARKETS; 15 of the rows show a changed state or a contradicted or unconfirmed claim (gold). Row status: VERIFIED 41, SECONDARY 13, UNKNOWN 5.
+
+</details>
+
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-target-companies-3-mobile.en.svg"><img src="assets/market/market-target-companies-3.en.svg" alt="Target companies: current state (3)"></picture>
+
+<details><summary>Figure description</summary>
+
+Companies named in TARGET\_MARKETS, part 3 of 3: Chr. Hansen (now Novonesis) (VERIFIED) - CONTRADICTED · R3-G20; Danone (VERIFIED); Nestlé Health Science (VERIFIED); Abbott Laboratories (Similac Probiotic Tri-Blend) (VERIFIED); Cortical Labs (VERIFIED) - UNCONFIRMED · R5-G01; Koniku (VERIFIED) - UNCONFIRMED · R5-G02; Neurable (VERIFIED); Paradromics (SECONDARY); Cortical Labs (VERIFIED) - UNCONFIRMED · R5-G01; Koniku (VERIFIED) - UNCONFIRMED · R5-G02; Neurable (SECONDARY); Paradromics (UNKNOWN); Danone (Actimel/Activia) (VERIFIED); DARPA (SECONDARY) - UNCONFIRMED · R11-G03; DARPA (SECONDARY) - UNCONFIRMED · R11-G03; Glanbia Performance Nutrition (VERIFIED); Abbott Laboratories (Nutrition) (SECONDARY); dsm-firmenich (Health, Nutrition &amp; Care) (VERIFIED). 59 register rows on 37 companies named in TARGET\_MARKETS; 15 of the rows show a changed state or a contradicted or unconfirmed claim (gold). Row status: VERIFIED 41, SECONDARY 13, UNKNOWN 5.
+
+</details>
 
 <picture><source media="(max-width: 600px)" srcset="assets/market/market-gaps-and-verification-mobile.en.svg"><img src="assets/market/market-gaps-and-verification.en.svg" alt="Gaps by market and verification verdicts"></picture>
 
+<details><summary>Figure description</summary>
+
+Open gaps per market and verification verdicts by round. The gap register holds 393 rows (30 markets plus cross-cutting claims): CONTRADICTED 9, UNCONFIRMED 33, SECONDARY only 56, NOT DISCLOSED 21, UNKNOWN 184, PARTLY CLOSED 28, CLOSED 58, other 4. Verification ran in 3 rounds: of 2421 figure checks 1740 were CONFIRMED; of 292 round-3 sources the checker could not read, 276 were confirmed on a browser re-read; 45 rows were removed. The 179 checks of sourced positions are counted apart. CONFIRMED: 1824; CONFIRMED\_WITH\_CORRECTION: 428; SOURCE\_UNREACHABLE: 299; → browser re-read: CONFIRMED: 229; → browser re-read: CONFIRMED\_WITH\_CORRECTION: 47; → browser re-read: SOURCE\_UNREACHABLE: 6; → browser re-read: NOT\_PRIMARY: 1; → browser re-read: VALUE\_MISMATCH: 3; → browser re-read: SCOPE\_MISMATCH: 1; → browser re-read: QUOTE\_NOT\_FOUND: 1; → no browser re-read recorded: 11; NOT\_PRIMARY: 33; VALUE\_MISMATCH: 9; SCOPE\_MISMATCH: 4; QUOTE\_NOT\_FOUND: 3
+
+</details>
+
 Figures that belong to one market (cultivated meat, wound care, defence R&D, scholarly publishing, wearable prices) are shown on that market's page.
+
+[↑ Back to top](#)
 
 ---
 
@@ -347,6 +475,8 @@ Further points that are not arithmetic:
 - **[Valuation data](valuation/data/banchenko_market.json)**: the "ASRP-reachable" percentages, applied to the file's own TAM range, imply 3,000,000 … 100,000,000 USD per year [S04] for sleep retail alone, while the revenue model in the same document puts media and affiliate at $10–50K in the base year [C14]. The two cannot both describe the same business.
 - **[Paths to money: research](PATHS_TO_MONEY_RESEARCH.md)**: no public source was found for the "~$40 M / year" figure [C17]; the documented AAWSAP amounts total 22.0 USD million [D29], and they come from a third-party copy of a DIA document (SECONDARY).
 
+[↑ Back to top](#)
+
 ---
 
 ## Scenarios (not facts)
@@ -357,6 +487,8 @@ A serviceable or obtainable market is computed only where the registers hold a s
 - Publication fees at the average paid fee give 21,080 … 105,398 … 421,592 EUR per year for the assumed article counts [S01] [A01] — an upper bound on price for a journal that is not indexed.
 - Affiliate commission at the Amazon books rate gives 450 … 4,500 … 22,500 USD per year for the assumed driven sales [S03] [A03].
 - For the B2B verticals (cultured meat, agri inputs, microalgae, probiotics, wound care and the rest) **SAM and SOM are not computable**: there is no price, no pilot and no independent validation of the technology to anchor them.
+
+[↑ Back to top](#)
 
 ---
 
@@ -387,9 +519,13 @@ Gaps are listed per market on the market pages (listed in the two indexes) and i
 11. Before an Inspira-X campaign, read Kickstarter's own success rate for technology projects and set the goal against the device campaigns on record (Muse, Hapbee, Sleep Shepherd Blue). [R12-G01, R9-G02, R28-044, R28-043, R28-045]
 12. Size the markets the school and store sell into from primary sources: the Russian esoteric and self-development course segment, Kazakhstan supplements and UK category sizes. [R14-G02, R7-G06, R23-G04, R30-G07]
 
+[↑ Back to top](#)
+
 ---
 
 ## Assumptions made in this work
+
+<details><summary><b>Assumptions in full — 12 items</b></summary>
 
 1. Thirty markets: broad verticals in TARGET_MARKETS were split by buyer and source; ecosystem directions were mapped to the nearest external market (for example ASRP.exchange and Kapusta.money to NFTs and tokenised assets, GFS to prediction markets and paid forecasting).
 2. Registers live in `docs/market/data/`, mirroring `docs/valuation/data/`, not in a root `data/` folder as in the reference repository.
@@ -403,6 +539,8 @@ Gaps are listed per market on the market pages (listed in the two indexes) and i
 10. Figures on live pages (price lists, the tokenised-asset tracker, PubMed counts) drift; the row holds what the page showed on its retrieval date.
 11. Two company accounts were scanned filings read by OCR (Marlow Foods, ZOE); the rows say so.
 12. A site that refused automated requests was left alone; the figure stays SECONDARY or becomes a gap.
+
+</details>
 
 <!-- nav-footer:start -->
 

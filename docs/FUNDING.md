@@ -32,6 +32,12 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/06-funding-stack-mobile.en.svg"><img src="assets/diagrams/06-funding-stack.en.svg" alt="Funding Stack"></picture>
 
+<details><summary>Figure description</summary>
+
+Seven funding sources: Patrons (\~\$165k cumulative), Investors (non-equity), Crowdfunding (Inspira-X), Government, Research grants, B2B licensing, Ads and Affiliate. All seven feed Operations and R&amp;D, which feeds Products and Patents. A dashed arrow leads from Products and Patents back to Patrons.
+
+</details>
+
 ### Current patrons
 
 **Full live list with photos on [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons).**
