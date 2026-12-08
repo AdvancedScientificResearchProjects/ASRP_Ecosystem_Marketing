@@ -138,7 +138,7 @@ Both sides in the register come from the same prospectus. The issuer, using its 
 
 - A sturgeon cycle of 8 to 10 years before caviar [R2-035] makes any effect on egg development slow to prove commercially; an early test would be on embryonic development in a hatchery, not on caviar output.
 - The buyer set is narrow: one producer with a 36.1% volume share by its own and its consultant's estimate [R15-051] [D12], and the next four anonymous [R15-P13]. A price near 2,396 RMB per kg [R15-047] leaves room to pay for a yield gain, but only a producer's own trial could show one, and the producer's results swing with biological-asset fair value [R15-V16].
-- ASRP's caviar study is only planned and its OSF preregistration is not confirmed (docs/ECOSYSTEM.md), so nothing here supports outreach yet. SAM and SOM cannot be stated: the volume estimates are a commissioned consultant's [R15-039], there is no official value [R17-G02], and ASRP has no price or pilot.
+- ASRP's caviar study is only planned and its OSF preregistration is not confirmed (docs/ECOSYSTEM.md), so outreach would rest on market rows alone — a profitable leader [R15-044], an average price of 2,396 RMB per kg [R15-047] and a top five holding approximately 57.7% of volume [R15-050, THIRD-PARTY ESTIMATE] — until the study has a result. SAM and SOM cannot be stated: the volume estimates are a commissioned consultant's [R15-039], there is no official value [R17-G02], and ASRP has no price or pilot.
 
 <!-- nav-footer:start -->
 

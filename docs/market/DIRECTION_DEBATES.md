@@ -62,26 +62,26 @@ According to `docs/LEGAL_ENTITIES.md` (the project's own account), the group con
 
 ### A caution that applies to every debate
 
-The players register records, for each company, whether it is known to be profitable, loss-making, acquired, restructuring, wound down or bankrupt, or whether the outcome is unknown. Outcomes are now recorded for roughly three in ten of the rows; the rest are recorded as unknown. Failures leave court filings, press coverage and going-concern notes, while companies that quietly survive leave little, and companies that publish accounts are easier to classify than those that do not, so the recorded outcomes are not a sample of any market. Each direction says which outcomes are recorded for it, and the reading allows for this.
+The players register records, for each company, whether it is known to be profitable, loss-making, acquired, restructuring, wound down or bankrupt, or whether the outcome is unknown. Outcomes are now recorded for fewer than half of the rows (rows, not companies: several companies occupy more than one row); the rest are recorded as unknown. Failures leave court filings, press coverage and going-concern notes, while companies that quietly survive leave little, and companies that publish accounts are easier to classify than those that do not, so the recorded outcomes are not a sample of any market. Each direction says which outcomes are recorded for it, and the reading allows for this.
 
 ### Routes shared by several directions
 
 Several debates draw on the same funding and market-entry rules. They are listed once here and referred to below.
 
 - **United States.** Small-business research grants (the SBIR and STTR programmes) pay up to $335,937 in Phase I [R11-001] and $2,239,578 in Phase II [R11-002], but the company must be owned and controlled by US citizens or permanent residents [R22-125] and the work must be done in the United States [R29-012]. Whether the Florida company meets the ownership test was not established. Two routes do not depend on US ownership: DARPA's Defense Sciences Office accepts proposals from non-US sources [R29-046, R29-V01], and the NIH treats foreign organisations like domestic ones for its general grants [R29-045]. In FY2025, 0.13 of competing NIH research project grant applications were funded [R22-151].
-- **United Kingdom.** Innovate UK funding requires a Companies House registration number [R29-017], so it depends on the UK entity's reinstatement; its usual "Smart" grants are closed to new applications [R29-019]. UK entities can take part in Horizon Europe, the EU research programme [R29-021]. Research and development tax relief is 20% for a trading company [R29-040]. The Seed Enterprise Investment Scheme allows up to £250,000 of investor-relieved equity [R29-016]. The EU's flagship start-up grant, the EIC Accelerator, funded 61 companies [R22-081] from 923 full applications at one cut-off [R22-078]; whether UK companies can receive its grants was not checked [R29-G04].
-- **Kazakhstan.** Science Committee grants require a resident project lead and work done in Kazakhstan [R22-113, R22-115]; it selected 27.7% of applications over 2022-2025 [R22-119]. The Science Fund offers up to 250 000 000 tenge per project [R29-030] but requires an accredited scientific applicant [R29-033], a technology readiness level of 6 or higher [R29-035] and co-financing of not less than 45% of grant amount for an existing company [R29-032]; its 2026-2028 window closed on January 10, 2026 [R29-031]. QazInnovations grants for commercialisation run up to 80 million tenge at stage 2 [R29-024], require a completed incubation or acceleration programme and a prototype [R29-025], and signed 20 of 990 stage-1 applications in 2024 [R29-026]. Astana Hub participant status, which brings tax benefits, needs at least 90% of income from priority activities [R29-009] set by an order on information and communication technologies [R29-010].
+- **United Kingdom.** Innovate UK funding requires a Companies House registration number [R29-017], so it depends on the UK entity's reinstatement; its usual "Smart" grants are closed to new applications [R29-019]. UK entities can take part in Horizon Europe, the EU research programme [R29-021]. Research and development tax relief is 20% for a trading company [R29-040]. The Seed Enterprise Investment Scheme allows up to £250,000 of investor-relieved equity [R29-016]. The EU's flagship start-up grant, the EIC Accelerator, received 923 full applications at its 1 October 2025 cut-off [R22-078] and, in an evaluation round announced on 17 February 2026 whose cut-off the page does not print, selected 61 companies [R22-081]; the EIC prints no funding rate. A company established in an associated country is eligible on the same terms as one from a Member State [R30-110], and the UK has been associated to Horizon Europe since 1 January 2024 [R29-021]; the EIC page sentence about the UK itself could not be opened [R29-G04].
+- **Kazakhstan.** Science Committee grants require a resident project lead and work done in Kazakhstan [R22-113, R22-115]; it selected 27.7% of applications over 2022-2025 [R22-119]. The Science Fund offers up to 250 000 000 tenge per project [R29-030] but requires an accredited scientific applicant [R29-033], a technology readiness level of 6 or higher [R29-035] and co-financing of not less than 45% of grant amount for an existing company [R29-032]; its 2026-2028 window closed on January 10, 2026 [R29-031]. QazInnovations grants for commercialisation run up to 80 million tenge at stage 2 [R29-024]; stage 1 requires a completed incubation or acceleration programme and either completed research results, an experimental prototype or an initial design (MVP), together with a team, small-business status and at least 10% co-financing [R29-024, R29-025]; it signed 20 of 990 stage-1 applications in 2024 [R29-026]. Astana Hub participant status, which brings tax benefits, needs at least 90% of income from priority activities [R29-009] set by an order on information and communication technologies [R29-010].
 - **The group's own record** (project's claim, `docs/VALUATION.md`): 12 grant applications submitted, 0 awarded.
 
 ---
 
 ## 1. Online education
 
-*Project component: Arcanum12th school and its bot. The project states about 10 courses in pilot, with course, subscription and certificate prices given in `docs/PATHS_TO_MONEY_PRODUCTS.md` (status STATED), and a base-year education revenue of $20–100K [C15] (a model line, not checked). Outcomes are recorded for about two fifths of the player rows: Gaia loss-making [R7-P07, R14-P07], Coursera loss-making [R20-P18], Udemy acquired by Coursera [R7-P02], Thinkific restructuring [R7-P03, SECONDARY; R18-P05] and Duolingo profitable [R20-P20].*
+*Project component: Arcanum12th school and its bot. The project states about 10 courses in pilot, with course, subscription and certificate prices given in `docs/PATHS_TO_MONEY_PRODUCTS.md` (status STATED), and a base-year education revenue of $20–100K [C15] (a model line, not checked). Outcomes are recorded for about two fifths of the player rows: Gaia loss-making [R7-P07, R14-P07], Coursera loss-making [R20-P18], Udemy acquired by Coursera [R7-P02], Thinkific restructuring, with a net loss of $3.8 million in Q3 2026 after restructuring costs of $4.7 million [R7-P03, SECONDARY; R18-P05; R32-076] and Duolingo profitable [R20-P20].*
 
 ### For
 
-**F1. People pay for self-development and spiritual content at scale, and the closest listed comparable earns real revenue.** Gaia, a listed streaming company for spiritual and "conscious living" video, booked $99.0 million [R7-036] from 903,000 members [R7-037], about 110 USD per member per year [D37]. Mindvalley lists a yearly membership at $299 [R19-007] and an undated page, put at about 2021-2022, carries a company statement of yearly revenue of $150 million [R29-135, SECONDARY; the company's own figure]. The larger course platforms are moving towards profit: Udemy reported net income of 3807 thousand USD in FY2025 [R30-071] after a loss of -85288 thousand in FY2024 [R30-072], and its paid consumer subscribers rose to 343 thousand from 170 thousand [R30-077, R30-078].
+**F1. People pay for self-development and spiritual content at scale, and the closest listed comparable earns real revenue.** Gaia, a listed streaming company for spiritual and "conscious living" video, booked $99.0 million [R7-036] from 903,000 members [R7-037], about 110 USD per member per year [D37]. Mindvalley lists a yearly membership at $299 [R19-007] and an undated page, put at about 2021-2022, carries a company statement of yearly revenue of $150 million [R29-135, SECONDARY; the company's own figure]. The larger course platforms are moving towards profit: Udemy reported net income of 3807 thousand USD in FY2025 [R30-071] after a loss of -85288 thousand in FY2024 [R30-072], and its paid consumer subscribers rose to 343 thousand from 170 thousand [R30-077, R30-078]. In filed accounts, Duolingo's revenue rose from 531.109 to 1037.589 USD million between 2023 and 2025 and its operating result turned from -13.259 to 135.57 USD million [R20-571, R20-569, R20-586, R20-584]; Coursera's consumer segment revenue rose from 416.2 to 502.2 USD million [R30-046, R30-044], though Coursera as a whole made an operating loss of -77.4 USD million in 2025 [R20-563]; and Gaia's revenue rose in each year from 80.423 to 98.954 USD million, with an operating loss of -5.104 USD million in 2025 [R20-611, R20-610, R20-609, R20-618].
 
 **F2. The Russian-language and Kazakhstan markets the school would sell into have measured turnover.** Esoteric and astrology courses on the GetCourse platform turned over 18,3 млрд рублей in 2025 [R18-049, SECONDARY], and 62% of the platform's sales were repeat purchases [R18-051, SECONDARY]. A Kazakhstan study puts the local EdTech and corporate-training market at ≈171 млрд тенге in 2025 [R23-078, SECONDARY], and the 90 largest Kazakhstan online schools took 95,4 млрд тенге in 2024, up 20% [R23-079, SECONDARY]. Across the EU the share of people aged 16-74 doing an online course rose from 8.44 in 2019 to 16.21 in 2025 [R24-027, R24-033].
 
@@ -97,9 +97,9 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ### Rebuttals
 
-**For, answering A1.** The losses are narrowing where the evidence is best: Udemy moved to net income [R30-071] and Coursera's net loss fell from -116.6 in FY2023 to -51.0 in FY2025 [R30-043, R30-041]. Duolingo, a consumer learning subscription, is recorded as profitable [R20-P20]. A school selling to an audience it already has does not face Gaia's need to buy new members at scale, and the 62% repeat-purchase share on GetCourse [R18-051, SECONDARY] shows that retention, not acquisition, drives this niche.
+**For, answering A1.** The losses are narrowing where the evidence is best: Udemy moved to net income [R30-071] and Coursera's net loss fell from -116.6 in FY2023 to -51.0 in FY2025 [R30-043, R30-041]. Duolingo, a consumer learning subscription, is recorded as profitable [R20-P20]. A school selling to an audience it already has would not face Gaia's need to buy new members at scale; across all schools on GetCourse, 62% of 2025 sales were repeat purchases [R18-051, SECONDARY], though the share for the esoteric niche and for the school's own audience is not in the registers.
 
-**Against, answering F1.** The recorded outcomes are mixed and belong to large companies: Gaia and Coursera are loss-making and Thinkific is restructuring [R7-P07, R20-P18, R7-P03, SECONDARY], Udemy was acquired [R7-P02], and only Duolingo is profitable [R20-P20]; the Mindvalley revenue is the company's own undated statement [R29-135, SECONDARY]. The typical seller on a course platform earns $3,653 over its lifetime [R18-058], which is the more relevant base rate for a new school than Gaia's $99.0 million.
+**Against, answering F1.** The recorded outcomes are mixed and belong to large companies: Gaia and Coursera are loss-making and Thinkific is restructuring [R7-P07, R20-P18, R7-P03, SECONDARY], Udemy was acquired [R7-P02] after reporting net income of 3807 thousand USD in FY2025 [R30-071], and only Duolingo is recorded as profitable [R20-P20]; the Mindvalley revenue is the company's own undated statement [R29-135, SECONDARY]. The typical seller on a course platform earns $3,653 over its lifetime [R18-058], which is the more relevant base rate for a new school than Gaia's $99.0 million.
 
 ### Reading
 
@@ -113,11 +113,11 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ## 2. Scholarly publishing
 
-*Project component: the ASRP.science journal. The project values it on a cost basis and models revenue per year, and states it holds a Crossref DOI prefix and has 3 published articles (`docs/VALUATION.md`, model figures, not checked). Outcomes are recorded for a small minority of the player rows: two incumbents, both profitable [R7-P11, R7-P12].*
+*Project component: the ASRP.science journal. The project values it on a cost basis and models revenue per year, and states it holds a Crossref DOI prefix and has 3 published articles (`docs/VALUATION.md`, model figures, not checked). Outcomes are recorded for four of the seventeen player rows, covering three incumbents, all profitable: Springer Nature, RELX / Elsevier and Wiley [R7-P11, R7-P12, R7-P13, R20-P21].*
 
 ### For
 
-**F1. The market is large, growing and supports a fee-funded non-profit model.** The global scholarly research market is $27.2B USD [R18-068] and grew 3% in 2025 [R18-069, R18-V08], with journals at $10.3bn [R18-071]. The incumbents are profitable: RELX's science segment runs at a 38.1% adjusted operating margin [R7-049, R7-P12], and Springer Nature is a profitable listed publisher [R7-P11]. A non-profit open-access publisher, PLOS, had revenues of 49.2 million against expenses of $45.5 million in 2025 [R18-064, R18-066].
+**F1. The market is large, growing and supports a fee-funded non-profit model.** The global scholarly research market is $27.2B USD [R18-068] and grew 3% in 2025 [R18-069, R18-V08], with journals at $10.3bn [R18-071]. The incumbents are profitable: RELX's science segment runs at a 38.1% adjusted operating margin [R7-049, R7-P12], and Springer Nature is a profitable listed publisher [R7-P11]. Wiley's operating income rose from 52.261 to 276.859 USD million between its fiscal years to April 2024 and April 2026, on revenue of 1676.528 USD million in the latest year, and it is recorded as profitable [R20-651, R20-649, R20-640, R7-P13, R20-P21]. A non-profit open-access publisher, PLOS, had revenues of 49.2 million against expenses of $45.5 million in 2025 [R18-064, R18-066].
 
 **F2. Entry is cheap and governed by published rules, not licences.** Crossref membership costs USD 275 for a small publisher [R14-031] and 1.00 USD per article registered [R14-032]. Web of Science evaluates new journals on quality criteria alone, without an impact threshold [R14-V07]. DOAJ, the open-access whitelist, asks for at least five research articles a year [R14-036].
 
@@ -135,7 +135,7 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 **For, answering A1.** Free journals coexist with a large fee market: PLOS took gross publication fees of 44,871 ($000's) in 2025 [R18-065]. The barrier is an editorial record, and the floor for that record is low and published [R14-036, R14-V07]; two years is long enough to meet it.
 
-**Against, answering F1.** The $27.2B [R18-068] and PLOS's revenue belong to publishers with long indexed records; the only outcomes recorded here are two profitable incumbents [R7-P11, R7-P12], which says nothing about the survival of new journals. No row links fee levels to a journal's age or indexing status.
+**Against, answering F1.** The $27.2B [R18-068] and PLOS's revenue belong to publishers with long indexed records; the only outcomes recorded here are three profitable incumbents [R7-P11, R7-P12, R7-P13, R20-P21], which says nothing about the survival of new journals. No row links fee levels to a journal's age or indexing status.
 
 ### Reading
 
@@ -153,7 +153,7 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ### For
 
-**F1. Advertising is large and growing in the group's English-speaking jurisdictions.** US digital advertising revenue was $294.6 billion in 2025 [R7-007]. UK advertising investment rose 6.4% to £46.7 billion in 2025 [R30-002, R30-001] and is forecast at £49.8 billion for 2026 [R30-003]; UK firms revised marketing budgets up at the strongest rate in nine quarters [R30-V01]. Meta's average price per ad rose 9% in 2025 [R25-130].
+**F1. Advertising is large and growing in the group's English-speaking jurisdictions.** US digital advertising revenue was $294.6 billion in 2025 [R7-007]. UK advertising investment rose 6.4% to £46.7 billion in 2025 [R30-002, R30-001] and is forecast at £49.8 billion for 2026 [R30-003]; UK firms revised marketing budgets up at the strongest rate in nine quarters [R30-V01]. Meta's average price per ad rose 9% in 2025 [R25-130]. Among listed ad-funded and content-licensing platforms, Pinterest's operating result went from -125.678 to 319.883 USD million between 2023 and 2025 on revenue rising from 3055.071 to 4221.767 USD million, and Shutterstock's operating income stayed between 68.4 and 75.059 USD million while its revenue rose from 874.587 to 989.925 USD million [R20-718, R20-716, R20-706, R20-704, R20-1263, R20-1261, R20-1251, R20-1249]; these are platforms, not small publishers.
 
 **F2. Platform payout rules let a small publisher earn without selling ads itself.** YouTube pays 55% of net long-form ad revenue [R7-017] and says it paid over $100 billion to creators and media companies in 2022-2025 [R14-042; the company's own figure]. Telegram shares 50% of ad revenue in public channels [R7-020] and passes on 100% of the stars from paid reactions [R14-043]. 84% of US adults use YouTube [R24-186], and online video is among the fastest-growing Russian segments [R14-V11].
 
@@ -189,9 +189,9 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ### For
 
-**F1. The sector is growing fast and attracting large capital.** Kalshi, a regulated prediction exchange, raised a $1 billion Series G [R20-1389] at a $40 billion post-money valuation [R20-1388] and states over $1 billion in non-sports annualised revenue [R20-1390; the company's own figure]. Robinhood reported event-contract revenue of $173 million in Q3 2026 [R18-025] and 16.4 billion contracts traded [R18-026]. The US regulator counts trading volume on registered prediction markets as exceeding $25 billion in 2025 [R14-044].
+**F1. The sector is growing fast and attracting large capital.** Kalshi, a regulated prediction exchange, raised a $1 billion Series G [R20-1389] at a $40 billion post-money valuation [R20-1388] and states over $1 billion in non-sports annualised revenue [R20-1390; the company's own figure]. Robinhood reported event-contract revenue of $173 million in Q3 2026 [R18-025] and 16.4 billion contracts traded [R18-026]. The US regulator counts trading volume on registered prediction markets as exceeding $25 billion in 2025 [R14-044]. Robinhood's total revenue rose from 1865 to 4473 USD million between 2023 and 2025, with net income of 1883000000 USD in 2025 [R20-722, R20-720, R32-018]; these are group-wide figures, not event-contract revenue.
 
-**F2. Regulators, central-bank staff and grant-makers value forecasts.** The CFTC preliminarily considers event contracts a source of economically useful information [R14-V13]; Federal Reserve staff call Kalshi markets a valuable benchmark [R14-V15]. Forecasting platforms are funded by grants: Metaculus received $3,296,000 in July 2025 [R18-030], and the fund behind it states $50+ MILLION given [R18-033].
+**F2. Regulators, central-bank staff and grant-makers value forecasts.** The CFTC preliminarily considers event contracts a source of economically useful information [R14-V13]; Federal Reserve staff call Kalshi markets a valuable benchmark [R14-V15]. Forecasting platforms have been funded by grants: Metaculus received $3,296,000 in July 2025 [R18-030], and the fund behind it states $50+ MILLION given, but its page lists the forecasting fund as closed [R18-033].
 
 **F3. A non-trading route exists for a research product.** Paid research and advisory is large (Gartner's revenue was $6.5 billion [R6-032], a proxy that covers far more than forecasting), Good Judgment operates and sells subscription forecasts [R18-P04], and DARPA's science office accepts proposals from non-US sources [R29-046].
 
@@ -221,11 +221,11 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ## 5. Blood plasma products and haemostasis
 
-*Project component: the Hyperbolic Field Blood Plasma study. The project models licensing and sponsored research (plasma, agriculture, yeast together) as a base-year line (`docs/VALUATION.md`, model) and names Cortical Labs as in active negotiations (`docs/TARGET_MARKETS.md`, NOT VERIFIED there). Outcomes are recorded for a quarter of the player rows: Octapharma profitable [R15-P09] and Biotest loss-making [R15-P10].*
+*Project component: the Hyperbolic Field Blood Plasma study. The project models licensing and sponsored research (plasma, agriculture, yeast together) as a base-year line (`docs/VALUATION.md`, model) and names Cortical Labs as in active negotiations (`docs/TARGET_MARKETS.md`, NOT VERIFIED there). Outcomes are recorded for five of the twelve player rows: Octapharma, Grifols and ADMA Biologics profitable [R15-P09, R2-P14, R20-P30; R2-P17, UNKNOWN] and Biotest loss-making [R15-P10].*
 
 ### For
 
-**F1. The market is large and its leaders are profitable.** Two agencies put plasma fractionation at USD 38.88 billion [R2-052, THIRD-PARTY ESTIMATE] and USD 36.7 billion [R2-054, THIRD-PARTY ESTIMATE]. Octapharma, privately held, reports record sales and profit [R15-V11], with net sales of €3.64 billion [R15-027] and operating income of €577 million [R15-028]. CSL Behring had revenue of $11.4 billion [R2-041].
+**F1. The market is large and its leaders are profitable.** Two agencies put plasma fractionation at USD 38.88 billion [R2-052, THIRD-PARTY ESTIMATE] and USD 36.7 billion [R2-054, THIRD-PARTY ESTIMATE]. Octapharma, privately held, reports record sales and profit [R15-V11], with net sales of €3.64 billion [R15-027] and operating income of €577 million [R15-028]. CSL Behring had revenue of $11.4 billion [R2-041]. ADMA Biologics, a listed maker of plasma-derived biologics, raised revenue from 258.215 to 510.173 USD million between 2023 and 2025 and operating income from 21.632 to 191.443 USD million, with net income of 146930 thousand USD in 2025; Grifols' net revenue rose from 7212 to 7524 EUR million and its net profit from 213 to 500 EUR million between 2024 and 2025. Both are recorded as profitable [R20-429, R20-427, R20-444, R20-442, R33-045, R33-201, R33-200, R33-203, R33-202, R20-P30, R2-P14].
 
 **F2. Haemostasis diagnostics, the closer fit for a coagulation study, has a defined and priced US route.** Coagulation analysers are Class II devices [R2-056]; a 510(k) submission costs $28,653 [R21-001] with a decision within 90 days [R21-005]. Sysmex's haemostasis sales were 72,409 (JPY million) in the year to March 2026 [R17-121], and Werfen's diagnostics group sold €2.131 billion [R2-055].
 
@@ -243,7 +243,7 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 **For, answering A3.** A sponsored-research or grant route does not need a validated product, only a credible proposal; the NIH [R29-045] and DARPA [R29-046] routes do not depend on US ownership.
 
-**Against, answering F1.** The market figures size plasma-derived medicines, which the group does not make; the profitable leaders are potential buyers, not comparables. Outcomes are recorded for only a few of the players, and one of the two read from accounts is a loss [R15-P09, R15-P10].
+**Against, answering F1.** The market figures size plasma-derived medicines, which the group does not make; the profitable leaders are potential buyers, not comparables. Of the four companies with recorded outcomes, three are profitable and one, Biotest, is loss-making [R15-P09, R2-P14, R20-P30, R15-P10]; all make plasma medicines, which the group does not, so they are possible buyers, not comparables for it.
 
 ### Reading
 
@@ -257,11 +257,11 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ## 6. Yeast and industrial fermentation
 
-*Project component: the Hyperbolic Field Yeast study; a context direction. The project's licensing line is the same combined base-year model as above (`docs/VALUATION.md`). Outcomes are recorded for two of the player rows, both profitable [R2-P07, R2-P08].*
+*Project component: the Hyperbolic Field Yeast study; a context direction. The project's licensing line is the same combined base-year model as above (`docs/VALUATION.md`). Outcomes are recorded for five of the nine player rows: AB Mauri, Angel Yeast and Novonesis (two rows) profitable [R2-P07, R2-P08, R2-P09, R20-P40] and Ginkgo Bioworks, a synthetic-biology platform, loss-making [R20-P15, R33-034].*
 
 ### For
 
-**F1. The buyers are large, profitable and growing.** Two agencies size the yeast market at USD 5.83 billion [R2-028, THIRD-PARTY ESTIMATE] and US$5.1 Bn [R2-029, THIRD-PARTY ESTIMATE]. Angel Yeast plans growth of 10% or more [R2-024] and its core segment grew 10.09% in 2025 [R15-V14, SECONDARY]; Novonesis grew 7% organically [R2-025]; ABF's ingredients arm earns an 11.3% margin [D11]. Both recorded outcomes are profitable [R2-P07, R2-P08].
+**F1. The buyers are large, profitable and growing.** Two agencies size the yeast market at USD 5.83 billion [R2-028, THIRD-PARTY ESTIMATE] and US$5.1 Bn [R2-029, THIRD-PARTY ESTIMATE]. Angel Yeast plans growth of 10% or more [R2-024] and its core segment grew 10.09% in 2025 [R15-V14, SECONDARY]; Novonesis grew 7% organically [R2-025]; ABF's ingredients arm earns an 11.3% margin [D11]. Of the recorded outcomes, AB Mauri, Angel Yeast and Novonesis are profitable, Novonesis with a net profit of 583.6 EUR million in FY2025 [R2-P07, R2-P08, R2-P09, R35-023], and Ginkgo Bioworks is loss-making [R20-P15]. Novonesis reports adjusted net profit up 17% in 2025 [R32-071], and a broker note puts Angel Yeast's 2025 revenue at 167.29 亿元, up 10.08%, with net profit of 15.44 亿元, up 16.60% [R15-038, SECONDARY].
 
 **F2. The buyer set is concentrated, which makes outreach finite.** A few groups dominate: Lesaffre at 3 billion euros [R2-020], Angel Yeast at 167.29 亿元 [R2-023], ABF's ingredients at 2,105 GBP million [R2-021].
 
@@ -279,11 +279,11 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 **For, answering A2.** A falling funding total for alternative-protein start-ups [R2-026, THIRD-PARTY ESTIMATE] does not touch the incumbents, which still grow [R2-025, R15-V14, SECONDARY].
 
-**Against, answering F1.** Buyer health is irrelevant without a result the buyer can test at plant scale; the registers hold none, and the two profitable outcomes are of the buyers, not of suppliers like the group.
+**Against, answering F1.** Buyer health is irrelevant without a result the buyer can test at plant scale; the registers hold none, and the profitable outcomes are of the buyers, not of suppliers like the group.
 
 ### Reading
 
-- **Holds up on the for side:** a real, concentrated and mostly healthy buyer set [R2-020, R2-025, R2-P07, R2-P08], which makes outreach finite.
+- **Holds up on the for side:** a real, concentrated and mostly healthy buyer set [R2-020, R2-025, R2-P07, R2-P08, R2-P09], which makes outreach finite.
 - **Holds up on the against side:** the registers hold no evidence of willingness to pay for a kinetics improvement; demand and capital are softening [R17-V05, R15-V13].
 - **The rows cannot decide:** whether the study's effect holds outside a laboratory.
 - **Next steps:** (1) independent replication at pilot scale (not in the registers); (2) one named producer's price or trial terms; (3) a precision-fermentation market size [R15-G23].
@@ -293,7 +293,7 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ## 7. Aquaculture and caviar
 
-*Project component: the Hyperbolic Field Fish Caviar study, which is planned, not started; a context direction. Outcomes are recorded for three of the five player rows: the largest producer profitable [R2-P11, SECONDARY; R15-P12] and Benchmark Genetics acquired [R2-P12].*
+*Project component: the Hyperbolic Field Fish Caviar study, which is planned, not started; a context direction. Outcomes are recorded for four of the five player rows: the largest caviar producer profitable [R2-P11, SECONDARY; R15-P12], Benchmark Genetics acquired [R2-P12] and Mowi, the salmon farmer, profitable, with operational EBIT of 727 EUR million in FY2025 [R27-P08, R35-032].*
 
 ### For
 
@@ -337,7 +337,7 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 **F2. The cost of building on frontier models is falling.** Anthropic's top model lists at $4 / MTok input against $15 for the previous generation [R14-050], and a mid-tier model at $2 / MTok input [R14-049].
 
-**F3. Public funding routes for AI work exist in every jurisdiction.** The EIC Accelerator gives grants up to €2.5 million [R22-085] to small firms established in associated countries such as the UK [R22-095]; the US NSF seed fund gives up to $2 million to about 400 companies each year [R22-127, R22-128]; Kazakhstan's Science Fund lists AI [R29-034] and Astana Hub status is built for information-technology income [R29-009, R29-010].
+**F3. Public funding routes for AI work exist in every jurisdiction.** The EIC Accelerator gives grants up to €2.5 million [R22-085] to small firms established in a Member State or an Associated Country [R22-095], and a company established in an associated country is eligible on the same terms [R30-110]; the UK has been associated since 1 January 2024 [R29-021]; the US NSF seed fund gives up to $2 million to about 400 companies each year [R22-127, R22-128]; Kazakhstan's Science Fund lists AI [R29-034] and Astana Hub status is built for information-technology income [R29-009, R29-010]. Innovate UK's competition on increasing the energy efficiency of AI systems is open to start-ups, spin-outs and UK-registered SMEs and closes on 20 January 2027 [R30-103].
 
 ### Against
 
@@ -345,7 +345,7 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 **A2. Falling prices and concentrated capital squeeze small entrants.** Lower model prices [R14-050] leave little room for a thin layer on top; half of US venture value went to 0.05% of deals [R26-060, THIRD-PARTY ESTIMATE].
 
-**A3. The funding routes are oversubscribed or conditional.** The EIC funded 61 of 923 applications [R22-081, R22-078], leaving 60 positively assessed applicants unfunded [R22-V05]; US seed funding requires US ownership [R22-125]. Documented AI incidents reached 362 [R14-054], and the EU AI Act already applies [R26-001].
+**A3. The funding routes are oversubscribed or conditional.** The EIC received 923 full applications at its 1 October 2025 cut-off [R22-078] and, in an evaluation round announced on 17 February 2026 whose cut-off the page does not print, selected 61 companies [R22-081], leaving 60 positively assessed applicants unfunded [R22-V05]; US seed funding requires US ownership [R22-125]. Documented AI incidents reached 362 [R14-054], and the EU AI Act already applies [R26-001].
 
 ### Rebuttals
 
@@ -358,14 +358,14 @@ Several debates draw on the same funding and market-entry rules. They are listed
 - **Holds up on the for side:** the scale of capital and adoption [R5-045, R14-052], and public funding routes in every jurisdiction [R22-085, R22-127, R29-034].
 - **Holds up on the against side:** the absence of a defined offer; the funding routes are competitive or conditional [R22-081, R22-125].
 - **The rows cannot decide:** anything about the group's AI work, because it is not specified.
-- **Next steps:** (1) state an AI product, customer and price; (2) establish whether UK companies can receive EIC grants [R29-G04].
+- **Next steps:** (1) state an AI product, customer and price; (2) confirm on the EIC's own page that UK-established companies are eligible, which the association rule implies [R30-110, R29-021, R29-G04].
 
 
 ---
 
 ## 9. Art market
 
-*Project component: ASRP.art and its sensing platform for viewer reactions. The project plans paid certification within 3–6 months and cites a $600 B market (`docs/PATHS_TO_MONEY_PRODUCTS.md`; the figure is marked NOT VERIFIED there and contradicted [C01]). No outcome is recorded for any of the player rows.*
+*Project component: ASRP.art and its sensing platform for viewer reactions. The project plans paid certification within 3–6 months and cites a $600 B market (`docs/PATHS_TO_MONEY_PRODUCTS.md`; the figure is marked NOT VERIFIED there and contradicted [C01]). Outcomes are recorded for four of the eight player rows: Christie's [R8-P18, R35-044] and the art insurer Hiscox [R15-P05, R35-042] profitable, Artnet taken over by its main shareholder [R20-P37, R35-040] and Auction Technology Group loss-making after a goodwill impairment [R27-P07, R35-034].*
 
 ### For
 
@@ -407,9 +407,9 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 **F1. The need is common and people already spend on it.** 15.4% of US adults have trouble falling asleep on most days [R24-161], 48% have used a sleep tracker [R24-152], and 16% spent $200–500 on sleep products in a year, with 6% spending over $500 [R24-156, R24-155]. 55% of people report at least one lucid dream [R8-046] and 23% one a month or more [R8-047].
 
-**F2. Companies selling into sleep reach revenue, and lucid-dream offers are priced.** Oura's revenue was $907.9 million [R12-014] with net income of $60.8 million in nine months [R12-019]; Eight Sleep reports over $500 million of cumulative sales [R29-133; the company's own figure]. Russian lucid-dreaming courses sell at 11 800 руб. [R28-033] and 9 999 ₽ [R28-035]; a dream headband lists at $449 and $1299 [R19-032, R19-033]. A systematic review finds mnemonic techniques the most effective induction route [R12-V15], which suits teaching.
+**F2. Companies selling into sleep reach revenue, and lucid-dream offers are priced.** Oura's revenue was $907.9 million [R12-014] with net income of $60.8 million in nine months [R12-019]; Eight Sleep reports over $500 million of cumulative sales [R29-133; the company's own figure]. Russian lucid-dreaming courses sell at 11 800 руб. [R28-033] and 9 999 ₽ [R28-035]; a dream headband lists at $449 and $1299 [R19-032, R19-033]. A systematic review finds mnemonic techniques the most effective induction route [R12-V15], which suits teaching. ResMed's revenue rose from 4685.297 to 5653.443 USD million and its operating income from 1319.893 to 1886.715 USD million between its fiscal years to June 2024 and June 2026 [R20-736, R20-734, R20-748, R20-746].
 
-**F3. Sleep research funding is rising and open to foreign applicants.** NIH sleep-research support rose from 493 to 614 million USD between FY2021 and FY2025 [R23-001, R23-005]; the NIH funded 27 small-business Phase II sleep projects in FY2024 [R22-058] and treats foreign organisations like domestic ones [R29-045]. FDA's wellness guidance names relaxation and stress among permitted claims [R26-015].
+**F3. Sleep research funding is rising, and its general grants are open to foreign applicants.** NIH sleep-research support rose from 493 to 614 million USD between FY2021 and FY2025 [R23-001, R23-005]; the NIH treats foreign organisations like domestic ones for its general grants, each funding notice setting its own eligibility [R29-045]. Its small-business programme shows 27 Phase II sleep project records in FY2024, including continuation years [R22-058], and 795 SBIR records match "sleep" across all years [R23-035], but SBIR requires a firm owned and controlled by US citizens or permanent residents [R11-003]. FDA's wellness guidance names relaxation and stress among permitted claims [R26-015].
 
 ### Against
 
@@ -437,23 +437,23 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ## 11. Wellness economy, workplace wellness and neurofeedback
 
-*Project components: ASRP.drift (neurointegrative platform), GMS and ASRP.dance. The project says ASRP.drift will seek institutional partnerships after clinical validation and that ASRP.dance has no published study (`docs/PATHS_TO_MONEY_PRODUCTS.md`, STATED). Outcomes are recorded for one of the player rows: ZOE, loss-making [R12-P19].*
+*Project components: ASRP.drift (neurointegrative platform), GMS and ASRP.dance. The project says ASRP.drift will seek institutional partnerships after clinical validation and that ASRP.dance has no published study (`docs/PATHS_TO_MONEY_PRODUCTS.md`, STATED). Outcomes are recorded for two of the player rows: ZOE, loss-making [R12-P19], and Hims & Hers, profitable [R12-P20].*
 
 ### For
 
 **F1. Spending is very large and growing, and employers buy.** The wellness economy reached $7.5 trillion in 2025 [R8-013], growing 8.9% [R8-014, R12-V18]; workplace wellness is $55.9 billion [R8-018]; 83% of large US firms offered a programme in 2025 [R8-024]. US fitness membership reached a record 81 million [R19-064, R19-V13], and NIH support for complementary and integrative health rose from 551 to 696 million USD [R23-011, R23-015].
 
-**F2. This direction has the most funding routes open to the group's entities.** Kazakhstan's QazInnovations grants up to 80 million tenge with 10% co-financing [R29-V08, R29-024]; the Science Fund up to 250 000 000 tenge [R29-030]; the UK offers a 20% research tax credit [R29-040] and investor relief on up to £250,000 [R29-016].
+**F2. Several funding routes could apply to this direction, each with conditions.** Kazakhstan's QazInnovations grants up to 80 million tenge with 10% co-financing [R29-V08, R29-024]; the Science Fund up to 250 000 000 tenge, though its 2026-2028 window closed on 10 January 2026 [R29-030, R29-031]; the UK offers a 20% research tax credit [R29-040] and investor relief on up to £250,000 [R29-016].
 
-**F3. Wellness-only offers are already sold at known prices.** Neurofeedback practitioner sessions run between $75 and $150 [R8-032]; a consumer EEG headband sells at $474.99 [R19-027]; one neurofeedback app shows 41,000+ members [R8-031]. Peloton's operating result turned from -529.0 in FY2024 to 160.7 million USD in FY2026 [R27-094, R27-092]. A 2026 meta-analysis pooled 19 randomised trials of dance and depressive symptoms [R8-028].
+**F3. Wellness-only offers are already sold at known prices.** Neurofeedback practitioner sessions run between $75 and $150 [R8-032]; a consumer EEG headband sells at $474.99 [R19-027]; one neurofeedback app shows 41,000+ members [R8-031]. Peloton's operating result turned from -529.0 in FY2024 to 160.7 million USD in FY2026 [R27-094, R27-092]. A 2026 meta-analysis pooled 19 randomised trials of dance and depressive symptoms [R8-028]. Hims & Hers, a consumer health subscription platform, raised revenue from 872 to 2347.637 USD million between 2023 and 2025 and reported net income of 128365 thousand USD in 2025 [R20-536, R20-534, R33-162, R12-P20]; Peloton's subscription gross margin rose from 67.8 % to 69.1 % between FY2024 and FY2025 [R27-079, R27-078]; Beachbody's operating result reached 5.528 USD million in 2025 after -140.988 in 2023 [R20-827, R20-825].
 
 ### Against
 
 **A1. The evidence that buyers get results is negative.** A randomised trial across 160 worksites found no significant differences in health, spending or employment after 18 months [R8-025, R12-V19]; the Illinois study rules out 83 percent of earlier estimates [R8-026]; a meta-analysis fails to support neurofeedback for ADHD [R8-027].
 
-**A2. Consumer wellness revenue is volatile.** ZOE's revenue fell 48.5% [D63], the only outcome recorded here [R12-P19]; Peloton's paid subscriptions fell from 2.976 to 2.553 million [R27-070, R27-068].
+**A2. Consumer wellness revenue is volatile.** ZOE's revenue fell 48.5% [D63] and it is recorded as loss-making [R12-P19], while Hims & Hers, the other player with a recorded outcome, is profitable [R12-P20, R33-162]; Peloton's paid subscriptions fell from 2.976 to 2.553 million [R27-070, R27-068].
 
-**A3. The funding routes have conditions the group has not shown it meets.** QazInnovations signed 20 of 990 applications [R29-026] and needs a completed accelerator and a prototype [R29-025]; the Science Fund needs an accredited applicant [R29-033], readiness level 6 [R29-035] and 45% co-financing [R29-032], and its window closed on January 10, 2026 [R29-031]; Innovate UK needs a registered UK company [R29-017] and its Smart grants are closed [R29-019]. The group's own record is 0 awards from 12 applications (project's claim).
+**A3. The funding routes have conditions the group has not shown it meets.** QazInnovations signed 20 of 990 applications [R29-026] and needs a completed accelerator plus completed research results, a prototype or an MVP [R29-025]; the Science Fund needs an accredited applicant [R29-033], readiness level 6 [R29-035] and 45% co-financing [R29-032], and its window closed on January 10, 2026 [R29-031]; Innovate UK needs a registered UK company [R29-017] and its Smart grants are closed [R29-019]. The group's own record is 0 awards from 12 applications (project's claim).
 
 ### Rebuttals
 
@@ -463,8 +463,8 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ### Reading
 
-- **Holds up on the for side:** a large market and existing priced offers [R8-013, R8-032]; this direction has the most funding routes open to the group's entities [R29-024, R29-030, R29-040].
-- **Holds up on the against side:** negative trial evidence for employer outcomes [R8-025]; strict grant conditions that are partly unmet [R29-026, R29-032, R29-035].
+- **Holds up on the for side:** a large market and existing priced offers [R8-013, R8-032]; several conditional funding routes could apply [R29-024, R29-030, R29-040, R29-016].
+- **Holds up on the against side:** negative trial evidence for employer outcomes [R8-025]; strict grant conditions whose fulfilment by the group was not checked [R29-026, R29-032, R29-035].
 - **The rows cannot decide:** whether the group meets any grant's eligibility, or whether its programmes produce measurable results.
 - **Next steps:** (1) pilot data with outcome measures (not in the registers); (2) the Science Fund's success rate and competitions open to legal entities [R29-G06]; (3) neurofeedback's regulatory status [R8-G14].
 
@@ -473,11 +473,11 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ## 12. Wellness wearables and crystals
 
-*Project components: the DAAT Crystal and the Inspira-X breathing sensor. The project states 10 crystals sold at $3,500 as contracts or prepayments with shipment pending (`docs/VALUATION.md`, NOT VERIFIED there) and prices the crystal at $3,500 [C09]. Outcomes are recorded for about two fifths of the player rows: Oura and Garmin profitable [R5-P11, R5-P12], WHOOP and Hapbee operating without published accounts [R12-P02, R12-P06].*
+*Project components: the DAAT Crystal and the Inspira-X breathing sensor. The project states 10 crystals sold at $3,500 as contracts or prepayments with shipment pending (`docs/VALUATION.md`, NOT VERIFIED there) and prices the crystal at $3,500 [C09]. Outcomes are recorded for about two fifths of the player rows: Oura and Garmin profitable [R5-P11, R5-P12], WHOOP operating without published accounts [R12-P02] and Hapbee under a failure-to-file cease trade order since May 2026 [R12-P06, R32-077].*
 
 ### For
 
-**F1. Wellness wearables are a fast-growing, profitable category with subscription revenue.** Oura's revenue grew 123% [D64] to $907.9 million [R12-014], with net income of $60.8 million in nine months [R12-019] and about 85% paid-member retention [R20-1293]. WHOOP states a $1.1B bookings run rate and positive operating cash flow [R20-1402; the company's own figures]. 41.1% of US adults used a wearable for health in 2024 [R24-190].
+**F1. Two wellness-wearable makers with filed accounts, Oura and Garmin, are growing and profitable, Oura partly on subscription revenue.** Oura's revenue grew 123% [D64] to $907.9 million [R12-014], with net income of $60.8 million in nine months [R12-019] and about 85% paid-member retention [R20-1293]. WHOOP states a $1.1B bookings run rate and positive operating cash flow [R20-1402; the company's own figures]. 41.1% of US adults used a wearable for health in 2024 [R24-190]. Garmin's revenue rose from 5228.252 to 7245.519 USD million between 2023 and 2025 and its operating income from 1092.16 to 1876.076 USD million [R20-774, R20-772, R20-789, R20-787]; its Fitness segment grew 32.8 % in FY2025 [D27]. Apple describes its wearables category as relatively flat [R19-V12].
 
 **F2. The US has a clear wellness-only lane, and sales channels exist in Kazakhstan.** FDA does not intend to review low-risk wellness products as devices [R21-V01, R5-044], and closed its matter with WHOOP once the product and labelling changed [R12-V02]. Kazakhstan's main marketplace sells natural stones at a 12,5% commission [R21-020].
 
@@ -487,7 +487,7 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 **A1. There is no efficacy evidence and no like-for-like comparable.** People holding real or fake crystals reported similar sensations [R12-V05, SECONDARY]; no crystal sold for cognition with a published basis was found [R12-G08]; the price is 8.77 times an Oura ring [D28], and Oura itself warns its prices may be seen as too high [R20-V02].
 
-**A2. Claims are enforced in all three jurisdictions.** The FTC took $2 million from Lumosity [R12-045] and at least $4 million over the Quell wearable [R12-046]; FDA warned WHOOP [R12-V01] and NeuroField [R12-V03]; the UK advertising regulator ruled against a magnetic bracelet [R26-100], a health scanner [R26-101] and a bio-resonance device [R31-061]; Kazakhstan's rules forbid exaggerating a medical device's area of use [R31-093]. FDA's lane covers only low-risk, wellness-only products [R21-V02].
+**A2. Claims have been enforced in the US and the UK, and Kazakhstan's rules restrict them.** The FTC took $2 million from Lumosity [R12-045] and at least $4 million over the Quell wearable [R12-046]; FDA warned WHOOP [R12-V01] and NeuroField [R12-V03]; the UK advertising regulator ruled against a magnetic bracelet [R26-100], a health scanner [R26-101] and a bio-resonance device [R31-061]; Kazakhstan's rules forbid exaggerating a medical device's area of use [R31-093]. FDA's lane covers only low-risk, wellness-only products [R21-V02].
 
 **A3. The crystal market is unsized and the hardware market is flattening.** Crystal market sizes are agency estimates without trade data [R5-G14]; Apple's wearables category was relatively flat [R19-V12]; Healy's sales are unknown [R28-G03].
 
@@ -500,7 +500,7 @@ Several debates draw on the same funding and market-entry rules. They are listed
 ### Reading
 
 - **Holds up on the for side:** the growth of measuring wearables [R12-014, D64, R24-190]; a defined wellness-only lane in the US [R21-V01].
-- **Holds up on the against side:** claim-driven enforcement in all three jurisdictions [R12-045, R26-100]; the absence of any comparable for the crystal [R12-G08].
+- **Holds up on the against side:** claim-driven enforcement in the US and the UK and restrictive rules in Kazakhstan [R12-045, R26-100, R31-093]; the absence of any comparable for the crystal [R12-G08].
 - **The rows cannot decide:** whether the stated sales occurred, and whether the crystal has any measurable effect.
 - **Next steps:** (1) results of the crystal study, which the project says is recruiting; (2) sales data for comparable crystal or energy devices [R5-G14, R12-G08]; (3) Kazakhstan's device registration route [R31-G04].
 
@@ -513,11 +513,11 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ### For
 
-**F1. Legal paths exist in the EU and the US.** Unique NFTs fall outside the EU crypto-asset regulation [R9-022, R29-005]; utility tokens for an existing service and offers under 1 million EUR are exempt from its white-paper duties [R29-006, R29-007, R29-V06]. The SEC and CFTC treat digital collectibles as a separate class [R15-011, R15-V03], and the SEC chair has said he does not see them as securities [R9-023]. Kazakhstan's financial centre offers a sandbox licence [R29-042, R29-V07], and a national digital-asset regime came into force on 1 May 2026 [R26-029].
+**F1. Legal paths exist in the EU and the US.** Unique NFTs fall outside the EU crypto-asset regulation [R9-022, R29-005]; utility tokens for an existing service and offers under 1 million EUR are exempt from its white-paper duties [R29-006, R29-007, R29-V06]. The SEC and CFTC treat digital collectibles as a separate class in a taxonomy [R15-011, R15-V03], and the SEC chair has said, as a personal opinion, that he does not see them as securities [R9-023]; neither settles how a project token sale would be treated. Kazakhstan's financial centre offers a time-limited sandbox licence, though whether a token issuer qualifies is not stated [R29-042, R29-V07], and a national digital-asset regime came into force on 1 May 2026 [R26-029].
 
 **F2. Activity and users persist.** 2025 NFT sales volume was about $5.63 billion [R9-005, SECONDARY]; a record 18.1 million NFTs sold in one quarter of 2025 [R18-019]; 10 percent of US adults used crypto in 2025 [R24-109] and 13% of euro-area consumers own crypto-assets [R24-167].
 
-**F3. Major channels allow NFT sales and ads.** Meta needs no written permission for NFT ads [R31-039, R28-V06]; Apple allows NFT sales through in-app purchase [R25-029]; the Bank for International Settlements calls tokenisation transformative [R15-V01].
+**F3. Major channels allow NFT sales and ads.** Meta's crypto policy page, read in its Russian-locale version, lists NFTs among products that need no written permission [R31-039, R28-V06], though an English-page reading could not confirm the grouping [R25-G04]; Apple allows NFT sales through in-app purchase [R25-029]; the Bank for International Settlements calls tokenisation transformative [R15-V01]. Coinbase's revenue rose from 3108.383 to 7181.325 USD million between 2023 and 2025, with an operating result of -161.662 in 2023 and 1435.441 USD million in 2025, and Exodus, a self-custody wallet company, grew revenue from 56.185 to 121.551 USD million [R20-833, R20-831, R20-842, R20-840, R20-857, R20-855]; TikTok lists NFTs among products that may be allowed in US and Canada ads, for licensed advertisers and when not presented as investments [R31-034, R25-111].
 
 ### Against
 
@@ -545,19 +545,19 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ## 14. Bio-based materials and fashion
 
-*Project component: ASRP.fashion, described as "fully-living biocompatible textiles" with an anti-thrombosis mechanism that the project marks NOT VERIFIED (`docs/PATHS_TO_MONEY_PRODUCTS.md`). Outcomes are recorded for three of the seven player rows, all failures: Renewcell bankrupt [R15-P08; R9-P08, SECONDARY] and Bolt Threads loss-making [R15-P06]. Here the failures are the easiest facts to document; the four other players have no recorded outcome, which is not evidence either way.*
+*Project component: ASRP.fashion, described as "fully-living biocompatible textiles" with an anti-thrombosis mechanism that the project marks NOT VERIFIED (`docs/PATHS_TO_MONEY_PRODUCTS.md`). Outcomes are recorded for six of the seven player rows: Renewcell bankrupt [R15-P08; R9-P08, SECONDARY], Bolt Threads loss-making with a going-concern warning [R15-P06, R15-V08], MycoWorks acquired by DFX Corp after closing its growing plant [R9-P07, R15-P07, R35-016], and LVMH, a buyer of such materials, profitable [R9-P09, R35-029]; only the Bain & Company / Altagamma row has none [R9-P10].*
 
 ### For
 
 **F1. The end markets are vast and dominated by the materials this would replace.** Personal luxury goods are €364 billion [R9-026, THIRD-PARTY ESTIMATE]; fibre production was 132 million tonnes in 2024 [R9-031], 69% synthetic [R15-026, SECONDARY]. Medical textiles are estimated at $48.04 billion by 2030 [R9-034, THIRD-PARTY ESTIMATE].
 
-**F2. The surviving model in the sector is licensing, which matches the project's stated channel.** MycoWorks closed its growing plant but kept its tanning technology [R15-V10, SECONDARY]; the project's channel is pilot collections with designers and licensing (project's claim).
+**F2. One maker kept its technology after closing production, which is close to the project's stated licensing channel.** MycoWorks closed its growing plant but kept its tanning technology [R15-V10, SECONDARY] and was then acquired by DFX Corp [R35-016]; no row shows licensing revenue for any bio-material maker; the project's channel is pilot collections with designers and licensing (project's claim).
 
-**F3. Research support exists in the group's jurisdictions.** The UK research tax credit is 20% [R29-040]; Kazakhstan's Science Fund lists biotechnology [R29-034].
+**F3. Research support exists in the group's jurisdictions.** The UK research tax credit is 20% [R29-040]; Kazakhstan's Science Fund lists biotechnology [R29-034]. Innovate UK's Engineering Biology fund offers up to £6 million to collaborations led by a UK-registered business and closes on 3 February 2027 [R30-102].
 
 ### Against
 
-**A1. Every recorded outcome is a failure.** Renewcell filed for bankruptcy after failing to secure financing [R15-P08, R15-V09, SECONDARY]; Bolt Threads warns of going-concern doubt [R15-V08] with an accumulated deficit of $472.3 million [R15-020] and cash of $1.0 million [R15-021]; MycoWorks closed its plant citing cost of capital [R15-V10, SECONDARY].
+**A1. Two of the three material makers with recorded outcomes failed, and the third was acquired after closing its plant.** Renewcell filed for bankruptcy after failing to secure financing [R15-P08, R15-V09, SECONDARY]; Bolt Threads warns of going-concern doubt [R15-V08] with an accumulated deficit of $472.3 million [R15-020] and cash of $1.0 million [R15-021]; MycoWorks closed its plant citing cost of capital [R15-V10, SECONDARY].
 
 **A2. No price, buyer or test exists for a living textile.** The registers hold no source that prices such a material or names a buyer, and the project's mechanism is its own and unverified.
 
@@ -571,7 +571,7 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ### Reading
 
-- **Holds up on the for side:** the end markets are vast and dominated by materials this would replace [R9-026, THIRD-PARTY ESTIMATE; R9-031]; licensing is the model that survived in the sector [R15-V10, SECONDARY], which matches the project's stated channel.
+- **Holds up on the for side:** the end markets are vast and dominated by materials this would replace [R9-026, THIRD-PARTY ESTIMATE; R9-031]; one maker kept its technology after closing production and was then acquired [R15-V10, SECONDARY; R35-016], which is close to the project's stated licensing channel, though no row shows licensing revenue.
 - **Holds up on the against side:** sector failures are tied to capital and price [R15-V08, R15-V09, SECONDARY]; the registers hold no evidence for the product itself.
 - **The rows cannot decide:** whether the material exists in a testable form.
 - **Next steps:** (1) an independent wear-and-wash test of the material (not in the registers); (2) one designer's sampling agreement; (3) sector funding by year [R15-G11, R9-G12].
@@ -585,11 +585,11 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ### For
 
-**F1. Comparable wellness and sleep devices raised at or above the project's goal.** Oura raised $650,000 [R9-055], 2.60 times the top of the goal [D60]; Neuroon $438,574 [R12-039]; Sleep Shepherd Blue a campaign total of $675,184 from 3,233 backers [R28-045] (a later pledge-manager header prints 864 089 $); Hapbee's campaign 421 401,00 $ from 938 backers [R28-043] (551 576 $ with the pledge manager); Somnee 676.93% of its goal [R28-046]. Kickstarter says design and technology had its biggest year in 2025 [R12-V11].
+**F1. Comparable wellness and sleep devices raised at or above the project's goal.** Oura raised $650,000 [R9-055], 2.60 times the top of the goal [D60]; Neuroon $438,574 [R12-039]; Sleep Shepherd Blue a campaign total of $675,184 from 3,233 backers [R28-045] (a later pledge-manager header prints 864 089 $); Hapbee's campaign 421 401,00 $ from 938 backers [R28-043] (551 576 $ with the pledge manager); Somnee 676.93% of its goal [R28-046]. Kickstarter says design and technology had its biggest year in 2025 [R12-V11]. The Muse brain-sensing headband campaign shows 287 677 $ total funded by 1568 backers [R28-044]. These campaigns were found because they succeeded; no distribution of raises could be read [R12-G04].
 
-**F2. Online selling is growing in all three jurisdictions.** E-commerce was 14,3% of Kazakhstan's retail in 2025 [R21-043], and its main marketplace claims более 14 миллионов пользователей [R21-027]; US e-commerce was 17.9% of retail [R9-048]; online spending in Great Britain grew 8.9% [R30-008]. A Shopify plan costs €19/mo [R9-058].
+**F2. Online selling is growing in all three jurisdictions.** E-commerce was 14,3% of Kazakhstan's retail in 2025 [R21-043], on a series that counts marketplace sales from 2022, with retail e-commerce volume of 3 768 821,8 million tenge in 2025 against 1 963 493,2 million in 2022 [R21-042, R21-036], and its main marketplace claims более 14 миллионов пользователей [R21-027]; US e-commerce was 17.9% of retail [R9-048]; online spending in Great Britain grew 8.9% [R30-008]. A Shopify plan costs €19/mo [R9-058]. Shopify's operating result turned from -1418 to 1468 USD million between 2023 and 2025 [R20-878, R20-876].
 
-**F3. Fees and a UK equity route are known.** Kickstarter charges 5% [R21-023] plus 3% + $0.30 per pledge [R21-024]; the base goal nets $47,500 to $237,500 after the platform fee [S08]. Crowdcube accepts UK limited companies [R29-047].
+**F3. Fees and a UK equity route are known.** Kickstarter charges 5% [R21-023] plus 3% + $0.30 per pledge [R21-024]; the base goal nets $47,500 to $237,500 after the 5% platform fee alone [S08], and 92.0% of pledges remain after the platform and payment-processing fees [D88], before the per-pledge charge, production and fulfilment. Crowdcube accepts UK limited companies [R29-047].
 
 ### Against
 
@@ -617,13 +617,13 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 ## 16. Premium chocolate and cocoa
 
-*Project component: a 19-channel chocolate bar, 80 g, at 54 USD [C08]; the project states bars sold at €50 (`docs/VALUATION.md`, NOT VERIFIED there) and that cocoa rose about 90% after its article [C06] (unconfirmed). Outcomes are recorded for about half of the player rows; those read from accounts are Lindt & Sprüngli [R12-P22], Hershey [R20-P26] and Mondelez [R20-P27], all profitable, while the Ferrero entry rests on no source read [R4-P30, UNKNOWN].*
+*Project component: a 19-channel chocolate bar, 80 g, at 54 USD [C08]; the project states bars sold at €50 (`docs/VALUATION.md`, NOT VERIFIED there) and that cocoa rose about 90% after its article [C06] (unconfirmed). Outcomes are recorded for about half of the player rows; those read from accounts are Lindt & Sprüngli [R12-P22], Hershey [R20-P26] and Mondelez [R20-P27], all profitable, while for Ferrero a consolidated turnover of €19.3 billion for the year to August 2025 was read but no profit figure [R4-P30, UNKNOWN; R32-089].*
 
 ### For
 
-**F1. Premium positioning is growing value.** Lindt & Sprüngli grew organically +12.4% [R4-107] and says it outgrew the market [R12-V20, SECONDARY]. Two agencies size premium chocolate at USD 32.9 billion [R4-110, THIRD-PARTY ESTIMATE] and USD 25.91 billion [R4-113, THIRD-PARTY ESTIMATE].
+**F1. Premium positioning is growing value.** Lindt & Sprüngli grew organically +12.4% [R4-107] and says it outgrew the market [R12-V20, SECONDARY]. Two agencies size premium chocolate at USD 32.9 billion [R4-110, THIRD-PARTY ESTIMATE] and USD 25.91 billion [R4-113, THIRD-PARTY ESTIMATE]. Through the cocoa price peak, Tootsie Roll kept operating income at 101.828, 100.505 and 100.939 USD million in 2023, 2024 and 2025 on revenue of 769.365 and 732.524 USD million in the first and last of those years [R20-973, R20-972, R20-971, R20-961, R20-959].
 
-**F2. Top-end prices support the project's price.** To'ak lists a 50 g bar at $55.00 [R4-108] and a reserve edition at $240.00 [R17-114]; the project's price per 100 g is 0.61 times To'ak's [S09].
+**F2. The project's price sits inside the range of top-end bars, though none carries the same claim.** To'ak lists a 50 g bar at $55.00 [R4-108] and a reserve edition at $240.00 [R17-114]; the project's price per 100 g is 0.61 times To'ak's [S09].
 
 **F3. Input costs have eased from the peak, and channels exist.** The cocoa price fell 69.9% from its peak to March 2026 [D25]; ICCO estimates a surplus [R12-036] and expects recovery [R12-V22]. Kazakhstan's marketplace charges 7,3% on chocolate bars [R21-016].
 

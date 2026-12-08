@@ -334,7 +334,7 @@ SPECS = [
     ("D89", "defense_rd", "DERIVED", "EIC Accelerator, October 2025 cut-off: companies selected for funding as a share of full applications received",
      "EIC Accelerator, срез октября 2025: доля компаний, отобранных для финансирования, от поданных полных заявок",
      "R22-081 / R22-078 * 100", "%",
-     "Same cut-off, same programme.", "Один срез, одна программа."),
+     "Holds only if both counts refer to the same cut-off: the page with the 61 selected companies does not print its cut-off date.", "Верно только если оба числа относятся к одному сроку подачи: страница с 61 отобранной компанией не печатает дату своего срока."),
     ("D90", "defense_rd", "SCENARIO", "Templeton line as a share of the funding portfolio's expected value ($96,250 of $371,824, funding_programs.json)",
      "Строка Templeton как доля ожидаемой стоимости портфеля финансирования ($96,250 из $371,824, funding_programs.json)",
      "96250 / 371824 * 100", "%",
