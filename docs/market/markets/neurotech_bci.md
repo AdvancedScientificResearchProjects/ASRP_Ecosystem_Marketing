@@ -48,11 +48,17 @@ Funding routes for a small applicant are narrow and depend on where it is incorp
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 94 · SECONDARY 10 · THIRD-PARTY ESTIMATE 10 · NOT DISCLOSED 3. The rest is folded below: tap to open.*
+
 - **R5-001** · $7.3 billion · 2020 · **SECONDARY**<br>UNESCO (counter not named) / global neurotech sector — private investment in neurotech companies, annual, 2020 · investment flow<br>[UNESCO](https://vbn.aau.dk/ws/files/543578293/386137eng-2.pdf) — p. 4 Foreword; p. 20
 - **R5-002** · $33.2 billion · to 2020 cumulative · **VERIFIED**<br>UNESCO / global neurotechnology sector — cumulative private investment in neurotech companies · investment flow<br>[UNESCO](https://vbn.aau.dk/ws/files/543578293/386137eng-2.pdf) — p. 20
 - **R5-003** · $6 billion · 2013 onward cumulative · **VERIFIED**<br>UNESCO / global neurotechnology sector — government investment in neurotechnology since 2013 · budget<br>[UNESCO](https://vbn.aau.dk/ws/files/543578293/386137eng-2.pdf) — p. 4
 - **R5-004** · $24.2 billion · 2027 · **THIRD-PARTY ESTIMATE**<br>UNESCO / global neurotechnology sector — neurotech devices market projection (cited by UNESCO) · forecast<br>[UNESCO](https://vbn.aau.dk/ws/files/543578293/386137eng-2.pdf) — p. 11
 - **R5-006** · USD 262 million · 2024 · **THIRD-PARTY ESTIMATE**<br>MarketsandMarkets / global BCI market — BCI market size 2024 · market size estimate<br>[MarketsandMarkets](https://www.marketsandmarkets.com/PressReleases/brain-computer-interface.asp) — press release
+
+<details>
+<summary><b>Remaining 112 figures</b> — id, value, period, source</summary>
+
 - **R5-007** · USD 506 million · 2029 · **THIRD-PARTY ESTIMATE**<br>MarketsandMarkets / global BCI market — BCI market forecast 2029 · forecast<br>[MarketsandMarkets](https://www.marketsandmarkets.com/PressReleases/brain-computer-interface.asp) — press release
 - **R5-008** · 14.1% · 2024-2029 · **THIRD-PARTY ESTIMATE**<br>MarketsandMarkets / global BCI market — BCI CAGR 2024-2029 · growth rate<br>[MarketsandMarkets](https://www.marketsandmarkets.com/PressReleases/brain-computer-interface.asp) — press release
 - **R5-009** · USD 1.4 billion · 2026 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence / global BCI market — BCI market size 2026 · market size estimate<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/brain-computer-interface-market) — Market Analysis section
@@ -166,15 +172,23 @@ Funding routes for a small applicant are narrow and depend on where it is incorp
 - **R33-063** · -43727 · FY2024 · **VERIFIED**<br>Neuronetics, Inc. — net loss · other fact<br>[Neuronetics, Inc. (Form 10-K FY2025, accession 0001104659-26-029004)](https://www.sec.gov/Archives/edgar/data/1227636/000110465926029004/stim-20251231x10k.htm) — Consolidated Statements of Operations (USD thousand)
 - **R33-064** · -30189 · FY2023 · **VERIFIED**<br>Neuronetics, Inc. — net loss · other fact<br>[Neuronetics, Inc. (Form 10-K FY2025, accession 0001104659-26-029004)](https://www.sec.gov/Archives/edgar/data/1227636/000110465926029004/stim-20251231x10k.htm) — Consolidated Statements of Operations (USD thousand)
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 22 · SECONDARY 4 · UNKNOWN 2. The rest is folded below: tap to open.*
 
 - **Cortical Labs** · AU · outreach target · **VERIFIED**<br>Operating; sells CL1 biological computer and Cortical Cloud access; took investment from Gobi Partners in March 2026 (amount not stated). ([source](https://www.gobi.vc/news/gobi-partners-backs-cortical-labs-to-advance-thenext-frontier-of-biological-intelligence))
 - **Koniku** · US/NG · outreach target · **VERIFIED**<br>Operating website selling "Biological Processing Units"; first product is a smell processor using living neurons on silicon; site states it does not ship human cells. ([source](https://www.koniku.com))
 - **Neurable** · US · outreach target · **VERIFIED**<br>Operating; sells Neurable One EEG headphones ($499) and licenses Neurable AI; raised $35M Series A in Dec 2025 (press). ([source](https://www.neurable.com))
 - **Paradromics** · US · outreach target · **SECONDARY**<br>FDA IDE granted Nov 2025 for Connect-One study of Connexus fully implantable BCI; first human implantation reported in 2026. ([source](https://www.massdevice.com/paradromics-fda-green-light-bci-study/))
 - **Neuralink** · US · challenger · **VERIFIED**<br>Closed a $650M Series E (June 2025); 21 participants announced Jan 2026. ([source](https://neuralink.com/updates/))
+
+<details>
+<summary><b>Remaining 23 key players</b> — player, country, role, fact</summary>
+
 - **Synchron** · US/AU · challenger · **SECONDARY**<br>Raised $200M Series D (Nov 2025) to accelerate pivotal trials and prepare commercial launch of Stentrode. ([source](https://www.medtechdive.com/news/synchron-funding-bci-200m/804977/))
 - **Precision Neuroscience** · US · challenger · **SECONDARY**<br>FDA 510(k) clearance (2025) for Layer 7 electrode array implantable up to 30 days. ([source](https://www.medtechdive.com/news/precision-neuroscience-brain-implant-fda-cleared/745913/))
 - **Interaxon (Muse)** · CA · incumbent · **VERIFIED**<br>Consumer EEG/fNIRS headband seller; Muse S Athena from $474.99. ([source](https://choosemuse.com/products/muse-s-athena))
@@ -199,6 +213,8 @@ Funding routes for a small applicant are narrow and depend on where it is incorp
 - **ReverseStroke / ONWARD MEDICAL NV** · NL · challenger · **VERIFIED**<br>Grantee of Horizon Europe scheme HORIZON-EIC Pathfinder Open 2024 (Restoring movement lost to stroke) ([source](https://cordis.europa.eu/project/id/101187647))
 - **NIH (all institutes)** · US · funder · **VERIFIED**<br>Competing research project grant success rate fell in FY2025 versus FY2023 per NIH table. ([source](https://report.nih.gov/reportweb/web/displayreport?rId=565))
 
+</details>
+
 ## Derived by script
 
 | id · Measure · Formula | Result · Inputs' status |
@@ -217,11 +233,17 @@ Funding routes for a small applicant are narrow and depend on where it is incorp
 
 ## Data gaps
 
+*By status: NOT DISCLOSED 2 · UNKNOWN 7 · CLOSED 5 · PARTLY CLOSED 2 · SECONDARY only 1 · UNCONFIRMED 2. The rest is folded below: tap to open.*
+
 - **Repo claim: Cortical Labs "active negotiations"** (UNCONFIRMED) — TARGET_MARKETS itself flags NOT VERIFIED.
 - **Repo claim: Koniku "biohybrid neural-silicon systems"** (UNCONFIRMED) — Page says living neurons on silicon as processors (smell processor); "Does Not Ship Human Cells or Neurons"; site says new website coming soon. Partly consistent; not "gut-brain axis".
 - **Neuralink Form D / valuation by company** (UNKNOWN) — Valuation only press-reported.
 - **Paradromics FDA IDE and implant, primary text** (CLOSED) — Round 3: closed by R19-P02. Paradromics own news page and Oct 26 2026 release opened in Chrome: IDE Nov 2025, first long-term implantation June 2026, sites UC Davis / MGB / Michigan. \| Earlier result: SECONDARY only.
 - **Synchron, Precision, Neurable funding primary release** (PARTLY CLOSED) — Round 3: partly closed by R19-019. Synchron Series D $200M headline read on synchron.com/news (company index); Business Wire body unavailable. Precision and Neurable primary releases not found (Neurable newsroom lists press only). Partly closed. \| Earlier result: SECONDARY only.
+
+<details>
+<summary><b>Remaining 14 data gaps</b> — what was sought, result, notes</summary>
+
 - **Blackrock Neurotech, Kernel, Emotiv headset prices, Muse 2 price** (UNKNOWN) — not searched (Emotiv page fetched, no price in text)
 - **Cortical Labs current CL1 / Cloud price; 2026 round size** (UNKNOWN) — corticallabs.com/cl1 no prices; Gobi release no amount
 - **FinalSpark Neuroplatform pricing** (CLOSED) — Round 2: closed by . FinalSpark Neuroplatform page states 'Contact for pricing' (NOT DISCLOSED); see figure row on FinalSpark price. \| Round-1 result: UNKNOWN.
@@ -236,6 +258,8 @@ Funding routes for a small applicant are narrow and depend on where it is incorp
 - **NIH RCDC category totals (sleep research, probiotics, neurosciences, etc.) by fiscal year** (UNKNOWN) — Replaced by RePORTER phrase counts and the NIH success-rate table; totals by category remain open.
 - **Templeton, Wellcome, XPRIZE, NATO DIANA, EBRD/IsDB Central Asia programmes** (PARTLY CLOSED) — Next pass. Later rows R30-111, R30-112, R30-113 record Wellcome eligibility.
 - **Neuralink, Paradromics, Synchron, Precision, Blackrock, Cortical Labs, Koniku, Neurable, FinalSpark, Interaxon, INBRAIN, ONWARD** (UNKNOWN) — Private firms; no register or accounts opened in this pass.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

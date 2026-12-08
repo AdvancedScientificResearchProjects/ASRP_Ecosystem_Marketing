@@ -252,6 +252,38 @@ def market_figures():
     return out
 
 
+FOLD_MIN, FOLD_OPEN = 8, 5     # a list longer than FOLD_MIN entries shows its first FOLD_OPEN and folds the rest
+
+
+def ru_plural(n, one, few, many):
+    if n % 10 == 1 and n % 100 != 11:
+        return one
+    return few if 2 <= n % 10 <= 4 and not 12 <= n % 100 <= 14 else many
+
+
+def folded(items, lang, noun, hint, statuses=None):
+    """Lines of a long register list: the first FOLD_OPEN entries stay open, the rest sit in a <details> block that GitHub
+    renders as a tap-to-open section (blank lines after <summary> and before </details> keep the Markdown inside rendered).
+    noun = (English plural, Russian 1, Russian 2-4, Russian 5+); hint = (English, Russian) text after the count; statuses =
+    one status word per entry (counted on a line above the list).  Lists of FOLD_MIN entries or fewer come back unchanged."""
+    if len(items) <= FOLD_MIN:
+        return list(items)
+    ru = lang == "ru"
+    rest = len(items) - FOLD_OPEN
+    o = []
+    if statuses:
+        c = collections.Counter(statuses)
+        order = [x for x in md.STATUSES if c[x]] + sorted(x for x in c if x not in md.STATUSES)
+        o += ["*%s: %s. %s*" % ("По статусам" if ru else "By status", " · ".join("%s %d" % (x, c[x]) for x in order),
+                               "Остальные записи свёрнуты ниже: нажмите, чтобы открыть." if ru else "The rest is folded below: tap to open."), ""]
+    o += items[:FOLD_OPEN]
+    label = ("Ещё %d %s" % (rest, ru_plural(rest, *noun[1:]))) if ru else ("Remaining %d %s" % (rest, noun[0]))
+    o += ["", "<details>", "<summary><b>%s</b> — %s</summary>" % (label, hint[ru]), ""]
+    o += items[FOLD_OPEN:]
+    o += ["", "</details>"]
+    return o
+
+
 def market_body(m, lang, path, figs, players, gaps, derived, narr, tm):
     """The body of one market page: what the market's section held on the old index page (its sub-headings are now H2)."""
     t = T[lang]
@@ -274,13 +306,16 @@ def market_body(m, lang, path, figs, players, gaps, derived, narr, tm):
         o += ["*" + ("В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём."
                      if lang == "ru" else
                      "Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.") + "*", ""]
+    items = []
     for r in shown:
         val = cell(ru_val(r["value_text"], lang)) or "—"
         per = cell(ru_period(r["period"], lang, r))
         head = " · ".join(["**%s**" % r["id"], val] + ([per] if per else []) + ["**%s**" % r["status"]])
-        o.append("- %s<br>%s — %s · %s<br>%s" % (
+        items.append("- %s<br>%s — %s · %s<br>%s" % (
             head, cell(ru_entity(r["entity"], lang)), cell(tr(tm, lang, r, "metric")),
             BASIS[r["basis"]][lang == "ru"], source_link(r)))
+    o += folded(items, lang, ("figures", "цифра", "цифры", "цифр"),
+                ("id, value, period, source", "id, значение, период, источник"), [r["status"] for r in shown])
     if not shown:
         o.append("- %s" % t["none"])
     o.append("")
@@ -291,6 +326,7 @@ def market_body(m, lang, path, figs, players, gaps, derived, narr, tm):
         o += ["## " + t["players"], "",
               "*" + ("В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником."
                      if lang == "ru" else "Each entry: player · country · role · status; then one sourced fact.") + "*", ""]
+        items = []
         for p in pl:
             role = t["roles"].get(p["role"].split("|")[0].strip(), cell(p["role"]))
             if p["listed_in_target_markets"] in ("yes", "True", "true") and p["role"] != "asrp_target":
@@ -298,7 +334,9 @@ def market_body(m, lang, path, figs, players, gaps, derived, narr, tm):
             fact = cell(tr(tm, lang, p, "fact"))
             if p["source_url"]:
                 fact += " ([%s](%s))" % ("источник" if lang == "ru" else "source", p["source_url"])
-            o.append("- **%s** · %s · %s · **%s**<br>%s" % (cell(p["player"]), cell(p["country"]), role, p["status"], fact))
+            items.append("- **%s** · %s · %s · **%s**<br>%s" % (cell(p["player"]), cell(p["country"]), role, p["status"], fact))
+        o += folded(items, lang, ("key players", "игрок", "игрока", "игроков"),
+                    ("player, country, role, fact", "игрок, страна, роль, факт"), [p["status"] for p in pl])
         o.append("")
     dr = [d for d in derived if d["market_id"] == m["market_id"]]
     if dr:
@@ -315,16 +353,21 @@ def market_body(m, lang, path, figs, players, gaps, derived, narr, tm):
               "*" + ("В каждой записи: id · позиция (оптимистичная, смешанная или скептическая) · кто её высказывает · статус; ниже — суть позиции и цитата на языке оригинала."
                      if lang == "ru" else
                      "Each entry: id · stance (optimistic, mixed or sceptical) · who holds it · status; then the position and the quote in its original language.") + "*", ""]
-        for v in sorted(vw, key=lambda v: ("bull", "mixed", "bear").index(v["stance"])):
-            o.append("- **%s** · %s · %s · **%s**<br>%s<br>“%s” ([%s](%s))" % (
+        vw = sorted(vw, key=lambda v: ("bull", "mixed", "bear").index(v["stance"]))
+        items = []
+        for v in vw:
+            items.append("- **%s** · %s · %s · **%s**<br>%s<br>“%s” ([%s](%s))" % (
                 v["id"], vt[2][v["stance"]], cell(v["who"]), v["status"], cell(tr(tm, lang, v, "claim")), cell(v["quote"], 420), vt[3],
                 v["source_url"]))
+        o += folded(items, lang, ("positions", "позиция", "позиции", "позиций"),
+                    ("stance, holder, position, quote", "позиция, кто высказывает, суть, цитата"), [v["status"] for v in vw])
         o.append("")
     gp = [g for g in gaps if g["market_id"] == m["market_id"]]
     if gp:
         o += ["## " + t["gaps"], ""]
-        for g in gp:
-            o.append("- **%s** (%s) — %s" % (cell(tr(tm, lang, g, "sought"), 220), g["result"], cell(tr(tm, lang, g, "notes") or tr(tm, lang, g, "tried"), 300)))
+        items = ["- **%s** (%s) — %s" % (cell(tr(tm, lang, g, "sought"), 220), g["result"], cell(tr(tm, lang, g, "notes") or tr(tm, lang, g, "tried"), 300)) for g in gp]
+        o += folded(items, lang, ("data gaps", "пробел", "пробела", "пробелов"),
+                    ("what was sought, result, notes", "что искали, результат, примечание"), [g["result"] for g in gp])
         o.append("")
     if n.get("implications"):
         o += ["## " + t["impl"], ""]
@@ -488,8 +531,8 @@ def claims_page(lang, reg, figs, players, gaps, derived, tm):
           ("Это заявления проекта, не рыночные данные. Они получают идентификатор `C…`, чтобы скрипт мог сопоставить их со строками реестра." if ru else
            "These are the project's statements, not market data. Each gets an id `C…` so that the script can set it against register rows."), "",
           "*" + ('В каждой записи: id заявления · файл · статус, который ему даёт сам репозиторий; ниже — заявление, как оно напечатано.' if ru else 'Each entry: claim id · file · the status the repository itself gives it; then the claim as printed.') + "*", ""]
-    for c in claims:
-        o.append("- **%s** · `%s` · %s<br>%s" % (c["id"], c["file"], cell(c["repo_status"]), cell(c["claim_quote"])))
+    o += folded(["- **%s** · `%s` · %s<br>%s" % (c["id"], c["file"], cell(c["repo_status"]), cell(c["claim_quote"])) for c in claims], lang,
+                ("claims", "заявление", "заявления", "заявлений"), ("id, file, status, claim", "id, файл, статус, заявление"))
     o += ["", "![%s](../assets/market/market-claim-check-results.%s.svg)" % (
         "19 заявлений репозитория по статусу, который им даёт репозиторий, и по результату проверки" if ru else
         "The 19 repository claims by the status the repository gives them and by check result", lang), "",
@@ -505,30 +548,39 @@ def claims_page(lang, reg, figs, players, gaps, derived, tm):
         o += ["", "## " + head, "", lead, "",
               "*" + ("В каждой записи: id строки · рынок · результат; ниже — что измеряется; затем формула; затем значения вводных; затем примечание." if ru else
                      "Each entry: row id · market · result; then what is measured; then the formula; then the input values; then the note.") + "*", ""]
+        items = []
         for d in derived:
             if d["kind"] == kind:
                 parts = [cell(d["label_ru" if ru else "label_en"]), "`%s`" % d["formula"].replace("|", "\\|"),
                          ("%s %s" % ("*Вводные:*" if ru else "*Inputs:*", cell(d["inputs"]))) if cell(d["inputs"]) else "", cell(d["note_ru" if ru else "note_en"])]
-                o.append("- **%s** · %s · **%s %s**<br>%s" % (d["id"], names[d["market_id"]], d["value"], d["unit"], "<br>".join(x for x in parts if x)))
+                items.append("- **%s** · %s · **%s %s**<br>%s" % (d["id"], names[d["market_id"]], d["value"], d["unit"], "<br>".join(x for x in parts if x)))
+        o += folded(items, lang, ("entries", "запись", "записи", "записей"),
+                    ("id, market, result, formula, inputs", "id, рынок, результат, формула, вводные"))
     o += ["", "## " + ("Допущения сценариев" if ru else "Scenario assumptions"), "",
           "*" + ('В каждой записи: id допущения · сценарий · параметр; ниже — низкое, базовое и высокое значения и единица; затем обоснование.' if ru else 'Each entry: assumption id · scenario · parameter; then the low, base and high values and the unit; then the basis.') + "*", ""]
+    items = []
     for a in ass:
-        o.append("- **%s** · %s · %s<br>*%s:* %s · *%s:* %s · *%s:* %s · *%s:* %s<br>%s" % (a["id"], a["scenario"], a["parameter"], "Низкое" if ru else "Low", a["value_low"], "Базовое" if ru else "Base", a["value_base"],
+        items.append("- **%s** · %s · %s<br>*%s:* %s · *%s:* %s · *%s:* %s · *%s:* %s<br>%s" % (a["id"], a["scenario"], a["parameter"], "Низкое" if ru else "Low", a["value_low"], "Базовое" if ru else "Base", a["value_base"],
                                                                                   "Высокое" if ru else "High", a["value_high"], "Единица" if ru else "Unit", a["unit"], cell(a["basis"])))
+    o += folded(items, lang, ("assumptions", "допущение", "допущения", "допущений"),
+                ("id, scenario, parameter, values, basis", "id, сценарий, параметр, значения, обоснование"))
     tg = [p for p in players if p["listed_in_target_markets"] in ("yes", "True", "true")]
     o += ["", "## " + ("Компании из TARGET_MARKETS: текущее состояние" if ru else "Companies named in TARGET_MARKETS: current state"), "",
           "*" + ('В каждой записи: компания · рынок · статус; ниже — один факт с источником.' if ru else 'Each entry: company · market · status; then one sourced fact.') + "*", ""]
+    items = []
     for p in tg:
         fact = cell(tr(tm, lang, p, "fact"))
         if p["source_url"]:
             fact += " ([%s](%s))" % ("источник" if ru else "source", p["source_url"])
-        o.append("- **%s** · %s · **%s**<br>%s" % (cell(p["player"]), names[p["market_id"]], p["status"], fact))
+        items.append("- **%s** · %s · **%s**<br>%s" % (cell(p["player"]), names[p["market_id"]], p["status"], fact))
+    o += folded(items, lang, ("companies", "компания", "компании", "компаний"),
+                ("company, market, status, fact", "компания, рынок, статус, факт"), [p["status"] for p in tg])
     cg = [g for g in gaps if g["result"] in ("CONTRADICTED", "UNCONFIRMED")]
     o += ["", "## " + ("Заявления репозитория: опровергнуто или не подтверждено" if ru else "Repository claims: contradicted or unconfirmed"), "",
           "*" + ('В каждой записи: id пробела · рынок · результат проверки; ниже — что проверялось; затем пояснение.' if ru else 'Each entry: gap id · market · result of the check; then what was checked; then the explanation.') + "*", ""]
-    for g in cg:
-        o.append("- **%s** · %s · **%s**<br>%s<br>%s" % (g["id"], names.get(g["market_id"], "—"), g["result"], cell(tr(tm, lang, g, "sought")),
-                                                    cell(tr(tm, lang, g, "notes") or tr(tm, lang, g, "tried"))))
+    o += folded(["- **%s** · %s · **%s**<br>%s<br>%s" % (g["id"], names.get(g["market_id"], "—"), g["result"], cell(tr(tm, lang, g, "sought")),
+                                                    cell(tr(tm, lang, g, "notes") or tr(tm, lang, g, "tried"))) for g in cg], lang,
+                ("gaps", "пробел", "пробела", "пробелов"), ("id, market, result, explanation", "id, рынок, результат, пояснение"), [g["result"] for g in cg])
     body = re.sub(r"\n{3,}", "\n\n", "\n".join(o))
     head = nav.nav_header(path, t["title_c"], PURPOSE[nav.CLAIMS][ru], nav.h2_list(body), note=gen_note(path, lang))
     write(path, nav.assemble(path, head, body, nav.nav_footer(path)))

@@ -46,11 +46,17 @@ Art Basel и UBS через Arts Economics оценивают мировые п�
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 46. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R8-001** · $59.6 млрд · календарный 2025 год · **VERIFIED**<br>Art Basel & UBS / Arts Economics - мировой рынок искусства и антиквариата — мировые продажи произведений искусства и антиквариата · оценка размера рынка<br>[Art Basel / UBS (Arts Economics)](https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026) — press release, paragraph 1
 - **R8-002** · 4% · 2025 против 2024 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — рост мировых продаж в 2025 году по сравнению с 2024 · темп роста<br>[Art Basel / UBS (Arts Economics)](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf) — PDF p. 16, Key Findings 1
 - **R8-003** · $34.8 млрд · 2025 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — продажи дилеров и галерей · выручка сегмента<br>[Art Basel / UBS (Arts Economics)](https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026) — press release paragraph 1
 - **R8-004** · $20.7 млрд · 2025 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — продажи на публичных аукционах · выручка сегмента<br>[Art Basel / UBS (Arts Economics)](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf) — PDF p. 143 Key Findings (auction chapter)
 - **R8-005** · just under $4.2 млрд · 2025 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — частные продажи аукционных домов · выручка сегмента<br>[Art Basel / UBS (Arts Economics)](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf) — PDF p. 146, section 3.1
+
+<details>
+<summary><b>Ещё 41 цифра</b> — id, значение, период, источник</summary>
+
 - **R8-006** · $9.2 млрд · 2025 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — продажи только онлайн · выручка сегмента<br>[Art Basel / UBS (Arts Economics)](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf) — PDF p. 17, Key Findings 10 (also p. 30)
 - **R8-007** · 41.5 млн · 2025 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — число сделок · количество<br>[Art Basel / UBS (Arts Economics)](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf) — PDF p. 16, Key Findings 3
 - **R8-008** · 44% · 2025 · **VERIFIED**<br>Art Basel & UBS / Arts Economics — доля США в мировых продажах по стоимости · доля<br>[Art Basel / UBS (Arts Economics)](https://theartmarket.artbasel.com/download/The-Art-Basel-and-UBS-Art-Market-Report-2026-by-Arts-Economics.pdf) — PDF p. 16, Key Findings 4
@@ -92,6 +98,8 @@ Art Basel и UBS через Arts Economics оценивают мировые п�
 - **R35-045** · 32292 · FY2024 · **VERIFIED**<br>Christie's International PLC — прибыль за финансовый год · прочий факт<br>[Christie's International PLC (Companies House 01053499), Statutory Annual Report and Consolidated Accounts for the year ended 31 December 2025, filed 2026-07-09](https://find-and-update.company-information.service.gov.uk/company/01053499/filing-history/MzUzMDI4NzYxNWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 20 of 69, Consolidated Profit and Loss Account
 - **R35-046** · 43180 · FY2025 · **VERIFIED**<br>Christie's International PLC — операционная прибыль · прочий факт<br>[Christie's International PLC (Companies House 01053499), Statutory Annual Report and Consolidated Accounts for the year ended 31 December 2025, filed 2026-07-09](https://find-and-update.company-information.service.gov.uk/company/01053499/filing-history/MzUzMDI4NzYxNWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 20 of 69, Consolidated Profit and Loss Account
 - **R35-047** · 686420 · FY2025 · **VERIFIED**<br>Christie's International PLC — оборот · выручка компании<br>[Christie's International PLC (Companies House 01053499), Statutory Annual Report and Consolidated Accounts for the year ended 31 December 2025, filed 2026-07-09](https://find-and-update.company-information.service.gov.uk/company/01053499/filing-history/MzUzMDI4NzYxNWFkaXF6a2N4/document?format=pdf&download=0) — PDF p. 20 of 69, Consolidated Profit and Loss Account
+
+</details>
 
 ## Ключевые игроки
 

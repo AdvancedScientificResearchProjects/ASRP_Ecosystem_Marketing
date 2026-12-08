@@ -48,11 +48,17 @@ The positions in the register are mixed. AARO states that it found no evidence t
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 100 · SECONDARY 9. The rest is folded below: tap to open.*
+
 - **R6-001** · $143.7 billion · FY2025 · **VERIFIED**<br>US DoD (all components) — total RDT&E funding enacted FY2025 · budget<br>[Congressional Research Service (In Focus IF10553), congress.gov](https://www.congress.gov/crs_external_products/IF/HTML/IF10553.html) — 'Funding Profile of DOD RDT&E' section
 - **R6-002** · $37 billion · FY2026 request · **VERIFIED**<br>US DoD (all components) — FY2026 reconciliation funding for RDT&E per budget request · budget<br>[Congressional Research Service (In Focus IF10553), congress.gov](https://www.congress.gov/crs_external_products/IF/HTML/IF10553.html) — 'RDT&E Appropriations Structure' section
 - **R6-003** · $370 million · FY2026 · **VERIFIED**<br>CDMRP (DoD Congressionally Directed Medical Research Programs) — Peer Reviewed Medical Research Program appropriation FY2026 · budget<br>[Congressional Research Service (In Focus IF10349), congress.gov](https://www.congress.gov/crs_external_products/IF/HTML/IF10349.html) — 'Peer Reviewed Medical Research Program' section
 - **R6-004** · Military Burn $10.0 · FY2026 · **VERIFIED**<br>CDMRP — Military Burn research programme appropriation FY2026 · budget<br>[Congressional Research Service (In Focus IF10349), congress.gov](https://www.congress.gov/crs_external_products/IF/HTML/IF10349.html) — Table 1 (CDMRP funding by programme, FY2026; $ millions)
 - **R6-005** · $10M · FY2008 · **SECONDARY**<br>DIA / AAWSAP (Advanced Aerospace Weapon System Applications Program) — FY2008 appropriation provided for the AAWSAP study · budget<br>[US Defense Intelligence Agency (FOIA reading room document, copy hosted by The Black Vault)](https://documents2.theblackvault.com/documents/dia/AAWSAP/Contract_Status_Briefing.pdf) — p. 2 'History' slide (briefing, c. 2009)
+
+<details>
+<summary><b>Remaining 104 figures</b> — id, value, period, source</summary>
+
 - **R6-006** · $12 million · FY2010 · **SECONDARY**<br>DIA / AAWSAP — FY2010 funding for continuation (option year 1) of the AAWSAP contract · budget<br>[US Defense Intelligence Agency (FOIA reading room document, copy hosted by The Black Vault)](https://documents2.theblackvault.com/documents/dia/AAWSAP/Contract_Status_Briefing.pdf) — p. 4 'Aerospace Contract Status (continued)'; also p. 7
 - **R6-007** · 150 pioneering companies from 24 NATO countries · 2026 cohort (announced 2025-12-10) · **VERIFIED**<br>NATO DIANA — companies selected for the 2026 challenge programme · count<br>[NATO DIANA](https://www.diana.nato.int/connect/nato-diana-announces-largestever-cohort-150-innovators-selected-across-ten-challenge-areas-for-2026-challenge-programme.html) — announcement text
 - **R11-001** · $335,937 · as of 2026-10-16 · **VERIFIED**<br>SBA / sbir.gov (all agencies) — SBIR/STTR Phase I award limit without SBA waiver · other fact<br>[SBIR.gov (US Small Business Administration)](https://www.sbir.gov/about) — 'About' page, award guidelines paragraph
@@ -158,15 +164,23 @@ The positions in the register are mixed. AARO states that it found no evidence t
 - **R33-193** · -11829 · FY2024 · **VERIFIED**<br>The Boeing Company — net earnings/(loss) · other fact<br>[The Boeing Company (Form 10-K FY2025, accession 0001628280-26-004357)](https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm) — Consolidated statements of operations (USD million)
 - **R33-194** · -2242 · FY2023 · **VERIFIED**<br>The Boeing Company — net earnings/(loss) · other fact<br>[The Boeing Company (Form 10-K FY2025, accession 0001628280-26-004357)](https://www.sec.gov/Archives/edgar/data/12927/000162828026004357/ba-20251231.htm) — Consolidated statements of operations (USD million)
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 11 · SECONDARY 4 · UNKNOWN 3. The rest is folded below: tap to open.*
 
 - **DARPA** · US · funder (named in TARGET_MARKETS) · **SECONDARY**<br>Programme owner of BETR; repository claims DARPA BAA portal access is 'already active' (not evidenced). ([source](https://www.darpa.mil/research/programs/bioelectronics-for-tissue-regeneration))
 - **AARO (All-domain Anomaly Resolution Office)** · US · regulator · **SECONDARY**<br>AARO Historical Record Report Vol. I (8 Mar 2024) reported no evidence of reverse-engineered alien technology or UAP reverse-engineering programs. ([source](https://www.space.com/pentagon-ufo-office-aaro-historical-report-no-emprical-evidence-alien-technology))
 - **CDMRP / USAMRDC** · US · funder · **VERIFIED**<br>Congress appropriates CDMRP lines inside Defense Health Program RDT&E; not part of the President's budget request. ([source](https://www.everycrsreport.com/reports/IF10349.html))
 - **DCSA (Defense Counterintelligence and Security Agency) / NISP FOCI rule** · US · regulator · **VERIFIED**<br>A US entity under foreign ownership, control or influence is ineligible for access to classified information until FOCI is mitigated (32 CFR 117.11). ([source](https://www.law.cornell.edu/cfr/text/32/117.11))
 - **NATO DIANA** · NATO · funder · **VERIFIED**<br>Accelerator selecting 150 firms from 24 NATO countries for 2026. ([source](https://www.diana.nato.int/connect/nato-diana-announces-largestever-cohort-150-innovators-selected-across-ten-challenge-areas-for-2026-challenge-programme.html))
+
+<details>
+<summary><b>Remaining 13 key players</b> — player, country, role, fact</summary>
+
 - **Bigelow Aerospace Advanced Space Studies (BAASS)** · US · incumbent · **VERIFIED**<br>Sole contractor of the DIA AAWSAP study (contract HHM402-08-C-0072); the only documented UAP-adjacent DoD contract found. ([source](https://documents2.theblackvault.com/documents/dia/AAWSAP/Contract_Status_Briefing.pdf))
 - **Boeing** · US · incumbent (named in TARGET_MARKETS) · **UNKNOWN**<br>Repository names Boeing as a 'DoD reverse-engineering spend' engagement track; no source found.
 - **DARPA** · US · funder (named in TARGET_MARKETS) · **SECONDARY**<br>Programme owner for BAAs; darpa.mil unreachable here, FY2026 enacted/FY2027 request only via search summary [R11-007, R11-008]. ([source](https://www.darpa.mil/about-us/mission))
@@ -180,6 +194,8 @@ The positions in the register are mixed. AARO states that it found no evidence t
 - **Kazakhstan Committee of Science (MNVO)** · KZ · funder · **VERIFIED**<br>Runs national grant competitions; leads must be residents of Kazakhstan; projects must be implemented in Kazakhstan. ([source](https://www.gov.kz/uploads/2025/9/23/7df6e917a7a975abb0f95bc6300a9cfb_original.134904.docx))
 - **Russian Science Foundation (RSF)** · RU · funder · **UNKNOWN**<br>Official reports exist on rscf.ru (2024 report, 2025 activity information) but the site did not answer from this network, so no figure was read. ([source](https://www.rscf.ru/fondfiles/documents/otchet-RSF-2024.pdf))
 - **AARO (All-domain Anomaly Resolution Office)** · US · regulator · **VERIFIED**<br>DoD office established 2022-07-20 under OUSD(I&S) to handle UAP reports; published Historical Record Report Vol. I in Feb 2024. ([source](https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-CLEARED-508-COMPLIANT-HRRV1-08-MAR-2024-FINAL.PDF))
+
+</details>
 
 ## Derived by script
 
@@ -198,11 +214,17 @@ The positions in the register are mixed. AARO states that it found no evidence t
 
 *Each entry: id · stance (optimistic, mixed or sceptical) · who holds it · status; then the position and the quote in its original language.*
 
+*By status: VERIFIED 12 · SECONDARY 2. The rest is folded below: tap to open.*
+
 - **R11-V03** · optimistic · DARPA (as summarised by search engine) · **SECONDARY**<br>DARPA's own page shows its request rising from FY2026 enacted to FY2027.<br>“DARPA's own mission page lists the FY2026 enacted budget as $4.322 billion, and the FY2027 request as $5.039 billion” ([source](https://www.darpa.mil/about-us/mission))
 - **R23-V01** · optimistic · US National Academies of Sciences, Engineering, and Medicine (committee review of DoD SBIR/STTR) · **VERIFIED**<br>The review concludes the DoD SBIR/STTR programme has met its goals and bridges small firms and defence R&D, and that firms with several awards perform better.<br>“the overall tenor of the evidence in the report supports the idea that the DOD SBIR/STTR program has been successful in its goals of supporting the mission of DOD itself.” ([source](https://nap.nationalacademies.org/read/29329/chapter/1))
 - **R26-V10** · optimistic · European Commission · **VERIFIED**<br>The Commission proposes a €234bn European Competitiveness Fund which, with Horizon Europe (€175bn), would bring together €409bn, 21% of the future EU budget.<br>“With a budget of €234 billion, combined with Horizon Europe (€175 billion), it will bring together €409 billion (or 21% of the future EU budget)” ([source](https://single-market-economy.ec.europa.eu/access-finance/european-competitiveness-fund_en?prefLang=uk))
 - **R29-V01** · optimistic · DARPA (Defense Sciences Office BAA HR001126S0015) · **VERIFIED**<br>DARPA accepts proposals from non-U.S. sources on a rolling basis<br>“All responsible sources capable of satisfying the Government's needs, including both U.S. and non-U.S. sources, may submit a proposal that shall be considered by DARPA.” ([source](https://apply07.grants.gov/grantsws/rest/opportunity/att/download/354844))
 - **R29-V02** · optimistic · Space Florida and UK Space Agency · **VERIFIED**<br>A joint call is built for one Florida for-profit company plus one UK for-profit company<br>“To be eligible, applicants must be a partnership consisting of at least one for-profit Florida company and one for-profit UK company.” ([source](https://www.spaceflorida.gov/uk-space-agency-space-innovation-partnership))
+
+<details>
+<summary><b>Remaining 9 positions</b> — stance, holder, position, quote</summary>
+
 - **R29-V03** · optimistic · UK Defence Innovation (DASA) · **VERIFIED**<br>UKDI funding is generally not nationality-restricted<br>“In most cases there are no nationality restrictions, however UKDI individual competition documents will detail any necessary restrictions.” ([source](https://www.gov.uk/guidance/defence-and-security-accelerator-terms-and-conditions-and-contract-guidance))
 - **R22-V01** · mixed · GAO · **VERIFIED**<br>SBIR/STTR agencies have not run fraud risk assessments aligned with leading practices, leaving the programme vulnerable to fraud, waste and abuse.<br>“Most agencies did not conduct SBIR/STTR fraud risk assessments in alignment with GAO's leading practices.” ([source](https://www.gao.gov/products/gao-24-105470))
 - **R17-V02** · mixed · DoD Office of Inspector General · **VERIFIED**<br>The DoD IG found DoD has no overarching UAP policy and therefore lacks assurance that national security and flight safety threats from UAP have been identified and mitigated.<br>“determined that the DoD has no overarching UAP policy and, as a result, it lacks assurance that national security and flight safety threats to the United States from UAP have been identified and mitigated.” ([source](https://media.defense.gov/2024/Jan/25/2003381266/-1/-1/1/UNCLASSIFIED%20SUMMARY_UNIDENTIFIED%20ANOMALOUS%20PHENOMENA%20SECURE.PDF))
@@ -213,13 +235,21 @@ The positions in the register are mixed. AARO states that it found no evidence t
 - **R23-V02** · sceptical · European Court of Auditors (Special report 24/2026) · **VERIFIED**<br>The auditors found that the Horizon 2020 SME Instrument supported technology transfer effectively but had only limited results in market uptake (funding issues, weak exploitation planning, regulatory obstacles, limited technology-transfer capacity).<br>“The SME Instrument provided effective support for technology transfer, but it had only limited results in terms of market uptake due to funding issues, weak exploitation planning, regulatory obstacles, and limited technology transfer capacity.” ([source](https://www.eca.europa.eu/en/publications?ref=SR-2026-24))
 - **R17-V01** · sceptical · DoD All-domain Anomaly Resolution Office (AARO) · **VERIFIED**<br>AARO found no evidence that any US government investigation, academic-sponsored research or official review panel has confirmed that any UAP sighting represented extraterrestrial technology.<br>“AARO found no evidence that any USG investigation, academic-sponsored research, or official review panel has confirmed that any sighting of a UAP represented extraterrestrial technology.” ([source](https://media.defense.gov/2024/Mar/08/2003409233/-1/-1/0/DOPSR-CLEARED-508-COMPLIANT-HRRV1-08-MAR-2024-FINAL.PDF))
 
+</details>
+
 ## Data gaps
+
+*By status: UNKNOWN 7 · CLOSED 4 · CONTRADICTED 2 · SECONDARY only 1 · UNCONFIRMED 3. The rest is folded below: tap to open.*
 
 - **Repo claim: 'Boeing-class DoD reverse-engineering spend ~$40M/year on single technology lines (per congressional disclosure patterns); subcontractor can target ~$2M/year'** (UNCONFIRMED) — No public budget line or congressional disclosure for 'UAP reverse engineering' found. Documented AAWSAP money: $10M (FY08) and $12M (FY10) [R6-005, R6-006]; the $22M total is the press figure (sum not stated in the briefing).
 - **Premise check: existence of UAP reverse-engineering programs to be funded** (CONTRADICTED) — Secondary only: AARO says it found no evidence of reverse-engineered technology and that described programs do not exist (see player row for AARO). Statutory/budget classification statement about AARO funding not found.
 - **Repo claim: DARPA BAA proposal-portal access 'already active'** (UNCONFIRMED) — BETR itself was a 2019 solicitation; BAA process for an ASRP-type applicant not evidenced.
 - **DoD FY2026 RDT&E total from Comptroller R-1 ($ billion); DARPA total budget; DARPA BTO lines** (CLOSED) — Round 3: closed by R17-012, R17-013, R17-014, R17-015, R17-016, R17-017, R17-018, R17-019, R17-020, R17-021. DoD FY2027 R-1 and DARPA PB2027 justification book opened on comptroller.war.gov (via Chrome). FY2026 R-1 not read; FY2027 R-1 contains FY2025 actuals, FY2026 enacted and FY2027 request. \|…
 - **DoD SBIR/STTR budget and Phase I/II award sizes (sbir.gov); AARO budget; DARPA proposal success rate** (CLOSED) — Round 2: closed by R11-001, R11-002. SBIR/STTR Phase I and II ceilings read on sbir.gov; DoD SBIR budget and DARPA success rate still not found. \| Round-1 result: UNKNOWN. Reauthorization fact verified via CRS fetch but not logged as a row; no value for award size.
+
+<details>
+<summary><b>Remaining 12 data gaps</b> — what was sought, result, notes</summary>
+
 - **SAM.gov registration / ITAR eligibility quotes from official pages; NATO DIANA eligibility for non-NATO-country (Kazakhstan) companies** (UNKNOWN) — Only 32 CFR 117.11 (Cornell LII) and DIANA announcement opened; DIANA FAQ page held no eligibility text.
 - **DARPA total budget and Biological Technologies Office program-element amounts from the RDT&E J-book (PB2026/PB2027)** (CLOSED) — Round 3: closed by R17-012, R17-013, R17-014, R17-015, R17-016, R17-017, R17-021. DARPA total and BTO-successor PE amounts read in R-1 and in the DARPA J-book XML. Old PEs 0602115E/0602715E only have FY2025 actuals; successor PE 0602024E carries FY2026/27. \| Earlier result: SECONDARY only. Totals…
 - **Repo claim: '~$40M / year' reverse-engineering programme** (CONTRADICTED) — AARO (via Space.com) reports no evidence such programmes exist [R11-014]; no source gives a $40M/yr line.
@@ -232,6 +262,8 @@ The positions in the register are mixed. AARO states that it found no evidence t
 - **Russian Science Foundation annual report key indicators** (UNKNOWN) — Not attempted in this session after scope change; R22 reported timeouts
 - **DoD SBIR foreign-ownership disclosure, DARPA-specific SBIR; SBA eligibility guide PDF** (UNKNOWN) — SBA FAQ and NIH pages read; the guide PDF and DoD pages not opened; darpa.mil does not resolve.
 - **Government bodies (DARPA, AARO, CDMRP, DCSA, NATO DIANA, SBA, DoD IG, EDF, RSF, Kazakhstan Committee of Science) and Bigelow BAASS** (UNKNOWN) — Agencies, not companies; outcome left unknown by design.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

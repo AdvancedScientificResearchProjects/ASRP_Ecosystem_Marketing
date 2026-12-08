@@ -48,11 +48,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 144 · SECONDARY 13 · THIRD-PARTY ESTIMATE 8 · NOT DISCLOSED 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R9-001** · $15.7 млрд · 2021 · **SECONDARY**<br>CryptoSlam / мировой рынок NFT — объём продаж NFT · GMV / объём сделок<br>[Cointelegraph (citing CryptoSlam)](https://cointelegraph.com/news/nft-total-sales-volume-2024-data-december) — body text
 - **R9-002** · $23.7 млрд · 2022 · **SECONDARY**<br>CryptoSlam / мировой рынок NFT — объём продаж NFT · GMV / объём сделок<br>[Cointelegraph (citing CryptoSlam)](https://cointelegraph.com/news/nft-total-sales-volume-2024-data-december) — body text
 - **R9-003** · около $8.7 млрд · 2023 · **SECONDARY**<br>CryptoSlam / мировой рынок NFT — объём продаж NFT · GMV / объём сделок<br>[Cointelegraph (citing CryptoSlam)](https://cointelegraph.com/news/nft-total-sales-volume-2024-data-december) — body text
 - **R9-004** · $8.83 млрд · 2024 · **SECONDARY**<br>CryptoSlam / мировой рынок NFT — объём продаж NFT · GMV / объём сделок<br>[Cointelegraph (citing CryptoSlam)](https://cointelegraph.com/news/nft-total-sales-volume-2024-data-december) — body text
 - **R9-005** · около $5.63 млрд · 2025 · **SECONDARY**<br>CryptoSlam / мировой рынок NFT — объём продаж NFT · GMV / объём сделок<br>[Cointelegraph (citing CryptoSlam)](https://cointelegraph.com/news/nft-supply-growth-sales-decline-2025) — body text
+
+<details>
+<summary><b>Ещё 161 цифра</b> — id, значение, период, источник</summary>
+
 - **R9-006** · $25.1 млрд · 2021 · **SECONDARY**<br>DappRadar / мировой рынок NFT — органический объём торгов NFT · GMV / объём сделок<br>[Decrypt (citing DappRadar)](https://decrypt.co/118438/2022-versus-2021-nft-sales) — body text
 - **R9-007** · более $25 млрд · 2022 · **VERIFIED**<br>DappRadar / мировой рынок NFT — органический объём торгов NFT · GMV / объём сделок<br>[DappRadar](https://dappradar.com/blog/dapp-industry-report-2022-dapp-industry-proves-resilient-in-crypto-winter) — Dapp Industry Report 2022, section 'The NFT marketplaces…
 - **R9-008** · $57.2 млрд · 2022 · **SECONDARY**<br>DappRadar / мировой рынок NFT — объём торгов NFT (пересмотренные данные из отчёта 2025 года) · GMV / объём сделок<br>[The Block (citing DappRadar)](https://www.theblock.co/news/web3/2025-01-15-nft-trading-volume-2024-334700) — body text
@@ -215,15 +221,23 @@
 - **R31-119** · Prohibited: cryptocurrency mining and staking; initial coin offerings; secondary NFT sales. Restricted (limited availability, contact sales): cryptocurrency exchanges and wallets; "For crypto and NFT support and availability by region, please see crypto supportability" · текущая страница · **VERIFIED**<br>Stripe — Stripe: ICO, майнинг/стейкинг криптовалют и вторичные продажи NFT ЗАПРЕЩЕНЫ; криптобиржи/кошельки ограничены (обратиться в отдел продаж); поддержка криптовалют/NFT различается по регионам · прочий факт<br>[Stripe, Inc.](https://stripe.com/legal/restricted-businesses) — Prohibited and Restricted Businesses
 - **R31-126** · Prohibited: purchase/sale of goods or services (including digital, e.g. NFT) for cryptocurrency; cryptocurrency cannot be indicated as a means of payment in the Russian Federation; ads must not guarantee quick earnings, promise successful deals or higher income, or claim crypto operations are safe; no signs of financial pyramids · текущая страница · **VERIFIED**<br>VK Ads — VK Ads 4.7: покупка/продажа товаров или услуг (в том числе цифровых, таких как NFT) за криптовалюту запрещена; криптовалюту нельзя называть способом оплаты в РФ; без гарантированного заработка и заявлений о «безопасности» · прочий факт<br>[VK (VK Реклама)](https://ads.vk.ru/help/articles/moderation) — Правила размещения рекламы (VK Ads help, ads.vk.com…
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 16. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **OpenSea** · US · лидер рынка · **VERIFIED**<br>SEC закрыла расследование в отношении OpenSea в Feb 2025 г. после уведомления Wells, направленного в Aug 2024. ([источник](https://cointelegraph.com/news/sec-closes-investigation-nft-platform-opensea))
 - **US SEC** · US · регулятор · **VERIFIED**<br>Председатель Atkins (Nov 2025) заявляет, что, по его мнению, цифровые коллекционные предметы не являются ценными бумагами; таксономия будет рассмотрена Комиссией. ([источник](https://www.sec.gov/newsroom/speeches-statements/atkins-111225-secs-approach-digital-assets-inside-project-crypto))
 - **European Union (MiCA)** · EU · регулятор · **VERIFIED**<br>MiCA применяется с 30 Dec 2024; для публичных предложений свыше EUR 1m за 12 месяцев требуется white paper; уникальные невзаимозаменяемые криптоактивы вне сферы действия. ([источник](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114))
 - **AFSA / AIFC (Kazakhstan)** · KZ · регулятор · **VERIFIED**<br>Правила AIFC по деятельности с цифровыми активами существуют в версии V5 с поправками, вступающими в силу 1 Jan 2026; на странице не упоминаются предложения/выпуск токенов. ([источник](https://aifc.kz/legal-framework/aifc-rules-on-digital-asset-activities/))
 - **QRL (Quantum Resistant Ledger)** · n/a · претендент · **VERIFIED**<br>На сайте проекта размещено «QRL 2.0 Release Candidate 1 (RC1) Imminent» от 2026-12-04 и описана цепочка, защищённая XMSS. ([источник](https://www.theqrl.org))
+
+<details>
+<summary><b>Ещё 11 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **rwa.xyz** · n/a · платформа · **VERIFIED**<br>Публикует дашборд токенизированных RWA: распределённая стоимость $42.52B, 6,052,167 держателей на 2026-12-07. ([источник](https://app.rwa.xyz/))
 - **Chainalysis** · US · платформа · **VERIFIED**<br>Блокчейн-аналитическая фирма, опубликовавшая анализ wash trading с NFT в 2022 г. ([источник](https://www.chainalysis.com/blog/2022-crypto-crime-report-preview-nft-wash-trading-money-laundering/))
 - **rwa.xyz** · US · платформа · **VERIFIED**<br>Дашборд токенизированных активов; на 2026-12-08 показывает Distributed Asset Value $42.72B и Represented Asset Value $445.60B. ([источник](https://app.rwa.xyz/))
@@ -235,6 +249,8 @@
 - **Apple App Store** · US · платформа · **VERIFIED**<br>Small Business Program устанавливает для разработчиков комиссию 15% при годовой выручке до 1 млн USD. ([источник](https://developer.apple.com/app-store/small-business-program/))
 - **CryptoSlam** · US · платформа · **VERIFIED**<br>Трекер NFT; только интерактивные панели с текущими данными. ([источник](https://www.cryptoslam.io/))
 - **DappRadar** · — · платформа · **VERIFIED**<br>Издатель аналитики по dapp/NFT. ([источник](https://dappradar.com/blog/state-of-the-dapp-industry-q3-2025))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -254,11 +270,17 @@
 
 *В каждой записи: id · позиция (оптимистичная, смешанная или скептическая) · кто её высказывает · статус; ниже — суть позиции и цитата на языке оригинала.*
 
+*По статусам: VERIFIED 14. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R15-V01** · оптимистичная · Bank for International Settlements (Annual Economic Report 2025) · **VERIFIED**<br>Токенизация денег, ценных бумаг и государственных облигаций на общих платформах представлена как преобразующее улучшение финансовой системы.<br>“Tokenisation represents a transformative innovation to both improve the old and enable the new. It paves the way for new arrangements in cross-border payments, securities markets and beyond.” ([источник](https://www.bis.org/publ/arpdf/ar2025e3.htm))
 - **R18-V06** · оптимистичная · DappRadar · **VERIFIED**<br>Число продаж NFT выросло до квартального рекорда в 3-м квартале 2025 г. (18.1 млн), но DappRadar говорит, что это не отражает реального внедрения (число кошельков +28.6% между 1-м и 3-м кварталами)<br>“NFT trading volume almost doubled over the quarter, reaching $1.58 billion. While sales hit a quarterly record of 18.1 million NFTs.” ([источник](https://dappradar.com/blog/state-of-the-dapp-industry-q3-2025))
 - **R29-V06** · оптимистичная · European Union (MiCA Regulation 2023/1114) · **VERIFIED**<br>NFT и утилитарные токены для уже существующих сервисов не входят в режим white paper по MiCA<br>“3. This Regulation does not apply to crypto-assets that are unique and not fungible with other crypto-assets. [Art 4(3):] This Title shall not apply to offers to the public of crypto-assets other than asset-referenced tokens or e-money tokens where any of the following apply: ... (c) the offer concerns a utility token providing access to a good or service that exists or is in operation;” ([источник](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114))
 - **R29-V07** · оптимистичная · AFSA (AIFC) · **VERIFIED**<br>Существует лицензия регуляторной песочницы, позволяющая финтех-компаниям тестировать продукт до получения полного разрешения<br>“companies are permitted to develop and test their fintech solutions in AFSA’s controlled environment before proceeding to full-scale operations under full authorisation and supervisory regime.” ([источник](https://afsa.aifc.kz/fintech/authorisation-process/))
 - **R28-V06** · оптимистичная · Meta Advertising Standards, Cryptocurrency products and services (Russian rendering) · **VERIFIED**<br>Meta не требует письменного предварительного одобрения для рекламы блокчейн-продуктов, не являющихся виртуальными валютами, с NFT в качестве названного примера, а также новостей и образования о криптовалютах; одобрение требуется для торговых платформ, кредитования, кошельков с дополнительными услугами, майнингового ПО и инвестиционных призывов.<br>“Advertisers don’t need written permission to run ads that promote: ... Services and products based on blockchain technology that are not a virtual currency, such as non-fungible tokens (NFTs)” ([источник](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/cryptocurrency-products-and-services/))
+
+<details>
+<summary><b>Ещё 9 позиций</b> — позиция, кто высказывает, суть, цитата</summary>
+
 - **R15-V03** · смешанная · US SEC and CFTC (interpretation of 2026-03-17) · **VERIFIED**<br>SEC изложила пятичастную классификацию криптоактивов, включающую цифровые коллекционные предметы как отдельный класс, и рассмотрела, когда актив выходит из инвестиционного контракта.<br>“digital commodities, digital collectibles, digital tools, stablecoins, and digital securities” ([источник](https://www.sec.gov/newsroom/press-releases/2026-30-sec-clarifies-application-federal-securities-laws-crypto-assets))
 - **R26-V08** · смешанная · European Commission (DG FISMA) · **VERIFIED**<br>Комиссия анализирует, как работают правила ЕС о криптоактивах, и учтёт полученные отзывы в будущей политике.<br>“The consultation is open until 31 August and the all feedback gathered will be used to inform the Commission's future policy work on digital assets.” ([источник](https://finance.ec.europa.eu/news/commission-seeks-feedback-functioning-eu-crypto-assets-rules-2026-05-20_en))
 - **R15-V02** · скептическая · Chainalysis · **VERIFIED**<br>На рынках NFT есть wash trading с участием самофинансируемых кошельков, и в 2022 г. эта практика не подпадала ни под какие меры принуждения.<br>“NFT wash trading exists in a murky legal area. While wash trading is prohibited in conventional securities and futures, wash trading involving NFTs has yet to be the subject of an enforcement action.” ([источник](https://www.chainalysis.com/blog/2022-crypto-crime-report-preview-nft-wash-trading-money-laundering/))
@@ -269,13 +291,21 @@
 - **R28-V01** · скептическая · PayPal Acceptable Use Policy · **VERIFIED**<br>PayPal требует предварительного одобрения для приёма платежей за криптовалюту (прямо включая невзаимозаменяемые токены), рецептурные товары и услуги телемедицины<br>“7 Cryptocurrency ... non-fungible tokens. 8 Prescription Items ... 9 Telemedicine Services Providing medical services and consultations in a remote fashion.” ([источник](https://www.paypal.com/us/legalhub/paypal/acceptableuse-full))
 - **R28-V04** · скептическая · Indiegogo Content Policy · **VERIFIED**<br>Indiegogo запрещает кампании, которые могут быть ICO или предлагают криптовалюту, NFT или другие токены, которые могут считаться предложением ценных бумаг.<br>“financial products or services, including but not limited to investments, securities offerings, or profit-sharing schemes, or any type of campaign that could be considered an Initial Coin Offering (“ICO”), or that offers cryptocurrency, NFTs, or other digital assets in token form that may be deemed a securities offering;” ([источник](https://www.indiegogo.com/terms/contentpolicy))
 
+</details>
+
 ## Пробелы в данных
+
+*По статусам: UNKNOWN 8 · CONTRADICTED 1 · PARTLY CLOSED 4 · SECONDARY only 4 · UNCONFIRMED 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **УТВЕРЖДЕНИЕ РЕПОЗИТОРИЯ docs/VALUATION.md: «NFT market: peaked at $25B (2021), now ~$10B»** (CONTRADICTED) — Смешанная картина. «$25B 2021» подтверждается только органическим объёмом торгов DappRadar ($25.1B, R9-006) - определение по объёму торгов; объём продаж CryptoSlam показывает $15.7B за 2021 г. и пик 2022 г. $23.7B (R9-001,002); DappRadar позже указал 2022 г. как $57.2B (R9-008). Таким образом, год…
 - **Объём NFT с собственных страниц DappRadar/CryptoSlam/NonFungible.com; полный 2025 г. по DappRadar; 2021 г. по DappRadar из собственного отчёта** (PARTLY CLOSED) — Раунд 3: частично закрыт R18-013, R18-018, R18-020, R18-022. PARTIAL: собственные страницы DappRadar и CryptoSlam прочитаны; годовые итоги за 2021-2025 гг. там по-прежнему не напечатаны текстом. \| Предыдущий результат: SECONDARY only. Все годовые показатели NFT получены через прессу…
 - **Прогноз токенизации McKinsey; комиссии Blur; факты о Royal/anotherblock; объём OpenSea 2021-2025 гг.** (UNKNOWN) — Страница McKinsey превысила время ожидания; Blur и Royal/anotherblock только в выдержках из поиска, не открывались; страница справки OpenSea о комиссиях 404
 - **Требования AFSA/AIFC к предложению (выпуску) токенов и применимость к предложению организации из Kazakhstan** (PARTLY CLOSED) — Раунд 2: частично закрыт R15-009, R15-010. Частично: DAA v5 (в силе с 2026-01-01) прочитан; он регулирует лицензируемую деятельность и запрещает лицензированным фирмам деятельность с utility-токенами / NFT. Правила проспекта для выпуска токенов в нём не найдено, поэтому вопрос о предложении…
 - **Применение теста Howey от SEC к продаже токенов платформы/автора (события 2025 г. помимо выступления Atkins и заявления сотрудников от Feb 2025 о мем-коинах)** (SECONDARY only) — прочитано только выступление Atkins; правила SEC или заявления сотрудников не получены
+
+<details>
+<summary><b>Ещё 14 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Собственные страницы и годовые отчёты CryptoSlam / DappRadar / The Block (объём NFT 2021-2025)** (PARTLY CLOSED) — Раунд 3: частично закрыт R18-013, R18-018, R18-022, R18-023. PARTIAL: то же, что R9-G08; CryptoSlam показывает только панели 24H/7D/30D/All-Time. \| Предыдущий результат: SECONDARY only. Объёмы из прессы раунда 1 (R9-001..R9-011) остаются единственными строками объёма.
 - **Обновление Chainalysis о wash trading после 2022 г. и доля объёма NFT, приходящаяся на wash trading** (UNKNOWN) — Открыта только запись в блоге от февраля 2022 г.; более поздних отчётов Chainalysis о wash trading с NFT не найдено
 - **Оригинал исследования dappGambl "Dead NFTs" (сен 2023 г.)** (SECONDARY only) — Пресса сообщает цифру 69,795 из 73,257 коллекций с нулевой капитализацией; дословной цитаты не видно, поэтому не записано ни как показатель, ни как мнение.
@@ -290,6 +320,8 @@
 - **Прямое заявление в правилах AIFC о том, что эмитент вне статуса «authorised firm» может выпускать Utility Token, и по какой лицензии** (UNKNOWN) — Не выводить разрешение из молчания; спросить AFSA.
 - **FCA: режим NFT в правилах финансовой рекламы; решения FCA/ASA по рекламе криптоактивов** (PARTLY CLOSED) — Ни одна прочитанная страница не говорит о режиме для NFT.
 - **Политики Google Ads, YouTube, Яндекса, VK, Telegram Ads, Stripe, магазинов приложений (Plane B1/B3)** (UNKNOWN) — В этом раунде не пробовали.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

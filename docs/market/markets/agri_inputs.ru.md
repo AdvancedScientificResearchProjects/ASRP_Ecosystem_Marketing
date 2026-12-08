@@ -48,11 +48,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 51 · SECONDARY 4 · THIRD-PARTY ESTIMATE 17 · PUBLIC BUT OLD 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R1-016** · $28.4 млрд · FY2025 · **VERIFIED**<br>Syngenta Group — продажи группы · выручка компании<br>[Syngenta Group](https://www.syngentagroup.com/sites/default/files/2026-03/260331-Syngenta-Group-FYR-Q4-EN_1e822b2f.pdf) — p. 1
 - **R1-017** · $13.7 млрд · FY2025 · **VERIFIED**<br>Syngenta Crop Protection — продажи бизнес-подразделения · выручка сегмента<br>[Syngenta Group](https://www.syngentagroup.com/sites/default/files/2026-03/260331-Syngenta-Group-FYR-Q4-EN_1e822b2f.pdf) — p. 3
 - **R1-018** · $4.8 млрд · FY2025 · **VERIFIED**<br>Syngenta Seeds — продажи бизнес-подразделения · выручка сегмента<br>[Syngenta Group](https://www.syngentagroup.com/sites/default/files/2026-03/260331-Syngenta-Group-FYR-Q4-EN_1e822b2f.pdf) — p. 3
 - **R1-019** · 21.622 млрд евро · FY2025 · **VERIFIED**<br>Bayer Crop Science — продажи подразделения · выручка сегмента<br>[Bayer AG](https://www.bayer.com/media/en-us/bayer-delivers-upgraded-2025-ambition-projects-solid-2026-focused-on-strategic-priorities/) — Financial News Conference press release, section 'Gains in…
 - **R1-020** · €9,587 млн · FY2025 · **VERIFIED**<br>BASF Agricultural Solutions — продажи сегмента · выручка сегмента<br>[BASF SE](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/agricultural-solutions.html) — BASF Report 2025, Segments — Agricultural Solutions
+
+<details>
+<summary><b>Ещё 68 цифр</b> — id, значение, период, источник</summary>
+
 - **R1-021** · 2,026 · FY2025 · **VERIFIED**<br>BASF Agricultural Solutions — продажи Seeds & Traits в рамках сегмента · выручка сегмента<br>[BASF SE](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/agricultural-solutions.html) — table 'Segment data – Agricultural Solutions'
 - **R1-022** · 2.452 млрд евро · FY2024-2025 · **VERIFIED**<br>Limagrain — продажи группы · выручка компании<br>[Limagrain](https://www.limagrain.com/en/news/key-figures-for-limagrain-s-2024-2025-financial-year-and-our-businesses) — news article 'Key figures for Limagrain's 2024-2025…
 - **R1-023** · $17,401 · FY2025 · **VERIFIED**<br>Corteva — совокупные чистые продажи · выручка компании<br>[Corteva, Inc. Form 10-K (FY2025)](https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm) — Item 7 MD&A, Results of Operations table, Worldwide row
@@ -122,20 +128,30 @@
 - **R33-204** · $3.2 млрд · 9M 2026 · **VERIFIED**<br>Syngenta Group — EBITDA за первые девять месяцев 2026 г. · прочий факт<br>[Syngenta Group (9M 2026 results press release, 30 Oct 2026)](https://www.syngentagroup.com/newsroom/2026/syngenta-group-reports-9m-2026-results-higher-profitability) — Press release headline
 - **R33-205** · $17.3 млрд · 9M 2026 · **VERIFIED**<br>Syngenta Group — продажи за первые девять месяцев 2026 г. · прочий факт<br>[Syngenta Group (9M 2026 results press release, 30 Oct 2026)](https://www.syngentagroup.com/newsroom/2026/syngenta-group-reports-9m-2026-results-higher-profitability) — Press release headline
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 7 · SECONDARY 3. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Syngenta Group** · CH/CN · цель аутрича · **VERIFIED**<br>Чистые продажи группы $28.4B в 2025 г.; биопрепараты (включая биостимуляторы) растут на двузначные проценты. ([источник](https://www.syngentagroup.com/sites/default/files/2026-03/260331-Syngenta-Group-FYR-Q4-EN_1e822b2f.pdf))
 - **Bayer Crop Science** · DE · цель аутрича · **SECONDARY**<br>Продажи подразделения EUR 21.6B в 2025 г., крупнейшее среди названных целевых компаний. ([источник](https://www.chemeurope.com/en/news/1188215/))
 - **Corteva Agriscience** · US · цель аутрича · **SECONDARY**<br>Объявила 1 Oct 2025 о намерении разделить направления Seed и Crop Protection на две компании. ([источник](https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm))
 - **Limagrain** · FR · цель аутрича · **VERIFIED**<br>Фермерский кооператив; называет себя 4-й по величине семенной компанией в мире. У «поставщика семенного фонда» в TARGET_MARKETS нет оснований на сайте компании. ([источник](https://www.limagrain.com/en/news/key-figures-for-limagrain-s-2024-2025-financial-year-and-our-businesses))
 - **BASF Agricultural Solutions** · DE · лидер рынка · **VERIFIED**<br>Продажи сегмента EUR 9.6B в 2025 г. ([источник](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/agricultural-solutions.html))
+
+<details>
+<summary><b>Ещё 5 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **Bayer Crop Science** · Germany · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Продажи подразделения Crop Science составили EUR 21.622 млрд в 2025 г.; чистая прибыль группы отрицательна из-за особых судебных расходов. ([источник](https://www.bayer.com/media/en-us/bayer-delivers-upgraded-2025-ambition-projects-solid-2026-focused-on-strategic-priorities/))
 - **Corteva Agriscience** · US · лидер рынка (назван в TARGET_MARKETS) · **SECONDARY**<br>Чистые продажи Seed за FY2025 составили $9,898 млн, Crop Protection - $7,503 млн (зеркало пресс-релиза). ([источник](https://seekingalpha.com/pr/20386889))
 - **Limagrain / Vilmorin & Cie** · France · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Продажи Vilmorin & Cie (публичное семенное подразделение) в FY2024-25 составили 1,949 млн евро; Vegetable Seeds выросли, Field Seeds снизились. ([источник](https://api.vilmorincie.com/uploads/2024_2025_Annual_results_VCO_EN_5951b9b7f2.pdf))
 - **Corteva, Inc.** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания в сфере семян и защиты растений; купила Stoller и Symborg (биологические препараты). Последняя строка выручки в данных R20: R20-258. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001755672.json))
 - **FMC Corporation** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания в сфере защиты растений; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-268. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0000037785.json))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -155,17 +171,25 @@
 
 ## Пробелы в данных
 
+*По статусам: UNKNOWN 5 · CLOSED 5 · SECONDARY only 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Размер мирового рынка семян и рынка средств защиты растений по данным ISF / FAO** (UNKNOWN) — Вместо этого использована выручка сегментов компаний; она не является суммой по рынку.
 - **Продажи сегментов Bayer Crop Science и Corteva из первичной отчётности** (CLOSED) — Раунд 3: закрыт R17-001, R17-004. Сегменты Corteva теперь первичные (FY2025 10-K). Часть по Bayer была закрыта в раунде 2. \| Предыдущий результат: PARTLY CLOSED. Раунд 2: частично закрыт R10-001. Частично закрыт: Bayer Crop Science подтверждена первичным пресс-релизом; сегменты Corteva остаются…
 - **Мировой рынок биостимуляторов из первичного источника** (SECONDARY only) — страница EBIC передаёт только оценки аналитиков
 - **Продажи сегментов Corteva из документа SEC (10-K) / сайта для инвесторов** (CLOSED) — Раунд 3: закрыт R17-001, R17-004, R17-007. Продажи сегментов Corteva прочитаны в 10-K на sec.gov через Chrome (Seed, Crop Protection, Biologicals, 3 года). \| Предыдущий результат: SECONDARY only. Использовано зеркало пресс-релиза (Seeking Alpha); цифры Corteva по Seed и Crop Protection - SECONDARY.
 - **Рынок биостимуляторов по данным EBIC или другой ассоциации** (CLOSED) — Раунд 3: закрыт R17-097, R17-098. Страница ассоциации EBIC прочитана в Chrome; на ней приведены только оценки агентств (собственной оценки рынка EBIC нет; старых цифр EBIC 2013-2016 в EUR на странице не было). \| Предыдущий результат: UNKNOWN. Записаны три оценки агентств/аналитиков (Mordor, GMI…
+
+<details>
+<summary><b>Ещё 6 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Текст Regulation (EU) 2019/1009 с EUR-Lex; число биостимуляторов с маркировкой CE** (CLOSED) — Раунд 3: закрыт R10-018 (upgrade). Текст регламента прочитан на самом EUR-Lex (Annex IV point 1.3(c) и 3.2(b); определение Annex I PFC 6). Число биостимуляторов с маркировкой CE не найдено - см. пробелы R17. \| Предыдущий результат: SECONDARY only. Использована сохранённая в Великобритании копия…
 - **Повторная проверка квартальных/годовых сегментов Syngenta; BASF Agricultural Solutions; сегмент Bayer Crop Science (разбивка защита растений и семена)** (UNKNOWN) — Разбивка подразделений Bayer (Corn Seed & Traits, Herbicides и др.) есть в таблицах годового отчёта, не извлечена.
 - **Итоговое руководство EPA по растительным биостимуляторам** (CLOSED) — Раунд 3: закрыт R17-096. Страница EPA прочитана в Chrome: по-прежнему представлена как «Draft Guidance for Plant Regulators and Claims, Including Plant Biostimulants» (страница обновлена 26 октября 2026 г.); окончательного руководства по ссылкам там нет. \| Предыдущий результат: UNCONFIRMED.…
 - **Регламент ЕС об удобрительных продуктах (EU) 2019/1009 - страница Комиссии о маркировке CE / биостимуляторах** (UNKNOWN) — Выдержки из поиска есть, но как цифры не записаны.
 - **Данные государственных тендеров на биопрепараты для сельского хозяйства (bio-inputs) и исследовательские услуги; тендеры на средства ухода за ранами вне США** (UNKNOWN) — искали только в USAspending (федеральные данные США)
 - **Результат Limagrain/Vilmorin, Bayer (группа), BASF (группа) за FY2025** (UNKNOWN) — Результаты групп находятся в PDF; Bayer Crop Science и BASF Agricultural Solutions являются сегментами и по правилу пропущены.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

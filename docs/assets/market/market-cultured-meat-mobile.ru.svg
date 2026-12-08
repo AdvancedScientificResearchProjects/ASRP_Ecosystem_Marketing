@@ -67,7 +67,7 @@
 <rect x='16' y='1413.0' width='448' height='605.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
 <text x='28.0' y='1444.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Одобрения и экспертизы по юрисдикциям</text>
 <text x='28.0' y='1463.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>текст как в источнике; числа и даты, общей шкалы нет</text>
-<text x='28.0' y='1489.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>FSANZ (Australia and New Zealand)</text>
+<text x='28.0' y='1489.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>FSANZ (Австралия и Новая Зеландия)</text>
 <text x='28.0' y='1509.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>18 июня 2025 г.</text>
 <text x='28.0' y='1527.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Одобрение клеточной перепёлки (Vow) · R10-037 · 2025 ·</text>
 <text x='28.0' y='1545.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
@@ -88,7 +88,7 @@
 <text x='28.0' y='1861.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>nine to 12 month</text>
 <text x='28.0' y='1879.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Сроки рассмотрения клеточного мяса как нового продукта</text>
 <text x='28.0' y='1897.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>питания · R10-041 · руководство, март 2025 · SECONDARY</text>
-<text x='28.0' y='1925.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>GFI / cultivated meat sector</text>
+<text x='28.0' y='1925.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>GFI / сектор клеточного мяса</text>
 <text x='28.0' y='1945.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>10 safety evaluations</text>
 <text x='28.0' y='1963.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Компании со стабильно устойчивыми продажами и число</text>
 <text x='28.0' y='1981.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>завершённых оценок безопасности · R10-035 · на дату</text>
@@ -103,8 +103,8 @@
 <text x='28.0' y='2212.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Pasitka и др., перфузионный завод на 50 000 л</text>
 <text x='28.0' y='2245.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>6,2 $/фунт</text>
 <text x='28.0' y='2272.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-048 · теоретический завод · VERIFIED</text>
-<text x='28.0' y='2300.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>CE Delft (techno-economic assessment,</text>
-<text x='28.0' y='2320.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>commissioned by GFI and others)</text>
+<text x='28.0' y='2300.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>CE Delft (технико-экономическая оценка по</text>
+<text x='28.0' y='2320.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>заказу GFI и других)</text>
 <text x='28.0' y='2340.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>the vast majority of costs</text>
 <text x='28.0' y='2358.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Доля среды для клеточных культур в себестоимости</text>
 <text x='28.0' y='2376.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>клеточного мяса (базовый сценарий) · R10-046 · базовый</text>
@@ -113,8 +113,8 @@
 <text x='16.0' y='2448.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: Good Food Institute; Food Standards Australia New</text>
 <text x='16.0' y='2466.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Zealand; European Food Safety Authority; UK Food Standards</text>
 <text x='16.0' y='2484.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Agency; Good Food Institute (о руководстве SFA); CE Delft</text>
-<text x='16.0' y='2502.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(techno-economic assessment); Nature Food; CE Delft</text>
-<text x='16.0' y='2520.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(techno-economic assessment, commissioned by GFI and others)</text>
+<text x='16.0' y='2502.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(технико-экономическая оценка); Nature Food; CE Delft</text>
+<text x='16.0' y='2520.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(технико-экономическая оценка по заказу GFI и других)</text>
 <text x='16.0' y='2538.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(строки R1-001…R1-003, R1-005…R1-009, R10-035,</text>
 <text x='16.0' y='2556.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-037…R10-041, R10-046…R10-048); расчёт D01; получено</text>
 <text x='16.0' y='2574.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-07 и 2026-12-08.</text>

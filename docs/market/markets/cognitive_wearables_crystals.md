@@ -50,11 +50,17 @@ Views are split by evidence type. Oura's registration statement is the bull case
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 167 · SECONDARY 3 · THIRD-PARTY ESTIMATE 10 · PUBLIC BUT OLD 3. The rest is folded below: tap to open.*
+
 - **R5-027** · 2,357,000 · fiscal year ended 2025-12-27 · **VERIFIED**<br>Garmin Ltd. — Fitness segment net sales FY2025 · segment revenue<br>[Garmin Ltd.](https://www8.garmin.com/aboutGarmin/invRelations/reports/2025_Q4_Earnings_Press_Release.pdf) — p. 2 segment table (USD thousands)
 - **R5-028** · 1,774,487 · fiscal 2024 · **VERIFIED**<br>Garmin Ltd. — Fitness segment net sales FY2024 · segment revenue<br>[Garmin Ltd.](https://www8.garmin.com/aboutGarmin/invRelations/reports/2025_Q4_Earnings_Press_Release.pdf) — p. 2 segment table
 - **R5-029** · 33% · FY2025 vs FY2024 · **VERIFIED**<br>Garmin Ltd. — Fitness segment growth FY2025 · growth rate<br>[Garmin Ltd.](https://www8.garmin.com/aboutGarmin/invRelations/reports/2025_Q4_Earnings_Press_Release.pdf) — p. 2 segment table
 - **R5-030** · approximately $11 billion · as of 2026-03-05 · **VERIFIED**<br>Oura — valuation (company statement) · other fact<br>[Oura](https://ouraring.com/blog/oura-acquires-doublepoint/) — post body
 - **R5-031** · more than 5.5 million rings · cumulative to 2026-03-05 · **VERIFIED**<br>Oura — rings sold since launch · production<br>[Oura](https://ouraring.com/blog/oura-acquires-doublepoint/) — post body
+
+<details>
+<summary><b>Remaining 178 figures</b> — id, value, period, source</summary>
+
 - **R5-032** · Silver, $399 · current retail 2026-12 · **VERIFIED**<br>Oura — Oura Ring 5 price · price<br>[Oura](https://ouraring.com/store/rings) — ring store page
 - **R5-033** · about 148 million units · Q2 2026 · **THIRD-PARTY ESTIMATE**<br>IDC — worldwide wearable shipments Q2 2026 · GMV / traded volume<br>[IDC](https://www.idc.com/promo/wearablevendor) — Worldwide Wearable Device Market, Q2 2026
 - **R5-034** · about 625 million units · 2026 · **THIRD-PARTY ESTIMATE**<br>IDC — worldwide wearable shipments forecast 2026 · forecast<br>[IDC](https://www.idc.com/promo/wearablevendor) — Wearables Market Outlook
@@ -234,15 +240,23 @@ Views are split by evidence type. Oura's registration statement is the bull case
 - **R32-083** · net income of $60.8 million (9M to 30 Jun 2026); $0.01 million FY2025; $3.6 million FY2024 · 9M ended 2026-06-30 · **VERIFIED**<br>Oura Inc. — net income, nine months to 2026-06-30 · other fact<br>[SEC EDGAR, Oura Inc. Form S-1/A (filed 2026-09-21)](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm) — Risk factors, p.24
 - **R32-085** · articles dated April 23, Feb 12, Jan 22 2026; 'JOIN NOW' membership sales; no financials public · 2026-12-08 · **VERIFIED**<br>WHOOP — trading status (company blog, dated 2026 items) · other fact<br>[WHOOP (The Locker, company blog)](https://www.whoop.com/us/en/thelocker/) — blog index
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 22. The rest is folded below: tap to open.*
 
 - **Oura** · FI · incumbent · **VERIFIED**<br>Largest standalone smart-ring maker by own statement: ~$11B valuation, 5.5M+ rings sold. ([source](https://ouraring.com/blog/oura-acquires-doublepoint/))
 - **Garmin** · CH/US · incumbent · **VERIFIED**<br>Fitness segment is its fastest growing; FY2025 segment sales in figures file. ([source](https://www8.garmin.com/aboutGarmin/invRelations/reports/2025_Q4_Earnings_Press_Release.pdf))
 - **HeartMath** · US · incumbent · **VERIFIED**<br>Sells HRV coherence biofeedback devices ($249 and $399 list). ([source](https://store.heartmath.com))
 - **Apollo Neuro** · US · challenger · **VERIFIED**<br>Sells vibration wellness wearable with subscription membership. ([source](https://apolloneuro.com))
 - **US FDA (CDRH)** · US · regulator · **VERIFIED**<br>General wellness policy updated 6 Jan 2026; wellness claims only, low risk. ([source](https://www.fda.gov/media/90652/download))
+
+<details>
+<summary><b>Remaining 17 key players</b> — player, country, role, fact</summary>
+
 - **US FDA (CDRH)** · US · regulator · **VERIFIED**<br>Warning letter of 14 Jul 2025 told WHOOP that its Blood Pressure Insights feature was a device marketed without clearance; closeout letter of 17 Jun 2026 says FDA does not intend to enforce for the product as modified. ([source](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-07142025))
 - **WHOOP** · US · incumbent · **VERIFIED**<br>Subscription wearable maker; received and later closed out an FDA warning letter on a blood-pressure feature. whoop.com refused automated requests (HTTP 403), so prices and revenue were not read. ([source](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-06172026))
 - **NeuroField, Inc.** · US · incumbent · **VERIFIED**<br>Maker of pEMF/neurostimulation and EEG systems; FDA warning letter 28 Feb 2022 found stimulation-treatment claims outside the biofeedback classification. ([source](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/neurofield-inc-621767-02282022))
@@ -260,6 +274,8 @@ Views are split by evidence type. Oura's registration statement is the bull case
 - **Garmin Ltd.** · CH · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed wearable maker; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-772. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001121788.json))
 - **WHOOP** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>Wearable-membership company; Series G announced 2026-03-31. See R20-1399. ([source](https://www.whoop.com/us/en/press-center/whoop-announces-series-g-funding/))
 - **Oura Inc.** · FI/US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Filed Form S-1/A for a Nasdaq IPO (symbol OURA) in September 2026; prospectus prints member count, retention, prices and cost lines (see R20 rows for Oura). ([source](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm))
+
+</details>
 
 ## Derived by script
 
@@ -280,11 +296,17 @@ Views are split by evidence type. Oura's registration statement is the bull case
 
 *Each entry: id · stance (optimistic, mixed or sceptical) · who holds it · status; then the position and the quote in its original language.*
 
+*By status: VERIFIED 15 · SECONDARY 1. The rest is folded below: tap to open.*
+
 - **R12-V07** · optimistic · Oura Inc. (S-1/A) · **VERIFIED**<br>The leading smart-ring maker reports revenue more than doubling in fiscal 2025.<br>“We have experienced significant and rapid growth, with total revenue increasing from $406.8 million in fiscal 2024 to $907.9 million in fiscal 2025, representing approximately 123% year-over-year growth, and from $697.6 million in the nine months ended June 30, 2025 to $1,214.5 million in the nine months ended June 30, 2026, representing approximately 74% year-over-year growth.” ([source](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm))
 - **R20-V01** · optimistic · Oura Inc. (S-1/A prospectus) · **VERIFIED**<br>The issuer argues that the ring hardware recovers acquisition cost at sale and that a retentive subscription follows.<br>“Hardware economics recover customer acquisition costs on day one, after which members enter a highly retentive subscription model.” ([source](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm))
 - **R21-V01** · optimistic · US FDA / CDRH (General Wellness guidance reissued 6 Jan 2026) · **VERIFIED**<br>FDA states it does not intend to examine low-risk general-wellness products against device premarket requirements, and lists relaxation/stress, "qi energy" and mental-acuity claims among examples of general-wellness claims.<br>“CDRH does not intend to examine low risk general wellness products to determine whether they are devices within the meaning of the FD&C Act or, if they are devices, whether they comply with the premarket review and post-market regulatory requirements for devices under the FD&C Act and implementing regulations” ([source](https://www.fda.gov/media/90652/download))
 - **R12-V02** · mixed · US FDA (CDRH), closeout letter to WHOOP · **VERIFIED**<br>FDA later said it would not enforce device rules for the same feature once changed, under its updated general wellness guidance, so a wellness route stays open if claims are limited.<br>“Based on changes your firm has made to your "Blood Pressure Insights" product ("BPI") and its labeling in response to our Warning Letter dated July 14, 2025, and consistent with the Food and Drug Administration's updated guidance document, General Wellness: Policy for Low Risk Devices , 1 FDA does not intend to enforce the device statutory and regulatory requirements for your BPI product as modified.” ([source](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-06172026))
 - **R12-V06** · mixed · NIH NCCIH · **VERIFIED**<br>The US NIH centre finds no conclusive evidence for static magnets but some support for pulsed electromagnetic therapy on musculoskeletal pain, with mixed data.<br>“The existing research on the use of static magnets for pain is extremely limited, and no conclusive evidence of static magnets' effectiveness for any form of pain has been found.” ([source](https://www.nccih.nih.gov/health/magnets-for-pain-what-you-need-to-know))
+
+<details>
+<summary><b>Remaining 11 positions</b> — stance, holder, position, quote</summary>
+
 - **R12-V08** · mixed · Oura Inc. (S-1/A risk factor) · **VERIFIED**<br>The company itself warns that its wellness-product position could be rejected by regulators.<br>“We currently market certain of our products and product features as general wellness products that we believe are not actively subject to the medical device regulatory requirements of the FDA and comparable regulatory authorities outside of the United States.” ([source](https://www.sec.gov/Archives/edgar/data/2133022/000119312526396051/d119865ds1a.htm))
 - **R12-V10** · mixed · JMIR mHealth systematic review of consumer wrist wearables vs polysomnography · **VERIFIED**<br>Some consumer wearables estimate total sleep time closely but differ more on sleep stages, and the literature is thin.<br>“The findings of this systematic literature review indicate that the devices with higher relative agreement and sensitivities to multistate sleep (ie, Fitbit Charge 4 and WHOOP) seem appropriate for deriving suitable estimates of sleep parameters.” ([source](https://pmc.ncbi.nlm.nih.gov/articles/PMC11004611/))
 - **R12-V01** · sceptical · US FDA (CDRH), warning letter to WHOOP · **VERIFIED**<br>FDA held that a wearable feature estimating a health parameter was a device needing clearance despite wellness marketing.<br>“The United States Food and Drug Administration (FDA) has learned that your firm is marketing Blood Pressure Insights (hereinafter, "BPI") in the United States without marketing clearance or approval, in violation of the Federal Food, Drug, and Cosmetic Act (The Act).” ([source](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-07142025))
@@ -297,13 +319,21 @@ Views are split by evidence type. Oura's registration statement is the bull case
 - **R21-V02** · sceptical · US FDA / CDRH (same guidance) · **VERIFIED**<br>The same guidance limits the policy to products that are intended only for general-wellness use and present low risk to users and others.<br>“CDRH defines general wellness products as products that meet the following two factors: (1) are intended for only general wellness use, as defined in this guidance, and (2) present a low risk to the safety of users and other persons.” ([source](https://www.fda.gov/media/90652/download))
 - **R26-V06** · sceptical · US FDA warning letter to WHOOP Inc. · **VERIFIED**<br>FDA treats a wearable feature as a medical device when its intended use points to diagnosis, whatever the wellness framing.<br>“Based on FDA's evaluation of BPI's intended use, the product is intended to provide a measurement or estimation of a user's blood pressure, which is inherently associated with the diagnosis of hypo- and hypertension, and is therefore intended for use in the diagnosis of a disease or other condition” ([source](https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/whoop-inc-709755-07142025))
 
+</details>
+
 ## Data gaps
+
+*By status: UNKNOWN 7 · CLOSED 5 · PARTLY CLOSED 3 · UNCONFIRMED 2. The rest is folded below: tap to open.*
 
 - **Oura revenue 2024/2025** (CLOSED) — Round 2: closed by R12-014, R12-015, R12-016, R12-017, R12-018, R12-019. Oura revenue now read from its SEC Form S-1/A: $907.9m FY2025, $406.8m FY2024, $1,214.5m for nine months to 30 Jun 2026. \| Round-1 result: SECONDARY only.
 - **WHOOP, Pulsetto prices; Apple wearables segment (10-K); Fitbit/Google; Polar; Flow Neuroscience** (CLOSED) — Round 3: closed by R19-022, R19-023, R19-024, R19-025, R19-026. Apple wearables category 5-year series from 10-K (FY2022-FY2026). WHOOP prices closed under R12-G06 (R19-009..011); Neurable One price R19-018. Pulsetto, Fitbit/Google, Polar, Flow: see later rows / still open. \| Earlier result…
 - **Primary trade data on crystals (US import quartz, UN Comtrade), Etsy metaphysical data** (UNKNOWN) — Only agency estimates (Strategic Market Research, M2Square) recorded.
 - **FTC enforcement actions on health claims** (CLOSED) — Round 2: closed by R12-045, R12-046. FTC Lumosity and Quell settlements read from ftc.gov via WebFetch; FDA warning letters to WHOOP and NeuroField read from fda.gov (views V01-V03). \| Round-1 result: SECONDARY only.
 - **Premium crystal jewellery / orgonite device prices; repo claim DAAT Crystal $3,500 comparables** (PARTLY CLOSED) — Round 2: partly closed by R12-006, R12-007, R12-008, R12-009, R12-011, R12-012, R12-013. Partly closed: Healy frequency-device list prices ($799-$6,400) and a crystal dealer price list found. No orgonite or dealer item priced exactly at $3,500 as a comparable product; no comparable to the "DAAT"…
+
+<details>
+<summary><b>Remaining 12 data gaps</b> — what was sought, result, notes</summary>
+
 - **Neurosity Crown list price from maker page** (UNKNOWN) — Search excerpt attributed $1,499; not recorded.
 - **WHOOP, Whoop membership prices and revenue** (CLOSED) — Round 3: closed by R19-009, R19-010, R19-011. WHOOP membership prices read on whoop.com in Chrome (opened without block). Revenue not on page (private company); membership prices only. \| Earlier result: UNKNOWN. Left alone as instructed. No WHOOP filing found.
 - **Prices: NeoRhythm/OmniPEMF, Apollo (done R5), orgonite or other energy devices at about $3,500** (CLOSED) — Round 3: closed by R19-031. NeoRhythm price read on omnipemf.com ($399 list). No orgonite/energy device at ~$3,500 found; Healy Pro already R12-001..; blocked for the rest. \| Earlier result: UNKNOWN. Nearest published list prices: Healy Pro $4,049 and Muse/Sens.ai below it (R12-001..R12-010).
@@ -316,6 +346,8 @@ Views are split by evidence type. Oura's registration statement is the bull case
 - **Healy own user/sales numbers** (UNKNOWN) — Prices already in R12-006..009.
 - **MHRA wellness-app/device guidance beyond borderline page; GB NHC register content (which claims for probiotics/cocoa flavanols/magnesium); ASA CAP guidance on wellness devices/sleep** (PARTLY CLOSED) — Authorised claim wording per ingredient not read.
 - **KZ medical-device registration procedure (rules text); KZ SGR processing time and fee** (PARTLY CLOSED) — DSM-336/2020 annex 3 points 4-6 read; service card behind login; gov.kz page JS-only
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

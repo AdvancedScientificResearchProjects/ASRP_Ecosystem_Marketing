@@ -46,11 +46,17 @@ The registers hold sceptical positions from regulators and courts and one optimi
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 156 · SECONDARY 7 · THIRD-PARTY ESTIMATE 6. The rest is folded below: tap to open.*
+
 - **R3-009** · 75% · survey Sept 2026 · **VERIFIED**<br>CRN / US adults — share of adults currently using dietary supplements · share<br>[Council for Responsible Nutrition](https://crnusa.org/newsroom/new-crn-survey-finds-76-americans-say-fda-supplement-listing-would-increase-consumer) — press release, 2026-10-07
 - **R3-010** · USD 209.5 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / global dietary supplements — market size · market size estimate<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/dietary-supplements-market) — report landing page
 - **R3-011** · USD 431.7 billion · 2033; CAGR 9.5% 2026-2033 · **THIRD-PARTY ESTIMATE**<br>Grand View Research / global dietary supplements — forecast and CAGR · forecast<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/dietary-supplements-market) — report landing page
 - **R3-012** · USD 196.00 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>Precedence Research / global dietary supplements — market size and forecast · market size estimate<br>[Precedence Research](https://www.precedenceresearch.com/dietary-supplements-market) — report landing page
 - **R3-013** · 8,451 · FY2025 · **VERIFIED**<br>Abbott Laboratories / Nutrition segment — net sales · segment revenue<br>[Abbott Laboratories](https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook) — Q4/FY2025 earnings release, Nutrition non-GAAP…
+
+<details>
+<summary><b>Remaining 164 figures</b> — id, value, period, source</summary>
+
 - **R3-014** · 6,551 · FY2025 · **VERIFIED**<br>Nestlé Health Science — sales · segment revenue<br>[Nestlé S.A. (full-year results 2025 press release)](https://www.nestle.com/sites/default/files/2026-02/full-year-results-press-release-2025-en.pdf) — p. 10 operating segment review
 - **R3-015** · 2,102 · FY2025 · **VERIFIED**<br>dsm-firmenich / Health, Nutrition & Care — net sales · segment revenue<br>[dsm-firmenich](https://annualreport.dsm-firmenich.com/2025/financial-statements/consolidated-financial-statements/notes/segment-information.html) — Integrated Annual Report 2025, segment information note
 - **R3-016** · 1,744 · FY2025 · **VERIFIED**<br>BASF / Nutrition & Health division — sales to third parties · segment revenue<br>[BASF](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/nutrition-care.html) — BASF Report 2025, Nutrition & Care segment data table
@@ -216,15 +222,23 @@ The registers hold sceptical positions from regulators and courts and one optimi
 - **R32-070** · -€1,039 million (2024: +€280m by subtraction) · FY2025 · **VERIFIED**<br>dsm-firmenich — net profit (loss), total Group · other fact<br>[dsm-firmenich Integrated Annual Report 2025](https://annualreport.dsm-firmenich.com/2025/our-performance/financial-performance/net-profit.html) — Financial performance > Net profit
 - **R34-032** · 86,653,202 · 2025 · **VERIFIED**<br>Bureau of National Statistics (Kazakhstan) — retail sales of dietary supplements, Kazakhstan · GMV / traded volume<br>[Bureau of National Statistics of the Agency for Strategic Planning and Reforms of Kazakhstan](https://stat.gov.kz/api/iblock/element/67878/file/en/) — Dynamic tables > Retail trade > "Structure of retail…
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 12 · SECONDARY 2. The rest is folded below: tap to open.*
 
 - **Nestlé Health Science** · CH · outreach target · **SECONDARY**<br>Same as probiotics row: segment folded into integrated Nutrition business; Orgain and Pure Encapsulations cited as strong performers. ([source](https://www.foodingredientsfirst.com/news/nestle-infant-formula-recall-results.html))
 - **Abbott Laboratories (Nutrition)** · US · outreach target · **VERIFIED**<br>Nutrition is one of four segments; FY2025 Nutrition net sales USD 8,451 m, approx flat vs 2024. ([source](https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook))
 - **dsm-firmenich** · CH/NL · outreach target · **VERIFIED**<br>HNC segment net sales EUR 2,102 m in 2025; Animal Nutrition & Health being divested (discontinued ops). ([source](https://annualreport.dsm-firmenich.com/2025/financial-statements/consolidated-financial-statements/notes/segment-information.html))
 - **BASF Nutrition & Health** · DE · outreach target · **VERIFIED**<br>A division inside BASF's Nutrition & Care segment (not a standalone segment); sales to third parties EUR 1,744 m in 2025, -11.8%. ([source](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/nutrition-care.html))
 - **Herbalife** · US · incumbent · **SECONDARY**<br>Direct-selling nutrition company, ~USD 5.0 bn net sales 2025. ([source](https://www.businesswire.com/news/home/20260218518159/en/))
+
+<details>
+<summary><b>Remaining 9 key players</b> — player, country, role, fact</summary>
+
 - **Council for Responsible Nutrition (CRN)** · US · platform · **VERIFIED**<br>Trade association; backs a federal supplement registry (Dietary Supplement Listing Act of 2026) - i.e. US listing with FDA is not yet mandatory. ([source](https://crnusa.org/newsroom/new-crn-survey-finds-76-americans-say-fda-supplement-listing-would-increase-consumer))
 - **US FDA (DSHEA structure/function regime)** · US · regulator · **VERIFIED**<br>Structure/function claims on supplements are not pre-approved by FDA; maker needs substantiation and notifies FDA within 30 days of marketing; disclaimer required; only a drug may claim to diagnose, treat, cure or prevent disease. ([source](https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/structurefunction-claims))
 - **Nestlé Health Science** · CH · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Sales CHF 6,551 million in 2025; Nestlé is integrating it with Nutrition into one business and removing its globally managed structure. ([source](https://www.nestle.com/sites/default/files/2026-02/full-year-results-press-release-2025-en.pdf))
@@ -234,6 +248,8 @@ The registers hold sceptical positions from regulators and courts and one optimi
 - **Herbalife Ltd.** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed nutrition direct-seller; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-021. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001180262.json))
 - **USANA Health Sciences** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed supplements direct-seller; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-040. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0000896264.json))
 - **Amazon (third-party marketplace)** · US · platform · **VERIFIED**<br>Supplements need cGMP and third-party TIC verification; prescription medical devices prohibited. ([source](https://sell.amazon.com/blog/how-to-sell-health-personal-care))
+
+</details>
 
 ## Derived by script
 
@@ -256,11 +272,17 @@ The registers hold sceptical positions from regulators and courts and one optimi
 
 ## Data gaps
 
+*By status: UNKNOWN 7 · CLOSED 5 · PARTLY CLOSED 2 · SECONDARY only 2. The rest is folded below: tap to open.*
+
 - **Nutrition Business Journal supplement sales figures** (UNKNOWN) — Not reached in the searches done
 - **FDA NDI notification rules and EU 1924/2006 supplement-specific rules from regulators** (CLOSED) — Round 3: closed by R19-055. FDA NDI background page read in Chrome (75-day premarket notification, section 413). EU Reg 1924/2006 left to R13 rows. \| Earlier result: PARTLY CLOSED. Round 2: partly closed by R13-013, R13-014, R13-015. Partly closed: EU position on probiotic claims from the…
 - **Haleon VMS revenue; Amway sales; Glanbia** (CLOSED) — Round 3: closed by R19-050, R19-051, R19-052. Haleon VMS closed via SEC 20-F XBRL (3 years). Amway and Glanbia: see separate rows if present; Amway not searched in this pass. \| Earlier result: UNKNOWN.
 - **Nestlé Health Science sales from an opened verbatim sentence** (CLOSED) — Round 2: closed by R13-042, R13-043. Nestlé Health Science sales CHF 6,551 million in Nestlé's own FY2025 press release PDF. \| Round-1 result: SECONDARY only.
 - **Herbalife full-year net sales from release** (CLOSED) — Round 2: closed by R13-031. Herbalife net sales $5,037.5 million read in the 10-K. \| Round-1 result: SECONDARY only.
+
+<details>
+<summary><b>Remaining 11 data gaps</b> — what was sought, result, notes</summary>
+
 - **Haleon VMS category revenue 2025 (£ million)** (CLOSED) — Round 3: closed by R19-050, R19-051, R19-052. Haleon VMS revenue read in SEC 20-F XBRL (R68): GBP 1,685m FY2025, 1,696m FY2024, 1,640m FY2023. \| Earlier result: UNKNOWN. Haleon group revenue also not read in a primary source.
 - **CRN annual consumer survey 2026 and IPA statistics from association sites** (SECONDARY only) — IPA figures only via press (R13-060/061).
 - **Kazakhstan SGR fee/time on gov.kz / adilet.kz / egov.kz pages read in browser** (SECONDARY only) — Search excerpts only.
@@ -272,6 +294,8 @@ The registers hold sceptical positions from regulators and courts and one optimi
 - **HFMA Health of the Nation 2025 (64% take a supplement daily per search snippet)** (UNKNOWN) — HFMA publishes only PDFs; Chrome PDF viewer gives no text
 - **US state rules (federal page pointing to them); FDA structure/function notification procedure confirmed; FTC action list** (PARTLY CLOSED) — No federal page opened that points to state rules; none recorded.
 - **Kazakhstan official figures for supplements (BAD), functional/soft drinks, chocolate & confectionery retail, online education, wearable devices** (PARTLY CLOSED) — Category-level data likely in dynamic tables / xlsx on stat.gov.kz not opened.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

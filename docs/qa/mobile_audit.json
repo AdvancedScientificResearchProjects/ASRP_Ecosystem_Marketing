@@ -23,6 +23,8 @@
   {
    "page": "README.md",
    "screens_tall": 67.8,
+   "screens_tall_open": 67.8,
+   "folded_blocks": 0,
    "tables": 10,
    "pictures": 61,
    "issues": []
@@ -30,6 +32,8 @@
   {
    "page": "README.ru.md",
    "screens_tall": 73.4,
+   "screens_tall_open": 73.4,
+   "folded_blocks": 0,
    "tables": 10,
    "pictures": 61,
    "issues": []
@@ -37,6 +41,8 @@
   {
    "page": "docs/ECOSYSTEM.md",
    "screens_tall": 16.2,
+   "screens_tall_open": 16.2,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 3,
    "issues": []
@@ -44,6 +50,8 @@
   {
    "page": "docs/ECOSYSTEM.ru.md",
    "screens_tall": 18.0,
+   "screens_tall_open": 18.0,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 3,
    "issues": []
@@ -51,6 +59,8 @@
   {
    "page": "docs/FUNDING.md",
    "screens_tall": 6.5,
+   "screens_tall_open": 6.5,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 1,
    "issues": []
@@ -58,6 +68,8 @@
   {
    "page": "docs/FUNDING.ru.md",
    "screens_tall": 7.3,
+   "screens_tall_open": 7.3,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 1,
    "issues": []
@@ -65,6 +77,8 @@
   {
    "page": "docs/LEGAL_ENTITIES.md",
    "screens_tall": 8.3,
+   "screens_tall_open": 8.3,
+   "folded_blocks": 0,
    "tables": 2,
    "pictures": 1,
    "issues": []
@@ -72,6 +86,8 @@
   {
    "page": "docs/LEGAL_ENTITIES.ru.md",
    "screens_tall": 9.7,
+   "screens_tall_open": 9.7,
+   "folded_blocks": 0,
    "tables": 2,
    "pictures": 1,
    "issues": []
@@ -79,6 +95,8 @@
   {
    "page": "docs/MARKET_ANALYSIS.md",
    "screens_tall": 98.9,
+   "screens_tall_open": 98.9,
+   "folded_blocks": 0,
    "tables": 4,
    "pictures": 18,
    "issues": []
@@ -86,6 +104,8 @@
   {
    "page": "docs/MARKET_ANALYSIS.ru.md",
    "screens_tall": 112.5,
+   "screens_tall_open": 112.5,
+   "folded_blocks": 0,
    "tables": 4,
    "pictures": 18,
    "issues": []
@@ -93,6 +113,8 @@
   {
    "page": "docs/MEDIA_AND_CHANNELS.md",
    "screens_tall": 16.8,
+   "screens_tall_open": 16.8,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 2,
    "issues": []
@@ -100,6 +122,8 @@
   {
    "page": "docs/MEDIA_AND_CHANNELS.ru.md",
    "screens_tall": 18.2,
+   "screens_tall_open": 18.2,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 2,
    "issues": []
@@ -107,6 +131,8 @@
   {
    "page": "docs/MONEY_ENGINE_TZ.md",
    "screens_tall": 10.8,
+   "screens_tall_open": 10.8,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -114,6 +140,8 @@
   {
    "page": "docs/MONEY_ENGINE_TZ.ru.md",
    "screens_tall": 11.9,
+   "screens_tall_open": 11.9,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -121,6 +149,8 @@
   {
    "page": "docs/OUTREACH.md",
    "screens_tall": 9.2,
+   "screens_tall_open": 9.2,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 1,
    "issues": []
@@ -128,6 +158,8 @@
   {
    "page": "docs/OUTREACH.ru.md",
    "screens_tall": 10.5,
+   "screens_tall_open": 10.5,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 1,
    "issues": []
@@ -135,6 +167,8 @@
   {
    "page": "docs/PARTNERSHIPS_AND_TERMS.md",
    "screens_tall": 4.4,
+   "screens_tall_open": 4.4,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -142,6 +176,8 @@
   {
    "page": "docs/PARTNERSHIPS_AND_TERMS.ru.md",
    "screens_tall": 4.9,
+   "screens_tall_open": 4.9,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -149,6 +185,8 @@
   {
    "page": "docs/PATHS_TO_MONEY_PRODUCTS.md",
    "screens_tall": 18.0,
+   "screens_tall_open": 18.0,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 4,
    "issues": []
@@ -156,6 +194,8 @@
   {
    "page": "docs/PATHS_TO_MONEY_PRODUCTS.ru.md",
    "screens_tall": 21.2,
+   "screens_tall_open": 21.2,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 4,
    "issues": []
@@ -163,6 +203,8 @@
   {
    "page": "docs/PATHS_TO_MONEY_RESEARCH.md",
    "screens_tall": 14.6,
+   "screens_tall_open": 14.6,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 4,
    "issues": []
@@ -170,20 +212,26 @@
   {
    "page": "docs/PATHS_TO_MONEY_RESEARCH.ru.md",
    "screens_tall": 17.0,
+   "screens_tall_open": 17.0,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 4,
    "issues": []
   },
   {
    "page": "docs/README.md",
-   "screens_tall": 5.2,
+   "screens_tall": 5.4,
+   "screens_tall_open": 5.4,
+   "folded_blocks": 0,
    "tables": 2,
    "pictures": 20,
    "issues": []
   },
   {
    "page": "docs/README.ru.md",
-   "screens_tall": 6.1,
+   "screens_tall": 6.3,
+   "screens_tall_open": 6.3,
+   "folded_blocks": 0,
    "tables": 2,
    "pictures": 20,
    "issues": []
@@ -191,6 +239,8 @@
   {
    "page": "docs/RECOMMENDATIONS.md",
    "screens_tall": 6.4,
+   "screens_tall_open": 6.4,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
    "issues": []
@@ -198,6 +248,8 @@
   {
    "page": "docs/RECOMMENDATIONS.ru.md",
    "screens_tall": 7.1,
+   "screens_tall_open": 7.1,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
    "issues": []
@@ -205,6 +257,8 @@
   {
    "page": "docs/RESEARCH_AND_IP.md",
    "screens_tall": 11.3,
+   "screens_tall_open": 11.3,
+   "folded_blocks": 0,
    "tables": 2,
    "pictures": 1,
    "issues": []
@@ -212,6 +266,8 @@
   {
    "page": "docs/RESEARCH_AND_IP.ru.md",
    "screens_tall": 12.4,
+   "screens_tall_open": 12.4,
+   "folded_blocks": 0,
    "tables": 2,
    "pictures": 1,
    "issues": []
@@ -219,6 +275,8 @@
   {
    "page": "docs/ROADMAP.md",
    "screens_tall": 3.5,
+   "screens_tall_open": 3.5,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
    "issues": []
@@ -226,6 +284,8 @@
   {
    "page": "docs/ROADMAP.ru.md",
    "screens_tall": 4.0,
+   "screens_tall_open": 4.0,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
    "issues": []
@@ -233,6 +293,8 @@
   {
    "page": "docs/TARGET_MARKETS.md",
    "screens_tall": 8.6,
+   "screens_tall_open": 8.6,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -240,6 +302,8 @@
   {
    "page": "docs/TARGET_MARKETS.ru.md",
    "screens_tall": 9.2,
+   "screens_tall_open": 9.2,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -247,6 +311,8 @@
   {
    "page": "docs/TEAM.md",
    "screens_tall": 3.9,
+   "screens_tall_open": 3.9,
+   "folded_blocks": 0,
    "tables": 2,
    "pictures": 0,
    "issues": []
@@ -254,6 +320,8 @@
   {
    "page": "docs/TEAM.ru.md",
    "screens_tall": 4.5,
+   "screens_tall_open": 4.5,
+   "folded_blocks": 0,
    "tables": 2,
    "pictures": 0,
    "issues": []
@@ -261,6 +329,8 @@
   {
    "page": "docs/TRACK_RECORD.md",
    "screens_tall": 8.3,
+   "screens_tall_open": 8.3,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
    "issues": []
@@ -268,6 +338,8 @@
   {
    "page": "docs/TRACK_RECORD.ru.md",
    "screens_tall": 9.7,
+   "screens_tall_open": 9.7,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
    "issues": []
@@ -275,6 +347,8 @@
   {
    "page": "docs/TUTTLE_LETTER_DRAFT.md",
    "screens_tall": 5.2,
+   "screens_tall_open": 5.2,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
    "issues": []
@@ -282,6 +356,8 @@
   {
    "page": "docs/TUTTLE_LETTER_DRAFT.ru.md",
    "screens_tall": 6.3,
+   "screens_tall_open": 6.3,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
    "issues": []
@@ -289,6 +365,8 @@
   {
    "page": "docs/VALUATION.md",
    "screens_tall": 44.7,
+   "screens_tall_open": 44.7,
+   "folded_blocks": 0,
    "tables": 24,
    "pictures": 11,
    "issues": [
@@ -454,6 +532,8 @@
   {
    "page": "docs/VALUATION.ru.md",
    "screens_tall": 47.0,
+   "screens_tall_open": 47.0,
+   "folded_blocks": 0,
    "tables": 24,
    "pictures": 11,
    "issues": [
@@ -661,6 +741,8 @@
   {
    "page": "docs/market/BEYOND_MARKET_SIZE.md",
    "screens_tall": 46.6,
+   "screens_tall_open": 46.6,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 6,
    "issues": []
@@ -668,20 +750,26 @@
   {
    "page": "docs/market/BEYOND_MARKET_SIZE.ru.md",
    "screens_tall": 54.4,
+   "screens_tall_open": 54.4,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 6,
    "issues": []
   },
   {
    "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS.md",
-   "screens_tall": 51.0,
+   "screens_tall": 11.1,
+   "screens_tall_open": 51.5,
+   "folded_blocks": 5,
    "tables": 0,
    "pictures": 1,
    "issues": []
   },
   {
    "page": "docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md",
-   "screens_tall": 58.4,
+   "screens_tall": 12.1,
+   "screens_tall_open": 58.9,
+   "folded_blocks": 5,
    "tables": 0,
    "pictures": 1,
    "issues": []
@@ -689,6 +777,8 @@
   {
    "page": "docs/market/DIRECTION_DEBATES.md",
    "screens_tall": 63.2,
+   "screens_tall_open": 63.2,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 1,
    "issues": []
@@ -696,6 +786,8 @@
   {
    "page": "docs/market/DIRECTION_DEBATES.ru.md",
    "screens_tall": 73.9,
+   "screens_tall_open": 73.9,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 1,
    "issues": []
@@ -703,6 +795,8 @@
   {
    "page": "docs/market/ECOSYSTEM_DIRECTIONS.md",
    "screens_tall": 6.3,
+   "screens_tall_open": 6.3,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -710,6 +804,8 @@
   {
    "page": "docs/market/ECOSYSTEM_DIRECTIONS.ru.md",
    "screens_tall": 7.6,
+   "screens_tall_open": 7.6,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -717,6 +813,8 @@
   {
    "page": "docs/market/FINDINGS.md",
    "screens_tall": 11.1,
+   "screens_tall_open": 11.1,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
    "issues": []
@@ -724,6 +822,8 @@
   {
    "page": "docs/market/FINDINGS.ru.md",
    "screens_tall": 13.7,
+   "screens_tall_open": 13.7,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
    "issues": []
@@ -731,6 +831,8 @@
   {
    "page": "docs/market/MARKET_METHODOLOGY.md",
    "screens_tall": 16.9,
+   "screens_tall_open": 16.9,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -738,6 +840,8 @@
   {
    "page": "docs/market/MARKET_METHODOLOGY.ru.md",
    "screens_tall": 20.1,
+   "screens_tall_open": 20.1,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -745,6 +849,8 @@
   {
    "page": "docs/market/PRODUCT_SEGMENTS.md",
    "screens_tall": 51.5,
+   "screens_tall_open": 51.5,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 1,
    "issues": []
@@ -752,6 +858,8 @@
   {
    "page": "docs/market/PRODUCT_SEGMENTS.ru.md",
    "screens_tall": 61.3,
+   "screens_tall_open": 61.3,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 1,
    "issues": []
@@ -759,6 +867,8 @@
   {
    "page": "docs/market/README.md",
    "screens_tall": 4.0,
+   "screens_tall_open": 4.0,
+   "folded_blocks": 0,
    "tables": 4,
    "pictures": 0,
    "issues": []
@@ -766,6 +876,8 @@
   {
    "page": "docs/market/README.ru.md",
    "screens_tall": 4.8,
+   "screens_tall_open": 4.8,
+   "folded_blocks": 0,
    "tables": 4,
    "pictures": 0,
    "issues": []
@@ -773,6 +885,8 @@
   {
    "page": "docs/market/VALUATION_RECONCILIATION.md",
    "screens_tall": 47.5,
+   "screens_tall_open": 47.5,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 1,
    "issues": []
@@ -780,6 +894,8 @@
   {
    "page": "docs/market/VALUATION_RECONCILIATION.ru.md",
    "screens_tall": 55.2,
+   "screens_tall_open": 55.2,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 1,
    "issues": []
@@ -787,6 +903,8 @@
   {
    "page": "docs/market/VERTICALS.md",
    "screens_tall": 5.7,
+   "screens_tall_open": 5.7,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -794,6 +912,8 @@
   {
    "page": "docs/market/VERTICALS.ru.md",
    "screens_tall": 6.8,
+   "screens_tall_open": 6.8,
+   "folded_blocks": 0,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -801,6 +921,8 @@
   {
    "page": "docs/market/data/README.md",
    "screens_tall": 5.1,
+   "screens_tall_open": 5.1,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
    "issues": []
@@ -808,6 +930,8 @@
   {
    "page": "docs/market/data/README.ru.md",
    "screens_tall": 5.6,
+   "screens_tall_open": 5.6,
+   "folded_blocks": 0,
    "tables": 0,
    "pictures": 0,
    "issues": []
@@ -815,6 +939,8 @@
   {
    "page": "docs/market/markets/README.md",
    "screens_tall": 4.6,
+   "screens_tall_open": 4.6,
+   "folded_blocks": 0,
    "tables": 2,
    "pictures": 0,
    "issues": []
@@ -822,426 +948,548 @@
   {
    "page": "docs/market/markets/README.ru.md",
    "screens_tall": 5.2,
+   "screens_tall_open": 5.2,
+   "folded_blocks": 0,
    "tables": 2,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/agri_inputs.md",
-   "screens_tall": 25.7,
+   "screens_tall": 11.8,
+   "screens_tall_open": 26.2,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/agri_inputs.ru.md",
-   "screens_tall": 29.1,
+   "screens_tall": 13.7,
+   "screens_tall_open": 29.7,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/ai.md",
-   "screens_tall": 21.4,
+   "screens_tall": 9.1,
+   "screens_tall_open": 21.7,
+   "folded_blocks": 2,
    "tables": 0,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/ai.ru.md",
-   "screens_tall": 24.5,
+   "screens_tall": 11.0,
+   "screens_tall_open": 24.9,
+   "folded_blocks": 2,
    "tables": 0,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/aquaculture_caviar.md",
-   "screens_tall": 20.2,
+   "screens_tall": 10.0,
+   "screens_tall_open": 20.6,
+   "folded_blocks": 2,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/aquaculture_caviar.ru.md",
-   "screens_tall": 22.1,
+   "screens_tall": 11.3,
+   "screens_tall_open": 22.4,
+   "folded_blocks": 2,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/art_market.md",
-   "screens_tall": 19.3,
+   "screens_tall": 11.5,
+   "screens_tall_open": 19.4,
+   "folded_blocks": 1,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/art_market.ru.md",
-   "screens_tall": 21.8,
+   "screens_tall": 13.5,
+   "screens_tall_open": 21.9,
+   "folded_blocks": 1,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/biomaterials_fashion.md",
-   "screens_tall": 15.4,
+   "screens_tall": 10.1,
+   "screens_tall_open": 15.7,
+   "folded_blocks": 2,
    "tables": 0,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/biomaterials_fashion.ru.md",
-   "screens_tall": 17.3,
+   "screens_tall": 11.9,
+   "screens_tall_open": 17.7,
+   "folded_blocks": 2,
    "tables": 0,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/blood_plasma_biomed.md",
-   "screens_tall": 19.3,
+   "screens_tall": 10.0,
+   "screens_tall_open": 19.9,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/blood_plasma_biomed.ru.md",
-   "screens_tall": 21.3,
+   "screens_tall": 11.3,
+   "screens_tall_open": 21.9,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/cognitive_wearables_crystals.md",
-   "screens_tall": 71.6,
+   "screens_tall": 20.6,
+   "screens_tall_open": 72.3,
+   "folded_blocks": 4,
    "tables": 1,
    "pictures": 1,
    "issues": []
   },
   {
    "page": "docs/market/markets/cognitive_wearables_crystals.ru.md",
-   "screens_tall": 80.0,
+   "screens_tall": 23.5,
+   "screens_tall_open": 80.8,
+   "folded_blocks": 4,
    "tables": 1,
    "pictures": 1,
    "issues": []
   },
   {
    "page": "docs/market/markets/cultured_meat.md",
-   "screens_tall": 36.3,
+   "screens_tall": 16.6,
+   "screens_tall_open": 36.8,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 1,
    "issues": []
   },
   {
    "page": "docs/market/markets/cultured_meat.ru.md",
-   "screens_tall": 40.8,
+   "screens_tall": 19.2,
+   "screens_tall_open": 41.4,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 1,
    "issues": []
   },
   {
    "page": "docs/market/markets/defense_rd.md",
-   "screens_tall": 47.2,
+   "screens_tall": 16.9,
+   "screens_tall_open": 47.9,
+   "folded_blocks": 4,
    "tables": 1,
    "pictures": 1,
    "issues": []
   },
   {
    "page": "docs/market/markets/defense_rd.ru.md",
-   "screens_tall": 52.4,
+   "screens_tall": 19.4,
+   "screens_tall_open": 53.1,
+   "folded_blocks": 4,
    "tables": 1,
    "pictures": 1,
    "issues": []
   },
   {
    "page": "docs/market/markets/dietary_supplements.md",
-   "screens_tall": 63.3,
+   "screens_tall": 14.2,
+   "screens_tall_open": 63.8,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/dietary_supplements.ru.md",
-   "screens_tall": 69.1,
+   "screens_tall": 16.2,
+   "screens_tall_open": 69.6,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/digital_media_ads.md",
-   "screens_tall": 26.5,
+   "screens_tall": 11.8,
+   "screens_tall_open": 27.1,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/digital_media_ads.ru.md",
-   "screens_tall": 29.8,
+   "screens_tall": 13.8,
+   "screens_tall_open": 30.3,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/ecommerce_crowdfunding.md",
-   "screens_tall": 44.1,
+   "screens_tall": 14.9,
+   "screens_tall_open": 44.6,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/ecommerce_crowdfunding.ru.md",
-   "screens_tall": 49.5,
+   "screens_tall": 17.2,
+   "screens_tall_open": 50.1,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/education_online.md",
-   "screens_tall": 64.9,
+   "screens_tall": 14.8,
+   "screens_tall_open": 65.6,
+   "folded_blocks": 4,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/education_online.ru.md",
-   "screens_tall": 70.4,
+   "screens_tall": 17.0,
+   "screens_tall_open": 71.2,
+   "folded_blocks": 4,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/fermentation_yeast.md",
-   "screens_tall": 17.3,
+   "screens_tall": 10.2,
+   "screens_tall_open": 17.9,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/fermentation_yeast.ru.md",
-   "screens_tall": 19.6,
+   "screens_tall": 11.5,
+   "screens_tall_open": 20.1,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/forecasting_prediction.md",
-   "screens_tall": 22.8,
+   "screens_tall": 12.5,
+   "screens_tall_open": 23.3,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/forecasting_prediction.ru.md",
-   "screens_tall": 26.1,
+   "screens_tall": 14.4,
+   "screens_tall_open": 26.7,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/gut_health_beverages.md",
-   "screens_tall": 20.1,
+   "screens_tall": 10.7,
+   "screens_tall_open": 20.4,
+   "folded_blocks": 2,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/gut_health_beverages.ru.md",
-   "screens_tall": 23.3,
+   "screens_tall": 12.8,
+   "screens_tall_open": 23.6,
+   "folded_blocks": 2,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/microalgae.md",
-   "screens_tall": 25.3,
+   "screens_tall": 11.2,
+   "screens_tall_open": 25.9,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/microalgae.ru.md",
-   "screens_tall": 28.4,
+   "screens_tall": 12.9,
+   "screens_tall_open": 28.9,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/mushrooms_mycoprotein.md",
-   "screens_tall": 17.3,
+   "screens_tall": 10.9,
+   "screens_tall_open": 17.5,
+   "folded_blocks": 1,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/mushrooms_mycoprotein.ru.md",
-   "screens_tall": 19.2,
+   "screens_tall": 12.3,
+   "screens_tall_open": 19.4,
+   "folded_blocks": 1,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/neurotech_bci.md",
-   "screens_tall": 38.0,
+   "screens_tall": 12.0,
+   "screens_tall_open": 38.5,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/neurotech_bci.ru.md",
-   "screens_tall": 43.0,
+   "screens_tall": 13.8,
+   "screens_tall_open": 43.5,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/personalized_nutrition.md",
-   "screens_tall": 24.4,
+   "screens_tall": 11.6,
+   "screens_tall_open": 24.9,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/personalized_nutrition.ru.md",
-   "screens_tall": 27.3,
+   "screens_tall": 13.3,
+   "screens_tall_open": 27.8,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/pharma.md",
-   "screens_tall": 15.9,
+   "screens_tall": 8.8,
+   "screens_tall_open": 16.1,
+   "folded_blocks": 1,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/pharma.ru.md",
-   "screens_tall": 18.0,
+   "screens_tall": 10.5,
+   "screens_tall_open": 18.2,
+   "folded_blocks": 1,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/premium_chocolate.md",
-   "screens_tall": 25.0,
+   "screens_tall": 12.5,
+   "screens_tall_open": 25.6,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/premium_chocolate.ru.md",
-   "screens_tall": 27.8,
+   "screens_tall": 14.1,
+   "screens_tall_open": 28.4,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/probiotics.md",
-   "screens_tall": 35.8,
+   "screens_tall": 12.3,
+   "screens_tall_open": 36.3,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/probiotics.ru.md",
-   "screens_tall": 40.5,
+   "screens_tall": 14.3,
+   "screens_tall_open": 41.1,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/scholarly_publishing.md",
-   "screens_tall": 35.4,
+   "screens_tall": 15.0,
+   "screens_tall_open": 35.9,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 1,
    "issues": []
   },
   {
    "page": "docs/market/markets/scholarly_publishing.ru.md",
-   "screens_tall": 39.1,
+   "screens_tall": 17.3,
+   "screens_tall_open": 39.7,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 1,
    "issues": []
   },
   {
    "page": "docs/market/markets/sleep_dream_economy.md",
-   "screens_tall": 50.3,
+   "screens_tall": 14.9,
+   "screens_tall_open": 50.9,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/sleep_dream_economy.ru.md",
-   "screens_tall": 55.8,
+   "screens_tall": 17.0,
+   "screens_tall_open": 56.4,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/sports_nutrition.md",
-   "screens_tall": 31.7,
+   "screens_tall": 11.0,
+   "screens_tall_open": 32.3,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/sports_nutrition.ru.md",
-   "screens_tall": 34.8,
+   "screens_tall": 12.5,
+   "screens_tall_open": 35.4,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/tokens_nft_crypto.md",
-   "screens_tall": 59.9,
+   "screens_tall": 15.8,
+   "screens_tall_open": 60.6,
+   "folded_blocks": 4,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/tokens_nft_crypto.ru.md",
-   "screens_tall": 67.3,
+   "screens_tall": 18.3,
+   "screens_tall_open": 68.0,
+   "folded_blocks": 4,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/vertical_farming.md",
-   "screens_tall": 13.1,
+   "screens_tall": 10.1,
+   "screens_tall_open": 13.3,
+   "folded_blocks": 1,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/vertical_farming.ru.md",
-   "screens_tall": 14.8,
+   "screens_tall": 11.5,
+   "screens_tall_open": 15.0,
+   "folded_blocks": 1,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/wellness_corporate.md",
-   "screens_tall": 39.6,
+   "screens_tall": 11.5,
+   "screens_tall_open": 40.1,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/wellness_corporate.ru.md",
-   "screens_tall": 43.3,
+   "screens_tall": 13.4,
+   "screens_tall_open": 43.8,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 0,
    "issues": []
   },
   {
    "page": "docs/market/markets/wound_care.md",
-   "screens_tall": 44.4,
+   "screens_tall": 16.8,
+   "screens_tall_open": 44.9,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 1,
    "issues": []
   },
   {
    "page": "docs/market/markets/wound_care.ru.md",
-   "screens_tall": 48.7,
+   "screens_tall": 18.9,
+   "screens_tall_open": 49.2,
+   "folded_blocks": 3,
    "tables": 1,
    "pictures": 1,
    "issues": []

@@ -48,11 +48,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 116 · SECONDARY 2 · PUBLIC BUT OLD 3 · NOT DISCLOSED 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R9-039** · $378.4 млрд · FY2025 · **VERIFIED**<br>Shopify Inc. — валовой объём продаж (GMV) · GMV / объём сделок<br>[Shopify (10-K filed 2026-02-11)](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm) — Item 7 MD&A
 - **R9-040** · $292.3 млрд · FY2024 · **VERIFIED**<br>Shopify Inc. — валовой объём продаж (GMV) · GMV / объём сделок<br>[Shopify (10-K)](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm) — Item 7 MD&A
 - **R9-041** · $11.6 млрд · FY2025 · **VERIFIED**<br>Shopify Inc. — общая выручка · выручка компании<br>[Shopify (10-K)](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm) — Item 7 MD&A
 - **R9-042** · millions of merchants from more than 175 countries · по состоянию на 2025-12-31 · **NOT DISCLOSED**<br>Shopify Inc. — продавцы · количество<br>[Shopify (10-K)](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm) — Item 1, "Our Merchants", p.7
 - **R9-043** · $11,916.9 млн · FY2025 · **VERIFIED**<br>Etsy, Inc. — консолидированный валовой объём продаж (GMS) · GMV / объём сделок<br>[Etsy (10-K filed 2026-02-19)](https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm) — Item 1 (Business) overview; also Item 7 key metrics table…
+
+<details>
+<summary><b>Ещё 117 цифр</b> — id, значение, период, источник</summary>
+
 - **R9-044** · $12,587.0 млн · FY2024 · **VERIFIED**<br>Etsy, Inc. — консолидированный GMS · GMV / объём сделок<br>[Etsy (10-K)](https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm) — Item 7
 - **R9-045** · $ 2,883,501 (thousands) · FY2025 · **VERIFIED**<br>Etsy, Inc. — выручка · выручка компании<br>[Etsy (10-K)](https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm) — Item 7, key operating and financial metrics table
 - **R9-046** · 24.2 % · FY2025 · **VERIFIED**<br>Etsy, Inc. — доля выручки в GMS (take rate) · доля<br>[Etsy (10-K)](https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm) — Item 7 key metrics table
@@ -171,15 +177,23 @@
 - **R34-038** · statistical data for 2022 are formed taking into account marketplaces · с 2022 (2022*, 2023*) · **VERIFIED**<br>Bureau of National Statistics (Kazakhstan) — разрыв методологии в ряду электронной коммерции: маркетплейсы включены с 2022 года · прочий факт<br>[Bureau of National Statistics (Kazakhstan)](https://stat.gov.kz/api/iblock/element/37413/file/en/) — Dynamic tables > Electronic commerce > "E-commerce in the…
 - **R34-039** · 3 156 372,2 · 2024 · **VERIFIED**<br>Bureau of National Statistics (Kazakhstan) — объём розничной электронной коммерции в 2024 году · GMV / объём сделок<br>[Bureau of National Statistics (Kazakhstan)](https://stat.gov.kz/api/iblock/element/37413/file/en/) — E-commerce in the Republic of Kazakhstan (xlsx), row 8…
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 14 · SECONDARY 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Kickstarter** · US · платформа · **VERIFIED**<br>Называет 2025 год своим крупнейшим; принтер EufyMake E1 - «the largest crowdfunding campaign in history»; Design & Technology показала крупнейший год в категории. ([источник](https://updates.kickstarter.com/a-year-in-review-2025-kickstarter-highlights/))
 - **Indiegogo / Gamefound** · US/PL · платформа · **SECONDARY**<br>Gamefound приобрела Indiegogo в July 2025; обе платформы продолжают работать. ([источник](https://techbriefly.com/2025/07/25/crowdfunding-giant-indiegogo-has-just-been-acquired-by-gamefound/))
 - **Shopify** · CA · лидер рынка · **VERIFIED**<br>GMV $378.4B и выручка $11.6B за FY2025. ([источник](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm))
 - **Etsy** · US · лидер рынка · **VERIFIED**<br>Консолидированный GMS за FY2025 $11,916.9m, доля выручки (take rate) 24.2%. ([источник](https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm))
 - **Oura** · FI · лидер рынка · **VERIFIED**<br>Краудфандинговое кольцо: ~$650,000 на Kickstarter по данным собственной страницы истории. ([источник](https://ouraring.com/blog/history-of-oura/))
+
+<details>
+<summary><b>Ещё 10 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **Kickstarter, PBC** · US · платформа · **VERIFIED**<br>Называет 2025 г. крупнейшим годом для категории Design & Technology; официальная страница /help/stats теперь перенаправляет на блог-пост с итогами 2025 г., поэтому общие и по категориям показатели успеха не прочитаны. ([источник](https://updates.kickstarter.com/a-year-in-review-2025-kickstarter-highlights/))
 - **Inteliclinic (Neuroon)** · Poland · претендент · **VERIFIED**<br>Производитель масок для сна, чья кампания на Kickstarter собрала $438,574 и впервые поставила финальную версию в дек 2015 г., примерно через два года после закрытия кампании. ([источник](https://www.prnewswire.com/news-releases/neuroon---intelligent-sleep-mask-delivered-to-all-kickstarter-backers-579781591.html))
 - **US FTC (crowdfunding enforcement)** · US · регулятор · **VERIFIED**<br>Первое дело FTC о краудфандинге (2015): создатель собрал свыше $122,000, не поставил наград и не вернул деньги; решение на $111,793.71 приостановлено. ([источник](https://www.ftc.gov/news-events/news/press-releases/2015/06/crowdfunding-project-creator-settles-ftc-charges-deception))
@@ -190,6 +204,8 @@
 - **Bureau of National Statistics of Kazakhstan** · KZ · регулятор · **VERIFIED**<br>Публикует ежегодную статистику электронной коммерции; выпуск за 2025 г. датирован 25 мая 2026 г. ([источник](https://stat.gov.kz/ru/industries/economy/local-market/publications/346330/))
 - **Paddle (merchant of record)** · US · платформа · **VERIFIED**<br>Исключает физические товары, краудфандинг и услуги типа коучинга. ([источник](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle))
 - **Kickstarter** · US · платформа (назван в TARGET_MARKETS) · **VERIFIED**<br>Берёт комиссию 5%; запрещает криптовалюты/NFT и товары, заявляющие о диагностике, лечении или предотвращении тяжёлых заболеваний. ([источник](https://www.kickstarter.com/rules))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -222,11 +238,17 @@
 
 ## Пробелы в данных
 
+*По статусам: UNKNOWN 12 · PARTLY CLOSED 2 · SECONDARY only 3 · UNCONFIRMED 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **УТВЕРЖДЕНИЕ РЕПОЗИТОРИЯ docs/VALUATION.md: медианный сбор ~$30-150K у 15-25 сопоставимых кампаний по аппаратному обеспечению/медтеху; базовая цель $50-250K** (UNCONFIRMED) — Распределение успешных проектов Kickstarter в категории Technology по собранной сумме прочитать не удалось. Единственная подходящая точка данных: Oura (носимое устройство для здоровья) собрала $650,000 по данным собственной страницы истории (R9-055), что превышает заявленный диапазон медианы. Сам…
 - **Страница статистики Kickstarter: всего обещано, запущено проектов, доля успеха в целом и в Technology, распределение по собранной сумме, дата актуальности** (UNKNOWN) — Существует только пересказ поисковой системой накопленных показателей (см. строку показателя, SECONDARY).
 - **Текст квартального отчёта US Census по розничной электронной коммерции (Q3 2026), включая формулировку релиза** (SECONDARY only) — Использовано зеркало FRED (17.9%, $347,322 m).
 - **Доля сторонних продавцов в 10-K Amazon** (SECONDARY only) — Структура по единицам 61% - только из выдержки; выручка от услуг сторонним продавцам 172,162 m / 24.0% появилась в выдержке, в отчётности не прочитана.
 - **Страница комиссий Etsy; текст о комиссиях Kickstarter; контентная политика Indiegogo (медицинские правила)** (PARTLY CLOSED) — Раунд 3: частично закрыт R18-001, R18-002. PARTIAL: комиссия Kickstarter и текст о запрещённых предметах прочитаны в Chrome; комиссии Etsy и политику Indiegogo не пробовали. \| Предыдущий результат: UNKNOWN.
+
+<details>
+<summary><b>Ещё 14 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Кампании по носимым устройствам для здоровья: Muse, Spire, любые респираторные/ЭКГ/дыхательные носимые устройства, итоговые сборы** (UNKNOWN) — Показатель Oura взят только со страницы компании.
 - **Собственная страница статистики Kickstarter: общий показатель успеха и для Technology и Design, общая сумма обязательств, запущенные проекты** (UNKNOWN) — Выдержка из поиска по живой странице статистики (около $7.96 млрд обязательств, 257,336 успешных проектов) - это строка SECONDARY раунда 1 R9-051. Выдержка из поиска по академическому набору данных дала долю успеха в Technology около 21% за 2009-2020, не открыто.
 - **Статистика Indiegogo и собственные страницы кампаний (Muse Indiegogo, iBand+, Kokoon, Neuroon Open, Hypnodyne)** (UNKNOWN) — Выдержки поиска (не записаны) дают итог Muse на Indiegogo 2012 г. около $287,000, Kokoon и iBand+ в сотнях тысяч; ничего не читается со страницы производителя или платформы.
@@ -241,6 +263,8 @@
 - **Страница статистики Kickstarter: доля успешных проектов по платформе, успех по категориям (Technology)** (UNKNOWN) — Страница статистики, по-видимому, снята; в итогах года только Publishing >$45M и Open Call ~80%.
 - **Тарифы комиссий Ozon для продавцов БАД / продуктов питания** (UNKNOWN) — Текст комиссий не читался.
 - **Тарифы комиссий Wildberries для БАД / продуктов питания** (UNKNOWN) — Таблица комиссий, вероятно, в разделе, до которого не дошли; перечислена только страница «Коэффициент вознаграждения».
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

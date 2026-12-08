@@ -13,6 +13,9 @@ reader on a phone meets:
   ``<picture><source media="(max-width: 600px)">``;
 * code blocks and unbroken strings that push the page wider than the screen.
 
+Page height is reported as a phone reader first sees it, with every ``<details>`` block closed; the findings above
+are measured with all ``<details>`` blocks opened, so nothing can hide inside a folded block.
+
 This is a local approximation of GitHub's rendering, not GitHub itself: it is
 good for comparing pages and for catching regressions, and the report says so.
 
@@ -120,6 +123,10 @@ def main():
             f.write_text(render_html(md), encoding='utf-8')
             page.goto(f.as_uri())
             page.wait_for_load_state('load')
+            # a phone reader first sees the page with every <details> block closed: that is the height reported;
+            # then all blocks are opened so that no table, code block or picture hides from the checks below
+            closed_h = page.evaluate('document.documentElement.scrollHeight')
+            folds = page.evaluate("() => { const d = [...document.querySelectorAll('details')]; d.forEach(x => x.open = true); return d.length; }")
             m = page.evaluate(JS)
             rel = md.relative_to(ROOT).as_posix()
             issues = []
@@ -150,7 +157,8 @@ def main():
                     issues.append({'kind': 'code_scroll', 'block': i, 'screens': round(p['scroll'] / p['client'], 2)})
             if m['page_scroll'] > m['vw'] + 2:
                 issues.append({'kind': 'page_wider_than_screen', 'px': m['page_scroll']})
-            report.append({'page': rel, 'screens_tall': round(m['page_height'] / VIEW_H, 1),
+            report.append({'page': rel, 'screens_tall': round(closed_h / VIEW_H, 1),
+                           'screens_tall_open': round(m['page_height'] / VIEW_H, 1), 'folded_blocks': folds,
                            'tables': len(m['tables']), 'pictures': len(m['imgs']), 'issues': issues})
         browser.close()
 
@@ -165,7 +173,7 @@ def main():
                'note': 'Local approximation of GitHub Markdown rendering at phone width; not GitHub itself.'}
     if chosen:  # a partial run prints its findings and leaves the stored report alone
         for r in report:
-            print(r['page'], f"({r['screens_tall']} screens tall)")
+            print(r['page'], f"({r['screens_tall']} screens tall" + (f", {r['screens_tall_open']} with {r['folded_blocks']} folded blocks open)" if r['folded_blocks'] else ")"))
             for i in r['issues']:
                 print('   ', json.dumps(i, ensure_ascii=False))
         print(f"pages={len(report)} with_issues={summary['pages_with_issues']} " + ' '.join(f'{k}={v}' for k, v in sorted(kinds.items())))

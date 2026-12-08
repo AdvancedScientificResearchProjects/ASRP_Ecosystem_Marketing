@@ -46,11 +46,17 @@ Both sides in the register come from the same prospectus. The issuer, using its 
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 39 · SECONDARY 4 · THIRD-PARTY ESTIMATE 7. The rest is folded below: tap to open.*
+
 - **R2-030** · 130.9 million tonnes · 2022 · **VERIFIED**<br>FAO SOFIA 2024 — world aquaculture production 2022 · production<br>[FAO](https://openknowledge.fao.org/server/api/core/bitstreams/1273bc36-339b-43d2-8163-af4d805f2ad2/content/sofia/2024/executive-summary.html) — Executive summary, World review
 - **R2-031** · USD 313 billion · 2022 · **VERIFIED**<br>FAO SOFIA 2024 — world aquaculture production value 2022 · GMV / traded volume<br>[FAO](https://openknowledge.fao.org/server/api/core/bitstreams/1273bc36-339b-43d2-8163-af4d805f2ad2/content/sofia/2024/executive-summary.html) — Executive summary, World review
 - **R2-032** · USD 296 billion · 2022 · **VERIFIED**<br>FAO SOFIA 2024 — first sale value of aquatic animal production from aquaculture 2022 · GMV / traded volume<br>[FAO](https://openknowledge.fao.org/server/api/core/bitstreams/1273bc36-339b-43d2-8163-af4d805f2ad2/content/sofia/2024/world-fisheries-aquaculture-production.html) — World review - Total fisheries and aquaculture production
 - **R2-033** · 84% · 2020 · **VERIFIED**<br>EUMOFA / FAO data — China share of global sturgeon production 2020 · share<br>[EUMOFA (European Commission)](https://eumofa.eu/documents/20178/432372/Sturgeon+meat.pdf/) — study summary
 - **R2-034** · Around 20 tonnes of sturgeon meat are produced for each tonne of caviar. · as stated · **VERIFIED**<br>EUMOFA — sturgeon meat produced per tonne of caviar · other fact<br>[EUMOFA (European Commission)](https://eumofa.eu/documents/20178/432372/Sturgeon+meat.pdf/) — study summary
+
+<details>
+<summary><b>Remaining 45 figures</b> — id, value, period, source</summary>
+
 - **R2-035** · between 8 10 years · as stated · **VERIFIED**<br>EUMOFA — sexual maturity of female sturgeon before caviar · other fact<br>[EUMOFA (European Commission)](https://eumofa.eu/documents/20178/432372/Sturgeon+meat.pdf/) — study summary
 - **R2-036** · 700 tons of caviar · per year, as cited (year not stated) · **SECONDARY**<br>Degani & Yom Din (2022), Businesses 2(3), MDPI - farm case study — global caviar production estimate · production<br>[MDPI (Businesses 2(3):290-299; Degani & Yom Din)](https://www.mdpi.com/2673-7116/2/3/19/htm) — Section 4 'Discussion', first sentence
 - **R2-037** · over 260 metric tons · 2024 · **SECONDARY**<br>Kaluga Queen (Hangzhou Qiandaohu Xunlong Sci-Tech) — caviar produced 2024 · production<br>[China Daily (Zhejiang edition)](https://regional.chinadaily.com.cn/ezhejiang/2025-07/17/c_1110336.htm) — article body
@@ -97,6 +103,8 @@ Both sides in the register come from the same prospectus. The issuer, using its 
 - **R35-032** · 727 · FY2025 · **VERIFIED**<br>Mowi ASA — operational EBIT · other fact<br>[Mowi ASA (press release "A record fourth quarter ends a record year for Mowi", 2026-02-11)](https://mowi.com/news/a-record-fourth-quarter-ends-a-record-year-for-mowi/) — news page, paragraph 4
 - **R35-033** · 5.73 · FY2025 · **VERIFIED**<br>Mowi ASA — turnover · company revenue<br>[Mowi ASA (press release "A record fourth quarter ends a record year for Mowi", 2026-02-11)](https://mowi.com/news/a-record-fourth-quarter-ends-a-record-year-for-mowi/) — news page, paragraph 2
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
@@ -123,11 +131,17 @@ Both sides in the register come from the same prospectus. The issuer, using its 
 
 ## Data gaps
 
+*By status: UNKNOWN 6 · CLOSED 3 · CLOSED (see gaps_closed) 1 · PARTLY CLOSED 1 · UNCONFIRMED 1. The rest is folded below: tap to open.*
+
 - **EUMOFA 2021 "The Caviar Market" world caviar production tonnes, leading countries, prices** (CLOSED) — Round 3: closed by R17-051, R17-057, R17-058, R17-059, R17-052, R17-053, R17-054, R17-055. EUMOFA 2021 caviar report PDF opened via the Commission observatory page in Chrome: 380 t global (2018), EU production series 2015-2018, price levels. \| Earlier result: UNKNOWN. Search excerpts attribute 380…
 - **CITES caviar trade data (current)** (UNKNOWN) — Search returned CITES documents (SC74 doc 48 etc.); none opened
 - **Kaluga Queen HKEX listing document / independent production audit** (CLOSED) — Round 2: closed by R15-043, R15-039, R15-046, R15-051. HKEX prospectus dated 2026-06-22 found at hkexnews.hk and read; revenue, volume, price and market share now from the filing. \| Round-1 result: SECONDARY only. Output 260 tonnes (2024) from China Daily; a search excerpt mentions 292 tons sales…
 - **Salmon egg volumes (Benchmark Genetics / AquaGen)** (UNKNOWN) — Benchmark Genetics 2025 page (ownership only); search found no egg count; Benchmark Holdings delisted, Genetics now private (Novo Holdings)
 - **Sturgeon/caviar farm-gate or retail price per kg (current)** (PARTLY CLOSED) — Round 2: partly closed by R15-047, R15-048, R15-049. Partly: prices per kg now from the prospectus (company ASP, China export price). No EU retail or farm-gate price. \| Round-1 result: UNKNOWN.
+
+<details>
+<summary><b>Remaining 7 data gaps</b> — what was sought, result, notes</summary>
+
 - **EUMOFA 2021 Caviar Market PDF and EU import prices per kg** (CLOSED) — Round 3: closed by R17-051, R17-057, R17-052, R17-053, R17-054, R17-055. Same: EUMOFA PDF read; EU import price 430 -> 264 EUR/kg (2014-2018). \| Earlier result: SECONDARY only. Only the FEAP summary (380 tonnes in 2018) read.
 - **CITES trade database current caviar exports; CITES documents SC74 doc 48** (UNKNOWN) — cites.org PDFs returned no text; trade.cites.org is a query tool; older figures only in search excerpts
 - **Agroittica (Italy) and other competitor facts; independent production audit** (UNKNOWN) — Not asserting that Company C is Agroittica.
@@ -135,6 +149,8 @@ Both sides in the register come from the same prospectus. The issuer, using its 
 - **Primary confirmation of 'over 260 metric tons of caviar produced in 2024' (R2-037)** (UNCONFIRMED) — Round-1 row is a China Daily relay of a company statement on production; the primary filing gives a different measure (sales volume, 258.3 tons for 2024). Not a contradiction, but the 'over 260 produced' claim is not in the primary filing.
 - **Official value (EUR/USD) of the global caviar market** (UNKNOWN) — Volumes only; value must be derived from volume x price and is not recorded.
 - **Kaluga Queen HKEX prospectus accounts** (UNKNOWN) — Not opened (PDF-only source)
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

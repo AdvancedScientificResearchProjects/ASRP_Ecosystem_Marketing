@@ -50,11 +50,17 @@ The views are split on cost and on the rules. Humbird's independent analysis con
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 65 · SECONDARY 6 · THIRD-PARTY ESTIMATE 14. The rest is folded below: tap to open.*
+
 - **R1-001** · $73.9 million · 2025 · **THIRD-PARTY ESTIMATE**<br>GFI / global cultivated meat sector — private investment raised by cultivated meat and seafood companies · investment flow<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 15, Investments — Overview
 - **R1-002** · $139 million · 2024 · **THIRD-PARTY ESTIMATE**<br>GFI / global cultivated meat sector — private investment raised, prior year · investment flow<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 5, Executive summary
 - **R1-003** · $3.4 billion · 2016–2025 cumulative · **THIRD-PARTY ESTIMATE**<br>GFI / global cultivated meat sector — cumulative capital invested in the sector · investment flow<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 15, Investments — Overview
 - **R1-004** · $881 million · 2025 · **THIRD-PARTY ESTIMATE**<br>GFI / alternative protein sector — investment raised by all alternative protein companies · investment flow<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 15
 - **R1-005** · 142 companies · 2025 · **VERIFIED**<br>GFI company database — companies primarily dedicated to cultivated meat and seafood · count<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 9, Company landscape
+
+<details>
+<summary><b>Remaining 80 figures</b> — id, value, period, source</summary>
+
 - **R1-006** · 155 companies · 2024 · **VERIFIED**<br>GFI company database — companies primarily dedicated to cultivated meat, prior year · count<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 9, Company landscape
 - **R1-007** · seven companies · as of publication (April 2026) · **VERIFIED**<br>GFI — companies with regulatory clearance to sell cultivated meat products · count<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 7, Conclusion
 - **R1-008** · three companies · 2025 · **VERIFIED**<br>GFI — companies with consistently sustained sales · count<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf) — p. 34
@@ -136,15 +142,23 @@ The views are split on cost and on the rules. Humbird's independent analysis con
 - **R33-178** · -8521 · FY2024 · **VERIFIED**<br>Steakholder Foods Ltd. — loss for the year · other fact<br>[Steakholder Foods Ltd. (Form 20-F FY2025, accession 0001213900-26-050174)](https://www.sec.gov/Archives/edgar/data/1828098/000121390026050174/ea0287480-20f_steakholder.htm) — Results of operations (USD thousand)
 - **R33-179** · -16864 · FY2023 · **VERIFIED**<br>Steakholder Foods Ltd. — loss for the year · other fact<br>[Steakholder Foods Ltd. (Form 20-F FY2025, accession 0001213900-26-050174)](https://www.sec.gov/Archives/edgar/data/1828098/000121390026050174/ea0287480-20f_steakholder.htm) — Results of operations (USD thousand)
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 20 · UNKNOWN 3. The rest is folded below: tap to open.*
 
 - **UPSIDE Foods** · US · outreach target · **VERIFIED**<br>First FDA pre-market consultation completed 16 Nov 2022 (FDA page does not name the firm); repeated layoffs in 2024; litigating state bans. ([source](https://www.fda.gov/food/food-ingredients-packaging/human-food-made-cultured-animal-cells))
 - **GOOD Meat (Eat Just)** · US · outreach target · **VERIFIED**<br>One of three companies with consistently sustained sales in 2025; FDA consultation file 000001 response letter dated 2023-03-20. ([source](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
 - **BlueNalu** · US · outreach target · **VERIFIED**<br>Raised $11M in 2025; accepted into the UK FSA regulatory sandbox; no product on sale. ([source](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
 - **Mosa Meat** · NL · outreach target · **VERIFIED**<br>Raised $17.6M in 2025 with Invest-NL participating. ([source](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
 - **Aleph Farms** · IL · outreach target · **VERIFIED**<br>Largest 2025 round ($29M); approval application pending in Thailand. ([source](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
+
+<details>
+<summary><b>Remaining 18 key players</b> — player, country, role, fact</summary>
+
 - **Meatly** · UK · outreach target · **VERIFIED**<br>UK clearance for cultivated chicken for pet food (July 2024); first retail sale 7 Feb 2025. ([source](https://meatly.pet/meatly-approval/))
 - **MIRAI Foods AG** · CH · outreach target · **UNKNOWN**<br>Current status not established: miraifoods.com redirects to miraiint.com; no 2025-2026 news found. ([source](https://en.wikipedia.org/wiki/Mirai_Foods))
 - **Vow** · AU · incumbent · **VERIFIED**<br>Operates the largest cultivated meat facility (20,000 L scale); sustained sales in 2025. ([source](https://gfi.org/wp-content/uploads/2026/04/GFI-2026-State-of-the-Industry-report-Cultivated-meat-seafood-and-ingredients.pdf))
@@ -163,6 +177,8 @@ The views are split on cost and on the rules. Humbird's independent analysis con
 - **Beyond Meat, Inc.** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed plant-based meat company, adjacent comparable (not cultured); annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-358. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001655210.json))
 - **EFSA** · EU · regulator · **VERIFIED**<br>Runs the EU novel food risk assessment; says a complete application assessment should take 9 months. ([source](https://www.efsa.europa.eu/en/applications/novel-food))
 - **Steakholder Foods Ltd.** · IL · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>Nasdaq-listed cultivated-meat/3D-printing technology company; files 20-F; outcome loss_making, still filing for FY2025. See R27-020. ([source](https://www.sec.gov/Archives/edgar/data/1828098/000121390026050174/ea0287480-20f_steakholder.htm))
+
+</details>
 
 ## Derived by script
 
@@ -187,11 +203,17 @@ The views are split on cost and on the rules. Humbird's independent analysis con
 
 ## Data gaps
 
+*By status: NOT DISCLOSED 1 · UNKNOWN 11 · CLOSED 1 · SECONDARY only 3 · UNCONFIRMED 2. The rest is folded below: tap to open.*
+
 - **Sector revenue / market size from a primary source** (UNKNOWN) — Agency estimates not collected; sales are restaurant-scale.
 - **MIRAI Foods current status** (UNKNOWN) — miraifoods.com redirects; Wikipedia page has nothing after 2022; search found no 2025-2026 news
 - **UPSIDE Foods 2025-2026 operating status** (UNKNOWN) — search returned only 2024 layoff coverage
 - **TARGET_MARKETS: UPSIDE Foods 'FDA-cleared'** (UNCONFIRMED) — FDA completed a pre-market consultation; the agency does not use 'cleared'. USDA grant of inspection not checked.
 - **Sales volume or revenue of the cultivated meat sector or of any company** (NOT DISCLOSED) — GFI states only three firms had sustained sales; no revenue total published. IntegriCulture reported profitability from non-food products (GFI).
+
+<details>
+<summary><b>Remaining 13 data gaps</b> — what was sought, result, notes</summary>
+
 - **UPSIDE Foods 2025-2026 operating status and USDA grant of inspection** (UNKNOWN) — Round-1 gap R1-G03 stays open; litigation shows it still exists in 2025. TARGET_MARKETS "FDA-cleared": FDA calls consultation voluntary and "not an approval" (FDA page read; see R10-038 notes).
 - **MIRAI Foods AG current status** (UNKNOWN) — Unchanged from R1-G02.
 - **Singapore SFA own approval list and Vow/UPSIDE approval dates** (SECONDARY only) — Search excerpts date Vow approval to March/April 2024.
@@ -205,6 +227,8 @@ The views are split on cost and on the rules. Humbird's independent analysis con
 - **Meatable dissolution (Agronomics RNS 19 Dec 2025); Believer Meats closure statement** (UNKNOWN) — Search snippets say Meatable board and shareholders resolved to dissolve the entity (not recorded as a row; not page-read).
 - **UPSIDE Foods, GOOD Meat/Eat Just, Aleph Farms, Mosa Meat, Meatly, Vow, MIRAI outcome documents** (UNKNOWN) — Not reached; mostly private with filings in Dutch/Israeli/UK registries behind PDFs
 - **Outcomes for UPSIDE Foods, GOOD Meat/Eat Just, Aleph Farms, Mosa Meat, Meatly, Vow, Wildtype, Mission Barns, Believer, PARIMA, MIRAI, BlueNalu** (UNKNOWN) — Not read in this pass; no primary record opened. Left unknown.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

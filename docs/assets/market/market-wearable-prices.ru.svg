@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 4307" width="1200" height="4307" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 4286" width="1200" height="4286" role="img" aria-labelledby="t d">
 <title id="t">Носимые устройства: ценники и цена DAAT Crystal</title>
 <desc id="d">Носимые устройства: ценники и цена DAAT Crystal. Репозиторий называет цену DAAT Crystal 3 500 $: это 8,77× от цены Oura Ring 5, 399 $ (D28), 2,33× от Sens.ai (D66) и 0,86× от цены Healy Pro «От» (D67); ценники устройств - от 89,99 $ (цена распродажи, R28-050) до 6 400 $, прайс кристаллов - от 3 125 $ до 11 205 $. </desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='4307' rx='18' fill='url(#bg)'/>
+<rect width='1200' height='4286' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Носимые устройства: ценники и цена DAAT Crystal</text>
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цены и выручка в отдельных панелях; общей шкалы нет</text>
@@ -10,277 +10,276 @@
 <text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Репозиторий называет цену DAAT Crystal 3 500 $: это 8,77× от цены Oura Ring 5, 399 $ (D28), 2,33× от Sens.ai (D66) и</text>
 <text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>0,86× от цены Healy Pro «От» (D67); ценники устройств - от 89,99 $ (цена распродажи, R28-050) до 6 400 $, прайс</text>
 <text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>кристаллов - от 3 125 $ до 11 205 $.</text>
-<rect x='24' y='178' width='1152.0' height='2191' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<rect x='24' y='178' width='1152.0' height='2170' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
 <text x='42' y='210' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Разовая цена устройства или изделия</text>
 <text x='42' y='230' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>долл. США за единицу; цена по прайсу или обычная, если в подписи не указана цена распродажи или акционная; линейная шкала от 0; контур</text>
 <text x='42' y='251' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>с пунктиром - заявленная репозиторием цена</text>
 <text x='42' y='292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Healy Ultimate Obsidian Bundle (магазин в США)</text>
-<text x='42' y='314' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена комплекта по прайс-листу · R12-009 · страница на</text>
-<text x='42' y='335' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
+<text x='42' y='314' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена комплекта по прайс-листу · R12-009 · страница на 2026-12-08</text>
+<text x='42' y='335' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <rect x='616.0' y='300.0' width='445.5' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='1071.5' y='318.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>6 400 $</text>
 <text x='42' y='378' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Healy Obsidian edition (магазин в США)</text>
-<text x='42' y='400' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу, «От» · R12-008 · страница на 2026-12-08 ·</text>
+<text x='42' y='400' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу, «От» · R12-008 · страница на 2026-12-08</text>
 <text x='42' y='421' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <rect x='616.0' y='386.0' width='320.1' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='946.1' y='404.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>4 599 $</text>
 <text x='42' y='464' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Healy Pro edition (магазин в США)</text>
-<text x='42' y='486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу, «От» · R12-007 · страница на 2026-12-08 ·</text>
+<text x='42' y='486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу, «От» · R12-007 · страница на 2026-12-08</text>
 <text x='42' y='507' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <rect x='616.0' y='472.0' width='281.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='907.8' y='490.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>4 049 $</text>
 <text x='42' y='550' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Заявление репозитория: цена DAAT Crystal</text>
-<text x='42' y='572' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C09 · заявленная цена единицы · REPOSITORY CLAIM · 8,77× от цены</text>
-<text x='42' y='593' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Oura Ring 5 (D28), 2,33× от Sens.ai (D66), 0,86× от Healy Pro «От»</text>
-<text x='42' y='614' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(D67)</text>
+<text x='42' y='572' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C09 · заявленная цена единицы · REPOSITORY CLAIM</text>
+<text x='42' y='593' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>8,77× от цены Oura Ring 5 (D28), 2,33× от Sens.ai (D66), 0,86× от Healy</text>
+<text x='42' y='614' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Pro «От» (D67)</text>
 <rect x='616.0' y='568.5' width='243.6' height='24.0' rx='4' fill='#ffa657' fill-opacity='0.14' stroke='#ffa657' stroke-width='2' stroke-dasharray='6 4'/>
 <text x='869.6' y='586.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='start' font-weight='700'>3 500 $</text>
-<text x='42' y='657' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Eight Sleep · рынок сна</text>
-<text x='42' y='679' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена Pod 6 по прайс-листу, чехол на всю кровать (стандартный) ·</text>
-<text x='42' y='700' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-008 · 2026-12-08 · VERIFIED</text>
+<text x='42' y='657' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Eight Sleep · рынок сна</text>
+<text x='42' y='679' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена Pod 6 по прайс-листу, чехол на всю кровать (стандартный)</text>
+<text x='42' y='700' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-008 · 2026-12-08 · VERIFIED</text>
 <rect x='616.0' y='665.0' width='201.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='827.8' y='683.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>2 899 $</text>
 <text x='42' y='743' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Sens.ai Brain Training System</text>
-<text x='42' y='765' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена гарнитуры по прайс-листу · R12-004 · страница на</text>
-<text x='42' y='786' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
+<text x='42' y='765' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена гарнитуры по прайс-листу · R12-004 · страница на 2026-12-08</text>
+<text x='42' y='786' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <rect x='616.0' y='751.0' width='104.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='730.4' y='769.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>1 500 $</text>
-<text x='42' y='829' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Prophetic (ультразвуковая повязка для сна) · рынок сна</text>
-<text x='42' y='851' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена повязки Prophetic Phase по прайс-листу · R19-033 ·</text>
-<text x='42' y='872' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
+<text x='42' y='829' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Prophetic (ультразвуковая повязка для сна) · рынок сна</text>
+<text x='42' y='851' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена повязки Prophetic Phase по прайс-листу · R19-033 · 2026-12-08</text>
+<text x='42' y='872' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <rect x='616.0' y='837.0' width='90.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='716.4' y='855.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>1 299 $</text>
 <text x='42' y='915' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Healy Discover edition (магазин в США)</text>
-<text x='42' y='937' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу, «От» · R12-006 · страница на 2026-12-08 ·</text>
+<text x='42' y='937' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу, «От» · R12-006 · страница на 2026-12-08</text>
 <text x='42' y='958' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <rect x='616.0' y='923.0' width='55.6' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='681.6' y='941.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>799 $</text>
 <text x='42' y='1001' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Interaxon (Muse) (комплект с членством)</text>
-<text x='42' y='1023' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена комплекта Muse S Athena + 1 год Premium · R19-028 ·</text>
-<text x='42' y='1044' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
+<text x='42' y='1023' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена комплекта Muse S Athena + 1 год Premium · R19-028</text>
+<text x='42' y='1044' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
 <rect x='616.0' y='1009.0' width='37.5' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='663.5' y='1027.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>539 $</text>
 <text x='42' y='1087' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura Ring 5 (золотое покрытие)</text>
-<text x='42' y='1109' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу · R12-010 · страница на 2026-12-08 ·</text>
-<text x='42' y='1130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<rect x='616.0' y='1095.0' width='34.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='660.7' y='1113.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>499 $</text>
-<text x='42' y='1173' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Neurable</text>
-<text x='42' y='1195' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена ЭЭГ-наушников Neurable One по прайс-листу · R19-018 ·</text>
-<text x='42' y='1216' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
-<rect x='616.0' y='1181.0' width='34.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='660.7' y='1199.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>499 $</text>
-<text x='42' y='1259' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Interaxon (Muse)</text>
-<text x='42' y='1281' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу только за повязку Muse S Athena · R19-027 ·</text>
-<text x='42' y='1302' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
-<rect x='616.0' y='1267.0' width='33.1' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='659.1' y='1285.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>474,99 $</text>
-<text x='42' y='1345' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Prophetic (ультразвуковая повязка для сна) · рынок сна</text>
-<text x='42' y='1367' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена повязки Prophetic Dual по прайс-листу · R19-032 ·</text>
-<text x='42' y='1388' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
-<rect x='616.0' y='1353.0' width='31.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='657.3' y='1371.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>449 $</text>
-<text x='42' y='1431' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Apollo Neuroscience (Apollo wearable) (комплект с членством)</text>
-<text x='42' y='1453' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Носимое устройство Apollo + 1 год членства SmartVibes AI, обычная</text>
-<text x='42' y='1474' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>цена · R19-030 · 2026-12-08 · VERIFIED</text>
-<rect x='616.0' y='1439.0' width='31.2' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='657.2' y='1457.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>448 $</text>
-<text x='42' y='1517' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura</text>
-<text x='42' y='1539' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена Oura Ring 5 · R5-032 · текущая розничная цена 2026-12 ·</text>
-<text x='42' y='1560' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<rect x='616.0' y='1525.0' width='27.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='653.8' y='1543.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>399 $</text>
-<text x='42' y='1603' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>HeartMath</text>
-<text x='42' y='1625' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена emWave Pro Multi-user · R5-036 · прайс-лист 2026-12 ·</text>
-<text x='42' y='1646' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<rect x='616.0' y='1611.0' width='27.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='653.8' y='1629.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>399 $</text>
-<text x='42' y='1689' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Hapbee, шейная повязка</text>
-<text x='42' y='1711' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Указанная цена по прайс-листу («От») · R12-003 · страница на</text>
-<text x='42' y='1732' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
-<rect x='616.0' y='1697.0' width='27.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='653.8' y='1715.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>399 $</text>
-<text x='42' y='1775' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>OmniPEMF (NeoRhythm)</text>
-<text x='42' y='1797' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена носимого устройства NeoRhythm PEMF по прайс-листу ·</text>
-<text x='42' y='1818' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-031 · 2026-12-08 · VERIFIED</text>
-<rect x='616.0' y='1783.0' width='27.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='653.8' y='1801.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>399 $</text>
-<text x='42' y='1861' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Hapbee, накладка для сна</text>
-<text x='42' y='1883' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Указанная цена по прайс-листу («От») · R12-002 · страница на</text>
-<text x='42' y='1904' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
-<rect x='616.0' y='1869.0' width='24.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='650.3' y='1887.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>349 $</text>
-<text x='42' y='1947' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Apollo Neuro (комплект с членством) · акционная цена</text>
-<text x='42' y='1969' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена комплекта Apollo Wearable + подписка SmartVibes AI · R5-037 ·</text>
-<text x='42' y='1990' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>акционная цена 2026-12 · VERIFIED</text>
-<rect x='616.0' y='1955.0' width='24.2' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='650.2' y='1973.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>348 $</text>
-<text x='42' y='2033' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Muse (Interaxon) Muse 2</text>
-<text x='42' y='2055' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Прайс-лист, только головная повязка · R12-001, R19-029 · страница</text>
-<text x='42' y='2076' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>на 2026-12-08 · VERIFIED</text>
-<rect x='616.0' y='2041.0' width='17.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='643.4' y='2059.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>249,99 $</text>
-<text x='42' y='2119' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>HeartMath</text>
-<text x='42' y='2141' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена Inner Balance Coherence Plus · R5-035 · прайс-лист 2026-12 ·</text>
-<text x='42' y='2162' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<rect x='616.0' y='2127.0' width='17.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='643.3' y='2145.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>249 $</text>
-<text x='42' y='2205' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Therabody Smart Goggles 2-е поколение · цена распродажи</text>
-<text x='42' y='2227' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена продажи (со скидкой / обычная) · R28-051 · цены распродажи</text>
-<text x='42' y='2248' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>на 2026-12-08 · VERIFIED</text>
-<rect x='616.0' y='2213.0' width='11.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='637.8' y='2231.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>169,99 $</text>
-<text x='42' y='2291' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Therabody SleepMask · цена распродажи</text>
-<text x='42' y='2313' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена продажи (со скидкой / обычная) · R28-050 · цены распродажи</text>
-<text x='42' y='2334' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>на 2026-12-08 · VERIFIED</text>
-<rect x='616.0' y='2299.0' width='6.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='632.3' y='2317.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>89,99 $</text>
-<rect x='24' y='2381' width='760.0' height='737' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
-<text x='42' y='2413' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка Oura</text>
-<text x='42' y='2433' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>млн $; Oura Inc., по её отчётности; периоды разные, см. строки; своя шкала</text>
-<text x='42' y='2474' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка, фискальный 2024</text>
-<text x='42' y='2496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-015 · 2024 ф. г. (по 30 сен. 2024) · VERIFIED</text>
-<rect x='42.0' y='2517.0' width='192.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='244.4' y='2535' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>406,8 млн $</text>
-<text x='42' y='2571' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка, фискальный 2025</text>
-<text x='42' y='2593' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-014 · 2025 ф. г. (по 30 сен. 2025) · VERIFIED</text>
-<rect x='42.0' y='2614.0' width='429.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='481.4' y='2632' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>907,9 млн $</text>
-<text x='42' y='2654' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Рост фискального 2025 к 2024: +123 % (D64)</text>
-<text x='42' y='2695' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка, только девять месяцев</text>
-<text x='42' y='2717' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-016 · 9 мес. по 30 июн. 2026 · VERIFIED</text>
-<rect x='42.0' y='2738.0' width='574.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='626.4' y='2756' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>1 214,5 млн $</text>
-<text x='42' y='2792' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>из неё оборудование, фискальный 2025</text>
-<text x='42' y='2814' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-017 · 2025 ф. г. (по 30 сен. 2025) · VERIFIED</text>
-<rect x='42.0' y='2835.0' width='354.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='406.4' y='2853' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>749,4 млн $</text>
-<text x='42' y='2889' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>из неё подписка, фискальный 2025</text>
-<text x='42' y='2911' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-018 · 2025 ф. г. (по 30 сен. 2025) · VERIFIED</text>
-<rect x='42.0' y='2932.0' width='75.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='127.0' y='2950' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>158,5 млн $</text>
-<text x='42' y='2972' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Доля подписки в выручке фискального 2025: 17,5 % (D65)</text>
-<text x='42' y='3013' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Чистая прибыль, девять месяцев</text>
-<text x='42' y='3063' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>60,8 млн $</text>
-<text x='42' y='3081' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-019 · 9 мес. по 30 июн. 2026 · VERIFIED</text>
-<rect x='796.0' y='2381' width='380.0' height='737' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
-<text x='814.0' y='2413' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка сегмента Fitness у Garmin</text>
-<text x='814.0' y='2433' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>млн $; сегмент одной компании; своя</text>
-<text x='814.0' y='2454' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>шкала</text>
-<text x='814.0' y='2495' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Чистые продажи сегмента Fitness в</text>
-<text x='814.0' y='2517' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2024 ф. г.</text>
-<text x='814.0' y='2539' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-028 · 2024 ф. г. · VERIFIED</text>
-<rect x='814.0' y='2560.0' width='158.9' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='982.9' y='2578' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>1 774 млн $</text>
-<text x='814.0' y='2614' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Чистые продажи сегмента Fitness в</text>
-<text x='814.0' y='2636' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2025 ф. г.</text>
-<text x='814.0' y='2658' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-027 · ф. г. по 2025-12-27 · VERIFIED</text>
-<rect x='814.0' y='2679.0' width='211.1' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='1035.1' y='2697' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>2 357 млн $</text>
-<text x='814.0' y='2719' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Рост 2025 ф. г. к 2024 ф. г.: +33 %</text>
-<text x='814.0' y='2740' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>(R5-029)</text>
-<rect x='24' y='3130' width='564.0' height='727' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
-<text x='42' y='3162' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Цена кристалла</text>
-<text x='42' y='3182' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>долл. США за штуку; прайс онлайн-дилера; своя шкала</text>
-<text x='42' y='3223' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Mineral Miners</text>
-<text x='42' y='3245' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(онлайн-дилер кристаллов)</text>
-<text x='42' y='3267' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу, 16,6 фунта</text>
-<text x='42' y='3288' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>полированный elestial цитрин</text>
-<text x='42' y='3309' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(самая высокая цена на</text>
-<text x='42' y='3330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>странице кварца) · R12-013 ·</text>
-<text x='42' y='3351' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>страница на 2026-12-08 ·</text>
-<text x='42' y='3372' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<rect x='322.0' y='3284.0' width='147.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='479.0' y='3302.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>11 205 $</text>
-<text x='42' y='3415' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Заявление репозитория: цена</text>
-<text x='42' y='3437' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>DAAT Crystal</text>
-<text x='42' y='3459' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C09 · заявленная цена единицы ·</text>
-<text x='42' y='3480' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>REPOSITORY CLAIM</text>
-<rect x='322.0' y='3434.0' width='45.9' height='24.0' rx='4' fill='#ffa657' fill-opacity='0.14' stroke='#ffa657' stroke-width='2' stroke-dasharray='6 4'/>
-<text x='377.9' y='3452.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='start' font-weight='700'>3 500 $</text>
-<text x='42' y='3523' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Mineral Miners</text>
-<text x='42' y='3545' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(онлайн-дилер кристаллов)</text>
-<text x='42' y='3567' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу, 21,8 фунта</text>
-<text x='42' y='3588' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>полированный elestial дымчатый</text>
-<text x='42' y='3609' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>кварц (код smqp183) ·</text>
-<text x='42' y='3630' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-012 · страница на</text>
-<text x='42' y='3651' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
-<rect x='322.0' y='3573.5' width='44.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='376.3' y='3591.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>3 375 $</text>
-<text x='42' y='3694' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Mineral Miners</text>
-<text x='42' y='3716' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(онлайн-дилер кристаллов)</text>
-<text x='42' y='3738' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу, 37,4 фунта</text>
-<text x='42' y='3759' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>кластер натурального кварца</text>
-<text x='42' y='3780' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(код rkxm622) · R12-011 ·</text>
-<text x='42' y='3801' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>страница на 2026-12-08 ·</text>
-<text x='42' y='3822' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<rect x='322.0' y='3744.5' width='41.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='373.0' y='3762.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>3 125 $</text>
-<rect x='600.0' y='3130' width='282.0' height='727' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
-<text x='618.0' y='3162' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Членство, в месяц</text>
-<text x='618.0' y='3182' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>долл. США в месяц;</text>
-<text x='618.0' y='3203' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>регулярный платёж, не цена</text>
-<text x='618.0' y='3224' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>покупки; своя шкала</text>
-<text x='618.0' y='3265' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Членство Sens.ai</text>
-<text x='618.0' y='3287' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(Personal)</text>
-<text x='618.0' y='3309' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Ежемесячное членство после</text>
-<text x='618.0' y='3330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пробного периода · R12-005 ·</text>
-<text x='618.0' y='3351' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>страница на 2026-12-08 ·</text>
-<text x='618.0' y='3372' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<rect x='618.0' y='3393.0' width='108.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='736.7' y='3411' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>29 $ в мес.</text>
-<text x='618.0' y='3447' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura Inc.</text>
-<text x='618.0' y='3469' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена подписки на членство (в</text>
-<text x='618.0' y='3490' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>месяц) · R20-1296 · 2026</text>
-<text x='618.0' y='3511' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(США) · VERIFIED</text>
-<rect x='618.0' y='3532.0' width='22.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='650.4' y='3550' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>5,99 $ в мес.</text>
-<rect x='894.0' y='3130' width='282.0' height='727' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
-<text x='912.0' y='3162' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Членство, в год</text>
-<text x='912.0' y='3182' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>долл. США в год; регулярный</text>
-<text x='912.0' y='3203' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>платёж, не цена покупки; своя</text>
-<text x='912.0' y='3224' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>шкала</text>
-<text x='912.0' y='3265' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>WHOOP</text>
-<text x='912.0' y='3287' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена членства WHOOP Life</text>
-<text x='912.0' y='3308' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(устройство WHOOP MG) ·</text>
-<text x='912.0' y='3329' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-011 · 2026-12-08 ·</text>
-<text x='912.0' y='3350' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<rect x='912.0' y='3371.0' width='107.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='1029.3' y='3389' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>359 $ в год</text>
-<text x='912.0' y='3425' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>WHOOP</text>
-<text x='912.0' y='3447' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена членства WHOOP Peak ·</text>
-<text x='912.0' y='3468' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-010 · 2026-12-08 ·</text>
-<text x='912.0' y='3489' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<rect x='912.0' y='3510.0' width='71.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='993.4' y='3528' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>239 $ в год</text>
-<text x='912.0' y='3564' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>WHOOP</text>
-<text x='912.0' y='3586' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена членства WHOOP One</text>
-<text x='912.0' y='3607' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(включает устройство WHOOP</text>
-<text x='912.0' y='3628' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>5.0) · R19-009 ·</text>
-<text x='912.0' y='3649' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
-<rect x='912.0' y='3670.0' width='59.5' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='981.5' y='3688' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>199 $ в год</text>
-<text x='912.0' y='3724' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura Inc.</text>
-<text x='912.0' y='3746' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена подписки на членство (в</text>
-<text x='912.0' y='3767' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>год) · R20-1297 · 2026</text>
-<text x='912.0' y='3788' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(США) · VERIFIED</text>
-<rect x='912.0' y='3809.0' width='20.9' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='942.9' y='3827' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>69,99 $ в год</text>
-<rect x='24' y='3869' width='1152.0' height='255' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffcf5c'/>
-<text x='42' y='3901' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Как читать этот рисунок</text>
-<text x='42' y='3921' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>границы</text>
-<text x='42' y='3960' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Цены - за изделие в долларах; выручка - цифра компании в млн долларов. Они не нарисованы на одной шкале и не делятся друг на</text>
-<text x='42' y='3981' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>друга. D28, D66 и D67 сравнивают только ценники; продукты не эквивалентны. Членство с оплатой в месяц или в год - регулярный</text>
-<text x='42' y='4002' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>платёж, а не цена покупки; у него свои панели; цена комплекта включает срок членства. Сборы, билеты, курсы и отдельное</text>
-<text x='42' y='4023' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>членство - не цены устройств и не показаны.</text>
-<text x='42' y='4066' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Не нарисовано: R23-082 (ICMR (бывш. GfK-Rus), розничная панель: умные часы и фитнес-браслеты в России, RUB); R20-1295 (Oura Inc.:</text>
-<text x='42' y='4087' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>диапазон, одного значения нет).</text>
-<line x1='24.0' y1='4136.0' x2='1176.0' y2='4136.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='4160' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: Oura; HeartMath; Apollo Neuro; Interaxon (Muse); Muse (Interaxon); Hapbee; Sens.ai; Healy (us.healy.shop); Eight Sleep; Neurable; Apollo</text>
-<text x='24' y='4181' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Neuroscience; OmniPEMF; Prophetic; Therabody; Mineral Miners; Oura Inc.; WHOOP; ICMR (GfK-Rus); Garmin Ltd.; Oura Inc. (SEC Form S-1/A)</text>
-<text x='24' y='4202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(строки R12-001…R12-019, R19-008…R19-011, R19-018, R19-027…R19-033, R20-1295…R20-1297, R23-082, R28-050, R28-051,</text>
-<text x='24' y='4223' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-027…R5-029, R5-032, R5-035…R5-037); заявления репозитория C09; расчёт D28, D64…D67; получено 2026-12-07 и 2026-12-08.</text>
-<text x='24' y='4244' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - VERIFIED: R12-001…R12-019, R19-008…R19-011, R19-018, R19-027…R19-033, R20-1295…R20-1297, R28-050, R28-051,</text>
-<text x='24' y='4265' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R5-027…R5-029, R5-032, R5-035…R5-037; SECONDARY: R23-082; C09: REPOSITORY CLAIM (названо владельцем); D28, D66, D67:</text>
-<text x='24' y='4286' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>расчёт по C09 и строке цены; D64, D65: VERIFIED исходные данные.</text>
+<text x='42' y='1109' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу · R12-010 · страница на 2026-12-08 · VERIFIED</text>
+<rect x='616.0' y='1084.5' width='34.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='660.7' y='1102.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>499 $</text>
+<text x='42' y='1152' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Neurable</text>
+<text x='42' y='1174' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена ЭЭГ-наушников Neurable One по прайс-листу · R19-018</text>
+<text x='42' y='1195' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
+<rect x='616.0' y='1160.0' width='34.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='660.7' y='1178.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>499 $</text>
+<text x='42' y='1238' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Interaxon (Muse)</text>
+<text x='42' y='1260' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу только за повязку Muse S Athena · R19-027</text>
+<text x='42' y='1281' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
+<rect x='616.0' y='1246.0' width='33.1' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='659.1' y='1264.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>474,99 $</text>
+<text x='42' y='1324' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Prophetic (ультразвуковая повязка для сна) · рынок сна</text>
+<text x='42' y='1346' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена повязки Prophetic Dual по прайс-листу · R19-032 · 2026-12-08</text>
+<text x='42' y='1367' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='616.0' y='1332.0' width='31.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='657.3' y='1350.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>449 $</text>
+<text x='42' y='1410' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Apollo Neuroscience (Apollo wearable) (комплект с членством)</text>
+<text x='42' y='1432' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Носимое устройство Apollo + 1 год членства SmartVibes AI, обычная</text>
+<text x='42' y='1453' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>цена · R19-030 · 2026-12-08 · VERIFIED</text>
+<rect x='616.0' y='1418.0' width='31.2' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='657.2' y='1436.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>448 $</text>
+<text x='42' y='1496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura</text>
+<text x='42' y='1518' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена Oura Ring 5 · R5-032 · текущая розничная цена 2026-12</text>
+<text x='42' y='1539' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='616.0' y='1504.0' width='27.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='653.8' y='1522.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>399 $</text>
+<text x='42' y='1582' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>HeartMath</text>
+<text x='42' y='1604' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена emWave Pro Multi-user · R5-036 · прайс-лист 2026-12</text>
+<text x='42' y='1625' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='616.0' y='1590.0' width='27.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='653.8' y='1608.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>399 $</text>
+<text x='42' y='1668' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Hapbee, шейная повязка</text>
+<text x='42' y='1690' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Указанная цена по прайс-листу («От») · R12-003</text>
+<text x='42' y='1711' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>страница на 2026-12-08 · VERIFIED</text>
+<rect x='616.0' y='1676.0' width='27.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='653.8' y='1694.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>399 $</text>
+<text x='42' y='1754' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>OmniPEMF (NeoRhythm)</text>
+<text x='42' y='1776' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена носимого устройства NeoRhythm PEMF по прайс-листу</text>
+<text x='42' y='1797' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-031 · 2026-12-08 · VERIFIED</text>
+<rect x='616.0' y='1762.0' width='27.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='653.8' y='1780.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>399 $</text>
+<text x='42' y='1840' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Hapbee, накладка для сна</text>
+<text x='42' y='1862' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Указанная цена по прайс-листу («От») · R12-002</text>
+<text x='42' y='1883' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>страница на 2026-12-08 · VERIFIED</text>
+<rect x='616.0' y='1848.0' width='24.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='650.3' y='1866.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>349 $</text>
+<text x='42' y='1926' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Apollo Neuro (комплект с членством) · акционная цена</text>
+<text x='42' y='1948' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена комплекта Apollo Wearable + подписка SmartVibes AI · R5-037</text>
+<text x='42' y='1969' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>акционная цена 2026-12 · VERIFIED</text>
+<rect x='616.0' y='1934.0' width='24.2' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='650.2' y='1952.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>348 $</text>
+<text x='42' y='2012' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Muse (Interaxon) Muse 2</text>
+<text x='42' y='2034' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Прайс-лист, только головная повязка · R12-001, R19-029</text>
+<text x='42' y='2055' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>страница на 2026-12-08 · VERIFIED</text>
+<rect x='616.0' y='2020.0' width='17.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='643.4' y='2038.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>249,99 $</text>
+<text x='42' y='2098' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>HeartMath</text>
+<text x='42' y='2120' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена Inner Balance Coherence Plus · R5-035 · прайс-лист 2026-12</text>
+<text x='42' y='2141' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='616.0' y='2106.0' width='17.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='643.3' y='2124.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>249 $</text>
+<text x='42' y='2184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Therabody Smart Goggles 2-е поколение · цена распродажи</text>
+<text x='42' y='2206' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена продажи (со скидкой / обычная) · R28-051</text>
+<text x='42' y='2227' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>цены распродажи на 2026-12-08 · VERIFIED</text>
+<rect x='616.0' y='2192.0' width='11.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='637.8' y='2210.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>169,99 $</text>
+<text x='42' y='2270' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Therabody SleepMask · цена распродажи</text>
+<text x='42' y='2292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена продажи (со скидкой / обычная) · R28-050</text>
+<text x='42' y='2313' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>цены распродажи на 2026-12-08 · VERIFIED</text>
+<rect x='616.0' y='2278.0' width='6.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='632.3' y='2296.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>89,99 $</text>
+<rect x='24' y='2360' width='760.0' height='737' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='42' y='2392' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка Oura</text>
+<text x='42' y='2412' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>млн $; Oura Inc., по её отчётности; периоды разные, см. строки; своя шкала</text>
+<text x='42' y='2453' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка, фискальный 2024</text>
+<text x='42' y='2475' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-015 · 2024 ф. г. (по 30 сен. 2024) · VERIFIED</text>
+<rect x='42.0' y='2496.0' width='192.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='244.4' y='2514' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>406,8 млн $</text>
+<text x='42' y='2550' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка, фискальный 2025</text>
+<text x='42' y='2572' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-014 · 2025 ф. г. (по 30 сен. 2025) · VERIFIED</text>
+<rect x='42.0' y='2593.0' width='429.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='481.4' y='2611' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>907,9 млн $</text>
+<text x='42' y='2633' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Рост фискального 2025 к 2024: +123 % (D64)</text>
+<text x='42' y='2674' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка, только девять месяцев</text>
+<text x='42' y='2696' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-016 · 9 мес. по 30 июн. 2026 · VERIFIED</text>
+<rect x='42.0' y='2717.0' width='574.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='626.4' y='2735' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>1 214,5 млн $</text>
+<text x='42' y='2771' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>из неё оборудование, фискальный 2025</text>
+<text x='42' y='2793' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-017 · 2025 ф. г. (по 30 сен. 2025) · VERIFIED</text>
+<rect x='42.0' y='2814.0' width='354.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='406.4' y='2832' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>749,4 млн $</text>
+<text x='42' y='2868' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>из неё подписка, фискальный 2025</text>
+<text x='42' y='2890' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-018 · 2025 ф. г. (по 30 сен. 2025) · VERIFIED</text>
+<rect x='42.0' y='2911.0' width='75.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='127.0' y='2929' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>158,5 млн $</text>
+<text x='42' y='2951' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Доля подписки в выручке фискального 2025: 17,5 % (D65)</text>
+<text x='42' y='2992' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Чистая прибыль, девять месяцев</text>
+<text x='42' y='3042' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>60,8 млн $</text>
+<text x='42' y='3060' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-019 · 9 мес. по 30 июн. 2026 · VERIFIED</text>
+<rect x='796.0' y='2360' width='380.0' height='737' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='814.0' y='2392' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка сегмента Fitness у Garmin</text>
+<text x='814.0' y='2412' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>млн $; сегмент одной компании; своя</text>
+<text x='814.0' y='2433' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>шкала</text>
+<text x='814.0' y='2474' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Чистые продажи сегмента Fitness в</text>
+<text x='814.0' y='2496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2024 ф. г.</text>
+<text x='814.0' y='2518' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-028 · 2024 ф. г. · VERIFIED</text>
+<rect x='814.0' y='2539.0' width='158.9' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='982.9' y='2557' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>1 774 млн $</text>
+<text x='814.0' y='2593' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Чистые продажи сегмента Fitness в</text>
+<text x='814.0' y='2615' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>2025 ф. г.</text>
+<text x='814.0' y='2637' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-027 · ф. г. по 2025-12-27 · VERIFIED</text>
+<rect x='814.0' y='2658.0' width='211.1' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='1035.1' y='2676' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>2 357 млн $</text>
+<text x='814.0' y='2698' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Рост 2025 ф. г. к 2024 ф. г.: +33 %</text>
+<text x='814.0' y='2719' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>(R5-029)</text>
+<rect x='24' y='3109' width='564.0' height='727' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='42' y='3141' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Цена кристалла</text>
+<text x='42' y='3161' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>долл. США за штуку; прайс онлайн-дилера; своя шкала</text>
+<text x='42' y='3202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Mineral Miners</text>
+<text x='42' y='3224' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(онлайн-дилер кристаллов)</text>
+<text x='42' y='3246' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу, 16,6 фунта</text>
+<text x='42' y='3267' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>полированный elestial цитрин</text>
+<text x='42' y='3288' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(самая высокая цена на</text>
+<text x='42' y='3309' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>странице кварца) · R12-013</text>
+<text x='42' y='3330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>страница на 2026-12-08</text>
+<text x='42' y='3351' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='322.0' y='3263.0' width='147.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='479.0' y='3281.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>11 205 $</text>
+<text x='42' y='3394' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Заявление репозитория: цена</text>
+<text x='42' y='3416' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>DAAT Crystal</text>
+<text x='42' y='3438' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>C09 · заявленная цена единицы</text>
+<text x='42' y='3459' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>REPOSITORY CLAIM</text>
+<rect x='322.0' y='3413.0' width='45.9' height='24.0' rx='4' fill='#ffa657' fill-opacity='0.14' stroke='#ffa657' stroke-width='2' stroke-dasharray='6 4'/>
+<text x='377.9' y='3431.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='start' font-weight='700'>3 500 $</text>
+<text x='42' y='3502' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Mineral Miners</text>
+<text x='42' y='3524' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(онлайн-дилер кристаллов)</text>
+<text x='42' y='3546' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу, 21,8 фунта</text>
+<text x='42' y='3567' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>полированный elestial дымчатый</text>
+<text x='42' y='3588' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>кварц (код smqp183) · R12-012</text>
+<text x='42' y='3609' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>страница на 2026-12-08</text>
+<text x='42' y='3630' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='322.0' y='3552.5' width='44.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='376.3' y='3570.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>3 375 $</text>
+<text x='42' y='3673' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Mineral Miners</text>
+<text x='42' y='3695' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(онлайн-дилер кристаллов)</text>
+<text x='42' y='3717' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена по прайс-листу, 37,4 фунта</text>
+<text x='42' y='3738' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>кластер натурального кварца</text>
+<text x='42' y='3759' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(код rkxm622) · R12-011</text>
+<text x='42' y='3780' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>страница на 2026-12-08</text>
+<text x='42' y='3801' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='322.0' y='3723.5' width='41.0' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='373.0' y='3741.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>3 125 $</text>
+<rect x='600.0' y='3109' width='282.0' height='727' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='618.0' y='3141' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Членство, в месяц</text>
+<text x='618.0' y='3161' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>долл. США в месяц;</text>
+<text x='618.0' y='3182' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>регулярный платёж, не цена</text>
+<text x='618.0' y='3203' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>покупки; своя шкала</text>
+<text x='618.0' y='3244' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Членство Sens.ai</text>
+<text x='618.0' y='3266' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(Personal)</text>
+<text x='618.0' y='3288' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Ежемесячное членство после</text>
+<text x='618.0' y='3309' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>пробного периода · R12-005</text>
+<text x='618.0' y='3330' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>страница на 2026-12-08</text>
+<text x='618.0' y='3351' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='618.0' y='3372.0' width='108.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='736.7' y='3390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>29 $ в мес.</text>
+<text x='618.0' y='3426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura Inc.</text>
+<text x='618.0' y='3448' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена подписки на членство (в</text>
+<text x='618.0' y='3469' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>месяц) · R20-1296</text>
+<text x='618.0' y='3490' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026 (США) · VERIFIED</text>
+<rect x='618.0' y='3511.0' width='22.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='650.4' y='3529' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>5,99 $ в мес.</text>
+<rect x='894.0' y='3109' width='282.0' height='727' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
+<text x='912.0' y='3141' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Членство, в год</text>
+<text x='912.0' y='3161' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>долл. США в год; регулярный</text>
+<text x='912.0' y='3182' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>платёж, не цена покупки; своя</text>
+<text x='912.0' y='3203' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>шкала</text>
+<text x='912.0' y='3244' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>WHOOP</text>
+<text x='912.0' y='3266' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена членства WHOOP Life</text>
+<text x='912.0' y='3287' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(устройство WHOOP MG)</text>
+<text x='912.0' y='3308' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-011 · 2026-12-08</text>
+<text x='912.0' y='3329' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='912.0' y='3350.0' width='107.3' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='1029.3' y='3368' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>359 $ в год</text>
+<text x='912.0' y='3404' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>WHOOP</text>
+<text x='912.0' y='3426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена членства WHOOP Peak</text>
+<text x='912.0' y='3447' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R19-010 · 2026-12-08</text>
+<text x='912.0' y='3468' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='912.0' y='3489.0' width='71.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='993.4' y='3507' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>239 $ в год</text>
+<text x='912.0' y='3543' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>WHOOP</text>
+<text x='912.0' y='3565' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена членства WHOOP One</text>
+<text x='912.0' y='3586' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(включает устройство WHOOP</text>
+<text x='912.0' y='3607' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>5.0) · R19-009 · 2026-12-08</text>
+<text x='912.0' y='3628' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='912.0' y='3649.0' width='59.5' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='981.5' y='3667' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>199 $ в год</text>
+<text x='912.0' y='3703' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura Inc.</text>
+<text x='912.0' y='3725' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Цена подписки на членство (в</text>
+<text x='912.0' y='3746' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>год) · R20-1297 · 2026 (США)</text>
+<text x='912.0' y='3767' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='912.0' y='3788.0' width='20.9' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='942.9' y='3806' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>69,99 $ в год</text>
+<rect x='24' y='3848' width='1152.0' height='255' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffcf5c'/>
+<text x='42' y='3880' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Как читать этот рисунок</text>
+<text x='42' y='3900' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>границы</text>
+<text x='42' y='3939' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Цены - за изделие в долларах; выручка - цифра компании в млн долларов. Они не нарисованы на одной шкале и не делятся друг на</text>
+<text x='42' y='3960' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>друга. D28, D66 и D67 сравнивают только ценники; продукты не эквивалентны. Членство с оплатой в месяц или в год - регулярный</text>
+<text x='42' y='3981' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>платёж, а не цена покупки; у него свои панели; цена комплекта включает срок членства. Сборы, билеты, курсы и отдельное</text>
+<text x='42' y='4002' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>членство - не цены устройств и не показаны.</text>
+<text x='42' y='4045' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Не нарисовано: R23-082 (ICMR (бывш. GfK-Rus), розничная панель: умные часы и фитнес-браслеты в России, RUB); R20-1295 (Oura Inc.:</text>
+<text x='42' y='4066' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>диапазон, одного значения нет).</text>
+<line x1='24.0' y1='4115.0' x2='1176.0' y2='4115.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='4139' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: Oura; HeartMath; Apollo Neuro; Interaxon (Muse); Muse (Interaxon); Hapbee; Sens.ai; Healy (us.healy.shop); Eight Sleep; Neurable; Apollo</text>
+<text x='24' y='4160' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Neuroscience; OmniPEMF; Prophetic; Therabody; Mineral Miners; Oura Inc.; WHOOP; ICMR (GfK-Rus); Garmin Ltd.; Oura Inc. (SEC Form S-1/A)</text>
+<text x='24' y='4181' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(строки R12-001…R12-019, R19-008…R19-011, R19-018, R19-027…R19-033, R20-1295…R20-1297, R23-082, R28-050, R28-051,</text>
+<text x='24' y='4202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R5-027…R5-029, R5-032, R5-035…R5-037); заявления репозитория C09; расчёт D28, D64…D67; получено 2026-12-07 и 2026-12-08.</text>
+<text x='24' y='4223' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - VERIFIED: R12-001…R12-019, R19-008…R19-011, R19-018, R19-027…R19-033, R20-1295…R20-1297, R28-050, R28-051,</text>
+<text x='24' y='4244' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R5-027…R5-029, R5-032, R5-035…R5-037; SECONDARY: R23-082; C09: REPOSITORY CLAIM (названо владельцем); D28, D66, D67:</text>
+<text x='24' y='4265' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>расчёт по C09 и строке цены; D64, D65: VERIFIED исходные данные.</text>
 </svg>

@@ -30,6 +30,8 @@ _GLUE_UNIT = _re_w.compile(r"^(/|млн|млрд|тыс\.?|т\.?|м|к|B|M|K|%|�
 def wrap(s, size, width, bold=False):
     """Greedy word wrap that never breaks a number from its unit ('$2 / млн', '$5 M')
     nor a lone '+' / '−' from the word after it: glued tokens are wrapped as one unit."""
+    # a parenthesised status in capitals ("(НЕ ПРОВЕРЕНО)") is one unit
+    s = _re_w.sub(r"\([A-ZА-ЯЁ][A-ZА-ЯЁ /]*[A-ZА-ЯЁ]\)", lambda m: m.group(0).replace(" ", "\x01"), s)
     toks, out = s.split(" "), []
     for t in toks:
         prev = out[-1] if out else None
@@ -41,7 +43,7 @@ def wrap(s, size, width, bold=False):
             out.append(t)
     lines, cur = [], ""
     for g in out:
-        g = g.replace("\x00", " ")
+        g = g.replace("\x00", " ").replace("\x01", " ")
         trial = (cur + " " + g).strip()
         if cur and text_width(trial, size, bold) > width:
             lines.append(cur)
@@ -350,7 +352,7 @@ def dashboard(lang):
     o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-opacity='0.5'/>" % (wx0, wy, wx1, wy, LINE))
     for v, lbl, col in ((CORE[0], c["core_p10"], MUTED), (CORE[1], c["core_p50"], GREEN), (CORE[2], c["core_p90"], MUTED)):
         xx = wx0 + v * (wx1 - wx0) / wvmax
-        o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='2.4'/>" % (xx, wy - 9, xx, wy + 9, col))
+        o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='2.4'/>" % (xx, wy - 3, xx, wy + 9, col))
         o.append(text("%.1f" % xx, wy + 28, "%s %s" % (lbl, fmt_usd(v)), FS_MIN, col, "middle", 600, 0, 200))
 
     # scan beam sweeping the core panel
@@ -1651,6 +1653,7 @@ def write_all():
     ok = True
     for lang in ("en", "ru"):
         for name, fn in charts.items():
+            _DEFCOUNT[0] = 0  # ids restart per figure: a change in one figure never renumbers another
             svg = fn(lang)
             vb = _re.search(r'viewBox="0 0 (\d+) (\d+)"', svg)
             if not acceptance_gate(svg, int(vb.group(1)), int(vb.group(2)), "%s.%s" % (name, lang)):

@@ -42,11 +42,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 10 · SECONDARY 11 · THIRD-PARTY ESTIMATE 4. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R1-030** · nearly $1 млрд · по март 2025 · **SECONDARY**<br>Plenty — капитал, привлечённый до банкротства по Chapter 11 · привлечённое финансирование<br>[TechCrunch](https://techcrunch.com/2025/03/24/vertical-farming-company-plenty-files-for-bankruptcy-after-raising-nearly-1b) — headline
 - **R1-031** · more than $700 млн · по ноябрь 2024 · **SECONDARY**<br>Bowery Farming — капитал, привлечённый до закрытия · привлечённое финансирование<br>[TechCrunch](https://techcrunch.com/2025/03/24/vertical-farming-company-plenty-files-for-bankruptcy-after-raising-nearly-1b) — body
 - **R10-022** · USD 6.27 млрд · 2025 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence / мировой рынок вертикальных ферм — размер рынка · оценка размера рынка<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/vertical-farming-market) — Report landing page, first paragraph
 - **R10-023** · CAGR of 9.98% · 2026-2031 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence / мировой рынок вертикальных ферм — growth_rate (CAGR 2026-2031) · темп роста<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/vertical-farming-market) — as above
 - **R10-024** · USD 7.4 млрд · 2025 · **THIRD-PARTY ESTIMATE**<br>Global Market Insights / мировой рынок вертикальных ферм — размер рынка · оценка размера рынка<br>[Global Market Insights](https://www.gminsights.com/industry-analysis/vertical-farming-market) — Report landing page, "Vertical Farming Market Size"
+
+<details>
+<summary><b>Ещё 20 цифр</b> — id, значение, период, источник</summary>
+
 - **R10-025** · 14.5% CAGR · 2026-2035 · **THIRD-PARTY ESTIMATE**<br>Global Market Insights / мировой рынок вертикальных ферм — growth_rate (CAGR 2026-2035) · темп роста<br>[Global Market Insights](https://www.gminsights.com/industry-analysis/vertical-farming-market) — as above
 - **R10-026** · Case No. 23-10737 · дело 2023; выход из банкротства объявлен 18 сентября 2023 · **SECONDARY**<br>AeroFarms — дело по Chapter 11, выход из процедуры · прочий факт<br>[The Packer (reporting AeroFarms announcement)](https://www.thepacker.com/news/industry/aerofarms-emerges-chapter-11-plans-future-profitable-growth) — article body
 - **R10-027** · $42 млн · открытие 2022 · **SECONDARY**<br>AeroFarms — капитал, вложенный в ферму в округе Pittsylvania (район Danville) · привлечённое финансирование<br>[Cardinal News](https://cardinalnews.org/2026/03/04/with-sale-possible-aerofarms-pushes-back-potential-closure-date/) — article body
@@ -67,6 +73,8 @@
 - **R17-123** · WARN notice rescinded 2026-04-29 · декабрь 2025 - апрель 2026 · **SECONDARY**<br>AeroFarms (Ringgold, Virginia facility) — статус компании после истории с уведомлением WARN · прочий факт<br>[Cardinal News (press)](https://cardinalnews.org/2026/05/05/aerofarms-avoids-shutdown-says-it-will-be-a-stronger-more-stable-business/) — article body
 - **R35-004** · 2023-07-23 · 2023-07-23 · **VERIFIED**<br>AppHarvest, Inc. — дата подачи заявления по Chapter 11 · прочий факт<br>[AppHarvest, Inc. (Form 8-K, accession 0001807707-23-000104)](https://www.sec.gov/Archives/edgar/data/1807707/000180770723000104/apph-20230719.htm) — Item 1.03
 - **R35-005** · 2023-12-05 · 2023-12-05 · **VERIFIED**<br>AppHarvest, Inc. — дата вступления в силу Plan of Liquidation · прочий факт<br>[AppHarvest, Inc. (Form 8-K, accession 0001807707-23-000152)](https://www.sec.gov/Archives/edgar/data/1807707/000180770723000152/apph-20231201.htm) — Item 1.03
+
+</details>
 
 ## Ключевые игроки
 

@@ -46,11 +46,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 92 · SECONDARY 3 · THIRD-PARTY ESTIMATE 9. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R4-001** · 1,801.1 · FY2025 (52 нед. по 3 января 2026) · **VERIFIED**<br>Glanbia plc / Performance Nutrition — выручка сегмента Performance Nutrition · выручка сегмента<br>[Glanbia plc (RNS via Investegate)](https://www.glanbia.com/sites/glanbia-plc/files/glanbia/investors/results-presentations/2026/Glanbia-Full-Year-25-Results.pdf) — Glanbia FY2025 Results PDF, p6, Performance Nutrition table…
 - **R4-002** · 233.8 · FY2025 (52 нед. по 3 января 2026) · **VERIFIED**<br>Glanbia plc / Performance Nutrition — EBITDA сегмента Performance Nutrition · выручка сегмента<br>[Glanbia plc (RNS via Investegate)](https://www.glanbia.com/sites/glanbia-plc/files/glanbia/investors/results-presentations/2026/Glanbia-Full-Year-25-Results.pdf) — Glanbia FY2025 Results PDF, p6, Performance Nutrition table
 - **R4-003** · 13.0% · FY2025 (52 нед. по 3 января 2026) · **VERIFIED**<br>Glanbia plc / Performance Nutrition — маржа EBITDA Performance Nutrition · прочий факт<br>[Glanbia plc (RNS via Investegate)](https://www.glanbia.com/sites/glanbia-plc/files/glanbia/investors/results-presentations/2026/Glanbia-Full-Year-25-Results.pdf) — Glanbia FY2025 Results PDF, p2, FY25 highlights
 - **R4-004** · +4.5% · FY2025 (52 нед. по 3 января 2026) · **VERIFIED**<br>Glanbia plc / Performance Nutrition — рост выручки Performance Nutrition на сопоставимой базе (pro forma) · темп роста<br>[Glanbia plc (RNS via Investegate)](https://www.glanbia.com/sites/glanbia-plc/files/glanbia/investors/results-presentations/2026/Glanbia-Full-Year-25-Results.pdf) — Glanbia FY2025 Results PDF, p2, FY25 highlights, footnote 3
 - **R4-005** · 3,946.4 · FY2025 · **VERIFIED**<br>Glanbia plc / group — выручка бизнесов группы, находящихся в полной собственности · выручка компании<br>[Glanbia plc (RNS via Investegate)](https://www.glanbia.com/sites/glanbia-plc/files/glanbia/investors/results-presentations/2026/Glanbia-Full-Year-25-Results.pdf) — Glanbia FY2025 Results PDF, p3, Summary financials (also p8…
+
+<details>
+<summary><b>Ещё 99 цифр</b> — id, значение, период, источник</summary>
+
 - **R4-006** · $2,316.6 млн · FY2025 (по 30 сентября 2025) · **VERIFIED**<br>BellRing Brands — общие чистые продажи · выручка компании<br>[BellRing Brands, Inc.](https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5) — Fiscal Year 2025 Results
 - **R4-007** · 16.8% · FY2025 · **VERIFIED**<br>BellRing Brands / Premier Protein — рост чистых продаж Premier Protein · темп роста<br>[BellRing Brands, Inc.](https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5) — Fiscal Year 2025 Results
 - **R4-008** · 13.3% · FY2025 · **VERIFIED**<br>BellRing Brands / Dymatize — рост чистых продаж Dymatize · темп роста<br>[BellRing Brands, Inc.](https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5) — Fiscal Year 2025 Results
@@ -151,15 +157,23 @@
 - **R34-015** · £580.3m · FY2024 · **VERIFIED**<br>THG plc - THG Nutrition (Myprotein) — выручка THG Nutrition, предыдущий год · выручка сегмента<br>[THG plc (Annual Report 2025, ESEF xhtml)](https://static.thcdn.com/21380066N3SV9O8IDP37-2025-12-31-T01.xhtml) — Strategic report, THG Nutrition
 - **R34-016** · Beauty £1,107.9m Nutrition £609.1m · FY2025 · **VERIFIED**<br>THG plc - THG Nutrition (Myprotein) — выручка группы THG по направлениям: Beauty и Nutrition · выручка компании<br>[THG plc (Annual Report 2025, ESEF xhtml)](https://static.thcdn.com/21380066N3SV9O8IDP37-2025-12-31-T01.xhtml) — Strategic report, "Group revenue by business" graphic
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 7 · SECONDARY 4 · UNKNOWN 4. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Glanbia Performance Nutrition** · IE · цель аутрича · **VERIFIED**<br>Сегмент Performance Nutrition у Glanbia продолжает работать и отчитывается о выручке за FY2025 и марже, сниженной рекордной стоимостью сыворотки; продала непрофильные бренды SlimFast и Body & Fit. ([источник](https://www.investegate.co.uk/announcement/rns/glanbia-cdi---glb/glanbia-full-year-2025-results/9445349))
 - **Abbott Laboratories (Nutrition)** · US · цель аутрича · **SECONDARY**<br>Abbott Nutrition - крупный бизнес медицинского и потребительского питания, преимущественно детского и взрослого, сокращающийся в Q4 2025; не является специалистом по спортивному питанию. ([источник](https://abbott.mediaroom.com/2026-01-22-Abbott-Reports-Fourth-Quarter-and-Full-Year-2025-Results-Issues-2026-Financial-Outlook))
 - **dsm-firmenich (Health, Nutrition & Care)** · NL/CH · цель аутрича · **VERIFIED**<br>dsm-firmenich остаётся поставщиком ингредиентов; HNC включает БАД и питание для раннего возраста; Animal Nutrition & Health отчуждается (по сводке поиска). ([источник](https://annualreport.dsm-firmenich.com/2025/financial-statements/consolidated-financial-statements/notes/net-sales-and-costs.html))
 - **BellRing Brands (Premier Protein, Dymatize)** · US · лидер рынка · **VERIFIED**<br>Листингованная компания по протеиновым коктейлям и порошкам, чистые продажи за FY2025 выросли на 16.1%. ([источник](https://bellring.com/news/bellring-brands-reports-results-fourth-quarter-and-fiscal-year-5))
 - **The Simply Good Foods Company** · US · лидер рынка · **SECONDARY**<br>Владелец Quest и OWYN; бренд Atkins обесценен. ([источник](https://www.sec.gov/Archives/edgar/data/1702744/000170274425000043/a991_pressreleasexq4x2025.htm))
+
+<details>
+<summary><b>Ещё 10 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **Herbalife** · US · лидер рынка · **SECONDARY**<br>Компания прямых продаж в сфере питания; также приобретатель фирмы персонализированных добавок Bioniq (March 2026). ([источник](https://businesswire.com/news/home/20260218518159/en/Herbalife-Delivers-Fourth-Quarter-and-Full-Year-Net-Sales-Growth-Net-Sales-and-Adjusted-EBITDA1-Exceed-Guidance))
 - **Informed Sport (LGC)** · GB · платформа · **VERIFIED**<br>Схема сертификации антидопингового тестирования партий, широко используемая для спортивных добавок. ([источник](https://sport.wetestyoutrust.com/what-informed-sport))
 - **Nestlé Health Science (Orgain, Vital Proteins)** · CH · лидер рынка · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
@@ -170,6 +184,8 @@
 - **BellRing Brands** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания, выпускающая протеиновые коктейли; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-078. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001772016.json))
 - **The Simply Good Foods Company** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания, выпускающая питательные снеки; в 2024 г. купила OWYN. Последняя строка выручки в данных R20: R20-096. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
 - **Science in Sport plc** · GB · претендент (назван в TARGET_MARKETS) · **SECONDARY**<br>Заголовки RNS показывают, что scheme of arrangement вступила в силу 16 июня 2025 г., торги на AIM приостановлены, а листинг отменён 17 июня 2025 г. — т. е. компания стала частной/приобретена; покупатель не установлен (не читался). ([источник](https://www.investegate.co.uk/company/SIS))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -190,11 +206,17 @@
 
 ## Пробелы в данных
 
+*По статусам: UNKNOWN 6 · CLOSED 3 · SECONDARY only 3 · UNCONFIRMED 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **УТВЕРЖДЕНИЕ РЕПОЗИТОРИЯ: маркетинг «improved protein absorption, accelerated recovery»** (UNCONFIRMED) — В исходном приложении 2012 г. разрешённого заявления ЕС о пользе для здоровья по усвоению белка или восстановлению не найдено; более поздние поправки и заключения EFSA не проверялись. FDA допускает заявления о структуре/функции с уведомлением в течение 30 дней и дисклеймером (файл показателей).
 - **Выручка Nestlé Health Science (Orgain, Vital Proteins) по спортивному/протеиновому питанию** (UNKNOWN) — Первичный источник не искали (нехватка времени).
 - **Выручка сегмента Nutrition у THG plc (Myprotein)** (UNKNOWN) — Не искалось.
 - **Выручка/статус Science in Sport plc; выручка Celsius** (UNKNOWN) — Не искалось.
 - **10-K Abbott, сегмент Nutrition (SEC)** (CLOSED) — Раунд 2: закрыт R13-028, R13-029, R13-035. Таблица сегментов из 10-K Abbott прочитана на EDGAR. \| Результат раунда 1: SECONDARY only. Данные Abbott Nutrition извлечены через WebFetch из релиза компании.
+
+<details>
+<summary><b>Ещё 9 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Официальная таблица Herbalife (ir.herbalife.com / Business Wire)** (CLOSED) — Раунд 2: закрыт R13-031, R13-032. 10-K Herbalife прочитан на EDGAR (таблица ir.herbalife.com не потребовалась). \| Результат раунда 1: SECONDARY only. Только выдержка поиска.
 - **Страница Fortune Business Insights по спортивному питанию** (CLOSED) — Раунд 3: закрыт R4-021-upgrade. Страница Fortune BI о спортивном питании открывается в Chrome; прочитана полностью. \| Предыдущий результат: SECONDARY only. Только выдержка из поиска.
 - **Размер/требования программы NSF Certified for Sport** (UNKNOWN) — nsfsport.com открыт, но только текст меню; показатель не извлечён.
@@ -204,6 +226,8 @@
 - **Утверждение репозитория: "улучшенное усвоение белка, ускоренное восстановление"** (UNCONFIRMED) — Заявление остаётся неподтверждённым; ничто из прочитанного не противоречит тому, что заявление о мышечной массе для белка существует (R4-027).
 - **THG (Myprotein), dsm-firmenich HNC (сегмент), Informed Sport (LGC, продукт/программа)** (UNKNOWN) — В этом проходе не читалось.
 - **Выручка Science in Sport (аудированная / заявленная компанией)** (UNKNOWN) — Компания приобретена по схеме (scheme of arrangement) 16 июня 2025 г. согласно заголовкам RNS.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

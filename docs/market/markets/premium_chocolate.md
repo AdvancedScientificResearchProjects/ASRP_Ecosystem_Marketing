@@ -44,11 +44,17 @@ For Kazakhstan, a consultancy summary (third-party) reports confectionery import
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 47 · SECONDARY 2 · THIRD-PARTY ESTIMATE 13. The rest is folded below: tap to open.*
+
 - **R4-098** · The surge has been fueled by lower-than-expected production in Côte d’Ivoire, the world’s largest supplier, attributed to heavy rains linked to El Niño. · 2023Q4 - Feb 2024 · **VERIFIED**<br>World Bank (Prospects Group data blog) — Stated cause of cocoa price surge, early 2024 · other fact<br>[World Bank](https://blogs.worldbank.org/en/opendata/beverage-prices-surge-amid-supply-shortfalls) — Cocoa paragraph
 - **R4-099** · This sharp increase was driven by concerns over poor weather conditions in West Africa, compounded by strong seasonal demand. · December 2024 · **VERIFIED**<br>World Bank (Prospects Group data blog) — Stated cause of cocoa price jump in December 2024 · other fact<br>[World Bank](https://blogs.worldbank.org/en/opendata/cocoa-and-coffee-prices-rebound-on-renewed-supply-concerns) — Cocoa paragraph
 - **R4-100** · 4.2 million metric tons (mmt) · 2023-24 season · **VERIFIED**<br>World Bank (Prospects Group data blog) — World cocoa production 2023-24 (World Bank estimate) · production<br>[World Bank](https://blogs.worldbank.org/en/opendata/cocoa-and-coffee-prices-rebound-on-renewed-supply-concerns) — Cocoa paragraph
 - **R4-101** · – 374 · 2023/24 cocoa year (Oct-Sep) · **VERIFIED**<br>ICCO — Forecast 2023/24 world surplus/deficit (Feb 2024 bulletin) · production<br>[International Cocoa Organization](https://www.icco.org/february-2024-quarterly-bulletin-of-cocoa-statistics/) — Quarterly Bulletin Feb 2024, summary table
 - **R4-102** · 462,000 tonnes · 2023/24 cocoa year · **VERIFIED**<br>ICCO — Forecast 2023/24 world production deficit (Aug 2024 bulletin) · production<br>[International Cocoa Organization](https://www.icco.org/august-2024-quarterly-bulletin-of-cocoa-statistics/) — Quarterly Bulletin Aug 2024 summary
+
+<details>
+<summary><b>Remaining 57 figures</b> — id, value, period, source</summary>
+
 - **R4-103** · Global supply remains low and the Bulletin outlines factors including adverse weather conditions, aged trees, pests and diseases that affected production in major cocoa growing areas during the season under review. · 2023/24 · **VERIFIED**<br>ICCO — Stated factors behind low 2023/24 supply · other fact<br>[International Cocoa Organization](https://www.icco.org/august-2024-quarterly-bulletin-of-cocoa-statistics/) — Quarterly Bulletin Aug 2024 summary
 - **R4-104** · 2,125,420 tonnes · FY2024/25 (to Aug 2025) · **SECONDARY**<br>Barry Callebaut — Sales volume FY2024/25 · GMV / traded volume<br>[Barry Callebaut Group](https://www.barry-callebaut.com/en/about-us/media/news-stories/barry-callebaut-group-full-year-results-fiscal-year-2024-25) — Full-year results release (search excerpt)
 - **R4-105** · CHF 14,788.6 million · FY2024/25 · **SECONDARY**<br>Barry Callebaut — Sales revenue FY2024/25 · company revenue<br>[Barry Callebaut Group](https://www.barry-callebaut.com/en/about-us/media/news-stories/barry-callebaut-group-full-year-results-fiscal-year-2024-25) — Full-year results release (search excerpt)
@@ -107,17 +113,25 @@ For Kazakhstan, a consultancy summary (third-party) reports confectionery import
 - **R34-034** · 304,649,602 · 2025 · **VERIFIED**<br>Bureau of National Statistics (Kazakhstan) — retail sales of sugar confectionery, Kazakhstan · GMV / traded volume<br>[Bureau of National Statistics of the Agency for Strategic Planning and Reforms of Kazakhstan](https://stat.gov.kz/api/iblock/element/67878/file/en/) — Dynamic tables > Retail trade > "Structure of retail…
 - **R34-035** · 221,765,801 · 2025 · **VERIFIED**<br>Bureau of National Statistics (Kazakhstan) — retail sales of flour confectionery products, Kazakhstan · GMV / traded volume<br>[Bureau of National Statistics of the Agency for Strategic Planning and Reforms of Kazakhstan](https://stat.gov.kz/api/iblock/element/67878/file/en/) — Dynamic tables > Retail trade > "Structure of retail…
 
+</details>
+
 Series kept in the register and shown on a figure, not listed here: 47 rows (R4-051 … R4-097).
 
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
 
+*By status: VERIFIED 6 · SECONDARY 2 · UNKNOWN 4. The rest is folded below: tap to open.*
+
 - **Barry Callebaut** · CH · incumbent · **SECONDARY**<br>Largest cocoa/chocolate B2B processor; FY2024/25 volume fell while revenue rose with cocoa prices. ([source](https://www.barry-callebaut.com/en/about-us/media/news-stories/barry-callebaut-group-full-year-results-fiscal-year-2024-25))
 - **Lindt & Sprüngli** · CH · incumbent · **SECONDARY**<br>Premium chocolate group; 2025 organic growth 12.4%. ([source](https://www.rttnews.com/3609831/lindt-spr-ngli-2025-organic-sales-growth-at-12-4.aspx))
 - **To'ak Chocolate** · EC · challenger · **VERIFIED**<br>Ultra-premium bean-to-bar maker selling directly online. ([source](https://www.toakchocolate.com/products/amazonian-vanilla-aged-harvest-2022-73-5-signature))
 - **International Cocoa Organization (ICCO)** · intergovernmental · regulator · **VERIFIED**<br>Publishes cocoa statistics and the ICCO daily price used by the World Bank series. ([source](https://www.icco.org/august-2024-quarterly-bulletin-of-cocoa-statistics/))
 - **Mondelez** · US · incumbent · **UNKNOWN**<br>Not researched to a primary source in this session.
+
+<details>
+<summary><b>Remaining 7 key players</b> — player, country, role, fact</summary>
+
 - **Hershey** · US · incumbent · **UNKNOWN**<br>Not researched to a primary source in this session.
 - **Ferrero** · IT · incumbent · **UNKNOWN**<br>Not researched to a primary source in this session.
 - **Lindt & Sprüngli** · Switzerland · incumbent · **VERIFIED**<br>Premium-chocolate leader: 2025 sales CHF 5.92bn, EBIT CHF 971.0m, price +19.0% and volume/mix -6.6% inside 12.4% organic growth. ([source](https://www.lindt-spruengli.com/investors))
@@ -125,6 +139,8 @@ Series kept in the register and shown on a figure, not listed here: 47 rows (R4-
 - **Barry Callebaut** · Switzerland · incumbent · **UNKNOWN**<br>Official release pages returned HTTP 403 again; remains SECONDARY from round 1 (R4-104/105). ([source](https://www.barry-callebaut.com/en/group/investors/results-and-presentations))
 - **The Hershey Company** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed confectioner; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-096. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
 - **Mondelez International** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed snacks and chocolate company; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-926. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001103982.json))
+
+</details>
 
 ## Derived by script
 
@@ -152,17 +168,25 @@ Series kept in the register and shown on a figure, not listed here: 47 rows (R4-
 
 ## Data gaps
 
+*By status: NOT DISCLOSED 1 · UNKNOWN 3 · CLOSED 1 · PARTLY CLOSED 2 · SECONDARY only 2 · UNCONFIRMED 2. The rest is folded below: tap to open.*
+
 - **REPO CLAIM docs/VALUATION.md line 330: 'Cocoa stock rose ~90% after the Banchenko-Market article (cocoa -> lucid-dreaming induction link)'** (UNCONFIRMED) — 'Cocoa stock' is undefined (price? a listed stock?). Primary sources attribute the 2023-24 price rise to production shortfalls (weather in West Africa, disease, aged trees) and demand (grindings, seasonal); none mentions the article or lucid dreaming. The price changes between any pair of months…
 - **ICCO own price statistics and ICE futures history** (SECONDARY only) — World Bank series (derived from ICCO daily price) used instead; ICCO December 2023 report returned a 3.8 MB page without the expected figures in extracted text.
 - **Barry Callebaut, Lindt official reports** (PARTLY CLOSED) — Round 2: partly closed by R12-028, R12-029, R12-030, R12-031. Partly closed: Lindt read from its investors page and release text; Barry Callebaut pages still returned HTTP 403. \| Round-1 result: SECONDARY only.
 - **Mondelez, Hershey, Ferrero revenues; functional/mushroom/nootropic chocolate makers; Amedei price** (UNKNOWN) — Not searched.
 - **To'ak flagship edition price per 100 g** (CLOSED) — Round 3: closed by R17-114, R17-115. To'ak product pages read in Chrome: top reserve edition $240.00 per 50 g bar; Alchemy Grande $19. \| Earlier result: SECONDARY only. Two shop price points recorded; 18 mini-bar box weights ambiguous and omitted.
+
+<details>
+<summary><b>Remaining 6 data gaps</b> — what was sought, result, notes</summary>
+
 - **To'ak, Amedei, Dandelion and other top-end bar prices from maker pages** (PARTLY CLOSED) — Round 3: partly closed by R17-114, R17-115, R17-116. To'ak prices read on the maker's own shop; Amedei and Dandelion not retried, so only partly closed. \| Earlier result: UNKNOWN. Round-1 rows R4-108/109 remain the only maker-page bar prices. Search excerpts (not recorded) listed other bars…
 - **ICCO 2025/26 supply-demand balance** (UNKNOWN) — Only 2023/24 and 2024/25 balances read (R12-032..R12-038).
 - **Barry Callebaut, Mondelez, Hershey, Ferrero primary figures** (SECONDARY only) — Not repeated for the others.
 - **REPO CLAIM: chocolate bar at EUR 50 compared with market** (UNCONFIRMED) — Price level EUR 50 is within the top-end range for aged bean-to-bar, but no comparable product with the same claim.
 - **Hershey purchase price for LesserEvil** (NOT DISCLOSED) — Only press (WSJ) quoted a price; not recorded.
 - **UK chocolate market size from association or ONS** (UNKNOWN) — BCCCA no longer found; FDF page cites IBISWorld (not originator); ONS Prodcom table is xlsx only
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

@@ -43,11 +43,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 19 · SECONDARY 4 · THIRD-PARTY ESTIMATE 8. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R9-026** · €364 млрд · 2024 · **THIRD-PARTY ESTIMATE**<br>Bain & Company / Altagamma — рынок персональных предметов роскоши · оценка размера рынка<br>[Bain & Company](https://www.bain.com/insights/finding-a-new-longevity-for-luxury/) — study summary
 - **R9-027** · €358 млрд · 2025 (прогноз) · **THIRD-PARTY ESTIMATE**<br>Bain & Company / Altagamma — прогноз рынка персональных предметов роскоши · прогноз<br>[Bain & Company](https://www.bain.com/insights/finding-a-new-longevity-for-luxury/) — study summary
 - **R9-028** · €1.44 трлн · 2025 · **THIRD-PARTY ESTIMATE**<br>Bain & Company / Altagamma — общие расходы на роскошь, включая впечатления · оценка размера рынка<br>[Bain & Company](https://www.bain.com/insights/finding-a-new-longevity-for-luxury/) — study summary
 - **R9-029** · €80.8 млрд · FY2025 · **VERIFIED**<br>LVMH — выручка группы · выручка компании<br>[LVMH](https://www.lvmh.com/en/publications/solid-performance-in-a-disrupted-global-economic-and-geopolitical-environment) — results press release headline
 - **R9-030** · 37 770 · FY2025 · **VERIFIED**<br>LVMH — выручка сегмента Fashion & Leather Goods · выручка сегмента<br>[LVMH](https://www.lvmh.com/en/publications/solid-performance-in-a-disrupted-global-economic-and-geopolitical-environment) — revenue by business group table
+
+<details>
+<summary><b>Ещё 26 цифр</b> — id, значение, период, источник</summary>
+
 - **R9-031** · 132 млн тонн · 2024 · **VERIFIED**<br>Textile Exchange — мировое производство волокна · производство<br>[Textile Exchange](https://textileexchange.org/app/uploads/2025/09/Materials-Market-Report-2025.pdf) — Materials Market Report 2025, PDF p. 5 'The global fiber…
 - **R9-032** · 59% · 2024 · **VERIFIED**<br>Textile Exchange — доля полиэстера в мировом производстве волокна · доля<br>[Textile Exchange](https://textileexchange.org/app/uploads/2025/09/Materials-Market-Report-2025.pdf) — Materials Market Report 2025, PDF p. 5 (Polyester); p. 11
 - **R9-033** · 19% · 2023/24 (сезон хлопка) · **VERIFIED**<br>Textile Exchange — доля хлопка в мировом производстве волокна · доля<br>[Textile Exchange](https://textileexchange.org/app/uploads/2025/09/Materials-Market-Report-2025.pdf) — Materials Market Report 2025, PDF p. 5 (Cotton) and p. 11
@@ -75,6 +81,8 @@
 - **R35-030** · 12550 · FY2024 · **VERIFIED**<br>LVMH — чистая прибыль (доля группы) · прочий факт<br>[LVMH Moët Hennessy Louis Vuitton (press release 2026-01-27, 2025 annual results)](https://www.lvmh.com/en/publications/solid-performance-in-a-disrupted-global-economic-and-geopolitical-environment) — Financial highlights table
 - **R35-031** · 80807 · FY2025 · **VERIFIED**<br>LVMH — выручка · выручка компании<br>[LVMH Moët Hennessy Louis Vuitton (press release 2026-01-27, 2025 annual results)](https://www.lvmh.com/en/publications/solid-performance-in-a-disrupted-global-economic-and-geopolitical-environment) — Financial highlights table
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
@@ -98,17 +106,25 @@
 
 ## Пробелы в данных
 
+*По статусам: UNKNOWN 6 · CLOSED 1 · SECONDARY only 3 · UNCONFIRMED 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Material Innovation Initiative State of the Industry (инвестиции по годам, число компаний)** (UNKNOWN) — страница materialinnovation.org/reports перечисляет отчёты без показателей State of the Industry; страница подкаста Yahoo содержала только показатель Net Zero Insights за Q1 2025; выдержки statista/поиска не открывались
 - **Textile Exchange Materials Market Report от издателя** (CLOSED) — Раунд 3: закрыт R17-106, R17-107, R17-108, R17-109. Страницы издателя Textile Exchange Materials Market Report 2025/2026 открыты в Chrome: производство волокна 125/132/139 млн тонн (2023-2025). \| Предыдущий результат: SECONDARY only.
 - **Финансирование и статус Bolt Threads (Mylo приостановлен в 2023 г.; позднее SPAC/делистинг), Modern Meadow, Ecovative, Spiber, Polybion, VitroLabs, Natural Fiber Welding; Hermes-MycoWorks; Kering; Stella McCartney** (UNKNOWN) — Не использовать числа из выдержек.
 - **Выручка сегментов в годовых отчётах Hermes и Kering; факты ЕС по ESPR/текстильной стратегии; базовые значения медицинского текстиля за 2022/2024 гг.** (UNKNOWN) — hermes.com 403; Kering/ESPR не искали
 - **Material Innovation Initiative State of the Industry (инвестиции по годам, число компаний) от самой MII** (SECONDARY only) — Сводки прессы описывают финансирование материалов нового поколения за 2023 г. выше $500 млн; не записано, так как страница не прочитана.
+
+<details>
+<summary><b>Ещё 6 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Текущее финансирование и статус Modern Meadow, Spiber, Ecovative, Natural Fiber Welding из собственных релизов или отчётности** (UNKNOWN) — Только выдержки поиска: список CB Insights, PRWeb 2022 Series B для NFW, недатированная заметка Yahoo/WWD об Ecovative; ничего не открыто как текст
 - **Закрытие MycoWorks по собственному письму компании; пресс-релиз Renewcell на сайте компании** (SECONDARY only) — Письмо MycoWorks видно только через just-style и Mycostories; релиз Renewcell прочитан по копии рассылки Inderes
 - **PDF отчёта Textile Exchange с textileexchange.org** (SECONDARY only) — Две вторичные страницы теперь приводят 132 млн тонн.
 - **Выручка сегментов Kering / Hermes из годовых отчётов и обязательства брендов по биоматериалам (2025-26)** (UNKNOWN) — Поиск вернул только материалы 2020-22 гг. (консорциум Mylo, сумка Hermes-MycoWorks)
 - **Строки Bolt Projects FY2022 в XBRL** (UNCONFIRMED) — Строки Bolt Projects с датой FY2022 считать относящимися к компании-оболочке; отчётность за FY2023 и FY2024 после слияния относится к операционной компании (слияние закрыто 2024-08-13 согласно выдержке из 10-K).
 - **Годовой отчёт / уведомление о банкротстве Renewcell** (UNKNOWN) — Дальше не пробовали.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

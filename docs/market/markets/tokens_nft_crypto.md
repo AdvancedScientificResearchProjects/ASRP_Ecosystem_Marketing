@@ -48,11 +48,17 @@ Positions differ by segment. The BIS calls tokenisation of money, securities and
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 144 · SECONDARY 13 · THIRD-PARTY ESTIMATE 8 · NOT DISCLOSED 1. The rest is folded below: tap to open.*
+
 - **R9-001** · $15.7 billion · 2021 · **SECONDARY**<br>CryptoSlam / global NFT market — NFT sales volume · GMV / traded volume<br>[Cointelegraph (citing CryptoSlam)](https://cointelegraph.com/news/nft-total-sales-volume-2024-data-december) — body text
 - **R9-002** · $23.7 billion · 2022 · **SECONDARY**<br>CryptoSlam / global NFT market — NFT sales volume · GMV / traded volume<br>[Cointelegraph (citing CryptoSlam)](https://cointelegraph.com/news/nft-total-sales-volume-2024-data-december) — body text
 - **R9-003** · about $8.7 billion · 2023 · **SECONDARY**<br>CryptoSlam / global NFT market — NFT sales volume · GMV / traded volume<br>[Cointelegraph (citing CryptoSlam)](https://cointelegraph.com/news/nft-total-sales-volume-2024-data-december) — body text
 - **R9-004** · $8.83 billion · 2024 · **SECONDARY**<br>CryptoSlam / global NFT market — NFT sales volume · GMV / traded volume<br>[Cointelegraph (citing CryptoSlam)](https://cointelegraph.com/news/nft-total-sales-volume-2024-data-december) — body text
 - **R9-005** · about $5.63 billion · 2025 · **SECONDARY**<br>CryptoSlam / global NFT market — NFT sales volume · GMV / traded volume<br>[Cointelegraph (citing CryptoSlam)](https://cointelegraph.com/news/nft-supply-growth-sales-decline-2025) — body text
+
+<details>
+<summary><b>Remaining 161 figures</b> — id, value, period, source</summary>
+
 - **R9-006** · $25.1 billion · 2021 · **SECONDARY**<br>DappRadar / global NFT market — NFT organic trading volume · GMV / traded volume<br>[Decrypt (citing DappRadar)](https://decrypt.co/118438/2022-versus-2021-nft-sales) — body text
 - **R9-007** · over $25 billion · 2022 · **VERIFIED**<br>DappRadar / global NFT market — NFT organic trading volume · GMV / traded volume<br>[DappRadar](https://dappradar.com/blog/dapp-industry-report-2022-dapp-industry-proves-resilient-in-crypto-winter) — Dapp Industry Report 2022, section 'The NFT marketplaces…
 - **R9-008** · $57.2 billion · 2022 · **SECONDARY**<br>DappRadar / global NFT market — NFT trading volume (as restated in 2025 report) · GMV / traded volume<br>[The Block (citing DappRadar)](https://www.theblock.co/news/web3/2025-01-15-nft-trading-volume-2024-334700) — body text
@@ -215,15 +221,23 @@ Positions differ by segment. The BIS calls tokenisation of money, securities and
 - **R31-119** · Prohibited: cryptocurrency mining and staking; initial coin offerings; secondary NFT sales. Restricted (limited availability, contact sales): cryptocurrency exchanges and wallets; "For crypto and NFT support and availability by region, please see crypto supportability" · current page · **VERIFIED**<br>Stripe — Stripe: ICOs, crypto mining/staking and secondary NFT sales PROHIBITED; crypto exchanges/wallets restricted (contact sales); crypto/NFT support varies by region · other fact<br>[Stripe, Inc.](https://stripe.com/legal/restricted-businesses) — Prohibited and Restricted Businesses
 - **R31-126** · Prohibited: purchase/sale of goods or services (including digital, e.g. NFT) for cryptocurrency; cryptocurrency cannot be indicated as a means of payment in the Russian Federation; ads must not guarantee quick earnings, promise successful deals or higher income, or claim crypto operations are safe; no signs of financial pyramids · current page · **VERIFIED**<br>VK Ads — VK Ads 4.7: buying/selling goods or services (incl. digital such as NFT) for cryptocurrency prohibited; crypto cannot be named as a payment method in RF; no guaranteed-earnings or "safe" claims · other fact<br>[VK (VK Реклама)](https://ads.vk.ru/help/articles/moderation) — Правила размещения рекламы (VK Ads help, ads.vk.com…
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 16. The rest is folded below: tap to open.*
 
 - **OpenSea** · US · incumbent · **VERIFIED**<br>SEC closed its investigation into OpenSea in Feb 2025 after a Wells notice issued Aug 2024. ([source](https://cointelegraph.com/news/sec-closes-investigation-nft-platform-opensea))
 - **US SEC** · US · regulator · **VERIFIED**<br>Chair Atkins (Nov 2025) says digital collectibles are not securities in his opinion; taxonomy to be considered by Commission. ([source](https://www.sec.gov/newsroom/speeches-statements/atkins-111225-secs-approach-digital-assets-inside-project-crypto))
 - **European Union (MiCA)** · EU · regulator · **VERIFIED**<br>MiCA applies from 30 Dec 2024; white paper required for public offers above EUR 1m/12 months; unique non-fungible crypto-assets outside scope. ([source](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1114))
 - **AFSA / AIFC (Kazakhstan)** · KZ · regulator · **VERIFIED**<br>AIFC Rules on Digital Asset Activities exist as V5 with amendments commencing 1 Jan 2026; page does not mention token offerings/issuance. ([source](https://aifc.kz/legal-framework/aifc-rules-on-digital-asset-activities/))
 - **QRL (Quantum Resistant Ledger)** · n/a · challenger · **VERIFIED**<br>Project site posts "QRL 2.0 Release Candidate 1 (RC1) Imminent" dated 2026-12-04 and describes XMSS-secured chain. ([source](https://www.theqrl.org))
+
+<details>
+<summary><b>Remaining 11 key players</b> — player, country, role, fact</summary>
+
 - **rwa.xyz** · n/a · platform · **VERIFIED**<br>Publishes tokenized RWA dashboard: distributed value $42.52B, 6,052,167 holders on 2026-12-07. ([source](https://app.rwa.xyz/))
 - **Chainalysis** · US · platform · **VERIFIED**<br>Blockchain-analytics firm that published the 2022 NFT wash-trading analysis. ([source](https://www.chainalysis.com/blog/2022-crypto-crime-report-preview-nft-wash-trading-money-laundering/))
 - **rwa.xyz** · US · platform · **VERIFIED**<br>Tokenised-asset dashboard; on 2026-12-08 it shows Distributed Asset Value $42.72B and Represented Asset Value $445.60B. ([source](https://app.rwa.xyz/))
@@ -235,6 +249,8 @@ Positions differ by segment. The BIS calls tokenisation of money, securities and
 - **Apple App Store** · US · platform · **VERIFIED**<br>Small Business Program gives 15% commission to developers up to 1 million USD annual proceeds. ([source](https://developer.apple.com/app-store/small-business-program/))
 - **CryptoSlam** · US · platform · **VERIFIED**<br>NFT tracker; live panels only. ([source](https://www.cryptoslam.io/))
 - **DappRadar** · — · platform · **VERIFIED**<br>Dapp/NFT analytics publisher. ([source](https://dappradar.com/blog/state-of-the-dapp-industry-q3-2025))
+
+</details>
 
 ## Derived by script
 
@@ -254,11 +270,17 @@ Positions differ by segment. The BIS calls tokenisation of money, securities and
 
 *Each entry: id · stance (optimistic, mixed or sceptical) · who holds it · status; then the position and the quote in its original language.*
 
+*By status: VERIFIED 14. The rest is folded below: tap to open.*
+
 - **R15-V01** · optimistic · Bank for International Settlements (Annual Economic Report 2025) · **VERIFIED**<br>Tokenisation of money, securities and government bonds on shared platforms is presented as a transformative improvement of the financial system.<br>“Tokenisation represents a transformative innovation to both improve the old and enable the new. It paves the way for new arrangements in cross-border payments, securities markets and beyond.” ([source](https://www.bis.org/publ/arpdf/ar2025e3.htm))
 - **R18-V06** · optimistic · DappRadar · **VERIFIED**<br>NFT sales counts rose to a quarterly record in Q3 2025 (18.1 million), but DappRadar says this is not reflected in actual adoption (wallets +28.6% between Q1 and Q3)<br>“NFT trading volume almost doubled over the quarter, reaching $1.58 billion. While sales hit a quarterly record of 18.1 million NFTs.” ([source](https://dappradar.com/blog/state-of-the-dapp-industry-q3-2025))
 - **R29-V06** · optimistic · European Union (MiCA Regulation 2023/1114) · **VERIFIED**<br>NFTs and utility tokens for existing services are outside the MiCA white-paper regime<br>“3. This Regulation does not apply to crypto-assets that are unique and not fungible with other crypto-assets. [Art 4(3):] This Title shall not apply to offers to the public of crypto-assets other than asset-referenced tokens or e-money tokens where any of the following apply: ... (c) the offer concerns a utility token providing access to a good or service that exists or is in operation;” ([source](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114))
 - **R29-V07** · optimistic · AFSA (AIFC) · **VERIFIED**<br>A sandbox licence exists for fintech firms to test before full authorisation<br>“companies are permitted to develop and test their fintech solutions in AFSA’s controlled environment before proceeding to full-scale operations under full authorisation and supervisory regime.” ([source](https://afsa.aifc.kz/fintech/authorisation-process/))
 - **R28-V06** · optimistic · Meta Advertising Standards, Cryptocurrency products and services (Russian rendering) · **VERIFIED**<br>Meta does not require written pre-approval to advertise blockchain products that are not virtual currencies, with NFTs named as the example, nor crypto news and education; it does require approval for trading platforms, lending, wallets with extra services, mining software and investment calls.<br>“Advertisers don’t need written permission to run ads that promote: ... Services and products based on blockchain technology that are not a virtual currency, such as non-fungible tokens (NFTs)” ([source](https://transparency.meta.com/policies/ad-standards/restricted-goods-services/cryptocurrency-products-and-services/))
+
+<details>
+<summary><b>Remaining 9 positions</b> — stance, holder, position, quote</summary>
+
 - **R15-V03** · mixed · US SEC and CFTC (interpretation of 2026-03-17) · **VERIFIED**<br>The SEC set out a five-way classification of crypto assets that includes digital collectibles as a separate class, and addressed when an asset leaves an investment contract.<br>“digital commodities, digital collectibles, digital tools, stablecoins, and digital securities” ([source](https://www.sec.gov/newsroom/press-releases/2026-30-sec-clarifies-application-federal-securities-laws-crypto-assets))
 - **R26-V08** · mixed · European Commission (DG FISMA) · **VERIFIED**<br>The Commission is reviewing how the EU crypto-asset rules function and will use feedback in future policy.<br>“The consultation is open until 31 August and the all feedback gathered will be used to inform the Commission's future policy work on digital assets.” ([source](https://finance.ec.europa.eu/news/commission-seeks-feedback-functioning-eu-crypto-assets-rules-2026-05-20_en))
 - **R15-V02** · sceptical · Chainalysis · **VERIFIED**<br>NFT markets contain wash trading by self-financed wallets and the practice was, in 2022, outside any enforcement action.<br>“NFT wash trading exists in a murky legal area. While wash trading is prohibited in conventional securities and futures, wash trading involving NFTs has yet to be the subject of an enforcement action.” ([source](https://www.chainalysis.com/blog/2022-crypto-crime-report-preview-nft-wash-trading-money-laundering/))
@@ -269,13 +291,21 @@ Positions differ by segment. The BIS calls tokenisation of money, securities and
 - **R28-V01** · sceptical · PayPal Acceptable Use Policy · **VERIFIED**<br>PayPal requires pre-approval to accept payments for cryptocurrency (explicitly including non-fungible tokens), prescription items and telemedicine services<br>“7 Cryptocurrency ... non-fungible tokens. 8 Prescription Items ... 9 Telemedicine Services Providing medical services and consultations in a remote fashion.” ([source](https://www.paypal.com/us/legalhub/paypal/acceptableuse-full))
 - **R28-V04** · sceptical · Indiegogo Content Policy · **VERIFIED**<br>Indiegogo prohibits campaigns that could be an ICO or that offer cryptocurrency, NFTs or other tokens that may be deemed a securities offering.<br>“financial products or services, including but not limited to investments, securities offerings, or profit-sharing schemes, or any type of campaign that could be considered an Initial Coin Offering (“ICO”), or that offers cryptocurrency, NFTs, or other digital assets in token form that may be deemed a securities offering;” ([source](https://www.indiegogo.com/terms/contentpolicy))
 
+</details>
+
 ## Data gaps
+
+*By status: UNKNOWN 8 · CONTRADICTED 1 · PARTLY CLOSED 4 · SECONDARY only 4 · UNCONFIRMED 2. The rest is folded below: tap to open.*
 
 - **REPO CLAIM docs/VALUATION.md: "NFT market: peaked at $25B (2021), now ~$10B"** (CONTRADICTED) — Mixed. "$25B 2021" is supported only by DappRadar organic trading volume ($25.1B, R9-006), a trading-volume definition; CryptoSlam sales volume shows 2021 $15.7B and a 2022 peak of $23.7B (R9-001,002); DappRadar later printed 2022 as $57.2B (R9-008). So the peak year and size depend on…
 - **NFT volume from DappRadar/CryptoSlam/NonFungible.com own pages; DappRadar 2025 full-year; DappRadar 2021 from own report** (PARTLY CLOSED) — Round 3: partly closed by R18-013, R18-018, R18-020, R18-022. PARTIAL: DappRadar and CryptoSlam own pages read; annual totals for 2021-2025 still not printed as text there. \| Earlier result: SECONDARY only. All NFT annual figures come via press (Cointelegraph, Decrypt, The Block). DappRadar 2025…
 - **McKinsey tokenization forecast; Blur fees; Royal/anotherblock facts; OpenSea 2021-2025 volume** (UNKNOWN) — McKinsey page timed out; Blur and Royal/anotherblock only in search excerpts, not opened; OpenSea help fee page 404
 - **AFSA/AIFC rules on token offering (issuance) requirements and applicability to an offering by a Kazakhstan entity** (PARTLY CLOSED) — Round 2: partly closed by R15-009, R15-010. Partly: DAA v5 (in force 2026-01-01) was read; it governs regulated activities and bars authorised firms from utility-token / NFT activity. A token-issuance prospectus rule was not found in it, so the question of an offering by an AIFC entity is only…
 - **SEC Howey application to a platform/author-token sale (2025 developments beyond Atkins speech and Feb 2025 meme-coin staff statement)** (SECONDARY only) — only Atkins speech read; no SEC rule or staff statement fetched
+
+<details>
+<summary><b>Remaining 14 data gaps</b> — what was sought, result, notes</summary>
+
 - **CryptoSlam / DappRadar / The Block own pages and annual reports (NFT volume 2021-2025)** (PARTLY CLOSED) — Round 3: partly closed by R18-013, R18-018, R18-022, R18-023. PARTIAL: same as R9-G08; CryptoSlam shows only 24H/7D/30D/All-Time panels. \| Earlier result: SECONDARY only. Round-1 press-quoted volumes (R9-001..R9-011) remain the only volume rows.
 - **Chainalysis wash-trading update after 2022 and share of NFT volume that is wash traded** (UNKNOWN) — Only the Feb 2022 blog post was opened; no later Chainalysis report on NFT wash trading was found
 - **dappGambl "Dead NFTs" study (Sept 2023) original** (SECONDARY only) — Press reports a figure of 69,795 of 73,257 collections at zero market cap; no verbatim quote seen, so it is not recorded as a figure or a view.
@@ -290,6 +320,8 @@ Positions differ by segment. The BIS calls tokenisation of money, securities and
 - **Express statement in AIFC rules that an issuer outside "authorised firm" status may issue a Utility Token and under what licence** (UNKNOWN) — Do not infer permission from silence; ask AFSA.
 - **FCA: treatment of NFTs in the financial-promotions regime; FCA/ASA crypto ad rulings** (PARTLY CLOSED) — No page read stating NFT treatment.
 - **Google Ads, YouTube, Yandex, VK, Telegram Ads, Stripe, app-store policies (Plane B1/B3)** (UNKNOWN) — Not attempted in this round.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

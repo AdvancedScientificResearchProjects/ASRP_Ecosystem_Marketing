@@ -48,11 +48,17 @@ Three repository statements do not hold as written. The sleep-economy range of $
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 94 · SECONDARY 55 · THIRD-PARTY ESTIMATE 6 · PUBLIC BUT OLD 3. The rest is folded below: tap to open.*
+
 - **R8-034** · $120.3 billion · 2025 · **VERIFIED**<br>Global Wellness Institute (Monitor 2026) - see wellness_corporate — "senses, spaces, and sleep" segment · market size estimate<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 38
 - **R8-035** · $585 billion · 2024 (projected) · **SECONDARY**<br>Sleep Foundation (attributed to Statista) — global sleep economy · market size estimate<br>[Sleep Foundation (attributes the figure to Statista by a link; the linked Statista page, R19-001, does not show it)](https://www.sleepfoundation.org/sleep-news/2024-projected-to-be-biggest-year-yet-for-sleep-industry) — article body
 - **R8-036** · $13.5 billion · 2024 · **SECONDARY**<br>Sleep Foundation / Roots Analysis — global sleep apnea devices market · market size estimate<br>[Sleep Foundation (citing Roots Analysis)](https://www.sleepfoundation.org/sleep-news/2024-projected-to-be-biggest-year-yet-for-sleep-industry) — article body
 - **R8-037** · USD 49.1 billion · 2025 base year · **THIRD-PARTY ESTIMATE**<br>Grand View Research - sleep aids — global sleep aids market · market size estimate<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/sleep-aids-market-report) — report summary
 - **R8-038** · USD 95.2 billion by 2033 · 2033 · **THIRD-PARTY ESTIMATE**<br>Grand View Research - sleep aids — forecast 2033 · forecast<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/sleep-aids-market-report) — report summary
+
+<details>
+<summary><b>Remaining 153 figures</b> — id, value, period, source</summary>
+
 - **R8-039** · 8.7% · 2026-2033 · **THIRD-PARTY ESTIMATE**<br>Grand View Research - sleep aids — CAGR 2026-2033 · growth rate<br>[Grand View Research](https://www.grandviewresearch.com/industry-analysis/sleep-aids-market-report) — report summary
 - **R8-040** · USD 91.76 billion · 2025 base year · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence - sleeping aids — global sleeping aids market · market size estimate<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/sleeping-aids) — report summary
 - **R8-041** · USD 134.47 billion · 2031 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence - sleeping aids — forecast 2031 and CAGR · forecast<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/sleeping-aids) — report summary
@@ -207,17 +213,25 @@ Three repository statements do not hold as written. The sleep-economy range of $
 - **R32-084** · blog items dated Oct 16, Oct 28 and Nov 30, 2026; holiday sale banner live; no financials public · 2026-12-08 · **VERIFIED**<br>Eight Sleep — trading status (company blog, dated items 2026) · other fact<br>[Eight Sleep (company blog)](https://www.eightsleep.com/blog/) — blog index
 - **R34-030** · over 180 million downloads · as of page read 2026-12-08 · **VERIFIED**<br>Calm — app downloads (company-stated) · count<br>[Calm](https://www.calm.com/about) — About page
 
+</details>
+
 Series kept in the register and shown on a figure, not listed here: 24 rows (R8-051 … R8-074).
 
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
 
+*By status: VERIFIED 14 · SECONDARY 1 · UNKNOWN 1. The rest is folded below: tap to open.*
+
 - **ResMed** · US · incumbent · **VERIFIED**<br>Sleep-apnea/respiratory device maker; two segments: Sleep and Breathing Health, Residential Care Software. ([source](https://www.sec.gov/Archives/edgar/data/943819/000094381926000047/rmd-20260630.htm))
 - **Somnigroup International (ex-Tempur Sealy)** · US · incumbent · **VERIFIED**<br>Largest bedding group in sample; acquired Mattress Firm on 5 Feb 2025; renamed from Tempur Sealy. ([source](https://www.sec.gov/Archives/edgar/data/1206264/000120626426000015/sgi-20251231.htm))
 - **Sleep Number** · US · incumbent · **VERIFIED**<br>US smart-bed company, still filing 10-K for FY ended 3 Jan 2026. ([source](https://data.sec.gov/api/xbrl/companyconcept/CIK0000827187/us-gaap/RevenueFromContractWithCustomerExcludingAssessedTax.json))
 - **Prophetic AI (Halo)** · US · challenger · **SECONDARY**<br>Startup selling a lucid-dream-induction headband concept; raised a reported $1.1 million; shipping then targeted for spring 2025; no evidence retrieved that it shipped. ([source](https://www.cnbc.com/2023/10/04/ai-startup-prophetic-aims-to-build-headset-that-lets-you-control-dreams.html))
 - **Eight Sleep** · US · challenger · **VERIFIED**<br>Smart-bed Pod maker; website shows solo sizes starting at $1,999; funding not retrieved. ([source](https://www.eightsleep.com/))
+
+<details>
+<summary><b>Remaining 11 key players</b> — player, country, role, fact</summary>
+
 - **Oura** · FI · challenger · **VERIFIED**<br>Sleep/health ring maker; site shows member-survey claim only; no price/revenue/funding retrieved. ([source](https://ouraring.com/))
 - **Muse (Interaxon)** · CA · challenger · **VERIFIED**<br>Consumer EEG headband incl. sleep staging; not a medical device. ([source](https://choosemuse.com/))
 - **Aurora / iWinks, NovaDreamer, Remee, Lucid Dreamer devices** · - · challenger · **UNKNOWN**<br>Historic lucid-dream masks: fates not researched (no sources retrieved).
@@ -229,6 +243,8 @@ Series kept in the register and shown on a figure, not listed here: 24 rows (R8-
 - **Eight Sleep** · US · challenger · **VERIFIED**<br>Sells Pod 6 temperature-controlled sleep system at $2,899 list (whole bed) plus Autopilot subscription. ([source](https://www.eightsleep.com/product/pod-cover/))
 - **Prophetic** · US · outreach target · **VERIFIED**<br>Sells ultrasonic dream-lucidity headbands (Dual $449, Phase $1299), Batch 2 open. ([source](https://www.prophetic.com/))
 - **Resmed Inc.** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed sleep-apnea device maker; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-734. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0000943819.json))
+
+</details>
 
 ## Derived by script
 
@@ -256,11 +272,17 @@ Series kept in the register and shown on a figure, not listed here: 24 rows (R8-
 
 ## Data gaps
 
+*By status: NOT DISCLOSED 1 · UNKNOWN 9 · CLOSED 1 · CONTRADICTED 2 · PARTLY CLOSED 1 · SECONDARY only 1 · UNCONFIRMED 1. The rest is folded below: tap to open.*
+
 - **REPO CLAIM (i) "Global sleep economy: $400-600B" (docs/VALUATION.md line 327)** (UNCONFIRMED) — $585B (Statista, 2024, via Sleep Foundation) sits inside $400-600B but is SECONDARY, paywalled method, and covers a far broader definition than GWI measured sleep spending ($120.3B). No primary source gives $400-600B. Repository lists "pillows, bedding, devices, pharma, food, services" - no source…
 - **REPO CLAIM (ii) "Lucid-dreaming research interest grows 5.6%/yr (Pepe, University of Leuven, cited in the 2023 paper)"** (CLOSED) — Round 3: closed by R8-049-upgrade. Pepe 2020 abstract read in browser: 'The documents annual growth rate was 5.60.' Confirms the number and that it is publication growth, 1966-2019 Scopus (306 articles). Unit not printed in abstract; no Leuven affiliation on the page; '2023 paper' citation not…
 - **REPO CLAIM (iii) "MIT/Harvard/Montreal essay: marketers targeting dreams; TDI test 5/18 subjects dreamed the product"** (CONTRADICTED) — Part 1 confirmed: Aeon essay says "Advertisers have begun invading our sleep" and cites AMA New York 2021 study "of more than 400 marketers ... 77 per cent of them aim to deploy dream-tech for advertising in the next three years". Part 2 CONTRADICTED as stated: the essay (full text) contains no…
 - **McKinsey 2017 "Investing in the growing sleep-health economy" figures** (UNKNOWN) — Search summary (not opened): $8 billion mattress market; Crunchbase attributes $30-40B to McKinsey; not usable.
 - **Global Wellness Institute standalone sleep figure; Statista method** (UNKNOWN) — GWI has only the "senses, spaces, and sleep" segment; Statista 403.
+
+<details>
+<summary><b>Remaining 11 data gaps</b> — what was sought, result, notes</summary>
+
 - **Eight Sleep funding; Oura revenue/funding/prices; Hatch; Calm/Headspace** (PARTLY CLOSED) — Round 2: partly closed by R12-014, R12-015. Partly closed: Oura revenue from SEC filing. Eight Sleep funding/revenue, Hatch, Calm and Headspace still not found in any primary source. \| Round-1 result: UNKNOWN.
 - **Prophetic Halo outcome; Aurora/iWinks Kickstarter; NovaDreamer; Remee** (UNKNOWN) — Only Prophetic seen (CNBC 2023-10-04, funding $1.1M). No source on shipping or fates of other devices.
 - **Melatonin / sleep supplement data (CRN, NIH)** (UNKNOWN) — Found only JAMA 2022 research letter "Trends in Use of Melatonin Supplements Among US Adults, 1999-2018" (PMID 35103775); abstract carries no numbers. CRN not searched.
@@ -272,6 +294,8 @@ Series kept in the register and shown on a figure, not listed here: 24 rows (R8-
 - **Hapbee annual MD&A FY2025 (SEDAR+ copy on newsfile.moomoo.com)** (UNKNOWN) — Retry by another transfer route; do not use the aggregator figure.
 - **Wim Hof official YouTube channel subscribers** (UNKNOWN) — youtube.com/@wimhof/about shows a 7-subscriber channel (not the official one); handle unknown
 - **UK sleep economy size or sleep survey from an official or association source** (UNKNOWN) — Search found only 2013-2018 Sleep Council surveys via secondary sites
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

@@ -48,11 +48,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 94 · SECONDARY 10 · THIRD-PARTY ESTIMATE 10 · NOT DISCLOSED 3. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R5-001** · $7.3 млрд · 2020 · **SECONDARY**<br>UNESCO (кто считал, не указано) / мировой сектор нейротехнологий — частные инвестиции в нейротехнологические компании, за год, 2020 · поток инвестиций<br>[UNESCO](https://vbn.aau.dk/ws/files/543578293/386137eng-2.pdf) — p. 4 Foreword; p. 20
 - **R5-002** · $33.2 млрд · по 2020 нарастающим итогом · **VERIFIED**<br>UNESCO / мировой сектор нейротехнологий — совокупные частные инвестиции в нейротехнологические компании · поток инвестиций<br>[UNESCO](https://vbn.aau.dk/ws/files/543578293/386137eng-2.pdf) — p. 20
 - **R5-003** · $6 млрд · с 2013 нарастающим итогом · **VERIFIED**<br>UNESCO / мировой сектор нейротехнологий — государственные инвестиции в нейротехнологии с 2013 года · бюджет<br>[UNESCO](https://vbn.aau.dk/ws/files/543578293/386137eng-2.pdf) — p. 4
 - **R5-004** · $24.2 млрд · 2027 · **THIRD-PARTY ESTIMATE**<br>UNESCO / мировой сектор нейротехнологий — прогноз рынка нейротехнологических устройств (по данным ЮНЕСКО) · прогноз<br>[UNESCO](https://vbn.aau.dk/ws/files/543578293/386137eng-2.pdf) — p. 11
 - **R5-006** · USD 262 млн · 2024 · **THIRD-PARTY ESTIMATE**<br>MarketsandMarkets / мировой рынок нейроинтерфейсов — размер рынка BCI, 2024 · оценка размера рынка<br>[MarketsandMarkets](https://www.marketsandmarkets.com/PressReleases/brain-computer-interface.asp) — press release
+
+<details>
+<summary><b>Ещё 112 цифр</b> — id, значение, период, источник</summary>
+
 - **R5-007** · USD 506 млн · 2029 · **THIRD-PARTY ESTIMATE**<br>MarketsandMarkets / мировой рынок нейроинтерфейсов — прогноз рынка BCI на 2029 · прогноз<br>[MarketsandMarkets](https://www.marketsandmarkets.com/PressReleases/brain-computer-interface.asp) — press release
 - **R5-008** · 14.1% · 2024-2029 · **THIRD-PARTY ESTIMATE**<br>MarketsandMarkets / мировой рынок нейроинтерфейсов — CAGR рынка BCI, 2024-2029 · темп роста<br>[MarketsandMarkets](https://www.marketsandmarkets.com/PressReleases/brain-computer-interface.asp) — press release
 - **R5-009** · USD 1.4 млрд · 2026 · **THIRD-PARTY ESTIMATE**<br>Mordor Intelligence / мировой рынок нейроинтерфейсов — размер рынка BCI, 2026 · оценка размера рынка<br>[Mordor Intelligence](https://www.mordorintelligence.com/industry-reports/brain-computer-interface-market) — Market Analysis section
@@ -166,15 +172,23 @@
 - **R33-063** · -43727 · FY2024 · **VERIFIED**<br>Neuronetics, Inc. — чистый убыток · прочий факт<br>[Neuronetics, Inc. (Form 10-K FY2025, accession 0001104659-26-029004)](https://www.sec.gov/Archives/edgar/data/1227636/000110465926029004/stim-20251231x10k.htm) — Consolidated Statements of Operations (USD thousand)
 - **R33-064** · -30189 · FY2023 · **VERIFIED**<br>Neuronetics, Inc. — чистый убыток · прочий факт<br>[Neuronetics, Inc. (Form 10-K FY2025, accession 0001104659-26-029004)](https://www.sec.gov/Archives/edgar/data/1227636/000110465926029004/stim-20251231x10k.htm) — Consolidated Statements of Operations (USD thousand)
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 22 · SECONDARY 4 · UNKNOWN 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Cortical Labs** · AU · цель аутрича · **VERIFIED**<br>Работает; продаёт биологический компьютер CL1 и доступ к Cortical Cloud; получила инвестиции от Gobi Partners в March 2026 (сумма не указана). ([источник](https://www.gobi.vc/news/gobi-partners-backs-cortical-labs-to-advance-thenext-frontier-of-biological-intelligence))
 - **Koniku** · US/NG · цель аутрича · **VERIFIED**<br>Работающий сайт, продающий «Biological Processing Units»; первый продукт - процессор запахов на живых нейронах на кремнии; на сайте указано, что человеческие клетки не отправляются. ([источник](https://www.koniku.com))
 - **Neurable** · US · цель аутрича · **VERIFIED**<br>Работает; продаёт EEG-наушники Neurable One ($499) и лицензирует Neurable AI; привлекла $35M по Series A в Dec 2025 (пресса). ([источник](https://www.neurable.com))
 - **Paradromics** · US · цель аутрича · **SECONDARY**<br>FDA выдало IDE в Nov 2025 для исследования Connect-One полностью имплантируемого BCI Connexus; первая имплантация человеку отмечена в 2026 г. ([источник](https://www.massdevice.com/paradromics-fda-green-light-bci-study/))
 - **Neuralink** · US · претендент · **VERIFIED**<br>Закрыла Series E на $650M (June 2025); 21 участник объявлен в Jan 2026. ([источник](https://neuralink.com/updates/))
+
+<details>
+<summary><b>Ещё 23 игрока</b> — игрок, страна, роль, факт</summary>
+
 - **Synchron** · US/AU · претендент · **SECONDARY**<br>Привлекла $200M по Series D (Nov 2025) для ускорения ключевых испытаний и подготовки коммерческого запуска Stentrode. ([источник](https://www.medtechdive.com/news/synchron-funding-bci-200m/804977/))
 - **Precision Neuroscience** · US · претендент · **SECONDARY**<br>Разрешение FDA 510(k) (2025) на электродную матрицу Layer 7, имплантируемую на срок до 30 дней. ([источник](https://www.medtechdive.com/news/precision-neuroscience-brain-implant-fda-cleared/745913/))
 - **Interaxon (Muse)** · CA · лидер рынка · **VERIFIED**<br>Продавец потребительских налобных повязок EEG/fNIRS; Muse S Athena от $474.99. ([источник](https://choosemuse.com/products/muse-s-athena))
@@ -199,6 +213,8 @@
 - **ReverseStroke / ONWARD MEDICAL NV** · NL · претендент · **VERIFIED**<br>Получатель гранта по схеме Horizon Europe HORIZON-EIC Pathfinder Open 2024 (Restoring movement lost to stroke) ([источник](https://cordis.europa.eu/project/id/101187647))
 - **NIH (all institutes)** · US · источник финансирования · **VERIFIED**<br>Доля успешных конкурсных заявок на исследовательские проекты в FY2025 снизилась по сравнению с FY2023 по таблице NIH. ([источник](https://report.nih.gov/reportweb/web/displayreport?rId=565))
 
+</details>
+
 ## Рассчитано скриптом
 
 | id · Показатель · Формула | Результат · Статус вводных |
@@ -217,11 +233,17 @@
 
 ## Пробелы в данных
 
+*По статусам: NOT DISCLOSED 2 · UNKNOWN 7 · CLOSED 5 · PARTLY CLOSED 2 · SECONDARY only 1 · UNCONFIRMED 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Утверждение репозитория: Cortical Labs «active negotiations»** (UNCONFIRMED) — Сам TARGET_MARKETS помечает как NOT VERIFIED.
 - **Утверждение репозитория: Koniku «biohybrid neural-silicon systems»** (UNCONFIRMED) — На странице указаны живые нейроны на кремнии как процессоры (процессор запахов); «Does Not Ship Human Cells or Neurons»; сайт сообщает, что скоро появится новый сайт. Частично согласуется; не «gut-brain axis».
 - **Form D Neuralink / оценка от компании** (UNKNOWN) — Оценка только по сообщениям прессы.
 - **FDA IDE и имплантация Paradromics, первичный текст** (CLOSED) — Раунд 3: закрыт R19-P02. Собственная страница новостей Paradromics и релиз от 26 октября 2026 г. открыты в Chrome: IDE в ноябре 2025 г., первая долгосрочная имплантация в июне 2026 г., центры UC Davis / MGB / Michigan. \| Предыдущий результат: SECONDARY only.
 - **Первичный релиз о финансировании Synchron, Precision, Neurable** (PARTLY CLOSED) — Раунд 3: частично закрыт R19-019. Заголовок о Synchron Series D $200M прочитан на synchron.com/news (список новостей компании); текст Business Wire недоступен. Первичные релизы Precision и Neurable не найдены (в пресс-центре Neurable только публикации прессы). Частично закрыт. \| Предыдущий…
+
+<details>
+<summary><b>Ещё 14 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Цены гарнитур Blackrock Neurotech, Kernel, Emotiv, цена Muse 2** (UNKNOWN) — не искалось (страница Emotiv получена, цены в тексте нет)
 - **Текущая цена CL1 / Cloud у Cortical Labs; размер раунда 2026 г.** (UNKNOWN) — на corticallabs.com/cl1 цен нет; в релизе Gobi суммы нет
 - **Цены Neuroplatform у FinalSpark** (CLOSED) — Раунд 2: закрыт . Страница FinalSpark Neuroplatform сообщает 'Contact for pricing' (NOT DISCLOSED); см. строку показателя о цене FinalSpark. \| Результат раунда 1: UNKNOWN.
@@ -236,6 +258,8 @@
 - **Итоги категорий NIH RCDC (исследования сна, пробиотики, нейронауки и др.) по финансовым годам** (UNKNOWN) — Заменено подсчётом фраз в RePORTER и таблицей доли успешных заявок NIH; итоги по категориям остаются открытыми.
 - **Программы Templeton, Wellcome, XPRIZE, NATO DIANA, EBRD/IsDB для Центральной Азии** (PARTLY CLOSED) — В следующем проходе. Более поздние строки R30-111, R30-112, R30-113 фиксируют право на участие в программах Wellcome.
 - **Neuralink, Paradromics, Synchron, Precision, Blackrock, Cortical Labs, Koniku, Neurable, FinalSpark, Interaxon, INBRAIN, ONWARD** (UNKNOWN) — Частные компании; в этом проходе ни реестр, ни отчётность не открывались.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

@@ -48,11 +48,17 @@ The views differ on whether the category works. Mordor Intelligence argues that 
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 51 · SECONDARY 4 · THIRD-PARTY ESTIMATE 17 · PUBLIC BUT OLD 1. The rest is folded below: tap to open.*
+
 - **R1-016** · $28.4 billion · FY2025 · **VERIFIED**<br>Syngenta Group — group sales · company revenue<br>[Syngenta Group](https://www.syngentagroup.com/sites/default/files/2026-03/260331-Syngenta-Group-FYR-Q4-EN_1e822b2f.pdf) — p. 1
 - **R1-017** · $13.7 billion · FY2025 · **VERIFIED**<br>Syngenta Crop Protection — business unit sales · segment revenue<br>[Syngenta Group](https://www.syngentagroup.com/sites/default/files/2026-03/260331-Syngenta-Group-FYR-Q4-EN_1e822b2f.pdf) — p. 3
 - **R1-018** · $4.8 billion · FY2025 · **VERIFIED**<br>Syngenta Seeds — business unit sales · segment revenue<br>[Syngenta Group](https://www.syngentagroup.com/sites/default/files/2026-03/260331-Syngenta-Group-FYR-Q4-EN_1e822b2f.pdf) — p. 3
 - **R1-019** · 21.622 billion euros · FY2025 · **VERIFIED**<br>Bayer Crop Science — division sales · segment revenue<br>[Bayer AG](https://www.bayer.com/media/en-us/bayer-delivers-upgraded-2025-ambition-projects-solid-2026-focused-on-strategic-priorities/) — Financial News Conference press release, section 'Gains in…
 - **R1-020** · €9,587 million · FY2025 · **VERIFIED**<br>BASF Agricultural Solutions — segment sales · segment revenue<br>[BASF SE](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/agricultural-solutions.html) — BASF Report 2025, Segments — Agricultural Solutions
+
+<details>
+<summary><b>Remaining 68 figures</b> — id, value, period, source</summary>
+
 - **R1-021** · 2,026 · FY2025 · **VERIFIED**<br>BASF Agricultural Solutions — Seeds & Traits sales within segment · segment revenue<br>[BASF SE](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/agricultural-solutions.html) — table 'Segment data – Agricultural Solutions'
 - **R1-022** · 2.452 billion euros · FY2024-2025 · **VERIFIED**<br>Limagrain — group sales · company revenue<br>[Limagrain](https://www.limagrain.com/en/news/key-figures-for-limagrain-s-2024-2025-financial-year-and-our-businesses) — news article 'Key figures for Limagrain's 2024-2025…
 - **R1-023** · $17,401 · FY2025 · **VERIFIED**<br>Corteva — total net sales · company revenue<br>[Corteva, Inc. Form 10-K (FY2025)](https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm) — Item 7 MD&A, Results of Operations table, Worldwide row
@@ -122,20 +128,30 @@ The views differ on whether the category works. Mordor Intelligence argues that 
 - **R33-204** · $3.2 billion · 9M 2026 · **VERIFIED**<br>Syngenta Group — EBITDA, first nine months 2026 · other fact<br>[Syngenta Group (9M 2026 results press release, 30 Oct 2026)](https://www.syngentagroup.com/newsroom/2026/syngenta-group-reports-9m-2026-results-higher-profitability) — Press release headline
 - **R33-205** · $17.3 billion · 9M 2026 · **VERIFIED**<br>Syngenta Group — sales, first nine months 2026 · other fact<br>[Syngenta Group (9M 2026 results press release, 30 Oct 2026)](https://www.syngentagroup.com/newsroom/2026/syngenta-group-reports-9m-2026-results-higher-profitability) — Press release headline
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 7 · SECONDARY 3. The rest is folded below: tap to open.*
 
 - **Syngenta Group** · CH/CN · outreach target · **VERIFIED**<br>$28.4B group sales in 2025; biologicals (incl. biostimulants) growing double-digit. ([source](https://www.syngentagroup.com/sites/default/files/2026-03/260331-Syngenta-Group-FYR-Q4-EN_1e822b2f.pdf))
 - **Bayer Crop Science** · DE · outreach target · **SECONDARY**<br>EUR 21.6B division sales in 2025, the largest of the named targets. ([source](https://www.chemeurope.com/en/news/1188215/))
 - **Corteva Agriscience** · US · outreach target · **SECONDARY**<br>Announced on 1 Oct 2025 its intent to separate Seed and Crop Protection into two companies. ([source](https://www.sec.gov/Archives/edgar/data/1755672/000175567226000004/ctva-20251231.htm))
 - **Limagrain** · FR · outreach target · **VERIFIED**<br>Farmer-owned cooperative; calls itself the 4th largest seed company in the world. 'Seed-fund supplier' in TARGET_MARKETS has no basis on the company site. ([source](https://www.limagrain.com/en/news/key-figures-for-limagrain-s-2024-2025-financial-year-and-our-businesses))
 - **BASF Agricultural Solutions** · DE · incumbent · **VERIFIED**<br>EUR 9.6B segment sales in 2025. ([source](https://report.basf.com/2025/en/combined-managements-report/basf-groups-business-year/segments/agricultural-solutions.html))
+
+<details>
+<summary><b>Remaining 5 key players</b> — player, country, role, fact</summary>
+
 - **Bayer Crop Science** · Germany · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Crop Science division sales of EUR 21.622 billion in 2025; group net income negative because of litigation special charges. ([source](https://www.bayer.com/media/en-us/bayer-delivers-upgraded-2025-ambition-projects-solid-2026-focused-on-strategic-priorities/))
 - **Corteva Agriscience** · US · incumbent (named in TARGET_MARKETS) · **SECONDARY**<br>FY2025 Seed net sales of $9,898 million and Crop Protection of $7,503 million (press release mirror). ([source](https://seekingalpha.com/pr/20386889))
 - **Limagrain / Vilmorin & Cie** · France · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Vilmorin & Cie (listed seed arm) FY2024-25 sales of 1,949 million euros; Vegetable Seeds up, Field Seeds down. ([source](https://api.vilmorincie.com/uploads/2024_2025_Annual_results_VCO_EN_5951b9b7f2.pdf))
 - **Corteva, Inc.** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed seed/crop-protection company; bought Stoller and Symborg (biologicals). Latest revenue row in R20 figures: R20-258. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001755672.json))
 - **FMC Corporation** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed crop-protection company; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-268. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0000037785.json))
+
+</details>
 
 ## Derived by script
 
@@ -155,17 +171,25 @@ The views differ on whether the category works. Mordor Intelligence argues that 
 
 ## Data gaps
 
+*By status: UNKNOWN 5 · CLOSED 5 · SECONDARY only 1. The rest is folded below: tap to open.*
+
 - **Global seed market and crop protection market size from ISF / FAO** (UNKNOWN) — Company segment revenues used instead; they are not a market total.
 - **Bayer Crop Science and Corteva segment sales from the primary filing** (CLOSED) — Round 3: closed by R17-001, R17-004. Corteva segments now primary (FY2025 10-K). Bayer part was closed in round 2. \| Earlier result: PARTLY CLOSED. Round 2: partly closed by R10-001. Partly closed: Bayer Crop Science confirmed in the primary press release; Corteva segments remain SECONDARY…
 - **Global biostimulants market from a primary source** (SECONDARY only) — EBIC page relays analyst estimates only
 - **Corteva segment sales from SEC filing (10-K) / investor site** (CLOSED) — Round 3: closed by R17-001, R17-004, R17-007. Corteva segment sales read in the 10-K on sec.gov via Chrome (Seed, Crop Protection, Biologicals, 3 years). \| Earlier result: SECONDARY only. Press-release mirror (Seeking Alpha) used; Corteva Seed and Crop Protection numbers are SECONDARY.
 - **Biostimulants market from EBIC or another association** (CLOSED) — Round 3: closed by R17-097, R17-098. EBIC association page read in Chrome; it quotes agency estimates only (no EBIC own market value; the old EBIC 2013-2016 EUR figures were not on the page). \| Earlier result: UNKNOWN. Three agency/analyst figures recorded (Mordor, GMI, DunhamTrimmer). Grand View…
+
+<details>
+<summary><b>Remaining 6 data gaps</b> — what was sought, result, notes</summary>
+
 - **Regulation (EU) 2019/1009 text from EUR-Lex; number of CE-marked biostimulants** (CLOSED) — Round 3: closed by R10-018 (upgrade). Regulation text read on EUR-Lex itself (Annex IV point 1.3(c) and 3.2(b); Annex I PFC 6 definition). Count of CE-marked biostimulants not found - see R17 gaps. \| Earlier result: SECONDARY only. UK-retained copy of the EU text used (legislation.gov.uk)…
 - **Syngenta quarterly/annual segment re-check; BASF Agricultural Solutions; Bayer Crop Science segment (crop protection vs seeds split)** (UNKNOWN) — Bayer sub-division split (Corn Seed & Traits, Herbicides etc.) is in the annual report tables, not extracted.
 - **Final EPA guidance on plant biostimulants** (CLOSED) — Round 3: closed by R17-096. EPA page read in Chrome: still presented as "Draft Guidance for Plant Regulators and Claims, Including Plant Biostimulants" (page last updated October 26, 2026); no final guidance is linked there. \| Earlier result: UNCONFIRMED. No final version found; Plant Biostimulant…
 - **EU Fertilising Products Regulation (EU) 2019/1009 - Commission page on CE marking / biostimulants** (UNKNOWN) — Search excerpts exist but were not recorded as figures.
 - **Public tender records for bio-inputs and research services; wound-care tenders outside US** (UNKNOWN) — Only USAspending (US federal) searched
 - **Limagrain/Vilmorin, Bayer (group), BASF (group) FY2025 result** (UNKNOWN) — Group results sit in PDFs; Bayer Crop Science and BASF Agricultural Solutions are segments and were skipped by rule.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

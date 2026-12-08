@@ -44,11 +44,17 @@ The views are mixed. GFI says fermentation-derived food production is scaling, b
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 27 · SECONDARY 3 · THIRD-PARTY ESTIMATE 7. The rest is folded below: tap to open.*
+
 - **R2-020** · 3 billion euros turnover · 2024 (key-figures page headed 'LESAFFRE IN 2024'; fiscal year not specified) · **VERIFIED**<br>Lesaffre group — group turnover · company revenue<br>[Lesaffre](https://www.lesaffre.com/wp-content/uploads/2024/10/DPLesaffre_EN_VF.pdf) — p. 6 key figures
 - **R2-021** · 2,105 · 52 weeks ended 2026-09-12 (FY2026) · **VERIFIED**<br>Associated British Foods plc - Ingredients segment (incl. AB Mauri yeast and bakery ingredients) — Ingredients segment revenue · segment revenue<br>[Associated British Foods plc, Annual Results Announcement (year ended 12 September 2026)](https://www.abf.co.uk/content/dam/abf/corporate/Documents/investors/results-and-presentations/2026/abf-annual-results-2026-announcement.pdf) — PDF p. 10, "Segmental summary" (also p. 8 Ingredients…
 - **R2-022** · 238 · 52 weeks ended 2026-09-12 (FY2026) · **VERIFIED**<br>Associated British Foods plc - Ingredients segment — Ingredients segment adjusted operating profit · other fact<br>[Associated British Foods plc, Annual Results Announcement (year ended 12 September 2026)](https://www.abf.co.uk/content/dam/abf/corporate/Documents/investors/results-and-presentations/2026/abf-annual-results-2026-announcement.pdf) — PDF p. 10, "Segmental summary"
 - **R2-023** · 167.29 亿元 · calendar year 2025 · **VERIFIED**<br>Angel Yeast Co., Ltd (SSE 600298) — operating revenue 2025 · company revenue<br>[Angel Yeast Co., Ltd (SSE 600298), via CNINFO statutory disclosure site](https://static.cninfo.com.cn/finalpage/2026-03-31/1225057029.PDF) — 2025 final accounts and 2026 budget report, PDF p. 1, Part…
 - **R2-024** · 较上年增长10%以上 · 2026 plan · **VERIFIED**<br>Angel Yeast Co., Ltd — 2026 revenue plan · growth rate<br>[Angel Yeast Co., Ltd (SSE 600298), via CNINFO statutory disclosure site](https://static.cninfo.com.cn/finalpage/2026-03-31/1225057029.PDF) — 2025 final accounts and 2026 budget report, PDF p. 4…
+
+<details>
+<summary><b>Remaining 32 figures</b> — id, value, period, source</summary>
+
 - **R2-025** · 7% · 2025 · **VERIFIED**<br>Novonesis — organic sales growth 2025 · growth rate<br>[Novonesis A/S](https://media.novonesis.com/Novonesis_Annual_Report_2025.pdf) — Annual Report 2025, PDF p. 47 (Remuneration report summary)
 - **R2-026** · $357 million · 2025 · **THIRD-PARTY ESTIMATE**<br>Good Food Institute - fermentation for alternative proteins — capital raised by fermentation-ecosystem companies in 2025 · investment flow<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/2026-State-of-the-Industry-report-Fermentation-for-meat-seafood-eggs-dairy-and-ingredients.pdf) — p. 6 (executive summary) and p. 15 (Investments)
 - **R2-027** · $5.2 billion · 2016-2025 cumulative · **THIRD-PARTY ESTIMATE**<br>Good Food Institute - fermentation for alternative proteins — cumulative capital invested since 2016 · investment flow<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/2026-State-of-the-Industry-report-Fermentation-for-meat-seafood-eggs-dairy-and-ingredients.pdf) — p. 15 (Investments Overview)
@@ -82,19 +88,29 @@ The views are mixed. GFI says fermentation-derived food production is scaling, b
 - **R35-024** · 305.8 · FY2024 · **VERIFIED**<br>Novonesis — net profit · other fact<br>[Novonesis (Novozymes A/S), Financial summary of 2025 (company PDF), Consolidated statements of income](https://backend.novonesis.com/sites/default/files/document/2026-02/Novonesis_Financial_summary_of_2025_EN.pdf) — PDF p. 1 of 5, Income statement (EUR million)
 - **R35-025** · 816.7 · FY2025 · **VERIFIED**<br>Novonesis — operating profit (EBIT) · other fact<br>[Novonesis (Novozymes A/S), Financial summary of 2025 (company PDF), Consolidated statements of income](https://backend.novonesis.com/sites/default/files/document/2026-02/Novonesis_Financial_summary_of_2025_EN.pdf) — PDF p. 1 of 5, Income statement (EUR million)
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 7 · SECONDARY 1 · UNKNOWN 1. The rest is folded below: tap to open.*
 
 - **Lallemand Inc.** · CA · incumbent · **UNKNOWN**<br>Private yeast and bacteria group; official site returned a Cloudflare challenge, so no current fact verified. ([source](https://www.lallemand.com/about-us/))
 - **Lesaffre** · FR · incumbent · **VERIFIED**<br>Family-owned fermentation group; applications span baking, nutrition, health and industrial biotechnologies; presents itself as distributed in more than 180 countries. ([source](https://www.lesaffre.com/wp-content/uploads/2024/10/DPLesaffre_EN_VF.pdf))
 - **AB Mauri (Associated British Foods)** · GB · incumbent · **VERIFIED**<br>AB Mauri is ABF's yeast and bakery ingredients business; FY2026 profit declined mainly on US demand and weak specialty yeast for alcohol beverages. ([source](https://www.investegate.co.uk/announcement/rns/associated-british-foods--abf/annual-results-announcement-/9854568))
 - **Angel Yeast Co., Ltd** · CN · incumbent · **VERIFIED**<br>Listed Chinese yeast producer (SSE 600298); 2025 revenue and plan in figures file. ([source](https://stockmc.xueqiu.com/202603/600298_20260331_81HA.pdf))
 - **Novonesis** · DK · incumbent · **VERIFIED**<br>Pure biosolutions company (enzymes, microbes) created from Novozymes and Chr. Hansen; 2025 organic growth in figures file. ([source](https://www.inderes.fi/en/releases/novonesis-annual-report-2025))
+
+<details>
+<summary><b>Remaining 4 key players</b> — player, country, role, fact</summary>
+
 - **Good Food Institute (fermentation state-of-the-industry)** · US · funder · **VERIFIED**<br>Non-profit that tracks capital into alternative-protein fermentation; publishes annual state-of-industry report. ([source](https://gfi.org/wp-content/uploads/2026/04/2026-State-of-the-Industry-report-Fermentation-for-meat-seafood-eggs-dairy-and-ingredients.pdf))
 - **Hualong Securities Research** · China · funder · **SECONDARY**<br>Broker whose note gives Angel Yeast 2025 segment revenue (not the filing). ([source](https://pdf.dfcfw.com/pdf/H3_AP202604291821755991_1.pdf))
 - **Ginkgo Bioworks Holdings** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>Listed synthetic-biology platform; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-415. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001830214.json))
 - **Novonesis** · DK · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Bought dsm-firmenich stake in Feed Enzymes Alliance (completed 2025-06-02). See R20-1403. ([source](https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2025/dsm-firmenich-completes-sale-of-its-stake-in-feed-enzymes-alliance-to-novonesis-for-1-5-billion.html))
+
+</details>
 
 ## Derived by script
 
@@ -112,17 +128,25 @@ The views are mixed. GFI says fermentation-derived food production is scaling, b
 
 ## Data gaps
 
+*By status: NOT DISCLOSED 1 · UNKNOWN 5 · CLOSED 2 · NOT DISCLOSED / UNKNOWN 1 · SECONDARY only 2. The rest is folded below: tap to open.*
+
 - **Lallemand revenue** (UNKNOWN) — lallemand.com returned Cloudflare challenge; no filings (private)
 - **Novonesis 2025 net sales in EUR and Food & Health segment revenue** (CLOSED) — Round 3: closed by R17-049, R17-047. Group net sales (4,157.6) and Food & Health net sales (1,867.3) read in the Novonesis Annual Report 2025 PDF (media.novonesis.com) via Chrome. \| Earlier result: UNKNOWN. Organic growth 7% recorded (R2-025). A search excerpt mentions sales of about EUR 4.16…
 - **AB Mauri stand-alone revenue** (NOT DISCLOSED) — Segment includes specialty ingredients (ABFI) as well as AB Mauri.
 - **Lesaffre fiscal year of the 3 billion euros turnover; segment split** (CLOSED) — Round 3: closed by R17-100. Turnover now read on the Lesaffre group page (€ 3,2 billion); fiscal year and segment split still not disclosed there. \| Earlier result: NOT DISCLOSED. 2025 corporate brochure text shows "bn in turnover" without a legible number; a search excerpt of a French business…
 - **Yeast market estimate from Grand View, MarketsandMarkets, Fortune** (SECONDARY only) — Two agency pages were read (Mordor, Persistence); search excerpts suggest MarketsandMarkets and Fortune near USD 6 billion for 2025, not recorded.
+
+<details>
+<summary><b>Remaining 6 data gaps</b> — what was sought, result, notes</summary>
+
 - **Precision-fermentation market size (non-GFI)** (UNKNOWN) — GFI cumulative capital is a different basis from market size.
 - **Angel Yeast annual report 2025 original (SSE / company IR)** (SECONDARY only) — Round-1 R2-023/R2-024 stay SECONDARY.
 - **Lallemand, Lesaffre, AB Mauri stand-alone revenues** (NOT DISCLOSED / UNKNOWN) — Unchanged from round 1.
 - **Precision-fermentation market size from non-GFI source** (UNKNOWN) — not pursued; GFI capital data is a different basis
 - **Angel Yeast 2025 annual report lines** (UNKNOWN) — Only PDF versions (cninfo, angelyeast.com) found; Chrome PDF viewer gives no text
 - **Lallemand revenue/turnover** (UNKNOWN) — lallemand.com showed a bot-check interstitial (left alone); /en/about-us rendered empty
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

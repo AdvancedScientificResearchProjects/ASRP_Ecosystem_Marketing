@@ -48,11 +48,17 @@ The Global Wellness Institute argues the optimistic case, reporting that the wel
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 134 · SECONDARY 1 · THIRD-PARTY ESTIMATE 4 · PUBLIC BUT OLD 1. The rest is folded below: tap to open.*
+
 - **R8-013** · $7.5 trillion · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — global wellness economy, total · market size estimate<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 16 (printed p. 2), Chapter 1
 - **R8-014** · 8.9% · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — wellness economy growth 2024-2025 · growth rate<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 16
 - **R8-015** · $300.7 billion · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — mental wellness sector · market size estimate<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 37, Chapter 4 summary
 - **R8-016** · $120.3 billion · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — mental wellness: "senses, spaces, and sleep" segment · market size estimate<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 38
 - **R8-017** · 11.9% · 2019-2025 CAGR · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — mental wellness: growth 2019-2025 · growth rate<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 13 (Explosive Growth Sectors)
+
+<details>
+<summary><b>Remaining 135 figures</b> — id, value, period, source</summary>
+
 - **R8-018** · $55.9 billion · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — workplace wellness sector · market size estimate<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 152, Chapter 13
 - **R8-019** · $1,232.6b · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — physical activity sector · market size estimate<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 83, Chapter 5
 - **R8-020** · $646.3b · 2025 · **VERIFIED**<br>Global Wellness Institute - Global Wellness Economy Monitor 2026 — traditional & complementary medicine sector · market size estimate<br>[Global Wellness Institute](https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf) — PDF p. 109, Chapter 8
@@ -189,15 +195,23 @@ The Global Wellness Institute argues the optimistic case, reporting that the wel
 - **R33-164** · -23546 · FY2023 · **VERIFIED**<br>Hims & Hers Health, Inc. — net income (loss) · other fact<br>[Hims & Hers Health, Inc. (Form 10-K FY2025, accession 0001773751-26-000022)](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm) — Selected financial data / cash flow statement (USD thousand)
 - **R34-031** · Over 105 million app downloads · as of page read 2026-12-08 · **VERIFIED**<br>Headspace — app downloads (company-stated) · count<br>[Headspace](https://www.headspace.com/about-us) — About Us stats strip
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 11 · UNKNOWN 1. The rest is folded below: tap to open.*
 
 - **Global Wellness Institute** · US · funder · **VERIFIED**<br>Non-profit that publishes the Global Wellness Economy Monitor (2026 edition Nov 2026); the main source for wellness-sector sizing. ([source](https://globalwellnessinstitute.org/industry-research/2026-global-wellness-economy-monitor/))
 - **BCIA (Biofeedback Certification International Alliance)** · US · regulator · **VERIFIED**<br>Certifying body for biofeedback and neurofeedback practitioners; credentials include BCN-L (licensed) and BCN-P (performance, non-licensed). ([source](https://www.bcia.org/))
 - **Myndlift** · IL · challenger · **VERIFIED**<br>Remote neurofeedback app with clinic use: 41,000+ members, 1.6M sessions claimed. ([source](https://www.myndlift.com/))
 - **NeurOptimal (Zengar)** · CA · challenger · **VERIFIED**<br>Dynamical neurofeedback system; positioned as a training tool, not a medical treatment. ([source](https://neuroptimal.com/))
 - **Muse (Interaxon)** · CA · challenger · **VERIFIED**<br>Consumer EEG meditation/sleep headband. ([source](https://choosemuse.com/))
+
+<details>
+<summary><b>Remaining 7 key players</b> — player, country, role, fact</summary>
+
 - **Catapult Sports** · AU · incumbent · **VERIFIED**<br>Listed sports-technology SaaS; FY26 revenue US$140.7M; acquired Perch and IMPECT. ([source](https://drive.google.com/open?id=1kboR2qvjAh_cTVxBjnDCl6i0ky9d_Svx))
 - **WHOOP** · US · incumbent · **UNKNOWN**<br>Wearable: whoop.com returned HTTP 403; no data. ([source](https://www.whoop.com/))
 - **KFF** · US · funder · **VERIFIED**<br>Publishes the annual Employer Health Benefits Survey (2025 edition 22 Oct 2025). ([source](https://www.kff.org/health-costs/2025-employer-health-benefits-survey/))
@@ -205,6 +219,8 @@ The Global Wellness Institute argues the optimistic case, reporting that the wel
 - **Hims & Hers Health** · US · incumbent · **VERIFIED**<br>Listed online health platform, FY2025 revenue $2,347.6m. ([source](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm))
 - **Global Wellness Institute** · US · industry_association · **VERIFIED**<br>Sizes the wellness economy: $10.9 trillion forecast for 2030. ([source](https://globalwellnessinstitute.org/press-room/statistics-and-facts/))
 - **Headspace** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Headspace describes itself as "now part of Sword" and sells to employers and health plans as well as consumers. ([source](https://www.headspace.com/about-us))
+
+</details>
 
 ## Derived by script
 
@@ -225,11 +241,17 @@ The Global Wellness Institute argues the optimistic case, reporting that the wel
 
 ## Data gaps
 
+*By status: NOT DISCLOSED 4 · UNKNOWN 7 · PARTLY CLOSED 1. The rest is folded below: tap to open.*
+
 - **McKinsey Future of Wellness survey; IHRSA/Health & Fitness Association global report; ADTA facts; WHOOP; BrainMaster** (UNKNOWN) — healthandfitness.org URL 404; adta.org TLS error; americandancetherapy.org DNS failure; whoop.com 403; McKinsey/BrainMaster not tried (search budget exhausted).
 - **KFF: share of firms with mental-health/stress programmes** (UNKNOWN) — KFF page text: no such share in first 100k chars; later part not read.
 - **GWI sector figures: dance/movement therapy-specific market** (NOT DISCLOSED) — GWI Physical Activity ($1,232.6b) and Mental Wellness ($300.7b) contain dance/neurofeedback but no isolated figure.
 - **Neurofeedback regulatory/FDA status facts and BCIA founding year** (NOT DISCLOSED) — BCIA page does not state founding year; NeurOptimal page does not state FDA status.
 - **Whoop, Calm, Headspace, Mindvalley revenue** (NOT DISCLOSED) — ZOE (Companies House) and Oura (SEC S-1) are the only private-company revenues read in this pass.
+
+<details>
+<summary><b>Remaining 7 data gaps</b> — what was sought, result, notes</summary>
+
 - **Innovate UK competitions currently open to a UK SME; EIC Accelerator grant eligibility of UK companies; Seedrs/Republic Europe; SEIS UK-establishment condition** (PARTLY CLOSED) — Next pass. R30-110 records that companies established in associated countries are eligible; R29-021 records the UK association. The page sentence on the UK itself could not be opened.
 - **Science Fund success rate and Science Committee competitions for legal entities; Baikonur status** (UNKNOWN) — Competition document read; no success rate printed; Science Committee and Baikonur not opened.
 - **Precedents: Healy World, Apollo Neuro, NeuroSky, Muse, Therabody, Sensate, To'ak (R17 has To'ak prices), Insight Timer revenue (only third-party figures seen), Yakult/Calm** (UNKNOWN) — Insight Timer: TechCrunch says ~$20M 2023 subscription revenue (excerpt only).
@@ -237,6 +259,8 @@ The Global Wellness Institute argues the optimistic case, reporting that the wel
 - **Catapult Group (ASX: CAT) outcome** (UNKNOWN) — Results page lists Appendix 4D/4E, ASX announcements and presentations only as Google Drive PDF links; no extractable text in Chrome.
 - **WHOOP, Myndlift, NeurOptimal (Zengar), Catapult (see gap), BCIA/GWI/KFF (non-companies)** (UNKNOWN) — Not read in this pass.
 - **revenue of Calm, Headspace, Mindvalley (company-stated)** (NOT DISCLOSED) — Private companies; only usage claims on own pages.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

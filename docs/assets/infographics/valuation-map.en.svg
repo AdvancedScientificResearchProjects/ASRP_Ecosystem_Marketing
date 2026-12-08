@@ -4,10 +4,10 @@
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='684' rx='18' fill='url(#bg)'/>
 
-<defs><radialGradient id='g83'><stop offset='0' stop-color='#4ecdc4' stop-opacity='0.13'/><stop offset='1' stop-color='#4ecdc4' stop-opacity='0'/></radialGradient></defs>
-<circle cx='980.0' cy='100.0' r='260.0' fill='url(#g83)' data-decor='1'/>
-<defs><radialGradient id='g84'><stop offset='0' stop-color='#a78bfa' stop-opacity='0.12'/><stop offset='1' stop-color='#a78bfa' stop-opacity='0'/></radialGradient></defs>
-<circle cx='160.0' cy='604.0' r='250.0' fill='url(#g84)' data-decor='1'/>
+<defs><radialGradient id='g1'><stop offset='0' stop-color='#4ecdc4' stop-opacity='0.13'/><stop offset='1' stop-color='#4ecdc4' stop-opacity='0'/></radialGradient></defs>
+<circle cx='980.0' cy='100.0' r='260.0' fill='url(#g1)' data-decor='1'/>
+<defs><radialGradient id='g2'><stop offset='0' stop-color='#a78bfa' stop-opacity='0.12'/><stop offset='1' stop-color='#a78bfa' stop-opacity='0'/></radialGradient></defs>
+<circle cx='160.0' cy='604.0' r='250.0' fill='url(#g2)' data-decor='1'/>
 <g>
 <circle data-decor="1" cx='274.5' cy='620.7' r='1.9' fill='#e6ecff' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='2.8s' begin='1.2s' repeatCount='indefinite'/></circle>
 <circle data-decor="1" cx='37.5' cy='439.1' r='1.9' fill='#a78bfa' opacity='0.55'><animate attributeName='opacity' values='0.55;0.08;0.55' dur='4.0s' begin='3.6s' repeatCount='indefinite'/></circle>
@@ -108,9 +108,9 @@
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Component valuation map v2 — potential, not realized</text>
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Computed rows from live sibling-repository models (2026-12-01); ranged rows from docs/VALUATION.md</text>
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · VALUATION</text>
-<defs><linearGradient id='g85' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#46b8b0'/><stop offset='1' stop-color='#8bded8'/></linearGradient></defs>
+<defs><linearGradient id='g3' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#46b8b0'/><stop offset='1' stop-color='#8bded8'/></linearGradient></defs>
 <rect x='27' y='103' width='372' height='154' rx='12' fill='#4ecdc4' opacity='0.16' filter='url(#glow)'/>
-<rect x='24' y='100' width='372' height='154' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g85)' stroke-width='1.4'/>
+<rect x='24' y='100' width='372' height='154' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g3)' stroke-width='1.4'/>
 <rect x='26' y='102' width='368' height='24.6' rx='10' fill='#ffffff' opacity='0.05'/>
 <rect x='27' y='103' width='366' height='148' rx='10' fill='none' stroke='#4ecdc4' stroke-width='1.4' stroke-dasharray='4 10' opacity='0.75'><animate attributeName='stroke-dashoffset' from='56' to='0' dur='6s' repeatCount='indefinite'/></rect>
 <path d='M24,100 L396,100 L404,92 L32,92 Z' fill='#a6e6e1' opacity='0.85'/>
@@ -120,9 +120,9 @@
 <text x='40' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>P10 $245K · P90 $714K (20k runs)</text>
 <text x='40' y='217' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='800'>Method: COCOMO II AI-calibrated +</text>
 <text x='40' y='235' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='800'>contracts</text>
-<defs><linearGradient id='g86' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#638be5'/><stop offset='1' stop-color='#a1beff'/></linearGradient></defs>
+<defs><linearGradient id='g4' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#638be5'/><stop offset='1' stop-color='#a1beff'/></linearGradient></defs>
 <rect x='417' y='103' width='372' height='154' rx='12' fill='#6f9bff' opacity='0.16' filter='url(#glow)'/>
-<rect x='414' y='100' width='372' height='154' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g86)' stroke-width='1.4'/>
+<rect x='414' y='100' width='372' height='154' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g4)' stroke-width='1.4'/>
 <rect x='416' y='102' width='368' height='24.6' rx='10' fill='#ffffff' opacity='0.05'/>
 <rect x='417' y='103' width='366' height='148' rx='10' fill='none' stroke='#6f9bff' stroke-width='1.4' stroke-dasharray='4 10' opacity='0.75'><animate attributeName='stroke-dashoffset' from='56' to='0' dur='6s' repeatCount='indefinite'/></rect>
 <path d='M414,100 L786,100 L794,92 L422,92 Z' fill='#b7cdff' opacity='0.85'/>
@@ -132,9 +132,9 @@
 <text x='430' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>$1.39M)</text>
 <text x='430' y='213' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Title cured: $0.85M P50</text>
 <text x='430' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#6f9bff' text-anchor='start' font-weight='800'>Method: 11 methods · Monte Carlo 20k</text>
-<defs><linearGradient id='g87' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2ebd89'/><stop offset='1' stop-color='#7be2bc'/></linearGradient></defs>
+<defs><linearGradient id='g5' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2ebd89'/><stop offset='1' stop-color='#7be2bc'/></linearGradient></defs>
 <rect x='807' y='103' width='372' height='154' rx='12' fill='#34d399' opacity='0.16' filter='url(#glow)'/>
-<rect x='804' y='100' width='372' height='154' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g87)' stroke-width='1.4'/>
+<rect x='804' y='100' width='372' height='154' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g5)' stroke-width='1.4'/>
 <rect x='806' y='102' width='368' height='24.6' rx='10' fill='#ffffff' opacity='0.05'/>
 <rect x='807' y='103' width='366' height='148' rx='10' fill='none' stroke='#34d399' stroke-width='1.4' stroke-dasharray='4 10' opacity='0.75'><animate attributeName='stroke-dashoffset' from='56' to='0' dur='6s' repeatCount='indefinite'/></rect>
 <path d='M804,100 L1176,100 L1184,92 L812,92 Z' fill='#99e9cc' opacity='0.85'/>
@@ -143,16 +143,16 @@
 <text x='820' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>UAP knowledge base $20K · brand $2K</text>
 <text x='820' y='198' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>Method: cost + income halves (AION</text>
 <text x='820' y='216' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>§A2)</text>
-<defs><linearGradient id='g88' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
-<rect x='24' y='270' width='372' height='154' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g88)' stroke-width='1.4'/>
+<defs><linearGradient id='g6' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
+<rect x='24' y='270' width='372' height='154' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g6)' stroke-width='1.4'/>
 <rect x='26' y='272' width='368' height='24.6' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M24,270 L396,270 L404,262 L32,262 Z' fill='#ffe7ad' opacity='0.85'/>
 <text x='40' y='300' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>IP portfolio (6 KZ + PCT + US ©)</text>
 <text x='40' y='326' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>At cost: $30–100K (grants: none yet)</text>
 <text x='40' y='345' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Post-grant $100K–1M+ — speculative</text>
 <text x='40' y='368' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='800'>Method: cost-based + real options</text>
-<defs><linearGradient id='g89' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5954e'/><stop offset='1' stop-color='#ffc591'/></linearGradient></defs>
-<rect x='414' y='270' width='372' height='154' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g89)' stroke-width='1.4'/>
+<defs><linearGradient id='g7' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5954e'/><stop offset='1' stop-color='#ffc591'/></linearGradient></defs>
+<rect x='414' y='270' width='372' height='154' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g7)' stroke-width='1.4'/>
 <rect x='416' y='272' width='368' height='24.6' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M414,270 L786,270 L794,262 L422,262 Z' fill='#ffd2ab' opacity='0.85'/>
 <text x='430' y='300' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Research programs (plasma, agri, yeast)</text>
@@ -160,8 +160,8 @@
 <text x='430' y='345' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>AAWSAP ~$10M/2yr is a program COST</text>
 <text x='430' y='364' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>analogy</text>
 <text x='430' y='387' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='start' font-weight='800'>Method: funding-ceiling analogy</text>
-<defs><linearGradient id='g90' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#967de1'/><stop offset='1' stop-color='#c5b3fb'/></linearGradient></defs>
-<rect x='804' y='270' width='372' height='154' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g90)' stroke-width='1.4'/>
+<defs><linearGradient id='g8' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#967de1'/><stop offset='1' stop-color='#c5b3fb'/></linearGradient></defs>
+<rect x='804' y='270' width='372' height='154' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g8)' stroke-width='1.4'/>
 <rect x='806' y='272' width='368' height='24.6' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M804,270 L1176,270 L1184,262 L812,262 Z' fill='#d3c5fc' opacity='0.85'/>
 <text x='820' y='300' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>UAP / defense-adjacent R&amp;D</text>
@@ -170,16 +170,16 @@
 <text x='820' y='364' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>revenue over program years, not equity</text>
 <text x='820' y='383' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>value</text>
 <text x='820' y='406' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#a78bfa' text-anchor='start' font-weight='800'>Method: program-cost comparables</text>
-<defs><linearGradient id='g91' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
-<rect x='24' y='440' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g91)' stroke-width='1.4'/>
+<defs><linearGradient id='g9' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
+<rect x='24' y='440' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g9)' stroke-width='1.4'/>
 <rect x='26' y='442' width='368' height='24.3' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M24,440 L396,440 L404,432 L32,432 Z' fill='#ffe7ad' opacity='0.85'/>
 <text x='40' y='470' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Education &amp; audience</text>
 <text x='40' y='496' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>$0–250K audience asset (mid $125K)</text>
 <text x='40' y='515' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>media revenue NOT VERIFIED</text>
 <text x='40' y='538' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='800'>Method: scorecard audience factor</text>
-<defs><linearGradient id='g92' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2ebd89'/><stop offset='1' stop-color='#7be2bc'/></linearGradient></defs>
-<rect x='414' y='440' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g92)' stroke-width='1.4'/>
+<defs><linearGradient id='g10' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2ebd89'/><stop offset='1' stop-color='#7be2bc'/></linearGradient></defs>
+<rect x='414' y='440' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g10)' stroke-width='1.4'/>
 <rect x='416' y='442' width='368' height='24.3' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M414,440 L786,440 L794,432 L422,432 Z' fill='#99e9cc' opacity='0.85'/>
 <text x='430' y='470' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Patron traction</text>
@@ -187,8 +187,8 @@
 <text x='430' y='515' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>repo-summed)</text>
 <text x='430' y='534' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>counted at 0.5–1× as validation only</text>
 <text x='430' y='557' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>Method: traction multiplier</text>
-<defs><linearGradient id='g93' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5954e'/><stop offset='1' stop-color='#ffc591'/></linearGradient></defs>
-<rect x='804' y='440' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g93)' stroke-width='1.4'/>
+<defs><linearGradient id='g11' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5954e'/><stop offset='1' stop-color='#ffc591'/></linearGradient></defs>
+<rect x='804' y='440' width='372' height='152' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g11)' stroke-width='1.4'/>
 <rect x='806' y='442' width='368' height='24.3' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M804,440 L1176,440 L1184,432 L812,432 Z' fill='#ffd2ab' opacity='0.85'/>
 <text x='820' y='470' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Commerce platforms · GFS</text>

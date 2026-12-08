@@ -783,7 +783,7 @@ def fig_defense(lang):
     pts = []
     for rid in ("R6-001", "R6-002", "R6-003", "R6-004", "R6-005", "R6-006", "R11-005", "R11-006", "R11-007", "R11-008", "R11-013"):
         r = g(rid)
-        pts.append(dict(id=rid, kind="src", m=float(r["value"]) * to_m[r["unit"]], label=r["entity"], txt=fmt_row(r, lang),
+        pts.append(dict(id=rid, kind="src", m=float(r["value"]) * to_m[r["unit"]], label=gm.ent_ru(r["entity"], lang), txt=fmt_row(r, lang),
                         sub=metric_period(rid, r, lang), st=r["status"]))
     d29, c17 = g("D29"), g("C17")
     pts.append(dict(id="D29", kind="sum", m=float(d29["value"]) * to_m[d29["unit"]], label=T("AAWSAP, sum of two fiscal years", "AAWSAP, сумма двух финансовых лет"),

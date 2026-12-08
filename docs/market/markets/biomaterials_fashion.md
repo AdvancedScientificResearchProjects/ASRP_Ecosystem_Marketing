@@ -43,11 +43,17 @@ Positions in the registers lean sceptical. The only optimistic statement is Myco
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 19 · SECONDARY 4 · THIRD-PARTY ESTIMATE 8. The rest is folded below: tap to open.*
+
 - **R9-026** · €364 billion · 2024 · **THIRD-PARTY ESTIMATE**<br>Bain & Company / Altagamma — Personal luxury goods market · market size estimate<br>[Bain & Company](https://www.bain.com/insights/finding-a-new-longevity-for-luxury/) — study summary
 - **R9-027** · €358 billion · 2025 (forecast) · **THIRD-PARTY ESTIMATE**<br>Bain & Company / Altagamma — Personal luxury goods market forecast · forecast<br>[Bain & Company](https://www.bain.com/insights/finding-a-new-longevity-for-luxury/) — study summary
 - **R9-028** · €1.44 trillion · 2025 · **THIRD-PARTY ESTIMATE**<br>Bain & Company / Altagamma — Overall luxury spending incl. experiences · market size estimate<br>[Bain & Company](https://www.bain.com/insights/finding-a-new-longevity-for-luxury/) — study summary
 - **R9-029** · €80.8 billion · FY2025 · **VERIFIED**<br>LVMH — Group revenue · company revenue<br>[LVMH](https://www.lvmh.com/en/publications/solid-performance-in-a-disrupted-global-economic-and-geopolitical-environment) — results press release headline
 - **R9-030** · 37 770 · FY2025 · **VERIFIED**<br>LVMH — Fashion & Leather Goods segment revenue · segment revenue<br>[LVMH](https://www.lvmh.com/en/publications/solid-performance-in-a-disrupted-global-economic-and-geopolitical-environment) — revenue by business group table
+
+<details>
+<summary><b>Remaining 26 figures</b> — id, value, period, source</summary>
+
 - **R9-031** · 132 million tonnes · 2024 · **VERIFIED**<br>Textile Exchange — Global fibre production · production<br>[Textile Exchange](https://textileexchange.org/app/uploads/2025/09/Materials-Market-Report-2025.pdf) — Materials Market Report 2025, PDF p. 5 'The global fiber…
 - **R9-032** · 59% · 2024 · **VERIFIED**<br>Textile Exchange — Polyester share of global fibre production · share<br>[Textile Exchange](https://textileexchange.org/app/uploads/2025/09/Materials-Market-Report-2025.pdf) — Materials Market Report 2025, PDF p. 5 (Polyester); p. 11
 - **R9-033** · 19% · 2023/24 (cotton season) · **VERIFIED**<br>Textile Exchange — Cotton share of global fibre production · share<br>[Textile Exchange](https://textileexchange.org/app/uploads/2025/09/Materials-Market-Report-2025.pdf) — Materials Market Report 2025, PDF p. 5 (Cotton) and p. 11
@@ -75,6 +81,8 @@ Positions in the registers lean sceptical. The only optimistic statement is Myco
 - **R35-030** · 12550 · FY2024 · **VERIFIED**<br>LVMH — net profit (Group share) · other fact<br>[LVMH Moët Hennessy Louis Vuitton (press release 2026-01-27, 2025 annual results)](https://www.lvmh.com/en/publications/solid-performance-in-a-disrupted-global-economic-and-geopolitical-environment) — Financial highlights table
 - **R35-031** · 80807 · FY2025 · **VERIFIED**<br>LVMH — revenue · company revenue<br>[LVMH Moët Hennessy Louis Vuitton (press release 2026-01-27, 2025 annual results)](https://www.lvmh.com/en/publications/solid-performance-in-a-disrupted-global-economic-and-geopolitical-environment) — Financial highlights table
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
@@ -98,17 +106,25 @@ Positions in the registers lean sceptical. The only optimistic statement is Myco
 
 ## Data gaps
 
+*By status: UNKNOWN 6 · CLOSED 1 · SECONDARY only 3 · UNCONFIRMED 1. The rest is folded below: tap to open.*
+
 - **Material Innovation Initiative State of the Industry (investment by year, company count)** (UNKNOWN) — materialinnovation.org/reports page lists reports without State of the Industry numbers; Yahoo podcast page had only a Net Zero Insights Q1 2025 figure; statista/search excerpts not opened
 - **Textile Exchange Materials Market Report from publisher** (CLOSED) — Round 3: closed by R17-106, R17-107, R17-108, R17-109. Textile Exchange Materials Market Report 2025/2026 publisher pages opened in Chrome: fibre production 125/132/139 million tonnes (2023-2025). \| Earlier result: SECONDARY only.
 - **Bolt Threads (Mylo paused 2023; later SPAC/delisting), Modern Meadow, Ecovative, Spiber, Polybion, VitroLabs, Natural Fiber Welding funding and status; Hermes-MycoWorks; Kering; Stella McCartney** (UNKNOWN) — Do not use excerpt numbers.
 - **Hermes and Kering annual report segment revenues; EU ESPR/textile strategy facts; medical textiles 2022/2024 base values** (UNKNOWN) — hermes.com 403; Kering/ESPR not searched
 - **Material Innovation Initiative State of the Industry (investment by year, company count) from MII itself** (SECONDARY only) — Press summaries describe next-gen materials funding for 2023 as above $500 million; not recorded because no page read.
+
+<details>
+<summary><b>Remaining 6 data gaps</b> — what was sought, result, notes</summary>
+
 - **Modern Meadow, Spiber, Ecovative, Natural Fiber Welding current funding and status from own releases or filings** (UNKNOWN) — Search excerpts only: CB Insights listing, PRWeb 2022 Series B for NFW, an undated Yahoo/WWD item on Ecovative; none opened as text
 - **MycoWorks closure from the company's own letter; Renewcell press release on company site** (SECONDARY only) — MycoWorks letter seen only through just-style and Mycostories; Renewcell release read from the Inderes distribution copy
 - **Textile Exchange report PDF from textileexchange.org** (SECONDARY only) — Two secondary pages now carry 132 million tonnes.
 - **Kering / Hermes annual-report segment revenue and brand commitments to bio-materials (2025-26)** (UNKNOWN) — Search returned 2020-22 items only (Mylo consortium, Hermes-MycoWorks bag)
 - **Bolt Projects FY2022 XBRL rows** (UNCONFIRMED) — Treat Bolt Projects rows dated FY2022 as the shell company; FY2023 and FY2024 post-merger statements are the operating company's (merger closed 2024-08-13 per 10-K excerpt).
 - **Renewcell annual report / bankruptcy notice** (UNKNOWN) — Left alone.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

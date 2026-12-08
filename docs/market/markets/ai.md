@@ -43,11 +43,17 @@ Stanford HAI argues that adoption is spreading faster than for earlier technolog
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 50 · SECONDARY 2 · THIRD-PARTY ESTIMATE 13. The rest is folded below: tap to open.*
+
 - **R5-045** · $581.7 billion · 2025 · **VERIFIED**<br>Stanford HAI AI Index 2026 — global corporate AI investment 2025 · investment flow<br>[Stanford HAI](https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report) — "The AI Investment Surge"
 - **R5-046** · $344.7 billion · 2025 · **VERIFIED**<br>Stanford HAI AI Index 2026 — global private AI investment 2025 · investment flow<br>[Stanford HAI](https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report) — "The AI Investment Surge"
 - **R5-047** · $285.9 billion · 2025 · **VERIFIED**<br>Stanford HAI AI Index 2026 — US private AI investment 2025 · investment flow<br>[Stanford HAI](https://hai.stanford.edu/news/inside-the-ai-index-12-takeaways-from-the-2026-report) — "The AI Investment Surge"
 - **R5-048** · more than 200% · 2025 vs 2024 · **VERIFIED**<br>Stanford HAI AI Index 2026 — generative AI growth in private funding · growth rate<br>[Stanford HAI](https://hai.stanford.edu/ai-index/2026-ai-index-report/economy) — Economy chapter, top takeaways
 - **R5-049** · $1.3 trillion · 2029 · **THIRD-PARTY ESTIMATE**<br>IDC / worldwide AI IT spending — AI IT spending forecast 2029 · forecast<br>[IDC](https://www.idc.com/resource-center/press-releases/agentic-ai-to-dominate-it-budget-expansion-over-next-five-years-exceeding-26-of-worldwide-it-spending-and-1-3-trillion-in-2029-according-to-idc/) — press release lead
+
+<details>
+<summary><b>Remaining 60 figures</b> — id, value, period, source</summary>
+
 - **R5-050** · 31.9% · 2025-2029 · **THIRD-PARTY ESTIMATE**<br>IDC / worldwide AI IT spending — AI IT spending growth 2025-2029 · growth rate<br>[IDC](https://www.idc.com/resource-center/press-releases/agentic-ai-to-dominate-it-budget-expansion-over-next-five-years-exceeding-26-of-worldwide-it-spending-and-1-3-trillion-in-2029-according-to-idc/) — press release lead
 - **R5-051** · $2.52 trillion · 2026 · **SECONDARY**<br>Gartner / worldwide AI spending — AI spending 2026 forecast (Jan 2026 edition) · forecast<br>[Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-1-15-gartner-says-worldwide-ai-spending-will-total-2-point-5-trillion-dollars-in-2026) — press release 2026-01-15
 - **R14-049** · $2 / MTok input, $10 / MTok output · current (retrieved 2026-12-08) · **VERIFIED**<br>Anthropic API price page — Claude Sonnet 5.5 base price input / output per million tokens · price<br>[Anthropic](https://platform.claude.com/docs/en/about-claude/pricing) — "Model pricing" table
@@ -109,6 +115,8 @@ Stanford HAI argues that adoption is spreading faster than for earlier technolog
 - **R31-043** · $211 billion · 2025 · **THIRD-PARTY ESTIMATE**<br>Crunchbase — venture funding to AI sector, global · investment flow<br>[Crunchbase News](https://news.crunchbase.com/venture/funding-data-third-largest-year-2025/) — Global Venture Funding In 2025 Surged...
 - **R35-021** · 13 · announced 2025-09-02 · **VERIFIED**<br>Anthropic, PBC — Series F funding raised · other fact<br>[Anthropic (own news post)](https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation) — news post, first paragraph
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
@@ -132,17 +140,25 @@ Stanford HAI argues that adoption is spreading faster than for earlier technolog
 
 ## Data gaps
 
+*By status: UNKNOWN 6 · SECONDARY only 5. The rest is folded below: tap to open.*
+
 - **Gartner AI spending primary page** (SECONDARY only) — gartner.com 403
 - **OpenAI / Google token price pages** (UNKNOWN) — Only Anthropic price page read.
 - **McKinsey State of AI adoption figures** (SECONDARY only) — Stanford AI Index used instead.
 - **NSF award search aggregate totals by keyword** (UNKNOWN) — api.nsf.gov returns up to 25 awards per page without a total count; only example awards recorded
 - **DSA application date for small platforms** (UNKNOWN) — Only the 'lighter requirements for micro and small companies' sentence is recorded.
+
+<details>
+<summary><b>Remaining 6 data gaps</b> — what was sought, result, notes</summary>
+
 - **Official text of Russian Law 150-FZ and Russian online-education licensing amendments** (SECONDARY only) — No official pravo.gov.ru text opened; no 2027 Russian online-education milestone established.
 - **Kickstarter / crowdfunding industry totals by year** (UNKNOWN) — JS-rendered; not recorded.
 - **Defense-tech venture totals by year from originator (PitchBook)** (SECONDARY only) — Press-reported figures not recorded.
 - **USDA FSIS cultivated-meat labelling final rule status** (UNKNOWN) — Official FSIS/Unified Agenda page not opened; no milestone recorded.
 - **GFI cultivated meat 2021-2023 yearly investment series** (UNKNOWN) — Earlier years sit in prior GFI reports not opened.
 - **market-size (revenue) estimate from official stats; Gartner primary** (SECONDARY only) — Stanford numbers are investment, not market revenue.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

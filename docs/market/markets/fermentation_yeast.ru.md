@@ -44,11 +44,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 27 · SECONDARY 3 · THIRD-PARTY ESTIMATE 7. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R2-020** · 3 млрд евро turnover · 2024 (страница ключевых показателей с заголовком 'LESAFFRE IN 2024'; финансовый год не указан) · **VERIFIED**<br>Lesaffre group — оборот группы · выручка компании<br>[Lesaffre](https://www.lesaffre.com/wp-content/uploads/2024/10/DPLesaffre_EN_VF.pdf) — p. 6 key figures
 - **R2-021** · 2,105 · 52 нед., закончившиеся 2026-09-12 (FY2026) · **VERIFIED**<br>Associated British Foods plc - Ingredients segment (incl. AB Mauri yeast and bakery ingredients) — выручка сегмента Ingredients · выручка сегмента<br>[Associated British Foods plc, Annual Results Announcement (year ended 12 September 2026)](https://www.abf.co.uk/content/dam/abf/corporate/Documents/investors/results-and-presentations/2026/abf-annual-results-2026-announcement.pdf) — PDF p. 10, "Segmental summary" (also p. 8 Ingredients…
 - **R2-022** · 238 · 52 нед., закончившиеся 2026-09-12 (FY2026) · **VERIFIED**<br>Associated British Foods plc - Ingredients segment — скорректированная операционная прибыль сегмента Ingredients · прочий факт<br>[Associated British Foods plc, Annual Results Announcement (year ended 12 September 2026)](https://www.abf.co.uk/content/dam/abf/corporate/Documents/investors/results-and-presentations/2026/abf-annual-results-2026-announcement.pdf) — PDF p. 10, "Segmental summary"
 - **R2-023** · 167.29 亿元 · календарный 2025 год · **VERIFIED**<br>Angel Yeast Co., Ltd (SSE 600298) — операционная выручка, 2025 · выручка компании<br>[Angel Yeast Co., Ltd (SSE 600298), via CNINFO statutory disclosure site](https://static.cninfo.com.cn/finalpage/2026-03-31/1225057029.PDF) — 2025 final accounts and 2026 budget report, PDF p. 1, Part…
 - **R2-024** · 较上年增长10%以上 · план 2026 · **VERIFIED**<br>Angel Yeast Co., Ltd — план по выручке на 2026 · темп роста<br>[Angel Yeast Co., Ltd (SSE 600298), via CNINFO statutory disclosure site](https://static.cninfo.com.cn/finalpage/2026-03-31/1225057029.PDF) — 2025 final accounts and 2026 budget report, PDF p. 4…
+
+<details>
+<summary><b>Ещё 32 цифры</b> — id, значение, период, источник</summary>
+
 - **R2-025** · 7% · 2025 · **VERIFIED**<br>Novonesis — органический рост продаж, 2025 · темп роста<br>[Novonesis A/S](https://media.novonesis.com/Novonesis_Annual_Report_2025.pdf) — Annual Report 2025, PDF p. 47 (Remuneration report summary)
 - **R2-026** · $357 млн · 2025 · **THIRD-PARTY ESTIMATE**<br>Good Food Institute - fermentation for alternative proteins — капитал, привлечённый компаниями экосистемы ферментации в 2025 году · поток инвестиций<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/2026-State-of-the-Industry-report-Fermentation-for-meat-seafood-eggs-dairy-and-ingredients.pdf) — p. 6 (executive summary) and p. 15 (Investments)
 - **R2-027** · $5.2 млрд · 2016-2025 нарастающим итогом · **THIRD-PARTY ESTIMATE**<br>Good Food Institute - fermentation for alternative proteins — совокупный капитал, вложенный с 2016 года · поток инвестиций<br>[Good Food Institute](https://gfi.org/wp-content/uploads/2026/04/2026-State-of-the-Industry-report-Fermentation-for-meat-seafood-eggs-dairy-and-ingredients.pdf) — p. 15 (Investments Overview)
@@ -82,19 +88,29 @@
 - **R35-024** · 305.8 · FY2024 · **VERIFIED**<br>Novonesis — чистая прибыль · прочий факт<br>[Novonesis (Novozymes A/S), Financial summary of 2025 (company PDF), Consolidated statements of income](https://backend.novonesis.com/sites/default/files/document/2026-02/Novonesis_Financial_summary_of_2025_EN.pdf) — PDF p. 1 of 5, Income statement (EUR million)
 - **R35-025** · 816.7 · FY2025 · **VERIFIED**<br>Novonesis — операционная прибыль (EBIT) · прочий факт<br>[Novonesis (Novozymes A/S), Financial summary of 2025 (company PDF), Consolidated statements of income](https://backend.novonesis.com/sites/default/files/document/2026-02/Novonesis_Financial_summary_of_2025_EN.pdf) — PDF p. 1 of 5, Income statement (EUR million)
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 7 · SECONDARY 1 · UNKNOWN 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Lallemand Inc.** · CA · лидер рынка · **UNKNOWN**<br>Частная группа по дрожжам и бактериям; официальный сайт вернул проверку Cloudflare, поэтому актуальных фактов не подтверждено. ([источник](https://www.lallemand.com/about-us/))
 - **Lesaffre** · FR · лидер рынка · **VERIFIED**<br>Семейная группа по ферментации; применения охватывают хлебопечение, питание, здоровье и промышленные биотехнологии; заявляет о поставках в более чем 180 стран. ([источник](https://www.lesaffre.com/wp-content/uploads/2024/10/DPLesaffre_EN_VF.pdf))
 - **AB Mauri (Associated British Foods)** · GB · лидер рынка · **VERIFIED**<br>AB Mauri - бизнес ABF по дрожжам и ингредиентам для хлебопечения; прибыль за FY2026 снизилась главным образом из-за спроса в США и слабого спроса на специальные дрожжи для алкогольных напитков. ([источник](https://www.investegate.co.uk/announcement/rns/associated-british-foods--abf/annual-results-announcement-/9854568))
 - **Angel Yeast Co., Ltd** · CN · лидер рынка · **VERIFIED**<br>Листингованный китайский производитель дрожжей (SSE 600298); выручка за 2025 г. и план - в файле показателей. ([источник](https://stockmc.xueqiu.com/202603/600298_20260331_81HA.pdf))
 - **Novonesis** · DK · лидер рынка · **VERIFIED**<br>Чистая компания биорешений (ферменты, микроорганизмы), созданная из Novozymes и Chr. Hansen; органический рост за 2025 г. - в файле показателей. ([источник](https://www.inderes.fi/en/releases/novonesis-annual-report-2025))
+
+<details>
+<summary><b>Ещё 4 игрока</b> — игрок, страна, роль, факт</summary>
+
 - **Good Food Institute (fermentation state-of-the-industry)** · US · источник финансирования · **VERIFIED**<br>Некоммерческая организация, отслеживающая капитал, вложенный в ферментацию альтернативных белков; публикует ежегодный отчёт о состоянии отрасли. ([источник](https://gfi.org/wp-content/uploads/2026/04/2026-State-of-the-Industry-report-Fermentation-for-meat-seafood-eggs-dairy-and-ingredients.pdf))
 - **Hualong Securities Research** · China · источник финансирования · **SECONDARY**<br>Брокер, чья заметка даёт выручку сегментов Angel Yeast за 2025 г. (не отчётность). ([источник](https://pdf.dfcfw.com/pdf/H3_AP202604291821755991_1.pdf))
 - **Ginkgo Bioworks Holdings** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная платформа синтетической биологии; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-415. ([источник](https://data.sec.gov/api/xbrl/companyfacts/CIK0001830214.json))
 - **Novonesis** · DK · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Купила долю dsm-firmenich в Feed Enzymes Alliance (завершено 2025-06-02). См. R20-1403. ([источник](https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2025/dsm-firmenich-completes-sale-of-its-stake-in-feed-enzymes-alliance-to-novonesis-for-1-5-billion.html))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -112,17 +128,25 @@
 
 ## Пробелы в данных
 
+*По статусам: NOT DISCLOSED 1 · UNKNOWN 5 · CLOSED 2 · NOT DISCLOSED / UNKNOWN 1 · SECONDARY only 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Выручка Lallemand** (UNKNOWN) — lallemand.com вернул проверку Cloudflare; отчётности нет (частная компания)
 - **Чистые продажи Novonesis за 2025 г. в EUR и выручка сегмента Food & Health** (CLOSED) — Раунд 3: закрыт R17-049, R17-047. Чистые продажи группы (4,157.6) и Food & Health (1,867.3) прочитаны в PDF Annual Report 2025 Novonesis (media.novonesis.com) через Chrome. \| Предыдущий результат: UNKNOWN. Зафиксирован органический рост 7% (R2-025). В выдержке из поиска упомянуты продажи около EUR…
 - **Самостоятельная выручка AB Mauri** (NOT DISCLOSED) — Сегмент включает специальные ингредиенты (ABFI) наряду с AB Mauri.
 - **Финансовый год оборота в 3 billion euros у Lesaffre; разбивка по сегментам** (CLOSED) — Раунд 3: закрыт R17-100. Оборот теперь прочитан на странице группы Lesaffre (€ 3,2 billion); финансовый год и разбивка по сегментам там по-прежнему не раскрыты. \| Предыдущий результат: NOT DISCLOSED. В тексте корпоративной брошюры 2025 г. значится «bn in turnover» без читаемого числа; выдержка из…
 - **Оценка рынка дрожжей от Grand View, MarketsandMarkets, Fortune** (SECONDARY only) — Прочитаны две страницы агентств (Mordor, Persistence); выдержки из поиска указывают, что MarketsandMarkets и Fortune дают около USD 6 billion на 2025 г., не зафиксировано.
+
+<details>
+<summary><b>Ещё 6 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Размер рынка прецизионной ферментации (не GFI)** (UNKNOWN) — Накопленный капитал по GFI - иная база, чем размер рынка.
 - **Оригинал годового отчёта Angel Yeast за 2025 г. (SSE / IR компании)** (SECONDARY only) — R2-023/R2-024 из раунда 1 остаются SECONDARY.
 - **Самостоятельная выручка Lallemand, Lesaffre, AB Mauri** (NOT DISCLOSED / UNKNOWN) — Без изменений с раунда 1.
 - **Размер рынка точной ферментации из источника, не связанного с GFI** (UNKNOWN) — не прорабатывалось; данные GFI о капитале имеют другую основу
 - **Статьи годового отчёта Angel Yeast за 2025 г.** (UNKNOWN) — Найдены только PDF-версии (cninfo, angelyeast.com); просмотрщик PDF в Chrome не даёт текста
 - **Выручка/оборот Lallemand** (UNKNOWN) — lallemand.com показал промежуточную страницу проверки на бота (обходить не стали); /en/about-us отобразилась пустой
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 

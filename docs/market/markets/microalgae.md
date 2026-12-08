@@ -48,11 +48,17 @@ Views are thin. The European Commission argues that adding algae species to the 
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 47 · SECONDARY 6 · THIRD-PARTY ESTIMATE 9 · PUBLIC BUT OLD 1. The rest is folded below: tap to open.*
+
 - **R2-001** · $ 24,215 · fiscal year ended 2025-03-31 · **VERIFIED**<br>Cyanotech Corporation — net sales, total (all products + contract extraction) · company revenue<br>[Cyanotech Corporation (SEC)](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm) — Note on disaggregation of revenue (filing p. 45)
 - **R2-002** · $ 13,145 · fiscal year ended 2025-03-31 · **VERIFIED**<br>Cyanotech Corporation — net sales, astaxanthin packaged · segment revenue<br>[Cyanotech Corporation (SEC)](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm) — Note on disaggregation of revenue (filing p. 45)
 - **R2-003** · 5,223 · fiscal year ended 2025-03-31 · **VERIFIED**<br>Cyanotech Corporation — net sales, spirulina packaged · segment revenue<br>[Cyanotech Corporation (SEC)](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm) — Note on disaggregation of revenue (filing p. 45)
 - **R2-004** · 2,593 · fiscal year ended 2025-03-31 · **VERIFIED**<br>Cyanotech Corporation — net sales, astaxanthin bulk · segment revenue<br>[Cyanotech Corporation (SEC)](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm) — Note on disaggregation of revenue (filing p. 45)
 - **R2-005** · 2,405 · fiscal year ended 2025-03-31 · **VERIFIED**<br>Cyanotech Corporation — net sales, spirulina bulk · segment revenue<br>[Cyanotech Corporation (SEC)](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm) — Note on disaggregation of revenue (filing p. 45)
+
+<details>
+<summary><b>Remaining 58 figures</b> — id, value, period, source</summary>
+
 - **R2-006** · 21% · fiscal year ended 2025-03-31 · **VERIFIED**<br>Cyanotech Corporation — share of net sales made outside the United States · share<br>[Cyanotech Corporation (SEC)](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm) — Item 1 / MD&A
 - **R2-007** · approximately 64 000 tonnes · 2020 · **VERIFIED**<br>FAO / world microalgae cultivation — global recorded microalgae cultivation · production<br>[FAO Sub-Committee on Aquaculture (COFI:AQ/XII/2023/5)](https://www.fao.org/3/cc5728en/cc5728en.pdf) — p. 3, para 9
 - **R2-008** · less than 0.2 percent · 2020 · **VERIFIED**<br>FAO / world algae cultivation — recorded microalgae as share of global algae cultivation tonnage · share<br>[FAO Sub-Committee on Aquaculture (COFI:AQ/XII/2023/5)](https://www.fao.org/3/cc5728en/cc5728en.pdf) — p. 2, para 5
@@ -112,21 +118,31 @@ Views are thin. The European Commission argues that adding algae species to the 
 - **R35-002** · -2352 · six months ended 2024-09-30 · **VERIFIED**<br>Cyanotech Corporation — net income (loss) · other fact<br>[Cyanotech Corporation (Form 10-Q for the quarter ended 2025-09-30, accession 0001437749-25-034093)](https://www.sec.gov/Archives/edgar/data/768408/000143774925034093/cyan20250930_10q.htm) — MD&A / results table
 - **R35-003** · 12797 · six months ended 2025-09-30 · **VERIFIED**<br>Cyanotech Corporation — net sales · company revenue<br>[Cyanotech Corporation (Form 10-Q for the quarter ended 2025-09-30, accession 0001437749-25-034093)](https://www.sec.gov/Archives/edgar/data/768408/000143774925034093/cyan20250930_10q.htm) — MD&A / results table
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 11. The rest is folded below: tap to open.*
 
 - **Cyanotech Corporation** · US · outreach target · **VERIFIED**<br>Operating in Hawaii; proposed a 400-for-1 reverse split in a Schedule 13E-3 going-private transaction (Jan 2026) and filed Form 15 on 2026-02-13, so it no longer files 10-K/10-Q with the SEC. ([source](https://www.sec.gov/Archives/edgar/data/768408/000094787126000021/ss5794632_sc13e3.htm))
 - **Parry Nutraceuticals (Murugappa Group, India)** · IN · incumbent · **VERIFIED**<br>Named by Cyanotech as a direct spirulina competitor, together with Earthrise and farms in China. ([source](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm))
 - **AlgaTechnologies (Algatech), Kibbutz Ketura, Israel** · IL · outreach target · **VERIFIED**<br>Owned by Solabia Group since May 2019 (80% stake per Globes; 20% remainder not identified in the page text) - repository entry as an independent target is outdated; Algatech sells the AstaPure astaxanthin brand and microalgae ingredients. ([source](https://en.globes.co.il/en/article-1001286782))
 - **DIC Corporation / Earthrise Nutritionals, LLC** · JP / US · outreach target · **VERIFIED**<br>Earthrise has been a wholly owned subsidiary of DIC since 2005; DIC says the DIC Group is the world's largest spirulina producer and that Earthrise operates the world's largest spirulina farm (company claim, no independent confirmation found). ([source](https://www.earthrise.com/history))
 - **Cyanotech Corporation** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Completed a going-private reverse/forward split on 2026-02-09 and filed Form 15 on 2026-02-13; it no longer files annual or quarterly reports with the SEC. ([source](https://www.sec.gov/Archives/edgar/data/768408/000094787126000143/ss5948989_sc13e3.htm))
+
+<details>
+<summary><b>Remaining 6 key players</b> — player, country, role, fact</summary>
+
 - **Algatech (AlgaTechnologies Ltd) / Solabia Group** · IL / FR · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Acquired by Solabia Group, announced 2019-05-22; Kibbutz Ketura keeps a minority share; financial terms were not disclosed. ([source](https://www.biospace.com/solabia-group-announces-its-acquisition-of-algatech-a-global-leader-in-the-microalgae-industry))
 - **Earthrise Nutritionals (DIC Corporation)** · US / JP · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Wholly owned DIC subsidiary; DIC page says it grows spirulina outdoors in California on 180,000 square metres and calls the facility the world's largest. ([source](https://www.earthrise.com/article-5))
 - **Cyanotech Corporation** · US · outreach target · **VERIFIED**<br>Spirulina / astaxanthin producer; files 10-K, latest XBRL fiscal year ended 2025-03-31 in SEC data. Latest revenue row in R20 figures: R20-001. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0000768408.json))
 - **REALM / NECTON-COMPANHIA PORTUGUESA DE CULTURAS MARINHAS SA** · PT · challenger · **VERIFIED**<br>Grantee of Horizon Europe scheme HORIZON-IA (Reusing Effluents from Agriculture to unLock the potential of Microalgae) ([source](https://cordis.europa.eu/project/id/101060991))
 - **CleanAlgae2Value / SOLMEGIA MONOPROSOPI I.K.E.** · GR · challenger · **VERIFIED**<br>Grantee of Horizon Europe scheme HORIZON-JU-IA (CBE JU) (Demonstrating ... intensified micro-algae bioprocess for food-grade medium value) ([source](https://cordis.europa.eu/project/id/101213354))
 - **Cyanotech Corporation** · US · outreach target · **VERIFIED**<br>Spirulina and astaxanthin producer; net loss in FY2025 and FY2024; outcome loss_making. See R27-106. ([source](https://www.sec.gov/Archives/edgar/data/768408/000143774925020904/cyan20250331_10k.htm))
+
+</details>
 
 ## Derived by script
 
@@ -145,11 +161,17 @@ Views are thin. The European Commission argues that adding algae species to the 
 
 ## Data gaps
 
+*By status: UNKNOWN 5 · CLOSED 2 · CONFIRMED with caveat 1 · CONTRADICTED 1 · PARTLY CLOSED 2 · SECONDARY only 1 · UNCONFIRMED 1. The rest is folded below: tap to open.*
+
 - **DIC Corporation / Earthrise revenue, tonnage or Linablue sales** (UNKNOWN) — Spirulina/Linablue revenue appears not separately reported; not confirmed as NOT DISCLOSED because the DIC Report PDF was not opened.
 - **Cyanotech fiscal 2026 (year to 2026-03-31) figures** (CLOSED) — Round 2: closed by R13-036, R13-038, R13-039. Cyanotech filed no fiscal-2026 10-K: it deregistered in February 2026; last report is the 10-Q for six months to 2025-09-30. \| Round-1 result: NOT DISCLOSED. Company deregistered after going private transaction; latest public annual data are FY2025.
 - **Independent confirmation that Earthrise operates the world's largest spirulina farm** (UNCONFIRMED) — Repository claim rests on company self-description only. The earthrise.com pages carry no clear publication date in extracted text.
 - **Current FAO microalgae production tonnage after 2020; FAO SOFIA 2024 microalgae figure** (CLOSED) — Round 3: closed by R17-125. Microalgae-only global estimate 130,000 t dry weight (2022, EABA via CIRCALGAE report) - SECONDARY, definition includes cyanobacteria. \| Earlier result: UNKNOWN. Only the 2020 figure of about 64 000 tonnes is recorded.
 - **EU/EABA microalgae production tonnage and producer counts** (PARTLY CLOSED) — Round 3: partly closed by R17-099. Partly: producer/unit count (447 units, 23 countries; >50% microalgae/Spirulina) from the JRC abstract. Tonnage still not read (EU4Algae D1.1 / CIRCALGAE report on zenodo not opened). \| Earlier result: UNKNOWN.
+
+<details>
+<summary><b>Remaining 8 data gaps</b> — what was sought, result, notes</summary>
+
 - **Grand View Research and Fortune Business Insights spirulina market sizes; GVR astaxanthin 2025 base** (SECONDARY only) — Search-engine excerpts attribute USD 1.9 billion (2025) to GVR and USD 1.97 billion to Fortune for astaxanthin, an order of magnitude above Mordor/GMI; not recorded because no page text was seen. Treat the astaxanthin spread as unresolved.
 - **Algatech current revenue, volume or the identity of the 20% holder** (PARTLY CLOSED) — Round 2: partly closed by R13-P03. Partly: Solabia's release names Kibbutz Ketura as retaining a minority share; no percentage and no revenue. \| Round-1 result: NOT DISCLOSED. Private company, no figures found.
 - **Repository claim: AlgaTech listed as independent target** (CONTRADICTED) — Algatech is Solabia-owned (since 2019); outreach would go to the Solabia group. Source: https://en.globes.co.il/en/article-1001286782
@@ -158,6 +180,8 @@ Views are thin. The European Commission argues that adding algae species to the 
 - **DIC / Earthrise current revenue or tonnage** (UNKNOWN) — Same as R2-G01.
 - **Microalgae-only production tonnage after 2020 (FAO, EABA, CIRCALGAE)** (UNKNOWN) — Aggregate algae figure recorded for context; not a microalgae number.
 - **Fermentalg 2025 annual results** (UNKNOWN) — Search excerpts (not recorded) put 2025 revenue near EUR 13.4m.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

@@ -48,11 +48,17 @@ Views are mostly favourable on platforms and mixed on Russia. YouTube's statemen
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 66 · SECONDARY 4 · THIRD-PARTY ESTIMATE 5 · PUBLIC BUT OLD 1. The rest is folded below: tap to open.*
+
 - **R7-001** · about $1.09 trillion · 2026 forecast · **THIRD-PARTY ESTIMATE**<br>Dentsu / global advertising — global ad spend forecast 2026 and growth · forecast<br>[Dentsu](https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf) — p. 5
 - **R7-002** · $1.16 trillion · 2027 forecast · **THIRD-PARTY ESTIMATE**<br>Dentsu / global advertising — global ad spend forecast 2027 · forecast<br>[Dentsu](https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf) — p. 5
 - **R7-003** · to pass 70% of total spend for the first time · 2027 forecast · **THIRD-PARTY ESTIMATE**<br>Dentsu / global advertising — digital share of global ad spend 2027 · share<br>[Dentsu](https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf) — p. 2
 - **R7-004** · 8.9% · 2026 forecast · **THIRD-PARTY ESTIMATE**<br>WPP Media / global advertising — global ad revenue growth 2026 (midyear forecast) · growth rate<br>[WPP Media](https://www.wppmedia.com/news/report-this-year-next-year-midyear-2026) — This Year Next Year 2026 Midyear, body
 - **R7-005** · $1.3 trillion · 2026 forecast · **THIRD-PARTY ESTIMATE**<br>WPP Media / global advertising — global ad revenue 2026 (midyear forecast) · forecast<br>[WPP Media](https://www.wppmedia.com/news/report-this-year-next-year-midyear-2026) — body
+
+<details>
+<summary><b>Remaining 71 figures</b> — id, value, period, source</summary>
+
 - **R7-006** · 4.50% · current programme terms (page undated) · **VERIFIED**<br>Amazon Associates — fixed commission rate, Physical Books · price<br>[Amazon](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ) — Fixed Standard Commission Income Rates table
 - **R7-007** · $294.6 billion · 2025 calendar · **VERIFIED**<br>IAB / PwC US internet advertising — US digital advertising revenue · market size estimate<br>[IAB (with PwC)](https://www.iab.com/news/digital-ad-revenue-climbs-to-nearly-300b-as-iab-celebrates-30-year-anniversary/) — press release body
 - **R7-008** · $117.7B · 2025 · **VERIFIED**<br>IAB / PwC US internet advertising — US social media ad revenue · segment revenue<br>[IAB (with PwC)](https://www.iab.com/news/digital-ad-revenue-climbs-to-nearly-300b-as-iab-celebrates-30-year-anniversary/) — Growth by Advertising Category table
@@ -125,15 +131,23 @@ Views are mostly favourable on platforms and mixed on Russia. YouTube's statemen
 - **R31-050** · Applies from 17 February 2024; Article 24(2),(3),(6), 33(3)-(6), 37(7), 40(13), 43 and Chapter IV Sections 4-6 applied from 16 November 2022 · current page · **VERIFIED**<br>European Union (DSA, Regulation 2022/2065) — DSA general application date (Plane F1) · other fact<br>[EUR-Lex / Official Journal of the EU](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2065) — Article 93 (entry into force and application); Article 19
 - **R31-051** · Section 3 does not apply to online platforms that are micro or small enterprises, except Article 24(3) · current page · **VERIFIED**<br>European Union (DSA, Regulation 2022/2065) — DSA Article 19: online-platform Section 3 duties exclude micro and small enterprises (except Art. 24(3)) · other fact<br>[EUR-Lex / Official Journal of the EU](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32022R2065) — Article 93 (entry into force and application); Article 19
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 14. The rest is folded below: tap to open.*
 
 - **Alphabet / YouTube** · US · platform · **VERIFIED**<br>YouTube ads revenue $40.4bn FY2025; YPP pays 55% of net long-form ad revenue and 45% in Shorts pool. ([source](https://support.google.com/youtube/answer/72902?hl=en))
 - **Meta Platforms** · US · incumbent · **VERIFIED**<br>Advertising revenue $196.2bn FY2025. ([source](https://www.sec.gov/Archives/edgar/data/1326801/000162828026003942/meta-20251231.htm))
 - **Amazon Associates** · US · platform · **VERIFIED**<br>Fixed commission table: Physical Books 4.50%, All Other 4.00%. ([source](https://affiliate-program.amazon.com/help/node/topic/GRXPHT8U84RAYDXZ))
 - **WPP Media / Dentsu / IAB (forecasters)** · UK/JP/US · funder · **VERIFIED**<br>Independent global ad forecasts: Dentsu ~$1.09tn 2026, WPP Media $1.3tn 2026 (different scope). ([source](https://s3.amazonaws.com/media.mediapost.com/uploads/Dentsu_Global_Ad_Spend_Forecasts_Dec_2026.pdf))
 - **АКАР** · RU · funder · **VERIFIED**<br>Russian communication agencies association; publishes the standard market-volume estimates. ([source](https://akarussia.ru/volumes/obem-rynka-marketingovyh-kommunikacij-v-2025-godu/))
+
+<details>
+<summary><b>Remaining 9 key players</b> — player, country, role, fact</summary>
+
 - **YouTube** · US · platform · **VERIFIED**<br>Claims over $100 billion paid out in 2022-2025. ([source](https://www.youtube.com/howyoutubeworks/youtubes-impact/))
 - **Telegram** · AE · platform · **VERIFIED**<br>Channel owners receive 100% of Stars from paid reactions (API documentation). ([source](https://core.telegram.org/api/stars))
 - **Alphabet Inc.** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Listed owner of YouTube; annual accounts in SEC XBRL. Latest revenue row in R20 figures: R20-675. ([source](https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json))
@@ -143,6 +157,8 @@ Views are mostly favourable on platforms and mixed on Russia. YouTube's statemen
 - **Yandex Direct** · US · platform · **VERIFIED**<br>Rejects non-medical products with therapeutic-effect descriptions and guaranteed-income promotions. ([source](https://yandex.ru/support/direct/en/moderation/restricted-categories))
 - **Pinterest ads** · US · platform · **VERIFIED**<br>Prohibits unrealistic or 'magical properties' claims and weight-loss supplements. ([source](https://policy.pinterest.com/en/advertising-guidelines))
 - **LinkedIn ads** · US · platform · **VERIFIED**<br>Prohibits dream-interpretation ads (non-amusement) and unrealistic health claims. ([source](https://www.linkedin.com/legal/ads-policy))
+
+</details>
 
 ## Derived by script
 
@@ -166,11 +182,17 @@ Views are mostly favourable on platforms and mixed on Russia. YouTube's statemen
 
 ## Data gaps
 
+*By status: NOT DISCLOSED 1 · UNKNOWN 9 · CLOSED 1 · SECONDARY only 1. The rest is folded below: tap to open.*
+
 - **YouTube monetisation suspension for Russia: official Google statement** (UNKNOWN) — No row recorded; press-only claims not opened.
 - **MAGNA / Omnicom Media global ad forecast** (UNKNOWN) — Search suggests Magna public global forecasts may have ended; none opened. Dentsu and WPP Media used as the two independent estimates
 - **Science-media comparables (Kurzgesagt, Veritasium, Quanta/Simons), Substack payout figures** (UNKNOWN) — Not attempted before search budget ended
 - **AKAR primary release** (CLOSED) — Round 2: closed by R14-001, R14-002. AKAR primary release for 2025 (and Q1 and Jan-Sep 2026 releases) opened on akarussia.ru. \| Round-1 result: SECONDARY only.
 - **YouTube Partner Programme thresholds change (Feb 2027)** (SECONDARY only) — Thresholds recorded are current page text.
+
+<details>
+<summary><b>Remaining 7 data gaps</b> — what was sought, result, notes</summary>
+
 - **Substack fee and payout terms from Substack pages** (UNKNOWN) — support.substack.com returned 403; left alone
 - **Affiliate programme commission rates (Amazon Associates schedule)** (UNKNOWN) — R7-006 already holds one Amazon rate.
 - **Creator-economy size from a method-publishing source** (UNKNOWN) — Goldman figure in round 1 is old; agency pages (GVR, Fortune BI) returned errors or were search excerpts only
@@ -178,6 +200,8 @@ Views are mostly favourable on platforms and mixed on Russia. YouTube's statemen
 - **Remaining work-list/gap items and coordinator extras (market-size rows for ai/forecasting/ecommerce, art bear view, ads scope notes, Gaia 10-K, views, players)** (UNKNOWN) — Applies to several markets (recorded under one). See R18_notes.md "Where I stopped".
 - **Ofcom Online Nation 2025 and Ofcom media reports** (UNKNOWN) — Ofcom pages showed a Cloudflare security check in Chrome; left alone
 - **Ofcom podcast / online video audience figures** (UNKNOWN) — IPA not tried.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

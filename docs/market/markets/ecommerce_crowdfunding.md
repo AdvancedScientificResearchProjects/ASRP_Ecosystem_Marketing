@@ -48,11 +48,17 @@ Views on crowdfunding for devices are mixed. Kickstarter says its Design & Techn
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 116 · SECONDARY 2 · PUBLIC BUT OLD 3 · NOT DISCLOSED 1. The rest is folded below: tap to open.*
+
 - **R9-039** · $378.4 billion · FY2025 · **VERIFIED**<br>Shopify Inc. — Gross merchandise volume (GMV) · GMV / traded volume<br>[Shopify (10-K filed 2026-02-11)](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm) — Item 7 MD&A
 - **R9-040** · $292.3 billion · FY2024 · **VERIFIED**<br>Shopify Inc. — Gross merchandise volume (GMV) · GMV / traded volume<br>[Shopify (10-K)](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm) — Item 7 MD&A
 - **R9-041** · $11.6 billion · FY2025 · **VERIFIED**<br>Shopify Inc. — Total revenues · company revenue<br>[Shopify (10-K)](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm) — Item 7 MD&A
 - **R9-042** · millions of merchants from more than 175 countries · as of 2025-12-31 · **NOT DISCLOSED**<br>Shopify Inc. — Merchants · count<br>[Shopify (10-K)](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm) — Item 1, "Our Merchants", p.7
 - **R9-043** · $11,916.9 million · FY2025 · **VERIFIED**<br>Etsy, Inc. — Consolidated Gross Merchandise Sales (GMS) · GMV / traded volume<br>[Etsy (10-K filed 2026-02-19)](https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm) — Item 1 (Business) overview; also Item 7 key metrics table…
+
+<details>
+<summary><b>Remaining 117 figures</b> — id, value, period, source</summary>
+
 - **R9-044** · $12,587.0 million · FY2024 · **VERIFIED**<br>Etsy, Inc. — Consolidated GMS · GMV / traded volume<br>[Etsy (10-K)](https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm) — Item 7
 - **R9-045** · $ 2,883,501 (thousands) · FY2025 · **VERIFIED**<br>Etsy, Inc. — Revenue · company revenue<br>[Etsy (10-K)](https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm) — Item 7, key operating and financial metrics table
 - **R9-046** · 24.2 % · FY2025 · **VERIFIED**<br>Etsy, Inc. — Revenue take rate · share<br>[Etsy (10-K)](https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm) — Item 7 key metrics table
@@ -171,15 +177,23 @@ Views on crowdfunding for devices are mixed. Kickstarter says its Design & Techn
 - **R34-038** · statistical data for 2022 are formed taking into account marketplaces · 2022 onward (2022*, 2023*) · **VERIFIED**<br>Bureau of National Statistics (Kazakhstan) — methodology break in e-commerce series: marketplaces included from 2022 · other fact<br>[Bureau of National Statistics (Kazakhstan)](https://stat.gov.kz/api/iblock/element/37413/file/en/) — Dynamic tables > Electronic commerce > "E-commerce in the…
 - **R34-039** · 3 156 372,2 · 2024 · **VERIFIED**<br>Bureau of National Statistics (Kazakhstan) — e-commerce retail volume 2024 · GMV / traded volume<br>[Bureau of National Statistics (Kazakhstan)](https://stat.gov.kz/api/iblock/element/37413/file/en/) — E-commerce in the Republic of Kazakhstan (xlsx), row 8…
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 14 · SECONDARY 1. The rest is folded below: tap to open.*
 
 - **Kickstarter** · US · platform · **VERIFIED**<br>Calls 2025 its biggest year; EufyMake E1 printer "the largest crowdfunding campaign in history"; Design & Technology had the category's biggest year. ([source](https://updates.kickstarter.com/a-year-in-review-2025-kickstarter-highlights/))
 - **Indiegogo / Gamefound** · US/PL · platform · **SECONDARY**<br>Gamefound acquired Indiegogo in July 2025; both platforms continue to run. ([source](https://techbriefly.com/2025/07/25/crowdfunding-giant-indiegogo-has-just-been-acquired-by-gamefound/))
 - **Shopify** · CA · incumbent · **VERIFIED**<br>GMV $378.4B and revenue $11.6B in FY2025. ([source](https://www.sec.gov/Archives/edgar/data/1594805/000159480526000007/shop-20251231.htm))
 - **Etsy** · US · incumbent · **VERIFIED**<br>FY2025 consolidated GMS $11,916.9m, revenue take rate 24.2%. ([source](https://www.sec.gov/Archives/edgar/data/1370637/000137063726000019/etsy-20251231.htm))
 - **Oura** · FI · incumbent · **VERIFIED**<br>Crowdfunded ring: ~$650,000 on Kickstarter per own history page. ([source](https://ouraring.com/blog/history-of-oura/))
+
+<details>
+<summary><b>Remaining 10 key players</b> — player, country, role, fact</summary>
+
 - **Kickstarter, PBC** · US · platform · **VERIFIED**<br>Calls 2025 the biggest year for its Design & Technology category; official /help/stats page now redirects to the 2025 year-in-review blog post, so overall and per-category success rates could not be read. ([source](https://updates.kickstarter.com/a-year-in-review-2025-kickstarter-highlights/))
 - **Inteliclinic (Neuroon)** · Poland · challenger · **VERIFIED**<br>Sleep-mask maker whose Kickstarter raised $438,574 and delivered the final version first in Dec 2015, about two years after the campaign closed. ([source](https://www.prnewswire.com/news-releases/neuroon---intelligent-sleep-mask-delivered-to-all-kickstarter-backers-579781591.html))
 - **US FTC (crowdfunding enforcement)** · US · regulator · **VERIFIED**<br>First FTC crowdfunding case (2015): creator raised over $122,000, delivered no rewards or refunds; $111,793.71 judgment suspended. ([source](https://www.ftc.gov/news-events/news/press-releases/2015/06/crowdfunding-project-creator-settles-ftc-charges-deception))
@@ -190,6 +204,8 @@ Views on crowdfunding for devices are mixed. Kickstarter says its Design & Techn
 - **Bureau of National Statistics of Kazakhstan** · KZ · regulator · **VERIFIED**<br>Publishes annual e-commerce statistics; 2025 release dated 25 May 2026. ([source](https://stat.gov.kz/ru/industries/economy/local-market/publications/346330/))
 - **Paddle (merchant of record)** · US · platform · **VERIFIED**<br>Excludes physical goods, crowdfunding and coaching-type services. ([source](https://www.paddle.com/help/start/intro-to-paddle/what-am-i-not-allowed-to-sell-on-paddle))
 - **Kickstarter** · US · platform (named in TARGET_MARKETS) · **VERIFIED**<br>Charges 5% fee; prohibits cryptocurrencies/NFTs and items claiming to diagnose, cure, treat or prevent serious illness. ([source](https://www.kickstarter.com/rules))
+
+</details>
 
 ## Derived by script
 
@@ -222,11 +238,17 @@ Views on crowdfunding for devices are mixed. Kickstarter says its Design & Techn
 
 ## Data gaps
 
+*By status: UNKNOWN 12 · PARTLY CLOSED 2 · SECONDARY only 3 · UNCONFIRMED 2. The rest is folded below: tap to open.*
+
 - **REPO CLAIM docs/VALUATION.md: median raise ~$30-150K of 15-25 comparable hardware/medtech campaigns; base goal $50-250K** (UNCONFIRMED) — Kickstarter distribution of successful Technology projects by amount raised could not be read. Only one in-scope data point: Oura (health wearable) raised $650,000 per its own history page (R9-055) which exceeds the claimed median band. Benchmark itself is not visible.
 - **Kickstarter stats page: total pledged, launched projects, success rate overall and Technology, distribution by amount raised, as-of date** (UNKNOWN) — Only a search-engine paraphrase of cumulative figures exists (see figure row, SECONDARY).
 - **US Census Quarterly Retail E-Commerce report text (Q3 2026) incl. release wording** (SECONDARY only) — FRED mirror used (17.9%, $347,322 m).
 - **Amazon 10-K third-party seller share** (SECONDARY only) — 61% unit mix only from an excerpt; third-party seller services revenue 172,162 m / 24.0% appeared in an excerpt, not read in filing.
 - **Etsy fees page; Kickstarter fee text; Indiegogo content policy (medical rules)** (PARTLY CLOSED) — Round 3: partly closed by R18-001, R18-002. PARTIAL: Kickstarter fee and prohibited-items text read in Chrome; Etsy fees and Indiegogo policy not attempted. \| Earlier result: UNKNOWN.
+
+<details>
+<summary><b>Remaining 14 data gaps</b> — what was sought, result, notes</summary>
+
 - **Health-wearable campaigns: Muse, Spire, any respiratory/ECG/breathing wearable final raises** (UNKNOWN) — Oura figure comes from company page only.
 - **Kickstarter own statistics page: success rate overall and for Technology and Design, total pledged, launched projects** (UNKNOWN) — A search-result excerpt of the live stats page (about $7.96 billion pledged, 257,336 successful projects) is the round-1 SECONDARY row R9-051. A search excerpt of an academic dataset gave a Technology success rate near 21% for 2009-2020, not opened.
 - **Indiegogo statistics and own campaign pages (Muse Indiegogo, iBand+, Kokoon, Neuroon Open, Hypnodyne)** (UNKNOWN) — Search excerpts (not recorded) put the Muse 2012 Indiegogo total near $287,000, Kokoon and iBand+ in the hundreds of thousands; none readable from a maker or platform page.
@@ -241,6 +263,8 @@ Views on crowdfunding for devices are mixed. Kickstarter says its Design & Techn
 - **Kickstarter stats page: platform success rate, success by category (Technology)** (UNKNOWN) — Stats page appears retired; year-in-review has only Publishing >$45M and Open Call ~80%.
 - **Ozon seller commission schedule for BAD / food** (UNKNOWN) — No commission text read.
 - **Wildberries commission schedule for BAD / food** (UNKNOWN) — Commission table probably in a section not reached; only "Коэффициент вознаграждения" page listed.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

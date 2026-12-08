@@ -48,11 +48,17 @@ Views differ on how open the indexed system is. Clarivate says new journals can 
 
 *Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.*
 
+*By status: VERIFIED 68 · SECONDARY 26. The rest is folded below: tap to open.*
+
 - **R7-047** · Scientific, Technical & Medical 2,624 2,714 · FY2025 · **VERIFIED**<br>RELX / Elsevier (STM segment) — STM segment revenue · segment revenue<br>[RELX PLC](https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf) — 2025 results presentation, p. 14 Revenue table
 - **R7-048** · Scientific, Technical & Medical 981 1,035 · FY2025 · **VERIFIED**<br>RELX / Elsevier (STM segment) — STM adjusted operating profit · other fact<br>[RELX PLC](https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf) — 2025 results presentation, p. 15
 - **R7-049** · Scientific, Technical & Medical 37.4% 38.1% · FY2025 · **VERIFIED**<br>RELX / Elsevier (STM segment) — STM adjusted operating margin · share<br>[RELX PLC](https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf) — 2025 results presentation, p. 16
 - **R7-050** · €1,926.4m · FY2025 · **VERIFIED**<br>Springer Nature Group — group revenue · company revenue<br>[Springer Nature](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734) — results press release, opening
 - **R7-051** · €1,517.2m · FY2025 · **VERIFIED**<br>Springer Nature Group — Research segment revenue · segment revenue<br>[Springer Nature](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734) — Segments
+
+<details>
+<summary><b>Remaining 89 figures</b> — id, value, period, source</summary>
+
 - **R7-052** · €543.6m · FY2025 · **VERIFIED**<br>Springer Nature Group — group adjusted operating profit · other fact<br>[Springer Nature](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734) — results press release, opening
 - **R7-053** · more than 53% of primary research articles published OA · FY2025 · **VERIFIED**<br>Springer Nature Group — share of primary research articles published OA · share<br>[Springer Nature](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734) — results highlights
 - **R7-054** · 44% · 2025 · **VERIFIED**<br>STM Association / STM Open Access Dashboard — gold OA share of global articles, reviews and conference papers · share<br>[STM Association](https://stm-assoc.org/?p=40362) — Newsroom post
@@ -143,15 +149,23 @@ Views differ on how open the indexed system is. Clarivate says new journals can 
 - **R34-012** · £246m · FY2025 · **VERIFIED**<br>Informa PLC - Academic Markets (Taylor & Francis) — Academic Markets adjusted operating profit · segment revenue<br>[Informa PLC (Annual Report 2025, ESEF iXBRL viewer)](https://resources.informa.com/Annual-Reports/5493006VM2LKUPSEDU20-2025-12-31-T01_preview.xhtml) — Business review - Academic Markets, divisional summary box
 - **R34-013** · 57% Subscriptions · FY2025 · **VERIFIED**<br>Informa PLC - Academic Markets (Taylor & Francis) — share of Academic Markets revenue from subscriptions · share<br>[Informa PLC (Annual Report 2025, ESEF iXBRL viewer)](https://resources.informa.com/Annual-Reports/5493006VM2LKUPSEDU20-2025-12-31-T01_preview.xhtml) — Business review - Academic Markets, divisional summary box
 
+</details>
+
 ## Key players
 
 *Each entry: player · country · role · status; then one sourced fact.*
+
+*By status: VERIFIED 16 · SECONDARY 1. The rest is folded below: tap to open.*
 
 - **Springer Nature** · DE/UK · incumbent · **VERIFIED**<br>Listed publisher (IPO 2024); FY2025 revenue EUR 1,926.4m, more than 53% of primary research articles OA. ([source](https://group.springernature.com/de/group/media/press-releases/fy-2025-results/27849734))
 - **RELX / Elsevier** · UK/NL · incumbent · **VERIFIED**<br>STM segment revenue GBP 2,714m at 38.1% adjusted operating margin in 2025. ([source](https://www.relx.com/~/media/Files/R/RELX-Group/documents/results/results-presentations/2025-results-presentation.pdf))
 - **Wiley** · US · incumbent · **VERIFIED**<br>Research segment revenue $1,129.9m FY2026; Hindawi special issues suspended Q3 FY2023. ([source](https://www.sec.gov/Archives/edgar/data/107140/000162828026045111/jwa-20260430.htm))
 - **MDPI** · CH · challenger · **VERIFIED**<br>More than 260,000 articles published in 2025; all journals fully OA. ([source](https://www.mdpi.com/annual-report-2025))
 - **Frontiers** · CH · challenger · **VERIFIED**<br>Publishes own average APC figure US$2,511 (June 2024 collection). ([source](https://www.frontiersin.org/about/publishing-fees))
+
+<details>
+<summary><b>Remaining 12 key players</b> — player, country, role, fact</summary>
+
 - **DOAJ** · UK · funder · **VERIFIED**<br>Directory of 23,888 OA journals at retrieval, 14,914 with no APC. ([source](https://doaj.org/api/search/journals/bibjson.apc.has_apc:false?pageSize=1))
 - **Scopus (Elsevier)** · NL · platform · **VERIFIED**<br>Gatekeeper index: needs ISSN, peer review description, ethics statement and a publication history before CSAB review. ([source](https://www.elsevier.com/products/scopus/content/content-policy-and-selection))
 - **arXiv** · US · platform · **VERIFIED**<br>Non-profit preprint server; 244,031 new submissions in 2024, funded by memberships, NSF and Simons gifts. ([source](https://info.arxiv.org/about/reports/2024_arXiv_annual_report.pdf))
@@ -164,6 +178,8 @@ Views differ on how open the indexed system is. Clarivate says new journals can 
 - **PLOS** · US · challenger (named in TARGET_MARKETS) · **VERIFIED**<br>Non-profit OA publisher; FY2025 revenue $49.2M. ([source](https://plos.org/financial-overview/))
 - **Wiley (Hindawi)** · US · incumbent (named in TARGET_MARKETS) · **VERIFIED**<br>Hindawi special-issue pause, closed four journals, retracted over 1,700 articles. ([source](https://www.sec.gov/Archives/edgar/data/107140/000010714024000114/jwa-20240430.htm))
 - **Clarivate (Web of Science)** · US · platform (named in TARGET_MARKETS) · **VERIFIED**<br>Gatekeeper index using 28 criteria. ([source](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-core-collection/editorial-selection-process/journal-evaluation-process-selection-criteria/))
+
+</details>
 
 ## Derived by script
 
@@ -189,11 +205,17 @@ Views differ on how open the indexed system is. Clarivate says new journals can 
 
 ## Data gaps
 
+*By status: UNKNOWN 8 · CLOSED 3 · PARTLY CLOSED 1 · SECONDARY only 2. The rest is folded below: tap to open.*
+
 - **STM Global Brief market size (USD) and article counts** (UNKNOWN) — stm-assoc.org news item on OA dashboard opened (gold OA 44%); no Global Brief market-size figure opened; search returned only third-party vendor estimates, not recorded
 - **PLOS financials / PLOS ONE APC** (CLOSED) — Round 3: closed by R18-062, R18-063, R18-064, R18-065. PLOS fee page and FY2025 financial overview read in Chrome (plos.org). \| Earlier result: UNKNOWN. No PLOS figure recorded.
 - **Frontiers progress report (revenue, articles) and MDPI revenue** (UNKNOWN) — Articles counts recorded for MDPI only.
 - **Taylor & Francis (Informa) annual report** (UNKNOWN) — not attempted before search budget ended
 - **Clarivate Web of Science selection criteria; COPE; Cabells predatory count** (PARTLY CLOSED) — Round 3: partly closed by R18-080. PARTIAL: Clarivate selection criteria read. COPE homepage opened but nothing recorded; Cabells predatory count not found. \| Earlier result: UNKNOWN. Scopus criteria recorded instead.
+
+<details>
+<summary><b>Remaining 9 data gaps</b> — what was sought, result, notes</summary>
+
 - **Hindawi retraction counts and write-off amount** (UNKNOWN) — Only the FY2024 sentence is recorded.
 - **Springer Nature OA article counts beyond share; Nature Communications APC beyond one title; Taylor & Francis** (SECONDARY only) — Springer Nature release gives 53% share; 539,000 article count was only in a search summary, not recorded
 - **STM Global Brief / STM Report market size (USD) and article counts** (CLOSED) — Round 3: closed by R18-068, R18-069, R18-070, R18-071, R18-072, R18-073, R18-074. STM Publishing in Numbers (numbers.stm-assoc.org) read; sizes are Outsell estimates published by STM. \| Earlier result: UNKNOWN. Search excerpt reported Outsell figure of $27-28 billion for 2019 and Simba 13.5…
@@ -203,6 +225,8 @@ Views differ on how open the indexed system is. Clarivate says new journals can 
 - **Clarivate FY2025 10-K net result** (UNKNOWN) — Main 10-K document returned an empty page (27 characters, only the browser downloads panel) after two loads; not read.
 - **Springer Nature, MDPI, Frontiers, PLOS, Crossref, DOAJ, Scopus, arXiv** (UNKNOWN) — Not read in this pass; Crossref/DOAJ/arXiv/PLOS are non-profits or services, not company outcomes.
 - **Frontiers revenue (company annual report)** (UNKNOWN) — Revenue likely in the PDF; needs a non-browser PDF reader.
+
+</details>
 
 ## Implications for ASRP — judgement, not data
 

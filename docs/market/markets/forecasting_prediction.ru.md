@@ -46,11 +46,17 @@
 
 *В каждой записи: id строки реестра · значение, как напечатано в источнике · период · статус; ниже — чей это показатель и что он измеряет · тип величины; затем источник и место в нём.*
 
+*По статусам: VERIFIED 37 · SECONDARY 6 · THIRD-PARTY ESTIMATE 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **R6-026** · $22 млрд valuation · 2026-05-07 · **VERIFIED**<br>Kalshi — раунд финансирования (серия F) и оценка после инвестиций (post-money) · привлечённое финансирование<br>[Kalshi (company news site)](https://news.kalshi.com/p/kalshi-raises-1-billion-22-billion-valuation-institutional-demand-surges) — Press release 'Kalshi Raises $1 Billion at a $22 Billion…
 - **R6-027** · from $52 млрд to $178 млрд · в пересчёте на год, шесть месяцев по ~май 2026 · **VERIFIED**<br>Kalshi — годовой объём торгов в пересчёте на год (по данным прессы, контекст институционального роста) · GMV / объём сделок<br>[Kalshi (company news site)](https://news.kalshi.com/p/kalshi-raises-1-billion-22-billion-valuation-institutional-demand-surges) — Press release of 2026-05-07, paragraph on trading volume
 - **R6-028** · $263.5 млн in fee revenue on $22.9 млрд of volume · CY2025 · **SECONDARY**<br>Kalshi — выручка от комиссий в 2025 году · выручка компании<br>[KPMG US, 'Prediction Markets: Paths to Entry'](https://kpmg.com/us/en/articles/2026/prediction-markets-path-entry.html) — footnotes 1-3
 - **R6-029** · более $40 млрд · CY2025 · **SECONDARY**<br>Kalshi + Polymarket (KPMG; источник не указан) — совокупный объём торгов · GMV / объём сделок<br>[KPMG US](https://kpmg.com/us/en/articles/2026/prediction-markets-path-entry.html) — footnotes 1-3
 - **R6-030** · около $8 млрд pre-investment · 2025-10-07 · **VERIFIED**<br>Polymarket (ICE investment) — стратегическая инвестиция ICE (до $2 млрд), оценка до инвестиций (pre-investment) · привлечённое финансирование<br>[Intercontinental Exchange, Inc. (Form 8-K Exhibit 99.1)](https://www.sec.gov/Archives/edgar/data/1571949/000094787125000890/ss5432176_ex9901.htm) — 8-K filed 2025-10-07, Exhibit 99.1 press release, para 2
+
+<details>
+<summary><b>Ещё 39 цифр</b> — id, значение, период, источник</summary>
+
 - **R6-031** · event contracts revenue of $156 млн · Q2 2026 · **VERIFIED**<br>Robinhood prediction markets — выручка от рынков предсказаний за 2 квартал 2026 · выручка сегмента<br>[Robinhood Markets, Inc. (investor relations)](https://investors.robinhood.com/news-releases/news-release-details/robinhood-reports-second-quarter-2026-results) — Q2 2026 results press release, highlights
 - **R6-032** · $6.5 млрд · FY2025 · **VERIFIED**<br>Gartner Inc. — общая выручка (показатель для платных исследований и прогнозирования) · выручка компании<br>[Gartner, Inc. (investor relations)](https://investor.gartner.com/news-releases/news-release-details/gartner-reports-fourth-quarter-2025-financial-results) — Press release, "FULL YEAR 2025 HIGHLIGHTS"
 - **R6-033** · Comments must be in writing and received by July 27, 2026 · публикация 2026-06-12 · **VERIFIED**<br>CFTC — предложенное правило о контрактах на события: крайний срок для комментариев · прочий факт<br>[Federal Register / CFTC](https://www.govinfo.gov/content/pkg/FR-2026-06-12/html/2026-11854.htm) — DATES (91 FR 35806, RIN 3038-AF65)
@@ -91,15 +97,23 @@
 - **R34-008** · 4.88 млн+ predictions · по состоянию на страница прочитана 2026-12-08 · **SECONDARY**<br>Metaculus — совокупное число прогнозов на платформе · количество<br>[Metaculus](https://www.metaculus.com/services/) — Partner with Metaculus, header stats
 - **R34-009** · $25,000 · 2025 · **SECONDARY**<br>Metaculus — призовой фонд, Bridgewater Forecasting Contest 2025 (спонсируемый турнир) · бюджет<br>[Metaculus](https://www.metaculus.com/services/) — Launch a Tournament examples
 
+</details>
+
 ## Ключевые игроки
 
 *В каждой записи: игрок · страна · роль · статус; ниже — один факт с источником.*
+
+*По статусам: VERIFIED 11 · SECONDARY 5 · UNKNOWN 3. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Kalshi** · US · платформа · **VERIFIED**<br>Контрактный рынок, назначенный CFTC, с 2020-11-03; оценка $22bn в May 2026. ([источник](https://cftc.gov/IndustryOversight/IndustryFilings/TradingOrganizations/42993))
 - **Polymarket** · US/global · платформа · **SECONDARY**<br>ICE объявила об инвестициях до $2bn в Oct 2025 ($9bn post-money, пресса). ([источник](https://finance.yahoo.com/news/polymarket-valued-9-billion-nyse-143641371.html))
 - **Robinhood** · US · платформа · **SECONDARY**<br>Выручка от рынков предсказаний $156m в Q2 2026 (пресса). ([источник](https://fortune.com/2026/07/29/robinhood-q2-prediction-markets/))
 - **CFTC** · US · регулятор · **VERIFIED**<br>Предложила (12 Jun 2026) поправки о том, какие контракты на события могут противоречить общественным интересам; приём комментариев закрыт 27 Jul 2026. ([источник](https://www.govinfo.gov/content/pkg/FR-2026-06-12/html/2026-11854.htm))
 - **IARPA (ACE, HFC)** · US · источник финансирования · **VERIFIED**<br>HFC завершила почти трёхлетнее исследование в May 2020. ([источник](https://www.iarpa.gov/research-programs/hfc))
+
+<details>
+<summary><b>Ещё 14 игроков</b> — игрок, страна, роль, факт</summary>
+
 - **Metaculus** · US · платформа · **SECONDARY**<br>Финансируется грантами Open Philanthropy (выдержка из поиска); юридический статус не подтверждён. ([источник](https://www.openphilanthropy.org/grants/metaculus-platform-development-2024))
 - **Gartner** · US · лидер рынка · **SECONDARY**<br>Действующий поставщик платных исследований/консалтинга; выручка 2025 г. $6.5bn (ориентир только для закупок B2B-исследований). ([источник](https://www.financialcontent.com/article/bizwire-2026-2-3-gartner-reports-fourth-quarter-2025-financial-results))
 - **Good Judgment Inc** · US · лидер рынка · **UNKNOWN**<br>Коммерческая фирма суперпрогнозирования; источник не открывался.
@@ -114,6 +128,8 @@
 - **Polymarket / Intercontinental Exchange** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>ICE согласилась инвестировать до $2bn в Polymarket при оценке ~$8bn до инвестиций (октябрь 2025 г.). ([источник](https://www.sec.gov/Archives/edgar/data/1571949/000094787125000890/ss5432176_ex9901.htm))
 - **Metaculus** · US · цель аутрича · **VERIFIED**<br>Действующая платформа прогнозирования и Public Benefit Corporation; финансируется грантами. ([источник](https://www.metaculus.com/about/))
 - **Good Judgment Inc.** · US · цель аутрича · **VERIFIED**<br>Действующая; продаёт подписку на прогнозы FutureFirst, индивидуальные Superforecasts и обучение; цены не публикуются; указан грант Coefficient Giving от января 2026 г. ([источник](https://goodjudgment.com/services/))
+
+</details>
 
 ## Рассчитано скриптом
 
@@ -139,17 +155,25 @@
 
 ## Пробелы в данных
 
+*По статусам: NOT DISCLOSED 2 · UNKNOWN 3 · PARTLY CLOSED 1 · SECONDARY only 5. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
+
 - **Раунд Kalshi с оценкой $40bn (поисковая система указала Oct 2026) и датировка Series F; текущий статус Polymarket в CFTC/США; PredictIt; выручка/клиенты Good Judgment Inc; правовой статус Metaculus** (UNKNOWN) — Только выдержки из поиска; первичные страницы не открывались (сайт Kalshi, пресс-релиз ICE 404/Cloudflare).
 - **Бюджет/факты о грантах IARPA ACE** (UNKNOWN) — CitizenScience.gov перенаправляет; на странице HFC iarpa.gov только даты.
 - **Размер рынка платного форсайта / покупки прогнозов (сегмент Gartner Insights за FY2025)** (SECONDARY only) — Только общая выручка и стоимость контрактов (перепечатка релиза); выручка сегмента не извлечена.
 - **Свидетельства о получении прогнозов из данных сновидений/биосенсоров** (UNKNOWN) — Не искалось.
 - **Официальные страницы сервисов и цены Good Judgment и Metaculus** (PARTLY CLOSED) — Раунд 3: частично закрыт R18-081. PARTIAL: оба сайта открыты. Цены Good Judgment не публикуются; статистика на странице About Metaculus прочитана. \| Предыдущий результат: UNKNOWN.
+
+<details>
+<summary><b>Ещё 6 пробелов</b> — что искали, результат, примечание</summary>
+
 - **Официальные показатели объёма и выручки Kalshi / Polymarket** (SECONDARY only) — Строки раунда 1 R6-026..R6-031 остаются вторичными.
 - **Судебные решения о юрисдикции штатов и федерации (Третий округ, апрель 2026 г.)** (SECONDARY only) — Только выдержки поиска: Третий округ вынес решение 2-1 в пользу Kalshi; не использовано как строка.
 - **Инвестиции ICE в Polymarket (до USD 2 млрд) и оценка** (SECONDARY only) — Только выдержки из поиска (не записаны как строки).
 - **Цены / выручка услуг Good Judgment** (NOT DISCLOSED) — Перечисленные услуги: FutureFirst, индивидуальные прогнозы, обучение, GJ Open, FAST.
 - **строка размера рынка от регулятора (CFTC) или из официальной статистики** (SECONDARY only) — Первичным источником является только отчётность Robinhood (R18-025..029).
 - **прайс-листы платных услуг Good Judgment (подписка FutureFirst, обучение, семинары, индивидуальные заказы) и Metaculus (частная версия платформы, профессиональные прогнозисты)** (NOT DISCLOSED) — Обе продают по запросу или через контакт; на открытых страницах прайс-листов нет.
+
+</details>
 
 ## Выводы для ASRP — суждение, не данные
 
