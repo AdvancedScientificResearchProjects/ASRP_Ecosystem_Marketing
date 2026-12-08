@@ -52,6 +52,35 @@ class MarketTest(unittest.TestCase):
             for need in ("<title", "<desc", "viewBox", 'role="img"'):
                 self.assertIn(need, svg, n + " lacks " + need)
 
+    def test_matrix_one_row_per_market_no_empty_cells_and_committed_as_built(self):
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import market_data as md
+        import market_matrix as mm
+        rel = "docs/market/data/MARKET_MATRIX.csv"
+        before = read(rel)
+        r = run("tools/market_matrix.py")
+        self.assertEqual(r.returncode, 0, r.stdout[-2000:] + r.stderr[-2000:])
+        self.assertEqual(before, read(rel), "MARKET_MATRIX.csv is stale: rebuild with tools/market_matrix.py")
+        run("tools/market_matrix.py")
+        self.assertEqual(before, read(rel), "MARKET_MATRIX.csv is not deterministic")
+        rows = md.load("MARKET_MATRIX.csv")
+        reg = [m["market_id"] for m in md.load("MARKET_REGISTRY.csv")]
+        self.assertEqual([x["market_id"] for x in rows], reg, "matrix rows must follow the registry one-to-one")
+        self.assertEqual(list(rows[0].keys()), list(mm.MATRIX_COLUMNS), "CSV header must equal MATRIX_COLUMNS")
+        self.assertEqual(set(mm.MATRIX_COLUMNS), set(mm.MATRIX_COLUMNS_RU), "RU definitions must cover every column")
+        for x in rows:
+            for c, v in x.items():
+                self.assertNotEqual(v.strip(), "", "%s/%s is empty" % (x["market_id"], c))
+                if c not in mm.TEXT_OK and c not in ("market_id", "group", "tier", "headline_row", "headline_basis",
+                                                     "headline_status", "size_class") and " / " not in v:
+                    float(v)  # a count or a percentage
+        for lang in ("en", "ru"):
+            lines = mm.render(lang, rows)
+            table = [ln for ln in lines if ln.startswith("| ")]
+            self.assertEqual(len(table), len(reg) + 1, "rendered %s table must have a header and one line per market" % lang)
+            self.assertEqual(len({ln.count(" | ") for ln in table}), 1, "rendered %s table has ragged rows" % lang)
+            self.assertEqual(mm.render(lang, rows), lines)
+
     def test_market_pages_have_twins(self):
         d = os.path.join(ROOT, "docs", "market")
         for name in sorted(os.listdir(d)):
