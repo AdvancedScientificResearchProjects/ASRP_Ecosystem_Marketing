@@ -31,6 +31,64 @@ from gen_market_figures import (  # noqa: E402
 )
 
 MW = 480
+NB = "\u00a0"
+_UNITS = r"(?:K|M|B|T|k|bn|mn|%|\u0442\u044b\u0441\.|\u043c\u043b\u043d|\u043c\u043b\u0440\u0434|\u0442\u0440\u043b\u043d|\$|\u20ac)"
+_DASH = "[\u2013\u2014-]"
+
+
+def _glue(s):
+    """Non-breaking joins: multi-word statuses, number + unit, and a range 'a - b unit' stay on one line."""
+    for st in gmf.STATUS_WORD:
+        if " " in st:
+            s = s.replace(st, st.replace(" ", NB))
+    s = re.sub(r"(\d) (" + _UNITS + r")(?![\w])", lambda m: m.group(1) + NB + m.group(2), s)
+    s = re.sub(r"(" + _UNITS + r"|\d) (" + _DASH + r") (?=[\$\u20ac]?\d)", lambda m: m.group(1) + NB + m.group(2) + NB, s)
+    s = re.sub(r"(\d" + NB + _UNITS + r"|\d) (/|per|\u0432) (" + _UNITS + r")(?![\w])", lambda m: m.group(1) + NB + m.group(2) + NB + m.group(3), s)
+    return s
+
+
+from svgkit import fit as gmf_fit  # noqa: E402
+
+
+def m_wrap(s, size, width, bold=False):
+    """Greedy word wrap; words joined with NBSP by _glue are never split (the generator's wrap, plus _glue)."""
+    lines, cur = [], ""
+    for w in _glue(s).split(" "):
+        trial = (cur + " " + w).strip()
+        if cur and text_width(trial.replace(NB, " "), size, bold) > width:
+            lines.append(cur)
+            cur = w
+        else:
+            cur = trial
+    if cur:
+        lines.append(cur)
+    lines = [ln.replace(NB, " ") for ln in lines]
+    for ln in lines:
+        gmf_fit(ln, size, width, bold)
+    return lines
+
+
+wrap = m_wrap
+VIOLATIONS = []
+X_MIN, X_MAX = 8, 470
+_TXT = re.compile(r"<text x='([-\d.]+)' y='[-\d.]+'[^>]*?font-size='(\d+)'[^>]*?text-anchor='(\w+)' font-weight='(\d+)'( letter-spacing='([\d.]+)')?>(.*?)</text>")
+
+
+def check_text(fragment, where):
+    """Build-time self-check: no text may end beyond x = 470 or start before x = 8 (generator's text_width)."""
+    import html
+    m = _TXT.match(fragment)
+    if not m:
+        return
+    x, size, anc, wt = float(m.group(1)), float(m.group(2)), m.group(3), int(m.group(4))
+    sp = float(m.group(6) or 0)
+    s = html.unescape(m.group(7))
+    w = text_width(s, size, wt >= 600) + sp * len(s)
+    x0 = x if anc == "start" else x - w if anc == "end" else x - w / 2
+    if x0 < X_MIN - 0.01 or x0 + w > X_MAX + 0.01:
+        VIOLATIONS.append("%s: %r spans %.0f..%.0f" % (where, s, x0, x0 + w))
+
+
 RSVG = gmf.RSVG
 SUFFIX = "-mobile"
 
@@ -42,6 +100,10 @@ class MCanvas(Canvas):
     def __init__(self, w, h, title, desc, dy):
         Canvas.__init__(self, w, h, title, desc)
         self.dy = dy
+
+    def add(self, fragment):
+        check_text(fragment, "%s/%s" % (CUR["stem"], CUR["lang"]))
+        Canvas.add(self, fragment)
 
     def start_body(self):
         if self.dy:
@@ -138,39 +200,35 @@ def scale_text(items, vmax, lang):
     return ("scale: 0\u2013%s" if lang == "en" else "\u0448\u043a\u0430\u043b\u0430: 0\u2013%s") % txt
 
 
-def m_draw_bar_inline(c, x, y, w, it, vmax):
-    """Bar item at the panel's full width with its value right-aligned on the last line of the label, or, where
-    that does not fit, of the caption (sub) line, or (last resort) the label is wrapped narrower so that it does."""
+def m_draw_bar(c, x, y, w, it, vmax, bw):
+    """Bar item: name and caption, the bar tight under them, its value at the bar's end, and clearly more space
+    (about 24 units) after the bar than before it, so the bar visibly belongs to the heading above it."""
     inner = w - 2 * PAD
     x0 = x + PAD
-    vw = text_width(it["txt"], FS_SMALL, True) + 14
-    vcol = AMBER if it.get("kind") == "hollow" else TEAL
-    ls = wrap(it["label"], FS_SMALL, inner, True)
-    sl = wrap(it["sub"], FS_MIN, inner)
-    on = "label" if text_width(ls[-1], FS_SMALL, True) + vw <= inner else "sub" if text_width(sl[-1], FS_MIN) + vw <= inner else "narrow"
-    if on == "narrow":
-        ls = wrap(it["label"], FS_SMALL, inner - vw, True)
-    y += 16
-    for k, ln in enumerate(ls):
-        put(c, x0, y, ln, FS_SMALL, INK, "start", 700, box=inner)
-        if k == len(ls) - 1 and on != "sub":
-            put(c, x0 + inner, y, it["txt"], FS_SMALL, vcol, "end", 700, box=vw)
-        y += FS_SMALL + 6
-    for k, ln in enumerate(sl):
-        put(c, x0, y, ln, FS_MIN, MUTED, "start", 400, box=inner)
-        if k == len(sl) - 1 and on == "sub":
-            put(c, x0 + inner, y, it["txt"], FS_SMALL, vcol, "end", 700, box=vw)
-        y += FS_MIN + 6
-    y -= 4
-    wpx = max(it["val"] / vmax * inner, 3)
-    if it.get("kind") == "hollow":
-        rect(c, x0, y + 4, wpx, 24, AMBER, 0.14, AMBER, 2, 4, "6 4")
+    y = lines_put(c, x0, y + 16, it["label"], inner, FS_SMALL, INK, 700)
+    y = lines_put(c, x0, y, it["sub"], inner, FS_MIN, MUTED) - 10     # bar top ~3 units under the caption's descenders
+    kind = it.get("kind", "solid")
+    if kind == "range":
+        xa = x0 + it["lo"] / vmax * bw
+        wpx = it["val"] / vmax * bw
+        rect(c, xa, y + 4, wpx - (xa - x0), 24, TEAL, 0.22, TEAL, 1.6, 4)
+        col = TEAL
     else:
-        rect(c, x0, y + 4, wpx, 24, TEAL, 0.9, TEAL, 1, 4)
-    y += 34
+        wpx = max(it["val"] / vmax * bw, 3)
+        col = AMBER if kind == "hollow" else TEAL
+        if kind == "hollow":
+            rect(c, x0, y + 4, wpx, 24, AMBER, 0.14, AMBER, 2, 4, "6 4")
+        else:
+            rect(c, x0, y + 4, wpx, 24, TEAL, 0.9, TEAL, 1, 4)
+    vw = text_width(it["txt"], FS_SMALL, True)
+    if x0 + wpx + 10 + vw <= x0 + inner:
+        put(c, x0 + wpx + 10, y + 22, it["txt"], FS_SMALL, col, "start", 700, box=vw + 4)
+    else:                                                      # long bar: the value sits inside its end
+        put(c, x0 + wpx - 8, y + 22, it["txt"], FS_SMALL, "#0b1020", "end", 700, box=vw + 4)
+    y += 28
     if it.get("note"):
-        y = lines_put(c, x0, y + 10, it["note"], inner, FS_MIN, GOLD, 700) - 4
-    return y
+        y = lines_put(c, x0, y + 16, it["note"], inner, FS_MIN, GOLD, 700) - 4
+    return y + 12        # the panel loop adds 8: 20 under the bar, ~24 to the next heading's cap line
 
 
 def m_draw_panel(c, x, y, w, h, title, unit, items, vmax, col=LINE):
@@ -182,11 +240,10 @@ def m_draw_panel(c, x, y, w, h, title, unit, items, vmax, col=LINE):
     if sc:
         ty = gmf.lines_put(c, x + PAD, ty - 2, sc, inner, FS_MIN, GOLD, 700) + 4
     bars = [it for it in items if it["t"] == "bar"]
-    inline = CUR["wear"] and bool(bars) and not any(it.get("kind") == "range" for it in bars)
     bw = max(inner - max(text_width(it["txt"], FS_SMALL, True) + 12 for it in bars), 40) if bars else None
     for it in items:
-        if inline and it["t"] == "bar":
-            ty = m_draw_bar_inline(c, x, ty, w, it, vmax) + 8
+        if it["t"] == "bar":
+            ty = m_draw_bar(c, x, ty, w, it, vmax, bw) + 8
         else:
             ty = gmf.draw_item(c, x, ty, w, it, vmax, bw) + 8
     SLACK.append((CUR["stem"], CUR["lang"], title, y + h - ty + 8))
@@ -209,9 +266,10 @@ def m_sub_of(r, lang, with_metric=False, limit=None):
 
 
 def _patch():
-    for k in ("W", "make_canvas", "figure_frame", "pw", "status_legend", "panel_h", "draw_panel", "sub_of"):
+    for k in ("W", "wrap", "make_canvas", "figure_frame", "pw", "status_legend", "panel_h", "draw_panel", "sub_of"):
         _orig[k] = getattr(gmf, k)
     gmf.W = MW
+    gmf.wrap = m_wrap
     gmf.make_canvas = m_make_canvas
     gmf.figure_frame = m_figure_frame
     gmf.pw = m_pw
@@ -682,6 +740,9 @@ def build():
                 written.append(rel)
     finally:
         _unpatch()
+    if VIOLATIONS:
+        raise SystemExit("SELF-CHECK FAILED: text outside x %d..%d:\n  %s" % (X_MIN, X_MAX, "\n  ".join(VIOLATIONS)))
+    print("self-check: no text outside x %d..%d in %d figures" % (X_MIN, X_MAX, len(written)))
     tool = RSVG if os.path.exists(RSVG) else None
     if tool is None:
         import shutil

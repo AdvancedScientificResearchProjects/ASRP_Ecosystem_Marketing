@@ -126,9 +126,10 @@
 <text x='600' y='338' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#6f9bff' text-anchor='start' font-weight='800'>$126 000</text>
 <text x='56' y='362' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Шоколад 19-канал — 1 200 плиток × €50</text>
 <text x='600' y='362' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='start' font-weight='800'>$64 800</text>
-<text x='880' y='338' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Заявлено: 10 кристаллов ($35</text>
-<text x='880' y='356' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>тыс.), 60 плиток (~$3,2 тыс.) —</text>
-<text x='880' y='374' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>итого $38 240 (НЕ ПРОВЕРЕНО)</text>
+<text x='880' y='338' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Заявлено: 10 кристаллов</text>
+<text x='880' y='356' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>($35 тыс.), 60 плиток</text>
+<text x='880' y='374' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>(~$3,2 тыс.) — итого $38 240 (НЕ</text>
+<text x='880' y='392' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>ПРОВЕРЕНО)</text>
 <text x='24' y='580' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Допущения модели раскрыты в docs/valuation/data/store_model.json; сборка магазина ~$15 тыс. (аналогия). Потенциал, не реализовано.</text>
 <text x='1176' y='614' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>design: art-direction · UX/UI · motion agents</text>
 </svg>

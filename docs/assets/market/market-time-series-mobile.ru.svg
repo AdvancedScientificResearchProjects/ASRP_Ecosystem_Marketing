@@ -8,12 +8,12 @@
 <text x='24' y='68' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Ряды из трёх и более лет</text>
 <text x='24' y='96' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Малые панели: у каждой своя ось и единица</text>
 <g transform='translate(0,18)'>
-<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>NIH: микробиом: 864 млн $ (2021) →</text>
-<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>1,09 млрд $ (2025); NIH: БАД: 284 млн $</text>
-<text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>(2021) → 250 млн $ (2025); Казахстан:</text>
-<text x='24' y='172' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>доля онлайна в рознице: 12,5 % (2022) →</text>
-<text x='24' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>14,3 % (2025) с учётом маркетплейсов;</text>
-<text x='24' y='216' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>3,6 % (2021) - без них (R34-038). У каждой</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>NIH: микробиом: 864 млн $ (2021) →</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>1,09 млрд $ (2025); NIH: БАД: 284 млн $</text>
+<text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>(2021) → 250 млн $ (2025); Казахстан: доля</text>
+<text x='24' y='172' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>онлайна в рознице: 12,5 % (2022) → 14,3 %</text>
+<text x='24' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>(2025) с учётом маркетплейсов; 3,6 %</text>
+<text x='24' y='216' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>(2021) - без них (R34-038). У каждой</text>
 <text x='24' y='238' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>панели своя ось и единица.</text>
 <circle cx='32.0' cy='259.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='46' y='264' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>VERIFIED</text>

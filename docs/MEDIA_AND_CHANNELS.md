@@ -137,7 +137,7 @@ The pipeline is intentionally tool-agnostic — three tooling classes are requir
 
 ### Domain-naming convention
 
-Platform restrictions force different handle forms for the same project — TikTok accepts `@asrp.tech` (dot allowed), YouTube uses `@ASRPtech` (no dot allowed in handle), Facebook group paths use `/asrp.tech/`, Telegram uses `@ASRPtech`. A project's identity is the **concept**, not the handle — the same ASRP.drift appears as `asrp-drift` on some platforms, `asrpdrift` on others, `asrp.drift` on platforms that permit it. Linking between handles is maintained manually in channel bios and in this table to provide canonical cross-references.
+Platform restrictions force different handle forms for the same project — TikTok accepts `@asrp.tech` (dot allowed), YouTube uses `@ASRPtech` (no dot allowed in handle), Facebook group paths use `/asrp.tech/`, Telegram uses `@ASRPtech`. A project's identity is the **concept**, not the handle — the same ASRP.drift appears as `asrp-drift` on some platforms, `asrpdrift` on others, `asrp.drift` on platforms that permit it. Linking between handles is maintained manually in channel bios and in this list to provide canonical cross-references.
 
 ### Why LinkedIn gets special emphasis
 
@@ -151,7 +151,7 @@ LinkedIn is the **highest-yield single channel** in the ASRP stack for three rea
 
 **Per-subproject social media matrix — each line of work has (or will have) its own voice.**
 
-> This table is the **inventory** — the strategy that orchestrates these channels is described above in [Media Strategy — Unified Content Factory](#media-strategy--unified-content-factory).
+> This list is the **inventory** — the strategy that orchestrates these channels is described above in [Media Strategy — Unified Content Factory](#media-strategy--unified-content-factory).
 
 - 🎥 TikTok `@asrp.tech` — [tiktok.com/@asrp.tech](https://www.tiktok.com/@asrp.tech)<br>*Reach:* 6 014 followers · 51.4 K likes<br>*Purpose:* Main — ecosystem highlights
 - 🎥 TikTok `@asrp.media` — [tiktok.com/@asrp.media](https://www.tiktok.com/@asrp.media)<br>*Reach:* 325 followers · 2 499 likes<br>*Purpose:* Science pop content
@@ -199,7 +199,7 @@ LinkedIn is the **highest-yield single channel** in the ASRP stack for three rea
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
 - **VERIFIED** · The listed TikTok, YouTube, Telegram, Facebook, X and Instagram channels exist<br>*Evidence:* All 16 channel URLs (6 TikTok, 5 YouTube, 2 Telegram, Facebook, X, Instagram) returned 200 on 2026-11-17 (Instagram preview is login-gated; ResearchGate returned 403, bot blocking)
-- **STATED** · TikTok reach: 6 014 / 325 / 20 / 12 followers and 51.4 K / 2 499 / 353 / 34 likes<br>*Evidence:* Channel links in the table; figures are as of 2026-Q2 and were not re-measured
+- **STATED** · TikTok reach: 6 014 / 325 / 20 / 12 followers and 51.4 K / 2 499 / 353 / 34 likes<br>*Evidence:* Channel links in the list; figures are as of 2026-Q2 and were not re-measured
 - **STATED** · YouTube @ASRPtech: 447 subscribers, 22 videos, 27 K views, since Jan 2018<br>*Evidence:* youtube.com/@ASRPtech returned 200; figures as of 2026-Q2, not re-measured; start date not checked
 - **STATED** · YouTube @ASRPmedia: 18 subscribers<br>*Evidence:* youtube.com/@ASRPmedia returned 200; figure as of 2026-Q2, not re-measured
 - **NOT VERIFIED** · LinkedIn company page "ADVANCED SCIENTIFIC RESEARCH PROJECTS LLC" has 50+ followers; ASRP runs two LinkedIn company pages plus project groups<br>*Evidence:* none on this page; no LinkedIn company URL is given

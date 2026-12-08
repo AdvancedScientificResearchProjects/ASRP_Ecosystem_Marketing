@@ -10,12 +10,12 @@
 <text x='16.0' y='83.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#e6ecff' text-anchor='start' font-weight='700'>сновидениях</text>
 <text x='16.0' y='104.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>Записи PubMed в год по «lucid dream*» (штук)</text>
 <line x1='16.0' y1='117.0' x2='464.0' y2='117.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
-<text x='16.0' y='143.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Записей PubMed: 5 в 2010 и 23 в 2025 (D51: 10,7 %</text>
+<text x='16.0' y='143.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Записей PubMed: 5 в 2010 и 23 в 2025 (D51: 10,7 %</text>
 <text x='16.0' y='164.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>в год, сложный процент), максимум - 29 в 2020; 97</text>
 <text x='16.0' y='185.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>записей за 2021–2025.</text>
 <rect x='16.0' y='200.0' width='448.0' height='96.0' rx='12' fill='#0b1430' fill-opacity='1' stroke='#ffa657' stroke-width='1.4'/>
-<text x='28.0' y='224.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='400'>Заявление репозитория C05: 5,6 % в год. Вероятный</text>
-<text x='28.0' y='243.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='400'>источник, R8-049 (SECONDARY): 5,6 % в год по Scopus,</text>
+<text x='28.0' y='224.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='400'>Заявление репозитория C05: 5,6 % в год. Вероятный</text>
+<text x='28.0' y='243.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='400'>источник, R8-049 (SECONDARY): 5,6 % в год по Scopus,</text>
 <text x='28.0' y='262.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='400'>1966-2019 - другая база и период, несопоставимо со</text>
 <text x='28.0' y='281.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#e6ecff' text-anchor='start' font-weight='400'>счётом PubMed ниже.</text>
 <text x='16.0' y='320.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>записей в год</text>
@@ -100,7 +100,7 @@
 <line x1='455.0' y1='811.0' x2='461.0' y2='811.0' stroke='#34d399' stroke-width='2' stroke-opacity='1'/>
 <line x1='455.0' y1='923.0' x2='461.0' y2='923.0' stroke='#34d399' stroke-width='2' stroke-opacity='1'/>
 <line x1='16.0' y1='960.0' x2='42.0' y2='960.0' stroke='#ffcf5c' stroke-width='2' stroke-opacity='1'/>
-<text x='50.0' y='965.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#ffcf5c' text-anchor='start' font-weight='700'>D51: 10,7 % в год, сложный процент, 2010 → 2025</text>
+<text x='50.0' y='965.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#ffcf5c' text-anchor='start' font-weight='700'>D51: 10,7 % в год, сложный процент, 2010 → 2025</text>
 <line x1='16.0' y1='984.0' x2='42.0' y2='984.0' stroke='#34d399' stroke-width='2' stroke-opacity='1'/>
 <text x='50.0' y='989.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#34d399' text-anchor='start' font-weight='700'>D52: 97 записей, 2021–2025</text>
 <rect x='16.0' y='1000.0' width='26.0' height='14.0' rx='2' fill='url(#hatch)' fill-opacity='1' stroke='#4ecdc4' stroke-width='1.6' stroke-dasharray='5 3'/>

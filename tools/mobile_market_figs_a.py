@@ -36,6 +36,7 @@ MW, MX = 480, 16
 CW = MW - 2 * MX            # 448
 PX, PW = MX + 12, CW - 24   # content inside a panel
 S_TITLE, S_BODY, S_SMALL, S_MIN = 22, 15, 14, 13
+FRAME_L, FRAME_R = 8, 470   # build-time frame check: no text may start before 8 or end beyond 470
 SAFE = 1.04                 # the kit's width estimate is not exact: keep 4% in hand
 
 
@@ -48,9 +49,14 @@ _UNIT = re.compile(r"(?<=\d) (?=(?:K|M|B|тыс\.|млн|млрд|трлн)(?![\
 _STAT = re.compile("|".join(re.escape(x) for x in sorted(STATUS_WORD, key=len, reverse=True) if " " in x or "-" in x))
 
 
+_CNT = re.compile(r"(?<=\d) (?=(?:%s)(?![\w-]))" % "|".join(re.escape(x) for x in sorted(STATUS_WORD, key=len, reverse=True)))
+
+
 def _glue(s):
-    """No break inside a status token (THIRD-PARTY ESTIMATE) and none between a value and its K / M / B unit."""
+    """No break inside a status token (THIRD-PARTY ESTIMATE), none between a count and its status word, and none
+    between a value and its K / M / B unit."""
     s = _STAT.sub(lambda mo: mo.group(0).replace(" ", NB_), s)
+    s = _CNT.sub(NB_, s)
     return _UNIT.sub(NB_, s)
 
 
@@ -92,10 +98,9 @@ class M:
         if size < S_MIN:
             raise SystemExit("font below 13: %r" % s)
         width = tw(s, size, weight >= 600) + spacing * len(s)
-        if anchor == "start" and x + width > MW - 6:
-            raise SystemExit("TEXT RUNS OUT OF THE FIGURE (%.0f): %r" % (x + width, s))
-        if anchor == "end" and x - width < 6:
-            raise SystemExit("TEXT RUNS OUT OF THE FIGURE (left): %r" % s)
+        x0, x1 = {"start": (x, x + width), "end": (x - width, x), "middle": (x - width / 2, x + width / 2)}[anchor]
+        if x1 > FRAME_R or x0 < FRAME_L:
+            raise SystemExit("TEXT OUTSIDE THE FRAME (%.0f..%.0f, allowed %d..%d): %r" % (x0, x1, FRAME_L, FRAME_R, s))
         ls = " letter-spacing='%s'" % spacing if spacing else ""
         self.o.append("<text x='%.1f' y='%.1f' font-family=\"%s\" font-size='%s' fill='%s' text-anchor='%s' "
                       "font-weight='%s'%s>%s</text>" % (x, y, FONT, size, fill, anchor, weight, ls, esc(s)))
@@ -1047,8 +1052,13 @@ def fig_demand(lang):
             for gv in (25, 50, 75):
                 m.line(X(gv), cy - 10, X(gv), cy + 10, LINE, 1, 0.5)
             m.rect(BX0, cy - 10, X(vv) - BX0, 20, col, 0.85, "none", 1, 3)
-            m.add(glyph(shp, X(vv) + 14 if X(vv) + 14 + 70 <= MW - 10 else BX0 + BXW + 14, cy, col, 6))
-            m.text(X(vv) + 28 if X(vv) + 14 + 70 <= MW - 10 else BX0 + BXW + 28, cy + 5, pct(it["r"]["value"], lang), S_BODY, col, "start", 800)
+            inside = X(vv) + 14 + 70 <= MW - 10
+            gx = X(vv) + 14 if inside else BX0 + BXW + 14
+            ptxt = pct(it["r"]["value"], lang)
+            if inside:      # the label sits on the track: blank the gridlines under glyph and text
+                m.rect(X(vv) + 3, cy - 9, min(gx + 14 + tw(ptxt, S_BODY, True) + 4, BX0 + BXW - 1) - X(vv) - 3, 18, PANEL, 1, "none", 0, 2)
+            m.add(glyph(shp, gx, cy, col, 6))
+            m.text(gx + 14, cy + 5, ptxt, S_BODY, col, "start", 800)
             m.y = cy + 20
     axis()
     m.y += 8

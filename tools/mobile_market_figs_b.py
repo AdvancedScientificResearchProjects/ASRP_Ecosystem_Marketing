@@ -23,19 +23,49 @@ from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gen_market_figures as G  # noqa: E402
 from svgkit import (  # noqa: E402
-    ROOT, FONT, INK, MUTED, LINE, PANEL, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, Canvas, esc, text_width, wrap, fit,
+    ROOT, FONT, INK, MUTED, LINE, PANEL, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, Canvas, esc, text_width, wrap as _wrap, fit,
 )
 
 W = 480
 MX = 16                      # side margin
 CW = W - 2 * MX              # 448: the readable column
 S_TITLE, S_BODY, S_SMALL, S_MIN = 20, 15, 14, 13
+FRAME_L, FRAME_R = 8, 470    # build-time frame check: no text may start before 8 or end beyond 470
 OUT = G.OUT
 tt = G.tt
 
 
 # ---------------------------------------------------------------------------------------------------
 # page kit
+NB_ = "\u00a0"
+_STATS = sorted(G.STATUS_WORD, key=len, reverse=True)
+_STAT_MULTI = re.compile("|".join(re.escape(x) for x in _STATS if " " in x or "-" in x))
+_STAT_CNT = re.compile(r"(?<=\d) (?=(?:%s)(?![\w-]))" % "|".join(re.escape(x) for x in _STATS))
+
+
+def wrap(s, size, width, bold=False):
+    """svgkit.wrap, but a status token and a count with its status word ('17 VERIFIED') never break."""
+    s = _STAT_CNT.sub(NB_, _STAT_MULTI.sub(lambda mo: mo.group(0).replace(" ", NB_), s))
+    out = []
+    for ln in _wrap(s, size, width, bold):
+        out.append(ln.replace(NB_, " "))
+    return out
+
+
+def check_frame(svg, name):
+    """Build-time check: no text element may start before FRAME_L or end beyond FRAME_R."""
+    for mo in re.finditer(r"<text\b([^>]*)>(.*?)</text>", svg, re.S):
+        at, body = mo.groups()
+        g = lambda k, d=None: (re.search(k + r"='([^']*)'", at) or [None, d])[1]
+        x, size, anc = float(g("x")), float(g("font-size")), g("text-anchor", "start")
+        sp = float(g("letter-spacing", 0))
+        txt = re.sub(r"<[^>]+>", "", body).replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
+        w = text_width(txt, size, int(g("font-weight", 400)) >= 600) + sp * len(txt)
+        x0, x1 = {"start": (x, x + w), "end": (x - w, x), "middle": (x - w / 2, x + w / 2)}[anc]
+        if x0 < FRAME_L or x1 > FRAME_R:
+            raise SystemExit("TEXT OUTSIDE THE FRAME in %s (%.0f..%.0f, allowed %d..%d): %r" % (name, x0, x1, FRAME_L, FRAME_R, txt))
+
+
 class Page:
     """Fragments of one SVG. y is the top of the next block; every drawing call returns the new y."""
 
@@ -118,6 +148,7 @@ class Page:
         cv = Canvas(W, H, title, desc)
         cv.o += self.o
         rel = "%s/%s-mobile.%s.svg" % (OUT, stem, lang)
+        check_frame("\n".join(self.o), rel)
         cv.save(rel)
         return rel
 
@@ -139,7 +170,7 @@ def stacked_rows(P, y, rows, scale_max, top_hint=None):
     for k, r in enumerate(rows):
         rw = text_width(r["right"], S_BODY, True) + 12
         nl = wrap(r["name"], S_BODY, CW - rw, False)
-        h = 8 + 21 * len(nl) + 22 + 4
+        h = 8 + 21 * len(nl) + 22 + 4 + (22 if r.get("counts") else 0)
         if k % 2 == 0:
             P.stripe(y, h)
         yy = y + 8
@@ -148,7 +179,7 @@ def stacked_rows(P, y, rows, scale_max, top_hint=None):
             yy += 21
         P.put(W - MX, y + 8 + 15, r["right"], S_BODY, INK, "end", 700, box=rw)
         x = MX
-        BW = CW - 156 if r.get("counts") else CW          # counts share the bar row
+        BW = CW                                            # counts go on their own line under the bar
         for sg in r["segs"]:
             n, col, hollow = sg[:3]
             stripe = len(sg) > 3 and sg[3]
@@ -163,11 +194,12 @@ def stacked_rows(P, y, rows, scale_max, top_hint=None):
                 P.put(x + w_ / 2, yy + 15, str(n), S_MIN, "#0b1220" if not hollow else INK, "middle", 800, box=w_)
             x += w_
         if r.get("counts"):
-            cx = MX + BW + 10
+            cx, step = MX + 4, CW / len(r["counts"])
             for shape, col, n in r["counts"]:
-                P.glyph(shape, cx + 6, yy + 10, col, 5)
-                P.put(cx + 16, yy + 15, str(n), S_SMALL, INK if n else MUTED, "start", 700 if n else 400, box=34)
-                cx += 48
+                P.glyph(shape, cx + 6, yy + 22 + 10, col, 5)
+                P.put(cx + 18, yy + 22 + 15, str(n), S_SMALL, INK if n else MUTED, "start", 700 if n else 400, box=step - 24)
+                cx += step
+            yy += 22
         yy += 22
         y += h
     return y
@@ -489,7 +521,7 @@ def fig_horizon(lang):
     a0 = _dt.date(min(e["d0"] for e in ev if e["kind"] != "span" or e["d0"].year >= today.year).year, 7, 1)
     a0 = min(a0, _dt.date(today.year, 7, 1))
     a1 = _dt.date(max(e["d1"] for e in ev if e["kind"] != "span").year + 1, 1, 1)
-    TX0, TX1 = MX + 8, W - MX - 8
+    TX0, TX1 = MX + 8, W - MX - 22
     X = lambda d: TX0 + (min(max(d, a0), a1) - a0).days / float((a1 - a0).days) * (TX1 - TX0)
     for e in ev:
         st = sorted({r["status"] for r in e["rs"]})
@@ -942,8 +974,10 @@ def fig_platforms(lang):
                 top = y + 32
             else:
                 P.put(MX + 12, y + 20, cat, S_SMALL, TEAL, "start", 700, box=iw)
-                P.glyph(shp, MX + 19, y + 40, col, 6, hol)
-                P.put(MX + 34, y + 45, vw, S_BODY, col, "start", 800, box=iw - 22)
+                mark = {"circle": "\u25cf", "diamond": "\u25c6", "tri_down": "\u25bc"}[shp] if not hol else "\u25cb"
+                fit("%s %s" % (mark, vw), S_BODY, iw, True)
+                P.o.append("<text xml:space='preserve' x='%d' y='%d' font-family=\"%s\" font-size='%d' font-weight='800' fill='%s'>%s %s</text>"
+                           % (MX + 12, y + 45, FONT, S_SMALL, col, mark, esc(vw)))
                 top = y + 54
             yy = P.para(top, q, S_BODY, INK, x=MX + 12, width=iw, adv=20)
             P.para(yy, idl, S_MIN, MUTED, x=MX + 12, width=iw, adv=18)

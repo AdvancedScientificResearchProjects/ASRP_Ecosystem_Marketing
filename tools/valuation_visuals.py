@@ -20,8 +20,39 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from svgkit import (  # noqa: E402,F401,F403
     BG0, PANEL, LINE, INK, MUTED, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE,
     FS_KICKER, FS_BODY, FS_SMALL, FS_MIN, RADIUS,
-    text, fit, wrap, svg_open, write, text_width,
+    text, fit, wrap as _wrap_plain, svg_open, write, text_width,
 )
+import re as _re_w
+
+_GLUE_UNIT = _re_w.compile(r"^(/|млн|млрд|тыс\.?|т\.?|м|к|B|M|K|%|мес\.?|год|лет|yr|mo|months?|years?)[,.;:)]*$")
+
+
+def wrap(s, size, width, bold=False):
+    """Greedy word wrap that never breaks a number from its unit ('$2 / млн', '$5 M')
+    nor a lone '+' / '−' from the word after it: glued tokens are wrapped as one unit."""
+    toks, out = s.split(" "), []
+    for t in toks:
+        prev = out[-1] if out else None
+        if prev is not None and (
+                (_re_w.search(r"\d", prev.split("\x00")[-1]) and _GLUE_UNIT.match(t))
+                or prev.split("\x00")[-1] == "/" or (len(out) == 1 and prev in ("+", "−"))):   # a leading '+' stays with its word
+            out[-1] = prev + "\x00" + t
+        else:
+            out.append(t)
+    lines, cur = [], ""
+    for g in out:
+        g = g.replace("\x00", " ")
+        trial = (cur + " " + g).strip()
+        if cur and text_width(trial, size, bold) > width:
+            lines.append(cur)
+            cur = g
+        else:
+            cur = trial
+    if cur:
+        lines.append(cur)
+    for ln in lines:
+        fit(ln, size, width, bold)
+    return lines
 
 # --- sourced numbers (USD) --------------------------------------------------------------------
 # (p10, p50, p90) for computed assets; point values repeated across the tuple.
@@ -258,7 +289,7 @@ SEG_COLORS = [BLUE, TEAL, GOLD]
 
 def dashboard(lang):
     c = VAL_DASH[lang]
-    W, H = 1200, 800
+    W, H = 1200, 836
     o = [svg_open(W, H, c["title"], c["desc"])]
     # atmosphere
     nebula = radial_glow(o, 950, 120, 300, VIOLET, 0.14)
@@ -1276,6 +1307,8 @@ def store_chart(lang):
         o.append(text(600, sy, v, FS_SMALL, col, "start", 800, 0, 200))
         sy += 24
     st_lines = wrap(c["stated"], FS_MIN, 288)
+    if any(text_width(ln, FS_MIN, True) > 288 for ln in st_lines[1:]):   # bold lines must fit too
+        st_lines = wrap(c["stated"], FS_MIN, 288, True)
     for j, ln in enumerate(st_lines):
         o.append(text(880, y + 64 + j * 18, ln, FS_MIN, GOLD if j else MUTED, "start", 800 if j else 400, 0, 288))
 
@@ -1304,8 +1337,13 @@ def bridge(lang):
         x = x0 + i * (bw + gap)
         top = base_y - i * (rise * 22 / 26) - step_h
         bar3d_h(o, x, top, bw, step_h, col, depth=9, shimmer=(i in (2, 6)))
-        for j, ln in enumerate(wrap(label, FS_SMALL, bw - 8, True)[:2]):
-            o.append(text(x + 4, top + step_h + 18 + j * 16, ln, FS_MIN, INK, "start", 600, 0, bw - 8))
+        lw = bw - 8
+        try:
+            wrap(label, FS_SMALL, lw, True)
+        except SystemExit:   # a glued group ('+ Образование') is wider than the bar: borrow the gap to the next bar
+            lw = bw + gap - 6
+        for j, ln in enumerate(wrap(label, FS_SMALL, lw, True)[:2]):
+            o.append(text(x + 4, top + step_h + 18 + j * 16, ln, FS_MIN, INK, "start", 600, 0, lw))
         o.append(text(x + bw / 2, top - 12, val, 15, col, "middle", 800, 0, bw + gap + 26))
         if i < n - 1:
             o.append("<line x1='%.0f' y1='%.0f' x2='%.0f' y2='%.0f' stroke='%s' stroke-width='2' "
@@ -1565,7 +1603,8 @@ def banchenko(lang):
         o.append(text(24, y + 16, label, FS_SMALL, INK, "start", 600, 0, tx0 - 24 - 12))
         bw = max((tx1 - tx0) * hi / vmax, 4)
         bar3d_h(o, tx0, y, bw, 18, col, depth=6, shimmer=(bw > 100))
-        rl = _range_label(lo, hi, lang == "ru")
+        m = _re_w.search(r"\(([^()]*)\)\s*$", label)   # bar label repeats the row label's own "($100–500M)" form
+        rl = m.group(1) if m else _range_label(lo, hi, lang == "ru")
         if tx0 + bw + 8 + text_width(rl, FS_MIN, True) + 8 <= 996:
             o.append(text("%.1f" % (tx0 + bw + 8), y + 15, rl, FS_MIN, col, "start", 700, 0, 996 - (tx0 + bw + 8)))
         else:   # longest bar: the label would run into the note column, so it sits inside the bar end

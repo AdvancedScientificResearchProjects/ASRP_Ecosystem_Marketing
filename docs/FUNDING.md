@@ -36,7 +36,7 @@
 
 **Full live list with photos on [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons).**
 
-> All patrons listed below have consented to public attribution on `asrp.tech/ru/patrons`; this table mirrors that public registry.
+> All patrons listed below have consented to public attribution on `asrp.tech/ru/patrons`; this list mirrors that public registry.
 
 - 👑 **Principal Philanthropist**<br>*Range:* $50 k – $100 k<br>*Patrons:* Alexander Ovsyannikov ($100 k)
 - ⭐ **Senior Patron**<br>*Range:* $20 k – $50 k<br>*Patrons:* Chirkova Olesia ($20 k)
@@ -65,9 +65,9 @@ If this repository is useful to you — research, investor walk-throughs, OSINT 
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
-- **VERIFIED** · ASRP funds itself from 7 streams<br>*Evidence:* The Funding Sources table on this page has 7 rows (count of the file)
-- **NOT VERIFIED** · Patrons: "7 tiers"<br>*Evidence:* The patron table on this page has 6 tier rows, not 7; the Support section names 7 tier names that differ from the table's names; public page asrp.tech/ru/patrons returned 200, its content was not compared
-- **VERIFIED** · The listed patron amounts add up to about $165 k (22 named patrons)<br>*Evidence:* Re-added from the table: 100 + 20 + 15 + 10 + 5 + 5 + 7 x 1 + (400 + 500 + 500 + 200 + 5 x 100) = $164.1 k; 22 names; the page's "≈$165 k" is this sum rounded
+- **VERIFIED** · ASRP funds itself from 7 streams<br>*Evidence:* The Funding Sources section on this page has 7 entries (count of the file)
+- **NOT VERIFIED** · Patrons: "7 tiers"<br>*Evidence:* The patron list on this page has 6 tier entries, not 7; the Support section names 7 tier names that differ from the list's names; public page asrp.tech/ru/patrons returned 200, its content was not compared
+- **VERIFIED** · The listed patron amounts add up to about $165 k (22 named patrons)<br>*Evidence:* Re-added from the list: 100 + 20 + 15 + 10 + 5 + 5 + 7 x 1 + (400 + 500 + 500 + 200 + 5 x 100) = $164.1 k; 22 names; the page's "≈$165 k" is this sum rounded
 - **STATED** · The patrons actually paid these amounts ("cumulative confirmed")<br>*Evidence:* Public list at asrp.tech/ru/patrons (returned 200); no payment records in this repository; the Russian version says "накопленно" without "confirmed" (EN/RU divergence in the source)
 - **STATED** · Lead patron gave $100 k<br>*Evidence:* Same public list; no payment record in this repository
 - **NOT VERIFIED** · All listed patrons consented to public attribution<br>*Evidence:* none on this page; no consent record in this repository

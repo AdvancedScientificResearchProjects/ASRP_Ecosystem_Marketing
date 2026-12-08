@@ -33,63 +33,63 @@ When a source would not open (HTTP 403, paywall, bot wall), the figure is either
 
 [`MARKET_REGISTRY.csv`](data/MARKET_REGISTRY.csv)
 
-- **One row is:** a market
-- **Key columns:** group (vertical / ecosystem), depth tier, ASRP component, where the repository names it, anchor row
+- *One row is:* a market
+- *Key columns:* group (vertical / ecosystem), depth tier, ASRP component, where the repository names it, anchor row
 
 [`MARKET_SOURCE_CACHE.csv`](data/MARKET_SOURCE_CACHE.csv)
 
-- **One row is:** a figure or a regulatory fact
-- **Key columns:** value, value as printed, unit, period, basis, scope, URL, locator, source date, retrieval date, verbatim quote, access mode, status
+- *One row is:* a figure or a regulatory fact
+- *Key columns:* value, value as printed, unit, period, basis, scope, URL, locator, source date, retrieval date, verbatim quote, access mode, status
 
 [`MARKET_COMPANY_ACCOUNTS.csv`](data/MARKET_COMPANY_ACCOUNTS.csv)
 
-- **One row is:** a company financial figure read from the SEC XBRL data
-- **Key columns:** same columns as the figure register
+- *One row is:* a company financial figure read from the SEC XBRL data
+- *Key columns:* same columns as the figure register
 
 [`MARKET_PLAYERS.csv`](data/MARKET_PLAYERS.csv)
 
-- **One row is:** a key player in a market
-- **Key columns:** role, whether TARGET_MARKETS names it, one sourced fact, quote, status
+- *One row is:* a key player in a market
+- *Key columns:* role, whether TARGET_MARKETS names it, one sourced fact, quote, status
 
 [`MARKET_GAPS.csv`](data/MARKET_GAPS.csv)
 
-- **One row is:** something sought and not established
-- **Key columns:** what was sought, what was tried and how it failed, result
+- *One row is:* something sought and not established
+- *Key columns:* what was sought, what was tried and how it failed, result
 
 [`MARKET_VIEWS.csv`](data/MARKET_VIEWS.csv)
 
-- **One row is:** a sourced position on a market held by a named party
-- **Key columns:** stance (bull / bear / mixed), who holds it, a neutral one-sentence statement, verbatim quote, status
+- *One row is:* a sourced position on a market held by a named party
+- *Key columns:* stance (bull / bear / mixed), who holds it, a neutral one-sentence statement, verbatim quote, status
 
 [`MARKET_SECONDARY_RECHECK.csv`](data/MARKET_SECONDARY_RECHECK.csv)
 
-- **One row is:** a SECONDARY figure row that could not be confirmed in its primary source
-- **Key columns:** what was tried and how it failed
+- *One row is:* a SECONDARY figure row that could not be confirmed in its primary source
+- *Key columns:* what was tried and how it failed
 
 [`MARKET_REPO_CLAIMS.csv`](data/MARKET_REPO_CLAIMS.csv)
 
-- **One row is:** a figure the repository itself states
-- **Key columns:** file, quote, value, market, result of its check
+- *One row is:* a figure the repository itself states
+- *Key columns:* file, quote, value, market, result of its check
 
 [`MARKET_SCENARIO_ASSUMPTIONS.csv`](data/MARKET_SCENARIO_ASSUMPTIONS.csv)
 
-- **One row is:** an assumption used by a scenario
-- **Key columns:** low / base / high, basis
+- *One row is:* an assumption used by a scenario
+- *Key columns:* low / base / high, basis
 
 [`MARKET_DERIVED.csv`](data/MARKET_DERIVED.csv)
 
-- **One row is:** a computed figure
-- **Key columns:** formula over register ids, inputs, result, statuses of the inputs
+- *One row is:* a computed figure
+- *Key columns:* formula over register ids, inputs, result, statuses of the inputs
 
 [`MARKET_VERIFICATION_LOG.csv`](data/MARKET_VERIFICATION_LOG.csv)
 
-- **One row is:** one independent re-check of a VERIFIED row or of an opposing view (two rounds)
-- **Key columns:** verdict, action taken, URL actually read, evidence
+- *One row is:* one independent re-check of a VERIFIED row or of an opposing view (two rounds)
+- *Key columns:* verdict, action taken, URL actually read, evidence
 
 [`MARKET_TRANSLATIONS_RU.csv`](data/MARKET_TRANSLATIONS_RU.csv)
 
-- **One row is:** a Russian rendering of a descriptive cell
-- **Key columns:** id, field, text (quotes are never translated)
+- *One row is:* a Russian rendering of a descriptive cell
+- *Key columns:* id, field, text (quotes are never translated)
 
 ### Tag columns
 
@@ -97,23 +97,23 @@ Four registers carry controlled tag columns so that scripts can count what free 
 
 `MARKET_SOURCE_CACHE.csv`, `MARKET_VIEWS.csv` · Column: `event_type`
 
-- **Values:** `enforcement_order`, `settlement`, `warning_letter`, `rule`, `approval`, `court_ruling`, `insolvency`, `none`
-- **Rule:** Set only when the quote, source type or locator shows that the row records such an event: an agency order or judgment, a settlement, an FDA (or similar) warning letter, the text of a statute, regulation, rulebook, final or proposed rule or published regulator guidance, a regulator's authorisation of a product, study or trading venue, a court ruling, a bankruptcy, Chapter 11 or administration. Rows are tagged, not events: one order quoted in two rows is two rows. Default `none`.
+- *Values:* `enforcement_order`, `settlement`, `warning_letter`, `rule`, `approval`, `court_ruling`, `insolvency`, `none`
+- *Rule:* Set only when the quote, source type or locator shows that the row records such an event: an agency order or judgment, a settlement, an FDA (or similar) warning letter, the text of a statute, regulation, rulebook, final or proposed rule or published regulator guidance, a regulator's authorisation of a product, study or trading venue, a court ruling, a bankruptcy, Chapter 11 or administration. Rows are tagged, not events: one order quoted in two rows is two rows. Default `none`.
 
 `MARKET_SOURCE_CACHE.csv` · Column: `level`
 
-- **Values:** `market`, `segment`, `company`, `programme`, `product`, `other`
-- **Rule:** What the number describes, read from entity, basis and scope. `market`: a market, sector or industry total (including a sub-market sized by an agency or association, a commodity price, a national statistic). `segment`: a reporting segment, division, business area or product category of one company. `company`: a whole company or group (revenue, profit, funding, valuation, customers). `programme`: a public programme, budget line or grant scheme and its rules. `product`: one product, service plan, campaign or price list item. `other`: regulatory text, study results, surveys, publication counts, or anything unclear. Default `other`.
+- *Values:* `market`, `segment`, `company`, `programme`, `product`, `other`
+- *Rule:* What the number describes, read from entity, basis and scope. `market`: a market, sector or industry total (including a sub-market sized by an agency or association, a commodity price, a national statistic). `segment`: a reporting segment, division, business area or product category of one company. `company`: a whole company or group (revenue, profit, funding, valuation, customers). `programme`: a public programme, budget line or grant scheme and its rules. `product`: one product, service plan, campaign or price list item. `other`: regulatory text, study results, surveys, publication counts, or anything unclear. Default `other`.
 
 `MARKET_PLAYERS.csv` · Column: `outcome`, `outcome_row`
 
-- **Values:** `profitable`, `loss_making`, `bankrupt_or_ch11`, `acquired`, `restructuring`, `write_down`, `wound_down`, `operating_no_accounts`, `acquisition_agreed`, `unknown`
-- **Rule:** A value other than `unknown` only when a register row with a verbatim quote states it for the same entity; `outcome_row` names that row (a figure row, a derived row, the player's own row, another player row of the same entity, or a row of the company accounts register). The player's free-text `fact` alone is not enough. `operating_no_accounts`: the row's evidence shows the company operating, and no profit or loss figure for it is in the registers; it is not a statement that the company files no accounts. `acquisition_agreed`: an acquisition or squeeze-out has been announced and no register row shows it completed. Profit or loss means a stated net or operating result (EBITDA is not used). Where several apply, the first in this order is recorded: `bankrupt_or_ch11`, `wound_down`, `acquired`, `loss_making`, `write_down`, `restructuring`, `profitable`. Default `unknown` with an empty `outcome_row`.
+- *Values:* `profitable`, `loss_making`, `bankrupt_or_ch11`, `acquired`, `restructuring`, `write_down`, `wound_down`, `operating_no_accounts`, `acquisition_agreed`, `unknown`
+- *Rule:* A value other than `unknown` only when a register row with a verbatim quote states it for the same entity; `outcome_row` names that row (a figure row, a derived row, the player's own row, another player row of the same entity, or a row of the company accounts register). The player's free-text `fact` alone is not enough. `operating_no_accounts`: the row's evidence shows the company operating, and no profit or loss figure for it is in the registers; it is not a statement that the company files no accounts. `acquisition_agreed`: an acquisition or squeeze-out has been announced and no register row shows it completed. Profit or loss means a stated net or operating result (EBITDA is not used). Where several apply, the first in this order is recorded: `bankrupt_or_ch11`, `wound_down`, `acquired`, `loss_making`, `write_down`, `restructuring`, `profitable`. Default `unknown` with an empty `outcome_row`.
 
 `MARKET_REPO_CLAIMS.csv` · Column: `market_id`, `check_result`, `check_rows`, `notes`
 
-- **Values:** `market_id`: registry ids separated by `;`, or `n/a` with the reason in `notes`; `check_result`: `contradicted`, `unconfirmed`, `consistent`, `not_comparable`, `not_checked`
-- **Rule:** `market_id` is the market of the derived rows that use the claim, otherwise the market the claim names; `n/a` for the project's own revenue lines that are not set against any market row. `check_result` is copied from what the derived rows, the gap rows and the hub's *Discrepancies* section already state; no new judgement is made, and a claim those do not settle is `not_checked`. `check_rows` lists the derived, scenario, figure and gap rows that carry the check (required unless `not_checked`).
+- *Values:* `market_id`: registry ids separated by `;`, or `n/a` with the reason in `notes`; `check_result`: `contradicted`, `unconfirmed`, `consistent`, `not_comparable`, `not_checked`
+- *Rule:* `market_id` is the market of the derived rows that use the claim, otherwise the market the claim names; `n/a` for the project's own revenue lines that are not set against any market row. `check_result` is copied from what the derived rows, the gap rows and the hub's *Discrepancies* section already state; no new judgement is made, and a claim those do not settle is `not_checked`. `check_rows` lists the derived, scenario, figure and gap rows that carry the check (required unless `not_checked`).
 
 ### Company accounts register
 
@@ -191,15 +191,23 @@ python3 tools/market_derive.py
 # regenerate docs/assets/market/*.svg
 #   and *.png
 python3 tools/gen_market_figures.py
+# phone variants of the figures
+#   (same data)
+python3 tools/gen_mobile_figures.py
 # regenerate the market pages and hub
 #   tables
 python3 tools/build_market_pages.py
 # rebuild data/MARKET_MATRIX.csv (the
 #   cross-market evidence matrix)
 python3 tools/market_matrix.py
+# <picture> markup on the pages
+python3 tools/mobile_pictures.py
 # every number in the narrative and on
 #   figures maps to a register row
 python3 tools/market_audit.py
+# phone-width check,
+#   docs/qa/mobile_audit.md
+python3 tools/mobile_audit.py
 # includes tests/test_market.py
 python3 -m unittest discover -s tests
 ```

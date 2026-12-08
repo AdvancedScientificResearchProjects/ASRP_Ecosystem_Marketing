@@ -78,7 +78,12 @@ T = {
 
 def cell(s, n=None):
     s = re.sub(r"\s+", " ", str(s or "")).replace("|", "\\|").strip()
-    return s if n is None or len(s) <= n else s[: n - 1].rstrip() + "…"
+    if n is None or len(s) <= n:
+        return s
+    cut = s[: n - 1]
+    if s[n - 1] != " " and " " in cut and cut.rfind(" ") > n // 2:  # never cut inside a word
+        cut = cut[: cut.rfind(" ")]
+    return cut.rstrip(" ,;:(-–—") + "…"
 
 UNITS_RU = [(r"(?<=\d)\s*Tn\b", " трлн"), (r"(?<=\d)\s*B\b(?!\w)", " млрд"), (r"(?<=\d)\s*M\b(?!\w)", " млн"),
             (r"\b(million|billion|trillion|thousand)\s+(tonnes|tons)\b", None),
@@ -96,7 +101,33 @@ PERIOD_RU = [(r"\bfiscal year ended\b", "финансовый год, закон
              (r"\b(\d+) weeks ended\b", r"\1 нед., закончившиеся"), (r"\bsix months ended\b", "шесть месяцев, закончившихся"),
              (r"\bsix months to\b", "шесть месяцев по"), (r"\byear to\b", "год по"), (r"\bas of\b", "по состоянию на"),
              (r"\bcocoa year\b", "какао-год"), (r"\bfiscal (\d{4})\b", r"финансовый \1 год"),
-             (r"\bby (\d{4}) \(forecast\)", r"к \1 (прогноз)"), (r"\bseason\b", "сезон"), (r"\bforecast\b", "прогноз")]
+             (r"\bby (\d{4}) \(forecast\)", r"к \1 (прогноз)"), (r"\bseason\b", "сезон"), (r"\bforecast\b", "прогноз"),
+             ]
+# recurring English words and phrases of the period column; applied only when they translate the whole period,
+# so that a rare free-text period stays in English instead of turning half Russian
+PERIOD_WORDS_RU = [
+             (r"\bpolicy text as shown on retrieval date\b", "текст правил на дату получения"),
+             (r"\bcurrent page read\b", "текущая страница, прочитана"), (r"\bcurrent page\b", "текущая страница"),
+             (r"\bpage read\b", "страница прочитана"), (r"\bpage по состоянию на\b", "страница на"),
+             (r"\bcurrent retail\b", "текущая розница"), (r"\bcurrent\b", "текущий"),
+             (r"\blive count\b", "текущий счётчик"), (r"\blive badge\b", "текущий значок"), (r"\blive tracker\b", "текущий трекер"),
+             (r"\ball years in database\b", "все годы в базе"), (r"\ball years\b", "все годы"),
+             (r"\btariff table\b", "таблица тарифов"), (r"\b(\d{4}) calls\b", r"конкурсы \1 года"),
+             (r"\btax year\b", "налоговый год"), (r"\bversion in force from\b", "версия, действующая с"),
+             (r"\bin force from\b", "действует с"), (r"\bin force\b", "действует"), (r"\btext of\b", "текст от"),
+             (r"\bprojects started\b", "проекты, начатые"), (r"\bretrieved\b", "получено"), (r"\bstudies\b", "исследования"),
+             (r"\bstudy published\b", "исследование опубликовано"), (r"\b(survey|notice) published\b", "опубликовано"),
+             (r"\bpublished\b", "опубликовано"), (r"\bannounced\b", "объявлено"), (r"\bas stated\b", "как указано"),
+             (r"\bas shown\b", "как показано"), (r"\bclosed\b", "закрыто"), (r"\bCumulative\b|\bcumulative\b", "нарастающим итогом"),
+             (r"\b(\d+) weeks to\b", r"\1 нед. по"),              (r"\bnine months ended\b", "девять месяцев, закончившихся"), (r"\blifetime to\b", "за всё время по"),
+             (r"^read (\d{4}-)", r"прочитано \1"), (r"^from\b", "с"), (r"\b(\d{4}-\d{4}) competition\b", r"конкурс \1"),
+             (r"\bopen\b", "открыто"), (r"\bpage date\b", "дата страницы"), (r"\bpage undated\b", "страница без даты"),
+             (r"\bundated\b", "без даты"), (r"\bactuals\b", "факт"), (r"\bpreliminary\b", "предварительно"),
+             (r"\bcut-off\b", "срез"), (r"\bbase year\b", "базовый год"), (r"\bsnapshot\b", "снимок"),
+             (r"\bcurrent terms\b", "текущие условия"), (r"\blist price\b", "цена по прайсу"),
+             (r"\((\d{4}) dollars\)", r"(доллары \1 года)"), (r"\b(\d+) months to\b", r"\1 мес. по"),
+             (r"\((to) (?=\d)", "(по "), (r"\bto (?=\d)", "по "), (r"\bvs\b", "против"), (r"\b(\d{4}) work programme\b", r"программа работ \1"),
+             (r"\bstarted\b", "начато"), (r"\bstart\b", "начало"), (r"\bend\b", "конец"), (r"\blaunch\b", "запуск")]
 TAILS_RU = {
     "global cultivated meat sector": "мировой сектор культивируемого мяса", "alternative protein sector": "сектор альтернативных белков",
     "European biostimulants market": "европейский рынок биостимуляторов", "US mushroom crop": "урожай грибов в США",
@@ -139,7 +170,14 @@ def ru_period(s, lang):
         for mm in (m, m[:3]):
             s = re.sub(r"\b(\d{1,2}) %s\b" % mm, r"\1 %s" % MON_GEN[i], s)
             s = re.sub(r"^%s (\d{4})$" % mm, r"%s \1" % MON_NOM[i], s)
-    return s
+    t = s
+    for pat, rep in PERIOD_WORDS_RU:
+        t = re.sub(pat, rep, t)
+    for i, m in enumerate(MONTHS_RU):
+        for mm in {m, m[:3]}:
+            t = re.sub(r"\b%s (\d{1,2}), (\d{4})\b" % mm, r"\1 %s \2" % MON_GEN[i], t)
+            t = re.sub(r"\b%s(?= \d{4}\b)" % mm, MON_NOM[i], t)
+    return s if re.search(r"\b[a-z]{2,}\b", t) else t
 
 
 def ru_entity(s, lang):
@@ -175,7 +213,7 @@ def in_series(r):
 
 
 def source_link(r):
-    pub = cell(r["publisher"], 48) or "source"
+    pub = cell(r["publisher"]) or "source"
     loc = cell(r["source_locator"], 60)
     return ("[%s](%s)" % (pub, r["source_url"]) if r["source_url"] else pub) + (" — " + loc if loc else "")
 
@@ -229,11 +267,11 @@ def market_body(m, lang, path, figs, players, gaps, derived, narr, tm):
                      if lang == "ru" else
                      "Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.") + "*", ""]
     for r in shown:
-        val = cell(ru_val(r["value_text"], lang), 70 if lang == "en" else 90) or "—"
-        per = cell(ru_period(r["period"], lang), 40 if lang == "en" else 70)
+        val = cell(ru_val(r["value_text"], lang)) or "—"
+        per = cell(ru_period(r["period"], lang))
         head = " · ".join(["**%s**" % r["id"], val] + ([per] if per else []) + ["**%s**" % r["status"]])
         o.append("- %s<br>%s — %s · %s<br>%s" % (
-            head, cell(ru_entity(r["entity"], lang), 60 if lang == "en" else 80), cell(tr(tm, lang, r, "metric"), 110),
+            head, cell(ru_entity(r["entity"], lang)), cell(tr(tm, lang, r, "metric")),
             BASIS[r["basis"]][lang == "ru"], source_link(r)))
     if not shown:
         o.append("- %s" % t["none"])
@@ -249,7 +287,7 @@ def market_body(m, lang, path, figs, players, gaps, derived, narr, tm):
             role = t["roles"].get(p["role"].split("|")[0].strip(), cell(p["role"]))
             if p["listed_in_target_markets"] in ("yes", "True", "true") and p["role"] != "asrp_target":
                 role += " (%s)" % t["target"]
-            fact = cell(tr(tm, lang, p, "fact"), 260)
+            fact = cell(tr(tm, lang, p, "fact"))
             if p["source_url"]:
                 fact += " ([%s](%s))" % ("источник" if lang == "ru" else "source", p["source_url"])
             o.append("- **%s** · %s · %s · **%s**<br>%s" % (cell(p["player"]), cell(p["country"]), role, p["status"], fact))
@@ -271,7 +309,7 @@ def market_body(m, lang, path, figs, players, gaps, derived, narr, tm):
                      "Each entry: id · stance (optimistic, mixed or sceptical) · who holds it · status; then the position and the quote in its original language.") + "*", ""]
         for v in sorted(vw, key=lambda v: ("bull", "mixed", "bear").index(v["stance"])):
             o.append("- **%s** · %s · %s · **%s**<br>%s<br>“%s” ([%s](%s))" % (
-                v["id"], vt[2][v["stance"]], cell(v["who"], 80), v["status"], cell(tr(tm, lang, v, "claim"), 260), cell(v["quote"], 420), vt[3],
+                v["id"], vt[2][v["stance"]], cell(v["who"]), v["status"], cell(tr(tm, lang, v, "claim")), cell(v["quote"], 420), vt[3],
                 v["source_url"]))
         o.append("")
     gp = [g for g in gaps if g["market_id"] == m["market_id"]]
@@ -396,8 +434,8 @@ def summary_cells(m, lang, fb, cnt, gc):
         stat = "**%s**" % h["status"]
     else:
         anchor_txt, what, stat = ("нет — пробел" if ru else "none — gap"), "—", "**UNKNOWN**"
-    vsto = (("Строк: %d VERIFIED · %d SECONDARY · %d оценка · %d прочее" if ru else
-             "Rows: %d verified · %d secondary · %d third-party · %d other") % (c["VERIFIED"], c["SECONDARY"], c["THIRD-PARTY ESTIMATE"], other))
+    vsto = (("*Строк с цифрами:* %d VERIFIED · %d SECONDARY · %d THIRD-PARTY · %d прочих" if ru else
+             "*Figure rows:* %d verified · %d secondary · %d third-party · %d other") % (c["VERIFIED"], c["SECONDARY"], c["THIRD-PARTY ESTIMATE"], other))
     return anchor_txt, what, stat, vsto, gc[m["market_id"]]
 
 
@@ -421,7 +459,7 @@ def index_page(group, lang, reg, figs, players, gaps):
         name = m["name_ru"] if ru else m["name_en"]
         link = nav.rel(path, nav.ext("docs/market/markets/" + m["market_id"], lang))
         a, w, st, v, g = summary_cells(m, lang, fb, cnt, gc)
-        o.append("| [%s](%s)<br>%s | %s<br>%s<br>%s<br>%s: %d · %s: %d<br>%s |" % (name, link, t[m["tier"]], a, w, st, c_gp, g, c_pl, pc[m["market_id"]], v))
+        o.append("| [%s](%s)<br>%s<br>*%s:* %d · *%s:* %d | %s<br>%s<br>%s<br>%s |" % (name, link, t[m["tier"]], c_gp, g, c_pl, pc[m["market_id"]], a, w, st, v))
     parent_n = len(ms)
     body = "\n".join(o)
     title = t["title_v"] if group == "vertical" else t["title_e"]
@@ -451,29 +489,29 @@ def claims_page(lang, reg, figs, players, gaps, derived, tm):
                  "A check result compares a claim with register rows; it does not rate the project.") + "*"]
     for kind, head, lead in (
             ("CLAIM CHECK", "Проверка заявлений" if ru else "Claim checks",
-             "Каждая строка сопоставляет заявление репозитория с цифрой из источника. Расхождения показаны, существующие документы не переписаны." if ru else
-             "Each row sets a repository claim against a sourced figure. Discrepancies are shown; the existing documents are not rewritten."),
+             "Каждая запись сопоставляет заявление репозитория с цифрой из источника. Расхождения показаны, существующие документы не переписаны." if ru else
+             "Each entry sets a repository claim against a sourced figure. Discrepancies are shown; the existing documents are not rewritten."),
             ("SCENARIO", "Сценарии (не факты)" if ru else "Scenarios (not facts)",
-             "В каждой строке есть хотя бы одно допущение (`A…`) или модельная вводная репозитория (`C…`). Результат — иллюстрация масштаба, не прогноз." if ru else
-             "Every row uses at least one assumption (`A…`) or repository model input (`C…`). The result illustrates scale; it is not a forecast.")):
+             "В каждой записи есть хотя бы одно допущение (`A…`) или модельная вводная репозитория (`C…`). Результат — иллюстрация масштаба, не прогноз." if ru else
+             "Every entry uses at least one assumption (`A…`) or repository model input (`C…`). The result illustrates scale; it is not a forecast.")):
         o += ["", "## " + head, "", lead, "",
               "*" + ("В каждой записи: id строки · рынок · результат; ниже — что измеряется; затем формула; затем значения вводных; затем примечание." if ru else
                      "Each entry: row id · market · result; then what is measured; then the formula; then the input values; then the note.") + "*", ""]
         for d in derived:
             if d["kind"] == kind:
                 parts = [cell(d["label_ru" if ru else "label_en"]), "`%s`" % d["formula"].replace("|", "\\|"),
-                         ("%s %s" % ("Вводные:" if ru else "Inputs:", cell(d["inputs"]))) if cell(d["inputs"]) else "", cell(d["note_ru" if ru else "note_en"])]
+                         ("%s %s" % ("*Вводные:*" if ru else "*Inputs:*", cell(d["inputs"]))) if cell(d["inputs"]) else "", cell(d["note_ru" if ru else "note_en"])]
                 o.append("- **%s** · %s · **%s %s**<br>%s" % (d["id"], names[d["market_id"]], d["value"], d["unit"], "<br>".join(x for x in parts if x)))
     o += ["", "## " + ("Допущения сценариев" if ru else "Scenario assumptions"), "",
           "*" + ('В каждой записи: id допущения · сценарий · параметр; ниже — низкое, базовое и высокое значения и единица; затем обоснование.' if ru else 'Each entry: assumption id · scenario · parameter; then the low, base and high values and the unit; then the basis.') + "*", ""]
     for a in ass:
-        o.append("- **%s** · %s · %s<br>%s: %s · %s: %s · %s: %s · %s: %s<br>%s" % (a["id"], a["scenario"], a["parameter"], "Низкое" if ru else "Low", a["value_low"], "Базовое" if ru else "Base", a["value_base"],
+        o.append("- **%s** · %s · %s<br>*%s:* %s · *%s:* %s · *%s:* %s · *%s:* %s<br>%s" % (a["id"], a["scenario"], a["parameter"], "Низкое" if ru else "Low", a["value_low"], "Базовое" if ru else "Base", a["value_base"],
                                                                                   "Высокое" if ru else "High", a["value_high"], "Единица" if ru else "Unit", a["unit"], cell(a["basis"])))
     tg = [p for p in players if p["listed_in_target_markets"] in ("yes", "True", "true")]
     o += ["", "## " + ("Компании из TARGET_MARKETS: текущее состояние" if ru else "Companies named in TARGET_MARKETS: current state"), "",
           "*" + ('В каждой записи: компания · рынок · статус; ниже — один факт с источником.' if ru else 'Each entry: company · market · status; then one sourced fact.') + "*", ""]
     for p in tg:
-        fact = cell(tr(tm, lang, p, "fact"), 300)
+        fact = cell(tr(tm, lang, p, "fact"))
         if p["source_url"]:
             fact += " ([%s](%s))" % ("источник" if ru else "source", p["source_url"])
         o.append("- **%s** · %s · **%s**<br>%s" % (cell(p["player"]), names[p["market_id"]], p["status"], fact))
@@ -481,8 +519,8 @@ def claims_page(lang, reg, figs, players, gaps, derived, tm):
     o += ["", "## " + ("Заявления репозитория: опровергнуто или не подтверждено" if ru else "Repository claims: contradicted or unconfirmed"), "",
           "*" + ('В каждой записи: id пробела · рынок · результат проверки; ниже — что проверялось; затем пояснение.' if ru else 'Each entry: gap id · market · result of the check; then what was checked; then the explanation.') + "*", ""]
     for g in cg:
-        o.append("- **%s** · %s · **%s**<br>%s<br>%s" % (g["id"], names.get(g["market_id"], "—"), g["result"], cell(tr(tm, lang, g, "sought"), 240),
-                                                    cell(tr(tm, lang, g, "notes") or tr(tm, lang, g, "tried"), 360)))
+        o.append("- **%s** · %s · **%s**<br>%s<br>%s" % (g["id"], names.get(g["market_id"], "—"), g["result"], cell(tr(tm, lang, g, "sought")),
+                                                    cell(tr(tm, lang, g, "notes") or tr(tm, lang, g, "tried"))))
     body = re.sub(r"\n{3,}", "\n\n", "\n".join(o))
     head = nav.nav_header(path, t["title_c"], PURPOSE[nav.CLAIMS][ru], nav.h2_list(body), note=gen_note(path, lang))
     write(path, nav.assemble(path, head, body, nav.nav_footer(path)))
@@ -505,8 +543,8 @@ def hub_blocks(lang, reg, figs, players, gaps, derived):
                 continue
             name = m["name_ru"] if ru else m["name_en"]
             a_, what, stat, vsto, gaps_n = summary_cells(m, lang, fb, cnt, gc)
-            o.append("| [%s](%s)<br>%s | %s<br>%s<br>%s<br>%s: %d<br>%s |" % (
-                name, nav.rel(nav.ext(nav.HUB, lang), nav.ext("docs/market/markets/" + m["market_id"], lang)), T[lang][m["tier"]], a_, what, stat, T[lang]["cols"][1], gaps_n, vsto))
+            o.append("| [%s](%s)<br>%s<br>*%s:* %d | %s<br>%s<br>%s<br>%s |" % (
+                name, nav.rel(nav.ext(nav.HUB, lang), nav.ext("docs/market/markets/" + m["market_id"], lang)), T[lang][m["tier"]], T[lang]["cols"][1], gaps_n, a_, what, stat, vsto))
         blocks["summary_" + group] = o
     c = collections.Counter(r["status"] for r in figs)
     blocks["counts"] = ["| " + ("Статус | Строк |" if ru else "Status | Rows |"), "|---|---|"] + ["| %s | %d |" % (s, c[s]) for s in md.STATUSES if c[s]] + [
@@ -519,7 +557,7 @@ def hub_blocks(lang, reg, figs, players, gaps, derived):
     o = ["| " + ("Проверка | Результат · id · формула |" if ru else "Check | Result · id · formula |"), "|---|---|"]
     for d in derived:
         if d["kind"] == "CLAIM CHECK":
-            o.append("| %s | **%s %s** · %s<br>%s `%s` |" % (cell(d["label_ru" if ru else "label_en"]), d["value"], d["unit"], d["id"], "Формула:" if ru else "Formula:", d["formula"]))
+            o.append("| %s | **%s %s** · %s<br>%s `%s` |" % (cell(d["label_ru" if ru else "label_en"]), d["value"], d["unit"], d["id"], "*Формула:*" if ru else "*Formula:*", d["formula"]))
     blocks["claim_checks"] = o
     return blocks
 
@@ -614,7 +652,7 @@ def methodology_table(lang):
     text = open(os.path.join(md.ROOT, nav.ext(nav.METH, lang)), encoding="utf-8").read()
     out = {}
     # each register is a block: the file link on its own line, then two bullets ("One row is", "Key columns")
-    for m in re.finditer(r"(?m)^\[`(MARKET_\w+\.csv)`\]\([^)]*\)\n\n- \*\*[^*\n]+:\*\* (.*)\n- \*\*[^*\n]+:\*\* (.*)$", text):
+    for m in re.finditer(r"(?m)^\[`(MARKET_\w+\.csv)`\]\([^)]*\)\n\n- \*+[^*\n]+:\*+ (.*)\n- \*+[^*\n]+:\*+ (.*)$", text):
         out[m.group(1)] = (m.group(2), m.group(3))
     if len(out) < 10:
         raise SystemExit("methodology page: Registers blocks not found (%d read)" % len(out))
@@ -654,15 +692,13 @@ def data_readme(lang):
             key = README_KEYS.get(name, ("?", "?"))[ru]
         if fixed and name in table:
             one = fixed[ru]
-        o.append("- [`%s`](%s) · **%s:** %d<br>**%s:** %s<br>**%s:** %s<br>**%s:** %s" % (name, name, "Строк" if ru else "Rows", row_count(name), "Одна строка — это" if ru else "One row is", one,
+        o.append("- [`%s`](%s) · *%s:* %d<br>*%s:* %s<br>*%s:* %s<br>*%s:* %s" % (name, name, "Строк" if ru else "Rows", row_count(name), "Одна строка — это" if ru else "One row is", one,
                                                                           "Ключевые столбцы" if ru else "Key columns", key, "Кто пишет файл" if ru else "Written by", writer[ru]))
     o += ["", "## " + ("Как пересобрать" if ru else "Rebuilding"), "",
           ("Команды взяты из раздела «Воспроизведение» страницы [методологии](%s#7-воспроизведение); их выполняют из корня репозитория." if ru else
            "The commands are the ones in the \"Reproducing\" section of the [methodology](%s#7-reproducing) page; run them from the repository root.") % meth, "",
           "```", methodology_commands(lang), "```", "",
-          ("Сводная матрица `MARKET_MATRIX.csv` пересобирается отдельно: `python3 tools/market_matrix.py`." if ru else
-           "The cross-market matrix `MARKET_MATRIX.csv` is rebuilt separately: `python3 tools/market_matrix.py`."),
-          "", ("Эта страница тоже генерируется: `python3 tools/build_market_pages.py`." if ru else
+          ("Эта страница тоже генерируется: `python3 tools/build_market_pages.py`." if ru else
                "This page is generated too, by `python3 tools/build_market_pages.py`.")]
     body = re.sub(r"\n{3,}", "\n\n", "\n".join(o))
     head = nav.nav_header(path, T[lang]["title_d"], PURPOSE[nav.DATA][ru], nav.h2_list(body), note=gen_note(path, lang))

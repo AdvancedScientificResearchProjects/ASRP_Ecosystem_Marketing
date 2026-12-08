@@ -132,8 +132,8 @@
 <text x='430' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Как есть: $739 287 P50 (P10 $123 тыс.</text>
 <text x='430' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>· P90 $1,39 млн)</text>
 <text x='430' y='213' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Права оформлены: $0,85 млн P50</text>
-<text x='430' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#6f9bff' text-anchor='start' font-weight='800'>Метод: 11 методик · Монте-Карло 20</text>
-<text x='430' y='254' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#6f9bff' text-anchor='start' font-weight='800'>тыс.</text>
+<text x='430' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#6f9bff' text-anchor='start' font-weight='800'>Метод: 11 методик · Монте-Карло</text>
+<text x='430' y='254' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#6f9bff' text-anchor='start' font-weight='800'>20 тыс.</text>
 <defs><linearGradient id='g239' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#2ebd89'/><stop offset='1' stop-color='#7be2bc'/></linearGradient></defs>
 <rect x='807' y='103' width='372' height='172' rx='12' fill='#34d399' opacity='0.16' filter='url(#glow)'/>
 <rect x='804' y='100' width='372' height='172' rx='12' fill='#0b1430' fill-opacity='0.50' stroke='url(#g239)' stroke-width='1.4'/>
@@ -142,8 +142,8 @@
 <path d='M804,100 L1176,100 L1184,92 L812,92 Z' fill='#99e9cc' opacity='0.85'/>
 <text x='820' y='130' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Курс UAP · Vault · база · бренд</text>
 <text x='820' y='156' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Курс $64 тыс. · курация Vault $32 тыс.</text>
-<text x='820' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>База знаний UAP $20 тыс. · бренд $2</text>
-<text x='820' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>тыс.</text>
+<text x='820' y='175' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>База знаний UAP $20 тыс. · бренд</text>
+<text x='820' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>$2 тыс.</text>
 <text x='820' y='217' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>Метод: затраты + доход, пополам</text>
 <text x='820' y='235' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>(AION §A2)</text>
 <defs><linearGradient id='g240' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5ba52'/><stop offset='1' stop-color='#ffdf95'/></linearGradient></defs>
@@ -194,8 +194,8 @@
 <rect x='416' y='498' width='368' height='24.5' rx='10' fill='#ffffff' opacity='0.05'/>
 <path d='M414,496 L786,496 L794,488 L422,488 Z' fill='#99e9cc' opacity='0.85'/>
 <text x='430' y='526' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Меценатская тракция</text>
-<text x='430' y='552' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>≈$165 тыс. накопленно (в репо $164,1</text>
-<text x='430' y='571' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>тыс.)</text>
+<text x='430' y='552' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>≈$165 тыс. накопленно (в репо</text>
+<text x='430' y='571' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>$164,1 тыс.)</text>
 <text x='430' y='590' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>в пересчёте 0,5–1 — только валидация</text>
 <text x='430' y='613' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>Метод: мультипликатор тракции</text>
 <defs><linearGradient id='g245' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#e5954e'/><stop offset='1' stop-color='#ffc591'/></linearGradient></defs>

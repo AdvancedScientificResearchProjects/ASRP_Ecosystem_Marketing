@@ -60,7 +60,7 @@
 
 ### 4. Investor outreach log — pending source list
 
-> Parallel log covering investor, venture-capital and family-office meetings (structure mirrors the Cortical Labs / Stanford entries above). Each row will capture: date, fund / individual, channel, ASRP offer, response, status. **Content to be populated once the founder shares the full list** — founder stated on 2026-04-22: «с какими инвесторами провели переговоры, с какими инвестфондами были переговоры, что нам сказали» (English translation: "which investors we held negotiations with, which investment funds we negotiated with, what they told us").
+> Parallel log covering investor, venture-capital and family-office meetings (structure mirrors the Cortical Labs / Stanford entries above). Each entry will capture: date, fund / individual, channel, ASRP offer, response, status. **Content to be populated once the founder shares the full list** — founder stated on 2026-04-22: «с какими инвесторами провели переговоры, с какими инвестфондами были переговоры, что нам сказали» (English translation: "which investors we held negotiations with, which investment funds we negotiated with, what they told us").
 
 > **Methodology.** Each entry captures an observable public signal (a comment, like, engagement, or documented inbound). Active outreach pipelines (MJFF, cultured-meat companies, etc.) with no public reaction yet are tracked internally and promoted here when a public signal appears.
 

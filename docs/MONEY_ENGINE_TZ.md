@@ -223,7 +223,7 @@ Publications and open research = trust
 
 ---
 
-## 2. Сводная таблица всех потоков денег
+## 2. Summary of all money flows
 
 - **1 · DAAT Crystal**<br>*Value source:* Hyperbolic field<br>*Monetisation nodes:* Sale $3,500 + course + certification<br>*Status:* 10 sold<br>*Year-1 EV:* $35K stated
 - **2 · Journal → news → course → product**<br>*Value source:* Publication<br>*Monetisation nodes:* APC + ads + course + product<br>*Status:* Live<br>*Year-1 EV:* $10–100K

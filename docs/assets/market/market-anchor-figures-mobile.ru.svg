@@ -7,9 +7,9 @@
 <text x='16.0' y='64.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Одна заголовочная цифра на</text>
 <text x='16.0' y='92.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>рынок</text>
 <text x='16.0' y='116.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>По реестру; виды цифр разные, столбцов нет</text>
-<text x='16.0' y='144.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>У 30 из 30 рынков есть заголовочная цифра: 17</text>
-<text x='16.0' y='164.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>VERIFIED, 10 THIRD-PARTY ESTIMATE, 3</text>
-<text x='16.0' y='184.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>SECONDARY. Цифры бывают 8 разных видов,</text>
+<text x='16.0' y='144.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>У 30 из 30 рынков есть заголовочная цифра:</text>
+<text x='16.0' y='164.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>17 VERIFIED, 10 THIRD-PARTY ESTIMATE,</text>
+<text x='16.0' y='184.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>3 SECONDARY. Цифры бывают 8 разных видов,</text>
 <text x='16.0' y='204.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>поэтому их не ранжируют и не складывают.</text>
 <text x='16.0' y='234.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>рынок (жирным - уровень «ядро») · заголовочная цифра ·</text>
 <text x='16.0' y='252.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>статус · вид цифры · период</text>

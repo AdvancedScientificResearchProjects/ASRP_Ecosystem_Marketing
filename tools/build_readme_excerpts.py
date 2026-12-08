@@ -119,16 +119,29 @@ def cells_of(row):
     return [c.strip() for c in re.split(r"(?<!\\)\|", row.strip().strip("|"))]
 
 
+def stacked(head, c):
+    """The cells after the first, one per line. A cell from the fourth column on carries its heading; so does
+    every cell of a row that has an empty one, because position alone would then point at the wrong heading."""
+    gap = any(not c[k] for k in range(1, len(head)))
+    out = []
+    for k in range(1, len(head)):
+        if c[k]:
+            out.append("*%s:* %s" % (head[k], c[k]) if (gap or (k >= 3 and len(head) > 3)) and head[k] else c[k])
+    return out
+
+
 def narrow_tables(lines):
     """Tables of three or more columns become two columns, so the README fits a phone screen.
 
     The first column stays; the other cells of a row are stacked in the second cell, in their order, each
-    after a line break. From the fourth column on a cell carries its column heading as a label, because its
-    place no longer says what it is. No text is dropped. The source page keeps its own layout.
+    after a line break (see `stacked` for which of them carry their column heading). No text is dropped.
+    Tables inside code fences are left alone. The source page keeps its own layout.
     """
-    out, i = [], 0
+    out, i, in_code = [], 0, False
     while i < len(lines):
-        if not (lines[i].startswith("|") and i + 1 < len(lines) and re.match(r"^\|[\s:|-]+\|\s*$", lines[i + 1])):
+        if lines[i].startswith("```"):
+            in_code = not in_code
+        if in_code or not (lines[i].startswith("|") and i + 1 < len(lines) and re.match(r"^\|[\s:|-]+\|\s*$", lines[i + 1])):
             out.append(lines[i])
             i += 1
             continue
@@ -136,25 +149,20 @@ def narrow_tables(lines):
         while j < len(lines) and lines[j].startswith("|"):
             j += 1
         head = cells_of(lines[i])
-        if len(head) < 3:
+        rows = [cells_of(r) + [""] * len(head) for r in lines[i + 2:j]]
+        longest = max([len(w) for c in rows for cell in c[1:] for w in re.sub(r"\]\([^)]*\)", "]", cell).split()] or [0])
+        if len(head) < 3 or not rows:
             out += lines[i:j]
-        elif max(len(w) for row in lines[i + 2:j] for cell in cells_of(row)[1:] for w in re.sub(r"\]\([^)]*\)", "]", cell).split() or [""]) > LONG_WORD:
+        elif longest > LONG_WORD:
             # a word that cannot wrap (a file name in code, a long id) would still push a two-column table off
             # the screen, so the rows become list items: first cell, then the other cells on their own lines
             out += ["*%s*" % " · ".join(head), ""]
-            for row in lines[i + 2:j]:
-                c = cells_of(row) + [""] * len(head)
-                rest = [c[k] if k < 3 or len(head) == 3 else "*%s:* %s" % (head[k], c[k]) for k in range(1, len(head)) if c[k]]
-                out.append("- " + "<br>".join([c[0]] + rest))
+            for c in rows:
+                out.append("- " + "<br>".join([c[0]] + stacked(head, c)))
         else:
             out += ["| %s | %s |" % (head[0], " · ".join(head[1:])), "|---|---|"]
-            for row in lines[i + 2:j]:
-                c = cells_of(row) + [""] * len(head)
-                rest = []
-                for k in range(1, len(head)):
-                    if c[k]:
-                        rest.append(c[k] if k < 3 or len(head) == 3 else "*%s:* %s" % (head[k], c[k]))
-                out.append("| %s | %s |" % (c[0], "<br>".join(rest)))
+            for c in rows:
+                out.append("| %s | %s |" % (c[0], "<br>".join(stacked(head, c))))
         i = j
     return out
 

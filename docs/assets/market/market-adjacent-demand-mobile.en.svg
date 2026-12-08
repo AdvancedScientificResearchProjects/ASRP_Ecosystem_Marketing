@@ -28,6 +28,7 @@
 <line x1='192.0' y1='377.0' x2='192.0' y2='397.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <line x1='276.0' y1='377.0' x2='276.0' y2='397.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <rect x='24.0' y='377.0' width='193.5' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<rect x='220.5' y='378.0' width='77.4' height='18.0' rx='2' fill='#0b1430' fill-opacity='1' stroke='none' stroke-width='0'/>
 <circle cx='231.5' cy='387.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='245.5' y='392.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>57.6%</text>
 <text x='24.0' y='419.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0%</text>
@@ -45,6 +46,7 @@
 <line x1='192.0' y1='543.0' x2='192.0' y2='563.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <line x1='276.0' y1='543.0' x2='276.0' y2='563.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <rect x='24.0' y='543.0' width='138.1' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<rect x='165.1' y='544.0' width='77.4' height='18.0' rx='2' fill='#0b1430' fill-opacity='1' stroke='none' stroke-width='0'/>
 <circle cx='176.1' cy='553.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='190.1' y='558.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>41.1%</text>
 <text x='24.0' y='592.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Have a smartwatch</text>
@@ -55,6 +57,7 @@
 <line x1='192.0' y1='637.0' x2='192.0' y2='657.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <line x1='276.0' y1='637.0' x2='276.0' y2='657.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <rect x='24.0' y='637.0' width='124.3' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<rect x='151.3' y='638.0' width='61.0' height='18.0' rx='2' fill='#0b1430' fill-opacity='1' stroke='none' stroke-width='0'/>
 <circle cx='162.3' cy='647.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='176.3' y='652.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>37%</text>
 <text x='24.0' y='679.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0%</text>
@@ -71,6 +74,7 @@
 <line x1='192.0' y1='785.0' x2='192.0' y2='805.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <line x1='276.0' y1='785.0' x2='276.0' y2='805.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <rect x='24.0' y='785.0' width='161.3' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<rect x='188.3' y='786.0' width='61.0' height='18.0' rx='2' fill='#0b1430' fill-opacity='1' stroke='none' stroke-width='0'/>
 <circle cx='199.3' cy='795.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='213.3' y='800.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>48%</text>
 <text x='24.0' y='834.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Trouble staying asleep most days or every day</text>
@@ -81,6 +85,7 @@
 <line x1='192.0' y1='879.0' x2='192.0' y2='899.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <line x1='276.0' y1='879.0' x2='276.0' y2='899.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <rect x='24.0' y='879.0' width='60.8' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<rect x='87.8' y='880.0' width='77.4' height='18.0' rx='2' fill='#0b1430' fill-opacity='1' stroke='none' stroke-width='0'/>
 <circle cx='98.8' cy='889.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='112.8' y='894.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>18.1%</text>
 <text x='24.0' y='928.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Trouble falling asleep most days or every day</text>
@@ -91,6 +96,7 @@
 <line x1='192.0' y1='973.0' x2='192.0' y2='993.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <line x1='276.0' y1='973.0' x2='276.0' y2='993.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <rect x='24.0' y='973.0' width='51.7' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<rect x='78.7' y='974.0' width='77.4' height='18.0' rx='2' fill='#0b1430' fill-opacity='1' stroke='none' stroke-width='0'/>
 <circle cx='89.7' cy='983.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='103.7' y='988.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>15.4%</text>
 <text x='24.0' y='1015.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0%</text>
@@ -107,6 +113,7 @@
 <line x1='192.0' y1='1121.0' x2='192.0' y2='1141.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <line x1='276.0' y1='1121.0' x2='276.0' y2='1141.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <rect x='24.0' y='1121.0' width='58.1' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<rect x='85.1' y='1122.0' width='77.4' height='18.0' rx='2' fill='#0b1430' fill-opacity='1' stroke='none' stroke-width='0'/>
 <circle cx='96.1' cy='1131.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='110.1' y='1136.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>17.3%</text>
 <text x='24.0' y='1163.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0%</text>
@@ -124,6 +131,7 @@
 <line x1='192.0' y1='1287.0' x2='192.0' y2='1307.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <line x1='276.0' y1='1287.0' x2='276.0' y2='1307.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <rect x='24.0' y='1287.0' width='184.8' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<rect x='211.8' y='1288.0' width='61.0' height='18.0' rx='2' fill='#0b1430' fill-opacity='1' stroke='none' stroke-width='0'/>
 <circle cx='222.8' cy='1297.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='236.8' y='1302.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>55%</text>
 <text x='24.0' y='1336.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Lucid dream once a month or more</text>
@@ -135,6 +143,7 @@
 <line x1='192.0' y1='1399.0' x2='192.0' y2='1419.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <line x1='276.0' y1='1399.0' x2='276.0' y2='1419.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <rect x='24.0' y='1399.0' width='77.3' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<rect x='104.3' y='1400.0' width='61.0' height='18.0' rx='2' fill='#0b1430' fill-opacity='1' stroke='none' stroke-width='0'/>
 <circle cx='115.3' cy='1409.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='129.3' y='1414.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>23%</text>
 <text x='24.0' y='1441.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0%</text>
@@ -151,6 +160,7 @@
 <line x1='192.0' y1='1547.0' x2='192.0' y2='1567.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <line x1='276.0' y1='1547.0' x2='276.0' y2='1567.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <rect x='24.0' y='1547.0' width='33.6' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<rect x='60.6' y='1548.0' width='61.0' height='18.0' rx='2' fill='#0b1430' fill-opacity='1' stroke='none' stroke-width='0'/>
 <circle cx='71.6' cy='1557.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='85.6' y='1562.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>10%</text>
 <text x='24.0' y='1596.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Currently hold cryptoassets</text>
@@ -161,6 +171,7 @@
 <line x1='192.0' y1='1641.0' x2='192.0' y2='1661.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <line x1='276.0' y1='1641.0' x2='276.0' y2='1661.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
 <rect x='24.0' y='1641.0' width='26.9' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<rect x='53.9' y='1642.0' width='49.7' height='18.0' rx='2' fill='#0b1430' fill-opacity='1' stroke='none' stroke-width='0'/>
 <circle cx='64.9' cy='1651.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='78.9' y='1656.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>8%</text>
 <text x='24.0' y='1683.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0%</text>

@@ -124,20 +124,20 @@ The anchor figure is the single best-sourced number that frames the market. It i
 <!-- gen:summary_vertical -->
 | Market | Anchor figure, status and counts |
 |---|---|
-| [Cultured meat and cell-based nutrition](market/markets/cultured_meat.md)<br>core | $73.9 million (2025) `R1-001`<br>investment flow: GFI / global cultivated meat sector<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 18<br>Rows: 65 verified · 6 secondary · 14 third-party · 0 other |
-| [Agri-holdings: seeds, crop protection, biostimulants](market/markets/agri_inputs.md)<br>core | $28.4 billion (FY2025) `R1-016`<br>company revenue: Syngenta Group<br>**VERIFIED**<br>Gaps: 11<br>Rows: 51 verified · 4 secondary · 17 third-party · 1 other |
-| [Vertical farming](market/markets/vertical_farming.md)<br>context | USD 6.27 billion (2025) `R10-022`<br>market size estimate: Mordor Intelligence / global vertical farming market<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 5<br>Rows: 10 verified · 11 secondary · 4 third-party · 0 other |
-| [Mushrooms and mycoprotein](market/markets/mushrooms_mycoprotein.md)<br>context | $922 million (2025-2026 season) `R1-026`<br>market size estimate: USDA NASS / US mushroom crop<br>**VERIFIED**<br>Gaps: 8<br>Rows: 30 verified · 3 secondary · 4 third-party · 0 other |
-| [Bioreactors: spirulina, chlorella, microalgae](market/markets/microalgae.md)<br>core | approximately 64 000 tonnes (2020) `R2-007`<br>production: FAO / world microalgae cultivation<br>**VERIFIED**<br>Gaps: 13<br>Rows: 47 verified · 6 secondary · 9 third-party · 1 other |
-| [Pharma and bioprocess](market/markets/pharma.md)<br>context | $2.6Tn (by 2030 (forecast)) `R3-001`<br>forecast: IQVIA Institute / global medicines<br>**VERIFIED**<br>Gaps: 5<br>Rows: 33 verified · 2 secondary · 6 third-party · 0 other |
-| [Dietary supplements and nutrition ingredients](market/markets/dietary_supplements.md)<br>core | USD 209.5 billion (2025) `R3-010`<br>market size estimate: Grand View Research / global dietary supplements<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 16<br>Rows: 156 verified · 7 secondary · 6 third-party · 0 other |
-| [Probiotics](market/markets/probiotics.md)<br>core | USD 76.59 billion (2025) `R3-020`<br>market size estimate: MarketsandMarkets / global probiotics<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 14<br>Rows: 93 verified · 12 secondary · 2 third-party · 1 other |
-| [Neurotechnology, BCI and biohybrid compute](market/markets/neurotech_bci.md)<br>core | $7.3 billion (2020) `R5-001`<br>investment flow: UNESCO (counter not named) / global neurotech sector<br>**SECONDARY**<br>Gaps: 19<br>Rows: 94 verified · 10 secondary · 10 third-party · 3 other |
-| [Gut-health functional beverages](market/markets/gut_health_beverages.md)<br>core | USD 4.8 billion (2025) `R3-036`<br>market size estimate: Grand View Research / global kombucha<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 8<br>Rows: 29 verified · 11 secondary · 5 third-party · 0 other |
-| [Defense R&D funding](market/markets/defense_rd.md)<br>core | $143.7 billion (FY2025) `R6-001`<br>budget: US DoD (all components)<br>**VERIFIED**<br>Gaps: 17<br>Rows: 100 verified · 9 secondary · 0 third-party · 0 other |
-| [Wound care (military and civilian)](market/markets/wound_care.md)<br>core | 1,793 (FY2025 (year ended 31…) `R6-008`<br>segment revenue: Smith+Nephew plc<br>**VERIFIED**<br>Gaps: 12<br>Rows: 123 verified · 5 secondary · 6 third-party · 0 other |
-| [Sports nutrition](market/markets/sports_nutrition.md)<br>core | USD 71.6 billion (2025) `R4-015`<br>market size estimate: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 14<br>Rows: 92 verified · 3 secondary · 9 third-party · 0 other |
-| [Personalised nutrition](market/markets/personalized_nutrition.md)<br>core | USD 16.32 billion (2025) `R4-032`<br>market size estimate: Mordor Intelligence<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 12<br>Rows: 44 verified · 8 secondary · 7 third-party · 0 other |
+| [Cultured meat and cell-based nutrition](market/markets/cultured_meat.md)<br>core<br>*Gaps:* 18 | $73.9 million (2025) `R1-001`<br>investment flow: GFI / global cultivated meat sector<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 65 verified · 6 secondary · 14 third-party · 0 other |
+| [Agri-holdings: seeds, crop protection, biostimulants](market/markets/agri_inputs.md)<br>core<br>*Gaps:* 11 | $28.4 billion (FY2025) `R1-016`<br>company revenue: Syngenta Group<br>**VERIFIED**<br>*Figure rows:* 51 verified · 4 secondary · 17 third-party · 1 other |
+| [Vertical farming](market/markets/vertical_farming.md)<br>context<br>*Gaps:* 5 | USD 6.27 billion (2025) `R10-022`<br>market size estimate: Mordor Intelligence / global vertical farming market<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 10 verified · 11 secondary · 4 third-party · 0 other |
+| [Mushrooms and mycoprotein](market/markets/mushrooms_mycoprotein.md)<br>context<br>*Gaps:* 8 | $922 million (2025-2026 season) `R1-026`<br>market size estimate: USDA NASS / US mushroom crop<br>**VERIFIED**<br>*Figure rows:* 30 verified · 3 secondary · 4 third-party · 0 other |
+| [Bioreactors: spirulina, chlorella, microalgae](market/markets/microalgae.md)<br>core<br>*Gaps:* 13 | approximately 64 000 tonnes (2020) `R2-007`<br>production: FAO / world microalgae cultivation<br>**VERIFIED**<br>*Figure rows:* 47 verified · 6 secondary · 9 third-party · 1 other |
+| [Pharma and bioprocess](market/markets/pharma.md)<br>context<br>*Gaps:* 5 | $2.6Tn (by 2030 (forecast)) `R3-001`<br>forecast: IQVIA Institute / global medicines<br>**VERIFIED**<br>*Figure rows:* 33 verified · 2 secondary · 6 third-party · 0 other |
+| [Dietary supplements and nutrition ingredients](market/markets/dietary_supplements.md)<br>core<br>*Gaps:* 16 | USD 209.5 billion (2025) `R3-010`<br>market size estimate: Grand View Research / global dietary supplements<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 156 verified · 7 secondary · 6 third-party · 0 other |
+| [Probiotics](market/markets/probiotics.md)<br>core<br>*Gaps:* 14 | USD 76.59 billion (2025) `R3-020`<br>market size estimate: MarketsandMarkets / global probiotics<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 93 verified · 12 secondary · 2 third-party · 1 other |
+| [Neurotechnology, BCI and biohybrid compute](market/markets/neurotech_bci.md)<br>core<br>*Gaps:* 19 | $7.3 billion (2020) `R5-001`<br>investment flow: UNESCO (counter not named) / global neurotech sector<br>**SECONDARY**<br>*Figure rows:* 94 verified · 10 secondary · 10 third-party · 3 other |
+| [Gut-health functional beverages](market/markets/gut_health_beverages.md)<br>core<br>*Gaps:* 8 | USD 4.8 billion (2025) `R3-036`<br>market size estimate: Grand View Research / global kombucha<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 29 verified · 11 secondary · 5 third-party · 0 other |
+| [Defense R&D funding](market/markets/defense_rd.md)<br>core<br>*Gaps:* 17 | $143.7 billion (FY2025) `R6-001`<br>budget: US DoD (all components)<br>**VERIFIED**<br>*Figure rows:* 100 verified · 9 secondary · 0 third-party · 0 other |
+| [Wound care (military and civilian)](market/markets/wound_care.md)<br>core<br>*Gaps:* 12 | 1,793 (FY2025 (year ended 31…) `R6-008`<br>segment revenue: Smith+Nephew plc<br>**VERIFIED**<br>*Figure rows:* 123 verified · 5 secondary · 6 third-party · 0 other |
+| [Sports nutrition](market/markets/sports_nutrition.md)<br>core<br>*Gaps:* 14 | USD 71.6 billion (2025) `R4-015`<br>market size estimate: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 92 verified · 3 secondary · 9 third-party · 0 other |
+| [Personalised nutrition](market/markets/personalized_nutrition.md)<br>core<br>*Gaps:* 12 | USD 16.32 billion (2025) `R4-032`<br>market size estimate: Mordor Intelligence<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 44 verified · 8 secondary · 7 third-party · 0 other |
 <!-- /gen -->
 
 ## Ecosystem directions at a glance
@@ -145,22 +145,22 @@ The anchor figure is the single best-sourced number that frames the market. It i
 <!-- gen:summary_ecosystem -->
 | Market | Anchor figure, status and counts |
 |---|---|
-| [Online education](market/markets/education_online.md)<br>core | $757.5 million (FY2025) `R7-023`<br>company revenue: Coursera, Inc.<br>**VERIFIED**<br>Gaps: 20<br>Rows: 188 verified · 22 secondary · 26 third-party · 3 other |
-| [Scholarly publishing](market/markets/scholarly_publishing.md)<br>core | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047`<br>segment revenue: RELX / Elsevier (STM segment)<br>**VERIFIED**<br>Gaps: 14<br>Rows: 68 verified · 26 secondary · 0 third-party · 0 other |
-| [Digital media and advertising](market/markets/digital_media_ads.md)<br>core | $294.6 billion (2025 calendar) `R7-007`<br>market size estimate: IAB / PwC US internet advertising<br>**VERIFIED**<br>Gaps: 12<br>Rows: 66 verified · 4 secondary · 5 third-party · 1 other |
-| [Forecasting and prediction markets](market/markets/forecasting_prediction.md)<br>core | exceeded $40 billion (CY2025) `R6-029`<br>GMV / traded volume: Kalshi + Polymarket (KPMG; origin not stated)<br>**SECONDARY**<br>Gaps: 11<br>Rows: 37 verified · 6 secondary · 1 third-party · 0 other |
-| [Blood plasma products and haemostasis](market/markets/blood_plasma_biomed.md)<br>core | $11.4 billion (fiscal year ended 202…) `R2-041`<br>segment revenue: CSL Limited - CSL Behring<br>**VERIFIED**<br>Gaps: 13<br>Rows: 42 verified · 0 secondary · 5 third-party · 1 other |
-| [Yeast and industrial fermentation](market/markets/fermentation_yeast.md)<br>context | USD 5.83 billion (2025) `R2-028`<br>market size estimate: Mordor Intelligence<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 11<br>Rows: 27 verified · 3 secondary · 7 third-party · 0 other |
-| [Aquaculture and caviar](market/markets/aquaculture_caviar.md)<br>context | USD 313 billion (2022) `R2-031`<br>GMV / traded volume: FAO SOFIA 2024<br>**VERIFIED**<br>Gaps: 12<br>Rows: 39 verified · 4 secondary · 7 third-party · 0 other |
-| [Artificial intelligence](market/markets/ai.md)<br>context | $344.7 billion (2025) `R5-046`<br>investment flow: Stanford HAI AI Index 2026<br>**VERIFIED**<br>Gaps: 11<br>Rows: 50 verified · 2 secondary · 13 third-party · 0 other |
-| [Art market](market/markets/art_market.md)<br>context | $59.6 billion (calendar 2025) `R8-001`<br>market size estimate: Art Basel & UBS / Arts Economics - global art and a…<br>**VERIFIED**<br>Gaps: 8<br>Rows: 46 verified · 0 secondary · 0 third-party · 0 other |
-| [Sleep economy and lucid dreaming](market/markets/sleep_dream_economy.md)<br>core | $120.3 billion (2025) `R8-034`<br>market size estimate: Global Wellness Institute (Monitor 2026) - see well…<br>**VERIFIED**<br>Gaps: 16<br>Rows: 118 verified · 55 secondary · 6 third-party · 3 other |
-| [Wellness economy, workplace wellness, neurofeedback](market/markets/wellness_corporate.md)<br>core | $7.5 trillion (2025) `R8-013`<br>market size estimate: Global Wellness Institute - Global Wellness Economy…<br>**VERIFIED**<br>Gaps: 12<br>Rows: 134 verified · 1 secondary · 4 third-party · 1 other |
-| [Wellness wearables and crystals](market/markets/cognitive_wearables_crystals.md)<br>core | 2,357,000 (fiscal year ended 202…) `R5-027`<br>segment revenue: Garmin Ltd.<br>**VERIFIED**<br>Gaps: 17<br>Rows: 167 verified · 3 secondary · 10 third-party · 3 other |
-| [NFTs, tokenised assets and token issuance](market/markets/tokens_nft_crypto.md)<br>core | about $5.63 billion (2025) `R9-005`<br>GMV / traded volume: CryptoSlam / global NFT market<br>**SECONDARY**<br>Gaps: 19<br>Rows: 144 verified · 13 secondary · 8 third-party · 1 other |
-| [Bio-based materials and fashion](market/markets/biomaterials_fashion.md)<br>core | €364 billion (2024) `R9-026`<br>market size estimate: Bain & Company / Altagamma<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 11<br>Rows: 19 verified · 4 secondary · 8 third-party · 0 other |
-| [E-commerce and crowdfunding](market/markets/ecommerce_crowdfunding.md)<br>core | $378.4 billion (FY2025) `R9-039`<br>GMV / traded volume: Shopify Inc.<br>**VERIFIED**<br>Gaps: 19<br>Rows: 116 verified · 2 secondary · 0 third-party · 4 other |
-| [Premium chocolate and cocoa](market/markets/premium_chocolate.md)<br>context | USD 32.9 billion (2025) `R4-110`<br>market size estimate: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>Gaps: 11<br>Rows: 94 verified · 2 secondary · 13 third-party · 0 other |
+| [Online education](market/markets/education_online.md)<br>core<br>*Gaps:* 20 | $757.5 million (FY2025) `R7-023`<br>company revenue: Coursera, Inc.<br>**VERIFIED**<br>*Figure rows:* 188 verified · 22 secondary · 26 third-party · 3 other |
+| [Scholarly publishing](market/markets/scholarly_publishing.md)<br>core<br>*Gaps:* 14 | Scientific, Technical & Medical 2,624 2,714 (FY2025) `R7-047`<br>segment revenue: RELX / Elsevier (STM segment)<br>**VERIFIED**<br>*Figure rows:* 68 verified · 26 secondary · 0 third-party · 0 other |
+| [Digital media and advertising](market/markets/digital_media_ads.md)<br>core<br>*Gaps:* 12 | $294.6 billion (2025 calendar) `R7-007`<br>market size estimate: IAB / PwC US internet advertising<br>**VERIFIED**<br>*Figure rows:* 66 verified · 4 secondary · 5 third-party · 1 other |
+| [Forecasting and prediction markets](market/markets/forecasting_prediction.md)<br>core<br>*Gaps:* 11 | exceeded $40 billion (CY2025) `R6-029`<br>GMV / traded volume: Kalshi + Polymarket (KPMG; origin not stated)<br>**SECONDARY**<br>*Figure rows:* 37 verified · 6 secondary · 1 third-party · 0 other |
+| [Blood plasma products and haemostasis](market/markets/blood_plasma_biomed.md)<br>core<br>*Gaps:* 13 | $11.4 billion (fiscal year ended…) `R2-041`<br>segment revenue: CSL Limited - CSL Behring<br>**VERIFIED**<br>*Figure rows:* 42 verified · 0 secondary · 5 third-party · 1 other |
+| [Yeast and industrial fermentation](market/markets/fermentation_yeast.md)<br>context<br>*Gaps:* 11 | USD 5.83 billion (2025) `R2-028`<br>market size estimate: Mordor Intelligence<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 27 verified · 3 secondary · 7 third-party · 0 other |
+| [Aquaculture and caviar](market/markets/aquaculture_caviar.md)<br>context<br>*Gaps:* 12 | USD 313 billion (2022) `R2-031`<br>GMV / traded volume: FAO SOFIA 2024<br>**VERIFIED**<br>*Figure rows:* 39 verified · 4 secondary · 7 third-party · 0 other |
+| [Artificial intelligence](market/markets/ai.md)<br>context<br>*Gaps:* 11 | $344.7 billion (2025) `R5-046`<br>investment flow: Stanford HAI AI Index 2026<br>**VERIFIED**<br>*Figure rows:* 50 verified · 2 secondary · 13 third-party · 0 other |
+| [Art market](market/markets/art_market.md)<br>context<br>*Gaps:* 8 | $59.6 billion (calendar 2025) `R8-001`<br>market size estimate: Art Basel & UBS / Arts Economics - global art and…<br>**VERIFIED**<br>*Figure rows:* 46 verified · 0 secondary · 0 third-party · 0 other |
+| [Sleep economy and lucid dreaming](market/markets/sleep_dream_economy.md)<br>core<br>*Gaps:* 16 | $120.3 billion (2025) `R8-034`<br>market size estimate: Global Wellness Institute (Monitor 2026) - see…<br>**VERIFIED**<br>*Figure rows:* 118 verified · 55 secondary · 6 third-party · 3 other |
+| [Wellness economy, workplace wellness, neurofeedback](market/markets/wellness_corporate.md)<br>core<br>*Gaps:* 12 | $7.5 trillion (2025) `R8-013`<br>market size estimate: Global Wellness Institute - Global Wellness Economy…<br>**VERIFIED**<br>*Figure rows:* 134 verified · 1 secondary · 4 third-party · 1 other |
+| [Wellness wearables and crystals](market/markets/cognitive_wearables_crystals.md)<br>core<br>*Gaps:* 17 | 2,357,000 (fiscal year ended…) `R5-027`<br>segment revenue: Garmin Ltd.<br>**VERIFIED**<br>*Figure rows:* 167 verified · 3 secondary · 10 third-party · 3 other |
+| [NFTs, tokenised assets and token issuance](market/markets/tokens_nft_crypto.md)<br>core<br>*Gaps:* 19 | about $5.63 billion (2025) `R9-005`<br>GMV / traded volume: CryptoSlam / global NFT market<br>**SECONDARY**<br>*Figure rows:* 144 verified · 13 secondary · 8 third-party · 1 other |
+| [Bio-based materials and fashion](market/markets/biomaterials_fashion.md)<br>core<br>*Gaps:* 11 | €364 billion (2024) `R9-026`<br>market size estimate: Bain & Company / Altagamma<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 19 verified · 4 secondary · 8 third-party · 0 other |
+| [E-commerce and crowdfunding](market/markets/ecommerce_crowdfunding.md)<br>core<br>*Gaps:* 19 | $378.4 billion (FY2025) `R9-039`<br>GMV / traded volume: Shopify Inc.<br>**VERIFIED**<br>*Figure rows:* 116 verified · 2 secondary · 0 third-party · 4 other |
+| [Premium chocolate and cocoa](market/markets/premium_chocolate.md)<br>context<br>*Gaps:* 11 | USD 32.9 billion (2025) `R4-110`<br>market size estimate: Grand View Research<br>**THIRD-PARTY ESTIMATE**<br>*Figure rows:* 94 verified · 2 secondary · 13 third-party · 0 other |
 <!-- /gen -->
 
 ---
@@ -323,21 +323,21 @@ Nothing in the existing pages was rewritten. The table lists where this analysis
 <!-- gen:claim_checks -->
 | Check | Result · id · formula |
 |---|---|
-| DAAT Crystal stated price as a multiple of the Oura Ring 5 price | **8.77 x** · D28<br>Formula: `C09 / R5-032` |
-| Repository's '~$40 M / year per technology line' vs the whole documented AAWSAP funding | **1.82 x** · D30<br>Formula: `C17 / (R6-005 + R6-006)` |
-| Repository's art-market figure as a multiple of Art Basel & UBS global sales 2025 | **10.1 x** · D44<br>Formula: `C01 / R8-001` |
-| Repository's sleep-economy range vs the only method-publishing figure found (GWI segment) | **3.33 x** · D50<br>Formula: `C02.lo / R8-034` |
-| Repository's 'now ~$10B' NFT figure vs 2025 sales volume | **1.78 x** · D54<br>Formula: `C04 / R9-005` |
-| Repository's base store scenario as a multiple of average Etsy GMS per active seller | **89.7 x** · D59<br>Formula: `C16 / (R9-043 * 1e6 / (R9-047 * 1e6))` |
-| Oura's 2015 Kickstarter raise as a multiple of the upper end of the repository's base goal | **2.60 x** · D60<br>Formula: `R9-055 / C07.hi` |
-| DAAT Crystal stated price as a multiple of the Sens.ai headset price | **2.33 x** · D66<br>Formula: `C09 / R12-004` |
-| DAAT Crystal stated price as a multiple of the Healy Pro 'from' price | **0.86 x** · D67<br>Formula: `C09 / R12-007` |
-| Neuroon's Kickstarter raise as a multiple of the upper end of the repository's base goal | **1.75 x** · D68<br>Formula: `R12-039 / C07.hi` |
-| Stated chocolate price per 100 g vs To'ak Signature per 100 g | **0.61 x** · S09<br>Formula: `(C08 / 80 * 100) / (R4-108 / 50 * 100)` |
-| Stated chocolate price per 100 g as a multiple of To'ak's most expensive aged reserve bar per 100 g | **0.14 x** · D78<br>Formula: `(C08 / 80 * 100) / (R17-114 / 50 * 100)` |
-| Stated product sales ($38,240, docs/VALUATION.md) as a multiple of average Etsy gross merchandise sales per active seller | **18.0 x** · D79<br>Formula: `38240 / (R9-043 / R9-047)` |
-| Lower end of the repository's base education line as a multiple of the Kajabi expert's median lifetime earnings | **5.47 x** · D84<br>Formula: `C15.lo / R18-058` |
-| Documented AAWSAP funding as a multiple of the repository's '~$10M' (docs/VALUATION.md) | **2.20 x** · D93<br>Formula: `R17-023 / 10` |
+| DAAT Crystal stated price as a multiple of the Oura Ring 5 price | **8.77 x** · D28<br>*Formula:* `C09 / R5-032` |
+| Repository's '~$40 M / year per technology line' vs the whole documented AAWSAP funding | **1.82 x** · D30<br>*Formula:* `C17 / (R6-005 + R6-006)` |
+| Repository's art-market figure as a multiple of Art Basel & UBS global sales 2025 | **10.1 x** · D44<br>*Formula:* `C01 / R8-001` |
+| Repository's sleep-economy range vs the only method-publishing figure found (GWI segment) | **3.33 x** · D50<br>*Formula:* `C02.lo / R8-034` |
+| Repository's 'now ~$10B' NFT figure vs 2025 sales volume | **1.78 x** · D54<br>*Formula:* `C04 / R9-005` |
+| Repository's base store scenario as a multiple of average Etsy GMS per active seller | **89.7 x** · D59<br>*Formula:* `C16 / (R9-043 * 1e6 / (R9-047 * 1e6))` |
+| Oura's 2015 Kickstarter raise as a multiple of the upper end of the repository's base goal | **2.60 x** · D60<br>*Formula:* `R9-055 / C07.hi` |
+| DAAT Crystal stated price as a multiple of the Sens.ai headset price | **2.33 x** · D66<br>*Formula:* `C09 / R12-004` |
+| DAAT Crystal stated price as a multiple of the Healy Pro 'from' price | **0.86 x** · D67<br>*Formula:* `C09 / R12-007` |
+| Neuroon's Kickstarter raise as a multiple of the upper end of the repository's base goal | **1.75 x** · D68<br>*Formula:* `R12-039 / C07.hi` |
+| Stated chocolate price per 100 g vs To'ak Signature per 100 g | **0.61 x** · S09<br>*Formula:* `(C08 / 80 * 100) / (R4-108 / 50 * 100)` |
+| Stated chocolate price per 100 g as a multiple of To'ak's most expensive aged reserve bar per 100 g | **0.14 x** · D78<br>*Formula:* `(C08 / 80 * 100) / (R17-114 / 50 * 100)` |
+| Stated product sales ($38,240, docs/VALUATION.md) as a multiple of average Etsy gross merchandise sales per active seller | **18.0 x** · D79<br>*Formula:* `38240 / (R9-043 / R9-047)` |
+| Lower end of the repository's base education line as a multiple of the Kajabi expert's median lifetime earnings | **5.47 x** · D84<br>*Formula:* `C15.lo / R18-058` |
+| Documented AAWSAP funding as a multiple of the repository's '~$10M' (docs/VALUATION.md) | **2.20 x** · D93<br>*Formula:* `R17-023 / 10` |
 <!-- /gen -->
 
 Further points that are not arithmetic:
@@ -393,7 +393,7 @@ Gaps are listed per market on the market pages (listed in the two indexes) and i
 
 1. Thirty markets: broad verticals in TARGET_MARKETS were split by buyer and source; ecosystem directions were mapped to the nearest external market (for example ASRP.exchange and Kapusta.money to NFTs and tokenised assets, GFS to prediction markets and paid forecasting).
 2. Registers live in `docs/market/data/`, mirroring `docs/valuation/data/`, not in a root `data/` folder as in the reference repository.
-3. Market pages are generated from the registers so that the English and Russian tables cannot drift; only the narrative, this hub and the methodology are hand-written.
+3. Market pages are generated from the registers so that the English and Russian figure lists cannot drift; only the narrative, this hub and the methodology are hand-written.
 4. Source quotes are kept in the original language and are never translated.
 5. A figure relayed by an official body from a research agency is THIRD-PARTY ESTIMATE, not VERIFIED; a company release read in a mirror copy is SECONDARY.
 6. Independent verification covered rows marked VERIFIED and all opposing views; SECONDARY and THIRD-PARTY figure rows keep the researchers' reading.

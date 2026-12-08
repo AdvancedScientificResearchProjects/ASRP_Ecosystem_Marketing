@@ -53,8 +53,8 @@
 <circle cx='52.0' cy='775.0' r='6' fill='none' stroke='#ffa657' stroke-width='2'/>
 <text x='68' y='780' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='800'>high $1,096,346</text>
 <rect x='58.1' y='804.0' width='24.5' height='16.0' rx='8' fill='#a78bfa' fill-opacity='0.25' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='40' y='840' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>repository model C15 (education): $20 K – $100</text>
-<text x='40' y='861' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>K</text>
+<text x='40' y='840' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>repository model C15 (education):</text>
+<text x='40' y='861' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>$20 K – $100 K</text>
 <text x='40' y='890' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Formula S02: [A02.lo * R7-036 * 1e6 / R7-037,</text>
 <text x='40' y='911' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>A02.base * R7-036 * 1e6 / R7-037, A02.hi *</text>
 <text x='40' y='932' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R7-036 * 1e6 / R7-037]</text>
@@ -79,8 +79,8 @@
 <circle cx='52.0' cy='1260.0' r='6' fill='none' stroke='#ffa657' stroke-width='2'/>
 <text x='68' y='1265' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='800'>high $22,500</text>
 <rect x='119.1' y='1289.0' width='268.6' height='16.0' rx='8' fill='#a78bfa' fill-opacity='0.25' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='40' y='1325' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>repository model C14 (ads + affiliate): $10 K –</text>
-<text x='40' y='1346' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>$50 K</text>
+<text x='40' y='1325' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>repository model C14 (ads + affiliate):</text>
+<text x='40' y='1346' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='700'>$10 K – $50 K</text>
 <text x='40' y='1375' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Formula S03: [A03.lo * R7-006 / 100, A03.base *</text>
 <text x='40' y='1396' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R7-006 / 100, A03.hi * R7-006 / 100]</text>
 <rect x='24' y='1445' width='432' height='325' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>

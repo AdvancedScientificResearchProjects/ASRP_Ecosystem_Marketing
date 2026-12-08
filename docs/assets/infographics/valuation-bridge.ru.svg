@@ -146,8 +146,7 @@
 <rect x='601' y='273' width='128.0' height='22.4' fill='#ffffff' opacity='0.16'/>
 <path d='M600,272 L730.0,272 L739.0,263 L609.0,263 Z' fill='#ffe7ad'/>
 <path d='M730.0,272 L739.0,263 L739.0,333 L730.0,342 Z' fill='#8c7132'/>
-<text x='604' y='360.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='600'>+</text>
-<text x='604' y='376.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='600'>Образование</text>
+<text x='604' y='360.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='600'>+ Образование</text>
 <text x='665.0' y='260.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='middle' font-weight='800'>$0,125 млн</text>
 <line x1='730' y1='282' x2='740' y2='259' stroke='#ffcf5c' stroke-width='2' stroke-dasharray='4 6' opacity='0.7'><animate attributeName='stroke-dashoffset' from='20' to='0' dur='1.2s' repeatCount='indefinite'/></line>
 <defs><linearGradient id='g260' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#99e9cc'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>

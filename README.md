@@ -110,7 +110,7 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 |---|---|
 | **DAAT Crystal** | 10 × $3,500<br>**$35,000**<br>*Status:* contracts/prepayments booked; **shipment pending**; 3 of 10 below full price / on prepayment terms; owner-stated, **NOT VERIFIED** |
 | **19-channel irradiated chocolate** (80 g bar, lucid-dreaming practitioners) | 60 × €50<br>**≈$3,240** (€3,000)<br>*Status:* sold; owner-stated, **NOT VERIFIED** |
-| **Total stated** | **$38,240**<br>*Status:* first product revenue; not audited, not in any financial statement |
+| **Total stated** | *Stated revenue:* **$38,240**<br>*Status:* first product revenue; not audited, not in any financial statement |
 
 ### Four lenses — cost ≠ research ≠ capitalization ≠ sales
 
@@ -148,23 +148,23 @@ Quick navigation inside this page: [Scope and reading](docs/VALUATION.md#scope-s
 
 | | Page |
 |---|---|
-| <img src="docs/assets/icons/ecosystem.svg" width="44" alt="ecosystem icon"> | **[Ecosystem](docs/ECOSYSTEM.md)**<br>strategic thesis, six clusters, taxonomy / data-flow / money-flow diagrams, status of every component |
-| <img src="docs/assets/icons/research.svg" width="44" alt="research icon"> | **[Research and IP](docs/RESEARCH_AND_IP.md)**<br>flagship papers, patent applications with numbers and exam status, accreditations, timeline |
-| <img src="docs/assets/icons/whitepaper.svg" width="44" alt="whitepaper icon"> | **[Whitepapers](whitepaper/README.md)**<br>complete publication list, abstracts, authors, external scientific references |
-| <img src="docs/assets/icons/money.svg" width="44" alt="money icon"> | **[Paths to money: research](docs/PATHS_TO_MONEY_RESEARCH.md)**<br>UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS forecasting |
-| <img src="docs/assets/icons/products.svg" width="44" alt="products icon"> | **[Paths to money: products](docs/PATHS_TO_MONEY_PRODUCTS.md)**<br>ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross-promotion, ASRP.dance, ASRP.fashion, DAAT Crystals, GMS |
-| <img src="docs/assets/icons/money.svg" width="44" alt="valuation icon"> | **[Potential valuation & funding forecast](docs/VALUATION.md)**<br>computed asset core (Agents Hierarchy $425K P50 · AION $739K P50 · core $1.28M), subsystem map, aggregate scenarios ($1.5–2.2M / $4–6M / $10–22M, potential), measured repo map, web properties, human-team basis $2.4M, annual revenue model, tender pipeline, Inspira-X crowdfunding forecast ($50–250K base goal), uplift ladder, frontier options, caveats |
-| <img src="docs/assets/icons/track.svg" width="44" alt="track record icon"> | **[Track record](docs/TRACK_RECORD.md)**<br>nine documented cases, including the ones that did not work out |
-| <img src="docs/assets/icons/outreach.svg" width="44" alt="outreach icon"> | **[Outreach](docs/OUTREACH.md)**<br>engagement funnel and the log of external reactions |
-| <img src="docs/assets/icons/funding.svg" width="44" alt="funding icon"> | **[Funding and patrons](docs/FUNDING.md)**<br>seven funding streams with status, patron tiers and current patrons, how to support |
-| <img src="docs/assets/icons/media.svg" width="44" alt="media icon"> | **[Media and channels](docs/MEDIA_AND_CHANNELS.md)**<br>frequency ladder, content-factory pipeline, channel inventory with reach, press topics |
-| <img src="docs/assets/icons/markets.svg" width="44" alt="markets icon"> | **[Target markets](docs/TARGET_MARKETS.md)**<br>companies ASRP intends to approach, by vertical (targets, not partners) |
-| <img src="docs/assets/icons/markets.svg" width="44" alt="market analysis icon"> | **[Market analysis](docs/MARKET_ANALYSIS.md)**<br>sourced figures for 30 markets and the pages behind them; entry points in [Market analysis](#market-analysis) below |
-| <img src="docs/assets/icons/roadmap.svg" width="44" alt="roadmap icon"> | **[Roadmap](docs/ROADMAP.md)**<br>five-phase product and R&D rollout |
-| <img src="docs/assets/icons/team.svg" width="44" alt="team icon"> | **[Team](docs/TEAM.md)**<br>leadership team and roles |
-| <img src="docs/assets/icons/legal.svg" width="44" alt="legal icon"> | **[Legal entities](docs/LEGAL_ENTITIES.md)**<br>Florida LLC and Kazakhstan LLP registry data, ownership and UBO note |
-| <img src="docs/assets/icons/terms.svg" width="44" alt="terms icon"> | **[Partnerships and terms](docs/PARTNERSHIPS_AND_TERMS.md)**<br>what we offer and seek per partner type, contacts, important notes, license |
-| <img src="docs/assets/icons/graph.svg" width="44" alt="graph icon"> | **[Interactive graph](graph/README.md)**<br>browser map of entities and connections, money-flow notes, source data |
+| <img src="docs/assets/icons/ecosystem.svg" width="44" alt=""> | **[Ecosystem](docs/ECOSYSTEM.md)**<br>strategic thesis, six clusters, taxonomy / data-flow / money-flow diagrams, status of every component |
+| <img src="docs/assets/icons/research.svg" width="44" alt=""> | **[Research and IP](docs/RESEARCH_AND_IP.md)**<br>flagship papers, patent applications with numbers and exam status, accreditations, timeline |
+| <img src="docs/assets/icons/whitepaper.svg" width="44" alt=""> | **[Whitepapers](whitepaper/README.md)**<br>complete publication list, abstracts, authors, external scientific references |
+| <img src="docs/assets/icons/money.svg" width="44" alt=""> | **[Paths to money: research](docs/PATHS_TO_MONEY_RESEARCH.md)**<br>UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS forecasting |
+| <img src="docs/assets/icons/products.svg" width="44" alt=""> | **[Paths to money: products](docs/PATHS_TO_MONEY_PRODUCTS.md)**<br>ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross-promotion, ASRP.dance, ASRP.fashion, DAAT Crystals, GMS |
+| <img src="docs/assets/icons/money.svg" width="44" alt=""> | **[Potential valuation & funding forecast](docs/VALUATION.md)**<br>computed asset core (Agents Hierarchy $425K P50 · AION $739K P50 · core $1.28M), subsystem map, aggregate scenarios ($1.5–2.2M / $4–6M / $10–22M, potential), measured repo map, web properties, human-team basis $2.4M, annual revenue model, tender pipeline, Inspira-X crowdfunding forecast ($50–250K base goal), uplift ladder, frontier options, caveats |
+| <img src="docs/assets/icons/track.svg" width="44" alt=""> | **[Track record](docs/TRACK_RECORD.md)**<br>nine documented cases, including the ones that did not work out |
+| <img src="docs/assets/icons/outreach.svg" width="44" alt=""> | **[Outreach](docs/OUTREACH.md)**<br>engagement funnel and the log of external reactions |
+| <img src="docs/assets/icons/funding.svg" width="44" alt=""> | **[Funding and patrons](docs/FUNDING.md)**<br>seven funding streams with status, patron tiers and current patrons, how to support |
+| <img src="docs/assets/icons/media.svg" width="44" alt=""> | **[Media and channels](docs/MEDIA_AND_CHANNELS.md)**<br>frequency ladder, content-factory pipeline, channel inventory with reach, press topics |
+| <img src="docs/assets/icons/markets.svg" width="44" alt=""> | **[Target markets](docs/TARGET_MARKETS.md)**<br>companies ASRP intends to approach, by vertical (targets, not partners) |
+| <img src="docs/assets/icons/markets.svg" width="44" alt=""> | **[Market analysis](docs/MARKET_ANALYSIS.md)**<br>sourced figures for 30 markets and the pages behind them; entry points in [Market analysis](#market-analysis) below |
+| <img src="docs/assets/icons/roadmap.svg" width="44" alt=""> | **[Roadmap](docs/ROADMAP.md)**<br>five-phase product and R&D rollout |
+| <img src="docs/assets/icons/team.svg" width="44" alt=""> | **[Team](docs/TEAM.md)**<br>leadership team and roles |
+| <img src="docs/assets/icons/legal.svg" width="44" alt=""> | **[Legal entities](docs/LEGAL_ENTITIES.md)**<br>Florida LLC and Kazakhstan LLP registry data, ownership and UBO note |
+| <img src="docs/assets/icons/terms.svg" width="44" alt=""> | **[Partnerships and terms](docs/PARTNERSHIPS_AND_TERMS.md)**<br>what we offer and seek per partner type, contacts, important notes, license |
+| <img src="docs/assets/icons/graph.svg" width="44" alt=""> | **[Interactive graph](graph/README.md)**<br>browser map of entities and connections, money-flow notes, source data |
 
 Full list: [documentation index](docs/README.md).
 
@@ -188,7 +188,7 @@ Check status legend: **VERIFIED** = checked by an automated request on 17 Novemb
 - 8 canonical publications<br>*Evidence:* ResearchGate records and DOIs in [whitepaper/README.md](whitepaper/README.md)<br>*Check status:* **STATED**. 8 rows in the list: 7 journal articles, 1 technical report. The OSF DOI opens and the second DOI redirects to the publisher; ResearchGate refuses automated checks
 - Legal entities: Florida LLC `L17000209665`, Kazakhstan LLP BIN `240140033296`<br>*Evidence:* registry links in [Legal entities](docs/LEGAL_ENTITIES.md)<br>*Check status:* **STATED**. No registry link could be opened automatically (SunBiz refuses automated requests, one Kazakhstan link is gone, the other did not respond); a manual look-up is required
 - Interactive graph, 147 entities<br>*Evidence:* [`graph/asrp_kumu.json`](graph/asrp_kumu.json), [live viewer](https://asrp-graph.surge.sh/preview.html)<br>*Check status:* **VERIFIED** by counting the data file (147 entities, 256 connections; earlier texts said 245 connections)
-- Patron funding, cumulative ≈$165 k from 22 named patrons<br>*Evidence:* [asrp.tech/en/patrons](https://asrp.tech/en/patrons), table in [Funding](docs/FUNDING.md)<br>*Check status:* **STATED**. The listed amounts add up to $164.1 k. The source speaks of 7 tiers; its table lists 6
+- Patron funding, cumulative ≈$165 k from 22 named patrons<br>*Evidence:* [asrp.tech/en/patrons](https://asrp.tech/en/patrons), list in [Funding](docs/FUNDING.md)<br>*Check status:* **STATED**. The listed amounts add up to $164.1 k. The source speaks of 7 tiers; its table lists 6
 - DARPA BAA proposal-portal access (16 Sep 2025), Tesla Business Program registration (22 Aug 2025)<br>*Evidence:* [Accreditations](docs/RESEARCH_AND_IP.md#accreditations--credentials)<br>*Check status:* **NOT VERIFIED**. The DARPA item is access to submit proposals, not a merit-based award
 - External contacts: talks with Cortical Labs (last stated update: the company is reviewing the study), LinkedIn-level exchanges with individuals at NSWC IHD and Stanford / Nolan Lab, an inferred first read of the UAP repository from a U.S. Department of Energy network<br>*Evidence:* [Outreach](docs/OUTREACH.md), [Track record](docs/TRACK_RECORD.md)<br>*Check status:* **NOT VERIFIED**. No counterparty has confirmed these publicly; none is a partnership or a contract
 - Channel reach, e.g. TikTok `@asrp.tech` 6 014 followers<br>*Evidence:* [Media and channels](docs/MEDIA_AND_CHANNELS.md)<br>*Check status:* **STATED** as of 2026-Q2, not re-measured
@@ -283,7 +283,7 @@ Full page: [Ecosystem map and component status](docs/ECOSYSTEM.md).
 "Live" means a public service that is online. "Active development" is the project's own label for components
 with a working prototype, IP protection or an active pilot; it includes a YouTube channel and research-stage
 programmes, and it is not the same as a shipped product. Of the 7 studies, 4 have public repositories, 1 is
-recruiting in a private repository, and 2 are listed with preregistration planned. The tables below are the
+recruiting in a private repository, and 2 are listed with preregistration planned. The lists below are the
 project's own, dated 2026-Q2.
 
 <!-- excerpt ECOSYSTEM 2 -->
@@ -641,16 +641,16 @@ Sourced figures for 30 markets; every figure has a quote in a register. This blo
 
 | | Page |
 |---|---|
-| <img src="docs/assets/icons/markets.svg" width="44" alt="markets icon"> | **[Market analysis hub (start here)](docs/MARKET_ANALYSIS.md)**<br>map of the analysis: what it covers, where to start, a table of every market |
-| <img src="docs/assets/icons/report.svg" width="44" alt="report icon"> | **[Findings](docs/market/FINDINGS.md)**<br>sixteen findings, each with the register ids behind it |
-| <img src="docs/assets/icons/research.svg" width="44" alt="research icon"> | **[Beyond market size](docs/market/BEYOND_MARKET_SIZE.md)**<br>demand, platform rules and channels, audiences, capital, legal risk, scheduled events to 2030 |
-| <img src="docs/assets/icons/markets.svg" width="44" alt="markets icon"> | **[Target verticals (index)](docs/market/VERTICALS.md)**<br>14 vertical markets, one row each, linked to its page |
-| <img src="docs/assets/icons/ecosystem.svg" width="44" alt="ecosystem icon"> | **[Ecosystem directions (index)](docs/market/ECOSYSTEM_DIRECTIONS.md)**<br>16 ecosystem-direction markets, one row each, linked to its page |
-| <img src="docs/assets/icons/graph.svg" width="44" alt="graph icon"> | **[Direction debates](docs/market/DIRECTION_DEBATES.md)**<br>arguments for and against each direction, side by side, with register ids |
-| <img src="docs/assets/icons/products.svg" width="44" alt="products icon"> | **[Product segments](docs/market/PRODUCT_SEGMENTS.md)**<br>each product beside adjacent buyers, channels, price points and missing data |
-| <img src="docs/assets/icons/money.svg" width="44" alt="money icon"> | **[Valuation reconciliation](docs/market/VALUATION_RECONCILIATION.md)**<br>market-facing assumptions of the valuation beside the evidence registers |
-| <img src="docs/assets/icons/whitepaper.svg" width="44" alt="whitepaper icon"> | **[Methodology](docs/market/MARKET_METHODOLOGY.md)**<br>evidence rule, status vocabulary, rebuild steps |
-| <img src="docs/assets/icons/archive.svg" width="44" alt="archive icon"> | **[Data registers](docs/market/data/README.md)**<br>register files: what a row is, row counts, key columns |
+| <img src="docs/assets/icons/markets.svg" width="44" alt=""> | **[Market analysis hub (start here)](docs/MARKET_ANALYSIS.md)**<br>map of the analysis: what it covers, where to start, a table of every market |
+| <img src="docs/assets/icons/report.svg" width="44" alt=""> | **[Findings](docs/market/FINDINGS.md)**<br>sixteen findings, each with the register ids behind it |
+| <img src="docs/assets/icons/research.svg" width="44" alt=""> | **[Beyond market size](docs/market/BEYOND_MARKET_SIZE.md)**<br>demand, platform rules and channels, audiences, capital, legal risk, scheduled events to 2030 |
+| <img src="docs/assets/icons/markets.svg" width="44" alt=""> | **[Target verticals (index)](docs/market/VERTICALS.md)**<br>14 vertical markets, one row each, linked to its page |
+| <img src="docs/assets/icons/ecosystem.svg" width="44" alt=""> | **[Ecosystem directions (index)](docs/market/ECOSYSTEM_DIRECTIONS.md)**<br>16 ecosystem-direction markets, one row each, linked to its page |
+| <img src="docs/assets/icons/graph.svg" width="44" alt=""> | **[Direction debates](docs/market/DIRECTION_DEBATES.md)**<br>arguments for and against each direction, side by side, with register ids |
+| <img src="docs/assets/icons/products.svg" width="44" alt=""> | **[Product segments](docs/market/PRODUCT_SEGMENTS.md)**<br>each product beside adjacent buyers, channels, price points and missing data |
+| <img src="docs/assets/icons/money.svg" width="44" alt=""> | **[Valuation reconciliation](docs/market/VALUATION_RECONCILIATION.md)**<br>market-facing assumptions of the valuation beside the evidence registers |
+| <img src="docs/assets/icons/whitepaper.svg" width="44" alt=""> | **[Methodology](docs/market/MARKET_METHODOLOGY.md)**<br>evidence rule, status vocabulary, rebuild steps |
+| <img src="docs/assets/icons/archive.svg" width="44" alt=""> | **[Data registers](docs/market/data/README.md)**<br>register files: what a row is, row counts, key columns |
 
 Folder map: [docs/market/](docs/market/README.md).
 
@@ -813,7 +813,11 @@ ASRP_ecosystem_marketing/
 │   ├── VALUATION(.ru).md
 │   │     # potential valuation v2:
 │   │     core, subsystems, scenarios,
-│   │     tenders, crowdfunding
+│   ├── MARKET_ANALYSIS(.ru).md
+│   │     # market analysis: hub page
+│   ├── market/
+│   │     # per-market pages, registers
+│   │     (CSV), methodology
 │   ├── TRACK_RECORD(.ru).md
 │   │     # nine cases
 │   ├── OUTREACH(.ru).md
@@ -852,7 +856,7 @@ ASRP_ecosystem_marketing/
       check
 ```
 
-Rebuild the visuals: `python3 tools/build_visuals.py` and `python3 tools/build_diagrams.py`. Re-run the loss check:
+Rebuild the visuals: `python3 tools/build_visuals.py` and `python3 tools/build_diagrams.py`, then the phone variants of the figures with `python3 tools/gen_mobile_figures.py`. Re-run the loss check:
 `python3 tools/verify_no_loss.py`. Run the tests: `python3 -m unittest discover -s tests`.
 
 ---
@@ -864,7 +868,7 @@ This repository describes an early-stage ecosystem. It is not a public offer; us
 property requires written permission. Research hypotheses described in the detail pages, including
 biomedical ones, are working hypotheses, and this page makes no regulatory or clinical-efficacy claim. The
 detail pages carry the project's own wording, which in places is stronger than the evidence shown; the
-"Evidence status" table at the end of each page says where. Some defense-facing
+"Evidence status" section at the end of each page says where. Some defense-facing
 materials require an NDA. The full notes are in
 [Partnerships and terms](docs/PARTNERSHIPS_AND_TERMS.md#important-notes).
 

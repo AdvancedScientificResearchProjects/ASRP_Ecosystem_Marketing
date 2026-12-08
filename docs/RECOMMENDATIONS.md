@@ -124,5 +124,5 @@ read as a realized-revenue statement.
 
 Sweep produced by the ASRP agents hierarchy: per-repository analysis corps walked the local clones
 (sizes, git history, structure, content classes), the valuation corps priced each finding's impact,
-and the review corps approved the table. The measurements behind every number live in
+and the review corps approved the list. The measurements behind every number live in
 [docs/valuation/data/](valuation/data/manifest.json).

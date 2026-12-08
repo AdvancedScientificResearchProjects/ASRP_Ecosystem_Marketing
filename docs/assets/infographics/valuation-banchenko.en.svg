@@ -177,7 +177,7 @@
 <rect x='461' y='299' width='2.0' height='5.8' fill='#ffffff' opacity='0.16'/>
 <path d='M460,298 L464.0,298 L470.0,292 L466.0,292 Z' fill='#a6e6e1'/>
 <path d='M464.0,298 L470.0,292 L470.0,310 L464.0,316 Z' fill='#2a706b'/>
-<text x='472.0' y='313' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>$0.1–0.5B</text>
+<text x='472.0' y='313' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>$100–500M</text>
 <text x='996' y='313' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>1–5% ASRP</text>
 <defs><linearGradient id='g150' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#25356c'/><stop offset='1' stop-color='#747fa7'/></linearGradient></defs>
 <rect x='24' y='342' width='1152' height='66' rx='14' fill='#0b1430' fill-opacity='0.50' stroke='url(#g150)' stroke-width='1.4'/>

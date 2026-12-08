@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3766" width="480" height="3766" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3786" width="480" height="3786" role="img" aria-labelledby="t d">
 <title id="t">Целевые компании: текущее состояние (1 из 3)</title>
 <desc id="d">Компании, названные в TARGET_MARKETS, часть 1 из 3: UPSIDE Foods (VERIFIED) - UNCONFIRMED · R1-G11; GOOD Meat (Eat Just) (VERIFIED); BlueNalu (VERIFIED); Mosa Meat (VERIFIED); Aleph Farms (VERIFIED); Meatly (VERIFIED); MIRAI Foods AG (UNKNOWN); UPSIDE Foods (VERIFIED) - UNCONFIRMED · R1-G11; GOOD Meat (Eat Just) (VERIFIED); Aleph Farms (VERIFIED); Mosa Meat (VERIFIED) - UNCONFIRMED · R10-G05; Meatly (VERIFIED); MIRAI Foods AG (UNKNOWN); BlueNalu (UNKNOWN); Syngenta Group (VERIFIED); Bayer Crop Science (SECONDARY); Corteva Agriscience (SECONDARY) - состояние изменилось; Limagrain (VERIFIED); Bayer Crop Science (VERIFIED); Corteva Agriscience (SECONDARY); Limagrain / Vilmorin &amp; Cie (VERIFIED); Corteva, Inc. (VERIFIED). 59 строк реестра о 37 компаниях, названных в TARGET_MARKETS; в 15 строках - изменившееся состояние либо опровергнутое или неподтверждённое утверждение (золотом). Статус строк: VERIFIED 41, SECONDARY 13, UNKNOWN 5.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='3766' rx='18' fill='url(#bg)'/>
+<rect width='480' height='3786' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ЦЕЛЕВЫЕ КОМПАНИИ</text>
 <text x='24' y='68' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Целевые компании: текущее</text>
@@ -25,7 +25,7 @@
 <text x='58' y='353' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#8ea0d6' font-weight='400'>· R1-P01</tspan></text>
 <text x='36' y='375' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>пробел R1-G11: UNCONFIRMED</text>
 <text x='36' y='395' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Первая консультация FDA перед выходом на рынок</text>
-<text x='36' y='415' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>завершена 16 ноября 2022 г. (на странице FDA</text>
+<text x='36' y='415' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>завершена 16 ноября 2022 г. (на странице FDA</text>
 <text x='36' y='435' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>компания не названа); неоднократные сокращения в</text>
 <text x='36' y='455' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>2024 г.; оспаривает в суде запреты штатов.</text>
 <rect x='20.0' y='481.0' width='440.0' height='131.0' rx='4' fill='#ffffff' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
@@ -39,20 +39,20 @@
 <text x='36' y='634' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>BlueNalu</text>
 <circle cx='43.0' cy='654.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='58' y='659' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#8ea0d6' font-weight='400'>· R1-P03</tspan></text>
-<text x='36' y='681' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Привлекла 11 млн $ в 2025 г.; принята в</text>
+<text x='36' y='681' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Привлекла 11 млн $ в 2025 г.; принята в</text>
 <text x='36' y='701' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>регуляторную «песочницу» FSA (Великобритания);</text>
 <text x='36' y='721' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>продукта в продаже нет.</text>
 <rect x='20.0' y='747.0' width='440.0' height='111.0' rx='4' fill='#ffffff' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
 <text x='36' y='767' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Mosa Meat</text>
 <circle cx='43.0' cy='787.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='58' y='792' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#8ea0d6' font-weight='400'>· R1-P04</tspan></text>
-<text x='36' y='814' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Привлекла 17,6 млн $ в 2025 г. при участии</text>
+<text x='36' y='814' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Привлекла 17,6 млн $ в 2025 г. при участии</text>
 <text x='36' y='834' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Invest-NL.</text>
 <rect x='20.0' y='860.0' width='440.0' height='111.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='36' y='880' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Aleph Farms</text>
 <circle cx='43.0' cy='900.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='58' y='905' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#8ea0d6' font-weight='400'>· R1-P05</tspan></text>
-<text x='36' y='927' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Крупнейший раунд 2025 г. (29 млн $); заявка на</text>
+<text x='36' y='927' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Крупнейший раунд 2025 г. (29 млн $); заявка на</text>
 <text x='36' y='947' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>одобрение в Таиланде на рассмотрении.</text>
 <rect x='20.0' y='973.0' width='440.0' height='151.0' rx='4' fill='#ffffff' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
 <text x='36' y='993' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Meatly</text>
@@ -61,7 +61,7 @@
 <text x='36' y='1040' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Разрешение в Великобритании на клеточное</text>
 <text x='36' y='1060' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>(культивируемое) куриное мясо для кормов для</text>
 <text x='36' y='1080' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>животных (июль 2024); первая розничная продажа</text>
-<text x='36' y='1100' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>7 февраля 2025 г.</text>
+<text x='36' y='1100' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>7 февраля 2025 г.</text>
 <rect x='20.0' y='1126.0' width='440.0' height='131.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='36' y='1146' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>MIRAI Foods AG</text>
 <path d='M43.0,1158.0 L51.0,1166.0 L43.0,1174.0 L35.0,1166.0 Z' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
@@ -100,7 +100,7 @@
 <text x='36' y='1745' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>пробел R10-G05: UNCONFIRMED</text>
 <text x='36' y='1765' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Партнёр голландского государственно-частного</text>
 <text x='36' y='1785' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>объекта Cultivate at Scale в Maastricht (грант</text>
-<text x='36' y='1805' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>National Growth Fund в размере 12,5 млн €).</text>
+<text x='36' y='1805' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>National Growth Fund в размере 12,5 млн €).</text>
 <rect x='20.0' y='1831.0' width='440.0' height='131.0' rx='4' fill='#ffffff' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
 <text x='36' y='1851' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Meatly</text>
 <circle cx='43.0' cy='1871.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
@@ -127,14 +127,14 @@
 <text x='36' y='2306' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Syngenta Group</text>
 <circle cx='43.0' cy='2326.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='58' y='2331' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#8ea0d6' font-weight='400'>· R1-P09</tspan></text>
-<text x='36' y='2353' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Чистые продажи группы 28,4 млрд $ в 2025 г.;</text>
+<text x='36' y='2353' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Чистые продажи группы 28,4 млрд $ в 2025 г.;</text>
 <text x='36' y='2373' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>биопрепараты (включая биостимуляторы) растут</text>
 <text x='36' y='2393' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>на двузначные проценты.</text>
 <rect x='20.0' y='2419.0' width='440.0' height='111.0' rx='4' fill='#ffffff' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
 <text x='36' y='2439' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Bayer Crop Science</text>
 <rect x='37.0' y='2453.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
 <text x='58' y='2464' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' font-weight='700'>SECONDARY<tspan dx='6' fill='#8ea0d6' font-weight='400'>· R1-P10</tspan></text>
-<text x='36' y='2486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Продажи подразделения 21,6 млрд € в 2025 г.,</text>
+<text x='36' y='2486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Продажи подразделения 21,6 млрд € в 2025 г.,</text>
 <text x='36' y='2506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>крупнейшее среди названных целевых компаний.</text>
 <rect x='20.0' y='2532.0' width='440.0' height='131.0' rx='4' fill='#ffcf5c' fill-opacity='0.11' stroke='#ffcf5c' stroke-width='1.2'/>
 <rect x='20.0' y='2532.0' width='5.0' height='131.0' rx='2' fill='#ffcf5c' fill-opacity='1' stroke='none' stroke-width='1'/>
@@ -142,7 +142,7 @@
 <rect x='37.0' y='2566.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
 <text x='58' y='2577' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' font-weight='700'>SECONDARY<tspan dx='6' fill='#8ea0d6' font-weight='400'>· R1-P11</tspan></text>
 <text x='36' y='2599' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>состояние изменилось</text>
-<text x='36' y='2619' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Объявила 1 октября 2025 г. о намерении разделить</text>
+<text x='36' y='2619' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Объявила 1 октября 2025 г. о намерении разделить</text>
 <text x='36' y='2639' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>направления Seed и Crop Protection на две компании.</text>
 <rect x='20.0' y='2665.0' width='440.0' height='151.0' rx='4' fill='#ffffff' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
 <text x='36' y='2685' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Limagrain</text>
@@ -157,44 +157,45 @@
 <circle cx='43.0' cy='2858.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='58' y='2863' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#8ea0d6' font-weight='400'>· R10-P13</tspan></text>
 <text x='36' y='2885' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Продажи подразделения Crop Science составили</text>
-<text x='36' y='2905' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>21,622 млрд € в 2025 г.; чистая прибыль группы</text>
+<text x='36' y='2905' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>21,622 млрд € в 2025 г.; чистая прибыль группы</text>
 <text x='36' y='2925' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>отрицательна из-за особых судебных расходов.</text>
 <rect x='20.0' y='2951.0' width='440.0' height='131.0' rx='4' fill='#ffffff' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
 <text x='36' y='2971' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Corteva Agriscience</text>
 <rect x='37.0' y='2985.0' width='12' height='12' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
 <text x='58' y='2996' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' font-weight='700'>SECONDARY<tspan dx='6' fill='#8ea0d6' font-weight='400'>· R10-P14</tspan></text>
-<text x='36' y='3018' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Чистые продажи Seed за 2025 ф. г. составили</text>
-<text x='36' y='3038' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>9 898 млн $, Crop Protection - 7 503 млн $</text>
-<text x='36' y='3058' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>(зеркало пресс-релиза).</text>
+<text x='36' y='3018' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Чистые продажи Seed за 2025 ф. г. составили</text>
+<text x='36' y='3038' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>9 898 млн $, Crop Protection - 7 503 млн $ (зеркало</text>
+<text x='36' y='3058' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>пресс-релиза).</text>
 <rect x='20.0' y='3084.0' width='440.0' height='151.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='36' y='3104' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Limagrain / Vilmorin &amp; Cie</text>
 <circle cx='43.0' cy='3124.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='58' y='3129' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#8ea0d6' font-weight='400'>· R10-P15</tspan></text>
 <text x='36' y='3151' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Продажи Vilmorin &amp; Cie (публичное семенное</text>
-<text x='36' y='3171' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>подразделение) в 2024/25 ф. г. составили</text>
-<text x='36' y='3191' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>1 949 млн евро; Vegetable Seeds выросли, Field</text>
-<text x='36' y='3211' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Seeds снизились.</text>
-<rect x='20.0' y='3237.0' width='440.0' height='131.0' rx='4' fill='#ffffff' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
+<text x='36' y='3171' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>подразделение) в 2024/25 ф. г. составили</text>
+<text x='36' y='3191' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>1 949 млн евро; Vegetable Seeds выросли, Field Seeds</text>
+<text x='36' y='3211' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>снизились.</text>
+<rect x='20.0' y='3237.0' width='440.0' height='151.0' rx='4' fill='#ffffff' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
 <text x='36' y='3257' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Corteva, Inc.</text>
 <circle cx='43.0' cy='3277.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='58' y='3282' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#8ea0d6' font-weight='400'>· R20-P12</tspan></text>
-<text x='36' y='3304' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Listed seed/crop-protection company; bought Stoller</text>
-<text x='36' y='3324' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>and Symborg (biologicals). Latest revenue row in R20</text>
-<text x='36' y='3344' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>figures: R20-258.</text>
-<line x1='24.0' y1='3382.0' x2='456.0' y2='3382.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='3406' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: страницы компаний, регуляторов и прессы,</text>
-<text x='24' y='3427' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>названные в строках MARKET_PLAYERS.csv</text>
-<text x='24' y='3448' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-P01…R1-P07, R1-P09…R1-P12, R10-P01…R10-P05,</text>
-<text x='24' y='3469' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-P11…R10-P15, R20-P12; строки</text>
-<text x='24' y='3490' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>MARKET_GAPS.csv R1-G11, R10-G05; получено</text>
-<text x='24' y='3511' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-07 и 2026-12-08.</text>
-<text x='24' y='3532' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - статус строки каждой компании в</text>
-<text x='24' y='3553' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>MARKET_PLAYERS.csv: VERIFIED:</text>
-<text x='24' y='3574' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R1-P01…R1-P06, R1-P09, R1-P12,</text>
-<text x='24' y='3595' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R10-P01…R10-P05, R10-P13, R10-P15, R20-P12;</text>
-<text x='24' y='3616' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>SECONDARY: R1-P10, R1-P11, R10-P14; UNKNOWN:</text>
-<text x='24' y='3637' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R1-P07, R10-P11, R10-P12; золото = состояние</text>
-<text x='24' y='3658' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>изменилось либо результат пробела</text>
-<text x='24' y='3679' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>CONTRADICTED / UNCONFIRMED.</text>
+<text x='36' y='3304' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Публичная компания в сфере семян и защиты</text>
+<text x='36' y='3324' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>растений; купила Stoller и Symborg (биологические</text>
+<text x='36' y='3344' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>препараты). Последняя строка выручки в данных</text>
+<text x='36' y='3364' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>R20: R20-258.</text>
+<line x1='24.0' y1='3402.0' x2='456.0' y2='3402.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='3426' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник: страницы компаний, регуляторов и прессы,</text>
+<text x='24' y='3447' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>названные в строках MARKET_PLAYERS.csv</text>
+<text x='24' y='3468' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-P01…R1-P07, R1-P09…R1-P12, R10-P01…R10-P05,</text>
+<text x='24' y='3489' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-P11…R10-P15, R20-P12; строки</text>
+<text x='24' y='3510' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>MARKET_GAPS.csv R1-G11, R10-G05; получено</text>
+<text x='24' y='3531' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-07 и 2026-12-08.</text>
+<text x='24' y='3552' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Статус - статус строки каждой компании в</text>
+<text x='24' y='3573' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>MARKET_PLAYERS.csv: VERIFIED:</text>
+<text x='24' y='3594' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R1-P01…R1-P06, R1-P09, R1-P12,</text>
+<text x='24' y='3615' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R10-P01…R10-P05, R10-P13, R10-P15, R20-P12;</text>
+<text x='24' y='3636' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>SECONDARY: R1-P10, R1-P11, R10-P14; UNKNOWN:</text>
+<text x='24' y='3657' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>R1-P07, R10-P11, R10-P12; золото = состояние</text>
+<text x='24' y='3678' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>изменилось либо результат пробела</text>
+<text x='24' y='3699' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>CONTRADICTED / UNCONFIRMED.</text>
 </g>
 </svg>
