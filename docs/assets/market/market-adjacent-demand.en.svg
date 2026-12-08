@@ -1,101 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1355" width="1200" height="1355" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1377" width="1200" height="1377" role="img" aria-labelledby="t d">
 <title id="t">Who already does the adjacent thing</title>
-<desc id="d">Shares of adults who already do adjacent things: used any dietary supplement in the past 30 days 57.6% (US adults 20+ (NCHS, NHANES 2017-2018), 2017-2018); use a wearable device for health management 41.1% (US adults (NCI HINTS 2020, 2022, 2024; analysis in Eur Heart J Digit Health), 2024); have a smartwatch 37% (Pew Research Center, Feb 17-23, 2026); have used a sleep-tracking device 48% (US adults (AASM Sleep Prioritization Survey 2025), June 5-13, 2025); trouble staying asleep most days or every day 18.1% (US adults (NHIS 2024, NCHS Data Brief 559), 2024); trouble falling asleep most days or every day 15.4% (US adults (NHIS 2024, Health E-Stat 116), 2024); used meditation in the past 12 months 17.3% (US adults (NHIS via NCCIH), 2022); had at least one lucid dream in their life 55% (Saunders et al. 2016 meta-analysis (34 / 25 studies, 1966-2016), 1966-2016 studies); lucid dream once a month or more 23% (Saunders et al. 2016 meta-analysis (34 / 25 studies, 1966-2016), 1966-2016 studies); used cryptocurrency in any way in the prior year 10% (US adults (SHED), 2025); currently hold cryptoassets 8% (UK adults (FCA wave 6), 2025). Adjacent habits are common: from 8% of adults (United Kingdom, R24-009) to 57.6% (United States, R24-113). Each bar is its own survey, country, year and question; the bars share only the 0-100% axis and add up to no market.</desc>
+<desc id="d">Shares of adults who already do adjacent things: used any dietary supplement in the past 30 days 57.6% (US adults 20+ (NCHS, NHANES 2017-2018), 2017-2018); use a wearable device for health management 41.1% (US adults (NCI HINTS 2020, 2022, 2024; analysis in Eur Heart J Digit Health), 2024); have a smartwatch 37% (Pew Research Center, Feb 17-23, 2026); have used a sleep-tracking device 48% (US adults (AASM Sleep Prioritization Survey 2025), June 5-13, 2025); trouble staying asleep most days or every day 18.1% (US adults (NHIS 2024, NCHS Data Brief 559), 2024); trouble falling asleep most days or every day 15.4% (US adults (NHIS 2024, Health E-Stat 116), 2024); used meditation in the past 12 months 17.3% (US adults (NHIS via NCCIH), 2022); had at least one lucid dream in their life 55% (Saunders et al. 2016 meta-analysis (34 / 25 studies, 1966-2016), 1966-2016 studies); lucid dream once a month or more 23% (Saunders et al. 2016 meta-analysis (34 / 25 studies, 1966-2016), 1966-2016 studies); used cryptocurrency in any way in the prior year 10% (US adults (SHED), 2025); currently hold cryptoassets 8% (UK adults (FCA wave 6), 2025). Shares who already do, own or report an adjacent thing range from 8% (United Kingdom, R24-009) to 57.6% (United States, R24-113). Each bar is its own survey, country, year and question; the bars share only the 0-100% axis and add up to no market.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1355' rx='18' fill='url(#bg)'/>
+<rect width='1200' height='1377' rx='18' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Who already does the adjacent thing</text>
-<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Share of adults, per survey; one 0-100% axis, no common market</text>
+<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Share of respondents, per survey; one 0-100% axis, no common market</text>
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>ADJACENT DEMAND</text>
-<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Adjacent habits are common: from 8% of adults (United Kingdom, R24-009) to 57.6% (United States, R24-113). Each bar is</text>
-<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>its own survey, country, year and question; the bars share only the 0-100% axis and add up to no market.</text>
-<circle cx='32.0' cy='149.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46' y='154' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>VERIFIED</text>
-<text x='600.0' y='200' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0%</text>
-<text x='715.0' y='200' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>25%</text>
-<text x='830.0' y='200' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>50%</text>
-<text x='945.0' y='200' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>75%</text>
-<text x='1060.0' y='200' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>100%</text>
-<line x1='600.0' y1='214.0' x2='600.0' y2='1200.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
-<line x1='715.0' y1='214.0' x2='715.0' y2='1200.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
-<line x1='830.0' y1='214.0' x2='830.0' y2='1200.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
-<line x1='945.0' y1='214.0' x2='945.0' y2='1200.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
-<line x1='1060.0' y1='214.0' x2='1060.0' y2='1200.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
-<text x='24' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.5'>SUPPLEMENTS</text>
-<text x='24' y='264' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Used any dietary supplement in the past 30 days</text>
-<text x='24' y='284' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults 20+ (NCHS, NHANES 2017-2018) ·</text>
-<text x='24' y='304' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2017-2018 · R24-113 · VERIFIED</text>
-<rect x='600.0' y='271.0' width='265.0' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
-<circle cx='879.0' cy='281.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='893.0' y='287.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>57.6%</text>
-<text x='24' y='342' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.5'>HEALTH WEARABLES</text>
-<text x='24' y='370' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Use a wearable device for health management</text>
-<text x='24' y='390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults (NCI HINTS 2020, 2022, 2024; analysis in</text>
-<text x='24' y='410' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Eur Heart J Digit Health) · 2024 · R24-190 · VERIFIED</text>
-<rect x='600.0' y='377.0' width='189.1' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
-<circle cx='803.1' cy='387.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='817.1' y='393.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>41.1%</text>
-<text x='24' y='444' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Have a smartwatch</text>
-<text x='24' y='464' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · Pew Research Center · Feb 17-23, 2026 · R31-006 ·</text>
-<text x='24' y='484' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<rect x='600.0' y='451.0' width='170.2' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
-<circle cx='784.2' cy='461.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='798.2' y='467.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>37%</text>
-<text x='24' y='522' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.5'>SLEEP</text>
-<text x='24' y='550' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Have used a sleep-tracking device</text>
-<text x='24' y='570' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults (AASM Sleep Prioritization Survey 2025) ·</text>
-<text x='24' y='590' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>June 5-13, 2025 · R24-152 · VERIFIED</text>
-<rect x='600.0' y='557.0' width='220.8' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
-<circle cx='834.8' cy='567.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='848.8' y='573.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>48%</text>
-<text x='24' y='624' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Trouble staying asleep most days or every day</text>
-<text x='24' y='644' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults (NHIS 2024, NCHS Data Brief 559) · 2024 ·</text>
-<text x='24' y='664' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R24-162 · VERIFIED</text>
-<rect x='600.0' y='631.0' width='83.3' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
-<circle cx='697.3' cy='641.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='711.3' y='647.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>18.1%</text>
-<text x='24' y='698' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Trouble falling asleep most days or every day</text>
-<text x='24' y='718' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults (NHIS 2024, Health E-Stat 116) · 2024 ·</text>
-<text x='24' y='738' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R24-161 · VERIFIED</text>
-<rect x='600.0' y='705.0' width='70.8' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
-<circle cx='684.8' cy='715.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='698.8' y='721.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>15.4%</text>
-<text x='24' y='776' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.5'>MEDITATION</text>
-<text x='24' y='804' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Used meditation in the past 12 months</text>
-<text x='24' y='824' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults (NHIS via NCCIH) · 2022 · R24-022 ·</text>
-<text x='24' y='844' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<rect x='600.0' y='811.0' width='79.6' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
-<circle cx='693.6' cy='821.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='707.6' y='827.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>17.3%</text>
-<text x='24' y='882' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.5'>LUCID DREAMING</text>
-<text x='24' y='910' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Had at least one lucid dream in their life</text>
-<text x='24' y='930' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>several countries, pooled · Saunders et al. 2016 meta-analysis (34 / 25</text>
-<text x='24' y='950' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>studies, 1966-2016) · 1966-2016 studies · R24-111 · VERIFIED</text>
-<rect x='600.0' y='917.0' width='253.0' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
-<circle cx='867.0' cy='927.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='881.0' y='933.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>55%</text>
-<text x='24' y='984' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Lucid dream once a month or more</text>
-<text x='24' y='1004' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>several countries, pooled · Saunders et al. 2016 meta-analysis (34 / 25</text>
-<text x='24' y='1024' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>studies, 1966-2016) · 1966-2016 studies · R24-112 · VERIFIED</text>
-<rect x='600.0' y='991.0' width='105.8' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
-<circle cx='719.8' cy='1001.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='733.8' y='1007.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>23%</text>
-<text x='24' y='1062' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.5'>CRYPTO</text>
-<text x='24' y='1090' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Used cryptocurrency in any way in the prior year</text>
-<text x='24' y='1110' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults (SHED) · 2025 · R24-109 · VERIFIED</text>
-<rect x='600.0' y='1087.0' width='46.0' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
-<circle cx='660.0' cy='1097.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='674.0' y='1103.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>10%</text>
-<text x='24' y='1144' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Currently hold cryptoassets</text>
-<text x='24' y='1164' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United Kingdom · UK adults (FCA wave 6) · 2025 · R24-009 ·</text>
-<text x='24' y='1184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<rect x='600.0' y='1151.0' width='36.8' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
-<circle cx='650.8' cy='1161.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='664.8' y='1167.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>8%</text>
-<text x='24' y='1222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Lucid-dreaming shares are a meta-analytic mean pooled over published studies (many student samples), not a population survey.</text>
-<line x1='24.0' y1='1247.0' x2='1176.0' y2='1247.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='1271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: CDC / National Center for Health Statistics; European Heart Journal - Digital Health; Pew Research Center; American Academy of Sleep</text>
-<text x='24' y='1292' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Medicine; NCCIH / NIH; University of Northampton repository; Federal Reserve Board; Financial Conduct Authority (rows R24-009, R24-022,</text>
-<text x='24' y='1313' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R24-109, R24-111…R24-113, R24-152, R24-161, R24-162, R24-190, R31-006); retrieved 2026-12-08.</text>
-<text x='24' y='1334' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - by row status: VERIFIED: R24-009, R24-022, R24-109, R24-111…R24-113, R24-152, R24-161, R24-162, R24-190, R31-006.</text>
+<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>Shares who already do, own or report an adjacent thing range from 8% (United Kingdom, R24-009) to 57.6% (United States,</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>R24-113). Each bar is its own survey, country, year and question; the bars share only the 0-100% axis and add up to no</text>
+<text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>market.</text>
+<circle cx='32.0' cy='171.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46' y='176' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>VERIFIED</text>
+<text x='600.0' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>0%</text>
+<text x='715.0' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>25%</text>
+<text x='830.0' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>50%</text>
+<text x='945.0' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>75%</text>
+<text x='1060.0' y='222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>100%</text>
+<line x1='600.0' y1='236.0' x2='600.0' y2='1222.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<line x1='715.0' y1='236.0' x2='715.0' y2='1222.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='830.0' y1='236.0' x2='830.0' y2='1222.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='945.0' y1='236.0' x2='945.0' y2='1222.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<line x1='1060.0' y1='236.0' x2='1060.0' y2='1222.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.5'/>
+<text x='24' y='258' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.5'>SUPPLEMENTS</text>
+<text x='24' y='286' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Used any dietary supplement in the past 30 days</text>
+<text x='24' y='306' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults 20+ (NCHS, NHANES 2017-2018) ·</text>
+<text x='24' y='326' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2017-2018 · R24-113 · VERIFIED</text>
+<rect x='600.0' y='293.0' width='265.0' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='879.0' cy='303.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='893.0' y='309.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>57.6%</text>
+<text x='24' y='364' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.5'>HEALTH WEARABLES</text>
+<text x='24' y='392' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Use a wearable device for health management</text>
+<text x='24' y='412' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults (NCI HINTS 2020, 2022, 2024; analysis in</text>
+<text x='24' y='432' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Eur Heart J Digit Health) · 2024 · R24-190 · VERIFIED</text>
+<rect x='600.0' y='399.0' width='189.1' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='803.1' cy='409.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='817.1' y='415.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>41.1%</text>
+<text x='24' y='466' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Have a smartwatch</text>
+<text x='24' y='486' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · Pew Research Center · Feb 17-23, 2026 · R31-006 ·</text>
+<text x='24' y='506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='600.0' y='473.0' width='170.2' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='784.2' cy='483.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='798.2' y='489.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>37%</text>
+<text x='24' y='544' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.5'>SLEEP</text>
+<text x='24' y='572' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Have used a sleep-tracking device</text>
+<text x='24' y='592' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults (AASM Sleep Prioritization Survey 2025) ·</text>
+<text x='24' y='612' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>June 5-13, 2025 · R24-152 · VERIFIED</text>
+<rect x='600.0' y='579.0' width='220.8' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='834.8' cy='589.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='848.8' y='595.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>48%</text>
+<text x='24' y='646' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Trouble staying asleep most days or every day</text>
+<text x='24' y='666' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults (NHIS 2024, NCHS Data Brief 559) · 2024 ·</text>
+<text x='24' y='686' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R24-162 · VERIFIED</text>
+<rect x='600.0' y='653.0' width='83.3' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='697.3' cy='663.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='711.3' y='669.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>18.1%</text>
+<text x='24' y='720' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Trouble falling asleep most days or every day</text>
+<text x='24' y='740' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults (NHIS 2024, Health E-Stat 116) · 2024 ·</text>
+<text x='24' y='760' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R24-161 · VERIFIED</text>
+<rect x='600.0' y='727.0' width='70.8' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='684.8' cy='737.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='698.8' y='743.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>15.4%</text>
+<text x='24' y='798' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.5'>MEDITATION</text>
+<text x='24' y='826' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Used meditation in the past 12 months</text>
+<text x='24' y='846' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults (NHIS via NCCIH) · 2022 · R24-022 ·</text>
+<text x='24' y='866' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='600.0' y='833.0' width='79.6' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='693.6' cy='843.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='707.6' y='849.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>17.3%</text>
+<text x='24' y='904' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.5'>LUCID DREAMING</text>
+<text x='24' y='932' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Had at least one lucid dream in their life</text>
+<text x='24' y='952' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>several countries, pooled · Saunders et al. 2016 meta-analysis (34 / 25</text>
+<text x='24' y='972' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>studies, 1966-2016) · 1966-2016 studies · R24-111 · VERIFIED</text>
+<rect x='600.0' y='939.0' width='253.0' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='867.0' cy='949.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='881.0' y='955.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>55%</text>
+<text x='24' y='1006' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Lucid dream once a month or more</text>
+<text x='24' y='1026' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>several countries, pooled · Saunders et al. 2016 meta-analysis (34 / 25</text>
+<text x='24' y='1046' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>studies, 1966-2016) · 1966-2016 studies · R24-112 · VERIFIED</text>
+<rect x='600.0' y='1013.0' width='105.8' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='719.8' cy='1023.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='733.8' y='1029.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>23%</text>
+<text x='24' y='1084' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='start' font-weight='800' letter-spacing='0.5'>CRYPTO</text>
+<text x='24' y='1112' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Used cryptocurrency in any way in the prior year</text>
+<text x='24' y='1132' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United States · US adults (SHED) · 2025 · R24-109 · VERIFIED</text>
+<rect x='600.0' y='1109.0' width='46.0' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='660.0' cy='1119.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='674.0' y='1125.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>10%</text>
+<text x='24' y='1166' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Currently hold cryptoassets</text>
+<text x='24' y='1186' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>United Kingdom · UK adults (FCA wave 6) · 2025 · R24-009 ·</text>
+<text x='24' y='1206' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<rect x='600.0' y='1173.0' width='36.8' height='20.0' rx='3' fill='#34d399' fill-opacity='0.85' stroke='none' stroke-width='1'/>
+<circle cx='650.8' cy='1183.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='664.8' y='1189.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='800'>8%</text>
+<text x='24' y='1244' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Lucid-dreaming shares are a meta-analytic mean pooled over published studies (many student samples), not a population survey.</text>
+<line x1='24.0' y1='1269.0' x2='1176.0' y2='1269.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: CDC / National Center for Health Statistics; European Heart Journal - Digital Health; Pew Research Center; American Academy of Sleep</text>
+<text x='24' y='1314' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Medicine; NCCIH / NIH; University of Northampton repository; Federal Reserve Board; Financial Conduct Authority (rows R24-009, R24-022,</text>
+<text x='24' y='1335' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R24-109, R24-111…R24-113, R24-152, R24-161, R24-162, R24-190, R31-006); retrieved 2026-12-08.</text>
+<text x='24' y='1356' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - by row status: VERIFIED: R24-009, R24-022, R24-109, R24-111…R24-113, R24-152, R24-161, R24-162, R24-190, R31-006.</text>
 </svg>

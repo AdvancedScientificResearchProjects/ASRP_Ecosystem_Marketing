@@ -66,6 +66,79 @@ def cell(s, n=None):
     s = re.sub(r"\s+", " ", str(s or "")).replace("|", "\\|").strip()
     return s if n is None or len(s) <= n else s[: n - 1].rstrip() + "…"
 
+UNITS_RU = [(r"(?<=\d)\s*Tn\b", " трлн"), (r"(?<=\d)\s*B\b(?!\w)", " млрд"), (r"(?<=\d)\s*M\b(?!\w)", " млн"),
+            (r"\b(million|billion|trillion|thousand)\s+(tonnes|tons)\b", None),
+            (r"\bbillion\b", "млрд"), (r"\bmillion\b", "млн"), (r"\btrillion\b", "трлн"), (r"\bthousand\b", "тыс."),
+            (r"(?<=\d)\s*(tonnes|tons)\b", " т"), (r"(?<=\d)\s*percent\b", " %"), (r"\beuros\b", "евро"),
+            (r"\btenge\b", "тенге"), (r"\bapproximately\b", "около"), (r"\babout\b(?=\s+[$€£]?\d)", "около"),
+            (r"\bexceeded\b(?=\s+[$€£]?\d)", "более"), (r"\bover\b(?=\s+[$€£]?\d)", "более"), (r"\bper kg\b", "за кг")]
+MONTHS_RU = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+MON_GEN = ["января", "февраля", "марта", "апреля", "мая", "июня", "июля", "августа", "сентября", "октября", "ноября", "декабря"]
+MON_NOM = ["январь", "февраль", "март", "апрель", "май", "июнь", "июль", "август", "сентябрь", "октябрь", "ноябрь", "декабрь"]
+PERIOD_RU = [(r"\bfiscal year ended\b", "финансовый год, закончившийся"), (r"\bFY ended\b", "ФГ, закончившийся"),
+             (r"\b(\d{4}) calendar\b", r"календарный \1 год"), (r"\bcalendar year (\d{4})\b", r"календарный \1 год"),
+             (r"\bcalendar (\d{4})\b", r"календарный \1 год"), (r"\bFY(\d{4}) \(calendar\)", r"FY\1 (календарный год)"),
+             (r"\bFY(\d{4}) \(calendar year\)", r"FY\1 (календарный год)"), (r"\byear ended\b", "год, закончившийся"),
+             (r"\b(\d+) weeks ended\b", r"\1 нед., закончившиеся"), (r"\bsix months ended\b", "шесть месяцев, закончившихся"),
+             (r"\bsix months to\b", "шесть месяцев по"), (r"\byear to\b", "год по"), (r"\bas of\b", "по состоянию на"),
+             (r"\bcocoa year\b", "какао-год"), (r"\bfiscal (\d{4})\b", r"финансовый \1 год"),
+             (r"\bby (\d{4}) \(forecast\)", r"к \1 (прогноз)"), (r"\bseason\b", "сезон"), (r"\bforecast\b", "прогноз")]
+TAILS_RU = {
+    "global cultivated meat sector": "мировой сектор культивируемого мяса", "alternative protein sector": "сектор альтернативных белков",
+    "European biostimulants market": "европейский рынок биостимуляторов", "US mushroom crop": "урожай грибов в США",
+    "world microalgae cultivation": "мировое выращивание микроводорослей", "world algae cultivation": "мировое выращивание водорослей",
+    "global medicines": "мировой рынок лекарств", "global scar treatment": "мировой рынок лечения шрамов",
+    "global dietary supplements": "мировой рынок БАД", "global probiotics": "мировой рынок пробиотиков",
+    "global kombucha": "мировой рынок комбучи", "global functional drinks": "мировой рынок функциональных напитков",
+    "global functional beverages": "мировой рынок функциональных напитков", "global neurotech sector": "мировой сектор нейротехнологий",
+    "global neurotechnology sector": "мировой сектор нейротехнологий", "global BCI market": "мировой рынок нейроинтерфейсов",
+    "healing crystal market": "рынок лечебных кристаллов", "global advertising": "мировая реклама",
+    "Russian advertising market": "российский рекламный рынок", "global edtech venture capital": "мировой венчурный капитал в edtech",
+    "global NFT market": "мировой рынок NFT", "NFT sector": "сектор NFT", "global biostimulants market": "мировой рынок биостимуляторов",
+    "global vertical farming market": "мировой рынок вертикальных ферм", "cultivated meat sector": "сектор культивируемого мяса",
+    "Russian marketing communications market": "российский рынок маркетинговых коммуникаций",
+    "Russian regional ad market": "российский региональный рекламный рынок", "global education market": "мировой рынок образования",
+    "global online education": "мировое онлайн-образование", "global digital education": "мировое цифровое образование",
+    "global sleep economy": "мировая экономика сна", "US retail e-commerce": "розничная электронная торговля США",
+    "worldwide AI IT spending": "мировые ИТ-расходы на ИИ", "worldwide AI spending": "мировые расходы на ИИ",
+    "global art and antiques market": "мировой рынок искусства и антиквариата",
+}
+
+
+def ru_val(s, lang):
+    """Russian rendering of unit words in a value cell (never applied to quotes)."""
+    if lang != "ru" or not s:
+        return s
+    s = re.sub(r"\b(million|billion|trillion|thousand)\s+(?:tonnes|tons)\b", lambda m: {"million": "млн", "billion": "млрд", "trillion": "трлн", "thousand": "тыс."}[m.group(1)] + " тонн", s)
+    for pat, rep in UNITS_RU:
+        if rep is not None:
+            s = re.sub(pat, rep, s)
+    return s
+
+
+def ru_period(s, lang):
+    if lang != "ru" or not s:
+        return s
+    for pat, rep in PERIOD_RU:
+        s = re.sub(pat, rep, s)
+    for i, m in enumerate(MONTHS_RU):
+        for mm in (m, m[:3]):
+            s = re.sub(r"\b(\d{1,2}) %s\b" % mm, r"\1 %s" % MON_GEN[i], s)
+            s = re.sub(r"^%s (\d{4})$" % mm, r"%s \1" % MON_NOM[i], s)
+    return s
+
+
+def ru_entity(s, lang):
+    if lang != "ru" or not s:
+        return s
+    s = s.replace("counter not named", "кто считал, не указано").replace("origin not stated", "источник не указан")
+    for k in sorted(TAILS_RU, key=len, reverse=True):
+        if s.endswith(k):
+            s = s[: -len(k)] + TAILS_RU[k]
+            break
+        s = s.replace(" / " + k, " / " + TAILS_RU[k])
+    return s
+
 
 def ru_map():
     out = {}
@@ -140,7 +213,7 @@ def market_section(m, lang, figs, players, gaps, derived, narr, tm):
     o += ["### " + t["figs"], "", t["fig_cols"], "|---|---|---|---|---|---|---|"]
     for r in shown:
         o.append("| %s | %s — %s | %s | %s | %s | %s | **%s** |" % (
-            r["id"], cell(r["entity"], 60), cell(tr(tm, lang, r, "metric"), 110), cell(r["value_text"], 70) or "—", cell(r["period"], 40),
+            r["id"], cell(ru_entity(r["entity"], lang), 60 if lang == "en" else 80), cell(tr(tm, lang, r, "metric"), 110), cell(ru_val(r["value_text"], lang), 70 if lang == "en" else 90) or "—", cell(ru_period(r["period"], lang), 40 if lang == "en" else 70),
             BASIS[r["basis"]][lang == "ru"], source_link(r), r["status"]))
     if not shown:
         o.append("| — | %s | | | | | |" % t["none"])
@@ -278,8 +351,8 @@ def hub_blocks(lang, reg, figs, players, gaps, derived):
             c = cnt[m["market_id"]]
             other = sum(c.values()) - c["VERIFIED"] - c["SECONDARY"] - c["THIRD-PARTY ESTIMATE"]
             if h:
-                anchor_txt = "%s (%s) `%s`" % (cell(h["value_text"], 44), cell(h["period"], 22), h["id"])
-                what = "%s: %s" % (BASIS[h["basis"]][ru], cell(h["entity"], 52))
+                anchor_txt = "%s (%s) `%s`" % (cell(ru_val(h["value_text"], lang), 44), cell(ru_period(h["period"], lang), 40 if ru else 22), h["id"])
+                what = "%s: %s" % (BASIS[h["basis"]][ru], cell(ru_entity(h["entity"], lang), 64 if ru else 52))
                 stat = "**%s**" % h["status"]
             else:
                 anchor_txt, what, stat = ("нет — пробел" if ru else "none — gap"), "—", "**UNKNOWN**"

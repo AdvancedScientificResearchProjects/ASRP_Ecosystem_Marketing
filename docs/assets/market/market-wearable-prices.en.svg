@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 4032" width="1200" height="4032" role="img" aria-labelledby="t d">
 <title id="t">Wearables: price tags and the DAAT Crystal claim</title>
-<desc id="d">Wearables: price tags and the DAAT Crystal claim. The repository states a DAAT Crystal price of $3,500: 8.77× the Oura Ring 5 price of $399 (D28), 2.33× the Sens.ai headset (D66) and 0.86× Healy Pro's 'From' price (D67); device price tags run from $89.99 to $6,400, crystal list prices from $3,125 to $11,205. </desc>
+<desc id="d">Wearables: price tags and the DAAT Crystal claim. The repository states a DAAT Crystal price of $3,500: 8.77× the Oura Ring 5 price of $399 (D28), 2.33× the Sens.ai headset (D66) and 0.86× Healy Pro's 'From' price (D67); device price tags run from $89.99 (sale price, R28-050) to $6,400, crystal list prices from $3,125 to $11,205. </desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='4032' rx='18' fill='url(#bg)'/>
 
@@ -8,11 +8,11 @@
 <text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Prices and revenues in separate panels; never one scale</text>
 <text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>PRICES VS CLAIM</text>
 <text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>The repository states a DAAT Crystal price of $3,500: 8.77× the Oura Ring 5 price of $399 (D28), 2.33× the Sens.ai headset</text>
-<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>(D66) and 0.86× Healy Pro's 'From' price (D67); device price tags run from $89.99 to $6,400, crystal list prices from</text>
-<text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>$3,125 to $11,205.</text>
+<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>(D66) and 0.86× Healy Pro's 'From' price (D67); device price tags run from $89.99 (sale price, R28-050) to $6,400, crystal</text>
+<text x='24' y='150' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>list prices from $3,125 to $11,205.</text>
 <rect x='24' y='178' width='1152.0' height='1960' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
 <text x='42' y='210' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>One-off price of a device or product</text>
-<text x='42' y='230' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD per unit, list or regular price; linear scale from 0; hollow dashed = repository's stated price</text>
+<text x='42' y='230' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD per unit; list or regular price unless the label says sale or promotional price; linear scale from 0; hollow dashed = repository's stated price</text>
 <text x='42' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Healy Ultimate Obsidian Bundle (US shop)</text>
 <text x='42' y='293' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>List price of bundle · R12-009 · page as of 2026-12-08 · VERIFIED</text>
 <rect x='616.0' y='268.5' width='455.1' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
@@ -99,7 +99,7 @@
 <text x='42' y='1673' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <rect x='616.0' y='1638.0' width='24.8' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='650.8' y='1656.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>$349</text>
-<text x='42' y='1716' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Apollo Neuro (bundle with membership)</text>
+<text x='42' y='1716' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Apollo Neuro (bundle with membership) · promotional price</text>
 <text x='42' y='1738' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Apollo Wearable + SmartVibes AI membership bundle price · R5-037 ·</text>
 <text x='42' y='1759' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>promo price 2026-12 · VERIFIED</text>
 <rect x='616.0' y='1724.0' width='24.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
@@ -114,12 +114,12 @@
 <text x='42' y='1931' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <rect x='616.0' y='1896.0' width='17.7' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='643.7' y='1914.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>$249</text>
-<text x='42' y='1974' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Therabody Smart Goggles 2nd gen</text>
+<text x='42' y='1974' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Therabody Smart Goggles 2nd gen · sale price</text>
 <text x='42' y='1996' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Selling price (sale / regular) · R28-051 · holiday sale prices read</text>
 <text x='42' y='2017' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
 <rect x='616.0' y='1982.0' width='12.1' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='638.1' y='2000.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>$169.99</text>
-<text x='42' y='2060' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Therabody SleepMask</text>
+<text x='42' y='2060' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Therabody SleepMask · sale price</text>
 <text x='42' y='2082' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Selling price (sale / regular) · R28-050 · holiday sale prices read</text>
 <text x='42' y='2103' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08 · VERIFIED</text>
 <rect x='616.0' y='2068.0' width='6.4' height='24.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>

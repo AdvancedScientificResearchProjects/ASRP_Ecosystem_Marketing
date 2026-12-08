@@ -2752,11 +2752,62 @@
     "R34-036",
     "R34-037",
     "R34-038",
-    "R34-039"
+    "R34-039",
+    "R33-206",
+    "R33-207",
+    "R35-001",
+    "R35-002",
+    "R35-003",
+    "R35-004",
+    "R35-005",
+    "R35-006",
+    "R35-007",
+    "R35-008",
+    "R35-009",
+    "R35-010",
+    "R35-011",
+    "R35-012",
+    "R35-013",
+    "R35-014",
+    "R35-015",
+    "R35-016",
+    "R35-017",
+    "R35-018",
+    "R35-019",
+    "R35-020",
+    "R35-021",
+    "R35-022",
+    "R35-023",
+    "R35-024",
+    "R35-025",
+    "R35-026",
+    "R35-027",
+    "R35-028",
+    "R35-029",
+    "R35-030",
+    "R35-031",
+    "R35-032",
+    "R35-033",
+    "R35-034",
+    "R35-035",
+    "R35-036",
+    "R35-037",
+    "R35-038",
+    "R35-039",
+    "R35-040",
+    "R35-041",
+    "R35-042",
+    "R35-043",
+    "R35-044",
+    "R35-045",
+    "R35-046",
+    "R35-047",
+    "R35-048",
+    "R35-049"
    ],
    "source_caption": {
-    "en": "Source: MARKET_SOURCE_CACHE.csv, all 2750 rows (the publisher is named in each row) and MARKET_REGISTRY.csv; retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: MARKET_SOURCE_CACHE.csv, все 2750 строк (издатель указан в каждой строке) и MARKET_REGISTRY.csv; получено 2026-12-07 и 2026-12-08."
+    "en": "Source: MARKET_SOURCE_CACHE.csv, all 2801 rows (the publisher is named in each row) and MARKET_REGISTRY.csv; retrieved 2026-12-07 and 2026-12-08.",
+    "ru": "Источник: MARKET_SOURCE_CACHE.csv, все 2801 строк (издатель указан в каждой строке) и MARKET_REGISTRY.csv; получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-evidence-coverage.en.svg",
@@ -3761,8 +3812,8 @@
     "R34-G13"
    ],
    "source_caption": {
-    "en": "Source: MARKET_GAPS.csv, rows R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (all 393); MARKET_VERIFICATION_LOG.csv, all 2543 verdict rows (three rounds); retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: MARKET_GAPS.csv, строки R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (все 393); MARKET_VERIFICATION_LOG.csv, все 2543 строк вердиктов (три раунда); получено 2026-12-07 и 2026-12-08."
+    "en": "Source: MARKET_GAPS.csv, rows R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (all 393); MARKET_VERIFICATION_LOG.csv, all 2600 verdict rows (three rounds); retrieved 2026-12-07 and 2026-12-08.",
+    "ru": "Источник: MARKET_GAPS.csv, строки R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (все 393); MARKET_VERIFICATION_LOG.csv, все 2600 строк вердиктов (три раунда); получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-gaps-and-verification.en.svg",
@@ -4112,16 +4163,16 @@
   },
   "market-funding-routes": {
    "register_ids": [
+    "R29-037",
     "R22-122",
     "R22-123",
-    "R29-037",
     "R22-078",
     "R22-081",
     "R22-082",
+    "R22-086",
     "R29-016",
     "R29-018",
     "R22-085",
-    "R22-086",
     "R29-024",
     "R29-030",
     "R29-032",
@@ -4139,8 +4190,8 @@
     "R22-118"
    ],
    "source_caption": {
-    "en": "Source: SBIR.gov (SBA); Space Florida; European Innovation Council; HMRC / GOV.UK; UKRI; QazInnovations (KZ route); Science Fund JSC, Competition documentation 2026-2028; NIH Office of Extramural Research (RePORT); Committee of Science, Ministry of Science and Higher Education of Kazakhstan (rows R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037); retrieved 2026-12-08.",
-    "ru": "Источник: SBIR.gov (SBA); Space Florida; European Innovation Council; HMRC / GOV.UK; UKRI; QazInnovations (KZ route); Science Fund JSC, Competition documentation 2026-2028; NIH Office of Extramural Research (RePORT); Committee of Science, Ministry of Science and Higher Education of Kazakhstan (строки R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037); получено 2026-12-08."
+    "en": "Source: Space Florida; SBIR.gov (SBA); European Innovation Council; HMRC / GOV.UK; UKRI; QazInnovations (KZ route); Science Fund JSC, Competition documentation 2026-2028; NIH Office of Extramural Research (RePORT); Committee of Science, Ministry of Science and Higher Education of Kazakhstan (rows R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037); retrieved 2026-12-08.",
+    "ru": "Источник: Space Florida; SBIR.gov (SBA); European Innovation Council; HMRC / GOV.UK; UKRI; QazInnovations (маршрут КЗ); Science Fund JSC, Competition documentation 2026-2028; NIH Office of Extramural Research (RePORT); Committee of Science, Ministry of Science and Higher Education of Kazakhstan (строки R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037); получено 2026-12-08."
    },
    "files": [
     "market-funding-routes.en.svg",
@@ -4278,7 +4329,7 @@
    ],
    "source_caption": {
     "en": "Source: Danaher Corporation; PepsiCo, Inc. (press release); Celsius Holdings, Inc.; Kerecis; Corteva, Inc. (press release); The Hershey Company; 23andMe Holding Co.; The Simply Good Foods Company (press release); Hims & Hers Health, Inc.; NutraIngredients; Herbalife Ltd.; dsm-firmenich (press release) (rows R20-1299…R20-1302, R20-1304, R20-1305, R20-1307, R20-1310, R20-1397, R20-1403, R27-001, R27-002, R4-044, R4-045); retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: Danaher Corporation; PepsiCo, Inc. (press release); Celsius Holdings, Inc.; Kerecis; Corteva, Inc. (press release); The Hershey Company; 23andMe Holding Co.; The Simply Good Foods Company (press release); Hims & Hers Health, Inc.; NutraIngredients; Herbalife Ltd.; dsm-firmenich (press release) (строки R20-1299…R20-1302, R20-1304, R20-1305, R20-1307, R20-1310, R20-1397, R20-1403, R27-001, R27-002, R4-044, R4-045); получено 2026-12-07 и 2026-12-08."
+    "ru": "Источник: Danaher Corporation; PepsiCo, Inc. (пресс-релиз); Celsius Holdings, Inc.; Kerecis; Corteva, Inc. (пресс-релиз); The Hershey Company; 23andMe Holding Co.; The Simply Good Foods Company (пресс-релиз); Hims & Hers Health, Inc.; NutraIngredients; Herbalife Ltd.; dsm-firmenich (пресс-релиз) (строки R20-1299…R20-1302, R20-1304, R20-1305, R20-1307, R20-1310, R20-1397, R20-1403, R27-001, R27-002, R4-044, R4-045); получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-deals.en.svg",
@@ -4370,6 +4421,7 @@
     "R21-039",
     "R21-041",
     "R21-043",
+    "R34-038",
     "R29-051",
     "R29-055",
     "R29-059",
@@ -4384,8 +4436,8 @@
     "R29-119"
    ],
    "source_caption": {
-    "en": "Source: US National Institutes of Health (RePORT); NIH Office of Extramural Research (RePORT); NIH BRAIN Initiative; Apple Inc. (SEC Form 10-K); Bureau of National Statistics, Agency for Strategic Planning and Reforms of Kazakhstan; ProPublica Nonprofit Explorer (rows R19-012…R19-015, R19-022…R19-026, R21-035, R21-037, R21-039, R21-041, R21-043, R22-135, R22-139, R22-143, R22-147, R22-151, R23-001…R23-030, R29-051, R29-055, R29-059, R29-063, R29-067, R29-071, R29-099, R29-103, R29-107, R29-111, R29-115, R29-119); retrieved 2026-12-08.",
-    "ru": "Источник: US National Institutes of Health (RePORT); NIH Office of Extramural Research (RePORT); NIH BRAIN Initiative; Apple Inc. (SEC Form 10-K); Bureau of National Statistics, Agency for Strategic Planning and Reforms of Kazakhstan; ProPublica Nonprofit Explorer (строки R19-012…R19-015, R19-022…R19-026, R21-035, R21-037, R21-039, R21-041, R21-043, R22-135, R22-139, R22-143, R22-147, R22-151, R23-001…R23-030, R29-051, R29-055, R29-059, R29-063, R29-067, R29-071, R29-099, R29-103, R29-107, R29-111, R29-115, R29-119); получено 2026-12-08."
+    "en": "Source: US National Institutes of Health (RePORT); NIH Office of Extramural Research (RePORT); NIH BRAIN Initiative; Apple Inc. (SEC Form 10-K); Bureau of National Statistics, Agency for Strategic Planning and Reforms of Kazakhstan; Bureau of National Statistics (Kazakhstan); ProPublica Nonprofit Explorer (rows R19-012…R19-015, R19-022…R19-026, R21-035, R21-037, R21-039, R21-041, R21-043, R22-135, R22-139, R22-143, R22-147, R22-151, R23-001…R23-030, R29-051, R29-055, R29-059, R29-063, R29-067, R29-071, R29-099, R29-103, R29-107, R29-111, R29-115, R29-119, R34-038); retrieved 2026-12-08.",
+    "ru": "Источник: US National Institutes of Health (RePORT); NIH Office of Extramural Research (RePORT); NIH BRAIN Initiative; Apple Inc. (SEC Form 10-K); Bureau of National Statistics, Agency for Strategic Planning and Reforms of Kazakhstan; Bureau of National Statistics (Kazakhstan); ProPublica Nonprofit Explorer (строки R19-012…R19-015, R19-022…R19-026, R21-035, R21-037, R21-039, R21-041, R21-043, R22-135, R22-139, R22-143, R22-147, R22-151, R23-001…R23-030, R29-051, R29-055, R29-059, R29-063, R29-067, R29-071, R29-099, R29-103, R29-107, R29-111, R29-115, R29-119, R34-038); получено 2026-12-08."
    },
    "files": [
     "market-time-series.en.svg",

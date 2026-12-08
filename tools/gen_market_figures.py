@@ -47,6 +47,9 @@ REG_BY = {r["market_id"]: r for r in REG}
 PLY = {r["id"]: r for r in md.load("MARKET_PLAYERS.csv")}
 GAP = {r["id"]: r for r in md.load("MARKET_GAPS.csv")}
 VIEW = {r["id"]: r for r in md.load("MARKET_VIEWS.csv")}
+VLOG = {}
+for _r in md.load("MARKET_VERIFICATION_LOG.csv"):
+    VLOG.setdefault(_r["id"], []).append(_r)
 TABLES = {"R": FIG, "D": DER, "S": DER, "C": CLM, "A": ASM}
 FIG_ID = re.compile(r"R\d+-\d{3,4}$")
 RID = r"R\d+-\d{3,4}"                      # a figure-row id inside a formula text
@@ -313,6 +316,10 @@ def period(s, lang):
     s = re.sub(r"\bQ([1-4]) (\d{4})\b", lambda m: "%s%sкв.%s%s" % (ROMAN[m.group(1)], NB, NB, m.group(2)), s)
     s = re.sub(r"\b(\d{4})Q([1-4])\b", lambda m: "%s%sкв.%s%s" % (ROMAN[m.group(2)], NB, NB, m.group(1)), s)
     s = re.sub(r"\bFY(\d{4})\b", lambda m: "%s%sф.%sг." % (m.group(1), NB, NB), s)
+    # 'Feb 17-23, 2026' / 'June 5-13, 2025' -> '17-23 февраля 2026 г.'
+    s = re.sub(r"\b%s (\d{1,2})-(\d{1,2}), (\d{4})\b" % _MON_RX,
+               lambda m: "%s-%s %s %s%sг." % (m.group(2), m.group(3), RU_MON_GEN[_MON_KEYS[m.group(1)]], m.group(4), NB), s)
+    s = re.sub(r"\bacquired %s (\d{4})\b" % _MON_RX, lambda m: "приобретено в %s %s%sг." % (RU_MON_PREP[_MON_KEYS[m.group(1)]], m.group(2), NB), s)
     for en, ru in RU_MONTH_FULL.items():
         s = re.sub(r"\b%s\b" % en, ru, s)
     for k, en in enumerate(MONTHS["en"]):
@@ -336,7 +343,7 @@ PUB_RU = ((r"\(citing ", "(со ссылкой на "), (r"\(search-engine summa
           (r"\(search-result summary\)", "(сводка результатов поиска)"), (r"\(company blog\)", "(блог компании)"),
           (r"\(reporting SFA guidance\)", "(о руководстве SFA)"), (r"\(reprint\)", "(перепечатка)"),
           (r"\(Prospects Group data blog\)", "(блог Prospects Group)"),
-          (r"\(institutional APC cost data\)", "(данные о затратах учреждений на APC)"))
+          (r"\(institutional APC cost data\)", "(данные о затратах учреждений на APC)"), (r"\(KZ route\)", "(маршрут КЗ)"), (r"\(press release\)", "(пресс-релиз)"))
 
 
 def pub_ru(s):
@@ -1413,6 +1420,26 @@ def reg_text(rid, field, lang):
     return ru_norm(TR[(rid, field)])
 
 
+ENT_RU = ((r"\bUS adults\b", "взрослые США"), (r"\bUK adults\b", "взрослые Великобритании"), (r"\banalysis in\b", "анализ в"),
+          (r"\bmeta-analysis\b", "метаанализ"), (r"\bstudies\b", "исследований"), (r"\bvia\b", "через"), (r"\bwave (\d+)\b", r"волна \1"),
+          (r"\(US shop\)", "(магазин в США)"), (r"\(online crystal dealer\)", "(онлайн-дилер кристаллов)"),
+          (r"\(ultrasonic dream headband\)", "(ультразвуковой обруч для сна)"), (r"\(gold finish\)", "(золотое покрытие)"),
+          (r"^Hapbee neckband$", "Hapbee, шейный обруч"), (r"^Hapbee sleep pad$", "Hapbee, накладка для сна"),
+          (r"^Sens\.ai membership", "Членство Sens.ai"), (r"\b2nd gen\b", "2-е поколение"),
+          (r"^ICMR \(ex GfK-Rus\) retail panel: Russia smart watches and fitness bands$",
+           "ICMR (бывш. GfK-Rus), розничная панель: умные часы и фитнес-браслеты в России"),
+          (r"^(.+?) / (\S+) (.+) stake$", r"\1 / доля \2 в \3"))
+
+
+def ent_ru(s, lang):
+    """A register entity name in the figure language: names stay as published, our descriptive words are translated."""
+    if lang == "en":
+        return s
+    for a, b in ENT_RU:
+        s = re.sub(a, b, s)
+    return s
+
+
 def value_text(r, lang):
     """A register value_text as printed. In a Russian figure a short numeric text ('+5% in Q1 2026 (...)') gets the
     Russian notation; sentences quoted from a source stay in the original. In an English figure a Russian
@@ -2251,14 +2278,24 @@ def fig_wearables(lang):
         for x in rs:
             g(x["id"])
         sub = sub_of(r, lang, True, 220)
+        if lang == "ru":                    # '16.6 lb' inside a Russian metric: decimal comma, unit in Russian
+            sub = re.sub(r"(\d+)\.(\d+) lb\b", r"\1,\2 фунта", sub)
         if len(rs) > 1:                     # the same product at the same price on two pages: one bar, both ids
             sub = sub.replace(r["id"], ", ".join(x["id"] for x in rs), 1)
-        lab = label or r["entity"]
+        lab = label or ent_ru(r["entity"], lang)
+        sale = None
+        if "list price" not in r["metric"].lower():
+            if re.search(r"\bsale\b", r["metric"] + " " + r["period"], re.I):
+                sale = T("sale price", "цена распродажи")
+            elif re.search(r"\bpromo", r["metric"] + " " + r["period"], re.I):
+                sale = T("promotional price", "акционная цена")
         if "+" in r["metric"] or ("bundle" in r["metric"].lower() and "membership" in r["metric"].lower()):
             lab += T(" (bundle with membership)", " (комплект с членством)")
         if r["market_id"] != "cognitive_wearables_crystals":
             lab += T(" · sleep market", " · рынок сна")
-        return dict(t="hbar", label=lab, sub=sub, val=float(r["value"]), txt=fmt_row(r, lang), kind="solid")
+        if sale:
+            lab += " · " + sale
+        return dict(t="hbar", label=lab, sub=sub, val=float(r["value"]), txt=fmt_row(r, lang), kind="solid", sale=sale, id=r["id"])
     claim_sub = T("C09 · stated unit price · REPOSITORY CLAIM · %s the Oura Ring 5 price (D28), %s the Sens.ai headset (D66), %s Healy Pro 'From' (D67)",
                   "C09 · заявленная цена единицы · REPOSITORY CLAIM · %s от цены Oura Ring 5 (D28), %s от Sens.ai (D66), %s от Healy Pro «От» (D67)") % (
         times(d28["value"], lang), times(d66["value"], lang), times(d67["value"], lang))
@@ -2267,13 +2304,13 @@ def fig_wearables(lang):
     dev_items = sorted([hb(r) for r in devices] + [claim_item], key=lambda b: -b["val"])
     cry_items = sorted([hb(r) for r in crystal] + [dict(claim_item, sub=T("C09 · stated unit price · REPOSITORY CLAIM", "C09 · заявленная цена единицы · REPOSITORY CLAIM"))],
                        key=lambda b: -b["val"])
-    mon_items = sorted([bar_item(ctx, r["id"], lang, label=r["entity"], subj=sub_of(r, lang, True)) for r in monthly], key=lambda b: -b["val"])
-    yr_items = sorted([bar_item(ctx, r["id"], lang, label=r["entity"], subj=sub_of(r, lang, True)) for r in yearly], key=lambda b: -b["val"])
+    mon_items = sorted([bar_item(ctx, r["id"], lang, label=ent_ru(r["entity"], lang), subj=sub_of(r, lang, True)) for r in monthly], key=lambda b: -b["val"])
+    yr_items = sorted([bar_item(ctx, r["id"], lang, label=ent_ru(r["entity"], lang), subj=sub_of(r, lang, True)) for r in yearly], key=lambda b: -b["val"])
     left_out = [r for r in kinds.get("other_cur", [])]
     no_value = [r for r in FIG.values() if r["basis"] == "price" and not r["value"] and r["market_id"] in WEAR_MARKETS and r["unit"] == "USD"]
     for r in left_out + no_value:
         g(r["id"])
-    lo_txt = "; ".join([T("%s (%s, %s)", "%s (%s, %s)") % (r["id"], r["entity"], r["unit"]) for r in left_out] +
+    lo_txt = "; ".join([T("%s (%s, %s)", "%s (%s, %s)") % (r["id"], ent_ru(r["entity"], lang), r["unit"]) for r in left_out] +
                        [T("%s (%s: a range, no single value)", "%s (%s: диапазон, одного значения нет)") % (r["id"], r["entity"]) for r in no_value])
     garmin = []
     for rid in ("R5-027", "R5-028"):
@@ -2306,7 +2343,8 @@ def fig_wearables(lang):
         note.append(dict(t="note", s=T("Not drawn: ", "Не нарисовано: ") + lo_txt + ".", col=MUTED))
     P = lambda wt, title, unit, items, col=LINE: dict(wt=wt, title=title, unit=unit, items=items, vmax=vmax_of(items), col=col)
     rows = [[P(1, T("One-off price of a device or product", "Разовая цена устройства или изделия"),
-               T("USD per unit, list or regular price; linear scale from 0; hollow dashed = repository's stated price", "долл. США за единицу, цена по прайсу или обычная; линейная шкала от 0; контур с пунктиром - заявленная репозиторием цена"), dev_items)],
+               T("USD per unit; list or regular price unless the label says sale or promotional price; linear scale from 0; hollow dashed = repository's stated price",
+                 "долл. США за единицу; цена по прайсу или обычная, если в подписи не указана цена распродажи или акционная; линейная шкала от 0; контур с пунктиром - заявленная репозиторием цена"), dev_items)],
             [P(2, T("Oura revenue", "Выручка Oura"), T("USD million; Oura Inc., from its filing; periods differ, see each row; own scale", "млн $; Oura Inc., по её отчётности; периоды разные, см. строки; своя шкала"), out + [ni]),
              P(1, T("Garmin Fitness segment revenue", "Выручка сегмента Fitness у Garmin"), T("USD million; one company segment; own scale", "млн $; сегмент одной компании; своя шкала"), garmin)],
             [P(2, T("Price of a crystal", "Цена кристалла"), T("USD per piece; online dealer list prices; own scale", "долл. США за штуку; прайс онлайн-дилера; своя шкала"), cry_items),
@@ -2316,11 +2354,11 @@ def fig_wearables(lang):
     solid = [b for b in dev_items if b["kind"] == "solid"]
     cheapest, dearest = min(solid, key=lambda b: b["val"]), max(solid, key=lambda b: b["val"])
     take = T("The repository states a DAAT Crystal price of %s: %s the Oura Ring 5 price of %s (D28), %s the Sens.ai headset (D66) and %s Healy Pro's 'From' price (D67); "
-             "device price tags run from %s to %s, crystal list prices from %s to %s.",
+             "device price tags run from %s%s to %s, crystal list prices from %s to %s.",
              "Репозиторий называет цену DAAT Crystal %s: это %s от цены Oura Ring 5, %s (D28), %s от Sens.ai (D66) и %s от цены Healy Pro «От» (D67); "
-             "ценники устройств - от %s до %s, прайс кристаллов - от %s до %s.") % (
+             "ценники устройств - от %s%s до %s, прайс кристаллов - от %s до %s.") % (
         plain_money(float(c09["value"]), "$", lang), times(d28["value"], lang), fmt_row(oura, lang), times(d66["value"], lang), times(d67["value"], lang),
-        cheapest["txt"], dearest["txt"], min((b for b in cry_items if b["kind"] == "solid"), key=lambda b: b["val"])["txt"],
+        cheapest["txt"], (" (%s, %s)" % (cheapest["sale"], cheapest["id"])) if cheapest.get("sale") else "", dearest["txt"], min((b for b in cry_items if b["kind"] == "solid"), key=lambda b: b["val"])["txt"],
         max((b for b in cry_items if b["kind"] == "solid"), key=lambda b: b["val"])["txt"])
     status = stat_line("Status - ", "Статус - ", [i for i in ctx.ids if FIG_ID.match(i)], lang,
                        [T("C09: REPOSITORY CLAIM (owner-stated)", "C09: REPOSITORY CLAIM (названо владельцем)"),
@@ -2545,6 +2583,11 @@ VERDICTS = [("CONFIRMED", GREEN), ("CONFIRMED_WITH_CORRECTION", TEAL), ("NOT_PRI
 VIEW_ID = re.compile(r"R\d+-V\d+")
 
 
+FIELD_RU = {"scope": "охват", "quote": "цитата", "source_locator": "место в источнике", "metric": "показатель", "period": "период",
+            "value_text": "текст значения", "source_date": "дата источника", "notes": "примечания", "unit": "единица", "value": "значение",
+            "entity": "субъект", "publisher": "издатель", "basis": "основа", "access": "доступ", "source_type": "тип источника"}
+
+
 def gap_word(k, lang):
     """A gap result in the figure language: the status words stay, the English qualifiers are translated."""
     if lang == "en":
@@ -2608,7 +2651,7 @@ def fig_gaps(lang):
     expl = {
         "CONFIRMED": T("value and quote found at the cited source", "значение и цитата найдены в указанном источнике"),
         "CONFIRMED_WITH_CORRECTION": T("figure kept; a descriptive field corrected, most often %s", "цифра сохранена; исправлено описательное поле, чаще всего %s") % ", ".join(
-            "%s (%d)" % (k, n) for k, n in corr.most_common(3) if k),
+            "%s (%d)" % (T(k, FIELD_RU.get(k, k)), n) for k, n in corr.most_common(3) if k),
         "SOURCE_UNREACHABLE": T("the checker could not read the source; in round 3 such rows were re-read in a browser, outcomes below",
                                 "проверяющий не смог прочитать источник; в раунде 3 такие строки перечитаны в браузере, итоги ниже"),
         "NOT_PRIMARY": T("figure present, but the source is not primary", "цифра есть, но источник не первичный"),
@@ -3079,11 +3122,25 @@ def cur_amt(v, code, lang):
         s = fnum(n, lang, p)
         if lang == "en":
             return "%s%s %s" % (sign, s, en_u) if sign else "%s %s %s" % (code, s, en_u)
-        return "%s%s%s%s%s" % (s, NB, ru_u, NB, sign or code)
+        return "%s%s%s%s%s" % (s, NB, ru_u, NB, sign or RU_CODE.get(code, code))
     s = fnum(v, lang, 0 if v == int(v) else 2)
     if lang == "en":
         return sign + s if sign else "%s %s" % (code, s)
-    return "%s%s%s" % (s, NB, sign or code)
+    return "%s%s%s" % (s, NB, sign or RU_CODE.get(code, code))
+
+
+RU_CODE = {"KZT": "тенге"}          # a Russian figure writes the tenge as a word, as its unit lines do
+
+
+def amounts_in(s, lang):
+    """Every '$200,000' / '£150,000' / '€0.5 million' inside a register text, re-written in the figure language
+    (the digits are the register's own; nothing is converted)."""
+    out = []
+    for sym, n, sc in re.findall(r"([$£€])(\d[\d,]*(?:\.\d+)?)(?:\s?(million|billion))?", s):
+        code = {"$": "USD", "£": "GBP", "€": "EUR"}[sym]
+        n = n.replace(",", "")
+        out.append(money(n, "%s %s" % (code, sc), lang) if sc else cur_amt(float(n), code, lang))
+    return out
 
 
 def amount(r, lang):
@@ -3118,19 +3175,40 @@ def fig_funding(lang):
     def fact(rid, label):
         r = g(rid)
         return dict(t="fact", label=label, txt=value_text(r, lang), sub=sub_of(r, lang), col=TEAL)
+    r37 = g("R29-037")
+    call_amts = amounts_in(r37["value_text"], lang)
+    n_proj = re.search(r"up to (\w+) projects", r37["value_text"]).group(1)
+    per_proj = [cur_amt(float(n.replace(",", "")), c, lang) for c, n in
+                re.findall(r"(USD|GBP) ([\d,]+)", r37["scope"].split("per project", 1)[1])]
+    if len(call_amts) != 2 or len(per_proj) != 2:
+        raise SystemExit("R29-037: call or per-project amounts not found")
+    space_fl = dict(t="fact", label=T("Space Florida + UK Space Agency joint call", "Совместный конкурс Space Florida + UK Space Agency"),
+                    txt=T("%s + %s in total, up to %s projects; per project up to %s + %s",
+                          "%s + %s всего, до %s проектов; на проект до %s + %s") % (
+                        call_amts[0], call_amts[1], T(n_proj, {"two": "двух"}.get(n_proj, n_proj)), per_proj[0], per_proj[1]),
+                    sub=sub_of(r37, lang), col=TEAL)
     us = [num("R22-122", T("SBIR/STTR Phase I: largest award without an SBA waiver", "SBIR/STTR, фаза I: наибольший грант без разрешения SBA")),
           num("R22-123", T("SBIR/STTR Phase II: largest award without an SBA waiver", "SBIR/STTR, фаза II: наибольший грант без разрешения SBA")),
-          fact("R29-037", T("Space Florida + UK Space Agency call: money in the call", "Конкурс Space Florida + UK Space Agency: деньги конкурса"))]
+          space_fl]
     e78, e81, e82 = g("R22-078"), g("R22-081"), g("R22-082")
+    r86 = g("R22-086")
+    eq = amounts_in(r86["value_text"], lang)
+    cut = period(re.sub(r"\s*cut-off$", "", e78["period"]), lang)
+    ann = ddate(_dt.date.fromisoformat(e81["source_date"]), lang)
     uk = [num("R29-016", T("SEIS: most a company may raise under the scheme", "SEIS: максимум, который компания может привлечь по схеме")),
-          num("R29-018", T("Innovate UK: minimal financial assistance cap, rolling 3 financial years", "Innovate UK: потолок малой господдержки за 3 скользящих финансовых года")),
+          num("R29-018", T("Innovate UK: minimal financial assistance cap, rolling %s financial years", "Innovate UK: потолок малой господдержки за %s скользящих финансовых года") %
+              re.search(r"rolling (\d+) financial years", g("R29-018")["unit"]).group(1)),
           num("R22-085", T("EIC Accelerator (UK via Horizon Europe association): grant component, up to", "EIC Accelerator (Великобритания как ассоциированная страна Horizon Europe): грантовая часть, до")),
-          fact("R22-086", T("EIC Fund equity per company", "Доля от EIC Fund на компанию")),
-          dict(t="fact", label=T("EIC Accelerator, October 2025 cut-off", "EIC Accelerator, срок подачи октябрь 2025"),
-               txt=T("%s requested by %s companies selected from %s full applications", "%s запрошено %s отобранными компаниями из %s полных заявок") % (
-                   money(e82["value"], e82["unit"], lang), fnum(e81["value"], lang), fnum(e78["value"], lang)),
+          dict(t="fact", label=T("EIC Fund equity per company", "Доля от EIC Fund на компанию"),
+               txt=T("between %s and %s", "от %s до %s") % tuple(eq), sub=sub_of(r86, lang), col=TEAL),
+          dict(t="fact", label=T("EIC Accelerator: applications and selections", "EIC Accelerator: заявки и отбор"),
+               txt=T("%s full applications for the %s cut-off (R22-078). %s companies selected in the round announced %s, cut-off not printed (R22-081); they requested %s (R22-082).",
+                     "%s полных заявок на срок подачи %s (R22-078). %s компаний отобрано в раунде, объявленном %s, срок подачи не напечатан (R22-081); они запросили %s (R22-082).") % (
+                   fnum(e78["value"], lang), cut, fnum(e81["value"], lang), ann, money(e82["value"], e82["unit"], lang)),
                sub="R22-078, R22-081, R22-082 · %s" % sword(e82["status"], lang), col=TEAL),
-          dict(t="note", s=T("No success rate is printed in the UK-route rows.", "В строках британского маршрута доля успеха не напечатана."), col=MUTED)]
+          dict(t="note", s=T("No success rate is printed in the UK-route rows; the %s and the %s come from different EIC pages and are not divided here.",
+                             "В строках британского маршрута доля успеха не напечатана; %s и %s взяты с разных страниц EIC и здесь не делятся.") % (
+                             fnum(e78["value"], lang), fnum(e81["value"], lang)), col=MUTED)]
     kz = [num("R29-024", T("QazInnovations innovation grant, stage 2: up to", "QazInnovations, инновационный грант, этап 2: до")),
           num("R29-030", T("Science Fund: largest grant per project", "Научный фонд: наибольший грант на проект")),
           num("R29-032", T("Science Fund: co-financing required from an existing company, at least", "Научный фонд: софинансирование действующей компании, не менее"))]
@@ -3138,7 +3216,10 @@ def fig_funding(lang):
     nih = []
     for rid in ("R22-135", "R22-139", "R22-143", "R22-147", "R22-151"):
         r = g(rid)
-        nih.append(dict(t="hbar", label=period(r["period"], lang), sub="%s · %s" % (rid, sword(r["status"], lang)), val=float(r["value"]), txt=pct(r["value"], lang)))
+        coarse = places(r["value_text"]) <= 2          # the file stores this year's rate as 0.13, not 0.1907...
+        nih.append(dict(t="hbar", label=period(r["period"], lang),
+                        sub="%s · %s%s" % (rid, sword(r["status"], lang), T(" · whole per cent in the file", " · в файле до целого процента") if coarse else ""),
+                        val=float(r["value"]), txt=pct(r["value"], lang)))
     kzs = []
     for rid in ("R29-027", "R29-026", "R29-029", "R29-028"):
         r = g(rid)
@@ -3147,26 +3228,28 @@ def fig_funding(lang):
                         sub=T("%s of %s · %s · %s", "%s из %s · %s · %s") % tuple(re.match(r"(\d+) of (\d+)", r["value_text"]).groups() + (rid, sword(r["status"], lang))),
                         val=float(r["value"]), txt=pct(r["value"], lang)))
     r19, r17_, r18_ = g("R22-119"), g("R22-117"), g("R22-118")
-    kzs.append(dict(t="hbar", label=T("Science Committee grant competitions, 2022-2025", "Конкурсы Комитета науки, 2022-2025"),
+    kzs.append(dict(t="hbar", label=T("Science Committee grant competitions, %s", "Конкурсы Комитета науки, %s") % re.match(r"(\d{4}-\d{4})", r19["period"]).group(1),
                     sub=T("%s of %s projects · R22-117, R22-118, R22-119 · %s", "%s из %s проектов · R22-117, R22-118, R22-119 · %s") % (
                         fnum(r18_["value"], lang), fnum(r17_["value"], lang), sword(r19["status"], lang)), val=float(r19["value"]), txt=pct(r19["value"], lang)))
     P = lambda title, unit, items, vmax=None: dict(wt=1, title=title, unit=unit, items=items, vmax=vmax or vmax_of(items))
-    rows = [[P(T("US entity", "Юрлицо в США"), T("USD; ceilings per award or money per call; not budgets", "$; потолок на грант или деньги конкурса; не бюджеты"), us),
+    rows = [[P(T("US entity", "Юрлицо в США"), T("USD (the joint call also in GBP, not converted); ceilings per award or money per call; not budgets",
+                                                 "$ (совместный конкурс также в £, без пересчёта); потолок на грант или деньги конкурса; не бюджеты"), us),
              P(T("UK entity", "Юрлицо в Великобритании"), T("GBP and EUR, not converted; caps of different kinds", "£ и €, без пересчёта; потолки разного рода"), uk),
              P(T("Kazakhstan entity", "Юрлицо в Казахстане"), T("KZT, not converted; ceilings per grant; per cent", "тенге, без пересчёта; потолки на грант; проценты"), kz)],
             [P(T("US: NIH research project grants, success rate", "США: исследовательские гранты NIH, доля успеха"),
-               T("% of competing applications funded, all NIH (not SBIR only); scale 0-100%", "% профинансированных конкурсных заявок, весь NIH (не только SBIR); шкала 0-100%"), nih, 100),
+               T("% of competing applications funded, all NIH (not SBIR only); scale 0-100%", "% профинансированных конкурсных заявок, весь NIH (не только SBIR); шкала 0-100 %"), nih, 100),
              P(T("Kazakhstan: share of applications that got money", "Казахстан: доля заявок, получивших деньги"),
-               T("% of applications; programmes and stages differ (named per bar); one 0-100% scale for reading only", "% заявок; программы и этапы разные (названы у столбцов); одна шкала 0-100% только для чтения"), kzs, 100)]]
+               T("% of applications; QazInnovations shares are our division of the printed counts; stage-2 applicants have passed stage 1; programmes differ (named per bar); one 0-100% scale for reading only",
+                 "% заявок; доли QazInnovations - наше деление напечатанных чисел; на этап 2 подают прошедшие этап 1; программы разные (названы у столбцов); одна шкала 0-100 % только для чтения"), kzs, 100)]]
     allrates = nih + kzs
     lo, hi = min(allrates, key=lambda b: b["val"]), max(allrates, key=lambda b: b["val"])
-    take = T("Ceilings are printed in three currencies and are not converted: %s per SBIR Phase II award (US), an EIC grant component up to %s (UK route), %s per Science Fund project (Kazakhstan). Printed success rates run from %s (%s) to %s (%s).",
-             "Потолки напечатаны в трёх валютах и не пересчитываются: %s на грант SBIR фазы II (США), грантовая часть EIC до %s (британский маршрут), %s на проект Научного фонда (Казахстан). Напечатанные доли успеха - от %s (%s) до %s (%s).") % (
+    take = T("Ceilings are printed in three currencies and are not converted: %s per SBIR Phase II award (US), an EIC grant component up to %s (UK route), %s per Science Fund project (Kazakhstan). Success rates, printed or computed from printed counts, run from %s (%s) to %s (%s).",
+             "Потолки напечатаны в трёх валютах и не пересчитываются: %s на грант SBIR фазы II (США), грантовая часть EIC до %s (британский маршрут), %s на проект Научного фонда (Казахстан). Доли успеха, напечатанные или рассчитанные по напечатанным числам, - от %s (%s) до %s (%s).") % (
         amount(g("R22-123"), lang), amount(g("R22-085"), lang), amount(g("R29-030"), lang),
         lo["txt"], lo["label"], hi["txt"], hi["label"])
     status = stat_line("Status - by row status: ", "Статус - по статусу строк: ", [i for i in ctx.ids if FIG_ID.match(i)], lang)
     return figure_frame(lang, T("Funding routes for the three entities", "Маршруты финансирования трёх юрлиц"),
-                        T("Amounts in their own currency; success rates where printed", "Суммы в своей валюте; доля успеха, где напечатана"),
+                        T("Own-currency amounts; success rates printed or counted", "Суммы в своей валюте; доля успеха напечатана или исчислена"),
                         T("FUNDING ROUTES", "ФИНАНСИРОВАНИЕ"), take, GOLD, rows, ctx, status)
 
 
@@ -3200,7 +3283,7 @@ def fig_demand(lang):
                   "pooled": T("several countries, pooled", "несколько стран, сводно")}[cc]
             if r["unit"] != "%":
                 raise SystemExit("demand row %s is not a share" % rid)
-            items.append(dict(grp=T(gen, gru), r=r, cc=cw, lab=T(en, ru), sub="%s · %s · %s · %s · %s" % (cw, r["entity"], period(r["period"], lang), rid, sword(r["status"], lang))))
+            items.append(dict(grp=T(gen, gru), r=r, cc=cw, lab=T(en, ru), sub="%s · %s · %s · %s · %s" % (cw, ent_ru(r["entity"], lang), period(r["period"], lang), rid, sword(r["status"], lang))))
     LW, BX0, BX1 = 540, 600, 1060
     for it in items:
         it["l1"] = wrap(cap1(it["lab"]), FS_SMALL, LW, True)
@@ -3208,8 +3291,8 @@ def fig_demand(lang):
         it["h"] = 20 * (len(it["l1"]) + len(it["l2"])) + 14
     lo = min(items, key=lambda i: float(i["r"]["value"]))
     hi = max(items, key=lambda i: float(i["r"]["value"]))
-    take = T("Adjacent habits are common: from %s of adults (%s, %s) to %s (%s, %s). Each bar is its own survey, country, year and question; the bars share only the 0-100%% axis and add up to no market.",
-             "Смежные привычки распространены: от %s взрослых (%s, %s) до %s (%s, %s). Каждый столбец - свой опрос, страна, год и вопрос; общая у столбцов только ось 0-100%%, рынка они не составляют.") % (
+    take = T("Shares who already do, own or report an adjacent thing range from %s (%s, %s) to %s (%s, %s). Each bar is its own survey, country, year and question; the bars share only the 0-100%% axis and add up to no market.",
+             "Доли тех, кто уже делает, имеет или отмечает смежное, - от %s (%s, %s) до %s (%s, %s). Каждый столбец - свой опрос, страна, год и вопрос; общая у столбцов только ось 0-100 %%, рынка они не составляют.") % (
         pct(lo["r"]["value"], lang), lo["cc"], lo["r"]["id"], pct(hi["r"]["value"], lang), hi["cc"], hi["r"]["id"])
     th = block_h(take, W - 48, FS_BODY, 700, 22)
     y_leg = 96 + th + 14
@@ -3231,7 +3314,7 @@ def fig_demand(lang):
     desc = T("Shares of adults who already do adjacent things: ", "Доли взрослых, которые уже делают смежное: ") + "; ".join(
         "%s %s (%s, %s)" % (i["lab"], pct(i["r"]["value"], lang), i["r"]["entity"], period(i["r"]["period"], lang)) for i in items) + ". " + take
     c = make_canvas(H, T("Who already does the adjacent thing", "Кто уже делает смежное"),
-                    T("Share of adults, per survey; one 0-100% axis, no common market", "Доля взрослых по каждому опросу; ось 0-100%, без общего рынка"),
+                    T("Share of respondents, per survey; one 0-100% axis, no common market", "Доля опрошенных по каждому опросу; ось 0-100 %, без общего рынка"),
                     T("ADJACENT DEMAND", "СМЕЖНЫЙ СПРОС"), desc)
     banner(c, 106, take, GOLD)
     status_legend(c, 24, y_leg, sorted({i["r"]["status"] for i in items}, key=STATUS_WORD.index), lang)
@@ -3281,7 +3364,7 @@ PLATFORM_RULES = [
         "supp": ("C", ["R25-096", "R31-036"], "18+, limited claims", "18+, ограниченные заявления"),
         "dev": ("C", ["R25-098", "R31-037"], "no results from the device alone", "без результата только от устройства"),
         "crypto": ("C", ["R25-092", "R31-039"], "trading needs written permission", "торговле нужно разрешение")}),
-    ("YouTube", r"YouTube", {
+    ("YouTube (content)", r"YouTube", {
         "supp": ("C", ["R25-129"], "no treatment misinformation", "без ложных сведений о лечении"),
         "eso": ("N", ["R31-105"], "no explicit rule on the page", "явного правила на странице нет")}),
     ("TikTok Ads", r"TikTok", {
@@ -3293,12 +3376,12 @@ PLATFORM_RULES = [
         "supp": ("B", ["R25-037", "R31-112"], "supplements listed", "БАД в списке запретов"),
         "dev": ("C", ["R25-038", "R31-113"], "licensed devices only", "только лицензированные"),
         "crypto": ("N", ["R31-117"], "no crypto or NFT rule on the page", "правила о крипто и NFT нет"),
-        "eso": ("B", ["R31-116"], "religious practices; esoteric not named", "религиозные практики; эзотерика не названа"),
+        "eso": ("N", ["R31-116"], "esoteric not named; religious practices barred", "эзотерика не названа; религиозные практики запрещены"),
         "income": ("B", ["R25-039", "R31-115"], "get-rich-quick, MLM", "быстрое обогащение, MLM")}),
     ("Yandex Direct", r"Yandex", {
         "supp": ("C", ["R25-041", "R31-107"], "registration; no treatment claim", "регистрация; без лечебных заявлений"),
         "dev": ("C", ["R25-044", "R31-108"], "registered; no guarantees", "регистрация; без гарантий"),
-        "crypto": ("C", ["R25-155", "R25-154"], "where local law permits; not in RU list", "где позволяет закон; не в списке РФ"),
+        "crypto": ("C", ["R25-155", "R25-154"], "where local law permits; barred in RU and UZ lists", "где позволяет закон; запрет в списках РФ и Узбекистана"),
         "eso": ("C", ["R31-111", "R25-153"], "with limits; barred in BY list", "с ограничениями; запрет в списке РБ"),
         "income": ("C", ["R31-110", "R25-151"], "no guaranteed income", "без гарантии дохода")}),
     ("VK Ads", r"\bVK\b", {
@@ -3311,7 +3394,7 @@ PLATFORM_RULES = [
         "supp": ("C", ["R25-015", "R31-118"], "barred only if unsafe or harmful claims", "запрет только при вредных заявлениях"),
         "dev": ("C", ["R25-023", "R31-120"], "regulated devices need approval", "регулируемым нужно одобрение"),
         "crypto": ("C", ["R25-017", "R25-016"], "case by case; ICOs barred", "индивидуально; ICO запрещены"),
-        "eso": ("C", ["R31-123"], "barred in one country list", "запрет в списке одной страны"),
+        "eso": ("C", ["R31-123"], "barred only in the {c} lists", "запрет только в списках: {c}"),
         "income": ("B", ["R25-020", "R31-122"], "get-rich-quick schemes", "схемы быстрого обогащения")}),
     ("PayPal", r"PayPal", {
         "dev": ("C", ["R31-011"], "medical devices need approval", "мед. изделиям нужно одобрение"),
@@ -3319,7 +3402,7 @@ PLATFORM_RULES = [
         "income": ("B", ["R31-013"], "get-rich-quick, some MLM", "быстрое обогащение, часть MLM")}),
     ("Etsy", r"Etsy", {
         "dev": ("B", ["R31-022"], "medical devices and claims", "мед. изделия и заявления"),
-        "crypto": ("B", ["R31-023"], "financial instruments, mining; NFT not named", "фин. инструменты, майнинг; NFT не названы")}),
+        "crypto": ("B", ["R31-023"], "mining rigs, securities barred; NFT not named", "майнинг-фермы, ценные бумаги - запрет; NFT не названы")}),
     ("Amazon (US)", r"Amazon", {
         "supp": ("C", ["R25-114", "R25-116"], "cGMP, FDA registration, testing", "cGMP, регистрация FDA, тесты"),
         "dev": ("C", ["R25-115"], "FDA clearance by class", "допуск FDA по классу")}),
@@ -3349,6 +3432,12 @@ def fig_platforms(lang):
     for name, rx, cells in PLATFORM_RULES:
         cl = {}
         for k, (v, ids, en, ru) in cells.items():
+            if "{c}" in en:                     # the countries are read from the row, not typed here
+                cs = re.search(r"lists for (.+?) \(", ctx.g(ids[0])["value_text"]).group(1)
+                cs_ru = cs
+                for a, b in (("Japan", "Япония"), ("Mexico", "Мексика"), ("Thailand", "Таиланд"), (" and ", ", ")):
+                    cs_ru = cs_ru.replace(a, b)
+                en, ru = en.replace("{c}", cs), ru.replace("{c}", cs_ru)
             q = wrap(T(en, ru), FS_MIN, CW - 22)
             sts = sorted({ctx.g(i)["status"] for i in ids} - {"VERIFIED"})
             idl = wrap(", ".join(ids) + ("".join(" · " + sword(s, lang) for s in sts)), FS_MIN, CW - 22)
@@ -3357,9 +3446,12 @@ def fig_platforms(lang):
         rows.append((name, cl, h))
     cnt = Counter(v for _, cl, _ in rows for v, _, _ in cl.values())
     n_cells = len(rows) * len(PCATS)
-    take = T("Of %d platform-category cells, %d have a register row: %d bar the category, %d allow it only with conditions, %d allow it outright and %d found no rule; %d cells have no row and are left empty.",
-             "Из %d ячеек «площадка-категория» строка реестра есть у %d: %d запрещают категорию, %d допускают с условиями, %d разрешают без условий, в %d правила не найдено; %d ячеек без строки оставлены пустыми.") % (
-        n_cells, sum(cnt.values()), cnt["B"], cnt["C"], cnt["A"], cnt["N"], n_cells - sum(cnt.values()))
+    b_inc = sum(1 for _, cl, _ in rows if cl.get("income", ("",))[0] == "B")
+    take = T("Of %d platform-category cells with a register row, %d allow the category with conditions (for example an age limit, a licence, registration or approval, no cure or income promises), "
+             "%d bar it (%d of them for income claims), %d found no rule and %d allow it without conditions; %d of %d cells have no row and are left empty.",
+             "Из %d ячеек «площадка-категория» со строкой реестра %d допускают категорию с условиями (например, возраст, лицензия, регистрация или одобрение, без обещаний лечения или дохода), "
+             "%d запрещают (%d из них - обещания дохода), в %d правила не найдено, без условий разрешают %d; %d из %d ячеек без строки оставлены пустыми.") % (
+        sum(cnt.values()), cnt["C"], cnt["B"], b_inc, cnt["N"], cnt["A"], n_cells - sum(cnt.values()), n_cells)
     th = block_h(take, W - 48, FS_BODY, 700, 22)
     y_leg = 96 + th + 14
     y_hd = y_leg + 30
@@ -3394,7 +3486,7 @@ def fig_platforms(lang):
     y = y0
     for n, (name, cl, h) in enumerate(rows):
         line(c, 24, y, W - 24, y, LINE, 1, 0.8)
-        put(c, 24, y + 24, name, FS_SMALL, INK, "start", 700, box=NW - 8)
+        put(c, 24, y + 24, T(name, name.replace("(US)", "(США)").replace("(content)", "(контент)")), FS_SMALL, INK, "start", 700, box=NW - 8)
         for k, (key, _, _) in enumerate(PCATS):
             if key not in cl:
                 continue
@@ -3438,6 +3530,17 @@ def deal_money(m, lang):
     return money(rdisp(("%.1f" % m).rstrip("0").rstrip(".")), "USD million", lang)
 
 
+def deal_metric(rid, r, lang):
+    """The deal's metric in the figure language. MARKET_TRANSLATIONS_RU.csv still words R4-044 as the round-1
+    'headline, up to' price; the row was corrected to the base consideration, so its Russian is built from the English."""
+    if lang == "ru" and rid == "R4-044":
+        m = re.match(r"Acquisition base consideration \(excl\. up to (\$[\d.]+[MB]) contingent\)$", r["metric"])
+        if not m:
+            raise SystemExit("R4-044 metric changed; check its Russian wording")
+        return "Базовое вознаграждение за покупку (без условной части до %s)" % ru_norm(m.group(1))
+    return cap1(reg_text(rid, "metric", lang))
+
+
 def fig_deals(lang):
     T = tt(lang)
     ctx = Ctx()
@@ -3447,21 +3550,24 @@ def fig_deals(lang):
         if r["unit"] not in TO_USD_M:
             raise SystemExit("deal %s is not in USD: %s" % (rid, r["unit"]))
         m = float(r["value"]) * TO_USD_M[r["unit"]]
+        per = re.sub(r"\s*\(.*?\)|;.*$", "", r["period"]).strip()
+        per = per[:1].lower() + per[1:] if re.match(r"(Closed|Completed|Announced)\b", per) else per
         p = dict(id=rid, m=m, st=r["status"], label=lab or r["entity"].replace(" / ", " → ", 1),
-                 sub="%s · %s · %s · %s" % (cap1(reg_text(rid, "metric", lang)), period(re.sub(r"\s*\(.*?\)|;.*$", "", r["period"]).strip(), lang), rid, sword(r["status"], lang)))
+                 sub="%s · %s · %s · %s" % (deal_metric(rid, r, lang), period(per, lang), rid, sword(r["status"], lang)))
         if net:
             rn = ctx.g(net)
             p["net"] = float(rn["value"]) * TO_USD_M[rn["unit"]]
             p["net_id"] = net
             p["net_st"] = rn["status"]
-        p["txt"] = deal_money(m, lang) + ((T(" (net %s)", " (нетто %s)") % deal_money(p["net"], lang)) if net else "")
+        approx_ = "~" if re.search(r"\b(approximately|about)\b", r["value_text"]) else ""
+        p["txt"] = approx_ + deal_money(m, lang) + ((T(" (net %s)", " (нетто %s)") % deal_money(p["net"], lang)) if net else "")
         if net:
             p["sub"] += T("; net price %s", "; нетто-цена %s") % net
         pts.append(p)
     pts.sort(key=lambda p: -p["m"])
     eur = [ctx.g(i) for i in DEALS_OTHER_CUR]
     note = T("Not on the USD axis (another currency, not converted): ", "Не на оси в долларах (другая валюта, без пересчёта): ") + "; ".join(
-        "%s, %s (%s, %s, %s)" % (r["entity"].replace(" / ", " → ", 1), fmt_row(r, lang), per_short(r["period"], lang), r["id"], sword(r["status"], lang)) for r in eur) + ". " + T(
+        "%s, %s (%s, %s, %s)" % (ent_ru(r["entity"], lang).replace(" / ", " → ", 1), fmt_row(r, lang), per_short(r["period"], lang), r["id"], sword(r["status"], lang)) for r in eur) + ". " + T(
         "Prices are of different kinds (cash price, consideration, enterprise value 'up to', assets bought in a Chapter 11 sale); the axis compares sizes only.",
         "Цены разного рода (денежная цена, вознаграждение, стоимость компании «до», активы из процедуры Chapter 11); ось сравнивает только размер.")
     LW, PX0, PX1 = 440, 480, 900
@@ -3557,14 +3663,14 @@ HORIZON = [
     ("EU", "date", ["R26-062"], "value_text", 0, "Cyber Resilience Act: main obligations apply", "Cyber Resilience Act: основные обязанности"),
     ("EU", "proposal", ["R26-021"], "period", 0, "European Competitiveness Fund to enter into force (proposal)", "Вступление в силу Европейского фонда конкурентоспособности (предложение)"),
     ("EU", "date", ["R26-004"], "value_text", 0, "AI Act: high-risk systems inside regulated products (Annex I)", "AI Act: системы высокого риска в регулируемых изделиях (Прил. I)"),
-    ("EU", "span", ["R31-052"], "period", 0, "Proposed 2028-2034 envelope for competitiveness and research (proposal)", "Предложенный бюджет 2028-2034 на конкурентоспособность и науку (предложение)"),
-    ("UK", "cluster", ["R30-102", "R30-103", "R30-104", "R30-105"], "closes", 0, "Innovate UK competitions open on 8 Dec 2026 close", "Закрываются конкурсы Innovate UK, открытые на 8 дек. 2026"),
+    ("EU", "span", ["R31-052"], "period", 0, "Proposed {y} envelope for competitiveness and research (proposal)", "Предложенный бюджет {y} на конкурентоспособность и науку (предложение)"),
+    ("UK", "cluster", ["R30-102", "R30-103", "R30-104", "R30-105"], "closes", 0, "Innovate UK competitions open on {open} close", "Закрываются конкурсы Innovate UK, открытые на {open}"),
     ("UK", "date", ["R31-075"], "value_text", 2, "FCA cryptoasset authorisation window closes", "Закрывается окно заявок FCA на авторизацию криптофирм"),
     ("UK", "date", ["R31-075"], "value_text", 0, "UK cryptoasset regime starts", "Начинается британский режим для криптоактивов"),
     ("US", "date", ["R29-046"], "period", 1, "DARPA DSO office-wide call (HR001126S0015) closes", "Закрывается общий конкурс DARPA DSO (HR001126S0015)"),
     ("US", "date", ["R26-019"], "value_text", 1, "SBIR / STTR authorised through", "SBIR / STTR разрешены до"),
-    ("KZ", "span", ["R29-031"], "period", 0, "Science Fund commercialisation grants, 2026-2028 competition", "Гранты Научного фонда на коммерциализацию, конкурс 2026-2028"),
-    ("KZ", "span", ["R22-110"], "period", 0, "Science Committee young-scientist grants, 2026-2028", "Гранты Комитета науки для молодых учёных, 2026-2028"),
+    ("KZ", "span", ["R29-031"], "period", 0, "Science Fund commercialisation grants, {y} competition", "Гранты Научного фонда на коммерциализацию, конкурс {y}"),
+    ("KZ", "span", ["R22-110"], "period", 0, "Science Committee young-scientist grants, {y}", "Гранты Комитета науки для молодых учёных, {y}"),
 ]
 LANES = [("EU", "European Union", "Европейский союз"), ("UK", "United Kingdom", "Великобритания"), ("US", "United States", "США"), ("KZ", "Kazakhstan", "Казахстан")]
 
@@ -3578,21 +3684,31 @@ def fig_horizon(lang):
         rs = [ctx.g(i) for i in ids]
         if any(r["basis"] in ("forecast", "market_size_estimate") for r in rs):
             raise SystemExit("horizon: forecast rows are not drawn (%s)" % ids)
-        e = dict(lane=lane, kind=kind, rs=rs, label=T(en, ru), prop="(proposal)" in en)
+        e = dict(lane=lane, kind=kind, rs=rs, label=T(en, ru), prop="(proposal)" in en, id0=rs[0]["id"], id1=rs[0]["id"])
         if kind == "span":
             ys = [int(y) for y in re.findall(r"\b(20\d\d)\b", rs[0][field])[:2]]
             e["d0"], e["d1"] = _dt.date(ys[0], 1, 1), _dt.date(ys[1], 12, 31)
             e["dtxt"] = "%d-%d" % (ys[0], ys[1])
         elif kind == "cluster":
-            ds = [d for r in rs for d in find_dates(re.search(r"closes ([^;.]*)", r["value_text"] + " " + r["metric"]).group(1))]
-            if len(ds) != len(rs):
-                raise SystemExit("horizon: a closing date is missing in %s" % ids)
-            e["d0"], e["d1"] = min(ds), max(ds)
+            ds = []
+            for r in rs:
+                d_ = find_dates(re.search(r"closes ([^;.]*)", r["value_text"] + " " + r["metric"]).group(1))
+                if len(d_) != 1:
+                    raise SystemExit("horizon: a closing date is missing in %s" % r["id"])
+                ds.append((d_[0], r["id"]))
+            (e["d0"], e["id0"]), (e["d1"], e["id1"]) = min(ds), max(ds)
             e["dtxt"] = "%s - %s" % (ddate(e["d0"], lang), ddate(e["d1"], lang))
+            opened = {d for r in rs for d in find_dates(r["period"])}
+            if len(opened) != 1:
+                raise SystemExit("horizon: the competitions were not read on one date: %s" % ids)
+            e["label"] = e["label"].replace("{open}", ddate(opened.pop(), lang))
         else:
             ds = find_dates(rs[0][field])
             e["d0"] = e["d1"] = ds[idx]
             e["dtxt"] = ddate(ds[idx], lang)
+        e["label"] = e["label"].replace("{y}", e["dtxt"])
+        # a later check in the verification log that the application window has already closed
+        e["closed"] = [d for r in rs for v in VLOG.get(r["id"], []) for m in re.finditer(r"window closed on ([^,;.]*)", v["note"]) for d in find_dates(m.group(1))]
         e["past"] = e["d1"] < today
         ev.append(e)
     a0 = _dt.date(min(e["d0"] for e in ev if e["kind"] != "span" or e["d0"].year >= today.year).year, 7, 1)
@@ -3606,6 +3722,8 @@ def fig_horizon(lang):
                   "cluster": T("%d competitions", "конкурсов: %d") % len(e["rs"])}.get(e["kind"], "")
         if e["past"]:
             kind_w = T("already applies", "уже применяется")
+        if e["closed"]:
+            kind_w = (kind_w + "; " if kind_w else "") + T("application window closed %s (verification log)", "приём заявок закрыт %s (журнал проверки)") % ddate(max(e["closed"]), lang)
         e["sub"] = " · ".join([idspan([r["id"] for r in e["rs"]])] + [sword(s, lang) for s in st] + ([kind_w] if kind_w else []))
         e["l1"] = wrap(e["label"], FS_SMALL, LW, True)
         e["l2"] = wrap(e["sub"], FS_MIN, LW)
@@ -3614,7 +3732,7 @@ def fig_horizon(lang):
     first, last = min(ahead, key=lambda e: e["d0"]), max(ahead, key=lambda e: e["d1"])
     take = T("%d dated rule and programme events lie ahead in the registers, from %s (%s) to %s (%s). Forecasts are left out; proposals and year-only periods are marked.",
              "Впереди в реестрах %d датированных событий правил и программ: от %s (%s) до %s (%s). Прогнозы не показаны; предложения и периоды без точной даты помечены.") % (
-        len(ahead), ddate(first["d0"], lang), first["rs"][0]["id"], ddate(last["d1"], lang), last["rs"][0]["id"])
+        len(ahead), ddate(first["d0"], lang), first["id0"], ddate(last["d1"], lang), last["id1"])
     th = block_h(take, W - 48, FS_BODY, 700, 22)
     y_leg = 96 + th + 14
     y_ax = y_leg + 36
@@ -3637,8 +3755,8 @@ def fig_horizon(lang):
         put(c, x + 24, y_leg, lab, FS_SMALL, INK, box=300)
         x += 24 + text_width(lab, FS_SMALL) + 30
     rect(c, x, y_leg - 12, 36, 10, VIOLET, 0.5, VIOLET, 1, 2)
-    put(c, x + 44, y_leg, T("period (years or a window)", "период (годы или окно)"), FS_SMALL, INK, box=W - 24 - x - 44)
-    x += 44 + text_width(T("period (years or a window)", "период (годы или окно)"), FS_SMALL) + 30
+    put(c, x + 44, y_leg, T("period; arrow = runs past the axis", "период; стрелка - за осью"), FS_SMALL, INK, box=W - 24 - x - 44)
+    x += 44 + text_width(T("period; arrow = runs past the axis", "период; стрелка - за осью"), FS_SMALL) + 30
     line(c, x, y_leg - 18, x, y_leg + 4, TEAL, 1.5, 0.9, "5 4")
     put(c, x + 10, y_leg, T("registers read %s", "реестры прочитаны %s") % ddate(today, lang), FS_SMALL, INK, box=W - 24 - x - 10)
     for yv in range(a0.year + 1, a1.year + 1):
@@ -3669,6 +3787,10 @@ def fig_horizon(lang):
             if e["kind"] in ("span", "cluster"):
                 x0, x1 = X(e["d0"]), X(e["d1"])
                 rect(c, x0, cy - 6, max(x1 - x0, 4), 12, VIOLET, 0.5, VIOLET, 1, 2, "5 3" if e["prop"] else None)
+                if e["d0"] < a0:            # the period starts before the axis: an arrow, not a false start
+                    c.add("<path d='M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f Z' fill='%s'/>" % (x0 - 16, cy, x0 - 3, cy - 8, x0 - 3, cy + 8, VIOLET))
+                if e["d1"] > a1:            # and ends after it
+                    c.add("<path d='M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f Z' fill='%s'/>" % (x1 + 16, cy, x1 + 3, cy - 8, x1 + 3, cy + 8, VIOLET))
                 tx, anc = (x1 + 10, "start") if x1 + 10 + text_width(e["dtxt"], FS_MIN, True) < W - 24 else (x0 - 10, "end")
                 if e["d1"] > a1:
                     tx, anc = x0 - 10, "end"
@@ -3693,7 +3815,7 @@ SERIES = [
     ("NIH / RCDC category: Regenerative Medicine", r"annual support level", "NIH: Regenerative Medicine", "NIH: регенеративная медицина", "usdm", "", ""),
     ("NIH, all Institutes and Centers", r"competing\): success rate", "NIH research grants: success rate", "Гранты NIH: доля успеха", "pct", "", ""),
     ("NIH BRAIN Initiative", r"BRAIN Initiative total (allocation|appropriated budget)", "NIH BRAIN Initiative budget", "Бюджет NIH BRAIN Initiative", "usdm",
-     "FY2023-24 'allocation', FY2025-26 'appropriated budget', as printed", "2023-24 ф. г. - «распределение», 2025-26 - «утверждённый бюджет», как напечатано"),
+     "{terms}", "{terms}"),
     ("Apple Inc. / Wearables", r"net sales, Wearables", "Apple: Wearables, Home and Accessories", "Apple: носимые, дом и аксессуары", "usdm", "", ""),
     ("Bureau of National Statistics KZ: e-commerce share", r"Share of e-commerce in total retail", "Kazakhstan: online share of retail", "Казахстан: доля онлайна в рознице", "pct", "", ""),
     ("Institute of Noetic Sciences", r"^total revenue$", "IONS (non-profit): total revenue", "IONS (некоммерческая): общий доход", "usd",
@@ -3701,6 +3823,10 @@ SERIES = [
     ("International Association for the Study of Dreams", r"^total revenue$", "IASD (non-profit): total revenue", "IASD (некоммерческая): общий доход", "usd",
      "IRS Form 990 via ProPublica; calendar tax years", "IRS Form 990 через ProPublica; календарный налоговый год"),
 ]
+# a series whose definition changes inside the drawn years: entity prefix -> register row that records the break
+SERIES_BREAK = {"Bureau of National Statistics KZ: e-commerce share": "R34-038"}
+TERM_RU = {"allocation": "распределение", "appropriated budget": "утверждённый бюджет"}
+
 UNIT_LINE = {"usdm": ("USD, fiscal years; axis from 0", "доллары, финансовые годы; ось от 0"),
              "pct": ("per cent; axis from 0", "проценты; ось от 0"), "usd": ("USD, tax years; axis from 0", "доллары, налоговые годы; ось от 0")}
 
@@ -3742,8 +3868,27 @@ def fig_series(lang):
         units = {r["unit"] for r in rs}
         if len(units) != 1:
             raise SystemExit("series %s mixes units %s" % (ent, units))
-        panels.append(dict(rs=rs, title=T(ten, tru), kind=kind, note=T(nen, nru),
-                           ys=[int(re.search(r"(20\d\d)", r["period"]).group(1)) for r in rs], vs=[float(r["value"]) for r in rs]))
+        ys = [int(re.search(r"(20\d\d)", r["period"]).group(1)) for r in rs]
+        note = T(nen, nru)
+        if note == "{terms}":                   # the metric's own word per year span, as printed
+            spans = []
+            for r, y in zip(rs, ys):
+                term = re.search(rx, r["metric"]).group(1)
+                if spans and spans[-1][0] == term:
+                    spans[-1][2] = y
+                else:
+                    spans.append([term, y, y])
+            note = ", ".join(T("FY%d-%02d '%s'", "%d-%02d ф. г. - «%s»") % (a, b % 100, T(t, TERM_RU[t])) for t, a, b in spans) + T(", as printed", ", как напечатано")
+        brk = None
+        if ent in SERIES_BREAK:
+            br = ctx.g(SERIES_BREAK[ent])
+            brk = int(re.search(r"(20\d\d)", br["period"]).group(1))
+            note = T("marketplaces counted from %d (%s); earlier years not comparable", "маркетплейсы учтены с %d г. (%s); ранние годы несопоставимы") % (brk, br["id"])
+        if kind == "pct":
+            coarse = [y for r, y in zip(rs, ys) if places(r["value_text"]) <= 2 and re.match(r"0\.\d+$", r["value_text"])]
+            if coarse:
+                note = T("FY%s stored to a whole per cent", "%s ф. г. - до целого процента") % ", ".join(map(str, coarse))
+        panels.append(dict(rs=rs, title=T(ten, tru), kind=kind, note=note, brk=brk, ys=ys, vs=[float(r["value"]) for r in rs]))
     NC, GAPX = 3, 12
     PWD = (W - 48 - GAPX * (NC - 1)) / NC
     inner = PWD - 2 * PAD
@@ -3760,9 +3905,15 @@ def fig_series(lang):
         return (p["title"], sval(p["vs"][0], p["kind"], lang), p["ys"][0], sval(p["vs"][-1], p["kind"], lang), p["ys"][-1])
     mic, sup, kz = (next(i for i, s in enumerate(SERIES) if s[0].startswith(k)) for k in
                     ("NIH / RCDC category: Microbiome", "NIH / RCDC category: Dietary Supplements", "Bureau of National Statistics KZ"))
-    take = T("%s: %s (%d) to %s (%d); %s: %s (%d) to %s (%d); %s: %s (%d) to %s (%d). Each panel has its own axis and unit.",
-             "%s: %s (%d) → %s (%d); %s: %s (%d) → %s (%d); %s: %s (%d) → %s (%d). У каждой панели своя ось и единица.") % (
-        first_last(mic) + first_last(sup) + first_last(kz))
+    pk = panels[kz]
+    kb = pk["ys"].index(pk["brk"])
+    kz_txt = T("%s: %s (%d) to %s (%d) with marketplaces counted; %s (%d) was measured without them (%s)",
+               "%s: %s (%d) → %s (%d) с учётом маркетплейсов; %s (%d) - без них (%s)") % (
+        pk["title"], sval(pk["vs"][kb], "pct", lang), pk["ys"][kb], sval(pk["vs"][-1], "pct", lang), pk["ys"][-1],
+        sval(pk["vs"][kb - 1], "pct", lang), pk["ys"][kb - 1], SERIES_BREAK[SERIES[kz][0]])
+    take = T("%s: %s (%d) to %s (%d); %s: %s (%d) to %s (%d); %s. Each panel has its own axis and unit.",
+             "%s: %s (%d) → %s (%d); %s: %s (%d) → %s (%d); %s. У каждой панели своя ось и единица.") % (
+        first_last(mic) + first_last(sup) + (kz_txt,))
     th = block_h(take, W - 48, FS_BODY, 700, 22)
     y_leg = 96 + th + 14
     y0 = y_leg + 20
@@ -3806,8 +3957,15 @@ def fig_series(lang):
                 v += step
             n = len(p["vs"])
             XS = lambda i: gx0 + 10 + i * (gx1 - gx0 - 10) / (n - 1)
-            c.add("<polyline points='%s' fill='none' stroke='%s' stroke-width='2.4' stroke-linejoin='round'/>" % (
-                " ".join("%.1f,%.1f" % (XS(i), Y(vv)) for i, vv in enumerate(p["vs"])), TEAL))
+            cut = p["ys"].index(p["brk"]) if p.get("brk") in p["ys"] else 0
+            for seg in ([range(0, cut), range(cut, n)] if cut else [range(n)]):
+                if len(seg) > 1:
+                    c.add("<polyline points='%s' fill='none' stroke='%s' stroke-width='2.4' stroke-linejoin='round'/>" % (
+                        " ".join("%.1f,%.1f" % (XS(i), Y(p["vs"][i])) for i in seg), TEAL))
+            if cut:                     # the definition changes here: a dashed rule, no line across it
+                xb = (XS(cut - 1) + XS(cut)) / 2
+                line(c, xb, gy0, xb, gy1, GOLD, 1.4, 0.9, "4 4")
+                put(c, xb + 4, gy0 + 4, T("method break", "смена метода"), FS_MIN, GOLD, "start", 700, box=gx1 + 30 - xb)
             for i, (yy, vv, r) in enumerate(zip(p["ys"], p["vs"], p["rs"])):
                 shp, col = stat_style(r["status"])
                 c.add(glyph(shp, XS(i), Y(vv), col, 5))

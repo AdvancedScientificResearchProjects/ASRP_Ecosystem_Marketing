@@ -1,5 +1,5 @@
 market_id,group,tier,name_en,name_ru,asrp_component,repo_source,headline_row
-cultured_meat,vertical,core,Cultured meat and cell-based nutrition,Клеточное мясо и клеточное питание,Hyperbolic-field modulation platform (acceleration track),docs/TARGET_MARKETS.md,R1-001
+cultured_meat,vertical,core,Cultured meat and cell-based nutrition,Культивируемое мясо и клеточное питание,Hyperbolic-field modulation platform (acceleration track),docs/TARGET_MARKETS.md,R1-001
 agri_inputs,vertical,core,"Agri-holdings: seeds, crop protection, biostimulants","Агрохолдинги: семена, защита растений, биостимуляторы",Hyperbolic Field Agricultural / Plants studies,docs/TARGET_MARKETS.md,R1-016
 vertical_farming,vertical,context,Vertical farming,Вертикальные фермы,Hyperbolic Field Agricultural study,docs/TARGET_MARKETS.md,R10-022
 mushrooms_mycoprotein,vertical,context,Mushrooms and mycoprotein,Грибы и микопротеин,Hyperbolic-field modulation platform,docs/TARGET_MARKETS.md,R1-026
