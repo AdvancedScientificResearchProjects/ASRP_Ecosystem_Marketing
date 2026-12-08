@@ -78,14 +78,14 @@
   },
   {
    "page": "docs/MARKET_ANALYSIS.md",
-   "screens_tall": 98.8,
+   "screens_tall": 98.9,
    "tables": 4,
    "pictures": 18,
    "issues": []
   },
   {
    "page": "docs/MARKET_ANALYSIS.ru.md",
-   "screens_tall": 112.2,
+   "screens_tall": 112.5,
    "tables": 4,
    "pictures": 18,
    "issues": []
@@ -835,7 +835,7 @@
   },
   {
    "page": "docs/market/markets/agri_inputs.ru.md",
-   "screens_tall": 29.2,
+   "screens_tall": 29.1,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -891,7 +891,7 @@
   },
   {
    "page": "docs/market/markets/biomaterials_fashion.ru.md",
-   "screens_tall": 17.2,
+   "screens_tall": 17.3,
    "tables": 0,
    "pictures": 0,
    "issues": []
@@ -905,7 +905,7 @@
   },
   {
    "page": "docs/market/markets/blood_plasma_biomed.ru.md",
-   "screens_tall": 21.2,
+   "screens_tall": 21.3,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -933,7 +933,7 @@
   },
   {
    "page": "docs/market/markets/cultured_meat.ru.md",
-   "screens_tall": 40.6,
+   "screens_tall": 40.8,
    "tables": 1,
    "pictures": 1,
    "issues": []
@@ -947,7 +947,7 @@
   },
   {
    "page": "docs/market/markets/defense_rd.ru.md",
-   "screens_tall": 52.3,
+   "screens_tall": 52.4,
    "tables": 1,
    "pictures": 1,
    "issues": []
@@ -961,7 +961,7 @@
   },
   {
    "page": "docs/market/markets/dietary_supplements.ru.md",
-   "screens_tall": 69.5,
+   "screens_tall": 69.1,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -975,7 +975,7 @@
   },
   {
    "page": "docs/market/markets/digital_media_ads.ru.md",
-   "screens_tall": 29.7,
+   "screens_tall": 29.8,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -989,7 +989,7 @@
   },
   {
    "page": "docs/market/markets/ecommerce_crowdfunding.ru.md",
-   "screens_tall": 49.3,
+   "screens_tall": 49.5,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -1003,7 +1003,7 @@
   },
   {
    "page": "docs/market/markets/education_online.ru.md",
-   "screens_tall": 70.3,
+   "screens_tall": 70.4,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -1059,7 +1059,7 @@
   },
   {
    "page": "docs/market/markets/microalgae.ru.md",
-   "screens_tall": 28.3,
+   "screens_tall": 28.4,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -1143,7 +1143,7 @@
   },
   {
    "page": "docs/market/markets/probiotics.ru.md",
-   "screens_tall": 40.4,
+   "screens_tall": 40.5,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -1171,7 +1171,7 @@
   },
   {
    "page": "docs/market/markets/sleep_dream_economy.ru.md",
-   "screens_tall": 55.6,
+   "screens_tall": 55.8,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -1199,7 +1199,7 @@
   },
   {
    "page": "docs/market/markets/tokens_nft_crypto.ru.md",
-   "screens_tall": 67.2,
+   "screens_tall": 67.3,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -1227,7 +1227,7 @@
   },
   {
    "page": "docs/market/markets/wellness_corporate.ru.md",
-   "screens_tall": 43.2,
+   "screens_tall": 43.3,
    "tables": 1,
    "pictures": 0,
    "issues": []
@@ -1241,7 +1241,7 @@
   },
   {
    "page": "docs/market/markets/wound_care.ru.md",
-   "screens_tall": 48.6,
+   "screens_tall": 48.7,
    "tables": 1,
    "pictures": 1,
    "issues": []

@@ -215,7 +215,7 @@ def draw_item(m, it, vmax, bw):
         while tw(it["txt"], big, True) > w and big > 18:
             big -= 2
         m.text(x, m.y + big, it["txt"], big, it.get("col", TEAL), "start", 800)
-        m.y += big + 8
+        m.y += big + 14
         m.para(it["sub"], S_MIN, MUTED, 400, x, w, adv=18)
     elif t == "fact":
         m.para(it["label"], S_BODY, INK, 700, x, w)

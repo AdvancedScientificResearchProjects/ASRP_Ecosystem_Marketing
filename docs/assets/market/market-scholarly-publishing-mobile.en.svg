@@ -41,7 +41,7 @@
 <text x='42' y='849' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>APC price, CHF</text>
 <text x='42' y='869' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>CHF per article; one journal's list price</text>
 <text x='42' y='910' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>MDPI Sensors</text>
-<text x='42' y='960' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>CHF 2,600</text>
+<text x='42' y='954' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>CHF 2,600</text>
 <text x='42' y='978' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>APC (single journal) · R7-059 · current (page</text>
 <text x='42' y='999' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>undated) · VERIFIED</text>
 <rect x='24' y='1054' width='432.0' height='247' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
@@ -49,28 +49,28 @@
 <text x='42' y='1106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>EUR per article; institutions reporting to OpenAPC</text>
 <text x='42' y='1147' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Average APC actually paid in the OpenAPC</text>
 <text x='42' y='1169' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>dataset</text>
-<text x='42' y='1219' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>€2,108</text>
+<text x='42' y='1213' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>€2,108</text>
 <text x='42' y='1237' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>D40 = R7-070 / R7-069 · €630 M payments,</text>
 <text x='42' y='1258' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>299,082 articles · VERIFIED</text>
 <rect x='24' y='1313' width='432.0' height='225' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
 <text x='42' y='1345' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Publisher segment revenue, GBP</text>
 <text x='42' y='1365' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>GBP million; one segment, one fiscal year</text>
 <text x='42' y='1406' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>RELX / Elsevier (STM segment)</text>
-<text x='42' y='1456' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>£2,714 M</text>
+<text x='42' y='1450' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>£2,714 M</text>
 <text x='42' y='1474' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>STM segment revenue · R7-047 · FY2025 ·</text>
 <text x='42' y='1495' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <rect x='24' y='1550' width='432.0' height='225' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
 <text x='42' y='1582' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Publisher segment revenue, EUR</text>
 <text x='42' y='1602' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>EUR million; one segment, one fiscal year</text>
 <text x='42' y='1643' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Springer Nature Group</text>
-<text x='42' y='1693' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>€1,517.2 M</text>
+<text x='42' y='1687' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>€1,517.2 M</text>
 <text x='42' y='1711' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Research segment revenue · R7-051 · FY2025 ·</text>
 <text x='42' y='1732' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <rect x='24' y='1787' width='432.0' height='225' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
 <text x='42' y='1819' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Publisher segment revenue, USD</text>
 <text x='42' y='1839' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD million; one segment, one fiscal year</text>
 <text x='42' y='1880' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>John Wiley &amp; Sons</text>
-<text x='42' y='1930' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>$1,130 M</text>
+<text x='42' y='1924' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>$1,130 M</text>
 <text x='42' y='1948' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Research segment revenue · R7-060 · FY2026 (year</text>
 <text x='42' y='1969' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>to 2026-04-30) · VERIFIED</text>
 <rect x='24' y='2024' width='432.0' height='218' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffcf5c'/>

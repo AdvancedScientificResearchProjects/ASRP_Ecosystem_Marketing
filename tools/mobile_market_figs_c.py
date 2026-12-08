@@ -196,7 +196,9 @@ def scale_text(items, vmax, lang):
     txt = it["txt"]
     if it.get("kind") == "range":
         m = re.match(r"^(.*?)\s*[-\u2013]\s*(.*)$", txt)
-        txt = m.group(2) if m else txt
+        if m:           # the currency written before the low end ("DKK 49-52 B") belongs to the high end as well
+            pre = re.match(r"^\D*", m.group(1)).group(0)
+            txt = m.group(2) if m.group(2)[:1].isdigit() is False or pre.strip() == "" else pre + m.group(2)
     return ("scale: 0\u2013%s" if lang == "en" else "\u0448\u043a\u0430\u043b\u0430: 0\u2013%s") % txt
 
 
@@ -244,6 +246,11 @@ def m_draw_panel(c, x, y, w, h, title, unit, items, vmax, col=LINE):
     for it in items:
         if it["t"] == "bar":
             ty = m_draw_bar(c, x, ty, w, it, vmax, bw) + 8
+        elif it["t"] == "num":      # numeral kept clear of its caption line (about 14 units below, not 8)
+            x0 = x + PAD
+            yy = lines_put(c, x0, ty + 16, it["label"], inner, FS_SMALL, INK, 700)
+            put(c, x0, yy + 22, it["txt"], 28, it.get("col", TEAL), "start", 800, box=inner)
+            ty = lines_put(c, x0, yy + 22 + 24, it["sub"], inner, FS_MIN, MUTED) + 8
         else:
             ty = gmf.draw_item(c, x, ty, w, it, vmax, bw) + 8
     SLACK.append((CUR["stem"], CUR["lang"], title, y + h - ty + 8))
@@ -436,6 +443,8 @@ def fig_targets_m(lang, part):
     mk = parts[part - 1]
     mine = [(m, [x for x in allrows if x["p"]["market_id"] == m]) for m in mk]
     own = [x for _, rs in mine for x in rs]
+    for x in allrows:           # the phone shows every fact whole (no clause cut), in both languages
+        x["full"] = gmf.enum_text(gmf.reg_text(x["p"]["id"], "fact", lang), lang)
     n_hl = sum(1 for x in allrows if x["hl"])
     cnt = Counter(x["p"]["status"] for x in allrows)
     n_co = len({x["p"]["player"] for x in allrows})
@@ -473,7 +482,7 @@ def fig_targets_m(lang, part):
             for ln in wrap(tag, FS_MIN, TW, True):
                 put(c, 36, yy + 4, ln, FS_MIN, GOLD, "start", 700, box=TW)
                 yy += 20
-        for ln in wrap(x["fact"], FS_MIN, TW):
+        for ln in wrap(x["full"], FS_MIN, TW):
             put(c, 36, yy + 4, ln, FS_MIN, INK, "start", 400, box=TW)
             yy += 20
         return yy + 12

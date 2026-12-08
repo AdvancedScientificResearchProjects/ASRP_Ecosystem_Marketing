@@ -120,15 +120,15 @@
 <text x='888' y='1166' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R13-P04</text>
 <rect x='20.0' y='1184.0' width='1160.0' height='76.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='36' y='1202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Cyanotech Corporation</text>
-<text x='320' y='1202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Spirulina / astaxanthin producer; files 10-K, latest XBRL fiscal year</text>
-<text x='320' y='1222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>ended 2025-03-31 in SEC data. Latest revenue row in R20 figures:</text>
-<text x='320' y='1242' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>R20-001.</text>
+<text x='320' y='1202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Производитель спирулины / астаксантина; подаёт 10-K,</text>
+<text x='320' y='1222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>последний финансовый год в данных SEC XBRL закончился</text>
+<text x='320' y='1242' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>2025-03-31. Последняя строка выручки в данных R20: R20-001.</text>
 <circle cx='873.0' cy='1196.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='888' y='1202' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='888' y='1222' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R20-P01</text>
 <text x='36' y='1278' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Cyanotech Corporation</text>
-<text x='320' y='1278' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Spirulina and astaxanthin producer; net loss in FY2025 and FY2024;</text>
-<text x='320' y='1298' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>outcome loss_making. See R27-106.</text>
+<text x='320' y='1278' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>Производитель спирулины и астаксантина; чистый убыток в</text>
+<text x='320' y='1298' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>2025 ф. г. и 2024 ф. г.; результат: убыточна. См. R27-106.</text>
 <circle cx='873.0' cy='1272.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='888' y='1278' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
 <text x='888' y='1298' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R27-P02</text>

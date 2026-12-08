@@ -1383,13 +1383,13 @@ RU_EXTRA = {
     ("R19-010", "metric"): "цена членства WHOOP Peak",
     ("R19-011", "metric"): "цена членства WHOOP Life (устройство WHOOP MG)",
     ("R19-018", "metric"): "наушники Neurable One с ЭЭГ, цена по прайсу",
-    ("R19-027", "metric"): "Muse S Athena, только обруч, цена по прайсу",
+    ("R19-027", "metric"): "Muse S Athena, только повязка, цена по прайсу",
     ("R19-028", "metric"): "Muse S Athena + 1 год Premium, цена комплекта",
     ("R19-029", "metric"): "Muse 2, начальная цена (таблица сравнения)",
     ("R19-030", "metric"): "Apollo + 1 год членства SmartVibes AI, обычная цена",
     ("R19-031", "metric"): "носимое PEMF-устройство NeoRhythm, цена по прайсу",
-    ("R19-032", "metric"): "обруч Prophetic Dual, цена по прайсу",
-    ("R19-033", "metric"): "обруч Prophetic Phase, цена по прайсу",
+    ("R19-032", "metric"): "повязка Prophetic Dual, цена по прайсу",
+    ("R19-033", "metric"): "повязка Prophetic Phase, цена по прайсу",
     ("R20-1296", "metric"): "цена подписки (в месяц)",
     ("R20-1297", "metric"): "цена подписки (в год)",
     ("R28-050", "metric"): "цена продажи (акция / обычная)",
@@ -1423,8 +1423,8 @@ def reg_text(rid, field, lang):
 ENT_RU = ((r"\bUS adults\b", "взрослые США"), (r"\bUK adults\b", "взрослые Великобритании"), (r"\banalysis in\b", "анализ в"),
           (r"\bmeta-analysis\b", "метаанализ"), (r"\bstudies\b", "исследований"), (r"\bvia\b", "через"), (r"\bwave (\d+)\b", r"волна \1"),
           (r"\(US shop\)", "(магазин в США)"), (r"\(online crystal dealer\)", "(онлайн-дилер кристаллов)"),
-          (r"\(ultrasonic dream headband\)", "(ультразвуковой обруч для сна)"), (r"\(gold finish\)", "(золотое покрытие)"),
-          (r"^Hapbee neckband$", "Hapbee, шейный обруч"), (r"^Hapbee sleep pad$", "Hapbee, накладка для сна"),
+          (r"\(ultrasonic dream headband\)", "(ультразвуковая повязка для сна)"), (r"\(gold finish\)", "(золотое покрытие)"),
+          (r"^Hapbee neckband$", "Hapbee, шейная повязка"), (r"^Hapbee sleep pad$", "Hapbee, накладка для сна"),
           (r"^Sens\.ai membership", "Членство Sens.ai"), (r"\b2nd gen\b", "2-е поколение"),
           (r"^ICMR \(ex GfK-Rus\) retail panel: Russia smart watches and fitness bands$",
            "ICMR (бывш. GfK-Rus), розничная панель: умные часы и фитнес-браслеты в России"),
@@ -2351,6 +2351,12 @@ def fig_wearables(lang):
              P(1, T("Membership, per month", "Членство, в месяц"), T("USD per month; recurring, not a purchase price; own scale", "долл. США в месяц; регулярный платёж, не цена покупки; своя шкала"), mon_items),
              P(1, T("Membership, per year", "Членство, в год"), T("USD per year; recurring, not a purchase price; own scale", "долл. США в год; регулярный платёж, не цена покупки; своя шкала"), yr_items)],
             [P(1, T("How to read this figure", "Как читать этот рисунок"), T("scope", "границы"), note, GOLD)]]
+    for row_ in rows:                       # a wrapped line never starts with a bare "·": it stays with the item before it
+        for pn_ in row_:
+            for it_ in pn_["items"]:
+                for k_ in ("label", "sub", "note"):
+                    if it_.get(k_):
+                        it_[k_] = it_[k_].replace(" · ", NB + "· ")
     solid = [b for b in dev_items if b["kind"] == "solid"]
     cheapest, dearest = min(solid, key=lambda b: b["val"]), max(solid, key=lambda b: b["val"])
     take = T("The repository states a DAAT Crystal price of %s: %s the Oura Ring 5 price of %s (D28), %s the Sens.ai headset (D66) and %s Healy Pro's 'From' price (D67); "
@@ -2425,6 +2431,19 @@ def clip_fact(s, width, max_lines, size=FS_MIN, bold=False):
     raise SystemExit("cannot cut at a clause boundary: %r" % s[:60])
 
 
+OUT_LABEL = {"profitable": ("profitable", "прибыльна"), "loss_making": ("loss-making", "убыточна"),
+             "bankrupt_or_ch11": ("bankrupt or Chapter 11", "банкротство или Chapter 11"), "acquired": ("acquired", "приобретена"),
+             "restructuring": ("restructuring", "реструктуризация"), "write_down": ("write-down", "списание активов"),
+             "wound_down": ("wound down", "деятельность свёрнута"), "operating_no_accounts": ("operating, no accounts", "работает, отчётности нет"),
+             "acquisition_agreed": ("acquisition agreed", "сделка о приобретении согласована"), "unknown": ("unknown", "неизвестен")}
+_ENUM_RE = re.compile(r"\b(outcome|результат) (%s)\b" % "|".join(OUT_LABEL))
+
+
+def enum_text(s, lang):
+    """A raw outcome enum inside a register text ("outcome loss_making") is shown as a word, never as the code."""
+    return _ENUM_RE.sub(lambda m: "%s%s %s" % (m.group(1), "" if lang == "en" else ":", OUT_LABEL[m.group(2)][lang != "en"]), s)
+
+
 def target_rows(ctx, lang):
     rows = []
     for p in TARGET_ROWS:
@@ -2440,7 +2459,7 @@ def target_rows(ctx, lang):
                 tag = "%s · %s" % (gp["result"], gid)
             else:
                 tag = T_("state changed", "состояние изменилось", lang)
-        fact = reg_text(p["id"], "fact", lang)
+        fact = enum_text(reg_text(p["id"], "fact", lang), lang)
         rows.append(dict(p=p, hl=bool(hl), tag=tag, fact=clip_fact(fact, FACT_W, 4 if hl else 3)))
     return rows
 

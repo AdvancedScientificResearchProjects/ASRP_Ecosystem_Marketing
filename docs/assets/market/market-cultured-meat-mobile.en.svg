@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2584" width="480" height="2584" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2608" width="480" height="2608" role="img" aria-labelledby="t d">
 <title id="t">Cultivated meat: investment, approvals, cost</title>
 <desc id="d">Cultivated meat: investment, approvals, cost. Private investment fell 46.8%, from $139 M in 2024 to $73.9 M in 2025 (D01), and the company count went from 155 to 142; 7 companies are cleared to sell and 3 sell consistently. Modelled production cost: $6.43/kg (VERIFIED) and $6.2/lb (VERIFIED).</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='2584' rx='18' fill='url(#bg)'/>
+<rect width='480' height='2608' rx='18' fill='url(#bg)'/>
 <text x='16.0' y='31.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.2'>SOURCED FIGURES</text>
 <text x='16.0' y='64.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Cultivated meat: investment,</text>
 <text x='16.0' y='92.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>approvals, cost</text>
@@ -25,98 +25,98 @@
 <rect x='28.0' y='441.0' width='181.6' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
 <text x='217.6' y='458.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>$73.9 M</text>
 <text x='28.0' y='483.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#ffcf5c' text-anchor='start' font-weight='700'>Change 2025 vs 2024: -46.8% (D01)</text>
-<rect x='16' y='516.0' width='448' height='149.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
+<rect x='16' y='516.0' width='448' height='155.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
 <text x='28.0' y='547.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Cumulative investment</text>
 <text x='28.0' y='566.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD billion; a total, not a yearly figure</text>
 <text x='28.0' y='592.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Cumulative capital invested in the sector</text>
 <text x='28.0' y='625.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>$3.4 B</text>
-<text x='28.0' y='646.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-003 · 2016–2025 cumulative · THIRD-PARTY ESTIMATE</text>
-<rect x='16' y='677.0' width='448' height='219.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
-<text x='28.0' y='708.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Companies dedicated to cultivated meat</text>
-<text x='28.0' y='727.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>number of companies; linear scale from 0</text>
-<text x='28.0' y='753.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2024</text>
-<text x='28.0' y='771.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-006 · 2024 · VERIFIED</text>
-<rect x='28.0' y='778.0' width='375.9' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='411.9' y='795.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>155</text>
-<text x='28.0' y='829.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2025</text>
-<text x='28.0' y='847.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-005 · 2025 · VERIFIED</text>
-<rect x='28.0' y='854.0' width='344.4' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='380.4' y='871.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>142</text>
-<rect x='16' y='908.0' width='448' height='239.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
-<text x='28.0' y='939.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Cleared to sell vs selling consistently</text>
-<text x='28.0' y='958.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>number of companies; linear scale from 0</text>
-<text x='28.0' y='984.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Companies with regulatory clearance to sell</text>
-<text x='28.0' y='1004.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>cultivated meat products</text>
-<text x='28.0' y='1022.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-007 · as of publication (April 2026) · VERIFIED</text>
-<rect x='28.0' y='1029.0' width='398.6' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='434.6' y='1046.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>7</text>
-<text x='28.0' y='1080.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Companies with consistently sustained sales</text>
-<text x='28.0' y='1098.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-008 · 2025 · VERIFIED</text>
-<rect x='28.0' y='1105.0' width='170.8' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='206.8' y='1122.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>3</text>
-<rect x='16' y='1159.0' width='448' height='169.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
-<text x='28.0' y='1190.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>US states with sales bans</text>
-<text x='28.0' y='1209.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>number of states</text>
-<text x='28.0' y='1235.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>US states with temporary or indefinite bans on</text>
-<text x='28.0' y='1255.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>cultivated meat sales</text>
-<text x='28.0' y='1288.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>7</text>
-<text x='28.0' y='1309.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-009 · end of 2025 · VERIFIED</text>
-<rect x='16' y='1340.0' width='448' height='605.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
-<text x='28.0' y='1371.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Approvals and reviews, by jurisdiction</text>
-<text x='28.0' y='1390.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>text as printed in the source; counts and dates, no common</text>
-<text x='28.0' y='1408.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>scale</text>
-<text x='28.0' y='1434.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>FSANZ (Australia and New Zealand)</text>
-<text x='28.0' y='1454.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>18 June 2025</text>
-<text x='28.0' y='1472.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Approval of cell-cultured quail (Vow) · R10-037 · 2025 ·</text>
-<text x='28.0' y='1490.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<text x='28.0' y='1518.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>US FDA / USDA-FSIS</text>
-<text x='28.0' y='1536.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>US approvals in 2025 (Wildtype, Mission Barns, Believer) ·</text>
-<text x='28.0' y='1554.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-038 · 2025 · VERIFIED</text>
-<text x='28.0' y='1582.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>EFSA (EU)</text>
-<text x='28.0' y='1602.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>first, and so far only</text>
-<text x='28.0' y='1620.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Cell-culture-derived food applications received · R10-039 ·</text>
-<text x='28.0' y='1638.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>from September 2024; page read 2026-12-08 · VERIFIED</text>
-<text x='28.0' y='1666.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>UK FSA / FSS</text>
-<text x='28.0' y='1686.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>two risk assessments</text>
-<text x='28.0' y='1704.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Status of cell-cultivated product risk assessments (sandbox)</text>
-<text x='28.0' y='1722.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>· R10-040 · target by programme end (early 2027) ·</text>
-<text x='28.0' y='1740.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<text x='28.0' y='1768.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Singapore Food Agency</text>
-<text x='28.0' y='1788.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>nine to 12 month</text>
-<text x='28.0' y='1806.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Novel-food review timeline for cultivated meat · R10-041 ·</text>
-<text x='28.0' y='1824.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>guidance March 2025 · SECONDARY</text>
-<text x='28.0' y='1852.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>GFI / cultivated meat sector</text>
-<text x='28.0' y='1872.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>10 safety evaluations</text>
-<text x='28.0' y='1890.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Companies with consistently sustained sales and count of</text>
-<text x='28.0' y='1908.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>completed safety evaluations · R10-035 · to date of report</text>
-<text x='28.0' y='1926.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(published April 2026) · VERIFIED</text>
-<rect x='16' y='1957.0' width='448' height='371.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
-<text x='28.0' y='1988.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Modelled production cost</text>
-<text x='28.0' y='2007.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>models, not observed prices; USD per kg and USD per lb are not</text>
-<text x='28.0' y='2025.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>converted</text>
-<text x='28.0' y='2051.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>CE Delft model, lowest scenario</text>
-<text x='28.0' y='2084.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>$6.43/kg</text>
-<text x='28.0' y='2105.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-047 · 2030s, full-scale plant · VERIFIED</text>
-<text x='28.0' y='2133.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Pasitka et al., 50,000 L perfusion plant</text>
-<text x='28.0' y='2166.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>$6.2/lb</text>
-<text x='28.0' y='2187.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-048 · theoretical facility · VERIFIED</text>
-<text x='28.0' y='2215.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>CE Delft (techno-economic assessment,</text>
-<text x='28.0' y='2235.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>commissioned by GFI and others)</text>
-<text x='28.0' y='2255.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>the vast majority of costs</text>
-<text x='28.0' y='2273.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Share of cultivated-meat production cost from cell culture</text>
-<text x='28.0' y='2291.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>medium (baseline) · R10-046 · baseline, current technology ·</text>
-<text x='28.0' y='2309.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
-<line x1='16.0' y1='2340.0' x2='464.0' y2='2340.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
-<text x='16.0' y='2363.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: Good Food Institute; Food Standards Australia New</text>
-<text x='16.0' y='2381.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Zealand; European Food Safety Authority; UK Food Standards</text>
-<text x='16.0' y='2399.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Agency; Good Food Institute (reporting SFA guidance); CE Delft</text>
-<text x='16.0' y='2417.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(techno-economic assessment); Nature Food; CE Delft</text>
-<text x='16.0' y='2435.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(techno-economic assessment, commissioned by GFI and others)</text>
-<text x='16.0' y='2453.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(rows R1-001…R1-003, R1-005…R1-009, R10-035,</text>
-<text x='16.0' y='2471.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-037…R10-041, R10-046…R10-048); derived D01; retrieved</text>
-<text x='16.0' y='2489.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-07 and 2026-12-08.</text>
-<text x='16.0' y='2511.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - by row status: VERIFIED: R1-005…R1-009,</text>
-<text x='16.0' y='2529.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>R10-035, R10-037…R10-040, R10-046…R10-048;</text>
-<text x='16.0' y='2547.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>SECONDARY: R10-041; THIRD-PARTY ESTIMATE:</text>
-<text x='16.0' y='2565.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>R1-001…R1-003; D01: THIRD-PARTY ESTIMATE inputs.</text>
+<text x='28.0' y='652.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-003 · 2016–2025 cumulative · THIRD-PARTY ESTIMATE</text>
+<rect x='16' y='683.0' width='448' height='219.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
+<text x='28.0' y='714.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Companies dedicated to cultivated meat</text>
+<text x='28.0' y='733.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>number of companies; linear scale from 0</text>
+<text x='28.0' y='759.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2024</text>
+<text x='28.0' y='777.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-006 · 2024 · VERIFIED</text>
+<rect x='28.0' y='784.0' width='375.9' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='411.9' y='801.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>155</text>
+<text x='28.0' y='835.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2025</text>
+<text x='28.0' y='853.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-005 · 2025 · VERIFIED</text>
+<rect x='28.0' y='860.0' width='344.4' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='380.4' y='877.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>142</text>
+<rect x='16' y='914.0' width='448' height='239.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
+<text x='28.0' y='945.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Cleared to sell vs selling consistently</text>
+<text x='28.0' y='964.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>number of companies; linear scale from 0</text>
+<text x='28.0' y='990.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Companies with regulatory clearance to sell</text>
+<text x='28.0' y='1010.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>cultivated meat products</text>
+<text x='28.0' y='1028.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-007 · as of publication (April 2026) · VERIFIED</text>
+<rect x='28.0' y='1035.0' width='398.6' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='434.6' y='1052.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>7</text>
+<text x='28.0' y='1086.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Companies with consistently sustained sales</text>
+<text x='28.0' y='1104.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-008 · 2025 · VERIFIED</text>
+<rect x='28.0' y='1111.0' width='170.8' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
+<text x='206.8' y='1128.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>3</text>
+<rect x='16' y='1165.0' width='448' height='175.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
+<text x='28.0' y='1196.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>US states with sales bans</text>
+<text x='28.0' y='1215.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>number of states</text>
+<text x='28.0' y='1241.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>US states with temporary or indefinite bans on</text>
+<text x='28.0' y='1261.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>cultivated meat sales</text>
+<text x='28.0' y='1294.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>7</text>
+<text x='28.0' y='1321.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R1-009 · end of 2025 · VERIFIED</text>
+<rect x='16' y='1352.0' width='448' height='605.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
+<text x='28.0' y='1383.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Approvals and reviews, by jurisdiction</text>
+<text x='28.0' y='1402.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>text as printed in the source; counts and dates, no common</text>
+<text x='28.0' y='1420.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>scale</text>
+<text x='28.0' y='1446.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>FSANZ (Australia and New Zealand)</text>
+<text x='28.0' y='1466.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>18 June 2025</text>
+<text x='28.0' y='1484.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Approval of cell-cultured quail (Vow) · R10-037 · 2025 ·</text>
+<text x='28.0' y='1502.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<text x='28.0' y='1530.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>US FDA / USDA-FSIS</text>
+<text x='28.0' y='1548.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>US approvals in 2025 (Wildtype, Mission Barns, Believer) ·</text>
+<text x='28.0' y='1566.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-038 · 2025 · VERIFIED</text>
+<text x='28.0' y='1594.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>EFSA (EU)</text>
+<text x='28.0' y='1614.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>first, and so far only</text>
+<text x='28.0' y='1632.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Cell-culture-derived food applications received · R10-039 ·</text>
+<text x='28.0' y='1650.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>from September 2024; page read 2026-12-08 · VERIFIED</text>
+<text x='28.0' y='1678.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>UK FSA / FSS</text>
+<text x='28.0' y='1698.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>two risk assessments</text>
+<text x='28.0' y='1716.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Status of cell-cultivated product risk assessments (sandbox)</text>
+<text x='28.0' y='1734.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>· R10-040 · target by programme end (early 2027) ·</text>
+<text x='28.0' y='1752.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<text x='28.0' y='1780.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Singapore Food Agency</text>
+<text x='28.0' y='1800.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>nine to 12 month</text>
+<text x='28.0' y='1818.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Novel-food review timeline for cultivated meat · R10-041 ·</text>
+<text x='28.0' y='1836.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>guidance March 2025 · SECONDARY</text>
+<text x='28.0' y='1864.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>GFI / cultivated meat sector</text>
+<text x='28.0' y='1884.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>10 safety evaluations</text>
+<text x='28.0' y='1902.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Companies with consistently sustained sales and count of</text>
+<text x='28.0' y='1920.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>completed safety evaluations · R10-035 · to date of report</text>
+<text x='28.0' y='1938.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(published April 2026) · VERIFIED</text>
+<rect x='16' y='1969.0' width='448' height='383.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
+<text x='28.0' y='2000.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Modelled production cost</text>
+<text x='28.0' y='2019.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>models, not observed prices; USD per kg and USD per lb are not</text>
+<text x='28.0' y='2037.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>converted</text>
+<text x='28.0' y='2063.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>CE Delft model, lowest scenario</text>
+<text x='28.0' y='2096.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>$6.43/kg</text>
+<text x='28.0' y='2123.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-047 · 2030s, full-scale plant · VERIFIED</text>
+<text x='28.0' y='2151.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Pasitka et al., 50,000 L perfusion plant</text>
+<text x='28.0' y='2184.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>$6.2/lb</text>
+<text x='28.0' y='2211.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-048 · theoretical facility · VERIFIED</text>
+<text x='28.0' y='2239.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>CE Delft (techno-economic assessment,</text>
+<text x='28.0' y='2259.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>commissioned by GFI and others)</text>
+<text x='28.0' y='2279.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>the vast majority of costs</text>
+<text x='28.0' y='2297.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Share of cultivated-meat production cost from cell culture</text>
+<text x='28.0' y='2315.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>medium (baseline) · R10-046 · baseline, current technology ·</text>
+<text x='28.0' y='2333.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
+<line x1='16.0' y1='2364.0' x2='464.0' y2='2364.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16.0' y='2387.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: Good Food Institute; Food Standards Australia New</text>
+<text x='16.0' y='2405.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Zealand; European Food Safety Authority; UK Food Standards</text>
+<text x='16.0' y='2423.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Agency; Good Food Institute (reporting SFA guidance); CE Delft</text>
+<text x='16.0' y='2441.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(techno-economic assessment); Nature Food; CE Delft</text>
+<text x='16.0' y='2459.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(techno-economic assessment, commissioned by GFI and others)</text>
+<text x='16.0' y='2477.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>(rows R1-001…R1-003, R1-005…R1-009, R10-035,</text>
+<text x='16.0' y='2495.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-037…R10-041, R10-046…R10-048); derived D01; retrieved</text>
+<text x='16.0' y='2513.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-07 and 2026-12-08.</text>
+<text x='16.0' y='2535.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - by row status: VERIFIED: R1-005…R1-009,</text>
+<text x='16.0' y='2553.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>R10-035, R10-037…R10-040, R10-046…R10-048;</text>
+<text x='16.0' y='2571.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>SECONDARY: R10-041; THIRD-PARTY ESTIMATE:</text>
+<text x='16.0' y='2589.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>R1-001…R1-003; D01: THIRD-PARTY ESTIMATE inputs.</text>
 </svg>

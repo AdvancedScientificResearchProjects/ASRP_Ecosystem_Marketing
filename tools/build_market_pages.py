@@ -161,9 +161,15 @@ def ru_val(s, lang):
     return s
 
 
-def ru_period(s, lang):
+PERIOD_TR = {}  # row id -> Russian period text from MARKET_TRANSLATIONS_RU.csv (field "period"); filled by ru_map()
+
+
+def ru_period(s, lang, row=None):
+    """Russian period: the per-row translation of the CSV first, then the rules below (PERIOD_RU, PERIOD_WORDS_RU)."""
     if lang != "ru" or not s:
         return s
+    if row is not None and row["id"] in PERIOD_TR:
+        return PERIOD_TR[row["id"]]
     for pat, rep in PERIOD_RU:
         s = re.sub(pat, rep, s)
     for i, m in enumerate(MONTHS_RU):
@@ -198,6 +204,8 @@ def ru_map():
     if os.path.exists(p):
         for r in md.load("MARKET_TRANSLATIONS_RU.csv"):
             out[(r["id"], r["field"])] = r["text_ru"]
+            if r["field"] == "period":
+                PERIOD_TR[r["id"]] = r["text_ru"]
     return out
 
 
@@ -268,7 +276,7 @@ def market_body(m, lang, path, figs, players, gaps, derived, narr, tm):
                      "Each entry: register row id · value as printed in the source · period · status; then whose figure it is and what it measures · type of figure; then the source and the place in it.") + "*", ""]
     for r in shown:
         val = cell(ru_val(r["value_text"], lang)) or "—"
-        per = cell(ru_period(r["period"], lang))
+        per = cell(ru_period(r["period"], lang, r))
         head = " · ".join(["**%s**" % r["id"], val] + ([per] if per else []) + ["**%s**" % r["status"]])
         o.append("- %s<br>%s — %s · %s<br>%s" % (
             head, cell(ru_entity(r["entity"], lang)), cell(tr(tm, lang, r, "metric")),
@@ -429,7 +437,7 @@ def summary_cells(m, lang, fb, cnt, gc):
     c = cnt[m["market_id"]]
     other = sum(c.values()) - c["VERIFIED"] - c["SECONDARY"] - c["THIRD-PARTY ESTIMATE"]
     if h:
-        anchor_txt = "%s (%s) `%s`" % (cell(ru_val(h["value_text"], lang), 44), cell(ru_period(h["period"], lang), 40 if ru else 22), h["id"])
+        anchor_txt = "%s (%s) `%s`" % (cell(ru_val(h["value_text"], lang), 44), cell(ru_period(h["period"], lang, h), 40 if ru else 22), h["id"])
         what = "%s: %s" % (BASIS[h["basis"]][ru], cell(ru_entity(h["entity"], lang), 64 if ru else 52))
         stat = "**%s**" % h["status"]
     else:

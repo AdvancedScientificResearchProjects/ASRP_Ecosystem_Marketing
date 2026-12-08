@@ -45,7 +45,7 @@
 <text x='42' y='935' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Цена APC, швейц. франки</text>
 <text x='42' y='955' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>CHF за статью; прайс одного журнала</text>
 <text x='42' y='996' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>MDPI Sensors</text>
-<text x='42' y='1046' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>2 600 CHF</text>
+<text x='42' y='1040' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>2 600 CHF</text>
 <text x='42' y='1064' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Плата за публикацию (APC) (один журнал) ·</text>
 <text x='42' y='1085' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R7-059 · текущая (страница без даты) ·</text>
 <text x='42' y='1106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
@@ -56,7 +56,7 @@
 <text x='42' y='1256' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>OpenAPC</text>
 <text x='42' y='1297' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Средний фактически уплаченный APC по</text>
 <text x='42' y='1319' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>набору OpenAPC</text>
-<text x='42' y='1369' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>2 108 €</text>
+<text x='42' y='1363' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>2 108 €</text>
 <text x='42' y='1387' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>D40 = R7-070 / R7-069 · платежи 630 млн €,</text>
 <text x='42' y='1408' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>статей 299 082 · VERIFIED</text>
 <rect x='24' y='1463' width='432.0' height='247' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
@@ -64,14 +64,14 @@
 <text x='42' y='1517' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>фунты</text>
 <text x='42' y='1537' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>млн £; один сегмент, один финансовый год</text>
 <text x='42' y='1578' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>RELX / Elsevier (STM segment)</text>
-<text x='42' y='1628' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>2 714 млн £</text>
+<text x='42' y='1622' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>2 714 млн £</text>
 <text x='42' y='1646' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Выручка сегмента STM · R7-047 · 2025 ф. г. ·</text>
 <text x='42' y='1667' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <rect x='24' y='1722' width='432.0' height='225' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
 <text x='42' y='1754' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Выручка издательского сегмента, евро</text>
 <text x='42' y='1774' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>млн €; один сегмент, один финансовый год</text>
 <text x='42' y='1815' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Springer Nature Group</text>
-<text x='42' y='1865' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>1 517,2 млн €</text>
+<text x='42' y='1859' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>1 517,2 млн €</text>
 <text x='42' y='1883' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Выручка сегмента Research · R7-051 · 2025 ф. г. ·</text>
 <text x='42' y='1904' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>VERIFIED</text>
 <rect x='24' y='1959' width='432.0' height='247' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#2a3b78'/>
@@ -79,7 +79,7 @@
 <text x='42' y='2013' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>США</text>
 <text x='42' y='2033' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>млн $; один сегмент, один финансовый год</text>
 <text x='42' y='2074' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>John Wiley &amp; Sons</text>
-<text x='42' y='2124' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#4ecdc4' text-anchor='start' font-weight='800'>1 130 млн $</text>
+<text x='42' y='2118' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>1 130 млн $</text>
 <text x='42' y='2142' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Выручка сегмента Research · R7-060 · 2026 ф. г.</text>
 <text x='42' y='2163' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(год по 2026-04-30) · VERIFIED</text>
 <rect x='24' y='2218' width='432.0' height='239' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffcf5c'/>
