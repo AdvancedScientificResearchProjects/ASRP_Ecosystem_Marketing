@@ -1,0 +1,113 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+document:
+  id: d-readme-at-a-glance-and-proof-points
+  path: README.md
+  title_en: 'ASRP Ecosystem README: At a glance and Proof points'
+  title_ru: 'README экосистемы ASRP: «At a glance» и «Proof points»'
+  genre: reference
+  topic: market-claims
+  thesis_en: The front page presents ASRP as an early-stage private research group with 4 live services, 12 products in development
+    and 7 studies, and sorts its own proof points into VERIFIED (public repositories exist), STATED (publications, applications,
+    reach) and NOT VERIFIED (DARPA/Tesla access, external contacts).
+  thesis_ru: Титульная страница представляет ASRP как частную исследовательскую группу на ранней стадии с 4 работающими сервисами,
+    12 продуктами в разработке и 7 исследованиями и сортирует собственные доказательства на VERIFIED (публичные репозитории
+    существуют), STATED (публикации, заявки, охват) и NOT VERIFIED (доступ DARPA/Tesla, внешние контакты).
+  author_en: null
+  series: null
+  shielding_en: The README states what it does not claim and says the detail pages are in places stronger than the evidence;
+    this limits the claims rather than shielding them.
+  shielding_ru: README перечисляет, чего не утверждает, и говорит, что страницы деталей местами сильнее доказательств; это
+    ограничивает утверждения, а не защищает их.
+  rests_on:
+  - finding: rd-exists-today
+    relation: supports
+  - finding: rd-repos-checked
+    relation: supports
+  - finding: rd-publications
+    relation: supports
+  - finding: rd-ip-counts
+    relation: supports
+  - finding: rd-not-claimed
+    relation: supports
+  - finding: rd-contacts-not-confirmed
+    relation: supports
+  - finding: rd-graph-counts
+    relation: supports
+  - finding: rd-legend-vs-graph
+    relation: qualifies
+  source_base_en: Own voice; counts are the README's own tallies of the component and publication lists. Most proof points
+    are graded by the README itself; only existence of repositories and the graph file count are VERIFIED. Money items (patron
+    totals, product sales amounts, valuation) and legal-entity numbers in the same section are not recorded here.
+  source_base_ru: Собственный голос; цифры - собственные подсчёты README по спискам компонентов и публикаций. Большинство
+    пунктов оценено самим README; VERIFIED только существование репозиториев и подсчёт файла графа. Денежные пункты (суммы
+    меценатов, продаж, оценка) и номера юрлиц здесь не записаны.
+  links_internal:
+  - document: docs/ECOSYSTEM.md
+    relation: cites
+    note_en: Component status and evidence table the counts come from.
+    note_ru: Статус компонентов и таблица доказательств, откуда взяты цифры.
+    evidence: README.md:81
+  - document: docs/RESEARCH_AND_IP.md
+    relation: cites
+    note_en: Patent table and accreditations.
+    note_ru: Таблица патентов и аккредитации.
+    evidence: README.md:65
+  links_research:
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: qualifies
+    strength: direct
+    finding: rd-ip-counts
+    note_en: 'Hub: ecosystem patent items are applications, not granted patents; the README correctly says ''applications''
+      here but ''patent portfolio'' at line 521.'
+    note_ru: 'Хаб: патентные позиции - заявки, не выданные патенты; README здесь верно пишет «applications», но в строке 521
+      - «patent portfolio».'
+  - target: research-hub:c-asrp-self-published-work-is-not-independent-validation
+    relation: qualifies
+    strength: direct
+    finding: rd-publications
+    note_en: 'Hub: ASRP''s own papers are self-published and not independent validation; the README counts them as ''journal
+      articles'' without naming journals.'
+    note_ru: 'Хаб: статьи ASRP опубликованы самой ASRP и не независимая валидация; README считает их «журнальными статьями»,
+      не называя журналы.'
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: supports
+    strength: thematic
+    note_en: README's wording 'applications' and 'DARPA item is portal access, not an award' agrees with the hub's rule that
+      filing is not validation.
+    note_ru: 'Формулировки README «заявки» и «пункт DARPA - доступ, не награда» согласуются с правилом хаба: подача заявки
+      - не валидация.'
+  links_code:
+  - target: gfs-gms-exchange:cap-gfs-biosensor-input
+    relation: contradicted_by
+    note_en: '''Forecasting from dream and biosensor data (GFS)'': code takes dream text only, no biosensor input.'
+    note_ru: '«Прогнозирование по данным снов и биосенсоров (GFS)»: код принимает только текст сна, биосенсоров нет.'
+  - target: gfs-gms-exchange:cap-gfs-accuracy-validation
+    relation: undecided
+    note_en: The README makes no accuracy claim; code has no accuracy measurement either.
+    note_ru: README не заявляет точность; в коде измерения точности тоже нет.
+  - target: school:st-school-bot-data-powers-studies
+    relation: undecided
+    note_en: '''The bot and pilot courses feed research'': legacy bot sends dream text to GFS one way; the current bot has
+      the forecast off; nothing else flows.'
+    note_ru: '«Бот и пилотные курсы питают исследования»: старый бот односторонне шлёт текст сна в GFS; текущий бот прогноз
+      отключил; иных потоков нет.'
+  - target: media-science:st-science-peer-reviewed
+    relation: undecided
+    note_en: The README counts '7 journal articles' without claiming peer review; code shows only internal staff review at
+      ASRP.science, and journals of the listed articles other than ASRP.science are outside the code reports.
+    note_ru: README считает «7 журнальных статей», не заявляя рецензирование; в коде ASRP.science только внутренняя проверка;
+      прочие журналы вне кодовых отчётов.
+  links_other_hubs: []
+  open_questions_en:
+  - README last_updated in metadata.yaml is 2026-12-01 while market work is dated 2026-12-08; counts may be stale.
+  - Which of the 7 'journal articles' are in journals independent of ASRP?
+  open_questions_ru:
+  - last_updated в metadata.yaml - 2026-12-01, а работа по рынку датирована 2026-12-08; цифры могут устареть.
+  - Какие из 7 «журнальных статей» вышли в журналах, независимых от ASRP?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101

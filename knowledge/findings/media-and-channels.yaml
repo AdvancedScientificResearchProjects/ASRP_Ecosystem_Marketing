@@ -1,0 +1,1147 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+findings:
+- id: med-ladder-concept
+  claim_en: 'The Frequency Ladder idea: the same research is served at different complexity to different audiences; the journal
+    builds credibility, media translates for the general audience, YouTube gives depth and monetisation, short-form brings
+    scale, bot and school convert attention into revenue.'
+  claim_ru: 'Идея «лестницы частот»: одно и то же исследование подаётся с разной сложностью разным аудиториям; журнал даёт
+    доверие, медиа переводит для массовой аудитории, YouTube - глубину и монетизацию, короткие видео - масштаб, бот и школа
+    превращают внимание в выручку.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:17
+    quote: Same research, different complexity, different audience.
+    relation: supports
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:27
+    quote: Journal builds credibility.
+    relation: supports
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:31
+    quote: Bot + school convert attention into revenue.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Audience analytics showing that readers and viewers do not move between rungs, or that a rung does not
+    serve the role the page gives it.
+  falsifiable_by_ru: Аналитика аудитории, показывающая, что читатели и зрители не переходят между ступенями или что ступень
+    не выполняет заданную страницей роль.
+  alternatives_en:
+  - The rungs reach separate audiences with no flow between them.
+  alternatives_ru:
+  - Ступени охватывают разные аудитории без переходов между ними.
+  assumptions_en:
+  - The same research is in fact adapted for every rung.
+  assumptions_ru:
+  - Одно и то же исследование действительно адаптируется для каждой ступени.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: med-ladder-numbers
+  claim_en: 'The ladder figure gives audience sizes per rung: peer-reviewed paper about 1K readers, ASRP.media article about
+    100K readers, YouTube explainer about 1M viewers, 30-second short-form hook about 10M views.'
+  claim_ru: 'На рисунке лестницы указаны объёмы аудитории по ступеням: рецензируемая статья около 1 тыс. читателей, статья
+    ASRP.media около 100 тыс., YouTube-ролик около 1 млн зрителей, 30-секундный короткий хук около 10 млн просмотров.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:23
+    quote: Explainer video, \~1M viewers
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Type ''prediction'' is not in the page: the figure lists audience sizes per rung without saying they are forecasts
+      or targets (the claim text itself matches line 23). | RU: Тип «prediction» страницей не подтверждён: на рисунке указаны
+      размеры аудитории по ступеням без слов о прогнозе или цели (сам текст утверждения совпадает со строкой 23).'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  quantity:
+  - value: 1000
+    unit: readers
+    period: null
+    basis_as_printed: figure description, no source
+    text: Peer-reviewed paper, \~1K readers
+  - value: 100000
+    unit: readers
+    period: null
+    basis_as_printed: figure description, no source
+    text: Science-popularising article, \~100K readers
+  - value: 1000000
+    unit: viewers
+    period: null
+    basis_as_printed: figure description, no source
+    text: Explainer video, \~1M viewers
+  - value: 10000000
+    unit: views
+    period: null
+    basis_as_printed: figure description, no source
+    text: 30-sec hook, \~10M views
+- id: med-ladder-vs-channel
+  claim_en: 'Two numbers on the same page differ: the ladder shows about 1M viewers for a YouTube explainer, while the channel
+    inventory shows YouTube @ASRPtech at 447 subscribers, 22 videos and 27 K views in total; the page does not say the ladder
+    is a target rather than a measurement.'
+  claim_ru: 'Две цифры на одной странице расходятся: лестница показывает около 1 млн зрителей на YouTube-ролик, а перечень
+    каналов - YouTube @ASRPtech с 447 подписчиками, 22 видео и 27 тыс. просмотров в сумме; страница не уточняет, что лестница
+    - цель, а не измерение.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:174
+    quote: 447 subs · 22 videos · 27 K views
+    relation: supports
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:23
+    quote: Explainer video, \~1M viewers
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: med-one-system
+  claim_en: The page says ASRP's media surface is one cross-platform content factory in which every project has its own presence
+    on every available channel, orchestrated into a single discovery-and-monetisation funnel.
+  claim_ru: Страница говорит, что медиаповерхность ASRP - единая кроссплатформенная контент-фабрика, где у каждого проекта
+    есть присутствие на каждом доступном канале, согласованное в одну воронку открытия и монетизации.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:39
+    quote: every project (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money,
+      BFS) has its own presence on every available channel
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: no evidence on the page; the page's own Gaps note says several per-project channels are not yet launched
+    checked_on: '2026-11-17'
+- id: med-gaps-not-launched
+  claim_en: The inventory's own Gaps note says it is a public-surface sample, not a complete matrix, and that per-project
+    channels for asrp.drift, asrp.exchange, asrp.fashion (TikTok only), kapusta.money, body_food_system and inspira-x are
+    not yet launched.
+  claim_ru: В собственной заметке о пробелах сказано, что перечень - выборка публичной поверхности, а не полная матрица, и
+    что каналы asrp.drift, asrp.exchange, asrp.fashion (только TikTok), kapusta.money, body_food_system и inspira-x ещё не
+    запущены.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:187
+    quote: are not yet launched
+    relation: supports
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:187
+    quote: The inventory above is a **public-surface sample**, not a complete matrix.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: med-one-system-vs-gaps
+  claim_en: 'The page contradicts itself on coverage: line 39 says every project has a presence on every available channel,
+    line 187 lists projects whose channels are not yet launched.'
+  claim_ru: 'Страница противоречит себе о покрытии: строка 39 говорит о присутствии каждого проекта на каждом канале, строка
+    187 перечисляет проекты, чьи каналы ещё не запущены.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:187
+    quote: are not yet launched
+    relation: supports
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:39
+    quote: has its own presence on every available channel
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: med-fanout-eleven
+  claim_en: The architecture is designed to fan out each raw asset (one research event or one shoot) into about 11 automated
+    content units across about 10 platforms (7 video-class plus 4 text-class), with long-form video and LinkedIn long-form
+    posts on separate human-curated tracks.
+  claim_ru: Архитектура рассчитана на размножение каждого исходного материала (одно исследовательское событие или одна съёмка)
+    в около 11 автоматических единиц контента на около 10 платформах (7 видео и 4 текстовых); длинное видео и длинные посты
+    LinkedIn идут отдельными ручными дорожками.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:51
+    quote: ≈11 automated content units across ≈10 platforms
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Production logs showing that one raw asset does not yield about 11 automated units across about 10 platforms.
+  falsifiable_by_ru: Журналы производства, показывающие, что один исходный материал не даёт около 11 автоматических единиц
+    на около 10 платформах.
+  alternatives_en:
+  - The figure is a design target that the pipeline does not reach.
+  alternatives_ru:
+  - Цифра — проектная цель, которой конвейер не достигает.
+  assumptions_en:
+  - The three named tooling classes can be chained as drawn.
+  assumptions_ru:
+  - Три названных класса инструментов можно соединить так, как нарисовано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  quantity:
+    value: 11
+    unit: automated content units per raw asset
+    period: null
+    basis_as_printed: design target ('Fan-out target')
+    text: ≈11 automated content units across ≈10 platforms
+- id: med-tool-classes
+  claim_en: 'The pipeline is described as tool-agnostic: it needs an AI production tool (reference example Vidrush), a multi-platform
+    publisher (DOHOO) and SEO discovery automation (Pinterest automation), and the vendor in each slot can change.'
+  claim_ru: 'Конвейер описан как независимый от инструментов: нужны ИИ-производство (пример Vidrush), мультиплатформенный
+    публикатор (DOHOO) и автоматизация SEO-обнаружения (Pinterest), поставщик в каждом слоте может меняться.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:134
+    quote: The pipeline is intentionally tool-agnostic
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: med-pinterest
+  claim_en: Pinterest automation is said to run hourly on 3 boards in parallel, as a US-heavy traffic engine with a ramp-up
+    of about 15 days to first measurable traffic.
+  claim_ru: Автоматизация Pinterest, по тексту, работает ежечасно на 3 досках параллельно как источник трафика из США, выход
+    на первый измеримый трафик около 15 дней.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:138
+    quote: hourly cron, 3 boards in parallel, ≈15-day ramp-up to first measurable US traffic
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: no evidence on the page; no traffic data
+    checked_on: '2026-11-17'
+  quantity:
+    value: 15
+    unit: days to first measurable traffic
+    period: ramp-up
+    basis_as_printed: stated, no data
+    text: ≈15-day ramp-up
+- id: med-ai-seo
+  claim_en: 'AI-SEO is claimed: ChatGPT, Perplexity, Gemini and Claude cite ASRP research or products when users ask about
+    hyperbolic fields, consciousness economy, lucid-dream technology or biological-AI interaction.'
+  claim_ru: 'Заявлено AI-SEO: ChatGPT, Perplexity, Gemini и Claude цитируют исследования или продукты ASRP, когда пользователи
+    спрашивают о гиперболических полях, экономике сознания, технологиях осознанных снов и взаимодействии биологии и ИИ.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:103
+    quote: LLMs (ChatGPT, Perplexity, Gemini, Claude) cite
+    relation: supports
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:148
+    quote: LLM answers cite ASRP when relevant
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: no evidence on the page; no captured answers
+    checked_on: '2026-11-17'
+- id: med-funnel
+  claim_en: The funnel to monetisation is listed as asrp.tech and subdomains, ASRPshop (planned), Arcanum12th courses, ASRP.media
+    affiliate banners (Amazon / partner commissions), ASRP.exchange / ASRP Market / stock.asrp.* consciousness-state trading,
+    and B2B / B2G pipelines.
+  claim_ru: 'Воронка монетизации: asrp.tech и поддомены, ASRPshop (планируется), курсы Arcanum12th, партнёрские баннеры ASRP.media
+    (комиссии Amazon / партнёров), торговля состояниями сознания на ASRP.exchange / ASRP Market / stock.asrp.*, прямые B2B
+    / B2G-каналы.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:112
+    quote: Funnel to monetisation
+    relation: supports
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:124
+    quote: consciousness-state trading
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: Traffic and conversion data showing that the listed channels do not lead to the listed monetisation endpoints,
+    or that an endpoint does not exist.
+  falsifiable_by_ru: Данные трафика и конверсий, показывающие, что перечисленные каналы не ведут к перечисленным точкам монетизации,
+    или что точка не существует.
+  alternatives_en:
+  - The funnel is a diagram of intended steps; some endpoints are planned (ASRPshop).
+  alternatives_ru:
+  - Воронка — схема намеченных шагов; часть точек лишь планируется (ASRPshop).
+  assumptions_en:
+  - Each listed endpoint exists and is reachable from the discovery layer.
+  assumptions_ru:
+  - Каждая перечисленная точка существует и достижима из слоя обнаружения.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: med-linkedin-yield
+  claim_en: LinkedIn is called the highest-yield single channel in the ASRP stack (audience self-identifies by role, cases
+    reach decision-makers, platform rewards expert long-form), 'statistically one of the highest-yield promotion sources'.
+  claim_ru: LinkedIn назван самым результативным одиночным каналом ASRP (аудитория сама указывает роль, кейсы попадают к лицам,
+    принимающим решения, платформа поощряет экспертные длинные тексты), «статистически один из самых результативных источников
+    продвижения».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:156
+    quote: LinkedIn is the **highest-yield single channel** in the ASRP stack
+    relation: supports
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:147
+    quote: statistically one of the highest-yield promotion sources for ASRP
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: no evidence on the page; no yield data
+    checked_on: '2026-11-17'
+- id: med-linkedin-contacts
+  claim_en: The page says the Cortical Labs, NSWC IHD and Stanford / Nolan contacts all opened through LinkedIn.
+  claim_ru: Страница говорит, что контакты с Cortical Labs, NSWC IHD и Stanford / Nolan открылись через LinkedIn.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:156
+    quote: this is how the Cortical Labs, NSWC IHD
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: the contacts are described on OUTREACH.md and not confirmed by the counterparties
+    checked_on: '2026-11-17'
+- id: med-linkedin-pages
+  claim_en: ASRP is said to run two LinkedIn company pages plus per-project groups; the LinkedIn company page is listed with
+    50+ followers.
+  claim_ru: ASRP, по тексту, ведёт две страницы компаний в LinkedIn и группы по проектам; страница компании в LinkedIn указана
+    с 50+ подписчиками.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:182
+    quote: Reach:* 50+ followers
+    relation: supports
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:147
+    quote: '**Two LinkedIn companies** + per-project groups'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: no LinkedIn company URL is given on the page
+    checked_on: '2026-11-17'
+  quantity:
+    value: 50
+    unit: followers (lower bound)
+    period: 2026-Q2
+    basis_as_printed: stated as '50+'
+    text: 50+ followers
+- id: med-tiktok-reach
+  claim_en: 'TikTok reach as printed: @asrp.tech 6 014 followers and 51.4 K likes; @asrp.media 325 and 2 499; @asrp.science
+    20 and 353; @asrp.art 12 and 34.'
+  claim_ru: 'Охват TikTok как напечатано: @asrp.tech 6 014 подписчиков и 51,4 тыс. лайков; @asrp.media 325 и 2 499; @asrp.science
+    20 и 353; @asrp.art 12 и 34.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:168
+    quote: 6 014 followers · 51.4 K likes
+    relation: supports
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:169
+    quote: 325 followers · 2 499 likes
+    relation: supports
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:170
+    quote: 20 followers · 353 likes
+    relation: supports
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:171
+    quote: 12 followers · 34 likes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: channel links in the list; figures are as of 2026-Q2 and were not re-measured
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 6014
+    unit: followers
+    period: 2026-Q2
+    basis_as_printed: stated, not re-measured
+    text: 6 014 followers
+  - value: 51400
+    unit: likes
+    period: 2026-Q2
+    basis_as_printed: stated, not re-measured
+    text: 51.4 K likes
+  - value: 325
+    unit: followers
+    period: 2026-Q2
+    basis_as_printed: stated, not re-measured
+    text: 325 followers
+  - value: 20
+    unit: followers
+    period: 2026-Q2
+    basis_as_printed: stated, not re-measured
+    text: 20 followers
+  - value: 12
+    unit: followers
+    period: 2026-Q2
+    basis_as_printed: stated, not re-measured
+    text: 12 followers
+- id: med-youtube-main
+  claim_en: 'YouTube @ASRPtech: 447 subscribers, 22 videos, 27 K views, active since January 2018.'
+  claim_ru: 'YouTube @ASRPtech: 447 подписчиков, 22 видео, 27 тыс. просмотров, работает с января 2018.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:174
+    quote: 447 subs · 22 videos · 27 K views
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: youtube.com/@ASRPtech returned 200; figures as of 2026-Q2, not re-measured; start date not checked
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 447
+    unit: subscribers
+    period: 2026-Q2
+    basis_as_printed: stated, not re-measured
+    text: 447 subs
+  - value: 22
+    unit: videos
+    period: 2026-Q2
+    basis_as_printed: stated, not re-measured
+    text: 22 videos
+  - value: 27000
+    unit: views (total)
+    period: 2026-Q2
+    basis_as_printed: stated, not re-measured
+    text: 27 K views
+- id: med-youtube-media
+  claim_en: YouTube @ASRPmedia has 18 subscribers.
+  claim_ru: У YouTube @ASRPmedia 18 подписчиков.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:176
+    quote: Reach:* 18 subs
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: youtube.com/@ASRPmedia returned 200; figure as of 2026-Q2, not re-measured
+    checked_on: '2026-11-17'
+  quantity:
+    value: 18
+    unit: subscribers
+    period: 2026-Q2
+    basis_as_printed: stated, not re-measured
+    text: 18 subs
+- id: med-channels-exist
+  claim_en: 'The listed TikTok, YouTube, Telegram, Facebook, X and Instagram channels exist: all 16 channel URLs returned
+    HTTP 200 on 2026-11-17 (Instagram preview is login-gated).'
+  claim_ru: 'Перечисленные каналы TikTok, YouTube, Telegram, Facebook, X и Instagram существуют: все 16 URL вернули HTTP 200
+    17.11.2026 (превью Instagram закрыто входом).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:213
+    quote: The listed TikTok, YouTube, Telegram, Facebook, X and Instagram channels exist
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-11-17'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: VERIFIED
+    how_en: all 16 channel URLs returned 200 on 2026-11-17; ResearchGate returned 403 (bot blocking)
+    checked_on: '2026-11-17'
+- id: med-researchgate-lab
+  claim_en: ASRP's ResearchGate institutional lab page exists (the lab URL returned 403 to the automated request, so it was
+    not checked).
+  claim_ru: Институциональная лаборатория ASRP на ResearchGate существует (URL ответил 403 на автозапрос, поэтому не проверено).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:218
+    quote: ASRP's ResearchGate lab exists
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: link on the page; returned 403 to the automated request (bot blocking), not checked
+    checked_on: '2026-11-17'
+- id: med-press-seven
+  claim_en: Seven topics are listed as 'featured in external media', with the full list said to be on asrp.tech/ru/about under
+    'О нас говорят'; the page names no outlet, author or date for any item.
+  claim_ru: Семь тем указаны как «освещённые во внешних медиа», полный список, по тексту, на asrp.tech/ru/about в разделе
+    «О нас говорят»; страница не называет издание, автора или дату ни для одной.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:193
+    quote: Selected topics featured in external media.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: link to asrp.tech/ru/about returned 200; the page names no outlet, author or date for any item
+    checked_on: '2026-11-17'
+  quantity:
+    value: 7
+    unit: press topics
+    period: null
+    basis_as_printed: table rows 1-7
+    text: '7'
+- id: med-press-item7-diverge
+  claim_en: 'Press item 7 reads differently in the two languages: EN ''The exchange - how it works and how you earn on it'',
+    RU ''Биржа - виды площадок и как на них зарабатывать'' (types of venues and how to earn on them); the repository grades
+    it NOT VERIFIED.'
+  claim_ru: 'Пункт 7 прессы различается в двух языках: EN «The exchange - how it works and how you earn on it», RU «Биржа
+    - виды площадок и как на них зарабатывать»; репозиторий оценивает как NOT VERIFIED.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:203
+    quote: «The exchange — how it works and how you earn on it» (ASRP.exchange expert comment)
+    relation: supports
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.ru.md:207
+    quote: «Биржа — виды площадок и как на них зарабатывать»
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: no outlet named; EN/RU divergence in the source
+    checked_on: '2026-11-17'
+- id: med-stance-stated
+  claim_en: The page says its statuses and figures are as of 2026-Q2, stated by the project and not independently re-verified.
+  claim_ru: Страница говорит, что её статусы и цифры относятся к 2026-Q2, заявлены проектом и независимо не перепроверялись.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/MEDIA_AND_CHANNELS.md:11
+    quote: are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101

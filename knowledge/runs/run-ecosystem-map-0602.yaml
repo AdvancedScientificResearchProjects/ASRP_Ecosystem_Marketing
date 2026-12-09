@@ -1,0 +1,76 @@
+standard: asrp-knowledge/1.2
+run_id: run-ecosystem-map-0602
+date: '2026-12-09'
+corner: ecosystem-map
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+  sha256: 75b6aaefae0ba9dc4b740bdc75b62ab4e559d145367dc2fcac2598c17270b55a
+- path: docs/market/FINDINGS.md
+  sha256: 7731d39363db045508141e7007d6cf12a67c56a94b966035b948f0ac56c1ea0b
+- path: docs/market/data/MARKET_REPO_CLAIMS.csv
+  sha256: 7dae7f0e3cf10149f5aa4b6540bf61e991cbcf83bceb66ebc2009af05f4af962
+- path: docs/TRACK_RECORD.md
+  sha256: bd0b264323c31885c453ca5ab70bc81656553476d662264fef318c2af40333f4
+outputs:
+- path: knowledge/findings/claim-checks-and-scenarios.yaml
+  sha256: null
+- path: knowledge/findings/market-findings.yaml
+  sha256: null
+- path: knowledge/findings/market-repo-claims.yaml
+  sha256: null
+- path: knowledge/findings/track-record.yaml
+  sha256: null
+counts:
+  findings_checked: 103
+  passed: 82
+  failed: 7
+  promoted_core: 29
+documents:
+- path: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+  findings_checked: 36
+  passed: 27
+  failed: 2
+  failed_ids:
+  - mcs-check-not-rating
+  - mcs-affiliate-record-vs-case
+  promoted_core: 6
+  notes_en: '7 finding(s) removed under the sensitive rule (company revenue, funding or valuation model figures); 29 remain,
+    of which 2 failed and are set open. ''passed'' counts remaining findings that passed. Claim-check sides opened: registers,
+    derived rows, gap rows and code reports; numbers consistent. Core promoted from the document''s rests_on only.'
+- path: docs/market/FINDINGS.md
+  findings_checked: 25
+  passed: 24
+  failed: 1
+  failed_ids:
+  - mfd-page-purpose-limits
+  promoted_core: 8
+  notes_en: '0 finding(s) removed under the sensitive rule (company revenue, funding or valuation model figures); 25 remain,
+    of which 1 failed and are set open. ''passed'' counts remaining findings that passed. Claim-check sides opened: registers,
+    derived rows, gap rows and code reports; numbers consistent. Core promoted from the document''s rests_on only.'
+- path: docs/market/data/MARKET_REPO_CLAIMS.csv
+  findings_checked: 19
+  passed: 12
+  failed: 0
+  failed_ids: []
+  promoted_core: 8
+  notes_en: '7 finding(s) removed under the sensitive rule (company revenue, funding or valuation model figures); 12 remain,
+    of which 0 failed and are set open. ''passed'' counts remaining findings that passed. Claim-check sides opened: registers,
+    derived rows, gap rows and code reports; numbers consistent. Core promoted from the document''s rests_on only.'
+- path: docs/TRACK_RECORD.md
+  findings_checked: 23
+  passed: 19
+  failed: 4
+  failed_ids:
+  - tr-uap-repo-published
+  - tr-nci-registration
+  - tr-nci-relevance
+  - tr-evidence-method
+  promoted_core: 7
+  notes_en: '0 finding(s) removed under the sensitive rule (company revenue, funding or valuation model figures); 23 remain,
+    of which 4 failed and are set open. ''passed'' counts remaining findings that passed. Claim-check sides opened: registers,
+    derived rows, gap rows and code reports; numbers consistent. Core promoted from the document''s rests_on only.'
+notes: Strict default-reject semantic verifier; not the writer of the records.

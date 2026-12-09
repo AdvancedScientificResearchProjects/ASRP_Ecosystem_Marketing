@@ -1,0 +1,1421 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+findings:
+- id: wp-family-published-works
+  claim_en: The page says the ASRP ecosystem and its monetisation model are grounded in a family of published works on ResearchGate
+    authored by the core ASRP team.
+  claim_ru: Страница говорит, что экосистема ASRP и её модель монетизации основаны на семействе опубликованных работ на ResearchGate,
+    написанных ядром команды ASRP.
+  type: observation
+  polarity: positive
+  scope_en: The hub records ASRP's own papers as self-published and self-cited, not independent validation.
+  scope_ru: Хаб фиксирует собственные статьи ASRP как самоизданные и самоцитируемые, не независимое подтверждение.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: whitepaper/README.md:15
+    quote: grounded in a **family of published works on ResearchGate**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-rejections-4-5
+  claim_en: Each canonical paper is said to have gone through 4-5 journal rejections before acceptance; this page gives no
+    letter, venue or date (the sibling page grades the same statement NOT VERIFIED).
+  claim_ru: Каждая каноническая статья, по тексту, прошла 4-5 отказов журналов до принятия; страница не даёт ни письма, ни
+    журнала, ни даты (соседняя страница оценивает то же утверждение как NOT VERIFIED).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: whitepaper/README.md:15
+    quote: Each canonical paper went through 4–5 journal rejections before acceptance
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 4
+    unit: journal rejections per paper
+    period: null
+    basis_as_printed: stated
+    text: 4–5 journal rejections
+  - value: 5
+    unit: journal rejections per paper
+    period: null
+    basis_as_printed: stated
+    text: 4–5 journal rejections
+- id: wp-all-published-except-bci
+  claim_en: All canonical works are said to be published except the BCI / Neural-Interfaces Technical Report, which is a report
+    that will appear as a journal article shortly.
+  claim_ru: Все канонические работы, по тексту, опубликованы, кроме технического отчёта по BCI / нейроинтерфейсам - отчёта,
+    который вскоре выйдет журнальной статьёй.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: whitepaper/README.md:15
+    quote: all canonical works are published **except the BCI / Neural-Interfaces Technical Report**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-gmsgfs-preprint-dates
+  claim_en: The GMS / GFS whitepaper is listed as a preprint (October 2024), an extended preprint, and a published article
+    in Journal of Investment Banking and Finance, January 2025.
+  claim_ru: Белая книга GMS / GFS указана как препринт (октябрь 2024), расширенный препринт и опубликованная статья в Journal
+    of Investment Banking and Finance, январь 2025.
+  type: observation
+  polarity: positive
+  scope_en: 'Crossref (2026-12-09): JIBF record dated 2025-01-23 with the same title; venue and month agree with the page.'
+  scope_ru: 'Crossref (2026-12-09): запись JIBF от 2025-01-23 с тем же названием; журнал и месяц совпадают со страницей.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-gmsgfs-whitepaper
+    locator: whitepaper/README.md:25
+    quote: 'Preprint (October 2024):'
+    relation: supports
+  - source: paper-gmsgfs-whitepaper
+    locator: whitepaper/README.md:27
+    quote: '*Journal of Investment Banking and Finance*, January 2025'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-gmsgfs-doi
+  claim_en: The page gives the OSF-prefixed DOI 10.17605/OSF.IO/P9KHU for the GMS / GFS paper.
+  claim_ru: Страница указывает для статьи GMS / GFS DOI с префиксом OSF 10.17605/OSF.IO/P9KHU.
+  type: observation
+  polarity: negative
+  scope_en: Crossref gives the journal article DOI 10.33140/JIBF.03.01.03; the hub records an OSF project DOI cited as the
+    whitepaper DOI.
+  scope_ru: В Crossref DOI журнальной статьи - 10.33140/JIBF.03.01.03; хаб фиксирует DOI проекта OSF, поданный как DOI белой
+    книги.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-gmsgfs-whitepaper
+    locator: whitepaper/README.md:28
+    quote: 10.17605/OSF.IO/P9KHU
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-stanford-oxford-gmsgfs
+  claim_en: The GMS / GFS paper is said to have been submitted to Stanford- and Oxford-affiliated journals before it was accepted
+    by the Journal of Investment Banking and Finance.
+  claim_ru: Статья GMS / GFS, по тексту, подавалась в журналы, связанные со Stanford и Oxford, до принятия Journal of Investment
+    Banking and Finance.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: paper-gmsgfs-whitepaper
+    locator: whitepaper/README.md:29
+    quote: submitted to Stanford- and Oxford-affiliated journals before being accepted
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-stanford-oxford-two-papers
+  claim_en: 'The same Stanford/Oxford-affiliated rejection story is told about two different papers: the GMS / GFS paper (line
+    29) and the Banchenko-Market economic paper, which is said to have been declined in KZ, UA, US (Stanford-affiliated) and
+    UK (Oxford-affiliated).'
+  claim_ru: 'Одна и та же история отказов Stanford/Oxford рассказана о двух разных статьях: GMS / GFS (строка 29) и экономической
+    статье Banchenko-Market, отклонённой, по тексту, в KZ, UA, US (со Stanford) и UK (с Oxford).'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: Not necessarily contradictory (both papers may have been refused); the page does not name any venue for either.
+  scope_ru: Не обязательно противоречие (обе статьи могли быть отклонены); страница не называет журналов ни для одной.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: whitepaper/README.md:29
+    quote: submitted to Stanford- and Oxford-affiliated journals before being accepted
+    relation: supports
+  - source: self
+    locator: whitepaper/README.md:39
+    quote: the United States (Stanford-affiliated venues), and the United Kingdom (Oxford-affiliated venues)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Not an inconsistency: the two statements (lines 29 and 39) are compatible, as the writer''s own scope note admits;
+      type internal-inconsistency is not shown. | RU: Не противоречие: утверждения (строки 29 и 39) совместимы, что признаёт
+      и примечание автора; тип internal-inconsistency не показан.'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-licence-cc-by-nc-nd
+  claim_en: The papers are stated to be licensed CC BY-NC-ND 4.0, which permits sharing with attribution but needs written
+    permission for commercial use and derivative works.
+  claim_ru: 'Статьи, по тексту, лицензированы CC BY-NC-ND 4.0: делиться можно с указанием авторства, для коммерческого использования
+    и производных работ нужно письменное разрешение.'
+  type: observation
+  polarity: positive
+  scope_en: The line says 'preprints'; the table line 70 says 'All licensed under CC BY-NC-ND 4.0'.
+  scope_ru: Строка говорит о «препринтах»; в строке 70 таблицы - «All licensed under CC BY-NC-ND 4.0».
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: whitepaper/README.md:183
+    quote: The preprints are distributed under **CC BY-NC-ND 4.0**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-econ-scope
+  claim_en: The Banchenko-Market economic whitepaper is said to define the blockchain-based funding architecture for fundamental-science
+    research and to be the economic layer of the model later extended by the October 2024 paper.
+  claim_ru: Экономическая белая книга Banchenko-Market, по тексту, определяет блокчейн-архитектуру финансирования фундаментальной
+    науки и служит экономическим слоем модели, позже расширенной статьёй октября 2024.
+  type: observation
+  polarity: positive
+  scope_en: Crossref has a record with the same title (Moscow Economic Journal, 2023-08-21) with a different author list and
+    year than the 2024 printed here.
+  scope_ru: В Crossref есть запись с тем же названием (Moscow Economic Journal, 2023-08-21) с иным списком авторов и годом,
+    чем напечатанный здесь 2024.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-econ-banchenko-market-whitepaper-readme
+    locator: whitepaper/README.md:38
+    quote: Defines the blockchain-based funding architecture for fundamental-science research
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-econ-refused-per-founder
+  claim_en: The rejection history of the economic paper (journals in Kazakhstan, Ukraine, US and UK declined; one high-quartile
+    journal accepted the unconventional framing) is labelled 'per founder'; the complete narrative is said to be available
+    from a named officer, and no venue is named.
+  claim_ru: История отказов экономической статьи (отказали журналы Казахстана, Украины, США и Великобритании; один журнал
+    с высоким квартилем принял нестандартную подачу) помечена «по словам основателя»; полный нарратив, по тексту, есть у названного
+    сотрудника, журналы не названы.
+  type: observation
+  polarity: negative
+  scope_en: '''High-quartile'' is not checked: Crossref/OpenAlex show no journal ranking, and the Crossref record found is
+    in the Moscow Economic Journal.'
+  scope_ru: '«Высокий квартиль» не проверен: Crossref/OpenAlex не дают рейтинга журнала, а найденная запись Crossref - в Moscow
+    Economic Journal.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: paper-econ-banchenko-market-whitepaper-readme
+    locator: whitepaper/README.md:39
+    quote: Submission and rejection history (per founder)
+    relation: supports
+  - source: paper-econ-banchenko-market-whitepaper-readme
+    locator: whitepaper/README.md:39
+    quote: A single high-quartile journal accepted the unconventional framing.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-two-linked-papers
+  claim_en: 'The page concludes that the ASRP economic model rests on two linked papers: the earlier one carries the funding
+    mechanics, the October 2024 one the technological architecture.'
+  claim_ru: 'Страница заключает, что экономическая модель ASRP опирается на две связанные статьи: ранняя несёт механику финансирования,
+    октябрьская 2024 - технологическую архитектуру.'
+  type: observation
+  polarity: positive
+  scope_en: Both papers are ASRP's own; the hub notes GMS rests on this single shared whitepaper.
+  scope_ru: Обе статьи собственные для ASRP; хаб отмечает, что GMS опирается на эту единственную общую белую книгу.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-gmsgfs-whitepaper
+    locator: whitepaper/README.md:39
+    quote: the ASRP economic model rests on two linked papers
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-dream-sync-facts
+  claim_en: The dream-synchronisation methodology is listed as a January 2024 preprint and a published article, and is said
+    to introduce the foundational methodology that the October 2024 whitepaper later formalises inside GMS/GFS.
+  claim_ru: Методика синхронизации снов указана как препринт января 2024 и опубликованная статья и, по тексту, вводит базовую
+    методологию, которую статья октября 2024 позже формализует внутри GMS/GFS.
+  type: observation
+  polarity: positive
+  scope_en: 'Crossref: International Internal Medicine Journal, 2024-01-29, same title; the page does not name the journal.'
+  scope_ru: 'Crossref: International Internal Medicine Journal, 2024-01-29, то же название; страница журнал не называет.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-dream-sync-iimj
+    locator: whitepaper/README.md:45
+    quote: 'Preprint (January 2024):'
+    relation: supports
+  - source: paper-dream-sync-iimj
+    locator: whitepaper/README.md:48
+    quote: introduces the foundational dream-synchronization methodology
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-pdfs-not-committed
+  claim_en: The page says the PDFs are not committed to the repository and are hosted on ResearchGate / OSF; readers must
+    follow the links to read the full text.
+  claim_ru: Страница говорит, что PDF в репозитории нет, они размещены на ResearchGate / OSF; полный текст - по ссылкам.
+  type: observation
+  polarity: negative
+  scope_en: The repository therefore holds no copy of the papers it relies on; ResearchGate returned 403 to the checker and
+    was blocked for the scholarly check.
+  scope_ru: Поэтому репозиторий не хранит копий статей, на которые опирается; ResearchGate вернул 403 проверке и был недоступен
+    при научной проверке.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: whitepaper/README.md:50
+    quote: The PDFs are not committed to this repository
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-list-complete-claim
+  claim_en: The page calls the table every canonical ASRP publication on ResearchGate, deduplicated across preprint / extended
+    / journal versions, sorted newest first.
+  claim_ru: Страница называет таблицу списком каждой канонической публикации ASRP на ResearchGate, без дублей между версиями
+    препринта / расширенной / журнальной, по убыванию даты.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: whitepaper/README.md:57
+    quote: Every canonical ASRP publication on ResearchGate, deduplicated across preprint / extended / journal-published versions.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-list-completeness
+  claim_en: The Crossref prefix of ASRP Science (10.66082) holds three articles (asrp-2026-001, -002, -003), and OpenAlex
+    lists an OSF preprint on NFT funding; the page's list of eight carries only the first of these (Inspira-X) and neither
+    the reincarnation article, the combined hyperbolic-field report nor the OSF preprint.
+  claim_ru: Префикс Crossref ASRP Science (10.66082) содержит три статьи (asrp-2026-001, -002, -003), а OpenAlex - препринт
+    OSF о финансировании через NFT; в списке из восьми есть только первая из них (Inspira-X), нет ни статьи о реинкарнации,
+    ни сводного отчёта о гиперболическом поле, ни препринта OSF.
+  type: observation
+  polarity: negative
+  scope_en: Scholarly check of 2026-12-09 (Crossref, OpenAlex); 'canonical' may exclude these by the page's own definition,
+    which it does not give.
+  scope_ru: Научная проверка 2026-12-09 (Crossref, OpenAlex); «каноническая» по собственному определению страницы может их
+    исключать, но определения нет.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: crossref-asrp-science-prefix
+    locator: whitepaper/README.md:57
+    quote: Every canonical ASRP publication on ResearchGate
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim reports an external Crossref/OpenAlex comparison; the quote (line 57) only says the list is ''every
+      canonical publication''. Not a page statement; it is a claim-check mislabelled as observation. | RU: Утверждение — результат
+      внешней сверки Crossref/OpenAlex; цитата (строка 57) говорит лишь, что список — «все канонические публикации». Это не
+      утверждение страницы, а claim-check, ошибочно помеченный observation.'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-row-1-inspira-x
+  claim_en: Row 1, Clinical Validation of the Inspira-X System (RG 404163473), is graded 'Article (journal-published)'.
+  claim_ru: Строка 1, Clinical Validation of the Inspira-X System (RG 404163473), помечена «Article (journal-published)».
+  type: observation
+  polarity: negative
+  scope_en: 'Scholarly check 2026-12-09: Crossref: the same title is DOI 10.66082/asrp-2026-001 under ASRP''s own prefix,
+    container ''ASRP Science'', typed ''dataset'' (not journal-article), registered 2026-04-11, no peer review or indexing
+    found; the site shows ''2025, Issue 1'', Crossref created 2026. The hub reads the article as a 77-person before/after
+    pilot without control that does not validate the device.'
+  scope_ru: 'Научная проверка 2026-12-09: Crossref: то же название - DOI 10.66082/asrp-2026-001 под собственным префиксом
+    ASRP, контейнер «ASRP Science», тип «dataset» (не journal-article), зарегистрирован 2026-04-11, рецензирования и индексации
+    не найдено; сайт показывает «2025, Issue 1», Crossref - 2026. Хаб читает статью как пилот на 77 человек без контроля,
+    который не валидирует устройство.'
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-inspira-x-clinical-validation
+    locator: whitepaper/README.md:61
+    quote: ✅ Article (journal-published)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-row-2-bci
+  claim_en: Row 2, A Technological Review of BCI Systems and Neural Interfaces (RG 396126506), is graded 'Technical Report
+    (journal article in preparation)'.
+  claim_ru: Строка 2, A Technological Review of BCI Systems and Neural Interfaces (RG 396126506), помечена «Technical Report
+    (journal article in preparation)».
+  type: observation
+  polarity: positive
+  scope_en: 'Scholarly check 2026-12-09: Not among the four DOIs of ASRP''s Crossref prefix and not found in the scholarly
+    check; consistent with ''report'', unconfirmed otherwise. The hub notes the review compiles vendor-stated specifications,
+    not author measurements.'
+  scope_ru: 'Научная проверка 2026-12-09: Нет среди четырёх DOI префикса ASRP в Crossref и не найдена научной проверкой; согласуется
+    с «report», иначе не подтверждено. Хаб отмечает, что обзор собирает заявленные производителями характеристики, а не измерения
+    авторов.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-bci-technical-review
+    locator: whitepaper/README.md:62
+    quote: 🟡 Technical Report (journal article in preparation)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-row-3-gmsgfs
+  claim_en: Row 3, the GMS / GFS architectural whitepaper, is graded 'Article' with preprint, extended preprint and a published
+    article in the Journal of Investment Banking and Finance (Jan 2025).
+  claim_ru: 'Строка 3, архитектурная белая книга GMS / GFS, помечена «Article»: препринт, расширенный препринт и опубликованная
+    статья в Journal of Investment Banking and Finance (янв 2025).'
+  type: observation
+  polarity: positive
+  scope_en: 'Scholarly check 2026-12-09: Crossref agrees on venue and date (JIBF, 2025-01-23); 0 citations in OpenAlex; the
+    printed OSF DOI differs from the Crossref DOI.'
+  scope_ru: 'Научная проверка 2026-12-09: Crossref согласуется по журналу и дате (JIBF, 2025-01-23); 0 цитирований в OpenAlex;
+    напечатанный DOI OSF отличается от DOI Crossref.'
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-gmsgfs-whitepaper
+    locator: whitepaper/README.md:63
+    quote: ✅ Article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-row-4-grivtsova
+  claim_en: Row 4, the Grivtsova stress diagnostics paper, is graded 'Article', published in the American Journal of Medical
+    and Clinical Research & Reviews in Jul-Aug 2024.
+  claim_ru: Строка 4, статья о диагностике стресса по Гривцовой, помечена «Article», опубликована в American Journal of Medical
+    and Clinical Research & Reviews в июле-августе 2024.
+  type: observation
+  polarity: positive
+  scope_en: 'Scholarly check 2026-12-09: Crossref agrees on venue and year (DOI 10.58372/2835-6276.1206, issued 2024, month
+    not given; the Crossref author list adds one name); OpenAlex 1 citation, a self-citation.'
+  scope_ru: 'Научная проверка 2026-12-09: Crossref согласуется по журналу и году (DOI 10.58372/2835-6276.1206, 2024, месяц
+    не указан; в списке авторов Crossref есть ещё одно имя); в OpenAlex 1 цитирование - самоцитата.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-grivtsova-stress
+    locator: whitepaper/README.md:64
+    quote: ✅ Article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-row-5-forecasting
+  claim_en: Row 5, the forecasting paper with 14 authors (July 2024, DOI 10.33425/2690-8077.1119), is graded 'Article'.
+  claim_ru: Строка 5, статья о прогнозировании с 14 авторами (июль 2024, DOI 10.33425/2690-8077.1119), помечена «Article».
+  type: observation
+  polarity: positive
+  scope_en: 'Scholarly check 2026-12-09: Crossref: Japan Journal of Research, issued 2024-06-30 (page: July 2024); the journal
+    is not named on the page; OpenAlex 1 self-citation. The hub says this DOI identifies this paper and no other ASRP paper.'
+  scope_ru: 'Научная проверка 2026-12-09: Crossref: Japan Journal of Research, 2024-06-30 (на странице июль 2024); журнал
+    на странице не назван; в OpenAlex 1 самоцитата. Хаб говорит, что этот DOI идентифицирует именно эту статью и никакую другую
+    статью ASRP.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-forecasting-banchenko-technology
+    locator: whitepaper/README.md:65
+    quote: ✅ Article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-row-6-dream-sync
+  claim_en: Row 6, the dream-synchronisation methodology, is graded 'Article' with a preprint and a published article.
+  claim_ru: 'Строка 6, методика синхронизации снов, помечена «Article»: препринт и опубликованная статья.'
+  type: observation
+  polarity: positive
+  scope_en: 'Scholarly check 2026-12-09: Crossref: International Internal Medicine Journal, 2024-01-29, DOI 10.33140/iimj.02.01.06;
+    the page names no journal and no DOI.'
+  scope_ru: 'Научная проверка 2026-12-09: Crossref: International Internal Medicine Journal, 2024-01-29, DOI 10.33140/iimj.02.01.06;
+    страница не называет журнал и DOI.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-dream-sync-iimj
+    locator: whitepaper/README.md:66
+    quote: ✅ Article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-row-7-econ
+  claim_en: Row 7, the Banchenko-Market economic whitepaper (RG 378492156), is graded 'Article'; the page says the same RG
+    record hosts both the preprint and the accepted journal version.
+  claim_ru: Строка 7, экономическая белая книга Banchenko-Market (RG 378492156), помечена «Article»; страница говорит, что
+    одна запись RG содержит и препринт, и принятую журнальную версию.
+  type: observation
+  polarity: negative
+  scope_en: 'Scholarly check 2026-12-09: Crossref has a same-title record in the Moscow Economic Journal dated 2023-08-21
+    with a different author list; the page lists 2024 and a different author order. The page names no journal.'
+  scope_ru: 'Научная проверка 2026-12-09: В Crossref есть запись с тем же названием в Moscow Economic Journal от 2023-08-21
+    с иным списком авторов; страница указывает 2024 и другой состав авторов. Журнал страница не называет.'
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-econ-banchenko-market-whitepaper-readme
+    locator: whitepaper/README.md:67
+    quote: ✅ Article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-row-8-lucid
+  claim_en: Row 8, Research on methods of inducing lucid dreaming within the Banchenko Algorithm framework (RG 370913525),
+    is graded 'Article'; the page gives no year or journal.
+  claim_ru: Строка 8, Research on methods of inducing lucid dreaming within the Banchenko Algorithm framework (RG 370913525),
+    помечена «Article»; год и журнал не указаны.
+  type: observation
+  polarity: positive
+  scope_en: 'Scholarly check 2026-12-09: Crossref: Brain and Nerves, DOI 10.15761/JBN.1000134, issued 2022; OpenAlex 5 citations,
+    all by ASRP-author works.'
+  scope_ru: 'Научная проверка 2026-12-09: Crossref: Brain and Nerves, DOI 10.15761/JBN.1000134, 2022; в OpenAlex 5 цитирований,
+    все из работ авторов ASRP.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-lucid-dreaming-methods
+    locator: whitepaper/README.md:68
+    quote: ✅ Article
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-no-independent-citations
+  claim_en: Across the five works found in OpenAlex, every citation found is a self-citation by works of the same author group;
+    no independent citation was found, and Crossref shows 0 citations for all.
+  claim_ru: Среди пяти работ, найденных в OpenAlex, все найденные цитирования - самоцитаты работ той же группы авторов; независимых
+    цитирований не найдено, в Crossref у всех 0.
+  type: observation
+  polarity: negative
+  scope_en: This is a finding of the scholarly check (b4-scholarly), recorded here against the publication table; Semantic
+    Scholar and Google Scholar were not usable.
+  scope_ru: Это вывод научной проверки (b4-scholarly), записанный к таблице публикаций; Semantic Scholar и Google Scholar
+    использовать не удалось.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: crossref-asrp-science-prefix
+    locator: whitepaper/README.md:59
+    quote: Versions (RG)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'The claim reports external OpenAlex/Crossref citation counts; the quoted table header (line 59) says nothing about
+      citations. Not a page statement; mislabelled claim-check. | RU: Утверждение — внешние подсчёты цитирований OpenAlex/Crossref;
+      цитированный заголовок таблицы (строка 59) о цитированиях ничего не говорит. Не утверждение страницы; claim-check, ошибочно
+      помеченный как observation.'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-abstract-transfer
+  claim_en: The GMS / GFS abstract says the article examines methodological approaches to transmitting consciousness states
+    between subjects with neurointerface technologies and a quantum-resistant blockchain, objectified through EEG, MEG and
+    fMRI patterns.
+  claim_ru: Аннотация GMS / GFS говорит, что статья рассматривает методологические подходы к передаче состояний сознания между
+    субъектами с помощью нейроинтерфейсов и квантово-устойчивого блокчейна, с объективацией по паттернам EEG, MEG и fMRI.
+  type: observation
+  polarity: positive
+  scope_en: The abstract is retold; the paper was not opened. The hub holds that EEG-measurable states of consciousness are
+    a programme claim, not shown.
+  scope_ru: Аннотация пересказана; статья не открывалась. Хаб считает измеримость состояний сознания по EEG утверждением программы,
+    не показанным.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-gmsgfs-whitepaper
+    locator: whitepaper/README.md:94
+    quote: transmitting consciousness states from one subject to another
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-mental-object
+  claim_en: A Mental Object is defined as a stable neural pattern objectified from a consciousness state, classified by AI
+    and tokenized on a quantum-resistant ledger; Banchenko-Market is defined as a marketplace where such states are traded
+    as a new asset class.
+  claim_ru: Mental Object определён как устойчивый нейронный паттерн, объективированный из состояния сознания, классифицированный
+    ИИ и токенизированный в квантово-устойчивом реестре; Banchenko-Market - как рынок, где такие состояния торгуются как новый
+    класс активов.
+  type: definition
+  polarity: positive
+  scope_en: 'Code read 2026-12-09: no GMS code, API or marketplace exists.'
+  scope_ru: 'Код на 2026-12-09: кода, API или рынка GMS не существует.'
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: whitepaper/README.md:108
+    quote: a stable neural pattern objectified from a consciousness state
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-neurointerface-not-bci
+  claim_en: The authors say they use 'neurointerface' rather than brain-computer interface because the focus is transfer between
+    biologically conditioned subjects.
+  claim_ru: Авторы говорят, что используют термин «neurointerface», а не brain-computer interface, поскольку фокус - перенос
+    между биологически обусловленными субъектами.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: whitepaper/README.md:98
+    quote: The authors deliberately use
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-foundational-methods
+  claim_en: 'The paper is said to rest on five named methods of the ASRP group: the Banchenko Dream Synchronization Mnemonics
+    Method, the Blokhin Dream Network Concept, the Kapustin Dream Match Search AI Model, the Grivtsova stress method and the
+    Banchenko-Technology Set.'
+  claim_ru: 'Статья, по тексту, опирается на пять названных методов группы ASRP: мнемонический метод синхронизации снов Банченко,
+    концепцию сети снов Блохина, ИИ-модель поиска совпадений снов Капустина, метод Гривцовой по стрессу и набор Banchenko-Technology.'
+  type: observation
+  polarity: positive
+  scope_en: The hub records that the Kapustin matching model's code, data and hold-out check are unpublished.
+  scope_ru: Хаб фиксирует, что код, данные и контрольная проверка модели сопоставления Капустина не опубликованы.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-gmsgfs-whitepaper
+    locator: whitepaper/README.md:122
+    quote: Banchenko-Technology Set
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-civilizational-vision
+  claim_en: A section kept out of commercial-facing documents proposes that SPR-certified artworks could serve as a candidate
+    unit of value in a hypothetical inter-civilisational trade, with GFS forecasting a contact event as the trigger.
+  claim_ru: Раздел, не включаемый в коммерческие документы, предлагает считать сертифицированные SPR произведения кандидатом
+    на единицу ценности в гипотетической межцивилизационной торговле, а событие контакта прогнозирует GFS как триггер.
+  type: hypothesis
+  polarity: positive
+  scope_en: A speculative framing without evidence on the page; code read 2026-12-09 finds no GFS forecast route that could
+    run and no accuracy record.
+  scope_ru: Спекулятивная рамка без доказательств на странице; код на 2026-12-09 не находит у GFS работающего маршрута прогнозов
+    и записи точности.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: whitepaper/README.md:152
+    quote: could serve as a marker of civilisational maturity
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-commercial-translation-rule
+  claim_en: The page states a rule that when speaking to galleries, auction houses, collectors or investors the civilisational
+    framing is replaced by practical language such as 'measurable asset' and 'provenance-plus-state'.
+  claim_ru: 'Страница формулирует правило: в разговоре с галереями, аукционными домами, коллекционерами и инвесторами цивилизационная
+    рамка заменяется практичными формулировками вроде «measurable asset» и «provenance-plus-state».'
+  type: opinion
+  polarity: positive
+  scope_en: 'Recorded as the repository states it: the audience-specific wording is a disclosed practice, not a hidden one.'
+  scope_ru: 'Записано так, как утверждает репозиторий: аудиторно-зависимая формулировка - раскрытая практика, не скрытая.'
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: whitepaper/README.md:168
+    quote: this civilisational framing is replaced by practical language
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-external-3d-time
+  claim_en: The page cites an external paper on three-dimensional time (World Scientific, DOI 10.1142/S2424942425500045) as
+    a rigorous physical backbone for ASRP's temporal-desynchronization hypothesis, and says external references are not ASRP-authored.
+  claim_ru: Страница ссылается на внешнюю статью о трёхмерном времени (World Scientific, DOI 10.1142/S2424942425500045) как
+    на строгую физическую основу гипотезы временной десинхронизации ASRP и говорит, что внешние ссылки написаны не ASRP.
+  type: observation
+  polarity: positive
+  scope_en: The hub reads this framework as adjacent literature, not a test of ASRP mechanisms.
+  scope_ru: Хаб читает эту работу как смежную литературу, а не проверку механизмов ASRP.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-kletetschka-3d-time
+    locator: whitepaper/README.md:179
+    quote: 10.1142/S2424942425500045
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: wp-external-adjacent
+  claim_en: The page says the external references are adjacent peer-reviewed work reinforcing the hyperbolic-field angle of
+    ASRP's oncology research, and that they are not ASRP-authored.
+  claim_ru: Страница говорит, что внешние ссылки - смежные рецензируемые работы, усиливающие гиперболически-полевой ракурс
+    онкологических исследований ASRP, и что они написаны не ASRP.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-kletetschka-3d-time
+    locator: whitepaper/README.md:175
+    quote: These are **not** ASRP-authored
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102

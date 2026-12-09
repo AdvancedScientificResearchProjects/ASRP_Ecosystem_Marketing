@@ -1,0 +1,1783 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+findings:
+- id: rip-peer-reviewed-family
+  claim_en: The page says the ASRP business model and science are documented in a family of peer-reviewed publications on
+    ResearchGate; its own evidence table says the six ResearchGate links returned 403 and the review status was not checked.
+  claim_ru: Страница говорит, что бизнес-модель и наука ASRP описаны в семействе рецензируемых публикаций на ResearchGate;
+    её же таблица доказательств сообщает, что шесть ссылок ResearchGate вернули 403 и статус рецензирования не проверялся.
+  type: observation
+  polarity: positive
+  scope_en: Scholarly check (Crossref/OpenAlex, 2026-12-09) found no peer-review evidence for the ASRP Science items; for
+    the third-party journals it does not decide peer review.
+  scope_ru: Проверка Crossref/OpenAlex (2026-12-09) не нашла признаков рецензирования у материалов ASRP Science; для сторонних
+    журналов рецензирование она не решает.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:17
+    quote: peer-reviewed publications on ResearchGate
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Six ResearchGate links returned 403 to the automated request; review status not checked
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 6
+    unit: ResearchGate links returned 403
+    period: '2026-11-17'
+    basis_as_printed: evidence table
+    text: Six ResearchGate links on the page returned 403
+- id: rip-rejections-typical
+  claim_en: Each canonical work is said to carry a complete history of rejections, typically 4-5, before acceptance; the page's
+    evidence line for this is 'none on this page'.
+  claim_ru: Утверждается, что у каждой канонической работы есть полная история отказов, обычно 4-5, до принятия; в строке
+    доказательств страницы сказано «на этой странице нет».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:17
+    quote: each carrying a complete history of rejections (typically 4–5) before acceptance
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: none on this page
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 4
+    unit: rejections per work
+    period: null
+    basis_as_printed: typical, stated
+    text: typically 4–5
+  - value: 5
+    unit: rejections per work
+    period: null
+    basis_as_printed: typical, stated
+    text: typically 4–5
+- id: rip-all-journal-except-bci
+  claim_en: The page says every canonical work has been published in a journal except the BCI / Neural-Interfaces Technical
+    Report, which is issued as a report and will be released as a journal article shortly.
+  claim_ru: Страница говорит, что каждая каноническая работа опубликована в журнале, кроме технического отчёта по BCI / нейроинтерфейсам,
+    который выходит как отчёт и вскоре будет выпущен как журнальная статья.
+  type: observation
+  polarity: positive
+  scope_en: Crossref shows the first-listed Inspira-X article as a self-published ASRP Science record typed 'dataset', not
+    a journal article (see wp-row-1-inspira-x).
+  scope_ru: Crossref показывает первую в списке статью Inspira-X как собственное издание ASRP Science типа «dataset», а не
+    журнальную статью (см. wp-row-1-inspira-x).
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:17
+    quote: Every canonical work has been published in a journal
+    relation: supports
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:17
+    quote: currently issued as a report and will be released as a journal article shortly
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: The status column of whitepaper/README.md says so; the file is the project's own, journal pages not checked
+    checked_on: '2026-11-17'
+- id: rip-bci-report-future-article
+  claim_en: The BCI / Neural-Interfaces Technical Report is said to be on its way to becoming a journal article 'shortly';
+    no date, journal or submission is given.
+  claim_ru: Технический отчёт по BCI / нейроинтерфейсам, по тексту, вскоре станет журнальной статьёй; ни даты, ни журнала,
+    ни подачи не указано.
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:17
+    quote: will be released as a journal article shortly
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: rip-publication-list-8plus
+  claim_en: The page says the complete publication list has 8+ canonical works including multiple versions; the repository's
+    own list in whitepaper/README.md has eight rows.
+  claim_ru: Страница говорит, что полный список публикаций содержит 8+ канонических работ с учётом версий; собственный список
+    whitepaper/README.md содержит восемь строк.
+  type: observation
+  polarity: positive
+  scope_en: The check is against the project's own file, not against an external index; Crossref shows two further ASRP Science
+    DOIs and one OSF preprint that the list does not carry (see wp-list-completeness).
+  scope_ru: Проверка идёт по собственному файлу проекта, не по внешнему индексу; Crossref показывает ещё два DOI ASRP Science
+    и один препринт OSF, которых в списке нет (см. wp-list-completeness).
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:17
+    quote: 8+ canonical works including multiple versions
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: VERIFIED
+    how_en: whitepaper/README.md lists 8 canonical works (table rows 1-8)
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 8
+    unit: canonical works
+    period: null
+    basis_as_printed: project's own list
+    text: 8+ canonical works including multiple versions
+- id: rip-gmsgfs-paper-facts
+  claim_en: The GMS / GFS architectural whitepaper is given as a preprint of October 2024, an extended preprint, and a published
+    article in the Journal of Investment Banking and Finance in January 2025, licensed CC BY-NC-ND 4.0.
+  claim_ru: Архитектурная белая книга GMS / GFS указана как препринт октября 2024, расширенный препринт и опубликованная статья
+    в Journal of Investment Banking and Finance в январе 2025, лицензия CC BY-NC-ND 4.0.
+  type: observation
+  polarity: positive
+  scope_en: 'Crossref (opened 2026-12-09) has a JIBF record of 2025-01-23 with the same title: the venue and month agree.
+    OpenAlex shows 0 citations.'
+  scope_ru: 'Crossref (открыт 2026-12-09) содержит запись JIBF от 2025-01-23 с тем же названием: журнал и месяц совпадают.
+    В OpenAlex 0 цитирований.'
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-gmsgfs-whitepaper
+    locator: docs/RESEARCH_AND_IP.md:20
+    quote: in *Journal of Investment Banking and Finance*, January 2025
+    relation: supports
+  - source: paper-gmsgfs-whitepaper
+    locator: docs/RESEARCH_AND_IP.md:20
+    quote: 'License: CC BY-NC-ND 4.0'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: DOI link returned 200 (an OSF record); RG 384668260, 384706504, 388438082 returned 403; journal issue not linked
+    checked_on: '2026-11-17'
+- id: rip-gmsgfs-doi-osf
+  claim_en: The page gives DOI 10.17605/OSF.IO/P9KHU for the GMS / GFS paper; its own evidence says the link resolves to an
+    OSF record, and the journal article carries a different DOI in Crossref.
+  claim_ru: Страница указывает для статьи GMS / GFS DOI 10.17605/OSF.IO/P9KHU; её же доказательство говорит, что ссылка ведёт
+    на запись OSF, а у журнальной статьи в Crossref другой DOI.
+  type: observation
+  polarity: negative
+  scope_en: Crossref DOI of the journal article is 10.33140/JIBF.03.01.03 (b4-scholarly, 2026-12-09); the research hub records
+    this as a recurring misattribution of an OSF project DOI as the whitepaper DOI.
+  scope_ru: DOI журнальной статьи в Crossref - 10.33140/JIBF.03.01.03 (b4-scholarly, 2026-12-09); хаб фиксирует это как повторяющуюся
+    подмену DOI проекта OSF на DOI белой книги.
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-gmsgfs-whitepaper
+    locator: docs/RESEARCH_AND_IP.md:20
+    quote: 'DOI: 10.17605/OSF.IO/P9KHU'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Part of the claim is not on this page: ''the journal article carries a different DOI in Crossref'' comes from
+      an external check, not from RESEARCH_AND_IP.md; the quote supports only the DOI line. | RU: Часть утверждения нет на
+      странице: «у статьи в журнале другой DOI в Crossref» взято из внешней проверки, а не из RESEARCH_AND_IP.md; цитата подтверждает
+      лишь строку с DOI.'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: DOI link returned 200 (an OSF record)
+    checked_on: '2026-11-17'
+- id: rip-econ-paper-facts
+  claim_en: The Banchenko-Market economic whitepaper (2024) on blockchain funding of fundamental science is listed with one
+    ResearchGate record and licence CC BY-NC-ND 4.0.
+  claim_ru: Экономическая белая книга Banchenko-Market (2024) о блокчейн-финансировании фундаментальной науки указана с одной
+    записью ResearchGate и лицензией CC BY-NC-ND 4.0.
+  type: observation
+  polarity: positive
+  scope_en: Crossref has a record with the same title in the Moscow Economic Journal dated 2023-08-21 with a different author
+    list from the one printed here; the year also differs (2024 on the page).
+  scope_ru: В Crossref есть запись с тем же названием в Moscow Economic Journal от 2023-08-21 с иным списком авторов, чем
+    напечатан здесь; год тоже отличается (на странице 2024).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-econ-banchenko-market
+    locator: docs/RESEARCH_AND_IP.md:22
+    quote: 'Banchenko-Market economic whitepaper (2024):'
+    relation: supports
+  - source: paper-econ-banchenko-market
+    locator: docs/RESEARCH_AND_IP.md:23
+    quote: 'License: CC BY-NC-ND 4.0'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: RG 378492156 returned 403; no refusal letters or named venues
+    checked_on: '2026-11-17'
+- id: rip-econ-paper-refused
+  claim_en: The economic whitepaper is said to have been refused by mainstream venues (KZ, UA, US Stanford-affiliated, UK
+    Oxford-affiliated) before a journal accepted the unconventional framing; no venue, letter or date is named.
+  claim_ru: Экономическая белая книга, по тексту, была отклонена площадками (KZ, UA, US со связью со Stanford, UK со связью
+    с Oxford), пока журнал не принял нестандартную подачу; площадки, письма и даты не названы.
+  type: observation
+  polarity: negative
+  scope_en: whitepaper/README.md tells the same Stanford/Oxford-affiliated rejection story for the GMS / GFS paper as well
+    (see wp-stanford-oxford-two-papers).
+  scope_ru: whitepaper/README.md рассказывает ту же историю отказов Stanford/Oxford ещё и про статью GMS / GFS (см. wp-stanford-oxford-two-papers).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: paper-econ-banchenko-market
+    locator: docs/RESEARCH_AND_IP.md:24
+    quote: was refused by mainstream venues (KZ, UA, US Stanford-affiliated, UK Oxford-affiliated)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: RG 378492156 returned 403; no refusal letters or named venues
+    checked_on: '2026-11-17'
+- id: rip-dream-sync-paper
+  claim_en: The dream-synchronisation methodology is given as a preprint of January 2024 and a published article, licensed
+    CC BY-NC-ND 4.0; the journal is not named on the page.
+  claim_ru: Методика синхронизации снов указана как препринт января 2024 и опубликованная статья, лицензия CC BY-NC-ND 4.0;
+    журнал на странице не назван.
+  type: observation
+  polarity: positive
+  scope_en: 'Crossref: International Internal Medicine Journal, 2024-01-29, DOI 10.33140/iimj.02.01.06, same title; OpenAlex
+    shows 2 citations, all by ASRP-author works.'
+  scope_ru: 'Crossref: International Internal Medicine Journal, 2024-01-29, DOI 10.33140/iimj.02.01.06, то же название; в
+    OpenAlex 2 цитирования, все из работ авторов ASRP.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-dream-sync-iimj
+    locator: docs/RESEARCH_AND_IP.md:27
+    quote: 'Preprint: [RG 377492383](https://www.researchgate.net/publication/377492383) (January 2024)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: RG 377492383 and 378492219 returned 403; journal not named on this page
+    checked_on: '2026-11-17'
+- id: rip-drift-iimj-publication
+  claim_en: The accreditation table lists a peer-reviewed ASRP.drift publication in the International Internal Medicine Journal
+    (2024), linked only through the asrp.tech project page; the article itself is not linked.
+  claim_ru: Таблица аккредитаций называет рецензируемую публикацию ASRP.drift в International Internal Medicine Journal (2024),
+    связанную только через страницу проекта на asrp.tech; сама статья не приведена.
+  type: observation
+  polarity: negative
+  scope_en: The only International Internal Medicine Journal item found in Crossref/OpenAlex (2026-12-09) is the dream-synchronisation
+    paper, not a drift paper; the research hub records the IIMJ DOI as belonging to the dream paper.
+  scope_ru: Единственная работа International Internal Medicine Journal, найденная в Crossref/OpenAlex (2026-12-09), - статья
+    о синхронизации снов, а не о drift; хаб фиксирует DOI IIMJ как принадлежащий статье о снах.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: claim-drift-iimj-publication
+    locator: docs/RESEARCH_AND_IP.md:64
+    quote: ASRP.drift peer-reviewed publication
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Linked asrp.tech project page returned 200; the journal article itself is not linked
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 2024
+    unit: year
+    period: null
+    basis_as_printed: table cell
+    text: '2024'
+- id: rip-rg-lab-page
+  claim_en: An institutional ResearchGate lab page is listed as active; the automated check returned 403.
+  claim_ru: Институциональная страница лаборатории на ResearchGate указана как активная; автоматическая проверка вернула 403.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:65
+    quote: Institutional lab page
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Lab URL returned 403 to the automated request
+    checked_on: '2026-11-17'
+- id: rip-all-filed-through-kazpatent
+  claim_en: The page says all patents are filed through Kazpatent (Republic of Kazakhstan) and that each has a public documentation
+    repository.
+  claim_ru: Страница говорит, что все патенты поданы через Казпатент (Республика Казахстан) и что у каждого есть публичный
+    репозиторий документации.
+  type: observation
+  polarity: positive
+  scope_en: These are applications, not granted patents; the page's own table lists them under application numbers with exam
+    stages.
+  scope_ru: Это заявки, а не выданные патенты; таблица страницы приводит их под номерами заявок со стадиями экспертизы.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:35
+    quote: All patents are filed through Kazpatent (Republic of Kazakhstan).
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Repositories are the project's own; no Kazpatent register record is linked and none was checked
+    checked_on: '2026-11-17'
+- id: rip-kazpatent-vs-us-copyright
+  claim_en: The page says all patents are filed through Kazpatent, but item 7 of the same table is a US Copyright registration,
+    which is not a Kazpatent filing and not a patent.
+  claim_ru: Страница говорит, что все патенты поданы через Казпатент, но пункт 7 той же таблицы - регистрация авторского права
+    США, не заявка в Казпатент и не патент.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:35
+    quote: All patents are filed through Kazpatent (Republic of Kazakhstan).
+    relation: supports
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:45
+    quote: US Copyright TXu002116250
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: rip-app-gfs
+  claim_en: The GFS (Global Forecasting System) item is shown as application KZ 2025/1096.1 at the stage 'Formal exam done
+    → Substantive exam'. It is an application, not a granted patent.
+  claim_ru: Позиция GFS (Global Forecasting System) показана как заявка KZ 2025/1096.1 на стадии «Formal exam done → Substantive
+    exam». Это заявка, а не выданный патент.
+  type: observation
+  polarity: positive
+  scope_en: Applicants are not named in the table row; the page names inventors separately (see rip-inventors-individuals).
+  scope_ru: Заявители в строке таблицы не названы; изобретатели названы страницей отдельно (см. rip-inventors-individuals).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kz-2025-1096-1-gfs-application-research-and
+    locator: docs/RESEARCH_AND_IP.md:39
+    quote: KZ 2025/1096.1<br>✅ Formal exam done → Substantive exam
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Project statement as of 2026-Q2, repositories linked (200); no Kazpatent correspondence shown
+    checked_on: '2026-11-17'
+- id: rip-app-drift
+  claim_en: The ASRP.drift (Advanced Synchro Resonance Platform) item is shown as application KZ 413554 at the stage 'Registration
+    pending'. It is an application, not a granted patent.
+  claim_ru: Позиция ASRP.drift (Advanced Synchro Resonance Platform) показана как заявка KZ 413554 на стадии «Registration
+    pending». Это заявка, а не выданный патент.
+  type: observation
+  polarity: positive
+  scope_en: Applicants are not named in the table row; the page names inventors separately (see rip-inventors-individuals).
+  scope_ru: Заявители в строке таблицы не названы; изобретатели названы страницей отдельно (см. rip-inventors-individuals).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kz-413554-drift-application
+    locator: docs/RESEARCH_AND_IP.md:40
+    quote: KZ 413554<br>🟡 Registration pending
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Project statement as of 2026-Q2, repositories linked (200); no Kazpatent correspondence shown
+    checked_on: '2026-11-17'
+- id: rip-app-art
+  claim_en: The ASRP.art (Axionetic Sensing Reactions Platform in Art) item is shown as application KZ 2025/0592.1 plus PCT
+    412362 at the stage 'Substantive exam'. It is an application, not a granted patent.
+  claim_ru: Позиция ASRP.art (Axionetic Sensing Reactions Platform in Art) показана как заявка KZ 2025/0592.1 плюс PCT 412362
+    на стадии «Substantive exam». Это заявка, а не выданный патент.
+  type: observation
+  polarity: positive
+  scope_en: Applicants are not named in the table row; the page names inventors separately (see rip-inventors-individuals).
+  scope_ru: Заявители в строке таблицы не названы; изобретатели названы страницей отдельно (см. rip-inventors-individuals).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kz-2025-0592-1-art-application
+    locator: docs/RESEARCH_AND_IP.md:41
+    quote: KZ 2025/0592.1 + PCT 412362<br>✅ Substantive exam
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Project statement as of 2026-Q2, repositories linked (200); no Kazpatent correspondence shown
+    checked_on: '2026-11-17'
+- id: rip-app-biophotonic
+  claim_en: The Biophotonic Neurodiagnostic System item is shown as application KZ 2025/1097.1 at the stage 'Formal exam done
+    → Substantive'. It is an application, not a granted patent.
+  claim_ru: Позиция Biophotonic Neurodiagnostic System показана как заявка KZ 2025/1097.1 на стадии «Formal exam done → Substantive».
+    Это заявка, а не выданный патент.
+  type: observation
+  polarity: positive
+  scope_en: Applicants are not named in the table row; the page names inventors separately (see rip-inventors-individuals).
+  scope_ru: Заявители в строке таблицы не названы; изобретатели названы страницей отдельно (см. rip-inventors-individuals).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kz-2025-1097-1-biophotonic-application
+    locator: docs/RESEARCH_AND_IP.md:42
+    quote: KZ 2025/1097.1<br>✅ Formal exam done → Substantive
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Project statement as of 2026-Q2, repositories linked (200); no Kazpatent correspondence shown
+    checked_on: '2026-11-17'
+- id: rip-app-fractal
+  claim_en: The Fractal Biomedical Hyperbolic Field System item is shown as application KZ 2025/1095.1 at the stage 'Formal
+    exam done → Substantive'. It is an application, not a granted patent.
+  claim_ru: Позиция Fractal Biomedical Hyperbolic Field System показана как заявка KZ 2025/1095.1 на стадии «Formal exam done
+    → Substantive». Это заявка, а не выданный патент.
+  type: observation
+  polarity: positive
+  scope_en: Applicants are not named in the table row; the page names inventors separately (see rip-inventors-individuals).
+  scope_ru: Заявители в строке таблицы не названы; изобретатели названы страницей отдельно (см. rip-inventors-individuals).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kz-2025-1095-1-fractal-application
+    locator: docs/RESEARCH_AND_IP.md:43
+    quote: KZ 2025/1095.1<br>✅ Formal exam done → Substantive
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Project statement as of 2026-Q2, repositories linked (200); no Kazpatent correspondence shown
+    checked_on: '2026-11-17'
+- id: rip-app-inspira
+  claim_en: The Inspira-X (Respiratory Analysis) item is shown as application KZ 2025/0914.1 (399693) at the stage 'Formal
+    exam done → Substantive pending'. It is an application, not a granted patent.
+  claim_ru: Позиция Inspira-X (Respiratory Analysis) показана как заявка KZ 2025/0914.1 (399693) на стадии «Formal exam done
+    → Substantive pending». Это заявка, а не выданный патент.
+  type: observation
+  polarity: positive
+  scope_en: Applicants are not named in the table row; the page names inventors separately (see rip-inventors-individuals).
+  scope_ru: Заявители в строке таблицы не названы; изобретатели названы страницей отдельно (см. rip-inventors-individuals).
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kz-2025-0914-1-inspira-x-application
+    locator: docs/RESEARCH_AND_IP.md:44
+    quote: KZ 2025/0914.1 (399693)<br>✅ Formal exam done → Substantive pending
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Project statement as of 2026-Q2, repositories linked (200); no Kazpatent correspondence shown
+    checked_on: '2026-11-17'
+- id: rip-app-body-food-copyright
+  claim_en: The Body Food System item is shown as US Copyright TXu002116250, 'Registered (US)', under the patents heading
+    with a repository named Kazpatent_Body_Food_System_Patent.
+  claim_ru: Позиция Body Food System показана как US Copyright TXu002116250, «Registered (US)», под заголовком патентов, с
+    репозиторием Kazpatent_Body_Food_System_Patent.
+  type: observation
+  polarity: positive
+  scope_en: A copyright registration protects a work, not an invention; it is not a patent.
+  scope_ru: Регистрация авторского права защищает произведение, а не изобретение; это не патент.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: us-copyright-txu002116250-body-food
+    locator: docs/RESEARCH_AND_IP.md:45
+    quote: US Copyright TXu002116250<br>✅ Registered (US)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Number given; repository returned 200; no U.S. Copyright Office record linked or checked
+    checked_on: '2026-11-17'
+- id: rip-ip-counts
+  claim_en: The accreditation table counts 6 patent filings plus 1 PCT at Kazpatent for 2024-2026.
+  claim_ru: Таблица аккредитаций насчитывает 6 заявок на патент и 1 PCT в Казпатент за 2024-2026.
+  type: observation
+  polarity: positive
+  scope_en: Rows 1-6 of the portfolio table are the six filings (row 3 carries the PCT); the table's application numbers read
+    2025/..., while the page's timeline dates the GFS filing 27 Nov 2024.
+  scope_ru: Строки 1-6 таблицы портфеля - шесть заявок (в строке 3 PCT); номера заявок таблицы начинаются с 2025/..., а хронология
+    страницы датирует подачу GFS 27 ноя 2024.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:61
+    quote: 6 patent filings + 1 PCT
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: All patents are filed through Kazpatent under the listed application numbers; no Kazpatent register record is
+      linked and none was checked
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 6
+    unit: patent filings
+    period: 2024–2026
+    basis_as_printed: project statement
+    text: 6 patent filings
+  - value: 1
+    unit: PCT
+    period: 2024–2026
+    basis_as_printed: project statement
+    text: 1 PCT
+- id: rip-inventors-individuals
+  claim_en: The page names three individuals (with country codes) as inventors on the patents; it names no company as applicant
+    and does not say who the applicants are.
+  claim_ru: Страница называет трёх физических лиц (с кодами стран) изобретателями патентов; компания как заявитель не названа,
+    о заявителях страница не говорит.
+  type: observation
+  polarity: positive
+  scope_en: Names are not copied here (people data). Applicants of Kazpatent applications are individuals; an ASRP company
+    is not shown as applicant on this page.
+  scope_ru: Имена здесь не копируются (данные о людях). Заявители в Казпатент - физические лица; компания ASRP как заявитель
+    на этой странице не показана.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:49
+    quote: 'Inventors on patents:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Project statement; repositories linked, contents not read
+    checked_on: '2026-11-17'
+- id: rip-stage-en-ru-differ
+  claim_en: 'The English and Russian rows disagree on two stages: English gives GFS ''Formal exam done → Substantive exam''
+    and Inspira-X ''Formal exam done → Substantive pending''; Russian gives GFS ''reply to the formal exam sent'' and Inspira-X
+    ''Pending''.'
+  claim_ru: 'Английские и русские строки расходятся в двух стадиях: по-английски GFS «Formal exam done → Substantive exam»,
+    Inspira-X «Formal exam done → Substantive pending»; по-русски GFS «ответ на формальную экспертизу отправлен», Inspira-X
+    «Ожидает».'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:39
+    quote: ✅ Formal exam done → Substantive exam
+    relation: supports
+  - source: self
+    locator: docs/RESEARCH_AND_IP.ru.md:39
+    quote: Ответ на формальную экспертизу отправлен
+    relation: supports
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:44
+    quote: ✅ Formal exam done → Substantive pending
+    relation: supports
+  - source: self
+    locator: docs/RESEARCH_AND_IP.ru.md:44
+    quote: Ожидает
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: 'The two language versions differ: Russian says reply to formal exam sent (GFS) and pending (Inspira-X); not resolved'
+    checked_on: '2026-11-17'
+- id: rip-source-differ-warning
+  claim_en: The page itself warns that the English and Russian versions of the patent passage differ in the source.
+  claim_ru: Сама страница предупреждает, что английская и русская версии фрагмента о патентах в исходнике расходятся.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:47
+    quote: The English and Russian versions of this passage differ in the source.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: rip-timeline-gfs-2024-vs-number-2025
+  claim_en: The page's timeline dates the GFS Kazpatent filing to 27 Nov 2024, while the GFS application number is KZ 2025/1096.1
+    and the Fractal and Biophotonic applications with neighbouring numbers (2025/1095.1, 2025/1097.1) are dated 8 Nov 2025.
+  claim_ru: Хронология страницы датирует подачу GFS в Казпатент 27 ноя 2024, а номер заявки GFS - KZ 2025/1096.1, и заявки
+    Fractal и Biophotonic с соседними номерами (2025/1095.1, 2025/1097.1) датированы 8 ноя 2025.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: The page does not explain the gap; the dates may be a different event (for example a document date). Not resolved
+    here.
+  scope_ru: Страница не объясняет разрыв; даты могут относиться к другому событию (например, дате документа). Здесь не решено.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:75
+    quote: 27 Nov 2024, Kazpatent · GFS
+    relation: supports
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:75
+    quote: 8 Nov 2025, Kazpatent · Fractal + Biophotonic
+    relation: supports
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:39
+    quote: KZ 2025/1096.1
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: rip-seven-doc-repos
+  claim_en: Seven public documentation repositories exist for the patents and the copyright; all seven URLs returned 200 on
+    2026-11-17.
+  claim_ru: Для патентов и авторского права существуют семь публичных репозиториев документации; все семь адресов вернули
+    200 17.11.2026.
+  type: observation
+  polarity: positive
+  scope_en: A returned 200 proves the repository exists, not what it contains.
+  scope_ru: Ответ 200 доказывает существование репозитория, а не его содержимое.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:92
+    quote: All seven denisbanchenko/Kazpatent_* URLs returned 200 on 2026-11-17
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: VERIFIED
+    how_en: All seven denisbanchenko/Kazpatent_* URLs returned 200 on 2026-11-17
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 7
+    unit: public documentation repositories
+    period: '2026-11-17'
+    basis_as_printed: HTTP 200
+    text: Seven public documentation repositories
+- id: rip-no-register-checked
+  claim_en: The page's evidence table records that no Kazpatent register record is linked and none was checked for any of
+    the application numbers.
+  claim_ru: Таблица доказательств страницы фиксирует, что запись реестра Казпатент не приведена и не проверялась ни для одного
+    номера заявки.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:93
+    quote: no Kazpatent register record is linked and none was checked
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Repositories are the project's own; no Kazpatent register record is linked and none was checked
+    checked_on: '2026-11-17'
+- id: rip-trust-signals-headline
+  claim_en: The page presents DARPA BAA proposal-portal access and a Tesla Business Program accreditation as the top external
+    trust signals an investor or prime contractor verifies before a first serious conversation.
+  claim_ru: Страница подаёт доступ к порталу DARPA BAA и аккредитацию Tesla Business Program как главные внешние сигналы доверия,
+    которые инвестор или подрядчик проверяет до первого серьёзного разговора.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:55
+    quote: these are the trust signals an investor or prime contractor verifies before the first serious conversation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: rip-darpa-access
+  claim_en: The page states active access to the DARPA BAA proposal portal from 16 Sep 2025 (an extranet account whose login
+    is provided under NDA).
+  claim_ru: Страница заявляет действующий доступ к порталу заявок DARPA BAA с 16 сен 2025 (экстранет-аккаунт, логин предоставляется
+    под NDA).
+  type: observation
+  polarity: positive
+  scope_en: The repository's own market work (FINDINGS.md finding 11, R6-G03, R11-G03) found no public source for 'already
+    active' access; it found that DARPA's Defense Sciences Office accepts proposals from US and non-US sources until 2027-08-27,
+    which is a different statement.
+  scope_ru: Собственная рыночная работа репозитория (FINDINGS.md, находка 11, R6-G03, R11-G03) не нашла публичного источника
+    «уже активного» доступа; она нашла, что Defense Sciences Office принимает предложения из США и других стран до 27.08.2027
+    - это другое утверждение.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:59
+    quote: BAA Proposal-Portal Access<br>Extranet account active (login provided under NDA)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2025-09-16'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: Login provided under NDA; no public document
+    checked_on: '2026-11-17'
+- id: rip-darpa-not-award
+  claim_en: 'The page limits the DARPA item itself: it gives authenticated access to submit and track proposals, is not a
+    merit-based award and should not be presented as one.'
+  claim_ru: 'Страница сама ограничивает пункт о DARPA: он даёт доступ для подачи и отслеживания предложений, не является наградой
+    по заслугам и не должен подаваться как награда.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:55
+    quote: it is not a merit-based award and should not be presented as one
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: rip-tesla-accreditation
+  claim_en: The page states a Tesla Business Program accreditation dated 22 Aug 2025.
+  claim_ru: Страница заявляет аккредитацию Tesla Business Program от 22 авг 2025.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:60
+    quote: Tesla Business Program
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2025-08-22'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: none on this page beyond the entity name and a contact email
+    checked_on: '2026-11-17'
+- id: rip-osf-yeast-prereg
+  claim_en: An OSF preregistration of the Yeast study is listed for 2026; the OSF page returned 200 and its content was not
+    checked.
+  claim_ru: Предрегистрация исследования дрожжей в OSF указана на 2026; страница OSF вернула 200, содержание не проверялось.
+  type: observation
+  polarity: positive
+  scope_en: The research hub notes that where ASRP studies cite preregistration the registration does not show outcomes fixed
+    before the data.
+  scope_ru: Хаб отмечает, что там, где исследования ASRP ссылаются на предрегистрацию, она не показывает фиксацию исходов
+    до получения данных.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-hyperbolic-saccharomyces-research-and
+    locator: docs/RESEARCH_AND_IP.md:63
+    quote: Yeast study preregistration
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: osf.io/Jgt3h returned 200; registration content not checked
+    checked_on: '2026-11-17'
+- id: rip-timeline-event-classes
+  claim_en: 'The page''s timeline tracks five event classes: company registrations, patent filings and copyright registrations,
+    publications and preregistrations, accreditations, and public events.'
+  claim_ru: 'Хронология страницы отслеживает пять классов событий: регистрации компаний, заявки и авторские права, публикации
+    и предрегистрации, аккредитации и публичные события.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:69
+    quote: tracks **five event classes**
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: rip-timeline-events
+  claim_en: 'The timeline lists two public events: the Theta Hackathon in Berlin (11 Sep 2025) and the AstanaHub Industry
+    4.0 pitch (Nov 2025).'
+  claim_ru: 'Хронология называет два публичных события: хакатон Theta в Берлине (11 сен 2025) и питч Industry 4.0 в AstanaHub
+    (ноя 2025).'
+  type: observation
+  polarity: positive
+  scope_en: TRACK_RECORD.md adds that GFS did not pass the AstanaHub selection stage; this timeline does not say so.
+  scope_ru: TRACK_RECORD.md добавляет, что GFS не прошла отбор AstanaHub; эта хронология об этом не говорит.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:75
+    quote: 11 Sep 2025, Theta Hackathon · Berlin
+    relation: supports
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:75
+    quote: Nov 2025, AstanaHub · Industry 4.0 Pitch
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: rip-status-page-frame
+  claim_en: The page opens by saying its statuses and figures are as of 2026-Q2 and stated by the project, not independently
+    re-verified.
+  claim_ru: Страница начинается с оговорки, что её статусы и цифры даны на 2026-Q2, заявлены проектом и не проверялись независимо.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:11
+    quote: stated by the project; they have not been independently re-verified
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: rip-evidence-grade-meaning
+  claim_en: 'The evidence table defines its grades: VERIFIED means confirmed by an automated request or a file in this repository,
+    STATED means the project''s own statement with a public link not re-checked, NOT VERIFIED means no public evidence in
+    the repository; the check was done on 17 November 2026.'
+  claim_ru: 'Таблица доказательств определяет свои оценки: VERIFIED - подтверждено автоматическим запросом или файлом в этом
+    репозитории, STATED - собственное заявление проекта с публичной ссылкой без перепроверки, NOT VERIFIED - в репозитории
+    нет публичных доказательств; проверка выполнена 17 ноября 2026.'
+  type: definition
+  polarity: positive
+  scope_en: 'The table has 18 graded lines: 2 VERIFIED, 11 STATED, 5 NOT VERIFIED; an HTTP 200 grades existence, not content.'
+  scope_ru: 'В таблице 18 оценённых строк: 2 VERIFIED, 11 STATED, 5 NOT VERIFIED; ответ HTTP 200 оценивает существование,
+    а не содержание.'
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:83
+    quote: Checked on 17 November 2026.
+    relation: supports
+  - source: self
+    locator: docs/RESEARCH_AND_IP.md:83
+    quote: '**VERIFIED** = confirmed by an automated request or by a file in this repository'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102

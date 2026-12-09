@@ -1,0 +1,1396 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+findings:
+- id: mfd-cm-investment-fall
+  claim_en: Private investment in cultivated meat is said to have fallen to $73.9 million in 2025 from $139 million a year
+    earlier (GFI, THIRD-PARTY ESTIMATE); seven companies had clearance to sell by April 2026, only three had sustained sales
+    in 2025, and seven US states restrict sales.
+  claim_ru: Частные инвестиции в культивируемое мясо, по тексту, упали до $73.9 млн в 2025 с $139 млн годом ранее (GFI, THIRD-PARTY
+    ESTIMATE); к апрелю 2026 разрешение на продажу было у семи компаний, устойчивые продажи в 2025 - только у трёх, в семи
+    штатах США продажи ограничены.
+  type: observation
+  polarity: positive
+  scope_en: Another GFI text gives $144 million for 2024 [R26-079]; The figures are retold from register rows by the repository's
+    own market work; the underlying sources were not opened by this run.
+  scope_ru: Другой текст GFI даёт $144 млн за 2024 [R26-079]; Цифры пересказаны из строк реестра собственной рыночной работой
+    репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:25
+    quote: Private investment in the sector fell to $73.9 million in 2025 [R1-001] from $139 million a year earlier [R1-002]
+    relation: supports
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:25
+    quote: only three had sustained sales in 2025 [R1-008]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 73.9
+    unit: USD million
+    period: '2025'
+    basis_as_printed: GFI analysis of Net Zero Insights deal data, THIRD-PARTY ESTIMATE
+    text: $73.9 million in 2025
+  - value: 139
+    unit: USD million
+    period: '2024'
+    basis_as_printed: GFI, THIRD-PARTY ESTIMATE
+    text: $139 million a year earlier
+- id: mfd-cm-medium-cost-one-claim
+  claim_en: The culture-medium cost reduction of over 99 percent in a decade and the company announcements of $0.20 per liter
+    or below are one GFI claim, not two, because GFI ties the fall to unaudited company announcements (SECONDARY).
+  claim_ru: Снижение стоимости питательной среды более чем на 99 процентов за десять лет и заявления компаний о $0.20 за литр
+    и ниже - одно утверждение GFI, а не два, так как GFI связывает падение с неаудированными заявлениями компаний (SECONDARY).
+  type: observation
+  polarity: negative
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:25
+    quote: so this is one GFI claim, not two
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: mfd-owner-changes
+  claim_en: 'Six companies named in TARGET_MARKETS now have a different owner or status than the repository gives: Mycorena
+    went bankrupt and was bought, AlgaTech has been owned by Solabia since 2019, Chr. Hansen merged into Novonesis, Cyanotech
+    is going private, Corteva is splitting in two, AeroFarms went through Chapter 11.'
+  claim_ru: 'Шесть компаний из TARGET_MARKETS теперь имеют иного владельца или статус, чем даёт репозиторий: Mycorena обанкротилась
+    и куплена, AlgaTech принадлежит Solabia с 2019, Chr. Hansen слилась в Novonesis, Cyanotech уходит с биржи, Corteva делится
+    на две, AeroFarms прошла Chapter 11.'
+  type: claim-check
+  polarity: negative
+  scope_en: Two entries are graded CONTRADICTED in CLAIM_CHECKS_AND_SCENARIOS.md (R1-G10, R2-G25); several rest on SECONDARY
+    press. The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Две записи оценены CONTRADICTED в CLAIM_CHECKS_AND_SCENARIOS.md (R1-G10, R2-G25); часть опирается на SECONDARY
+    прессу. Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:29
+    quote: Six companies named in TARGET_MARKETS now have a different owner or status from the one it gives.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 6
+    unit: companies
+    period: null
+    basis_as_printed: repository count
+    text: Six companies
+  check:
+    repo_statement_en: TARGET_MARKETS lists these six companies as independent or reorganised targets
+    external_value: 'owner or status changed: bankruptcy and sale, acquisition 2019, merger, going private, split, Chapter
+      11 (R1-G10, R2-G25, R3-P01, R2-P01, R1-P11, R1-P14)'
+    result: contradicted
+    ratio: null
+- id: mfd-agency-ranges
+  claim_en: 'Research agencies'' market sizes are ranges: two agencies differ by 2.15 times on sports nutrition, 1.87 times
+    on sleep aids and 8.54 times on scar treatment; where the spread is that large neither number is used as a TAM.'
+  claim_ru: 'Размеры рынков у исследовательских агентств - диапазоны: два агентства расходятся в 2.15 раза по спортивному
+    питанию, в 1.87 раза по средствам для сна и в 8.54 раза по лечению рубцов; при таком разбросе ни одно число не используется
+    как TAM.'
+  type: observation
+  polarity: positive
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:33
+    quote: Two agencies differ by 2.15 x on sports nutrition [D17], by 1.87 x on sleep aids [D49] and by 8.54 x on scar treatment
+      [D14].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 2.15
+    unit: ratio
+    period: null
+    basis_as_printed: derived D17
+    text: 2.15 x
+  - value: 1.87
+    unit: ratio
+    period: null
+    basis_as_printed: derived D49
+    text: 1.87 x
+  - value: 8.54
+    unit: ratio
+    period: null
+    basis_as_printed: derived D14
+    text: 8.54 x
+- id: mfd-art-market-tenth
+  claim_en: The repository's art-market figure of about $600 billion is a 10.1 times overstatement of the $59.6 billion that
+    Art Basel & UBS give for 2025 global art and antiques sales.
+  claim_ru: Цифра репозитория об арт-рынке около $600 млрд завышена в 10.1 раза по сравнению с $59.6 млрд, которые Art Basel
+    & UBS дают для мировых продаж искусства и антиквариата в 2025.
+  type: claim-check
+  polarity: negative
+  scope_en: The repo grades the page's own statement NOT VERIFIED. The figures are retold from register rows by the repository's
+    own market work; the underlying sources were not opened by this run.
+  scope_ru: Репозиторий оценивает исходное утверждение как NOT VERIFIED. Цифры пересказаны из строк реестра собственной рыночной
+    работой репозитория; исходные источники этим прогоном не открывались.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-art-basel-ubs-2026-market-findings
+    locator: docs/market/FINDINGS.md:37
+    quote: Art Basel & UBS put 2025 global sales at $59.6 billion [R8-001]
+    relation: supports
+  - source: ext-art-basel-ubs-2026-market-findings
+    locator: docs/market/FINDINGS.md:37
+    quote: a 10.1 x overstatement [D44]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 59.6
+    unit: USD billion
+    period: '2025'
+    basis_as_printed: Art Basel & UBS / Arts Economics
+    text: $59.6 billion
+  - value: 10.1
+    unit: ratio
+    period: null
+    basis_as_printed: derived D44
+    text: 10.1 x
+  check:
+    repo_statement_en: about $600 B (docs/PATHS_TO_MONEY_PRODUCTS.md, C01)
+    external_value: $59.6 billion, 2025 global sales (R8-001)
+    result: contradicted
+    ratio: 10.1
+- id: mfd-nft-now-half
+  claim_en: The repository's 'now ~$10B' for the NFT market is about 1.8 times the 2025 CryptoSlam volume of $5.63 billion
+    and matches 2024, not 2025; all these figures are press-relayed traded volume, not marketplace revenue.
+  claim_ru: «Сейчас ~$10 млрд» репозитория для рынка NFT примерно в 1.8 раза больше объёма CryptoSlam за 2025 ($5.63 млрд)
+    и соответствует 2024, а не 2025; все цифры из прессы и описывают торговый объём, а не выручку площадок.
+  type: claim-check
+  polarity: negative
+  scope_en: 'Also: the 2025 figure is 76.2 % below the 2022 figure of the same series [D53]. The figures are retold from register
+    rows by the repository''s own market work; the underlying sources were not opened by this run.'
+  scope_ru: 'Также: цифра 2025 на 76.2 % ниже цифры 2022 той же серии [D53]. Цифры пересказаны из строк реестра собственной
+    рыночной работой репозитория; исходные источники этим прогоном не открывались.'
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-nft-volume-trackers-market-findings
+    locator: docs/market/FINDINGS.md:41
+    quote: against the repository's "now ~$10B" [C04], about 1.8 times as much [D54]
+    relation: supports
+  - source: ext-nft-volume-trackers-market-findings
+    locator: docs/market/FINDINGS.md:41
+    quote: so it describes 2024, not 2025
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Gap R9-G01 says ~$10B fits neither 2024 series cleanly; the page itself says the same in the paragraph and still
+      reads it as describing 2024.
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 5.63
+    unit: USD billion
+    period: '2025'
+    basis_as_printed: CryptoSlam via Cointelegraph, SECONDARY
+    text: about $5.63 billion
+  check:
+    repo_statement_en: now ~$10B (C04)
+    external_value: about $5.63 billion in 2025 (CryptoSlam, R9-005); $8.83 billion and $13.7 billion for 2024 (R9-004, R9-010)
+    result: contradicted
+    ratio: 1.78
+- id: mfd-sleep-economy-unsupported
+  claim_en: 'No method-publishing source supports a $400-600 billion sleep economy: the Global Wellness Institute measures
+    $120.3 billion for a narrower segment, agency estimates for sleep aids are $49.1 and $91.76 billion, and the $585 billion
+    figure appears only in a secondary article whose linked Statista page does not show it.'
+  claim_ru: 'Ни один источник с опубликованным методом не поддерживает экономику сна в $400-600 млрд: Global Wellness Institute
+    измеряет $120.3 млрд для более узкого сегмента, оценки агентств для средств для сна - $49.1 и $91.76 млрд, а цифра $585
+    млрд есть лишь во вторичной статье, на чью ссылку Statista её не показывает.'
+  type: claim-check
+  polarity: negative
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-gwi-sleep-segment-market-findings
+    locator: docs/market/FINDINGS.md:45
+    quote: No method-publishing source supports a $400–600B sleep economy.
+    relation: supports
+  - source: ext-gwi-sleep-segment-market-findings
+    locator: docs/market/FINDINGS.md:45
+    quote: The repository's range [C02] is unconfirmed.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 120.3
+    unit: USD billion
+    period: '2025'
+    basis_as_printed: GWI measured segment
+    text: $120.3 billion
+  - value: 585
+    unit: USD billion
+    period: null
+    basis_as_printed: secondary article, SECONDARY
+    text: $585 billion
+  check:
+    repo_statement_en: $400-600B (C02)
+    external_value: nearest method-publishing figure $120.3 billion (GWI segment, R8-034)
+    result: unconfirmed
+    ratio: 3.33
+- id: mfd-cocoa-price-rose
+  claim_en: 'Cocoa prices did rise sharply after August 2023: the World Bank monthly price was up 21.7 % by December 2023
+    and 182 % by April 2024, then fell 69.9 % from the January 2025 peak to March 2026.'
+  claim_ru: 'Цены на какао действительно резко выросли после августа 2023: месячная цена Всемирного банка выросла на 21.7
+    % к декабрю 2023 и на 182 % к апрелю 2024, затем упала на 69.9 % от пика января 2025 до марта 2026.'
+  type: claim-check
+  polarity: positive
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-world-bank-cocoa
+    locator: docs/market/FINDINGS.md:49
+    quote: The World Bank monthly price was up 21.7 % by December 2023 [D21] and 182 % by April 2024 [D22]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 21.7
+    unit: '%'
+    period: to 2023-12
+    basis_as_printed: World Bank monthly price
+    text: 21.7 %
+  - value: 182
+    unit: '%'
+    period: to 2024-04
+    basis_as_printed: World Bank monthly price
+    text: 182 %
+  - value: 69.9
+    unit: '%'
+    period: 2025-01 to 2026-03
+    basis_as_printed: World Bank monthly price, fall
+    text: 69.9 %
+  check:
+    repo_statement_en: cocoa price rose sharply (VALUATION.md, part of C06)
+    external_value: +21.7 % by Dec 2023, +182 % by Apr 2024, then -69.9 % to Mar 2026 (World Bank; D21, D22, D25)
+    result: consistent
+    ratio: null
+- id: mfd-cocoa-cause-not-article
+  claim_en: No source connects the cocoa price rise to the Banchenko-Market article; the World Bank attributes the surge to
+    lower production in Côte d'Ivoire after heavy rains, so the cause the repository gives should be replaced.
+  claim_ru: Ни один источник не связывает рост цены какао со статьёй Banchenko-Market; Всемирный банк объясняет всплеск падением
+    производства в Кот-д'Ивуаре после сильных дождей, поэтому названную репозиторием причину следует заменить.
+  type: claim-check
+  polarity: negative
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-world-bank-cocoa
+    locator: docs/market/FINDINGS.md:49
+    quote: no source connects it to the article the repository cites [R4-G01]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: cocoa rose ~90% after the Banchenko-Market article (C06)
+    external_value: 'World Bank: lower production in Côte d''Ivoire after heavy rains (R4-098); no source links the article
+      (R4-G01)'
+    result: unconfirmed
+    ratio: null
+- id: mfd-wound-care
+  claim_en: 'Wound care has large incumbents, some still growing: Smith+Nephew''s Advanced Wound Management made $1,793 million
+    and Solventum''s Advanced Wound Care $1,883 million (segments, not a market total); a flat Medicare rate of $127.14 per
+    cm2 for skin substitutes in 2026 leads two makers to guide revenue 31.6 % and 16.5 % below 2025.'
+  claim_ru: 'В лечении ран есть крупные игроки, часть из которых растёт: Advanced Wound Management у Smith+Nephew - $1,793
+    млн, Advanced Wound Care у Solventum - $1,883 млн (сегменты, не итог рынка); единая ставка Medicare $127.14 за см2 на
+    кожные заменители в 2026 заставляет двух производителей прогнозировать выручку на 31.6 % и 16.5 % ниже 2025.'
+  type: observation
+  polarity: positive
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:53
+    quote: Smith+Nephew's Advanced Wound Management made $1,793 million [R6-008]
+    relation: supports
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:53
+    quote: has moved to a flat rate of $127.14 per cm² for 2026 [R6-025]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 1793
+    unit: USD million
+    period: null
+    basis_as_printed: company segment
+    text: $1,793 million
+  - value: 1883
+    unit: USD million
+    period: null
+    basis_as_printed: company segment
+    text: $1,883 million
+  - value: 127.14
+    unit: USD per cm2
+    period: '2026'
+    basis_as_printed: Medicare flat rate
+    text: $127.14 per cm²
+- id: mfd-journal-fees
+  claim_en: 'A new journal enters a field where most open-access journals charge nothing: 62.4 % of DOAJ journals charge no
+    publication fee and the average fee paid in a mostly European dataset was 2,108 EUR; no row relates fee level to journal
+    age or indexing.'
+  claim_ru: 'Новый журнал входит в поле, где большинство журналов открытого доступа не берут плату: 62.4 % журналов DOAJ не
+    берут плату за публикацию, а средняя оплаченная сумма в преимущественно европейском наборе - 2,108 EUR; ни одна строка
+    не связывает размер платы с возрастом журнала или индексацией.'
+  type: observation
+  polarity: positive
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:57
+    quote: 62.4 % of journals in the Directory of Open Access Journals (DOAJ) charge no publication fee [D39]
+    relation: supports
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:57
+    quote: No row relates fee level to a journal's age or indexing.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 62.4
+    unit: '% of DOAJ journals'
+    period: null
+    basis_as_printed: DOAJ
+    text: 62.4 %
+  - value: 2108
+    unit: EUR
+    period: null
+    basis_as_printed: average fee paid, mostly European institutions
+    text: 2,108 EUR
+- id: mfd-journal-entry-routes
+  claim_en: 'Entry routes for a new journal exist on published criteria without guaranteed entry: Web of Science evaluates
+    new journals on 24 quality criteria, DOAJ requires at least five research articles a year, and Scopus sets formal criteria.'
+  claim_ru: 'Пути входа для нового журнала существуют по опубликованным критериям без гарантии: Web of Science оценивает новые
+    журналы по 24 критериям качества, DOAJ требует не менее пяти научных статей в год, Scopus задаёт формальные критерии.'
+  type: observation
+  polarity: positive
+  scope_en: 'Relevant to ASRP Science: the scholarly check found it under its own DOI prefix with no journal record in OpenAlex
+    and a 404 in Semantic Scholar; DOAJ, Scopus and Web of Science were not checked. The figures are retold from register
+    rows by the repository''s own market work; the underlying sources were not opened by this run.'
+  scope_ru: 'Относится к ASRP Science: научная проверка нашла его под собственным префиксом DOI без записи журнала в OpenAlex
+    и с 404 в Semantic Scholar; DOAJ, Scopus и Web of Science не проверялись. Цифры пересказаны из строк реестров собственной
+    рыночной работой репозитория; исходные источники этим прогоном не открывались.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:57
+    quote: Web of Science evaluates new journals on 24 quality criteria, without guaranteeing entry [R14-035, R14-V07]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 24
+    unit: quality criteria
+    period: null
+    basis_as_printed: Web of Science
+    text: 24 quality criteria
+  - value: 5
+    unit: research articles per year
+    period: null
+    basis_as_printed: DOAJ
+    text: at least five research articles a year
+- id: mfd-prices-not-like-for-like
+  claim_en: 'ASRP''s stated prices are far above mass-market comparables and within the range of niche ones, and none is like-for-like:
+    the DAAT Crystal price is 8.77 times the Oura Ring 5, 2.33 times a Sens.ai headset and 0.86 times a Healy Pro ''from''
+    price; the chocolate price per 100 g is 0.61 times To''ak''s Signature bar; the base year-1 store scenario is 89.7 times
+    Etsy''s average sales per active seller.'
+  claim_ru: 'Заявленные цены ASRP намного выше массовых аналогов и в диапазоне нишевых, и ни один не сопоставим один к одному:
+    цена кристалла DAAT - 8.77 цены Oura Ring 5, 2.33 цены гарнитуры Sens.ai и 0.86 цены Healy Pro «от»; цена шоколада за
+    100 г - 0.61 плитки To''ak Signature; базовый сценарий магазина первого года в 89.7 раза выше средних продаж активного
+    продавца Etsy.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'Ratios: 8.77 / 2.33 / 0.86 (crystal), 0.61 (chocolate), 89.7 (store); the Etsy ratio divides group sales by marketplace-only
+    sellers, so a marketplace-only multiple would be higher. The figures are retold from register rows by the repository''s
+    own market work; the underlying sources were not opened by this run.'
+  scope_ru: 'Отношения: 8.77 / 2.33 / 0.86 (кристалл), 0.61 (шоколад), 89.7 (магазин); отношение Etsy делит продажи группы
+    на продавцов только маркетплейса, так что для одного маркетплейса оно было бы выше. Цифры пересказаны из строк реестра
+    собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.'
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:61
+    quote: The stated DAAT Crystal price [C09] is 8.77 x the Oura Ring 5 [D28]
+    relation: supports
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:61
+    quote: is 89.7 x Etsy's average gross merchandise sales per active seller [D59]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Absolute store-scenario figure removed from check.repo_statement_en (sensitive rule); ratios confirmed in derived
+      rows D28, D66, D67, S09, D59.
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 8.77
+    unit: ratio
+    period: null
+    basis_as_printed: derived D28
+    text: 8.77 x
+  - value: 2.33
+    unit: ratio
+    period: null
+    basis_as_printed: derived D66
+    text: 2.33 x
+  - value: 0.86
+    unit: ratio
+    period: null
+    basis_as_printed: derived D67
+    text: 0.86 x
+  - value: 0.61
+    unit: ratio
+    period: null
+    basis_as_printed: derived S09
+    text: 0.61 x
+  - value: 89.7
+    unit: ratio
+    period: null
+    basis_as_printed: derived D59
+    text: 89.7 x
+  check:
+    repo_statement_en: DAAT Crystal $3,500 (C09); chocolate $54 per 80 g (C08); store scenario base (C16)
+    external_value: Oura Ring 5 $399; Sens.ai $1,500; Healy Pro from $4,049; To'ak Signature; Etsy average GMS per active
+      seller
+    result: unconfirmed
+    ratio: 8.77
+- id: mfd-gaia-per-member
+  claim_en: Gaia, the closest listed company in consciousness media, earns about 110 USD per member per year.
+  claim_ru: Gaia, ближайшая листинговая компания в медиа о сознании, зарабатывает около 110 USD на участника в год.
+  type: observation
+  polarity: positive
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:61
+    quote: Gaia, the closest listed company in consciousness media, earns about 110 USD per member per year [D37].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 110
+    unit: USD per member per year
+    period: year
+    basis_as_printed: derived D37
+    text: about 110 USD per member per year
+- id: mfd-sbir-ownership
+  claim_en: 'US small-business research grants turn on who owns and controls the applicant: the awardee must be more than
+    50 % owned and controlled by US citizens or permanent residents and have a US place of business.'
+  claim_ru: 'Гранты США для малого бизнеса зависят от того, кто владеет заявителем и контролирует его: получатель должен принадлежать
+    более чем на 50 % гражданам или постоянным жителям США и иметь место ведения бизнеса в США.'
+  type: observation
+  polarity: negative
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:65
+    quote: the awardee must be more than 50% owned and controlled by US citizens or permanent residents [R11-003]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Legal-entity clause removed (sensitive rule); the second evidence item that supported only that clause was dropped.
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 335937
+    unit: USD
+    period: null
+    basis_as_printed: SBIR/STTR rule
+    text: up to $335,937 for Phase I
+  - value: 2239578
+    unit: USD
+    period: null
+    basis_as_printed: SBIR/STTR rule
+    text: $2,239,578 for Phase II
+- id: mfd-darpa-access-unsupported
+  claim_en: No public source supports the repository's statement that DARPA proposal-portal access is 'already active'; DARPA's
+    Defense Sciences Office accepts proposals from US and non-US sources until 27 August 2027, subject to non-disclosure,
+    security and export-control rules.
+  claim_ru: Ни один публичный источник не подтверждает утверждение репозитория, что доступ к порталу заявок DARPA «уже активен»;
+    Defense Sciences Office DARPA принимает предложения из США и других стран до 27 августа 2027 с учётом правил о неразглашении,
+    безопасности и экспортного контроля.
+  type: claim-check
+  polarity: negative
+  scope_en: 'Two different statements: access to an account (the repository''s) versus eligibility to submit (the source''s).
+    The figures are retold from register rows by the repository''s own market work; the underlying sources were not opened
+    by this run.'
+  scope_ru: 'Два разных утверждения: доступ к аккаунту (репозитория) и право подавать предложения (источника). Цифры пересказаны
+    из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.'
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-darpa-dso-baa
+    locator: docs/market/FINDINGS.md:65
+    quote: No public source supports the repository's statement that DARPA proposal-portal access is "already active" [R6-G03].
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Clause about group entities removed (sensitive rule).
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: active DARPA BAA proposal-portal access (docs/RESEARCH_AND_IP.md, graded NOT VERIFIED there)
+    external_value: DSO accepts proposals from US and non-US sources until 2027-08-27 (R29-046); no source for 'already active'
+      (R6-G03)
+    result: unconfirmed
+    ratio: null
+- id: mfd-aifc-token-rules-silent
+  claim_en: 'In the planned jurisdiction (AIFC), licensed firms may not carry on activity related to utility tokens or NFTs
+    except custody, and no rule expressly permits an unlicensed issuer: the rules are silent, which is not a permission.'
+  claim_ru: 'В планируемой юрисдикции (AIFC) лицензированные фирмы не могут вести деятельность, связанную с utility-токенами
+    или NFT, кроме хранения, а правила, прямо разрешающего нелицензированному эмитенту, не найдено: правила молчат, а это
+    не разрешение.'
+  type: observation
+  polarity: negative
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:69
+    quote: an authorised firm may not carry on an activity related to a utility token or non-fungible token, except custody
+      [R15-009]
+    relation: supports
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:69
+    quote: the rules are silent, which is not a permission
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: mfd-eu-uk-token-routes
+  claim_en: In the EU unique NFTs fall outside MiCA and utility tokens for an existing service offered under 1 million EUR
+    over 12 months are exempt from its white-paper duties; promoting crypto-assets to UK consumers is lawful only through
+    four routes set by the Financial Conduct Authority.
+  claim_ru: В ЕС уникальные NFT вне MiCA, а utility-токены существующего сервиса при предложении менее 1 млн EUR за 12 месяцев
+    освобождены от обязанностей по white paper; продвижение криптоактивов потребителям в Великобритании законно лишь четырьмя
+    путями, заданными Financial Conduct Authority.
+  type: observation
+  polarity: positive
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:69
+    quote: unique NFTs fall outside MiCA, the EU crypto-asset regulation [R9-022]
+    relation: supports
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:69
+    quote: lawful only through four routes set by the Financial Conduct Authority [R29-023]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 1000000
+    unit: EUR over 12 months
+    period: null
+    basis_as_printed: MiCA exemption
+    text: under 1 million EUR over 12 months
+  - value: 4
+    unit: routes
+    period: null
+    basis_as_printed: FCA
+    text: four routes
+- id: mfd-probiotic-regulated-words
+  claim_en: '''Gut-healing'' and ''probiotic'' are regulated words: in the EU no health claim on probiotics is authorised
+    and the word ''probiotic'' on a food is itself a health claim; in the US a supplement carrying a disease claim is regulated
+    as a drug; what remains open is a structure/function statement with the mandatory FDA disclaimer.'
+  claim_ru: '«Gut-healing» и «probiotic» - регулируемые слова: в ЕС ни одно заявление о пользе пробиотиков не разрешено, а
+    слово «probiotic» на продукте само считается заявлением; в США добавка с заявлением о болезни регулируется как лекарство;
+    открытым остаётся заявление о структуре/функции с обязательной оговоркой FDA.'
+  type: observation
+  polarity: negative
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:73
+    quote: In the EU no health claim on probiotics is authorised [R13-013]
+    relation: supports
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:73
+    quote: In the US a supplement that carries a disease claim is regulated as a drug [R13-003]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: mfd-poppi-settlement
+  claim_en: Poppi, bought by PepsiCo for $1.95 billion in cash, is reported by the press to have agreed to an $8.9 million
+    settlement over its gut-health advertising.
+  claim_ru: Poppi, купленная PepsiCo за $1.95 млрд наличными, по сообщениям прессы, согласилась на урегулирование на $8.9
+    млн из-за рекламы о здоровье кишечника.
+  type: observation
+  polarity: positive
+  scope_en: Press reports (SECONDARY). The figures are retold from register rows by the repository's own market work; the
+    underlying sources were not opened by this run.
+  scope_ru: Сообщения прессы (SECONDARY). Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные
+    источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:73
+    quote: agreed to an $8.9 million settlement over its gut-health advertising according to press reports [R13-058]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 1950
+    unit: USD million
+    period: null
+    basis_as_printed: cash price
+    text: $1.95 billion
+  - value: 8.9
+    unit: USD million
+    period: null
+    basis_as_printed: settlement, press reports
+    text: $8.9 million
+- id: mfd-crystal-comparables-enforcement
+  claim_en: The nearest priced comparables for the crystal are frequency and neurofeedback devices (a Sens.ai headset at $1,500,
+    a Healy Pro from $4,049); no crystal sold for cognition with a published basis was found, and FTC enforcement in the category
+    has followed specific claims (Lumosity $2 million, Quell at least $4 million).
+  claim_ru: Ближайшие по цене аналоги кристалла - частотные устройства и нейрофидбэк (Sens.ai $1,500, Healy Pro от $4,049);
+    кристалла для когнитивных целей с опубликованным обоснованием не найдено, а меры FTC в этой категории следовали за конкретными
+    заявлениями (Lumosity $2 млн, Quell не менее $4 млн).
+  type: observation
+  polarity: negative
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:77
+    quote: A Sens.ai headset lists at $1,500 [R12-004] and a Healy Pro from $4,049 [R12-007]
+    relation: supports
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:77
+    quote: no crystal sold for cognition with a published basis was found [R12-G08]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 1500
+    unit: USD
+    period: null
+    basis_as_printed: list price
+    text: $1,500
+  - value: 4049
+    unit: USD
+    period: null
+    basis_as_printed: '''from'' price'
+    text: $4,049
+- id: mfd-outcomes-fewer-than-half
+  claim_en: The players register records an outcome (profit, loss, sale, restructuring, failure) for fewer than half of its
+    rows, and the known outcomes are not a sample of the field because failures and listed companies leave more public records
+    than private survivors.
+  claim_ru: Реестр игроков фиксирует исход (прибыль, убыток, продажа, реструктуризация, провал) менее чем для половины строк,
+    и известные исходы не являются выборкой по полю, так как провалы и листинговые компании оставляют больше публичных следов,
+    чем частные выжившие.
+  type: observation
+  polarity: negative
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:81
+    quote: records an outcome — profit, loss, sale, restructuring or failure — for fewer than half of its rows
+    relation: supports
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:81
+    quote: so the known outcomes are still not a sample of the field
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: mfd-comparables-profit-and-loss
+  claim_en: 'Close comparables include both losses and profits: Oura had $907.9 million revenue in fiscal 2025 (up 123 %),
+    Gaia grew revenue 11 % to $99.0 million and still lost $4.5 million, ZOE''s revenue fell 48.5 % with a loss of 20.0 million
+    GBP, and Plenty and Bowery failed after raising $940 million+ and $938 million.'
+  claim_ru: 'Близкие аналоги включают и убытки, и прибыль: у Oura выручка $907.9 млн в фискальном 2025 (рост 123 %), у Gaia
+    выручка выросла на 11 % до $99.0 млн при убытке $4.5 млн, выручка ZOE упала на 48.5 % при убытке 20.0 млн GBP, а Plenty
+    и Bowery обанкротились, привлёкши $940 млн+ и $938 млн.'
+  type: observation
+  polarity: positive
+  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
+    opened by this run.
+  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:81
+    quote: Oura's revenue was $907.9 million in fiscal 2025 [R12-014], up 123 % [D64]
+    relation: supports
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:81
+    quote: Gaia grew revenue 11 % to $99.0 million and still lost $4.5 million [R7-036, R18-084]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 907.9
+    unit: USD million
+    period: fiscal 2025
+    basis_as_printed: Oura revenue
+    text: $907.9 million
+  - value: 123
+    unit: '%'
+    period: null
+    basis_as_printed: derived D64
+    text: up 123 %
+  - value: 99.0
+    unit: USD million
+    period: null
+    basis_as_printed: Gaia revenue
+    text: $99.0 million
+- id: mfd-russian-market
+  claim_en: 'The Russian-language market has numbers: AKAR puts 2025 advertising at 981.6 billion RUB, of which internet services
+    are 510.1 billion (52.0 %); no market-wide current size was found for the esoteric and self-development course segment
+    the school sells into; Russia''s competition authority is reported to be banning advertising on Telegram and YouTube after
+    a grace period to the end of 2026.'
+  claim_ru: 'У русскоязычного рынка есть цифры: АКАР оценивает рекламу 2025 в 981.6 млрд руб., из них интернет-сервисы - 510.1
+    млрд (52.0 %); общей текущей оценки сегмента эзотерических курсов и саморазвития, на который работает школа, не найдено;
+    по сообщениям, антимонопольная служба запретит рекламу в Telegram и YouTube после льготного периода до конца 2026.'
+  type: observation
+  polarity: positive
+  scope_en: Some figures are SECONDARY or THIRD-PARTY ESTIMATE. The figures are retold from register rows by the repository's
+    own market work; the underlying sources were not opened by this run.
+  scope_ru: Часть цифр - SECONDARY или THIRD-PARTY ESTIMATE. Цифры пересказаны из строк реестра собственной рыночной работой
+    репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:85
+    quote: AKAR puts 2025 advertising at 981.6 billion RUB [R14-001]
+    relation: supports
+  - source: src-market-registers-market-findings
+    locator: docs/market/FINDINGS.md:85
+    quote: No market-wide current size was found for the esoteric and self-development course segment that the school sells
+      into [R14-G02]
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 981.6
+    unit: RUB billion
+    period: '2025'
+    basis_as_printed: AKAR
+    text: 981.6 billion RUB
+  - value: 510.1
+    unit: RUB billion
+    period: '2025'
+    basis_as_printed: AKAR internet services
+    text: 510.1 billion
+  - value: 18.3
+    unit: RUB billion
+    period: '2025'
+    basis_as_printed: GetCourse esoteric and astrology course turnover, SECONDARY
+    text: 18.3 billion RUB
+- id: mfd-page-purpose-limits
+  claim_en: The page says it states what the sources show about the repository's figures, corrects those that are contradicted
+    and, where rows support an accurate wording, ends with it; the existing documents are not rewritten.
+  claim_ru: Страница говорит, что излагает, что показывают источники о цифрах репозитория, исправляет опровергнутые и, где
+    строки поддерживают точную формулировку, заканчивает ею; существующие документы не переписываются.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/market/FINDINGS.md:21
+    quote: Where the repository's figure is contradicted, the finding says so and gives the figure the sources support
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: The claim says the existing documents are not rewritten; that sentence is not on FINDINGS.md (it stands in MARKET_ANALYSIS.md:449
+      and CLAIM_CHECKS_AND_SCENARIOS.md:70). The quote covers only the 'contradicted' sentence.
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102

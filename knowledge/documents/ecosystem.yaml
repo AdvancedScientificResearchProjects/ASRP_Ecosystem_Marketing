@@ -1,0 +1,233 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+document:
+  id: d-ecosystem-map-component-status
+  path: docs/ECOSYSTEM.md
+  title_en: 'ASRP Ecosystem: Ecosystem Map and Component Status'
+  title_ru: 'Экосистема ASRP: карта экосистемы и статус компонентов'
+  genre: reference
+  topic: ecosystem
+  thesis_en: ASRP presents one cross-linked ecosystem of live services (the page's list and its own check disagree on how
+    many), 12 products in active development and 3 planned items, tied together by a data-and-revenue pipeline and a GMS /
+    Kapusta layer; the page itself grades most of this as STATED or NOT VERIFIED.
+  thesis_ru: ASRP представляет единую связанную экосистему из работающих сервисов (список страницы и её собственная проверка
+    расходятся в их числе), 12 продуктов в разработке и 3 планируемых, связанных конвейером данных и выручки и слоем GMS /
+    Капуста; сама страница оценивает большую часть как STATED или NOT VERIFIED.
+  author_en: null
+  series: null
+  shielding_en: The page says its figures are stated by the project and not re-verified, and the evidence table grades each
+    statement; it does not otherwise protect the thesis.
+  shielding_ru: Страница говорит, что цифры заявлены проектом и не перепроверялись, а таблица доказательств оценивает каждое
+    утверждение; иных защит тезиса нет.
+  rests_on:
+  - finding: eco-modular-ecosystem
+    relation: supports
+  - finding: eco-data-pipeline
+    relation: supports
+  - finding: eco-gms-binds
+    relation: supports
+  - finding: eco-active-dev-meaning
+    relation: supports
+  - finding: eco-science-peer-review
+    relation: supports
+  - finding: eco-kapusta-rating
+    relation: supports
+  - finding: eco-edu-raw-data
+    relation: supports
+  source_base_en: 'Almost all statements are ASRP''s own voice. The page carries its own evidence table: of the statements
+    it grades, only liveness of URLs and existence of public repositories are VERIFIED; the data-flow, Kapusta mechanism,
+    DARPA/Tesla, prototype/pilot and repository-stage statements are NOT VERIFIED. The patent, OSF and study statements lean
+    on named ASRP documents that were not opened.'
+  source_base_ru: 'Почти все утверждения - собственный голос ASRP. Страница несёт собственную таблицу доказательств: из оценённых
+    утверждений VERIFIED только доступность URL и существование публичных репозиториев; потоки данных, механизм Капусты, DARPA/Tesla,
+    прототипы/пилоты и стадии репозиториев - NOT VERIFIED. Утверждения о патенте, OSF и исследованиях опираются на названные
+    документы ASRP, которые не открывались.'
+  links_internal:
+  - document: docs/RESEARCH_AND_IP.md
+    relation: cites
+    note_en: Accreditations and patent table referred to for the DARPA/Tesla and IP statements.
+    note_ru: Для утверждений о DARPA/Tesla и ИС страница отсылает к таблице патентов и аккредитаций.
+    evidence: docs/ECOSYSTEM.md:25
+  - document: docs/MEDIA_AND_CHANNELS.md
+    relation: cites
+    note_en: Frequency Ladder diagram and media channels.
+    note_ru: Диаграмма Frequency Ladder и медиаканалы.
+    evidence: docs/ECOSYSTEM.md:86
+  links_research:
+  - target: research-hub:c-ecosystem-dataflows-asserted-not-documented
+    relation: disputed_by
+    strength: direct
+    finding: eco-data-pipeline
+    note_en: The hub finds data flows between ASRP parts asserted from one side only; the page presents them as a single pipeline.
+    note_ru: Хаб находит, что потоки данных между частями ASRP заявлены лишь с одной стороны; страница подаёт их как единый
+      конвейер.
+  - target: research-hub:c-biosensor-input-to-gfs-not-implemented
+    relation: disputed_by
+    strength: direct
+    finding: eco-bot-lead-biosensor
+    note_en: The hub states that biosensor input to GFS has no implementation; the page says the bot yields biosensor data
+      for GFS.
+    note_ru: Хаб утверждает, что ввод биосенсорных данных в GFS не реализован; страница говорит, что бот даёт биосенсорные
+      данные для GFS.
+  - target: research-hub:c-kapusta-rating-substrate-not-implemented
+    relation: disputed_by
+    strength: direct
+    finding: eco-kapusta-rating
+    note_en: 'Hub: Kapusta as a rating substrate is only described.'
+    note_ru: 'Хаб: Капуста как рейтинговая подложка лишь описана.'
+  - target: research-hub:c-gms-design-only-no-code
+    relation: disputed_by
+    strength: direct
+    finding: eco-gms-binds
+    note_en: 'Hub: GMS exists only as a design; the page speaks of a layer that binds five components.'
+    note_ru: 'Хаб: GMS существует только как проект; страница говорит о слое, связывающем пять компонентов.'
+  - target: research-hub:c-dream-market-not-deployed
+    relation: disputed_by
+    strength: direct
+    finding: eco-exchange-marketplace
+    note_en: 'Hub: the consciousness-state exchange is a concept, not an operating market; the page lists it as Active Development.'
+    note_ru: 'Хаб: биржа состояний сознания - концепция, не работающий рынок; страница относит её к Active Development.'
+  - target: research-hub:c-asrp-science-self-published-not-independent-validation
+    relation: disputed_by
+    strength: direct
+    finding: eco-science-peer-review
+    note_en: 'Hub: ASRP Science papers are self-published, neither peer-reviewed nor independent validation.'
+    note_ru: 'Хаб: статьи ASRP Science опубликованы самой ASRP, не рецензируются независимо.'
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: qualifies
+    strength: direct
+    finding: eco-patents-vs-filings
+    note_en: 'Hub: every ecosystem patent item is a pending or lapsed application, not a granted patent; the page itself mixes
+      ''filings'' and ''patents''.'
+    note_ru: 'Хаб: все патентные позиции - заявки (в процессе или прекращённые), не выданные патенты; страница сама смешивает
+      «заявки» и «патенты».'
+  - target: hyperbolic-agricultural:p-no-rct-data
+    relation: disputed_by
+    strength: direct
+    finding: eco-agri-field-trials
+    note_en: 'Hub corner: the agricultural trial is a planned, unexecuted design with no randomized-trial data; the page lists
+      ''field trials (Day 4+)''.'
+    note_ru: 'Уголок хаба: агро-испытание - запланированный невыполненный дизайн без данных; страница пишет «полевые испытания
+      (день 4+)».'
+  - target: hyperbolic-blood-plasma:p-direct-measurement-absent
+    relation: qualifies
+    strength: direct
+    finding: eco-plasma-published
+    note_en: 'Hub corner: no direct coagulation measurement exists in the plasma study; ''lab results published'' needs that
+      caveat.'
+    note_ru: 'Уголок хаба: прямых измерений свёртывания в исследовании нет; «результаты опубликованы» требует этой оговорки.'
+  - target: hyperbolic-saccharomyces:p-status-preliminary
+    relation: qualifies
+    strength: direct
+    finding: eco-yeast-osf
+    note_en: 'Hub corner: the yeast result is a preliminary directional signal.'
+    note_ru: 'Уголок хаба: результат по дрожжам - предварительный направленный сигнал.'
+  - target: uap-reverse-engineering:p-no-validation
+    relation: qualifies
+    strength: direct
+    finding: eco-uap-nda
+    note_en: 'Hub corner: the UAP study results are descriptive, not validation.'
+    note_ru: 'Уголок хаба: результаты UAP-исследования описательны, не валидация.'
+  - target: hyperbolic-daat-crystal:t-main
+    relation: same_topic
+    strength: direct
+    finding: eco-daat-study-recruitment
+    note_en: The study named in the page; the hub corner describes the same study design.
+    note_ru: Исследование названо на странице; уголок хаба описывает тот же дизайн.
+  - target: inspira-x:p-1
+    relation: qualifies
+    strength: direct
+    finding: eco-inspira-spec
+    note_en: 'Hub corner: no primary device material (code, raw data, protocol) is held for Inspira-X.'
+    note_ru: 'Уголок хаба: первичных материалов устройства Inspira-X (код, сырые данные, протокол) нет.'
+  - target: asrp-drift:p-central-role
+    relation: same_topic
+    strength: direct
+    finding: eco-drift-neurointegration
+    note_en: Hub corner treats the central-platform role of drift as asserted by ASRP itself.
+    note_ru: Уголок хаба считает роль drift как центральной платформы утверждением самой ASRP.
+  links_code:
+  - target: gfs-gms-exchange:st-gms-design-on-paper
+    relation: contradicted_by
+    note_en: 'Code read 2026-12-09: asrp.gms-core has eight written module specs and no code; the page lists GMS under Active
+      Development as a layer binding five components.'
+    note_ru: 'Код на 2026-12-09: в asrp.gms-core восемь спецификаций модулей, кода нет; страница относит GMS к Active Development
+      как слой, связывающий пять компонентов.'
+  - target: gfs-gms-exchange:cap-exchange-venue
+    relation: contradicted_by
+    note_en: ASRP.exchange venue is absent in code (docs only, empty manifest); the page lists it under Active Development.
+    note_ru: Площадка ASRP.exchange в коде отсутствует (только документы, пустой manifest); страница относит её к Active Development.
+  - target: gfs-gms-exchange:st-kapusta-rating
+    relation: contradicted_by
+    note_en: Kapusta rating from forecast accuracy is not built; nothing links a verification result to a balance. Whether
+      the GFS patent documents it is not decidable from code.
+    note_ru: Рейтинг Капусты по точности прогнозов не построен; ничто не связывает результат проверки с балансом. Описан ли
+      он в патенте GFS, по коду не решить.
+  - target: gfs-gms-exchange:cap-gfs-biosensor-input
+    relation: contradicted_by
+    note_en: GFS accepts dream text only; no biosensor/EEG ingestion in app code.
+    note_ru: GFS принимает только текст сна; приёма биосенсорных/EEG-данных в коде нет.
+  - target: school:cap-school-biosensor-data
+    relation: contradicted_by
+    note_en: No ingestion of EEG, GSR, ANS or genetic data in any school repository; only consent wording in research-tariff
+      files.
+    note_ru: Ни в одном репозитории школы нет приёма EEG, GSR, ANS или генетических данных; есть лишь формулировки согласия
+      в файлах research-tariff.
+  - target: school:st-school-biosensor-gfs-flow
+    relation: contradicted_by
+    note_en: Only free dream text is sent to GFS, and only by the archived legacy bot.
+    note_ru: В GFS уходит только свободный текст сна, и только из архивного старого бота.
+  - target: school:cap-school-telegram-bot
+    relation: undecided
+    note_en: 'The bot exists and is tested (partial: several features off by default); the page''s ''live'' claim is about
+      the URL answering, which code cannot settle.'
+    note_ru: 'Бот существует и тестируется (частично: часть функций выключена по умолчанию); утверждение «live» - про ответ
+      URL, по коду не решить.'
+  - target: gfs-gms-exchange:st-gfs-engine-real
+    relation: confirmed_by
+    note_en: Code confirms a real, tested, private GFS engine (gfs-model), consistent with 'source code private'; 'security'
+      as the reason is not checkable; the product narrative is not a forecast service.
+    note_ru: Код подтверждает реальный закрытый движок GFS (gfs-model), что согласуется с «код закрыт»; причина «безопасность»
+      не проверяется.
+  - target: media-science:st-science-peer-reviewed
+    relation: contradicted_by
+    note_en: Code has only an internal staff reviewer plus chief editor; no external reviewers, blind review or reports (cap-science-external-peer-review
+      absent).
+    note_ru: В коде только внутренний рецензент из сотрудников и главный редактор; внешних рецензентов, слепой проверки и
+      отзывов нет.
+  - target: media-science:cap-science-paid-access-tech
+    relation: undecided
+    note_en: Paid-access terms exist in the API (partial); commercial use is not established from code; issues/volumes pages
+      are a hard-coded stub.
+    note_ru: Условия платного доступа есть в API (частично); коммерческое использование по коду не установлено; страницы выпусков
+      - статичная заглушка.
+  - target: media-science:cap-media-public-site
+    relation: confirmed_by
+    note_en: ASRP.media public site is implemented (Nuxt SSR + API); paid access is built but off by default (cap-media-paid-access
+      partial).
+    note_ru: Публичный сайт ASRP.media реализован; платный доступ построен, но выключен по умолчанию.
+  - target: media-science:cap-shared-tech-oidc-identity
+    relation: undecided
+    note_en: Science, media and school log in through the same Tech OIDC identity, which supports part of 'one account'; the
+      bot, marketplace and the claim 'every service' cannot be settled from code.
+    note_ru: Science, media и школа входят через один Tech OIDC, что подтверждает часть «одного аккаунта»; бот, маркетплейс
+      и «каждый сервис» по коду не решить.
+  links_other_hubs:
+  - target: 'page: docs/market/ECOSYSTEM_DIRECTIONS.md'
+    relation: cites
+    note_en: Sourced figures for the ecosystem directions.
+    note_ru: Источниковые цифры по направлениям экосистемы.
+  open_questions_en:
+  - What exactly differs between the EN and RU passages at lines 35, 99 and 146 (the page does not say)?
+  - Does any ASRP course actually collect biological data, and is any of it sent to GFS or GMS?
+  open_questions_ru:
+  - В чём именно различаются EN и RU фрагменты в строках 35, 99 и 146 (страница не говорит)?
+  - Собирает ли какой-либо курс ASRP биологические данные, и уходят ли они в GFS или GMS?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] thesis/source base made consistent with verification (removed or failed findings no longer cited; counts
+      recomputed on the recorded findings).'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101

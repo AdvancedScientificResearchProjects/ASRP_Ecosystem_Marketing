@@ -1,0 +1,1846 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+findings:
+- id: eco-modular-ecosystem
+  claim_en: ASRP presents itself as a modular ecosystem that joins education, science, media, R&D / deep tech, consciousness
+    technology and commerce into one cross-linked system.
+  claim_ru: ASRP описывает себя как модульную экосистему, объединяющую образование, науку, медиа, R&D / deep tech, технологии
+    сознания и коммерцию в одну связанную систему.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:17
+    quote: is a modular ecosystem that combines education, science, media, R&D / deep tech, consciousness technology and commerce
+      into one cross-linked system
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-one-account
+  claim_en: One ASRP.media registration is said to give access at once to the journal, the school, the bot and the marketplace
+    layer.
+  claim_ru: Одна регистрация в ASRP.media, как утверждается, сразу даёт доступ к журналу, школе, боту и слою маркетплейса.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:19
+    quote: One account = access to every service
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: no evidence on the page
+    checked_on: '2026-11-17'
+- id: eco-subproducts-reinforce
+  claim_en: 'The page says the sub-products reinforce each other: the bot feeds the forecasting system, the journal links
+    to project repositories, the media turns research into mass content and B2B/B2G contracts turn R&D into revenue.'
+  claim_ru: 'Страница утверждает, что подпродукты усиливают друг друга: бот питает систему прогнозов, журнал ссылается на
+    репозитории, медиа превращает исследования в массовый контент, B2B/B2G-контракты превращают R&D в выручку.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:21
+    quote: the bot feeds data to the forecasting system, the journal links to project repos, the media turns research into
+      mass content
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-gms-binds
+  claim_en: GMS is described as a meta-cluster that binds GFS, Arcanum12th, ASRP.Exchange, ASRP.art and Kapusta.money into
+    one consciousness-economy layer.
+  claim_ru: GMS описана как мета-кластер, связывающий GFS, Arcanum12th, ASRP.Exchange, ASRP.art и Kapusta.money в единый слой
+    экономики сознания.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:23
+    quote: binds GFS, Arcanum12th, ASRP.Exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer
+    relation: supports
+  - source: self
+    locator: docs/ECOSYSTEM.md:128
+    quote: GMS is an umbrella ecosystem that binds GFS, Arcanum12th, ASRP.Exchange, ASRP.art and Kapusta.money into a single
+      consciousness-economy layer
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-darpa-tesla
+  claim_en: The organisation is said to hold active DARPA BAA proposal-portal access and a Tesla Business Program accreditation.
+  claim_ru: Организация, по тексту, имеет активный доступ к порталу заявок DARPA BAA и аккредитацию Tesla Business Program.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:25
+    quote: active DARPA BAA proposal-portal access and a Tesla Business Program accreditation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: refers to the Research and IP page; the DARPA login is described as provided under NDA and no public document
+      is linked
+    checked_on: '2026-11-17'
+- id: eco-ip-counts
+  claim_en: The page states a portfolio of 6 Kazpatent filings, 1 PCT, 1 US Copyright and a peer-reviewed ASRP.drift publication.
+  claim_ru: Страница называет портфель из 6 заявок в Kazpatent, 1 PCT, 1 авторского права США и рецензируемой публикации ASRP.drift.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:25
+    quote: 6 Kazpatent filings, 1 PCT, 1 US Copyright and a peer-reviewed ASRP.drift publication
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: project statement; patent repositories and the asrp.drift page (200) are linked from Research and IP; no registry
+      record was checked
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 6
+    unit: Kazpatent filings
+    period: null
+    basis_as_printed: project statement
+    text: 6 Kazpatent filings
+  - value: 1
+    unit: PCT
+    period: null
+    basis_as_printed: project statement
+    text: 1 PCT
+  - value: 1
+    unit: US Copyright
+    period: null
+    basis_as_printed: project statement
+    text: 1 US Copyright
+- id: eco-patents-vs-filings
+  claim_en: 'The same page calls the Kazpatent items ''filings'' in one place and ''patents'' in another: line 25 says 6 Kazpatent
+    filings, line 40 says 6 KZ patents. Applications are not granted patents.'
+  claim_ru: 'Одна и та же страница называет позиции Kazpatent то «заявками» (строка 25: 6 Kazpatent filings), то «патентами»
+    (строка 40: 6 KZ patents). Заявка - не выданный патент.'
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:40
+    quote: IP portfolio (6 KZ patents + 1 PCT + 1 US copyright)
+    relation: supports
+  - source: self
+    locator: docs/ECOSYSTEM.md:25
+    quote: 6 Kazpatent filings, 1 PCT, 1 US Copyright
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-strategic-thesis
+  claim_en: ASRP's strategic bet is that as AI displaces mid-skill labour, value moves to complex cognitive processes, so
+    it will measure cognitive states, tokenise them and trade them as a new asset class.
+  claim_ru: 'Стратегическая ставка ASRP: по мере вытеснения труда средней квалификации ИИ ценность уходит к сложным когнитивным
+    процессам, поэтому ASRP будет измерять когнитивные состояния, токенизировать и торговать ими как новым классом активов.'
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:29
+    quote: measure cognitive states, tokenise them, and trade them
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-hub-purpose
+  claim_en: The page says ASRP's public surface is fragmented across sites, repositories, papers and social channels, which
+    has blocked serious talks with investors and partners.
+  claim_ru: Страница говорит, что публичная поверхность ASRP разбросана по сайтам, репозиториям, статьям и соцсетям, что мешало
+    серьёзным разговорам с инвесторами и партнёрами.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:33
+    quote: ASRP's public surface is fragmented across sites, repos, papers and social channels
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-edu-raw-data
+  claim_en: Arcanum12th courses are said to collect raw biological data from enrolled students (genetic analysis, EEG, electrodermal
+    response, autonomic metrics, medical workup).
+  claim_ru: Курсы Arcanum12th, как утверждается, собирают сырые биологические данные у студентов (генетический анализ, ЭЭГ,
+    кожно-гальваническая реакция, вегетативные метрики, медобследование).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:64
+    quote: 'raw biological data** from enrolled students: genetic analysis, EEG, electrodermal / skin-galvanic response'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: no evidence on the page
+    checked_on: '2026-11-17'
+- id: eco-data-pipeline
+  claim_en: The page asserts that these data flows feed publications, GFS forecasts and GMS consciousness-state tokens, so
+    that Edu, R&D, Media and Commerce form a single data-and-revenue pipeline.
+  claim_ru: Страница утверждает, что эти потоки питают публикации, прогнозы GFS и токены состояний сознания GMS, так что образование,
+    R&D, медиа и коммерция образуют единый конвейер данных и выручки.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:64
+    quote: Edu → R&D → Content & Media → Commerce is a single data-and-revenue pipeline
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A code or data audit showing that no biological data from Arcanum12th courses or the bot reaches publications,
+    GFS or GMS.
+  falsifiable_by_ru: Аудит кода или данных, показывающий, что биологические данные курсов Arcanum12th или бота не попадают
+    в публикации, GFS или GMS.
+  alternatives_en:
+  - The statement describes an intended design, not a running flow.
+  alternatives_ru:
+  - Предложение описывает задуманную схему, а не работающий поток.
+  assumptions_en:
+  - Courses really collect raw biological data and route it as described.
+  assumptions_ru:
+  - Курсы действительно собирают сырые биологические данные и направляют их так, как описано.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: 'the biosensor-data claim behind it is graded NOT VERIFIED: no evidence on the page'
+    checked_on: '2026-11-17'
+- id: eco-money-flow
+  claim_en: According to the money-flow figure, R&D and patents are paid by B2B licensing and R&D contracts and by B2G / defense;
+    media by ads and affiliate; education and commerce by B2C.
+  claim_ru: По схеме денежных потоков R&D и патенты оплачиваются B2B-лицензиями и R&D-контрактами и B2G / обороной; медиа
+    - рекламой и партнёрскими; образование и коммерция - B2C.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:82
+    quote: R&amp;D and Patents is paid by B2B (licensing, R&amp;D contracts) and B2G / Defense (DoD, VA, government forecasts)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-live-four
+  claim_en: 'Four services are listed as ''Live & Ready to Scale'': Arcanum12th_BOT, ASRP.media, ASRP.science and asrp.tech;
+    the repository''s check shows the listed URLs returned HTTP 200, not what they contain or their usage.'
+  claim_ru: 'Четыре сервиса указаны как «Live & Ready to Scale»: Arcanum12th_BOT, ASRP.media, ASRP.science и asrp.tech; проверка
+    репозитория показала лишь ответ HTTP 200 по ссылкам, но не содержимое и не использование.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:156
+    quote: asrp.media, asrp.science, asrp.tech, Arcanum12th_BOT, Arcanum12th.education and YouTube @ASRPtech are live
+    relation: supports
+  - source: self
+    locator: docs/ECOSYSTEM.md:92
+    quote: Live & Ready to Scale
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Claim merges two statements: the four-item list (lines 94-97, not quoted) and the line-156 check, whose quote
+      names six live items; neither quoted line states ''four''. | RU: Утверждение сливает два: список из четырёх (строки
+      94-97, не процитированы) и проверку из строки 156, где названы шесть; ни одна цитата не говорит о «четырёх».'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: the listed URLs returned HTTP 200 on 2026-11-17; this shows the pages exist, not what they contain or their usage
+    checked_on: '2026-11-17'
+- id: eco-bot-lead-biosensor
+  claim_en: Arcanum12th_BOT is described as a dream journal that yields leads and biosensor data for GFS, monetised by lead
+    generation and a tripwire.
+  claim_ru: Arcanum12th_BOT описан как дневник снов, дающий лиды и данные биосенсоров для GFS, монетизация - лидогенерация
+    и трипваер.
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:94
+    quote: Dreams journal → lead & biosensor data for GFS
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: bot URL returned HTTP 200 on 2026-11-17 (liveness row); the biosensor-data statement is graded NOT VERIFIED, no
+      evidence on the page
+    checked_on: '2026-11-17'
+- id: eco-media-monetisation
+  claim_en: ASRP.media is described as official media for science-popularising content, monetised by CPM/CPC ads, native ads
+    and Amazon affiliate.
+  claim_ru: ASRP.media описан как официальное СМИ с научно-популярным контентом, монетизация - CPM/CPC-реклама, нативная реклама
+    и партнёрка Amazon.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:95
+    quote: Official media, science-popularising content
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: asrp.media returned HTTP 200 on 2026-11-17; content and usage not checked
+    checked_on: '2026-11-17'
+- id: eco-science-peer-review
+  claim_en: ASRP.science is described as a peer-review scientific journal monetised by paid publications and subscriptions.
+  claim_ru: ASRP.science описан как рецензируемый научный журнал, монетизация - платные публикации и подписки.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:96
+    quote: Peer-review scientific journal
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: link asrp.science returned 200; no review process, issues or editorial board shown on the page
+    checked_on: '2026-11-17'
+- id: eco-tech-portfolio
+  claim_en: asrp.tech is described as the projects and patents portfolio site, monetised by B2B leads and licensing inquiries.
+  claim_ru: asrp.tech описан как сайт портфолио проектов и патентов, монетизация - B2B-лиды и запросы на лицензирование.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:97
+    quote: Projects & patents portfolio
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: asrp.tech returned HTTP 200 on 2026-11-17
+    checked_on: '2026-11-17'
+- id: eco-active-dev-meaning
+  claim_en: Products under 'Active Development' are said to have working prototypes, IP protection or active pilots.
+  claim_ru: О продуктах раздела «Active Development» сказано, что у них есть рабочие прототипы, защита ИП или активные пилоты.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:103
+    quote: Products with working prototypes, IP protection, or active pilots
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: only asrp.tech project pages (200) are linked; no prototype, pilot or protection document is shown
+    checked_on: '2026-11-17'
+- id: eco-art-valuation
+  claim_en: ASRP.art is listed as neurophysiological art valuation, with a public repository and monetisation through art
+    marketplaces and galleries.
+  claim_ru: ASRP.art указан как нейрофизиологическая оценка искусства с публичным репозиторием и монетизацией через арт-площадки
+    и галереи.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:107
+    quote: Neurophysiological art valuation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: '''with a public repository'' is inferred: line 107 only links a ''repo'', and the page''s own check says the repository
+      is not publicly reachable (404). | RU: «публичный репозиторий» выведен: строка 107 лишь даёт ссылку «repo», а проверка
+      самой страницы говорит, что репозиторий недоступен (404).'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: the ASRP.art repository is not publicly reachable (404)
+    checked_on: '2026-11-17'
+- id: eco-drift-neurointegration
+  claim_en: ASRP.drift (PlayOne) is listed as neurointegration for team synchronisation, aimed at B2B clinical, defense and
+    sports clients.
+  claim_ru: 'ASRP.drift (PlayOne) указан как нейроинтеграция для синхронизации команд для клиентов B2B: клиника, оборона,
+    спорт.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:108
+    quote: Neurointegration for team synchronization
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-gfs-public-narrative
+  claim_en: GFS is listed with a fully public product narrative and private source code ('for security'); focus is dream and
+    biosensor analysis producing forecasts, sold B2G and B2B with Kapusta-rewarded user bets.
+  claim_ru: GFS указан с полностью открытым продуктовым нарративом и закрытым кодом («из соображений безопасности»); фокус
+    - анализ снов и биосенсоров для прогнозов, продажа B2G и B2B, ставки пользователей с наградой в Капусте.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:109
+    quote: source code private for security
+    relation: supports
+  - source: self
+    locator: docs/ECOSYSTEM.md:109
+    quote: Dream + biosensor analysis → forecasts
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: linked repository gfs-model not publicly reachable (404); no public evidence of the code or of its privacy reasons
+    checked_on: '2026-11-17'
+- id: eco-gms-active
+  claim_en: Global Mental System is listed under Active Development with the focus 'cognitive process synchronization' and
+    monetisation by enterprise performance and wellness.
+  claim_ru: Global Mental System указана в разделе Active Development с фокусом «синхронизация когнитивных процессов», монетизация
+    - корпоративная эффективность и велнес.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:110
+    quote: Cognitive process synchronization
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-bfs
+  claim_en: Body Food System is listed as genetics-based personalised nutrition, with US Copyright TXu002116250 and a public
+    patent repository.
+  claim_ru: Body Food System указана как персональное питание по генетике, с авторским правом США TXu002116250 и публичным
+    репозиторием патента.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:111
+    quote: Genetics-based personalized nutrition (US Copyright TXu002116250)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: VERIFIED
+    how_en: the Body Food System patent repository returned 200 on 2026-11-17 (the copyright number itself is not checked)
+    checked_on: '2026-11-17'
+- id: eco-inspira-spec
+  claim_en: Inspira-X is described as a dual-channel pneumograph plus ECG with 22 breathing methodics, placed primarily in
+    the DAAT Crystal stack.
+  claim_ru: Inspira-X описан как двухканальный пневмограф плюс ЭКГ с 22 дыхательными методиками, основное место - стек DAAT
+    Crystal.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:112
+    quote: Dual-channel pneumograph + ECG, 22 breathing methodics
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: project page asrp.tech/ru/projects/inspira-x and patent repository returned 200; specifications not re-checked
+    checked_on: '2026-11-17'
+- id: eco-dance-fashion
+  claim_en: ASRP.dance is described as movement neuroscience (cortical activation through ritual or complex motion sequences)
+    and ASRP.fashion as living biocompatible textiles grown from plants, bacteria and fungi under hyperbolic and quantum field
+    exposure.
+  claim_ru: ASRP.dance описан как нейронаука движений (активация коры ритуальными/сложными двигательными последовательностями),
+    ASRP.fashion - как живые биосовместимые ткани из растений, бактерий и грибов под гиперболическими и квантовыми полями.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:114
+    quote: Living biocompatible textiles grown from plants/bacteria/fungi under hyperbolic + quantum field exposure
+    relation: supports
+  - source: self
+    locator: docs/ECOSYSTEM.md:113
+    quote: cortical activation via ritual/complex motion sequences
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: 'Two separate statements (ASRP.dance, line 113; ASRP.fashion, line 114) are merged into one finding. | RU: Два
+      отдельных утверждения (ASRP.dance, строка 113; ASRP.fashion, строка 114) слиты в одно.'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-daat-product
+  claim_en: DAAT Crystal is listed as a premium cognitive-enhancement device (crystal plus Inspira-X plus neurointerface stack)
+    for premium B2C and B2B executive wellness.
+  claim_ru: DAAT Crystal указан как премиальное устройство когнитивного усиления (кристалл + Inspira-X + нейроинтерфейс) для
+    премиум B2C и B2B executive wellness.
+  type: hypothesis
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:115
+    quote: Premium cognitive-enhancement device (crystal + Inspira-X + neurointerface stack)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-exchange-marketplace
+  claim_en: ASRP.exchange / ASRP Market is listed under Active Development as a consciousness-state marketplace whose /stock
+    subdomain is a Mental Objects database.
+  claim_ru: ASRP.exchange / ASRP Market указан в Active Development как маркетплейс состояний сознания, поддомен /stock -
+    база Mental Objects.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:116
+    quote: Consciousness-state marketplace (`/stock` subdomain = Mental Objects DB)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-planned-items
+  claim_en: ASRPshop, the ASRP Market /stock subdomain and Inspira-X crowdfunding are listed as planned; the page says domains
+    are acquired and product scope defined, technical launch pending.
+  claim_ru: ASRPshop, поддомен /stock ASRP Market и краудфандинг Inspira-X указаны как планируемые; страница говорит, что
+    домены приобретены, объём продукта определён, технический запуск ожидается.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:120
+    quote: Domains acquired and product scope defined; technical launch pending
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: no evidence on the page
+    checked_on: '2026-11-17'
+- id: eco-kapusta-rating
+  claim_en: 'Kapusta.money is described as a rating-system substrate: status rises with accurate forecasts and falls with
+    inaccurate ones, yielding accurate forecasts, high-precision biological sensors (humans) and system reliability; the mechanism
+    is said to be documented in the GFS patent.'
+  claim_ru: 'Kapusta.money описана как подложка рейтинговой системы: статус растёт с точными прогнозами и падает с неточными,
+    давая точные прогнозы, высокоточные биологические датчики (людей) и надёжность системы; механизм, по тексту, описан в
+    патенте GFS.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kz-2025-1096-1-gfs-application
+    locator: docs/ECOSYSTEM.md:134
+    quote: mechanism documented in the GFS patent
+    relation: supports
+  - source: self
+    locator: docs/ECOSYSTEM.md:74
+    quote: rating substrate** closes the loop
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The GFS patent text, once read, does not describe a rating where status rises with accurate forecasts
+    and falls with inaccurate ones.
+  falsifiable_by_ru: Текст патентной заявки GFS после прочтения не описывает рейтинг, где статус растёт с точными прогнозами
+    и падает с неточными.
+  alternatives_en:
+  - The mechanism is described in the application but is not implemented.
+  alternatives_ru:
+  - Механизм описан в заявке, но не реализован.
+  assumptions_en:
+  - The page's reference to the GFS application is accurate.
+  assumptions_ru:
+  - Ссылка страницы на заявку GFS точна.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: the GFS patent text is not on the page and was not read; the patent repository is linked on Research and IP
+    checked_on: '2026-11-17'
+- id: eco-four-repos-public
+  claim_en: 'Four study repositories are public: UAP Reverse Engineering, Blood Plasma, Agricultural and Yeast.'
+  claim_ru: 'Четыре репозитория исследований публичны: UAP Reverse Engineering, Blood Plasma, Agricultural и Yeast.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:168
+    quote: 'Four study repositories are public: UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: VERIFIED
+    how_en: all four GitHub URLs returned 200 on 2026-11-17; scientific results inside were not reviewed
+    checked_on: '2026-11-17'
+- id: eco-uap-nda
+  claim_en: The UAP Reverse Engineering study is listed as public with NDA-tier materials, aimed at defense contractors and
+    DoD.
+  claim_ru: Исследование UAP Reverse Engineering указано как публичное с материалами уровня NDA, для оборонных подрядчиков
+    и DoD.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-uap-reverse-engineering
+    locator: docs/ECOSYSTEM.md:138
+    quote: Public w/ NDA-tier materials
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: repository exists (200); the NDA-tier materials cannot be checked from public sources
+    checked_on: '2026-11-17'
+- id: eco-plasma-published
+  claim_en: The Blood Plasma study (coagulation) is listed with the stage 'lab results published'; target clients pharma and
+    Stanford-class centers.
+  claim_ru: Исследование плазмы крови (свёртывание) указано со стадией «результаты лаборатории опубликованы»; клиенты - фарма
+    и центры уровня Стэнфорда.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-hyperbolic-blood-plasma
+    locator: docs/ECOSYSTEM.md:139
+    quote: Lab results published
+    relation: supports
+  - source: study-hyperbolic-blood-plasma
+    locator: docs/ECOSYSTEM.md:169
+    quote: 'Blood plasma study: lab results published'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: repository exists (200); its contents were not read
+    checked_on: '2026-11-17'
+- id: eco-agri-field-trials
+  claim_en: The Agricultural study is listed as 'field trials (Day 4+)' for agri-holdings and UA/MD grants.
+  claim_ru: Агро-исследование указано как «полевые испытания (день 4+)» для агрохолдингов и грантов UA/MD.
+  type: observation
+  polarity: positive
+  scope_en: as printed 2026-Q2
+  scope_ru: как напечатано, 2026-Q2
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-hyperbolic-agricultural
+    locator: docs/ECOSYSTEM.md:140
+    quote: Field trials (Day 4+)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: repository exists (200); its contents were not read
+    checked_on: '2026-11-17'
+- id: eco-yeast-osf
+  claim_en: The Yeast study (fermentation kinetics) is listed as registered on OSF.
+  claim_ru: Исследование дрожжей (кинетика ферментации) указано как зарегистрированное на OSF.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-hyperbolic-saccharomyces
+    locator: docs/ECOSYSTEM.md:141
+    quote: OSF registered
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: registry link osf.io/Jgt3h (given on Research and IP) returned 200; registration content not checked
+    checked_on: '2026-11-17'
+- id: eco-daat-study-recruitment
+  claim_en: The DAAT Crystal Study (crystal-human interaction, cognitive enhancement) is listed at the recruitment stage.
+  claim_ru: Исследование DAAT Crystal (взаимодействие кристалл-человек, когнитивное усиление) указано на стадии набора участников.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: study-hyperbolic-daat-crystal
+    locator: docs/ECOSYSTEM.md:142
+    quote: Recruitment
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: both repositories (ASRP.art, DAAT Crystal Study) not publicly reachable (404); recruitment is not evidenced
+    checked_on: '2026-11-17'
+- id: eco-plants-fish-prereg
+  claim_en: Hyperbolic Field Plants and Fish Caviar studies are listed as 'OSF preregistration planned (2026-04-22)'.
+  claim_ru: Исследования растений и икры рыбы в гиперболическом поле указаны как «предрегистрация OSF планируется (2026-04-22)».
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:143
+    quote: OSF preregistration planned (2026-04-22)
+    relation: supports
+  - source: self
+    locator: docs/ECOSYSTEM.md:144
+    quote: OSF preregistration planned (2026-04-22)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-04-22'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: planned date is before the check date; no registration or link on the page
+    checked_on: '2026-11-17'
+- id: eco-nda-materials
+  claim_en: The page notes that some materials require an NDA.
+  claim_ru: Страница отмечает, что часть материалов требует NDA.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:148
+    quote: Some materials require NDA.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-stance-stated-not-verified
+  claim_en: The page says its statuses and figures are as of 2026-Q2, stated by the project and not independently re-verified.
+  claim_ru: Страница говорит, что её статусы и цифры относятся к 2026-Q2, заявлены проектом и независимо не перепроверялись.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:11
+    quote: are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-stance-grading
+  claim_en: 'The evidence table grades statements by three words: VERIFIED (confirmed by an automated request or a file in
+    the repository), STATED (project statement with a public link, not re-checked), NOT VERIFIED (no public evidence in the
+    repository); the check date is 17 November 2026.'
+  claim_ru: 'Таблица доказательств оценивает утверждения тремя словами: VERIFIED (подтверждено автозапросом или файлом репозитория),
+    STATED (заявление проекта со ссылкой, не перепроверено), NOT VERIFIED (публичных доказательств в репозитории нет); дата
+    проверки - 17 ноября 2026.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:154
+    quote: VERIFIED** = confirmed by an automated request or by a file in this repository
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-11-17'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: eco-en-ru-divergence
+  claim_en: Three passages (lines 35, 99, 146) are flagged as differing between the English and Russian source texts; the
+    page does not say how they differ, and the repository's check marks this NOT VERIFIED (unresolved).
+  claim_ru: Три фрагмента (строки 35, 99, 146) помечены как расходящиеся между английским и русским текстами; в чём расхождение,
+    страница не говорит, проверка репозитория помечает это NOT VERIFIED (не устранено).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/ECOSYSTEM.md:35
+    quote: The English and Russian versions of this passage differ in the source.
+    relation: supports
+  - source: self
+    locator: docs/ECOSYSTEM.ru.md:35
+    quote: Русская и английская версии этого места в исходнике расходятся.
+    relation: undermines
+  - source: self
+    locator: docs/ECOSYSTEM.md:99
+    quote: The English and Russian versions of this passage differ in the source.
+    relation: supports
+  - source: self
+    locator: docs/ECOSYSTEM.md:146
+    quote: The English and Russian versions of this passage differ in the source.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: the two language versions differ; the differing wording was not resolved
+    checked_on: '2026-11-17'

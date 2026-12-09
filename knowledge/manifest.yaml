@@ -1,0 +1,42 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+type: content-hub
+counts:
+  documents: 9
+  findings: 235
+  sources: 50
+  sources_before_dedup: 52
+  sources_identified: 0
+  core: 66
+  runs: 4
+  record_status_proven: 120
+  record_status_stated: 100
+  record_status_open: 15
+  record_status_refuted: 0
+assembled:
+  at: '2026-12-09'
+  by: agent:2026-12-09:assemble
+  tool: run/assemble.py
+not_extracted: []
+source_aliases:
+  market-findings:
+    ext-art-basel-ubs-2026: ext-art-basel-ubs-2026-market-findings
+    ext-gwi-sleep-segment: ext-gwi-sleep-segment-market-findings
+    ext-nft-volume-trackers: ext-nft-volume-trackers-market-findings
+    src-market-registers: src-market-registers-market-findings
+  market-repo-claims:
+    ext-art-basel-ubs-2026: ext-art-basel-ubs-2026-market-repo
+    ext-gwi-sleep-segment: ext-gwi-sleep-segment-market-repo
+    ext-nft-volume-trackers: ext-nft-volume-trackers-market-repo
+  research-and-ip:
+    kz-2025-1096-1-gfs-application: kz-2025-1096-1-gfs-application-research-and
+    study-hyperbolic-saccharomyces: study-hyperbolic-saccharomyces-research-and
+  track-record:
+    study-hyperbolic-agricultural: study-hyperbolic-agricultural-track-record
+    study-hyperbolic-blood-plasma: study-hyperbolic-blood-plasma-track-record
+    study-hyperbolic-daat-crystal: study-hyperbolic-daat-crystal-track-record
+    study-uap-reverse-engineering: study-uap-reverse-engineering-track-record
+  whitepaper-readme:
+    paper-econ-banchenko-market: paper-econ-banchenko-market-whitepaper-readme
+notes_en: null
+notes_ru: null
