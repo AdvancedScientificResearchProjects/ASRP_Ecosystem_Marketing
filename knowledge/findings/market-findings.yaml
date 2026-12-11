@@ -153,6 +153,7 @@ findings:
     text: Six companies
   check:
     repo_statement_en: TARGET_MARKETS lists these six companies as independent or reorganised targets
+    repo_statement_ru: "TARGET_MARKETS перечисляет эти шесть компаний как независимые или реорганизованные цели"
     external_value: 'owner or status changed: bankruptcy and sale, acquisition 2019, merger, going private, split, Chapter
       11 (R1-G10, R2-G25, R3-P01, R2-P01, R1-P11, R1-P14)'
     result: contradicted
@@ -274,6 +275,7 @@ findings:
     text: 10.1 x
   check:
     repo_statement_en: about $600 B (docs/PATHS_TO_MONEY_PRODUCTS.md, C01)
+    repo_statement_ru: "около $600 млрд (docs/PATHS_TO_MONEY_PRODUCTS.md, C01)"
     external_value: $59.6 billion, 2025 global sales (R8-001)
     result: contradicted
     ratio: 10.1
@@ -332,6 +334,7 @@ findings:
     text: about $5.63 billion
   check:
     repo_statement_en: now ~$10B (C04)
+    repo_statement_ru: "сейчас ~$10 млрд (C04)"
     external_value: about $5.63 billion in 2025 (CryptoSlam, R9-005); $8.83 billion and $13.7 billion for 2024 (R9-004, R9-010)
     result: contradicted
     ratio: 1.78
@@ -395,6 +398,7 @@ findings:
     text: $585 billion
   check:
     repo_statement_en: $400-600B (C02)
+    repo_statement_ru: "$400-600 млрд (C02)"
     external_value: nearest method-publishing figure $120.3 billion (GWI segment, R8-034)
     result: unconfirmed
     ratio: 3.33
@@ -457,6 +461,7 @@ findings:
     text: 69.9 %
   check:
     repo_statement_en: cocoa price rose sharply (VALUATION.md, part of C06)
+    repo_statement_ru: "цена какао резко выросла (VALUATION.md, часть C06)"
     external_value: +21.7 % by Dec 2023, +182 % by Apr 2024, then -69.9 % to Mar 2026 (World Bank; D21, D22, D25)
     result: consistent
     ratio: null
@@ -503,6 +508,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: cocoa rose ~90% after the Banchenko-Market article (C06)
+    repo_statement_ru: "какао выросло на ~90% после статьи Banchenko-Market (C06)"
     external_value: 'World Bank: lower production in Côte d''Ivoire after heavy rains (R4-098); no source links the article
       (R4-G01)'
     result: unconfirmed
@@ -763,6 +769,7 @@ findings:
     text: 89.7 x
   check:
     repo_statement_en: DAAT Crystal $3,500 (C09); chocolate $54 per 80 g (C08); store scenario base (C16)
+    repo_statement_ru: "DAAT Crystal $3 500 (C09); шоколад $54 за 80 г (C08); базовый сценарий магазина (C16)"
     external_value: Oura Ring 5 $399; Sens.ai $1,500; Healy Pro from $4,049; To'ak Signature; Etsy average GMS per active
       seller
     result: unconfirmed
@@ -912,6 +919,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: active DARPA BAA proposal-portal access (docs/RESEARCH_AND_IP.md, graded NOT VERIFIED there)
+    repo_statement_ru: "активный доступ к порталу заявок DARPA BAA (docs/RESEARCH_AND_IP.md, там оценён как NOT VERIFIED)"
     external_value: DSO accepts proposals from US and non-US sources until 2027-08-27 (R29-046); no source for 'already active'
       (R6-G03)
     result: unconfirmed

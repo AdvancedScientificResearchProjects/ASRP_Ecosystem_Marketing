@@ -166,6 +166,7 @@ findings:
     status: VERIFIED
     how_en: all four study URLs and all seven patent-repository URLs returned HTTP 200; scientific results inside were not
       reviewed
+    how_ru: "все четыре URL исследований и все семь URL патентных репозиториев вернули HTTP 200; научные результаты внутри не рецензировались"
     checked_on: '2026-11-17'
   quantity:
   - value: 4
@@ -229,6 +230,7 @@ findings:
     status: STATED
     how_en: '8 rows in the list: 7 journal articles, 1 technical report. The OSF DOI opens and the second DOI redirects to
       the publisher; ResearchGate refuses automated checks'
+    how_ru: "8 строк в списке: 7 журнальных статей, 1 технический отчёт. DOI OSF открывается, второй DOI перенаправляет на издателя; ResearchGate отклоняет автоматические проверки"
     checked_on: '2026-11-17'
   quantity:
     value: 8
@@ -285,6 +287,7 @@ findings:
   repo_check:
     status: STATED
     how_en: repositories VERIFIED public; registry status of each application STATED
+    how_ru: "репозитории VERIFIED публичны; реестровый статус каждой заявки STATED"
     checked_on: '2026-11-17'
   quantity:
   - value: 6
@@ -434,6 +437,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: the DARPA item is access to submit proposals, not a merit-based award
+    how_ru: "пункт DARPA — это доступ к подаче заявок, а не награда по заслугам"
     checked_on: '2026-11-17'
 - id: rd-contacts-not-confirmed
   claim_en: 'The README lists external contacts (talks with Cortical Labs, LinkedIn-level exchanges with individuals at NSWC
@@ -486,6 +490,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: no counterparty has confirmed these publicly; none is a partnership or a contract
+    how_ru: "никто из контрагентов публично этого не подтвердил; ни одно из них не является партнёрством или контрактом"
     checked_on: '2026-11-17'
 - id: rd-graph-counts
   claim_en: The interactive graph has 147 entities and 256 connections, counted from the data file (earlier texts said 245
@@ -532,6 +537,7 @@ findings:
   repo_check:
     status: VERIFIED
     how_en: VERIFIED by counting the data file (147 entities, 256 connections; earlier texts said 245 connections)
+    how_ru: "ПРОВЕРЕНО подсчётом по файлу данных (147 сущностей, 256 связей; ранние тексты говорили о 245 связях)"
     checked_on: '2026-11-17'
   quantity:
   - value: 147
@@ -587,6 +593,7 @@ findings:
   repo_check:
     status: STATED
     how_en: stated as of 2026-Q2, not re-measured
+    how_ru: "заявлено на 2026-Q2, заново не измерялось"
     checked_on: '2026-11-17'
   quantity:
     value: 6014

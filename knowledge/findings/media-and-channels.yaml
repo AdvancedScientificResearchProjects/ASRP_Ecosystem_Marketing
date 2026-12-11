@@ -218,6 +218,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: no evidence on the page; the page's own Gaps note says several per-project channels are not yet launched
+    how_ru: "подтверждений на странице нет; собственная заметка страницы о пробелах говорит, что несколько каналов по проектам ещё не запущены"
     checked_on: '2026-11-17'
 - id: med-gaps-not-launched
   claim_en: The inventory's own Gaps note says it is a public-surface sample, not a complete matrix, and that per-project
@@ -455,6 +456,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: no evidence on the page; no traffic data
+    how_ru: "подтверждений на странице нет; данных о трафике нет"
     checked_on: '2026-11-17'
   quantity:
     value: 15
@@ -511,6 +513,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: no evidence on the page; no captured answers
+    how_ru: "подтверждений на странице нет; записанных ответов нет"
     checked_on: '2026-11-17'
 - id: med-funnel
   claim_en: The funnel to monetisation is listed as asrp.tech and subdomains, ASRPshop (planned), Arcanum12th courses, ASRP.media
@@ -616,6 +619,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: no evidence on the page; no yield data
+    how_ru: "подтверждений на странице нет; данных об урожайности нет"
     checked_on: '2026-11-17'
 - id: med-linkedin-contacts
   claim_en: The page says the Cortical Labs, NSWC IHD and Stanford / Nolan contacts all opened through LinkedIn.
@@ -660,6 +664,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: the contacts are described on OUTREACH.md and not confirmed by the counterparties
+    how_ru: "контакты описаны в OUTREACH.md и не подтверждены контрагентами"
     checked_on: '2026-11-17'
 - id: med-linkedin-pages
   claim_en: ASRP is said to run two LinkedIn company pages plus per-project groups; the LinkedIn company page is listed with
@@ -710,6 +715,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: no LinkedIn company URL is given on the page
+    how_ru: "URL компании в LinkedIn на странице не указан"
     checked_on: '2026-11-17'
   quantity:
     value: 50
@@ -774,6 +780,7 @@ findings:
   repo_check:
     status: STATED
     how_en: channel links in the list; figures are as of 2026-Q2 and were not re-measured
+    how_ru: "ссылки на каналы в списке; цифры на 2026-Q2 и заново не измерялись"
     checked_on: '2026-11-17'
   quantity:
   - value: 6014
@@ -844,6 +851,7 @@ findings:
   repo_check:
     status: STATED
     how_en: youtube.com/@ASRPtech returned 200; figures as of 2026-Q2, not re-measured; start date not checked
+    how_ru: "youtube.com/@ASRPtech вернул 200; цифры на 2026-Q2, заново не измерялись; дата старта не проверялась"
     checked_on: '2026-11-17'
   quantity:
   - value: 447
@@ -904,6 +912,7 @@ findings:
   repo_check:
     status: STATED
     how_en: youtube.com/@ASRPmedia returned 200; figure as of 2026-Q2, not re-measured
+    how_ru: "youtube.com/@ASRPmedia вернул 200; цифра на 2026-Q2, заново не измерялась"
     checked_on: '2026-11-17'
   quantity:
     value: 18
@@ -956,6 +965,7 @@ findings:
   repo_check:
     status: VERIFIED
     how_en: all 16 channel URLs returned 200 on 2026-11-17; ResearchGate returned 403 (bot blocking)
+    how_ru: "все 16 URL каналов вернули 200 на 2026-11-17; ResearchGate вернул 403 (блокировка ботов)"
     checked_on: '2026-11-17'
 - id: med-researchgate-lab
   claim_en: ASRP's ResearchGate institutional lab page exists (the lab URL returned 403 to the automated request, so it was
@@ -1001,6 +1011,7 @@ findings:
   repo_check:
     status: STATED
     how_en: link on the page; returned 403 to the automated request (bot blocking), not checked
+    how_ru: "ссылка на странице; вернула 403 на автоматический запрос (блокировка ботов), не проверялась"
     checked_on: '2026-11-17'
 - id: med-press-seven
   claim_en: Seven topics are listed as 'featured in external media', with the full list said to be on asrp.tech/ru/about under
@@ -1047,6 +1058,7 @@ findings:
   repo_check:
     status: STATED
     how_en: link to asrp.tech/ru/about returned 200; the page names no outlet, author or date for any item
+    how_ru: "ссылка на asrp.tech/ru/about вернула 200; страница не называет издания, автора или даты ни для одного пункта"
     checked_on: '2026-11-17'
   quantity:
     value: 7
@@ -1104,6 +1116,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: no outlet named; EN/RU divergence in the source
+    how_ru: "издание не названо; расхождение EN/RU в источнике"
     checked_on: '2026-11-17'
 - id: med-stance-stated
   claim_en: The page says its statuses and figures are as of 2026-Q2, stated by the project and not independently re-verified.

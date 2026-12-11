@@ -41,6 +41,7 @@ documents:
   notes_en: '7 finding(s) removed under the sensitive rule (company revenue, funding or valuation model figures); 29 remain,
     of which 2 failed and are set open. ''passed'' counts remaining findings that passed. Claim-check sides opened: registers,
     derived rows, gap rows and code reports; numbers consistent. Core promoted from the document''s rests_on only.'
+  notes_ru: "7 выводов удалено по правилу чувствительности (выручка компании, финансирование или цифры модели оценки); остаётся 29, из них 2 не прошли проверку и переведены в open. «passed» считает оставшиеся выводы, прошедшие проверку. Стороны проверки утверждений открыты: реестры, производные строки, строки пробелов и отчёты по коду; числа согласованы. В core повышены только выводы из rests_on документа."
 - path: docs/market/FINDINGS.md
   findings_checked: 25
   passed: 24
@@ -51,6 +52,7 @@ documents:
   notes_en: '0 finding(s) removed under the sensitive rule (company revenue, funding or valuation model figures); 25 remain,
     of which 1 failed and are set open. ''passed'' counts remaining findings that passed. Claim-check sides opened: registers,
     derived rows, gap rows and code reports; numbers consistent. Core promoted from the document''s rests_on only.'
+  notes_ru: "0 выводов удалено по правилу чувствительности (выручка компании, финансирование или цифры модели оценки); остаётся 25, из них 1 не прошёл проверку и переведён в open. «passed» считает оставшиеся выводы, прошедшие проверку. Стороны проверки утверждений открыты: реестры, производные строки, строки пробелов и отчёты по коду; числа согласованы. В core повышены только выводы из rests_on документа."
 - path: docs/market/data/MARKET_REPO_CLAIMS.csv
   findings_checked: 19
   passed: 12
@@ -60,6 +62,7 @@ documents:
   notes_en: '7 finding(s) removed under the sensitive rule (company revenue, funding or valuation model figures); 12 remain,
     of which 0 failed and are set open. ''passed'' counts remaining findings that passed. Claim-check sides opened: registers,
     derived rows, gap rows and code reports; numbers consistent. Core promoted from the document''s rests_on only.'
+  notes_ru: "7 выводов удалено по правилу чувствительности (выручка компании, финансирование или цифры модели оценки); остаётся 12, из них 0 не прошли проверку и переведены в open. «passed» считает оставшиеся выводы, прошедшие проверку. Стороны проверки утверждений открыты: реестры, производные строки, строки пробелов и отчёты по коду; числа согласованы. В core повышены только выводы из rests_on документа."
 - path: docs/TRACK_RECORD.md
   findings_checked: 23
   passed: 19
@@ -73,4 +76,5 @@ documents:
   notes_en: '0 finding(s) removed under the sensitive rule (company revenue, funding or valuation model figures); 23 remain,
     of which 4 failed and are set open. ''passed'' counts remaining findings that passed. Claim-check sides opened: registers,
     derived rows, gap rows and code reports; numbers consistent. Core promoted from the document''s rests_on only.'
+  notes_ru: "0 выводов удалено по правилу чувствительности (выручка компании, финансирование или цифры модели оценки); остаётся 23, из них 4 не прошли проверку и переведены в open. «passed» считает оставшиеся выводы, прошедшие проверку. Стороны проверки утверждений открыты: реестры, производные строки, строки пробелов и отчёты по коду; числа согласованы. В core повышены только выводы из rests_on документа."
 notes: Strict default-reject semantic verifier; not the writer of the records.

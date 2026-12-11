@@ -155,6 +155,7 @@ findings:
     text: 8.77 x
   check:
     repo_statement_en: DAAT Crystal $3,500 (C09)
+    repo_statement_ru: "DAAT Crystal $3 500 (C09)"
     external_value: Oura Ring 5 $399 (R5-032)
     result: not_comparable
     ratio: 8.77
@@ -206,6 +207,7 @@ findings:
     text: ~$40 M / year
   check:
     repo_statement_en: ~$40 M / year on single technology lines (C17)
+    repo_statement_ru: "~$40 млн в год по отдельным технологическим линиям (C17)"
     external_value: AAWSAP $10 M (FY08) + $12 M (FY10) (R6-005, R6-006)
     result: unconfirmed
     ratio: 1.82
@@ -257,6 +259,7 @@ findings:
     text: 10.1 x
   check:
     repo_statement_en: $600 B (C01)
+    repo_statement_ru: "$600 млрд (C01)"
     external_value: $59.6 billion, 2025 (R8-001)
     result: contradicted
     ratio: 10.1
@@ -310,6 +313,7 @@ findings:
     text: '120.3'
   check:
     repo_statement_en: $400-600B (C02)
+    repo_statement_ru: "$400-600 млрд (C02)"
     external_value: $120.3 billion GWI segment (R8-034)
     result: unconfirmed
     ratio: 3.33
@@ -355,6 +359,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: now ~$10B (C04)
+    repo_statement_ru: "сейчас ~$10 млрд (C04)"
     external_value: $5.63 billion, 2025 (R9-005)
     result: contradicted
     ratio: 1.78
@@ -406,6 +411,7 @@ findings:
     text: ~$10M/2yr
   check:
     repo_statement_en: AAWSAP ~$10M over two years (docs/VALUATION.md)
+    repo_statement_ru: "AAWSAP ~$10 млн за два года (docs/VALUATION.md)"
     external_value: $22 million in two appropriations (AARO, R17-023)
     result: contradicted
     ratio: 2.2
@@ -707,6 +713,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: Promyc 'rebranded after 2024 reorganisation' (TARGET_MARKETS)
+    repo_statement_ru: "Promyc «ребрендинг после реорганизации 2024 года» (TARGET_MARKETS)"
     external_value: bankruptcy in 2024, acquired by Naplasol (SECONDARY, vegconomist)
     result: contradicted
     ratio: null
@@ -750,6 +757,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: AlgaTech listed as independent target (TARGET_MARKETS)
+    repo_statement_ru: "AlgaTech указана как независимая цель (TARGET_MARKETS)"
     external_value: owned by Solabia since 2019 (Globes)
     result: contradicted
     ratio: null
@@ -795,6 +803,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: Chr. Hansen listed as a target (TARGET_MARKETS)
+    repo_statement_ru: "Chr. Hansen указана как цель (TARGET_MARKETS)"
     external_value: merged into Novonesis 2024-01-29 (Novonesis)
     result: contradicted
     ratio: null
@@ -840,6 +849,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: Cyanotech as an operating listed target (TARGET_MARKETS)
+    repo_statement_ru: "Cyanotech как действующая листинговая цель (TARGET_MARKETS)"
     external_value: going private; Form 15 filed 2026-02-13 (SEC)
     result: not_comparable
     ratio: null
@@ -883,6 +893,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: Corteva as a single target (TARGET_MARKETS)
+    repo_statement_ru: "Corteva как единичная цель (TARGET_MARKETS)"
     external_value: split announced 2025-10-01 (SEC filing)
     result: not_comparable
     ratio: null
@@ -926,6 +937,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: AeroFarms as an operating target (TARGET_MARKETS)
+    repo_statement_ru: "AeroFarms как действующая цель (TARGET_MARKETS)"
     external_value: Chapter 11 in 2023 (SECONDARY, AgFunderNews)
     result: not_comparable
     ratio: null
@@ -971,6 +983,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: Cortical Labs "active negotiations"
+    repo_statement_ru: "Cortical Labs «активные переговоры»"
     external_value: nothing found
     result: unconfirmed
     ratio: null
@@ -1016,6 +1029,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: UPSIDE Foods 'FDA-cleared'
+    repo_statement_ru: "UPSIDE Foods «одобрено FDA»"
     external_value: FDA pre-market consultation completed (FDA)
     result: unconfirmed
     ratio: null
@@ -1061,6 +1075,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: DARPA BAA proposal-portal access "already active"
+    repo_statement_ru: "Доступ к порталу заявок DARPA BAA «уже активен»"
     external_value: no evidence of access for ASRP
     result: unconfirmed
     ratio: null
@@ -1107,6 +1122,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: existence of UAP reverse-engineering programs
+    repo_statement_ru: "существование программ реверс-инжиниринга НЛО"
     external_value: AARO statement via press (SECONDARY)
     result: contradicted
     ratio: null
@@ -1155,6 +1171,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: TDI test 5/18 subjects dreamed the product
+    repo_statement_ru: "Тест TDI: 5/18 участников видели продукт во сне"
     external_value: 'Molson Coors pre-test: 18 people, five reported dreaming about the product (SECONDARY)'
     result: contradicted
     ratio: null
@@ -1200,6 +1217,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: ASRP stated price streams
+    repo_statement_ru: "заявленные ASRP потоки цен"
     external_value: no ASRP source quoted
     result: unconfirmed
     ratio: null
@@ -1245,6 +1263,7 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: paid forecasting service and school market positioning
+    repo_statement_ru: "платный сервис прогнозов и позиционирование на рынке школ"
     external_value: no matching statement found
     result: unconfirmed
     ratio: null

@@ -80,6 +80,23 @@ sources:
   asrp_ref: null
   notes_en: register rows R6-005, R6-006, R17-023
   notes_ru: строки реестра R6-005, R6-006, R17-023
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Government/agency record cited only by register rows (R6-005, R6-006, R17-023); not identified to a
+      specific document, not opened. Independent of ASRP. Retraction status not recorded. Nothing is known beyond
+      the register rows' mention.
+    notes_ru: Государственная/ведомственная запись, цитируется только строками реестра (R6-005, R6-006, R17-023);
+      конкретный документ не опознан, не открывался. Независима от ASRP. Статус отзыва не записан. Сверх упоминания
+      в строках реестра ничего не известно.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: ext-art-basel-ubs-2026
   kind: report
   title: Art Basel & UBS Art Market Report 2026
@@ -105,6 +122,21 @@ sources:
   asrp_ref: null
   notes_en: register row R8-001
   notes_ru: строка реестра R8-001
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Industry report (Art Basel and UBS market report) cited by register row R8-001; not opened here, so
+      the figure itself was not checked against the report text. Independent of ASRP. Retraction status not recorded.
+    notes_ru: Отраслевой отчёт (рыночный отчёт Art Basel и UBS), цитируется строкой реестра R8-001; здесь не открывался,
+      поэтому сама цифра не сверялась с текстом отчёта. Независим от ASRP. Статус отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: ext-art-basel-ubs-2026-market-findings
   kind: report
   title: Art Basel & UBS Art Market Report 2026 (Arts Economics)
@@ -130,6 +162,21 @@ sources:
   asrp_ref: null
   notes_en: register row R8-001; not opened here
   notes_ru: строка реестра R8-001; здесь не открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Industry report (Art Basel and UBS market report) cited by register row R8-001; not opened here, so
+      the figure itself was not checked against the report text. Independent of ASRP. Retraction status not recorded.
+    notes_ru: Отраслевой отчёт (рыночный отчёт Art Basel и UBS), цитируется строкой реестра R8-001; здесь не открывался,
+      поэтому сама цифра не сверялась с текстом отчёта. Независим от ASRP. Статус отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: ext-art-basel-ubs-2026-market-repo
   kind: report
   title: Art Basel & UBS Art Market Report 2026 (Arts Economics), global sales 2025
@@ -156,6 +203,21 @@ sources:
   asrp_ref: null
   notes_en: named in the CSV row refs (R8-001) and FINDINGS.md finding 4; identified from the register, not opened here
   notes_ru: названа в ссылках строки CSV (R8-001) и в находке 4 FINDINGS.md; опознана по реестру, здесь не открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Industry report (Art Basel and UBS market report) cited by register row R8-001; not opened here, so
+      the figure itself was not checked against the report text. Independent of ASRP. Retraction status not recorded.
+    notes_ru: Отраслевой отчёт (рыночный отчёт Art Basel и UBS), цитируется строкой реестра R8-001; здесь не открывался,
+      поэтому сама цифра не сверялась с текстом отчёта. Независим от ASRP. Статус отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: ext-company-filings
   kind: web
   title: Company filings and press on TARGET_MARKETS companies
@@ -206,6 +268,21 @@ sources:
   asrp_ref: null
   notes_en: register row R29-046; not opened here
   notes_ru: строка реестра R29-046; здесь не открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Agency web page (DARPA Defense Sciences Office proposal eligibility) cited by register row R29-046;
+      not opened here. Independent of ASRP. Retraction status not applicable to a web page; not recorded.
+    notes_ru: Веб-страница ведомства (условия подачи заявок в Управление оборонных наук DARPA), цитируется строкой
+      реестра R29-046; здесь не открывалась. Независима от ASRP. Статус отзыва для веб-страницы неприменим; не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: ext-etsy-filing
   kind: report
   title: 'Etsy annual report: gross merchandise sales and active sellers'
@@ -256,6 +333,21 @@ sources:
   asrp_ref: null
   notes_en: register row R8-034
   notes_ru: строка реестра R8-034
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Industry report (Global Wellness Institute Monitor 2026) cited by register row R8-034; not opened here.
+      Independent of ASRP. Retraction status not recorded.
+    notes_ru: Отраслевой отчёт (Global Wellness Institute Monitor 2026), цитируется строкой реестра R8-034; здесь
+      не открывался. Независим от ASRP. Статус отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: ext-gwi-sleep-segment-market-findings
   kind: report
   title: Global Wellness Institute Monitor 2026, sleep segment
@@ -281,6 +373,21 @@ sources:
   asrp_ref: null
   notes_en: register row R8-034; not opened here
   notes_ru: строка реестра R8-034; здесь не открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Industry report (Global Wellness Institute Monitor 2026) cited by register row R8-034; not opened here.
+      Independent of ASRP. Retraction status not recorded.
+    notes_ru: Отраслевой отчёт (Global Wellness Institute Monitor 2026), цитируется строкой реестра R8-034; здесь
+      не открывался. Независим от ASRP. Статус отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: ext-gwi-sleep-segment-market-repo
   kind: report
   title: Global Wellness Institute, Global Wellness Economy Monitor 2026, 'senses, spaces, and sleep' segment
@@ -306,6 +413,21 @@ sources:
   asrp_ref: null
   notes_en: register row R8-034; not opened here
   notes_ru: строка реестра R8-034; здесь не открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Industry report (Global Wellness Institute Monitor 2026) cited by register row R8-034; not opened here.
+      Independent of ASRP. Retraction status not recorded.
+    notes_ru: Отраслевой отчёт (Global Wellness Institute Monitor 2026), цитируется строкой реестра R8-034; здесь
+      не открывался. Независим от ASRP. Статус отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: ext-kajabi-median
   kind: web
   title: Kajabi expert lifetime-earnings statistic
@@ -407,6 +529,23 @@ sources:
   asrp_ref: null
   notes_en: register rows R9-004, R9-005, R9-010
   notes_ru: строки реестра R9-004, R9-005, R9-010
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Third-party data series (CryptoSlam and DappRadar NFT volumes) cited by register rows R9-004, R9-005,
+      R9-010; series not opened here, methodology unknown. Independent of ASRP. Retraction status not applicable;
+      not recorded.
+    notes_ru: Сторонние ряды данных (объёмы NFT по CryptoSlam и DappRadar), цитируются строками реестра R9-004, R9-005,
+      R9-010; ряды здесь не открывались, методология неизвестна. Независимы от ASRP. Статус отзыва неприменим; не
+      записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: ext-nft-volume-trackers-market-findings
   kind: dataset
   title: CryptoSlam and DappRadar NFT volume series
@@ -432,6 +571,23 @@ sources:
   asrp_ref: null
   notes_en: register rows R9-004, R9-005, R9-010; press-relayed
   notes_ru: строки реестра R9-004, R9-005, R9-010; пересказано прессой
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Third-party data series (CryptoSlam and DappRadar NFT volumes) cited by register rows R9-004, R9-005,
+      R9-010; series not opened here, methodology unknown. Independent of ASRP. Retraction status not applicable;
+      not recorded.
+    notes_ru: Сторонние ряды данных (объёмы NFT по CryptoSlam и DappRadar), цитируются строками реестра R9-004, R9-005,
+      R9-010; ряды здесь не открывались, методология неизвестна. Независимы от ASRP. Статус отзыва неприменим; не
+      записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: ext-nft-volume-trackers-market-repo
   kind: dataset
   title: CryptoSlam and DappRadar NFT volume series (rows R9-001...R9-010)
@@ -457,6 +613,23 @@ sources:
   asrp_ref: null
   notes_en: register rows R9-005, R9-006; press-relayed, not opened here
   notes_ru: строки реестра R9-005, R9-006; пересказано прессой, здесь не открывалось
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Third-party data series (CryptoSlam and DappRadar NFT volumes) cited by register rows R9-004, R9-005,
+      R9-010; series not opened here, methodology unknown. Independent of ASRP. Retraction status not applicable;
+      not recorded.
+    notes_ru: Сторонние ряды данных (объёмы NFT по CryptoSlam и DappRadar), цитируются строками реестра R9-004, R9-005,
+      R9-010; ряды здесь не открывались, методология неизвестна. Независимы от ASRP. Статус отзыва неприменим; не
+      записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: ext-pepe-2020-lucid-scopus
   kind: article
   title: 'Pepe 2020, International Journal of Dream Research 13(2): bibliometric analysis of lucid-dreaming research'
@@ -482,6 +655,23 @@ sources:
   asrp_ref: null
   notes_en: register row R8-049; not opened here
   notes_ru: строка реестра R8-049; здесь не открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Journal article as named (Pepe 2020, International Journal of Dream Research 13(2), bibliometric
+      analysis); not identified by DOI here and not opened (register row R8-049). Independent of ASRP. Retraction
+      status not recorded; peer-review status unknown.
+    notes_ru: Статья в журнале, как названо (Pepe 2020, International Journal of Dream Research 13(2), библиометрический
+      анализ); здесь не опознана по DOI и не открывалась (строка реестра R8-049). Независима от ASRP. Статус отзыва
+      не записан; статус рецензирования неизвестен.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: ext-wearable-list-prices
   kind: web
   title: 'Vendor list prices: Oura Ring 5, Sens.ai, Healy Pro'
@@ -532,6 +722,21 @@ sources:
   asrp_ref: null
   notes_en: register rows D21, D22, D25, R4-098; not opened here
   notes_ru: строки реестра D21, D22, D25, R4-098; здесь не открывались
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Third-party data and commentary (World Bank commodity price data, cocoa) cited by register rows D21,
+      D22, D25, R4-098; not opened here. Independent of ASRP. Retraction status not applicable; not recorded.
+    notes_ru: Сторонние данные и комментарии (данные Всемирного банка по ценам сырья, какао), цитируются строками
+      реестра D21, D22, D25, R4-098; здесь не открывались. Независимы от ASRP. Статус отзыва неприменим; не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: kz-2025-0592-1-art-application
   kind: patent-application
   title: Kazpatent application KZ 2025/0592.1 with PCT 412362 (ASRP.art)
@@ -638,6 +843,23 @@ sources:
     is documented in the GFS patent. Application, not a granted patent.
   notes_ru: Номер заявки, как он напечатан на странице Research and IP; страница ECOSYSTEM.md говорит, что механизм рейтинга
     Капусты описан в патенте GFS. Заявка, не выданный патент.
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Patent application (Kazpatent KZ 2025/1096.1, GFS), number as printed on the Research and IP page; the
+      application text was not read and no register record was checked. Applicant-side (author-affiliated), not independent
+      of ASRP. An application, not a granted patent.
+    notes_ru: Патентная заявка (Казпатент KZ 2025/1096.1, GFS), номер как напечатан на странице Research and IP; текст
+      заявки не читался, запись реестра не проверялась. Сторона заявителя (аффилирована с автором), не независима
+      от ASRP. Заявка, не выданный патент.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: kz-2025-1096-1-gfs-application-research-and
   kind: patent-application
   title: Kazpatent application KZ 2025/1096.1 (GFS - Global Forecasting System)
@@ -664,6 +886,23 @@ sources:
   asrp_ref: null
   notes_en: Application, not a granted patent; the applicants are individuals and are not named in the table row.
   notes_ru: Заявка, не выданный патент; заявители - физические лица и в строке таблицы не названы.
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Patent application (Kazpatent KZ 2025/1096.1, GFS), number as printed on the Research and IP page; the
+      application text was not read and no register record was checked. Applicant-side (author-affiliated), not independent
+      of ASRP. An application, not a granted patent.
+    notes_ru: Патентная заявка (Казпатент KZ 2025/1096.1, GFS), номер как напечатан на странице Research and IP; текст
+      заявки не читался, запись реестра не проверялась. Сторона заявителя (аффилирована с автором), не независима
+      от ASRP. Заявка, не выданный патент.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: kz-2025-1097-1-biophotonic-application
   kind: patent-application
   title: Kazpatent application KZ 2025/1097.1 (Biophotonic Neurodiagnostic System)
@@ -837,6 +1076,25 @@ sources:
     not opened
   notes_ru: название совпадает с записью Moscow Economic Journal (2023-08-21) в Crossref с иным списком авторов и годом; не
     открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'The author''s own article (Banchenko-Market, funding for fundamental research on blockchain), listed
+      on the whitepaper page. Not reliably identified: the title matches a Moscow Economic Journal record in Crossref
+      with a different author list and year, so the match is not accepted. Not opened. ASRP-affiliated, not independent.
+      Peer-review and retraction status not recorded.'
+    notes_ru: 'Собственная статья автора (Banchenko-Market, финансирование фундаментальных исследований на блокчейне),
+      указана на странице whitepaper. Надёжно не опознана: название совпадает с записью Moscow Economic Journal в
+      Crossref с иным списком авторов и годом, поэтому совпадение не принято. Не открывалась. Аффилирована с ASRP,
+      не независима. Статус рецензирования и отзыва не записан.'
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: paper-forecasting-banchenko-technology
   kind: article
   title: Forecasting Social, Geopolitical and Economic Events Using the Banchenko-Technology
@@ -902,6 +1160,25 @@ sources:
   notes_ru: опознана по названию через Crossref (JIBF, 2025-01-23, DOI 10.33140/JIBF.03.01.03; b4-scholarly 2026-12-09); страница
     печатает вместо него DOI OSF; полный текст здесь не открывался
   authors: []
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: The author's own article (GMS and GFS, Banchenko-Market), identified by title through Crossref as Journal
+      of Investment Banking and Finance, 2025, DOI 10.33140/JIBF.03.01.03; the page prints an OSF DOI instead, so
+      the two forms are kept apart. Identified but full text not opened here. ASRP-affiliated, not independent. Peer-review
+      status and retraction status not recorded.
+    notes_ru: Собственная статья автора (GMS и GFS, Banchenko-Market), опознана по названию через Crossref как Journal
+      of Investment Banking and Finance, 2025, DOI 10.33140/JIBF.03.01.03; страница печатает вместо него DOI OSF,
+      поэтому две формы не смешиваются. Опознана, но полный текст здесь не открывался. Аффилирована с ASRP, не независима.
+      Статус рецензирования и отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: paper-grivtsova-stress
   kind: article
   title: The methodology for diagnosing and managing stress developed by Grivtsova ... Global Forecasting System
@@ -1009,6 +1286,23 @@ sources:
   asrp_ref: null
   notes_en: register ids cited in each entry; rows not re-opened here
   notes_ru: идентификаторы строк реестров указаны в каждой записи; строки здесь не открывались
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'The repository''s own market registers (docs/market/data/*.csv), rows cited as [R..], [D..], [S..],
+      [C..]. Not an outside source: an ASRP working dataset, not independent of ASRP; rows were not re-opened here,
+      so each figure is only as good as the outside source behind its row.'
+    notes_ru: 'Собственные рыночные реестры репозитория (docs/market/data/*.csv), строки цитируются как [R..], [D..],
+      [S..], [C..]. Не внешний источник: рабочий набор данных ASRP, не независим от ASRP; строки здесь не открывались
+      повторно, поэтому каждая цифра надёжна настолько, насколько внешний источник её строки.'
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: src-market-registers-market-findings
   kind: dataset
   title: The repository's market registers (docs/market/data/*.csv), rows cited as [R..], [D..], [S..], [C..]
@@ -1034,6 +1328,23 @@ sources:
   asrp_ref: null
   notes_en: Generated registers of sourced figures; the quote of each underlying source stands in the register row.
   notes_ru: Сгенерированные реестры источниковых цифр; цитата каждого исходного источника стоит в строке реестра.
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'The repository''s own market registers (docs/market/data/*.csv), rows cited as [R..], [D..], [S..],
+      [C..]. Not an outside source: an ASRP working dataset, not independent of ASRP; rows were not re-opened here,
+      so each figure is only as good as the outside source behind its row.'
+    notes_ru: 'Собственные рыночные реестры репозитория (docs/market/data/*.csv), строки цитируются как [R..], [D..],
+      [S..], [C..]. Не внешний источник: рабочий набор данных ASRP, не независим от ASRP; строки здесь не открывались
+      повторно, поэтому каждая цифра надёжна настолько, насколько внешний источник её строки.'
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
 - id: study-hyperbolic-agricultural
   kind: asrp-study
   title: Hyperbolic Field Agricultural Study (repository)

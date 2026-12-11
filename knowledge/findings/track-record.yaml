@@ -92,6 +92,7 @@ findings:
     status: NOT VERIFIED
     how_en: none on this page; GitHub does not expose reader IP addresses to repository owners, so the claim cannot be checked
       by a reader
+    how_ru: "на этой странице нет; GitHub не показывает владельцам репозиториев IP-адреса читателей, поэтому читатель не может проверить это утверждение"
     checked_on: '2026-11-17'
 - id: tr-doe-ibm-history
   claim_en: The same DoE / Los Alamos track is said to be the one that historically commissioned IBM-supercomputer simulations
@@ -135,6 +136,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: none on this page; no source cited
+    how_ru: "на этой странице нет; источник не указан"
     checked_on: '2026-11-17'
 - id: tr-uap-repo-published
   claim_en: The UAP_Reverse_Engineering_Study repository is published; its GitHub URL returned 200 on 2026-11-17.
@@ -178,6 +180,7 @@ findings:
   repo_check:
     status: VERIFIED
     how_en: GitHub URL returned 200 on 2026-11-17
+    how_ru: "URL GitHub вернул 200 на 2026-11-17"
     checked_on: '2026-11-17'
 - id: tr-plasma-reproduced
   claim_en: A person named on the page is said to have reproduced the hyperbolic-field protocol on blood plasma, with raw
@@ -226,6 +229,7 @@ findings:
     status: STATED
     how_en: Hyperbolic_Field_BloodPlasma_Study returned 200 on 2026-11-17, so the repository exists; the reproduction itself
       is the project's statement
+    how_ru: "Hyperbolic_Field_BloodPlasma_Study вернул 200 на 2026-11-17, значит репозиторий существует; сама воспроизводимость — утверждение проекта"
     checked_on: '2026-11-17'
 - id: tr-cortical-labs-negotiations
   claim_en: Cortical Labs is said to have engaged after ASRP posted the plasma study on LinkedIn, with negotiations ongoing
@@ -271,6 +275,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: none on this page; no post URL, message or statement from Cortical Labs
+    how_ru: "на этой странице нет; нет URL поста, сообщения или заявления Cortical Labs"
     checked_on: '2026-11-17'
 - id: tr-cortical-no-response-first
   claim_en: The repository was first sent to Cortical Labs, an Australian biocomputing company, and drew no response at first.
@@ -368,6 +373,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: none on this page; no dated forecast, no event named, gfs-model repository returned 404
+    how_ru: "на этой странице нет; ни датированного прогноза, ни названного события, репозиторий gfs-model вернул 404"
     checked_on: '2026-11-17'
 - id: tr-agri-day4
   claim_en: The agricultural Day-4 signal is described as a double-blind activation in which irradiated seeds show increased
@@ -413,6 +419,7 @@ findings:
   repo_check:
     status: STATED
     how_en: Hyperbolic_Field_Agricultural_Study returned 200; data and blinding not re-checked
+    how_ru: "Hyperbolic_Field_Agricultural_Study вернул 200; данные и ослепление заново не проверялись"
     checked_on: '2026-11-17'
 - id: tr-soybean-estimate
   claim_en: 'A projected scale is given as an estimate: +10% soybean yield would feed about 100 k additional people per 1
@@ -455,6 +462,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: none on this page; an estimate with no stated inputs
+    how_ru: "на этой странице нет; оценка без указанных исходных данных"
     checked_on: '2026-11-17'
   quantity:
   - value: 10
@@ -514,6 +522,7 @@ findings:
   repo_check:
     status: STATED
     how_en: UAP study repository public (200); archive contents not re-checked
+    how_ru: "Репозиторий исследования НЛО публичный (200); содержимое архива заново не проверялось"
     checked_on: '2026-11-17'
 - id: tr-lazar-lineage
   claim_en: 'The page asserts a research lineage: a named figure worked directly on intact UAP craft in U.S. government programmes,
@@ -561,6 +570,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: none on this page; no source for Lazar's work or Chernobrov's measurements
+    how_ru: "на этой странице нет; нет источника для работы Лазаря или измерений Черноброва"
     checked_on: '2026-11-17'
 - id: tr-theta-hackathon
   claim_en: GFS is said to have been presented at the Theta Network Hackathon in Berlin on 11 Sep 2025.
@@ -602,6 +612,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: none on this page; no programme, photo or link
+    how_ru: "на этой странице нет; нет программы, фото или ссылки"
     checked_on: '2026-11-17'
 - id: tr-astanahub-not-passed
   claim_en: GFS was submitted to the Industry 4.0 Pitch Battle at AstanaHub (Digital Bridge 2025) and did not pass the selection
@@ -645,6 +656,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: none on this page; the project page is not linked
+    how_ru: "на этой странице нет; страница проекта не приведена"
     checked_on: '2026-11-17'
 - id: tr-daat-bank-pilot
   claim_en: Crystals are said to have been acquired by the executive cohort of an undisclosed financial institution in a testing
@@ -687,6 +699,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: none on this page
+    how_ru: "на этой странице нет"
     checked_on: '2026-11-17'
 - id: tr-daat-forbes-wearers
   claim_en: Wearers are said to include persons from the Forbes list, announced by the founder in a Telegram channel post
@@ -730,6 +743,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: no link to the post on this page
+    how_ru: "ссылки на пост на этой странице нет"
     checked_on: '2026-11-17'
   quantity:
   - value: 288
@@ -824,6 +838,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: none on this page; no commission record
+    how_ru: "на этой странице нет; записи о комиссии нет"
     checked_on: '2026-11-17'
 - id: tr-nci-contact
   claim_en: On 22 Aug 2025 the CEO is said to have formally contacted NIH/NCI through the official SBIR portal under a named
@@ -875,6 +890,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: the notice ID appears only in project files, not in a public source; no screenshot or letter in this repository
+    how_ru: "идентификатор уведомления встречается только в файлах проекта, не в публичном источнике; в этом репозитории нет ни скриншота, ни письма"
     checked_on: '2026-11-17'
 - id: tr-nci-registration
   claim_en: Registration in the eCPS submission system is said to have been completed on 2 Oct 2025, the day after the federal
@@ -921,6 +937,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: the notice ID appears only in project files, not in a public source; no screenshot or letter in this repository
+    how_ru: "идентификатор уведомления встречается только в файлах проекта, не в публичном источнике; в этом репозитории нет ни скриншота, ни письма"
     checked_on: '2026-11-17'
 - id: tr-nci-cancelled-systemic
   claim_en: NCI is said to have cancelled the solicitation system-wide in October 2025 after the federal SBIR/STTR authorization
@@ -965,6 +982,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: none on this page; no link to the NCI notice or a public report
+    how_ru: "на этой странице нет; нет ссылки на уведомление NCI или публичный отчёт"
     checked_on: '2026-11-17'
 - id: tr-nci-relevance
   claim_en: The page presents the application as a documented example of ASRP operating inside formal U.S. federal research-procurement

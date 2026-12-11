@@ -49,6 +49,7 @@ findings:
   repo_check:
     status: NOT VERIFIED (per the page's own evidence table)
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
     checked_on: '2026-12-08'
   quantity:
   - value: 600
@@ -58,6 +59,7 @@ findings:
     text: ≈ $600 B / year
   check:
     repo_statement_en: Global art market turnover ≈ $600 B / year
+    repo_statement_ru: "Оборот мирового рынка искусства ≈ $600 млрд / год"
     external_value: $59.6 billion, global art and antiques sales 2025 (Art Basel & UBS, R8-001)
     result: contradicted
     ratio: 10.1
@@ -110,6 +112,7 @@ findings:
   repo_check:
     status: presented as sourced
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
     checked_on: '2026-12-08'
   quantity:
   - value: 400
@@ -124,6 +127,7 @@ findings:
     text: $400–600B
   check:
     repo_statement_en: 'Global sleep economy: $400–600B (pillows, bedding, devices, pharma, food, services)'
+    repo_statement_ru: "Мировая экономика сна: $400–600 млрд (подушки, постельное бельё, устройства, фарма, еда, услуги)"
     external_value: no primary source; nearest $120.3 billion (GWI segment, R8-034)
     result: unconfirmed
     ratio: 3.33
@@ -173,6 +177,7 @@ findings:
   repo_check:
     status: presented as sourced
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
     checked_on: '2026-12-08'
   quantity:
   - value: 25
@@ -182,6 +187,7 @@ findings:
     text: peaked at $25B (2021)
   check:
     repo_statement_en: 'NFT market: peaked at $25B (2021), now ~$10B'
+    repo_statement_ru: "Рынок NFT: пик $25 млрд (2021), сейчас ~$10 млрд"
     external_value: $25.1 billion, DappRadar organic trading volume 2021 (R9-006)
     result: consistent
     ratio: null
@@ -233,6 +239,7 @@ findings:
   repo_check:
     status: presented as sourced
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
     checked_on: '2026-12-08'
   quantity:
   - value: 10
@@ -242,6 +249,7 @@ findings:
     text: now ~$10B
   check:
     repo_statement_en: 'NFT market: peaked at $25B (2021), now ~$10B'
+    repo_statement_ru: "Рынок NFT: пик $25 млрд (2021), сейчас ~$10 млрд"
     external_value: about $5.63 billion, 2025 sales volume (CryptoSlam, R9-005)
     result: contradicted
     ratio: 1.78
@@ -291,6 +299,7 @@ findings:
   repo_check:
     status: presented as sourced
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
     checked_on: '2026-12-08'
   quantity:
   - value: 5.6
@@ -300,6 +309,7 @@ findings:
     text: grows 5.6%/yr
   check:
     repo_statement_en: Lucid-dreaming research interest grows 5.6%/yr (Pepe, University of Leuven, cited in the 2023 paper)
+    repo_statement_ru: "Интерес к исследованиям осознанных сновидений растёт на 5,6% в год (Pepe, Лёвенский университет, цитируется в статье 2023 года)"
     external_value: 5.60 % per year, Scopus lucid-dreaming documents 1966-2019 (Pepe 2020, R8-049)
     result: consistent
     ratio: null
@@ -352,6 +362,7 @@ findings:
   repo_check:
     status: presented as sourced
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
     checked_on: '2026-12-08'
   quantity:
   - value: 90
@@ -361,6 +372,7 @@ findings:
     text: rose ~90%
   check:
     repo_statement_en: Cocoa stock rose ~90% after the Banchenko-Market article (cocoa → lucid-dreaming induction link)
+    repo_statement_ru: "Акции какао выросли на ~90% после статьи Banchenko-Market (связь какао → индукция осознанных сновидений)"
     external_value: no source links the price rise to the article; World Bank attributes the surge to lower Côte d'Ivoire
       production (R4-098)
     result: unconfirmed
@@ -412,6 +424,7 @@ findings:
   repo_check:
     status: owner-stated
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
     checked_on: '2026-12-08'
   quantity:
   - value: 54
@@ -426,6 +439,7 @@ findings:
     text: unit_price_eur 50.0
   check:
     repo_statement_en: 'chocolate_19ch_80g: unit_price_usd 54.0, unit_price_eur 50.0 (80 g bar)'
+    repo_statement_ru: "chocolate_19ch_80g: unit_price_usd 54.0, unit_price_eur 50.0 (плитка 80 г)"
     external_value: 0.61x To'ak Signature per 100 g (S09); no like-for-like product
     result: unconfirmed
     ratio: 0.61
@@ -476,6 +490,7 @@ findings:
   repo_check:
     status: owner-stated
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
     checked_on: '2026-12-08'
   quantity:
   - value: 3500
@@ -485,6 +500,7 @@ findings:
     text: unit_price_usd 3500.0
   check:
     repo_statement_en: 'daat_crystal: unit_price_usd 3500.0'
+    repo_statement_ru: "daat_crystal: unit_price_usd 3500.0"
     external_value: Oura Ring 5 $399; Sens.ai $1,500; Healy Pro from $4,049 (D28, D66, D67)
     result: unconfirmed
     ratio: 8.77
@@ -530,6 +546,7 @@ findings:
   repo_check:
     status: judgement
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
     checked_on: '2026-12-08'
   quantity:
   - value: 30
@@ -544,6 +561,7 @@ findings:
     text: 'sleep_comfort_retail: tam_usd_b [30, 100]'
   check:
     repo_statement_en: 'sleep_comfort_retail: tam_usd_b [30, 100]'
+    repo_statement_ru: "sleep_comfort_retail: tam_usd_b [30, 100]"
     external_value: 'none: no sourced row compares it'
     result: not_checked
     ratio: null
@@ -589,6 +607,7 @@ findings:
   repo_check:
     status: judgement
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
     checked_on: '2026-12-08'
   quantity:
   - value: 0.5
@@ -603,6 +622,7 @@ findings:
     text: 'nft_token_sales: tam_usd_m [500, 25000]'
   check:
     repo_statement_en: 'nft_token_sales: tam_usd_m [500, 25000]'
+    repo_statement_ru: "nft_token_sales: tam_usd_m [500, 25000]"
     external_value: 'none: no sourced row compares it'
     result: not_checked
     ratio: null
@@ -657,6 +677,7 @@ findings:
   repo_check:
     status: NOT VERIFIED (per the page's own evidence table)
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
     checked_on: '2026-12-08'
   quantity:
   - value: 40
@@ -666,6 +687,7 @@ findings:
     text: ~$40 M / year
   check:
     repo_statement_en: Boeing-class DoD reverse-engineering spend is tracked to ~$40 M / year on single technology lines
+    repo_statement_ru: "Траты DoD класса Boeing на реверс-инжиниринг отслеживаются до ~$40 млн в год по отдельным технологическим линиям"
     external_value: no public source; documented AAWSAP funding $10 million (FY08) and $12 million (FY10), R6-005, R6-006
     result: unconfirmed
     ratio: 1.82
@@ -711,6 +733,7 @@ findings:
   repo_check:
     status: judgement
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
     checked_on: '2026-12-08'
   quantity:
   - value: 100
@@ -725,6 +748,7 @@ findings:
     text: 'lucid_dreaming_education: tam_usd_m [100, 500]'
   check:
     repo_statement_en: 'lucid_dreaming_education: tam_usd_m [100, 500]'
+    repo_statement_ru: "lucid_dreaming_education: tam_usd_m [100, 500]"
     external_value: 'none: no sourced row compares it'
     result: not_checked
     ratio: null

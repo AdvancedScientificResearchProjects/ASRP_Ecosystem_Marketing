@@ -88,6 +88,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: no evidence on the page
+    how_ru: "подтверждений на странице нет"
     checked_on: '2026-11-17'
 - id: eco-subproducts-reinforce
   claim_en: 'The page says the sub-products reinforce each other: the bot feeds the forecasting system, the journal links
@@ -223,6 +224,7 @@ findings:
     status: NOT VERIFIED
     how_en: refers to the Research and IP page; the DARPA login is described as provided under NDA and no public document
       is linked
+    how_ru: "ссылается на страницу Research and IP; логин DARPA описан как предоставленный по NDA, публичный документ не приведён"
     checked_on: '2026-11-17'
 - id: eco-ip-counts
   claim_en: The page states a portfolio of 6 Kazpatent filings, 1 PCT, 1 US Copyright and a peer-reviewed ASRP.drift publication.
@@ -268,6 +270,7 @@ findings:
     status: STATED
     how_en: project statement; patent repositories and the asrp.drift page (200) are linked from Research and IP; no registry
       record was checked
+    how_ru: "утверждение проекта; патентные репозитории и страница asrp.drift (200) приведены в Research and IP; запись реестра не проверялась"
     checked_on: '2026-11-17'
   quantity:
   - value: 6
@@ -460,6 +463,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: no evidence on the page
+    how_ru: "подтверждений на странице нет"
     checked_on: '2026-11-17'
 - id: eco-data-pipeline
   claim_en: The page asserts that these data flows feed publications, GFS forecasts and GMS consciousness-state tokens, so
@@ -512,6 +516,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: 'the biosensor-data claim behind it is graded NOT VERIFIED: no evidence on the page'
+    how_ru: "стоящее за этим утверждение о данных биосенсоров оценено как NOT VERIFIED: подтверждений на странице нет"
     checked_on: '2026-11-17'
 - id: eco-money-flow
   claim_en: According to the money-flow figure, R&D and patents are paid by B2B licensing and R&D contracts and by B2G / defense;
@@ -606,6 +611,7 @@ findings:
   repo_check:
     status: STATED
     how_en: the listed URLs returned HTTP 200 on 2026-11-17; this shows the pages exist, not what they contain or their usage
+    how_ru: "указанные URL вернули HTTP 200 на 2026-11-17; это показывает, что страницы существуют, но не их содержание и не использование"
     checked_on: '2026-11-17'
 - id: eco-bot-lead-biosensor
   claim_en: Arcanum12th_BOT is described as a dream journal that yields leads and biosensor data for GFS, monetised by lead
@@ -653,6 +659,7 @@ findings:
     status: STATED
     how_en: bot URL returned HTTP 200 on 2026-11-17 (liveness row); the biosensor-data statement is graded NOT VERIFIED, no
       evidence on the page
+    how_ru: "URL бота вернул HTTP 200 на 2026-11-17 (строка доступности); утверждение о данных биосенсоров оценено как NOT VERIFIED, подтверждений на странице нет"
     checked_on: '2026-11-17'
 - id: eco-media-monetisation
   claim_en: ASRP.media is described as official media for science-popularising content, monetised by CPM/CPC ads, native ads
@@ -699,6 +706,7 @@ findings:
   repo_check:
     status: STATED
     how_en: asrp.media returned HTTP 200 on 2026-11-17; content and usage not checked
+    how_ru: "asrp.media вернул HTTP 200 на 2026-11-17; содержание и использование не проверялись"
     checked_on: '2026-11-17'
 - id: eco-science-peer-review
   claim_en: ASRP.science is described as a peer-review scientific journal monetised by paid publications and subscriptions.
@@ -743,6 +751,7 @@ findings:
   repo_check:
     status: STATED
     how_en: link asrp.science returned 200; no review process, issues or editorial board shown on the page
+    how_ru: "ссылка asrp.science вернула 200; процесса рецензирования, обращений или редколлегии на странице не показано"
     checked_on: '2026-11-17'
 - id: eco-tech-portfolio
   claim_en: asrp.tech is described as the projects and patents portfolio site, monetised by B2B leads and licensing inquiries.
@@ -787,6 +796,7 @@ findings:
   repo_check:
     status: STATED
     how_en: asrp.tech returned HTTP 200 on 2026-11-17
+    how_ru: "asrp.tech вернул HTTP 200 на 2026-11-17"
     checked_on: '2026-11-17'
 - id: eco-active-dev-meaning
   claim_en: Products under 'Active Development' are said to have working prototypes, IP protection or active pilots.
@@ -831,6 +841,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: only asrp.tech project pages (200) are linked; no prototype, pilot or protection document is shown
+    how_ru: "приведены только страницы проектов asrp.tech (200); прототип, пилот или документ о защите не показаны"
     checked_on: '2026-11-17'
 - id: eco-art-valuation
   claim_en: ASRP.art is listed as neurophysiological art valuation, with a public repository and monetisation through art
@@ -879,6 +890,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: the ASRP.art repository is not publicly reachable (404)
+    how_ru: "репозиторий ASRP.art публично недоступен (404)"
     checked_on: '2026-11-17'
 - id: eco-drift-neurointegration
   claim_en: ASRP.drift (PlayOne) is listed as neurointegration for team synchronisation, aimed at B2B clinical, defense and
@@ -971,6 +983,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: linked repository gfs-model not publicly reachable (404); no public evidence of the code or of its privacy reasons
+    how_ru: "связанный репозиторий gfs-model публично недоступен (404); публичных свидетельств существования кода или причин его закрытости нет"
     checked_on: '2026-11-17'
 - id: eco-gms-active
   claim_en: Global Mental System is listed under Active Development with the focus 'cognitive process synchronization' and
@@ -1059,6 +1072,7 @@ findings:
   repo_check:
     status: VERIFIED
     how_en: the Body Food System patent repository returned 200 on 2026-11-17 (the copyright number itself is not checked)
+    how_ru: "репозиторий патента Body Food System вернул 200 на 2026-11-17 (сам номер авторского права не проверялся)"
     checked_on: '2026-11-17'
 - id: eco-inspira-spec
   claim_en: Inspira-X is described as a dual-channel pneumograph plus ECG with 22 breathing methodics, placed primarily in
@@ -1105,6 +1119,7 @@ findings:
   repo_check:
     status: STATED
     how_en: project page asrp.tech/ru/projects/inspira-x and patent repository returned 200; specifications not re-checked
+    how_ru: "страница проекта asrp.tech/ru/projects/inspira-x и патентный репозиторий вернули 200; спецификации заново не проверялись"
     checked_on: '2026-11-17'
 - id: eco-dance-fashion
   claim_en: ASRP.dance is described as movement neuroscience (cortical activation through ritual or complex motion sequences)
@@ -1283,6 +1298,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: no evidence on the page
+    how_ru: "подтверждений на странице нет"
     checked_on: '2026-11-17'
 - id: eco-kapusta-rating
   claim_en: 'Kapusta.money is described as a rating-system substrate: status rises with accurate forecasts and falls with
@@ -1341,6 +1357,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: the GFS patent text is not on the page and was not read; the patent repository is linked on Research and IP
+    how_ru: "текст патента GFS на странице отсутствует и не читался; патентный репозиторий приведён в Research and IP"
     checked_on: '2026-11-17'
 - id: eco-four-repos-public
   claim_en: 'Four study repositories are public: UAP Reverse Engineering, Blood Plasma, Agricultural and Yeast.'
@@ -1385,6 +1402,7 @@ findings:
   repo_check:
     status: VERIFIED
     how_en: all four GitHub URLs returned 200 on 2026-11-17; scientific results inside were not reviewed
+    how_ru: "все четыре URL GitHub вернули 200 на 2026-11-17; научные результаты внутри не рецензировались"
     checked_on: '2026-11-17'
 - id: eco-uap-nda
   claim_en: The UAP Reverse Engineering study is listed as public with NDA-tier materials, aimed at defense contractors and
@@ -1431,6 +1449,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: repository exists (200); the NDA-tier materials cannot be checked from public sources
+    how_ru: "репозиторий существует (200); материалы уровня NDA нельзя проверить по публичным источникам"
     checked_on: '2026-11-17'
 - id: eco-plasma-published
   claim_en: The Blood Plasma study (coagulation) is listed with the stage 'lab results published'; target clients pharma and
@@ -1481,6 +1500,7 @@ findings:
   repo_check:
     status: STATED
     how_en: repository exists (200); its contents were not read
+    how_ru: "репозиторий существует (200); его содержимое не читалось"
     checked_on: '2026-11-17'
 - id: eco-agri-field-trials
   claim_en: The Agricultural study is listed as 'field trials (Day 4+)' for agri-holdings and UA/MD grants.
@@ -1525,6 +1545,7 @@ findings:
   repo_check:
     status: STATED
     how_en: repository exists (200); its contents were not read
+    how_ru: "репозиторий существует (200); его содержимое не читалось"
     checked_on: '2026-11-17'
 - id: eco-yeast-osf
   claim_en: The Yeast study (fermentation kinetics) is listed as registered on OSF.
@@ -1569,6 +1590,7 @@ findings:
   repo_check:
     status: STATED
     how_en: registry link osf.io/Jgt3h (given on Research and IP) returned 200; registration content not checked
+    how_ru: "ссылка на реестр osf.io/Jgt3h (указана в Research and IP) вернула 200; содержимое регистрации не проверялось"
     checked_on: '2026-11-17'
 - id: eco-daat-study-recruitment
   claim_en: The DAAT Crystal Study (crystal-human interaction, cognitive enhancement) is listed at the recruitment stage.
@@ -1613,6 +1635,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: both repositories (ASRP.art, DAAT Crystal Study) not publicly reachable (404); recruitment is not evidenced
+    how_ru: "оба репозитория (ASRP.art, DAAT Crystal Study) публично недоступны (404); набор участников не подтверждён"
     checked_on: '2026-11-17'
 - id: eco-plants-fish-prereg
   claim_en: Hyperbolic Field Plants and Fish Caviar studies are listed as 'OSF preregistration planned (2026-04-22)'.
@@ -1661,6 +1684,7 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: planned date is before the check date; no registration or link on the page
+    how_ru: "запланированная дата раньше даты проверки; регистрации или ссылки на странице нет"
     checked_on: '2026-11-17'
 - id: eco-nda-materials
   claim_en: The page notes that some materials require an NDA.
@@ -1843,4 +1867,5 @@ findings:
   repo_check:
     status: NOT VERIFIED
     how_en: the two language versions differ; the differing wording was not resolved
+    how_ru: "две языковые версии различаются; различающаяся формулировка не разрешена"
     checked_on: '2026-11-17'
