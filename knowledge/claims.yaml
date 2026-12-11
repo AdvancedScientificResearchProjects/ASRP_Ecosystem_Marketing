@@ -71,10 +71,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-verified-means-reachable
@@ -138,12 +139,17 @@ claims:
 
     примечание: Охват: оценки VERIFIED, которые несут прошедшие проверку находки этого уголка.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: 'Fails: ''every statement the repository grades VERIFIED'' goes beyond the pages named; the market pages grade
+      company states VERIFIED 109 (a sourced status, not an existence check). Narrower wording that would hold: ''On the README,
+      ecosystem, media and research-and-IP pages every VERIFIED grade (8 findings, 7 of them passed) is an existence check:
+      a URL that returned HTTP 200, a public repository, or a count of rows or entries in a file of the repository; none checks
+      what a service contains, its use or a research result.'''
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-verified-defined-two-ways
@@ -205,10 +211,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-one-cross-linked-system
@@ -266,10 +273,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-integration-graded-not-verified
@@ -333,12 +341,18 @@ claims:
 
     примечание: Оценка — собственная оценка репозитория (repo_check.status NOT VERIFIED у каждого участника).'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: 'Fails: ''the statements that join the parts into one system'' is not true of all seven members; Active Development
+      meaning, LinkedIn as the highest-yield channel and AI assistants citing ASRP do not join parts. Narrower wording that
+      would hold: ''Seven statements of the ecosystem and media pages are graded NOT VERIFIED by the pages that make them:
+      the data-and-revenue pipeline, raw biological data from courses, one account for all services and the single content
+      factory (which join the parts), and the meaning of Active Development, LinkedIn as the highest-yield channel and AI
+      assistants citing ASRP.'''
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-biodata-flow-beyond-research-and-code
@@ -412,12 +426,18 @@ claims:
 
     примечание: Запрет памяти A соблюдён: утверждение о входах и потоках данных, а не о том, выдаёт ли GFS прогнозы.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: 'Fails: the README does not say that course and bot data feed GFS and GMS; rd-what-it-is only names forecasting
+      from dream and biosensor data as a research line. Narrower wording that would hold: ''The ecosystem page says that course
+      and bot data, including biosensor and raw biological data, feed GFS forecasts and the GMS layer, and the README names
+      forecasting from dream and biosensor data (GFS) as a research line; the research hub records these flows as asserted
+      from one side and the biosensor input to GFS as not implemented, and the gfs-gms-exchange and school code reports find
+      dream text as the only GFS input and no biosensor ingestion in the school repositories.'''
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-gms-exchange-listed-active-design-only
@@ -501,10 +521,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-science-journal-framing-beyond-record
@@ -576,10 +597,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-study-stages-stronger-than-studies
@@ -660,10 +682,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-gfs-forecast-match-without-accuracy
@@ -734,10 +757,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-uap-line-beyond-checks
@@ -805,10 +829,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-darpa-tesla-stated-and-graded
@@ -876,10 +901,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-cortical-labs-talks-graded-differently
@@ -939,10 +965,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-track-record-proof-graded-stated
@@ -1006,12 +1033,18 @@ claims:
     примечание: Верификатор отклонил «отсутствие записи о партнёрских продажах противоречит случаю» (mcs-affiliate-record-vs-case,
     open); это утверждение его не использует.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: 'Fails: the affiliate-sale member (tr-affiliate-sale) is a statement about a sale and a commission, which the corner''s
+      sensitive rule leaves out. Narrower wording that would hold: ''The track record offers its cases as concrete events
+      proving the ecosystem is not paper, while its header says all statuses are stated by the project, and its own evidence
+      lines grade the first federal reader and the GFS early flag NOT VERIFIED; the README grades its external contacts, the
+      inferred federal first read among them, NOT VERIFIED.'' Members tr-frame, tr-doe-first-reader, tr-gfs-nuclear-flag,
+      rd-contacts-not-confirmed (2 pages, 4 findings).'
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-pages-contradict-themselves
@@ -1081,12 +1114,20 @@ claims:
 
     примечание: Каждый участник цитирует оба места одной страницы.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: 'Fails: ''five pages contradict themselves'' counts differences of stance or definition as contradictions: README
+      (VERIFIED by request vs by file) is a difference of definition (claim c-verified-defined-two-ways calls it that); ''about
+      1M viewers vs 447 subscribers'' is not shown to be about the same channel and the page does not say whether the ladder
+      is a target; ''all filed through Kazpatent vs a US copyright'' and ''2024 filing date vs 2025 number'' are not logical
+      contradictions. Narrower wording that would hold: ''Three pages state two things that cannot both hold as written: the
+      media page (every project on every channel vs channels not yet launched), the ecosystem page (the same Kazpatent items
+      are 6 filings in one place and 6 patents in another) and the claim-check page (the same $40M claim unconfirmed in one
+      table and contradicted in another).'''
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-en-ru-versions-differ
@@ -1140,10 +1181,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-ip-items-filings-not-patents
@@ -1213,12 +1255,19 @@ claims:
 
     примечание: Заявка — не выданный патент; заявители и изобретатели в утверждение не входят.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: 'Fails: the research hub finding covers only the patent items its studies record (GFS, drift, Inspira-X, ASRP.art,
+      biophotonic), not ''every ecosystem patent item''; the research-and-IP count (rip-ip-counts) has no US copyright; the
+      register check is stated only by the research-and-IP page. Narrower wording that would hold: ''The README counts 6 Kazpatent
+      applications, 1 PCT and 1 US copyright, the ecosystem page 6 filings, 1 PCT and 1 US copyright and the research-and-IP
+      page 6 patent filings and 1 PCT, but the ecosystem and research-and-IP pages also call the items patents; the research-and-IP
+      page says no register record is linked or checked; the research hub records the five patent items its studies cover
+      as pending or lapsed applications, not granted patents.'''
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-grounded-in-own-publications
@@ -1285,10 +1334,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-publication-list-stated-not-opened
@@ -1356,10 +1406,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-rejection-history-without-record
@@ -1423,12 +1474,20 @@ claims:
     примечание: Находка о том, что одна история рассказана о двух статьях, не прошла проверку (wp-stanford-oxford-two-papers,
     open) и не используется.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: 'Fails: the two pages do not tell the same history for the Stanford- and Oxford-affiliated journals: the research-and-IP
+      page attaches them to the economic paper, the whitepaper page to the GMS/GFS paper (the verifier rejected the ''same
+      story about two papers'' finding, wp-stanford-oxford-two-papers). Narrower wording that would hold: ''Two pages tell
+      that each canonical paper was declined 4-5 times before acceptance and that the economic paper was declined in Kazakhstan,
+      Ukraine, the US and the UK; the whitepaper page adds that the GMS/GFS paper was submitted to Stanford- and Oxford-affiliated
+      journals, the research-and-IP page attaches Stanford- and Oxford-affiliated venues to the economic paper; neither page
+      names a venue, letter or date; the research-and-IP page grades it NOT VERIFIED and the whitepaper page labels the economic
+      paper history per founder.'''
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-gmsgfs-paper-dates-shared-doi-osf
@@ -1495,10 +1554,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-market-work-contradicts-own-figures
@@ -1568,10 +1628,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-presented-as-sourced-does-not-hold
@@ -1642,10 +1703,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-40m-claim-graded-two-ways
@@ -1705,10 +1767,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-target-company-entries-outdated
@@ -1772,12 +1835,18 @@ claims:
 
     примечание: Только сторонние компании.'
   verification:
-    record_status: stated
+    record_status: open
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: 'Fails: ''two market pages agree'' on six companies holds only for three: the claim-check page grades Cyanotech,
+      Corteva and AeroFarms not_comparable (a change of status, no comparison with the repository''s entry), while the findings
+      page says all six differ. Narrower wording that would hold: ''The findings page says six companies in the repository''s
+      target-market list now have another owner or status (Mycorena, Algatech, Chr. Hansen, Cyanotech, Corteva, AeroFarms);
+      the claim-check page confirms it as a contradicted entry for three (Mycorena bankrupt and acquired, Algatech owned by
+      Solabia since 2019, Chr. Hansen merged into Novonesis) and records the other three as changes of status graded not_comparable.'''
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-market-pages-grade-outside-figures
@@ -1839,10 +1908,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-reach-figures-small-against-ladder
@@ -1898,10 +1968,11 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-pages-limit-their-own-claims
@@ -1958,9 +2029,10 @@ claims:
   verification:
     record_status: stated
     evidence_level: E1
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0702
+    verified_at: '2026-12-11'
+    notes: null
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
