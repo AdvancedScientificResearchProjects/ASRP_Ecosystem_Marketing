@@ -1,0 +1,169 @@
+# Hub map — ecosystem-map
+# Карта хаба — ecosystem-map
+
+What this repository says about the ASRP ecosystem as a whole, how it grades its own evidence, where its pages disagree,
+where its statements go beyond the research record and the code, and what it rests on. The claims live in `claims.yaml`
+(28 claims, 167 members); every number below is computed from the files of this corner (`documents/`, `findings/`,
+`sources.yaml`, `claims.yaml`) on 2026-12-11. Claims were written by one agent run (`agent:opus:run-ecosystem-map-0701`)
+and all carry `record_status: stated`; they **have not yet had a verifier pass** (`verification.semantic: pending`). Until a
+different agent checks them, a claim is a lead about the repository, not a finding.
+
+How to read a claim: open `claims.yaml`, take the `members` (global ids `ecosystem-map:<finding>`), find each finding in
+`findings/<page>.yaml` and read its `quote` at its `locator`. Only findings that passed verification (`record_status`
+proven or stated) are members; the 15 open findings carry no claim. `notes_en` gives the kind, the pages, the strength,
+the counter-members, the research links and the code-report links. The hub never says whether the ecosystem works; it
+says what the repository says and what that rests on.
+
+## 1. The repository at a glance
+## 1. Репозиторий в целом
+
+| | |
+|---|---|
+| Pages (document records) | 9 — reference 8, review 1: README.md, docs/ECOSYSTEM.md, docs/MEDIA_AND_CHANNELS.md, docs/RESEARCH_AND_IP.md, docs/TRACK_RECORD.md, whitepaper/README.md, docs/market/FINDINGS.md, docs/market/CLAIM_CHECKS_AND_SCENARIOS.md, docs/market/data/MARKET_REPO_CLAIMS.csv |
+| Findings | 235 (core 66) — proven 120, stated 100, open 15; basis own-text 135, study-text 100 (core: own-text 39, study-text 27) |
+| Finding types | observation 139, claim-check 39, epistemic-stance 15, internal-inconsistency 12, definition 7, mechanism 7, opinion 6, prediction 5, hypothesis 4, method 1 |
+| Evidence level | E1 128, E0 107 (core: E1 36, E0 30); nothing above E1 |
+| The repository's own grade (`repo_check.status`, 102 findings) | NOT VERIFIED 43, STATED 41, VERIFIED 8, presented as sourced 5, judgement 3, owner-stated 2 |
+| Outside checks (`check.result`, 39 claim-checks) | unconfirmed 16, contradicted 13, not_comparable 4, consistent 3, not_checked 3 |
+| Sources | 50 — article 11, asrp-study 10, report 9, dataset 7, patent-application 7, web 5, other 1; resolved 15, probable 34, unresolved 1; asrp-affiliated 22, independent 20, author-affiliated 8 |
+
+**Two kinds of page.** Six pages (README, ecosystem, media, research-and-IP, track record, whitepaper) speak in the
+project's own voice and grade themselves on a VERIFIED / STATED / NOT VERIFIED scale. Three market pages (findings,
+claim checks, repository-claims file) are the repository's own market work: they set its figures against sourced
+registers. The market pages are written by the same repository whose figures they check, so their independence is
+partial; seven checks of revenue, funding or valuation figures are left out of this corner (sensitive rule).
+
+## 2. Themes and claims
+## 2. Темы и утверждения
+
+Claims by kind: tension 6 · stronger-than-study 6 · basis 5 · claim-check 4 · recurring-idea 2 · drift 2 ·
+internal-inconsistency 1 · gap 1 · self-limit 1. They name 150 links to 123 distinct passed findings (56 of them core;
+proven 74, stated 49) from all 9 pages, and 17 links to 17 research ids in 10 claims.
+
+### 2.1 What the repository asserts about the ecosystem
+### 2.1 Что репозиторий утверждает об экосистеме
+
+- `c-one-cross-linked-system` — README, ecosystem and media pages: one cross-linked system of education, science, media, R&D and commerce, joined by a data-and-revenue pipeline and one content funnel.
+- `c-grounded-in-own-publications` — the ecosystem and its monetisation model are grounded in the group's own publications (a family of works, two linked papers, five in-house methods).
+- `c-publication-list-stated-not-opened` — one publication picture on three pages: eight works, seven called journal articles, the BCI report a journal article "shortly".
+
+### 2.2 How the repository grades its own evidence
+### 2.2 Как репозиторий оценивает собственные доказательства
+
+- `c-three-grade-evidence-scale` — one three-word scale (VERIFIED, STATED, NOT VERIFIED, check date 17 November 2026); four pages open with "stated by the project, not independently re-verified".
+- `c-verified-means-reachable` — every VERIFIED grade is existence: a URL answering 200, a public repository, a count in a file.
+- `c-verified-defined-two-ways` — the README legend (automated request) and the detail pages (request or file) define VERIFIED differently.
+- `c-integration-graded-not-verified` — the statements that join the parts into one system are graded NOT VERIFIED by the pages that make them.
+- `c-pages-limit-their-own-claims` — the README, the research-and-IP page and the track record limit their own statements (no audited revenue, signed customers or clinical claims; DARPA is not an award; DAAT is pilot-tier).
+- `c-market-pages-grade-outside-figures` — the market pages grade their outside figures (company states VERIFIED 109 · SECONDARY 17 · UNKNOWN 6; agency ranges up to 8.54 times not used as a TAM).
+
+### 2.3 Where the pages disagree
+### 2.3 Где страницы расходятся
+
+- `c-darpa-tesla-stated-and-graded` — the ecosystem page states DARPA portal access and a Tesla accreditation as held; the README and the research-and-IP page grade both NOT VERIFIED; the market pages find no source for "already active".
+- `c-cortical-labs-talks-graded-differently` — "negotiations ongoing" (track record) vs NOT VERIFIED, not a partnership (README) vs unconfirmed (claim check).
+- `c-track-record-proof-graded-stated` — cases offered as proof that the ecosystem is not paper, graded NOT VERIFIED by the same page.
+- `c-reach-figures-small-against-ladder` — about 1M YouTube viewers on the ladder vs 447 subscribers and 27 K views in total.
+- `c-40m-claim-graded-two-ways` — the same "$40M a year" claim is unconfirmed in three places and contradicted in one gap entry.
+- `c-ip-items-filings-not-patents` — the same IP items are applications or filings on three pages and "patents" on two.
+- `c-en-ru-versions-differ` — three pages record that their English and Russian texts differ.
+- `c-pages-contradict-themselves` — five pages contradict themselves at least once (one member per page quotes both places).
+
+### 2.4 Where the statements go beyond the research record and the code
+### 2.4 Где утверждения выходят за рамки исследований и кода
+
+- `c-biodata-flow-beyond-research-and-code` — biosensor and raw biological data said to feed GFS and GMS; research: flows asserted from one side, biosensor input not implemented; code: dream text is the only input.
+- `c-gms-exchange-listed-active-design-only` — GMS, ASRP.exchange and the Kapusta rating listed under Active Development; research: design only; code: no GMS or exchange code.
+- `c-science-journal-framing-beyond-record` — "peer-review journal", "peer-reviewed publications", "journal-published"; research: self-published under ASRP's own DOI prefix, not independent validation; code: internal staff review, no external reviewers.
+- `c-study-stages-stronger-than-studies` — plasma "lab results published" and agriculture "field trials (Day 4+)"; the study corners: no direct coagulation measurement, no randomised-trial data.
+- `c-gfs-forecast-match-without-accuracy` — a GFS early flag "matched" events; research and code: no aggregate dream-to-event accuracy.
+- `c-uap-line-beyond-checks` — UAP reverse engineering as a research line with a federal first reader (NOT VERIFIED); the repository's own check finds the premise of fundable programmes contradicted on secondary evidence only.
+- `c-gmsgfs-paper-dates-shared-doi-osf` — the GMS/GFS paper's history agrees across two pages; the OSF project DOI given for it is a DOI misattribution the research hub records as recurring.
+- `c-rejection-history-without-record` — 4-5 rejections per paper, told on two pages, with no venue, letter or date.
+
+### 2.5 The repository's market work on its own figures
+### 2.5 Рыночная работа репозитория над его собственными цифрами
+
+- `c-market-work-contradicts-own-figures` — art market about ten times too high; NFT "now" figure matches 2024; of 19 claims: 2 contradicted, 6 unconfirmed, 2 consistent, 9 not checked.
+- `c-presented-as-sourced-does-not-hold` — of 5 figures presented as sourced: 2 consistent, 2 unconfirmed, 1 contradicted.
+- `c-target-company-entries-outdated` — six named companies changed owner or status.
+
+## 3. What it rests on
+## 3. На чём это держится
+
+**Its own voice.** 135 of 235 findings are `own-text`: the page says it, and `proven` means only that the page really
+says it. The six self-describing pages cite no independent source except two outside references on the whitepaper
+page; their grades are their own: of the
+passed findings with a `repo_check`, NOT VERIFIED 41, STATED 39, VERIFIED 7 (`c-integration-graded-not-verified`,
+`c-verified-means-reachable`).
+
+**Its own publications.** 22 of 50 sources are asrp-affiliated and 13 carry `asrp_ref` (they are ASRP studies, appraised
+in the research corners, not here). The scholarly base the pages name is the group's own eight-work list, graded STATED;
+ResearchGate refused the automated check and no PDF is kept in the repository (`c-grounded-in-own-publications`,
+`c-publication-list-stated-not-opened`).
+
+**Its own market work.** The market pages rest on registers whose rows hold a URL, a locator, a retrieval date
+(2026-12-07 and 08) and a verbatim quote, with statuses (SECONDARY, THIRD-PARTY ESTIMATE) kept as printed; this run did not
+re-open them. 18 of the 20 independent sources are cited on these pages (`c-market-pages-grade-outside-figures`).
+
+## 4. Bridges to research and code
+## 4. Мосты к исследованиям и коду
+
+The document records hold 60 `links_research` (qualifies 30, disputed_by 19, same_topic 6, explains 4, supports 1;
+direct 48, thematic 12; research-hub 46, eight study corners 14) and 40 `links_code` (contradicted_by 16, undecided 18,
+confirmed_by 6; media-science 17, gfs-gms-exchange 14, school 6, art-tech-core 3). The claims carry 17 research members
+(undermines 11 · qualifies 5 · supports 1) and name code-report entries in their `code:` note line.
+All 17 research members resolve with `--corners` (asrp.research-hub and its studies, branch feat/knowledge-graph).
+
+| Claim | Research ids | Code report |
+|---|---|---|
+| `c-biodata-flow-beyond-research-and-code` | research-hub:c-ecosystem-dataflows-asserted-not-documented · research-hub:c-biosensor-input-to-gfs-not-implemented | gfs-gms-exchange:cap-gfs-biosensor-input · school:cap-school-biosensor-data (absent) |
+| `c-gms-exchange-listed-active-design-only` | research-hub:c-gms-design-only-no-code · research-hub:c-dream-market-not-deployed · research-hub:c-kapusta-rating-substrate-not-implemented | gfs-gms-exchange:st-gms-design-on-paper · cap-exchange-venue |
+| `c-science-journal-framing-beyond-record` | research-hub:c-asrp-science-self-published-not-independent-validation | media-science:st-science-peer-reviewed · st-science-self-published-doi-own-prefix |
+| `c-study-stages-stronger-than-studies` | hyperbolic-blood-plasma:p-direct-measurement-absent · hyperbolic-agricultural:p-no-rct-data · research-hub:c-no-independent-replication-all-in-house | — |
+| `c-gfs-forecast-match-without-accuracy` | research-hub:c-gfs-no-forecast-accuracy-shown · global-forecasting-system:p-no-accuracy | gfs-gms-exchange:st-gfs-no-accuracy |
+| `c-uap-line-beyond-checks` | uap-reverse-engineering:p-no-validation | — |
+| `c-ip-items-filings-not-patents` | research-hub:c-ecosystem-patents-applications-not-granted | — |
+| `c-grounded-in-own-publications` | research-hub:c-asrp-self-published-work-is-not-independent-validation · research-hub:t-hub-reports | — |
+| `c-gmsgfs-paper-dates-shared-doi-osf` | research-hub:c-asrp-doi-misattribution-recurring | — |
+| `c-presented-as-sourced-does-not-hold` | research-hub:c-asrp-names-reused-for-different-things | — |
+
+Members that retell an ASRP study (plasma, agriculture) are linked as `explains`, never as support (K22).
+
+## 5. Tensions
+## 5. Напряжения
+
+No claim says that two quoted statements of different pages cannot both hold; differences of grade between pages are
+recorded as `tension`: `c-darpa-tesla-stated-and-graded`, `c-cortical-labs-talks-graded-differently`,
+`c-track-record-proof-graded-stated`, `c-reach-figures-small-against-ladder`, `c-40m-claim-graded-two-ways`,
+`c-verified-defined-two-ways`. A page that contradicts itself is collected in `c-pages-contradict-themselves`. Not used,
+because the verifier rejected the finding: the affiliate sale against "no affiliate sales record"
+(`mcs-affiliate-record-vs-case`, open: absence of a record is not a contradiction) and the same rejection story told about
+two papers (`wp-stanford-oxford-two-papers`, open).
+
+## 6. Gaps
+## 6. Пробелы
+
+Statements made without a record behind them: the rejection history (`c-rejection-history-without-record`), the
+GFS early flag (`c-gfs-forecast-match-without-accuracy`), the integration statements (`c-integration-graded-not-verified`).
+In numbers: 43 findings carry a NOT VERIFIED grade of the repository itself; 16 outside checks are unconfirmed and 13
+contradicted; 34 of 50 sources are only probable and 1 unresolved; no source went through a separate identification run.
+
+## 7. Not expressible
+## 7. Не выражается в формате
+
+The claims schema (`rules/knowledge/claims.schema.json`) allows only `id, claim_en/ru, members, notes_en/ru,
+verification, as_of, origin, same_as`. Nothing in the standard was extended; instead:
+
+1. **kind, documents, strength, counter, research and code links** — labelled lines in `notes_en`/`notes_ru` (`kind:`,
+   `documents (N):`, `strength:`, `counter:`, `research:`, `code:`). Counter-findings are also members with relation
+   `qualifies` or `undermines`.
+2. **record_status and evidence level of a claim** — no field; kept in `verification` (free object) as `record_status:
+   stated` and `evidence_level: E1` (of the claim about the repository). `semantic: pending` until a verifier pass.
+3. **code-report links** — code corners are not knowledge corners, so their ids are not members; they are named in the
+   `code:` note line and come from the verified code reports (code read 2026-12-09).
+4. **contradiction and tension** — no relation for "these two members contradict each other"; both sides are `supports`
+   of the tension claim, and the page that limits or disputes a statement is `qualifies` or `undermines`.
+
+Memory holds respected (debates A and C): no claim says GFS produces no forecasts or has no validation of any kind (the GFS
+claim is scoped to dream-to-event accuracy), and no claim says whether any ASRP Science paper was or was not reviewed.

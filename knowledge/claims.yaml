@@ -1,0 +1,1966 @@
+# Hub claims registry of the content hub ecosystem-map (standard 1.2, §12 and §13 D6).
+# Each claim is a statement ABOUT THE REPOSITORY AS A WHOLE, carried by passed findings (record_status proven or
+# stated) of at least two pages. Fields the schema has no slot for (kind, documents, strength, counter, research
+# and code-report links) are in notes_en/notes_ru; record status and evidence level are in verification
+# (see knowledge/hub.md, 'Not expressible'). evidence_level is the level of the claim about the repository.
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+claims:
+- id: c-three-grade-evidence-scale
+  claim_en: The README, the ecosystem page and the research-and-IP page grade the repository's statements on one three-word
+    scale (VERIFIED, STATED, NOT VERIFIED; check date 17 November 2026), and four pages (ecosystem, media, research-and-IP,
+    track record) open by saying that their statuses and figures are stated by the project and not independently re-verified.
+  claim_ru: README, страница экосистемы и страница исследований и IP оценивают утверждения репозитория по одной шкале из трёх
+    слов (VERIFIED, STATED, NOT VERIFIED; дата проверки 17 ноября 2026 г.), а четыре страницы (экосистема, медиа, исследования
+    и IP, достижения) начинаются словами о том, что их статусы и цифры заявлены проектом и независимо не перепроверены.
+  members:
+  - finding: ecosystem-map:eco-stance-grading
+    relation: same
+  - finding: ecosystem-map:rd-stance-legend
+    relation: same
+  - finding: ecosystem-map:rip-evidence-grade-meaning
+    relation: same
+  - finding: ecosystem-map:eco-stance-stated-not-verified
+    relation: same
+  - finding: ecosystem-map:med-stance-stated
+    relation: same
+  - finding: ecosystem-map:rip-status-page-frame
+    relation: same
+  - finding: ecosystem-map:tr-frame
+    relation: same
+  notes_en: 'kind: recurring-idea
+
+
+    documents (5): d-ecosystem-map-component-status, d-readme-at-a-glance-and-proof-points, d-research-and-ip, d-media-and-channels,
+    d-track-record
+
+
+    strength: 5 pages, 7 findings (7 proven own-text).
+
+
+    counter: none found
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: The scale is the repository''s own; this claim records that it is used, not that the grades are right.'
+  notes_ru: 'вид: повторяющаяся идея
+
+
+    документы (5): d-ecosystem-map-component-status, d-readme-at-a-glance-and-proof-points, d-research-and-ip, d-media-and-channels,
+    d-track-record
+
+
+    сила: страниц 5, находок 7 (7 proven own-text).
+
+
+    против: не найдено
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Шкала — собственная шкала репозитория; утверждение фиксирует, что она применяется, а не что оценки верны.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-verified-means-reachable
+  claim_en: 'Every statement the repository grades VERIFIED is a statement of existence: a URL that returned HTTP 200, a public
+    repository that exists, or a count taken from a file of the repository; none is a check of what a service contains, of
+    its use, or of a research result.'
+  claim_ru: 'Каждое утверждение, которое репозиторий оценивает как VERIFIED, — утверждение о существовании: URL, вернувший
+    HTTP 200, существующий публичный репозиторий или число, взятое из файла репозитория; ни одно не проверяет содержимое сервиса,
+    его использование или результат исследования.'
+  members:
+  - finding: ecosystem-map:rd-repos-checked
+    relation: same
+  - finding: ecosystem-map:med-channels-exist
+    relation: same
+  - finding: ecosystem-map:rip-seven-doc-repos
+    relation: same
+  - finding: ecosystem-map:eco-four-repos-public
+    relation: same
+  - finding: ecosystem-map:eco-bfs
+    relation: same
+  - finding: ecosystem-map:rd-graph-counts
+    relation: same
+  - finding: ecosystem-map:rip-publication-list-8plus
+    relation: same
+  notes_en: 'kind: basis
+
+
+    documents (4): d-readme-at-a-glance-and-proof-points, d-media-and-channels, d-research-and-ip, d-ecosystem-map-component-status
+
+
+    strength: 4 pages, 7 findings (7 proven own-text).
+
+
+    counter: med-researchgate-lab and rip-rg-lab-page: the ResearchGate lab URL returned 403 and stays STATED.
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: Scope: the VERIFIED grades carried by passed findings of this corner.'
+  notes_ru: 'вид: основание
+
+
+    документы (4): d-readme-at-a-glance-and-proof-points, d-media-and-channels, d-research-and-ip, d-ecosystem-map-component-status
+
+
+    сила: страниц 4, находок 7 (7 proven own-text).
+
+
+    против: med-researchgate-lab и rip-rg-lab-page: URL лаборатории на ResearchGate вернул 403 и остаётся STATED.
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Охват: оценки VERIFIED, которые несут прошедшие проверку находки этого уголка.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-verified-defined-two-ways
+  claim_en: 'The repository defines VERIFIED in two ways: the README legend says checked by an automated request, while the
+    detail pages say confirmed by an automated request or a file in the repository; the README''s own graph row is graded
+    VERIFIED by counting a file.'
+  claim_ru: 'Репозиторий определяет VERIFIED двумя способами: легенда README говорит «проверено автоматическим запросом»,
+    а подробные страницы — «подтверждено автоматическим запросом или файлом в репозитории»; строка README о графе оценена
+    как VERIFIED по подсчёту файла.'
+  members:
+  - finding: ecosystem-map:rd-legend-vs-graph
+    relation: supports
+  - finding: ecosystem-map:rd-stance-legend
+    relation: supports
+  - finding: ecosystem-map:eco-stance-grading
+    relation: supports
+  - finding: ecosystem-map:rip-evidence-grade-meaning
+    relation: supports
+  - finding: ecosystem-map:rd-graph-counts
+    relation: supports
+  notes_en: 'kind: tension
+
+
+    documents (3): d-readme-at-a-glance-and-proof-points, d-ecosystem-map-component-status, d-research-and-ip
+
+
+    strength: 3 pages, 5 findings (5 proven own-text).
+
+
+    counter: none found
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: A difference of definition, not a wrong grade: the graph count is a file check under the wider definition.'
+  notes_ru: 'вид: напряжение
+
+
+    документы (3): d-readme-at-a-glance-and-proof-points, d-ecosystem-map-component-status, d-research-and-ip
+
+
+    сила: страниц 3, находок 5 (5 proven own-text).
+
+
+    против: не найдено
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Различие определений, а не ошибочная оценка: подсчёт графа — проверка файла по более широкому определению.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-one-cross-linked-system
+  claim_en: 'Across the README, the ecosystem page and the media page the repository presents ASRP as one cross-linked system:
+    education, science, media, R&D and commerce that reinforce each other, joined by a data-and-revenue pipeline and served
+    to the public through one content funnel.'
+  claim_ru: 'В README, на странице экосистемы и на странице медиа репозиторий представляет ASRP одной связанной системой:
+    образование, наука, медиа, R&D и коммерция, усиливающие друг друга, соединены конвейером данных и выручки и выводятся
+    к публике через одну воронку контента.'
+  members:
+  - finding: ecosystem-map:eco-modular-ecosystem
+    relation: same
+  - finding: ecosystem-map:eco-subproducts-reinforce
+    relation: same
+  - finding: ecosystem-map:eco-data-pipeline
+    relation: same
+  - finding: ecosystem-map:rd-what-it-is
+    relation: same
+  - finding: ecosystem-map:med-one-system
+    relation: same
+  - finding: ecosystem-map:med-funnel
+    relation: same
+  notes_en: 'kind: recurring-idea
+
+
+    documents (3): d-ecosystem-map-component-status, d-readme-at-a-glance-and-proof-points, d-media-and-channels
+
+
+    strength: 3 pages, 6 findings (6 proven own-text).
+
+
+    counter: see c-integration-graded-not-verified (the same pages grade the joining statements NOT VERIFIED).
+
+
+    research: no research link
+
+
+    code: no code report link'
+  notes_ru: 'вид: повторяющаяся идея
+
+
+    документы (3): d-ecosystem-map-component-status, d-readme-at-a-glance-and-proof-points, d-media-and-channels
+
+
+    сила: страниц 3, находок 6 (6 proven own-text).
+
+
+    против: см. c-integration-graded-not-verified (те же страницы оценивают связующие утверждения как NOT VERIFIED).
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-integration-graded-not-verified
+  claim_en: 'The statements that join the parts into one system are graded NOT VERIFIED by the pages that make them: the data-and-revenue
+    pipeline, raw biological data from courses, one account for all services, the meaning of ''Active Development'', the single
+    content factory, LinkedIn as the highest-yield channel and AI assistants citing ASRP.'
+  claim_ru: 'Утверждения, связывающие части в одну систему, оценены как NOT VERIFIED самими страницами, которые их делают:
+    конвейер данных и выручки, сырые биологические данные с курсов, один аккаунт для всех сервисов, смысл «Active Development»,
+    единая фабрика контента, LinkedIn как самый результативный канал и цитирование ASRP ИИ-ассистентами.'
+  members:
+  - finding: ecosystem-map:eco-data-pipeline
+    relation: supports
+  - finding: ecosystem-map:eco-edu-raw-data
+    relation: supports
+  - finding: ecosystem-map:eco-one-account
+    relation: supports
+  - finding: ecosystem-map:eco-active-dev-meaning
+    relation: supports
+  - finding: ecosystem-map:med-one-system
+    relation: supports
+  - finding: ecosystem-map:med-linkedin-yield
+    relation: supports
+  - finding: ecosystem-map:med-ai-seo
+    relation: supports
+  notes_en: 'kind: basis
+
+
+    documents (2): d-ecosystem-map-component-status, d-media-and-channels
+
+
+    strength: 2 pages, 7 findings (7 proven own-text).
+
+
+    counter: none found
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: The grade is the repository''s own (repo_check.status NOT VERIFIED on each member).'
+  notes_ru: 'вид: основание
+
+
+    документы (2): d-ecosystem-map-component-status, d-media-and-channels
+
+
+    сила: страниц 2, находок 7 (7 proven own-text).
+
+
+    против: не найдено
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Оценка — собственная оценка репозитория (repo_check.status NOT VERIFIED у каждого участника).'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-biodata-flow-beyond-research-and-code
+  claim_en: The ecosystem page and the README say that course and bot data, including biosensor and raw biological data, feed
+    GFS forecasts and the GMS layer; the research hub records these flows as asserted from one side and the biosensor input
+    to GFS as not implemented, and the verified code reports find dream text as the only input.
+  claim_ru: Страница экосистемы и README говорят, что данные курсов и бота, включая биосенсорные и сырые биологические данные,
+    питают прогнозы GFS и слой GMS; исследовательский хаб фиксирует эти потоки как заявленные с одной стороны, а биосенсорный
+    вход в GFS — как нереализованный, и проверенные отчёты по коду находят единственным входом текст сна.
+  members:
+  - finding: ecosystem-map:eco-edu-raw-data
+    relation: supports
+  - finding: ecosystem-map:eco-data-pipeline
+    relation: supports
+  - finding: ecosystem-map:eco-bot-lead-biosensor
+    relation: supports
+  - finding: ecosystem-map:eco-gfs-public-narrative
+    relation: supports
+  - finding: ecosystem-map:rd-what-it-is
+    relation: supports
+  - finding: research-hub:c-ecosystem-dataflows-asserted-not-documented
+    relation: undermines
+    note_en: Data flows between ecosystem parts are asserted from one side only.
+    note_ru: Потоки данных между частями экосистемы заявлены только с одной стороны.
+  - finding: research-hub:c-biosensor-input-to-gfs-not-implemented
+    relation: undermines
+    note_en: Biosensor input to GFS has no implementation; GFS accepts free text only.
+    note_ru: Биосенсорный вход в GFS не реализован; GFS принимает только свободный текст.
+  notes_en: 'kind: stronger-than-study
+
+
+    documents (2): d-ecosystem-map-component-status, d-readme-at-a-glance-and-proof-points
+
+
+    strength: 2 pages, 5 findings (5 proven own-text).
+
+
+    counter: eco-edu-raw-data and eco-data-pipeline are graded NOT VERIFIED by the page itself.
+
+
+    research: research-hub:c-ecosystem-dataflows-asserted-not-documented — undermines — Data flows between ecosystem parts
+    are asserted from one side only. | research-hub:c-biosensor-input-to-gfs-not-implemented — undermines — Biosensor input
+    to GFS has no implementation; GFS accepts free text only.
+
+
+    code: gfs-gms-exchange:cap-gfs-biosensor-input — absent: the engine request takes text only | school:cap-school-biosensor-data
+    — absent: no EEG, GSR, ANS or genetic ingestion in any school repository
+
+
+    note: Memory hold A respected: the claim is about inputs and data flows, not about whether GFS produces forecasts.'
+  notes_ru: 'вид: сильнее исследования
+
+
+    документы (2): d-ecosystem-map-component-status, d-readme-at-a-glance-and-proof-points
+
+
+    сила: страниц 2, находок 5 (5 proven own-text).
+
+
+    против: eco-edu-raw-data и eco-data-pipeline сама страница оценивает как NOT VERIFIED.
+
+
+    исследования: research-hub:c-ecosystem-dataflows-asserted-not-documented — подрывает — Потоки данных между частями экосистемы
+    заявлены только с одной стороны. | research-hub:c-biosensor-input-to-gfs-not-implemented — подрывает — Биосенсорный вход
+    в GFS не реализован; GFS принимает только свободный текст.
+
+
+    код: gfs-gms-exchange:cap-gfs-biosensor-input — отсутствует: запрос движка принимает только текст | school:cap-school-biosensor-data
+    — отсутствует: ни в одном репозитории школы нет приёма EEG, GSR, ANS или генетических данных
+
+
+    примечание: Запрет памяти A соблюдён: утверждение о входах и потоках данных, а не о том, выдаёт ли GFS прогнозы.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-gms-exchange-listed-active-design-only
+  claim_en: The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes,
+    IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media
+    funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the
+    research hub records GMS and the exchange as design only and the Kapusta rating as only described, and the verified code
+    reports find no GMS or exchange code.
+  claim_ru: Страница экосистемы относит GMS и ASRP.exchange к Active Development, что она определяет как рабочие прототипы,
+    защиту IP или активные пилоты, причём GMS связывает GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money; воронка
+    медиа называет торговлю состояниями сознания на ASRP.exchange, а страница белой книги определяет рынок Mental Object;
+    исследовательский хаб фиксирует GMS и биржу как проект на бумаге, а рейтинг Kapusta — как только описанный, и проверенные
+    отчёты по коду не находят кода GMS или биржи.
+  members:
+  - finding: ecosystem-map:eco-gms-binds
+    relation: supports
+  - finding: ecosystem-map:eco-gms-active
+    relation: supports
+  - finding: ecosystem-map:eco-exchange-marketplace
+    relation: supports
+  - finding: ecosystem-map:eco-active-dev-meaning
+    relation: supports
+  - finding: ecosystem-map:eco-kapusta-rating
+    relation: supports
+  - finding: ecosystem-map:med-funnel
+    relation: supports
+  - finding: ecosystem-map:wp-mental-object
+    relation: supports
+  - finding: research-hub:c-gms-design-only-no-code
+    relation: undermines
+    note_en: 'GMS exists only as a design: no code, API, dataset or live marketplace.'
+    note_ru: 'GMS существует только как проект: нет кода, API, данных или действующего рынка.'
+  - finding: research-hub:c-dream-market-not-deployed
+    relation: undermines
+    note_en: The consciousness-state exchange is a proposal, not an operating market.
+    note_ru: Биржа состояний сознания — предложение, а не действующий рынок.
+  - finding: research-hub:c-kapusta-rating-substrate-not-implemented
+    relation: undermines
+    note_en: Kapusta as a rating substrate is only described.
+    note_ru: Kapusta как субстрат рейтинга только описан.
+  notes_en: 'kind: stronger-than-study
+
+
+    documents (3): d-ecosystem-map-component-status, d-media-and-channels, d-whitepaper-publications
+
+
+    strength: 3 pages, 7 findings (6 proven own-text, 1 stated study-text).
+
+
+    counter: eco-active-dev-meaning is graded NOT VERIFIED by the page itself.
+
+
+    research: research-hub:c-gms-design-only-no-code — undermines — GMS exists only as a design: no code, API, dataset or
+    live marketplace. | research-hub:c-dream-market-not-deployed — undermines — The consciousness-state exchange is a proposal,
+    not an operating market. | research-hub:c-kapusta-rating-substrate-not-implemented — undermines — Kapusta as a rating
+    substrate is only described.
+
+
+    code: gfs-gms-exchange:st-gms-design-on-paper — asrp.gms-core holds eight module specs and no code | gfs-gms-exchange:cap-exchange-venue
+    — asrp.exchange-core is a README and an empty manifest'
+  notes_ru: 'вид: сильнее исследования
+
+
+    документы (3): d-ecosystem-map-component-status, d-media-and-channels, d-whitepaper-publications
+
+
+    сила: страниц 3, находок 7 (6 proven own-text, 1 stated study-text).
+
+
+    против: eco-active-dev-meaning сама страница оценивает как NOT VERIFIED.
+
+
+    исследования: research-hub:c-gms-design-only-no-code — подрывает — GMS существует только как проект: нет кода, API, данных
+    или действующего рынка. | research-hub:c-dream-market-not-deployed — подрывает — Биржа состояний сознания — предложение,
+    а не действующий рынок. | research-hub:c-kapusta-rating-substrate-not-implemented — подрывает — Kapusta как субстрат рейтинга
+    только описан.
+
+
+    код: gfs-gms-exchange:st-gms-design-on-paper — в asrp.gms-core восемь спецификаций модулей и нет кода | gfs-gms-exchange:cap-exchange-venue
+    — asrp.exchange-core — README и пустой manifest'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-science-journal-framing-beyond-record
+  claim_en: The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model
+    and science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article
+    'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not
+    independent validation, and the verified code report finds an internal staff review workflow with no external reviewers.
+  claim_ru: Страница экосистемы называет ASRP.science рецензируемым журналом, страница исследований и IP говорит, что бизнес-модель
+    и наука описаны в семействе рецензируемых публикаций, а страница белой книги оценивает статью Inspira-X как «journal-published»;
+    исследовательский хаб фиксирует статьи ASRP Science как самоизданные под собственным префиксом DOI и не являющиеся независимой
+    проверкой, а проверенный отчёт по коду находит процесс внутренней проверки сотрудниками без внешних рецензентов.
+  members:
+  - finding: ecosystem-map:eco-science-peer-review
+    relation: supports
+  - finding: ecosystem-map:rip-peer-reviewed-family
+    relation: supports
+  - finding: ecosystem-map:wp-row-1-inspira-x
+    relation: explains
+  - finding: research-hub:c-asrp-science-self-published-not-independent-validation
+    relation: undermines
+    note_en: ASRP Science papers are published by ASRP itself under its own Crossref prefix.
+    note_ru: Статьи ASRP Science публикует сама ASRP под собственным префиксом Crossref.
+  notes_en: 'kind: stronger-than-study
+
+
+    documents (3): d-ecosystem-map-component-status, d-research-and-ip, d-whitepaper-publications
+
+
+    strength: 3 pages, 3 findings (2 proven own-text, 1 stated study-text).
+
+
+    counter: rip-peer-reviewed-family: the page''s own evidence table says the ResearchGate links returned 403 and the review
+    status was not checked.
+
+
+    research: research-hub:c-asrp-science-self-published-not-independent-validation — undermines — ASRP Science papers are
+    published by ASRP itself under its own Crossref prefix.
+
+
+    code: media-science:st-science-peer-reviewed — contradicted: only an internal reviewer and chief editor | media-science:st-science-self-published-doi-own-prefix
+    — confirmed: own DOI prefix, records typed dataset, no ISSN
+
+
+    note: Memory hold C respected: the claim says nothing about whether any particular paper was or was not reviewed; it sets
+    the pages'' wording against the research hub and the code.'
+  notes_ru: 'вид: сильнее исследования
+
+
+    документы (3): d-ecosystem-map-component-status, d-research-and-ip, d-whitepaper-publications
+
+
+    сила: страниц 3, находок 3 (2 proven own-text, 1 stated study-text).
+
+
+    против: rip-peer-reviewed-family: собственная таблица доказательств страницы говорит, что ссылки ResearchGate вернули
+    403 и статус рецензирования не проверялся.
+
+
+    исследования: research-hub:c-asrp-science-self-published-not-independent-validation — подрывает — Статьи ASRP Science
+    публикует сама ASRP под собственным префиксом Crossref.
+
+
+    код: media-science:st-science-peer-reviewed — опровергнуто: только внутренний рецензент и главный редактор | media-science:st-science-self-published-doi-own-prefix
+    — подтверждено: собственный префикс DOI, записи типа dataset, без ISSN
+
+
+    примечание: Запрет памяти C соблюдён: утверждение не говорит, проходила ли проверку какая-либо статья; оно сопоставляет
+    формулировки страниц с исследовательским хабом и кодом.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-study-stages-stronger-than-studies
+  claim_en: 'The ecosystem page and the track record present the hyperbolic-field studies as advanced: blood plasma with ''lab
+    results published'' and the protocol reproduced, the agricultural study in ''field trials (Day 4+)'' with a double-blind
+    Day-4 signal; the study corners record no direct coagulation measurement for plasma and no randomised-trial data for the
+    agricultural study, and the research hub finds no independent replication.'
+  claim_ru: 'Страница экосистемы и страница достижений представляют исследования гиперболического поля продвинутыми: плазма
+    крови с «опубликованными лабораторными результатами» и воспроизведённым протоколом, сельскохозяйственное исследование
+    на этапе «полевых испытаний (день 4+)» с двойным слепым сигналом дня 4; уголки исследований не фиксируют прямого измерения
+    свёртывания для плазмы и данных рандомизированного испытания для сельскохозяйственного исследования, а исследовательский
+    хаб не находит независимого воспроизведения.'
+  members:
+  - finding: ecosystem-map:eco-plasma-published
+    relation: explains
+  - finding: ecosystem-map:eco-agri-field-trials
+    relation: explains
+  - finding: ecosystem-map:tr-plasma-reproduced
+    relation: explains
+  - finding: ecosystem-map:tr-agri-day4
+    relation: explains
+  - finding: hyperbolic-blood-plasma:p-direct-measurement-absent
+    relation: undermines
+    note_en: No direct coagulation measurement exists; the effect is judged from photographs.
+    note_ru: Прямого измерения свёртывания нет; эффект оценивается по фотографиям.
+  - finding: hyperbolic-agricultural:p-no-rct-data
+    relation: undermines
+    note_en: No randomised-trial data exist; no claim is confirmatory.
+    note_ru: Данных рандомизированного испытания нет; ни одно утверждение не подтверждающее.
+  - finding: research-hub:c-no-independent-replication-all-in-house
+    relation: undermines
+    note_en: All evidence for the emitter effects comes from one ASRP group chain.
+    note_ru: Все данные об эффектах излучателя получены одной цепочкой группы ASRP.
+  notes_en: 'kind: stronger-than-study
+
+
+    documents (2): d-ecosystem-map-component-status, d-track-record
+
+
+    strength: 2 pages, 4 findings (4 stated study-text).
+
+
+    counter: eco-plasma-published, eco-agri-field-trials and tr-agri-day4 are graded STATED by the pages.
+
+
+    research: hyperbolic-blood-plasma:p-direct-measurement-absent — undermines — No direct coagulation measurement exists;
+    the effect is judged from photographs. | hyperbolic-agricultural:p-no-rct-data — undermines — No randomised-trial data
+    exist; no claim is confirmatory. | research-hub:c-no-independent-replication-all-in-house — undermines — All evidence
+    for the emitter effects comes from one ASRP group chain.
+
+
+    code: no code report link
+
+
+    note: Members retell ASRP studies, so they are linked as explains (K22).'
+  notes_ru: 'вид: сильнее исследования
+
+
+    документы (2): d-ecosystem-map-component-status, d-track-record
+
+
+    сила: страниц 2, находок 4 (4 stated study-text).
+
+
+    против: eco-plasma-published, eco-agri-field-trials и tr-agri-day4 страницы оценивают как STATED.
+
+
+    исследования: hyperbolic-blood-plasma:p-direct-measurement-absent — подрывает — Прямого измерения свёртывания нет; эффект
+    оценивается по фотографиям. | hyperbolic-agricultural:p-no-rct-data — подрывает — Данных рандомизированного испытания
+    нет; ни одно утверждение не подтверждающее. | research-hub:c-no-independent-replication-all-in-house — подрывает — Все
+    данные об эффектах излучателя получены одной цепочкой группы ASRP.
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Участники пересказывают исследования ASRP, поэтому связаны как explains (K22).'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-gfs-forecast-match-without-accuracy
+  claim_en: The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream
+    and biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy
+    for dream-to-event forecasting by GFS, and the verified code report finds no accuracy measurement on the dream path.
+  claim_ru: Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, а страница экосистемы
+    описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы для продажи клиентам B2G и B2B; исследовательский
+    хаб не фиксирует агрегированной точности прогнозов GFS «сон — событие», а проверенный отчёт по коду не находит измерения
+    точности на пути обработки снов.
+  members:
+  - finding: ecosystem-map:tr-gfs-nuclear-flag
+    relation: supports
+  - finding: ecosystem-map:eco-gfs-public-narrative
+    relation: supports
+  - finding: research-hub:c-gfs-no-forecast-accuracy-shown
+    relation: undermines
+    note_en: No aggregate forecast accuracy exists for dream-based forecasting by GFS.
+    note_ru: Агрегированной точности прогнозов по снам для GFS нет.
+  - finding: global-forecasting-system:p-no-accuracy
+    relation: undermines
+    note_en: No hit rate, Brier score or calibration table is stated for GFS.
+    note_ru: Для GFS не указаны доля попаданий, оценка Брайера или таблица калибровки.
+  notes_en: 'kind: stronger-than-study
+
+
+    documents (2): d-track-record, d-ecosystem-map-component-status
+
+
+    strength: 2 pages, 2 findings (2 proven own-text).
+
+
+    counter: tr-gfs-nuclear-flag is graded NOT VERIFIED by the page itself.
+
+
+    research: research-hub:c-gfs-no-forecast-accuracy-shown — undermines — No aggregate forecast accuracy exists for dream-based
+    forecasting by GFS. | global-forecasting-system:p-no-accuracy — undermines — No hit rate, Brier score or calibration table
+    is stated for GFS.
+
+
+    code: gfs-gms-exchange:st-gfs-no-accuracy — confirmed: no measurement in code or docs
+
+
+    note: Memory hold A respected: scoped to dream-to-event accuracy; the claim does not say GFS produces no forecasts or
+    has no validation of any kind.'
+  notes_ru: 'вид: сильнее исследования
+
+
+    документы (2): d-track-record, d-ecosystem-map-component-status
+
+
+    сила: страниц 2, находок 2 (2 proven own-text).
+
+
+    против: tr-gfs-nuclear-flag сама страница оценивает как NOT VERIFIED.
+
+
+    исследования: research-hub:c-gfs-no-forecast-accuracy-shown — подрывает — Агрегированной точности прогнозов по снам для
+    GFS нет. | global-forecasting-system:p-no-accuracy — подрывает — Для GFS не указаны доля попаданий, оценка Брайера или
+    таблица калибровки.
+
+
+    код: gfs-gms-exchange:st-gfs-no-accuracy — подтверждено: измерения нет ни в коде, ни в документах
+
+
+    примечание: Запрет памяти A соблюдён: только точность «сон — событие»; утверждение не говорит, что GFS не выдаёт прогнозов
+    или не имеет никакой проверки.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-uap-line-beyond-checks
+  claim_en: The README names UAP reverse engineering as a research line, the ecosystem page lists the UAP study with NDA-tier
+    materials for defense clients, and the track record names a federal first reader and a lineage to government craft programmes
+    (graded NOT VERIFIED); the repository's own claim check finds the premise that such programmes exist to be funded contradicted,
+    on secondary evidence only.
+  claim_ru: README называет обратную разработку НЛО направлением исследований, страница экосистемы указывает исследование
+    НЛО с материалами уровня NDA для оборонных клиентов, а страница достижений называет первого федерального читателя и преемственность
+    от государственных программ по аппаратам (оценено NOT VERIFIED); собственная проверка утверждений репозитория находит
+    предпосылку, что такие программы существуют и могут финансироваться, опровергнутой — только по вторичным данным.
+  members:
+  - finding: ecosystem-map:rd-what-it-is
+    relation: supports
+  - finding: ecosystem-map:eco-uap-nda
+    relation: explains
+  - finding: ecosystem-map:tr-doe-first-reader
+    relation: explains
+  - finding: ecosystem-map:tr-lazar-lineage
+    relation: supports
+  - finding: ecosystem-map:mcs-gap-uap-programs
+    relation: undermines
+  - finding: uap-reverse-engineering:p-no-validation
+    relation: qualifies
+    note_en: The study results are descriptive, not validation.
+    note_ru: Результаты исследования описательные, а не проверка.
+  notes_en: 'kind: stronger-than-study
+
+
+    documents (4): d-readme-at-a-glance-and-proof-points, d-ecosystem-map-component-status, d-track-record, d-claim-checks-scenarios
+
+
+    strength: 4 pages, 5 findings (2 proven own-text, 3 stated study-text).
+
+
+    counter: mcs-gap-uap-programs (undermines; secondary evidence only).
+
+
+    research: uap-reverse-engineering:p-no-validation — qualifies — The study results are descriptive, not validation.
+
+
+    code: no code report link
+
+
+    note: No person is named in the claim.'
+  notes_ru: 'вид: сильнее исследования
+
+
+    документы (4): d-readme-at-a-glance-and-proof-points, d-ecosystem-map-component-status, d-track-record, d-claim-checks-scenarios
+
+
+    сила: страниц 4, находок 5 (2 proven own-text, 3 stated study-text).
+
+
+    против: mcs-gap-uap-programs (подрывает; только вторичные данные).
+
+
+    исследования: uap-reverse-engineering:p-no-validation — уточняет — Результаты исследования описательные, а не проверка.
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: В утверждении никто не назван.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-darpa-tesla-stated-and-graded
+  claim_en: The ecosystem page states that the organisation holds DARPA BAA proposal-portal access and a Tesla Business Program
+    accreditation, while the README and the research-and-IP page grade both NOT VERIFIED and say the DARPA item is portal
+    access, not an award; the market pages find no public source for 'already active'.
+  claim_ru: Страница экосистемы утверждает, что организация имеет доступ к порталу заявок DARPA BAA и аккредитацию Tesla Business
+    Program, тогда как README и страница исследований и IP оценивают оба пункта как NOT VERIFIED и говорят, что пункт DARPA
+    — доступ к порталу, а не награда; рыночные страницы не находят публичного источника для «уже активен».
+  members:
+  - finding: ecosystem-map:eco-darpa-tesla
+    relation: supports
+  - finding: ecosystem-map:rip-darpa-access
+    relation: supports
+  - finding: ecosystem-map:rip-tesla-accreditation
+    relation: supports
+  - finding: ecosystem-map:rd-darpa-portal
+    relation: qualifies
+  - finding: ecosystem-map:rip-darpa-not-award
+    relation: qualifies
+  - finding: ecosystem-map:mfd-darpa-access-unsupported
+    relation: undermines
+  - finding: ecosystem-map:mcs-gap-darpa-active
+    relation: undermines
+  notes_en: 'kind: tension
+
+
+    documents (5): d-ecosystem-map-component-status, d-research-and-ip, d-readme-at-a-glance-and-proof-points, d-market-sixteen-findings,
+    d-claim-checks-scenarios
+
+
+    strength: 5 pages, 7 findings (5 proven own-text, 2 stated study-text).
+
+
+    counter: rd-darpa-portal, rip-darpa-not-award (qualify); mfd-darpa-access-unsupported, mcs-gap-darpa-active (undermine).
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: A difference of grading between pages, not a proof that the access does not exist.'
+  notes_ru: 'вид: напряжение
+
+
+    документы (5): d-ecosystem-map-component-status, d-research-and-ip, d-readme-at-a-glance-and-proof-points, d-market-sixteen-findings,
+    d-claim-checks-scenarios
+
+
+    сила: страниц 5, находок 7 (5 proven own-text, 2 stated study-text).
+
+
+    против: rd-darpa-portal, rip-darpa-not-award (уточняют); mfd-darpa-access-unsupported, mcs-gap-darpa-active (подрывают).
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Различие оценок между страницами, а не доказательство отсутствия доступа.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-cortical-labs-talks-graded-differently
+  claim_en: The track record presents talks with Cortical Labs as ongoing negotiations after a LinkedIn post, and the media
+    page says the contact opened through LinkedIn; the README grades its external contacts NOT VERIFIED and says none is a
+    partnership or contract, and the claim check finds the negotiations unconfirmed.
+  claim_ru: Страница достижений представляет переговоры с Cortical Labs как продолжающиеся после публикации в LinkedIn, а
+    страница медиа говорит, что контакт открылся через LinkedIn; README оценивает свои внешние контакты как NOT VERIFIED и
+    говорит, что ни один не является партнёрством или договором, а проверка утверждений находит переговоры неподтверждёнными.
+  members:
+  - finding: ecosystem-map:tr-cortical-labs-negotiations
+    relation: supports
+  - finding: ecosystem-map:med-linkedin-contacts
+    relation: supports
+  - finding: ecosystem-map:rd-contacts-not-confirmed
+    relation: qualifies
+  - finding: ecosystem-map:mcs-gap-cortical-labs
+    relation: undermines
+  notes_en: 'kind: tension
+
+
+    documents (4): d-track-record, d-media-and-channels, d-readme-at-a-glance-and-proof-points, d-claim-checks-scenarios
+
+
+    strength: 4 pages, 4 findings (3 proven own-text, 1 stated study-text).
+
+
+    counter: rd-contacts-not-confirmed (qualifies); mcs-gap-cortical-labs (undermines).
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: Organisations only; no individual is named.'
+  notes_ru: 'вид: напряжение
+
+
+    документы (4): d-track-record, d-media-and-channels, d-readme-at-a-glance-and-proof-points, d-claim-checks-scenarios
+
+
+    сила: страниц 4, находок 4 (3 proven own-text, 1 stated study-text).
+
+
+    против: rd-contacts-not-confirmed (уточняет); mcs-gap-cortical-labs (подрывает).
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Только организации; никто лично не назван.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-track-record-proof-graded-stated
+  claim_en: The track record offers its cases as concrete events proving the ecosystem is not paper, while its header says
+    all statuses are stated by the project, and its own evidence lines grade the first federal reader, the GFS early flag
+    and the affiliate sale NOT VERIFIED; the README grades its external contacts, the inferred federal first read among them,
+    NOT VERIFIED.
+  claim_ru: Страница достижений предлагает свои случаи как конкретные события, доказывающие, что экосистема не на бумаге,
+    тогда как её заголовок говорит, что все статусы заявлены проектом, а её собственные строки доказательств оценивают первого
+    федерального читателя, ранний сигнал GFS и партнёрскую продажу как NOT VERIFIED; README оценивает свои внешние контакты,
+    в том числе предполагаемое первое федеральное чтение, как NOT VERIFIED.
+  members:
+  - finding: ecosystem-map:tr-frame
+    relation: supports
+  - finding: ecosystem-map:tr-doe-first-reader
+    relation: explains
+  - finding: ecosystem-map:tr-gfs-nuclear-flag
+    relation: supports
+  - finding: ecosystem-map:tr-affiliate-sale
+    relation: supports
+  - finding: ecosystem-map:rd-contacts-not-confirmed
+    relation: supports
+  notes_en: 'kind: tension
+
+
+    documents (2): d-track-record, d-readme-at-a-glance-and-proof-points
+
+
+    strength: 2 pages, 5 findings (4 proven own-text, 1 stated study-text).
+
+
+    counter: tr-daat-not-revenue: the page limits its DAAT items itself (pilot-tier, not revenue-stage).
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: The verifier rejected ''no affiliate sales record contradicts the case'' (mcs-affiliate-record-vs-case, open); this
+    claim does not use it.'
+  notes_ru: 'вид: напряжение
+
+
+    документы (2): d-track-record, d-readme-at-a-glance-and-proof-points
+
+
+    сила: страниц 2, находок 5 (4 proven own-text, 1 stated study-text).
+
+
+    против: tr-daat-not-revenue: страница сама ограничивает пункты DAAT (пилотный уровень, не стадия выручки).
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Верификатор отклонил «отсутствие записи о партнёрских продажах противоречит случаю» (mcs-affiliate-record-vs-case,
+    open); это утверждение его не использует.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-pages-contradict-themselves
+  claim_en: 'Five pages contradict themselves at least once: the media page (every project on every channel vs channels not
+    yet launched; about 1M YouTube viewers vs 447 subscribers), the ecosystem page (Kazpatent ''filings'' vs ''patents''),
+    the research-and-IP page (all filed through Kazpatent vs a US copyright; a 2024 filing date vs a 2025 application number),
+    the README (VERIFIED by request vs by file) and the claim-check page (the same $40M claim unconfirmed in one table and
+    contradicted in another).'
+  claim_ru: 'Пять страниц хотя бы раз противоречат себе: страница медиа (каждый проект на каждом канале против ещё не запущенных
+    каналов; около 1 млн зрителей YouTube против 447 подписчиков), страница экосистемы («заявки» Kazpatent против «патентов»),
+    страница исследований и IP (всё подано через Kazpatent против авторского права США; дата подачи 2024 г. против номера
+    заявки 2025 г.), README (VERIFIED по запросу против по файлу) и страница проверок (одно утверждение о $40 млн неподтверждено
+    в одной таблице и опровергнуто в другой).'
+  members:
+  - finding: ecosystem-map:med-one-system-vs-gaps
+    relation: supports
+  - finding: ecosystem-map:med-ladder-vs-channel
+    relation: supports
+  - finding: ecosystem-map:eco-patents-vs-filings
+    relation: supports
+  - finding: ecosystem-map:rip-kazpatent-vs-us-copyright
+    relation: supports
+  - finding: ecosystem-map:rip-timeline-gfs-2024-vs-number-2025
+    relation: supports
+  - finding: ecosystem-map:rd-legend-vs-graph
+    relation: supports
+  - finding: ecosystem-map:mcs-c17-vs-gap-r11
+    relation: supports
+  notes_en: 'kind: internal-inconsistency
+
+
+    documents (5): d-media-and-channels, d-ecosystem-map-component-status, d-research-and-ip, d-readme-at-a-glance-and-proof-points,
+    d-claim-checks-scenarios
+
+
+    strength: 5 pages, 7 findings (6 proven own-text, 1 stated study-text).
+
+
+    counter: none found
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: Each member quotes both places of one page.'
+  notes_ru: 'вид: внутренняя несогласованность
+
+
+    документы (5): d-media-and-channels, d-ecosystem-map-component-status, d-research-and-ip, d-readme-at-a-glance-and-proof-points,
+    d-claim-checks-scenarios
+
+
+    сила: страниц 5, находок 7 (6 proven own-text, 1 stated study-text).
+
+
+    против: не найдено
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Каждый участник цитирует оба места одной страницы.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-en-ru-versions-differ
+  claim_en: 'Three pages record that their English and Russian texts differ: the ecosystem page flags three passages without
+    saying how, the research-and-IP page gives different examination stages for two applications and warns about it, and the
+    media page gives press item 7 two different topics.'
+  claim_ru: 'Три страницы фиксируют расхождение английского и русского текстов: страница экосистемы отмечает три места, не
+    говоря как они различаются, страница исследований и IP даёт разные стадии экспертизы для двух заявок и предупреждает об
+    этом, а страница медиа даёт пункту прессы 7 две разные темы.'
+  members:
+  - finding: ecosystem-map:eco-en-ru-divergence
+    relation: same
+  - finding: ecosystem-map:rip-stage-en-ru-differ
+    relation: same
+  - finding: ecosystem-map:rip-source-differ-warning
+    relation: same
+  - finding: ecosystem-map:med-press-item7-diverge
+    relation: same
+  notes_en: 'kind: drift
+
+
+    documents (3): d-ecosystem-map-component-status, d-research-and-ip, d-media-and-channels
+
+
+    strength: 3 pages, 4 findings (4 proven own-text).
+
+
+    counter: none found
+
+
+    research: no research link
+
+
+    code: no code report link'
+  notes_ru: 'вид: дрейф
+
+
+    документы (3): d-ecosystem-map-component-status, d-research-and-ip, d-media-and-channels
+
+
+    сила: страниц 3, находок 4 (4 proven own-text).
+
+
+    против: не найдено
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-ip-items-filings-not-patents
+  claim_en: The README, the ecosystem page and the research-and-IP page count the same IP items as applications or filings
+    (6 Kazpatent filings, 1 PCT, 1 US copyright), but the ecosystem and research-and-IP pages also call them patents; no register
+    record is linked or checked, and the research hub records every ecosystem patent item as an application, not a granted
+    patent.
+  claim_ru: README, страница экосистемы и страница исследований и IP считают одни и те же объекты IP заявками (6 заявок Kazpatent,
+    1 PCT, 1 авторское право США), но страницы экосистемы и исследований и IP также называют их патентами; запись реестра
+    не приведена и не проверялась, а исследовательский хаб фиксирует каждый патентный объект экосистемы как заявку, а не выданный
+    патент.
+  members:
+  - finding: ecosystem-map:rd-ip-counts
+    relation: same
+  - finding: ecosystem-map:eco-ip-counts
+    relation: same
+  - finding: ecosystem-map:rip-ip-counts
+    relation: same
+  - finding: ecosystem-map:eco-patents-vs-filings
+    relation: supports
+  - finding: ecosystem-map:rip-all-filed-through-kazpatent
+    relation: supports
+  - finding: ecosystem-map:rip-no-register-checked
+    relation: supports
+  - finding: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: supports
+    note_en: Every ecosystem patent item is a pending or lapsed application.
+    note_ru: Каждый патентный объект экосистемы — рассматриваемая или прекращённая заявка.
+  notes_en: 'kind: drift
+
+
+    documents (3): d-readme-at-a-glance-and-proof-points, d-ecosystem-map-component-status, d-research-and-ip
+
+
+    strength: 3 pages, 6 findings (6 proven own-text).
+
+
+    counter: none found
+
+
+    research: research-hub:c-ecosystem-patents-applications-not-granted — supports — Every ecosystem patent item is a pending
+    or lapsed application.
+
+
+    code: no code report link
+
+
+    note: Applications are not granted patents; applicants and inventors are not part of this claim.'
+  notes_ru: 'вид: дрейф
+
+
+    документы (3): d-readme-at-a-glance-and-proof-points, d-ecosystem-map-component-status, d-research-and-ip
+
+
+    сила: страниц 3, находок 6 (6 proven own-text).
+
+
+    против: не найдено
+
+
+    исследования: research-hub:c-ecosystem-patents-applications-not-granted — поддерживает — Каждый патентный объект экосистемы
+    — рассматриваемая или прекращённая заявка.
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Заявка — не выданный патент; заявители и изобретатели в утверждение не входят.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-grounded-in-own-publications
+  claim_en: 'The repository grounds its ecosystem, monetisation model and science in its own group''s publications: the whitepaper
+    page names a family of works by the core team and two linked papers as the basis of the economic model, and the research-and-IP
+    page calls them peer-reviewed; the research hub records ASRP''s own papers as not independent validation.'
+  claim_ru: 'Репозиторий основывает свою экосистему, модель монетизации и науку на публикациях собственной группы: страница
+    белой книги называет семейство работ основной команды и две связанные статьи основой экономической модели, а страница
+    исследований и IP называет их рецензируемыми; исследовательский хаб фиксирует собственные статьи ASRP как не являющиеся
+    независимой проверкой.'
+  members:
+  - finding: ecosystem-map:wp-family-published-works
+    relation: same
+  - finding: ecosystem-map:wp-two-linked-papers
+    relation: same
+  - finding: ecosystem-map:wp-foundational-methods
+    relation: same
+  - finding: ecosystem-map:rip-peer-reviewed-family
+    relation: same
+  - finding: research-hub:c-asrp-self-published-work-is-not-independent-validation
+    relation: qualifies
+    note_en: ASRP's own papers do not count as independent validation.
+    note_ru: Собственные статьи ASRP не считаются независимой проверкой.
+  - finding: research-hub:t-hub-reports
+    relation: qualifies
+    note_en: The hub's reports are mostly self-published and self-cited; no data lift a claim above E1.
+    note_ru: Отчёты хаба в основном самоизданы и самоцитируются; данные не поднимают утверждения выше E1.
+  notes_en: 'kind: basis
+
+
+    documents (2): d-whitepaper-publications, d-research-and-ip
+
+
+    strength: 2 pages, 4 findings (2 proven own-text, 2 stated study-text).
+
+
+    counter: none found
+
+
+    research: research-hub:c-asrp-self-published-work-is-not-independent-validation — qualifies — ASRP''s own papers do not
+    count as independent validation. | research-hub:t-hub-reports — qualifies — The hub''s reports are mostly self-published
+    and self-cited; no data lift a claim above E1.
+
+
+    code: no code report link'
+  notes_ru: 'вид: основание
+
+
+    документы (2): d-whitepaper-publications, d-research-and-ip
+
+
+    сила: страниц 2, находок 4 (2 proven own-text, 2 stated study-text).
+
+
+    против: не найдено
+
+
+    исследования: research-hub:c-asrp-self-published-work-is-not-independent-validation — уточняет — Собственные статьи ASRP
+    не считаются независимой проверкой. | research-hub:t-hub-reports — уточняет — Отчёты хаба в основном самоизданы и самоцитируются;
+    данные не поднимают утверждения выше E1.
+
+
+    код: связи с отчётами по коду нет'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-publication-list-stated-not-opened
+  claim_en: Three pages repeat one publication picture (eight canonical works, seven called journal articles, all published
+    except the BCI technical report, which will become a journal article 'shortly'); the README and the research-and-IP page
+    grade these statements STATED (only the count of rows in the repository's own list is VERIFIED), ResearchGate refused
+    the automated check, and the PDFs are not kept in the repository.
+  claim_ru: Три страницы повторяют одну картину публикаций (восемь канонических работ, семь названы журнальными статьями,
+    всё опубликовано, кроме технического отчёта о BCI, который «вскоре» станет журнальной статьёй); README и страница исследований
+    и IP оценивают эти утверждения как STATED (VERIFIED только число строк в собственном списке репозитория), ResearchGate
+    отказал автоматической проверке, а PDF в репозитории не хранятся.
+  members:
+  - finding: ecosystem-map:rd-publications
+    relation: same
+  - finding: ecosystem-map:rip-all-journal-except-bci
+    relation: same
+  - finding: ecosystem-map:wp-all-published-except-bci
+    relation: same
+  - finding: ecosystem-map:rip-bci-report-future-article
+    relation: same
+  - finding: ecosystem-map:rip-publication-list-8plus
+    relation: same
+  - finding: ecosystem-map:wp-pdfs-not-committed
+    relation: supports
+  notes_en: 'kind: basis
+
+
+    documents (3): d-readme-at-a-glance-and-proof-points, d-research-and-ip, d-whitepaper-publications
+
+
+    strength: 3 pages, 6 findings (6 proven own-text).
+
+
+    counter: none found
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: The outside Crossref/OpenAlex completeness and citation checks failed verification as page statements and are not
+    used.'
+  notes_ru: 'вид: основание
+
+
+    документы (3): d-readme-at-a-glance-and-proof-points, d-research-and-ip, d-whitepaper-publications
+
+
+    сила: страниц 3, находок 6 (6 proven own-text).
+
+
+    против: не найдено
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Внешние проверки полноты и цитирований по Crossref/OpenAlex не прошли проверку как утверждения страницы и
+    не используются.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-rejection-history-without-record
+  claim_en: Two pages tell the same rejection history (each canonical paper declined 4-5 times before acceptance; the economic
+    paper declined in Kazakhstan, Ukraine, the US and the UK; the GMS/GFS paper submitted to Stanford- and Oxford-affiliated
+    journals before its acceptance) and name no venue, letter or date; the research-and-IP page grades it NOT VERIFIED and
+    the whitepaper page labels the economic paper's history 'per founder'.
+  claim_ru: Две страницы рассказывают одну историю отказов (каждую каноническую статью отклоняли 4-5 раз до принятия; экономическую
+    статью отклоняли в Казахстане, Украине, США и Великобритании; статью о GMS/GFS подавали в журналы, связанные со Стэнфордом
+    и Оксфордом, до её принятия) и не называют ни журнала, ни письма, ни даты; страница исследований и IP оценивает это как
+    NOT VERIFIED, а страница белой книги помечает историю экономической статьи «со слов основателя».
+  members:
+  - finding: ecosystem-map:wp-rejections-4-5
+    relation: same
+  - finding: ecosystem-map:rip-rejections-typical
+    relation: same
+  - finding: ecosystem-map:rip-econ-paper-refused
+    relation: same
+  - finding: ecosystem-map:wp-econ-refused-per-founder
+    relation: same
+  - finding: ecosystem-map:wp-stanford-oxford-gmsgfs
+    relation: same
+  notes_en: 'kind: gap
+
+
+    documents (2): d-whitepaper-publications, d-research-and-ip
+
+
+    strength: 2 pages, 5 findings (2 proven own-text, 3 stated study-text).
+
+
+    counter: none found
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: The finding that the same story is told about two papers failed verification (wp-stanford-oxford-two-papers, open)
+    and is not used.'
+  notes_ru: 'вид: пробел
+
+
+    документы (2): d-whitepaper-publications, d-research-and-ip
+
+
+    сила: страниц 2, находок 5 (2 proven own-text, 3 stated study-text).
+
+
+    против: не найдено
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Находка о том, что одна история рассказана о двух статьях, не прошла проверку (wp-stanford-oxford-two-papers,
+    open) и не используется.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-gmsgfs-paper-dates-shared-doi-osf
+  claim_en: The research-and-IP page and the whitepaper page give the GMS/GFS paper the same history (preprint October 2024,
+    extended preprint, article in the Journal of Investment Banking and Finance, January 2025), and the whitepaper page gives
+    it the OSF-prefixed DOI 10.17605/OSF.IO/P9KHU; the research hub records citing the OSF project DOI as the whitepaper DOI
+    among ASRP's recurring DOI misattributions.
+  claim_ru: Страница исследований и IP и страница белой книги дают статье о GMS/GFS одну историю (препринт октября 2024 г.,
+    расширенный препринт, статья в Journal of Investment Banking and Finance, январь 2025 г.), а страница белой книги даёт
+    ей DOI с префиксом OSF 10.17605/OSF.IO/P9KHU; исследовательский хаб относит указание DOI проекта OSF как DOI белой книги
+    к повторяющимся ошибкам ASRP с DOI.
+  members:
+  - finding: ecosystem-map:rip-gmsgfs-paper-facts
+    relation: same
+  - finding: ecosystem-map:wp-gmsgfs-preprint-dates
+    relation: same
+  - finding: ecosystem-map:wp-row-3-gmsgfs
+    relation: same
+  - finding: ecosystem-map:wp-gmsgfs-doi
+    relation: same
+  - finding: research-hub:c-asrp-doi-misattribution-recurring
+    relation: qualifies
+    note_en: An OSF project DOI is cited as the whitepaper DOI.
+    note_ru: DOI проекта OSF указан как DOI белой книги.
+  notes_en: 'kind: claim-check
+
+
+    documents (2): d-research-and-ip, d-whitepaper-publications
+
+
+    strength: 2 pages, 4 findings (4 stated study-text).
+
+
+    counter: none found
+
+
+    research: research-hub:c-asrp-doi-misattribution-recurring — qualifies — An OSF project DOI is cited as the whitepaper
+    DOI.
+
+
+    code: no code report link
+
+
+    note: The research-and-IP finding on the same DOI failed verification (rip-gmsgfs-doi-osf, open) and is not used.'
+  notes_ru: 'вид: проверка утверждения
+
+
+    документы (2): d-research-and-ip, d-whitepaper-publications
+
+
+    сила: страниц 2, находок 4 (4 stated study-text).
+
+
+    против: не найдено
+
+
+    исследования: research-hub:c-asrp-doi-misattribution-recurring — уточняет — DOI проекта OSF указан как DOI белой книги.
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Находка страницы исследований и IP о том же DOI не прошла проверку (rip-gmsgfs-doi-osf, open) и не используется.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-market-work-contradicts-own-figures
+  claim_en: 'The repository''s own market work sets its figures against sourced registers and, on three pages, finds two of
+    them contradicted: the art-market figure of about $600 billion is about ten times the $59.6 billion Art Basel & UBS give
+    for 2025, and the NFT ''now ~$10B'' matches 2024, not 2025; of 19 repository claims checked, 2 are contradicted, 6 unconfirmed,
+    2 consistent and 9 not checked.'
+  claim_ru: 'Собственная рыночная работа репозитория сопоставляет его цифры с источниками и на трёх страницах находит две
+    опровергнутыми: цифра арт-рынка около $600 млрд примерно в десять раз выше $59,6 млрд, которые Art Basel & UBS дают за
+    2025 г., а NFT «сейчас ~$10 млрд» соответствует 2024, а не 2025 г.; из 19 проверенных утверждений репозитория 2 опровергнуты,
+    6 не подтверждены, 2 согласуются и 9 не проверялись.'
+  members:
+  - finding: ecosystem-map:mcs-19-claims-counts
+    relation: same
+  - finding: ecosystem-map:mcs-d44-art-market
+    relation: same
+  - finding: ecosystem-map:mfd-art-market-tenth
+    relation: same
+  - finding: ecosystem-map:mrc-c01-contradicted
+    relation: same
+  - finding: ecosystem-map:mcs-d54-nft-now
+    relation: same
+  - finding: ecosystem-map:mfd-nft-now-half
+    relation: same
+  - finding: ecosystem-map:mrc-c04-contradicted
+    relation: same
+  notes_en: 'kind: claim-check
+
+
+    documents (3): d-claim-checks-scenarios, d-market-sixteen-findings, d-market-repo-claims
+
+
+    strength: 3 pages, 7 findings (7 stated study-text).
+
+
+    counter: none found
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: The market pages are written by the same repository whose figures they check, so independence is partial; seven
+    checks on revenue, funding or valuation figures are left out of this corner (sensitive rule).'
+  notes_ru: 'вид: проверка утверждения
+
+
+    документы (3): d-claim-checks-scenarios, d-market-sixteen-findings, d-market-repo-claims
+
+
+    сила: страниц 3, находок 7 (7 stated study-text).
+
+
+    против: не найдено
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Рыночные страницы написаны тем же репозиторием, чьи цифры они проверяют, поэтому независимость частичная;
+    семь проверок цифр выручки, финансирования или оценки в этот уголок не включены (правило чувствительности).'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-presented-as-sourced-does-not-hold
+  claim_en: Of the five figures the repository presents as sourced, its own checks find only two consistent (the 2021 NFT
+    peak under one definition; 5.6% yearly growth as publication growth, not demand); the sleep-economy range and the cocoa
+    rise after the Banchenko-Market article are unconfirmed and the NFT 'now' figure is contradicted.
+  claim_ru: Из пяти цифр, которые репозиторий подаёт как подкреплённые источниками, его собственные проверки находят согласующимися
+    только две (пик NFT 2021 г. в одном определении; рост 5,6% в год как рост публикаций, а не спроса); диапазон экономики
+    сна и рост какао после статьи о Banchenko-Market не подтверждены, а цифра NFT «сейчас» опровергнута.
+  members:
+  - finding: ecosystem-map:mcs-19-claims-counts
+    relation: same
+  - finding: ecosystem-map:mrc-c03-consistent
+    relation: same
+  - finding: ecosystem-map:mrc-c05-consistent
+    relation: same
+  - finding: ecosystem-map:mrc-c02-unconfirmed
+    relation: same
+  - finding: ecosystem-map:mrc-c06-unconfirmed
+    relation: same
+  - finding: ecosystem-map:mrc-c04-contradicted
+    relation: same
+  - finding: ecosystem-map:mfd-sleep-economy-unsupported
+    relation: same
+  - finding: ecosystem-map:mfd-cocoa-cause-not-article
+    relation: same
+  - finding: ecosystem-map:mcs-d50-sleep-economy
+    relation: same
+  - finding: research-hub:c-asrp-names-reused-for-different-things
+    relation: qualifies
+    note_en: Banchenko-Market names both an NFT research-funding model and a consciousness-state marketplace.
+    note_ru: Banchenko-Market называет и модель финансирования исследований через NFT, и рынок состояний сознания.
+  notes_en: 'kind: claim-check
+
+
+    documents (3): d-claim-checks-scenarios, d-market-repo-claims, d-market-sixteen-findings
+
+
+    strength: 3 pages, 9 findings (1 stated own-text, 8 stated study-text).
+
+
+    counter: mfd-cocoa-price-rose: cocoa prices did rise after August 2023 (consistent); only the cause is unconfirmed.
+
+
+    research: research-hub:c-asrp-names-reused-for-different-things — qualifies — Banchenko-Market names both an NFT research-funding
+    model and a consciousness-state marketplace.
+
+
+    code: no code report link'
+  notes_ru: 'вид: проверка утверждения
+
+
+    документы (3): d-claim-checks-scenarios, d-market-repo-claims, d-market-sixteen-findings
+
+
+    сила: страниц 3, находок 9 (1 stated own-text, 8 stated study-text).
+
+
+    против: mfd-cocoa-price-rose: цены на какао действительно выросли после августа 2023 г. (согласуется); не подтверждена
+    только причина.
+
+
+    исследования: research-hub:c-asrp-names-reused-for-different-things — уточняет — Banchenko-Market называет и модель финансирования
+    исследований через NFT, и рынок состояний сознания.
+
+
+    код: связи с отчётами по коду нет'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-40m-claim-graded-two-ways
+  claim_en: The repository's '~$40M a year per technology line' for DoD reverse-engineering spend is graded unconfirmed in
+    the claim table, the figure description and the claims file, but contradicted in one gap entry that cites an AARO secondary
+    statement that no such programme exists.
+  claim_ru: Утверждение репозитория «~$40 млн в год на технологическую линию» о расходах Минобороны США на обратную разработку
+    оценено как неподтверждённое в таблице утверждений, в описании цифры и в файле утверждений, но как опровергнутое в одной
+    записи о пробелах, ссылающейся на вторичное заявление AARO, что таких программ нет.
+  members:
+  - finding: ecosystem-map:mcs-c17-vs-gap-r11
+    relation: supports
+  - finding: ecosystem-map:mcs-d30-defense-40m
+    relation: supports
+  - finding: ecosystem-map:mrc-c17-unconfirmed
+    relation: supports
+  - finding: ecosystem-map:mcs-gap-uap-programs
+    relation: supports
+  notes_en: 'kind: tension
+
+
+    documents (2): d-claim-checks-scenarios, d-market-repo-claims
+
+
+    strength: 2 pages, 4 findings (1 stated own-text, 3 stated study-text).
+
+
+    counter: mrc-c17-unconfirmed explains why a secondary AARO statement does not make the claim contradicted.
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: Government programme spend, not ASRP funding.'
+  notes_ru: 'вид: напряжение
+
+
+    документы (2): d-claim-checks-scenarios, d-market-repo-claims
+
+
+    сила: страниц 2, находок 4 (1 stated own-text, 3 stated study-text).
+
+
+    против: mrc-c17-unconfirmed объясняет, почему вторичное заявление AARO не делает утверждение опровергнутым.
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Расходы государственных программ, а не финансирование ASRP.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-target-company-entries-outdated
+  claim_en: 'Two market pages agree that six companies the repository''s target-market list names have a different owner or
+    status than it gives: Mycorena (bankrupt, acquired), Algatech (owned by Solabia since 2019), Chr. Hansen (merged into
+    Novonesis), Cyanotech (going private), Corteva (separating) and AeroFarms (Chapter 11).'
+  claim_ru: 'Две рыночные страницы сходятся в том, что шесть компаний из списка целевых рынков репозитория имеют другого владельца
+    или статус, чем там указано: Mycorena (банкротство, поглощение), Algatech (принадлежит Solabia с 2019 г.), Chr. Hansen
+    (слилась в Novonesis), Cyanotech (уходит с биржи), Corteva (разделяется) и AeroFarms (глава 11).'
+  members:
+  - finding: ecosystem-map:mfd-owner-changes
+    relation: same
+  - finding: ecosystem-map:mcs-company-mycorena
+    relation: same
+  - finding: ecosystem-map:mcs-company-algatech
+    relation: same
+  - finding: ecosystem-map:mcs-company-chr-hansen
+    relation: same
+  - finding: ecosystem-map:mcs-company-cyanotech
+    relation: same
+  - finding: ecosystem-map:mcs-company-corteva
+    relation: same
+  - finding: ecosystem-map:mcs-company-aerofarms
+    relation: same
+  notes_en: 'kind: claim-check
+
+
+    documents (2): d-market-sixteen-findings, d-claim-checks-scenarios
+
+
+    strength: 2 pages, 7 findings (7 stated study-text).
+
+
+    counter: mcs-company-cyanotech, -corteva and -aerofarms are graded not_comparable (a change of status, not a wrong figure).
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: Outside companies only.'
+  notes_ru: 'вид: проверка утверждения
+
+
+    документы (2): d-market-sixteen-findings, d-claim-checks-scenarios
+
+
+    сила: страниц 2, находок 7 (7 stated study-text).
+
+
+    против: mcs-company-cyanotech, -corteva и -aerofarms оценены not_comparable (смена статуса, а не неверная цифра).
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Только сторонние компании.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-market-pages-grade-outside-figures
+  claim_en: 'The market pages grade their own outside figures rather than take them whole: company states are VERIFIED 109,
+    SECONDARY 17 and UNKNOWN 6; agency market sizes that differ up to 8.54 times are not used as a TAM; a GFI cost figure
+    is counted as one claim, not two; and the players register records an outcome for fewer than half its rows, which are
+    not a sample of the field.'
+  claim_ru: 'Рыночные страницы оценивают собственные внешние цифры, а не принимают их целиком: состояния компаний — VERIFIED
+    109, SECONDARY 17 и UNKNOWN 6; размеры рынков от агентств, расходящиеся до 8,54 раза, не используются как TAM; цифра стоимости
+    GFI считается одним утверждением, а не двумя; а реестр игроков фиксирует исход менее чем для половины строк, которые не
+    являются выборкой отрасли.'
+  members:
+  - finding: ecosystem-map:mcs-company-states-counts
+    relation: same
+  - finding: ecosystem-map:mfd-agency-ranges
+    relation: same
+  - finding: ecosystem-map:mfd-cm-medium-cost-one-claim
+    relation: same
+  - finding: ecosystem-map:mfd-outcomes-fewer-than-half
+    relation: same
+  notes_en: 'kind: basis
+
+
+    documents (2): d-claim-checks-scenarios, d-market-sixteen-findings
+
+
+    strength: 2 pages, 4 findings (4 stated study-text).
+
+
+    counter: none found
+
+
+    research: no research link
+
+
+    code: no code report link
+
+
+    note: The registers were read by the repository''s market work (2026-12-07 and 08) and were not re-opened by this run.'
+  notes_ru: 'вид: основание
+
+
+    документы (2): d-claim-checks-scenarios, d-market-sixteen-findings
+
+
+    сила: страниц 2, находок 4 (4 stated study-text).
+
+
+    против: не найдено
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет
+
+
+    примечание: Реестры читала рыночная работа репозитория (2026-12-07 и 08); этот прогон их не открывал повторно.'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-reach-figures-small-against-ladder
+  claim_en: 'The media page''s ladder speaks of about 1M viewers for a YouTube explainer, while the channel figures the media
+    page and the README print, graded STATED, are small: YouTube @ASRPtech 447 subscribers and 27 K views in total, TikTok
+    @asrp.tech 6 014 followers, and the other TikTok and YouTube channels printed under 400.'
+  claim_ru: 'Лестница на странице медиа говорит о примерно 1 млн зрителей YouTube-ролика, тогда как цифры каналов, которые
+    печатают страница медиа и README с оценкой STATED, малы: YouTube @ASRPtech — 447 подписчиков и 27 тыс. просмотров всего,
+    TikTok @asrp.tech — 6 014 подписчиков, остальные напечатанные каналы TikTok и YouTube — меньше 400.'
+  members:
+  - finding: ecosystem-map:med-ladder-vs-channel
+    relation: supports
+  - finding: ecosystem-map:med-youtube-main
+    relation: supports
+  - finding: ecosystem-map:med-youtube-media
+    relation: supports
+  - finding: ecosystem-map:med-tiktok-reach
+    relation: supports
+  - finding: ecosystem-map:rd-channel-reach
+    relation: supports
+  notes_en: 'kind: tension
+
+
+    documents (2): d-media-and-channels, d-readme-at-a-glance-and-proof-points
+
+
+    strength: 2 pages, 5 findings (5 proven own-text).
+
+
+    counter: The page does not say whether the ladder is a target or a measurement (med-ladder-vs-channel).
+
+
+    research: no research link
+
+
+    code: no code report link'
+  notes_ru: 'вид: напряжение
+
+
+    документы (2): d-media-and-channels, d-readme-at-a-glance-and-proof-points
+
+
+    сила: страниц 2, находок 5 (5 proven own-text).
+
+
+    против: Страница не говорит, цель лестница или измерение (med-ladder-vs-channel).
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
+- id: c-pages-limit-their-own-claims
+  claim_en: 'Several pages limit their own statements: the README does not claim audited revenue, signed customers or clinical
+    or regulatory claims and warns that detail pages are in places stronger than the evidence shown; the research-and-IP page
+    says the DARPA item is not an award; the track record calls its DAAT items pilot-tier signals, not revenue-stage pipelines.'
+  claim_ru: 'Несколько страниц сами ограничивают свои утверждения: README не заявляет аудированной выручки, подписанных клиентов,
+    клинических или регуляторных утверждений и предупреждает, что подробные страницы местами сильнее показанных данных; страница
+    исследований и IP говорит, что пункт DARPA — не награда; страница достижений называет пункты DAAT сигналами пилотного
+    уровня, а не стадией выручки.'
+  members:
+  - finding: ecosystem-map:rd-not-claimed
+    relation: same
+  - finding: ecosystem-map:rd-disclaimer
+    relation: same
+  - finding: ecosystem-map:rip-darpa-not-award
+    relation: same
+  - finding: ecosystem-map:tr-daat-not-revenue
+    relation: same
+  notes_en: 'kind: self-limit
+
+
+    documents (3): d-readme-at-a-glance-and-proof-points, d-research-and-ip, d-track-record
+
+
+    strength: 3 pages, 4 findings (4 proven own-text).
+
+
+    counter: see c-darpa-tesla-stated-and-graded and c-track-record-proof-graded-stated for the stronger wording on other
+    pages.
+
+
+    research: no research link
+
+
+    code: no code report link'
+  notes_ru: 'вид: самоограничение
+
+
+    документы (3): d-readme-at-a-glance-and-proof-points, d-research-and-ip, d-track-record
+
+
+    сила: страниц 3, находок 4 (4 proven own-text).
+
+
+    против: см. c-darpa-tesla-stated-and-graded и c-track-record-proof-graded-stated о более сильных формулировках на других
+    страницах.
+
+
+    исследования: связи с исследованиями нет
+
+
+    код: связи с отчётами по коду нет'
+  verification:
+    record_status: stated
+    evidence_level: E1
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-11'
+  origin: agent:opus:run-ecosystem-map-0701
