@@ -1,0 +1,1365 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+findings:
+- id: mcs-check-not-rating
+  claim_en: The page says a check result compares a claim with register rows and does not rate the project, that discrepancies
+    are shown without rewriting the existing documents, and that scenarios illustrate scale and are not forecasts.
+  claim_ru: Страница говорит, что результат проверки сравнивает утверждение со строками реестра и не оценивает проект, что
+    расхождения показываются без переписывания существующих документов, а сценарии иллюстрируют масштаб и не являются прогнозами.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:66
+    quote: A check result compares a claim with register rows; it does not rate the project.
+    relation: supports
+  - source: self
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:11
+    quote: Scenarios illustrate scale; they are not forecasts.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Merges three statements; the quotes cover two (lines 66 and 11). 'Discrepancies are shown without rewriting existing
+      documents' (line 70) is not quoted.
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: mcs-19-claims-counts
+  claim_en: Of the 19 repository claims set against the registers, 2 are contradicted, 6 unconfirmed, 2 consistent and 9 not
+    checked; of the 5 the repository presents as sourced, 2 are consistent, 2 unconfirmed and 1 contradicted.
+  claim_ru: Из 19 утверждений репозитория, сопоставленных с реестрами, 2 опровергнуты, 6 не подтверждены, 2 согласуются и
+    9 не проверялись; из 5 утверждений, поданных репозиторием как имеющие источник, 2 согласуются, 2 не подтверждены и 1 опровергнуто.
+  type: observation
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:62
+    quote: '19 repository claims: contradicted 2, unconfirmed 6, consistent 2, not\_checked 9.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 2
+    unit: claims
+    period: null
+    basis_as_printed: check result
+    text: contradicted 2
+  - value: 6
+    unit: claims
+    period: null
+    basis_as_printed: check result
+    text: unconfirmed 6
+  - value: 2
+    unit: claims
+    period: null
+    basis_as_printed: check result
+    text: consistent 2
+  - value: 9
+    unit: claims
+    period: null
+    basis_as_printed: check result
+    text: not\_checked 9
+- id: mcs-d28-crystal-oura
+  claim_en: The DAAT Crystal stated price is 8.77 times the Oura Ring 5 price; the page says this is price positioning only
+    and the products are not equivalent.
+  claim_ru: Заявленная цена кристалла DAAT в 8.77 раза выше цены Oura Ring 5; страница говорит, что это лишь позиционирование
+    по цене и продукты не эквивалентны.
+  type: claim-check
+  polarity: positive
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-wearable-list-prices
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:74
+    quote: DAAT Crystal stated price as a multiple of the Oura Ring 5 price
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 8.77
+    unit: ratio
+    period: null
+    basis_as_printed: derived D28
+    text: 8.77 x
+  check:
+    repo_statement_en: DAAT Crystal $3,500 (C09)
+    repo_statement_ru: "DAAT Crystal $3 500 (C09)"
+    external_value: Oura Ring 5 $399 (R5-032)
+    result: not_comparable
+    ratio: 8.77
+- id: mcs-d30-defense-40m
+  claim_en: The repository's '~$40 M / year per technology line' for DoD reverse-engineering spend is 1.82 times the whole
+    documented AAWSAP funding; no public source for the $40 M figure was found.
+  claim_ru: «~$40 млн в год на технологическую линию» репозитория по расходам Минобороны на обратную разработку в 1.82 раза
+    больше всего задокументированного финансирования AAWSAP; публичного источника цифры $40 млн не найдено.
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-aawsap-funding
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:75
+    quote: No public source for the $40 M figure was found
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 40
+    unit: USD million per year
+    period: null
+    basis_as_printed: repository statement
+    text: ~$40 M / year
+  check:
+    repo_statement_en: ~$40 M / year on single technology lines (C17)
+    repo_statement_ru: "~$40 млн в год по отдельным технологическим линиям (C17)"
+    external_value: AAWSAP $10 M (FY08) + $12 M (FY10) (R6-005, R6-006)
+    result: unconfirmed
+    ratio: 1.82
+- id: mcs-d44-art-market
+  claim_en: The repository's art-market figure is 10.1 times the Art Basel & UBS global sales figure of 59.6; the page says
+    the document overstates the market about tenfold.
+  claim_ru: Цифра репозитория об арт-рынке в 10.1 раза больше мировых продаж Art Basel & UBS (59.6); страница говорит, что
+    документ завышает рынок примерно вдесятеро.
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-art-basel-ubs-2026
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:76
+    quote: docs/PATHS_TO_MONEY_PRODUCTS.md overstates the market about tenfold.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 10.1
+    unit: ratio
+    period: null
+    basis_as_printed: derived D44
+    text: 10.1 x
+  check:
+    repo_statement_en: $600 B (C01)
+    repo_statement_ru: "$600 млрд (C01)"
+    external_value: $59.6 billion, 2025 (R8-001)
+    result: contradicted
+    ratio: 10.1
+- id: mcs-d50-sleep-economy
+  claim_en: The lower end of the repository's sleep-economy range ($400B) is 3.33 times the only method-publishing figure
+    found (the Global Wellness Institute segment of $120.3B); a $585B figure exists only in a secondary article whose linked
+    page does not show it.
+  claim_ru: Нижняя граница диапазона экономики сна репозитория ($400 млрд) в 3.33 раза больше единственной найденной цифры
+    с опубликованным методом (сегмент Global Wellness Institute $120.3 млрд); цифра $585 млрд есть лишь во вторичной статье,
+    на чью ссылку она не опирается.
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-gwi-sleep-segment
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:77
+    quote: the linked Statista page does not show it (R8-035, SECONDARY; R19-001)
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 120.3
+    unit: USD billion
+    period: null
+    basis_as_printed: GWI segment
+    text: '120.3'
+  check:
+    repo_statement_en: $400-600B (C02)
+    repo_statement_ru: "$400-600 млрд (C02)"
+    external_value: $120.3 billion GWI segment (R8-034)
+    result: unconfirmed
+    ratio: 3.33
+- id: mcs-d54-nft-now
+  claim_en: The repository's 'now ~$10B' NFT figure is 1.78 times the 2025 sales volume; the page says it is close to the
+    2024 values instead.
+  claim_ru: «Сейчас ~$10 млрд» для NFT в 1.78 раза больше объёма продаж 2025; страница говорит, что она близка скорее к значениям
+    2024.
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-nft-volume-trackers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:78
+    quote: The claim is about 1.8 times the 2025 figure; it is close to the 2024 values instead.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: now ~$10B (C04)
+    repo_statement_ru: "сейчас ~$10 млрд (C04)"
+    external_value: $5.63 billion, 2025 (R9-005)
+    result: contradicted
+    ratio: 1.78
+- id: mcs-d93-aawsap-understated
+  claim_en: The repository's text says 'AAWSAP ~$10M/2yr', while AARO's text gives $22 million in two appropriations, 2.20
+    times the repository's figure.
+  claim_ru: Текст репозитория говорит «AAWSAP ~$10M/2yr», а текст AARO даёт $22 млн в двух ассигнованиях, в 2.20 раза больше
+    цифры репозитория.
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-aawsap-funding
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:92
+    quote: The repository's text says 'AAWSAP ~$10M/2yr'; AARO's text gives $22 million in two appropriations.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 10
+    unit: USD million
+    period: null
+    basis_as_printed: repository text
+    text: ~$10M/2yr
+  check:
+    repo_statement_en: AAWSAP ~$10M over two years (docs/VALUATION.md)
+    repo_statement_ru: "AAWSAP ~$10 млн за два года (docs/VALUATION.md)"
+    external_value: $22 million in two appropriations (AARO, R17-023)
+    result: contradicted
+    ratio: 2.2
+- id: mcs-a01-no-evidence
+  claim_en: 'The scenario assumption for ASRP.science paid articles per year is marked ASSUMPTION: no paid article is evidenced
+    in the repository.'
+  claim_ru: 'Допущение о платных статьях ASRP.science в год помечено ASSUMPTION: платных статей в репозитории не найдено.'
+  type: observation
+  polarity: negative
+  scope_en: A negative statement by the repository about its own evidence base.
+  scope_ru: Отрицательное утверждение репозитория о собственной доказательной базе.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:141
+    quote: ASSUMPTION — no paid article is evidenced in the repository
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Scenario values removed from the claim (sensitive rule).
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: mcs-a02-no-evidence
+  claim_en: 'The assumption for Arcanum12th paying members is marked ASSUMPTION: the paid enrolment count is not located.'
+  claim_ru: 'Допущение о платящих участниках Arcanum12th помечено ASSUMPTION: число оплаченных записей не найдено.'
+  type: observation
+  polarity: negative
+  scope_en: A negative statement by the repository about its own evidence base.
+  scope_ru: Отрицательное утверждение репозитория о собственной доказательной базе.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:142
+    quote: ASSUMPTION — paid enrolment count is not located
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Scenario values removed from the claim (sensitive rule).
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: mcs-a03-no-evidence
+  claim_en: 'The assumption for partner sales driven by ASRP links is marked ASSUMPTION: no affiliate sales record exists
+    in the repository.'
+  claim_ru: 'Допущение о продажах партнёров по ссылкам ASRP помечено ASSUMPTION: записи партнёрских продаж в репозитории нет.'
+  type: observation
+  polarity: negative
+  scope_en: A negative statement by the repository about its own evidence base.
+  scope_ru: Отрицательное утверждение репозитория о собственной доказательной базе.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:143
+    quote: ASSUMPTION — no affiliate sales record in the repository
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Scenario values removed from the claim (sensitive rule).
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: mcs-affiliate-record-vs-case
+  claim_en: TRACK_RECORD.md describes an affiliate sale through an ASRP.media banner as a worked example, while this page's
+    scenario assumption says there is no affiliate sales record in the repository.
+  claim_ru: TRACK_RECORD.md описывает партнёрскую продажу через баннер ASRP.media как рабочий пример, а допущение сценария
+    на этой странице говорит, что записи партнёрских продаж в репозитории нет.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: 'Not necessarily contradictory: a single sale may exist without a record in the repository; the two pages do not
+    mention each other.'
+  scope_ru: 'Не обязательно противоречие: одна продажа может быть без записи в репозитории; страницы друг на друга не ссылаются.'
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:49
+    quote: a reader converted through the banner and completed a purchase
+    relation: supports
+  - source: self
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:143
+    quote: ASSUMPTION — no affiliate sales record in the repository
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: 'Not an inconsistency: the A03 line says no affiliate sales record exists for the scenario assumption, while TRACK_RECORD.md
+      says one sale occurred; absence of a record does not contradict a sale (the finding''s own scope says so). The A03 line
+      is about a scenario input, not about that sale.'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: mcs-a04-one-seller
+  claim_en: 'The assumption for ASRPshop equates it to one active storefront seller (1 / 1 / 1), marked ASSUMPTION: one seller
+    compared with the average active seller.'
+  claim_ru: 'Допущение для ASRPshop приравнивает его к одному активному продавцу (1 / 1 / 1), помечено ASSUMPTION: один продавец
+    сравнивается со средним активным продавцом.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:144
+    quote: ASSUMPTION — one seller compared with the average active seller
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: mcs-company-states-counts
+  claim_en: 'The page gives the sourced state of companies named in TARGET_MARKETS by status: VERIFIED 109, SECONDARY 17,
+    UNKNOWN 6.'
+  claim_ru: 'Страница даёт источниковое состояние компаний из TARGET_MARKETS по статусам: VERIFIED 109, SECONDARY 17, UNKNOWN
+    6.'
+  type: observation
+  polarity: positive
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:150
+    quote: 'By status: VERIFIED 109 · SECONDARY 17 · UNKNOWN 6.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 109
+    unit: entries
+    period: null
+    basis_as_printed: register status
+    text: VERIFIED 109
+  - value: 17
+    unit: entries
+    period: null
+    basis_as_printed: register status
+    text: SECONDARY 17
+  - value: 6
+    unit: entries
+    period: null
+    basis_as_printed: register status
+    text: UNKNOWN 6
+- id: mcs-company-mycorena
+  claim_en: Mycorena went bankrupt in 2024 and was acquired by Naplasol (VEOS Group); TARGET_MARKETS calls this a 'reorganisation'.
+  claim_ru: Mycorena обанкротилась в 2024 и была приобретена Naplasol (VEOS Group); TARGET_MARKETS называет это «реорганизацией».
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-company-filings
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:169
+    quote: TARGET_MARKETS calls this a 'reorganisation'.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: Promyc 'rebranded after 2024 reorganisation' (TARGET_MARKETS)
+    repo_statement_ru: "Promyc «ребрендинг после реорганизации 2024 года» (TARGET_MARKETS)"
+    external_value: bankruptcy in 2024, acquired by Naplasol (SECONDARY, vegconomist)
+    result: contradicted
+    ratio: null
+- id: mcs-company-algatech
+  claim_en: Algatech has been owned by Solabia Group since May 2019; the repository's entry as an independent target is outdated.
+  claim_ru: Algatech принадлежит Solabia Group с мая 2019; запись репозитория о ней как о самостоятельной цели устарела.
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-company-filings
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:172
+    quote: repository entry as an independent target is outdated
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: AlgaTech listed as independent target (TARGET_MARKETS)
+    repo_statement_ru: "AlgaTech указана как независимая цель (TARGET_MARKETS)"
+    external_value: owned by Solabia since 2019 (Globes)
+    result: contradicted
+    ratio: null
+- id: mcs-company-chr-hansen
+  claim_en: 'Chr. Hansen no longer exists as an independent company: it combined with Novozymes into Novonesis (completed
+    29 Jan 2024).'
+  claim_ru: 'Chr. Hansen больше не существует как самостоятельная компания: объединилась с Novozymes в Novonesis (завершено
+    29 янв 2024).'
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-company-filings
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:174
+    quote: Chr. Hansen no longer exists as an independent company
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: Chr. Hansen listed as a target (TARGET_MARKETS)
+    repo_statement_ru: "Chr. Hansen указана как цель (TARGET_MARKETS)"
+    external_value: merged into Novonesis 2024-01-29 (Novonesis)
+    result: contradicted
+    ratio: null
+- id: mcs-company-cyanotech
+  claim_en: Cyanotech proposed a 400-for-1 reverse split in a going-private transaction (Jan 2026) and filed Form 15 on 2026-02-13,
+    so it no longer files 10-K/10-Q with the SEC.
+  claim_ru: Cyanotech предложила обратный сплит 400 к 1 при выходе с биржи (янв 2026) и подала Form 15 13.02.2026, поэтому
+    больше не подаёт 10-K/10-Q в SEC.
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-company-filings
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:171
+    quote: so it no longer files 10-K/10-Q with the SEC
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: Cyanotech as an operating listed target (TARGET_MARKETS)
+    repo_statement_ru: "Cyanotech как действующая листинговая цель (TARGET_MARKETS)"
+    external_value: going private; Form 15 filed 2026-02-13 (SEC)
+    result: not_comparable
+    ratio: null
+- id: mcs-company-corteva
+  claim_en: Corteva announced on 1 Oct 2025 its intent to separate Seed and Crop Protection into two companies.
+  claim_ru: Corteva 1 окт 2025 объявила о намерении разделить Seed и Crop Protection на две компании.
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-company-filings
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:165
+    quote: Announced on 1 Oct 2025 its intent to separate Seed and Crop Protection into two companies.
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: Corteva as a single target (TARGET_MARKETS)
+    repo_statement_ru: "Corteva как единичная цель (TARGET_MARKETS)"
+    external_value: split announced 2025-10-01 (SEC filing)
+    result: not_comparable
+    ratio: null
+- id: mcs-company-aerofarms
+  claim_en: AeroFarms filed Chapter 11 in 2023; the Danville farm was sold to AF NewCo and the Newark site turned into R&D.
+  claim_ru: AeroFarms подала Chapter 11 в 2023; ферма в Данвилле продана AF NewCo, площадка в Ньюарке стала R&D.
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-company-filings
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:167
+    quote: Filed Chapter 11 in 2023
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: AeroFarms as an operating target (TARGET_MARKETS)
+    repo_statement_ru: "AeroFarms как действующая цель (TARGET_MARKETS)"
+    external_value: Chapter 11 in 2023 (SECONDARY, AgFunderNews)
+    result: not_comparable
+    ratio: null
+- id: mcs-gap-cortical-labs
+  claim_en: 'The repository''s claim of ''active negotiations'' with Cortical Labs via the Blood Plasma Study is unconfirmed:
+    the market work found nothing to change the repository''s own NOT VERIFIED label.'
+  claim_ru: 'Утверждение репозитория об «активных переговорах» с Cortical Labs через исследование плазмы не подтверждено:
+    рыночная работа не нашла ничего, что изменило бы собственную оценку NOT VERIFIED.'
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:300
+    quote: this agent found nothing to change that.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: Cortical Labs "active negotiations"
+    repo_statement_ru: "Cortical Labs «активные переговоры»"
+    external_value: nothing found
+    result: unconfirmed
+    ratio: null
+- id: mcs-gap-upside-cleared
+  claim_en: 'The repository''s ''FDA-cleared'' for UPSIDE Foods is unconfirmed: FDA completed a pre-market consultation and
+    does not use the word ''cleared''; USDA grant of inspection was not checked.'
+  claim_ru: '«FDA-cleared» репозитория для UPSIDE Foods не подтверждено: FDA завершила предрыночную консультацию и не использует
+    слово «cleared»; разрешение USDA на инспекцию не проверялось.'
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:298
+    quote: the agency does not use 'cleared'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: UPSIDE Foods 'FDA-cleared'
+    repo_statement_ru: "UPSIDE Foods «одобрено FDA»"
+    external_value: FDA pre-market consultation completed (FDA)
+    result: unconfirmed
+    ratio: null
+- id: mcs-gap-darpa-active
+  claim_en: 'The repository''s DARPA BAA proposal-portal access ''already active'' is unconfirmed: the BETR solicitation was
+    of 2019 and the BAA process for an applicant of ASRP''s type is not evidenced.'
+  claim_ru: 'Доступ к порталу заявок DARPA BAA «уже активен» не подтверждён: конкурс BETR был 2019 года, а процесс BAA для
+    заявителя типа ASRP не показан.'
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:317
+    quote: BAA process for an ASRP-type applicant not evidenced
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: DARPA BAA proposal-portal access "already active"
+    repo_statement_ru: "Доступ к порталу заявок DARPA BAA «уже активен»"
+    external_value: no evidence of access for ASRP
+    result: unconfirmed
+    ratio: null
+- id: mcs-gap-uap-programs
+  claim_en: 'The premise that UAP reverse-engineering programmes exist to be funded is contradicted on secondary evidence
+    only: AARO says it found no evidence of reverse-engineered technology and that the described programmes do not exist.'
+  claim_ru: 'Предпосылка о существовании программ обратной разработки НЛО, которые можно финансировать, опровергнута лишь
+    вторичными данными: AARO говорит, что не нашла свидетельств обратно разработанных технологий и что описанные программы
+    не существуют.'
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:316
+    quote: AARO says it found no evidence of reverse-engineered technology
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: existence of UAP reverse-engineering programs
+    repo_statement_ru: "существование программ реверс-инжиниринга НЛО"
+    external_value: AARO statement via press (SECONDARY)
+    result: contradicted
+    ratio: null
+- id: mcs-gap-tdi-experiment
+  claim_en: 'The repository''s claim of a ''TDI test 5/18 subjects dreamed the product'' by MIT/Harvard/Montreal authors is
+    contradicted as stated: the essay contains no 5/18 result, and 5-of-18 is a beer-maker''s Super Bowl 2021 pre-test relayed
+    by a secondary source.'
+  claim_ru: 'Утверждение репозитория о «тесте TDI: 5 из 18 испытуемых видели продукт во сне» авторов MIT/Harvard/Montreal
+    опровергнуто в такой формулировке: в эссе нет результата 5/18, а 5 из 18 - предтест производителя пива к Super Bowl 2021
+    по вторичному источнику.'
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:322
+    quote: Part 2 CONTRADICTED as stated
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: '''beer-maker'' is the verifier-accepted gloss of Molson Coors (named on the page).'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: TDI test 5/18 subjects dreamed the product
+    repo_statement_ru: "Тест TDI: 5/18 участников видели продукт во сне"
+    external_value: 'Molson Coors pre-test: 18 people, five reported dreaming about the product (SECONDARY)'
+    result: contradicted
+    ratio: null
+- id: mcs-gap-price-streams
+  claim_en: The repository's stated price streams (courses $9-499, subscriptions $5-50 a month, certificates $29-99) could
+    not be checked because no ASRP source was quoted.
+  claim_ru: Заявленные репозиторием потоки цен (курсы $9-499, подписки $5-50 в месяц, сертификаты $29-99) не удалось проверить,
+    так как источник ASRP не процитирован.
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:320
+    quote: No ASRP source quoted.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: ASRP stated price streams
+    repo_statement_ru: "заявленные ASRP потоки цен"
+    external_value: no ASRP source quoted
+    result: unconfirmed
+    ratio: null
+- id: mcs-gap-forecast-service
+  claim_en: The check of the paid forecasting service and school market positioning in TARGET_MARKETS returned only an unrelated
+    company line, so it stays unconfirmed.
+  claim_ru: Проверка платного сервиса прогнозов и позиционирования школы на рынке в TARGET_MARKETS вернула лишь постороннюю
+    строку о компании, поэтому остаётся unconfirmed.
+  type: claim-check
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:336
+    quote: returned only an unrelated company line
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  check:
+    repo_statement_en: paid forecasting service and school market positioning
+    repo_statement_ru: "платный сервис прогнозов и позиционирование на рынке школ"
+    external_value: no matching statement found
+    result: unconfirmed
+    ratio: null
+- id: mcs-gap-counts
+  claim_en: Among repository claims checked in the gap list, 9 are contradicted and 33 unconfirmed.
+  claim_ru: Среди утверждений репозитория, проверенных в списке пробелов, 9 опровергнуто и 33 не подтверждено.
+  type: observation
+  polarity: negative
+  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
+    run.
+  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:295
+    quote: 'By status: CONTRADICTED 9 · UNCONFIRMED 33.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 9
+    unit: claims
+    period: null
+    basis_as_printed: gap register
+    text: CONTRADICTED 9
+  - value: 33
+    unit: claims
+    period: null
+    basis_as_printed: gap register
+    text: UNCONFIRMED 33
+- id: mcs-c17-vs-gap-r11
+  claim_en: The same '~$40M / year' claim is 'unconfirmed' in the claim table and the figure description (C17) but CONTRADICTED
+    in gap R11-G02, which cites an AARO secondary statement that no such programme exists.
+  claim_ru: Одно и то же утверждение «~$40 млн в год» в таблице утверждений и описании рисунка (C17) - «unconfirmed», а в
+    пробеле R11-G02 - CONTRADICTED со ссылкой на вторичное заявление AARO об отсутствии такой программы.
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: 'The CSV note explains the choice: a secondary statement does not make the claim contradicted; the gap list uses
+    a stronger label for a related premise.'
+  scope_ru: 'Заметка CSV объясняет выбор: вторичное заявление не делает утверждение опровергнутым; список пробелов использует
+    более сильную метку для родственной предпосылки.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:62
+    quote: unconfirmed C17
+    relation: supports
+  - source: src-market-registers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:327
+    quote: AARO (via Space.com) reports no evidence such programmes exist [R11-014]
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: 'Genuine inconsistency inside the page set: C17 ''unconfirmed'' (CSV, figure note) versus gap R11-G02 ''CONTRADICTED'';
+      the CSV note explains the choice.'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102

@@ -1,0 +1,754 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+findings:
+- id: mrc-c01-contradicted
+  claim_en: 'C01: The repository states global art market turnover of about $600 billion a year; the register finds Art Basel
+    & UBS at $59.6 billion for 2025, so the statement is about ten times too high.'
+  claim_ru: 'C01: Репозиторий утверждает оборот мирового арт-рынка около $600 млрд в год; реестр находит у Art Basel & UBS
+    $59.6 млрд за 2025, так что утверждение примерно в десять раз завышено.'
+  type: claim-check
+  polarity: negative
+  scope_en: Opened by the market work, not by this run. The graded repo status is NOT VERIFIED on its own page, so the page
+    had already flagged it.
+  scope_ru: Открыто рыночной работой, не этим прогоном. Оценка репозитория - NOT VERIFIED на самой странице, то есть страница
+    уже сама это пометила.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-art-basel-ubs-2026-market-repo
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:2
+    quote: Global art market turnover ≈ $600 B / year
+    relation: supports
+  - source: ext-art-basel-ubs-2026-market-repo
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:2
+    quote: contradicted,D44; R8-G04
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED (per the page's own evidence table)
+    how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    checked_on: '2026-12-08'
+  quantity:
+  - value: 600
+    unit: USD billion per year
+    period: null
+    basis_as_printed: repository statement
+    text: ≈ $600 B / year
+  check:
+    repo_statement_en: Global art market turnover ≈ $600 B / year
+    repo_statement_ru: "Оборот мирового рынка искусства ≈ $600 млрд / год"
+    external_value: $59.6 billion, global art and antiques sales 2025 (Art Basel & UBS, R8-001)
+    result: contradicted
+    ratio: 10.1
+- id: mrc-c02-unconfirmed
+  claim_en: 'C02: The repository presents a global sleep economy of $400-600 billion as sourced; no method-publishing source
+    gives it: the nearest, the Global Wellness Institute segment, is $120.3 billion, and a $585 billion figure appears only
+    in a secondary article whose cited page does not show it.'
+  claim_ru: 'C02: Репозиторий подаёт мировую экономику сна в $400-600 млрд как имеющую источник; ни один источник с опубликованным
+    методом её не даёт: ближайший сегмент Global Wellness Institute - $120.3 млрд, а цифра $585 млрд есть лишь во вторичной
+    статье, на чью ссылку она не опирается.'
+  type: claim-check
+  polarity: negative
+  scope_en: Ratio is the low end of the repository range over the GWI segment (D50); the basket is narrower, so it is not
+    like-for-like.
+  scope_ru: Отношение - нижняя граница диапазона репозитория к сегменту GWI (D50); корзина уже, сравнение неточное.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-gwi-sleep-segment-market-repo
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:3
+    quote: 'Global sleep economy: $400–600B (pillows, bedding, devices, pharma, food, services)'
+    relation: supports
+  - source: ext-gwi-sleep-segment-market-repo
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:3
+    quote: unconfirmed,D50; R8-G01
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: presented as sourced
+    how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    checked_on: '2026-12-08'
+  quantity:
+  - value: 400
+    unit: USD billion
+    period: null
+    basis_as_printed: presented as sourced
+    text: $400–600B
+  - value: 600
+    unit: USD billion
+    period: null
+    basis_as_printed: presented as sourced
+    text: $400–600B
+  check:
+    repo_statement_en: 'Global sleep economy: $400–600B (pillows, bedding, devices, pharma, food, services)'
+    repo_statement_ru: "Мировая экономика сна: $400–600 млрд (подушки, постельное бельё, устройства, фарма, еда, услуги)"
+    external_value: no primary source; nearest $120.3 billion (GWI segment, R8-034)
+    result: unconfirmed
+    ratio: 3.33
+- id: mrc-c03-consistent
+  claim_en: 'C03: The repository''s NFT peak of $25 billion in 2021 is consistent with one definition only (DappRadar organic
+    trading volume, $25.1 billion); CryptoSlam sales volume gives a different peak year and size.'
+  claim_ru: 'C03: Пик рынка NFT в $25 млрд в 2021 согласуется лишь с одним определением (органический торговый объём DappRadar,
+    $25.1 млрд); объём продаж CryptoSlam даёт другой год и размер пика.'
+  type: claim-check
+  polarity: positive
+  scope_en: The result is 'consistent', recorded with the CSV's own caveat that it holds on one definition.
+  scope_ru: Результат «consistent» записан с оговоркой самого CSV, что он верен лишь для одного определения.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-nft-volume-trackers-market-repo
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:4
+    quote: 'NFT market: peaked at $25B (2021), now ~$10B'
+    relation: supports
+  - source: ext-nft-volume-trackers-market-repo
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:4
+    quote: consistent,R9-G01; R9-006
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: presented as sourced
+    how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    checked_on: '2026-12-08'
+  quantity:
+  - value: 25
+    unit: USD billion
+    period: '2021'
+    basis_as_printed: presented as sourced
+    text: peaked at $25B (2021)
+  check:
+    repo_statement_en: 'NFT market: peaked at $25B (2021), now ~$10B'
+    repo_statement_ru: "Рынок NFT: пик $25 млрд (2021), сейчас ~$10 млрд"
+    external_value: $25.1 billion, DappRadar organic trading volume 2021 (R9-006)
+    result: consistent
+    ratio: null
+- id: mrc-c04-contradicted
+  claim_en: 'C04: The repository''s ''now ~$10B'' for the NFT market is contradicted: 2025 volume is about $5.63 billion,
+    and the $10 billion figure matches 2024, not 2025.'
+  claim_ru: 'C04: «Сейчас ~$10 млрд» для рынка NFT опровергнуто: объём 2025 около $5.63 млрд, а $10 млрд соответствует 2024,
+    а не 2025.'
+  type: claim-check
+  polarity: negative
+  scope_en: Press-relayed (secondary) figures; traded volume, not marketplace revenue.
+  scope_ru: Цифры из прессы (вторичные); торговый объём, а не выручка площадок.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-nft-volume-trackers-market-repo
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:5
+    quote: 'NFT market: peaked at $25B (2021), now ~$10B'
+    relation: supports
+  - source: ext-nft-volume-trackers-market-repo
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:5
+    quote: contradicted,D54; R9-G01
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Page row says 'matches 2024, not 2025'; gap R9-G01 adds that ~$10B fits neither 2024 series cleanly. The claim
+      repeats the CSV note.
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: presented as sourced
+    how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    checked_on: '2026-12-08'
+  quantity:
+  - value: 10
+    unit: USD billion
+    period: null
+    basis_as_printed: presented as sourced
+    text: now ~$10B
+  check:
+    repo_statement_en: 'NFT market: peaked at $25B (2021), now ~$10B'
+    repo_statement_ru: "Рынок NFT: пик $25 млрд (2021), сейчас ~$10 млрд"
+    external_value: about $5.63 billion, 2025 sales volume (CryptoSlam, R9-005)
+    result: contradicted
+    ratio: 1.78
+- id: mrc-c05-consistent
+  claim_en: 'C05: The repository''s 5.6 % per year growth of lucid-dreaming research is consistent as publication growth 1966-2019
+    (Pepe 2020 prints 5.60 for Scopus documents), but it measures research output, not current interest or demand.'
+  claim_ru: 'C05: 5.6 % годового роста исследований осознанных снов согласуется как рост публикаций 1966-2019 (Pepe 2020 печатает
+    5.60 для документов Scopus), но измеряет объём исследований, а не нынешний интерес или спрос.'
+  type: claim-check
+  polarity: positive
+  scope_en: A paper cited in an ASRP 2023 paper; the check reads Pepe's bibliometric table, not 'interest'.
+  scope_ru: Работа, процитированная в статье ASRP 2023; проверка читает библиометрическую таблицу Pepe, а не «интерес».
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-pepe-2020-lucid-scopus
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:6
+    quote: Lucid-dreaming research interest grows 5.6%/yr (Pepe, University of Leuven, cited in the 2023 paper)
+    relation: supports
+  - source: ext-pepe-2020-lucid-scopus
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:6
+    quote: consistent,R8-G02; R8-049
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: presented as sourced
+    how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    checked_on: '2026-12-08'
+  quantity:
+  - value: 5.6
+    unit: '% per year'
+    period: null
+    basis_as_printed: presented as sourced
+    text: grows 5.6%/yr
+  check:
+    repo_statement_en: Lucid-dreaming research interest grows 5.6%/yr (Pepe, University of Leuven, cited in the 2023 paper)
+    repo_statement_ru: "Интерес к исследованиям осознанных сновидений растёт на 5,6% в год (Pepe, Лёвенский университет, цитируется в статье 2023 года)"
+    external_value: 5.60 % per year, Scopus lucid-dreaming documents 1966-2019 (Pepe 2020, R8-049)
+    result: consistent
+    ratio: null
+- id: mrc-c06-unconfirmed
+  claim_en: 'C06: The repository says cocoa stock rose about 90 % after the Banchenko-Market article, linking cocoa to lucid-dreaming
+    induction; no source connects the price rise to the article, and primary sources give production shortfalls as the cause.'
+  claim_ru: 'C06: Репозиторий говорит, что «акции какао» выросли примерно на 90 % после статьи Banchenko-Market, связывая
+    какао с индукцией осознанных снов; ни один источник не связывает рост цены со статьёй, первичные источники называют причиной
+    недобор урожая.'
+  type: claim-check
+  polarity: negative
+  scope_en: '''Cocoa stock'' is undefined (price or listed stock); see FINDINGS.md finding 7.'
+  scope_ru: «Акции какао» не определены (цена или акции компаний); см. FINDINGS.md, находку 7.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:7
+    quote: Cocoa stock rose ~90% after the Banchenko-Market article (cocoa → lucid-dreaming induction link)
+    relation: supports
+  - source: self
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:7
+    quote: unconfirmed,R4-G01
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Row C06 itself carries only 'unconfirmed, R4-G01'; the World Bank detail is confirmed in gap R4-G01 and register
+      row R4-098, not in the quoted row.
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: presented as sourced
+    how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    checked_on: '2026-12-08'
+  quantity:
+  - value: 90
+    unit: '%'
+    period: null
+    basis_as_printed: presented as sourced
+    text: rose ~90%
+  check:
+    repo_statement_en: Cocoa stock rose ~90% after the Banchenko-Market article (cocoa → lucid-dreaming induction link)
+    repo_statement_ru: "Акции какао выросли на ~90% после статьи Banchenko-Market (связь какао → индукция осознанных сновидений)"
+    external_value: no source links the price rise to the article; World Bank attributes the surge to lower Côte d'Ivoire
+      production (R4-098)
+    result: unconfirmed
+    ratio: null
+- id: mrc-c08-unconfirmed
+  claim_en: 'C08: The stated price of an 80 g chocolate bar ($54 / EUR 50) is unconfirmed: per 100 g it is 0.61 times a top
+    collector bar and far above ordinary premium bars, and no bar with the same claim was found.'
+  claim_ru: 'C08: Заявленная цена плитки шоколада 80 г ($54 / EUR 50) не подтверждена: за 100 г это 0.61 цены топовой коллекционной
+    плитки и намного выше обычных премиальных, плитки с тем же заявлением не найдено.'
+  type: claim-check
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:9
+    quote: 'chocolate_19ch_80g: unit_price_usd 54.0, unit_price_eur 50.0 (80 g bar)'
+    relation: supports
+  - source: self
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:9
+    quote: unconfirmed,S09; R12-G17
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Row carries the price; the 0.61 comparison is in derived row S09 (other file); confirmed there.
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: owner-stated
+    how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    checked_on: '2026-12-08'
+  quantity:
+  - value: 54
+    unit: USD per 80 g bar
+    period: null
+    basis_as_printed: owner-stated
+    text: unit_price_usd 54.0
+  - value: 50
+    unit: EUR per 80 g bar
+    period: null
+    basis_as_printed: owner-stated
+    text: unit_price_eur 50.0
+  check:
+    repo_statement_en: 'chocolate_19ch_80g: unit_price_usd 54.0, unit_price_eur 50.0 (80 g bar)'
+    repo_statement_ru: "chocolate_19ch_80g: unit_price_usd 54.0, unit_price_eur 50.0 (плитка 80 г)"
+    external_value: 0.61x To'ak Signature per 100 g (S09); no like-for-like product
+    result: unconfirmed
+    ratio: 0.61
+- id: mrc-c09-unconfirmed
+  claim_en: 'C09: The owner-stated DAAT Crystal price of $3,500 is unconfirmed as a market price: no like-for-like comparable
+    exists; it is 8.77 times an Oura Ring, 2.33 times a Sens.ai headset and 0.86 times a Healy Pro ''from'' price.'
+  claim_ru: 'C09: Заявленная владельцем цена кристалла DAAT $3,500 как рыночная не подтверждена: сопоставимого аналога нет;
+    это 8.77 цены Oura Ring, 2.33 цены гарнитуры Sens.ai и 0.86 цены Healy Pro «от».'
+  type: claim-check
+  polarity: negative
+  scope_en: Ratios D28 8.77 (Oura), D66 2.33 (Sens.ai), D67 0.86 (Healy); the products are not equivalent.
+  scope_ru: Отношения D28 8.77 (Oura), D66 2.33 (Sens.ai), D67 0.86 (Healy); продукты не эквивалентны.
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:10
+    quote: 'daat_crystal: unit_price_usd 3500.0'
+    relation: supports
+  - source: self
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:10
+    quote: unconfirmed,D28; D66; D67; R12-G08
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Ratios confirmed in derived rows D28, D66, D67; they stand in another file than the quoted row.
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: owner-stated
+    how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    checked_on: '2026-12-08'
+  quantity:
+  - value: 3500
+    unit: USD per unit
+    period: null
+    basis_as_printed: owner-stated
+    text: unit_price_usd 3500.0
+  check:
+    repo_statement_en: 'daat_crystal: unit_price_usd 3500.0'
+    repo_statement_ru: "daat_crystal: unit_price_usd 3500.0"
+    external_value: Oura Ring 5 $399; Sens.ai $1,500; Healy Pro from $4,049 (D28, D66, D67)
+    result: unconfirmed
+    ratio: 8.77
+- id: mrc-c10-not-checked
+  claim_en: 'C10: The repository''s TAM range of $30-100 billion for sleep-comfort retail is its own judgement and was not
+    checked against any sourced row; the hub sets scenario S04 against C14 as internally inconsistent.'
+  claim_ru: 'C10: Диапазон TAM $30-100 млрд для розницы товаров для сна - собственное суждение репозитория, не сверенное ни
+    с одной строкой с источником; хаб противопоставляет сценарий S04 и C14 как внутренне несогласованные.'
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:11
+    quote: 'sleep_comfort_retail: tam_usd_b [30, 100]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: judgement
+    how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    checked_on: '2026-12-08'
+  quantity:
+  - value: 30
+    unit: USD billion
+    period: null
+    basis_as_printed: judgement
+    text: 'sleep_comfort_retail: tam_usd_b [30, 100]'
+  - value: 100
+    unit: USD billion
+    period: null
+    basis_as_printed: judgement
+    text: 'sleep_comfort_retail: tam_usd_b [30, 100]'
+  check:
+    repo_statement_en: 'sleep_comfort_retail: tam_usd_b [30, 100]'
+    repo_statement_ru: "sleep_comfort_retail: tam_usd_b [30, 100]"
+    external_value: 'none: no sourced row compares it'
+    result: not_checked
+    ratio: null
+- id: mrc-c12-not-checked
+  claim_en: 'C12: The repository''s NFT token-sales TAM of $0.5-25 billion is its own judgement; no derived row or gap sets
+    it against a sourced row.'
+  claim_ru: 'C12: TAM продаж NFT-токенов $0.5-25 млрд - собственное суждение репозитория; ни одна производная строка или пробел
+    не сопоставляет его с источниковой строкой.'
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:13
+    quote: 'nft_token_sales: tam_usd_m [500, 25000]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: judgement
+    how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    checked_on: '2026-12-08'
+  quantity:
+  - value: 0.5
+    unit: USD billion
+    period: null
+    basis_as_printed: judgement
+    text: 'nft_token_sales: tam_usd_m [500, 25000]'
+  - value: 25
+    unit: USD billion
+    period: null
+    basis_as_printed: judgement
+    text: 'nft_token_sales: tam_usd_m [500, 25000]'
+  check:
+    repo_statement_en: 'nft_token_sales: tam_usd_m [500, 25000]'
+    repo_statement_ru: "nft_token_sales: tam_usd_m [500, 25000]"
+    external_value: 'none: no sourced row compares it'
+    result: not_checked
+    ratio: null
+- id: mrc-c17-unconfirmed
+  claim_en: 'C17: The repository''s ''about $40 million a year on single technology lines'' for DoD reverse-engineering spend
+    is unconfirmed: no public source gives it; the only documented programme of this kind received $10 and $12 million in
+    total, and a secondary statement by AARO that no such programmes were found does not make the claim contradicted.'
+  claim_ru: 'C17: Утверждение репозитория о «~$40 млн в год на отдельных технологических линиях» расходов Минобороны на обратную
+    разработку не подтверждено: публичного источника нет; единственная задокументированная программа такого рода получила
+    $10 и $12 млн в сумме, а вторичное заявление AARO об отсутствии таких программ не делает утверждение опровергнутым.'
+  type: claim-check
+  polarity: negative
+  scope_en: 'D30 compares $40 M per year with the whole documented programme: 1.82x. The CSV keeps the result at unconfirmed
+    because the AARO statement is secondary.'
+  scope_ru: 'D30 сравнивает $40 млн в год со всей задокументированной программой: 1.82x. CSV оставляет unconfirmed, так как
+    заявление AARO вторичное.'
+  tier: core
+  basis: own-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:18
+    quote: Boeing-class DoD reverse-engineering spend is tracked to ~$40 M / year on single technology lines
+    relation: supports
+  - source: self
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:18
+    quote: unconfirmed,D30; R6-G01; R11-G02
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Details confirmed in gap R6-G01 and the row note; the $10M and $12M figures stand in register rows R6-005, R6-006.
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED (per the page's own evidence table)
+    how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    checked_on: '2026-12-08'
+  quantity:
+  - value: 40
+    unit: USD million per year
+    period: null
+    basis_as_printed: not verified
+    text: ~$40 M / year
+  check:
+    repo_statement_en: Boeing-class DoD reverse-engineering spend is tracked to ~$40 M / year on single technology lines
+    repo_statement_ru: "Траты DoD класса Boeing на реверс-инжиниринг отслеживаются до ~$40 млн в год по отдельным технологическим линиям"
+    external_value: no public source; documented AAWSAP funding $10 million (FY08) and $12 million (FY10), R6-005, R6-006
+    result: unconfirmed
+    ratio: 1.82
+- id: mrc-c18-not-checked
+  claim_en: 'C18: The repository''s TAM of $100-500 million for lucid-dreaming education is its own judgement; no derived
+    row or gap sets it against a sourced row.'
+  claim_ru: 'C18: TAM $100-500 млн для образования по осознанным снам - собственное суждение репозитория; ни одна производная
+    строка или пробел не сопоставляет его с источниковой строкой.'
+  type: claim-check
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/market/data/MARKET_REPO_CLAIMS.csv:19
+    quote: 'lucid_dreaming_education: tam_usd_m [100, 500]'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: judgement
+    how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
+    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    checked_on: '2026-12-08'
+  quantity:
+  - value: 100
+    unit: USD million
+    period: null
+    basis_as_printed: judgement
+    text: 'lucid_dreaming_education: tam_usd_m [100, 500]'
+  - value: 500
+    unit: USD million
+    period: null
+    basis_as_printed: judgement
+    text: 'lucid_dreaming_education: tam_usd_m [100, 500]'
+  check:
+    repo_statement_en: 'lucid_dreaming_education: tam_usd_m [100, 500]'
+    repo_statement_ru: "lucid_dreaming_education: tam_usd_m [100, 500]"
+    external_value: 'none: no sourced row compares it'
+    result: not_checked
+    ratio: null

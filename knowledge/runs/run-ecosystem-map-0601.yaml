@@ -1,0 +1,102 @@
+standard: asrp-knowledge/1.2
+run_id: run-ecosystem-map-0601
+date: '2026-12-09'
+corner: ecosystem-map
+step: semantic
+models:
+  verifier: sonnet
+prompt_version: knowledge-verify/1.2 (run/BRIEF.md, Addenda A–C)
+inputs:
+- path: docs/ECOSYSTEM.md
+  sha256: e16cac9ed76d251e5b1a48e29a3ad48368e49fedd8b7eaf968f28d90dc2bbee9
+- path: docs/MEDIA_AND_CHANNELS.md
+  sha256: d462c9315fc24d4f9b79ef4d49caa3c5afad350c1bd329fb9ca7a0457fddb9bd
+- path: README.md
+  sha256: ba45809b3601a063e853fce9fd114c3cd862d4d3e09f0c9b7a29cf188ec756af
+- path: docs/RESEARCH_AND_IP.md
+  sha256: f423f1c1b9b9af183b620760e2c87544a64203d44c17a9c7506c0b99dbb7e48c
+- path: whitepaper/README.md
+  sha256: f480b96f3a0657f6868f443d50ecbdecf4e195d09588fdcc88a962ae812ee7c9
+outputs:
+- path: knowledge/findings/ecosystem.yaml
+  sha256: null
+- path: knowledge/findings/media-and-channels.yaml
+  sha256: null
+- path: knowledge/findings/readme.yaml
+  sha256: null
+- path: knowledge/findings/research-and-ip.yaml
+  sha256: null
+- path: knowledge/findings/whitepaper-readme.yaml
+  sha256: null
+counts:
+  findings_checked: 146
+  passed: 138
+  failed: 8
+  promoted_core: 37
+documents:
+- path: docs/ECOSYSTEM.md
+  findings_checked: 40
+  passed: 37
+  failed: 3
+  failed_ids:
+  - eco-live-four
+  - eco-art-valuation
+  - eco-dance-fashion
+  promoted_core: 7
+  notes_en: 'Checked 40 findings against the page text in context; 37 pass, 3 fail. Own-text passes set to proven (the page
+    says it, nothing more); study-text stay stated. eco-live-four: Claim merges two statements: the four-item list (lines
+    94-97, not quoted) and the line-156 check, whose quote names six live items; neither quoted line states ''four''. eco-art-valuation:
+    ''with a public repository'' is inferred: line 107 only links a ''repo'', and the page''s own check says the repository
+    is not publicly reachable (404). eco-dance-fashion: Two separate statements (ASRP.dance, line 113; ASRP.fashion, line
+    114) are merged into one finding.'
+  notes_ru: Проверено 40 выводов в контексте страницы; 37 подтверждены, 3 нет.
+- path: docs/MEDIA_AND_CHANNELS.md
+  findings_checked: 22
+  passed: 21
+  failed: 1
+  failed_ids:
+  - med-ladder-numbers
+  promoted_core: 8
+  notes_en: 'Checked 22 findings against the page text in context; 21 pass, 1 fail. Own-text passes set to proven (the page
+    says it, nothing more); study-text stay stated. med-ladder-numbers: Type ''prediction'' is not in the page: the figure
+    lists audience sizes per rung without saying they are forecasts or targets (the claim text itself matches line 23).'
+  notes_ru: Проверено 22 выводов в контексте страницы; 21 подтверждены, 1 нет.
+- path: README.md
+  findings_checked: 15
+  passed: 15
+  failed: 0
+  failed_ids: []
+  promoted_core: 8
+  notes_en: 'Checked 15 findings against the page text in context; 15 pass, 0 fail. 1 finding(s) removed as sensitive (legal-entity,
+    inventor or team content). Own-text passes set to proven (the page says it, nothing more); study-text stay stated. '
+  notes_ru: Проверено 15 выводов в контексте страницы; 15 подтверждены, 0 нет.
+- path: docs/RESEARCH_AND_IP.md
+  findings_checked: 37
+  passed: 36
+  failed: 1
+  failed_ids:
+  - rip-gmsgfs-doi-osf
+  promoted_core: 8
+  notes_en: 'Checked 37 findings against the page text in context; 36 pass, 1 fail. Own-text passes set to proven (the page
+    says it, nothing more); study-text stay stated. rip-gmsgfs-doi-osf: Part of the claim is not on this page: ''the journal
+    article carries a different DOI in Crossref'' comes from an external check, not from RESEARCH_AND_IP.md; the quote supports
+    only the DOI line.'
+  notes_ru: Проверено 37 выводов в контексте страницы; 36 подтверждены, 1 нет.
+- path: whitepaper/README.md
+  findings_checked: 32
+  passed: 29
+  failed: 3
+  failed_ids:
+  - wp-stanford-oxford-two-papers
+  - wp-list-completeness
+  - wp-no-independent-citations
+  promoted_core: 6
+  notes_en: 'Checked 32 findings against the page text in context; 29 pass, 3 fail. 1 finding(s) removed as sensitive (legal-entity,
+    inventor or team content). Own-text passes set to proven (the page says it, nothing more); study-text stay stated. wp-stanford-oxford-two-papers:
+    Not an inconsistency: the two statements (lines 29 and 39) are compatible, as the writer''s own scope note admits; type
+    internal-inconsistency is not shown. wp-list-completeness: The claim reports an external Crossref/OpenAlex comparison;
+    the quote (line 57) only says the list is ''every canonical publication''. Not a page statement; it is a claim-check mislabelled
+    as observation. wp-no-independent-citations: The claim reports external OpenAlex/Crossref citation counts; the quoted
+    table header (line 59) says nothing about citations. Not a page statement; mislabelled claim-check.'
+  notes_ru: Проверено 32 выводов в контексте страницы; 29 подтверждены, 3 нет.
+notes: Strict default-reject semantic verifier; not the writer of the records.

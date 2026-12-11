@@ -1,0 +1,101 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+document:
+  id: d-media-and-channels
+  path: docs/MEDIA_AND_CHANNELS.md
+  title_en: 'ASRP Ecosystem: Media Strategy and Distribution Channels'
+  title_ru: 'Экосистема ASRP: медиастратегия и каналы распространения'
+  genre: reference
+  topic: ecosystem
+  thesis_en: ASRP describes its media as one cross-platform content factory that turns each research event into many content
+    units and funnels attention into courses, affiliate sales and B2B contacts; the page's own check shows channels exist
+    and small reach figures, while the factory's yields are unevidenced.
+  thesis_ru: ASRP описывает медиа как единую кроссплатформенную контент-фабрику, превращающую каждое исследовательское событие
+    во множество единиц контента и направляющую внимание в курсы, партнёрские продажи и B2B-контакты; собственная проверка
+    страницы подтверждает существование каналов и малые цифры охвата, отдача фабрики не подтверждена.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: med-one-system
+    relation: supports
+  - finding: med-fanout-eleven
+    relation: supports
+  - finding: med-funnel
+    relation: supports
+  - finding: med-linkedin-yield
+    relation: supports
+  - finding: med-ai-seo
+    relation: supports
+  - finding: med-ladder-concept
+    relation: supports
+  - finding: med-one-system-vs-gaps
+    relation: undermines
+  - finding: med-ladder-vs-channel
+    relation: undermines
+  source_base_en: Own voice throughout; no external source is cited. The evidence table grades channel existence VERIFIED
+    (HTTP 200) and reach figures STATED; the factory design, Pinterest ramp-up, LLM citation and LinkedIn yield are NOT VERIFIED.
+    Two internal inconsistencies (ladder vs channel numbers; every channel vs not yet launched).
+  source_base_ru: 'Везде собственный голос; внешних источников нет. Таблица доказательств: существование каналов VERIFIED
+    (HTTP 200), цифры охвата STATED; дизайн фабрики, рост Pinterest, цитирование LLM и отдача LinkedIn - NOT VERIFIED. Два
+    внутренних противоречия (лестница и цифры каналов; все каналы и ещё не запущенные).'
+  links_internal: []
+  links_research:
+  - target: research-hub:c-asrp-self-published-work-is-not-independent-validation
+    relation: qualifies
+    strength: thematic
+    note_en: The ladder puts a 'peer-reviewed paper' at the credibility rung; the hub finds ASRP's own papers are self-published,
+      not independent validation.
+    note_ru: Лестница ставит «рецензируемую статью» на ступень доверия; хаб находит, что статьи ASRP опубликованы самой ASRP
+      и не являются независимой валидацией.
+  - target: research-hub:c-dream-market-not-deployed
+    relation: disputed_by
+    strength: direct
+    finding: med-funnel
+    note_en: 'Hub: the consciousness-state exchange is a concept, not an operating market; the funnel lists it as a trading
+      end-point.'
+    note_ru: 'Хаб: биржа состояний сознания - концепция, не работающий рынок; воронка называет её торговой конечной точкой.'
+  links_code:
+  - target: gfs-gms-exchange:cap-exchange-venue
+    relation: contradicted_by
+    note_en: ASRP.exchange venue is absent in code; the funnel lists consciousness-state trading on ASRP.exchange / ASRP Market.
+    note_ru: Площадка ASRP.exchange в коде отсутствует; воронка перечисляет торговлю состояниями сознания на ASRP.exchange
+      / ASRP Market.
+  - target: media-science:st-science-peer-reviewed
+    relation: contradicted_by
+    note_en: The ladder's top rung is a 'peer-reviewed paper' at ASRP.science; code has only internal staff review.
+    note_ru: Верхняя ступень лестницы - «рецензируемая статья» в ASRP.science; в коде только внутренняя проверка сотрудниками.
+  - target: media-science:cap-media-paid-access
+    relation: undecided
+    note_en: Affiliate banners and ads are not located in code; the media API keeps unused legacy banner/purchase tables and
+      paid access is built but off by default, so monetisation is not decidable from code.
+    note_ru: Партнёрские баннеры и реклама в коде не найдены; в API медиа лежат неиспользуемые старые таблицы баннеров и покупок,
+      платный доступ построен, но выключен; монетизацию по коду не решить.
+  - target: school:cap-school-telegram-bot
+    relation: undecided
+    note_en: '''Bot + school convert attention into revenue'': the bot exists (partial, some features off) and payment links
+      exist; conversion is data, not code.'
+    note_ru: '«Бот + школа превращают внимание в выручку»: бот существует (частично), ссылки на оплату есть; конверсия - данные,
+      не код.'
+  links_other_hubs:
+  - target: 'page: docs/market/markets/digital_media_ads.md'
+    relation: cites
+    note_en: Sourced figures for the digital media and advertising market.
+    note_ru: Источниковые цифры по рынку цифровых медиа и рекламы.
+  - target: 'page: docs/OUTREACH.md'
+    relation: cites
+    note_en: 'The Cortical Labs, NSWC IHD and Stanford / Nolan contacts are described there (not read: owner-only).'
+    note_ru: 'Контакты с Cortical Labs, NSWC IHD и Stanford / Nolan описаны там (не читалась: только для владельца).'
+  open_questions_en:
+  - Is the ladder a measurement or a target? Real viewer counts per rung are not shown.
+  - Which project channels are actually launched today?
+  open_questions_ru:
+  - Лестница - измерение или цель? Реальные цифры по ступеням не показаны.
+  - Какие проектные каналы запущены на сегодня?
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101

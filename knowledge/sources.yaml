@@ -1,0 +1,1638 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+sources:
+- id: claim-drift-iimj-publication
+  kind: article
+  title: ASRP.drift peer-reviewed publication in the International Internal Medicine Journal (2024), title not given
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/RESEARCH_AND_IP.md:64
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: unresolved
+  resolution_note_en: the page gives no title or DOI; the only IIMJ item found in Crossref is the dream-synchronisation paper
+  resolution_note_ru: страница не даёт названия или DOI; единственная найденная в Crossref работа IIMJ - статья о синхронизации
+    снов
+  asrp_ref: null
+  notes_en: the page gives no title or DOI; the only IIMJ item found in Crossref is the dream-synchronisation paper
+  notes_ru: страница не даёт названия или DOI; единственная найденная в Crossref работа IIMJ - статья о синхронизации снов
+- id: crossref-asrp-science-prefix
+  kind: dataset
+  title: Crossref prefix 10.66082 (ASRP Science) and OpenAlex citation records, checked 2026-12-09
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - whitepaper/README.md:57
+  - whitepaper/README.md:59
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: none
+  resolution: resolved
+  resolution_note_en: records opened by the scholarly check (run/mentions/b4-scholarly.yaml); used here as an external comparison,
+    not cited by the page
+  resolution_note_ru: записи открыты научной проверкой (run/mentions/b4-scholarly.yaml); использованы как внешнее сравнение,
+    страницей не цитируются
+  asrp_ref: null
+  notes_en: 'External index records: Crossref, OpenAlex.'
+  notes_ru: 'Записи внешних индексов: Crossref, OpenAlex.'
+- id: ext-aawsap-funding
+  kind: report
+  title: AARO historical record and AAWSAP funding documents
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register rows R6-005, R6-006, R17-023
+  resolution_note_ru: строки реестра R6-005, R6-006, R17-023
+  asrp_ref: null
+  notes_en: register rows R6-005, R6-006, R17-023
+  notes_ru: строки реестра R6-005, R6-006, R17-023
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Government/agency record cited only by register rows (R6-005, R6-006, R17-023); not identified to a
+      specific document, not opened. Independent of ASRP. Retraction status not recorded. Nothing is known beyond
+      the register rows' mention.
+    notes_ru: Государственная/ведомственная запись, цитируется только строками реестра (R6-005, R6-006, R17-023);
+      конкретный документ не опознан, не открывался. Независима от ASRP. Статус отзыва не записан. Сверх упоминания
+      в строках реестра ничего не известно.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: ext-art-basel-ubs-2026
+  kind: report
+  title: Art Basel & UBS Art Market Report 2026
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register row R8-001
+  resolution_note_ru: строка реестра R8-001
+  asrp_ref: null
+  notes_en: register row R8-001
+  notes_ru: строка реестра R8-001
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Industry report (Art Basel and UBS market report) cited by register row R8-001; not opened here, so
+      the figure itself was not checked against the report text. Independent of ASRP. Retraction status not recorded.
+    notes_ru: Отраслевой отчёт (рыночный отчёт Art Basel и UBS), цитируется строкой реестра R8-001; здесь не открывался,
+      поэтому сама цифра не сверялась с текстом отчёта. Независим от ASRP. Статус отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: ext-art-basel-ubs-2026-market-findings
+  kind: report
+  title: Art Basel & UBS Art Market Report 2026 (Arts Economics)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/FINDINGS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register row R8-001; not opened here
+  resolution_note_ru: строка реестра R8-001; здесь не открывалась
+  asrp_ref: null
+  notes_en: register row R8-001; not opened here
+  notes_ru: строка реестра R8-001; здесь не открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Industry report (Art Basel and UBS market report) cited by register row R8-001; not opened here, so
+      the figure itself was not checked against the report text. Independent of ASRP. Retraction status not recorded.
+    notes_ru: Отраслевой отчёт (рыночный отчёт Art Basel и UBS), цитируется строкой реестра R8-001; здесь не открывался,
+      поэтому сама цифра не сверялась с текстом отчёта. Независим от ASRP. Статус отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: ext-art-basel-ubs-2026-market-repo
+  kind: report
+  title: Art Basel & UBS Art Market Report 2026 (Arts Economics), global sales 2025
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/data/MARKET_REPO_CLAIMS.csv
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: named in the CSV row refs (R8-001) and FINDINGS.md finding 4; identified from the register, not opened
+    here
+  resolution_note_ru: названа в ссылках строки CSV (R8-001) и в находке 4 FINDINGS.md; опознана по реестру, здесь не открывалась
+  asrp_ref: null
+  notes_en: named in the CSV row refs (R8-001) and FINDINGS.md finding 4; identified from the register, not opened here
+  notes_ru: названа в ссылках строки CSV (R8-001) и в находке 4 FINDINGS.md; опознана по реестру, здесь не открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Industry report (Art Basel and UBS market report) cited by register row R8-001; not opened here, so
+      the figure itself was not checked against the report text. Independent of ASRP. Retraction status not recorded.
+    notes_ru: Отраслевой отчёт (рыночный отчёт Art Basel и UBS), цитируется строкой реестра R8-001; здесь не открывался,
+      поэтому сама цифра не сверялась с текстом отчёта. Независим от ASRP. Статус отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: ext-company-filings
+  kind: web
+  title: Company filings and press on TARGET_MARKETS companies
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: entries in the company-state list; not opened here
+  resolution_note_ru: записи списка состояния компаний; здесь не открывались
+  asrp_ref: null
+  notes_en: entries in the company-state list; not opened here
+  notes_ru: записи списка состояния компаний; здесь не открывались
+- id: ext-darpa-dso-baa
+  kind: web
+  title: DARPA Defense Sciences Office proposal eligibility (BAA)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/FINDINGS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register row R29-046; not opened here
+  resolution_note_ru: строка реестра R29-046; здесь не открывалась
+  asrp_ref: null
+  notes_en: register row R29-046; not opened here
+  notes_ru: строка реестра R29-046; здесь не открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Agency web page (DARPA Defense Sciences Office proposal eligibility) cited by register row R29-046;
+      not opened here. Independent of ASRP. Retraction status not applicable to a web page; not recorded.
+    notes_ru: Веб-страница ведомства (условия подачи заявок в Управление оборонных наук DARPA), цитируется строкой
+      реестра R29-046; здесь не открывалась. Независима от ASRP. Статус отзыва для веб-страницы неприменим; не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: ext-etsy-filing
+  kind: report
+  title: 'Etsy annual report: gross merchandise sales and active sellers'
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register rows R9-043, R9-047
+  resolution_note_ru: строки реестра R9-043, R9-047
+  asrp_ref: null
+  notes_en: register rows R9-043, R9-047
+  notes_ru: строки реестра R9-043, R9-047
+- id: ext-gwi-sleep-segment
+  kind: report
+  title: Global Wellness Institute Monitor 2026
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register row R8-034
+  resolution_note_ru: строка реестра R8-034
+  asrp_ref: null
+  notes_en: register row R8-034
+  notes_ru: строка реестра R8-034
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Industry report (Global Wellness Institute Monitor 2026) cited by register row R8-034; not opened here.
+      Independent of ASRP. Retraction status not recorded.
+    notes_ru: Отраслевой отчёт (Global Wellness Institute Monitor 2026), цитируется строкой реестра R8-034; здесь
+      не открывался. Независим от ASRP. Статус отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: ext-gwi-sleep-segment-market-findings
+  kind: report
+  title: Global Wellness Institute Monitor 2026, sleep segment
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/FINDINGS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register row R8-034; not opened here
+  resolution_note_ru: строка реестра R8-034; здесь не открывалась
+  asrp_ref: null
+  notes_en: register row R8-034; not opened here
+  notes_ru: строка реестра R8-034; здесь не открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Industry report (Global Wellness Institute Monitor 2026) cited by register row R8-034; not opened here.
+      Independent of ASRP. Retraction status not recorded.
+    notes_ru: Отраслевой отчёт (Global Wellness Institute Monitor 2026), цитируется строкой реестра R8-034; здесь
+      не открывался. Независим от ASRP. Статус отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: ext-gwi-sleep-segment-market-repo
+  kind: report
+  title: Global Wellness Institute, Global Wellness Economy Monitor 2026, 'senses, spaces, and sleep' segment
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/data/MARKET_REPO_CLAIMS.csv
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register row R8-034; not opened here
+  resolution_note_ru: строка реестра R8-034; здесь не открывалась
+  asrp_ref: null
+  notes_en: register row R8-034; not opened here
+  notes_ru: строка реестра R8-034; здесь не открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Industry report (Global Wellness Institute Monitor 2026) cited by register row R8-034; not opened here.
+      Independent of ASRP. Retraction status not recorded.
+    notes_ru: Отраслевой отчёт (Global Wellness Institute Monitor 2026), цитируется строкой реестра R8-034; здесь
+      не открывался. Независим от ASRP. Статус отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: ext-kajabi-median
+  kind: web
+  title: Kajabi expert lifetime-earnings statistic
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register row R18-058
+  resolution_note_ru: строка реестра R18-058
+  asrp_ref: null
+  notes_en: register row R18-058
+  notes_ru: строка реестра R18-058
+- id: ext-kickstarter-campaigns
+  kind: web
+  title: Oura and Neuroon crowdfunding campaign pages
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register rows R9-055, R12-039
+  resolution_note_ru: строки реестра R9-055, R12-039
+  asrp_ref: null
+  notes_en: register rows R9-055, R12-039
+  notes_ru: строки реестра R9-055, R12-039
+- id: ext-kletetschka-3d-time
+  kind: article
+  title: 'Three-Dimensional Time: A Mathematical Framework for Fundamental Physics'
+  year: null
+  venue: null
+  ids:
+    doi: 10.1142/S2424942425500045
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - whitepaper/README.md:179
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: DOI 10.1142/S2424942425500045 printed in the link; not opened
+  resolution_note_ru: DOI 10.1142/S2424942425500045 напечатан в ссылке; не открывалась
+  asrp_ref: null
+  notes_en: DOI 10.1142/S2424942425500045 printed in the link; not opened
+  notes_ru: DOI 10.1142/S2424942425500045 напечатан в ссылке; не открывалась
+- id: ext-nft-volume-trackers
+  kind: dataset
+  title: CryptoSlam and DappRadar NFT volume series
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register rows R9-004, R9-005, R9-010
+  resolution_note_ru: строки реестра R9-004, R9-005, R9-010
+  asrp_ref: null
+  notes_en: register rows R9-004, R9-005, R9-010
+  notes_ru: строки реестра R9-004, R9-005, R9-010
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Third-party data series (CryptoSlam and DappRadar NFT volumes) cited by register rows R9-004, R9-005,
+      R9-010; series not opened here, methodology unknown. Independent of ASRP. Retraction status not applicable;
+      not recorded.
+    notes_ru: Сторонние ряды данных (объёмы NFT по CryptoSlam и DappRadar), цитируются строками реестра R9-004, R9-005,
+      R9-010; ряды здесь не открывались, методология неизвестна. Независимы от ASRP. Статус отзыва неприменим; не
+      записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: ext-nft-volume-trackers-market-findings
+  kind: dataset
+  title: CryptoSlam and DappRadar NFT volume series
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/FINDINGS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register rows R9-004, R9-005, R9-010; press-relayed
+  resolution_note_ru: строки реестра R9-004, R9-005, R9-010; пересказано прессой
+  asrp_ref: null
+  notes_en: register rows R9-004, R9-005, R9-010; press-relayed
+  notes_ru: строки реестра R9-004, R9-005, R9-010; пересказано прессой
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Third-party data series (CryptoSlam and DappRadar NFT volumes) cited by register rows R9-004, R9-005,
+      R9-010; series not opened here, methodology unknown. Independent of ASRP. Retraction status not applicable;
+      not recorded.
+    notes_ru: Сторонние ряды данных (объёмы NFT по CryptoSlam и DappRadar), цитируются строками реестра R9-004, R9-005,
+      R9-010; ряды здесь не открывались, методология неизвестна. Независимы от ASRP. Статус отзыва неприменим; не
+      записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: ext-nft-volume-trackers-market-repo
+  kind: dataset
+  title: CryptoSlam and DappRadar NFT volume series (rows R9-001...R9-010)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/data/MARKET_REPO_CLAIMS.csv
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register rows R9-005, R9-006; press-relayed, not opened here
+  resolution_note_ru: строки реестра R9-005, R9-006; пересказано прессой, здесь не открывалось
+  asrp_ref: null
+  notes_en: register rows R9-005, R9-006; press-relayed, not opened here
+  notes_ru: строки реестра R9-005, R9-006; пересказано прессой, здесь не открывалось
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Third-party data series (CryptoSlam and DappRadar NFT volumes) cited by register rows R9-004, R9-005,
+      R9-010; series not opened here, methodology unknown. Independent of ASRP. Retraction status not applicable;
+      not recorded.
+    notes_ru: Сторонние ряды данных (объёмы NFT по CryptoSlam и DappRadar), цитируются строками реестра R9-004, R9-005,
+      R9-010; ряды здесь не открывались, методология неизвестна. Независимы от ASRP. Статус отзыва неприменим; не
+      записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: ext-pepe-2020-lucid-scopus
+  kind: article
+  title: 'Pepe 2020, International Journal of Dream Research 13(2): bibliometric analysis of lucid-dreaming research'
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/data/MARKET_REPO_CLAIMS.csv
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register row R8-049; not opened here
+  resolution_note_ru: строка реестра R8-049; здесь не открывалась
+  asrp_ref: null
+  notes_en: register row R8-049; not opened here
+  notes_ru: строка реестра R8-049; здесь не открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Journal article as named (Pepe 2020, International Journal of Dream Research 13(2), bibliometric
+      analysis); not identified by DOI here and not opened (register row R8-049). Independent of ASRP. Retraction
+      status not recorded; peer-review status unknown.
+    notes_ru: Статья в журнале, как названо (Pepe 2020, International Journal of Dream Research 13(2), библиометрический
+      анализ); здесь не опознана по DOI и не открывалась (строка реестра R8-049). Независима от ASRP. Статус отзыва
+      не записан; статус рецензирования неизвестен.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: ext-wearable-list-prices
+  kind: web
+  title: 'Vendor list prices: Oura Ring 5, Sens.ai, Healy Pro'
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register rows R5-032, R12-004, R12-007
+  resolution_note_ru: строки реестра R5-032, R12-004, R12-007
+  asrp_ref: null
+  notes_en: register rows R5-032, R12-004, R12-007
+  notes_ru: строки реестра R5-032, R12-004, R12-007
+- id: ext-world-bank-cocoa
+  kind: dataset
+  title: World Bank commodity price data and commentary (cocoa)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/FINDINGS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: register rows D21, D22, D25, R4-098; not opened here
+  resolution_note_ru: строки реестра D21, D22, D25, R4-098; здесь не открывались
+  asrp_ref: null
+  notes_en: register rows D21, D22, D25, R4-098; not opened here
+  notes_ru: строки реестра D21, D22, D25, R4-098; здесь не открывались
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Third-party data and commentary (World Bank commodity price data, cocoa) cited by register rows D21,
+      D22, D25, R4-098; not opened here. Independent of ASRP. Retraction status not applicable; not recorded.
+    notes_ru: Сторонние данные и комментарии (данные Всемирного банка по ценам сырья, какао), цитируются строками
+      реестра D21, D22, D25, R4-098; здесь не открывались. Независимы от ASRP. Статус отзыва неприменим; не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: kz-2025-0592-1-art-application
+  kind: patent-application
+  title: Kazpatent application KZ 2025/0592.1 with PCT 412362 (ASRP.art)
+  year: null
+  venue: null
+  ids:
+    application_no: KZ 2025/0592.1; PCT 412362
+  peer_review: unknown
+  publisher_affiliation: author-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/RESEARCH_AND_IP.md:41
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: application number printed on docs/RESEARCH_AND_IP.md:41; text of the application not read
+  resolution_note_ru: номер заявки напечатан на docs/RESEARCH_AND_IP.md:41; текст заявки не читался
+  asrp_ref: null
+  notes_en: Application, not a granted patent; the applicants are individuals and are not named in the table row.
+  notes_ru: Заявка, не выданный патент; заявители - физические лица и в строке таблицы не названы.
+- id: kz-2025-0914-1-inspira-x-application
+  kind: patent-application
+  title: Kazpatent application KZ 2025/0914.1 (Inspira-X Respiratory Analysis)
+  year: null
+  venue: null
+  ids:
+    application_no: KZ 2025/0914.1 (399693)
+  peer_review: unknown
+  publisher_affiliation: author-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/RESEARCH_AND_IP.md:44
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: application number printed on docs/RESEARCH_AND_IP.md:44; text of the application not read
+  resolution_note_ru: номер заявки напечатан на docs/RESEARCH_AND_IP.md:44; текст заявки не читался
+  asrp_ref: null
+  notes_en: Application, not a granted patent; the applicants are individuals and are not named in the table row.
+  notes_ru: Заявка, не выданный патент; заявители - физические лица и в строке таблицы не названы.
+- id: kz-2025-1095-1-fractal-application
+  kind: patent-application
+  title: Kazpatent application KZ 2025/1095.1 (Fractal Biomedical Hyperbolic Field System)
+  year: null
+  venue: null
+  ids:
+    application_no: KZ 2025/1095.1
+  peer_review: unknown
+  publisher_affiliation: author-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/RESEARCH_AND_IP.md:43
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: application number printed on docs/RESEARCH_AND_IP.md:43; text of the application not read
+  resolution_note_ru: номер заявки напечатан на docs/RESEARCH_AND_IP.md:43; текст заявки не читался
+  asrp_ref: null
+  notes_en: Application, not a granted patent; the applicants are individuals and are not named in the table row.
+  notes_ru: Заявка, не выданный патент; заявители - физические лица и в строке таблицы не названы.
+- id: kz-2025-1096-1-gfs-application
+  kind: patent-application
+  title: Kazpatent application KZ 2025/1096.1 (GFS - Global Forecasting System)
+  year: null
+  venue: null
+  ids:
+    application_no: KZ 2025/1096.1
+  peer_review: unknown
+  publisher_affiliation: author-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/ECOSYSTEM.md:134
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  attribution: named
+  resolution: probable
+  resolution_note_en: application number printed on docs/RESEARCH_AND_IP.md:39; text of the application not read
+  resolution_note_ru: номер заявки напечатан на docs/RESEARCH_AND_IP.md:39; текст заявки не читался
+  asrp_ref: null
+  notes_en: Application number as printed on the Research and IP page; the page ECOSYSTEM.md says the Kapusta rating mechanism
+    is documented in the GFS patent. Application, not a granted patent.
+  notes_ru: Номер заявки, как он напечатан на странице Research and IP; страница ECOSYSTEM.md говорит, что механизм рейтинга
+    Капусты описан в патенте GFS. Заявка, не выданный патент.
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Patent application (Kazpatent KZ 2025/1096.1, GFS), number as printed on the Research and IP page; the
+      application text was not read and no register record was checked. Applicant-side (author-affiliated), not independent
+      of ASRP. An application, not a granted patent.
+    notes_ru: Патентная заявка (Казпатент KZ 2025/1096.1, GFS), номер как напечатан на странице Research and IP; текст
+      заявки не читался, запись реестра не проверялась. Сторона заявителя (аффилирована с автором), не независима
+      от ASRP. Заявка, не выданный патент.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: kz-2025-1096-1-gfs-application-research-and
+  kind: patent-application
+  title: Kazpatent application KZ 2025/1096.1 (GFS - Global Forecasting System)
+  year: null
+  venue: null
+  ids:
+    application_no: KZ 2025/1096.1
+  peer_review: unknown
+  publisher_affiliation: author-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/RESEARCH_AND_IP.md:39
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: application number printed on docs/RESEARCH_AND_IP.md:39; text of the application not read
+  resolution_note_ru: номер заявки напечатан на docs/RESEARCH_AND_IP.md:39; текст заявки не читался
+  asrp_ref: null
+  notes_en: Application, not a granted patent; the applicants are individuals and are not named in the table row.
+  notes_ru: Заявка, не выданный патент; заявители - физические лица и в строке таблицы не названы.
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: Patent application (Kazpatent KZ 2025/1096.1, GFS), number as printed on the Research and IP page; the
+      application text was not read and no register record was checked. Applicant-side (author-affiliated), not independent
+      of ASRP. An application, not a granted patent.
+    notes_ru: Патентная заявка (Казпатент KZ 2025/1096.1, GFS), номер как напечатан на странице Research and IP; текст
+      заявки не читался, запись реестра не проверялась. Сторона заявителя (аффилирована с автором), не независима
+      от ASRP. Заявка, не выданный патент.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: kz-2025-1097-1-biophotonic-application
+  kind: patent-application
+  title: Kazpatent application KZ 2025/1097.1 (Biophotonic Neurodiagnostic System)
+  year: null
+  venue: null
+  ids:
+    application_no: KZ 2025/1097.1
+  peer_review: unknown
+  publisher_affiliation: author-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/RESEARCH_AND_IP.md:42
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: application number printed on docs/RESEARCH_AND_IP.md:42; text of the application not read
+  resolution_note_ru: номер заявки напечатан на docs/RESEARCH_AND_IP.md:42; текст заявки не читался
+  asrp_ref: null
+  notes_en: Application, not a granted patent; the applicants are individuals and are not named in the table row.
+  notes_ru: Заявка, не выданный патент; заявители - физические лица и в строке таблицы не названы.
+- id: kz-413554-drift-application
+  kind: patent-application
+  title: Kazpatent application KZ 413554 (ASRP.drift)
+  year: null
+  venue: null
+  ids:
+    application_no: KZ 413554
+  peer_review: unknown
+  publisher_affiliation: author-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/RESEARCH_AND_IP.md:40
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: application number printed on docs/RESEARCH_AND_IP.md:40; text of the application not read
+  resolution_note_ru: номер заявки напечатан на docs/RESEARCH_AND_IP.md:40; текст заявки не читался
+  asrp_ref: null
+  notes_en: Application, not a granted patent; the applicants are individuals and are not named in the table row.
+  notes_ru: Заявка, не выданный патент; заявители - физические лица и в строке таблицы не названы.
+- id: paper-bci-technical-review
+  kind: report
+  title: A Technological Review of BCI Systems and Neural Interfaces - ASRP Research Group report
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - whitepaper/README.md:62
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: named in the table with an RG id; not found in Crossref/OpenAlex; hub corner asrp-drift reads a 184-page
+    BCI review without DOI; not opened
+  resolution_note_ru: названа в таблице с RG-идентификатором; не найдена в Crossref/OpenAlex; уголок asrp-drift читает 184-страничный
+    обзор BCI без DOI; не открывался
+  asrp_ref: asrp-drift
+  notes_en: named in the table with an RG id; not found in Crossref/OpenAlex; hub corner asrp-drift reads a 184-page BCI review
+    without DOI; not opened
+  notes_ru: названа в таблице с RG-идентификатором; не найдена в Crossref/OpenAlex; уголок asrp-drift читает 184-страничный
+    обзор BCI без DOI; не открывался
+- id: paper-dream-sync-iimj
+  kind: article
+  title: Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements
+  year: 2024
+  venue: International Internal Medicine Journal
+  ids:
+    doi: 10.33140/iimj.02.01.06
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/RESEARCH_AND_IP.md:27
+  - whitepaper/README.md:43
+  - whitepaper/README.md:66
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: title matches Crossref record 10.33140/iimj.02.01.06 (International Internal Medicine Journal, 2024-01-29);
+    not opened here
+  resolution_note_ru: название совпадает с записью Crossref 10.33140/iimj.02.01.06 (International Internal Medicine Journal,
+    2024-01-29); здесь не открывалась
+  asrp_ref: null
+  notes_en: title matches Crossref record 10.33140/iimj.02.01.06 (International Internal Medicine Journal, 2024-01-29); not
+    opened here
+  notes_ru: название совпадает с записью Crossref 10.33140/iimj.02.01.06 (International Internal Medicine Journal, 2024-01-29);
+    здесь не открывалась
+  authors: []
+- id: paper-econ-banchenko-market
+  kind: article
+  title: Funding for Fundamental Science Research Based on Blockchain Technologies - Banchenko-Market
+  year: 2024
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/RESEARCH_AND_IP.md:23
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: title matches a Moscow Economic Journal record (2023-08-21) in Crossref whose authors and year differ
+    from those printed on the page; not opened here
+  resolution_note_ru: название совпадает с записью Moscow Economic Journal (2023-08-21) в Crossref, чьи авторы и год отличаются
+    от напечатанных на странице; здесь не открывалась
+  asrp_ref: null
+  notes_en: title matches a Moscow Economic Journal record (2023-08-21) in Crossref whose authors and year differ from those
+    printed on the page; not opened here
+  notes_ru: название совпадает с записью Moscow Economic Journal (2023-08-21) в Crossref, чьи авторы и год отличаются от напечатанных
+    на странице; здесь не открывалась
+- id: paper-econ-banchenko-market-whitepaper-readme
+  kind: article
+  title: Funding for Fundamental Science Research Based on Blockchain Technologies - Banchenko-Market
+  year: 2024
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - whitepaper/README.md:34
+  - whitepaper/README.md:67
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: title matches a Moscow Economic Journal record (2023-08-21) in Crossref with a different author list
+    and year; not opened
+  resolution_note_ru: название совпадает с записью Moscow Economic Journal (2023-08-21) в Crossref с иным списком авторов
+    и годом; не открывалась
+  asrp_ref: null
+  notes_en: title matches a Moscow Economic Journal record (2023-08-21) in Crossref with a different author list and year;
+    not opened
+  notes_ru: название совпадает с записью Moscow Economic Journal (2023-08-21) в Crossref с иным списком авторов и годом; не
+    открывалась
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'The author''s own article (Banchenko-Market, funding for fundamental research on blockchain), listed
+      on the whitepaper page. Not reliably identified: the title matches a Moscow Economic Journal record in Crossref
+      with a different author list and year, so the match is not accepted. Not opened. ASRP-affiliated, not independent.
+      Peer-review and retraction status not recorded.'
+    notes_ru: 'Собственная статья автора (Banchenko-Market, финансирование фундаментальных исследований на блокчейне),
+      указана на странице whitepaper. Надёжно не опознана: название совпадает с записью Moscow Economic Journal в
+      Crossref с иным списком авторов и годом, поэтому совпадение не принято. Не открывалась. Аффилирована с ASRP,
+      не независима. Статус рецензирования и отзыва не записан.'
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: paper-forecasting-banchenko-technology
+  kind: article
+  title: Forecasting Social, Geopolitical and Economic Events Using the Banchenko-Technology
+  year: 2024
+  venue: Japan Journal of Research
+  ids:
+    doi: 10.33425/2690-8077.1119
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - whitepaper/README.md:65
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: DOI 10.33425/2690-8077.1119 printed on the page and matches the Crossref record (Japan Journal of Research,
+    2024-06-30); not opened
+  resolution_note_ru: DOI 10.33425/2690-8077.1119 напечатан на странице и совпадает с записью Crossref (Japan Journal of Research,
+    2024-06-30); не открывалась
+  asrp_ref: null
+  notes_en: DOI 10.33425/2690-8077.1119 printed on the page and matches the Crossref record (Japan Journal of Research, 2024-06-30);
+    not opened
+  notes_ru: DOI 10.33425/2690-8077.1119 напечатан на странице и совпадает с записью Crossref (Japan Journal of Research, 2024-06-30);
+    не открывалась
+- id: paper-gmsgfs-whitepaper
+  kind: article
+  title: Technological transformations, formation of GMS and GFS - right-brain technologies ... Banchenko-Market (preprint,
+    extended preprint, article)
+  year: 2025
+  venue: Journal of Investment Banking and Finance
+  ids:
+    doi: 10.33140/JIBF.03.01.03
+    printed_doi: 10.17605/OSF.IO/P9KHU
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/RESEARCH_AND_IP.md:20
+  - whitepaper/README.md:23
+  - whitepaper/README.md:63
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: identified by title through Crossref (JIBF, 2025-01-23, DOI 10.33140/JIBF.03.01.03; b4-scholarly 2026-12-09);
+    the page prints an OSF DOI instead; full text not opened here
+  resolution_note_ru: опознана по названию через Crossref (JIBF, 2025-01-23, DOI 10.33140/JIBF.03.01.03; b4-scholarly 2026-12-09);
+    страница печатает вместо него DOI OSF; полный текст здесь не открывался
+  asrp_ref: null
+  notes_en: identified by title through Crossref (JIBF, 2025-01-23, DOI 10.33140/JIBF.03.01.03; b4-scholarly 2026-12-09);
+    the page prints an OSF DOI instead; full text not opened here
+  notes_ru: опознана по названию через Crossref (JIBF, 2025-01-23, DOI 10.33140/JIBF.03.01.03; b4-scholarly 2026-12-09); страница
+    печатает вместо него DOI OSF; полный текст здесь не открывался
+  authors: []
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: The author's own article (GMS and GFS, Banchenko-Market), identified by title through Crossref as Journal
+      of Investment Banking and Finance, 2025, DOI 10.33140/JIBF.03.01.03; the page prints an OSF DOI instead, so
+      the two forms are kept apart. Identified but full text not opened here. ASRP-affiliated, not independent. Peer-review
+      status and retraction status not recorded.
+    notes_ru: Собственная статья автора (GMS и GFS, Banchenko-Market), опознана по названию через Crossref как Journal
+      of Investment Banking and Finance, 2025, DOI 10.33140/JIBF.03.01.03; страница печатает вместо него DOI OSF,
+      поэтому две формы не смешиваются. Опознана, но полный текст здесь не открывался. Аффилирована с ASRP, не независима.
+      Статус рецензирования и отзыва не записан.
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: paper-grivtsova-stress
+  kind: article
+  title: The methodology for diagnosing and managing stress developed by Grivtsova ... Global Forecasting System
+  year: 2024
+  venue: American Journal of Medical and Clinical Research & Reviews
+  ids:
+    doi: 10.58372/2835-6276.1206
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - whitepaper/README.md:64
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: title matches Crossref record 10.58372/2835-6276.1206 (American Journal of Medical and Clinical Research
+    & Reviews, 2024); not opened
+  resolution_note_ru: название совпадает с записью Crossref 10.58372/2835-6276.1206 (American Journal of Medical and Clinical
+    Research & Reviews, 2024); не открывалась
+  asrp_ref: null
+  notes_en: title matches Crossref record 10.58372/2835-6276.1206 (American Journal of Medical and Clinical Research & Reviews,
+    2024); not opened
+  notes_ru: название совпадает с записью Crossref 10.58372/2835-6276.1206 (American Journal of Medical and Clinical Research
+    & Reviews, 2024); не открывалась
+- id: paper-inspira-x-clinical-validation
+  kind: article
+  title: 'Clinical Validation of the Inspira-X System: Methodology for Correcting Breathing Patterns via Biofeedback'
+  year: 2026
+  venue: ASRP Science
+  ids:
+    doi: 10.66082/asrp-2026-001
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - whitepaper/README.md:61
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: title matches Crossref record 10.66082/asrp-2026-001 (ASRP Science, type dataset); not opened here
+  resolution_note_ru: название совпадает с записью Crossref 10.66082/asrp-2026-001 (ASRP Science, тип dataset); здесь не открывалась
+  asrp_ref: inspira-x
+  notes_en: title matches Crossref record 10.66082/asrp-2026-001 (ASRP Science, type dataset); not opened here
+  notes_ru: название совпадает с записью Crossref 10.66082/asrp-2026-001 (ASRP Science, тип dataset); здесь не открывалась
+- id: paper-lucid-dreaming-methods
+  kind: article
+  title: Research on methods of inducing lucid dreaming within the Banchenko Algorithm framework
+  year: 2022
+  venue: Brain and Nerves
+  ids:
+    doi: 10.15761/JBN.1000134
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - whitepaper/README.md:68
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: probable
+  resolution_note_en: title matches Crossref record 10.15761/JBN.1000134 (Brain and Nerves, 2022); not opened
+  resolution_note_ru: название совпадает с записью Crossref 10.15761/JBN.1000134 (Brain and Nerves, 2022); не открывалась
+  asrp_ref: banchenko-dream-research
+  notes_en: title matches Crossref record 10.15761/JBN.1000134 (Brain and Nerves, 2022); not opened
+  notes_ru: название совпадает с записью Crossref 10.15761/JBN.1000134 (Brain and Nerves, 2022); не открывалась
+- id: src-market-registers
+  kind: dataset
+  title: The repository's market registers (docs/market/data/*.csv), rows cited as [R..], [D..], [S..], [C..]
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: register ids cited in each entry; rows not re-opened here
+  resolution_note_ru: идентификаторы строк реестров указаны в каждой записи; строки здесь не открывались
+  asrp_ref: null
+  notes_en: register ids cited in each entry; rows not re-opened here
+  notes_ru: идентификаторы строк реестров указаны в каждой записи; строки здесь не открывались
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'The repository''s own market registers (docs/market/data/*.csv), rows cited as [R..], [D..], [S..],
+      [C..]. Not an outside source: an ASRP working dataset, not independent of ASRP; rows were not re-opened here,
+      so each figure is only as good as the outside source behind its row.'
+    notes_ru: 'Собственные рыночные реестры репозитория (docs/market/data/*.csv), строки цитируются как [R..], [D..],
+      [S..], [C..]. Не внешний источник: рабочий набор данных ASRP, не независим от ASRP; строки здесь не открывались
+      повторно, поэтому каждая цифра надёжна настолько, насколько внешний источник её строки.'
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: src-market-registers-market-findings
+  kind: dataset
+  title: The repository's market registers (docs/market/data/*.csv), rows cited as [R..], [D..], [S..], [C..]
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/market/FINDINGS.md
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: register ids cited in every finding; rows not re-opened by this run
+  resolution_note_ru: идентификаторы строк реестров указаны в каждой находке; строки этим прогоном не открывались
+  asrp_ref: null
+  notes_en: Generated registers of sourced figures; the quote of each underlying source stands in the register row.
+  notes_ru: Сгенерированные реестры источниковых цифр; цитата каждого исходного источника стоит в строке реестра.
+  appraisal:
+    basis: metadata
+    design: n/a
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    level: E0
+    citation_fidelity: not-checked
+    notes_en: 'The repository''s own market registers (docs/market/data/*.csv), rows cited as [R..], [D..], [S..],
+      [C..]. Not an outside source: an ASRP working dataset, not independent of ASRP; rows were not re-opened here,
+      so each figure is only as good as the outside source behind its row.'
+    notes_ru: 'Собственные рыночные реестры репозитория (docs/market/data/*.csv), строки цитируются как [R..], [D..],
+      [S..], [C..]. Не внешний источник: рабочий набор данных ASRP, не независим от ASRP; строки здесь не открывались
+      повторно, поэтому каждая цифра надёжна настолько, насколько внешний источник её строки.'
+    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    appraised_at: '2026-12-11'
+- id: study-hyperbolic-agricultural
+  kind: asrp-study
+  title: Hyperbolic Field Agricultural Study (repository)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/ECOSYSTEM.md:140
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: repository name printed in the link; matched to the research-hub corner by name, repository not opened
+    here
+  resolution_note_ru: имя репозитория напечатано в ссылке; сопоставлено с уголком хаба по имени, репозиторий здесь не открывался
+  asrp_ref: hyperbolic-agricultural
+  notes_en: ASRP study repository linked from the ecosystem page; the page retells its stage. Corner of the same name in the
+    research hub.
+  notes_ru: Репозиторий исследования ASRP, на который ссылается страница экосистемы; страница пересказывает его стадию. Одноимённый
+    уголок есть в исследовательском хабе.
+- id: study-hyperbolic-agricultural-track-record
+  kind: asrp-study
+  title: Hyperbolic Field Agricultural Study (repository)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/TRACK_RECORD.md:70
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: repository name printed in the page; matched to the research-hub corner by name, not opened here
+  resolution_note_ru: имя репозитория напечатано на странице; сопоставлено с уголком хаба по имени, здесь не открывалось
+  asrp_ref: hyperbolic-agricultural
+  notes_en: repository name printed in the page; matched to the research-hub corner by name, not opened here
+  notes_ru: имя репозитория напечатано на странице; сопоставлено с уголком хаба по имени, здесь не открывалось
+- id: study-hyperbolic-blood-plasma
+  kind: asrp-study
+  title: Hyperbolic Field Blood Plasma Study (repository)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/ECOSYSTEM.md:139
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: repository name printed in the link; matched to the research-hub corner by name, repository not opened
+    here
+  resolution_note_ru: имя репозитория напечатано в ссылке; сопоставлено с уголком хаба по имени, репозиторий здесь не открывался
+  asrp_ref: hyperbolic-blood-plasma
+  notes_en: ASRP study repository linked from the ecosystem page; the page retells its stage. Corner of the same name in the
+    research hub.
+  notes_ru: Репозиторий исследования ASRP, на который ссылается страница экосистемы; страница пересказывает его стадию. Одноимённый
+    уголок есть в исследовательском хабе.
+- id: study-hyperbolic-blood-plasma-track-record
+  kind: asrp-study
+  title: Hyperbolic Field Blood Plasma Study (repository)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/TRACK_RECORD.md:66
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: repository name printed in the page; matched to the research-hub corner by name, not opened here
+  resolution_note_ru: имя репозитория напечатано на странице; сопоставлено с уголком хаба по имени, здесь не открывалось
+  asrp_ref: hyperbolic-blood-plasma
+  notes_en: repository name printed in the page; matched to the research-hub corner by name, not opened here
+  notes_ru: имя репозитория напечатано на странице; сопоставлено с уголком хаба по имени, здесь не открывалось
+- id: study-hyperbolic-daat-crystal
+  kind: asrp-study
+  title: Hyperbolic Field DAAT Crystal Study (repository)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/ECOSYSTEM.md:142
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: repository name printed in the link; matched to the research-hub corner by name, repository not opened
+    here
+  resolution_note_ru: имя репозитория напечатано в ссылке; сопоставлено с уголком хаба по имени, репозиторий здесь не открывался
+  asrp_ref: hyperbolic-daat-crystal
+  notes_en: ASRP study repository linked from the ecosystem page; the page retells its stage. Corner of the same name in the
+    research hub.
+  notes_ru: Репозиторий исследования ASRP, на который ссылается страница экосистемы; страница пересказывает его стадию. Одноимённый
+    уголок есть в исследовательском хабе.
+- id: study-hyperbolic-daat-crystal-track-record
+  kind: asrp-study
+  title: DAAT Crystal study (pilot claims)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/TRACK_RECORD.md:44
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: repository name printed in the page; matched to the research-hub corner by name, not opened here
+  resolution_note_ru: имя репозитория напечатано на странице; сопоставлено с уголком хаба по имени, здесь не открывалось
+  asrp_ref: hyperbolic-daat-crystal
+  notes_en: repository name printed in the page; matched to the research-hub corner by name, not opened here
+  notes_ru: имя репозитория напечатано на странице; сопоставлено с уголком хаба по имени, здесь не открывалось
+- id: study-hyperbolic-saccharomyces
+  kind: asrp-study
+  title: Hyperbolic Field Saccharomyces cerevisiae (Yeast) Study (repository)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/ECOSYSTEM.md:141
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: repository name printed in the link; matched to the research-hub corner by name, repository not opened
+    here
+  resolution_note_ru: имя репозитория напечатано в ссылке; сопоставлено с уголком хаба по имени, репозиторий здесь не открывался
+  asrp_ref: hyperbolic-saccharomyces
+  notes_en: ASRP study repository linked from the ecosystem page; the page retells its stage. Corner of the same name in the
+    research hub.
+  notes_ru: Репозиторий исследования ASRP, на который ссылается страница экосистемы; страница пересказывает его стадию. Одноимённый
+    уголок есть в исследовательском хабе.
+- id: study-hyperbolic-saccharomyces-research-and
+  kind: asrp-study
+  title: Hyperbolic Field Saccharomyces study (OSF preregistration)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/RESEARCH_AND_IP.md:63
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: name printed in the table; matched to the research-hub corner by name, not opened here
+  resolution_note_ru: название напечатано в таблице; сопоставлено с уголком хаба по имени, здесь не открывалось
+  asrp_ref: hyperbolic-saccharomyces
+  notes_en: name printed in the table; matched to the research-hub corner by name, not opened here
+  notes_ru: название напечатано в таблице; сопоставлено с уголком хаба по имени, здесь не открывалось
+- id: study-uap-reverse-engineering
+  kind: asrp-study
+  title: UAP Reverse Engineering Study (repository)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/ECOSYSTEM.md:138
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: repository name printed in the link; matched to the research-hub corner by name, repository not opened
+    here
+  resolution_note_ru: имя репозитория напечатано в ссылке; сопоставлено с уголком хаба по имени, репозиторий здесь не открывался
+  asrp_ref: uap-reverse-engineering
+  notes_en: ASRP study repository linked from the ecosystem page; the page retells its stage. Corner of the same name in the
+    research hub.
+  notes_ru: Репозиторий исследования ASRP, на который ссылается страница экосистемы; страница пересказывает его стадию. Одноимённый
+    уголок есть в исследовательском хабе.
+- id: study-uap-reverse-engineering-track-record
+  kind: asrp-study
+  title: UAP Reverse Engineering Study (repository)
+  year: null
+  venue: null
+  ids: {}
+  peer_review: unknown
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/TRACK_RECORD.md:20
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: explicit
+  resolution: resolved
+  resolution_note_en: repository name printed in the page; matched to the research-hub corner by name, not opened here
+  resolution_note_ru: имя репозитория напечатано на странице; сопоставлено с уголком хаба по имени, здесь не открывалось
+  asrp_ref: uap-reverse-engineering
+  notes_en: repository name printed in the page; matched to the research-hub corner by name, not opened here
+  notes_ru: имя репозитория напечатано на странице; сопоставлено с уголком хаба по имени, здесь не открывалось
+- id: us-copyright-txu002116250-body-food
+  kind: other
+  title: US Copyright registration TXu002116250 (Body Food System)
+  year: null
+  venue: null
+  ids:
+    registration_no: TXu002116250
+  peer_review: unknown
+  publisher_affiliation: author-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/RESEARCH_AND_IP.md:45
+  as_of: '2026-12-09'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  attribution: named
+  resolution: probable
+  resolution_note_en: registration number printed on the page; no U.S. Copyright Office record opened
+  resolution_note_ru: номер регистрации напечатан на странице; запись U.S. Copyright Office не открывалась
+  asrp_ref: null
+  notes_en: A copyright registration, not a patent.
+  notes_ru: Регистрация авторского права, не патент.
