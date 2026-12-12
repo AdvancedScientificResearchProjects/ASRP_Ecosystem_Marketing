@@ -12,8 +12,10 @@ Figures (EN/RU, docs/assets/hub/):
     claim-kinds      the hub claims of knowledge/claims.yaml as dots by kind: filled = passed, ring = open
 
 README slots (README.md, README.ru.md, docs/README*.md):
-    <!-- hub:KEY -->value<!-- /hub -->              one number or date from tools/hub_numbers.py
+    <!-- hub:KEY -->value<!-- /hub -->              one number or date from tools/hub_numbers.py (new sections)
     <!-- hub-block:NAME -->...<!-- /hub-block -->   a generated block (badge row)
+    ANCHORS                                         numbers inside older sentences that the knowledge corner quotes
+                                                    verbatim: rewritten in place, no markers
 
 Visual rules (ASRP visual standard): each SVG has <title>, <desc>, viewBox; text is measured with the shared
 measurer of tools/svgkit.py and the build stops if a label does not fit; statuses are words, colour is never
@@ -466,8 +468,54 @@ BLOCK = re.compile(r"(<!-- hub-block:(\w+) -->\n)(.*?)(\n<!-- /hub-block -->)", 
 SLOTTED = ["README.md", "README.ru.md", "docs/README.md", "docs/README.ru.md"]
 
 
-def fill(text, n, lang):
+# Numbers inside sentences that existed before the slots: they stay plain text (the knowledge corner quotes these
+# sentences verbatim), and the script rewrites the number in place. Each pattern must match exactly `count` times in
+# its file, so a reworded sentence stops the build instead of being skipped silently.
+ANCHORS = {
+    "README.md": [
+        ("live", r"\d+(?= public services online)", 1),
+        ("development", r"\d+(?= components listed as in active development)", 1),
+        ("planned", r"\d+(?=\s+planned, and \d+ research studies)", 1),
+        ("studies", r"(?<=planned, and )\d+(?= research studies)", 1),
+        ("studies_preregistration_planned", r"\d+(?= at the\s+planned-preregistration stage)", 1),
+        ("ip_doc_repos", r"\d+(?= public\s+(?:patent-)?documentation repositories)", 2),
+        ("publications", r"\d+(?= publications\s+listed on ResearchGate| canonical publications| rows in the list)", 3),
+        ("journal_articles", r"\d+(?= journal articles, \d+ technical report)", 2),
+        ("reports", r"\d+(?= technical report[).])", 2),
+        ("kz_applications", r"\d+(?= Kazpatent applications \+)", 2),
+        ("pct", r"(?<=Kazpatent applications \+ )\d+(?= PCT)", 2),
+        ("us_copyright", r"\d+(?= US\s+copyright(?:,| \(TXu))", 2),
+        ("graph_entities", r"\d+(?=\s*(?:>\s*)?entities\b)", 3),
+        ("graph_connections", r"(?<!said )\b\d+(?= connections)", 2),
+        ("last_updated_long", r"(?<=Last updated: )\d{1,2} [A-Z][a-z]+ \d{4}", 1),
+    ],
+    "README.ru.md": [
+        ("live", r"\d+(?= публичн\w+ сервис\w* в сети)", 1),
+        ("development", r"\d+(?= компонент\w*, которые проект относит)", 1),
+        ("planned", r"\d+(?= в планах и \d+ исследований)", 1),
+        ("studies", r"(?<=в планах и )\d+(?= исследований)", 1),
+        ("studies_preregistration_planned", r"\d+(?= на стадии запланированной предрегистрации)", 1),
+        ("ip_doc_repos", r"\d+(?=\s+публичных репозиториев с (?:патентной )?документацией)", 2),
+        ("publications", r"\d+(?= публикаций в списке на ResearchGate| канонических публикаций)|(?<=В списке )\d+(?= строк)", 3),
+        ("journal_articles", r"\d+(?= журнальных стат\w+(?:,| и) \d+ технический отчёт)", 2),
+        ("reports", r"\d+(?= технический отчёт[).])", 2),
+        ("kz_applications", r"\d+(?= заявок в\s+Казпатент \+)", 2),
+        ("pct", r"(?:(?<=в Казпатент \+ )|(?<=в\n  Казпатент \+ ))\d+(?= PCT)", 2),
+        ("us_copyright", r"\d+(?= регистрация\s+авторского права)", 2),
+        ("graph_entities", r"\d+(?=\s*(?:>\s*)?сущност)", 3),
+        ("graph_connections", r"(?<!было )\b\d+(?= связ)", 2),
+        ("last_updated_long", r"(?<=Последнее обновление: )\d{1,2} [а-я]+ \d{4}", 1),
+    ],
+}
+
+
+def fill(text, n, lang, rel=None):
     vals = dict(n, last_updated_long=n["last_updated"])
+    for key, rx, count in ANCHORS.get(rel, []):
+        found = len(re.findall(rx, text))
+        if found != count:
+            raise SystemExit("%s: number anchor %s matched %d times, expected %d" % (rel, key, found, count))
+        text = re.sub(rx, fmt(key, vals[key], lang), text)
 
     def one(m):
         if m.group(1) not in vals:
@@ -487,7 +535,7 @@ def outputs():
             out["%s/%s-mobile.%s.svg" % (OUT, name, lang)] = render(fn, lang, n, phone=True)
     for rel in SLOTTED:
         with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
-            out[rel] = fill(fh.read(), n, "ru" if rel.endswith(".ru.md") else "en")
+            out[rel] = fill(fh.read(), n, "ru" if rel.endswith(".ru.md") else "en", rel)
     return out
 
 
