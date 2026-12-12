@@ -47,12 +47,12 @@ document:
     relation: cites
     note_en: Component status and evidence table the counts come from.
     note_ru: Статус компонентов и таблица доказательств, откуда взяты цифры.
-    evidence: README.md:81
+    evidence: README.md:101
   - document: docs/RESEARCH_AND_IP.md
     relation: cites
     note_en: Patent table and accreditations.
     note_ru: Таблица патентов и аккредитации.
-    evidence: README.md:65
+    evidence: README.md:85
   links_research:
   - target: research-hub:c-ecosystem-patents-applications-not-granted
     relation: qualifies

@@ -50,11 +50,13 @@
 |---|---|
 | <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [whitepaper/README.ru.md](../whitepaper/README.ru.md)<br>полный список публикаций, аннотации, авторы, внешние научные ссылки |
 | <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [graph/README.ru.md](../graph/README.ru.md) · [graph/MONEY_FLOW.ru.md](../graph/MONEY_FLOW.ru.md)<br>интерактивный граф, его данные и генератор; заметки о потоках денег |
+| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Виды знаний](knowledge/README.ru.md) · [лента статусов](knowledge/changes.ru.md) · [уголок знаний](../knowledge/README.md)<br>на что опираются страницы: карта доказательств, противоречия, слабые опоры, опора на собственные работы, пробелы, связи с уголками исследований, публичный бриф; собираются из `knowledge/` |
 | <picture><img src="assets/icons/archive.svg" width="30" alt=""></picture> | [archive/](../archive/README_2026-11-17_pre-marketing-update.md)<br>прежняя версия README, сохранена для истории |
+| | [AGENTS.md](../AGENTS.md) · [CONTRIBUTING.ru.md](../CONTRIBUTING.ru.md) · [SECURITY.ru.md](../SECURITY.ru.md) · [LICENSE](../LICENSE)<br>правила для агентов, как предложить изменение, как сообщить о проблеме, лицензионное уведомление |
 
 ## Графика
 
-`assets/banner/`, `assets/infographics/` и `assets/icons/` создаются скриптом [`tools/build_visuals.py`](../tools/build_visuals.py) и вручную не правятся. Баннер — сгенерированная иллюстрация, а не скриншот продукта; числа на инфографике взяты из [ECOSYSTEM.ru.md](ECOSYSTEM.ru.md). Схемы в `assets/diagrams/` создаются скриптом [`tools/build_diagrams.py`](../tools/build_diagrams.py) отдельными файлами на русском и английском; исходные PNG сохранены в [`../assets/diagrams/`](../assets/diagrams/).
+`assets/banner/`, `assets/infographics/` и `assets/icons/` создаются скриптом [`tools/build_visuals.py`](../tools/build_visuals.py) и вручную не правятся. Баннер — сгенерированная иллюстрация, а не скриншот продукта; числа на инфографике взяты из [ECOSYSTEM.ru.md](ECOSYSTEM.ru.md). Рисунки хаба в `assets/hub/` (три проверки утверждений, полки, виды утверждений) и числа главной страницы создаёт [`tools/build_hub_presentation.py`](../tools/build_hub_presentation.py) по файлам, которые они считают. Схемы в `assets/diagrams/` создаются скриптом [`tools/build_diagrams.py`](../tools/build_diagrams.py) отдельными файлами на русском и английском; исходные PNG сохранены в [`../assets/diagrams/`](../assets/diagrams/).
 
 ## Чтение с телефона
 
