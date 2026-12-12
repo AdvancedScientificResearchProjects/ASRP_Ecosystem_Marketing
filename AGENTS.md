@@ -50,6 +50,7 @@ python3 -m unittest discover -s tests
 python3 tools/build_hub_presentation.py --check
 python3 tools/build_knowledge_views.py --check
 python3 tools/mobile_pictures.py --check
+python3 tools/relocate_knowledge_locators.py --check   # README edits move the corner's line locators
 python3 tools/verify_no_loss.py
 python3 tools/visual_audit.py
 python3 <asrp.memory>/tools/check_knowledge.py .

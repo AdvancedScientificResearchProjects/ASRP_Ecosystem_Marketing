@@ -5,6 +5,7 @@
 schema: asrp.project_bootstrap.v1
 asrp_attribution: Created and architected for ASRP by Denis Bachenko, CEO & Founder of Advanced Scientific Research Projects LLC.
 generated_at: '2026-11-17T13:16:54+00:00'
+updated_at: '2026-12-12'   # by hand: knowledge, standard files and gates added (presentation pass)
 project:
   name: ASRP_ecosystem_marketing
   path: .
@@ -34,12 +35,35 @@ tools_data_hardware:
   detected_manifest_files: []
 runtime_bootstrap_files:
   CLAUDE.md: false
-  AGENTS.md: false
+  AGENTS.md: true          # published through a recorded .gitignore exception (2026-12-12)
   opencode_config: false
+standard_files: [README.md, README.ru.md, AGENTS.md, SECURITY.md, SECURITY.ru.md, CONTRIBUTING.md, CONTRIBUTING.ru.md,
+                 LICENSE, CHANGELOG.md, CHANGELOG.ru.md, metadata.yaml]
+knowledge:
+  standard: asrp-knowledge/1.2
+  corner: knowledge/            # content hub ecosystem-map
+  checker: python3 <asrp.memory>/tools/check_knowledge.py .
+  views: python3 tools/build_knowledge_views.py      # writes docs/knowledge/ (ADR-0006 D10)
+  visibility: .asrp/knowledge-views.yaml              # hub_public flag (ADR-0006 D13)
+# Gates as CI runs them (.github/workflows/verify.yml); the last group needs the network or a sibling checkout and is
+# run by hand.
 quality_gates:
   tests: python3 -m unittest discover -s tests
   no_loss_check: python3 tools/verify_no_loss.py
+  hub_presentation: python3 tools/build_hub_presentation.py --check
+  knowledge_views: python3 tools/build_knowledge_views.py --check
+  phone_pictures: python3 tools/mobile_pictures.py --check
+  knowledge_locators: python3 tools/relocate_knowledge_locators.py --check
+  graph_audit: python3 tools/graph_audit.py
+  financial_flow_audit: python3 tools/financial_flow_audit.py
+  visual_audit: python3 tools/visual_audit.py
+  gate0_inventory: python3 tools/gate0_inventory.py
   visuals:
     - python3 tools/build_visuals.py
     - python3 tools/build_diagrams.py
+    - python3 tools/gen_mobile_figures.py
   readme_excerpts: python3 tools/build_readme_excerpts.py
+  by_hand:
+    - python3 tools/link_check.py
+    - python3 tools/market_audit.py
+    - python3 <asrp.memory>/tools/check_knowledge.py .

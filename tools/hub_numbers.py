@@ -17,8 +17,6 @@ import json
 import os
 import re
 
-import yaml
-
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
@@ -99,10 +97,12 @@ def files():
 
 
 def _yaml(rel):
+    import yaml  # only the knowledge-corner counts need PyYAML; the page counts are standard library only
     return yaml.safe_load(_read(rel))
 
 
 def findings():
+    import yaml
     out = []
     for p in sorted(glob.glob(os.path.join(ROOT, "knowledge/findings/*.yaml"))):
         page = os.path.splitext(os.path.basename(p))[0]

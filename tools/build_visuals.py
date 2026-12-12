@@ -23,7 +23,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from svgkit import *  # noqa: E402,F401,F403  (tokens, text(), fit(), svg_open(), write())
 import hub_numbers  # noqa: E402  (banner counts are computed from the pages, never typed by hand)
 
-_N = hub_numbers.all_numbers()
+_N = {**hub_numbers.components(), **hub_numbers.publications(), **hub_numbers.ip()}  # standard library only
 
 # --- hero banner -----------------------------------------------------------------------------
 BANNER = {
