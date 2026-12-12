@@ -145,8 +145,14 @@ findings:
     of Investment Banking and Finance, январь 2025.
   type: observation
   polarity: positive
-  scope_en: 'Crossref (2026-12-09): JIBF record dated 2025-01-23 with the same title; venue and month agree with the page.'
-  scope_ru: 'Crossref (2026-12-09): запись JIBF от 2025-01-23 с тем же названием; журнал и месяц совпадают со страницей.'
+  scope_en: 'Crossref (2026-12-09): JIBF record dated 2025-01-23 with the same title; venue and month agree with the page.
+    Source check 2026-12-11 (run-ecosystem-map-1101): partly. Journal and January 2025 hold, and Crossref lists an OSF preprint
+    of 2024-10-07; the extended preprint was not checked; the licence differs: the journal paper states the Creative Commons
+    Attribution License with no NC-ND clause.'
+  scope_ru: 'Crossref (2026-12-09): запись JIBF от 2025-01-23 с тем же названием; журнал и месяц совпадают со страницей. Проверка
+    источника 2026-12-11 (run-ecosystem-map-1101): частично. Журнал и январь 2025 верны, Crossref показывает препринт OSF
+    от 2024-10-07; расширенный препринт не проверен; лицензия расходится: журнальная статья указывает Creative Commons Attribution
+    License без условий NC-ND.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -161,6 +167,11 @@ findings:
     locator: whitepaper/README.md:27
     quote: '*Journal of Investment Banking and Finance*, January 2025'
     relation: supports
+  - source: paper-gmsgfs-whitepaper
+    locator: https://doi.org/10.33140/JIBF.03.01.03 (journal PDF, first page) [run-ecosystem-map-1101]
+    quote: 'Submitted: 2024, Dec 11; Accepted: 2025, Jan 13; Published: 2025, Jan 23'
+    quote_lang: en
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -179,10 +190,13 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: null
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-gmsgfs-whitepaper: partly (reading src-32, verifier pass).
+      Journal and January 2025 supported; an October 2024 preprint is supported by Crossref. The extended preprint was not
+      checked (ResearchGate 403). License differs: the journal paper says ''distributed under the terms of the Creative Commons
+      Attribution License'' with no NC-ND clause. CC BY-NC-ND 4.0 may apply to the ResearchGate copies; that was not checked.'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: wp-gmsgfs-doi
   claim_en: The page gives the OSF-prefixed DOI 10.17605/OSF.IO/P9KHU for the GMS / GFS paper.
@@ -221,10 +235,11 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: null
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-gmsgfs-whitepaper: supported (reading src-32, verifier
+      pass). What the OSF project p9khu holds was not opened. It is not the OSF preprint (that is 10.31219/osf.io/yq5wt).'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: wp-stanford-oxford-gmsgfs
   claim_en: The GMS / GFS paper is said to have been submitted to Stanford- and Oxford-affiliated journals before it was accepted
@@ -263,10 +278,12 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: null
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-gmsgfs-whitepaper: not-in-text-read (reading src-32, verifier
+      pass). Submission history is not part of a published paper, so absence is expected. The only dates in the text: submitted
+      2024-12-11, accepted 2025-01-13.'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: wp-stanford-oxford-two-papers
   claim_en: 'The same Stanford/Oxford-affiliated rejection story is told about two different papers: the GMS / GFS paper (line
@@ -366,10 +383,14 @@ findings:
     науки и служит экономическим слоем модели, позже расширенной статьёй октября 2024.
   type: observation
   polarity: positive
-  scope_en: Crossref has a record with the same title (Moscow Economic Journal, 2023-08-21) with a different author list and
-    year than the 2024 printed here.
-  scope_ru: В Crossref есть запись с тем же названием (Moscow Economic Journal, 2023-08-21) с иным списком авторов и годом,
-    чем напечатанный здесь 2024.
+  scope_en: 'Crossref has a record with the same title (Moscow Economic Journal, 2023-08-21) with a different author list
+    and year than the 2024 printed here. Source check 2026-12-11 (run-ecosystem-map-1101): partly. ''Later extended'' is supported
+    by the 2025 paper''s own abstract; ''defines the funding architecture'' is supported only at abstract level, for a journal
+    record whose author list differs from the page''s; the 2023 full text was not read.'
+  scope_ru: 'В Crossref есть запись с тем же названием (Moscow Economic Journal, 2023-08-21) с иным списком авторов и годом,
+    чем напечатанный здесь 2024. Проверка источника 2026-12-11 (run-ecosystem-map-1101): частично. «Позже расширена» подтверждает
+    реферат статьи 2025 года; «определяет архитектуру финансирования» подтверждено лишь на уровне реферата, для журнальной
+    записи с иным списком авторов, чем на странице; полный текст 2023 года не читался.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -380,6 +401,13 @@ findings:
     locator: whitepaper/README.md:38
     quote: Defines the blockchain-based funding architecture for fundamental-science research
     relation: supports
+  - source: paper-gmsgfs-whitepaper
+    locator: https://doi.org/10.33140/JIBF.03.01.03 (JIBF 2025 abstract; reference [1] is the 2023 Moscow Economic Journal
+      article) [run-ecosystem-map-1101]
+    quote: This article is a logical continuation of our previous work [1]. In this article, we continue to explore the possibilities
+      of the economy of states of consciousness.
+    quote_lang: en
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -398,10 +426,13 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: null
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-econ-banchenko-market-whitepaper-readme: partly (reading
+      src-32, verifier pass). The ''later extended'' half is supported by the later paper itself. The ''defines the funding
+      architecture'' half is only supported at abstract level, and for a record whose author list differs from the README''s.
+      Full text of the 2023 paper not read.'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: wp-econ-refused-per-founder
   claim_en: The rejection history of the economic paper (journals in Kazakhstan, Ukraine, US and UK declined; one high-quartile
@@ -448,10 +479,12 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: null
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-econ-banchenko-market-whitepaper-readme: not-checkable
+      (reading src-32, verifier pass). A submission history is not in any published text. Only observed facts: a seven-day
+      interval between receipt and acceptance, and no quartile ranking checked. ASRP already labels the claim as the founder''s.'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: wp-two-linked-papers
   claim_en: 'The page concludes that the ASRP economic model rests on two linked papers: the earlier one carries the funding
@@ -472,6 +505,12 @@ findings:
     locator: whitepaper/README.md:39
     quote: the ASRP economic model rests on two linked papers
     relation: supports
+  - source: paper-gmsgfs-whitepaper
+    locator: https://doi.org/10.33140/JIBF.03.01.03 (JIBF 2025 abstract; reference [1] is the 2023 Moscow Economic Journal
+      article) [run-ecosystem-map-1101]
+    quote: This article is a logical continuation of our previous work [1].
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -490,10 +529,11 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: null
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-gmsgfs-whitepaper: supported (reading src-32, verifier
+      pass). The link is the authors'' own description. ''Previous work [1]'' is the 2023 journal article, not a 2024 preprint.'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: wp-dream-sync-facts
   claim_en: The dream-synchronisation methodology is listed as a January 2024 preprint and a published article, and is said
@@ -788,6 +828,12 @@ findings:
     locator: whitepaper/README.md:63
     quote: ✅ Article
     relation: supports
+  - source: paper-gmsgfs-whitepaper
+    locator: https://doi.org/10.33140/JIBF.03.01.03 (journal PDF, first-page header; a journal article type, not a quality
+      grade) [run-ecosystem-map-1101]
+    quote: Research Article Journal of Investment, Banking and Finance
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -806,10 +852,11 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: null
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-gmsgfs-whitepaper: supported (reading src-32, verifier
+      pass). ''Article'' here is the journal''s article type and carries no quality grade; no peer review is stated.'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: wp-row-4-grivtsova
   claim_en: Row 4, the Grivtsova stress diagnostics paper, is graded 'Article', published in the American Journal of Medical
@@ -948,9 +995,15 @@ findings:
   type: observation
   polarity: negative
   scope_en: 'Scholarly check 2026-12-09: Crossref has a same-title record in the Moscow Economic Journal dated 2023-08-21
-    with a different author list; the page lists 2024 and a different author order. The page names no journal.'
+    with a different author list; the page lists 2024 and a different author order. The page names no journal. Source check
+    2026-12-11 (run-ecosystem-map-1101): partly. A journal article with this title exists (Crossref type journal-article),
+    so ''Article'' is plausible; whether one ResearchGate record holds both versions was not checked, and the journal record''s
+    authors do not match the page''s list.'
   scope_ru: 'Научная проверка 2026-12-09: В Crossref есть запись с тем же названием в Moscow Economic Journal от 2023-08-21
-    с иным списком авторов; страница указывает 2024 и другой состав авторов. Журнал страница не называет.'
+    с иным списком авторов; страница указывает 2024 и другой состав авторов. Журнал страница не называет. Проверка источника
+    2026-12-11 (run-ecosystem-map-1101): частично. Журнальная статья с этим названием есть (тип journal-article в Crossref),
+    поэтому «Article» правдоподобно; хранит ли одна запись ResearchGate обе версии, не проверено, а авторы журнальной записи
+    не совпадают со списком страницы.'
   tier: core
   basis: study-text
   record_status: stated
@@ -979,10 +1032,12 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: null
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-econ-banchenko-market-whitepaper-readme: partly (reading
+      src-32, verifier pass). A journal article with this title exists, so ''Article'' is plausible. Whether the ResearchGate
+      record hosts both versions was not checked, and the journal record''s authors do not match the README list.'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: wp-row-8-lucid
   claim_en: Row 8, Research on methods of inducing lucid dreaming within the Banchenko Algorithm framework (RG 370913525),
@@ -1097,6 +1152,12 @@ findings:
     locator: whitepaper/README.md:94
     quote: transmitting consciousness states from one subject to another
     relation: supports
+  - source: paper-gmsgfs-whitepaper
+    locator: https://doi.org/10.33140/JIBF.03.01.03 (JIBF 2025 abstract, PDF p. 1) [run-ecosystem-map-1101]
+    quote: This article examines methodological approaches to transmitting consciousness states from one subject to another
+      using advanced neurointerface technologies and quantum-resistant blockchain systems.
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1115,10 +1176,11 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: null
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-gmsgfs-whitepaper: supported (reading src-32, verifier
+      pass). The text is a methodological proposal. No experiment or measurement of transmission is reported in the abstract.'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: wp-mental-object
   claim_en: A Mental Object is defined as a stable neural pattern objectified from a consciousness state, classified by AI
@@ -1214,8 +1276,14 @@ findings:
     концепцию сети снов Блохина, ИИ-модель поиска совпадений снов Капустина, метод Гривцовой по стрессу и набор Banchenko-Technology.'
   type: observation
   polarity: positive
-  scope_en: The hub records that the Kapustin matching model's code, data and hold-out check are unpublished.
-  scope_ru: Хаб фиксирует, что код, данные и контрольная проверка модели сопоставления Капустина не опубликованы.
+  scope_en: 'The hub records that the Kapustin matching model''s code, data and hold-out check are unpublished. Source check
+    2026-12-11 (run-ecosystem-map-1101): partly. The paper''s body names four methods under other names; the five names on
+    the page appear only as titles of cited works in the reference list, and the network concept, the stress method and the
+    technology set are not described in the body. ''Rests on five'' overstates.'
+  scope_ru: 'Хаб фиксирует, что код, данные и контрольная проверка модели сопоставления Капустина не опубликованы. Проверка
+    источника 2026-12-11 (run-ecosystem-map-1101): частично. В основном тексте статьи названы четыре метода под другими именами;
+    пять названий страницы встречаются лишь как заглавия цитируемых работ в списке литературы, а концепция сети, стресс-метод
+    и набор технологий в тексте не описаны. «Опирается на пять» - преувеличение.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1226,6 +1294,12 @@ findings:
     locator: whitepaper/README.md:122
     quote: Banchenko-Technology Set
     relation: supports
+  - source: paper-gmsgfs-whitepaper
+    locator: https://doi.org/10.33140/JIBF.03.01.03 (JIBF 2025 body text, system concept section, journal p. 12) [run-ecosystem-map-1101]
+    quote: is a system based on the “Banchenko Algorithm”, “Mnemonic synchronization – Banchenko”, “Global event forecasting
+      system concept – Banchenko”, as well as the “Kapustin markers algorithm” [1,20-22].
+    quote_lang: en
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1244,10 +1318,14 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: null
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-gmsgfs-whitepaper: partly (reading src-32, verifier pass).
+      The body names four methods under different names (Banchenko Algorithm; Mnemonic synchronization; Global event forecasting
+      system concept; Kapustin markers algorithm). The five names in ASRP appear only as titles of cited works in the reference
+      list (refs 12 and 22). The ''Blokhin Dream Network Concept'', the stress method and the ''Technology Set'' are not described
+      in the body. ''Rests on'' overstates.'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: wp-civilizational-vision
   claim_en: A section kept out of commercial-facing documents proposes that SPR-certified artworks could serve as a candidate

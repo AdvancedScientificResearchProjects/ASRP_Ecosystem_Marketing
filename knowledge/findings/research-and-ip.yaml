@@ -272,9 +272,13 @@ findings:
   type: observation
   polarity: positive
   scope_en: 'Crossref (opened 2026-12-09) has a JIBF record of 2025-01-23 with the same title: the venue and month agree.
-    OpenAlex shows 0 citations.'
+    OpenAlex shows 0 citations. Source check 2026-12-11 (run-ecosystem-map-1101): partly. Journal and January 2025 hold, and
+    Crossref lists an OSF preprint of 2024-10-07; the extended preprint was not checked; the licence differs: the journal
+    paper states the Creative Commons Attribution License with no NC-ND clause.'
   scope_ru: 'Crossref (открыт 2026-12-09) содержит запись JIBF от 2025-01-23 с тем же названием: журнал и месяц совпадают.
-    В OpenAlex 0 цитирований.'
+    В OpenAlex 0 цитирований. Проверка источника 2026-12-11 (run-ecosystem-map-1101): частично. Журнал и январь 2025 верны,
+    Crossref показывает препринт OSF от 2024-10-07; расширенный препринт не проверен; лицензия расходится: журнальная статья
+    указывает Creative Commons Attribution License без условий NC-ND.'
   tier: core
   basis: study-text
   record_status: stated
@@ -289,6 +293,11 @@ findings:
     locator: docs/RESEARCH_AND_IP.md:20
     quote: 'License: CC BY-NC-ND 4.0'
     relation: supports
+  - source: paper-gmsgfs-whitepaper
+    locator: https://doi.org/10.33140/JIBF.03.01.03 (journal PDF, first page) [run-ecosystem-map-1101]
+    quote: 'Submitted: 2024, Dec 11; Accepted: 2025, Jan 13; Published: 2025, Jan 23'
+    quote_lang: en
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -307,15 +316,18 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: null
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-gmsgfs-whitepaper: partly (reading src-32, verifier pass).
+      Journal and January 2025 supported; an October 2024 preprint is supported by Crossref. The extended preprint was not
+      checked (ResearchGate 403). License differs: the journal paper says ''distributed under the terms of the Creative Commons
+      Attribution License'' with no NC-ND clause. CC BY-NC-ND 4.0 may apply to the ResearchGate copies; that was not checked.'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   repo_check:
     status: STATED
     how_en: DOI link returned 200 (an OSF record); RG 384668260, 384706504, 388438082 returned 403; journal issue not linked
-    how_ru: "Ссылка DOI вернула 200 (запись OSF); RG 384668260, 384706504, 388438082 вернули 403; выпуск журнала не приведён"
+    how_ru: Ссылка DOI вернула 200 (запись OSF); RG 384668260, 384706504, 388438082 вернули 403; выпуск журнала не приведён
     checked_on: '2026-11-17'
 - id: rip-gmsgfs-doi-osf
   claim_en: The page gives DOI 10.17605/OSF.IO/P9KHU for the GMS / GFS paper; its own evidence says the link resolves to an
@@ -359,15 +371,16 @@ findings:
     notes: 'Part of the claim is not on this page: ''the journal article carries a different DOI in Crossref'' comes from
       an external check, not from RESEARCH_AND_IP.md; the quote supports only the DOI line. | RU: Часть утверждения нет на
       странице: «у статьи в журнале другой DOI в Crossref» взято из внешней проверки, а не из RESEARCH_AND_IP.md; цитата подтверждает
-      лишь строку с DOI.'
+      лишь строку с DOI. [run-ecosystem-map-1101] source check 2026-12-11, paper-gmsgfs-whitepaper: supported (reading src-32,
+      verifier pass). What the OSF project p9khu holds was not opened. It is not the OSF preprint (that is 10.31219/osf.io/yq5wt).'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   repo_check:
     status: STATED
     how_en: DOI link returned 200 (an OSF record)
-    how_ru: "Ссылка DOI вернула 200 (запись OSF)"
+    how_ru: Ссылка DOI вернула 200 (запись OSF)
     checked_on: '2026-11-17'
 - id: rip-econ-paper-facts
   claim_en: The Banchenko-Market economic whitepaper (2024) on blockchain funding of fundamental science is listed with one
@@ -720,8 +733,15 @@ findings:
     exam». Это заявка, а не выданный патент.
   type: observation
   polarity: positive
-  scope_en: Applicants are not named in the table row; the page names inventors separately (see rip-inventors-individuals).
-  scope_ru: Заявители в строке таблицы не названы; изобретатели названы страницей отдельно (см. rip-inventors-individuals).
+  scope_en: 'Applicants are not named in the table row; the page names inventors separately (see rip-inventors-individuals).
+    Source check 2026-12-11 (run-ecosystem-map-1101): partly. Number and ''application, not patent'' hold, but the applicants''
+    README is inconsistent on the stage (overview: formal examination complete; detail row: formal-exam response submitted
+    2026-04-04), and a first application (2024-11-27) was withdrawn on 2025-04-01. Status is applicant-reported, not from
+    the Kazpatent register.'
+  scope_ru: 'Заявители в строке таблицы не названы; изобретатели названы страницей отдельно (см. rip-inventors-individuals).
+    Проверка источника 2026-12-11 (run-ecosystem-map-1101): частично. Номер и «заявка, не патент» верны, но README заявителей
+    расходится в стадии (обзор: формальная экспертиза завершена; строка деталей: ответ на запрос формальной экспертизы подан
+    2026-04-04), а первая заявка (2024-11-27) отозвана 2025-04-01. Статус сообщают заявители, не реестр Казпатента.'
   tier: raw
   basis: study-text
   record_status: stated
@@ -732,6 +752,12 @@ findings:
     locator: docs/RESEARCH_AND_IP.md:39
     quote: KZ 2025/1096.1<br>✅ Formal exam done → Substantive exam
     relation: supports
+  - source: kz-2025-1096-1-gfs-application-research-and
+    locator: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent (applicants' repository README,
+      'Current Application' table, status row) [run-ecosystem-map-1101]
+    quote: Formal Exam Response Submitted 04.04.2026
+    quote_lang: en
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -750,15 +776,19 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: null
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, kz-2025-1096-1-gfs-application-research-and: partly (reading
+      src-32, verifier pass). The number and ''application, not patent'' are supported (''Active Patent Application''). The
+      stage is inconsistent inside the source itself: the overview row matches ASRP, the detailed row says a response to a
+      formal-examination query was submitted 2026-04-04. The page ASRP cites also hides that a first application (2024-11-27)
+      was withdrawn on 2025-04-01. Status is applicant-reported, not from the Kazpatent register.'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   repo_check:
     status: STATED
     how_en: Project statement as of 2026-Q2, repositories linked (200); no Kazpatent correspondence shown
-    how_ru: "Утверждение проекта на 2026-Q2, репозитории приведены (200); переписка с Казпатентом не показана"
+    how_ru: Утверждение проекта на 2026-Q2, репозитории приведены (200); переписка с Казпатентом не показана
     checked_on: '2026-11-17'
 - id: rip-app-drift
   claim_en: The ASRP.drift (Advanced Synchro Resonance Platform) item is shown as application KZ 413554 at the stage 'Registration

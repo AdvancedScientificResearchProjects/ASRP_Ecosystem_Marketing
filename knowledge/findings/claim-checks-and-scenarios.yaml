@@ -82,9 +82,11 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers: supported (reading src-32, verifier pass).
+      none'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 2
@@ -195,9 +197,13 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-aawsap-funding: not-checkable (reading src-31, verifier
+      pass). The report gives $22 million total and contains no $40 million figure (text search of the 63 pages), which is
+      consistent, but "no public source exists" is an absence claim a single document cannot prove. The 10 + 12 split of R6-005/R6-006
+      is not in this report.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 40
@@ -207,7 +213,7 @@ findings:
     text: ~$40 M / year
   check:
     repo_statement_en: ~$40 M / year on single technology lines (C17)
-    repo_statement_ru: "~$40 млн в год по отдельным технологическим линиям (C17)"
+    repo_statement_ru: ~$40 млн в год по отдельным технологическим линиям (C17)
     external_value: AAWSAP $10 M (FY08) + $12 M (FY10) (R6-005, R6-006)
     result: unconfirmed
     ratio: 1.82
@@ -231,59 +237,11 @@ findings:
     locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:76
     quote: docs/PATHS_TO_MONEY_PRODUCTS.md overstates the market about tenfold.
     relation: supports
-  independence:
-    independent_sources: 1
-    shared_authors: 'yes'
-    asrp_affiliated: 'yes'
-    circular: 'no'
-  falsifiable_by_en: null
-  falsifiable_by_ru: null
-  alternatives_en: []
-  alternatives_ru: []
-  assumptions_en: []
-  assumptions_ru: []
-  verification:
-    mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-ecosystem-map-0602
-    verified_at: '2026-12-09'
-  external: 'no'
-  as_of: '2026-12-08'
-  checked: '2026-12-09'
-  origin: agent:2026-12-09:run-ecosystem-map-0102
-  quantity:
-  - value: 10.1
-    unit: ratio
-    period: null
-    basis_as_printed: derived D44
-    text: 10.1 x
-  check:
-    repo_statement_en: $600 B (C01)
-    repo_statement_ru: "$600 млрд (C01)"
-    external_value: $59.6 billion, 2025 (R8-001)
-    result: contradicted
-    ratio: 10.1
-- id: mcs-d50-sleep-economy
-  claim_en: The lower end of the repository's sleep-economy range ($400B) is 3.33 times the only method-publishing figure
-    found (the Global Wellness Institute segment of $120.3B); a $585B figure exists only in a secondary article whose linked
-    page does not show it.
-  claim_ru: Нижняя граница диапазона экономики сна репозитория ($400 млрд) в 3.33 раза больше единственной найденной цифры
-    с опубликованным методом (сегмент Global Wellness Institute $120.3 млрд); цифра $585 млрд есть лишь во вторичной статье,
-    на чью ссылку она не опирается.
-  type: claim-check
-  polarity: negative
-  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
-    run.
-  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
-  tier: raw
-  basis: study-text
-  record_status: stated
-  evidence_level: E1
-  design: n/a
-  evidence:
-  - source: ext-gwi-sleep-segment
-    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:77
-    quote: the linked Statista page does not show it (R8-035, SECONDARY; R19-001)
+  - source: ext-art-basel-ubs-2026
+    locator: https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026 (publisher summary page,
+      opening paragraph; full report PDF not reached) [run-ecosystem-map-1101]
+    quote: sales increasing by 4% year-on-year in value to an estimated $59.6 billion
+    quote_lang: en
     relation: supports
   independence:
     independent_sources: 1
@@ -301,9 +259,82 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-art-basel-ubs-2026: supported (reading src-31, verifier
+      pass). The page says "estimated" and does not mention the report''s treatment of the repository''s $600B (not in source;
+      that is the repository''s own claim).'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 10.1
+    unit: ratio
+    period: null
+    basis_as_printed: derived D44
+    text: 10.1 x
+  check:
+    repo_statement_en: $600 B (C01)
+    repo_statement_ru: $600 млрд (C01)
+    external_value: $59.6 billion, 2025 (R8-001)
+    result: contradicted
+    ratio: 10.1
+- id: mcs-d50-sleep-economy
+  claim_en: The lower end of the repository's sleep-economy range ($400B) is 3.33 times the only method-publishing figure
+    found (the Global Wellness Institute segment of $120.3B); a $585B figure exists only in a secondary article whose linked
+    page does not show it.
+  claim_ru: Нижняя граница диапазона экономики сна репозитория ($400 млрд) в 3.33 раза больше единственной найденной цифры
+    с опубликованным методом (сегмент Global Wellness Institute $120.3 млрд); цифра $585 млрд есть лишь во вторичной статье,
+    на чью ссылку она не опирается.
+  type: claim-check
+  polarity: negative
+  scope_en: 'Retold from register rows by the repository''s own market work; the underlying sources were not opened by this
+    run. Source check 2026-12-11 (run-ecosystem-map-1101): partly. GWI''s $120.3B is a ''senses, spaces, and sleep'' segment
+    (aromatherapy, sound, lighting, bedding as well as sleep), not a sleep economy; the $400B, $585B and 3.33 ratio are ASRP''s
+    own comparison, not in the report.'
+  scope_ru: 'Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+    Проверка источника 2026-12-11 (run-ecosystem-map-1101): частично. $120.3 млрд у GWI - сегмент «senses, spaces, and sleep»
+    (ароматерапия, звук, свет, постельные товары и сон), а не экономика сна; $400 млрд, $585 млрд и отношение 3.33 - собственное
+    сравнение ASRP, в отчёте их нет.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-gwi-sleep-segment
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:77
+    quote: the linked Statista page does not show it (R8-035, SECONDARY; R19-001)
+    relation: supports
+  - source: ext-gwi-sleep-segment
+    locator: https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf (Global
+      Wellness Economy Monitor 2026, executive summary, sleep bullet) [run-ecosystem-map-1101]
+    quote: The “senses, spaces, and sleep” segment has been growing by 12.5% annually since 2019, to reach $120.3 billion
+      in 2025.
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-gwi-sleep-segment: partly (reading src-31, verifier pass).
+      $120.3B confirmed, but it is a "senses, spaces, and sleep" segment (aromatherapy, sound therapy, lighting, blankets
+      etc. as well as sleep), not a sleep economy. The report does not contain $400B, $600B or $585B, so the ratio and the
+      claim that the $585B has no primary source are ASRP''s own comparison, not source statements. "Only" is not checkable.'
+  external: 'no'
+  as_of: '2026-12-08'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 120.3
@@ -313,7 +344,7 @@ findings:
     text: '120.3'
   check:
     repo_statement_en: $400-600B (C02)
-    repo_statement_ru: "$400-600 млрд (C02)"
+    repo_statement_ru: $400-600 млрд (C02)
     external_value: $120.3 billion GWI segment (R8-034)
     result: unconfirmed
     ratio: 3.33
@@ -337,6 +368,12 @@ findings:
     locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:78
     quote: The claim is about 1.8 times the 2025 figure; it is close to the 2024 values instead.
     relation: supports
+  - source: ext-nft-volume-trackers
+    locator: https://cointelegraph.com/news/nft-supply-growth-sales-decline-2025 (Cointelegraph, 2025-12-31, press relay of
+      CryptoSlam) [run-ecosystem-map-1101]
+    quote: NFT sales reached about $5.63 billion in 2025, down by about 37% from the $8.9 billion recorded last year.
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 1
     shared_authors: 'yes'
@@ -353,13 +390,17 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-nft-volume-trackers: supported (reading src-31, verifier
+      pass). Press relay of CryptoSlam, not the tracker itself. 2024 is given as $8.9B here (other coverage: $8.83B, search
+      snippet only); DappRadar 2024 is $13.7B (Cointelegraph 15 Jan 2025). "~$10B sits between them" holds; neither prints
+      ~$10B.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: now ~$10B (C04)
-    repo_statement_ru: "сейчас ~$10 млрд (C04)"
+    repo_statement_ru: сейчас ~$10 млрд (C04)
     external_value: $5.63 billion, 2025 (R9-005)
     result: contradicted
     ratio: 1.78
@@ -383,6 +424,13 @@ findings:
     locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:92
     quote: The repository's text says 'AAWSAP ~$10M/2yr'; AARO's text gives $22 million in two appropriations.
     relation: supports
+  - source: ext-aawsap-funding
+    locator: http://web.archive.org/web/20261205130410id_/https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf
+      (AARO Historical Record Report Vol. I, AAWSAP/AATIP background paragraph, PDF p. 22) [run-ecosystem-map-1101]
+    quote: Defense Appropriations Acts of Fiscal Years 2008 and 2010 appropriated $22 million for the DIA to assess long-term
+      and over-the-horizon foreign advanced aerospace threats
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 1
     shared_authors: 'yes'
@@ -399,9 +447,12 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-aawsap-funding: supported (reading src-31, verifier pass).
+      Report says two Acts (FY2008, FY2010) appropriated $22M in total; it does not itemise per Act. The repository''s own
+      "~$10M/2yr" is not in the report.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 10
@@ -411,7 +462,7 @@ findings:
     text: ~$10M/2yr
   check:
     repo_statement_en: AAWSAP ~$10M over two years (docs/VALUATION.md)
-    repo_statement_ru: "AAWSAP ~$10 млн за два года (docs/VALUATION.md)"
+    repo_statement_ru: AAWSAP ~$10 млн за два года (docs/VALUATION.md)
     external_value: $22 million in two appropriations (AARO, R17-023)
     result: contradicted
     ratio: 2.2
@@ -653,9 +704,11 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers: supported (reading src-32, verifier pass).
+      none; the count covers only the 132 rows flagged ''yes'', not all 420 rows'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 109
@@ -977,13 +1030,17 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers: supported (reading src-32, verifier pass).
+      Result labels match the register. The registers'' own sources behind these rows were not opened. The gap row R7-G23
+      says price streams were ''Not tested against external pricing beyond Mindvalley...'' - ASRP''s ''could not be checked''
+      is a bit stronger than ''partly tested''.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: Cortical Labs "active negotiations"
-    repo_statement_ru: "Cortical Labs «активные переговоры»"
+    repo_statement_ru: Cortical Labs «активные переговоры»
     external_value: nothing found
     result: unconfirmed
     ratio: null
@@ -1023,13 +1080,17 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers: supported (reading src-32, verifier pass).
+      Result labels match the register. The registers'' own sources behind these rows were not opened. The gap row R7-G23
+      says price streams were ''Not tested against external pricing beyond Mindvalley...'' - ASRP''s ''could not be checked''
+      is a bit stronger than ''partly tested''.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: UPSIDE Foods 'FDA-cleared'
-    repo_statement_ru: "UPSIDE Foods «одобрено FDA»"
+    repo_statement_ru: UPSIDE Foods «одобрено FDA»
     external_value: FDA pre-market consultation completed (FDA)
     result: unconfirmed
     ratio: null
@@ -1069,13 +1130,17 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers: supported (reading src-32, verifier pass).
+      Result labels match the register. The registers'' own sources behind these rows were not opened. The gap row R7-G23
+      says price streams were ''Not tested against external pricing beyond Mindvalley...'' - ASRP''s ''could not be checked''
+      is a bit stronger than ''partly tested''.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: DARPA BAA proposal-portal access "already active"
-    repo_statement_ru: "Доступ к порталу заявок DARPA BAA «уже активен»"
+    repo_statement_ru: Доступ к порталу заявок DARPA BAA «уже активен»
     external_value: no evidence of access for ASRP
     result: unconfirmed
     ratio: null
@@ -1116,13 +1181,17 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers: supported (reading src-32, verifier pass).
+      Result labels match the register. The registers'' own sources behind these rows were not opened. The gap row R7-G23
+      says price streams were ''Not tested against external pricing beyond Mindvalley...'' - ASRP''s ''could not be checked''
+      is a bit stronger than ''partly tested''.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: existence of UAP reverse-engineering programs
-    repo_statement_ru: "существование программ реверс-инжиниринга НЛО"
+    repo_statement_ru: существование программ реверс-инжиниринга НЛО
     external_value: AARO statement via press (SECONDARY)
     result: contradicted
     ratio: null
@@ -1164,14 +1233,17 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
-    notes: '''beer-maker'' is the verifier-accepted gloss of Molson Coors (named on the page).'
+    notes: '''beer-maker'' is the verifier-accepted gloss of Molson Coors (named on the page). [run-ecosystem-map-1101] source
+      check 2026-12-11, src-market-registers: supported (reading src-32, verifier pass). Result labels match the register.
+      The registers'' own sources behind these rows were not opened. The gap row R7-G23 says price streams were ''Not tested
+      against external pricing beyond Mindvalley...'' - ASRP''s ''could not be checked'' is a bit stronger than ''partly tested''.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: TDI test 5/18 subjects dreamed the product
-    repo_statement_ru: "Тест TDI: 5/18 участников видели продукт во сне"
+    repo_statement_ru: 'Тест TDI: 5/18 участников видели продукт во сне'
     external_value: 'Molson Coors pre-test: 18 people, five reported dreaming about the product (SECONDARY)'
     result: contradicted
     ratio: null
@@ -1211,13 +1283,17 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers: supported (reading src-32, verifier pass).
+      Result labels match the register. The registers'' own sources behind these rows were not opened. The gap row R7-G23
+      says price streams were ''Not tested against external pricing beyond Mindvalley...'' - ASRP''s ''could not be checked''
+      is a bit stronger than ''partly tested''.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: ASRP stated price streams
-    repo_statement_ru: "заявленные ASRP потоки цен"
+    repo_statement_ru: заявленные ASRP потоки цен
     external_value: no ASRP source quoted
     result: unconfirmed
     ratio: null
@@ -1257,13 +1333,17 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers: supported (reading src-32, verifier pass).
+      Result labels match the register. The registers'' own sources behind these rows were not opened. The gap row R7-G23
+      says price streams were ''Not tested against external pricing beyond Mindvalley...'' - ASRP''s ''could not be checked''
+      is a bit stronger than ''partly tested''.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: paid forecasting service and school market positioning
-    repo_statement_ru: "платный сервис прогнозов и позиционирование на рынке школ"
+    repo_statement_ru: платный сервис прогнозов и позиционирование на рынке школ
     external_value: no matching statement found
     result: unconfirmed
     ratio: null
@@ -1272,9 +1352,12 @@ findings:
   claim_ru: Среди утверждений репозитория, проверенных в списке пробелов, 9 опровергнуто и 33 не подтверждено.
   type: observation
   polarity: negative
-  scope_en: Retold from register rows by the repository's own market work; the underlying sources were not opened by this
-    run.
-  scope_ru: Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+  scope_en: 'Retold from register rows by the repository''s own market work; the underlying sources were not opened by this
+    run. Source check 2026-12-11 (run-ecosystem-map-1101): partly. 9 contradicted and 33 unconfirmed are the totals of the
+    whole gap file; only 22 gap rows are marked as repository claims (15 unconfirmed, 5 contradicted).'
+  scope_ru: 'Пересказано из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном не открывались.
+    Проверка источника 2026-12-11 (run-ecosystem-map-1101): частично. 9 опровергнутых и 33 неподтверждённых - итоги всего
+    файла пробелов; как утверждения репозитория помечены лишь 22 строки (15 неподтверждённых, 5 опровергнутых).'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1301,9 +1384,13 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers: partly (reading src-32, verifier pass).
+      The 9 and 33 are the totals of the whole gap file. Only 22 gap rows say ''REPO CLAIM'' in the ''sought'' column (15
+      unconfirmed, 5 contradicted); the wording ''repository claims'' matches the totals only if all 42 rows are accepted
+      as repository claims.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 9
@@ -1358,8 +1445,9 @@ findings:
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
     notes: 'Genuine inconsistency inside the page set: C17 ''unconfirmed'' (CSV, figure note) versus gap R11-G02 ''CONTRADICTED'';
-      the CSV note explains the choice.'
+      the CSV note explains the choice. [run-ecosystem-map-1101] source check 2026-12-11, src-market-registers: supported
+      (reading src-32, verifier pass). none'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102

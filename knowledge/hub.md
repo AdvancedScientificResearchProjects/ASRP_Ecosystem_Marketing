@@ -155,7 +155,7 @@ Statements made without a record behind them: the rejection history (`c-rejectio
 GFS early flag (`c-gfs-forecast-match-without-accuracy`), the integration statements (`c-integration-graded-not-verified`,
 open).
 In numbers: 43 findings carry a NOT VERIFIED grade of the repository itself; 16 outside checks are unconfirmed and 13
-contradicted; 34 of 50 sources are only probable and 1 unresolved; no source went through a separate identification run.
+contradicted; 34 of 50 sources are only probable and 1 unresolved; 19 sources were opened and their attributions checked on 2026-12-11 (section 8).
 
 ## 7. Not expressible
 ## 7. Не выражается в формате
@@ -176,3 +176,46 @@ verification, as_of, origin, same_as`. Nothing in the standard was extended; ins
 
 Memory holds respected (debates A and C): no claim says GFS produces no forecasts or has no validation of any kind (the GFS
 claim is scoped to dream-to-event accuracy), and no claim says whether any ASRP Science paper was or was not reviewed.
+
+## 8. Sources opened (2026-12-11)
+## 8. Открытые источники (2026-12-11)
+
+Until now the 19 sources behind the market, research-and-IP and whitepaper findings were appraised from metadata
+only. On 2026-12-11 each was opened (source readings `src-31`, `src-32`) and every statement the corner attributes to it was
+checked against what the source says; a second agent re-fetched the sources and checked each verdict (default reject).
+Record: `runs/run-ecosystem-map-1101.yaml`. What was reached: full text 11, abstract or summary page
+5, only metadata or press relays 3 (the NFT trackers' own series were
+not reachable). Citation fidelity now: matches 10, overstated 8,
+misreported 0, not checked 1.
+
+41 attribution checks; 38 passed the verifier and are recorded on 53 findings
+(`verification.notes`; a verbatim source quote added as evidence 23 times; 'partly' also written into
+`scope_en`/`scope_ru` of 11 findings). No `record_status` changed: these findings retell sources
+(`basis: study-text`), so they stay `stated` (K13).
+
+| Verdict (passed checks) | Count |
+|---|---|
+| supported | 22 |
+| partly | 10 |
+| contradicted | 0 |
+| not-checkable | 5 |
+| not-in-text-read | 1 |
+
+**Contradicted:** none. No source says the opposite of what the corner attributes to it.
+
+**Most material 'partly':**
+- `eco-kapusta-rating` — the ecosystem page says the Kapusta rating mechanism is documented in the GFS patent; the application text (not a granted patent) documents only a reward token, no rising or falling status.
+- `wp-foundational-methods` — the whitepaper page says the paper rests on five named group methods; the paper's body names four, under other names, and the five occur only as cited titles.
+- `rip-gmsgfs-paper-facts` — the licence is given as CC BY-NC-ND 4.0; the journal paper states the Creative Commons Attribution License with no NC-ND (same for wp-gmsgfs-preprint-dates).
+- `mcs-d50-sleep-economy` — the GWI $120.3B is a 'senses, spaces, and sleep' segment, not a sleep economy.
+- `mfd-cocoa-cause-not-article` — the World Bank names two drivers of the cocoa surge; the page gives one.
+- `rip-app-gfs` — the applicants' own README is inconsistent on the examination stage and shows a withdrawn first application the page leaves out.
+- `mcs-gap-counts` — 9 contradicted and 33 unconfirmed are totals of the whole gap file, not of repository claims only (22 rows: 15 and 5).
+
+**Open (failed verification, not recorded as results):**
+- `mfd-art-market-tenth` (ext-art-basel-ubs-2026-market-findings): the reading said supported; the verifier failed it and proposes partly.
+- `mrc-c03-consistent` (ext-nft-volume-trackers-market-repo): the reading said not-checkable; the verifier failed it and proposes partly.
+- `mfd-owner-changes, mfd-agency-ranges, mfd-wound-care, mfd-journal-fees, mfd-journal-entry-routes` (src-market-registers-market-findings): the reading said supported; the verifier failed it and proposes partly.
+
+The market registers (`src-market-registers*`) are the repository's own files: 'supported' there means only that the page
+agrees with its own register, not that the register agrees with the outside world.

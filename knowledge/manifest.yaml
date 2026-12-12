@@ -6,9 +6,9 @@ counts:
   findings: 235
   sources: 50
   sources_before_dedup: 52
-  sources_identified: 0
+  sources_identified: 19
   core: 66
-  runs: 4
+  runs: 5
   record_status_proven: 120
   record_status_stated: 100
   record_status_open: 15

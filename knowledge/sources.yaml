@@ -58,20 +58,21 @@ sources:
 - id: ext-aawsap-funding
   kind: report
   title: AARO historical record and AAWSAP funding documents
-  year: null
-  venue: null
-  ids: {}
+  year: 2024
+  venue: DoD All-domain Anomaly Resolution Office (AARO)
+  ids:
+    url: https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -81,28 +82,42 @@ sources:
   notes_en: register rows R6-005, R6-006, R17-023
   notes_ru: строки реестра R6-005, R6-006, R17-023
   appraisal:
-    basis: metadata
+    basis: full-text
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Government/agency record cited only by register rows (R6-005, R6-006, R17-023); not identified to a
-      specific document, not opened. Independent of ASRP. Retraction status not recorded. Nothing is known beyond
-      the register rows' mention.
-    notes_ru: Государственная/ведомственная запись, цитируется только строками реестра (R6-005, R6-006, R17-023);
-      конкретный документ не опознан, не открывался. Независима от ASRP. Статус отзыва не записан. Сверх упоминания
-      в строках реестра ничего не известно.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: matches
+    notes_en: 'Opened 2026-12-11: AARO Historical Record Report Volume I (DoD, February 2024, 63 pages, cleared for open publication),
+      read through a web.archive.org copy because aaro.mil answered 403. Official government report, not peer reviewed; independent
+      of ASRP. It gives $22 million in total for AAWSAP (FY2008 and FY2010 appropriations, not itemised) and has no $40 million
+      figure. The other AAWSAP funding documents of the register (R6-005, R6-006) were not opened; the 10 + 12 split is not
+      in this report. Attribution checks (run-ecosystem-map-1101, verifier passed): not-checkable 1, supported 1.'
+    notes_ru: 'Открыто 2026-12-11: AARO Historical Record Report, том I (Минобороны США, февраль 2024, 63 страницы, разрешён
+      к открытой публикации), прочитан через копию web.archive.org, так как aaro.mil ответил 403. Официальный государственный
+      отчёт, не рецензируется; независим от ASRP. Даёт всего $22 млн на AAWSAP (ассигнования FY2008 и FY2010, без разбивки)
+      и не содержит цифры $40 млн. Прочие документы о финансировании AAWSAP из реестра (R6-005, R6-006) не открывались; разбивки
+      10 + 12 в этом отчёте нет. Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего): not-checkable 1, supported
+      1.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - http://web.archive.org/web/20261205130410id_/https://www.aaro.mil/Portals/136/PDFs/AARO_Historical_Record_Report_Vol_1_2024.pdf
+    note: 'opened 2026-12-11 by the source reading src-31 (access reached: full-text); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: ext-art-basel-ubs-2026
   kind: report
   title: Art Basel & UBS Art Market Report 2026
-  year: null
-  venue: null
-  ids: {}
+  year: 2026
+  venue: Art Basel and UBS (Arts Economics)
+  ids:
+    url: https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
@@ -113,7 +128,7 @@ sources:
   cited_in:
   - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -123,26 +138,39 @@ sources:
   notes_en: register row R8-001
   notes_ru: строка реестра R8-001
   appraisal:
-    basis: metadata
+    basis: abstract
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Industry report (Art Basel and UBS market report) cited by register row R8-001; not opened here, so
-      the figure itself was not checked against the report text. Independent of ASRP. Retraction status not recorded.
-    notes_ru: Отраслевой отчёт (рыночный отчёт Art Basel и UBS), цитируется строкой реестра R8-001; здесь не открывался,
-      поэтому сама цифра не сверялась с текстом отчёта. Независим от ASRP. Статус отзыва не записан.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: matches
+    notes_en: 'Opened 2026-12-11: the publisher''s summary page only (artbasel.com); the full report PDF timed out. Industry
+      report by Arts Economics, commissioned by an art fair and a bank; not peer reviewed; no retraction seen. The summary
+      confirms the 2025 estimate of $59.6 billion (+4%). Attribution checks (run-ecosystem-map-1101, verifier passed): supported
+      1.'
+    notes_ru: 'Открыто 2026-12-11: только сводная страница издателя (artbasel.com); полный PDF отчёта не загрузился. Отраслевой
+      отчёт Arts Economics по заказу ярмарки и банка; не рецензируется; отзыва не видно. Сводка подтверждает оценку 2025 года
+      $59.6 млрд (+4%). Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего): supported 1.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026
+    - https://www.artbasel.com/news/the-art-basel-and-ubs-global-art-market-report-2026
+    note: 'opened 2026-12-11 by the source reading src-31 (access reached: abstract-only); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: ext-art-basel-ubs-2026-market-findings
   kind: report
   title: Art Basel & UBS Art Market Report 2026 (Arts Economics)
-  year: null
-  venue: null
-  ids: {}
+  year: 2026
+  venue: Art Basel and UBS (Arts Economics)
+  ids:
+    url: https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
@@ -153,7 +181,7 @@ sources:
   cited_in:
   - docs/market/FINDINGS.md
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -163,7 +191,7 @@ sources:
   notes_en: register row R8-001; not opened here
   notes_ru: строка реестра R8-001; здесь не открывалась
   appraisal:
-    basis: metadata
+    basis: abstract
     design: n/a
     control: n/a
     blinding: n/a
@@ -171,18 +199,34 @@ sources:
     coi: unknown
     level: E0
     citation_fidelity: not-checked
-    notes_en: Industry report (Art Basel and UBS market report) cited by register row R8-001; not opened here, so
-      the figure itself was not checked against the report text. Independent of ASRP. Retraction status not recorded.
-    notes_ru: Отраслевой отчёт (рыночный отчёт Art Basel и UBS), цитируется строкой реестра R8-001; здесь не открывался,
-      поэтому сама цифра не сверялась с текстом отчёта. Независим от ASRP. Статус отзыва не записан.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    notes_en: 'Opened 2026-12-11: the publisher''s summary page only (artbasel.com); the full report PDF timed out. Industry
+      report by Arts Economics, commissioned by an art fair and a bank; not peer reviewed; no retraction seen. The summary
+      confirms the 2025 estimate of $59.6 billion (+4%). Same work as ext-art-basel-ubs-2026. The words ''and antiques'' used
+      on the page are not on the summary page (verifier); scope wording is not checkable without the full PDF. Attribution
+      checks (run-ecosystem-map-1101, verifier passed): none; 1 open (failed verification).'
+    notes_ru: 'Открыто 2026-12-11: только сводная страница издателя (artbasel.com); полный PDF отчёта не загрузился. Отраслевой
+      отчёт Arts Economics по заказу ярмарки и банка; не рецензируется; отзыва не видно. Сводка подтверждает оценку 2025 года
+      $59.6 млрд (+4%). Тот же труд, что ext-art-basel-ubs-2026. Слов «and antiques» со страницы на сводной странице нет (проверяющий);
+      формулировку охвата без полного PDF проверить нельзя. Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего):
+      нет; 1 открыто (не прошли проверку).'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026
+    - https://www.artbasel.com/news/the-art-basel-and-ubs-global-art-market-report-2026
+    note: 'opened 2026-12-11 by the source reading src-31 (access reached: abstract-only); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: ext-art-basel-ubs-2026-market-repo
   kind: report
   title: Art Basel & UBS Art Market Report 2026 (Arts Economics), global sales 2025
-  year: null
-  venue: null
-  ids: {}
+  year: 2026
+  venue: Art Basel and UBS (Arts Economics)
+  ids:
+    url: https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
@@ -193,7 +237,7 @@ sources:
   cited_in:
   - docs/market/data/MARKET_REPO_CLAIMS.csv
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -204,20 +248,32 @@ sources:
   notes_en: named in the CSV row refs (R8-001) and FINDINGS.md finding 4; identified from the register, not opened here
   notes_ru: названа в ссылках строки CSV (R8-001) и в находке 4 FINDINGS.md; опознана по реестру, здесь не открывалась
   appraisal:
-    basis: metadata
+    basis: abstract
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Industry report (Art Basel and UBS market report) cited by register row R8-001; not opened here, so
-      the figure itself was not checked against the report text. Independent of ASRP. Retraction status not recorded.
-    notes_ru: Отраслевой отчёт (рыночный отчёт Art Basel и UBS), цитируется строкой реестра R8-001; здесь не открывался,
-      поэтому сама цифра не сверялась с текстом отчёта. Независим от ASRP. Статус отзыва не записан.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: matches
+    notes_en: 'Opened 2026-12-11: the publisher''s summary page only (artbasel.com); the full report PDF timed out. Industry
+      report by Arts Economics, commissioned by an art fair and a bank; not peer reviewed; no retraction seen. The summary
+      confirms the 2025 estimate of $59.6 billion (+4%). Same work as ext-art-basel-ubs-2026; the tenfold contradiction is
+      ASRP''s inference. Attribution checks (run-ecosystem-map-1101, verifier passed): supported 1.'
+    notes_ru: 'Открыто 2026-12-11: только сводная страница издателя (artbasel.com); полный PDF отчёта не загрузился. Отраслевой
+      отчёт Arts Economics по заказу ярмарки и банка; не рецензируется; отзыва не видно. Сводка подтверждает оценку 2025 года
+      $59.6 млрд (+4%). Тот же труд, что ext-art-basel-ubs-2026; десятикратное расхождение - вывод ASRP. Проверки атрибуций
+      (run-ecosystem-map-1101, прошли проверяющего): supported 1.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026
+    note: 'opened 2026-12-11 by the source reading src-31 (access reached: abstract-only); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: ext-company-filings
   kind: web
   title: Company filings and press on TARGET_MARKETS companies
@@ -245,21 +301,23 @@ sources:
   notes_ru: записи списка состояния компаний; здесь не открывались
 - id: ext-darpa-dso-baa
   kind: web
-  title: DARPA Defense Sciences Office proposal eligibility (BAA)
-  year: null
-  venue: null
-  ids: {}
+  title: DARPA Defense Sciences Office, Office-wide BAA HR001126S0015 (proposal eligibility)
+  year: 2026
+  venue: DARPA, via Grants.gov
+  ids:
+    solicitation_no: HR001126S0015
+    url: https://files.simpler.grants.gov/opportunities/1903b420-64ef-4f26-a4c1-c857d4de4f00/attachments/cd762a9c-0772-435a-afc4-c30ea4dca575/HR001126S0015.pdf
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - docs/market/FINDINGS.md
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -269,20 +327,35 @@ sources:
   notes_en: register row R29-046; not opened here
   notes_ru: строка реестра R29-046; здесь не открывалась
   appraisal:
-    basis: metadata
+    basis: full-text
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Agency web page (DARPA Defense Sciences Office proposal eligibility) cited by register row R29-046;
-      not opened here. Independent of ASRP. Retraction status not applicable to a web page; not recorded.
-    notes_ru: Веб-страница ведомства (условия подачи заявок в Управление оборонных наук DARPA), цитируется строкой
-      реестра R29-046; здесь не открывалась. Независима от ASRP. Статус отзыва для веб-страницы неприменим; не записан.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: matches
+    notes_en: 'Opened 2026-12-11: full text of the DSO Office-wide BAA HR001126S0015 (posted 2026-08-28, 14 pages), a government
+      solicitation, not a study. US and non-US sources may submit, subject to non-disclosure, security and export-control
+      rules; rolling submission until 2027-08-27. The BAA says nothing about ''portal access''. A DARPA FY26 SBIR/STTR FAQ
+      opened alongside is a different document with a different ownership rule and is not used for this record. Attribution
+      checks (run-ecosystem-map-1101, verifier passed): supported 1.'
+    notes_ru: 'Открыто 2026-12-11: полный текст DSO Office-wide BAA HR001126S0015 (опубликован 2026-08-28, 14 страниц), государственный
+      конкурсный документ, не исследование. Подавать могут источники из США и других стран при соблюдении соглашений о неразглашении,
+      режима безопасности и экспортного контроля; приём заявок до 2027-08-27. О «доступе к порталу» BAA ничего не говорит.
+      Открытый рядом FAQ DARPA FY26 по SBIR/STTR - другой документ с другим правилом о владении, для этой записи не используется.
+      Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего): supported 1.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://files.simpler.grants.gov/opportunities/1903b420-64ef-4f26-a4c1-c857d4de4f00/attachments/cd762a9c-0772-435a-afc4-c30ea4dca575/HR001126S0015.pdf
+    - https://www.darpa.mil/sites/default/files/attachment/2026-11/darpa-baa-general-faqs-fy26.pdf
+    note: 'opened 2026-12-11 by the source reading src-31 (access reached: full-text); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: ext-etsy-filing
   kind: report
   title: 'Etsy annual report: gross merchandise sales and active sellers'
@@ -310,21 +383,22 @@ sources:
   notes_ru: строки реестра R9-043, R9-047
 - id: ext-gwi-sleep-segment
   kind: report
-  title: Global Wellness Institute Monitor 2026
-  year: null
-  venue: null
-  ids: {}
+  title: Global Wellness Institute, Global Wellness Economy Monitor 2026
+  year: 2026
+  venue: Global Wellness Institute
+  ids:
+    url: https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -334,37 +408,50 @@ sources:
   notes_en: register row R8-034
   notes_ru: строка реестра R8-034
   appraisal:
-    basis: metadata
+    basis: full-text
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Industry report (Global Wellness Institute Monitor 2026) cited by register row R8-034; not opened here.
-      Independent of ASRP. Retraction status not recorded.
-    notes_ru: Отраслевой отчёт (Global Wellness Institute Monitor 2026), цитируется строкой реестра R8-034; здесь
-      не открывался. Независим от ASRP. Статус отзыва не записан.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: overstated
+    notes_en: 'Opened 2026-12-11: full text of the Global Wellness Economy Monitor 2026 (168 pages, free download, citation
+      must credit GWI). Industry research report of an industry body; not peer reviewed; no retraction seen. The $120.3B is
+      the ''senses, spaces, and sleep'' segment (2025), wider than sleep alone; no $400B, $585B or $600B figure is in the
+      report. Attribution checks (run-ecosystem-map-1101, verifier passed): partly 1.'
+    notes_ru: 'Открыто 2026-12-11: полный текст Global Wellness Economy Monitor 2026 (168 страниц, бесплатная загрузка, при
+      цитировании указывать GWI). Отраслевой отчёт отраслевой организации; не рецензируется; отзыва не видно. $120.3 млрд
+      - сегмент «senses, spaces, and sleep» (2025), шире одного сна; цифр $400, $585 или $600 млрд в отчёте нет. Проверки
+      атрибуций (run-ecosystem-map-1101, прошли проверяющего): partly 1.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf
+    note: 'opened 2026-12-11 by the source reading src-31 (access reached: full-text); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: ext-gwi-sleep-segment-market-findings
   kind: report
-  title: Global Wellness Institute Monitor 2026, sleep segment
-  year: null
-  venue: null
-  ids: {}
+  title: Global Wellness Institute, Global Wellness Economy Monitor 2026, 'senses, spaces, and sleep' segment
+  year: 2026
+  venue: Global Wellness Institute
+  ids:
+    url: https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - docs/market/FINDINGS.md
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -374,37 +461,51 @@ sources:
   notes_en: register row R8-034; not opened here
   notes_ru: строка реестра R8-034; здесь не открывалась
   appraisal:
-    basis: metadata
+    basis: full-text
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Industry report (Global Wellness Institute Monitor 2026) cited by register row R8-034; not opened here.
-      Independent of ASRP. Retraction status not recorded.
-    notes_ru: Отраслевой отчёт (Global Wellness Institute Monitor 2026), цитируется строкой реестра R8-034; здесь
-      не открывался. Независим от ASRP. Статус отзыва не записан.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: matches
+    notes_en: 'Opened 2026-12-11: full text of the Global Wellness Economy Monitor 2026 (168 pages, free download, citation
+      must credit GWI). Industry research report of an industry body; not peer reviewed; no retraction seen. The $120.3B is
+      the ''senses, spaces, and sleep'' segment (2025), wider than sleep alone; no $400B, $585B or $600B figure is in the
+      report. Same work as ext-gwi-sleep-segment. Attribution checks (run-ecosystem-map-1101, verifier passed): supported
+      1.'
+    notes_ru: 'Открыто 2026-12-11: полный текст Global Wellness Economy Monitor 2026 (168 страниц, бесплатная загрузка, при
+      цитировании указывать GWI). Отраслевой отчёт отраслевой организации; не рецензируется; отзыва не видно. $120.3 млрд
+      - сегмент «senses, spaces, and sleep» (2025), шире одного сна; цифр $400, $585 или $600 млрд в отчёте нет. Тот же труд,
+      что ext-gwi-sleep-segment. Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего): supported 1.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf
+    note: 'opened 2026-12-11 by the source reading src-31 (access reached: full-text); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: ext-gwi-sleep-segment-market-repo
   kind: report
   title: Global Wellness Institute, Global Wellness Economy Monitor 2026, 'senses, spaces, and sleep' segment
-  year: null
-  venue: null
-  ids: {}
+  year: 2026
+  venue: Global Wellness Institute
+  ids:
+    url: https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - docs/market/data/MARKET_REPO_CLAIMS.csv
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -414,20 +515,33 @@ sources:
   notes_en: register row R8-034; not opened here
   notes_ru: строка реестра R8-034; здесь не открывалась
   appraisal:
-    basis: metadata
+    basis: full-text
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Industry report (Global Wellness Institute Monitor 2026) cited by register row R8-034; not opened here.
-      Independent of ASRP. Retraction status not recorded.
-    notes_ru: Отраслевой отчёт (Global Wellness Institute Monitor 2026), цитируется строкой реестра R8-034; здесь
-      не открывался. Независим от ASRP. Статус отзыва не записан.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: matches
+    notes_en: 'Opened 2026-12-11: full text of the Global Wellness Economy Monitor 2026 (168 pages, free download, citation
+      must credit GWI). Industry research report of an industry body; not peer reviewed; no retraction seen. The $120.3B is
+      the ''senses, spaces, and sleep'' segment (2025), wider than sleep alone; no $400B, $585B or $600B figure is in the
+      report. Same work as ext-gwi-sleep-segment. Attribution checks (run-ecosystem-map-1101, verifier passed): supported
+      1.'
+    notes_ru: 'Открыто 2026-12-11: полный текст Global Wellness Economy Monitor 2026 (168 страниц, бесплатная загрузка, при
+      цитировании указывать GWI). Отраслевой отчёт отраслевой организации; не рецензируется; отзыва не видно. $120.3 млрд
+      - сегмент «senses, spaces, and sleep» (2025), шире одного сна; цифр $400, $585 или $600 млрд в отчёте нет. Тот же труд,
+      что ext-gwi-sleep-segment. Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего): supported 1.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf
+    note: 'opened 2026-12-11 by the source reading src-31 (access reached: full-text); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: ext-kajabi-median
   kind: web
   title: Kajabi expert lifetime-earnings statistic
@@ -520,7 +634,7 @@ sources:
   cited_in:
   - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -537,15 +651,28 @@ sources:
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Third-party data series (CryptoSlam and DappRadar NFT volumes) cited by register rows R9-004, R9-005,
-      R9-010; series not opened here, methodology unknown. Independent of ASRP. Retraction status not applicable;
-      not recorded.
-    notes_ru: Сторонние ряды данных (объёмы NFT по CryptoSlam и DappRadar), цитируются строками реестра R9-004, R9-005,
-      R9-010; ряды здесь не открывались, методология неизвестна. Независимы от ASRP. Статус отзыва неприменим; не
-      записан.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: matches
+    notes_en: 'Two commercial trackers (CryptoSlam sales volume, DappRadar trading volume), different measures. Their own
+      annual series were not reached on 2026-12-11 (cryptoslam.io shows no annual totals; dappradar.com 403); only press articles
+      relaying them were read in full (Cointelegraph, Decrypt, The Block), so the evidence is secondary and the appraisal
+      basis stays metadata. Not peer reviewed. Attribution checks (run-ecosystem-map-1101, verifier passed): supported 1.'
+    notes_ru: 'Два коммерческих трекера (CryptoSlam - объём продаж, DappRadar - объём торгов), разные меры. Их собственные
+      годовые ряды 2026-12-11 не открылись (на cryptoslam.io нет годовых итогов; dappradar.com - 403); полностью прочитаны
+      только статьи прессы, пересказывающие их (Cointelegraph, Decrypt, The Block), поэтому опора вторична и основа оценки
+      остаётся metadata. Не рецензируется. Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего): supported 1.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://cointelegraph.com/news/nft-supply-growth-sales-decline-2025
+    - https://cointelegraph.com/news/nfts-2024-worst-year-since-2020-dappradar
+    - https://www.theblock.co/post/334700/nft-trading-volume-2024
+    - https://cryptoslam.io/
+    note: 'opened 2026-12-11 by the source reading src-31 (access reached: abstract-only); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: ext-nft-volume-trackers-market-findings
   kind: dataset
   title: CryptoSlam and DappRadar NFT volume series
@@ -562,7 +689,7 @@ sources:
   cited_in:
   - docs/market/FINDINGS.md
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -579,15 +706,27 @@ sources:
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Third-party data series (CryptoSlam and DappRadar NFT volumes) cited by register rows R9-004, R9-005,
-      R9-010; series not opened here, methodology unknown. Independent of ASRP. Retraction status not applicable;
-      not recorded.
-    notes_ru: Сторонние ряды данных (объёмы NFT по CryptoSlam и DappRadar), цитируются строками реестра R9-004, R9-005,
-      R9-010; ряды здесь не открывались, методология неизвестна. Независимы от ASRP. Статус отзыва неприменим; не
-      записан.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: matches
+    notes_en: 'Two commercial trackers (CryptoSlam sales volume, DappRadar trading volume), different measures. Their own
+      annual series were not reached on 2026-12-11 (cryptoslam.io shows no annual totals; dappradar.com 403); only press articles
+      relaying them were read in full (Cointelegraph, Decrypt, The Block), so the evidence is secondary and the appraisal
+      basis stays metadata. Not peer reviewed. Attribution checks (run-ecosystem-map-1101, verifier passed): supported 1.'
+    notes_ru: 'Два коммерческих трекера (CryptoSlam - объём продаж, DappRadar - объём торгов), разные меры. Их собственные
+      годовые ряды 2026-12-11 не открылись (на cryptoslam.io нет годовых итогов; dappradar.com - 403); полностью прочитаны
+      только статьи прессы, пересказывающие их (Cointelegraph, Decrypt, The Block), поэтому опора вторична и основа оценки
+      остаётся metadata. Не рецензируется. Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего): supported 1.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://cointelegraph.com/news/nft-supply-growth-sales-decline-2025
+    - https://cointelegraph.com/news/nfts-2024-worst-year-since-2020-dappradar
+    - https://www.theblock.co/post/334700/nft-trading-volume-2024
+    note: 'opened 2026-12-11 by the source reading src-31 (access reached: abstract-only); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: ext-nft-volume-trackers-market-repo
   kind: dataset
   title: CryptoSlam and DappRadar NFT volume series (rows R9-001...R9-010)
@@ -604,7 +743,7 @@ sources:
   cited_in:
   - docs/market/data/MARKET_REPO_CLAIMS.csv
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -621,24 +760,42 @@ sources:
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Third-party data series (CryptoSlam and DappRadar NFT volumes) cited by register rows R9-004, R9-005,
-      R9-010; series not opened here, methodology unknown. Independent of ASRP. Retraction status not applicable;
-      not recorded.
-    notes_ru: Сторонние ряды данных (объёмы NFT по CryptoSlam и DappRadar), цитируются строками реестра R9-004, R9-005,
-      R9-010; ряды здесь не открывались, методология неизвестна. Независимы от ASRP. Статус отзыва неприменим; не
-      записан.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: overstated
+    notes_en: 'Two commercial trackers (CryptoSlam sales volume, DappRadar trading volume), different measures. Their own
+      annual series were not reached on 2026-12-11 (cryptoslam.io shows no annual totals; dappradar.com 403); only press articles
+      relaying them were read in full (Cointelegraph, Decrypt, The Block), so the evidence is secondary and the appraisal
+      basis stays metadata. Not peer reviewed. Two of the corner''s evidence rows for this record quote the repository''s
+      own check strings, not tracker text. Attribution checks (run-ecosystem-map-1101, verifier passed): partly 1, supported
+      2; 1 open (failed verification).'
+    notes_ru: 'Два коммерческих трекера (CryptoSlam - объём продаж, DappRadar - объём торгов), разные меры. Их собственные
+      годовые ряды 2026-12-11 не открылись (на cryptoslam.io нет годовых итогов; dappradar.com - 403); полностью прочитаны
+      только статьи прессы, пересказывающие их (Cointelegraph, Decrypt, The Block), поэтому опора вторична и основа оценки
+      остаётся metadata. Не рецензируется. Две строки опоры уголка для этой записи цитируют собственные строки проверки репозитория,
+      а не текст трекера. Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего): partly 1, supported 2; 1 открыто
+      (не прошли проверку).'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://www.cryptoslam.io/
+    - https://dappradar.com/blog/dapp-industry-report-2022-dapp-industry-proves-resilient-in-crypto-winter
+    - https://cointelegraph.com/news/nft-supply-growth-sales-decline-2025
+    - https://decrypt.co/118438/2022-versus-2021-nft-sales
+    note: 'opened 2026-12-11 by the source reading src-32 (access reached: metadata-only); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: ext-pepe-2020-lucid-scopus
   kind: article
-  title: 'Pepe 2020, International Journal of Dream Research 13(2): bibliometric analysis of lucid-dreaming research'
-  year: null
-  venue: null
-  ids: {}
+  title: 'Research output on lucid dreaming research from 1966 to 2019: Bibliometric and network analyses on lucid dreaming'
+  year: 2020
+  venue: International Journal of Dream Research
+  ids:
+    doi: 10.11588/ijodr.2020.2.72226
   peer_review: unknown
   publisher_affiliation: independent
-  retracted: unknown
+  retracted: 'no'
   access: unknown
   license: unknown
   file: null
@@ -646,7 +803,7 @@ sources:
   cited_in:
   - docs/market/data/MARKET_REPO_CLAIMS.csv
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -656,22 +813,40 @@ sources:
   notes_en: register row R8-049; not opened here
   notes_ru: строка реестра R8-049; здесь не открывалась
   appraisal:
-    basis: metadata
+    basis: abstract
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Journal article as named (Pepe 2020, International Journal of Dream Research 13(2), bibliometric
-      analysis); not identified by DOI here and not opened (register row R8-049). Independent of ASRP. Retraction
-      status not recorded; peer-review status unknown.
-    notes_ru: Статья в журнале, как названо (Pepe 2020, International Journal of Dream Research 13(2), библиометрический
-      анализ); здесь не опознана по DOI и не открывалась (строка реестра R8-049). Независима от ASRP. Статус отзыва
-      не записан; статус рецензирования неизвестен.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: matches
+    notes_en: 'Opened 2026-12-11: the OpenAlex record and abstract (DOI from the register resolves there; Crossref has no
+      record under it; the journal page timed out). Single-author bibliometric and network analysis of 306 Scopus records,
+      1966-2019; OpenAlex is_retracted false. The abstract prints ''annual growth rate was 5.60'' with no unit; it measures
+      publication output, not demand. The author''s affiliation is not in the abstract. The figure reached ASRP through the
+      group''s own 2023 paper, which cites this study. Attribution checks (run-ecosystem-map-1101, verifier passed): not-checkable
+      1, supported 1.'
+    notes_ru: 'Открыто 2026-12-11: запись и реферат в OpenAlex (DOI из реестра разрешается там; в Crossref записи под ним
+      нет; страница журнала не загрузилась). Библиометрический и сетевой анализ одного автора по 306 записям Scopus, 1966-2019;
+      в OpenAlex is_retracted false. Реферат печатает «annual growth rate was 5.60» без единиц; это рост числа публикаций,
+      а не спроса. Аффилиации автора в реферате нет. Цифра пришла в ASRP через собственную статью группы 2023 года, которая
+      цитирует это исследование. Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего): not-checkable 1, supported
+      1.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://api.openalex.org/works/doi:10.11588/ijodr.2020.2.72226
+    - https://api.crossref.org/works/10.11588/ijodr.2020.2.72226
+    - https://api.crossref.org/works?query.bibliographic=...
+    - https://journals.ub.uni-heidelberg.de/index.php/IJoDR/article/view/72226
+    - http://ecience.ru/en/nauka/article/88774/view
+    note: 'opened 2026-12-11 by the source reading src-32 (access reached: abstract-only); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: ext-wearable-list-prices
   kind: web
   title: 'Vendor list prices: Oura Ring 5, Sens.ai, Healy Pro'
@@ -701,19 +876,20 @@ sources:
   kind: dataset
   title: World Bank commodity price data and commentary (cocoa)
   year: null
-  venue: null
-  ids: {}
+  venue: World Bank (Commodity Price Data 'Pink Sheet'; Data Blog)
+  ids:
+    url: https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - docs/market/FINDINGS.md
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -723,20 +899,38 @@ sources:
   notes_en: register rows D21, D22, D25, R4-098; not opened here
   notes_ru: строки реестра D21, D22, D25, R4-098; здесь не открывались
   appraisal:
-    basis: metadata
+    basis: full-text
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
     coi: unknown
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Third-party data and commentary (World Bank commodity price data, cocoa) cited by register rows D21,
-      D22, D25, R4-098; not opened here. Independent of ASRP. Retraction status not applicable; not recorded.
-    notes_ru: Сторонние данные и комментарии (данные Всемирного банка по ценам сырья, какао), цитируются строками
-      реестра D21, D22, D25, R4-098; здесь не открывались. Независимы от ASRP. Статус отзыва неприменим; не записан.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: overstated
+    notes_en: 'Opened 2026-12-11: the Pink Sheet monthly price file (vintage 2026-12-02, sheet ''Monthly Prices'', cocoa,
+      nominal US$/kg) and the World Bank Data Blog post of 2024-03-11 (staff commentary, not research). Two works under one
+      id; they should be split. Values: 2023M08 3.46, 2023M12 4.21, 2024M04 9.74, 2025M01 10.75 (series maximum), 2026M03
+      3.24; the page''s +21.7%, +182% and -69.9% recompute. The blog names two drivers (Côte d''Ivoire production after El
+      Niño rains, and robust grindings). Attribution checks (run-ecosystem-map-1101, verifier passed): not-checkable 1, partly
+      1, supported 1.'
+    notes_ru: 'Открыто 2026-12-11: файл месячных цен Pink Sheet (версия 2026-12-02, лист ''Monthly Prices'', какао, номинальные
+      US$/кг) и пост в блоге данных Всемирного банка от 2024-03-11 (комментарий сотрудников, не исследование). Два труда под
+      одним id; их следует разделить. Значения: 2023M08 3.46, 2023M12 4.21, 2024M04 9.74, 2025M01 10.75 (максимум ряда), 2026M03
+      3.24; +21.7%, +182% и -69.9% страницы пересчитываются. Пост называет две причины (урожай Кот-д''Ивуара после дождей
+      Эль-Ниньо и высокий объём переработки). Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего): not-checkable
+      1, partly 1, supported 1.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
+    - https://blogs.worldbank.org/en/opendata/beverage-prices-surge-amid-supply-shortfalls
+    - https://www.worldbank.org/en/research/commodity-markets
+    note: 'opened 2026-12-11 by the source reading src-32 (access reached: full-text); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: kz-2025-0592-1-art-application
   kind: patent-application
   title: Kazpatent application KZ 2025/0592.1 with PCT 412362 (ASRP.art)
@@ -818,21 +1012,23 @@ sources:
 - id: kz-2025-1096-1-gfs-application
   kind: patent-application
   title: Kazpatent application KZ 2025/1096.1 (GFS - Global Forecasting System)
-  year: null
+  year: 2025
   venue: null
   ids:
     application_no: KZ 2025/1096.1
+    application_no_alt: KZ 412106
+    url: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent
   peer_review: unknown
   publisher_affiliation: author-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - docs/ECOSYSTEM.md:134
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0101
   attribution: named
   resolution: probable
@@ -844,40 +1040,54 @@ sources:
   notes_ru: Номер заявки, как он напечатан на странице Research and IP; страница ECOSYSTEM.md говорит, что механизм рейтинга
     Капусты описан в патенте GFS. Заявка, не выданный патент.
   appraisal:
-    basis: metadata
+    basis: full-text
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
-    coi: unknown
+    coi: 'yes'
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Patent application (Kazpatent KZ 2025/1096.1, GFS), number as printed on the Research and IP page; the
-      application text was not read and no register record was checked. Applicant-side (author-affiliated), not independent
-      of ASRP. An application, not a granted patent.
-    notes_ru: Патентная заявка (Казпатент KZ 2025/1096.1, GFS), номер как напечатан на странице Research and IP; текст
-      заявки не читался, запись реестра не проверялась. Сторона заявителя (аффилирована с автором), не независима
-      от ASRP. Заявка, не выданный патент.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: overstated
+    notes_en: 'Opened 2026-12-11: the applicants'' public repository for the application (README; description, claims and
+      abstract in Russian); the Kazpatent register itself was not opened, so status is applicant-reported. A patent application,
+      not a granted patent: number KZ 412106, also written 2025/1096.1, filed 2025-11-08 with priority 2024-11-27; a first
+      application of 2024-11-27 was withdrawn 2025-04-01. Applicants are individuals; personal identifiers in that repository
+      were not copied. Attribution checks (run-ecosystem-map-1101, verifier passed): partly 1.'
+    notes_ru: 'Открыто 2026-12-11: публичный репозиторий заявителей (README; описание, формула и реферат на русском); реестр
+      Казпатента не открывался, поэтому статус - со слов заявителей. Заявка, а не выданный патент: номер KZ 412106, также
+      2025/1096.1, подана 2025-11-08 с приоритетом 2024-11-27; первая заявка от 2024-11-27 отозвана 2025-04-01. Заявители
+      - физические лица; личные данные из того репозитория не копировались. Проверки атрибуций (run-ecosystem-map-1101, прошли
+      проверяющего): partly 1.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent
+    note: 'opened 2026-12-11 by the source reading src-32 (access reached: full-text); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: kz-2025-1096-1-gfs-application-research-and
   kind: patent-application
   title: Kazpatent application KZ 2025/1096.1 (GFS - Global Forecasting System)
-  year: null
+  year: 2025
   venue: null
   ids:
     application_no: KZ 2025/1096.1
+    application_no_alt: KZ 412106
+    url: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent
   peer_review: unknown
   publisher_affiliation: author-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - docs/RESEARCH_AND_IP.md:39
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
   resolution: probable
@@ -887,22 +1097,35 @@ sources:
   notes_en: Application, not a granted patent; the applicants are individuals and are not named in the table row.
   notes_ru: Заявка, не выданный патент; заявители - физические лица и в строке таблицы не названы.
   appraisal:
-    basis: metadata
+    basis: full-text
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
-    coi: unknown
+    coi: 'yes'
     level: E0
-    citation_fidelity: not-checked
-    notes_en: Patent application (Kazpatent KZ 2025/1096.1, GFS), number as printed on the Research and IP page; the
-      application text was not read and no register record was checked. Applicant-side (author-affiliated), not independent
-      of ASRP. An application, not a granted patent.
-    notes_ru: Патентная заявка (Казпатент KZ 2025/1096.1, GFS), номер как напечатан на странице Research and IP; текст
-      заявки не читался, запись реестра не проверялась. Сторона заявителя (аффилирована с автором), не независима
-      от ASRP. Заявка, не выданный патент.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: overstated
+    notes_en: 'Opened 2026-12-11: the applicants'' public repository for the application (README; description, claims and
+      abstract in Russian); the Kazpatent register itself was not opened, so status is applicant-reported. A patent application,
+      not a granted patent: number KZ 412106, also written 2025/1096.1, filed 2025-11-08 with priority 2024-11-27; a first
+      application of 2024-11-27 was withdrawn 2025-04-01. Applicants are individuals; personal identifiers in that repository
+      were not copied. Same application as kz-2025-1096-1-gfs-application (two pages cite it). Attribution checks (run-ecosystem-map-1101,
+      verifier passed): partly 1.'
+    notes_ru: 'Открыто 2026-12-11: публичный репозиторий заявителей (README; описание, формула и реферат на русском); реестр
+      Казпатента не открывался, поэтому статус - со слов заявителей. Заявка, а не выданный патент: номер KZ 412106, также
+      2025/1096.1, подана 2025-11-08 с приоритетом 2024-11-27; первая заявка от 2024-11-27 отозвана 2025-04-01. Заявители
+      - физические лица; личные данные из того репозитория не копировались. Та же заявка, что kz-2025-1096-1-gfs-application
+      (её цитируют две страницы). Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего): partly 1.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent
+    note: 'opened 2026-12-11 by the source reading src-32 (access reached: full-text); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: kz-2025-1097-1-biophotonic-application
   kind: patent-application
   title: Kazpatent application KZ 2025/1097.1 (Biophotonic Neurodiagnostic System)
@@ -1063,7 +1286,7 @@ sources:
   - whitepaper/README.md:34
   - whitepaper/README.md:67
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: explicit
   resolution: probable
@@ -1077,24 +1300,40 @@ sources:
   notes_ru: название совпадает с записью Moscow Economic Journal (2023-08-21) в Crossref с иным списком авторов и годом; не
     открывалась
   appraisal:
-    basis: metadata
+    basis: abstract
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
-    coi: unknown
+    coi: 'yes'
     level: E0
-    citation_fidelity: not-checked
-    notes_en: 'The author''s own article (Banchenko-Market, funding for fundamental research on blockchain), listed
-      on the whitepaper page. Not reliably identified: the title matches a Moscow Economic Journal record in Crossref
-      with a different author list and year, so the match is not accepted. Not opened. ASRP-affiliated, not independent.
-      Peer-review and retraction status not recorded.'
-    notes_ru: 'Собственная статья автора (Banchenko-Market, финансирование фундаментальных исследований на блокчейне),
-      указана на странице whitepaper. Надёжно не опознана: название совпадает с записью Moscow Economic Journal в
-      Crossref с иным списком авторов и годом, поэтому совпадение не принято. Не открывалась. Аффилирована с ASRP,
-      не независима. Статус рецензирования и отзыва не записан.'
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: overstated
+    notes_en: 'Opened 2026-12-11: Crossref and the Moscow Economic Journal abstract page (DOI 10.55186/2413046x_2023_8_8_414,
+      issued 2023-08-21, vol 8 no 8, six authors); ResearchGate answered 403. Identity stays probable: the title stem matches
+      and the 2025 JIBF paper cites this article as its ''previous work [1]'', but the page''s author list overlaps the journal
+      record only in part, so no DOI is set on this record. The journal page shows received 2023-08-13, accepted 2023-08-20
+      and a printed publication date of 2024-09-19 against the 2023 issue; no peer-review statement. A 2024 OSF preprint with
+      a longer title also exists. Full text not read. Attribution checks (run-ecosystem-map-1101, verifier passed): not-checkable
+      1, partly 2.'
+    notes_ru: 'Открыто 2026-12-11: Crossref и страница реферата Moscow Economic Journal (DOI 10.55186/2413046x_2023_8_8_414,
+      выпуск 2023-08-21, т. 8 № 8, шесть авторов); ResearchGate ответил 403. Опознание остаётся вероятным: основа названия
+      совпадает и статья JIBF 2025 цитирует эту статью как «previous work [1]», но список авторов страницы совпадает с журнальной
+      записью лишь частично, поэтому DOI в эту запись не ставится. Страница журнала: получена 2023-08-13, принята 2023-08-20,
+      напечатанная дата публикации 2024-09-19 при выпуске 2023 года; заявления о рецензировании нет. Есть также препринт OSF
+      2024 года с более длинным названием. Полный текст не читался. Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего):
+      not-checkable 1, partly 2.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://api.crossref.org/works?query.bibliographic=Funding+for+Fundamental+Science+Research+...
+    - https://doi.org/10.55186/2413046x_2023_8_8_414
+    - https://www.researchgate.net/publication/378492156
+    note: 'opened 2026-12-11 by the source reading src-32 (access reached: abstract-only); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: paper-forecasting-banchenko-technology
   kind: article
   title: Forecasting Social, Geopolitical and Economic Events Using the Banchenko-Technology
@@ -1130,15 +1369,16 @@ sources:
   title: Technological transformations, formation of GMS and GFS - right-brain technologies ... Banchenko-Market (preprint,
     extended preprint, article)
   year: 2025
-  venue: Journal of Investment Banking and Finance
+  venue: Journal of Investment, Banking and Finance
   ids:
     doi: 10.33140/JIBF.03.01.03
     printed_doi: 10.17605/OSF.IO/P9KHU
+    preprint_doi: 10.31219/osf.io/yq5wt
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
-  license: unknown
+  access: open
+  license: CC-BY (stated in the article)
   file: null
   sha256: null
   cited_in:
@@ -1146,7 +1386,7 @@ sources:
   - whitepaper/README.md:23
   - whitepaper/README.md:63
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: explicit
   resolution: probable
@@ -1161,24 +1401,43 @@ sources:
     печатает вместо него DOI OSF; полный текст здесь не открывался
   authors: []
   appraisal:
-    basis: metadata
-    design: n/a
+    basis: full-text
+    design: theoretical
     control: n/a
     blinding: n/a
     preregistered: n/a
-    coi: unknown
+    coi: 'yes'
     level: E0
-    citation_fidelity: not-checked
-    notes_en: The author's own article (GMS and GFS, Banchenko-Market), identified by title through Crossref as Journal
-      of Investment Banking and Finance, 2025, DOI 10.33140/JIBF.03.01.03; the page prints an OSF DOI instead, so
-      the two forms are kept apart. Identified but full text not opened here. ASRP-affiliated, not independent. Peer-review
-      status and retraction status not recorded.
-    notes_ru: Собственная статья автора (GMS и GFS, Banchenko-Market), опознана по названию через Crossref как Journal
-      of Investment Banking and Finance, 2025, DOI 10.33140/JIBF.03.01.03; страница печатает вместо него DOI OSF,
-      поэтому две формы не смешиваются. Опознана, но полный текст здесь не открывался. Аффилирована с ASRP, не независима.
-      Статус рецензирования и отзыва не записан.
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: overstated
+    notes_en: 'Opened 2026-12-11: full text of the journal PDF (20 pages, vol 3 no 1, pp. 1-20; submitted 2024-12-11, accepted
+      2025-01-13, published 2025-01-23) and its Crossref record. Methodological proposal: no experiment or measurement is
+      reported. Authors are mostly ASRP officers; no peer-review statement; the reference list includes the group''s own papers;
+      Crossref shows no update or retraction. Licence stated as Creative Commons Attribution (no NC-ND). Three DOIs exist:
+      the article (10.33140/JIBF.03.01.03), the OSF preprint (10.31219/osf.io/yq5wt, 2024-10-07) and the OSF project printed
+      on the page (10.17605/OSF.IO/P9KHU, content not opened, 403). ''Stanford'' does not occur in the text; ''Oxford'' only
+      as a publisher in a reference. The body names four methods; the page''s five names occur only as cited titles. Attribution
+      checks (run-ecosystem-map-1101, verifier passed): not-in-text-read 1, partly 2, supported 4.'
+    notes_ru: 'Открыто 2026-12-11: полный текст журнального PDF (20 страниц, т. 3 № 1, с. 1-20; подана 2024-12-11, принята
+      2025-01-13, опубликована 2025-01-23) и его запись в Crossref. Методологическое предложение: экспериментов и измерений
+      нет. Авторы в основном - сотрудники ASRP; заявления о рецензировании нет; в списке литературы - собственные работы группы;
+      Crossref не показывает исправлений или отзыва. Лицензия - Creative Commons Attribution (без NC-ND). Существуют три DOI:
+      статья (10.33140/JIBF.03.01.03), препринт OSF (10.31219/osf.io/yq5wt, 2024-10-07) и проект OSF, напечатанный на странице
+      (10.17605/OSF.IO/P9KHU, содержимое не открыто, 403). «Stanford» в тексте нет; «Oxford» - только издатель в одной ссылке.
+      В тексте названы четыре метода; пять названий страницы встречаются лишь как заглавия цитируемых работ. Проверки атрибуций
+      (run-ecosystem-map-1101, прошли проверяющего): not-in-text-read 1, partly 2, supported 4.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - https://api.crossref.org/works/10.33140/JIBF.03.01.03
+    - https://doi.org/10.33140/JIBF.03.01.03
+    - https://doi.org/10.17605/OSF.IO/P9KHU
+    - https://api.crossref.org/works?query.bibliographic=...
+    note: 'opened 2026-12-11 by the source reading src-32 (access reached: full-text); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: paper-grivtsova-stress
   kind: article
   title: The methodology for diagnosing and managing stress developed by Grivtsova ... Global Forecasting System
@@ -1270,14 +1529,14 @@ sources:
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: explicit
   resolution: resolved
@@ -1287,22 +1546,35 @@ sources:
   notes_en: register ids cited in each entry; rows not re-opened here
   notes_ru: идентификаторы строк реестров указаны в каждой записи; строки здесь не открывались
   appraisal:
-    basis: metadata
+    basis: full-text
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
-    coi: unknown
+    coi: 'yes'
     level: E0
-    citation_fidelity: not-checked
-    notes_en: 'The repository''s own market registers (docs/market/data/*.csv), rows cited as [R..], [D..], [S..],
-      [C..]. Not an outside source: an ASRP working dataset, not independent of ASRP; rows were not re-opened here,
-      so each figure is only as good as the outside source behind its row.'
-    notes_ru: 'Собственные рыночные реестры репозитория (docs/market/data/*.csv), строки цитируются как [R..], [D..],
-      [S..], [C..]. Не внешний источник: рабочий набор данных ASRP, не независим от ASRP; строки здесь не открывались
-      повторно, поэтому каждая цифра надёжна настолько, насколько внешний источник её строки.'
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: overstated
+    notes_en: 'ASRP''s own working registers (CSV files of this repository), not independent. Read in full on 2026-12-11:
+      quotes found at their lines, counts and derived ratios recomputed from the CSVs. Only internal consistency was checked;
+      whether the register rows are true to the outside sources behind them was not checked. peer_review stays ''unknown''
+      (the schema has no ''n/a''). Attribution checks (run-ecosystem-map-1101, verifier passed): partly 1, supported 4.'
+    notes_ru: 'Собственные рабочие реестры ASRP (CSV-файлы этого репозитория), не независимы. Прочитаны полностью 2026-12-11:
+      цитаты найдены на своих строках, счёты и производные отношения пересчитаны по CSV. Проверена только внутренняя согласованность;
+      верны ли строки реестра внешним источникам за ними - не проверялось. peer_review остаётся ''unknown'' (в схеме нет ''n/a'').
+      Проверки атрибуций (run-ecosystem-map-1101, прошли проверяющего): partly 1, supported 4.'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+    - docs/market/data/MARKET_REPO_CLAIMS.csv
+    - docs/market/data/MARKET_GAPS.csv
+    - docs/market/data/MARKET_PLAYERS.csv
+    note: 'opened 2026-12-11 by the source reading src-32 (access reached: full-text); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: src-market-registers-market-findings
   kind: dataset
   title: The repository's market registers (docs/market/data/*.csv), rows cited as [R..], [D..], [S..], [C..]
@@ -1312,14 +1584,14 @@ sources:
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - docs/market/FINDINGS.md
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: explicit
   resolution: resolved
@@ -1329,22 +1601,36 @@ sources:
   notes_en: Generated registers of sourced figures; the quote of each underlying source stands in the register row.
   notes_ru: Сгенерированные реестры источниковых цифр; цитата каждого исходного источника стоит в строке реестра.
   appraisal:
-    basis: metadata
+    basis: full-text
     design: n/a
     control: n/a
     blinding: n/a
     preregistered: n/a
-    coi: unknown
+    coi: 'yes'
     level: E0
-    citation_fidelity: not-checked
-    notes_en: 'The repository''s own market registers (docs/market/data/*.csv), rows cited as [R..], [D..], [S..],
-      [C..]. Not an outside source: an ASRP working dataset, not independent of ASRP; rows were not re-opened here,
-      so each figure is only as good as the outside source behind its row.'
-    notes_ru: 'Собственные рыночные реестры репозитория (docs/market/data/*.csv), строки цитируются как [R..], [D..],
-      [S..], [C..]. Не внешний источник: рабочий набор данных ASRP, не независим от ASRP; строки здесь не открывались
-      повторно, поэтому каждая цифра надёжна настолько, насколько внешний источник её строки.'
-    appraised_by: agent:sonnet:run-ecosystem-map-0901
+    citation_fidelity: matches
+    notes_en: 'ASRP''s own working registers (CSV files of this repository), not independent. Read in full on 2026-12-11:
+      quotes found at their lines, counts and derived ratios recomputed from the CSVs. Only internal consistency was checked;
+      whether the register rows are true to the outside sources behind them was not checked. peer_review stays ''unknown''
+      (the schema has no ''n/a''). Same registers as src-market-registers, cited from FINDINGS.md. Attribution checks (run-ecosystem-map-1101,
+      verifier passed): not-checkable 1, supported 2; 1 open (failed verification).'
+    notes_ru: 'Собственные рабочие реестры ASRP (CSV-файлы этого репозитория), не независимы. Прочитаны полностью 2026-12-11:
+      цитаты найдены на своих строках, счёты и производные отношения пересчитаны по CSV. Проверена только внутренняя согласованность;
+      верны ли строки реестра внешним источникам за ними - не проверялось. peer_review остаётся ''unknown'' (в схеме нет ''n/a'').
+      Те же реестры, что src-market-registers, цитируемые из FINDINGS.md. Проверки атрибуций (run-ecosystem-map-1101, прошли
+      проверяющего): not-checkable 1, supported 2; 1 открыто (не прошли проверку).'
+    appraised_by: agent:opus:run-ecosystem-map-1101
     appraised_at: '2026-12-11'
+  identification:
+    by: manual
+    via:
+    - docs/market/FINDINGS.md
+    - docs/market/data/MARKET_DERIVED.csv
+    - docs/market/data/MARKET_SOURCE_CACHE.csv
+    note: 'opened 2026-12-11 by the source reading src-32 (access reached: full-text); attributions checked by a separate
+      verifier'
+    checked: '2026-12-11'
+    record: knowledge/runs/run-ecosystem-map-1101.yaml
 - id: study-hyperbolic-agricultural
   kind: asrp-study
   title: Hyperbolic Field Agricultural Study (repository)

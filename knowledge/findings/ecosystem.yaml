@@ -1309,8 +1309,12 @@ findings:
     патенте GFS.'
   type: mechanism
   polarity: positive
-  scope_en: null
-  scope_ru: null
+  scope_en: 'Source check 2026-12-11 (run-ecosystem-map-1101): partly. The application text (description, claims, abstract)
+    documents Kapusta only as a reward token for data and confirmed forecast matches; no rising or falling status, rating,
+    ''biological sensors'' or ''system reliability'' outcome is in it. It is an application, not a granted patent.'
+  scope_ru: 'Проверка источника 2026-12-11 (run-ecosystem-map-1101): частично. Текст заявки (описание, формула, реферат) описывает
+    «Капусту» только как токен-вознаграждение за данные и подтверждённые совпадения прогнозов; растущего или падающего статуса,
+    рейтинга, «биологических сенсоров» или «надёжности системы» в нём нет. Это заявка, а не выданный патент.'
   tier: core
   basis: study-text
   record_status: stated
@@ -1325,6 +1329,13 @@ findings:
     locator: docs/ECOSYSTEM.md:74
     quote: rating substrate** closes the loop
     relation: supports
+  - source: kz-2025-1096-1-gfs-application
+    locator: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent (applicants' repository, description
+      of application KZ 412106, module 10; application, not a granted patent) [run-ecosystem-map-1101]
+    quote: модуль вознаграждений, реализующий систему стимулирования пользователей посредством цифровых токенов «Капуста»
+      за предоставление данных и подтверждённые совпадения прогнозов
+    quote_lang: ru
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -1349,15 +1360,19 @@ findings:
     verified_at: '2026-12-09'
     signed_by: []
     spot_checked: 'no'
-    notes: null
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, kz-2025-1096-1-gfs-application: partly (reading src-32, verifier
+      pass). The application describes Kapusta as a reward token for supplying data and for confirmed forecast matches. Searches
+      of description, claims and abstract for ''статус'', ''репутац'', ''рейтинг'' found nothing: there is no status that
+      rises and falls, no rating system, no ''biological sensors'' outcome and no ''system reliability'' outcome. The ASRP
+      sentence describes a much larger mechanism than the application text. Only the reward link is documented.'
   external: 'no'
   as_of: 2026-Q2
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0101
   repo_check:
     status: NOT VERIFIED
     how_en: the GFS patent text is not on the page and was not read; the patent repository is linked on Research and IP
-    how_ru: "текст патента GFS на странице отсутствует и не читался; патентный репозиторий приведён в Research and IP"
+    how_ru: текст патента GFS на странице отсутствует и не читался; патентный репозиторий приведён в Research and IP
     checked_on: '2026-11-17'
 - id: eco-four-repos-public
   claim_en: 'Four study repositories are public: UAP Reverse Engineering, Blood Plasma, Agricultural and Yeast.'

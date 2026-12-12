@@ -44,9 +44,11 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: supported (reading src-32,
+      verifier pass). Register agrees with the page; the GFI report behind the rows was not opened.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 73.9
@@ -96,9 +98,11 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: supported (reading src-32,
+      verifier pass). Register agrees with the page; the GFI report behind the rows was not opened.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: mfd-owner-changes
   claim_en: 'Six companies named in TARGET_MARKETS now have a different owner or status than the repository gives: Mycorena
@@ -141,6 +145,10 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: OPEN, not recorded as
+      a result - the reading said supported, the verifier failed it and proposes partly: Quote and recomputed ratios (2.15,
+      1.87, 8.54; D39 62.4) are right, but the reading''s own difference line says the six-company owner-change list and the
+      WoS ''24 criteria'' were not rechecked. A bundle with unchecked parts is not ''supported''.'
   external: 'no'
   as_of: '2026-12-08'
   checked: '2026-12-09'
@@ -153,7 +161,7 @@ findings:
     text: Six companies
   check:
     repo_statement_en: TARGET_MARKETS lists these six companies as independent or reorganised targets
-    repo_statement_ru: "TARGET_MARKETS перечисляет эти шесть компаний как независимые или реорганизованные цели"
+    repo_statement_ru: TARGET_MARKETS перечисляет эти шесть компаний как независимые или реорганизованные цели
     external_value: 'owner or status changed: bankruptcy and sale, acquisition 2019, merger, going private, split, Chapter
       11 (R1-G10, R2-G25, R3-P01, R2-P01, R1-P11, R1-P14)'
     result: contradicted
@@ -197,6 +205,10 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: OPEN, not recorded as
+      a result - the reading said supported, the verifier failed it and proposes partly: Quote and recomputed ratios (2.15,
+      1.87, 8.54; D39 62.4) are right, but the reading''s own difference line says the six-company owner-change list and the
+      WoS ''24 criteria'' were not rechecked. A bundle with unchecked parts is not ''supported''.'
   external: 'no'
   as_of: '2026-12-08'
   checked: '2026-12-09'
@@ -258,6 +270,10 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-art-basel-ubs-2026-market-findings: OPEN, not recorded as
+      a result - the reading said supported, the verifier failed it and proposes partly: FINDINGS.md:37 says ''$59.6 billion
+      of global art and antiques sales''. The page I fetched never contains the word ''antiques'' (grep on html: none). The
+      figure is confirmed, the scope wording is not. The reading itself says scope is not-checkable, so ''supported'' overstates.'
   external: 'no'
   as_of: '2026-12-08'
   checked: '2026-12-09'
@@ -275,7 +291,7 @@ findings:
     text: 10.1 x
   check:
     repo_statement_en: about $600 B (docs/PATHS_TO_MONEY_PRODUCTS.md, C01)
-    repo_statement_ru: "около $600 млрд (docs/PATHS_TO_MONEY_PRODUCTS.md, C01)"
+    repo_statement_ru: около $600 млрд (docs/PATHS_TO_MONEY_PRODUCTS.md, C01)
     external_value: $59.6 billion, 2025 global sales (R8-001)
     result: contradicted
     ratio: 10.1
@@ -304,6 +320,12 @@ findings:
     locator: docs/market/FINDINGS.md:41
     quote: so it describes 2024, not 2025
     relation: supports
+  - source: ext-nft-volume-trackers-market-findings
+    locator: https://cointelegraph.com/news/nft-supply-growth-sales-decline-2025 (Cointelegraph, 2025-12-31, press relay of
+      CryptoSlam) [run-ecosystem-map-1101]
+    quote: NFT sales reached about $5.63 billion in 2025, down by about 37% from the $8.9 billion recorded last year.
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 1
     shared_authors: 'yes'
@@ -320,11 +342,14 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
-    notes: Gap R9-G01 says ~$10B fits neither 2024 series cleanly; the page itself says the same in the paragraph and still
-      reads it as describing 2024.
+    notes: 'Gap R9-G01 says ~$10B fits neither 2024 series cleanly; the page itself says the same in the paragraph and still
+      reads it as describing 2024. [run-ecosystem-map-1101] source check 2026-12-11, ext-nft-volume-trackers-market-findings:
+      supported (reading src-31, verifier pass). The "press-relayed" and "traded volume" caveats are correct. The Cointelegraph
+      page itself calls it "NFT sales volume" captioned chart; "not marketplace revenue" is ASRP''s addition, consistent but
+      not stated by the article.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 5.63
@@ -334,7 +359,7 @@ findings:
     text: about $5.63 billion
   check:
     repo_statement_en: now ~$10B (C04)
-    repo_statement_ru: "сейчас ~$10 млрд (C04)"
+    repo_statement_ru: сейчас ~$10 млрд (C04)
     external_value: about $5.63 billion in 2025 (CryptoSlam, R9-005); $8.83 billion and $13.7 billion for 2024 (R9-004, R9-010)
     result: contradicted
     ratio: 1.78
@@ -365,6 +390,13 @@ findings:
     locator: docs/market/FINDINGS.md:45
     quote: The repository's range [C02] is unconfirmed.
     relation: supports
+  - source: ext-gwi-sleep-segment-market-findings
+    locator: https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf (Global
+      Wellness Economy Monitor 2026, executive summary, sleep bullet) [run-ecosystem-map-1101]
+    quote: The “senses, spaces, and sleep” segment has been growing by 12.5% annually since 2019, to reach $120.3 billion
+      in 2025.
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 1
     shared_authors: 'yes'
@@ -381,9 +413,13 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-gwi-sleep-segment-market-findings: supported (reading src-31,
+      verifier pass). The "narrower segment" reading is consistent with the text. Agency figures ($49.1B, $91.76B) and the
+      $585B Sleep Foundation/Statista item are other sources, not in this report. The report calls sleep a "booming segment
+      within mental wellness".'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 120.3
@@ -398,7 +434,7 @@ findings:
     text: $585 billion
   check:
     repo_statement_en: $400-600B (C02)
-    repo_statement_ru: "$400-600 млрд (C02)"
+    repo_statement_ru: $400-600 млрд (C02)
     external_value: nearest method-publishing figure $120.3 billion (GWI segment, R8-034)
     result: unconfirmed
     ratio: 3.33
@@ -439,9 +475,11 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-world-bank-cocoa: supported (reading src-32, verifier pass).
+      The ''quote'' is table values, not prose. Numbers are nominal, not inflation-adjusted.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 21.7
@@ -461,7 +499,7 @@ findings:
     text: 69.9 %
   check:
     repo_statement_en: cocoa price rose sharply (VALUATION.md, part of C06)
-    repo_statement_ru: "цена какао резко выросла (VALUATION.md, часть C06)"
+    repo_statement_ru: цена какао резко выросла (VALUATION.md, часть C06)
     external_value: +21.7 % by Dec 2023, +182 % by Apr 2024, then -69.9 % to Mar 2026 (World Bank; D21, D22, D25)
     result: consistent
     ratio: null
@@ -472,10 +510,13 @@ findings:
     производства в Кот-д'Ивуаре после сильных дождей, поэтому названную репозиторием причину следует заменить.
   type: claim-check
   polarity: negative
-  scope_en: The figures are retold from register rows by the repository's own market work; the underlying sources were not
-    opened by this run.
-  scope_ru: Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
-    не открывались.
+  scope_en: 'The figures are retold from register rows by the repository''s own market work; the underlying sources were not
+    opened by this run. Source check 2026-12-11 (run-ecosystem-map-1101): partly. The World Bank post names a second driver
+    in the same paragraph, robust grindings (demand), and links the rains to El Niño; the page states one cause.'
+  scope_ru: 'Цифры пересказаны из строк реестра собственной рыночной работой репозитория; исходные источники этим прогоном
+    не открывались. Проверка источника 2026-12-11 (run-ecosystem-map-1101): частично. Пост Всемирного банка в том же абзаце
+    называет вторую причину - высокий объём переработки какао (спрос) - и связывает дожди с Эль-Ниньо; страница называет одну
+    причину.'
   tier: core
   basis: study-text
   record_status: stated
@@ -486,6 +527,13 @@ findings:
     locator: docs/market/FINDINGS.md:49
     quote: no source connects it to the article the repository cites [R4-G01]
     relation: supports
+  - source: ext-world-bank-cocoa
+    locator: https://blogs.worldbank.org/en/opendata/beverage-prices-surge-amid-supply-shortfalls (World Bank Data Blog, 2024-03-11,
+      cocoa paragraph) [run-ecosystem-map-1101]
+    quote: The surge has been fueled by lower-than-expected production in Côte d'Ivoire, the world's largest supplier, attributed
+      to heavy rains linked to El Niño.
+    quote_lang: en
+    relation: qualifies
   independence:
     independent_sources: 1
     shared_authors: 'yes'
@@ -502,13 +550,18 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-world-bank-cocoa: partly (reading src-32, verifier pass).
+      Omits the second driver in the same paragraph: ''robust grindings—a barometer of demand—earlier in the year supported
+      the price boom.'' ASRP states a single cause. The El Niño link is also dropped. [run-ecosystem-map-1101] source check
+      2026-12-11, ext-world-bank-cocoa: not-checkable (reading src-32, verifier pass). This is a claim about absence across
+      all sources, attributed to a single World Bank page. It rests on the register row R4-G01 (not on this source).'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: cocoa rose ~90% after the Banchenko-Market article (C06)
-    repo_statement_ru: "какао выросло на ~90% после статьи Banchenko-Market (C06)"
+    repo_statement_ru: какао выросло на ~90% после статьи Banchenko-Market (C06)
     external_value: 'World Bank: lower production in Côte d''Ivoire after heavy rains (R4-098); no source links the article
       (R4-G01)'
     result: unconfirmed
@@ -556,6 +609,10 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: OPEN, not recorded as
+      a result - the reading said supported, the verifier failed it and proposes partly: Quote and recomputed ratios (2.15,
+      1.87, 8.54; D39 62.4) are right, but the reading''s own difference line says the six-company owner-change list and the
+      WoS ''24 criteria'' were not rechecked. A bundle with unchecked parts is not ''supported''.'
   external: 'no'
   as_of: '2026-12-08'
   checked: '2026-12-09'
@@ -619,6 +676,10 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: OPEN, not recorded as
+      a result - the reading said supported, the verifier failed it and proposes partly: Quote and recomputed ratios (2.15,
+      1.87, 8.54; D39 62.4) are right, but the reading''s own difference line says the six-company owner-change list and the
+      WoS ''24 criteria'' were not rechecked. A bundle with unchecked parts is not ''supported''.'
   external: 'no'
   as_of: '2026-12-08'
   checked: '2026-12-09'
@@ -673,6 +734,10 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: OPEN, not recorded as
+      a result - the reading said supported, the verifier failed it and proposes partly: Quote and recomputed ratios (2.15,
+      1.87, 8.54; D39 62.4) are right, but the reading''s own difference line says the six-company owner-change list and the
+      WoS ''24 criteria'' were not rechecked. A bundle with unchecked parts is not ''supported''.'
   external: 'no'
   as_of: '2026-12-08'
   checked: '2026-12-09'
@@ -735,11 +800,12 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
-    notes: Absolute store-scenario figure removed from check.repo_statement_en (sensitive rule); ratios confirmed in derived
-      rows D28, D66, D67, S09, D59.
+    notes: 'Absolute store-scenario figure removed from check.repo_statement_en (sensitive rule); ratios confirmed in derived
+      rows D28, D66, D67, S09, D59. [run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings:
+      supported (reading src-32, verifier pass). none on the arithmetic; the outside price pages were not opened.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 8.77
@@ -769,7 +835,7 @@ findings:
     text: 89.7 x
   check:
     repo_statement_en: DAAT Crystal $3,500 (C09); chocolate $54 per 80 g (C08); store scenario base (C16)
-    repo_statement_ru: "DAAT Crystal $3 500 (C09); шоколад $54 за 80 г (C08); базовый сценарий магазина (C16)"
+    repo_statement_ru: DAAT Crystal $3 500 (C09); шоколад $54 за 80 г (C08); базовый сценарий магазина (C16)
     external_value: Oura Ring 5 $399; Sens.ai $1,500; Healy Pro from $4,049; To'ak Signature; Etsy average GMS per active
       seller
     result: unconfirmed
@@ -809,9 +875,11 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: supported (reading src-32,
+      verifier pass). none on the arithmetic; the outside price pages were not opened.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 110
@@ -856,10 +924,14 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
-    notes: Legal-entity clause removed (sensitive rule); the second evidence item that supported only that clause was dropped.
+    notes: 'Legal-entity clause removed (sensitive rule); the second evidence item that supported only that clause was dropped.
+      [run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: not-checkable (reading src-32,
+      verifier pass). The legal and regulatory statements were not checked against the underlying regulations or reports;
+      only that the page carries the quote and the register numbers agree. Whether ''fewer than half'' of the players rows
+      have an outcome was not recomputed.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 335937
@@ -896,6 +968,12 @@ findings:
     locator: docs/market/FINDINGS.md:65
     quote: No public source supports the repository's statement that DARPA proposal-portal access is "already active" [R6-G03].
     relation: supports
+  - source: ext-darpa-dso-baa
+    locator: https://files.simpler.grants.gov/opportunities/1903b420-64ef-4f26-a4c1-c857d4de4f00/attachments/cd762a9c-0772-435a-afc4-c30ea4dca575/HR001126S0015.pdf
+      (DSO Office-wide BAA HR001126S0015, eligibility list) [run-ecosystem-map-1101]
+    quote: including both U.S. and non-U.S. sources, may submit a proposal that shall be considered by DARPA.
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 1
     shared_authors: 'yes'
@@ -912,14 +990,18 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
-    notes: Clause about group entities removed (sensitive rule).
+    notes: 'Clause about group entities removed (sensitive rule). [run-ecosystem-map-1101] source check 2026-12-11, ext-darpa-dso-baa:
+      supported (reading src-31, verifier pass). Non-US participation is conditional ("to the extent that such participants
+      comply with any necessary nondisclosure agreements, security regulations, export control laws"). The BAA text has no
+      statement about "proposal-portal access"; that part of the finding is an absence claim about the repository''s text
+      and is not-checkable from the BAA.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   check:
     repo_statement_en: active DARPA BAA proposal-portal access (docs/RESEARCH_AND_IP.md, graded NOT VERIFIED there)
-    repo_statement_ru: "активный доступ к порталу заявок DARPA BAA (docs/RESEARCH_AND_IP.md, там оценён как NOT VERIFIED)"
+    repo_statement_ru: активный доступ к порталу заявок DARPA BAA (docs/RESEARCH_AND_IP.md, там оценён как NOT VERIFIED)
     external_value: DSO accepts proposals from US and non-US sources until 2027-08-27 (R29-046); no source for 'already active'
       (R6-G03)
     result: unconfirmed
@@ -967,9 +1049,13 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: not-checkable (reading
+      src-32, verifier pass). The legal and regulatory statements were not checked against the underlying regulations or reports;
+      only that the page carries the quote and the register numbers agree. Whether ''fewer than half'' of the players rows
+      have an outcome was not recomputed.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: mfd-eu-uk-token-routes
   claim_en: In the EU unique NFTs fall outside MiCA and utility tokens for an existing service offered under 1 million EUR
@@ -1014,9 +1100,13 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: not-checkable (reading
+      src-32, verifier pass). The legal and regulatory statements were not checked against the underlying regulations or reports;
+      only that the page carries the quote and the register numbers agree. Whether ''fewer than half'' of the players rows
+      have an outcome was not recomputed.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 1000000
@@ -1072,9 +1162,13 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: not-checkable (reading
+      src-32, verifier pass). The legal and regulatory statements were not checked against the underlying regulations or reports;
+      only that the page carries the quote and the register numbers agree. Whether ''fewer than half'' of the players rows
+      have an outcome was not recomputed.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: mfd-poppi-settlement
   claim_en: Poppi, bought by PepsiCo for $1.95 billion in cash, is reported by the press to have agreed to an $8.9 million
@@ -1113,9 +1207,13 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: not-checkable (reading
+      src-32, verifier pass). The legal and regulatory statements were not checked against the underlying regulations or reports;
+      only that the page carries the quote and the register numbers agree. Whether ''fewer than half'' of the players rows
+      have an outcome was not recomputed.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 1950
@@ -1171,9 +1269,11 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: supported (reading src-32,
+      verifier pass). none on the arithmetic; the outside price pages were not opened.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 1500
@@ -1229,9 +1329,13 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: not-checkable (reading
+      src-32, verifier pass). The legal and regulatory statements were not checked against the underlying regulations or reports;
+      only that the page carries the quote and the register numbers agree. Whether ''fewer than half'' of the players rows
+      have an outcome was not recomputed.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: mfd-comparables-profit-and-loss
   claim_en: 'Close comparables include both losses and profits: Oura had $907.9 million revenue in fiscal 2025 (up 123 %),
@@ -1276,9 +1380,11 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: supported (reading src-32,
+      verifier pass). none on the arithmetic; the outside price pages were not opened.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 907.9
@@ -1341,9 +1447,13 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers-market-findings: not-checkable (reading
+      src-32, verifier pass). The legal and regulatory statements were not checked against the underlying regulations or reports;
+      only that the page carries the quote and the register numbers agree. Whether ''fewer than half'' of the players rows
+      have an outcome was not recomputed.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   quantity:
   - value: 981.6

@@ -26,6 +26,12 @@ findings:
     locator: docs/market/data/MARKET_REPO_CLAIMS.csv:2
     quote: contradicted,D44; R8-G04
     relation: supports
+  - source: ext-art-basel-ubs-2026-market-repo
+    locator: https://www.artbasel.com/stories/the-art-basel-and-ubs-global-art-market-report-2026 (publisher summary page,
+      opening paragraph; full report PDF not reached) [run-ecosystem-map-1101]
+    quote: sales increasing by 4% year-on-year in value to an estimated $59.6 billion
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 1
     shared_authors: 'yes'
@@ -42,14 +48,17 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-art-basel-ubs-2026-market-repo: supported (reading src-31,
+      verifier pass). Source supports the $59.6B figure only; the contradiction is ASRP''s inference. Cited evidence in the
+      finding is the CSV row, not the source.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   repo_check:
     status: NOT VERIFIED (per the page's own evidence table)
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
-    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    how_ru: колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки
     checked_on: '2026-12-08'
   quantity:
   - value: 600
@@ -59,7 +68,7 @@ findings:
     text: ≈ $600 B / year
   check:
     repo_statement_en: Global art market turnover ≈ $600 B / year
-    repo_statement_ru: "Оборот мирового рынка искусства ≈ $600 млрд / год"
+    repo_statement_ru: Оборот мирового рынка искусства ≈ $600 млрд / год
     external_value: $59.6 billion, global art and antiques sales 2025 (Art Basel & UBS, R8-001)
     result: contradicted
     ratio: 10.1
@@ -89,6 +98,12 @@ findings:
     locator: docs/market/data/MARKET_REPO_CLAIMS.csv:3
     quote: unconfirmed,D50; R8-G01
     relation: supports
+  - source: ext-gwi-sleep-segment-market-repo
+    locator: https://globalwellnessinstitute.org/wp-content/uploads/2026/11/2026_GWI_Wellness-Economy-Monitor_v5.pdf (Global
+      Wellness Economy Monitor 2026, executive summary, sleep bullet) [run-ecosystem-map-1101]
+    quote: to reach $120.3 billion in 2025
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 1
     shared_authors: 'yes'
@@ -105,14 +120,17 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-gwi-sleep-segment-market-repo: supported (reading src-31,
+      verifier pass). Confirmed for the $120.3B. The report does not discuss $400-600B (no hit in text search), so "unconfirmed"
+      rests on absence here.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   repo_check:
     status: presented as sourced
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
-    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    how_ru: колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки
     checked_on: '2026-12-08'
   quantity:
   - value: 400
@@ -127,7 +145,7 @@ findings:
     text: $400–600B
   check:
     repo_statement_en: 'Global sleep economy: $400–600B (pillows, bedding, devices, pharma, food, services)'
-    repo_statement_ru: "Мировая экономика сна: $400–600 млрд (подушки, постельное бельё, устройства, фарма, еда, услуги)"
+    repo_statement_ru: 'Мировая экономика сна: $400–600 млрд (подушки, постельное бельё, устройства, фарма, еда, услуги)'
     external_value: no primary source; nearest $120.3 billion (GWI segment, R8-034)
     result: unconfirmed
     ratio: 3.33
@@ -154,6 +172,11 @@ findings:
     locator: docs/market/data/MARKET_REPO_CLAIMS.csv:4
     quote: consistent,R9-G01; R9-006
     relation: supports
+  - source: ext-nft-volume-trackers-market-repo
+    locator: https://decrypt.co/118438/2022-versus-2021-nft-sales (Decrypt, 2023-01-04, press relay of DappRadar) [run-ecosystem-map-1101]
+    quote: That’s a slight dip from the $25.1 billion total recorded in 2021
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 1
     shared_authors: 'yes'
@@ -170,14 +193,20 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-nft-volume-trackers-market-repo: supported (reading src-32,
+      verifier pass). Secondary source only. DappRadar''s own page was not opened (HTTP 403). [run-ecosystem-map-1101] source
+      check 2026-12-11, ext-nft-volume-trackers-market-repo: OPEN, not recorded as a result - the reading said not-checkable,
+      the verifier failed it and proposes partly: An open copy gives part of it. The Cointelegraph article the reading opened
+      says ''Total NFT sales peaked in 2022'' on the CryptoSlam series, which supports the different peak year. The $15.7B
+      and $23.7B sizes are still not shown in text.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   repo_check:
     status: presented as sourced
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
-    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    how_ru: колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки
     checked_on: '2026-12-08'
   quantity:
   - value: 25
@@ -187,7 +216,7 @@ findings:
     text: peaked at $25B (2021)
   check:
     repo_statement_en: 'NFT market: peaked at $25B (2021), now ~$10B'
-    repo_statement_ru: "Рынок NFT: пик $25 млрд (2021), сейчас ~$10 млрд"
+    repo_statement_ru: 'Рынок NFT: пик $25 млрд (2021), сейчас ~$10 млрд'
     external_value: $25.1 billion, DappRadar organic trading volume 2021 (R9-006)
     result: consistent
     ratio: null
@@ -198,8 +227,12 @@ findings:
     а не 2025.'
   type: claim-check
   polarity: negative
-  scope_en: Press-relayed (secondary) figures; traded volume, not marketplace revenue.
-  scope_ru: Цифры из прессы (вторичные); торговый объём, а не выручка площадок.
+  scope_en: 'Press-relayed (secondary) figures; traded volume, not marketplace revenue. Source check 2026-12-11 (run-ecosystem-map-1101):
+    partly on ''matches 2024''. CryptoSlam 2024 is $8.9B, about 12% below $10B; only DappRadar''s $13.7B brackets it, and
+    the repository line does not say which measure its $10B uses.'
+  scope_ru: 'Цифры из прессы (вторичные); торговый объём, а не выручка площадок. Проверка источника 2026-12-11 (run-ecosystem-map-1101):
+    частично в части «совпадает с 2024». У CryptoSlam 2024 год - $8.9 млрд, примерно на 12% ниже $10 млрд; $10 млрд попадает
+    в вилку лишь вместе с $13.7 млрд DappRadar, а строка репозитория не говорит, какой мерой считаны её $10 млрд.'
   tier: core
   basis: study-text
   record_status: stated
@@ -214,6 +247,18 @@ findings:
     locator: docs/market/data/MARKET_REPO_CLAIMS.csv:5
     quote: contradicted,D54; R9-G01
     relation: supports
+  - source: ext-nft-volume-trackers-market-repo
+    locator: https://cointelegraph.com/news/nft-supply-growth-sales-decline-2025 (Cointelegraph, press relay of CryptoSlam)
+      [run-ecosystem-map-1101]
+    quote: NFT sales reached about $5.63 billion in 2025, down by about 37% from the $8.9 billion recorded last year.
+    quote_lang: en
+    relation: supports
+  - source: ext-nft-volume-trackers-market-repo
+    locator: https://cointelegraph.com/news/nft-supply-growth-sales-decline-2025 (Cointelegraph, press relay of CryptoSlam)
+      [run-ecosystem-map-1101]
+    quote: down by about 37% from the $8.9 billion recorded last year.
+    quote_lang: en
+    relation: qualifies
   independence:
     independent_sources: 1
     shared_authors: 'yes'
@@ -230,16 +275,21 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
-    notes: Page row says 'matches 2024, not 2025'; gap R9-G01 adds that ~$10B fits neither 2024 series cleanly. The claim
-      repeats the CSV note.
+    notes: 'Page row says ''matches 2024, not 2025''; gap R9-G01 adds that ~$10B fits neither 2024 series cleanly. The claim
+      repeats the CSV note. [run-ecosystem-map-1101] source check 2026-12-11, ext-nft-volume-trackers-market-repo: supported
+      (reading src-32, verifier pass). Secondary source only; the figure is sales volume (a traded-value measure), as the
+      corner''s own scope line says. [run-ecosystem-map-1101] source check 2026-12-11, ext-nft-volume-trackers-market-repo:
+      partly (reading src-32, verifier pass). On the CryptoSlam sales measure 2024 is $8.9 billion, not $10 billion (about
+      12% lower). The match to $10 billion needs the DappRadar 2024 volume of $13.7 billion cited in the register, which was
+      not opened. ''Matches 2024'' is loose, and the repository line does not say which measure its $10B uses.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   repo_check:
     status: presented as sourced
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
-    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    how_ru: колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки
     checked_on: '2026-12-08'
   quantity:
   - value: 10
@@ -249,7 +299,7 @@ findings:
     text: now ~$10B
   check:
     repo_statement_en: 'NFT market: peaked at $25B (2021), now ~$10B'
-    repo_statement_ru: "Рынок NFT: пик $25 млрд (2021), сейчас ~$10 млрд"
+    repo_statement_ru: 'Рынок NFT: пик $25 млрд (2021), сейчас ~$10 млрд'
     external_value: about $5.63 billion, 2025 sales volume (CryptoSlam, R9-005)
     result: contradicted
     ratio: 1.78
@@ -276,6 +326,11 @@ findings:
     locator: docs/market/data/MARKET_REPO_CLAIMS.csv:6
     quote: consistent,R8-G02; R8-049
     relation: supports
+  - source: ext-pepe-2020-lucid-scopus
+    locator: https://api.openalex.org/works/doi:10.11588/ijodr.2020.2.72226 (OpenAlex abstract; full text not opened) [run-ecosystem-map-1101]
+    quote: The documents annual growth rate was 5.60.
+    quote_lang: en
+    relation: supports
   independence:
     independent_sources: 1
     shared_authors: 'yes'
@@ -292,14 +347,18 @@ findings:
     semantic: pass
     verified_by: agent:sonnet:run-ecosystem-map-0602
     verified_at: '2026-12-09'
+    notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-pepe-2020-lucid-scopus: supported (reading src-32, verifier
+      pass). The abstract prints no unit (''%'') and no word ''per year''; ASRP''s own register already says the unit is not
+      printed. Full text not opened. [run-ecosystem-map-1101] source check 2026-12-11, ext-pepe-2020-lucid-scopus: not-checkable
+      (reading src-32, verifier pass). Affiliation not in the text read.'
   external: 'no'
   as_of: '2026-12-08'
-  checked: '2026-12-09'
+  checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   repo_check:
     status: presented as sourced
     how_en: repo_status column of MARKET_REPO_CLAIMS.csv; check_result and check_rows from the same row
-    how_ru: "колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки"
+    how_ru: колонка repo_status файла MARKET_REPO_CLAIMS.csv; check_result и check_rows из той же строки
     checked_on: '2026-12-08'
   quantity:
   - value: 5.6
@@ -309,7 +368,8 @@ findings:
     text: grows 5.6%/yr
   check:
     repo_statement_en: Lucid-dreaming research interest grows 5.6%/yr (Pepe, University of Leuven, cited in the 2023 paper)
-    repo_statement_ru: "Интерес к исследованиям осознанных сновидений растёт на 5,6% в год (Pepe, Лёвенский университет, цитируется в статье 2023 года)"
+    repo_statement_ru: Интерес к исследованиям осознанных сновидений растёт на 5,6% в год (Pepe, Лёвенский университет, цитируется
+      в статье 2023 года)
     external_value: 5.60 % per year, Scopus lucid-dreaming documents 1966-2019 (Pepe 2020, R8-049)
     result: consistent
     ratio: null
