@@ -19,11 +19,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:60
+    locator: README.md:58
     quote: ASRP is an early-stage private research group
     relation: supports
   - source: self
-    locator: README.md:61
+    locator: README.md:59
     quote: Its research lines are unconventional
     relation: supports
   independence:
@@ -66,11 +66,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:65
+    locator: README.md:63
     quote: 4 public services online, 12 components listed as in active development, 3
     relation: supports
   - source: self
-    locator: README.md:66
+    locator: README.md:64
     quote: 'planned, and 7 research studies: 4 with open repositories on GitHub, 1 in a private repository, 2 at the'
     relation: supports
   independence:
@@ -132,11 +132,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:68
+    locator: README.md:66
     quote: 'Checked on 17 November 2026: 4 public study repositories and 7 public'
     relation: supports
   - source: self
-    locator: README.md:231
+    locator: README.md:229
     quote: Open study repositories
     relation: supports
   independence:
@@ -196,11 +196,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:233
+    locator: README.md:231
     quote: 8 canonical publications
     relation: supports
   - source: self
-    locator: README.md:70
+    locator: README.md:68
     quote: listed on ResearchGate (7 journal articles, 1 technical report)
     relation: supports
   independence:
@@ -254,11 +254,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:232
+    locator: README.md:230
     quote: 6 Kazpatent applications + 1 PCT, 1 US copyright (TXu002116250)
     relation: supports
   - source: self
-    locator: README.md:70
+    locator: README.md:68
     quote: 6 Kazpatent applications + 1 PCT + 1 US
     relation: supports
   independence:
@@ -320,7 +320,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:73
+    locator: README.md:71
     quote: No audited revenue, no signed customers, no clinical or regulatory
     relation: supports
   independence:
@@ -362,7 +362,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:74
+    locator: README.md:72
     quote: First product sales are owner-stated, not independently verified
     relation: supports
   independence:
@@ -404,11 +404,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:237
+    locator: README.md:235
     quote: DARPA BAA proposal-portal access (16 Sep 2025), Tesla Business Program registration (22 Aug 2025)
     relation: supports
   - source: self
-    locator: README.md:78
+    locator: README.md:76
     quote: item is portal access, not an award
     relation: supports
   independence:
@@ -457,11 +457,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:238
+    locator: README.md:236
     quote: 'External contacts: talks with Cortical Labs'
     relation: supports
   - source: self
-    locator: README.md:77
+    locator: README.md:75
     quote: Outreach targets are targets, contacts are contacts
     relation: supports
   independence:
@@ -508,7 +508,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:235
+    locator: README.md:233
     quote: Interactive graph, 147 entities
     relation: supports
   independence:
@@ -564,7 +564,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:239
+    locator: README.md:237
     quote: Channel reach, e.g. TikTok `@asrp.tech` 6 014 followers
     relation: supports
   independence:
@@ -619,11 +619,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:97
+    locator: README.md:95
     quote: Solid
     relation: supports
   - source: self
-    locator: README.md:98
+    locator: README.md:96
     quote: 'arrows are flows that already run: the bot and pilot courses feed research'
     relation: supports
   independence:
@@ -665,7 +665,7 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:227
+    locator: README.md:225
     quote: VERIFIED** = checked by an automated request on 17 November 2026
     relation: supports
   independence:
@@ -707,11 +707,11 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: README.md:235
+    locator: README.md:233
     quote: VERIFIED** by counting the data file
     relation: supports
   - source: self
-    locator: README.md:227
+    locator: README.md:225
     quote: VERIFIED** = checked by an automated request on 17 November 2026
     relation: undermines
   - source: self

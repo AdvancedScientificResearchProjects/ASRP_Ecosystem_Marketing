@@ -2,7 +2,7 @@
 
 Local approximation of GitHub Markdown rendering at phone width; not GitHub itself.
 
-Viewport: 390×844 CSS px. Pages checked: 124. Pages with findings: 2.
+Viewport: 390×844 CSS px. Pages checked: 128. Pages with findings: 2.
 
 - `picture_small_text`: 22
 - `table_scroll`: 31

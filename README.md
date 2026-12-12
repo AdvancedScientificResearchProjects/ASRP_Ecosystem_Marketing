@@ -38,19 +38,17 @@ Generated illustration, not a product screenshot. Six clusters (Education, Scien
 
 ## Start with your question
 
-Each row names the question, where the answer is, and how far that answer goes. Counts are computed from the pages by
+Each entry names the question, where the answer is, and how far that answer goes. Counts are computed from the pages by
 [`tools/hub_numbers.py`](tools/hub_numbers.py); money figures are the owner's and are marked as stated where they appear.
 
-| Question | Where to read | How far the answer goes |
-|---|---|---|
-| What exists today, and what is only planned? | [At a glance](#at-a-glance), [Component status](#component-status), [Ecosystem](docs/ECOSYSTEM.md) | <!-- hub:live -->4<!-- /hub --> live services, <!-- hub:development -->12<!-- /hub --> components in development, <!-- hub:planned -->3<!-- /hub --> planned, as the project lists them |
-| How could it earn money? *(investor, B2B / B2G partner)* | [Paths to money: research](docs/PATHS_TO_MONEY_RESEARCH.md) and [products](docs/PATHS_TO_MONEY_PRODUCTS.md), [Valuation](docs/VALUATION.md), [Funding](docs/FUNDING.md), [Legal entities](docs/LEGAL_ENTITIES.md) | Potential, not realized: no audited revenue, no signed customer; sales figures are owner-stated |
-| Which markets, and how big? | [Market analysis](docs/MARKET_ANALYSIS.md), [Claim checks](docs/market/CLAIM_CHECKS_AND_SCENARIOS.md), [Target markets](docs/TARGET_MARKETS.md) | Sourced figures; checked against outside registers, <!-- hub:outside_contradicted -->13<!-- /hub --> of the repository's own figures were contradicted |
-| Which statements here hold up? *(researcher, journalist)* | [How much of this holds up](#how-much-of-this-holds-up), [Knowledge views](docs/knowledge/README.md), [Proof points](#proof-points) | <!-- hub:corner_claims_passed -->20<!-- /hub --> of <!-- hub:corner_claims -->28<!-- /hub --> claims about the repository passed an independent verifier; nothing in the corner is above evidence level <!-- hub:evidence_max -->E1<!-- /hub --> |
-| What research and IP stand behind it? | [Research and IP](docs/RESEARCH_AND_IP.md), [whitepapers](whitepaper/README.md), [Track record](docs/TRACK_RECORD.md) | <!-- hub:publications -->8<!-- /hub --> publications listed; <!-- hub:kz_applications -->6<!-- /hub --> Kazpatent applications and <!-- hub:pct -->1<!-- /hub --> PCT application: applications, not granted patents |
-| Who is behind it, and where do they publish? *(media, course author)* | [Team](docs/TEAM.md), [Media and channels](docs/MEDIA_AND_CHANNELS.md), [Partnerships and terms](docs/PARTNERSHIPS_AND_TERMS.md) | Channel reach is stated as of 2026-Q2, not re-measured |
-| How can I support the work? *(patron)* | [Funding and patrons](docs/FUNDING.md), <https://asrp.tech/en/patrons> · one-off donations: <https://asrp.tech/en/donate/asrp> · <https://asrp.tech/ru/donate/asrp> | Patron figures are stated by the project |
-| Where is the machine-readable state? *(agent)* | [`metadata.yaml`](metadata.yaml), [`.asrp/`](.asrp/project.yaml), [`knowledge/`](knowledge/README.md), [AGENTS.md](AGENTS.md) | Generated files name the script that writes them |
+- **What exists today, and what is only planned?**<br>*Read:* [At a glance](#at-a-glance), [Component status](#component-status), [Ecosystem](docs/ECOSYSTEM.md)<br>*How far it goes:* <!-- hub:live -->4<!-- /hub --> live services, <!-- hub:development -->12<!-- /hub --> components in development, <!-- hub:planned -->3<!-- /hub --> planned, as the project lists them
+- **How could it earn money?** *(investor, B2B / B2G partner)*<br>*Read:* [Paths to money: research](docs/PATHS_TO_MONEY_RESEARCH.md) and [products](docs/PATHS_TO_MONEY_PRODUCTS.md), [Valuation](docs/VALUATION.md), [Funding](docs/FUNDING.md), [Legal entities](docs/LEGAL_ENTITIES.md)<br>*How far it goes:* Potential, not realized: no audited revenue, no signed customer; sales figures are owner-stated
+- **Which markets, and how big?**<br>*Read:* [Market analysis](docs/MARKET_ANALYSIS.md), [Claim checks](docs/market/CLAIM_CHECKS_AND_SCENARIOS.md), [Target markets](docs/TARGET_MARKETS.md)<br>*How far it goes:* Sourced figures; checked against outside registers, <!-- hub:outside_contradicted -->13<!-- /hub --> of the repository's own figures were contradicted
+- **Which statements here hold up?** *(researcher, journalist)*<br>*Read:* [How much of this holds up](#how-much-of-this-holds-up), [Knowledge views](docs/knowledge/README.md), [Proof points](#proof-points)<br>*How far it goes:* <!-- hub:corner_claims_passed -->20<!-- /hub --> of <!-- hub:corner_claims -->28<!-- /hub --> claims about the repository passed an independent verifier; nothing in the corner is above evidence level <!-- hub:evidence_max -->E1<!-- /hub -->
+- **What research and IP stand behind it?**<br>*Read:* [Research and IP](docs/RESEARCH_AND_IP.md), [whitepapers](whitepaper/README.md), [Track record](docs/TRACK_RECORD.md)<br>*How far it goes:* <!-- hub:publications -->8<!-- /hub --> publications listed; <!-- hub:kz_applications -->6<!-- /hub --> Kazpatent applications and <!-- hub:pct -->1<!-- /hub --> PCT application: applications, not granted patents
+- **Who is behind it, and where do they publish?** *(media, course author)*<br>*Read:* [Team](docs/TEAM.md), [Media and channels](docs/MEDIA_AND_CHANNELS.md), [Partnerships and terms](docs/PARTNERSHIPS_AND_TERMS.md)<br>*How far it goes:* Channel reach is stated as of 2026-Q2, not re-measured
+- **How can I support the work?** *(patron)*<br>*Read:* [Funding and patrons](docs/FUNDING.md), <https://asrp.tech/en/patrons> · one-off donations: <https://asrp.tech/en/donate/asrp> · <https://asrp.tech/ru/donate/asrp><br>*How far it goes:* Patron figures are stated by the project
+- **Where is the machine-readable state?** *(agent)*<br>*Read:* [`metadata.yaml`](metadata.yaml), [`.asrp/`](.asrp/project.yaml), [`knowledge/`](knowledge/README.md), [AGENTS.md](AGENTS.md)<br>*How far it goes:* Generated files name the script that writes them
 
 ---
 
@@ -969,12 +967,13 @@ ASRP_ecosystem_marketing/
 │     listed inside
 ├── AGENTS.md
 │     # rules for AI agents working here
-├── SECURITY(.ru).md · CONTRIBUTING(.ru).md
-│     # how to report a problem; how to
-│     propose a change
+├── SECURITY(.ru).md
+│     # how to report a problem
+├── CONTRIBUTING(.ru).md
+│     # how to propose a change
 ├── .asrp/
-│     # project manifest; knowledge-views
-│     visibility flag
+│     # project manifest; visibility
+│     flag of the knowledge views
 ├── knowledge/
 │     # knowledge corner: findings,
 │     claims, sources (machine-readable)
@@ -1084,6 +1083,6 @@ materials require an NDA. The full notes are in
 
 **© 2023–2026 ASRP LLC + ТОО «Перспективные Научно-Исследовательские Разработки». All rights reserved.**
 
-Last updated: 1 December 2026 · **Languages:** [EN](README.md) · [RU](README.ru.md)
+Last updated: 12 December 2026 · **Languages:** [EN](README.md) · [RU](README.ru.md)
 
 </div>

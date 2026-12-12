@@ -20,17 +20,15 @@
 
 ## 1. Карта доказательств по страницам
 
-| Страница | Выводов | E0 | E1 | E2–E4 | proven | stated | open | core |
-|---|---|---|---|---|---|---|---|---|
-| [`docs/market/CLAIM_CHECKS_AND_SCENARIOS.md`](../../docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md) | 29 | 2 | 27 | 0 | 4 | 23 | 2 | 6 |
-| [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) | 40 | 27 | 13 | 0 | 31 | 6 | 3 | 7 |
-| [`docs/market/FINDINGS.md`](../../docs/market/FINDINGS.ru.md) | 25 | 1 | 24 | 0 | 0 | 24 | 1 | 8 |
-| [`docs/market/data/MARKET_REPO_CLAIMS.csv`](../../docs/market/data/MARKET_REPO_CLAIMS.csv) | 12 | 0 | 12 | 0 | 3 | 9 | 0 | 8 |
-| [`docs/MEDIA_AND_CHANNELS.md`](../../docs/MEDIA_AND_CHANNELS.ru.md) | 22 | 15 | 7 | 0 | 21 | 0 | 1 | 8 |
-| [`README.md`](../../README.ru.md) | 15 | 5 | 10 | 0 | 15 | 0 | 0 | 8 |
-| [`docs/RESEARCH_AND_IP.md`](../../docs/RESEARCH_AND_IP.ru.md) | 37 | 25 | 12 | 0 | 23 | 13 | 1 | 8 |
-| [`docs/TRACK_RECORD.md`](../../docs/TRACK_RECORD.ru.md) | 23 | 19 | 4 | 0 | 13 | 6 | 4 | 7 |
-| [`whitepaper/README.md`](../../whitepaper/README.ru.md) | 32 | 13 | 19 | 0 | 10 | 19 | 3 | 6 |
+- [`docs/market/CLAIM_CHECKS_AND_SCENARIOS.md`](../../docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md) — Выводов 29 · E0 2 · E1 27 · E2–E4 0 · proven 4 · stated 23 · open 2 · core 6
+- [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) — Выводов 40 · E0 27 · E1 13 · E2–E4 0 · proven 31 · stated 6 · open 3 · core 7
+- [`docs/market/FINDINGS.md`](../../docs/market/FINDINGS.ru.md) — Выводов 25 · E0 1 · E1 24 · E2–E4 0 · proven 0 · stated 24 · open 1 · core 8
+- [`docs/market/data/MARKET_REPO_CLAIMS.csv`](../../docs/market/data/MARKET_REPO_CLAIMS.csv) — Выводов 12 · E0 0 · E1 12 · E2–E4 0 · proven 3 · stated 9 · open 0 · core 8
+- [`docs/MEDIA_AND_CHANNELS.md`](../../docs/MEDIA_AND_CHANNELS.ru.md) — Выводов 22 · E0 15 · E1 7 · E2–E4 0 · proven 21 · stated 0 · open 1 · core 8
+- [`README.md`](../../README.ru.md) — Выводов 15 · E0 5 · E1 10 · E2–E4 0 · proven 15 · stated 0 · open 0 · core 8
+- [`docs/RESEARCH_AND_IP.md`](../../docs/RESEARCH_AND_IP.ru.md) — Выводов 37 · E0 25 · E1 12 · E2–E4 0 · proven 23 · stated 13 · open 1 · core 8
+- [`docs/TRACK_RECORD.md`](../../docs/TRACK_RECORD.ru.md) — Выводов 23 · E0 19 · E1 4 · E2–E4 0 · proven 13 · stated 6 · open 4 · core 7
+- [`whitepaper/README.md`](../../whitepaper/README.ru.md) — Выводов 32 · E0 13 · E1 19 · E2–E4 0 · proven 10 · stated 19 · open 3 · core 6
 
 Денежных страниц (оценка, финансирование, пути к деньгам) в таблице нет: денежные утверждения в уголок не вносятся.
 
@@ -42,16 +40,14 @@
 
 Прошедшие проверку утверждения хаба, где не меньше половины выводов — пересказы (`basis: study-text`): утверждение держится на том, что страница говорит об исследовании, а не на самом исследовании.
 
-| Утверждение | Пересказов / выводов |
-|---|---|
-| `c-study-stages-stronger-than-studies` | 4 / 4 |
-| `c-uap-line-beyond-checks` | 3 / 5 |
-| `c-grounded-in-own-publications` | 2 / 4 |
-| `c-gmsgfs-paper-dates-shared-doi-osf` | 4 / 4 |
-| `c-market-work-contradicts-own-figures` | 7 / 7 |
-| `c-presented-as-sourced-does-not-hold` | 8 / 9 |
-| `c-40m-claim-graded-two-ways` | 3 / 4 |
-| `c-market-pages-grade-outside-figures` | 4 / 4 |
+- `c-study-stages-stronger-than-studies` — Пересказов / выводов 4 / 4
+- `c-uap-line-beyond-checks` — Пересказов / выводов 3 / 5
+- `c-grounded-in-own-publications` — Пересказов / выводов 2 / 4
+- `c-gmsgfs-paper-dates-shared-doi-osf` — Пересказов / выводов 4 / 4
+- `c-market-work-contradicts-own-figures` — Пересказов / выводов 7 / 7
+- `c-presented-as-sourced-does-not-hold` — Пересказов / выводов 8 / 9
+- `c-40m-claim-graded-two-ways` — Пересказов / выводов 3 / 4
+- `c-market-pages-grade-outside-figures` — Пересказов / выводов 4 / 4
 
 ## 3. Противоречия
 
@@ -100,154 +96,146 @@ Open-записи (отклонены проверяющим, не цитиро�
 
 Выводы, ссылающиеся на внешние работы, где каждая из этих работ связана с ASRP (наши утверждения на наших же публикациях). По страницам; идентификаторы — в `knowledge/findings/`.
 
-| Страница | Выводов со ссылками на работы | Только работы ASRP |
-|---|---|---|
-| [`docs/market/CLAIM_CHECKS_AND_SCENARIOS.md`](../../docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md) | 23 | 11 |
-| [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) | 6 | 5 |
-| [`docs/market/FINDINGS.md`](../../docs/market/FINDINGS.ru.md) | 24 | 18 |
-| [`docs/market/data/MARKET_REPO_CLAIMS.csv`](../../docs/market/data/MARKET_REPO_CLAIMS.csv) | 5 | 0 |
-| [`docs/RESEARCH_AND_IP.md`](../../docs/RESEARCH_AND_IP.ru.md) | 14 | 7 |
-| [`docs/TRACK_RECORD.md`](../../docs/TRACK_RECORD.ru.md) | 7 | 7 |
-| [`whitepaper/README.md`](../../whitepaper/README.ru.md) | 21 | 17 |
+- [`docs/market/CLAIM_CHECKS_AND_SCENARIOS.md`](../../docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md) — Выводов со ссылками на работы 23 · Только работы ASRP 11
+- [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) — Выводов со ссылками на работы 6 · Только работы ASRP 5
+- [`docs/market/FINDINGS.md`](../../docs/market/FINDINGS.ru.md) — Выводов со ссылками на работы 24 · Только работы ASRP 18
+- [`docs/market/data/MARKET_REPO_CLAIMS.csv`](../../docs/market/data/MARKET_REPO_CLAIMS.csv) — Выводов со ссылками на работы 5 · Только работы ASRP 0
+- [`docs/RESEARCH_AND_IP.md`](../../docs/RESEARCH_AND_IP.ru.md) — Выводов со ссылками на работы 14 · Только работы ASRP 7
+- [`docs/TRACK_RECORD.md`](../../docs/TRACK_RECORD.ru.md) — Выводов со ссылками на работы 7 · Только работы ASRP 7
+- [`whitepaper/README.md`](../../whitepaper/README.ru.md) — Выводов со ссылками на работы 21 · Только работы ASRP 17
 
 ## 5. Пробелы: источники, на которые опираются многие, но никто не опознал
 
 Источники, на которые ссылаются два вывода и больше, но личность которых не подтверждена (`resolution` не `resolved`).
 
-| Источник | Вид | Выводов ссылается | Опознание |
-|---|---|---|---|
-| `paper-gmsgfs-whitepaper` Technological transformations, formation of GMS and GFS - right-brain technologies ... Banchenko-Market (preprint, extended preprint, article) | article | 18 | probable |
-| `ext-nft-volume-trackers-market-repo` CryptoSlam and DappRadar NFT volume series (rows R9-001...R9-010) | dataset | 7 | probable |
-| `ext-company-filings` Company filings and press on TARGET_MARKETS companies | web | 6 | probable |
-| `paper-dream-sync-iimj` Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements | article | 4 | probable |
-| `paper-econ-banchenko-market-whitepaper-readme` Funding for Fundamental Science Research Based on Blockchain Technologies - Banchenko-Market | article | 4 | probable |
-| `ext-aawsap-funding` AARO historical record and AAWSAP funding documents | report | 3 | probable |
-| `ext-art-basel-ubs-2026-market-repo` Art Basel & UBS Art Market Report 2026 (Arts Economics), global sales 2025 | report | 3 | probable |
-| `ext-gwi-sleep-segment-market-findings` Global Wellness Institute, Global Wellness Economy Monitor 2026, 'senses, spaces, and sleep' segment | report | 3 | probable |
-| `ext-gwi-sleep-segment-market-repo` Global Wellness Institute, Global Wellness Economy Monitor 2026, 'senses, spaces, and sleep' segment | report | 3 | probable |
-| `ext-nft-volume-trackers-market-findings` CryptoSlam and DappRadar NFT volume series | dataset | 3 | probable |
-| `ext-pepe-2020-lucid-scopus` Research output on lucid dreaming research from 1966 to 2019: Bibliometric and network analyses on lucid dreaming | article | 3 | probable |
-| `ext-world-bank-cocoa` World Bank commodity price data and commentary (cocoa) | dataset | 3 | probable |
-| `paper-econ-banchenko-market` Funding for Fundamental Science Research Based on Blockchain Technologies - Banchenko-Market | article | 3 | probable |
-| `ext-art-basel-ubs-2026` Art Basel & UBS Art Market Report 2026 | report | 2 | probable |
-| `ext-art-basel-ubs-2026-market-findings` Art Basel & UBS Art Market Report 2026 (Arts Economics) | report | 2 | probable |
-| `ext-darpa-dso-baa` DARPA Defense Sciences Office, Office-wide BAA HR001126S0015 (proposal eligibility) | web | 2 | probable |
-| `ext-gwi-sleep-segment` Global Wellness Institute, Global Wellness Economy Monitor 2026 | report | 2 | probable |
-| `ext-nft-volume-trackers` CryptoSlam and DappRadar NFT volume series | dataset | 2 | probable |
-| `kz-2025-1096-1-gfs-application` Kazpatent application KZ 2025/1096.1 (GFS - Global Forecasting System) | patent-application | 2 | probable |
-| `kz-2025-1096-1-gfs-application-research-and` Kazpatent application KZ 2025/1096.1 (GFS - Global Forecasting System) | patent-application | 2 | probable |
+- `paper-gmsgfs-whitepaper` Technological transformations, formation of GMS and GFS - right-brain technologies ... Banchenko-Market (preprint, extended preprint, article) — Вид article · Выводов ссылается 18 · Опознание probable
+- `ext-nft-volume-trackers-market-repo` CryptoSlam and DappRadar NFT volume series (rows R9-001...R9-010) — Вид dataset · Выводов ссылается 7 · Опознание probable
+- `ext-company-filings` Company filings and press on TARGET_MARKETS companies — Вид web · Выводов ссылается 6 · Опознание probable
+- `paper-dream-sync-iimj` Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements — Вид article · Выводов ссылается 4 · Опознание probable
+- `paper-econ-banchenko-market-whitepaper-readme` Funding for Fundamental Science Research Based on Blockchain Technologies - Banchenko-Market — Вид article · Выводов ссылается 4 · Опознание probable
+- `ext-aawsap-funding` AARO historical record and AAWSAP funding documents — Вид report · Выводов ссылается 3 · Опознание probable
+- `ext-art-basel-ubs-2026-market-repo` Art Basel & UBS Art Market Report 2026 (Arts Economics), global sales 2025 — Вид report · Выводов ссылается 3 · Опознание probable
+- `ext-gwi-sleep-segment-market-findings` Global Wellness Institute, Global Wellness Economy Monitor 2026, 'senses, spaces, and sleep' segment — Вид report · Выводов ссылается 3 · Опознание probable
+- `ext-gwi-sleep-segment-market-repo` Global Wellness Institute, Global Wellness Economy Monitor 2026, 'senses, spaces, and sleep' segment — Вид report · Выводов ссылается 3 · Опознание probable
+- `ext-nft-volume-trackers-market-findings` CryptoSlam and DappRadar NFT volume series — Вид dataset · Выводов ссылается 3 · Опознание probable
+- `ext-pepe-2020-lucid-scopus` Research output on lucid dreaming research from 1966 to 2019: Bibliometric and network analyses on lucid dreaming — Вид article · Выводов ссылается 3 · Опознание probable
+- `ext-world-bank-cocoa` World Bank commodity price data and commentary (cocoa) — Вид dataset · Выводов ссылается 3 · Опознание probable
+- `paper-econ-banchenko-market` Funding for Fundamental Science Research Based on Blockchain Technologies - Banchenko-Market — Вид article · Выводов ссылается 3 · Опознание probable
+- `ext-art-basel-ubs-2026` Art Basel & UBS Art Market Report 2026 — Вид report · Выводов ссылается 2 · Опознание probable
+- `ext-art-basel-ubs-2026-market-findings` Art Basel & UBS Art Market Report 2026 (Arts Economics) — Вид report · Выводов ссылается 2 · Опознание probable
+- `ext-darpa-dso-baa` DARPA Defense Sciences Office, Office-wide BAA HR001126S0015 (proposal eligibility) — Вид web · Выводов ссылается 2 · Опознание probable
+- `ext-gwi-sleep-segment` Global Wellness Institute, Global Wellness Economy Monitor 2026 — Вид report · Выводов ссылается 2 · Опознание probable
+- `ext-nft-volume-trackers` CryptoSlam and DappRadar NFT volume series — Вид dataset · Выводов ссылается 2 · Опознание probable
+- `kz-2025-1096-1-gfs-application` Kazpatent application KZ 2025/1096.1 (GFS - Global Forecasting System) — Вид patent-application · Выводов ссылается 2 · Опознание probable
+- `kz-2025-1096-1-gfs-application-research-and` Kazpatent application KZ 2025/1096.1 (GFS - Global Forecasting System) — Вид patent-application · Выводов ссылается 2 · Опознание probable
 
 ## 6. Связи с уголками исследований и кода
 
 Уголки исследований, на которые ссылаются эти страницы (цель, связь, вывод здесь):
 
-| Цель | Связь | Вывод здесь |
-|---|---|---|
-| `asrp-drift:p-central-role` | same_topic | `eco-drift-neurointegration` |
-| `banchenko-dream-research:t-main` | explains | `rip-dream-sync-paper` |
-| `banchenko-dream-research:t-main` | explains | `wp-row-6-dream-sync` |
-| `hyperbolic-agricultural:p-no-rct-data` | disputed_by | `eco-agri-field-trials` |
-| `hyperbolic-agricultural:t-main` | disputed_by | `tr-agri-day4` |
-| `hyperbolic-blood-plasma:p-direct-measurement-absent` | qualifies | `eco-plasma-published` |
-| `hyperbolic-blood-plasma:t-main` | disputed_by | `tr-plasma-reproduced` |
-| `hyperbolic-daat-crystal:t-main` | same_topic | `eco-daat-study-recruitment` |
-| `hyperbolic-daat-crystal:t-main` | qualifies | `tr-daat-bank-pilot` |
-| `hyperbolic-saccharomyces:p-status-preliminary` | qualifies | `eco-yeast-osf` |
-| `inspira-x:p-1` | qualifies | `eco-inspira-spec` |
-| `inspira-x:t-main` | disputed_by | `wp-row-1-inspira-x` |
-| `research-hub:c-asrp-doi-misattribution-recurring` | disputed_by | `rip-drift-iimj-publication` |
-| `research-hub:c-asrp-doi-misattribution-recurring` | disputed_by | `rip-gmsgfs-doi-osf` |
-| `research-hub:c-asrp-doi-misattribution-recurring` | disputed_by | `wp-gmsgfs-doi` |
-| `research-hub:c-asrp-names-reused-for-different-things` | qualifies | `mfd-cocoa-cause-not-article` |
-| `research-hub:c-asrp-names-reused-for-different-things` | qualifies | `mrc-c06-unconfirmed` |
-| `research-hub:c-asrp-names-reused-for-different-things` | qualifies | `wp-row-7-econ` |
-| `research-hub:c-asrp-science-self-published-not-independent-validation` | disputed_by | `eco-science-peer-review` |
-| `research-hub:c-asrp-science-self-published-not-independent-validation` | qualifies | `mfd-journal-entry-routes` |
-| `research-hub:c-asrp-science-self-published-not-independent-validation` | disputed_by | `wp-row-1-inspira-x` |
-| `research-hub:c-asrp-self-published-work-is-not-independent-validation` | qualifies | [`docs/MEDIA_AND_CHANNELS.md`](../../docs/MEDIA_AND_CHANNELS.ru.md) |
-| `research-hub:c-asrp-self-published-work-is-not-independent-validation` | qualifies | `rd-publications` |
-| `research-hub:c-asrp-self-published-work-is-not-independent-validation` | qualifies | `rip-peer-reviewed-family` |
-| `research-hub:c-bci-review-vendor-specs-not-measured` | qualifies | `wp-row-2-bci` |
-| `research-hub:c-biosensor-input-to-gfs-not-implemented` | disputed_by | `eco-bot-lead-biosensor` |
-| `research-hub:c-dream-market-not-deployed` | disputed_by | `eco-exchange-marketplace` |
-| `research-hub:c-dream-market-not-deployed` | disputed_by | `med-funnel` |
-| `research-hub:c-dream-market-not-deployed` | qualifies | `mrc-c12-not-checked` |
-| `research-hub:c-dream-market-not-deployed` | disputed_by | `wp-mental-object` |
-| `research-hub:c-dreams-forecast-events-unproven` | disputed_by | `tr-gfs-nuclear-flag` |
-| `research-hub:c-ecosystem-dataflows-asserted-not-documented` | disputed_by | `eco-data-pipeline` |
-| `research-hub:c-ecosystem-patents-applications-not-granted` | qualifies | `eco-patents-vs-filings` |
-| `research-hub:c-ecosystem-patents-applications-not-granted` | qualifies | `rd-ip-counts` |
-| `research-hub:c-ecosystem-patents-applications-not-granted` | qualifies | `rip-all-filed-through-kazpatent` |
-| `research-hub:c-eeg-states-of-consciousness-measurable` | qualifies | `wp-abstract-transfer` |
-| `research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects` | same_topic | `mrc-c09-unconfirmed` |
-| `research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects` | qualifies | `tr-daat-not-revenue` |
-| `research-hub:c-forecasting-paper-regression-null` | qualifies | `wp-row-5-forecasting` |
-| `research-hub:c-gfs-no-forecast-accuracy-shown` | disputed_by | `tr-gfs-nuclear-flag` |
-| `research-hub:c-gfs-paper2-doi-and-attribution` | same_topic | `wp-row-5-forecasting` |
-| `research-hub:c-gfs-patent-applicants-individuals-not-llp` | qualifies | `rip-inventors-individuals` |
-| `research-hub:c-gfs-patent-row-is-template-boilerplate` | qualifies | `rip-app-gfs` |
-| `research-hub:c-gms-design-only-no-code` | disputed_by | `eco-gms-binds` |
-| `research-hub:c-gms-gfs-single-shared-whitepaper` | explains | `rip-gmsgfs-paper-facts` |
-| `research-hub:c-gms-gfs-single-shared-whitepaper` | explains | `wp-two-linked-papers` |
-| `research-hub:c-grivtsova-alpha-method-weak-design` | qualifies | `wp-row-4-grivtsova` |
-| `research-hub:c-hfield-shifts-kinetics-across-substrates` | qualifies | `tr-nci-contact` |
-| `research-hub:c-kapusta-rating-substrate-not-implemented` | disputed_by | `eco-kapusta-rating` |
-| `research-hub:c-kletetschka-3d-time-as-asrp-theoretical-support` | qualifies | `wp-external-3d-time` |
-| `research-hub:c-no-independent-replication-all-in-house` | same_topic | `mcs-gap-cortical-labs` |
-| `research-hub:c-no-independent-replication-all-in-house` | disputed_by | `tr-plasma-reproduced` |
-| `research-hub:c-patent-application-is-not-validation` | supports | [`README.md`](../../README.ru.md) |
-| `research-hub:c-patent-application-is-not-validation` | qualifies | `rip-ip-counts` |
-| `research-hub:c-patent-exam-stage-substantive-examination` | same_topic | `rip-app-fractal` |
-| `research-hub:c-preregistration-did-not-fix-analysis-before-data` | qualifies | `rip-osf-yeast-prereg` |
-| `research-hub:c-whitepaper-implementation-claims-vs-no-code` | qualifies | `wp-row-3-gmsgfs` |
-| `research-hub:t-hub-reports` | qualifies | `wp-family-published-works` |
-| `uap-reverse-engineering:p-no-validation` | qualifies | `eco-uap-nda` |
-| `uap-reverse-engineering:t-main` | qualifies | `tr-doe-first-reader` |
+- `asrp-drift:p-central-role` — Связь same_topic · Вывод здесь `eco-drift-neurointegration`
+- `banchenko-dream-research:t-main` — Связь explains · Вывод здесь `rip-dream-sync-paper`
+- `banchenko-dream-research:t-main` — Связь explains · Вывод здесь `wp-row-6-dream-sync`
+- `hyperbolic-agricultural:p-no-rct-data` — Связь disputed_by · Вывод здесь `eco-agri-field-trials`
+- `hyperbolic-agricultural:t-main` — Связь disputed_by · Вывод здесь `tr-agri-day4`
+- `hyperbolic-blood-plasma:p-direct-measurement-absent` — Связь qualifies · Вывод здесь `eco-plasma-published`
+- `hyperbolic-blood-plasma:t-main` — Связь disputed_by · Вывод здесь `tr-plasma-reproduced`
+- `hyperbolic-daat-crystal:t-main` — Связь same_topic · Вывод здесь `eco-daat-study-recruitment`
+- `hyperbolic-daat-crystal:t-main` — Связь qualifies · Вывод здесь `tr-daat-bank-pilot`
+- `hyperbolic-saccharomyces:p-status-preliminary` — Связь qualifies · Вывод здесь `eco-yeast-osf`
+- `inspira-x:p-1` — Связь qualifies · Вывод здесь `eco-inspira-spec`
+- `inspira-x:t-main` — Связь disputed_by · Вывод здесь `wp-row-1-inspira-x`
+- `research-hub:c-asrp-doi-misattribution-recurring` — Связь disputed_by · Вывод здесь `rip-drift-iimj-publication`
+- `research-hub:c-asrp-doi-misattribution-recurring` — Связь disputed_by · Вывод здесь `rip-gmsgfs-doi-osf`
+- `research-hub:c-asrp-doi-misattribution-recurring` — Связь disputed_by · Вывод здесь `wp-gmsgfs-doi`
+- `research-hub:c-asrp-names-reused-for-different-things` — Связь qualifies · Вывод здесь `mfd-cocoa-cause-not-article`
+- `research-hub:c-asrp-names-reused-for-different-things` — Связь qualifies · Вывод здесь `mrc-c06-unconfirmed`
+- `research-hub:c-asrp-names-reused-for-different-things` — Связь qualifies · Вывод здесь `wp-row-7-econ`
+- `research-hub:c-asrp-science-self-published-not-independent-validation` — Связь disputed_by · Вывод здесь `eco-science-peer-review`
+- `research-hub:c-asrp-science-self-published-not-independent-validation` — Связь qualifies · Вывод здесь `mfd-journal-entry-routes`
+- `research-hub:c-asrp-science-self-published-not-independent-validation` — Связь disputed_by · Вывод здесь `wp-row-1-inspira-x`
+- `research-hub:c-asrp-self-published-work-is-not-independent-validation` — Связь qualifies · Вывод здесь [`docs/MEDIA_AND_CHANNELS.md`](../../docs/MEDIA_AND_CHANNELS.ru.md)
+- `research-hub:c-asrp-self-published-work-is-not-independent-validation` — Связь qualifies · Вывод здесь `rd-publications`
+- `research-hub:c-asrp-self-published-work-is-not-independent-validation` — Связь qualifies · Вывод здесь `rip-peer-reviewed-family`
+- `research-hub:c-bci-review-vendor-specs-not-measured` — Связь qualifies · Вывод здесь `wp-row-2-bci`
+- `research-hub:c-biosensor-input-to-gfs-not-implemented` — Связь disputed_by · Вывод здесь `eco-bot-lead-biosensor`
+- `research-hub:c-dream-market-not-deployed` — Связь disputed_by · Вывод здесь `eco-exchange-marketplace`
+- `research-hub:c-dream-market-not-deployed` — Связь disputed_by · Вывод здесь `med-funnel`
+- `research-hub:c-dream-market-not-deployed` — Связь qualifies · Вывод здесь `mrc-c12-not-checked`
+- `research-hub:c-dream-market-not-deployed` — Связь disputed_by · Вывод здесь `wp-mental-object`
+- `research-hub:c-dreams-forecast-events-unproven` — Связь disputed_by · Вывод здесь `tr-gfs-nuclear-flag`
+- `research-hub:c-ecosystem-dataflows-asserted-not-documented` — Связь disputed_by · Вывод здесь `eco-data-pipeline`
+- `research-hub:c-ecosystem-patents-applications-not-granted` — Связь qualifies · Вывод здесь `eco-patents-vs-filings`
+- `research-hub:c-ecosystem-patents-applications-not-granted` — Связь qualifies · Вывод здесь `rd-ip-counts`
+- `research-hub:c-ecosystem-patents-applications-not-granted` — Связь qualifies · Вывод здесь `rip-all-filed-through-kazpatent`
+- `research-hub:c-eeg-states-of-consciousness-measurable` — Связь qualifies · Вывод здесь `wp-abstract-transfer`
+- `research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects` — Связь same_topic · Вывод здесь `mrc-c09-unconfirmed`
+- `research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects` — Связь qualifies · Вывод здесь `tr-daat-not-revenue`
+- `research-hub:c-forecasting-paper-regression-null` — Связь qualifies · Вывод здесь `wp-row-5-forecasting`
+- `research-hub:c-gfs-no-forecast-accuracy-shown` — Связь disputed_by · Вывод здесь `tr-gfs-nuclear-flag`
+- `research-hub:c-gfs-paper2-doi-and-attribution` — Связь same_topic · Вывод здесь `wp-row-5-forecasting`
+- `research-hub:c-gfs-patent-applicants-individuals-not-llp` — Связь qualifies · Вывод здесь `rip-inventors-individuals`
+- `research-hub:c-gfs-patent-row-is-template-boilerplate` — Связь qualifies · Вывод здесь `rip-app-gfs`
+- `research-hub:c-gms-design-only-no-code` — Связь disputed_by · Вывод здесь `eco-gms-binds`
+- `research-hub:c-gms-gfs-single-shared-whitepaper` — Связь explains · Вывод здесь `rip-gmsgfs-paper-facts`
+- `research-hub:c-gms-gfs-single-shared-whitepaper` — Связь explains · Вывод здесь `wp-two-linked-papers`
+- `research-hub:c-grivtsova-alpha-method-weak-design` — Связь qualifies · Вывод здесь `wp-row-4-grivtsova`
+- `research-hub:c-hfield-shifts-kinetics-across-substrates` — Связь qualifies · Вывод здесь `tr-nci-contact`
+- `research-hub:c-kapusta-rating-substrate-not-implemented` — Связь disputed_by · Вывод здесь `eco-kapusta-rating`
+- `research-hub:c-kletetschka-3d-time-as-asrp-theoretical-support` — Связь qualifies · Вывод здесь `wp-external-3d-time`
+- `research-hub:c-no-independent-replication-all-in-house` — Связь same_topic · Вывод здесь `mcs-gap-cortical-labs`
+- `research-hub:c-no-independent-replication-all-in-house` — Связь disputed_by · Вывод здесь `tr-plasma-reproduced`
+- `research-hub:c-patent-application-is-not-validation` — Связь supports · Вывод здесь [`README.md`](../../README.ru.md)
+- `research-hub:c-patent-application-is-not-validation` — Связь qualifies · Вывод здесь `rip-ip-counts`
+- `research-hub:c-patent-exam-stage-substantive-examination` — Связь same_topic · Вывод здесь `rip-app-fractal`
+- `research-hub:c-preregistration-did-not-fix-analysis-before-data` — Связь qualifies · Вывод здесь `rip-osf-yeast-prereg`
+- `research-hub:c-whitepaper-implementation-claims-vs-no-code` — Связь qualifies · Вывод здесь `wp-row-3-gmsgfs`
+- `research-hub:t-hub-reports` — Связь qualifies · Вывод здесь `wp-family-published-works`
+- `uap-reverse-engineering:p-no-validation` — Связь qualifies · Вывод здесь `eco-uap-nda`
+- `uap-reverse-engineering:t-main` — Связь qualifies · Вывод здесь `tr-doe-first-reader`
 
 Отчёты по коду, которые касаются этих страниц:
 
-| Цель | Связь | Вывод здесь |
-|---|---|---|
-| `art-tech-core:cap-art-catalog-and-purchase` | undecided | [`docs/market/data/MARKET_REPO_CLAIMS.csv`](../../docs/market/data/MARKET_REPO_CLAIMS.csv) |
-| `art-tech-core:cap-tech-card-payments-live` | undecided | [`docs/market/FINDINGS.md`](../../docs/market/FINDINGS.ru.md) |
-| `art-tech-core:cap-tech-card-payments-live` | undecided | [`docs/market/data/MARKET_REPO_CLAIMS.csv`](../../docs/market/data/MARKET_REPO_CLAIMS.csv) |
-| `gfs-gms-exchange:cap-exchange-venue` | contradicted_by | [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) |
-| `gfs-gms-exchange:cap-exchange-venue` | contradicted_by | [`docs/MEDIA_AND_CHANNELS.md`](../../docs/MEDIA_AND_CHANNELS.ru.md) |
-| `gfs-gms-exchange:cap-gfs-accuracy-validation` | undecided | [`README.md`](../../README.ru.md) |
-| `gfs-gms-exchange:cap-gfs-biosensor-input` | contradicted_by | [`README.md`](../../README.ru.md) |
-| `gfs-gms-exchange:cap-gfs-biosensor-input` | contradicted_by | [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) |
-| `gfs-gms-exchange:cap-gfs-prediction-store` | undecided | [`docs/TRACK_RECORD.md`](../../docs/TRACK_RECORD.ru.md) |
-| `gfs-gms-exchange:st-gfs-engine-real` | confirmed_by | [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) |
-| `gfs-gms-exchange:st-gfs-no-accuracy` | contradicted_by | [`docs/TRACK_RECORD.md`](../../docs/TRACK_RECORD.ru.md) |
-| `gfs-gms-exchange:st-gfs-no-prediction-record` | undecided | [`docs/TRACK_RECORD.md`](../../docs/TRACK_RECORD.ru.md) |
-| `gfs-gms-exchange:st-gms-design-on-paper` | contradicted_by | [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) |
-| `gfs-gms-exchange:st-gms-design-on-paper` | confirmed_by | [`whitepaper/README.md`](../../whitepaper/README.ru.md) |
-| `gfs-gms-exchange:st-gms-whitepaper-implemented` | undecided | [`docs/RESEARCH_AND_IP.md`](../../docs/RESEARCH_AND_IP.ru.md) |
-| `gfs-gms-exchange:st-gms-whitepaper-implemented` | contradicted_by | [`whitepaper/README.md`](../../whitepaper/README.ru.md) |
-| `gfs-gms-exchange:st-kapusta-rating` | contradicted_by | [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) |
-| `media-science:cap-media-nfts-sales` | undecided | [`docs/TRACK_RECORD.md`](../../docs/TRACK_RECORD.ru.md) |
-| `media-science:cap-media-paid-access` | undecided | [`docs/MEDIA_AND_CHANNELS.md`](../../docs/MEDIA_AND_CHANNELS.ru.md) |
-| `media-science:cap-media-public-site` | confirmed_by | [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) |
-| `media-science:cap-science-doi-registration` | undecided | [`whitepaper/README.md`](../../whitepaper/README.ru.md) |
-| `media-science:cap-science-paid-access-tech` | undecided | [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) |
-| `media-science:cap-science-paid-access-tech` | undecided | [`docs/market/CLAIM_CHECKS_AND_SCENARIOS.md`](../../docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md) |
-| `media-science:cap-shared-tech-oidc-identity` | undecided | [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) |
-| `media-science:st-science-issn-absent` | confirmed_by | [`docs/market/CLAIM_CHECKS_AND_SCENARIOS.md`](../../docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md) |
-| `media-science:st-science-issn-absent` | confirmed_by | [`docs/market/FINDINGS.md`](../../docs/market/FINDINGS.ru.md) |
-| `media-science:st-science-peer-reviewed` | undecided | [`README.md`](../../README.ru.md) |
-| `media-science:st-science-peer-reviewed` | contradicted_by | [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) |
-| `media-science:st-science-peer-reviewed` | contradicted_by | [`docs/MEDIA_AND_CHANNELS.md`](../../docs/MEDIA_AND_CHANNELS.ru.md) |
-| `media-science:st-science-peer-reviewed` | contradicted_by | [`docs/RESEARCH_AND_IP.md`](../../docs/RESEARCH_AND_IP.ru.md) |
-| `media-science:st-science-peer-reviewed` | contradicted_by | [`whitepaper/README.md`](../../whitepaper/README.ru.md) |
-| `media-science:st-science-self-published-doi-own-prefix` | contradicted_by | [`docs/RESEARCH_AND_IP.md`](../../docs/RESEARCH_AND_IP.ru.md) |
-| `media-science:st-science-self-published-doi-own-prefix` | confirmed_by | [`docs/market/FINDINGS.md`](../../docs/market/FINDINGS.ru.md) |
-| `media-science:st-science-self-published-doi-own-prefix` | contradicted_by | [`whitepaper/README.md`](../../whitepaper/README.ru.md) |
-| `school:cap-school-biosensor-data` | contradicted_by | [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) |
-| `school:cap-school-payments-one-time` | undecided | [`docs/market/CLAIM_CHECKS_AND_SCENARIOS.md`](../../docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md) |
-| `school:cap-school-telegram-bot` | undecided | [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) |
-| `school:cap-school-telegram-bot` | undecided | [`docs/MEDIA_AND_CHANNELS.md`](../../docs/MEDIA_AND_CHANNELS.ru.md) |
-| `school:st-school-biosensor-gfs-flow` | contradicted_by | [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md) |
-| `school:st-school-bot-data-powers-studies` | undecided | [`README.md`](../../README.ru.md) |
+- `art-tech-core:cap-art-catalog-and-purchase` — Связь undecided · Вывод здесь [`docs/market/data/MARKET_REPO_CLAIMS.csv`](../../docs/market/data/MARKET_REPO_CLAIMS.csv)
+- `art-tech-core:cap-tech-card-payments-live` — Связь undecided · Вывод здесь [`docs/market/FINDINGS.md`](../../docs/market/FINDINGS.ru.md)
+- `art-tech-core:cap-tech-card-payments-live` — Связь undecided · Вывод здесь [`docs/market/data/MARKET_REPO_CLAIMS.csv`](../../docs/market/data/MARKET_REPO_CLAIMS.csv)
+- `gfs-gms-exchange:cap-exchange-venue` — Связь contradicted_by · Вывод здесь [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md)
+- `gfs-gms-exchange:cap-exchange-venue` — Связь contradicted_by · Вывод здесь [`docs/MEDIA_AND_CHANNELS.md`](../../docs/MEDIA_AND_CHANNELS.ru.md)
+- `gfs-gms-exchange:cap-gfs-accuracy-validation` — Связь undecided · Вывод здесь [`README.md`](../../README.ru.md)
+- `gfs-gms-exchange:cap-gfs-biosensor-input` — Связь contradicted_by · Вывод здесь [`README.md`](../../README.ru.md)
+- `gfs-gms-exchange:cap-gfs-biosensor-input` — Связь contradicted_by · Вывод здесь [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md)
+- `gfs-gms-exchange:cap-gfs-prediction-store` — Связь undecided · Вывод здесь [`docs/TRACK_RECORD.md`](../../docs/TRACK_RECORD.ru.md)
+- `gfs-gms-exchange:st-gfs-engine-real` — Связь confirmed_by · Вывод здесь [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md)
+- `gfs-gms-exchange:st-gfs-no-accuracy` — Связь contradicted_by · Вывод здесь [`docs/TRACK_RECORD.md`](../../docs/TRACK_RECORD.ru.md)
+- `gfs-gms-exchange:st-gfs-no-prediction-record` — Связь undecided · Вывод здесь [`docs/TRACK_RECORD.md`](../../docs/TRACK_RECORD.ru.md)
+- `gfs-gms-exchange:st-gms-design-on-paper` — Связь contradicted_by · Вывод здесь [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md)
+- `gfs-gms-exchange:st-gms-design-on-paper` — Связь confirmed_by · Вывод здесь [`whitepaper/README.md`](../../whitepaper/README.ru.md)
+- `gfs-gms-exchange:st-gms-whitepaper-implemented` — Связь undecided · Вывод здесь [`docs/RESEARCH_AND_IP.md`](../../docs/RESEARCH_AND_IP.ru.md)
+- `gfs-gms-exchange:st-gms-whitepaper-implemented` — Связь contradicted_by · Вывод здесь [`whitepaper/README.md`](../../whitepaper/README.ru.md)
+- `gfs-gms-exchange:st-kapusta-rating` — Связь contradicted_by · Вывод здесь [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md)
+- `media-science:cap-media-nfts-sales` — Связь undecided · Вывод здесь [`docs/TRACK_RECORD.md`](../../docs/TRACK_RECORD.ru.md)
+- `media-science:cap-media-paid-access` — Связь undecided · Вывод здесь [`docs/MEDIA_AND_CHANNELS.md`](../../docs/MEDIA_AND_CHANNELS.ru.md)
+- `media-science:cap-media-public-site` — Связь confirmed_by · Вывод здесь [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md)
+- `media-science:cap-science-doi-registration` — Связь undecided · Вывод здесь [`whitepaper/README.md`](../../whitepaper/README.ru.md)
+- `media-science:cap-science-paid-access-tech` — Связь undecided · Вывод здесь [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md)
+- `media-science:cap-science-paid-access-tech` — Связь undecided · Вывод здесь [`docs/market/CLAIM_CHECKS_AND_SCENARIOS.md`](../../docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md)
+- `media-science:cap-shared-tech-oidc-identity` — Связь undecided · Вывод здесь [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md)
+- `media-science:st-science-issn-absent` — Связь confirmed_by · Вывод здесь [`docs/market/CLAIM_CHECKS_AND_SCENARIOS.md`](../../docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md)
+- `media-science:st-science-issn-absent` — Связь confirmed_by · Вывод здесь [`docs/market/FINDINGS.md`](../../docs/market/FINDINGS.ru.md)
+- `media-science:st-science-peer-reviewed` — Связь undecided · Вывод здесь [`README.md`](../../README.ru.md)
+- `media-science:st-science-peer-reviewed` — Связь contradicted_by · Вывод здесь [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md)
+- `media-science:st-science-peer-reviewed` — Связь contradicted_by · Вывод здесь [`docs/MEDIA_AND_CHANNELS.md`](../../docs/MEDIA_AND_CHANNELS.ru.md)
+- `media-science:st-science-peer-reviewed` — Связь contradicted_by · Вывод здесь [`docs/RESEARCH_AND_IP.md`](../../docs/RESEARCH_AND_IP.ru.md)
+- `media-science:st-science-peer-reviewed` — Связь contradicted_by · Вывод здесь [`whitepaper/README.md`](../../whitepaper/README.ru.md)
+- `media-science:st-science-self-published-doi-own-prefix` — Связь contradicted_by · Вывод здесь [`docs/RESEARCH_AND_IP.md`](../../docs/RESEARCH_AND_IP.ru.md)
+- `media-science:st-science-self-published-doi-own-prefix` — Связь confirmed_by · Вывод здесь [`docs/market/FINDINGS.md`](../../docs/market/FINDINGS.ru.md)
+- `media-science:st-science-self-published-doi-own-prefix` — Связь contradicted_by · Вывод здесь [`whitepaper/README.md`](../../whitepaper/README.ru.md)
+- `school:cap-school-biosensor-data` — Связь contradicted_by · Вывод здесь [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md)
+- `school:cap-school-payments-one-time` — Связь undecided · Вывод здесь [`docs/market/CLAIM_CHECKS_AND_SCENARIOS.md`](../../docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md)
+- `school:cap-school-telegram-bot` — Связь undecided · Вывод здесь [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md)
+- `school:cap-school-telegram-bot` — Связь undecided · Вывод здесь [`docs/MEDIA_AND_CHANNELS.md`](../../docs/MEDIA_AND_CHANNELS.ru.md)
+- `school:st-school-biosensor-gfs-flow` — Связь contradicted_by · Вывод здесь [`docs/ECOSYSTEM.md`](../../docs/ECOSYSTEM.ru.md)
+- `school:st-school-bot-data-powers-studies` — Связь undecided · Вывод здесь [`README.md`](../../README.ru.md)
 
 ## 7. Устаревшее
 

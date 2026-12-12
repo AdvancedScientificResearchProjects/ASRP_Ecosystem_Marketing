@@ -4,6 +4,26 @@
 
 # Changelog
 
+## 2026-12-12 — presentation brought to the ASRP standards (branch feat/hub-presentation)
+
+- Front page: "Start with your question" (eight reader questions, where each is answered, how far the answer
+  goes) replaces "Who this is for"; new "How much of this holds up" section with the evidence ledger and the
+  claim kinds; shelves figure in the repository structure. Every section stays on the front page.
+- Counts are computed: `tools/hub_numbers.py` reads the pages, the graph file and `knowledge/`;
+  `tools/build_hub_presentation.py` writes the badges, the slots of the new sections and the numbers inside
+  older sentences (anchored patterns, so the quoted sentences keep their wording). Money figures stay
+  owner-stated, as before.
+- Banner chips computed and worded as applications ("6 applications + 1 PCT", not "patents").
+- Hub figures (`docs/assets/hub/`): evidence ledger, shelves, claim kinds; EN/RU, light and dark, phone twins,
+  PNG copies.
+- Knowledge views (ADR-0006 D10, D13): `tools/build_knowledge_views.py` writes `docs/knowledge/` (EN/RU) and a
+  status feed; `.asrp/knowledge-views.yaml` sets `hub_public: true` because the repository is public.
+- Standard files: `AGENTS.md` (published through a recorded `.gitignore` exception; tool-specific AI files stay
+  ignored), `SECURITY(.ru).md`, `CONTRIBUTING(.ru).md`; `.asrp/project.yaml` lists the knowledge corner and the
+  gates CI runs; `metadata.yaml` date updated (keys unchanged).
+- `knowledge/`: README locators moved to the new line numbers; quotes unchanged.
+- CI: hub presentation and knowledge views checked for drift; new tests in `tests/test_hub_presentation.py`.
+
 ## 2026-12-01 — ecosystem-wide valuation v2 (branch work in progress)
 
 - `docs/VALUATION(.ru).md` rewritten as a full ecosystem-wide valuation:

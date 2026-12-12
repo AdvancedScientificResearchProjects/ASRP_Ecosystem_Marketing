@@ -194,11 +194,12 @@ def cell(s):
 
 
 def table(head, rows, none):
+    """Rows as list entries ('first cell — head value · head value ...'): the repository's phone rule allows no
+    table that scrolls sideways at 390 px, and these rows have up to nine columns."""
     if not rows:
         return none
-    out = ["| " + " | ".join(head) + " |", "|" + "---|" * len(head)]
-    out += ["| " + " | ".join(cell(c) for c in r) + " |" for r in rows]
-    return "\n".join(out)
+    return "\n".join("- %s — %s" % (cell(r[0]), " · ".join("%s %s" % (h, cell(c)) for h, c in zip(head[1:], r[1:])))
+                     for r in rows)
 
 
 def kind(claim):
