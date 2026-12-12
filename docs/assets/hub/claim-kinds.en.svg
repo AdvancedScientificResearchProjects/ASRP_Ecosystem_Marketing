@@ -1,0 +1,75 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 574' width='960' height='574' role='img' aria-labelledby='t d'>
+<title id='t'>Claims about the repository as a whole: which passed the verifier</title>
+<desc id='d'>Claims about the repository as a whole: which passed the verifier. A page says more than the study record: 5 passed, 1 open; Pages grade the same thing differently: 5 passed, 1 open; What the pages rest on: 3 passed, 2 open; Figures checked against outside sources: 3 passed, 1 open; Wording drifts (EN/RU, filings vs patents): 1 passed, 1 open; One idea repeated across pages: 2 passed, 0 open; A story without a record: 0 passed, 1 open; A page contradicts itself: 0 passed, 1 open; Pages limit their own claims: 1 passed, 0 open.</desc>
+<style>
+  .bg{fill:#f7f9fd} .frame{fill:none;stroke:#cfd8ec} .ink{fill:#121a33} .mut{fill:#46557d}
+  .rule{stroke:#cfd8ec} .track{fill:#e7ecf7}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0d1530} .frame{stroke:#2a3b78} .ink{fill:#e6ecff} .mut{fill:#a9b6e0}
+    .rule{stroke:#2a3b78} .track{fill:#16224a}
+  }
+  text{font-family:'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
+</style>
+<rect class='bg' x='0' y='0' width='960' height='574' rx='14'/>
+<rect class='frame' x='0.5' y='0.5' width='959' height='573' rx='14'/>
+<text x='36' y='44' font-size='24' font-weight='700' text-anchor='start' class='ink'>Claims about the repository as a whole: which passed the verifier</text>
+<text x='36' y='74' font-size='16' font-weight='400' text-anchor='start' class='mut'>Each dot is one claim of knowledge/claims.yaml, carried by findings of at least two pages. Filled dot = passed</text>
+<text x='36' y='96' font-size='16' font-weight='400' text-anchor='start' class='mut'>an independent verifier; ring = open, a lead that is not to be quoted.</text>
+<line class='rule' x1='36' x2='924' y1='136' y2='136'/>
+<text x='36' y='164' font-size='18' font-weight='700' text-anchor='start' class='ink'>A page says more than the study record</text>
+<circle cx='546' cy='158' r='10' fill='#2a9d8f'/>
+<circle cx='572' cy='158' r='10' fill='#2a9d8f'/>
+<circle cx='598' cy='158' r='10' fill='#2a9d8f'/>
+<circle cx='624' cy='158' r='10' fill='#2a9d8f'/>
+<circle cx='650' cy='158' r='10' fill='#2a9d8f'/>
+<circle cx='676' cy='158' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<text x='924' y='164' font-size='16' font-weight='600' text-anchor='end' class='mut'>5 passed, 1 open</text>
+<line class='rule' x1='36' x2='924' y1='178' y2='178'/>
+<text x='36' y='206' font-size='18' font-weight='700' text-anchor='start' class='ink'>Pages grade the same thing differently</text>
+<circle cx='546' cy='200' r='10' fill='#2a9d8f'/>
+<circle cx='572' cy='200' r='10' fill='#2a9d8f'/>
+<circle cx='598' cy='200' r='10' fill='#2a9d8f'/>
+<circle cx='624' cy='200' r='10' fill='#2a9d8f'/>
+<circle cx='650' cy='200' r='10' fill='#2a9d8f'/>
+<circle cx='676' cy='200' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<text x='924' y='206' font-size='16' font-weight='600' text-anchor='end' class='mut'>5 passed, 1 open</text>
+<line class='rule' x1='36' x2='924' y1='220' y2='220'/>
+<text x='36' y='248' font-size='18' font-weight='700' text-anchor='start' class='ink'>What the pages rest on</text>
+<circle cx='546' cy='242' r='10' fill='#2a9d8f'/>
+<circle cx='572' cy='242' r='10' fill='#2a9d8f'/>
+<circle cx='598' cy='242' r='10' fill='#2a9d8f'/>
+<circle cx='624' cy='242' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<circle cx='650' cy='242' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<text x='924' y='248' font-size='16' font-weight='600' text-anchor='end' class='mut'>3 passed, 2 open</text>
+<line class='rule' x1='36' x2='924' y1='262' y2='262'/>
+<text x='36' y='290' font-size='18' font-weight='700' text-anchor='start' class='ink'>Figures checked against outside sources</text>
+<circle cx='546' cy='284' r='10' fill='#2a9d8f'/>
+<circle cx='572' cy='284' r='10' fill='#2a9d8f'/>
+<circle cx='598' cy='284' r='10' fill='#2a9d8f'/>
+<circle cx='624' cy='284' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<text x='924' y='290' font-size='16' font-weight='600' text-anchor='end' class='mut'>3 passed, 1 open</text>
+<line class='rule' x1='36' x2='924' y1='304' y2='304'/>
+<text x='36' y='332' font-size='18' font-weight='700' text-anchor='start' class='ink'>Wording drifts (EN/RU, filings vs patents)</text>
+<circle cx='546' cy='326' r='10' fill='#2a9d8f'/>
+<circle cx='572' cy='326' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<text x='924' y='332' font-size='16' font-weight='600' text-anchor='end' class='mut'>1 passed, 1 open</text>
+<line class='rule' x1='36' x2='924' y1='346' y2='346'/>
+<text x='36' y='374' font-size='18' font-weight='700' text-anchor='start' class='ink'>One idea repeated across pages</text>
+<circle cx='546' cy='368' r='10' fill='#2a9d8f'/>
+<circle cx='572' cy='368' r='10' fill='#2a9d8f'/>
+<text x='924' y='374' font-size='16' font-weight='600' text-anchor='end' class='mut'>2 passed, 0 open</text>
+<line class='rule' x1='36' x2='924' y1='388' y2='388'/>
+<text x='36' y='416' font-size='18' font-weight='700' text-anchor='start' class='ink'>A story without a record</text>
+<circle cx='546' cy='410' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<text x='924' y='416' font-size='16' font-weight='600' text-anchor='end' class='mut'>0 passed, 1 open</text>
+<line class='rule' x1='36' x2='924' y1='430' y2='430'/>
+<text x='36' y='458' font-size='18' font-weight='700' text-anchor='start' class='ink'>A page contradicts itself</text>
+<circle cx='546' cy='452' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<text x='924' y='458' font-size='16' font-weight='600' text-anchor='end' class='mut'>0 passed, 1 open</text>
+<line class='rule' x1='36' x2='924' y1='472' y2='472'/>
+<text x='36' y='500' font-size='18' font-weight='700' text-anchor='start' class='ink'>Pages limit their own claims</text>
+<circle cx='546' cy='494' r='10' fill='#2a9d8f'/>
+<text x='924' y='500' font-size='16' font-weight='600' text-anchor='end' class='mut'>1 passed, 0 open</text>
+<line class='rule' x1='36' x2='924' y1='514' y2='514'/>
+<text x='36' y='540' font-size='15' font-weight='400' text-anchor='start' class='mut'>Built by tools/build_hub_presentation.py from knowledge/claims.yaml (as of 2026-12-11).</text>
+</svg>

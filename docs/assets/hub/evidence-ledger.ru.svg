@@ -1,0 +1,64 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 592' width='960' height='592' role='img' aria-labelledby='t d'>
+<title id='t'>Три проверки утверждений этого репозитория</title>
+<desc id='d'>Три проверки утверждений этого репозитория. 1. Как страницы сами оценивают свои утверждения: 102 оценённых утверждений: VERIFIED 8, STATED 41, NOT VERIFIED 43, другая оценка 10. 2. Рыночная работа репозитория сверила его цифры с внешними реестрами: 39 проверок: согласуется 3, не подтверждено 16, опровергнуто 13, несопоставимо 4, не проверено 3. 3. Независимый проверяющий прочитал каждую запись уголка: 235 выводов: proven 120, stated 100, open 15.</desc>
+<style>
+  .bg{fill:#f7f9fd} .frame{fill:none;stroke:#cfd8ec} .ink{fill:#121a33} .mut{fill:#46557d}
+  .rule{stroke:#cfd8ec} .track{fill:#e7ecf7}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0d1530} .frame{stroke:#2a3b78} .ink{fill:#e6ecff} .mut{fill:#a9b6e0}
+    .rule{stroke:#2a3b78} .track{fill:#16224a}
+  }
+  text{font-family:'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
+</style>
+<rect class='bg' x='0' y='0' width='960' height='592' rx='14'/>
+<rect class='frame' x='0.5' y='0.5' width='959' height='591' rx='14'/>
+<text x='36' y='44' font-size='24' font-weight='700' text-anchor='start' class='ink'>Три проверки утверждений этого репозитория</text>
+<text x='36' y='74' font-size='16' font-weight='400' text-anchor='start' class='mut'>Подсчитано по knowledge/ (на 2026-12-11). Каждая полоса — итог своей строки, ширины — доли от него.</text>
+<text x='36' y='114' font-size='18' font-weight='700' text-anchor='start' class='ink'>1. Как страницы сами оценивают свои утверждения: 102 оценённых утверждений</text>
+<rect class='track' x='36' y='128' width='888' height='30' rx='6'/>
+<rect x='36.00' y='128' width='69.65' height='30' fill='#2e9d6b'/>
+<rect x='105.65' y='128' width='356.94' height='30' fill='#d39a1c'/>
+<rect x='462.59' y='128' width='374.35' height='30' fill='#cf5a57'/>
+<rect x='836.94' y='128' width='87.06' height='30' fill='#8b95b0'/>
+<rect x='36.0' y='172' width='14' height='14' rx='3' fill='#2e9d6b'/>
+<text x='58.0' y='184' font-size='16' font-weight='600' text-anchor='start' class='ink'>VERIFIED 8</text>
+<rect x='193.9' y='172' width='14' height='14' rx='3' fill='#d39a1c'/>
+<text x='215.9' y='184' font-size='16' font-weight='600' text-anchor='start' class='ink'>STATED 41</text>
+<rect x='340.2' y='172' width='14' height='14' rx='3' fill='#cf5a57'/>
+<text x='362.2' y='184' font-size='16' font-weight='600' text-anchor='start' class='ink'>NOT VERIFIED 43</text>
+<rect x='549.8' y='172' width='14' height='14' rx='3' fill='#8b95b0'/>
+<text x='571.8' y='184' font-size='16' font-weight='600' text-anchor='start' class='ink'>другая оценка 10</text>
+<text x='36' y='226' font-size='18' font-weight='700' text-anchor='start' class='ink'>2. Рыночная работа репозитория сверила его цифры с внешними реестрами: 39</text>
+<text x='36' y='250' font-size='18' font-weight='700' text-anchor='start' class='ink'>проверок</text>
+<rect class='track' x='36' y='264' width='888' height='30' rx='6'/>
+<rect x='36.00' y='264' width='68.31' height='30' fill='#2e9d6b'/>
+<rect x='104.31' y='264' width='364.31' height='30' fill='#d39a1c'/>
+<rect x='468.62' y='264' width='296.00' height='30' fill='#cf5a57'/>
+<rect x='764.62' y='264' width='91.08' height='30' fill='#6c7896'/>
+<rect x='855.69' y='264' width='68.31' height='30' fill='#8b95b0'/>
+<rect x='36.0' y='308' width='14' height='14' rx='3' fill='#2e9d6b'/>
+<text x='58.0' y='320' font-size='16' font-weight='600' text-anchor='start' class='ink'>согласуется 3</text>
+<rect x='213.8' y='308' width='14' height='14' rx='3' fill='#d39a1c'/>
+<text x='235.8' y='320' font-size='16' font-weight='600' text-anchor='start' class='ink'>не подтверждено 16</text>
+<rect x='444.3' y='308' width='14' height='14' rx='3' fill='#cf5a57'/>
+<text x='466.3' y='320' font-size='16' font-weight='600' text-anchor='start' class='ink'>опровергнуто 13</text>
+<rect x='644.0' y='308' width='14' height='14' rx='3' fill='#6c7896'/>
+<text x='666.0' y='320' font-size='16' font-weight='600' text-anchor='start' class='ink'>несопоставимо 4</text>
+<rect x='36.0' y='336' width='14' height='14' rx='3' fill='#8b95b0'/>
+<text x='58.0' y='348' font-size='16' font-weight='600' text-anchor='start' class='ink'>не проверено 3</text>
+<text x='36' y='390' font-size='18' font-weight='700' text-anchor='start' class='ink'>3. Независимый проверяющий прочитал каждую запись уголка: 235 выводов</text>
+<rect class='track' x='36' y='404' width='888' height='30' rx='6'/>
+<rect x='36.00' y='404' width='453.45' height='30' fill='#2a9d8f'/>
+<rect x='489.45' y='404' width='377.87' height='30' fill='#4f7fe0'/>
+<rect x='867.32' y='404' width='56.68' height='30' fill='#8b95b0'/>
+<rect x='36.0' y='448' width='14' height='14' rx='3' fill='#2a9d8f'/>
+<text x='58.0' y='460' font-size='16' font-weight='600' text-anchor='start' class='ink'>proven 120</text>
+<rect x='181.6' y='448' width='14' height='14' rx='3' fill='#4f7fe0'/>
+<text x='203.6' y='460' font-size='16' font-weight='600' text-anchor='start' class='ink'>stated 100</text>
+<rect x='327.2' y='448' width='14' height='14' rx='3' fill='#8b95b0'/>
+<text x='349.2' y='460' font-size='16' font-weight='600' text-anchor='start' class='ink'>open 15</text>
+<line class='rule' x1='36' x2='924' y1='494' y2='494'/>
+<text x='36' y='518' font-size='15' font-weight='400' text-anchor='start' class='mut'>Строка 3 говорит, верна ли запись, а не верно ли утверждение: proven — страница действительно это говорит;</text>
+<text x='36' y='538' font-size='15' font-weight='400' text-anchor='start' class='mut'>stated — запись опирается на пересказ; open — проверяющий отклонил запись. Ни один вывод не выше уровня</text>
+<text x='36' y='558' font-size='15' font-weight='400' text-anchor='start' class='mut'>доказательности E1. Денежные утверждения в уголок не вносятся. Собрано tools/build_hub_presentation.py.</text>
+</svg>

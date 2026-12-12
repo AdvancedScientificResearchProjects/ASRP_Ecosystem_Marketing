@@ -21,6 +21,9 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from svgkit import *  # noqa: E402,F401,F403  (tokens, text(), fit(), svg_open(), write())
+import hub_numbers  # noqa: E402  (banner counts are computed from the pages, never typed by hand)
+
+_N = hub_numbers.all_numbers()
 
 # --- hero banner -----------------------------------------------------------------------------
 BANNER = {
@@ -28,25 +31,31 @@ BANNER = {
         "title": "ASRP Ecosystem",
         "desc": ("Generated illustration, not a product screenshot. Six clusters (Education, Science, Media, "
                  "R&D and Deep Tech, Consciousness Tech, Commerce) linked to one ASRP hub; headline; three "
-                 "figures taken from this repository: 8 publications, 6 patent applications plus 1 PCT, "
-                 "4 open study repositories."),
+                 "figures counted from this repository: %d publications listed, %d Kazpatent applications plus "
+                 "%d PCT application (applications, not granted patents), %d studies listed."
+                 % (_N["publications"], _N["kz_applications"], _N["pct"], _N["studies"])),
         "kicker": "ADVANCED SCIENTIFIC RESEARCH PROJECTS",
         "tag": "MARKETING & MONETIZATION HUB",
         "sub": ["Research, education, media and deep tech", "in one cross-linked system"],
         "nodes": ["Education", "Science", "Media", "R&D · Deep Tech", "Consciousness", "Commerce"],
-        "chips": ["8 publications", "6 patents + 1 PCT", "4 open repos"],
+        "chips": ["%d publications" % _N["publications"],
+                  "%d applications + %d PCT" % (_N["kz_applications"], _N["pct"]),
+                  "%d studies" % _N["studies"]],
     },
     "ru": {
         "title": "Экосистема ASRP",
         "desc": ("Сгенерированная иллюстрация, не скриншот продукта. Шесть кластеров (образование, наука, "
                  "медиа, R&D и deep tech, технологии сознания, коммерция) связаны с одним узлом ASRP; "
-                 "заголовок; три числа из этого репозитория: 8 публикаций, 6 патентных заявок плюс 1 PCT, "
-                 "4 открытых репозитория исследований."),
+                 "заголовок; три числа, посчитанные по этому репозиторию: %d публикаций в списке, %d заявок "
+                 "в Казпатент плюс %d заявка PCT (заявки, а не выданные патенты), %d исследований в списке."
+                 % (_N["publications"], _N["kz_applications"], _N["pct"], _N["studies"])),
         "kicker": "ADVANCED SCIENTIFIC RESEARCH PROJECTS",
         "tag": "ХАБ МАРКЕТИНГА И МОНЕТИЗАЦИИ",
         "sub": ["Исследования, образование, медиа и deep tech", "в одной связанной системе"],
         "nodes": ["Образование", "Наука", "Медиа", "R&D · Deep Tech", "Сознание-тех", "Коммерция"],
-        "chips": ["8 публикаций", "6 патентов + 1 PCT", "4 открытых репо"],
+        "chips": ["%d публикаций" % _N["publications"],
+                  "%d заявок + %d PCT" % (_N["kz_applications"], _N["pct"]),
+                  "%d исследований" % _N["studies"]],
     },
 }
 NODE_COLORS = [GOLD, TEAL, VIOLET, GREEN, BLUE, AMBER]
