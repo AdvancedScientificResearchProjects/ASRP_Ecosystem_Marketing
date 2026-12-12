@@ -1,0 +1,6 @@
+# Knowledge views visibility (ADR-0006 D13). Read by tools/build_knowledge_views.py.
+# This repository is PUBLIC (metadata.yaml data_classification: PUBLIC), so the flag is true:
+#   open findings and open claims appear only as ids, never their text;
+#   links to other corners (research, code) appear as target id and relation only, without the note that retells them.
+# false would show every item with its text (for a private hub). Change only together with the repository's visibility.
+hub_public: true
