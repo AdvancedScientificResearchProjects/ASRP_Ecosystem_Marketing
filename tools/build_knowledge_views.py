@@ -384,7 +384,11 @@ def outputs(k, public):
     prev_path = os.path.join(OUT, "state.json")
     prev = json.load(open(prev_path, encoding="utf-8")) if os.path.exists(prev_path) else {}
     now = snapshot(k)
-    out = {"README.md": render(k, "en", public), "README.ru.md": render(k, "ru", public),
+    import mobile_pictures  # phone twin and figure description, the same markup every page of this repository uses
+    page = lambda name, txt: mobile_pictures.add_descriptions(
+        mobile_pictures.to_picture(txt, os.path.join(OUT, name)), os.path.join(OUT, name))
+    out = {"README.md": page("README.md", render(k, "en", public)),
+           "README.ru.md": page("README.ru.md", render(k, "ru", public)),
            "state.json": json.dumps(now, indent=1, ensure_ascii=False) + "\n"}
     for lang, name in (("en", "changes.md"), ("ru", "changes.ru.md")):
         p = os.path.join(OUT, name)

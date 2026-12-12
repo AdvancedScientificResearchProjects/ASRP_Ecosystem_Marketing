@@ -1,0 +1,82 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 1022' width='480' height='1022' role='img' aria-labelledby='t d'>
+<title id='t'>Утверждения о репозитории в целом: какие прошли проверку</title>
+<desc id='d'>Утверждения о репозитории в целом: какие прошли проверку. Страница сильнее записи исследования: прошло 5, open 1; Страницы по-разному оценивают одно: прошло 5, open 1; На что опираются страницы: прошло 3, open 2; Цифры, сверенные с внешними источниками: прошло 3, open 1; Расходятся слова: EN/RU, заявка или патент: прошло 1, open 1; Одна идея на нескольких страницах: прошло 2, open 0; История без записи: прошло 0, open 1; Страница противоречит сама себе: прошло 0, open 1; Страницы сами ограничивают себя: прошло 1, open 0.</desc>
+<style>
+  .bg{fill:#f7f9fd} .frame{fill:none;stroke:#cfd8ec} .ink{fill:#121a33} .mut{fill:#46557d}
+  .rule{stroke:#cfd8ec} .track{fill:#e7ecf7}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0d1530} .frame{stroke:#2a3b78} .ink{fill:#e6ecff} .mut{fill:#a9b6e0}
+    .rule{stroke:#2a3b78} .track{fill:#16224a}
+  }
+  text{font-family:'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
+</style>
+<rect class='bg' x='0' y='0' width='480' height='1022' rx='14'/>
+<rect class='frame' x='0.5' y='0.5' width='479' height='1021' rx='14'/>
+<text x='20' y='44' font-size='24' font-weight='700' text-anchor='start' class='ink'>Утверждения о репозитории в</text>
+<text x='20' y='74' font-size='24' font-weight='700' text-anchor='start' class='ink'>целом: какие прошли проверку</text>
+<text x='20' y='104' font-size='16' font-weight='400' text-anchor='start' class='mut'>Каждая точка — одно утверждение из</text>
+<text x='20' y='126' font-size='16' font-weight='400' text-anchor='start' class='mut'>knowledge/claims.yaml, на которое работают</text>
+<text x='20' y='148' font-size='16' font-weight='400' text-anchor='start' class='mut'>выводы минимум двух страниц. Закрашенная —</text>
+<text x='20' y='170' font-size='16' font-weight='400' text-anchor='start' class='mut'>прошло независимую проверку; кольцо — open, это</text>
+<text x='20' y='192' font-size='16' font-weight='400' text-anchor='start' class='mut'>зацепка, цитировать нельзя.</text>
+<line class='rule' x1='20' x2='460' y1='232' y2='232'/>
+<text x='20' y='258' font-size='18' font-weight='700' text-anchor='start' class='ink'>Страница сильнее записи исследования</text>
+<text x='460' y='290' font-size='16' font-weight='600' text-anchor='end' class='mut'>прошло 5, open 1</text>
+<circle cx='30' cy='284' r='10' fill='#2a9d8f'/>
+<circle cx='56' cy='284' r='10' fill='#2a9d8f'/>
+<circle cx='82' cy='284' r='10' fill='#2a9d8f'/>
+<circle cx='108' cy='284' r='10' fill='#2a9d8f'/>
+<circle cx='134' cy='284' r='10' fill='#2a9d8f'/>
+<circle cx='160' cy='284' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<line class='rule' x1='20' x2='460' y1='306' y2='306'/>
+<text x='20' y='332' font-size='18' font-weight='700' text-anchor='start' class='ink'>Страницы по-разному оценивают одно</text>
+<text x='460' y='364' font-size='16' font-weight='600' text-anchor='end' class='mut'>прошло 5, open 1</text>
+<circle cx='30' cy='358' r='10' fill='#2a9d8f'/>
+<circle cx='56' cy='358' r='10' fill='#2a9d8f'/>
+<circle cx='82' cy='358' r='10' fill='#2a9d8f'/>
+<circle cx='108' cy='358' r='10' fill='#2a9d8f'/>
+<circle cx='134' cy='358' r='10' fill='#2a9d8f'/>
+<circle cx='160' cy='358' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<line class='rule' x1='20' x2='460' y1='380' y2='380'/>
+<text x='20' y='406' font-size='18' font-weight='700' text-anchor='start' class='ink'>На что опираются страницы</text>
+<text x='460' y='438' font-size='16' font-weight='600' text-anchor='end' class='mut'>прошло 3, open 2</text>
+<circle cx='30' cy='432' r='10' fill='#2a9d8f'/>
+<circle cx='56' cy='432' r='10' fill='#2a9d8f'/>
+<circle cx='82' cy='432' r='10' fill='#2a9d8f'/>
+<circle cx='108' cy='432' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<circle cx='134' cy='432' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<line class='rule' x1='20' x2='460' y1='454' y2='454'/>
+<text x='20' y='480' font-size='18' font-weight='700' text-anchor='start' class='ink'>Цифры, сверенные с внешними</text>
+<text x='20' y='502' font-size='18' font-weight='700' text-anchor='start' class='ink'>источниками</text>
+<text x='460' y='534' font-size='16' font-weight='600' text-anchor='end' class='mut'>прошло 3, open 1</text>
+<circle cx='30' cy='528' r='10' fill='#2a9d8f'/>
+<circle cx='56' cy='528' r='10' fill='#2a9d8f'/>
+<circle cx='82' cy='528' r='10' fill='#2a9d8f'/>
+<circle cx='108' cy='528' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<line class='rule' x1='20' x2='460' y1='550' y2='550'/>
+<text x='20' y='576' font-size='18' font-weight='700' text-anchor='start' class='ink'>Расходятся слова: EN/RU, заявка или</text>
+<text x='20' y='598' font-size='18' font-weight='700' text-anchor='start' class='ink'>патент</text>
+<text x='460' y='630' font-size='16' font-weight='600' text-anchor='end' class='mut'>прошло 1, open 1</text>
+<circle cx='30' cy='624' r='10' fill='#2a9d8f'/>
+<circle cx='56' cy='624' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<line class='rule' x1='20' x2='460' y1='646' y2='646'/>
+<text x='20' y='672' font-size='18' font-weight='700' text-anchor='start' class='ink'>Одна идея на нескольких страницах</text>
+<text x='460' y='704' font-size='16' font-weight='600' text-anchor='end' class='mut'>прошло 2, open 0</text>
+<circle cx='30' cy='698' r='10' fill='#2a9d8f'/>
+<circle cx='56' cy='698' r='10' fill='#2a9d8f'/>
+<line class='rule' x1='20' x2='460' y1='720' y2='720'/>
+<text x='20' y='746' font-size='18' font-weight='700' text-anchor='start' class='ink'>История без записи</text>
+<text x='460' y='778' font-size='16' font-weight='600' text-anchor='end' class='mut'>прошло 0, open 1</text>
+<circle cx='30' cy='772' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<line class='rule' x1='20' x2='460' y1='794' y2='794'/>
+<text x='20' y='820' font-size='18' font-weight='700' text-anchor='start' class='ink'>Страница противоречит сама себе</text>
+<text x='460' y='852' font-size='16' font-weight='600' text-anchor='end' class='mut'>прошло 0, open 1</text>
+<circle cx='30' cy='846' r='9' fill='none' stroke='#8b95b0' stroke-width='3'/>
+<line class='rule' x1='20' x2='460' y1='868' y2='868'/>
+<text x='20' y='894' font-size='18' font-weight='700' text-anchor='start' class='ink'>Страницы сами ограничивают себя</text>
+<text x='460' y='926' font-size='16' font-weight='600' text-anchor='end' class='mut'>прошло 1, open 0</text>
+<circle cx='30' cy='920' r='10' fill='#2a9d8f'/>
+<line class='rule' x1='20' x2='460' y1='942' y2='942'/>
+<text x='20' y='968' font-size='15' font-weight='400' text-anchor='start' class='mut'>Собрано tools/build_hub_presentation.py по</text>
+<text x='20' y='988' font-size='15' font-weight='400' text-anchor='start' class='mut'>knowledge/claims.yaml (на 2026-12-11).</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 1001' width='480' height='1001' role='img' aria-labelledby='t d'>
+<title id='t'>Что лежит на полках и сколько из этого прочитал уголок знаний</title>
+<desc id='d'>Что лежит на полках и сколько из этого прочитал уголок знаний. Что такое ASRP? страниц 7, выводов 55; Как это может зарабатывать? страниц 7, выводов 0; Какие рынки и насколько велики? страниц 44, выводов 66; Что за этим стоит: наука и IP? страниц 3, выводов 92; Кто об этом узнаёт? страниц 3, выводов 22. На денежной полке выводов нет: денежные утверждения в уголок не вносятся.</desc>
+<style>
+  .bg{fill:#f7f9fd} .frame{fill:none;stroke:#cfd8ec} .ink{fill:#121a33} .mut{fill:#46557d}
+  .rule{stroke:#cfd8ec} .track{fill:#e7ecf7}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0d1530} .frame{stroke:#2a3b78} .ink{fill:#e6ecff} .mut{fill:#a9b6e0}
+    .rule{stroke:#2a3b78} .track{fill:#16224a}
+  }
+  text{font-family:'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
+</style>
+<rect class='bg' x='0' y='0' width='480' height='1001' rx='14'/>
+<rect class='frame' x='0.5' y='0.5' width='479' height='1000' rx='14'/>
+<text x='20' y='44' font-size='24' font-weight='700' text-anchor='start' class='ink'>Что лежит на полках и сколько</text>
+<text x='20' y='74' font-size='24' font-weight='700' text-anchor='start' class='ink'>из этого прочитал уголок</text>
+<text x='20' y='104' font-size='24' font-weight='700' text-anchor='start' class='ink'>знаний</text>
+<text x='20' y='134' font-size='16' font-weight='400' text-anchor='start' class='mut'>Страницы — английские Markdown-файлы полки</text>
+<text x='20' y='156' font-size='16' font-weight='400' text-anchor='start' class='mut'>(русские двойники не считаются); выводы — записи</text>
+<text x='20' y='178' font-size='16' font-weight='400' text-anchor='start' class='mut'>уголка (knowledge/), взятые с этих страниц.</text>
+<line class='rule' x1='20' x2='460' y1='218' y2='218'/>
+<text x='20' y='246' font-size='18' font-weight='700' text-anchor='start' class='ink'>Что такое ASRP?</text>
+<text x='20' y='268' font-size='15' font-weight='400' text-anchor='start' class='mut'>главная, экосистема, команда, юрлица, дорожная</text>
+<text x='20' y='287' font-size='15' font-weight='400' text-anchor='start' class='mut'>карта, граф</text>
+<text x='20' y='324' font-size='15' font-weight='600' text-anchor='start' class='mut'>страниц</text>
+<rect class='track' x='170' y='310' width='240' height='18' rx='4'/>
+<rect x='170' y='310' width='38.2' height='18' rx='4' fill='#4f7fe0'/>
+<text x='418' y='325' font-size='16' font-weight='700' text-anchor='start' class='ink'>7</text>
+<text x='20' y='350' font-size='15' font-weight='600' text-anchor='start' class='mut'>выводов уголка</text>
+<rect class='track' x='170' y='336' width='240' height='18' rx='4'/>
+<rect x='170' y='336' width='143.5' height='18' rx='4' fill='#2a9d8f'/>
+<text x='418' y='351' font-size='16' font-weight='700' text-anchor='start' class='ink'>55</text>
+<line class='rule' x1='20' x2='460' y1='370' y2='370'/>
+<text x='20' y='398' font-size='18' font-weight='700' text-anchor='start' class='ink'>Как это может зарабатывать?</text>
+<text x='20' y='420' font-size='15' font-weight='400' text-anchor='start' class='mut'>пути к деньгам, оценка, финансирование, партнёрства</text>
+<text x='20' y='457' font-size='15' font-weight='600' text-anchor='start' class='mut'>страниц</text>
+<rect class='track' x='170' y='443' width='240' height='18' rx='4'/>
+<rect x='170' y='443' width='38.2' height='18' rx='4' fill='#4f7fe0'/>
+<text x='418' y='458' font-size='16' font-weight='700' text-anchor='start' class='ink'>7</text>
+<text x='20' y='483' font-size='15' font-weight='600' text-anchor='start' class='mut'>выводов уголка</text>
+<rect class='track' x='170' y='469' width='240' height='18' rx='4'/>
+<text x='418' y='484' font-size='16' font-weight='700' text-anchor='start' class='ink'>0</text>
+<text x='20' y='507' font-size='15' font-weight='400' text-anchor='start' class='mut'>денежные утверждения в уголок не вносятся</text>
+<line class='rule' x1='20' x2='460' y1='522' y2='522'/>
+<text x='20' y='550' font-size='18' font-weight='700' text-anchor='start' class='ink'>Какие рынки и насколько велики?</text>
+<text x='20' y='572' font-size='15' font-weight='400' text-anchor='start' class='mut'>анализ рынков, целевые рынки, страницы рынков</text>
+<text x='20' y='609' font-size='15' font-weight='600' text-anchor='start' class='mut'>страниц</text>
+<rect class='track' x='170' y='595' width='240' height='18' rx='4'/>
+<rect x='170' y='595' width='240.0' height='18' rx='4' fill='#4f7fe0'/>
+<text x='418' y='610' font-size='16' font-weight='700' text-anchor='start' class='ink'>44</text>
+<text x='20' y='635' font-size='15' font-weight='600' text-anchor='start' class='mut'>выводов уголка</text>
+<rect class='track' x='170' y='621' width='240' height='18' rx='4'/>
+<rect x='170' y='621' width='172.2' height='18' rx='4' fill='#2a9d8f'/>
+<text x='418' y='636' font-size='16' font-weight='700' text-anchor='start' class='ink'>66</text>
+<line class='rule' x1='20' x2='460' y1='655' y2='655'/>
+<text x='20' y='683' font-size='18' font-weight='700' text-anchor='start' class='ink'>Что за этим стоит: наука и IP?</text>
+<text x='20' y='705' font-size='15' font-weight='400' text-anchor='start' class='mut'>исследования и IP, кейсы, статьи</text>
+<text x='20' y='742' font-size='15' font-weight='600' text-anchor='start' class='mut'>страниц</text>
+<rect class='track' x='170' y='728' width='240' height='18' rx='4'/>
+<rect x='170' y='728' width='16.4' height='18' rx='4' fill='#4f7fe0'/>
+<text x='418' y='743' font-size='16' font-weight='700' text-anchor='start' class='ink'>3</text>
+<text x='20' y='768' font-size='15' font-weight='600' text-anchor='start' class='mut'>выводов уголка</text>
+<rect class='track' x='170' y='754' width='240' height='18' rx='4'/>
+<rect x='170' y='754' width='240.0' height='18' rx='4' fill='#2a9d8f'/>
+<text x='418' y='769' font-size='16' font-weight='700' text-anchor='start' class='ink'>92</text>
+<line class='rule' x1='20' x2='460' y1='788' y2='788'/>
+<text x='20' y='816' font-size='18' font-weight='700' text-anchor='start' class='ink'>Кто об этом узнаёт?</text>
+<text x='20' y='838' font-size='15' font-weight='400' text-anchor='start' class='mut'>медиа и каналы, аутрич</text>
+<text x='20' y='875' font-size='15' font-weight='600' text-anchor='start' class='mut'>страниц</text>
+<rect class='track' x='170' y='861' width='240' height='18' rx='4'/>
+<rect x='170' y='861' width='16.4' height='18' rx='4' fill='#4f7fe0'/>
+<text x='418' y='876' font-size='16' font-weight='700' text-anchor='start' class='ink'>3</text>
+<text x='20' y='901' font-size='15' font-weight='600' text-anchor='start' class='mut'>выводов уголка</text>
+<rect class='track' x='170' y='887' width='240' height='18' rx='4'/>
+<rect x='170' y='887' width='57.4' height='18' rx='4' fill='#2a9d8f'/>
+<text x='418' y='902' font-size='16' font-weight='700' text-anchor='start' class='ink'>22</text>
+<line class='rule' x1='20' x2='460' y1='921' y2='921'/>
+<text x='20' y='947' font-size='15' font-weight='400' text-anchor='start' class='mut'>Собрано tools/build_hub_presentation.py по дереву</text>
+<text x='20' y='967' font-size='15' font-weight='400' text-anchor='start' class='mut'>файлов и knowledge/documents/*.yaml.</text>
+</svg>

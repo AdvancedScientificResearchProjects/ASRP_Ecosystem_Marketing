@@ -1,6 +1,6 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 646' width='960' height='646' role='img' aria-labelledby='t d'>
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 960 662' width='960' height='662' role='img' aria-labelledby='t d'>
 <title id='t'>What is on the shelves, and how much of it the corner has read</title>
-<desc id='d'>What is on the shelves, and how much of it the corner has read. What is ASRP? 7 / 55; How could it earn money? 7 / 0; Which markets, and how big? 44 / 66; What research and IP back it? 3 / 92; Who hears about it? 3 / 22.</desc>
+<desc id='d'>What is on the shelves, and how much of it the corner has read. What is ASRP? 7 pages, 55 findings; How could it earn money? 7 pages, 0 findings; Which markets, and how big? 44 pages, 66 findings; What research and IP back it? 3 pages, 92 findings; Who hears about it? 3 pages, 22 findings. The money shelf has no findings because money statements are kept out of the corner.</desc>
 <style>
   .bg{fill:#f7f9fd} .frame{fill:none;stroke:#cfd8ec} .ink{fill:#121a33} .mut{fill:#46557d}
   .rule{stroke:#cfd8ec} .track{fill:#e7ecf7}
@@ -10,8 +10,8 @@
   }
   text{font-family:'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
 </style>
-<rect class='bg' x='0' y='0' width='960' height='646' rx='14'/>
-<rect class='frame' x='0.5' y='0.5' width='959' height='645' rx='14'/>
+<rect class='bg' x='0' y='0' width='960' height='662' rx='14'/>
+<rect class='frame' x='0.5' y='0.5' width='959' height='661' rx='14'/>
 <text x='36' y='44' font-size='24' font-weight='700' text-anchor='start' class='ink'>What is on the shelves, and how much of it the corner has read</text>
 <text x='36' y='74' font-size='16' font-weight='400' text-anchor='start' class='mut'>Pages are English Markdown files of each shelf (Russian twins not counted); findings are records of the</text>
 <text x='36' y='96' font-size='16' font-weight='400' text-anchor='start' class='mut'>corner (knowledge/) taken from those pages.</text>
@@ -27,45 +27,45 @@
 <rect class='track' x='680' y='170' width='160' height='18' rx='4'/>
 <rect x='680' y='170' width='95.7' height='18' rx='4' fill='#2a9d8f'/>
 <text x='848' y='185' font-size='16' font-weight='700' text-anchor='start' class='ink'>55</text>
-<line class='rule' x1='36' x2='924' y1='248' y2='248'/>
-<text x='36' y='276' font-size='18' font-weight='700' text-anchor='start' class='ink'>How could it earn money?</text>
-<text x='36' y='298' font-size='15' font-weight='400' text-anchor='start' class='mut'>paths to money, valuation, funding,</text>
-<text x='36' y='317' font-size='15' font-weight='400' text-anchor='start' class='mut'>partnerships, money engine</text>
-<rect class='track' x='420' y='264' width='160' height='18' rx='4'/>
-<rect x='420' y='264' width='25.5' height='18' rx='4' fill='#4f7fe0'/>
-<text x='588' y='279' font-size='16' font-weight='700' text-anchor='start' class='ink'>7</text>
-<rect class='track' x='680' y='264' width='160' height='18' rx='4'/>
-<text x='848' y='279' font-size='16' font-weight='700' text-anchor='start' class='ink'>0</text>
-<text x='680' y='304' font-size='15' font-weight='400' text-anchor='start' class='mut'>money statements are kept out</text>
-<text x='680' y='323' font-size='15' font-weight='400' text-anchor='start' class='mut'>of the corner</text>
-<line class='rule' x1='36' x2='924' y1='342' y2='342'/>
-<text x='36' y='370' font-size='18' font-weight='700' text-anchor='start' class='ink'>Which markets, and how big?</text>
-<text x='36' y='392' font-size='15' font-weight='400' text-anchor='start' class='mut'>market analysis, target markets, market</text>
-<text x='36' y='411' font-size='15' font-weight='400' text-anchor='start' class='mut'>pages, registers</text>
-<rect class='track' x='420' y='358' width='160' height='18' rx='4'/>
-<rect x='420' y='358' width='160.0' height='18' rx='4' fill='#4f7fe0'/>
-<text x='588' y='373' font-size='16' font-weight='700' text-anchor='start' class='ink'>44</text>
-<rect class='track' x='680' y='358' width='160' height='18' rx='4'/>
-<rect x='680' y='358' width='114.8' height='18' rx='4' fill='#2a9d8f'/>
-<text x='848' y='373' font-size='16' font-weight='700' text-anchor='start' class='ink'>66</text>
-<line class='rule' x1='36' x2='924' y1='436' y2='436'/>
-<text x='36' y='464' font-size='18' font-weight='700' text-anchor='start' class='ink'>What research and IP back it?</text>
-<text x='36' y='486' font-size='15' font-weight='400' text-anchor='start' class='mut'>research and IP, track record, whitepapers</text>
-<rect class='track' x='420' y='452' width='160' height='18' rx='4'/>
-<rect x='420' y='452' width='10.9' height='18' rx='4' fill='#4f7fe0'/>
-<text x='588' y='467' font-size='16' font-weight='700' text-anchor='start' class='ink'>3</text>
-<rect class='track' x='680' y='452' width='160' height='18' rx='4'/>
-<rect x='680' y='452' width='160.0' height='18' rx='4' fill='#2a9d8f'/>
-<text x='848' y='467' font-size='16' font-weight='700' text-anchor='start' class='ink'>92</text>
-<line class='rule' x1='36' x2='924' y1='511' y2='511'/>
-<text x='36' y='539' font-size='18' font-weight='700' text-anchor='start' class='ink'>Who hears about it?</text>
-<text x='36' y='561' font-size='15' font-weight='400' text-anchor='start' class='mut'>media and channels, outreach</text>
-<rect class='track' x='420' y='527' width='160' height='18' rx='4'/>
-<rect x='420' y='527' width='10.9' height='18' rx='4' fill='#4f7fe0'/>
-<text x='588' y='542' font-size='16' font-weight='700' text-anchor='start' class='ink'>3</text>
-<rect class='track' x='680' y='527' width='160' height='18' rx='4'/>
-<rect x='680' y='527' width='38.3' height='18' rx='4' fill='#2a9d8f'/>
-<text x='848' y='542' font-size='16' font-weight='700' text-anchor='start' class='ink'>22</text>
-<line class='rule' x1='36' x2='924' y1='586' y2='586'/>
-<text x='36' y='612' font-size='15' font-weight='400' text-anchor='start' class='mut'>Built by tools/build_hub_presentation.py from the file tree and knowledge/documents/*.yaml.</text>
+<line class='rule' x1='36' x2='924' y1='250' y2='250'/>
+<text x='36' y='278' font-size='18' font-weight='700' text-anchor='start' class='ink'>How could it earn money?</text>
+<text x='36' y='300' font-size='15' font-weight='400' text-anchor='start' class='mut'>paths to money, valuation, funding,</text>
+<text x='36' y='319' font-size='15' font-weight='400' text-anchor='start' class='mut'>partnerships, money engine</text>
+<rect class='track' x='420' y='266' width='160' height='18' rx='4'/>
+<rect x='420' y='266' width='25.5' height='18' rx='4' fill='#4f7fe0'/>
+<text x='588' y='281' font-size='16' font-weight='700' text-anchor='start' class='ink'>7</text>
+<rect class='track' x='680' y='266' width='160' height='18' rx='4'/>
+<text x='848' y='281' font-size='16' font-weight='700' text-anchor='start' class='ink'>0</text>
+<text x='680' y='306' font-size='15' font-weight='400' text-anchor='start' class='mut'>money statements are kept out</text>
+<text x='680' y='325' font-size='15' font-weight='400' text-anchor='start' class='mut'>of the corner</text>
+<line class='rule' x1='36' x2='924' y1='352' y2='352'/>
+<text x='36' y='380' font-size='18' font-weight='700' text-anchor='start' class='ink'>Which markets, and how big?</text>
+<text x='36' y='402' font-size='15' font-weight='400' text-anchor='start' class='mut'>market analysis, target markets, market</text>
+<text x='36' y='421' font-size='15' font-weight='400' text-anchor='start' class='mut'>pages, registers</text>
+<rect class='track' x='420' y='368' width='160' height='18' rx='4'/>
+<rect x='420' y='368' width='160.0' height='18' rx='4' fill='#4f7fe0'/>
+<text x='588' y='383' font-size='16' font-weight='700' text-anchor='start' class='ink'>44</text>
+<rect class='track' x='680' y='368' width='160' height='18' rx='4'/>
+<rect x='680' y='368' width='114.8' height='18' rx='4' fill='#2a9d8f'/>
+<text x='848' y='383' font-size='16' font-weight='700' text-anchor='start' class='ink'>66</text>
+<line class='rule' x1='36' x2='924' y1='448' y2='448'/>
+<text x='36' y='476' font-size='18' font-weight='700' text-anchor='start' class='ink'>What research and IP back it?</text>
+<text x='36' y='498' font-size='15' font-weight='400' text-anchor='start' class='mut'>research and IP, track record, whitepapers</text>
+<rect class='track' x='420' y='464' width='160' height='18' rx='4'/>
+<rect x='420' y='464' width='10.9' height='18' rx='4' fill='#4f7fe0'/>
+<text x='588' y='479' font-size='16' font-weight='700' text-anchor='start' class='ink'>3</text>
+<rect class='track' x='680' y='464' width='160' height='18' rx='4'/>
+<rect x='680' y='464' width='160.0' height='18' rx='4' fill='#2a9d8f'/>
+<text x='848' y='479' font-size='16' font-weight='700' text-anchor='start' class='ink'>92</text>
+<line class='rule' x1='36' x2='924' y1='525' y2='525'/>
+<text x='36' y='553' font-size='18' font-weight='700' text-anchor='start' class='ink'>Who hears about it?</text>
+<text x='36' y='575' font-size='15' font-weight='400' text-anchor='start' class='mut'>media and channels, outreach</text>
+<rect class='track' x='420' y='541' width='160' height='18' rx='4'/>
+<rect x='420' y='541' width='10.9' height='18' rx='4' fill='#4f7fe0'/>
+<text x='588' y='556' font-size='16' font-weight='700' text-anchor='start' class='ink'>3</text>
+<rect class='track' x='680' y='541' width='160' height='18' rx='4'/>
+<rect x='680' y='541' width='38.3' height='18' rx='4' fill='#2a9d8f'/>
+<text x='848' y='556' font-size='16' font-weight='700' text-anchor='start' class='ink'>22</text>
+<line class='rule' x1='36' x2='924' y1='602' y2='602'/>
+<text x='36' y='628' font-size='15' font-weight='400' text-anchor='start' class='mut'>Built by tools/build_hub_presentation.py from the file tree and knowledge/documents/*.yaml.</text>
 </svg>

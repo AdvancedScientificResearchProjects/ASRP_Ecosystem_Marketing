@@ -40,7 +40,7 @@ ROOT = hn.ROOT
 OUT = "docs/assets/hub"
 
 # --- tokens ------------------------------------------------------------------------------------
-W = 960
+W, M = 960, 36            # canvas width and side margin; phone twins use 480 and 20 (see render())
 FS_TITLE, FS_HEAD, FS_BODY, FS_NOTE = 24, 18, 16, 15   # px at 960 wide; FS_NOTE is the floor
 FONT = "'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
 THEME = """
@@ -96,16 +96,24 @@ def svg(h, title, desc, body):
 
 
 def header(o, title, sub, y=44):
-    o.append(t(36, y, title, FS_TITLE, "ink", weight=700, box=W - 72))
-    for i, ln in enumerate(wrap(sub, FS_BODY, W - 72)):
-        o.append(t(36, y + 30 + 22 * i, ln, FS_BODY, "mut"))
-    return y + 30 + 22 * len(wrap(sub, FS_BODY, W - 72)) + 18
+    for ln in wrap(title, FS_TITLE, W - 2 * M, True):
+        o.append(t(M, y, ln, FS_TITLE, "ink", weight=700, box=W - 2 * M))
+        y += 30
+    for ln in wrap(sub, FS_BODY, W - 2 * M):
+        o.append(t(M, y, ln, FS_BODY, "mut", box=W - 2 * M))
+        y += 22
+    return y + 18
 
 
 def footer(o, y, s):
-    for i, ln in enumerate(wrap(s, FS_NOTE, W - 72)):
-        o.append(t(36, y + 20 * i, ln, FS_NOTE, "mut"))
-    return y + 20 * len(wrap(s, FS_NOTE, W - 72))
+    lines = wrap(s, FS_NOTE, W - 2 * M)
+    for i, ln in enumerate(lines):
+        o.append(t(M, y + 20 * i, ln, FS_NOTE, "mut", box=W - 2 * M))
+    return y + 20 * len(lines)
+
+
+def rule(o, y):
+    o.append("<line class='rule' x1='%d' x2='%d' y1='%d' y2='%d'/>" % (M, W - M, y, y))
 
 
 def legend(o, x0, y, items, width):
@@ -161,6 +169,8 @@ TX = {
                     ("What research and IP back it?", "research and IP, track record, whitepapers"),
                     ("Who hears about it?", "media and channels, outreach")],
         "kept_out": "money statements are kept out of the corner",
+        "kept_out_desc": "The money shelf has no findings because money statements are kept out of the corner.",
+        "shelf_desc": "{q} {p} pages, {f} findings",
         "shelves_note": "Built by tools/build_hub_presentation.py from the file tree and knowledge/documents/*.yaml.",
         "kinds_title": "Claims about the repository as a whole: which passed the verifier",
         "kinds_sub": ("Each dot is one claim of knowledge/claims.yaml, carried by findings of at least two pages. "
@@ -201,6 +211,8 @@ TX = {
                     ("Что за этим стоит: наука и IP?", "исследования и IP, кейсы, статьи"),
                     ("Кто об этом узнаёт?", "медиа и каналы, аутрич")],
         "kept_out": "денежные утверждения в уголок не вносятся",
+        "kept_out_desc": "На денежной полке выводов нет: денежные утверждения в уголок не вносятся.",
+        "shelf_desc": "{q} страниц {p}, выводов {f}",
         "shelves_note": "Собрано tools/build_hub_presentation.py по дереву файлов и knowledge/documents/*.yaml.",
         "kinds_title": "Утверждения о репозитории в целом: какие прошли проверку",
         "kinds_sub": ("Каждая точка — одно утверждение из knowledge/claims.yaml, на которое работают выводы "
@@ -285,13 +297,13 @@ def fig_ledger(lang, n):
          [(l, n[k], col) for (l, col), k in zip(c["record"], ("corner_proven", "corner_stated", "corner_open"))]),
     ]
     for label, items in rows:
-        lines = wrap(label, FS_HEAD, W - 72, True)
+        lines = wrap(label, FS_HEAD, W - 2 * M, True)
         for i, ln in enumerate(lines):
-            o.append(t(36, y + 24 * i, ln, FS_HEAD, "ink", weight=700, box=W - 72))
+            o.append(t(M, y + 24 * i, ln, FS_HEAD, "ink", weight=700, box=W - 2 * M))
         y += 24 * (len(lines) - 1)
-        stacked(o, 36, y + 14, W - 72, items)
-        y = legend(o, 36, y + 70, items, W - 72) + 26
-    o.append("<line class='rule' x1='36' x2='%d' y1='%d' y2='%d'/>" % (W - 36, y - 8, y - 8))
+        stacked(o, M, y + 14, W - 2 * M, items)
+        y = legend(o, M, y + 70, items, W - 2 * M) + 26
+    rule(o, y - 8)
     y = footer(o, y + 16, c["ledger_note"].format(emax=n["evidence_max"]))
     desc = c["ledger_title"] + ". " + " ".join(
         "%s: %s." % (label, ", ".join("%s %d" % (l, k) for l, k, _ in items)) for label, items in rows)
@@ -303,34 +315,53 @@ def fig_shelves(lang, n):
     pages, found = shelf_counts()
     o = []
     y = header(o, c["shelves_title"], c["shelves_sub"])
-    lx, lw = 36, 360            # question column
-    px, pw = 420, 210           # pages column
-    fx, fw = 680, 210           # findings column
-    o.append(t(px, y, c["col_pages"], FS_BODY, "mut", weight=700, box=pw))
-    o.append(t(fx, y, c["col_findings"], FS_BODY, "mut", weight=700, box=fw + 40))
-    y += 18
+    phone = W < 600
     pmax, fmax = max(pages.values()), max(found.values()) or 1
+    if not phone:   # three columns: question | pages | findings
+        lw, px, fx, bw_max = 360, 420, 680, 160
+        o.append(t(px, y, c["col_pages"], FS_BODY, "mut", weight=700, box=bw_max + 50))
+        o.append(t(fx, y, c["col_findings"], FS_BODY, "mut", weight=700, box=W - M - fx))
+        y += 18
+    else:           # one column: question, then a pages bar and a findings bar under it
+        lw, px, fx, bw_max = W - 2 * M, None, None, W - 2 * M - 200
     rows_desc = []
+
+    def bar(x0, yy, val, vmax, col, label=None):
+        if label:
+            o.append(t(M, yy + 14, label, FS_NOTE, "mut", weight=600, box=140))
+        o.append("<rect class='track' x='%d' y='%d' width='%d' height='18' rx='4'/>" % (x0, yy, bw_max))
+        if val:
+            o.append("<rect x='%d' y='%d' width='%.1f' height='18' rx='4' fill='%s'/>" % (x0, yy, bw_max * val / vmax, col))
+        o.append(t(x0 + bw_max + 8, yy + 15, str(val), FS_BODY, "ink", weight=700, box=42))
+
     for i, (q, what) in enumerate(c["shelves"]):
-        o.append("<line class='rule' x1='36' x2='%d' y1='%d' y2='%d'/>" % (W - 36, y, y))
-        o.append(t(lx, y + 28, q, FS_HEAD, "ink", weight=700, box=lw))
+        rule(o, y)
+        q_lines = wrap(q, FS_HEAD, lw, True)
+        for j, ln in enumerate(q_lines):
+            o.append(t(M, y + 28 + 22 * j, ln, FS_HEAD, "ink", weight=700, box=lw))
         what_lines = wrap(what, FS_NOTE, lw)
+        ty = y + 28 + 22 * len(q_lines)
         for j, ln in enumerate(what_lines):
-            o.append(t(lx, y + 50 + 19 * j, ln, FS_NOTE, "mut", box=lw))
-        for x0, width, val, vmax, col in ((px, pw - 50, pages[i], pmax, C_BLUE), (fx, fw - 50, found[i], fmax, C_TEAL)):
-            bw = width * val / vmax
-            o.append("<rect class='track' x='%d' y='%d' width='%d' height='18' rx='4'/>" % (x0, y + 16, width))
-            if val:
-                o.append("<rect x='%d' y='%d' width='%.1f' height='18' rx='4' fill='%s'/>" % (x0, y + 16, bw, col))
-            o.append(t(x0 + width + 8, y + 31, str(val), FS_BODY, "ink", weight=700, box=42))
-        if found[i] == 0 and i == 1:
-            for j, ln in enumerate(wrap(c["kept_out"], FS_NOTE, W - 36 - fx)):
-                o.append(t(fx, y + 56 + 19 * j, ln, FS_NOTE, "mut", box=W - 36 - fx))
-        rows_desc.append("%s %d / %d" % (q, pages[i], found[i]))
-        y += 50 + 19 * len(what_lines) + 6
-    o.append("<line class='rule' x1='36' x2='%d' y1='%d' y2='%d'/>" % (W - 36, y, y))
+            o.append(t(M, ty + 19 * j, ln, FS_NOTE, "mut", box=lw))
+        kept = wrap(c["kept_out"], FS_NOTE, (W - M - fx) if not phone else lw) if (found[i] == 0 and i == 1) else []
+        if not phone:
+            bar(px, y + 16, pages[i], pmax, C_BLUE)
+            bar(fx, y + 16, found[i], fmax, C_TEAL)
+            for j, ln in enumerate(kept):
+                o.append(t(fx, y + 56 + 19 * j, ln, FS_NOTE, "mut", box=W - M - fx))
+            y = max(ty + 19 * len(what_lines), y + 56 + 19 * len(kept)) + 8
+        else:
+            by = ty + 19 * len(what_lines) + 4
+            bar(M + 150, by, pages[i], pmax, C_BLUE, c["col_pages"])
+            bar(M + 150, by + 26, found[i], fmax, C_TEAL, c["col_findings"])
+            y = by + 52
+            for j, ln in enumerate(kept):
+                o.append(t(M, y + 12 + 19 * j, ln, FS_NOTE, "mut", box=lw))
+            y += 19 * len(kept) + 8
+        rows_desc.append(c["shelf_desc"].format(q=q, p=pages[i], f=found[i]))
+    rule(o, y)
     y = footer(o, y + 26, c["shelves_note"])
-    desc = c["shelves_title"] + ". " + "; ".join(rows_desc) + "."
+    desc = c["shelves_title"] + ". " + "; ".join(rows_desc) + ". " + c["kept_out_desc"]
     return svg(y + 14, c["shelves_title"], desc, o)
 
 
@@ -341,6 +372,7 @@ def fig_kinds(lang, n):
     for cl in claims:
         groups.setdefault(kind_of(cl, lang), []).append((cl.get("verification") or {}).get("semantic") == "pass")
     order = sorted(groups, key=lambda k: (-len(groups[k]), k))
+    phone = W < 600
     o = []
     y = header(o, c["kinds_title"], c["kinds_sub"])
     desc = []
@@ -349,22 +381,44 @@ def fig_kinds(lang, n):
             raise SystemExit("claim kind %r has no label; add it to TX" % k)
         flags = sorted(groups[k], reverse=True)
         p, op = sum(flags), len(flags) - sum(flags)
-        o.append("<line class='rule' x1='36' x2='%d' y1='%d' y2='%d'/>" % (W - 36, y, y))
-        o.append(t(36, y + 28, c["kinds"][k], FS_HEAD, "ink", weight=700, box=490))
-        for j, ok in enumerate(flags):
-            cx = 546 + j * 26
-            if ok:
-                o.append("<circle cx='%d' cy='%d' r='10' fill='%s'/>" % (cx, y + 22, C_TEAL))
-            else:
-                o.append("<circle cx='%d' cy='%d' r='9' fill='none' stroke='%s' stroke-width='3'/>" % (cx, y + 22, C_GREY))
-        o.append(t(W - 36, y + 28, c["passed"].format(p=p, o=op), FS_BODY, "mut", "end", 600, box=170))
-        desc.append("%s: %s" % (c["kinds"][k], c["passed"].format(p=p, o=op)))
-        y += 42
-        if 546 + len(flags) * 26 > W - 36 - 180:
+        count = c["passed"].format(p=p, o=op)
+        rule(o, y)
+        if not phone:
+            o.append(t(M, y + 28, c["kinds"][k], FS_HEAD, "ink", weight=700, box=490))
+            dx, dy, cy = 546, 0, y + 22
+            o.append(t(W - M, y + 28, count, FS_BODY, "mut", "end", 600, box=170))
+            step = 42
+        else:
+            lines = wrap(c["kinds"][k], FS_HEAD, W - 2 * M, True)
+            for j, ln in enumerate(lines):
+                o.append(t(M, y + 26 + 22 * j, ln, FS_HEAD, "ink", weight=700, box=W - 2 * M))
+            cy = y + 26 + 22 * len(lines) + 4
+            dx = M + 10
+            o.append(t(W - M, cy + 6, count, FS_BODY, "mut", "end", 600, box=170))
+            step = cy - y + 22
+        if dx + len(flags) * 26 > W - M - 180:
             raise SystemExit("too many claims of kind %s for one row" % k)
-    o.append("<line class='rule' x1='36' x2='%d' y1='%d' y2='%d'/>" % (W - 36, y, y))
+        for j, ok in enumerate(flags):
+            cx = dx + j * 26
+            if ok:
+                o.append("<circle cx='%d' cy='%d' r='10' fill='%s'/>" % (cx, cy, C_TEAL))
+            else:
+                o.append("<circle cx='%d' cy='%d' r='9' fill='none' stroke='%s' stroke-width='3'/>" % (cx, cy, C_GREY))
+        desc.append("%s: %s" % (c["kinds"][k], count))
+        y += step
+    rule(o, y)
     y = footer(o, y + 26, c["kinds_note"].format(as_of=n["corner_as_of"]))
     return svg(y + 14, c["kinds_title"], c["kinds_title"] + ". " + "; ".join(desc) + ".", o)
+
+
+def render(fn, lang, n, phone=False):
+    """Draw one figure at desktop width (960) or as its phone twin (480 wide, the repository's phone rule)."""
+    global W, M
+    W, M = (480, 20) if phone else (960, 36)
+    try:
+        return fn(lang, n)
+    finally:
+        W, M = 960, 36
 
 
 FIGURES = {"evidence-ledger": fig_ledger, "shelves": fig_shelves, "claim-kinds": fig_kinds}
@@ -392,7 +446,7 @@ def badge(label, message, color, link=None, alt=None):
 def blocks(n, lang, readme_dir=""):
     ru = lang == "ru"
     sfx = ".ru.md" if ru else ".md"
-    ev = (("Выводы: %d · прошли проверку %d · open %d" if ru else "Findings: %d · passed %d · open %d")
+    ev = (("%d выводов · прошли %d · open %d" if ru else "%d findings · %d passed · %d open")
           % (n["corner_findings"], n["corner_passed"], n["corner_open"]))
     return {"badges": " ".join([
         badge("Публикации" if ru else "Publications",
@@ -429,7 +483,8 @@ def outputs():
     out = {}
     for name, fn in FIGURES.items():
         for lang in ("en", "ru"):
-            out["%s/%s.%s.svg" % (OUT, name, lang)] = fn(lang, n)
+            out["%s/%s.%s.svg" % (OUT, name, lang)] = render(fn, lang, n)
+            out["%s/%s-mobile.%s.svg" % (OUT, name, lang)] = render(fn, lang, n, phone=True)
     for rel in SLOTTED:
         with open(os.path.join(ROOT, rel), encoding="utf-8") as fh:
             out[rel] = fill(fh.read(), n, "ru" if rel.endswith(".ru.md") else "en")

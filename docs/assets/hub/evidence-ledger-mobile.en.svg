@@ -1,0 +1,71 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 808' width='480' height='808' role='img' aria-labelledby='t d'>
+<title id='t'>Three ways the statements here have been graded</title>
+<desc id='d'>Three ways the statements here have been graded. 1. How the pages grade their own statements: 102 graded statements: VERIFIED 8, STATED 41, NOT VERIFIED 43, other grade 10. 2. The repository's market work set its figures against outside registers: 39 checks: consistent 3, unconfirmed 16, contradicted 13, not comparable 4, not checked 3. 3. An independent verifier read each record of the corner: 235 findings: proven 120, stated 100, open 15.</desc>
+<style>
+  .bg{fill:#f7f9fd} .frame{fill:none;stroke:#cfd8ec} .ink{fill:#121a33} .mut{fill:#46557d}
+  .rule{stroke:#cfd8ec} .track{fill:#e7ecf7}
+  @media (prefers-color-scheme: dark){
+    .bg{fill:#0d1530} .frame{stroke:#2a3b78} .ink{fill:#e6ecff} .mut{fill:#a9b6e0}
+    .rule{stroke:#2a3b78} .track{fill:#16224a}
+  }
+  text{font-family:'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
+</style>
+<rect class='bg' x='0' y='0' width='480' height='808' rx='14'/>
+<rect class='frame' x='0.5' y='0.5' width='479' height='807' rx='14'/>
+<text x='20' y='44' font-size='24' font-weight='700' text-anchor='start' class='ink'>Three ways the statements here</text>
+<text x='20' y='74' font-size='24' font-weight='700' text-anchor='start' class='ink'>have been graded</text>
+<text x='20' y='104' font-size='16' font-weight='400' text-anchor='start' class='mut'>Counted from knowledge/ (as of 2026-12-11). Each</text>
+<text x='20' y='126' font-size='16' font-weight='400' text-anchor='start' class='mut'>bar is one row's total; widths are shares of it.</text>
+<text x='20' y='166' font-size='18' font-weight='700' text-anchor='start' class='ink'>1. How the pages grade their own</text>
+<text x='20' y='190' font-size='18' font-weight='700' text-anchor='start' class='ink'>statements: 102 graded statements</text>
+<rect class='track' x='20' y='204' width='440' height='30' rx='6'/>
+<rect x='20.00' y='204' width='34.51' height='30' fill='#2e9d6b'/>
+<rect x='54.51' y='204' width='176.86' height='30' fill='#d39a1c'/>
+<rect x='231.37' y='204' width='185.49' height='30' fill='#cf5a57'/>
+<rect x='416.86' y='204' width='43.14' height='30' fill='#8b95b0'/>
+<rect x='20.0' y='248' width='14' height='14' rx='3' fill='#2e9d6b'/>
+<text x='42.0' y='260' font-size='16' font-weight='600' text-anchor='start' class='ink'>VERIFIED 8</text>
+<rect x='177.9' y='248' width='14' height='14' rx='3' fill='#d39a1c'/>
+<text x='199.9' y='260' font-size='16' font-weight='600' text-anchor='start' class='ink'>STATED 41</text>
+<rect x='20.0' y='276' width='14' height='14' rx='3' fill='#cf5a57'/>
+<text x='42.0' y='288' font-size='16' font-weight='600' text-anchor='start' class='ink'>NOT VERIFIED 43</text>
+<rect x='229.6' y='276' width='14' height='14' rx='3' fill='#8b95b0'/>
+<text x='251.6' y='288' font-size='16' font-weight='600' text-anchor='start' class='ink'>other grade 10</text>
+<text x='20' y='330' font-size='18' font-weight='700' text-anchor='start' class='ink'>2. The repository's market work set its</text>
+<text x='20' y='354' font-size='18' font-weight='700' text-anchor='start' class='ink'>figures against outside registers: 39 checks</text>
+<rect class='track' x='20' y='368' width='440' height='30' rx='6'/>
+<rect x='20.00' y='368' width='33.85' height='30' fill='#2e9d6b'/>
+<rect x='53.85' y='368' width='180.51' height='30' fill='#d39a1c'/>
+<rect x='234.36' y='368' width='146.67' height='30' fill='#cf5a57'/>
+<rect x='381.03' y='368' width='45.13' height='30' fill='#6c7896'/>
+<rect x='426.15' y='368' width='33.85' height='30' fill='#8b95b0'/>
+<rect x='20.0' y='412' width='14' height='14' rx='3' fill='#2e9d6b'/>
+<text x='42.0' y='424' font-size='16' font-weight='600' text-anchor='start' class='ink'>consistent 3</text>
+<rect x='176.2' y='412' width='14' height='14' rx='3' fill='#d39a1c'/>
+<text x='198.2' y='424' font-size='16' font-weight='600' text-anchor='start' class='ink'>unconfirmed 16</text>
+<rect x='20.0' y='440' width='14' height='14' rx='3' fill='#cf5a57'/>
+<text x='42.0' y='452' font-size='16' font-weight='600' text-anchor='start' class='ink'>contradicted 13</text>
+<rect x='207.0' y='440' width='14' height='14' rx='3' fill='#6c7896'/>
+<text x='229.0' y='452' font-size='16' font-weight='600' text-anchor='start' class='ink'>not comparable 4</text>
+<rect x='20.0' y='468' width='14' height='14' rx='3' fill='#8b95b0'/>
+<text x='42.0' y='480' font-size='16' font-weight='600' text-anchor='start' class='ink'>not checked 3</text>
+<text x='20' y='522' font-size='18' font-weight='700' text-anchor='start' class='ink'>3. An independent verifier read each record</text>
+<text x='20' y='546' font-size='18' font-weight='700' text-anchor='start' class='ink'>of the corner: 235 findings</text>
+<rect class='track' x='20' y='560' width='440' height='30' rx='6'/>
+<rect x='20.00' y='560' width='224.68' height='30' fill='#2a9d8f'/>
+<rect x='244.68' y='560' width='187.23' height='30' fill='#4f7fe0'/>
+<rect x='431.91' y='560' width='28.09' height='30' fill='#8b95b0'/>
+<rect x='20.0' y='604' width='14' height='14' rx='3' fill='#2a9d8f'/>
+<text x='42.0' y='616' font-size='16' font-weight='600' text-anchor='start' class='ink'>proven 120</text>
+<rect x='165.6' y='604' width='14' height='14' rx='3' fill='#4f7fe0'/>
+<text x='187.6' y='616' font-size='16' font-weight='600' text-anchor='start' class='ink'>stated 100</text>
+<rect x='311.2' y='604' width='14' height='14' rx='3' fill='#8b95b0'/>
+<text x='333.2' y='616' font-size='16' font-weight='600' text-anchor='start' class='ink'>open 15</text>
+<line class='rule' x1='20' x2='460' y1='650' y2='650'/>
+<text x='20' y='674' font-size='15' font-weight='400' text-anchor='start' class='mut'>Row 3 says whether a record is right, not whether a</text>
+<text x='20' y='694' font-size='15' font-weight='400' text-anchor='start' class='mut'>claim is true: proven = the page really says it; stated = the</text>
+<text x='20' y='714' font-size='15' font-weight='400' text-anchor='start' class='mut'>record rests on a retelling; open = the verifier rejected</text>
+<text x='20' y='734' font-size='15' font-weight='400' text-anchor='start' class='mut'>the record. No finding is above evidence level E1. Money</text>
+<text x='20' y='754' font-size='15' font-weight='400' text-anchor='start' class='mut'>statements are kept out of the corner. Built by</text>
+<text x='20' y='774' font-size='15' font-weight='400' text-anchor='start' class='mut'>tools/build_hub_presentation.py.</text>
+</svg>
