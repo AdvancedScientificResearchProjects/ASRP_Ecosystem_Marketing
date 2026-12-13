@@ -1,80 +1,71 @@
-<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 990' width='480' height='990' role='img' aria-labelledby='t d'>
-<title id='t'>What is on the shelves, and how much of it the corner has read</title>
-<desc id='d'>What is on the shelves, and how much of it the corner has read. What is ASRP? 7 pages, 55 findings; How could it earn money? 7 pages, 0 findings; Which markets, and how big? 44 pages, 66 findings; What research and IP back it? 3 pages, 92 findings; Who hears about it? 3 pages, 22 findings. The money shelf has no findings because money statements are kept out of the corner.</desc>
-<style>
-  .bg{fill:#f7f9fd} .frame{fill:none;stroke:#cfd8ec} .ink{fill:#121a33} .mut{fill:#46557d}
-  .rule{stroke:#cfd8ec} .track{fill:#e7ecf7}
-  @media (prefers-color-scheme: dark){
-    .bg{fill:#0d1530} .frame{stroke:#2a3b78} .ink{fill:#e6ecff} .mut{fill:#a9b6e0}
-    .rule{stroke:#2a3b78} .track{fill:#16224a}
-  }
-  text{font-family:'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif}
-</style>
-<rect class='bg' x='0' y='0' width='480' height='990' rx='14'/>
-<rect class='frame' x='0.5' y='0.5' width='479' height='989' rx='14'/>
-<text x='20' y='44' font-size='24' font-weight='700' text-anchor='start' class='ink'>What is on the shelves, and how</text>
-<text x='20' y='74' font-size='24' font-weight='700' text-anchor='start' class='ink'>much of it the corner has read</text>
-<text x='20' y='104' font-size='16' font-weight='400' text-anchor='start' class='mut'>Pages are English Markdown files of each shelf</text>
-<text x='20' y='126' font-size='16' font-weight='400' text-anchor='start' class='mut'>(Russian twins not counted); findings are records of</text>
-<text x='20' y='148' font-size='16' font-weight='400' text-anchor='start' class='mut'>the corner (knowledge/) taken from those pages.</text>
-<line class='rule' x1='20' x2='460' y1='188' y2='188'/>
-<text x='20' y='216' font-size='18' font-weight='700' text-anchor='start' class='ink'>What is ASRP?</text>
-<text x='20' y='238' font-size='15' font-weight='400' text-anchor='start' class='mut'>front page, ecosystem, team, legal entities, roadmap,</text>
-<text x='20' y='257' font-size='15' font-weight='400' text-anchor='start' class='mut'>graph</text>
-<text x='20' y='294' font-size='15' font-weight='600' text-anchor='start' class='mut'>pages</text>
-<rect class='track' x='170' y='280' width='240' height='18' rx='4'/>
-<rect x='170' y='280' width='38.2' height='18' rx='4' fill='#4f7fe0'/>
-<text x='418' y='295' font-size='16' font-weight='700' text-anchor='start' class='ink'>7</text>
-<text x='20' y='320' font-size='15' font-weight='600' text-anchor='start' class='mut'>corner findings</text>
-<rect class='track' x='170' y='306' width='240' height='18' rx='4'/>
-<rect x='170' y='306' width='143.5' height='18' rx='4' fill='#2a9d8f'/>
-<text x='418' y='321' font-size='16' font-weight='700' text-anchor='start' class='ink'>55</text>
-<line class='rule' x1='20' x2='460' y1='340' y2='340'/>
-<text x='20' y='368' font-size='18' font-weight='700' text-anchor='start' class='ink'>How could it earn money?</text>
-<text x='20' y='390' font-size='15' font-weight='400' text-anchor='start' class='mut'>paths to money, valuation, funding, partnerships, money</text>
-<text x='20' y='409' font-size='15' font-weight='400' text-anchor='start' class='mut'>engine</text>
-<text x='20' y='446' font-size='15' font-weight='600' text-anchor='start' class='mut'>pages</text>
-<rect class='track' x='170' y='432' width='240' height='18' rx='4'/>
-<rect x='170' y='432' width='38.2' height='18' rx='4' fill='#4f7fe0'/>
-<text x='418' y='447' font-size='16' font-weight='700' text-anchor='start' class='ink'>7</text>
-<text x='20' y='472' font-size='15' font-weight='600' text-anchor='start' class='mut'>corner findings</text>
-<rect class='track' x='170' y='458' width='240' height='18' rx='4'/>
-<text x='418' y='473' font-size='16' font-weight='700' text-anchor='start' class='ink'>0</text>
-<text x='20' y='496' font-size='15' font-weight='400' text-anchor='start' class='mut'>money statements are kept out of the corner</text>
-<line class='rule' x1='20' x2='460' y1='511' y2='511'/>
-<text x='20' y='539' font-size='18' font-weight='700' text-anchor='start' class='ink'>Which markets, and how big?</text>
-<text x='20' y='561' font-size='15' font-weight='400' text-anchor='start' class='mut'>market analysis, target markets, market pages, registers</text>
-<text x='20' y='598' font-size='15' font-weight='600' text-anchor='start' class='mut'>pages</text>
-<rect class='track' x='170' y='584' width='240' height='18' rx='4'/>
-<rect x='170' y='584' width='240.0' height='18' rx='4' fill='#4f7fe0'/>
-<text x='418' y='599' font-size='16' font-weight='700' text-anchor='start' class='ink'>44</text>
-<text x='20' y='624' font-size='15' font-weight='600' text-anchor='start' class='mut'>corner findings</text>
-<rect class='track' x='170' y='610' width='240' height='18' rx='4'/>
-<rect x='170' y='610' width='172.2' height='18' rx='4' fill='#2a9d8f'/>
-<text x='418' y='625' font-size='16' font-weight='700' text-anchor='start' class='ink'>66</text>
-<line class='rule' x1='20' x2='460' y1='644' y2='644'/>
-<text x='20' y='672' font-size='18' font-weight='700' text-anchor='start' class='ink'>What research and IP back it?</text>
-<text x='20' y='694' font-size='15' font-weight='400' text-anchor='start' class='mut'>research and IP, track record, whitepapers</text>
-<text x='20' y='731' font-size='15' font-weight='600' text-anchor='start' class='mut'>pages</text>
-<rect class='track' x='170' y='717' width='240' height='18' rx='4'/>
-<rect x='170' y='717' width='16.4' height='18' rx='4' fill='#4f7fe0'/>
-<text x='418' y='732' font-size='16' font-weight='700' text-anchor='start' class='ink'>3</text>
-<text x='20' y='757' font-size='15' font-weight='600' text-anchor='start' class='mut'>corner findings</text>
-<rect class='track' x='170' y='743' width='240' height='18' rx='4'/>
-<rect x='170' y='743' width='240.0' height='18' rx='4' fill='#2a9d8f'/>
-<text x='418' y='758' font-size='16' font-weight='700' text-anchor='start' class='ink'>92</text>
-<line class='rule' x1='20' x2='460' y1='777' y2='777'/>
-<text x='20' y='805' font-size='18' font-weight='700' text-anchor='start' class='ink'>Who hears about it?</text>
-<text x='20' y='827' font-size='15' font-weight='400' text-anchor='start' class='mut'>media and channels, outreach</text>
-<text x='20' y='864' font-size='15' font-weight='600' text-anchor='start' class='mut'>pages</text>
-<rect class='track' x='170' y='850' width='240' height='18' rx='4'/>
-<rect x='170' y='850' width='16.4' height='18' rx='4' fill='#4f7fe0'/>
-<text x='418' y='865' font-size='16' font-weight='700' text-anchor='start' class='ink'>3</text>
-<text x='20' y='890' font-size='15' font-weight='600' text-anchor='start' class='mut'>corner findings</text>
-<rect class='track' x='170' y='876' width='240' height='18' rx='4'/>
-<rect x='170' y='876' width='57.4' height='18' rx='4' fill='#2a9d8f'/>
-<text x='418' y='891' font-size='16' font-weight='700' text-anchor='start' class='ink'>22</text>
-<line class='rule' x1='20' x2='460' y1='910' y2='910'/>
-<text x='20' y='936' font-size='15' font-weight='400' text-anchor='start' class='mut'>Built by tools/build_hub_presentation.py from the file</text>
-<text x='20' y='956' font-size='15' font-weight='400' text-anchor='start' class='mut'>tree and knowledge/documents/*.yaml.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1005" width="480" height="1005" role="img" aria-labelledby="t d">
+<title id="t">What is on the shelves, and how much of it the corner has read</title>
+<desc id="d">What is on the shelves, and how much of it the corner has read. What is ASRP? 7 pages, 55 findings; How could it earn money? 7 pages, 0 findings; Which markets, and how big? 44 pages, 66 findings; What research and IP back it? 3 pages, 92 findings; Who hears about it? 3 pages, 22 findings. Money statements are kept out of the corner.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1005' rx='18' fill='url(#bg)'/>
+<rect x='6' y='6' width='468' height='993' rx='14' fill='#0d1530' fill-opacity='0.35'/>
+<text x='24' y='40' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.5'>ASRP · KNOWLEDGE</text>
+<text x='24' y='74' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='24' fill='#e6ecff' text-anchor='start' font-weight='700'>What is on the shelves, and how</text>
+<text x='24' y='104' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='24' fill='#e6ecff' text-anchor='start' font-weight='700'>much of it the corner has read</text>
+<text x='24' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>English pages per shelf (Russian twins not counted);</text>
+<text x='24' y='157' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>findings of knowledge/ from those pages</text>
+<rect x='16' y='184' width='448' height='146' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='216' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>What is ASRP?</text>
+<text x='32' y='238' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>front page, ecosystem, team, legal entities, roadmap,</text>
+<text x='32' y='258' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>graph</text>
+<text x='32' y='288' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='700'>pages</text>
+<rect x='182' y='275' width='222' height='16' rx='4' fill='#2a3b78'/>
+<rect x='182' y='275' width='35.3' height='16' rx='4' fill='#6f9bff'/>
+<text x='412' y='289' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>7</text>
+<text x='32' y='314' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>corner findings</text>
+<rect x='182' y='301' width='222' height='16' rx='4' fill='#2a3b78'/>
+<rect x='182' y='301' width='132.7' height='16' rx='4' fill='#4ecdc4'/>
+<text x='412' y='315' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>55</text>
+<rect x='16' y='344' width='448' height='170' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='376' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>How could it earn money?</text>
+<text x='32' y='398' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>paths to money, valuation, funding, partnerships,</text>
+<text x='32' y='418' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>money engine</text>
+<text x='32' y='448' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='700'>pages</text>
+<rect x='182' y='435' width='222' height='16' rx='4' fill='#2a3b78'/>
+<rect x='182' y='435' width='35.3' height='16' rx='4' fill='#6f9bff'/>
+<text x='412' y='449' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>7</text>
+<text x='32' y='474' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>corner findings</text>
+<rect x='182' y='461' width='222' height='16' rx='4' fill='#2a3b78'/>
+<text x='412' y='475' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>0</text>
+<text x='32' y='494' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='600'>money statements are kept out of the corner</text>
+<rect x='16' y='528' width='448' height='146' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='560' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Which markets, and how big?</text>
+<text x='32' y='582' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>market analysis, target markets, market pages,</text>
+<text x='32' y='602' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>registers</text>
+<text x='32' y='632' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='700'>pages</text>
+<rect x='182' y='619' width='222' height='16' rx='4' fill='#2a3b78'/>
+<rect x='182' y='619' width='222.0' height='16' rx='4' fill='#6f9bff'/>
+<text x='412' y='633' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>44</text>
+<text x='32' y='658' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>corner findings</text>
+<rect x='182' y='645' width='222' height='16' rx='4' fill='#2a3b78'/>
+<rect x='182' y='645' width='159.3' height='16' rx='4' fill='#4ecdc4'/>
+<text x='412' y='659' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>66</text>
+<rect x='16' y='688' width='448' height='126' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='720' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>What research and IP back it?</text>
+<text x='32' y='742' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>research and IP, track record, whitepapers</text>
+<text x='32' y='772' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='700'>pages</text>
+<rect x='182' y='759' width='222' height='16' rx='4' fill='#2a3b78'/>
+<rect x='182' y='759' width='15.1' height='16' rx='4' fill='#6f9bff'/>
+<text x='412' y='773' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>3</text>
+<text x='32' y='798' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>corner findings</text>
+<rect x='182' y='785' width='222' height='16' rx='4' fill='#2a3b78'/>
+<rect x='182' y='785' width='222.0' height='16' rx='4' fill='#4ecdc4'/>
+<text x='412' y='799' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>92</text>
+<rect x='16' y='828' width='448' height='126' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='860' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Who hears about it?</text>
+<text x='32' y='882' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>media and channels, outreach</text>
+<text x='32' y='912' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='700'>pages</text>
+<rect x='182' y='899' width='222' height='16' rx='4' fill='#2a3b78'/>
+<rect x='182' y='899' width='15.1' height='16' rx='4' fill='#6f9bff'/>
+<text x='412' y='913' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>3</text>
+<text x='32' y='938' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>corner findings</text>
+<rect x='182' y='925' width='222' height='16' rx='4' fill='#2a3b78'/>
+<rect x='182' y='925' width='53.1' height='16' rx='4' fill='#4ecdc4'/>
+<text x='412' y='939' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>22</text>
+<text x='24' y='976' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Built by tools/build_evidence_page.py from knowledge/.</text>
 </svg>

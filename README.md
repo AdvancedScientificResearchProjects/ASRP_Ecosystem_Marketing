@@ -189,6 +189,7 @@ Quick navigation inside this page: [Scope and reading](docs/VALUATION.md#scope-s
 | <picture><img src="docs/assets/icons/legal.svg" width="44" alt=""></picture> | **[Legal entities](docs/LEGAL_ENTITIES.md)**<br>Florida LLC and Kazakhstan LLP registry data, ownership and UBO note |
 | <picture><img src="docs/assets/icons/terms.svg" width="44" alt=""></picture> | **[Partnerships and terms](docs/PARTNERSHIPS_AND_TERMS.md)**<br>what we offer and seek per partner type, contacts, important notes, license |
 | <picture><img src="docs/assets/icons/graph.svg" width="44" alt=""></picture> | **[Interactive graph](graph/README.md)**<br>browser map of entities and connections, money-flow notes, source data |
+| <picture><img src="docs/assets/icons/report.svg" width="44" alt=""></picture> | **[How much of this holds up](docs/HOW_MUCH_HOLDS_UP.md)**<br>how the pages grade their own statements, what outside checks and an independent verifier found (generated from the knowledge corner) |
 
 Full list: [documentation index](docs/README.md).
 
