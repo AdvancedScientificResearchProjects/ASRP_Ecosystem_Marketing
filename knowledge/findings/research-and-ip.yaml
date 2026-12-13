@@ -319,7 +319,8 @@ findings:
     notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-gmsgfs-whitepaper: partly (reading src-32, verifier pass).
       Journal and January 2025 supported; an October 2024 preprint is supported by Crossref. The extended preprint was not
       checked (ResearchGate 403). License differs: the journal paper says ''distributed under the terms of the Creative Commons
-      Attribution License'' with no NC-ND clause. CC BY-NC-ND 4.0 may apply to the ResearchGate copies; that was not checked.'
+      Attribution License'' with no NC-ND clause. CC BY-NC-ND 4.0 may apply to the ResearchGate copies; that was not checked.
+      Check record: f-chk-paper-gmsgfs-whitepaper-1.'
   external: 'no'
   as_of: 2026-Q2
   checked: '2026-12-11'
@@ -780,7 +781,7 @@ findings:
       src-32, verifier pass). The number and ''application, not patent'' are supported (''Active Patent Application''). The
       stage is inconsistent inside the source itself: the overview row matches ASRP, the detailed row says a response to a
       formal-examination query was submitted 2026-04-04. The page ASRP cites also hides that a first application (2024-11-27)
-      was withdrawn on 2025-04-01. Status is applicant-reported, not from the Kazpatent register.'
+      was withdrawn on 2025-04-01. Status is applicant-reported, not from the Kazpatent register. Check record: f-chk-kz-2025-1096-1-gfs-application-research-and-1.'
   external: 'no'
   as_of: 2026-Q2
   checked: '2026-12-11'
@@ -1838,3 +1839,110 @@ findings:
   as_of: 2026-Q2
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: f-chk-kz-2025-1096-1-gfs-application-research-and-1
+  claim_en: 'Source check of rip-app-gfs: what the corner attributes to ''kz-2025-1096-1-gfs-application-research-and'' is
+    only partly supported as read (2026-12-11).'
+  claim_ru: 'Проверка источника для rip-app-gfs: то, что уголок приписывает «kz-2025-1096-1-gfs-application-research-and»,
+    лишь частично подтверждается источником (прочитано 2026-12-11).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Kazpatent application KZ 2025/1096.1 (GFS - Global Forecasting System). One attribution, checked against
+    the source as reached (see the source''s appraisal); the verifier re-fetched it. partly. Number and ''application, not
+    patent'' hold, but the applicants'' README is inconsistent on the stage (overview: formal examination complete; detail
+    row: formal-exam response submitted 2026-04-04), and a first application (2024-11-27) was withdrawn on 2025-04-01. Status
+    is applicant-reported, not from the Kazpatent register.'
+  scope_ru: 'Источник: Kazpatent application KZ 2025/1096.1 (GFS - Global Forecasting System). Одна атрибуция, сверенная с
+    источником в том виде, как он был открыт (см. оценку источника); проверяющий открыл его заново. частично. Номер и «заявка,
+    не патент» верны, но README заявителей расходится в стадии (обзор: формальная экспертиза завершена; строка деталей: ответ
+    на запрос формальной экспертизы подан 2026-04-04), а первая заявка (2024-11-27) отозвана 2025-04-01. Статус сообщают заявители,
+    не реестр Казпатента.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kz-2025-1096-1-gfs-application-research-and
+    locator: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent (applicants' repository README,
+      'Current Application' table, status row) [run-ecosystem-map-1101]
+    quote: Formal Exam Response Submitted 04.04.2026
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:verifier:deep-verify-src-31-32
+    verified_at: '2026-12-11'
+    notes: 'Reading src-32, kz-2025-1096-1-gfs-application-research-and #1, verdict partly. Difference: The number and ''application,
+      not patent'' are supported (''Active Patent Application''). The stage is inconsistent inside the source itself: the
+      overview row matches ASRP, the detailed row says a response to a formal-examination query was submitted 2026-04-04.
+      The page ASRP cites also hides that a first application (2024-11-27) was withdrawn on 2025-04-01. Status is applicant-reported,
+      not from the Kazpatent register. Verifier: pass. README of applicants'' repo: overview row says ''Formal Examination
+      Complete -> Substantive Examination'', detail row says ''Formal Exam Response Submitted 04.04.2026''; withdrawn first
+      application (2025-04-01) also in README. Verbatim and the split is real.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-ecosystem-map-1101
+  check:
+    external_value: '"Formal Exam Response Submitted 04.04.2026" - https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent
+      (applicants'' repository README, ''Current Application'' table, status row)'
+    result: unconfirmed
+- id: f-chk-paper-gmsgfs-whitepaper-1
+  claim_en: 'Source check of rip-gmsgfs-paper-facts, wp-gmsgfs-preprint-dates: what the corner attributes to ''paper-gmsgfs-whitepaper''
+    is only partly supported as read (2026-12-11).'
+  claim_ru: 'Проверка источника для rip-gmsgfs-paper-facts, wp-gmsgfs-preprint-dates: то, что уголок приписывает «paper-gmsgfs-whitepaper»,
+    лишь частично подтверждается источником (прочитано 2026-12-11).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Technological transformations, formation of GMS and GFS - right-brain technologies ... Banchenko-Market
+    (preprint, extended preprint, article). One attribution, checked against the source as reached (see the source''s appraisal);
+    the verifier re-fetched it. partly. Journal and January 2025 hold, and Crossref lists an OSF preprint of 2024-10-07; the
+    extended preprint was not checked; the licence differs: the journal paper states the Creative Commons Attribution License
+    with no NC-ND clause.'
+  scope_ru: 'Источник: Technological transformations, formation of GMS and GFS - right-brain technologies ... Banchenko-Market
+    (preprint, extended preprint, article). Одна атрибуция, сверенная с источником в том виде, как он был открыт (см. оценку
+    источника); проверяющий открыл его заново. частично. Журнал и январь 2025 верны, Crossref показывает препринт OSF от 2024-10-07;
+    расширенный препринт не проверен; лицензия расходится: журнальная статья указывает Creative Commons Attribution License
+    без условий NC-ND.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-gmsgfs-whitepaper
+    locator: https://doi.org/10.33140/JIBF.03.01.03 (journal PDF, first page) [run-ecosystem-map-1101]
+    quote: 'Submitted: 2024, Dec 11; Accepted: 2025, Jan 13; Published: 2025, Jan 23'
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:verifier:deep-verify-src-31-32
+    verified_at: '2026-12-11'
+    notes: 'Reading src-32, paper-gmsgfs-whitepaper #1, verdict partly. Difference: Journal and January 2025 supported; an
+      October 2024 preprint is supported by Crossref. The extended preprint was not checked (ResearchGate 403). License differs:
+      the journal paper says ''distributed under the terms of the Creative Commons Attribution License'' with no NC-ND clause.
+      CC BY-NC-ND 4.0 may apply to the ResearchGate copies; that was not checked. Verifier: pass. Header line verbatim (''Submitted:
+      2024, Dec 11; Accepted: 2025, Jan 13; Published: 2025, Jan 23''); Crossref issued 2025-01-23; OSF preprint 10.31219/osf.io/yq5wt
+      is posted-content issued 2024-10-07; PDF footer says ''Creative Commons Attribution License'' with no NC-ND. Partly
+      follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-ecosystem-map-1101
+  check:
+    external_value: '"Submitted: 2024, Dec 11; Accepted: 2025, Jan 13; Published: 2025, Jan 23" - https://doi.org/10.33140/JIBF.03.01.03
+      (journal PDF, first page)'
+    result: unconfirmed

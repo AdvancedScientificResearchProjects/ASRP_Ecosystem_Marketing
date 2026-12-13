@@ -281,7 +281,8 @@ findings:
       corner''s own scope line says. [run-ecosystem-map-1101] source check 2026-12-11, ext-nft-volume-trackers-market-repo:
       partly (reading src-32, verifier pass). On the CryptoSlam sales measure 2024 is $8.9 billion, not $10 billion (about
       12% lower). The match to $10 billion needs the DappRadar 2024 volume of $13.7 billion cited in the register, which was
-      not opened. ''Matches 2024'' is loose, and the repository line does not say which measure its $10B uses.'
+      not opened. ''Matches 2024'' is loose, and the repository line does not say which measure its $10B uses. Check record:
+      f-chk-ext-nft-volume-trackers-market-repo-4.'
   external: 'no'
   as_of: '2026-12-08'
   checked: '2026-12-11'
@@ -812,3 +813,54 @@ findings:
     external_value: 'none: no sourced row compares it'
     result: not_checked
     ratio: null
+- id: f-chk-ext-nft-volume-trackers-market-repo-4
+  claim_en: 'Source check of mrc-c04-contradicted: what the corner attributes to ''ext-nft-volume-trackers-market-repo'' is
+    only partly supported as read (2026-12-11).'
+  claim_ru: 'Проверка источника для mrc-c04-contradicted: то, что уголок приписывает «ext-nft-volume-trackers-market-repo»,
+    лишь частично подтверждается источником (прочитано 2026-12-11).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: CryptoSlam and DappRadar NFT volume series (rows R9-001...R9-010). One attribution, checked against the
+    source as reached (see the source''s appraisal); the verifier re-fetched it. partly on ''matches 2024''. CryptoSlam 2024
+    is $8.9B, about 12% below $10B; only DappRadar''s $13.7B brackets it, and the repository line does not say which measure
+    its $10B uses.'
+  scope_ru: 'Источник: CryptoSlam and DappRadar NFT volume series (rows R9-001...R9-010). Одна атрибуция, сверенная с источником
+    в том виде, как он был открыт (см. оценку источника); проверяющий открыл его заново. частично в части «совпадает с 2024».
+    У CryptoSlam 2024 год - $8.9 млрд, примерно на 12% ниже $10 млрд; $10 млрд попадает в вилку лишь вместе с $13.7 млрд DappRadar,
+    а строка репозитория не говорит, какой мерой считаны её $10 млрд.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-nft-volume-trackers-market-repo
+    locator: https://cointelegraph.com/news/nft-supply-growth-sales-decline-2025 (Cointelegraph, press relay of CryptoSlam)
+      [run-ecosystem-map-1101]
+    quote: down by about 37% from the $8.9 billion recorded last year.
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:verifier:deep-verify-src-31-32
+    verified_at: '2026-12-11'
+    notes: 'Reading src-32, ext-nft-volume-trackers-market-repo #4, verdict partly. Difference: On the CryptoSlam sales measure
+      2024 is $8.9 billion, not $10 billion (about 12% lower). The match to $10 billion needs the DappRadar 2024 volume of
+      $13.7 billion cited in the register, which was not opened. ''Matches 2024'' is loose, and the repository line does not
+      say which measure its $10B uses. Verifier: pass. 8.9 vs 10 is a 12% gap as stated. Note: the reading says the DappRadar
+      13.7B was not opened, but Cointelegraph''s 2024-report article (opened by me) prints ''$13.7 billion'', so ''partly''
+      is cautious, not wrong.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-ecosystem-map-1101
+  check:
+    external_value: '"down by about 37% from the $8.9 billion recorded last year." - https://cointelegraph.com/news/nft-supply-growth-sales-decline-2025
+      (Cointelegraph, press relay of CryptoSlam)'
+    result: unconfirmed

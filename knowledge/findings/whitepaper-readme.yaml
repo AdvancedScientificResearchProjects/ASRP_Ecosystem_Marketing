@@ -193,7 +193,8 @@ findings:
     notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-gmsgfs-whitepaper: partly (reading src-32, verifier pass).
       Journal and January 2025 supported; an October 2024 preprint is supported by Crossref. The extended preprint was not
       checked (ResearchGate 403). License differs: the journal paper says ''distributed under the terms of the Creative Commons
-      Attribution License'' with no NC-ND clause. CC BY-NC-ND 4.0 may apply to the ResearchGate copies; that was not checked.'
+      Attribution License'' with no NC-ND clause. CC BY-NC-ND 4.0 may apply to the ResearchGate copies; that was not checked.
+      Check record: f-chk-paper-gmsgfs-whitepaper-1.'
   external: 'no'
   as_of: 2026-Q2
   checked: '2026-12-11'
@@ -429,7 +430,7 @@ findings:
     notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-econ-banchenko-market-whitepaper-readme: partly (reading
       src-32, verifier pass). The ''later extended'' half is supported by the later paper itself. The ''defines the funding
       architecture'' half is only supported at abstract level, and for a record whose author list differs from the README''s.
-      Full text of the 2023 paper not read.'
+      Full text of the 2023 paper not read. Check record: f-chk-paper-econ-banchenko-market-whitepaper-readme-1.'
   external: 'no'
   as_of: 2026-Q2
   checked: '2026-12-11'
@@ -1034,7 +1035,8 @@ findings:
     spot_checked: 'no'
     notes: '[run-ecosystem-map-1101] source check 2026-12-11, paper-econ-banchenko-market-whitepaper-readme: partly (reading
       src-32, verifier pass). A journal article with this title exists, so ''Article'' is plausible. Whether the ResearchGate
-      record hosts both versions was not checked, and the journal record''s authors do not match the README list.'
+      record hosts both versions was not checked, and the journal record''s authors do not match the README list. Check record:
+      f-chk-paper-econ-banchenko-market-whitepaper-readme-3.'
   external: 'no'
   as_of: 2026-Q2
   checked: '2026-12-11'
@@ -1322,7 +1324,7 @@ findings:
       The body names four methods under different names (Banchenko Algorithm; Mnemonic synchronization; Global event forecasting
       system concept; Kapustin markers algorithm). The five names in ASRP appear only as titles of cited works in the reference
       list (refs 12 and 22). The ''Blokhin Dream Network Concept'', the stress method and the ''Technology Set'' are not described
-      in the body. ''Rests on'' overstates.'
+      in the body. ''Rests on'' overstates. Check record: f-chk-paper-gmsgfs-whitepaper-7.'
   external: 'no'
   as_of: 2026-Q2
   checked: '2026-12-11'
@@ -1497,3 +1499,156 @@ findings:
   as_of: 2026-Q2
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: f-chk-paper-econ-banchenko-market-whitepaper-readme-1
+  claim_en: 'Source check of wp-econ-scope: what the corner attributes to ''paper-econ-banchenko-market-whitepaper-readme''
+    is only partly supported as read (2026-12-11).'
+  claim_ru: 'Проверка источника для wp-econ-scope: то, что уголок приписывает «paper-econ-banchenko-market-whitepaper-readme»,
+    лишь частично подтверждается источником (прочитано 2026-12-11).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Funding for Fundamental Science Research Based on Blockchain Technologies - Banchenko-Market. One attribution,
+    checked against the source as reached (see the source''s appraisal); the verifier re-fetched it. partly. ''Later extended''
+    is supported by the 2025 paper''s own abstract; ''defines the funding architecture'' is supported only at abstract level,
+    for a journal record whose author list differs from the page''s; the 2023 full text was not read.'
+  scope_ru: 'Источник: Funding for Fundamental Science Research Based on Blockchain Technologies - Banchenko-Market. Одна
+    атрибуция, сверенная с источником в том виде, как он был открыт (см. оценку источника); проверяющий открыл его заново.
+    частично. «Позже расширена» подтверждает реферат статьи 2025 года; «определяет архитектуру финансирования» подтверждено
+    лишь на уровне реферата, для журнальной записи с иным списком авторов, чем на странице; полный текст 2023 года не читался.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-gmsgfs-whitepaper
+    locator: https://doi.org/10.33140/JIBF.03.01.03 (JIBF 2025 abstract; reference [1] is the 2023 Moscow Economic Journal
+      article) [run-ecosystem-map-1101]
+    quote: This article is a logical continuation of our previous work [1]. In this article, we continue to explore the possibilities
+      of the economy of states of consciousness.
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:verifier:deep-verify-src-31-32
+    verified_at: '2026-12-11'
+    notes: 'Reading src-32, paper-econ-banchenko-market-whitepaper-readme #1, verdict partly. Difference: The ''later extended''
+      half is supported by the later paper itself. The ''defines the funding architecture'' half is only supported at abstract
+      level, and for a record whose author list differs from the README''s. Full text of the 2023 paper not read. Verifier:
+      pass. Quote verbatim in the JIBF abstract (PDF and Crossref). Crossref confirms the 2023 Moscow Economic Journal article
+      exists (journal-article, issued 2023-08-21, 6 authors). Full text of the 2023 paper not read, so ''partly'' is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-ecosystem-map-1101
+  check:
+    external_value: '"This article is a logical continuation of our previous work [1]. In this article, we continue to explore
+      the possibilities of the economy of states of consciousness." - https://doi.org/10.33140/JIBF.03.01.03 (JIBF 2025 abstract;
+      reference [1] is the 2023 Moscow Economic Journal article)'
+    result: unconfirmed
+- id: f-chk-paper-econ-banchenko-market-whitepaper-readme-3
+  claim_en: 'Source check of wp-row-7-econ: what the corner attributes to ''paper-econ-banchenko-market-whitepaper-readme''
+    is only partly supported as read (2026-12-11).'
+  claim_ru: 'Проверка источника для wp-row-7-econ: то, что уголок приписывает «paper-econ-banchenko-market-whitepaper-readme»,
+    лишь частично подтверждается источником (прочитано 2026-12-11).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Funding for Fundamental Science Research Based on Blockchain Technologies - Banchenko-Market. One attribution,
+    checked against the source as reached (see the source''s appraisal); the verifier re-fetched it. partly. A journal article
+    with this title exists (Crossref type journal-article), so ''Article'' is plausible; whether one ResearchGate record holds
+    both versions was not checked, and the journal record''s authors do not match the page''s list.'
+  scope_ru: 'Источник: Funding for Fundamental Science Research Based on Blockchain Technologies - Banchenko-Market. Одна
+    атрибуция, сверенная с источником в том виде, как он был открыт (см. оценку источника); проверяющий открыл его заново.
+    частично. Журнальная статья с этим названием есть (тип journal-article в Crossref), поэтому «Article» правдоподобно; хранит
+    ли одна запись ResearchGate обе версии, не проверено, а авторы журнальной записи не совпадают со списком страницы.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-econ-banchenko-market-whitepaper-readme
+    locator: whitepaper/README.md:67
+    quote: ✅ Article
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:verifier:deep-verify-src-31-32
+    verified_at: '2026-12-11'
+    notes: 'Reading src-32, paper-econ-banchenko-market-whitepaper-readme #3, verdict partly. Difference: A journal article
+      with this title exists, so ''Article'' is plausible. Whether the ResearchGate record hosts both versions was not checked,
+      and the journal record''s authors do not match the README list. Verifier: pass. Crossref type journal-article confirmed;
+      ResearchGate not opened by either of us; README author list (6) differs from the Crossref list. No quote, but the verdict
+      states what is and is not checked. Acceptable.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-ecosystem-map-1101
+  check:
+    external_value: 'no verbatim quote; see difference. Source read: paper-econ-banchenko-market-whitepaper-readme'
+    result: unconfirmed
+- id: f-chk-paper-gmsgfs-whitepaper-7
+  claim_en: 'Source check of wp-foundational-methods: what the corner attributes to ''paper-gmsgfs-whitepaper'' is only partly
+    supported as read (2026-12-11).'
+  claim_ru: 'Проверка источника для wp-foundational-methods: то, что уголок приписывает «paper-gmsgfs-whitepaper», лишь частично
+    подтверждается источником (прочитано 2026-12-11).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Technological transformations, formation of GMS and GFS - right-brain technologies ... Banchenko-Market
+    (preprint, extended preprint, article). One attribution, checked against the source as reached (see the source''s appraisal);
+    the verifier re-fetched it. partly. The paper''s body names four methods under other names; the five names on the page
+    appear only as titles of cited works in the reference list, and the network concept, the stress method and the technology
+    set are not described in the body. ''Rests on five'' overstates.'
+  scope_ru: 'Источник: Technological transformations, formation of GMS and GFS - right-brain technologies ... Banchenko-Market
+    (preprint, extended preprint, article). Одна атрибуция, сверенная с источником в том виде, как он был открыт (см. оценку
+    источника); проверяющий открыл его заново. частично. В основном тексте статьи названы четыре метода под другими именами;
+    пять названий страницы встречаются лишь как заглавия цитируемых работ в списке литературы, а концепция сети, стресс-метод
+    и набор технологий в тексте не описаны. «Опирается на пять» - преувеличение.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: paper-gmsgfs-whitepaper
+    locator: https://doi.org/10.33140/JIBF.03.01.03 (JIBF 2025 body text, system concept section, journal p. 12) [run-ecosystem-map-1101]
+    quote: is a system based on the “Banchenko Algorithm”, “Mnemonic synchronization – Banchenko”, “Global event forecasting
+      system concept – Banchenko”, as well as the “Kapustin markers algorithm” [1,20-22].
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:verifier:deep-verify-src-31-32
+    verified_at: '2026-12-11'
+    notes: 'Reading src-32, paper-gmsgfs-whitepaper #7, verdict partly. Difference: The body names four methods under different
+      names (Banchenko Algorithm; Mnemonic synchronization; Global event forecasting system concept; Kapustin markers algorithm).
+      The five names in ASRP appear only as titles of cited works in the reference list (refs 12 and 22). The ''Blokhin Dream
+      Network Concept'', the stress method and the ''Technology Set'' are not described in the body. ''Rests on'' overstates.
+      Verifier: pass. Quote verbatim (page 12) and names four methods; README:122 lists a larger set ending with ''Banchenko-Technology
+      Set''. ''Rests on five'' is overstated, as the reading says.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-ecosystem-map-1101
+  check:
+    external_value: '"is a system based on the “Banchenko Algorithm”, “Mnemonic synchronization – Banchenko”, “Global event
+      forecasting system concept – Banchenko”, as well as the “Kapustin markers algorithm” [1,20-22]." - https://doi.org/10.33140/JIBF.03.01.03
+      (JIBF 2025 body text, system concept section, journal p. 12)'
+    result: unconfirmed

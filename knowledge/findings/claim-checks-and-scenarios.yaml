@@ -1387,7 +1387,7 @@ findings:
     notes: '[run-ecosystem-map-1101] source check 2026-12-11, src-market-registers: partly (reading src-32, verifier pass).
       The 9 and 33 are the totals of the whole gap file. Only 22 gap rows say ''REPO CLAIM'' in the ''sought'' column (15
       unconfirmed, 5 contradicted); the wording ''repository claims'' matches the totals only if all 42 rows are accepted
-      as repository claims.'
+      as repository claims. Check record: f-chk-src-market-registers-3.'
   external: 'no'
   as_of: '2026-12-08'
   checked: '2026-12-11'
@@ -1451,3 +1451,50 @@ findings:
   as_of: '2026-12-08'
   checked: '2026-12-11'
   origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: f-chk-src-market-registers-3
+  claim_en: 'Source check of mcs-gap-counts: what the corner attributes to ''src-market-registers'' is only partly supported
+    as read (2026-12-11).'
+  claim_ru: 'Проверка источника для mcs-gap-counts: то, что уголок приписывает «src-market-registers», лишь частично подтверждается
+    источником (прочитано 2026-12-11).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: The repository''s market registers (docs/market/data/*.csv), rows cited as [R..], [D..], [S..], [C..].
+    One attribution, checked against the source as reached (see the source''s appraisal); the verifier re-fetched it. partly.
+    9 contradicted and 33 unconfirmed are the totals of the whole gap file; only 22 gap rows are marked as repository claims
+    (15 unconfirmed, 5 contradicted).'
+  scope_ru: 'Источник: The repository''s market registers (docs/market/data/*.csv), rows cited as [R..], [D..], [S..], [C..].
+    Одна атрибуция, сверенная с источником в том виде, как он был открыт (см. оценку источника); проверяющий открыл его заново.
+    частично. 9 опровергнутых и 33 неподтверждённых - итоги всего файла пробелов; как утверждения репозитория помечены лишь
+    22 строки (15 неподтверждённых, 5 опровергнутых).'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: src-market-registers
+    locator: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:295
+    quote: 'By status: CONTRADICTED 9 · UNCONFIRMED 33.'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:verifier:deep-verify-src-31-32
+    verified_at: '2026-12-11'
+    notes: 'Reading src-32, src-market-registers #3, verdict partly. Difference: The 9 and 33 are the totals of the whole
+      gap file. Only 22 gap rows say ''REPO CLAIM'' in the ''sought'' column (15 unconfirmed, 5 contradicted); the wording
+      ''repository claims'' matches the totals only if all 42 rows are accepted as repository claims. Verifier: pass. Whole
+      MARKET_GAPS.csv has UNCONFIRMED 33, CONTRADICTED 9; rows with REPO CLAIM in ''sought'' are only 22 (15 unconfirmed,
+      5 contradicted). Partly is right.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-ecosystem-map-1101
+  check:
+    external_value: 'no verbatim quote; see difference. Source read: src-market-registers'
+    result: unconfirmed

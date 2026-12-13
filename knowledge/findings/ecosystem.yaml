@@ -1364,7 +1364,8 @@ findings:
       pass). The application describes Kapusta as a reward token for supplying data and for confirmed forecast matches. Searches
       of description, claims and abstract for ''статус'', ''репутац'', ''рейтинг'' found nothing: there is no status that
       rises and falls, no rating system, no ''biological sensors'' outcome and no ''system reliability'' outcome. The ASRP
-      sentence describes a much larger mechanism than the application text. Only the reward link is documented.'
+      sentence describes a much larger mechanism than the application text. Only the reward link is documented. Check record:
+      f-chk-kz-2025-1096-1-gfs-application-1.'
   external: 'no'
   as_of: 2026-Q2
   checked: '2026-12-11'
@@ -1884,3 +1885,60 @@ findings:
     how_en: the two language versions differ; the differing wording was not resolved
     how_ru: "две языковые версии различаются; различающаяся формулировка не разрешена"
     checked_on: '2026-11-17'
+- id: f-chk-kz-2025-1096-1-gfs-application-1
+  claim_en: 'Source check of eco-kapusta-rating: what the corner attributes to ''kz-2025-1096-1-gfs-application'' is only
+    partly supported as read (2026-12-11).'
+  claim_ru: 'Проверка источника для eco-kapusta-rating: то, что уголок приписывает «kz-2025-1096-1-gfs-application», лишь
+    частично подтверждается источником (прочитано 2026-12-11).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: Kazpatent application KZ 2025/1096.1 (GFS - Global Forecasting System). One attribution, checked against
+    the source as reached (see the source''s appraisal); the verifier re-fetched it. partly. The application text (description,
+    claims, abstract) documents Kapusta only as a reward token for data and confirmed forecast matches; no rising or falling
+    status, rating, ''biological sensors'' or ''system reliability'' outcome is in it. It is an application, not a granted
+    patent.'
+  scope_ru: 'Источник: Kazpatent application KZ 2025/1096.1 (GFS - Global Forecasting System). Одна атрибуция, сверенная с
+    источником в том виде, как он был открыт (см. оценку источника); проверяющий открыл его заново. частично. Текст заявки
+    (описание, формула, реферат) описывает «Капусту» только как токен-вознаграждение за данные и подтверждённые совпадения
+    прогнозов; растущего или падающего статуса, рейтинга, «биологических сенсоров» или «надёжности системы» в нём нет. Это
+    заявка, а не выданный патент.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: kz-2025-1096-1-gfs-application
+    locator: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent (applicants' repository, description
+      of application KZ 412106, module 10; application, not a granted patent) [run-ecosystem-map-1101]
+    quote: модуль вознаграждений, реализующий систему стимулирования пользователей посредством цифровых токенов «Капуста»
+      за предоставление данных и подтверждённые совпадения прогнозов
+    quote_lang: ru
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:verifier:deep-verify-src-31-32
+    verified_at: '2026-12-11'
+    notes: 'Reading src-32, kz-2025-1096-1-gfs-application #1, verdict partly. Difference: The application describes Kapusta
+      as a reward token for supplying data and for confirmed forecast matches. Searches of description, claims and abstract
+      for ''статус'', ''репутац'', ''рейтинг'' found nothing: there is no status that rises and falls, no rating system, no
+      ''biological sensors'' outcome and no ''system reliability'' outcome. The ASRP sentence describes a much larger mechanism
+      than the application text. Only the reward link is documented. Verifier: pass. Quote verbatim in description docx (module
+      10, reward module). Description, claims and abstract contain no ''статус'', ''репутац'' or ''рейтинг''. ECOSYSTEM.md:134
+      does say status rises and falls and mechanism documented in the patent; the application only documents a reward token.
+      Application, not a granted patent.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-ecosystem-map-1101
+  check:
+    external_value: '"модуль вознаграждений, реализующий систему стимулирования пользователей посредством цифровых токенов
+      «Капуста» за предоставление данных и подтверждённые совпадения прогнозов" - https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent
+      (applicants'' repository, description of application KZ 412106, module 10; application, not a granted patent)'
+    result: unconfirmed

@@ -3,14 +3,14 @@ corner: ecosystem-map
 type: content-hub
 counts:
   documents: 9
-  findings: 235
+  findings: 244
   sources: 50
   sources_before_dedup: 52
   sources_identified: 19
   core: 66
   runs: 5
   record_status_proven: 120
-  record_status_stated: 100
+  record_status_stated: 109
   record_status_open: 15
   record_status_refuted: 0
 assembled:

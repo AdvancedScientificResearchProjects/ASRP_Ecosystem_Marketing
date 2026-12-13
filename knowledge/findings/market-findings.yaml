@@ -552,9 +552,10 @@ findings:
     verified_at: '2026-12-09'
     notes: '[run-ecosystem-map-1101] source check 2026-12-11, ext-world-bank-cocoa: partly (reading src-32, verifier pass).
       Omits the second driver in the same paragraph: ''robust grindings—a barometer of demand—earlier in the year supported
-      the price boom.'' ASRP states a single cause. The El Niño link is also dropped. [run-ecosystem-map-1101] source check
-      2026-12-11, ext-world-bank-cocoa: not-checkable (reading src-32, verifier pass). This is a claim about absence across
-      all sources, attributed to a single World Bank page. It rests on the register row R4-G01 (not on this source).'
+      the price boom.'' ASRP states a single cause. The El Niño link is also dropped. Check record: f-chk-ext-world-bank-cocoa-2.
+      [run-ecosystem-map-1101] source check 2026-12-11, ext-world-bank-cocoa: not-checkable (reading src-32, verifier pass).
+      This is a claim about absence across all sources, attributed to a single World Bank page. It rests on the register row
+      R4-G01 (not on this source).'
   external: 'no'
   as_of: '2026-12-08'
   checked: '2026-12-11'
@@ -1512,3 +1513,53 @@ findings:
   as_of: '2026-12-08'
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: f-chk-ext-world-bank-cocoa-2
+  claim_en: 'Source check of mfd-cocoa-cause-not-article: what the corner attributes to ''ext-world-bank-cocoa'' is only partly
+    supported as read (2026-12-11).'
+  claim_ru: 'Проверка источника для mfd-cocoa-cause-not-article: то, что уголок приписывает «ext-world-bank-cocoa», лишь частично
+    подтверждается источником (прочитано 2026-12-11).'
+  type: claim-check
+  polarity: null
+  scope_en: 'Source: World Bank commodity price data and commentary (cocoa). One attribution, checked against the source as
+    reached (see the source''s appraisal); the verifier re-fetched it. partly. The World Bank post names a second driver in
+    the same paragraph, robust grindings (demand), and links the rains to El Niño; the page states one cause.'
+  scope_ru: 'Источник: World Bank commodity price data and commentary (cocoa). Одна атрибуция, сверенная с источником в том
+    виде, как он был открыт (см. оценку источника); проверяющий открыл его заново. частично. Пост Всемирного банка в том же
+    абзаце называет вторую причину - высокий объём переработки какао (спрос) - и связывает дожди с Эль-Ниньо; страница называет
+    одну причину.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: ext-world-bank-cocoa
+    locator: https://blogs.worldbank.org/en/opendata/beverage-prices-surge-amid-supply-shortfalls (World Bank Data Blog, 2024-03-11,
+      cocoa paragraph) [run-ecosystem-map-1101]
+    quote: The surge has been fueled by lower-than-expected production in Côte d'Ivoire, the world's largest supplier, attributed
+      to heavy rains linked to El Niño.
+    quote_lang: en
+    relation: qualifies
+  independence:
+    independent_sources: 1
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:verifier:deep-verify-src-31-32
+    verified_at: '2026-12-11'
+    notes: 'Reading src-32, ext-world-bank-cocoa #2, verdict partly. Difference: Omits the second driver in the same paragraph:
+      ''robust grindings—a barometer of demand—earlier in the year supported the price boom.'' ASRP states a single cause.
+      The El Niño link is also dropped. Verifier: pass. Blog quote verbatim; the same paragraph also names ''robust grindings''
+      as a driver, which ASRP (FINDINGS.md:49) omits. Partly follows.'
+  external: 'no'
+  as_of: '2026-12-11'
+  checked: '2026-12-11'
+  origin: agent:2026-12-11:run-ecosystem-map-1101
+  check:
+    external_value: '"The surge has been fueled by lower-than-expected production in Côte d''Ivoire, the world''s largest
+      supplier, attributed to heavy rains linked to El Niño." - https://blogs.worldbank.org/en/opendata/beverage-prices-surge-amid-supply-shortfalls
+      (World Bank Data Blog, 2024-03-11, cocoa paragraph)'
+    result: unconfirmed

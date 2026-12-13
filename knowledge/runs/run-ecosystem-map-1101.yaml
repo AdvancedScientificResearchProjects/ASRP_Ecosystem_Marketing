@@ -21,21 +21,21 @@ outputs:
 - path: knowledge/sources.yaml
   sha256: b3b1c468efb3856bbf616c3129a348c4c67b068293c5a167070cab3c7fe9035d
 - path: knowledge/findings/claim-checks-and-scenarios.yaml
-  sha256: 7d96a5f733700f66fb5a373da4eccc8b0eeba62a8e4245345a88ee76d0d9849b
+  sha256: eb86120d21fb5d3faaaf5745237fb1a0c36f8543b867a9d764bd2b47e3833518
 - path: knowledge/findings/ecosystem.yaml
-  sha256: 5888f710db6613e4e7e537a45c393c2cf0815c171bfb8d9aa59ac0a75b42badb
+  sha256: d8e838c774f1b7625771d896afd3037079e7a2ce9c48cb944525ea8b9f54b365
 - path: knowledge/findings/market-findings.yaml
-  sha256: 158be8a6699e89c6c1901f7c3a9498f93930ae8d15a96ac210dfa78e81df7ba7
+  sha256: 9c50de21842dbd83772ece42df9621dc71550cdf1e4e4399d1cd8ce56546daa1
 - path: knowledge/findings/market-repo-claims.yaml
-  sha256: 246b8eabcd50576a725d6e5c100fe1bdc2a112cccd9c8791c2e06eb5eb0f67d4
+  sha256: 8a81fa99df5a0df490df8e13fac98a1188421781ff36f782a2206c8202aaaf33
 - path: knowledge/findings/research-and-ip.yaml
-  sha256: 4effed2dc45d4a499d89dab6070f4a087bb8754b1e50f9a174a66848a98ba191
+  sha256: e2d0d71ae797b9388973e3343a9e5eefd329fa4b8a80e60e6a6960b664b25f4d
 - path: knowledge/findings/whitepaper-readme.yaml
-  sha256: 49a2de5e549cd383a14bcbc7347bb344fb6a4e6db13c749ebd08717c5a30dafd
+  sha256: ff758a04c81fbf90add4fb2af3c9a3a16bfe2e140980ea593700bbb20a50cb20
 - path: knowledge/manifest.yaml
-  sha256: f4084bb23070e447375cf3cfb2801fbeafc32eb642cf68550aecef8cbd4a049d
+  sha256: 3ed97fb3fc54b27ab39500ce76b0895ceb1434c426b3f8ed868d506bc48b9173
 - path: knowledge/hub.md
-  sha256: 50b5bec18524bfb16730368e6e964086bc3f2bdac49b937a2cf6f5734866ab93
+  sha256: 2826f33399e5bb9e87775cdc6854d220c74f011faa960e5d212d57cc9918195c
 counts:
   sources_opened: 19
   appraisal_basis:
@@ -58,18 +58,23 @@ counts:
   evidence_items_added: 23
   findings_scope_marked_partly_or_contradicted: 11
   record_status_changed: 0
+  claim_check_findings_added: 9
+  partly_with_check_record: 10
 notes: 'Integration of source readings src-31 and src-32 (corner ecosystem) and their verification. Only attributions the
   verifier passed are recorded as results (verdict, source quote, locator, difference note in verification.notes of each finding,
   tag [run-ecosystem-map-1101]). Verbatim external quotes (at most 40 words) were added as evidence items (supports / qualifies);
-  tallies, table values and missing quotes were not. No full third-party text stored (file stays null). OPEN, not recorded
-  as results: ext-art-basel-ubs-2026-market-findings #0 on mfd-art-market-tenth (reading supported, verifier fail, proposes
-  partly); ext-nft-volume-trackers-market-repo #1 on mrc-c03-consistent (reading not-checkable, verifier fail, proposes partly);
-  src-market-registers-market-findings #1 on mfd-owner-changes, mfd-agency-ranges, mfd-wound-care, mfd-journal-fees, mfd-journal-entry-routes
-  (reading supported, verifier fail, proposes partly). The verifier''s header for src-32 says 29 checked / 27 pass, but its
-  item list has 30 items / 28 pass; the item list is used. NOT APPLIED: ext-world-bank-cocoa: split into a dataset record
-  and a blog record, and kind ''blog-post'' (not in the schema''s kind list) - left as one record, noted in the appraisal;
-  ext-nft-volume-trackers*: year as a 2021-2025 series (year is an integer) - left null; paper-econ-banchenko-market-whitepaper-readme:
-  year 2024 -> 2023 and DOI 10.55186/2413046x_2023_8_8_414 - not set, identity only probable (author lists differ); both dates
-  and the DOI are in the appraisal notes; src-market-registers*: peer_review ''n/a'' (not in the schema) - stays ''unknown'';
-  ext-darpa-dso-baa: kind stays ''web'' (the reading proposed no kind change); resolution fields are unchanged (no source
-  moved probable -> resolved in this run); the identification block records what was opened.'
+  tallies, table values and missing quotes were not. On 2026-12-13 (partly-16) each passed partly verdict also got its own
+  claim-check finding (f-chk-<source>-<n>, result unconfirmed with the partly note: current stored convention, ADR-0008 A13,
+  to migrate together later; 9 added, the tenth, mcs-d50-sleep-economy, is itself a claim-check and already carried it); the
+  scope text was kept. No full third-party text stored (file stays null). OPEN, not recorded as results: ext-art-basel-ubs-2026-market-findings
+  #0 on mfd-art-market-tenth (reading supported, verifier fail, proposes partly); ext-nft-volume-trackers-market-repo #1 on
+  mrc-c03-consistent (reading not-checkable, verifier fail, proposes partly); src-market-registers-market-findings #1 on mfd-owner-changes,
+  mfd-agency-ranges, mfd-wound-care, mfd-journal-fees, mfd-journal-entry-routes (reading supported, verifier fail, proposes
+  partly). The verifier''s header for src-32 says 29 checked / 27 pass, but its item list has 30 items / 28 pass; the item
+  list is used. NOT APPLIED: ext-world-bank-cocoa: split into a dataset record and a blog record, and kind ''blog-post'' (not
+  in the schema''s kind list) - left as one record, noted in the appraisal; ext-nft-volume-trackers*: year as a 2021-2025
+  series (year is an integer) - left null; paper-econ-banchenko-market-whitepaper-readme: year 2024 -> 2023 and DOI 10.55186/2413046x_2023_8_8_414
+  - not set, identity only probable (author lists differ); both dates and the DOI are in the appraisal notes; src-market-registers*:
+  peer_review ''n/a'' (not in the schema) - stays ''unknown''; ext-darpa-dso-baa: kind stays ''web'' (the reading proposed
+  no kind change); resolution fields are unchanged (no source moved probable -> resolved in this run); the identification
+  block records what was opened.'
