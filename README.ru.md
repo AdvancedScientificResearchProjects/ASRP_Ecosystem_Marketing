@@ -188,6 +188,7 @@
 | <picture><img src="docs/assets/icons/legal.svg" width="44" alt=""></picture> | **[Юридические лица](docs/LEGAL_ENTITIES.ru.md)**<br>данные реестров по Florida LLC и казахстанскому ТОО, примечание о владении и UBO |
 | <picture><img src="docs/assets/icons/terms.svg" width="44" alt=""></picture> | **[Партнёрство и условия](docs/PARTNERSHIPS_AND_TERMS.ru.md)**<br>что предлагаем и что ищем по типам партнёров, контакты, важные примечания, лицензия |
 | <picture><img src="docs/assets/icons/graph.svg" width="44" alt=""></picture> | **[Интерактивный граф](graph/README.ru.md)**<br>карта сущностей и связей в браузере, заметки о потоках денег, исходные данные |
+| <picture><img src="docs/assets/icons/report.svg" width="44" alt=""></picture> | **[Сколько из этого держится](docs/HOW_MUCH_HOLDS_UP.ru.md)**<br>как страницы сами оценивают свои утверждения, что нашли внешние сверки и независимый проверяющий (собрано по уголку знаний) |
 
 Полный список: [указатель документации](docs/README.ru.md).
 

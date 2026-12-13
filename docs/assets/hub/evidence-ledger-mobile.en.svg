@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 864" width="480" height="864" role="img" aria-labelledby="t d">
+<title id="t">Three ways the statements here have been graded</title>
+<desc id="d">Three ways the statements here have been graded. 1. How the pages grade their own statements: 102 graded statements: VERIFIED 8, STATED 41, NOT VERIFIED 43, other grade 10. 2. The repository's market work set its figures against outside registers: 39 checks: consistent 3, unconfirmed 16, contradicted 13, not comparable 4, not checked 3. 3. An independent verifier read each record of the corner: 235 findings: proven 120, stated 100, open 15.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='864' rx='18' fill='url(#bg)'/>
+<rect x='6' y='6' width='468' height='852' rx='14' fill='#0d1530' fill-opacity='0.35'/>
+<text x='24' y='40' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.5'>ASRP · KNOWLEDGE</text>
+<text x='24' y='74' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='24' fill='#e6ecff' text-anchor='start' font-weight='700'>Three ways the statements here</text>
+<text x='24' y='104' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='24' fill='#e6ecff' text-anchor='start' font-weight='700'>have been graded</text>
+<text x='24' y='136' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Counted from knowledge/ (as of 2026-12-11); each bar</text>
+<text x='24' y='157' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>is one row's total, widths are shares of it</text>
+<rect x='16' y='188' width='448' height='164' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='220' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>1. How the pages grade their own</text>
+<text x='32' y='243' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>statements: 102 graded statements</text>
+<rect x='32' y='258' width='416' height='26' rx='6' fill='#2a3b78'/>
+<rect x='32.00' y='258' width='32.63' height='26' fill='#34d399'/>
+<rect x='64.63' y='258' width='167.22' height='26' fill='#ffcf5c'/>
+<rect x='231.84' y='258' width='175.37' height='26' fill='#ffa657'/>
+<rect x='407.22' y='258' width='40.78' height='26' fill='#8ea0d6'/>
+<rect x='32.0' y='298' width='14' height='14' rx='3' fill='#34d399'/>
+<text x='54.0' y='310' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>VERIFIED 8</text>
+<rect x='187.9' y='298' width='14' height='14' rx='3' fill='#ffcf5c'/>
+<text x='209.9' y='310' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>STATED 41</text>
+<rect x='32.0' y='324' width='14' height='14' rx='3' fill='#ffa657'/>
+<text x='54.0' y='336' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>NOT VERIFIED 43</text>
+<rect x='239.6' y='324' width='14' height='14' rx='3' fill='#8ea0d6'/>
+<text x='261.6' y='336' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>other grade 10</text>
+<rect x='16' y='366' width='448' height='190' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='398' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>2. The repository's market work set its</text>
+<text x='32' y='421' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>figures against outside registers: 39 checks</text>
+<rect x='32' y='436' width='416' height='26' rx='6' fill='#2a3b78'/>
+<rect x='32.00' y='436' width='32.00' height='26' fill='#34d399'/>
+<rect x='64.00' y='436' width='170.67' height='26' fill='#ffcf5c'/>
+<rect x='234.67' y='436' width='138.67' height='26' fill='#ffa657'/>
+<rect x='373.33' y='436' width='42.67' height='26' fill='#a78bfa'/>
+<rect x='416.00' y='436' width='32.00' height='26' fill='#8ea0d6'/>
+<rect x='32.0' y='476' width='14' height='14' rx='3' fill='#34d399'/>
+<text x='54.0' y='488' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>consistent 3</text>
+<rect x='186.2' y='476' width='14' height='14' rx='3' fill='#ffcf5c'/>
+<text x='208.2' y='488' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>unconfirmed 16</text>
+<rect x='32.0' y='502' width='14' height='14' rx='3' fill='#ffa657'/>
+<text x='54.0' y='514' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>contradicted 13</text>
+<rect x='217.0' y='502' width='14' height='14' rx='3' fill='#a78bfa'/>
+<text x='239.0' y='514' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>not comparable 4</text>
+<rect x='32.0' y='528' width='14' height='14' rx='3' fill='#8ea0d6'/>
+<text x='54.0' y='540' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>not checked 3</text>
+<rect x='16' y='570' width='448' height='138' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='602' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>3. An independent verifier read each record</text>
+<text x='32' y='625' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>of the corner: 235 findings</text>
+<rect x='32' y='640' width='416' height='26' rx='6' fill='#2a3b78'/>
+<rect x='32.00' y='640' width='212.43' height='26' fill='#4ecdc4'/>
+<rect x='244.43' y='640' width='177.02' height='26' fill='#6f9bff'/>
+<rect x='421.45' y='640' width='26.55' height='26' fill='#8ea0d6'/>
+<rect x='32.0' y='680' width='14' height='14' rx='3' fill='#4ecdc4'/>
+<text x='54.0' y='692' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>proven 120</text>
+<rect x='175.6' y='680' width='14' height='14' rx='3' fill='#6f9bff'/>
+<text x='197.6' y='692' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>stated 100</text>
+<rect x='319.2' y='680' width='14' height='14' rx='3' fill='#8ea0d6'/>
+<text x='341.2' y='692' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>open 15</text>
+<text x='24' y='730' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Row 3 says whether a record is right, not whether a</text>
+<text x='24' y='751' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>claim is true: proven = the page really says it; stated =</text>
+<text x='24' y='772' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>the record rests on a retelling; open = the verifier</text>
+<text x='24' y='793' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>rejected the record. No finding is above evidence level</text>
+<text x='24' y='814' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>E1. Money statements are kept out of the corner. Built</text>
+<text x='24' y='835' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>by tools/build_evidence_page.py from knowledge/.</text>
+</svg>

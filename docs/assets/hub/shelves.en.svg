@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 689" width="1200" height="689" role="img" aria-labelledby="t d">
+<title id="t">What is on the shelves, and how much of it the corner has read</title>
+<desc id="d">What is on the shelves, and how much of it the corner has read. What is ASRP? 7 pages, 55 findings; How could it earn money? 7 pages, 0 findings; Which markets, and how big? 44 pages, 66 findings; What research and IP back it? 3 pages, 92 findings; Who hears about it? 3 pages, 22 findings. Money statements are kept out of the corner.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='689' rx='18' fill='url(#bg)'/>
+<rect x='6' y='6' width='1188' height='677' rx='14' fill='#0d1530' fill-opacity='0.35'/>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · KNOWLEDGE</text>
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>What is on the shelves, and how much of it the corner has</text>
+<text x='24' y='78' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>read</text>
+<text x='24' y='112' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>English pages per shelf (Russian twins not counted); findings of knowledge/ from those pages</text>
+<text x='520' y='147' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#6f9bff' text-anchor='start' font-weight='700'>pages</text>
+<text x='840' y='147' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#4ecdc4' text-anchor='start' font-weight='700'>corner findings</text>
+<rect x='16' y='161' width='1168' height='96' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='193' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>What is ASRP?</text>
+<text x='32' y='215' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>front page, ecosystem, team, legal entities, roadmap,</text>
+<text x='32' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>graph</text>
+<rect x='520' y='179' width='240' height='16' rx='4' fill='#2a3b78'/>
+<rect x='520' y='179' width='38.2' height='16' rx='4' fill='#6f9bff'/>
+<text x='768' y='193' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>7</text>
+<rect x='840' y='179' width='240' height='16' rx='4' fill='#2a3b78'/>
+<rect x='840' y='179' width='143.5' height='16' rx='4' fill='#4ecdc4'/>
+<text x='1088' y='193' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>55</text>
+<rect x='16' y='271' width='1168' height='100' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='303' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>How could it earn money?</text>
+<text x='32' y='325' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>paths to money, valuation, funding, partnerships, money</text>
+<text x='32' y='346' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>engine</text>
+<rect x='520' y='289' width='240' height='16' rx='4' fill='#2a3b78'/>
+<rect x='520' y='289' width='38.2' height='16' rx='4' fill='#6f9bff'/>
+<text x='768' y='303' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>7</text>
+<rect x='840' y='289' width='240' height='16' rx='4' fill='#2a3b78'/>
+<text x='1088' y='303' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>0</text>
+<text x='840' y='331' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='600'>money statements are kept out of the</text>
+<text x='840' y='351' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='600'>corner</text>
+<rect x='16' y='385' width='1168' height='75' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='417' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Which markets, and how big?</text>
+<text x='32' y='439' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>market analysis, target markets, market pages, registers</text>
+<rect x='520' y='403' width='240' height='16' rx='4' fill='#2a3b78'/>
+<rect x='520' y='403' width='240.0' height='16' rx='4' fill='#6f9bff'/>
+<text x='768' y='417' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>44</text>
+<rect x='840' y='403' width='240' height='16' rx='4' fill='#2a3b78'/>
+<rect x='840' y='403' width='172.2' height='16' rx='4' fill='#4ecdc4'/>
+<text x='1088' y='417' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>66</text>
+<rect x='16' y='474' width='1168' height='75' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>What research and IP back it?</text>
+<text x='32' y='528' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>research and IP, track record, whitepapers</text>
+<rect x='520' y='492' width='240' height='16' rx='4' fill='#2a3b78'/>
+<rect x='520' y='492' width='16.4' height='16' rx='4' fill='#6f9bff'/>
+<text x='768' y='506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>3</text>
+<rect x='840' y='492' width='240' height='16' rx='4' fill='#2a3b78'/>
+<rect x='840' y='492' width='240.0' height='16' rx='4' fill='#4ecdc4'/>
+<text x='1088' y='506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>92</text>
+<rect x='16' y='563' width='1168' height='75' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='595' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Who hears about it?</text>
+<text x='32' y='617' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>media and channels, outreach</text>
+<rect x='520' y='581' width='240' height='16' rx='4' fill='#2a3b78'/>
+<rect x='520' y='581' width='16.4' height='16' rx='4' fill='#6f9bff'/>
+<text x='768' y='595' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>3</text>
+<rect x='840' y='581' width='240' height='16' rx='4' fill='#2a3b78'/>
+<rect x='840' y='581' width='57.4' height='16' rx='4' fill='#4ecdc4'/>
+<text x='1088' y='595' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>22</text>
+<text x='24' y='660' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Built by tools/build_evidence_page.py from knowledge/.</text>
+</svg>

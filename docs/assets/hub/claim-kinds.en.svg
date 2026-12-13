@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 710" width="1200" height="710" role="img" aria-labelledby="t d">
+<title id="t">Claims about the repository as a whole</title>
+<desc id="d">Claims about the repository as a whole. A page says more than the study record: 5 passed, 1 open; Pages grade the same thing differently: 5 passed, 1 open; What the pages rest on: 3 passed, 2 open; Figures checked against outside sources: 3 passed, 1 open; Wording drifts (EN/RU, filings vs patents): 1 passed, 1 open; One idea repeated across pages: 2 passed, 0 open; A story without a record: 0 passed, 1 open; A page contradicts itself: 0 passed, 1 open; Pages limit their own claims: 1 passed, 0 open.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='710' rx='18' fill='url(#bg)'/>
+<rect x='6' y='6' width='1188' height='698' rx='14' fill='#0d1530' fill-opacity='0.35'/>
+<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · KNOWLEDGE</text>
+<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Claims about the repository as a whole</text>
+<text x='24' y='80' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Each dot is one claim of knowledge/claims.yaml (as of 2026-12-11), carried by two or more pages</text>
+<circle cx='33' cy='104' r='9' fill='#4ecdc4'/>
+<text x='50' y='109' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>passed the verifier</text>
+<circle cx='253.35200000000006' cy='104' r='8' fill='none' stroke='#8ea0d6' stroke-width='3'/>
+<text x='270.3520000000001' y='109' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='600'>open: a lead, not to be quoted</text>
+<rect x='16' y='133' width='1168' height='46' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='165' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>A page says more than the study record</text>
+<text x='1168' y='165' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='end' font-weight='700'>5 passed, 1 open</text>
+<circle cx='632' cy='159' r='9' fill='#4ecdc4'/>
+<circle cx='658' cy='159' r='9' fill='#4ecdc4'/>
+<circle cx='684' cy='159' r='9' fill='#4ecdc4'/>
+<circle cx='710' cy='159' r='9' fill='#4ecdc4'/>
+<circle cx='736' cy='159' r='9' fill='#4ecdc4'/>
+<circle cx='762' cy='159' r='8' fill='none' stroke='#8ea0d6' stroke-width='3'/>
+<rect x='16' y='193' width='1168' height='46' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='225' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Pages grade the same thing differently</text>
+<text x='1168' y='225' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='end' font-weight='700'>5 passed, 1 open</text>
+<circle cx='632' cy='219' r='9' fill='#4ecdc4'/>
+<circle cx='658' cy='219' r='9' fill='#4ecdc4'/>
+<circle cx='684' cy='219' r='9' fill='#4ecdc4'/>
+<circle cx='710' cy='219' r='9' fill='#4ecdc4'/>
+<circle cx='736' cy='219' r='9' fill='#4ecdc4'/>
+<circle cx='762' cy='219' r='8' fill='none' stroke='#8ea0d6' stroke-width='3'/>
+<rect x='16' y='253' width='1168' height='46' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='285' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>What the pages rest on</text>
+<text x='1168' y='285' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='end' font-weight='700'>3 passed, 2 open</text>
+<circle cx='632' cy='279' r='9' fill='#4ecdc4'/>
+<circle cx='658' cy='279' r='9' fill='#4ecdc4'/>
+<circle cx='684' cy='279' r='9' fill='#4ecdc4'/>
+<circle cx='710' cy='279' r='8' fill='none' stroke='#8ea0d6' stroke-width='3'/>
+<circle cx='736' cy='279' r='8' fill='none' stroke='#8ea0d6' stroke-width='3'/>
+<rect x='16' y='313' width='1168' height='46' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='345' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Figures checked against outside sources</text>
+<text x='1168' y='345' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='end' font-weight='700'>3 passed, 1 open</text>
+<circle cx='632' cy='339' r='9' fill='#4ecdc4'/>
+<circle cx='658' cy='339' r='9' fill='#4ecdc4'/>
+<circle cx='684' cy='339' r='9' fill='#4ecdc4'/>
+<circle cx='710' cy='339' r='8' fill='none' stroke='#8ea0d6' stroke-width='3'/>
+<rect x='16' y='373' width='1168' height='46' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='405' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Wording drifts (EN/RU, filings vs patents)</text>
+<text x='1168' y='405' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='end' font-weight='700'>1 passed, 1 open</text>
+<circle cx='632' cy='399' r='9' fill='#4ecdc4'/>
+<circle cx='658' cy='399' r='8' fill='none' stroke='#8ea0d6' stroke-width='3'/>
+<rect x='16' y='433' width='1168' height='46' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>One idea repeated across pages</text>
+<text x='1168' y='465' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='end' font-weight='700'>2 passed, 0 open</text>
+<circle cx='632' cy='459' r='9' fill='#4ecdc4'/>
+<circle cx='658' cy='459' r='9' fill='#4ecdc4'/>
+<rect x='16' y='493' width='1168' height='46' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='525' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>A story without a record</text>
+<text x='1168' y='525' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='end' font-weight='700'>0 passed, 1 open</text>
+<circle cx='632' cy='519' r='8' fill='none' stroke='#8ea0d6' stroke-width='3'/>
+<rect x='16' y='553' width='1168' height='46' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='585' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>A page contradicts itself</text>
+<text x='1168' y='585' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='end' font-weight='700'>0 passed, 1 open</text>
+<circle cx='632' cy='579' r='8' fill='none' stroke='#8ea0d6' stroke-width='3'/>
+<rect x='16' y='613' width='1168' height='46' rx='12' fill='#0b1430' stroke='#2a3b78'/>
+<text x='32' y='645' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Pages limit their own claims</text>
+<text x='1168' y='645' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='end' font-weight='700'>1 passed, 0 open</text>
+<circle cx='632' cy='639' r='9' fill='#4ecdc4'/>
+<text x='24' y='681' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Built by tools/build_evidence_page.py from knowledge/.</text>
+</svg>
