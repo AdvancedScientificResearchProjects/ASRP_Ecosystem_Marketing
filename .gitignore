@@ -24,9 +24,6 @@ desktop.ini
 .github/copilot/
 CLAUDE.md
 AGENTS.md
-# Exception (2026-12-12, presentation pass): the repository's own agent rules are published so that any AI tool
-# reads the same contract (ASRP repository standard). Tool-specific files above stay ignored.
-!/AGENTS.md
 .mcp.json
 .clauderc
 openrouter*

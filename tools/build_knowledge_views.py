@@ -12,10 +12,11 @@ This repository has one corner (ecosystem-map); the hub views of D10 are adapted
     evidence map · weak load-bearing supports · contradictions · circular support · gaps ·
     links to research and code corners · stale · status feed · public brief
 
-Visibility (D13): `.asrp/knowledge-views.yaml` -> `hub_public: true|false`.
-    true  (this repository is PUBLIC): open findings and open claims appear only as ids, never their text; a link
+Visibility (D13): read from `data_classification` in metadata.yaml (the repository's own classification, so the
+flag cannot drift from it): PUBLIC -> public hub, anything else -> private hub.
+    public (this repository is PUBLIC): open findings and open claims appear only as ids, never their text; a link
           to another corner appears as the target id and relation only, without the note that retells it.
-    false: open items are shown with their text, marked open; link notes are shown.
+    private: open items are shown with their text, marked open; link notes are shown.
 Dates are the corner's own (latest verification date), not the clock, so a rebuild without new data changes nothing.
 """
 import argparse
@@ -33,7 +34,7 @@ import hub_numbers as hn  # noqa: E402
 
 ROOT = hn.ROOT
 OUT = os.path.join(ROOT, "docs", "knowledge")
-CONFIG = os.path.join(ROOT, ".asrp", "knowledge-views.yaml")
+CONFIG = os.path.join(ROOT, "metadata.yaml")
 CORNER = "ecosystem-map"
 LEVELS = ["E0", "E1", "E2", "E3", "E4"]
 STALE_DAYS = 365
@@ -398,15 +399,21 @@ def outputs(k, public):
     return out
 
 
+def hub_public():
+    """ADR-0006 D13 visibility flag: true when metadata.yaml classifies this repository as PUBLIC."""
+    cfg = yaml.safe_load(open(CONFIG, encoding="utf-8")) or {}
+    return str(cfg.get("data_classification", "")).upper() == "PUBLIC"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
-    cfg = yaml.safe_load(open(CONFIG, encoding="utf-8")) if os.path.exists(CONFIG) else {}
-    if "hub_public" not in (cfg or {}):
-        raise SystemExit("missing %s with hub_public: true|false (ADR-0006 D13)" % os.path.relpath(CONFIG, ROOT))
+    cfg = yaml.safe_load(open(CONFIG, encoding="utf-8")) or {}
+    if "data_classification" not in cfg:
+        raise SystemExit("metadata.yaml has no data_classification; visibility of the views unknown (ADR-0006 D13)")
     k = Corner()
-    outs = outputs(k, bool(cfg["hub_public"]))
+    outs = outputs(k, hub_public())
     stale = [n for n, txt in outs.items()
              if not os.path.exists(os.path.join(OUT, n)) or open(os.path.join(OUT, n), encoding="utf-8").read() != txt]
     if a.check:

@@ -5,7 +5,7 @@
    390,
    844
   ],
-  "pages": 128,
+  "pages": 124,
   "pages_with_issues": 2,
   "issues_by_kind": {
    "table_scroll": 31,
@@ -22,20 +22,20 @@
  "pages": [
   {
    "page": "README.md",
-   "screens_tall": 74.0,
-   "screens_tall_open": 82.8,
-   "folded_blocks": 25,
+   "screens_tall": 68.9,
+   "screens_tall_open": 76.7,
+   "folded_blocks": 22,
    "tables": 10,
-   "pictures": 66,
+   "pictures": 61,
    "issues": []
   },
   {
    "page": "README.ru.md",
-   "screens_tall": 79.9,
-   "screens_tall_open": 89.9,
-   "folded_blocks": 25,
+   "screens_tall": 74.5,
+   "screens_tall_open": 83.5,
+   "folded_blocks": 22,
    "tables": 10,
-   "pictures": 66,
+   "pictures": 61,
    "issues": []
   },
   {
@@ -67,7 +67,7 @@
   },
   {
    "page": "docs/FUNDING.ru.md",
-   "screens_tall": 7.4,
+   "screens_tall": 7.3,
    "screens_tall_open": 7.6,
    "folded_blocks": 1,
    "tables": 0,
@@ -158,7 +158,7 @@
   {
    "page": "docs/OUTREACH.ru.md",
    "screens_tall": 10.6,
-   "screens_tall_open": 11.1,
+   "screens_tall_open": 11.0,
    "folded_blocks": 1,
    "tables": 0,
    "pictures": 1,
@@ -212,7 +212,7 @@
   {
    "page": "docs/PATHS_TO_MONEY_RESEARCH.ru.md",
    "screens_tall": 17.2,
-   "screens_tall_open": 18.2,
+   "screens_tall_open": 18.3,
    "folded_blocks": 4,
    "tables": 1,
    "pictures": 4,
@@ -220,20 +220,20 @@
   },
   {
    "page": "docs/README.md",
-   "screens_tall": 5.8,
-   "screens_tall_open": 5.8,
+   "screens_tall": 5.4,
+   "screens_tall_open": 5.4,
    "folded_blocks": 0,
    "tables": 2,
-   "pictures": 21,
+   "pictures": 20,
    "issues": []
   },
   {
    "page": "docs/README.ru.md",
-   "screens_tall": 6.9,
-   "screens_tall_open": 6.9,
+   "screens_tall": 6.3,
+   "screens_tall_open": 6.3,
    "folded_blocks": 0,
    "tables": 2,
-   "pictures": 21,
+   "pictures": 20,
    "issues": []
   },
   {
@@ -737,42 +737,6 @@
      "phone_variant": false
     }
    ]
-  },
-  {
-   "page": "docs/knowledge/README.md",
-   "screens_tall": 29.8,
-   "screens_tall_open": 30.1,
-   "folded_blocks": 1,
-   "tables": 0,
-   "pictures": 1,
-   "issues": []
-  },
-  {
-   "page": "docs/knowledge/README.ru.md",
-   "screens_tall": 32.3,
-   "screens_tall_open": 32.6,
-   "folded_blocks": 1,
-   "tables": 0,
-   "pictures": 1,
-   "issues": []
-  },
-  {
-   "page": "docs/knowledge/changes.md",
-   "screens_tall": 1.0,
-   "screens_tall_open": 1.0,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
-  },
-  {
-   "page": "docs/knowledge/changes.ru.md",
-   "screens_tall": 1.0,
-   "screens_tall_open": 1.0,
-   "folded_blocks": 0,
-   "tables": 0,
-   "pictures": 0,
-   "issues": []
   },
   {
    "page": "docs/market/BEYOND_MARKET_SIZE.md",

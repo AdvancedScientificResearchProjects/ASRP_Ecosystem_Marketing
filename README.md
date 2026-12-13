@@ -9,7 +9,7 @@
 
 <details><summary>Figure description</summary>
 
-Generated illustration, not a product screenshot. Six clusters (Education, Science, Media, R&amp;D and Deep Tech, Consciousness Tech, Commerce) linked to one ASRP hub; headline; three figures counted from this repository: 8 publications listed, 6 Kazpatent applications plus 1 PCT application (applications, not granted patents), 7 studies listed.
+Generated illustration, not a product screenshot. Six clusters (Education, Science, Media, R&amp;D and Deep Tech, Consciousness Tech, Commerce) linked to one ASRP hub; headline; three figures taken from this repository: 8 publications, 6 patent applications plus 1 PCT, 4 open study repositories.
 
 </details>
 
@@ -22,35 +22,17 @@ Generated illustration, not a product screenshot. Six clusters (Education, Scien
 ![Structure updated: 2026-12](https://img.shields.io/badge/structure_updated-2026--12-2ea043?style=flat-square)
 ![Potential valuation: measured $1.93M · stated sales $38K](https://img.shields.io/badge/potential_valuation-measured_%241.93M_·_stated_sales_%2438K-ffcf5c?style=flat-square)
 ![Language: EN/RU](https://img.shields.io/badge/Language-EN%2FRU-brightgreen?style=flat-square)
-[![License: proprietary](https://img.shields.io/badge/license-proprietary-blue?style=flat-square)](LICENSE)
+![License: proprietary](https://img.shields.io/badge/license-proprietary-blue?style=flat-square)
 
-<!-- hub-block:badges -->
-![Publications: 8 listed](https://img.shields.io/badge/Publications-8_listed-34d399?style=flat-square) ![IP: 6 KZ applications · 1 PCT · 1 US copyright](https://img.shields.io/badge/IP-6_KZ_applications_%C2%B7_1_PCT_%C2%B7_1_US_copyright-1f6feb?style=flat-square) ![Studies: 7 listed · 5 with a repository link](https://img.shields.io/badge/Studies-7_listed_%C2%B7_5_with_a_repository_link-8957e5?style=flat-square) [![Knowledge corner: 235 findings · 220 passed · 15 open](https://img.shields.io/badge/Knowledge_corner-235_findings_%C2%B7_220_passed_%C2%B7_15_open-2a9d8f?style=flat-square)](docs/knowledge/README.md)
-<!-- /hub-block -->
+![Publications: 8 on ResearchGate](https://img.shields.io/badge/Publications-8_on_ResearchGate-34d399?style=flat-square)
+![IP: 6 KZ applications · 1 PCT · 1 US copyright](https://img.shields.io/badge/IP-6_KZ_applications_·_1_PCT_·_1_US_copyright-1f6feb?style=flat-square)
+![Open study repos: 4](https://img.shields.io/badge/Open_study_repos-4-8957e5?style=flat-square)
 [![ASRP: Ecosystem](https://img.shields.io/badge/ASRP-Ecosystem-purple?style=flat-square)](https://asrp.tech)
 [![Interactive Graph: asrp-graph.surge.sh](https://img.shields.io/badge/Interactive%20Graph-asrp--graph.surge.sh-blue?logo=cytoscape&style=flat-square)](https://asrp-graph.surge.sh/preview.html)
 
 [![Support our work: asrp.tech/patrons](https://img.shields.io/badge/💛%20Support%20our%20work-asrp.tech%2Fpatrons-FBBF24?style=for-the-badge)](https://asrp.tech/en/patrons)
 
 </div>
-
-<a name="who-this-is-for"></a>
-
-## Start with your question
-
-Each entry names the question, where the answer is, and how far that answer goes. Counts are computed from the pages by
-[`tools/hub_numbers.py`](tools/hub_numbers.py); money figures are the owner's and are marked as stated where they appear.
-
-- **What exists today, and what is only planned?**<br>*Read:* [At a glance](#at-a-glance), [Component status](#component-status), [Ecosystem](docs/ECOSYSTEM.md)<br>*How far it goes:* <!-- hub:live -->4<!-- /hub --> live services, <!-- hub:development -->12<!-- /hub --> components in development, <!-- hub:planned -->3<!-- /hub --> planned, as the project lists them
-- **How could it earn money?** *(investor, B2B / B2G partner)*<br>*Read:* [Paths to money: research](docs/PATHS_TO_MONEY_RESEARCH.md) and [products](docs/PATHS_TO_MONEY_PRODUCTS.md), [Valuation](docs/VALUATION.md), [Funding](docs/FUNDING.md), [Legal entities](docs/LEGAL_ENTITIES.md)<br>*How far it goes:* Potential, not realized: no audited revenue, no signed customer; sales figures are owner-stated
-- **Which markets, and how big?**<br>*Read:* [Market analysis](docs/MARKET_ANALYSIS.md), [Claim checks](docs/market/CLAIM_CHECKS_AND_SCENARIOS.md), [Target markets](docs/TARGET_MARKETS.md)<br>*How far it goes:* Sourced figures; checked against outside registers, <!-- hub:outside_contradicted -->13<!-- /hub --> of the repository's own figures were contradicted
-- **Which statements here hold up?** *(researcher, journalist)*<br>*Read:* [How much of this holds up](#how-much-of-this-holds-up), [Knowledge views](docs/knowledge/README.md), [Proof points](#proof-points)<br>*How far it goes:* <!-- hub:corner_claims_passed -->20<!-- /hub --> of <!-- hub:corner_claims -->28<!-- /hub --> claims about the repository passed an independent verifier; nothing in the corner is above evidence level <!-- hub:evidence_max -->E1<!-- /hub -->
-- **What research and IP stand behind it?**<br>*Read:* [Research and IP](docs/RESEARCH_AND_IP.md), [whitepapers](whitepaper/README.md), [Track record](docs/TRACK_RECORD.md)<br>*How far it goes:* <!-- hub:publications -->8<!-- /hub --> publications listed; <!-- hub:kz_applications -->6<!-- /hub --> Kazpatent applications and <!-- hub:pct -->1<!-- /hub --> PCT application: applications, not granted patents
-- **Who is behind it, and where do they publish?** *(media, course author)*<br>*Read:* [Team](docs/TEAM.md), [Media and channels](docs/MEDIA_AND_CHANNELS.md), [Partnerships and terms](docs/PARTNERSHIPS_AND_TERMS.md)<br>*How far it goes:* Channel reach is stated as of 2026-Q2, not re-measured
-- **How can I support the work?** *(patron)*<br>*Read:* [Funding and patrons](docs/FUNDING.md), <https://asrp.tech/en/patrons> · one-off donations: <https://asrp.tech/en/donate/asrp> · <https://asrp.tech/ru/donate/asrp><br>*How far it goes:* Patron figures are stated by the project
-- **Where is the machine-readable state?** *(agent)*<br>*Read:* [`metadata.yaml`](metadata.yaml), [`.asrp/`](.asrp/project.yaml), [`knowledge/`](knowledge/README.md), [AGENTS.md](AGENTS.md)<br>*How far it goes:* Generated files name the script that writes them
-
----
 
 <!-- legacy-anchors --><a name="asrp-ecosystem--marketing--monetization-hub--экосистема-asrp--маркетинг-и-монетизация-"></a><a name="-table-of-contents--содержание"></a>
 ## At a glance
@@ -207,11 +189,10 @@ Quick navigation inside this page: [Scope and reading](docs/VALUATION.md#scope-s
 | <picture><img src="docs/assets/icons/legal.svg" width="44" alt=""></picture> | **[Legal entities](docs/LEGAL_ENTITIES.md)**<br>Florida LLC and Kazakhstan LLP registry data, ownership and UBO note |
 | <picture><img src="docs/assets/icons/terms.svg" width="44" alt=""></picture> | **[Partnerships and terms](docs/PARTNERSHIPS_AND_TERMS.md)**<br>what we offer and seek per partner type, contacts, important notes, license |
 | <picture><img src="docs/assets/icons/graph.svg" width="44" alt=""></picture> | **[Interactive graph](graph/README.md)**<br>browser map of entities and connections, money-flow notes, source data |
-| <picture><img src="docs/assets/icons/report.svg" width="44" alt=""></picture> | **[Knowledge views](docs/knowledge/README.md)**<br>what the pages rest on: evidence map, contradictions, weak supports, gaps, public brief (generated from [`knowledge/`](knowledge/README.md)) |
 
 Full list: [documentation index](docs/README.md).
 
-**On this page:** [Start with your question](#start-with-your-question) · [Proof points](#proof-points) · [How much of this holds up](#how-much-of-this-holds-up) · [Ecosystem valuation](#ecosystem-valuation-potential-not-realized) · [About](#about) · [Ecosystem map](#ecosystem-map) · [Component status](#component-status) ·
+**On this page:** [Proof points](#proof-points) · [Ecosystem valuation](#ecosystem-valuation-potential-not-realized) · [About](#about) · [Ecosystem map](#ecosystem-map) · [Component status](#component-status) ·
 [Research and patents](#research-and-patents) · [Accreditations and timeline](#accreditations-and-timeline) ·
 [Legal entities](#legal-entities) · [Paths to money](#paths-to-money) · [Track record](#track-record) ·
 [Outreach](#outreach) · [Funding](#funding) · [Media and channels](#media-and-channels) ·
@@ -241,35 +222,13 @@ page.
 
 ---
 
-## How much of this holds up
+## Who this is for
 
-This repository grades its own statements, and its knowledge corner ([`knowledge/`](knowledge/README.md)) checks
-those grades: an agent recorded what each page says, with a quote and a line, and a different agent accepted or
-rejected each record. The figure counts all three layers from the corner's files. It shows what the pages say and
-what they rest on; it does not say whether the ecosystem works.
-
-<picture><source media="(max-width: 600px)" srcset="docs/assets/hub/evidence-ledger-mobile.en.svg"><img src="docs/assets/hub/evidence-ledger.en.svg" alt="Three bars: how the pages grade their own statements, what the repository&#x27;s market work found when it set its figures against outside registers, and what an independent verifier found about each record of the corner; every segment named in words with its count"></picture>
-
-<details><summary>Figure description</summary>
-
-Three ways the statements here have been graded. 1. How the pages grade their own statements: 102 graded statements: VERIFIED 8, STATED 41, NOT VERIFIED 43, other grade 10. 2. The repository's market work set its figures against outside registers: 39 checks: consistent 3, unconfirmed 16, contradicted 13, not comparable 4, not checked 3. 3. An independent verifier read each record of the corner: 235 findings: proven 120, stated 100, open 15.
-
-</details>
-
-Above the single statements sit <!-- hub:corner_claims -->28<!-- /hub --> claims about the repository as a whole, each carried by findings of at least two
-pages; <!-- hub:corner_claims_passed -->20<!-- /hub --> passed the verifier, <!-- hub:corner_claims_open -->8<!-- /hub --> are open (leads, not to be quoted). Most of the passed ones say where
-pages grade the same thing differently or where a page says more than the study record:
-
-<picture><source media="(max-width: 600px)" srcset="docs/assets/hub/claim-kinds-mobile.en.svg"><img src="docs/assets/hub/claim-kinds.en.svg" alt="Claims about the repository grouped by kind; filled dots passed the verifier, rings are open"></picture>
-
-<details><summary>Figure description</summary>
-
-Claims about the repository as a whole: which passed the verifier. A page says more than the study record: 5 passed, 1 open; Pages grade the same thing differently: 5 passed, 1 open; What the pages rest on: 3 passed, 2 open; Figures checked against outside sources: 3 passed, 1 open; Wording drifts (EN/RU, filings vs patents): 1 passed, 1 open; One idea repeated across pages: 2 passed, 0 open; A story without a record: 0 passed, 1 open; A page contradicts itself: 0 passed, 1 open; Pages limit their own claims: 1 passed, 0 open.
-
-</details>
-
-The full views (evidence map by page, weak supports, contradictions, circular support, gaps, links to the research
-corners, stale records, status feed, public brief) are in [Knowledge views](docs/knowledge/README.md).
+- **Investor**<br>*Start here:* [At a glance](#at-a-glance), [Proof points](#proof-points)<br>*Then:* [Paths to money: research](docs/PATHS_TO_MONEY_RESEARCH.md) and [products](docs/PATHS_TO_MONEY_PRODUCTS.md), [Funding](docs/FUNDING.md), [Legal entities](docs/LEGAL_ENTITIES.md)
+- **B2B / B2G partner**<br>*Start here:* [Target markets](docs/TARGET_MARKETS.md), [Partnerships and terms](docs/PARTNERSHIPS_AND_TERMS.md)<br>*Then:* [Track record](docs/TRACK_RECORD.md), [Roadmap](docs/ROADMAP.md)
+- **Patron**<br>*Start here:* [Funding and patrons](docs/FUNDING.md)<br>*Then:* <https://asrp.tech/en/patrons> · one-off donations: <https://asrp.tech/en/donate/asrp> · <https://asrp.tech/ru/donate/asrp>
+- **Researcher**<br>*Start here:* [Research and IP](docs/RESEARCH_AND_IP.md), [whitepapers](whitepaper/README.md)<br>*Then:* the open study repositories listed in [Proof points](#proof-points)
+- **Media, course author**<br>*Start here:* [Media and channels](docs/MEDIA_AND_CHANNELS.md)<br>*Then:* [Partnerships and terms](docs/PARTNERSHIPS_AND_TERMS.md)
 
 ---
 
@@ -965,18 +924,8 @@ ASRP_ecosystem_marketing/
 ├── LICENSE
 │     # all rights reserved; exceptions
 │     listed inside
-├── AGENTS.md
-│     # rules for AI agents working here
-├── SECURITY(.ru).md
-│     # how to report a problem
-├── CONTRIBUTING(.ru).md
-│     # how to propose a change
-├── .asrp/
-│     # project manifest; visibility
-│     flag of the knowledge views
-├── knowledge/
-│     # knowledge corner: findings,
-│     claims, sources (machine-readable)
+├── .asrp/project.yaml
+│     # ASRP project manifest
 ├── docs/
 │   ├── README(.ru).md
 │   │     # documentation index
@@ -1016,13 +965,10 @@ ASRP_ecosystem_marketing/
 │   ├── ROADMAP(.ru).md
 │   │     # five-phase rollout
 │   ├── PARTNERSHIPS_AND_TERMS(.ru).md
-│   ├── knowledge/
-│   │     # knowledge views, generated
-│   │     from knowledge/
 │   └── assets/
 │         # banner, infographics,
-│         diagrams, icons, hub figures
-│         (generated SVG)
+│         diagrams, icons (generated
+│         SVG)
 ├── assets/diagrams/
 │     # original PNG diagrams
 ├── whitepaper/
@@ -1042,16 +988,7 @@ ASRP_ecosystem_marketing/
       check
 ```
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/hub/shelves-mobile.en.svg"><img src="docs/assets/hub/shelves.en.svg" alt="The repository as five shelves by reader question, with the number of English pages and of knowledge-corner findings on each shelf"></picture>
-
-<details><summary>Figure description</summary>
-
-What is on the shelves, and how much of it the corner has read. What is ASRP? 7 pages, 55 findings; How could it earn money? 7 pages, 0 findings; Which markets, and how big? 44 pages, 66 findings; What research and IP back it? 3 pages, 92 findings; Who hears about it? 3 pages, 22 findings. The money shelf has no findings because money statements are kept out of the corner.
-
-</details>
-
-Rebuild the front-page numbers and hub figures: `python3 tools/build_hub_presentation.py`; the knowledge views:
-`python3 tools/build_knowledge_views.py` (both take `--check`). Rebuild the visuals: `python3 tools/build_visuals.py` and `python3 tools/build_diagrams.py`, then the phone variants of the figures with `python3 tools/gen_mobile_figures.py`. Re-run the loss check:
+Rebuild the visuals: `python3 tools/build_visuals.py` and `python3 tools/build_diagrams.py`, then the phone variants of the figures with `python3 tools/gen_mobile_figures.py`. Re-run the loss check:
 `python3 tools/verify_no_loss.py`. Run the tests: `python3 -m unittest discover -s tests`.
 
 ---
@@ -1083,6 +1020,6 @@ materials require an NDA. The full notes are in
 
 **© 2023–2026 ASRP LLC + ТОО «Перспективные Научно-Исследовательские Разработки». All rights reserved.**
 
-Last updated: 12 December 2026 · **Languages:** [EN](README.md) · [RU](README.ru.md)
+Last updated: 1 December 2026 · **Languages:** [EN](README.md) · [RU](README.ru.md)
 
 </div>
