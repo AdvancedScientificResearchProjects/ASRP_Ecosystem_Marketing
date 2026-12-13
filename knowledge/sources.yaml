@@ -79,8 +79,10 @@ sources:
   resolution_note_en: register rows R6-005, R6-006, R17-023
   resolution_note_ru: строки реестра R6-005, R6-006, R17-023
   asrp_ref: null
-  notes_en: register rows R6-005, R6-006, R17-023
-  notes_ru: строки реестра R6-005, R6-006, R17-023
+  notes_en: 'register rows R6-005, R6-006, R17-023 Reader note 2026-12-11: The reader flagged the field ''kind'' without giving
+    a replacement value; no change is proposed.'
+  notes_ru: 'строки реестра R6-005, R6-006, R17-023 Заметка читателя 2026-12-11: Читатель отметил поле «kind», но не дал значения
+    для замены; изменений нет.'
   appraisal:
     basis: full-text
     design: n/a
@@ -135,8 +137,10 @@ sources:
   resolution_note_en: register row R8-001
   resolution_note_ru: строка реестра R8-001
   asrp_ref: null
-  notes_en: register row R8-001
-  notes_ru: строка реестра R8-001
+  notes_en: 'register row R8-001 Reader note 2026-12-11: The reader flagged the field ''year'' without giving a replacement
+    value; no change is proposed.'
+  notes_ru: 'строка реестра R8-001 Заметка читателя 2026-12-11: Читатель отметил поле «year», но не дал значения для замены;
+    изменений нет.'
   appraisal:
     basis: abstract
     design: n/a
@@ -188,8 +192,10 @@ sources:
   resolution_note_en: register row R8-001; not opened here
   resolution_note_ru: строка реестра R8-001; здесь не открывалась
   asrp_ref: null
-  notes_en: register row R8-001; not opened here
-  notes_ru: строка реестра R8-001; здесь не открывалась
+  notes_en: 'register row R8-001; not opened here Reader note 2026-12-11: The reader flagged the field ''year'' without giving
+    a replacement value; no change is proposed.'
+  notes_ru: 'строка реестра R8-001; здесь не открывалась Заметка читателя 2026-12-11: Читатель отметил поле «year», но не
+    дал значения для замены; изменений нет.'
   appraisal:
     basis: abstract
     design: n/a
@@ -245,8 +251,10 @@ sources:
     here
   resolution_note_ru: названа в ссылках строки CSV (R8-001) и в находке 4 FINDINGS.md; опознана по реестру, здесь не открывалась
   asrp_ref: null
-  notes_en: named in the CSV row refs (R8-001) and FINDINGS.md finding 4; identified from the register, not opened here
-  notes_ru: названа в ссылках строки CSV (R8-001) и в находке 4 FINDINGS.md; опознана по реестру, здесь не открывалась
+  notes_en: 'named in the CSV row refs (R8-001) and FINDINGS.md finding 4; identified from the register, not opened here Reader
+    note 2026-12-11: The reader flagged the field ''year'' without giving a replacement value; no change is proposed.'
+  notes_ru: 'названа в ссылках строки CSV (R8-001) и в находке 4 FINDINGS.md; опознана по реестру, здесь не открывалась Заметка
+    читателя 2026-12-11: Читатель отметил поле «year», но не дал значения для замены; изменений нет.'
   appraisal:
     basis: abstract
     design: n/a
@@ -324,8 +332,10 @@ sources:
   resolution_note_en: register row R29-046; not opened here
   resolution_note_ru: строка реестра R29-046; здесь не открывалась
   asrp_ref: null
-  notes_en: register row R29-046; not opened here
-  notes_ru: строка реестра R29-046; здесь не открывалась
+  notes_en: 'register row R29-046; not opened here Reader note 2026-12-11: The reader flagged the field ''title'' without
+    giving a replacement value; no change is proposed.'
+  notes_ru: 'строка реестра R29-046; здесь не открывалась Заметка читателя 2026-12-11: Читатель отметил поле «title», но не
+    дал значения для замены; изменений нет.'
   appraisal:
     basis: full-text
     design: n/a
@@ -405,8 +415,10 @@ sources:
   resolution_note_en: register row R8-034
   resolution_note_ru: строка реестра R8-034
   asrp_ref: null
-  notes_en: register row R8-034
-  notes_ru: строка реестра R8-034
+  notes_en: 'register row R8-034 Reader note 2026-12-11: The reader flagged the field ''title'' without giving a replacement
+    value; no change is proposed.'
+  notes_ru: 'строка реестра R8-034 Заметка читателя 2026-12-11: Читатель отметил поле «title», но не дал значения для замены;
+    изменений нет.'
   appraisal:
     basis: full-text
     design: n/a
@@ -458,8 +470,10 @@ sources:
   resolution_note_en: register row R8-034; not opened here
   resolution_note_ru: строка реестра R8-034; здесь не открывалась
   asrp_ref: null
-  notes_en: register row R8-034; not opened here
-  notes_ru: строка реестра R8-034; здесь не открывалась
+  notes_en: 'register row R8-034; not opened here Reader note 2026-12-11: The reader flagged the field ''title'' without giving
+    a replacement value; no change is proposed.'
+  notes_ru: 'строка реестра R8-034; здесь не открывалась Заметка читателя 2026-12-11: Читатель отметил поле «title», но не
+    дал значения для замены; изменений нет.'
   appraisal:
     basis: full-text
     design: n/a
@@ -512,8 +526,10 @@ sources:
   resolution_note_en: register row R8-034; not opened here
   resolution_note_ru: строка реестра R8-034; здесь не открывалась
   asrp_ref: null
-  notes_en: register row R8-034; not opened here
-  notes_ru: строка реестра R8-034; здесь не открывалась
+  notes_en: 'register row R8-034; not opened here Reader note 2026-12-11: the reader flagged the title as questionable but
+    gave no replacement value. The report PDF was opened; no correction is claimed.'
+  notes_ru: 'строка реестра R8-034; здесь не открывалась Заметка читателя 2026-12-11: читатель отметил заголовок как сомнительный,
+    но не дал замены. PDF отчёта открыт; исправление не заявлено.'
   appraisal:
     basis: full-text
     design: n/a
@@ -641,8 +657,10 @@ sources:
   resolution_note_en: register rows R9-004, R9-005, R9-010
   resolution_note_ru: строки реестра R9-004, R9-005, R9-010
   asrp_ref: null
-  notes_en: register rows R9-004, R9-005, R9-010
-  notes_ru: строки реестра R9-004, R9-005, R9-010
+  notes_en: 'register rows R9-004, R9-005, R9-010 Reader note 2026-12-11: the reader flagged the kind as questionable but
+    gave no replacement. Only press articles and the CryptoSlam home page were opened.'
+  notes_ru: 'строки реестра R9-004, R9-005, R9-010 Заметка читателя 2026-12-11: читатель отметил тип как сомнительный, но
+    замены не дал. Открыты только статьи прессы и главная страница CryptoSlam.'
   appraisal:
     basis: metadata
     design: n/a
@@ -696,8 +714,10 @@ sources:
   resolution_note_en: register rows R9-004, R9-005, R9-010; press-relayed
   resolution_note_ru: строки реестра R9-004, R9-005, R9-010; пересказано прессой
   asrp_ref: null
-  notes_en: register rows R9-004, R9-005, R9-010; press-relayed
-  notes_ru: строки реестра R9-004, R9-005, R9-010; пересказано прессой
+  notes_en: 'register rows R9-004, R9-005, R9-010; press-relayed Reader note 2026-12-11: the reader flagged the year as questionable
+    but gave no value. The evidence was opened only through press articles.'
+  notes_ru: 'строки реестра R9-004, R9-005, R9-010; пересказано прессой Заметка читателя 2026-12-11: читатель отметил год
+    как сомнительный, но значения не дал. Доказательства открыты только через статьи прессы.'
   appraisal:
     basis: metadata
     design: n/a
@@ -750,8 +770,12 @@ sources:
   resolution_note_en: register rows R9-005, R9-006; press-relayed, not opened here
   resolution_note_ru: строки реестра R9-005, R9-006; пересказано прессой, здесь не открывалось
   asrp_ref: null
-  notes_en: register rows R9-005, R9-006; press-relayed, not opened here
-  notes_ru: строки реестра R9-005, R9-006; пересказано прессой, здесь не открывалось
+  notes_en: 'register rows R9-005, R9-006; press-relayed, not opened here Reader note 2026-12-11: kind ''dataset'' is right.
+    Access and license stay unknown: both trackers are commercial and no stable per-year dataset URL was found. The evidence
+    is press-relayed (Cointelegraph, Decrypt), which the id does not show.'
+  notes_ru: 'строки реестра R9-005, R9-006; пересказано прессой, здесь не открывалось Заметка читателя 2026-12-11: тип ''dataset''
+    верен. Доступ и лицензия остаются неизвестными: оба трекера коммерческие, стабильного URL набора по годам не найдено.
+    Данные переданы через прессу (Cointelegraph, Decrypt), что не видно из id.'
   appraisal:
     basis: metadata
     design: n/a
@@ -810,8 +834,12 @@ sources:
   resolution_note_en: register row R8-049; not opened here
   resolution_note_ru: строка реестра R8-049; здесь не открывалась
   asrp_ref: null
-  notes_en: register row R8-049; not opened here
-  notes_ru: строка реестра R8-049; здесь не открывалась
+  notes_en: 'register row R8-049; not opened here Reader note 2026-12-11: title, year 2020, venue and DOI already match the
+    opened records. Peer review stays unknown, since journal peer review was not checked. The register gives volume 13, issue
+    2. The DOI resolves in OpenAlex only.'
+  notes_ru: 'строка реестра R8-049; здесь не открывалась Заметка читателя 2026-12-11: название, год 2020, издание и DOI уже
+    совпадают с открытыми записями. Рецензирование остаётся неизвестным: оно не проверялось. По реестру том 13, номер 2. DOI
+    находится только в OpenAlex.'
   appraisal:
     basis: abstract
     design: n/a
@@ -875,7 +903,7 @@ sources:
 - id: ext-world-bank-cocoa
   kind: dataset
   title: World Bank commodity price data and commentary (cocoa)
-  year: null
+  year: 2026
   venue: World Bank (Commodity Price Data 'Pink Sheet'; Data Blog)
   ids:
     url: https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx
@@ -896,8 +924,12 @@ sources:
   resolution_note_en: register rows D21, D22, D25, R4-098; not opened here
   resolution_note_ru: строки реестра D21, D22, D25, R4-098; здесь не открывались
   asrp_ref: null
-  notes_en: register rows D21, D22, D25, R4-098; not opened here
-  notes_ru: строки реестра D21, D22, D25, R4-098; здесь не открывались
+  notes_en: 'register rows D21, D22, D25, R4-098; not opened here Reader note 2026-12-11: the record mixes two works: the
+    Pink Sheet data file (vintage 2026-12-02) and a Data Blog post (2024-03-11). The reader suggests splitting it into a dataset
+    record and a blog record. The blog part does not fit the allowed kinds, so it is not changed here.'
+  notes_ru: 'строки реестра D21, D22, D25, R4-098; здесь не открывались Заметка читателя 2026-12-11: запись смешивает две
+    работы: файл данных Pink Sheet (версия 2026-12-02) и пост Data Blog (2024-03-11). Читатель предлагает разделить на запись
+    набора данных и запись блога. Для блога нет подходящего типа, поэтому здесь он не меняется.'
   appraisal:
     basis: full-text
     design: n/a
@@ -1035,10 +1067,14 @@ sources:
   resolution_note_en: application number printed on docs/RESEARCH_AND_IP.md:39; text of the application not read
   resolution_note_ru: номер заявки напечатан на docs/RESEARCH_AND_IP.md:39; текст заявки не читался
   asrp_ref: null
-  notes_en: Application number as printed on the Research and IP page; the page ECOSYSTEM.md says the Kapusta rating mechanism
-    is documented in the GFS patent. Application, not a granted patent.
-  notes_ru: Номер заявки, как он напечатан на странице Research and IP; страница ECOSYSTEM.md говорит, что механизм рейтинга
-    Капусты описан в патенте GFS. Заявка, не выданный патент.
+  notes_en: 'Application number as printed on the Research and IP page; the page ECOSYSTEM.md says the Kapusta rating mechanism
+    is documented in the GFS patent. Application, not a granted patent. Reader note 2026-12-11: year 2025 matches the filing
+    date 2025-11-08 in the applicant repository README. A first application of 2024-11-27 was withdrawn. Both numbers, KZ
+    2025/1096.1 and KZ 412106, are already kept. This is an application, not a granted patent.'
+  notes_ru: 'Номер заявки, как он напечатан на странице Research and IP; страница ECOSYSTEM.md говорит, что механизм рейтинга
+    Капусты описан в патенте GFS. Заявка, не выданный патент. Заметка читателя 2026-12-11: год 2025 соответствует дате подачи
+    2025-11-08 в README репозитория заявителя. Первая заявка от 2024-11-27 отозвана. Оба номера, KZ 2025/1096.1 и KZ 412106,
+    уже сохранены. Это заявка, а не выданный патент.'
   appraisal:
     basis: full-text
     design: n/a
@@ -1094,8 +1130,11 @@ sources:
   resolution_note_en: application number printed on docs/RESEARCH_AND_IP.md:39; text of the application not read
   resolution_note_ru: номер заявки напечатан на docs/RESEARCH_AND_IP.md:39; текст заявки не читался
   asrp_ref: null
-  notes_en: Application, not a granted patent; the applicants are individuals and are not named in the table row.
-  notes_ru: Заявка, не выданный патент; заявители - физические лица и в строке таблицы не названы.
+  notes_en: 'Application, not a granted patent; the applicants are individuals and are not named in the table row. Reader
+    note 2026-12-11: this record duplicates kz-2025-1096-1-gfs-application in content. Year 2025 is already set. It is an
+    application, not a granted patent.'
+  notes_ru: 'Заявка, не выданный патент; заявители - физические лица и в строке таблицы не названы. Заметка читателя 2026-12-11:
+    эта запись дублирует kz-2025-1096-1-gfs-application по содержанию. Год 2025 уже указан. Это заявка, а не выданный патент.'
   appraisal:
     basis: full-text
     design: n/a
@@ -1272,8 +1311,8 @@ sources:
 - id: paper-econ-banchenko-market-whitepaper-readme
   kind: article
   title: Funding for Fundamental Science Research Based on Blockchain Technologies - Banchenko-Market
-  year: 2024
-  venue: null
+  year: 2023
+  venue: Moscow Economic Journal
   ids: {}
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
@@ -1295,10 +1334,14 @@ sources:
   resolution_note_ru: название совпадает с записью Moscow Economic Journal (2023-08-21) в Crossref с иным списком авторов
     и годом; не открывалась
   asrp_ref: null
-  notes_en: title matches a Moscow Economic Journal record (2023-08-21) in Crossref with a different author list and year;
-    not opened
-  notes_ru: название совпадает с записью Moscow Economic Journal (2023-08-21) в Crossref с иным списком авторов и годом; не
-    открывалась
+  notes_en: 'title matches a Moscow Economic Journal record (2023-08-21) in Crossref with a different author list and year;
+    not opened Reader note 2026-12-11: year 2023 is the Crossref issue date; the journal page prints 2024-09-19, so keep both
+    dates apart. DOI 10.55186/2413046x_2023_8_8_414 is only probable (title match plus a citation), so it is not set. The
+    README title adds a subtitle. A ResearchGate preprint exists and was not opened.'
+  notes_ru: 'название совпадает с записью Moscow Economic Journal (2023-08-21) в Crossref с иным списком авторов и годом;
+    не открывалась Заметка читателя 2026-12-11: 2023 — дата выпуска в Crossref; страница журнала указывает 2024-09-19, даты
+    нужно различать. DOI 10.55186/2413046x_2023_8_8_414 лишь вероятен (совпадение названия и цитата), поэтому не задан. В
+    README название с подзаголовком. Есть препринт на ResearchGate, не открывался.'
   appraisal:
     basis: abstract
     design: n/a
@@ -1395,10 +1438,14 @@ sources:
   resolution_note_ru: опознана по названию через Crossref (JIBF, 2025-01-23, DOI 10.33140/JIBF.03.01.03; b4-scholarly 2026-12-09);
     страница печатает вместо него DOI OSF; полный текст здесь не открывался
   asrp_ref: null
-  notes_en: identified by title through Crossref (JIBF, 2025-01-23, DOI 10.33140/JIBF.03.01.03; b4-scholarly 2026-12-09);
-    the page prints an OSF DOI instead; full text not opened here
-  notes_ru: опознана по названию через Crossref (JIBF, 2025-01-23, DOI 10.33140/JIBF.03.01.03; b4-scholarly 2026-12-09); страница
-    печатает вместо него DOI OSF; полный текст здесь не открывался
+  notes_en: 'identified by title through Crossref (JIBF, 2025-01-23, DOI 10.33140/JIBF.03.01.03; b4-scholarly 2026-12-09);
+    the page prints an OSF DOI instead; full text not opened here Reader note 2026-12-11: the title is an ellipsis in the
+    corner; the full title is in Crossref. Volume 3(1), pages 1-20. Peer review stays unknown, as the paper states nothing.
+    Three DOIs exist: the article, the OSF preprint 10.31219/osf.io/yq5wt (2024-10-07), and the OSF project.'
+  notes_ru: 'опознана по названию через Crossref (JIBF, 2025-01-23, DOI 10.33140/JIBF.03.01.03; b4-scholarly 2026-12-09);
+    страница печатает вместо него DOI OSF; полный текст здесь не открывался Заметка читателя 2026-12-11: в записи название
+    сокращено многоточием; полное — в Crossref. Том 3(1), страницы 1-20. Рецензирование остаётся неизвестным: в статье о нём
+    нет сведений. Существуют три DOI: статья, препринт OSF 10.31219/osf.io/yq5wt (2024-10-07) и проект OSF.'
   authors: []
   appraisal:
     basis: full-text
@@ -1543,8 +1590,12 @@ sources:
   resolution_note_en: register ids cited in each entry; rows not re-opened here
   resolution_note_ru: идентификаторы строк реестров указаны в каждой записи; строки здесь не открывались
   asrp_ref: null
-  notes_en: register ids cited in each entry; rows not re-opened here
-  notes_ru: идентификаторы строк реестров указаны в каждой записи; строки здесь не открывались
+  notes_en: 'register ids cited in each entry; rows not re-opened here Reader note 2026-12-11: kind ''dataset'' is right.
+    The reader wants peer review marked ''n/a'' for internal registers, but that value is not allowed, so it stays unknown.
+    The record already marks it as not independent.'
+  notes_ru: 'идентификаторы строк реестров указаны в каждой записи; строки здесь не открывались Заметка читателя 2026-12-11:
+    тип ''dataset'' верен. Читатель хочет пометить рецензирование как ''n/a'' для внутренних реестров, но такого значения
+    нет, поэтому остаётся unknown. Запись уже помечена как не независимая.'
   appraisal:
     basis: full-text
     design: n/a
@@ -1598,8 +1649,10 @@ sources:
   resolution_note_en: register ids cited in every finding; rows not re-opened by this run
   resolution_note_ru: идентификаторы строк реестров указаны в каждой находке; строки этим прогоном не открывались
   asrp_ref: null
-  notes_en: Generated registers of sourced figures; the quote of each underlying source stands in the register row.
-  notes_ru: Сгенерированные реестры источниковых цифр; цитата каждого исходного источника стоит в строке реестра.
+  notes_en: 'Generated registers of sourced figures; the quote of each underlying source stands in the register row. Reader
+    note 2026-12-11: this record duplicates src-market-registers and differs only in the citing page.'
+  notes_ru: 'Сгенерированные реестры источниковых цифр; цитата каждого исходного источника стоит в строке реестра. Заметка
+    читателя 2026-12-11: эта запись дублирует src-market-registers и отличается только цитирующей страницей.'
   appraisal:
     basis: full-text
     design: n/a
