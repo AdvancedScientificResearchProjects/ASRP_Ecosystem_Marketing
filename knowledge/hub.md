@@ -191,8 +191,8 @@ misreported 0, not checked 1.
 41 attribution checks; 38 passed the verifier and are recorded on 53 findings
 (`verification.notes`; a verbatim source quote added as evidence 23 times; 'partly' also written into
 `scope_en`/`scope_ru` of 11 findings; each of the 10 partly verdicts also has a check record, a
-`claim-check` finding `f-chk-<source>-<n>` with `check.result: unconfirmed` and the partly note, the current stored form until the
-migration of all such records to `partly`: 9 added on 2026-12-13, plus `mcs-d50-sleep-economy`, which is itself a claim-check). No `record_status` changed: these findings retell sources
+`claim-check` finding `f-chk-<source>-<n>` with `check.result: partly` and the kinds of difference in `check.difference` (converted from the earlier
+`unconfirmed` form on 2026-12-13, standard amendment A13): 9 added on 2026-12-13, plus `mcs-d50-sleep-economy`, which is itself a claim-check). No `record_status` changed: these findings retell sources
 (`basis: study-text`), so they stay `stated` (K13).
 
 | Verdict (passed checks) | Count |

@@ -1550,7 +1550,8 @@ findings:
     external_value: '"This article is a logical continuation of our previous work [1]. In this article, we continue to explore
       the possibilities of the economy of states of consciousness." - https://doi.org/10.33140/JIBF.03.01.03 (JIBF 2025 abstract;
       reference [1] is the 2023 Moscow Economic Journal article)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-paper-econ-banchenko-market-whitepaper-readme-3
   claim_en: 'Source check of wp-row-7-econ: what the corner attributes to ''paper-econ-banchenko-market-whitepaper-readme''
     is only partly supported as read (2026-12-11).'
@@ -1597,7 +1598,8 @@ findings:
   origin: agent:2026-12-11:run-ecosystem-map-1101
   check:
     external_value: 'no verbatim quote; see difference. Source read: paper-econ-banchenko-market-whitepaper-readme'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
 - id: f-chk-paper-gmsgfs-whitepaper-7
   claim_en: 'Source check of wp-foundational-methods: what the corner attributes to ''paper-gmsgfs-whitepaper'' is only partly
     supported as read (2026-12-11).'
@@ -1651,4 +1653,5 @@ findings:
     external_value: '"is a system based on the “Banchenko Algorithm”, “Mnemonic synchronization – Banchenko”, “Global event
       forecasting system concept – Banchenko”, as well as the “Kapustin markers algorithm” [1,20-22]." - https://doi.org/10.33140/JIBF.03.01.03
       (JIBF 2025 body text, system concept section, journal p. 12)'
-    result: unconfirmed
+    result: partly
+    difference: [strength, scope]

@@ -346,7 +346,8 @@ findings:
     repo_statement_en: $400-600B (C02)
     repo_statement_ru: $400-600 млрд (C02)
     external_value: $120.3 billion GWI segment (R8-034)
-    result: unconfirmed
+    result: partly
+    difference: [scope]
     ratio: 3.33
 - id: mcs-d54-nft-now
   claim_en: The repository's 'now ~$10B' NFT figure is 1.78 times the 2025 sales volume; the page says it is close to the
@@ -1497,4 +1498,5 @@ findings:
   origin: agent:2026-12-11:run-ecosystem-map-1101
   check:
     external_value: 'no verbatim quote; see difference. Source read: src-market-registers'
-    result: unconfirmed
+    result: partly
+    difference: [scope]

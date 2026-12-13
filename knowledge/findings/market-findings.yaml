@@ -1562,4 +1562,5 @@ findings:
     external_value: '"The surge has been fueled by lower-than-expected production in Côte d''Ivoire, the world''s largest
       supplier, attributed to heavy rains linked to El Niño." - https://blogs.worldbank.org/en/opendata/beverage-prices-surge-amid-supply-shortfalls
       (World Bank Data Blog, 2024-03-11, cocoa paragraph)'
-    result: unconfirmed
+    result: partly
+    difference: [missing-caveat]

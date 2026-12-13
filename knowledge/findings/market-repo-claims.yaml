@@ -863,4 +863,5 @@ findings:
   check:
     external_value: '"down by about 37% from the $8.9 billion recorded last year." - https://cointelegraph.com/news/nft-supply-growth-sales-decline-2025
       (Cointelegraph, press relay of CryptoSlam)'
-    result: unconfirmed
+    result: partly
+    difference: [number]

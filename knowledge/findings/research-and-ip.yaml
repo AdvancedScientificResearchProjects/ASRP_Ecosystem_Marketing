@@ -1892,7 +1892,8 @@ findings:
   check:
     external_value: '"Formal Exam Response Submitted 04.04.2026" - https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent
       (applicants'' repository README, ''Current Application'' table, status row)'
-    result: unconfirmed
+    result: partly
+    difference: [missing-caveat]
 - id: f-chk-paper-gmsgfs-whitepaper-1
   claim_en: 'Source check of rip-gmsgfs-paper-facts, wp-gmsgfs-preprint-dates: what the corner attributes to ''paper-gmsgfs-whitepaper''
     is only partly supported as read (2026-12-11).'
@@ -1945,4 +1946,5 @@ findings:
   check:
     external_value: '"Submitted: 2024, Dec 11; Accepted: 2025, Jan 13; Published: 2025, Jan 23" - https://doi.org/10.33140/JIBF.03.01.03
       (journal PDF, first page)'
-    result: unconfirmed
+    result: partly
+    difference: [missing-caveat]

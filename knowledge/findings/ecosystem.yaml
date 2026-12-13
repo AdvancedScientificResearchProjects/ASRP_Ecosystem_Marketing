@@ -1941,4 +1941,5 @@ findings:
     external_value: '"модуль вознаграждений, реализующий систему стимулирования пользователей посредством цифровых токенов
       «Капуста» за предоставление данных и подтверждённые совпадения прогнозов" - https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent
       (applicants'' repository, description of application KZ 412106, module 10; application, not a granted patent)'
-    result: unconfirmed
+    result: partly
+    difference: [scope]
