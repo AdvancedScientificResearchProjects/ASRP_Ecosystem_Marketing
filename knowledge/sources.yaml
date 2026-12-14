@@ -3,30 +3,43 @@ corner: ecosystem-map
 sources:
 - id: claim-drift-iimj-publication
   kind: article
-  title: ASRP.drift peer-reviewed publication in the International Internal Medicine Journal (2024), title not given
-  year: null
-  venue: null
-  ids: {}
+  title: The Application of the “Banchenko's Mnemonic Dream Synchronization Method” for the Joint Synchronization of Dream
+    Elements (Including Lucid Dreams), within the Framework of “Blokhin's Dreaming Cell Concept,” and the Analysis of the
+    Obtained Results Using the “Kapustin's AI Dream Matching Model.”
+  year: 2024
+  venue: International Internal Medicine Journal (Opast Publishing Group), 2(1):1-18, published 2024-01-29
+  ids:
+    doi: 10.33140/iimj.02.01.06
+    url: https://doi.org/10.33140/iimj.02.01.06
   peer_review: unknown
   publisher_affiliation: asrp-affiliated
   retracted: unknown
-  access: unknown
+  access: open
   license: unknown
   file: null
   sha256: null
   cited_in:
   - docs/RESEARCH_AND_IP.md:64
   as_of: '2026-12-09'
-  checked: '2026-12-09'
+  checked: '2026-12-14'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   attribution: named
-  resolution: unresolved
+  resolution: probable
   resolution_note_en: the page gives no title or DOI; the only IIMJ item found in Crossref is the dream-synchronisation paper
   resolution_note_ru: страница не даёт названия или DOI; единственная найденная в Crossref работа IIMJ - статья о синхронизации
     снов
   asrp_ref: null
   notes_en: the page gives no title or DOI; the only IIMJ item found in Crossref is the dream-synchronisation paper
   notes_ru: страница не даёт названия или DOI; единственная найденная в Crossref работа IIMJ - статья о синхронизации снов
+  identification:
+    by: manual
+    via:
+    - browser search
+    - 'independent check: outside'
+    note: Crossref confirms DOI/title/2024/IIMJ vol2 issue1; article prints no title, identified as only IIMJ item; authors
+      not in Crossref
+    checked: '2026-12-14'
+    record: run/resolved/fv-out-*.json
 - id: crossref-asrp-science-prefix
   kind: dataset
   title: Crossref prefix 10.66082 (ASRP Science) and OpenAlex citation records, checked 2026-12-09
