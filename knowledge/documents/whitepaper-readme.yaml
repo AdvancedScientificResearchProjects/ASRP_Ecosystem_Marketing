@@ -1,0 +1,198 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+document:
+  id: d-whitepaper-publications
+  path: whitepaper/README.md
+  title_en: 'ASRP Ecosystem: Whitepapers and Publications'
+  title_ru: 'Экосистема ASRP: белые книги и публикации'
+  genre: reference
+  topic: research-ip
+  thesis_en: ASRP grounds its ecosystem and monetisation model in eight 'canonical' ResearchGate works by its own team, seven
+    called journal articles and one a technical report; an outside Crossref/OpenAlex check agrees on venue and year for most,
+    but shows an OSF DOI where the journal DOI belongs, a self-published 'dataset' record for the Inspira-X article, and a
+    different author list and year for the economic paper.
+  thesis_ru: ASRP основывает экосистему и модель монетизации на восьми «канонических» работах команды на ResearchGate, семь
+    из них названы журнальными статьями, одна - техническим отчётом; внешняя проверка Crossref/OpenAlex в большинстве случаев
+    согласуется по журналу и году, но показывает DOI OSF там, где должен быть DOI журнала, самоизданную запись типа «dataset»
+    для статьи Inspira-X и иной список авторов и год у экономической статьи.
+  author_en: null
+  series: null
+  shielding_en: The page says its statuses are stated by the project and not re-verified; it also labels the rejection history
+    'per founder'. It does not otherwise protect the thesis.
+  shielding_ru: Страница говорит, что её статусы заявлены проектом и не перепроверялись, и помечает историю отказов «по словам
+    основателя». Иных защит тезиса нет.
+  rests_on:
+  - finding: wp-family-published-works
+    relation: supports
+  - finding: wp-all-published-except-bci
+    relation: supports
+  - finding: wp-row-3-gmsgfs
+    relation: supports
+  - finding: wp-row-1-inspira-x
+    relation: undermines
+  - finding: wp-gmsgfs-doi
+    relation: undermines
+  - finding: wp-row-7-econ
+    relation: undermines
+  source_base_en: The page is the project's own list; no PDFs are kept and ResearchGate could not be opened by the checker.
+    The scholarly check (Crossref, OpenAlex, 2026-12-09) identifies seven of eight works (citation counts and list completeness
+    are external checks that failed verification as page statements and are not used here). The page has no evidence-status
+    table of its own; the sibling page docs/RESEARCH_AND_IP.md grades the same statements (2 VERIFIED, 11 STATED, 5 NOT VERIFIED
+    across 18 lines).
+  source_base_ru: Страница - собственный список проекта; PDF не хранятся, а ResearchGate проверка открыть не смогла. Научная
+    проверка (Crossref, OpenAlex, 2026-12-09) опознаёт семь из восьми работ (число цитирований и полнота списка - внешние
+    проверки, не прошедшие проверку как утверждения страницы; здесь не используются). Собственной таблицы статусов у страницы
+    нет; соседняя docs/RESEARCH_AND_IP.md оценивает те же утверждения (2 VERIFIED, 11 STATED, 5 NOT VERIFIED из 18 строк).
+  links_internal:
+  - document: docs/market/data/MARKET_REPO_CLAIMS.csv
+    relation: related
+    note_en: The cocoa claim in VALUATION.md leans on the Banchenko-Market article; the market check could not confirm it.
+    note_ru: Утверждение о какао в VALUATION.md опирается на статью Banchenko-Market; рыночная проверка его не подтвердила.
+    evidence: 'thematic: C06'
+  - document: docs/RESEARCH_AND_IP.md
+    relation: related
+    note_en: Summarises three of these works and grades them.
+    note_ru: Резюмирует три из этих работ и оценивает их.
+    evidence: whitepaper/README.md:59
+  links_research:
+  - target: research-hub:t-hub-reports
+    relation: qualifies
+    strength: thematic
+    finding: wp-family-published-works
+    note_en: 'Hub thesis: the reports are ASRP''s own, mostly self-published and self-cited publications.'
+    note_ru: 'Тезис хаба: отчёты - собственные, в основном самоизданные и самоцитируемые публикации ASRP.'
+  - target: research-hub:c-asrp-science-self-published-not-independent-validation
+    relation: disputed_by
+    strength: direct
+    finding: wp-row-1-inspira-x
+    note_en: 'Hub: ASRP Science items (prefix 10.66082) are self-published, not peer-reviewed and not independent validation;
+      the page grades the item journal-published.'
+    note_ru: 'Хаб: материалы ASRP Science (префикс 10.66082) самоизданы, не рецензируются и не независимое подтверждение;
+      страница помечает работу журнальной.'
+  - target: inspira-x:t-main
+    relation: disputed_by
+    strength: direct
+    finding: wp-row-1-inspira-x
+    note_en: 'Hub: the only paper said to validate the device is ASRP''s own self-published pilot, which does not show it;
+      the page titles it a clinical validation.'
+    note_ru: 'Хаб: единственная статья, якобы валидирующая устройство, - собственный самоизданный пилот ASRP, который этого
+      не показывает; страница называет её клинической валидацией.'
+  - target: research-hub:c-asrp-doi-misattribution-recurring
+    relation: disputed_by
+    strength: direct
+    finding: wp-gmsgfs-doi
+    note_en: 'Hub: an OSF project DOI is cited as the whitepaper DOI.'
+    note_ru: 'Хаб: DOI проекта OSF указан как DOI белой книги.'
+  - target: research-hub:c-gfs-paper2-doi-and-attribution
+    relation: same_topic
+    strength: direct
+    finding: wp-row-5-forecasting
+    note_en: 'Hub: DOI 10.33425/2690-8077.1119 identifies the GFS forecasting paper (Japan Journal of Research, 2024); this
+      agrees with the page''s DOI and Crossref.'
+    note_ru: 'Хаб: DOI 10.33425/2690-8077.1119 идентифицирует статью GFS о прогнозировании (Japan Journal of Research, 2024);
+      это согласуется с DOI страницы и Crossref.'
+  - target: research-hub:c-forecasting-paper-regression-null
+    relation: qualifies
+    strength: direct
+    finding: wp-row-5-forecasting
+    note_en: 'Hub: the forecasting paper''s only empirical test is a ten-row regression with no significant predictor.'
+    note_ru: 'Хаб: единственная эмпирическая проверка статьи - регрессия на десяти строках без значимого предиктора.'
+  - target: research-hub:c-gms-gfs-single-shared-whitepaper
+    relation: explains
+    strength: direct
+    finding: wp-two-linked-papers
+    note_en: 'Hub: GMS and GFS rest on one shared whitepaper written by ASRP founders and affiliates.'
+    note_ru: 'Хаб: GMS и GFS опираются на одну общую белую книгу, написанную основателями и аффилированными лицами ASRP.'
+  - target: research-hub:c-whitepaper-implementation-claims-vs-no-code
+    relation: qualifies
+    strength: direct
+    finding: wp-row-3-gmsgfs
+    note_en: 'Hub: the whitepaper says its modules are already partially implemented; audits find no GMS code.'
+    note_ru: 'Хаб: белая книга говорит, что её модули уже частично реализованы; аудит не находит кода GMS.'
+  - target: research-hub:c-dream-market-not-deployed
+    relation: disputed_by
+    strength: direct
+    finding: wp-mental-object
+    note_en: 'Hub: the consciousness-state exchange is a conceptual proposal, not an operating market.'
+    note_ru: 'Хаб: биржа состояний сознания - концептуальное предложение, а не работающий рынок.'
+  - target: research-hub:c-eeg-states-of-consciousness-measurable
+    relation: qualifies
+    strength: direct
+    finding: wp-abstract-transfer
+    note_en: 'Hub: EEG features objectifying states of consciousness is a programme claim; the EEG-mediated route is not shown.'
+    note_ru: 'Хаб: объективация состояний сознания по EEG - утверждение программы; путь через EEG не показан.'
+  - target: research-hub:c-bci-review-vendor-specs-not-measured
+    relation: qualifies
+    strength: direct
+    finding: wp-row-2-bci
+    note_en: 'Hub: the BCI technical review compiles vendor-stated specifications, not author measurements.'
+    note_ru: 'Хаб: технический обзор BCI собирает заявленные производителями характеристики, а не измерения авторов.'
+  - target: research-hub:c-grivtsova-alpha-method-weak-design
+    relation: qualifies
+    strength: direct
+    finding: wp-row-4-grivtsova
+    note_en: 'Hub: the alpha method rests on one single-centre uncontrolled 25-patient study.'
+    note_ru: 'Хаб: альфа-метод опирается на одно одноцентровое неконтролируемое исследование 25 пациентов.'
+  - target: banchenko-dream-research:t-main
+    relation: explains
+    strength: direct
+    finding: wp-row-6-dream-sync
+    note_en: 'Hub corner for the dream-synchronisation paper: one small uncontrolled pilot.'
+    note_ru: 'Уголок хаба для статьи о синхронизации снов: один небольшой неконтролируемый пилот.'
+  - target: research-hub:c-asrp-names-reused-for-different-things
+    relation: qualifies
+    strength: direct
+    finding: wp-row-7-econ
+    note_en: 'Hub: Banchenko-Market names an NFT research-funding model and a consciousness-state marketplace.'
+    note_ru: 'Хаб: Banchenko-Market называет и модель финансирования исследований через NFT, и рынок состояний сознания.'
+  - target: research-hub:c-kletetschka-3d-time-as-asrp-theoretical-support
+    relation: qualifies
+    strength: direct
+    finding: wp-external-3d-time
+    note_en: Hub reads the 3D-time paper as theoretical framing, not support for ASRP mechanisms.
+    note_ru: Хаб читает работу о 3D-времени как теоретическую рамку, а не поддержку механизмов ASRP.
+  links_code:
+  - target: media-science:st-science-self-published-doi-own-prefix
+    relation: contradicted_by
+    note_en: Code confirms the Inspira-X article's DOI sits under ASRP's own prefix and is typed 'dataset' with no ISSN; this
+      contradicts 'journal-published' for row 1.
+    note_ru: Код подтверждает, что DOI статьи Inspira-X - под собственным префиксом ASRP, тип «dataset», без ISSN; это противоречит
+      «journal-published» для строки 1.
+  - target: media-science:st-science-peer-reviewed
+    relation: contradicted_by
+    note_en: ASRP.science code has only internal staff review; ASRP Science items cannot be called peer-reviewed.
+    note_ru: В коде ASRP.science только внутренний штатный просмотр; материалы ASRP Science нельзя называть рецензируемыми.
+  - target: media-science:cap-science-doi-registration
+    relation: undecided
+    note_en: The Crossref deposit service is built but not deployed; the three ASRP Science DOIs may have been deposited by
+      hand.
+    note_ru: Сервис депозита в Crossref построен, но не развёрнут; три DOI ASRP Science могли быть внесены вручную.
+  - target: gfs-gms-exchange:st-gms-whitepaper-implemented
+    relation: contradicted_by
+    note_en: The whitepaper says GMS modules are partly implemented; code has no GMS code, only the GFS text-analysis engine
+      is real.
+    note_ru: Белая книга говорит о частичной реализации модулей GMS; кода GMS нет, реален лишь движок анализа текста GFS.
+  - target: gfs-gms-exchange:st-gms-design-on-paper
+    relation: confirmed_by
+    note_en: Code confirms GMS is a design on paper, matching the hub and not the page's 'Mental Object' marketplace wording.
+    note_ru: Код подтверждает, что GMS - проект на бумаге; это совпадает с хабом, но не с формулировкой страницы о рынке Mental
+      Object.
+  links_other_hubs: []
+  open_questions_en:
+  - 'Which journal and which author list does the economic paper (row 7) really have: the 2024 page entry or the 2023 Crossref
+    record?'
+  - Is the BCI report (row 2) in print or on RG only?
+  - Why are the two other ASRP Science DOIs and the OSF NFT preprint not in the list?
+  open_questions_ru:
+  - 'Какой журнал и какой состав авторов на самом деле у экономической статьи (строка 7): запись страницы 2024 или запись
+    Crossref 2023?'
+  - Опубликован ли отчёт BCI (строка 2) или он только на RG?
+  - Почему два других DOI ASRP Science и препринт OSF о NFT не вошли в список?
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] thesis/source base made consistent with verification (removed or failed findings no longer cited; counts
+      recomputed on the recorded findings).'

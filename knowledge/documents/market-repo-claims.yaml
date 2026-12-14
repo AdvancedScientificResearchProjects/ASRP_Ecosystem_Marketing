@@ -1,0 +1,109 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+document:
+  id: d-market-repo-claims
+  path: docs/market/data/MARKET_REPO_CLAIMS.csv
+  title_en: 'Market register: the repository''s own claims (MARKET_REPO_CLAIMS.csv)'
+  title_ru: 'Рыночный реестр: собственные утверждения репозитория (MARKET_REPO_CLAIMS.csv)'
+  genre: reference
+  topic: market-claims
+  thesis_en: 'Nineteen statements taken from the repository''s own pages and valuation files were set against the sourced
+    market registers (the file grades 2 contradicted, 6 unconfirmed, 2 consistent, 9 not checked); twelve are recorded here:
+    2 contradicted (art market about ten times too high; NFT ''now'' figure matches 2024), 5 unconfirmed, 2 consistent, 3
+    not checked (judgement); the other seven (revenue, funding or valuation model figures) are left out under the sensitive
+    rule; the check compares a claim with register rows and does not rate the project.'
+  thesis_ru: 'Девятнадцать утверждений из собственных страниц и файлов оценки репозитория сопоставлены с источниковыми рыночными
+    реестрами (файл даёт: 2 опровергнуты, 6 не подтверждены, 2 согласуются, 9 не проверялись); здесь записаны двенадцать:
+    2 опровергнуты (арт-рынок завышен примерно в десять раз; «нынешняя» цифра NFT соответствует 2024), 5 не подтверждены,
+    2 согласуются, 3 не проверялись (суждения); остальные семь (выручка, финансирование, цифры модели оценки) не записаны
+    по правилу чувствительности; проверка сравнивает утверждение со строками реестра и не оценивает проект.'
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: mrc-c01-contradicted
+    relation: undermines
+  - finding: mrc-c04-contradicted
+    relation: undermines
+  - finding: mrc-c02-unconfirmed
+    relation: undermines
+  - finding: mrc-c06-unconfirmed
+    relation: undermines
+  - finding: mrc-c17-unconfirmed
+    relation: qualifies
+  - finding: mrc-c09-unconfirmed
+    relation: qualifies
+  - finding: mrc-c03-consistent
+    relation: supports
+  - finding: mrc-c05-consistent
+    relation: supports
+  source_base_en: 'The file is generated from the repository''s registers. Each row names the register rows (D.., R..-G..,
+    S..) that carry the external figure; the underlying sources (Art Basel & UBS, GWI, CryptoSlam/DappRadar, Pepe 2020) were
+    read by the market work and not opened again here. Repository grades (repo_status column): presented as sourced 5, NOT
+    VERIFIED per the page''s own table 2, owner-stated 2, model 5, judgement 5.'
+  source_base_ru: 'Файл сгенерирован из реестров репозитория. Каждая строка называет строки реестра (D.., R..-G.., S..), несущие
+    внешнюю цифру; исходные источники (Art Basel & UBS, GWI, CryptoSlam/DappRadar, Pepe 2020) читала рыночная работа, здесь
+    они повторно не открывались. Оценки репозитория (колонка repo_status): presented as sourced 5, NOT VERIFIED по таблице
+    самой страницы 2, owner-stated 2, model 5, judgement 5.'
+  links_internal:
+  - document: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+    relation: related
+    note_en: Prints the same 19 claims and the claim-check entries.
+    note_ru: Печатает те же 19 утверждений и записи проверок.
+    evidence: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:32
+  - document: docs/market/FINDINGS.md
+    relation: related
+    note_en: Findings 4, 5, 6, 7, 10 retell C01, C04, C02, C06, C09.
+    note_ru: Находки 4, 5, 6, 7, 10 пересказывают C01, C04, C02, C06, C09.
+    evidence: thematic
+  links_research:
+  - target: research-hub:c-asrp-names-reused-for-different-things
+    relation: qualifies
+    strength: thematic
+    finding: mrc-c06-unconfirmed
+    note_en: 'Hub: ''Banchenko-Market'' names an NFT research-funding model in one text and a consciousness-state marketplace
+      in another; the cocoa claim leans on the article of that name.'
+    note_ru: 'Хаб: «Banchenko-Market» называет в одном тексте модель финансирования исследований через NFT, в другом - рынок
+      состояний сознания; утверждение о какао опирается на статью с этим названием.'
+  - target: research-hub:c-dream-market-not-deployed
+    relation: qualifies
+    strength: thematic
+    finding: mrc-c12-not-checked
+    note_en: 'Hub: the consciousness-state exchange is a conceptual proposal, not an operating market; the NFT TAM it feeds
+      is unchecked.'
+    note_ru: 'Хаб: биржа состояний сознания - концепция, а не работающий рынок; питаемый ею TAM NFT не проверен.'
+  - target: research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+    relation: same_topic
+    strength: thematic
+    finding: mrc-c09-unconfirmed
+    note_en: Hub concerns the crystal's effect; this row concerns only its price.
+    note_ru: Хаб касается эффекта кристалла; эта строка - только его цены.
+  links_code:
+  - target: art-tech-core:cap-art-catalog-and-purchase
+    relation: undecided
+    note_en: Code has a built catalogue, buy/offer flow and commission for ASRP.art; whether the art-market claim feeds any
+      figure there cannot be decided from code.
+    note_ru: В коде есть каталог, покупка/оффер и комиссия ASRP.art; питает ли ими утверждение об арт-рынке какая-либо цифра,
+      из кода не решить.
+  - target: art-tech-core:cap-tech-card-payments-live
+    relation: undecided
+    note_en: The sales behind the stated sales figure (used with C09, C08) are not visible in code; card payments exist but
+      live volume is not shown.
+    note_ru: Продажи, стоящие за заявленной суммой продаж (используется с C09, C08), в коде не видны; карточные платежи есть,
+      но живой объём не показан.
+  links_other_hubs: []
+  open_questions_en:
+  - Is the NFT 'peak $25B' to be read on DappRadar's definition only, as the CSV note says?
+  - Do the sleep-economy $400-600B and the sleep-retail TAM $30-100B come from one source the repository has not named?
+  open_questions_ru:
+  - Следует ли читать «пик $25 млрд» NFT только по определению DappRadar, как сказано в заметке CSV?
+  - Происходят ли $400-600 млрд экономики сна и TAM розницы для сна $30-100 млрд из одного неназванного репозиторием источника?
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] thesis/source base made consistent with verification (removed or failed findings no longer cited; counts
+      recomputed on the recorded findings).'

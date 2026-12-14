@@ -1,0 +1,36 @@
+standard: asrp-knowledge/1.2
+run_id: run-ecosystem-map-0102
+date: '2026-12-09'
+corner: ecosystem-map
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+  sha256: null
+- path: docs/market/FINDINGS.md
+  sha256: null
+- path: docs/market/data/MARKET_REPO_CLAIMS.csv
+  sha256: null
+- path: docs/RESEARCH_AND_IP.md
+  sha256: null
+- path: docs/TRACK_RECORD.md
+  sha256: null
+- path: whitepaper/README.md
+  sha256: null
+outputs:
+- path: knowledge/findings/claim-checks-and-scenarios.yaml
+  sha256: null
+- path: knowledge/findings/market-findings.yaml
+  sha256: null
+- path: knowledge/findings/market-repo-claims.yaml
+  sha256: null
+- path: knowledge/findings/research-and-ip.yaml
+  sha256: null
+- path: knowledge/findings/track-record.yaml
+  sha256: null
+- path: knowledge/findings/whitepaper-readme.yaml
+  sha256: null
+counts:
+  findings: 158
+notes: Writer run; the model is not recorded in `origin`.
