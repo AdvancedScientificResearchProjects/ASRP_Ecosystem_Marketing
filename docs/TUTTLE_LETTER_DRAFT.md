@@ -4,7 +4,7 @@
 
 # Letter to Tuttle Capital Management (UFOD ETF) — draft for owner review
 
-**Date:** 20 November 2026 · **Status:** DRAFT — not sent · **Author position:** Founder & CEO, ASRP
+**Date:** 20 November 2026 · **Status:** DRAFT — not sent · **Author position:** CEO, ASRP
 **Addressee:** Matthew Tuttle, CEO, Tuttle Capital Management · Fund: Tuttle Capital UFO Disclosure ETF (UFOD) — thetruthisoutthereufod.com
 
 > This is a draft prepared for the owner to send personally. It has not been sent. Verify the current contact address on the fund site before sending. Evidence status of every ASRP claim cited here: see the "Proof points" list in the repository README.
@@ -15,7 +15,7 @@
 
 Dear Mr. Tuttle and the Tuttle Capital Management Team,
 
-My name is Denis Banchenko. I am the Founder and CEO of Advanced Scientific Research Projects LLC (ASRP), a U.S.-registered scientific research and technology development company established in 2017.
+My name is Denis Banchenko. I am the CEO of Advanced Scientific Research Projects LLC (ASRP), a U.S.-registered scientific research and technology development company established in 2017.
 
 I am contacting you regarding the Tuttle Capital UFO Disclosure ETF (UFOD) and your investment strategy focused on the potential technological and economic implications of unidentified anomalous phenomena (UAP) disclosure.
 
@@ -60,7 +60,7 @@ I look forward to your response.
 Respectfully,
 
 Denis Banchenko
-Founder & Chief Executive Officer
+Chief Executive Officer
 Advanced Scientific Research Projects LLC (ASRP)
 United States of America
 
@@ -69,5 +69,5 @@ United States of America
 ## Owner notes before sending
 
 - The dictated draft contained the honorific "Lord Denis Banchenko". I recommend sending without the honorific unless it is a legally verified title; US institutional counterparties read it as a red flag.
-- Public evidence the recipient may check immediately: the four open study repositories, seven patent-documentation repositories, and this ecosystem hub. Anything marked NOT VERIFIED in the README "Proof points" list should not be presented as fact in follow-up materials.
+- Public evidence the recipient may check immediately: the public study repositories, seven patent and copyright documentation repositories, and this ecosystem hub. Anything marked NOT VERIFIED in the README "Proof points" list should not be presented as fact in follow-up materials.
 - UFOD is an ETF, not a venture fund: question 1 is the decisive one — the rest of the letter stays useful even if the answer is no.

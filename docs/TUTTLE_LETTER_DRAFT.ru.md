@@ -4,7 +4,7 @@
 
 # Письмо в Tuttle Capital Management (UFOD ETF) — черновик на рассмотрение владельца
 
-**Дата:** 20 ноября 2026 · **Статус:** ЧЕРНОВИК — не отправлено · **От имени:** Founder & CEO, ASRP
+**Дата:** 20 ноября 2026 · **Статус:** ЧЕРНОВИК — не отправлено · **От имени:** CEO, ASRP
 **Адресат:** Matthew Tuttle, CEO, Tuttle Capital Management · Фонд: Tuttle Capital UFO Disclosure ETF (UFOD) — thetruthisoutthereufod.com
 
 > Черновик подготовлен для личной отправки владельцем. Не отправлялся. Перед отправкой сверьте актуальный контактный адрес на сайте фонда. Статус доказательств каждого утверждения ASRP — см. список «Подтверждения» в README.
@@ -15,7 +15,7 @@
 
 Уважаемый господин Таттл, уважаемая команда Tuttle Capital Management,
 
-Меня зовут Денис Банченко, я основатель и генеральный директор Advanced Scientific Research Projects LLC (ASRP) — американской научно-исследовательской и технологической компании, основанной в 2017 году.
+Меня зовут Денис Банченко, я генеральный директор Advanced Scientific Research Projects LLC (ASRP) — американской научно-исследовательской и технологической компании, основанной в 2017 году.
 
 Я обращаюсь к вам в связи с ETF Tuttle Capital UFO Disclosure (UFOD) и вашей инвестиционной стратегией, ориентированной на технологические и экономические последствия раскрытия информации об аномальных явлениях (UAP).
 
@@ -57,7 +57,7 @@ ASRP готова обсуждать финансирование по этап�
 С уважением,
 
 Denis Banchenko
-Founder & Chief Executive Officer
+Chief Executive Officer
 Advanced Scientific Research Projects LLC (ASRP)
 United States of America
 

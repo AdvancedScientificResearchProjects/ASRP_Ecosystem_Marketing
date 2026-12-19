@@ -22,13 +22,13 @@
 
 | Role · Name | Notes |
 |---|---|
-| **CBE, Co-Founder**<br>Valeria Ovseannicova | Chief Biomedical Engineer — plasma/agri/yeast protocol authorship, reproduction |
+| **Founder, CBE**<br>Valeria Ovseannicova | Chief Biomedical Engineer — plasma/agri/yeast protocol authorship, reproduction |
 | **CTO, Co-Founder**<br>Mykhailo Kapustin | Chief Technology Officer |
-| **CSO**<br>Ivan Savelyev | Chief Scientific Officer |
+| **CSO**<br>Ivan Savelev | Chief Scientific Officer |
 | **SAIE**<br>Kyryl Zmiienko | Senior AI Engineer — research analysis, repositories, AI pipelines |
 | **LFED**<br>Andrii Kryliuk | Lead Front-End Developer |
 | **LBED**<br>Aleksandr Gromyko | Lead Backend Developer |
-| **CEO, Founder**<br>Denis Banchenko | Founder, strategic direction |
+| **CEO**<br>Denis Banchenko | Strategic direction |
 
 ---
 
@@ -40,7 +40,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 |---|---|
 | The source cited for the team, asrp.tech/ru/team, exists<br>**VERIFIED** | The URL returned 200 on 2026-11-17 |
 | Seven named leaders hold the listed roles (CBE, CTO, CSO, SAIE, LFED, LBED, CEO)<br>**STATED** | Cited team page exists (200); its content was not compared with this table |
-| Ovseannicova and Kapustin are co-founders; Banchenko is the founder<br>**STATED** | Same team page; the Florida registry link on the Legal Entities page was not reachable (403) |
+| Valeria Ovseannicova is the Founder of ASRP; Kapustin is listed as co-founder<br>**STATED** | Owner ruling of 2026-12-19 (Founder); the team page and the Florida registry were not re-read |
 | Core team members are open to relocation; active tracks: Australia via Cortical Labs, United States via DARPA BAA / Tesla / DoE, United Kingdom via the reinstated UK entity, Canada<br>**NOT VERIFIED** | none on this page |
 | The flagship GMS/GFS and economic whitepapers credit seven co-authors, including Bilovodenko, Sepehri and Grivtsova<br>**VERIFIED** | whitepaper/README.md lists the same seven authors for the GMS / GFS paper (row 3) and six for the economic paper (row 7, without Sepehri); this page says both credit seven |
 | Roles of Bilovodenko (CRO), Sepehri (CPO) and Grivtsova (Stress Relief Center Strategy, Tomsk)<br>**NOT VERIFIED** | Given per preprint credit; whitepaper/README.md repeats them; no external record |

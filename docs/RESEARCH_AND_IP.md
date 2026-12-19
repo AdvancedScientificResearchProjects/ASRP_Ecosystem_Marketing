@@ -32,17 +32,17 @@ See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publica
 
 ## Research & Patents Portfolio
 
-**All patents are filed through Kazpatent (Republic of Kazakhstan).** Public documentation repositories for each patent are listed below.
+**Six patent applications are filed with Kazpatent (Republic of Kazakhstan); none has been granted.** The applicants are the individual inventors; no assignment to an ASRP company is documented, and «ТОО ПНИР» is the address for patent correspondence. Application numbers and statuses follow the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md). Public documentation repositories are listed below.
 
 | # · Patent | App № · Status · Public Repo |
 |---|---|
 | 1. **GFS — Global Forecasting System** | KZ 2025/1096.1<br>✅ Formal exam done → Substantive exam<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
-| 2. **ASRP.drift — Advanced Synchro Resonance Platform** | KZ 413554<br>🟡 Registration pending<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
-| 3. **ASRP.art — Axionetic Sensing Reactions Platform in Art** | KZ 2025/0592.1 + PCT 412362<br>✅ Substantive exam<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
+| 2. **ASRP.drift — Advanced Synchro Resonance Platform** | KZ 2026/0347.1 (incoming no. 413554)<br>🟡 Status after the 18 Aug 2026 reply deadline unconfirmed<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
+| 3. **ASRP.art — Axionetic Sensing Reactions Platform in Art** | KZ 2025/0592.1<br>✅ Substantive exam<br>PCT/KZ2026/000010 deemed withdrawn 12 May 2026 (fees not paid)<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
 | 4. **Biophotonic Neurodiagnostic System** | KZ 2025/1097.1<br>✅ Formal exam done → Substantive<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
 | 5. **Fractal Biomedical Hyperbolic Field System** | KZ 2025/1095.1<br>✅ Formal exam done → Substantive<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
 | 6. **Inspira-X — Respiratory Analysis** | KZ 2025/0914.1 (399693)<br>✅ Formal exam done → Substantive pending<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
-| 7. **Body Food System** | US Copyright TXu002116250<br>✅ Registered (US)<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent) |
+| 7. **Body Food System** (a copyright, not a patent) | US Copyright TXu002116250; no patent application<br>✅ Registered (US)<br>[documentation repo](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent) |
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
 
@@ -58,7 +58,7 @@ See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publica
 |---|---|
 | 🇺🇸 **DARPA** (U.S. Defense Advanced Research Projects Agency)<br>**16 Sep 2025** | BAA Proposal-Portal Access<br>Extranet account active (login provided under NDA) |
 | 🇺🇸 **Tesla, Inc.**<br>**22 Aug 2025** | Tesla Business Program<br>Registered entity: ASRP LLC (FL) · Email: `info@asrp.tech` |
-| 🇰🇿 **Kazpatent** (Ministry of Justice of RK)<br>2024–2026 | 6 patent filings + 1 PCT<br>See [Research & Patents Portfolio](#research--patents-portfolio) |
+| 🇰🇿 **Kazpatent** (Ministry of Justice of RK)<br>2024–2026 | 6 patent applications, none granted (PCT withdrawn)<br>See [Research & Patents Portfolio](#research--patents-portfolio) |
 | 🇺🇸 **U.S. Copyright Office**<br>2024 | Body Food System<br>TXu002116250 |
 | 🌐 **OSF Registry**<br>2026 | Yeast study preregistration<br>[osf.io/Jgt3h](https://osf.io/Jgt3h) |
 | 📝 **International Internal Medicine Journal**<br>2024 | ASRP.drift peer-reviewed publication<br>Linked from [asrp.drift page on asrp.tech](https://asrp.tech/ru/projects/asrp.drift) |
@@ -72,7 +72,7 @@ See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publica
 
 <details><summary>Figure description</summary>
 
-ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) \| 28 Feb 2018, FL LLC name change \| 27 Jan 2024, KZ TOO filed (Baikonur) \| 10 Jun 2025, FL LLC reinstated \| 28 Feb 2026, FL LLC 2026 report + address change. Patent / Copyright: 2024, US Copyright · BFS \| 27 Nov 2024, Kazpatent · GFS \| 20 Sep 2025, Kazpatent · Inspira-X \| 8 Nov 2025, Kazpatent · Fractal + Biophotonic \| 2026, Kazpatent · ASRP.art PCT \| 24 Mar 2026, Kazpatent · ASRP.drift. Paper / preprint: Jan 2024, Preprint · Dream Sync \| 2024, Peer-review · ASRP.drift \| Oct 2024, Whitepaper · GMS/GFS \| Jan 2025, Journal pub. · JIBF. Accreditation: 22 Aug 2025, Tesla Business Program \| 16 Sep 2025, DARPA BAA accredited. Event: 11 Sep 2025, Theta Hackathon · Berlin \| Nov 2025, AstanaHub · Industry 4.0 Pitch. OSF preregistration: Apr 2026, OSF · Yeast preregistration.
+ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) \| 28 Feb 2018, FL LLC name change \| 27 Jan 2024, KZ TOO filed (Baikonur) \| 10 Jun 2025, FL LLC reinstated \| 28 Feb 2026, FL LLC 2026 report + address change. Patent / Copyright: 2024, US Copyright · BFS \| 27 Nov 2024, Kazpatent · GFS \| 20 Sep 2025, Kazpatent · Inspira-X \| 8 Nov 2025, Kazpatent · Fractal + Biophotonic \| 2026, ASRP.art PCT withdrawn \| 24 Mar 2026, Kazpatent · ASRP.drift. Paper / preprint: Jan 2024, Preprint · Dream Sync \| 2024, Peer-review · ASRP.drift \| Oct 2024, Whitepaper · GMS/GFS \| Jan 2025, Journal pub. · JIBF. Accreditation: 22 Aug 2025, Tesla Business Program \| 16 Sep 2025, DARPA BAA accredited. Event: 11 Sep 2025, Theta Hackathon · Berlin \| Nov 2025, AstanaHub · Industry 4.0 Pitch. OSF preregistration: Apr 2026, OSF · Yeast preregistration.
 
 </details>
 
@@ -90,8 +90,8 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · Banchenko-Market economic whitepaper (2024) was refused by venues in KZ, UA, US (Stanford-affiliated) and UK (Oxford-affiliated) before acceptance<br>*Evidence:* RG 378492156 returned 403; no refusal letters or named venues
 - **STATED** · Dream-synchronisation methodology: preprint January 2024, then a published article<br>*Evidence:* RG 377492383 and 378492219 returned 403; journal not named on this page
 - **VERIFIED** · Seven public documentation repositories exist for the patents and the copyright<br>*Evidence:* All seven denisbanchenko/Kazpatent_* URLs returned 200 on 2026-11-17
-- **STATED** · All patents are filed through Kazpatent under the listed application numbers (KZ 2025/1096.1, 413554, 2025/0592.1 with PCT 412362, 2025/1097.1, 2025/1095.1, 2025/0914.1)<br>*Evidence:* Repositories are the project's own; no Kazpatent register record is linked and none was checked
-- **STATED** · Examination stages: GFS, Biophotonic, Fractal and Inspira-X formal exam done; ASRP.art substantive exam; ASRP.drift registration pending<br>*Evidence:* Project statement as of 2026-Q2, repositories linked (200); no Kazpatent correspondence shown
+- **STATED** · All patents are filed through Kazpatent under the listed application numbers (KZ 2025/1096.1, 2026/0347.1, 2025/0592.1, 2025/1097.1, 2025/1095.1, 2025/0914.1); the ASRP.art PCT application PCT/KZ2026/000010 was deemed withdrawn on 12 May 2026<br>*Evidence:* Numbers match the ASRP Research Hub; repositories are the project's own; no Kazpatent register record is linked and none was checked
+- **STATED** · Examination stages: GFS, Biophotonic, Fractal and Inspira-X formal exam done; ASRP.art substantive exam; ASRP.drift status after the August 2026 reply deadline unconfirmed<br>*Evidence:* Project statement as of 2026-Q2, repositories linked (200); no Kazpatent correspondence shown
 - **STATED** · Body Food System is registered as US Copyright TXu002116250 (2024)<br>*Evidence:* Number given; repository returned 200; no U.S. Copyright Office record linked or checked
 - **STATED** · Inventors on the patents are Ovseannicova V.A., Kapustin M.M. and Banchenko D.Y.<br>*Evidence:* Project statement; repositories linked, contents not read
 - **NOT VERIFIED** · Patent stages differ between the English and Russian versions (GFS, Inspira-X)<br>*Evidence:* The two language versions differ: Russian says reply to formal exam sent (GFS) and pending (Inspira-X); not resolved

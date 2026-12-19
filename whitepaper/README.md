@@ -79,13 +79,13 @@ Every canonical ASRP publication on ResearchGate, deduplicated across preprint /
 
 | # | Name | Role | Location |
 |---|---|---|---|
-| 1 | Valeria A. Ovseannicova | Co-Founder & CBE (Chief Biomedical Engineer) | Kishenev, Moldova |
+| 1 | Valeria A. Ovseannicova | Founder & CBE (Chief Biomedical Engineer) | Kishenev, Moldova |
 | 2 | Mykhailo M. Kapustin | Co-Founder & CTO | Berlin, Germany |
 | 3 | Vlada Bilovodenko | Co-Founder & **CRO** (Chief Risk Officer) | Berlin, Germany |
 | 4 | Ivan V. Savelev | CSO (Chief Scientific Officer), Senior Researcher DNA Resonance Research Foundation | Russian Federation |
 | 5 | Alireza Sepehri | **CPO** (Chief Physics Officer) | Islamic Republic of Iran |
 | 6 | Irina V. Grivtsova | Founder & CEO of Stress Relief Center "Strategy", full member of the Scientific European Society Hanover | Tomsk, Russian Federation |
-| 7 | Denis Y. Banchenko | Founder & CEO | Baikonur, Republic of Kazakhstan |
+| 7 | Denis Y. Banchenko | CEO | Baikonur, Republic of Kazakhstan |
 
 ---
 

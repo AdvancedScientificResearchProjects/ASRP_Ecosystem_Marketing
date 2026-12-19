@@ -19,7 +19,7 @@
 
 ASRP operates as a multi-jurisdiction group.
 - **ASRP LLC (Florida)** — `#L17000209665`, active since 2017 (reinstated 10 Jun 2025) — the operational and commercial entity. Carries the Tesla Business Program enrolment, the DARPA BAA proposal-portal access, and all USD contracting (target counterparties: DARPA, DoD primes, VA, Tesla).
-- **ТОО ПНИР** (Baikonur, BIN 240140033296, 27 Jan 2024) — the patent-holding entity: 8 patents (6 Kazpatent + PCT 412362 + biophotonic + ASRP.art). KZ jurisdiction is driven by founder-residency requirements + KZ corporate-regulation specifics; phased consolidation (holding companies, shareholder agreements, joint-activity agreements) is in progress.
+- **ТОО ПНИР** (Baikonur, BIN 240140033296, 27 Jan 2024) — the address for patent correspondence. The 6 Kazpatent applications (none granted) are filed by the individual inventors; no assignment to an ASRP company is documented. KZ jurisdiction is driven by founder-residency requirements + KZ corporate-regulation specifics; phased consolidation (holding companies, shareholder agreements, joint-activity agreements) is in progress.
 - **ASRP UK entity** — undergoing corporate-status reinstatement.
 - Formal registration on Denis Banchenko in Kazakhstan is **legal-technical only**; the actual UBO triad is **V. Ovseannicova · M. Kapustin · D. Banchenko**, regardless of jurisdiction.
 
@@ -57,19 +57,19 @@ ASRP operates as a multi-jurisdiction group.
 
 ## 4. Patent → product → revenue chain
 
-> Reads top-to-bottom: 8 of 9 IP assets sit in ТОО ПНИР; every product line ladders to a revenue stream through the **le-kz → le-us** corporate bridge.
+> Reads top-to-bottom: each IP asset ladders to a product line and a revenue stream. The Kazakhstan applications are filed by the individual inventors; ТОО ПНИР is only the address for patent correspondence, and no assignment to an ASRP company is documented. None of the applications is granted.
 
-| Patent (le-kz holds) | Product / channel | Revenue stream |
+| Patent application (le-kz: correspondence address) | Product / channel | Revenue stream |
 |---|---|---|
 | **pat-fbhfs** — KZ 2025/1095.1 Fractal Biomedical Hyperbolic Field System | DAAT Crystal · ASRP.fashion · plasma study · agri study | Direct sales · Licensing (Cortical Labs) · Grants · B2B corp-wellness |
 | **pat-inspira** — KZ 2025/0914.1 Inspira-X | Inspira-X biofeedback device · DAAT-stack component | Crowdfunding · Direct sales · B2B licensing |
-| **pat-drift** — KZ 413554 ASRP.drift Neurointegration | ASRP.drift PlayOne · DAAT-stack AI layer | Defense / clinical / sports R&D contracts · DAAT bundle |
+| **pat-drift** — KZ 2026/0347.1 (incoming no. 413554) ASRP.drift Neurointegration | ASRP.drift PlayOne · DAAT-stack AI layer | Defense / clinical / sports R&D contracts · DAAT bundle |
 | **pat-gfs** — Global Forecasting System | GFS product + Kapusta rating substrate | B2G forecasts · B2B terminal API · B2C ASRP.exchange |
 | **pat-gms** — Global Mental System | ASRP.exchange / Banchenko-Market umbrella | Tx fees on Kapusta + exchange commissions + cert fees |
 | **pat-banchenko-tech** — combined methods | Arcanum12th_BOT (dream sync, mnemonic sync, GFS, market) | Arcanum12th courses + GFS + ASRP.exchange |
 | **pat-biophoton** — KZ 2025/1097.1 Biophotonic Neurodiagnostic | Inspira-X neurodiagnostic complement | Future B2B licensing (clinical) |
-| **pat-art** — KZ 2025/0592.1 + PCT 412362 ASRP.art | SPR — auction-house / gallery integration | Paid SPR certification + gallery / auction-house partnerships |
-| *(le-us holds)* **pat-bfs-us** — US Copyright TXu002116250 Body Food System | Personalised-nutrition methodology | Future B2C / clinical licensing |
+| **pat-art** — KZ 2025/0592.1 ASRP.art (PCT withdrawn) | SPR — auction-house / gallery integration | Paid SPR certification + gallery / auction-house partnerships |
+| *(le-us holds)* **pat-bfs-us** — US Copyright TXu002116250 Body Food System (a copyright, not a patent) | Personalised-nutrition methodology | Future B2C / clinical licensing |
 
 ## 5. Worked example
 

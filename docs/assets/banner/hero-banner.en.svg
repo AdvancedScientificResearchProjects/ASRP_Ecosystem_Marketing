@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 330" width="1200" height="330" role="img" aria-labelledby="t d">
 <title id="t">ASRP Ecosystem</title>
-<desc id="d">Generated illustration, not a product screenshot. Six clusters (Education, Science, Media, R&amp;D and Deep Tech, Consciousness Tech, Commerce) linked to one ASRP hub; headline; three figures taken from this repository: 8 publications, 6 patent applications plus 1 PCT, 4 open study repositories.</desc>
+<desc id="d">Generated illustration, not a product screenshot. Six clusters (Education, Science, Media, R&amp;D and Deep Tech, Consciousness Tech, Commerce) linked to one ASRP hub; headline; three figures taken from the ASRP Research Hub: 11 publications and reports, 6 patent applications (KZ, none granted), 14 studies in 8 families.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='330' rx='18' fill='url(#bg)'/>
 
@@ -30,10 +30,10 @@
 <text x='520' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='54' fill='#e6ecff' text-anchor='start' font-weight='800'>ASRP Ecosystem</text>
 <text x='520' y='170' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='21' fill='#8ea0d6' text-anchor='start' font-weight='400'>Research, education, media and deep tech</text>
 <text x='520' y='198' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='21' fill='#8ea0d6' text-anchor='start' font-weight='400'>in one cross-linked system</text>
-<rect x='520.0' y='246' width='153.9' height='38' rx='19' fill='#ffcf5c' fill-opacity='0.08' stroke='#ffcf5c'/>
-<text x='596.9' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>8 publications</text>
-<rect x='685.9' y='246' width='193.2' height='38' rx='19' fill='#4ecdc4' fill-opacity='0.08' stroke='#4ecdc4'/>
-<text x='782.5' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>6 patents + 1 PCT</text>
-<rect x='891.0' y='246' width='143.0' height='38' rx='19' fill='#34d399' fill-opacity='0.08' stroke='#34d399'/>
-<text x='962.5' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>4 open repos</text>
+<rect x='520.0' y='246' width='166.2' height='38' rx='19' fill='#ffcf5c' fill-opacity='0.08' stroke='#ffcf5c'/>
+<text x='603.1' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>11 publications</text>
+<rect x='698.2' y='246' width='220.5' height='38' rx='19' fill='#4ecdc4' fill-opacity='0.08' stroke='#4ecdc4'/>
+<text x='808.5' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>6 patent applications</text>
+<rect x='930.7' y='246' width='124.8' height='38' rx='19' fill='#34d399' fill-opacity='0.08' stroke='#34d399'/>
+<text x='993.1' y='271' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>14 studies</text>
 </svg>

@@ -28,25 +28,25 @@ BANNER = {
         "title": "ASRP Ecosystem",
         "desc": ("Generated illustration, not a product screenshot. Six clusters (Education, Science, Media, "
                  "R&D and Deep Tech, Consciousness Tech, Commerce) linked to one ASRP hub; headline; three "
-                 "figures taken from this repository: 8 publications, 6 patent applications plus 1 PCT, "
-                 "4 open study repositories."),
+                 "figures taken from the ASRP Research Hub: 11 publications and reports, 6 patent applications "
+                 "(KZ, none granted), 14 studies in 8 families."),
         "kicker": "ADVANCED SCIENTIFIC RESEARCH PROJECTS",
         "tag": "MARKETING & MONETIZATION HUB",
         "sub": ["Research, education, media and deep tech", "in one cross-linked system"],
         "nodes": ["Education", "Science", "Media", "R&D · Deep Tech", "Consciousness", "Commerce"],
-        "chips": ["8 publications", "6 patents + 1 PCT", "4 open repos"],
+        "chips": ["11 publications", "6 patent applications", "14 studies"],
     },
     "ru": {
         "title": "Экосистема ASRP",
         "desc": ("Сгенерированная иллюстрация, не скриншот продукта. Шесть кластеров (образование, наука, "
                  "медиа, R&D и deep tech, технологии сознания, коммерция) связаны с одним узлом ASRP; "
-                 "заголовок; три числа из этого репозитория: 8 публикаций, 6 патентных заявок плюс 1 PCT, "
-                 "4 открытых репозитория исследований."),
+                 "заголовок; три числа из Научного хаба ASRP: 11 публикаций и отчётов, 6 патентных заявок "
+                 "(KZ, ни одна не выдана), 14 исследований в 8 семействах."),
         "kicker": "ADVANCED SCIENTIFIC RESEARCH PROJECTS",
         "tag": "ХАБ МАРКЕТИНГА И МОНЕТИЗАЦИИ",
         "sub": ["Исследования, образование, медиа и deep tech", "в одной связанной системе"],
         "nodes": ["Образование", "Наука", "Медиа", "R&D · Deep Tech", "Сознание-тех", "Коммерция"],
-        "chips": ["8 публикаций", "6 патентов + 1 PCT", "4 открытых репо"],
+        "chips": ["11 публикаций", "6 патентных заявок", "14 исследований"],
     },
 }
 NODE_COLORS = [GOLD, TEAL, VIOLET, GREEN, BLUE, AMBER]
@@ -110,25 +110,25 @@ MATURITY = {
                  "asrp.tech. Active development (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, "
                  "ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, "
                  "ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Planned (3): ASRPshop, ASRP Market "
-                 "/stock subdomain, Inspira-X crowdfunding. Research studies (7): UAP Reverse Engineering, "
-                 "Blood Plasma, Agricultural, Yeast, DAAT Crystal Study, Plants Study, Fish Caviar Study, each "
-                 "with its stage as stated in the repository."),
+                 "/stock subdomain, Inspira-X crowdfunding. Studies shown (5 of the 14 in the ASRP Research Hub): "
+                 "UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast, DAAT Crystal Study, each with its "
+                 "status as given by the Research Hub; plus 2 planned preregistrations (Plants, Fish Caviar)."),
         "sub": "ASRP's own status labels (docs/ECOSYSTEM.md, 2026-Q2), not re-verified",
         "tag": "ASRP · ECOSYSTEM",
         "cols": [
             ("LIVE", "4", "●", GREEN, "public services online"),
             ("ACTIVE DEVELOPMENT", "12", "◐", GOLD, "prototype, IP filing or pilot"),
             ("PLANNED", "3", "○", AMBER, "scope defined, launch pending"),
-            ("RESEARCH STUDIES", "7", "◆", VIOLET, "repo visibility · stage"),
+            ("STUDIES SHOWN", "5", "◆", VIOLET, "of 14 in the Research Hub"),
         ],
         "research": [
-            ("UAP Reverse Engineering", "public · NDA-tier materials"),
-            ("Blood Plasma", "public · lab results published"),
-            ("Agricultural", "public · field trials (Day 4+)"),
-            ("Yeast (S. cerevisiae)", "public · OSF registered"),
-            ("DAAT Crystal Study", "private · recruitment"),
-            ("Plants Study", "OSF preregistration planned"),
-            ("Fish Caviar Study", "OSF preregistration planned"),
+            ("UAP Reverse Engineering", "public · planned, no results"),
+            ("Blood Plasma", "public · pilot, inconclusive"),
+            ("Agricultural", "public · planned, no results"),
+            ("Yeast (S. cerevisiae)", "public · not yet reproducible"),
+            ("DAAT Crystal Study", "private · not yet published"),
+            ("Plants (prereg.)", "planned · not a study yet"),
+            ("Fish Caviar (prereg.)", "planned · not a study yet"),
         ],
         "planned": ["ASRPshop", "ASRP Market /stock", "Inspira-X crowdfunding"],
         "foot": "Active development is not a shipped product. Repos checked 2026-11-17.",
@@ -139,25 +139,25 @@ MATURITY = {
                  "ASRP.science, asrp.tech. В активной разработке (12): Arcanum12th.education, YouTube @ASRPtech, "
                  "ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, "
                  "ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Планируется (3): ASRPshop, "
-                 "субдомен /stock ASRP Market, краудфандинг Inspira-X. Исследовательские репозитории (7): "
+                 "субдомен /stock ASRP Market, краудфандинг Inspira-X. Показанные исследования (5 из 14 в Научном хабе ASRP): "
                  "реверс-инжиниринг UAP, плазма крови, агроисследование, дрожжи, исследование DAAT-кристалла, "
-                 "исследование растений, исследование икры рыбы, у каждого стадия как указано в репозитории."),
+                 "у каждого статус по Научному хабу; плюс 2 запланированные предрегистрации (растения, икра рыбы)."),
         "sub": "Статусы как в docs/ECOSYSTEM.ru.md (2 кв. 2026), не перепроверялись",
         "tag": "ASRP · ЭКОСИСТЕМА",
         "cols": [
             ("РАБОТАЕТ", "4", "●", GREEN, "публичные сервисы в сети"),
             ("В РАЗРАБОТКЕ", "12", "◐", GOLD, "прототип · ИС · пилот"),
             ("ПЛАНИРУЕТСЯ", "3", "○", AMBER, "объём готов, запуск позже"),
-            ("ИССЛЕДОВАНИЯ", "7", "◆", VIOLET, "видимость репо · стадия"),
+            ("ИССЛЕДОВАНИЯ", "5", "◆", VIOLET, "из 14 в Научном хабе"),
         ],
         "research": [
-            ("Реверс UAP", "публичный · часть под NDA"),
-            ("Плазма крови", "публичный · опубликованы"),
-            ("Агроисследование", "публичный · полевые"),
-            ("Дрожжи (S. cerevisiae)", "публичный · OSF"),
-            ("DAAT-кристалл", "закрытый · набор"),
-            ("Растения", "OSF-предрег. в плане"),
-            ("Икра рыбы", "OSF-предрег. в плане"),
+            ("Реверс UAP", "публ. · без результатов"),
+            ("Плазма крови", "публ. · пилот, неубедит."),
+            ("Агроисследование", "публ. · без результатов"),
+            ("Дрожжи (S. cerevisiae)", "публ. · не воспроизв."),
+            ("DAAT-кристалл", "закрыт. · не опубликован"),
+            ("Растения (предрег.)", "план · не исследование"),
+            ("Икра рыбы (предрег.)", "план · не исследование"),
         ],
         "planned": ["ASRPshop", "ASRP Market /stock", "Краудфандинг Inspira-X"],
         "foot": "Разработка — не готовый продукт. Репозитории проверены 17.11.2026.",

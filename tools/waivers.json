@@ -29,6 +29,51 @@
    "check": "H4_identifiers_missing",
    "match": "whitepaper/README.md → Полный список публикаций",
    "reason": "Link label on Russian pages now names the Russian twin: `whitepaper/README.ru.md → Полный список публикаций`. The page it points to exists in both languages since the whitepaper page was split."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study",
+   "reason": "Repository renamed to ASRP_UAP_Reverse_Engineering_Study (late-2026 ASRP_Title_Snake_Case renames). Pages now link the current name so that search and AI tools index one URL per repository; the old URL still redirects and stays in the archived original."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study",
+   "reason": "Repository renamed to ASRP_Hyperbolic_Field_BloodPlasma_Study (late-2026 ASRP_Title_Snake_Case renames). Pages now link the current name so that search and AI tools index one URL per repository; the old URL still redirects and stays in the archived original."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study",
+   "reason": "Repository renamed to ASRP_Hyperbolic_Field_Agricultural_Study (late-2026 ASRP_Title_Snake_Case renames). Pages now link the current name so that search and AI tools index one URL per repository; the old URL still redirects and stays in the archived original."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study",
+   "reason": "Repository renamed to ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study (late-2026 ASRP_Title_Snake_Case renames). Pages now link the current name so that search and AI tools index one URL per repository; the old URL still redirects and stays in the archived original."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art",
+   "reason": "The repository (now ASRP_Axionetic_Sensing_Reactions_Platform_in_Art) is private and returns 404 to anonymous readers, so public pages name it as text with '(private)' instead of linking it, as the ASRP Research Hub does. The old link stays in the archived original."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study",
+   "reason": "The repository (now ASRP_Hyperbolic_Field_DAAT_Crystal_Study) is private and returns 404 to anonymous readers, so public pages name it as text with '(private)' instead of linking it, as the ASRP Research Hub does. The old link stays in the archived original."
+  },
+  {
+   "check": "H3_numbers_missing",
+   "match": "412362",
+   "reason": "412362 was an incoming number, not an application number, and the ASRP.art PCT application (PCT/KZ2026/000010) was deemed withdrawn on 12 May 2026 (ASRP Research Hub, patents). Pages now give KZ 2025/0592.1 and the withdrawal. The old number stays in the archived original."
+  },
+  {
+   "check": "H3_numbers_missing_money_flow",
+   "match": "412362",
+   "reason": "Same as the H3_numbers_missing waiver for 412362: an incoming number of the withdrawn ASRP.art PCT application."
+  },
+  {
+   "check": "H3_numbers_missing",
+   "match": "245",
+   "reason": "Stale connection count of the graph. The graph now has 246 connections, computed from graph/asrp_kumu.json after the le-kz 'owns' and 'IP licensed via' edges were removed (the KZ entity is the patent-correspondence address, not the patent holder). The old count stays in the archived original."
   }
  ]
 }
