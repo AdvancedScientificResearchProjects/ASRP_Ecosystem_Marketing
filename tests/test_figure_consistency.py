@@ -124,12 +124,6 @@ KNOWN_MISMATCHES.update(both_sizes("infographics/valuation-subsystems", {
     # the largest-bar value $739,287 is not stated.
     "why": "RU footer drops 'AION $739,287' (largest bar) and 'cost approach'",
 }))
-KNOWN_MISMATCHES.update(both_sizes("infographics/maturity-map", {
-    "en": {"4": 1}, "ru": {},
-    # tools/build_visuals.py:127 EN row ("Agricultural", "public · field trials (Day 4+)"); :156 RU row
-    # ("Агроисследование", "публичный · полевые") - the "(Day 4+)" qualifier is missing in RU.
-    "why": "RU Agricultural row lacks the '(Day 4+)' qualifier",
-}))
 KNOWN_MISMATCHES.update(both_sizes("diagrams/03-accreditations-timeline", {
     "en": {"4": 1}, "ru": {},
     # EN event label "AstanaHub · Industry 4.0 Pitch" (visible '4.0 Pitch'), RU label "AstanaHub · Pitch GFS":

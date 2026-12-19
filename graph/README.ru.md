@@ -14,7 +14,7 @@
 
 > 🌐 **Живая ссылка:** **<https://asrp-graph.surge.sh/preview.html>** — открывается на любом устройстве, без регистрации.
 >
-> 147 сущностей · 256 связей · двуязычный EN ⇄ RU · 16 типов сущностей · раскладка fcose с учётом подписей · эмодзи-иконки для каждого типа · фильтр по типам / поиск / экспорт в PNG.
+> 147 сущностей · 246 связей · двуязычный EN ⇄ RU · 16 типов сущностей · раскладка fcose с учётом подписей · эмодзи-иконки для каждого типа · фильтр по типам / поиск / экспорт в PNG.
 
 > 💛 **Понравился граф? Поддержите работу:** **<https://asrp.tech/en/patrons>** · **<https://asrp.tech/ru/patrons>**
 
@@ -74,7 +74,7 @@ python3 -m http.server 8765
 | `institution` | 21 | DARPA, Tesla, NIH/NCI, DoE/LANL, Stanford, Cortical Labs, NSWC IHD, VA, Boeing, JINR Dubna и др. |
 | `person · external` | 11 | Cardillo, Nolan, Dalton, Renwick, Natasha |
 | `person · team` | 10 | Руководящая команда (Ovseannicova, Kapustin, Bilovodenko, Savelev, Sepehri, Grivtsova, Banchenko) |
-| `patent` | 9 | 6 Kazpatent + 1 PCT + 1 US Copyright |
+| `patent` | 9 | 6 заявок KZ из Научного хаба ASRP (ни одна не выдана) + записи GMS и Banchenko-Technology + 1 US Copyright |
 | `publication` | 8 | Все 8 канонических работ ASRP на ResearchGate (Inspira-X, BCI report, GMS/GFS, Grivtsova, Forecasting, Dream-sync, Banchenko-Market, Lucid-dream induction) |
 | `outreach` | 8 | Cortical Labs, NSWC IHD (Cardillo), Stanford/Nolan, NCI SBIR, DoE first-read, лог инвесторов |
 | `funding-source` | 7 | Меценаты, инвесторы, краудфандинг, госконтракты, гранты, партнёрские комиссии, прямые продажи |
@@ -88,7 +88,7 @@ python3 -m http.server 8765
 
 Числа посчитаны по `asrp_kumu.json` 17 ноября 2026.
 
-**Итого: 147 сущностей, 256 связей, средняя степень 3,5.**
+**Итого: 147 сущностей, 246 связей, средняя степень 3,3.**
 
 Топ-хабы (самые связанные узлы): ASRP LLC (Флорида) (23), ASRP ТОО ПНИР (Казахстан) (21), DAAT Crystal (17), Банченко Денис Юрьевич (14), UAP_Reverse_Engineering_Study (14), ASRP.media (13), GFS — Глобальная система прогнозирования (11), Arcanum12th.education (10).
 

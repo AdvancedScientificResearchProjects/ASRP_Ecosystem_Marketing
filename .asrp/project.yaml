@@ -3,12 +3,12 @@
 # absolute local checkout path the generator records is replaced by a relative one, and the Agent
 # Hierarchy path is given as a sibling checkout. Statuses are the ones the generator reported.
 schema: asrp.project_bootstrap.v1
-asrp_attribution: Created and architected for ASRP by Denis Bachenko, CEO & Founder of Advanced Scientific Research Projects LLC.
+asrp_attribution: Created and architected for ASRP by Denis Banchenko, CEO of Advanced Scientific Research Projects LLC.
 generated_at: '2026-11-17T13:16:54+00:00'
 project:
-  name: ASRP_ecosystem_marketing
+  name: ASRP_Ecosystem_Marketing
   path: .
-  repository_id: ASRP_ecosystem_marketing
+  repository_id: ASRP_Ecosystem_Marketing
 control_plane:
   agent_hierarchy:
     status: FOUND
@@ -27,6 +27,16 @@ project_agent_profile:
   central_source: null
   central_available: false
 default_orchestrators: []
+related:
+  research_source_of_truth:
+    name: ASRP_Research_Hub
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
+  memory:
+    name: ASRP_All_Memory
+    visibility: private
+  media:
+    name: ASRP_ASRP.media_Documents
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents
 project_agents_and_overlays:
   runtime_specific_agent_dirs_detected: []
   note: These are project-specific overlays/personas, never a duplicate of the canonical agent army (Directive XXI Part 8). They are reported for discovery, not modified.

@@ -14,7 +14,7 @@
 
 > 🌐 **Live URL:** **<https://asrp-graph.surge.sh/preview.html>** — open on any device, no signup.
 >
-> 147 entities · 256 connections · bilingual EN ⇄ RU · 16 entity types · fcose label-aware layout · per-type emoji icons · type filter / search / PNG export.
+> 147 entities · 246 connections · bilingual EN ⇄ RU · 16 entity types · fcose label-aware layout · per-type emoji icons · type filter / search / PNG export.
 
 > 💛 **Like the graph? Support the work behind it:** **<https://asrp.tech/en/patrons>** · **<https://asrp.tech/ru/patrons>**
 
@@ -74,7 +74,7 @@ Step-by-step:
 | `institution` | 21 | DARPA, Tesla, NIH/NCI, DoE/LANL, Stanford, Cortical Labs, NSWC IHD, VA, Boeing, JINR Dubna, etc. |
 | `person · external` | 11 | Cardillo, Nolan, Dalton, Renwick, Natasha |
 | `person · team` | 10 | Leadership team (Ovseannicova, Kapustin, Bilovodenko, Savelev, Sepehri, Grivtsova, Banchenko) |
-| `patent` | 9 | 6 Kazpatent + 1 PCT + 1 US Copyright |
+| `patent` | 9 | 6 KZ applications listed in the ASRP Research Hub (none granted) + GMS and Banchenko-Technology entries + 1 US Copyright |
 | `publication` | 8 | All 8 canonical ASRP works on ResearchGate (Inspira-X, BCI report, GMS/GFS, Grivtsova, Forecasting, Dream-sync, Banchenko-Market, Lucid-dream induction) |
 | `outreach` | 8 | Cortical Labs, NSWC IHD (Cardillo), Stanford/Nolan, NCI SBIR, DoE first-read, investor log |
 | `funding-source` | 7 | Patrons, investors, crowdfunding, gov-contracts, grants, affiliate, direct sales |
@@ -88,7 +88,7 @@ Step-by-step:
 
 Counts computed from `asrp_kumu.json` on 17 November 2026.
 
-**Total: 147 entities, 256 connections, average degree 3.5.**
+**Total: 147 entities, 246 connections, average degree 3.3.**
 
 Top hubs (most-connected nodes): ASRP LLC (Florida) (23), ASRP ТОО ПНИР (Kazakhstan) (21), DAAT Crystal (17), Denis Y. Banchenko (14), UAP_Reverse_Engineering_Study (14), ASRP.media (13), GFS — Global Forecasting System (11), Arcanum12th.education (10).
 

@@ -1,13 +1,14 @@
-# --- asrp.memory uniform passport (common keys; see asrp.memory index.md § Источники) ---
-id: ASRP_ecosystem_marketing
+# --- ASRP_All_Memory uniform passport (common keys; see ASRP_All_Memory index.md § Источники) ---
+id: ASRP_Ecosystem_Marketing
 title: "ASRP Ecosystem Map"
 title_ru: "Карта экосистемы ASRP"
 organization: AdvancedScientificResearchProjects
 type: ecosystem-map
 status: active
 data_classification: PUBLIC
-description: "Ecosystem graph (kumu), whitepaper, money-flow one-pager and marketing map; upstream of the asrp.memory graph seed."
-description_ru: "Граф экосистемы (kumu), whitepaper, money-flow и маркетинговая карта; исходник граф-seed asrp.memory."
+description: "Ecosystem graph (kumu), whitepaper, money-flow one-pager and marketing map; upstream of the ASRP_All_Memory graph seed. Research figures and statuses defer to ASRP_Research_Hub."
+description_ru: "Граф экосистемы (kumu), whitepaper, money-flow и маркетинговая карта; исходник граф-seed ASRP_All_Memory. Числа и статусы исследований — по ASRP_Research_Hub."
 language: [en, ru]
 memory_path: sources/ecosystem-map
-last_updated: "2026-12-01"
+last_updated: "2026-12-19"
+research_source_of_truth: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub

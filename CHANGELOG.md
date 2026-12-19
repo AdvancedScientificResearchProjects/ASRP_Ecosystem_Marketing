@@ -4,6 +4,22 @@
 
 # Changelog
 
+## 2026-12-19 — aligned with the ASRP Research Hub
+
+- Research figures and statuses now follow the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub),
+  linked as the research source of truth: 14 studies in 8 families (5 public), 11 publications and
+  reports (3 under the 10.66082 imprint), 6 patent applications in Kazakhstan, none granted.
+- Study statuses softened to the hub's wording (Blood Plasma: exploratory pilot, inconclusive;
+  Agricultural and UAP: planned, no results); study links use the current `ASRP_…` repository names;
+  private repositories (DAAT Crystal, Axionetic) are named, not linked.
+- Patents: ASRP.drift is KZ 2026/0347.1 (413554 is an incoming number); the ASRP.art PCT application
+  was deemed withdrawn on 12 May 2026; Body Food System is a copyright, not a patent. «ТОО ПНИР» is the
+  address for patent correspondence, not the patent holder; the graph's KZ "owns" and "IP licensed via"
+  edges are removed (246 connections).
+- Team: Valeria Ovseannicova is the Founder (owner ruling of 2026-12-19); "Founder" removed from Denis
+  Banchenko's title; "Ivan Savelev" spelling; "Banchenko" typo fixed in `.asrp/project.yaml`.
+- Own name `ASRP_Ecosystem_Marketing` and memory name `ASRP_All_Memory` in the passport files.
+
 ## 2026-12-01 — ecosystem-wide valuation v2 (branch work in progress)
 
 - `docs/VALUATION(.ru).md` rewritten as a full ecosystem-wide valuation:

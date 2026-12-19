@@ -21,12 +21,12 @@
       "label": "ASRP ТОО ПНИР (Kazakhstan)",
       "type": "legal-entity",
       "icon": "🏢",
-      "description": "📌 Why ТОО ПНИР matters. Kazakhstan ТОО (BIN 240140033296, Baikonur, 27 Jan 2024) holds the patent portfolio — 8 patents, 6 Kazpatent + PCT 412362 + biophotonic + ASRP.art. This makes IP licensing a distinct revenue route from operational USD contracting via ASRP LLC (Florida). Kazakhstan jurisdiction is driven by founder-residency requirements and KZ corporate-regulation specifics. Phased consolidation — holding companies, shareholder agreements, joint-activity agreements — is in progress. UBO triad: Ovseannicova · Kapustin · Banchenko.",
+      "description": "📌 Why ТОО ПНИР matters. Kazakhstan ТОО (BIN 240140033296, Baikonur, 27 Jan 2024) is the address for patent correspondence. The 6 Kazpatent applications (none granted) are filed by the individual inventors; no assignment to an ASRP company is documented. The legal and operational entity is ASRP LLC (Florida). Kazakhstan jurisdiction is driven by founder-residency requirements and KZ corporate-regulation specifics. Phased consolidation — holding companies, shareholder agreements, joint-activity agreements — is in progress. UBO triad: Ovseannicova · Kapustin · Banchenko.",
       "jurisdiction": "Kazakhstan · Baikonur",
       "registry": "https://kyc.kz/search/bin/240140033296",
       "isHub": true,
       "labelRu": "ASRP ТОО ПНИР (Казахстан)",
-      "descriptionRu": "📌 Почему ТОО ПНИР важно. Казахстанское ТОО (БИН 240140033296, Байконыр, 27 янв. 2024) держит патентный портфель — 8 патентов, 6 Казпатент + PCT 412362 + биофотонный + ASRP.art. Это делает IP-лицензирование отдельным каналом выручки, не пересекающимся с операционным USD-контрактингом через ASRP LLC (Флорида). KZ-юрисдикция обусловлена требованиями к резидентности учредителей и спецификой корпоративного регулирования РК. Поэтапная консолидация — холдинги, акционерные соглашения, договоры о совместной деятельности — идёт. UBO-треугольник: Овсянникова · Капустин · Банченко.",
+      "descriptionRu": "📌 Почему ТОО ПНИР важно. Казахстанское ТОО (БИН 240140033296, Байконыр, 27 янв. 2024) — адрес для патентной переписки. 6 заявок в Казпатент (ни одна не выдана) поданы самими изобретателями; уступка прав компании ASRP не задокументирована. Юридическое и операционное лицо — ASRP LLC (Флорида). KZ-юрисдикция обусловлена требованиями к резидентности учредителей и спецификой корпоративного регулирования РК. Поэтапная консолидация — холдинги, акционерные соглашения, договоры о совместной деятельности — идёт. UBO-треугольник: Овсянникова · Капустин · Банченко.",
       "tags": [
         "legal-entity"
       ]
@@ -62,7 +62,7 @@
       "label": "Valeria A. Ovseannicova",
       "type": "person · team",
       "icon": "👤",
-      "role": "Co-Founder & CBE (Chief Biomedical Engineer)",
+      "role": "Founder & CBE (Chief Biomedical Engineer)",
       "location": "Kishenev, Moldova",
       "description": "plasma/agri/yeast protocol authorship + reproduction",
       "labelRu": "Овсянникова Валерия Александровна",
@@ -146,7 +146,7 @@
       "label": "Denis Y. Banchenko",
       "type": "person · team",
       "icon": "👤",
-      "role": "Founder & CEO of ASRP",
+      "role": "CEO of ASRP",
       "location": "Baikonur, Kazakhstan",
       "description": "Banchenko-Technology architect · UAP-adjacent oncology hypothesis",
       "labelRu": "Банченко Денис Юрьевич",
@@ -500,55 +500,55 @@
     },
     {
       "id": "pj-uap",
-      "label": "UAP_Reverse_Engineering_Study",
+      "label": "ASRP_UAP_Reverse_Engineering_Study",
       "type": "project",
       "icon": "🚀",
-      "status": "🔬 research",
-      "description": "Public reverse-engineering analysis (DoE first-reader)",
+      "status": "🔬 planned, no results",
+      "description": "Public reverse-engineering analysis (DoE first-reader); one descriptive pilot session",
       "revenueSummary": "DoD primes + DARPA + DoE + VA pay for reverse-engineering subcontracts via LinkedIn + open-repo timing · target ~$2M/yr entry R&D · 🎯 target",
       "revenueSummaryRu": "Подрядчики DoD + DARPA + DoE + VA платят за субконтракты по реверс-инжинирингу через LinkedIn и публикации репозиториев · цель ~$2 млн/год входной R&D · 🎯 цель",
-      "labelRu": "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом",
-      "descriptionRu": "Публичное реверс-инжиниринг исследование (DoE — первый читатель)",
+      "labelRu": "ASRP_UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом",
+      "descriptionRu": "Публичное реверс-инжиниринг исследование (DoE — первый читатель); одна описательная пилотная сессия",
       "tags": [
         "project"
       ]
     },
     {
       "id": "pj-plasma",
-      "label": "Hyperbolic_Field_BloodPlasma_Study",
+      "label": "ASRP_Hyperbolic_Field_BloodPlasma_Study",
       "type": "project",
       "icon": "🚀",
-      "status": "🔬 research",
-      "description": "Reproduced by V. Ovseannicova · drove Cortical Labs engagement",
+      "status": "🔬 exploratory pilot",
+      "description": "Best result suggestive but inconclusive · drove Cortical Labs engagement",
       "revenueSummary": "Biocomputing (Cortical Labs Q2 2026) + medcentres + pharma license hyperbolic-field plasma protocols via LinkedIn engagement playbook · 🔄 active talks",
       "revenueSummaryRu": "Биокомпьютинг (Cortical Labs Q2 2026) + медцентры + фарма лицензируют протоколы плазмы через LinkedIn-плейбук аутрича · 🔄 активные переговоры",
-      "labelRu": "Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)",
-      "descriptionRu": "Воспроизведено В. Овсянниковой · вызвало вовлечение Cortical Labs",
+      "labelRu": "ASRP_Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)",
+      "descriptionRu": "Лучший результат наводящий, но неубедительный · вызвало вовлечение Cortical Labs",
       "tags": [
         "project"
       ]
     },
     {
       "id": "pj-yeast",
-      "label": "Hyperbolic_Field_Yeast_Study",
+      "label": "ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study",
       "type": "project",
       "icon": "🚀",
       "status": "🔬 research",
-      "description": "Stat. group-2 superiority · April 2026 cohort",
-      "labelRu": "Hyperbolic_Field_Yeast_Study — дрожжи",
-      "descriptionRu": "Стат. превосходство 2-й группы · апрель 2026",
+      "description": "Cell density only; effect not yet reproducible · April 2026 cohort",
+      "labelRu": "ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи",
+      "descriptionRu": "Только плотность клеток; эффект пока не воспроизводим · апрель 2026",
       "tags": [
         "project"
       ]
     },
     {
       "id": "pj-daat-rs",
-      "label": "Hyperbolic_Field_DAAT_Crystal_Study",
+      "label": "ASRP_Hyperbolic_Field_DAAT_Crystal_Study (private)",
       "type": "project",
       "icon": "🚀",
-      "status": "🔬 research-recruiting",
+      "status": "🔬 not yet published",
       "description": "EEG / HRV / GSR / autonomic measurement protocol",
-      "labelRu": "Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла",
+      "labelRu": "ASRP_Hyperbolic_Field_DAAT_Crystal_Study (закрыт) — исследование кристалла",
       "descriptionRu": "Протокол измерений ЭЭГ / HRV / GSR / автономной нервной системы",
       "tags": [
         "project"
@@ -606,12 +606,12 @@
     },
     {
       "id": "pat-drift",
-      "label": "KZ 413554 — ASRP.drift Neurointegration",
+      "label": "KZ 2026/0347.1 — ASRP.drift Neurointegration",
       "type": "patent",
       "icon": "📜",
-      "description": "Kazpatent · ASRP.drift AI peer-reviewed publication",
-      "labelRu": "KZ 413554 — ASRP.drift (нейроинтеграция)",
-      "descriptionRu": "Казпатент · рецензируемая публикация ASRP.drift AI",
+      "description": "Kazpatent application (incoming no. 413554), not granted · ASRP.drift technical report",
+      "labelRu": "KZ 2026/0347.1 — ASRP.drift (нейроинтеграция)",
+      "descriptionRu": "Заявка в Казпатент (входящий № 413554), не выдана · технический отчёт ASRP.drift",
       "tags": [
         "patent"
       ]
@@ -657,9 +657,9 @@
       "label": "US Copyright TXu002116250 — Body Food System",
       "type": "patent",
       "icon": "📜",
-      "description": "US Copyright Office · Body Food System personalised-nutrition methodology",
+      "description": "US Copyright Office · Body Food System personalised-nutrition methodology · a copyright, not a patent",
       "labelRu": "US Copyright TXu002116250 — система Body Food System",
-      "descriptionRu": "Бюро авторских прав США · методология персонализированного питания Body Food System",
+      "descriptionRu": "Бюро авторских прав США · методология персонализированного питания Body Food System · авторское право, не патент",
       "tags": [
         "patent"
       ]
@@ -1561,12 +1561,12 @@
     },
     {
       "id": "pat-art",
-      "label": "KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art)",
+      "label": "KZ 2025/0592.1 — Axionetic Sensing Reactions Platform in Art (ASRP.art)",
       "type": "patent",
       "icon": "📜",
-      "description": "Kazpatent + PCT international · Substantive exam stage · scientific base for SPR (Sensing Platform of Reactions)",
-      "labelRu": "KZ 2025/0592.1 + PCT 412362 — Платформа Axionetic Sensing Reactions для искусства",
-      "descriptionRu": "Казпатент + PCT international · стадия substantive экспертизы · научная база для SPR (Sensing Platform of Reactions)",
+      "description": "Kazpatent application · Substantive exam stage · PCT/KZ2026/000010 deemed withdrawn 12 May 2026 · scientific base for SPR (Sensing Platform of Reactions)",
+      "labelRu": "KZ 2025/0592.1 — Платформа Axionetic Sensing Reactions для искусства",
+      "descriptionRu": "Заявка в Казпатент · стадия экспертизы по существу · PCT/KZ2026/000010 считается отозванной с 12.05.2026 · научная база для SPR (Sensing Platform of Reactions)",
       "tags": [
         "patent"
       ]
@@ -1873,13 +1873,13 @@
     },
     {
       "id": "pj-agri",
-      "label": "Hyperbolic_Field_Agricultural_Study",
+      "label": "ASRP_Hyperbolic_Field_Agricultural_Study",
       "type": "project",
       "icon": "🚀",
-      "status": "🔬 active field trials (Day 4+)",
-      "description": "Live agricultural field trials, Day-4+ measurements; double-blind activation",
-      "labelRu": "Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)",
-      "descriptionRu": "Активные полевые испытания, измерения Day-4+ · double-blind активация",
+      "status": "🔬 planned, no results",
+      "description": "Planned randomized trial (13 groups, 6 crops); pilot material preliminary, no results yet",
+      "labelRu": "ASRP_Hyperbolic_Field_Agricultural_Study — агроисследование (запланировано)",
+      "descriptionRu": "Запланированное рандомизированное испытание (13 групп, 6 культур); пилотные материалы предварительны, результатов нет",
       "tags": [
         "project"
       ]
@@ -1993,7 +1993,7 @@
     {
       "from": "p-db",
       "to": "le-us",
-      "type": "founder & CEO",
+      "type": "CEO",
       "direction": "directed"
     },
     {
@@ -2005,7 +2005,7 @@
     {
       "from": "p-vo",
       "to": "le-us",
-      "type": "co-founder",
+      "type": "founder",
       "direction": "directed"
     },
     {
@@ -2197,37 +2197,37 @@
     {
       "from": "le-kz",
       "to": "pat-fbhfs",
-      "type": "owns",
+      "type": "patent correspondence address",
       "direction": "directed"
     },
     {
       "from": "le-kz",
       "to": "pat-inspira",
-      "type": "owns",
+      "type": "patent correspondence address",
       "direction": "directed"
     },
     {
       "from": "le-kz",
       "to": "pat-drift",
-      "type": "owns",
+      "type": "patent correspondence address",
       "direction": "directed"
     },
     {
       "from": "le-kz",
       "to": "pat-gfs",
-      "type": "owns",
+      "type": "patent correspondence address",
       "direction": "directed"
     },
     {
       "from": "le-kz",
       "to": "pat-gms",
-      "type": "owns",
+      "type": "patent correspondence address",
       "direction": "directed"
     },
     {
       "from": "le-kz",
       "to": "pat-banchenko-tech",
-      "type": "owns",
+      "type": "patent correspondence address",
       "direction": "directed"
     },
     {
@@ -2807,13 +2807,13 @@
     {
       "from": "le-kz",
       "to": "pat-biophoton",
-      "type": "owns",
+      "type": "patent correspondence address",
       "direction": "directed"
     },
     {
       "from": "le-kz",
       "to": "pat-art",
-      "type": "owns",
+      "type": "patent correspondence address",
       "direction": "directed"
     },
     {
@@ -3283,7 +3283,7 @@
     {
       "from": "ubo-group",
       "to": "le-kz",
-      "type": "Group includes (KZ patent-holding entity)",
+      "type": "Group includes (KZ patent-correspondence address)",
       "direction": "directed"
     },
     {
@@ -3482,76 +3482,6 @@
       "moneyEdge": true
     },
     {
-      "from": "le-kz",
-      "to": "pj-daat",
-      "type": "IP licensed via",
-      "direction": "directed",
-      "via": "pat-fbhfs",
-      "moneyEdge": true,
-      "ipLicense": true,
-      "ipFromKz": true
-    },
-    {
-      "from": "le-kz",
-      "to": "pj-fashion",
-      "type": "IP licensed via",
-      "direction": "directed",
-      "via": "pat-fbhfs",
-      "moneyEdge": true,
-      "ipLicense": true,
-      "ipFromKz": true
-    },
-    {
-      "from": "le-kz",
-      "to": "pj-plasma",
-      "type": "IP licensed via",
-      "direction": "directed",
-      "via": "pat-fbhfs",
-      "moneyEdge": true,
-      "ipLicense": true,
-      "ipFromKz": true
-    },
-    {
-      "from": "le-kz",
-      "to": "pj-inspira",
-      "type": "IP licensed via",
-      "direction": "directed",
-      "via": "pat-inspira",
-      "moneyEdge": true,
-      "ipLicense": true,
-      "ipFromKz": true
-    },
-    {
-      "from": "le-kz",
-      "to": "pj-drift",
-      "type": "IP licensed via",
-      "direction": "directed",
-      "via": "pat-drift",
-      "moneyEdge": true,
-      "ipLicense": true,
-      "ipFromKz": true
-    },
-    {
-      "from": "le-kz",
-      "to": "pj-gfs",
-      "type": "IP licensed via",
-      "direction": "directed",
-      "via": "pat-gfs",
-      "moneyEdge": true,
-      "ipLicense": true,
-      "ipFromKz": true
-    },
-    {
-      "from": "le-kz",
-      "to": "pj-gms",
-      "type": "IP licensed via",
-      "direction": "directed",
-      "via": "pat-gms",
-      "moneyEdge": true,
-      "ipLicense": true,
-      "ipFromKz": true
-    },
-    {
       "from": "le-us",
       "to": "pj-bfs",
       "type": "IP licensed via",
@@ -3560,36 +3490,6 @@
       "moneyEdge": true,
       "ipLicense": true,
       "ipFromKz": false
-    },
-    {
-      "from": "le-kz",
-      "to": "pj-bot",
-      "type": "IP licensed via",
-      "direction": "directed",
-      "via": "pat-banchenko-tech",
-      "moneyEdge": true,
-      "ipLicense": true,
-      "ipFromKz": true
-    },
-    {
-      "from": "le-kz",
-      "to": "pj-art",
-      "type": "IP licensed via",
-      "direction": "directed",
-      "via": "pat-art",
-      "moneyEdge": true,
-      "ipLicense": true,
-      "ipFromKz": true
-    },
-    {
-      "from": "le-kz",
-      "to": "pj-agri",
-      "type": "IP licensed via",
-      "direction": "directed",
-      "via": "pat-fbhfs",
-      "moneyEdge": true,
-      "ipLicense": true,
-      "ipFromKz": true
     }
   ]
 }

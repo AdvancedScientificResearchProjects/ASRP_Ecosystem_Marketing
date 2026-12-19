@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1078" width="1200" height="1078" role="img" aria-labelledby="t d">
 <title id="t">Legal entities: registration epochs</title>
-<desc id="d">Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): ■ Filed, 27 Jan 2024 · Baikonur | ★ Kazpatent filing, GFS · Nov 2024 | ★ Kazpatent filing, Inspira-X · Sep 2025 | ★ Kazpatent filings, Fractal + Biophotonic · Nov 2025 | ★ Kazpatent, ASRP.art PCT 412362 · 2026 | ★ Kazpatent filing, ASRP.drift KZ 413554 · Mar 2026. ASRP LLC (Florida): ■ Filed, 10 Oct 2017 | ◆ Name change, 28 Feb 2018 | ▲ Reinstatement, 10 Jun 2025 | ● Annual report, 2024 · filed 10 Jun 2025 | ● Annual report, 2025 · filed 10 Jun 2025 | ● Annual report, 2026 · filed 28 Feb 2026 | ◐ Address change, 28 Feb 2026 · St. Petersburg, FL.</desc>
+<desc id="d">Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): ■ Filed, 27 Jan 2024 · Baikonur | ★ Kazpatent filing, GFS · Nov 2024 | ★ Kazpatent filing, Inspira-X · Sep 2025 | ★ Kazpatent filings, Fractal + Biophotonic · Nov 2025 | ★ Kazpatent, ASRP.art PCT withdrawn · 2026 | ★ Kazpatent filing, ASRP.drift KZ 2026/0347.1 · Mar 2026. ASRP LLC (Florida): ■ Filed, 10 Oct 2017 | ◆ Name change, 28 Feb 2018 | ▲ Reinstatement, 10 Jun 2025 | ● Annual report, 2024 · filed 10 Jun 2025 | ● Annual report, 2025 · filed 10 Jun 2025 | ● Annual report, 2026 · filed 28 Feb 2026 | ◐ Address change, 28 Feb 2026 · St. Petersburg, FL.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='1078' rx='18' fill='url(#bg)'/>
 
@@ -44,11 +44,12 @@
 <rect x='998' y='486' width='178' height='108' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
 <text x='1006' y='512.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>★ Kazpatent</text>
 <text x='1006' y='535.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ASRP.art PCT</text>
-<text x='1006' y='558.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>412362 · 2026</text>
+<text x='1006' y='558.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>withdrawn · 2026</text>
 <rect x='998' y='110' width='178' height='108' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
 <text x='1006' y='136.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>★ Kazpatent filing</text>
 <text x='1006' y='159.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ASRP.drift KZ</text>
-<text x='1006' y='182.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>413554 · Mar 2026</text>
+<text x='1006' y='182.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026/0347.1 · Mar</text>
+<text x='1006' y='205.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026</text>
 <rect x='24' y='614' width='188' height='320' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
 <text x='34' y='759.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>ASRP LLC</text>
 <text x='34' y='782.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(Florida)</text>

@@ -139,7 +139,7 @@ recompute on every run, and every ranged figure names its method and source belo
 | 4 | Open AI Models Vault | $32,000 (curation only; the models are open source and valued at $0) | replacement-cost proxy per catalog file | computed point value |
 | 5 | UAP Study knowledge base | $20,000 | ~250 analysis pages × hours | computed point value |
 | 6 | AION brand | $2,000 | relief-from-royalty, crowded mark classes | computed point value |
-| 7 | IP portfolio (6 KZ filings + 1 PCT + 1 US ©) | **$30–100K at cost**; $100K–1M+ post-grant (speculative) | cost-based + real options | ranged, pending — no grant yet |
+| 7 | IP portfolio (6 KZ applications + 1 US ©; PCT withdrawn) | **$30–100K at cost**; $100K–1M+ post-grant (speculative) | cost-based + real options | ranged, pending — no grant yet |
 | 8 | Education & audience (Arcanum12th, bot, channels) | **$0–250K** (mid $125K); school platform repo measured **$109,455** | scorecard audience factor; platform repo measured by `tools/ecosystem_valuation.py` | ranged + measured; media revenue NOT VERIFIED |
 | 9 | Patron traction | ≈$164.1K cumulative counted at 0.5–1× | traction multiplier — validation, not enterprise value | STATED, repo-summed |
 | 10 | Research programs (plasma, agri, yeast, DAAT) | measured cost basis: **DAAT $44,496**, agri **$7,216**, emitter archives **$2,262**; AAWSAP ~$10M/2yr remains a program **cost** analogy for contracts; **plus stated DAAT sales $35,000** (see [Sales](#stated-product-sales-owner-disclosure)) | measured cost (analysis code + authored docs, maturity-discounted); funding-ceiling analogy for contracts | lab-stage; media/dataset evidence not valued |

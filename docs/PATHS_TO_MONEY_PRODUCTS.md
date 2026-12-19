@@ -22,7 +22,7 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 - **Client:** mid-tier artists (fastest entry), galleries (key multiplier), collectors (risk reduction), top-tier international auction houses (later stage; names withheld pre-contact).
 - **Offer:** Objective scoring via consciousness-state imprinting measurement; positioned as **an additional valuation layer** (not a market-disruption narrative) — "like provenance, but for state".
-- **Proof:** Patent PCT 412362, prototype platform, research base, bilingual podcast on [asrp.tech/projects/asrp.art](https://asrp.tech/ru/projects/asrp.art).
+- **Proof:** Patent application KZ 2025/0592.1 (not granted; the PCT application was deemed withdrawn in May 2026), prototype platform, research base, bilingual podcast on [asrp.tech/projects/asrp.art](https://asrp.tech/ru/projects/asrp.art).
 - **Channel:** Bottom-up pressure (artists → galleries → public cases) → private introductions via curators / advisory boards → pilot integration with 5-10 works in auction flow.
 
 **Go-to-Market rollout:**
@@ -53,7 +53,7 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 - **Client:** Clinical research, sports science, defense (augmentation programs).
 - **Offer:** Deep resonant integration of fielded thought — for high-performance teams.
-- **Proof:** Patent KZ 413554, R&D prototypes.
+- **Proof:** Patent application KZ 2026/0347.1 (not granted), R&D prototypes.
 - **Channel:** Institutional partnerships after clinical validation.
 
 ## ASRP.media → Ads + Affiliate
@@ -131,7 +131,7 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 - **Pricing tier:** Premium tier — the crystal is **not a low-cost product**. Individual B2C purchase for high-load professionals; emerging corporate-buyer pattern where companies acquire crystals for their top-manager cohort (so executives can sustain elevated cognitive load). Specific dollar range pending founder confirmation.
 - **B2B pilots (public signal):** Bank-executive testing programme — crystals already acquired by top-management at a financial institution (institution name undisclosed; testing phase). Individual wearers include persons **on the Forbes list** (publicly announced by the founder in a broadcast Telegram post on 2026-04-20, views:288 · forwards:2 — names not disclosed). These are early pilot signals, not revenue-stage pipelines.
 - **Scientific basis:** neuroplasticity (LTP, gamma oscillations, synaptic reinforcement), adult neurogenesis (BDNF, NGF, IGF-1, VEGF surrogate markers), heart-brain coherence (HRV), neuroendocrine axes (pineal, pituitary, thalamus, vagus nerve).
-- **Proof:** [Hyperbolic_Field_DAAT_Crystal_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) (recruitment phase), patents KZ 2025/1095.1 (FBHFS) + KZ 413554 (ASRP.drift).
+- **Proof:** ASRP_Hyperbolic_Field_DAAT_Crystal_Study (private repository; recruitment phase per the project), patent applications KZ 2025/1095.1 (FBHFS) + KZ 2026/0347.1 (ASRP.drift), not granted.
 - **Channel:** Premium direct sales via `asrp.tech` + **ASRPshop** (🟡 domain reportedly acquired, final URL pending · B2C storefront for crystals and ASRP.fashion items) + Arcanum12th community + ASRP.media / ASRP.art content marketing.
 - **Strategic positioning:** As AI advances displace cognitive-routine labour, DAAT Crystal + Inspira-X + neurointerface becomes a **mass-market candidate for biological-intelligence amplification** — one of the highest-potential monetisable technologies inside ASRP's portfolio.
 
@@ -179,10 +179,10 @@ A linear eight-step flow. 1: User in Arcanum12th. 2: Consciousness content (drea
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
 - **NOT VERIFIED** · Global art market turnover is about $600 B / year<br>*Evidence:* none on this page; no source cited
-- **STATED** · ASRP.art is covered by Patent PCT 412362<br>*Evidence:* listed with its public patent repository (200) in RESEARCH_AND_IP.md, where the status is "Substantive exam"; no registry record is linked
+- **STATED** · ASRP.art is covered by patent application KZ 2025/0592.1 (not granted); its PCT application PCT/KZ2026/000010 was deemed withdrawn on 12 May 2026<br>*Evidence:* listed with its public patent repository (200) in RESEARCH_AND_IP.md; status as in the ASRP Research Hub; no registry record is linked
 - **STATED** · ASRP.art has a prototype platform, research base and bilingual podcast<br>*Evidence:* asrp.tech project page returned 200; content not re-checked; the Axionetic_Sensing_Reactions_Platform_in_Art study repository returned 404
 - **NOT VERIFIED** · SPR yields objective, reproducible reaction metrics for artworks<br>*Evidence:* none on this page; no data or protocol linked
-- **STATED** · ASRP.drift: Patent KZ 413554<br>*Evidence:* listed in RESEARCH_AND_IP.md with a public patent repository (200) and status "Registration pending"; the page words it as a patent
+- **STATED** · ASRP.drift: patent application KZ 2026/0347.1 (incoming no. 413554), not granted<br>*Evidence:* listed in RESEARCH_AND_IP.md with a public patent repository (200); number as in the ASRP Research Hub
 - **NOT VERIFIED** · ASRP.drift has R&D prototypes<br>*Evidence:* none on this page
 - **STATED** · TikTok @asrp.media has 325 followers and 2.5K likes<br>*Evidence:* tiktok.com/@asrp.media returned 200; counts not re-checked and can change
 - **STATED** · Arcanum12th has about 10 courses in pilot, direct-sales infrastructure ready, listed price ranges<br>*Evidence:* arcanum12th.education returned 200; courses and prices not re-checked
