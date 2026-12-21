@@ -1,0 +1,1085 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+findings:
+- id: tr-frame
+  claim_en: The page presents its cases as concrete events that prove the ecosystem is not paper, while its header says all
+    statuses are stated by the project and not independently re-verified.
+  claim_ru: Страница подаёт свои случаи как конкретные события, доказывающие, что экосистема не бумажная, а её шапка говорит,
+    что все статусы заявлены проектом и не перепроверялись независимо.
+  type: opinion
+  polarity: positive
+  scope_en: Of the page's 18 graded lines, 1 is VERIFIED, 3 STATED, 14 NOT VERIFIED.
+  scope_ru: Из 18 оценённых строк страницы 1 VERIFIED, 3 STATED, 14 NOT VERIFIED.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:17
+    quote: Concrete events that prove the ecosystem is not paper.
+    relation: supports
+  - source: self
+    locator: docs/TRACK_RECORD.md:11
+    quote: stated by the project; they have not been independently re-verified
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: tr-doe-first-reader
+  claim_en: Within hours of publishing the UAP_Reverse_Engineering_Study repository, tracked access from a U.S. federal IP
+    range is said to have been identified as the Department of Energy / Los Alamos National Laboratory segment, making it
+    the first federal reader.
+  claim_ru: Сообщается, что в течение часов после публикации репозитория UAP_Reverse_Engineering_Study был зафиксирован доступ
+    из федерального IP-диапазона США, опознанный как сегмент Department of Energy / Los Alamos National Laboratory, - первый
+    федеральный читатель.
+  type: observation
+  polarity: positive
+  scope_en: The page's own evidence line says repository owners cannot see reader IP addresses on GitHub, which undercuts
+    the stated mechanism of observation.
+  scope_ru: Собственная строка доказательств страницы говорит, что владельцы репозиториев не видят IP читателей на GitHub,
+    что подрывает названный механизм наблюдения.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: study-uap-reverse-engineering-track-record
+    locator: docs/TRACK_RECORD.md:20
+    quote: tracked access from a U.S. federal IP range was observed
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Quote is partial; the full claim stands in the same sentence of line 20.
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: none on this page; GitHub does not expose reader IP addresses to repository owners, so the claim cannot be checked
+      by a reader
+    how_ru: "на этой странице нет; GitHub не показывает владельцам репозиториев IP-адреса читателей, поэтому читатель не может проверить это утверждение"
+    checked_on: '2026-11-17'
+- id: tr-doe-ibm-history
+  claim_en: The same DoE / Los Alamos track is said to be the one that historically commissioned IBM-supercomputer simulations
+    on UAP-adjacent research.
+  claim_ru: Тот же трек DoE / Los Alamos, по тексту, исторически заказывал симуляции на суперкомпьютерах IBM по смежным с
+    НЛО исследованиям.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:20
+    quote: historically commissioned IBM-supercomputer simulations
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: none on this page; no source cited
+    how_ru: "на этой странице нет; источник не указан"
+    checked_on: '2026-11-17'
+- id: tr-uap-repo-published
+  claim_en: The UAP_Reverse_Engineering_Study repository is published; its GitHub URL returned 200 on 2026-11-17.
+  claim_ru: Репозиторий UAP_Reverse_Engineering_Study опубликован; его адрес на GitHub вернул 200 17.11.2026.
+  type: observation
+  polarity: positive
+  scope_en: 'The hub reads the study as exploratory and descriptive: no preregistration, no patent, no lab analysis.'
+  scope_ru: 'Хаб читает исследование как поисковое и описательное: без предрегистрации, патента и лабораторного анализа.'
+  tier: raw
+  basis: study-text
+  record_status: open
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-uap-reverse-engineering-track-record
+    locator: docs/TRACK_RECORD.md:20
+    quote: Within hours of publishing `UAP_Reverse_Engineering_Study`
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: The claim also states that the GitHub URL returned 200 on 2026-11-17; the quoted context (page line 20) only says
+      the repository was published. The HTTP 200 check stands in the evidence table, not in the quoted passage.
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: VERIFIED
+    how_en: GitHub URL returned 200 on 2026-11-17
+    how_ru: "URL GitHub вернул 200 на 2026-11-17"
+    checked_on: '2026-11-17'
+- id: tr-plasma-reproduced
+  claim_en: A person named on the page is said to have reproduced the hyperbolic-field protocol on blood plasma, with raw
+    data passed to analysis and a unified public repository.
+  claim_ru: Сообщается, что названный на странице исследователь воспроизвёл протокол гиперболического поля на плазме крови,
+    сырые данные переданы в анализ и объединены в публичный репозиторий.
+  type: observation
+  polarity: positive
+  scope_en: 'The hub: a 7-donor pilot, 101 smartphone photographs; no clotting-time, fibrinogen or other direct measurement;
+    the best blinded LLM run is confounded by letter position; no independent replication.'
+  scope_ru: 'Хаб: пилот на 7 донорах, 101 фото смартфоном; нет измерений времени свёртывания, фибриногена и др.; лучший слепой
+    прогон LLM смешан с позицией буквы; независимого воспроизведения нет.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-hyperbolic-blood-plasma-track-record
+    locator: docs/TRACK_RECORD.md:23
+    quote: reproduced the hyperbolic-field protocol on blood plasma
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: Claim reworded only to drop the unstated 'team member' and a personal reference (sensitive rule); the page names
+      a person who reproduced the protocol.
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Hyperbolic_Field_BloodPlasma_Study returned 200 on 2026-11-17, so the repository exists; the reproduction itself
+      is the project's statement
+    how_ru: "Hyperbolic_Field_BloodPlasma_Study вернул 200 на 2026-11-17, значит репозиторий существует; сама воспроизводимость — утверждение проекта"
+    checked_on: '2026-11-17'
+- id: tr-cortical-labs-negotiations
+  claim_en: Cortical Labs is said to have engaged after ASRP posted the plasma study on LinkedIn, with negotiations ongoing
+    and the company reviewing the study.
+  claim_ru: Сообщается, что Cortical Labs откликнулась после публикации исследования плазмы в LinkedIn, переговоры продолжаются,
+    компания изучает исследование.
+  type: observation
+  polarity: positive
+  scope_en: 'The repository''s own market work (CLAIM_CHECKS_AND_SCENARIOS.md R2-G24, R5-G01, R15-G20) found nothing to change
+    the NOT VERIFIED label: result unconfirmed.'
+  scope_ru: 'Собственная рыночная работа репозитория (CLAIM_CHECKS_AND_SCENARIOS.md R2-G24, R5-G01, R15-G20) не нашла ничего,
+    что изменило бы оценку NOT VERIFIED: результат unconfirmed.'
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:25
+    quote: 'negotiations are ongoing (last update: Cortical Labs is reviewing the study)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: none on this page; no post URL, message or statement from Cortical Labs
+    how_ru: "на этой странице нет; нет URL поста, сообщения или заявления Cortical Labs"
+    checked_on: '2026-11-17'
+- id: tr-cortical-no-response-first
+  claim_en: The repository was first sent to Cortical Labs, an Australian biocomputing company, and drew no response at first.
+  claim_ru: Репозиторий сначала был отправлен в Cortical Labs, австралийскую биокомпьютерную компанию, и сначала ответа не
+    получил.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:24
+    quote: no response at first
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: tr-gfs-nuclear-flag
+  claim_en: A GFS early flag on tactical nuclear weapon use is said to have matched subsequent public events, and further
+    disclosure-class signals are said to be under observation.
+  claim_ru: Сообщается, что ранний флаг GFS о применении тактического ядерного оружия совпал с последующими публичными событиями,
+    а дополнительные сигналы класса «раскрытие» находятся под наблюдением.
+  type: prediction
+  polarity: positive
+  scope_en: 'Code read 2026-12-09: the analysis route returns no id and stores no prediction, no aggregate accuracy exists;
+    gfs-model is a private internal repository (consistent with the 404).'
+  scope_ru: 'Код на 2026-12-09: маршрут анализа не возвращает id и не сохраняет прогноз, агрегированной точности нет; gfs-model
+    - закрытый внутренний репозиторий (согласуется с 404).'
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:28
+    quote: Tactical nuclear weapon use — early flag matched subsequent public events.
+    relation: supports
+  - source: self
+    locator: docs/TRACK_RECORD.md:29
+    quote: Additional disclosure-class signals under observation.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A dated, pre-event forecast record that does not match the later public events, or a record showing no
+    early flag on tactical nuclear weapon use was issued.
+  falsifiable_by_ru: Датированная запись прогноза до событий, не совпадающая с последующими публичными событиями, или запись,
+    показывающая, что раннего флага о применении тактического ядерного оружия не было.
+  alternatives_en:
+  - The 'match' is a loose, retrospective similarity with a broad class of events, not a dated prediction.
+  - The flag was never recorded before the events, so it cannot be scored.
+  alternatives_ru:
+  - «Совпадение» - нестрогое ретроспективное сходство с широким классом событий, а не датированный прогноз.
+  - Флаг не был записан до событий, поэтому его нельзя оценить.
+  assumptions_en:
+  - A flag was issued and recorded before the events.
+  - '''Matched'' is judged by the page''s authors, with no stated criterion.'
+  assumptions_ru:
+  - Флаг был выдан и записан до событий.
+  - «Совпало» оценивают авторы страницы, критерий не указан.
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: none on this page; no dated forecast, no event named, gfs-model repository returned 404
+    how_ru: "на этой странице нет; ни датированного прогноза, ни названного события, репозиторий gfs-model вернул 404"
+    checked_on: '2026-11-17'
+- id: tr-agri-day4
+  claim_en: The agricultural Day-4 signal is described as a double-blind activation in which irradiated seeds show increased
+    volume and moisture against control.
+  claim_ru: Сигнал «Day-4» в аграрном исследовании описан как двойное слепое облучение, при котором облучённые семена показывают
+    больший объём и влажность, чем контроль.
+  type: observation
+  polarity: positive
+  scope_en: The hub reads the agricultural study as the design of a planned, unexecuted 13-group randomized trial with a small
+    pilot whose signals do not establish an effect, and records no RCT data.
+  scope_ru: Хаб читает аграрное исследование как проект планируемого невыполненного рандомизированного испытания с 13 группами
+    и малым пилотом, сигналы которого не доказывают эффекта; данных РКИ нет.
+  tier: core
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-hyperbolic-agricultural-track-record
+    locator: docs/TRACK_RECORD.md:32
+    quote: 'Double-blind activation: irradiated seeds show increased volume and moisture vs control.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: Hyperbolic_Field_Agricultural_Study returned 200; data and blinding not re-checked
+    how_ru: "Hyperbolic_Field_Agricultural_Study вернул 200; данные и ослепление заново не проверялись"
+    checked_on: '2026-11-17'
+- id: tr-soybean-estimate
+  claim_en: 'A projected scale is given as an estimate: +10% soybean yield would feed about 100 k additional people per 1
+    M-person baseline.'
+  claim_ru: 'Масштаб дан как оценка: +10% урожая сои накормит около 100 тыс. дополнительных человек на 1 млн базовой численности.'
+  type: prediction
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:33
+    quote: 'Projected scale (estimate): +10% soybean yield'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: none on this page; an estimate with no stated inputs
+    how_ru: "на этой странице нет; оценка без указанных исходных данных"
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 10
+    unit: '% soybean yield'
+    period: null
+    basis_as_printed: estimate
+    text: +10% soybean yield
+  - value: 100000
+    unit: people
+    period: null
+    basis_as_printed: estimate
+    text: ~100 k people
+  - value: 1000000
+    unit: people baseline
+    period: null
+    basis_as_printed: estimate
+    text: 1 M-person baseline
+- id: tr-chernobrov-archive
+  claim_en: The chernobrov-archive inside the UAP study is said to cross-reference field data and instrument measurements
+    of an earlier researcher with modern reverse-engineering work.
+  claim_ru: Архив chernobrov-archive внутри исследования НЛО, по тексту, сопоставляет полевые данные и приборные измерения
+    более раннего исследователя с современной работой по обратной разработке.
+  type: observation
+  polarity: positive
+  scope_en: The hub says the archive tracks record claims without validating them.
+  scope_ru: Хаб говорит, что треки архива фиксируют утверждения, не проверяя их.
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: study-uap-reverse-engineering-track-record
+    locator: docs/TRACK_RECORD.md:36
+    quote: '`chernobrov-archive` inside UAP study cross-references'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: STATED
+    how_en: UAP study repository public (200); archive contents not re-checked
+    how_ru: "Репозиторий исследования НЛО публичный (200); содержимое архива заново не проверялось"
+    checked_on: '2026-11-17'
+- id: tr-lazar-lineage
+  claim_en: 'The page asserts a research lineage: a named figure worked directly on intact UAP craft in U.S. government programmes,
+    another group worked only on fragments and landing-site residue, and both paths converge on the hyperbolic-field phenomena
+    ASRP investigates.'
+  claim_ru: 'Страница утверждает линию преемственности: названное лицо работало напрямую с целыми аппаратами НЛО в программах
+    правительства США, другая группа - лишь с фрагментами и следами в местах посадок, обе линии сходятся на явлениях гиперболического
+    поля, которые изучает ASRP.'
+  type: observation
+  polarity: positive
+  scope_en: The repository's market work (R6-G02, R11-G02) records AARO, via secondary press, as saying it found no evidence
+    of reverse-engineering programmes; that is a premise check, not a test of this lineage.
+  scope_ru: Рыночная работа репозитория (R6-G02, R11-G02) фиксирует по вторичной прессе, что AARO не нашла свидетельств программ
+    обратной разработки; это проверка предпосылки, а не этой линии.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:37
+    quote: Lazar worked directly on intact UAP craft (U.S. government programmes)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: none on this page; no source for Lazar's work or Chernobrov's measurements
+    how_ru: "на этой странице нет; нет источника для работы Лазаря или измерений Черноброва"
+    checked_on: '2026-11-17'
+- id: tr-theta-hackathon
+  claim_en: GFS is said to have been presented at the Theta Network Hackathon in Berlin on 11 Sep 2025.
+  claim_ru: GFS, по тексту, была представлена на хакатоне Theta Network в Берлине 11 сен 2025.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:40
+    quote: GFS presented at European conference and hackathon.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2025-09-11'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: none on this page; no programme, photo or link
+    how_ru: "на этой странице нет; нет программы, фото или ссылки"
+    checked_on: '2026-11-17'
+- id: tr-astanahub-not-passed
+  claim_en: GFS was submitted to the Industry 4.0 Pitch Battle at AstanaHub (Digital Bridge 2025) and did not pass the selection
+    stage; the application is said to be documented on a project page that is not linked.
+  claim_ru: GFS была подана на Industry 4.0 Pitch Battle в AstanaHub (Digital Bridge 2025) и не прошла этап отбора; заявка,
+    по тексту, описана на странице проекта, которая не приведена.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:41
+    quote: did not pass the selection stage
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: none on this page; the project page is not linked
+    how_ru: "на этой странице нет; страница проекта не приведена"
+    checked_on: '2026-11-17'
+- id: tr-daat-bank-pilot
+  claim_en: Crystals are said to have been acquired by the executive cohort of an undisclosed financial institution in a testing
+    phase.
+  claim_ru: Кристаллы, по тексту, приобретены руководящим составом нераскрытого финансового учреждения в тестовой фазе.
+  type: observation
+  polarity: positive
+  scope_en: 'Acquisition is not data: the hub says no human data on the crystal exist yet.'
+  scope_ru: 'Приобретение - не данные: по хабу данных о кристалле на людях пока нет.'
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: study-hyperbolic-daat-crystal-track-record
+    locator: docs/TRACK_RECORD.md:44
+    quote: Bank top-management pilot — testing phase.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: none on this page
+    how_ru: "на этой странице нет"
+    checked_on: '2026-11-17'
+- id: tr-daat-forbes-wearers
+  claim_en: Wearers are said to include persons from the Forbes list, announced by the founder in a Telegram channel post
+    of 2026-04-20 (288 views, 2 forwards); no names are given.
+  claim_ru: Среди носителей, по тексту, есть лица из списка Forbes, о чём основатель объявил в посте Telegram-канала от 20.04.2026
+    (288 просмотров, 2 репоста); имён нет.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: study-text
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: study-hyperbolic-daat-crystal-track-record
+    locator: docs/TRACK_RECORD.md:45
+    quote: 'views: 288, forwards: 2'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2026-04-20'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: no link to the post on this page
+    how_ru: "ссылки на пост на этой странице нет"
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 288
+    unit: views
+    period: '2026-04-20'
+    basis_as_printed: Telegram post
+    text: 'views: 288'
+  - value: 2
+    unit: forwards
+    period: '2026-04-20'
+    basis_as_printed: Telegram post
+    text: 'forwards: 2'
+- id: tr-daat-not-revenue
+  claim_en: 'The page limits the two DAAT items itself: both are early pilot-tier signals, not revenue-stage pipelines.'
+  claim_ru: 'Страница сама ограничивает два пункта про DAAT: оба - сигналы раннего пилотного уровня, а не воронки стадии выручки.'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: The hub reads effects of crystals on subjective outcomes as explained by expectancy and placebo; no controlled
+    human data exist.
+  scope_ru: Хаб объясняет эффекты кристаллов на субъективные исходы ожиданием и плацебо; контролируемых данных на людях нет.
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:46
+    quote: Both are early pilot-tier signals, not revenue-stage pipelines.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: tr-affiliate-sale
+  claim_en: A reader is said to have bought a neurointerface device through a banner on ASRP.media, and ASRP is said to have
+    received the affiliate commission, presented as the worked example for the cross-promotion pattern.
+  claim_ru: Сообщается, что читатель купил нейроинтерфейс через баннер на ASRP.media и ASRP получила партнёрскую комиссию;
+    случай подан как рабочий пример схемы кросс-промоушена.
+  type: observation
+  polarity: positive
+  scope_en: Code read 2026-12-09 finds no affiliate or ad-network code in the media platform; this does not decide a manual
+    banner.
+  scope_ru: Код на 2026-12-09 не находит партнёрского или рекламного кода в платформе медиа; это не решает вопроса о баннере
+    вручную.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:49
+    quote: a reader converted through the banner and completed a purchase
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: none on this page; no commission record
+    how_ru: "на этой странице нет; записи о комиссии нет"
+    checked_on: '2026-11-17'
+- id: tr-nci-contact
+  claim_en: On 22 Aug 2025 the CEO is said to have formally contacted NIH/NCI through the official SBIR portal under a named
+    notice ID, proposing a therapeutic approach for pediatric and rare cancers based on hyperbolic fields, and the letter
+    is said to have confirmed an experimental device prototype and preliminary tests.
+  claim_ru: 22 авг 2025 генеральный директор, по тексту, официально обратился в NIH/NCI через портал SBIR по названному идентификатору
+    конкурса, предложив терапевтический подход при детских и редких раках на основе гиперболических полей; письмо, как сказано,
+    подтверждало опытный прототип и предварительные испытания.
+  type: observation
+  polarity: positive
+  scope_en: The hub records the hyperbolic emitter results as preliminary tier C with no independent replication; no clinical
+    or cancer-related data exist in the research corners.
+  scope_ru: Хаб фиксирует результаты гиперболического эмиттера как предварительные (уровень C) без независимого воспроизведения;
+    клинических данных и данных по раку в уголках исследований нет.
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:52
+    quote: formally contacted the NIH/NCI Contracting Specialist
+    relation: supports
+  - source: self
+    locator: docs/TRACK_RECORD.md:52
+    quote: confirmed an existing experimental device prototype, preliminary tests
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: '2025-08-22'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: the notice ID appears only in project files, not in a public source; no screenshot or letter in this repository
+    how_ru: "идентификатор уведомления встречается только в файлах проекта, не в публичном источнике; в этом репозитории нет ни скриншота, ни письма"
+    checked_on: '2026-11-17'
+- id: tr-nci-registration
+  claim_en: Registration in the eCPS submission system is said to have been completed on 2 Oct 2025, the day after the federal
+    SBIR/STTR authorization is said to have expired.
+  claim_ru: Регистрация в системе подачи eCPS, по тексту, завершена 2 окт 2025, на следующий день после истечения полномочий
+    федеральной программы SBIR/STTR.
+  type: observation
+  polarity: positive
+  scope_en: The ordering (registration 2 Oct, authorization expired effective 1 Oct 2025) is the page's own dates; the page
+    does not comment on it.
+  scope_ru: Порядок (регистрация 2 окт, полномочия истекли с 1 окт 2025) следует из дат самой страницы; страница его не комментирует.
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:53
+    quote: screenshot on file, 2 Oct 2025
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: 'Merges two bullets: the registration date (line 53) and the authorization expiry (line 54). The ''day after''
+      ordering is the verifier''s-reader inference; the page does not state it and the quote covers only the registration.'
+  external: 'no'
+  as_of: '2025-10-02'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: the notice ID appears only in project files, not in a public source; no screenshot or letter in this repository
+    how_ru: "идентификатор уведомления встречается только в файлах проекта, не в публичном источнике; в этом репозитории нет ни скриншота, ни письма"
+    checked_on: '2026-11-17'
+- id: tr-nci-cancelled-systemic
+  claim_en: NCI is said to have cancelled the solicitation system-wide in October 2025 after the federal SBIR/STTR authorization
+    expired on 1 October 2025; the cancellation is described as not based on merit, peer review or technical evaluation of
+    any proposal.
+  claim_ru: NCI, по тексту, отменила конкурс по всей системе в октябре 2025 после истечения полномочий SBIR/STTR 1 октября
+    2025; отмена описана как не основанная на оценке заслуг, рецензировании или технической оценке какой-либо заявки.
+  type: observation
+  polarity: negative
+  scope_en: 'A self-limiting statement: the page says the outcome is no verdict on the proposal.'
+  scope_ru: 'Самоограничивающее утверждение: страница говорит, что исход не есть оценка предложения.'
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:54
+    quote: not based on merit, peer review or technical evaluation
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+  external: 'no'
+  as_of: 2025-10
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  repo_check:
+    status: NOT VERIFIED
+    how_en: none on this page; no link to the NCI notice or a public report
+    how_ru: "на этой странице нет; нет ссылки на уведомление NCI или публичный отчёт"
+    checked_on: '2026-11-17'
+- id: tr-nci-relevance
+  claim_en: The page presents the application as a documented example of ASRP operating inside formal U.S. federal research-procurement
+    processes and says ASRP retains the prepared materials for re-submission.
+  claim_ru: Страница подаёт заявку как документированный пример работы ASRP в формальных процессах федеральных исследовательских
+    закупок США и говорит, что подготовленные материалы сохранены для повторной подачи.
+  type: opinion
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:55
+    quote: documented example of ASRP operating inside formal U.S. federal research-procurement processes
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: 'Merges two bullets: ''ASRP retains the prepared materials for re-submission'' stands in the Outcome bullet (line
+      54), not in the quoted Relevance bullet (line 55).'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+- id: tr-evidence-method
+  claim_en: 'The evidence table was checked on 17 November 2026 and grades 18 lines: 1 VERIFIED, 3 STATED and 14 NOT VERIFIED;
+    a returned HTTP 200 is the only check applied.'
+  claim_ru: 'Таблица доказательств проверена 17 ноября 2026 и оценивает 18 строк: 1 VERIFIED, 3 STATED, 14 NOT VERIFIED; единственная
+    применённая проверка - ответ HTTP 200.'
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: open
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: docs/TRACK_RECORD.md:61
+    quote: Checked on 17 November 2026.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: fail
+    verified_by: agent:sonnet:run-ecosystem-map-0602
+    verified_at: '2026-12-09'
+    notes: 'The counts 1/3/14 are obtained by counting table rows, and ''a returned HTTP 200 is the only check applied'' is
+      an inference: the page defines VERIFIED as confirmed by an automated request or by a file in the repository. The quote
+      ''Checked on 17 November 2026.'' states only the date.'
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  quantity:
+  - value: 1
+    unit: VERIFIED lines
+    period: '2026-11-17'
+    basis_as_printed: evidence table
+    text: 1 VERIFIED
+  - value: 3
+    unit: STATED lines
+    period: '2026-11-17'
+    basis_as_printed: evidence table
+    text: 3 STATED
+  - value: 14
+    unit: NOT VERIFIED lines
+    period: '2026-11-17'
+    basis_as_printed: evidence table
+    text: 14 NOT VERIFIED

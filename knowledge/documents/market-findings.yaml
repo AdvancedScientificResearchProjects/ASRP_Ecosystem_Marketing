@@ -1,0 +1,104 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+document:
+  id: d-market-sixteen-findings
+  path: docs/market/FINDINGS.md
+  title_en: 'Market Analysis: Sixteen Findings'
+  title_ru: 'Рыночный анализ: шестнадцать находок'
+  genre: review
+  topic: market-claims
+  thesis_en: The repository's own market work reports sixteen findings about what sourced registers show against the repository's
+    figures; seven concern repository claims (art market about ten times too high, NFT figure matching 2024, sleep economy
+    unconfirmed, cocoa cause not the article, prices not like-for-like, DARPA access unsupported, six companies changed owners),
+    the rest are sourced market context.
+  thesis_ru: Собственная рыночная работа репозитория сообщает шестнадцать находок о том, что показывают источниковые реестры
+    в сопоставлении с цифрами репозитория; семь касаются утверждений репозитория (арт-рынок завышен примерно в десять раз,
+    цифра NFT соответствует 2024, экономика сна не подтверждена, причина роста какао - не статья, цены не сопоставимы, доступ
+    к DARPA не подтверждён, шесть компаний сменили владельцев), остальное - источниковый рыночный контекст.
+  author_en: null
+  series: null
+  shielding_en: null
+  shielding_ru: null
+  rests_on:
+  - finding: mfd-art-market-tenth
+    relation: undermines
+  - finding: mfd-nft-now-half
+    relation: undermines
+  - finding: mfd-sleep-economy-unsupported
+    relation: undermines
+  - finding: mfd-cocoa-cause-not-article
+    relation: undermines
+  - finding: mfd-prices-not-like-for-like
+    relation: qualifies
+  - finding: mfd-darpa-access-unsupported
+    relation: undermines
+  - finding: mfd-owner-changes
+    relation: undermines
+  - finding: mfd-sbir-ownership
+    relation: qualifies
+  source_base_en: Every figure carries a register id (R.., D.., S.., C..) whose row holds URL, locator, retrieval date and
+    a verbatim quote; statuses (SECONDARY, THIRD-PARTY ESTIMATE) are kept as printed. The underlying reports and filings were
+    read by the repository's market work (2026-12-07 and 08), not re-opened by this run. The page is by the same repository
+    whose claims it checks, so independence is partial.
+  source_base_ru: Каждая цифра несёт идентификатор строки реестра (R.., D.., S.., C..), где есть URL, локатор, дата получения
+    и дословная цитата; статусы (SECONDARY, THIRD-PARTY ESTIMATE) сохранены как напечатаны. Исходные отчёты и документы читала
+    рыночная работа репозитория (2026-12-07 и 08), этим прогоном не открывались. Страница написана тем же репозиторием, чьи
+    утверждения проверяет, так что независимость частичная.
+  links_internal:
+  - document: docs/market/data/MARKET_REPO_CLAIMS.csv
+    relation: related
+    note_en: Findings 4, 5, 6, 7, 10 correspond to C01, C04, C02, C06, C09.
+    note_ru: Находки 4, 5, 6, 7, 10 соответствуют C01, C04, C02, C06, C09.
+    evidence: docs/market/FINDINGS.md:37
+  - document: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+    relation: cites
+    note_en: Finding 2 sends the reader there for the list of all companies.
+    note_ru: Находка 2 отсылает туда за списком всех компаний.
+    evidence: docs/market/FINDINGS.md:29
+  - document: docs/RESEARCH_AND_IP.md
+    relation: contradicts
+    note_en: Finding 11 found no public source for the page's 'DARPA access active'.
+    note_ru: Находка 11 не нашла публичного источника для «активного доступа DARPA» этой страницы.
+    evidence: docs/market/FINDINGS.md:65
+  links_research:
+  - target: research-hub:c-asrp-science-self-published-not-independent-validation
+    relation: qualifies
+    strength: thematic
+    finding: mfd-journal-entry-routes
+    note_en: 'Hub: ASRP Science (own prefix) is self-published; finding 9 lists the routes into indexed journals that it has
+      not taken.'
+    note_ru: 'Хаб: ASRP Science (собственный префикс) самоиздан; находка 9 перечисляет пути в индексируемые журналы, которыми
+      он не воспользовался.'
+  - target: research-hub:c-asrp-names-reused-for-different-things
+    relation: qualifies
+    strength: thematic
+    finding: mfd-cocoa-cause-not-article
+    note_en: The cocoa claim leans on the Banchenko-Market article, a name the hub shows is used for different things.
+    note_ru: Утверждение о какао опирается на статью Banchenko-Market - название, которое по хабу используется для разных
+      вещей.
+  links_code:
+  - target: media-science:st-science-self-published-doi-own-prefix
+    relation: confirmed_by
+    note_en: Code confirms ASRP Science sits under its own DOI prefix with no ISSN, which is the position finding 9's entry
+      routes address.
+    note_ru: Код подтверждает, что ASRP Science работает под собственным префиксом DOI без ISSN, на что и направлены пути
+      входа из находки 9.
+  - target: media-science:st-science-issn-absent
+    relation: confirmed_by
+    note_en: No ISSN field exists in the schema.
+    note_ru: В схеме нет поля ISSN.
+  - target: art-tech-core:cap-tech-card-payments-live
+    relation: undecided
+    note_en: Sales behind the store scenarios cannot be seen in code.
+    note_ru: Продажи, стоящие за сценариями магазина, в коде не видны.
+  links_other_hubs: []
+  open_questions_en:
+  - 'Which definition of ''NFT market'' should the repository adopt: DappRadar trading volume or CryptoSlam sales volume?'
+  open_questions_ru:
+  - 'Какое определение «рынка NFT» репозиторию принять: торговый объём DappRadar или объём продаж CryptoSlam?'
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
