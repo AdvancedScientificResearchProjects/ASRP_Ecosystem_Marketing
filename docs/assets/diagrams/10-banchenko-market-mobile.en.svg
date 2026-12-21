@@ -1,41 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 890" width="480" height="890" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1227" width="480" height="1227" role="img" aria-labelledby="t d">
 <title id="t">Banchenko-Market flow</title>
-<desc id="d">A linear eight-step flow. 1: User in Arcanum12th. 2: Consciousness content (dreams, art, forecasts). 3: Objectification (EEG / MEG / fMRI patterns). 4: AI classification (stable pattern extraction). 5: Mental Object (new asset class). 6: Tokenization (Kapusta.money (QRL), quantum-resistant ledger). 7: ASRP.exchange / ASRP Market (marketplace + /stock DB). 8: Revenue (TX fees, commissions, premium subs).</desc>
+<desc id="d">A linear eight-step concept flow (2026-Q2); only the entry runs today. 1: User in Arcanum12th (bot live, stated). 2: Consciousness content (dreams, art, forecasts; dreams via the bot, stated). 3: Objectification (EEG / MEG / fMRI patterns; concept). 4: AI classification (stable pattern extraction; concept). 5: Mental Object (a proposed new asset class; concept). 6: Tokenization (Kapusta.money (QRL), quantum-resistant ledger; concept). 7: ASRP.exchange / ASRP Market (marketplace + /stock DB; in development, /stock planned). 8: Intended income (TX fees, commissions, premium subs; target). Solid arrow: runs today; dashed arrows: planned.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='890' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1227' rx='12' fill='url(#bg)'/>
 
 <text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · GMS</text>
 <text x='16' y='56' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Banchenko-Market flow</text>
-<rect x='36' y='98' width='408' height='47' rx='12' fill='#121e34' stroke='#e8eef8' stroke-width='1.6'/>
-<text x='240.0' y='130.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>User in Arcanum12th</text>
-<rect x='36' y='177' width='408' height='69' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='240.0' y='209.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Consciousness content</text>
-<text x='240.0' y='231.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>dreams · art · forecasts</text>
-<rect x='36' y='278' width='408' height='69' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='240.0' y='310.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Objectification</text>
-<text x='240.0' y='332.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>EEG / MEG / fMRI patterns</text>
-<rect x='36' y='379' width='408' height='69' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='240.0' y='411.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>AI classification</text>
-<text x='240.0' y='433.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>stable pattern extraction</text>
-<rect x='36' y='480' width='408' height='69' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='240.0' y='512.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Mental Object</text>
-<text x='240.0' y='534.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>new asset class</text>
-<rect x='36' y='581' width='408' height='91' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='240.0' y='613.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Tokenization</text>
-<text x='240.0' y='635.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Kapusta.money (QRL)</text>
-<text x='240.0' y='657.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>quantum-resistant ledger</text>
-<rect x='36' y='704' width='408' height='69' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='240.0' y='736.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>ASRP.exchange / ASRP Market</text>
-<text x='240.0' y='758.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>marketplace + /stock DB</text>
-<rect x='36' y='805' width='408' height='69' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='240.0' y='837.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Revenue</text>
-<text x='240.0' y='859.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>TX fees · commissions · premium subs</text>
+<text x='16' y='78' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>A concept: only the entry (Arcanum12th) runs today; the</text>
+<text x='16' y='97' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>later steps are concepts or in development (2026-Q2)</text>
+<rect x='36' y='132' width='408' height='70' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='240.0' y='164.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>User in Arcanum12th</text>
+<text x='180.9' y='187.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>bot live (stated)</text>
+<rect x='160.9' y='175.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<rect x='36' y='234' width='408' height='92' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='240.0' y='266.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Consciousness content</text>
+<text x='240.0' y='288.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>dreams · art · forecasts</text>
+<text x='153.1' y='311.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>dreams via bot, stated</text>
+<path d='M139.6,299.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
+<rect x='36' y='358' width='408' height='92' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='240.0' y='390.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Objectification</text>
+<text x='240.0' y='412.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>EEG / MEG / fMRI patterns</text>
+<text x='216.2' y='435.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>concept</text>
+<rect x='196.7' y='423.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='36' y='482' width='408' height='92' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='240.0' y='514.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>AI classification</text>
+<text x='240.0' y='536.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>stable pattern extraction</text>
+<text x='216.2' y='559.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>concept</text>
+<rect x='196.7' y='547.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='36' y='606' width='408' height='92' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='240.0' y='638.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Mental Object</text>
+<text x='240.0' y='660.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>a proposed new asset class</text>
+<text x='216.2' y='683.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>concept</text>
+<rect x='196.7' y='671.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='36' y='730' width='408' height='114' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='240.0' y='762.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Tokenization</text>
+<text x='240.0' y='784.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Kapusta.money (QRL)</text>
+<text x='240.0' y='806.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>quantum-resistant ledger</text>
+<text x='216.2' y='829.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>concept</text>
+<rect x='196.7' y='817.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='36' y='876' width='408' height='115' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='240.0' y='908.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>ASRP.exchange / ASRP Market</text>
+<text x='240.0' y='930.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>marketplace + /stock DB</text>
+<text x='183.5' y='953.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>in development</text>
+<text x='187.3' y='976.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>/stock planned</text>
+<rect x='164.0' y='941.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<rect x='167.8' y='964.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='36' y='1023' width='408' height='92' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='240.0' y='1055.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Intended income</text>
+<text x='240.0' y='1077.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>TX fees · commissions · premium subs</text>
+<text x='223.4' y='1100.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>target</text>
+<rect x='203.9' y='1088.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
 <defs><marker id='m38bdf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker></defs>
-<path d='M240.0,148.0 L240.0,173.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M240.0,249.0 L240.0,274.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M240.0,350.0 L240.0,375.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M240.0,451.0 L240.0,476.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M240.0,552.0 L240.0,577.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M240.0,675.0 L240.0,700.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M240.0,776.0 L240.0,801.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M240.0,205.0 L240.0,230.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<defs><marker id='ma5b4ce' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a5b4ce'/></marker></defs>
+<path d='M240.0,329.0 L240.0,354.0' fill='none' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'></path>
+<path d='M240.0,453.0 L240.0,478.0' fill='none' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'></path>
+<path d='M240.0,577.0 L240.0,602.0' fill='none' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'></path>
+<path d='M240.0,701.0 L240.0,726.0' fill='none' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'></path>
+<path d='M240.0,847.0 L240.0,872.0' fill='none' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'></path>
+<path d='M240.0,994.0 L240.0,1019.0' fill='none' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'></path>
+<line x1='16' y1='1150' x2='54' y2='1150' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
+<text x='66' y='1155' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>runs today</text>
+<line x1='175.23430000000002' y1='1150' x2='213.23430000000002' y2='1150' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'/>
+<text x='225.23430000000002' y='1155' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>planned step</text>
+<rect x='352.1' y='1143.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<text x='372.08805' y='1155' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>live (stated)</text>
+<path d='M22.5,1169.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
+<text x='36' y='1181' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>stated, not verified</text>
+<rect x='209.0' y='1169.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<text x='228.47039999999998' y='1181' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>in development</text>
+<rect x='16.5' y='1195.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<text x='36' y='1207' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>concept / target (dashed)</text>
 </svg>

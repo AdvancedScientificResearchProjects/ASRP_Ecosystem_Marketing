@@ -1,42 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 608" width="480" height="608" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1058" width="480" height="1058" role="img" aria-labelledby="t d">
 <title id="t">Cross-Promotion money path</title>
-<desc id="d">Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th) carries a banner from the Banner layer, which has two kinds. Internal banner: our product (direct sale; ASRPshop, Inspira-X, DAAT, courses), leading to Direct purchase and then to 100% revenue. External affiliate: partner product (% commission; Amazon, protein, equipment), leading to Partner purchase and then to a % affiliate fee.</desc>
+<desc id="d">Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th; live, stated) carries a banner from the Banner layer, which has two kinds. Internal banner: our product (direct sale; Inspira-X, DAAT, courses; ASRPshop planned; some sales, stated), leading to Direct purchase and then to the whole sale price going to ASRP. External affiliate: partner product (% commission; Amazon, protein, equipment; active, stated), leading to Partner purchase and then to a % affiliate commission. Sums are not published. Examples from the page: an Arcanum12th course on lucid dreaming carries a banner for a DAAT Crystal; an ASRP.media article on sleep masks carries an Amazon affiliate link.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='608' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1058' rx='12' fill='url(#bg)'/>
 
 <text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · PRODUCTS</text>
 <text x='16' y='56' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Cross-Promotion money path</text>
-<rect x='16' y='98' width='448' height='91' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='30' y='130.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Content</text>
-<text x='30' y='152.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>article · interview · video · course</text>
-<text x='30' y='174.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(ASRP.science · ASRP.media · YouTube · Arcanum12th)</text>
-<rect x='16' y='229' width='448' height='189' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#818cf8'/>
-<text x='32' y='255' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>Banner layer (two kinds)</text>
-<rect x='28' y='269' width='206.0' height='135' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='42' y='301.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Internal banner</text>
-<text x='42' y='323.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>our product (direct</text>
-<text x='42' y='345.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>sale)</text>
-<text x='42' y='367.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(ASRPshop · Inspira-X ·</text>
-<text x='42' y='389.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>DAAT · courses)</text>
-<rect x='246.0' y='269' width='206.0' height='135' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
-<text x='260.0' y='301.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>External affiliate</text>
-<text x='260.0' y='323.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>partner product (%</text>
-<text x='260.0' y='345.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>commission)</text>
-<text x='260.0' y='367.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(Amazon · protein ·</text>
-<text x='260.0' y='389.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>equipment)</text>
-<rect x='28.0' y='458' width='206.0' height='47' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='131.0' y='490.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Direct purchase</text>
-<rect x='246.0' y='458' width='206.0' height='47' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='349.0' y='490.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Partner purchase</text>
-<rect x='28.0' y='545' width='206.0' height='47' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='131.0' y='577.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>100% revenue</text>
-<rect x='246.0' y='545' width='206.0' height='47' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='349.0' y='577.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>% affiliate fee</text>
+<text x='16' y='78' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Every piece of content carries one banner of two kinds;</text>
+<text x='16' y='97' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>statuses as stated by the project, sums not published</text>
+<rect x='36' y='132' width='408' height='136' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='50' y='164.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Content</text>
+<text x='50' y='186.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>article · interview · video · course</text>
+<text x='50' y='208.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.science · ASRP.media · YouTube ·</text>
+<text x='50' y='230.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Arcanum12th</text>
+<text x='70.0' y='253.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>live (stated)</text>
+<rect x='50.0' y='241.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<text x='36' y='302' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700' letter-spacing='1.2'>BANNER LAYER: TWO KINDS</text>
+<rect x='36' y='316' width='408' height='114' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='50' y='348.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Internal banner</text>
+<text x='50' y='370.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>our product, direct sale</text>
+<text x='50' y='392.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Inspira-X · DAAT · courses · ASRPshop (planned)</text>
+<text x='70.0' y='415.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>some sales (stated)</text>
+<rect x='50.0' y='403.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<rect x='36' y='460' width='188' height='92' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='130.0' y='514.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Direct purchase</text>
+<rect x='256' y='460' width='188' height='92' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='350.0' y='492.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Whole sale price</text>
+<text x='350.0' y='515.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>to ASRP</text>
+<text x='350.0' y='537.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>sums not published</text>
 <defs><marker id='m38bdf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker></defs>
-<path d='M131.0,192.0 L131.0,225.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M349.0,192.0 L349.0,225.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M131.0,407.0 L131.0,454.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M349.0,407.0 L349.0,454.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M131.0,508.0 L131.0,541.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M349.0,508.0 L349.0,541.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M76.0,433.0 L76.0,456.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M227.0,506.0 L252.0,506.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<rect x='36' y='586' width='408' height='114' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='50' y='618.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>External affiliate</text>
+<text x='50' y='640.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>partner product, % commission</text>
+<text x='50' y='662.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Amazon · protein · equipment</text>
+<text x='70.0' y='685.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>active (stated)</text>
+<rect x='50.0' y='673.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<rect x='36' y='730' width='188' height='92' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='130.0' y='784.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Partner purchase</text>
+<rect x='256' y='730' width='188' height='92' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='350.0' y='762.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>% affiliate</text>
+<text x='350.0' y='785.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>commission</text>
+<text x='350.0' y='807.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>sums not published</text>
+<path d='M76.0,703.0 L76.0,726.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M227.0,776.0 L252.0,776.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M32.0,200.0 L18.0,200.0 L18.0,373.0 L32.0,373.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M32.0,200.0 L18.0,200.0 L18.0,643.0 L32.0,643.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<rect x='16' y='850' width='448' height='152' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='36' y='882' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700' letter-spacing='1.2'>EXAMPLES FROM THE PAGE</text>
+<text x='36' y='906' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Arcanum12th course on lucid dreaming → banner →</text>
+<text x='36' y='926' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>DAAT Crystal purchase</text>
+<text x='36' y='952' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>ASRP.media article on sleep masks → Amazon</text>
+<text x='36' y='972' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>affiliate link → % commission</text>
+<line x1='16' y1='1033' x2='54' y2='1033' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
+<text x='66' y='1038' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>reader's path</text>
+<rect x='195.3' y='1026.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<text x='215.32319999999999' y='1038' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>live / active (stated)</text>
 </svg>

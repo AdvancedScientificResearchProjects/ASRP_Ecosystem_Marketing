@@ -348,146 +348,19 @@ def capture_frame(fn, lang):
 
 
 def fig_funding(lang):
-    d = capture_frame(G.fig_funding, lang)
-    P = Page()
-    y = P.header(d["tag"], d["title"], d["sub"], d["take"], d["take_col"])
-    for row in d["rows"]:
-        for p in row:
-            y = panel(P, y, p["title"], p["unit"], p["items"], p.get("vmax", 1))
-    y, cap = capfoot(P, y + 2, d["ctx"], lang, None, d["status"])
-    desc = "%s. %s" % (d["title"], d["take"])
-    return P.save("market-funding-routes", lang, y, d["title"], desc), d["ctx"], cap
+    """Round 2 (2026-12-21): success rates, then the largest amounts, as on the desktop (tools/market_tables.py)."""
+    import market_tables as mt
+    fig = mt.funding(lang)
+    return mt.phone(fig, "market-funding-routes"), fig["ctx"], fig["cap"]
 
 
 # ---------------------------------------------------------------------------------------------------
 # 3. gaps and verification
 def fig_gaps(lang):
-    T = tt(lang)
-    ctx = G.Ctx()
-    for i in G.GAP:
-        ctx.g(i)
-    per = {}
-    for r in G.GAP.values():
-        per.setdefault(r["market_id"], Counter())[G.gap_class(r["result"])] += 1
-    tot = {m: sum(c.values()) for m, c in per.items()}
-    nm = lambda m: T("all markets (cross-cutting claims)", "все рынки (сквозные заявления)") if m == "all" else G.rname(m, lang)
-    order = sorted(tot, key=lambda m: (-tot[m], nm(m)))
-    allc = Counter()
-    for c_ in per.values():
-        allc.update(c_)
-    others = sorted({r["result"] for r in G.GAP.values() if G.gap_class(r["result"]) == "other"})
-    VL = G.md.load("MARKET_VERIFICATION_LOG.csv")
-    for r in VL:
-        r["rnd"] = G.vlog_round(r["note"])
-        r["kind"] = "view" if G.VIEW_ID.match(r["id"]) else "fig"
-        r["base"] = r["id"].split(" ")[0]
-        m = re.search(r"browser re-read ([A-Z_]+)", r["action"])
-        r["reread"] = m.group(1) if m else None
-        r["act"] = "removed" if r["action"].startswith("removed") else "downgraded" if r["action"].startswith("downgraded") else "kept"
-    unknown_v = {r["verdict"] for r in VL} - set(G.VORDER)
-    if unknown_v:
-        raise SystemExit("new verdict classes, give them a colour and a sentence: %s" % unknown_v)
-    for r in VL:
-        if r["base"] not in G.FIG and r["base"] not in G.VIEW and r["act"] != "removed":
-            raise SystemExit("verification row %s points at no register row" % r["id"])
-    rounds = sorted({r["rnd"] for r in VL})
-    groups = [(k, kind) for k in rounds for kind in ("fig", "view") if any(r["rnd"] == k and r["kind"] == kind for r in VL)]
-    cnt = lambda pred, gk: sum(1 for r in VL if (r["rnd"], r["kind"]) == gk and pred(r))
-    corr = Counter()
-    for r in VL:
-        if "corrected:" in r["action"]:
-            corr.update(x.strip() for x in re.sub(r"\(.*?\)", "", r["action"].split("corrected:")[1]).split(","))
-    rows = []
-    expl = {
-        "CONFIRMED": T("value and quote found at the cited source", "значение и цитата найдены в указанном источнике"),
-        "CONFIRMED_WITH_CORRECTION": T("figure kept; a descriptive field corrected, most often %s", "цифра сохранена; исправлено описательное поле, чаще всего %s") % ", ".join(
-            "%s (%d)" % (T(k, G.FIELD_RU.get(k, k)), n) for k, n in corr.most_common(3) if k),
-        "SOURCE_UNREACHABLE": T("the checker could not read the source; in round 3 such rows were re-read in a browser, outcomes below",
-                                "проверяющий не смог прочитать источник; в раунде 3 такие строки перечитаны в браузере, итоги ниже"),
-        "NOT_PRIMARY": T("figure present, but the source is not primary", "цифра есть, но источник не первичный"),
-        "VALUE_MISMATCH": T("the number at the source differs from the row", "число в источнике отличается от строки"),
-        "SCOPE_MISMATCH": T("the row did not match its source text", "строка не соответствует тексту источника"),
-        "QUOTE_NOT_FOUND": T("the quoted sentence was not found in the source", "цитата в источнике не найдена")}
-    for v in G.VORDER:
-        if not any(r["verdict"] == v for r in VL):
-            continue
-        rows.append((v, expl[v], (lambda v: lambda r: r["verdict"] == v)(v), G.VCOL[v], 0))
-        if v == "SOURCE_UNREACHABLE":
-            outs = Counter(r["reread"] for r in VL if r["verdict"] == v)
-            for o in [x for x in G.VORDER if outs[x]] + ([None] if outs[None] else []):
-                lab = (T("→ browser re-read: %s", "→ перечитано: %s") % o) if o else T("→ no browser re-read recorded", "→ перечитывание в браузере не записано")
-                rows.append((lab, "", (lambda o: lambda r: r["verdict"] == "SOURCE_UNREACHABLE" and r["reread"] == o)(o), G.VCOL.get(o, MUTED), 1))
-    act_rows = [("kept", T("kept in the register", "оставлено в реестре"), T("status kept, or kept with a corrected field", "статус сохранён или исправлено поле"), GREEN),
-                ("downgraded", T("downgraded to SECONDARY", "понижено до SECONDARY"), "", AMBER),
-                ("removed", T("removed from the register", "исключено из реестра"), T("duplicates, unrelated keyword hits and mismatches; ids are in the log", "дубликаты, посторонние совпадения и расхождения; id - в журнале"), G.RED)]
-    n_fig = sum(1 for r in VL if r["kind"] == "fig")
-    ok_fig = sum(1 for r in VL if r["kind"] == "fig" and r["verdict"] == "CONFIRMED")
-    su = [r for r in VL if r["verdict"] == "SOURCE_UNREACHABLE" and r["rnd"] == max(rounds)]
-    su_ok = sum(1 for r in su if r["reread"] in ("CONFIRMED", "CONFIRMED_WITH_CORRECTION"))
-    n_rem = sum(1 for r in VL if r["act"] == "removed")
-    ks = [k for k, _ in G.GAP_CLASSES if k != "other" and allc[k]]
-    take = T("The gap register holds %d rows (%d markets plus cross-cutting claims): %s. Verification ran in %d rounds: of %d figure checks %d were CONFIRMED; of %d round-%d sources the checker could not read, %d were confirmed on a browser re-read; %d rows were removed. The %d checks of sourced positions are counted apart.",
-             "В реестре пробелов %d строк (%d рынков и сквозные заявления): %s. Проверка шла в %d раунда: из %d проверок цифр %d CONFIRMED; из %d источников раунда %d, которые проверяющий не смог прочитать, %d подтверждены при перечитывании в браузере; %d строк исключено. %d проверок позиций из источников посчитаны отдельно.") % (
-        len(G.GAP), len([m for m in per if m != "all"]), ", ".join("%s %d" % (G.gap_word(k, lang), allc[k]) for k in ks) + ((T(", other %d", ", прочее %d") % allc["other"]) if allc["other"] else ""),
-        len(rounds), n_fig, ok_fig, len(su), max(rounds), su_ok, n_rem, len(VL) - n_fig)
-    used = sorted({G.FIG[r["base"]]["retrieved_date"] for r in VL if r["base"] in G.FIG} | {G.VIEW[r["base"]]["retrieved_date"] for r in VL if r["base"] in G.VIEW})
-    nr = {"en": {2: "two", 3: "three", 4: "four"}, "ru": {2: "два", 3: "три", 4: "четыре"}}
-    cap = {"en": "Source: MARKET_GAPS.csv, rows %s (all %d); MARKET_VERIFICATION_LOG.csv, all %d verdict rows (%s rounds); retrieved %s." % (G.idspan(list(G.GAP)), len(G.GAP), len(VL), nr["en"].get(len(rounds), len(rounds)), G.fmt_dates(used, "en")),
-           "ru": "Источник: MARKET_GAPS.csv, строки %s (все %d); MARKET_VERIFICATION_LOG.csv, все %d строк вердиктов (%s раунда); получено %s." % (G.idspan(list(G.GAP)), len(G.GAP), len(VL), nr["ru"].get(len(rounds), len(rounds)), G.fmt_dates(used, "ru"))}
-    status = T("Status - register bookkeeping, not market figures: gap rows counted by result; verification verdicts and actions counted as logged.",
-               "Статус - учёт по реестрам, а не рыночные цифры: пробелы сосчитаны по результату; вердикты и действия проверки - как записаны в журнале.")
-    title = T("What is still unknown, and how figures were checked", "Что неизвестно и как проверялись цифры")
-    desc = T("Open gaps per market and verification verdicts by round. ", "Открытые пробелы по рынкам и вердикты проверки по раундам. ") + take + " " + "; ".join(
-        "%s: %s" % (lab, sum(1 for r in VL if pred(r))) for lab, _, pred, _, _ in rows)
-    P = Page()
-    y = P.header(T("GAPS AND CHECKS", "ПРОБЕЛЫ И ПРОВЕРКИ"), title,
-                 T("Top: gap rows per market. Bottom: verdicts by round", "Вверху: пробелы по рынкам. Внизу: вердикты по раундам"), take)
-    # --- gaps per market
-    P.put(MX, y + 18, T("GAP ROWS PER MARKET, BY RESULT", "СТРОКИ ПРОБЕЛОВ ПО РЫНКАМ И РЕЗУЛЬТАТУ"), S_MIN, TEAL, "start", 800, box=CW)
-    y += 30
-    leg = []
-    for k, col in G.GAP_CLASSES:
-        if k == "other" and not others:
-            continue
-        leg.append(("bar", col, k in G.GAP_HOLLOW, G.gap_word(k, lang) if k != "other" else T("other", "прочее")))
-    y = P.legend(y, leg, S_SMALL, 24)
-    if others:
-        y = P.para(y + 2, T("other = %s", "прочее = %s") % ", ".join(G.gap_word(o, lang) for o in others), S_MIN, MUTED, adv=18, gap=6)
-    mx = max(tot.values())
-    grows = [dict(name=nm(m), right=str(tot[m]), segs=[(per[m][cl], col, cl in G.GAP_HOLLOW) for cl, col in G.GAP_CLASSES], counts=None) for m in order]
-    y = stacked_rows(P, y, grows, mx) + 10
-    # --- verification table
-    P.line(MX, y, W - MX, y, LINE, 1, 0.9)
-    for k, ln in enumerate(_wrap(T("VERIFICATION LOG: %s VERDICT ROWS, PER ROUND", "ЖУРНАЛ ПРОВЕРКИ: %s СТРОК ВЕРДИКТОВ ПО РАУНДАМ") % G.fnum(len(VL), lang), S_MIN, CW, True)):
-        P.put(MX, y + 28, ln, S_MIN, TEAL, "start", 800, box=CW)
-        y += 20 if k else 0
-    y += 40
-    gname = lambda gk: "%s %d %s" % (T("round", "раунд"), gk[0], T("figures", "цифры") if gk[1] == "fig" else T("positions", "позиции"))
-    tmax = max([sum(1 for r in VL if pred(r)) for _, _, pred, _, _ in rows] + [sum(1 for r in VL if r["act"] == k) for k, _, _, _ in act_rows])
-
-    def vrow(y, lab, e, pred, col, ind):
-        x0 = MX + 18 * ind
-        n_ = sum(1 for r in VL if pred(r))
-        if not ind:
-            P.rect(x0, y + 4, 12, 12, col, 0.95, "none", 1, 2)
-        lx = x0 + (20 if not ind else 0)
-        P.put(W - MX, y + 16, str(n_), S_BODY, G.TINT_TEXT.get(col, col), "end", 800, box=60)
-        y = P.para(y + 2, lab, S_BODY if not ind else S_SMALL, INK if not ind else G.TINT_TEXT.get(col, col), 700, x=lx, width=W - MX - lx - 64, adv=20)
-        P.rect(lx, y + 2, max(n_ / tmax * (W - MX - lx), 2), 10, col, 0.9, "none", 1, 2)
-        y += 18
-        if e:
-            y = P.para(y, e, S_SMALL, MUTED, x=lx, width=W - MX - lx, adv=19)
-        cells = "; ".join("%s: %s" % (gname(gk), cnt(pred, gk) or "–") for gk in groups)
-        return P.para(y, cells, S_MIN, MUTED, x=lx, width=W - MX - lx, adv=18, gap=8)
-    for lab, e, pred, col, ind in rows:
-        y = vrow(y, lab, e, pred, col, ind)
-    P.line(MX, y + 2, W - MX, y + 2, LINE, 1, 0.9)
-    P.put(MX, y + 26, T("WHAT HAPPENED TO THE ROW", "ЧТО СТАЛО СО СТРОКОЙ"), S_MIN, TEAL, "start", 800, box=CW, spacing=0.4)
-    y += 36
-    for key, lab, e, col in act_rows:
-        y = vrow(y, lab, e, (lambda key: lambda r: r["act"] == key)(key), col, 0)
-    y, cap = capfoot(P, y + 4, ctx, lang, cap, status)
-    return P.save("market-gaps-and-verification", lang, y, title, desc), ctx, cap
+    """Round 2 (2026-12-21): four gap classes per market, verdict totals, row outcomes (tools/market_tables.py)."""
+    import market_tables as mt
+    fig = mt.gaps(lang)
+    return mt.phone(fig, "market-gaps-and-verification"), fig["ctx"], fig["cap"]
 
 
 # ---------------------------------------------------------------------------------------------------
@@ -1003,54 +876,10 @@ def fig_platforms(lang):
 # ---------------------------------------------------------------------------------------------------
 # 10. regulatory gates
 def fig_gates(lang):
-    T = tt(lang)
-    ctx = G.Ctx()
-    rows = []
-    order = [r["market_id"] for r in G.REG]
-    for rid in G.GATES:
-        r = ctx.g(rid)
-        rows.append(dict(r=r, m=r["market_id"]))
-    rows.sort(key=lambda x: (order.index(x["m"]), x["r"]["id"]))
-    DESK_W = 840                    # the text is cut at the same clause boundary as on the desktop figure
-    for x in rows:
-        r = x["r"]
-        vt = r["value_text"].strip()       # verbatim, as on the desktop figure
-        x["head"] = G.cap1(G.reg_text(r["id"], "metric", lang))
-        x["body"] = G.clip_fact(vt, DESK_W, 3) if vt else ""
-    mk = [m for m in order if any(x["m"] == m for x in rows)]
-    cnt = Counter(x["r"]["status"] for x in rows)
-    take = T("%d rules and gate facts across %d markets decide entry; %s. Each is shown as the register prints it, cut only at a clause boundary.",
-             "%d правил и фактов о допуске по %d рынкам определяют вход; %s. Каждое показано так, как напечатано в реестре, с обрезкой только по границе фразы.") % (
-        len(rows), len(mk), ", ".join("%d %s" % (cnt[k], k) for k in ("VERIFIED", "SECONDARY", "THIRD-PARTY ESTIMATE") if cnt[k]))
-    status = G.stat_line("Status - by row status: ", "Статус - по статусу строк: ", [x["r"]["id"] for x in rows], lang)
-    desc = T("Regulatory and eligibility gates: ", "Регуляторные условия и допуск: ") + "; ".join(
-        "%s - %s (%s)" % (G.rname(x["m"], lang), G.cap1(G.reg_text(x["r"]["id"], "metric", lang)), x["r"]["id"]) for x in rows) + ". " + take
-    title = T("Regulatory gates that decide entry", "Регуляторные условия, от которых зависит вход")
-    P = Page()
-    y = P.header(T("ENTRY GATES", "УСЛОВИЯ ДОПУСКА"), title,
-                 T("One row per rule or eligibility fact, as registered", "Одна строка на правило или условие допуска, как в реестре"), take)
-    y = P.para(y, T("Bold: the condition. Teal: the quote, in the source's language. Grey: the source. Last line: status and register row.",
-                    "Жирным - условие; бирюзовым - цитата на языке источника; серым - источник; внизу - статус и строка реестра."),
-               S_SMALL, MUTED, adv=19, gap=6)
-    for m in mk:
-        rs = [x for x in rows if x["m"] == m]
-        y = P.para(y + 4, "%s (%d)" % (G.rname(m, lang), len(rs)), S_BODY + 2, TEAL, 800, adv=24, gap=2)
-        for k, x in enumerate(rs):
-            r = x["r"]
-            h = 8 + P.height(x["head"], S_BODY, 700) + (P.height(x["body"], S_SMALL, adv=19) if x["body"] else 0) + P.height(G.ent_ru(r["entity"], lang), S_MIN, adv=18) + 26
-            if k % 2 == 0:
-                P.stripe(y, h)
-            yy = P.para(y + 8, x["head"], S_BODY, INK, 700)
-            if x["body"]:
-                yy = P.para(yy, x["body"], S_SMALL, TEAL, adv=19)
-            yy = P.para(yy, G.ent_ru(r["entity"], lang), S_MIN, MUTED, adv=18)
-            shp, col = G.stat_style(r["status"])
-            P.glyph(shp, MX + 7, yy + 12, col, 5)
-            P.put(MX + 20, yy + 17, "%s · %s" % (G.sword(r["status"], lang), r["id"]), S_MIN, col, "start", 700, box=CW - 20)
-            y += h
-        y += 8
-    y, cap = capfoot(P, y, ctx, lang, None, status)
-    return P.save("market-regulatory-gates", lang, y, title, desc), ctx, cap
+    """Round 2 (2026-12-21): the desktop table in one column (tools/market_tables.py)."""
+    import market_tables as mt
+    fig = mt.gates(lang)
+    return mt.phone(fig, "market-regulatory-gates"), fig["ctx"], fig["cap"]
 
 
 FIGURES = [("market-evidence-coverage", fig_coverage), ("market-funding-routes", fig_funding),

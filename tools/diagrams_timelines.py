@@ -9,6 +9,7 @@ invented month; events with a month only sit at mid-month.
 """
 from svgkit import (Canvas, text, wrap, text_width, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, MUTED, INK,
                     LINE, PANEL, BG1, FS_SMALL, RED)
+import diagrams_core as core
 
 OUT = "docs/assets/diagrams/"
 W = 1200
@@ -386,64 +387,127 @@ def epochs12(lang):
 FUND = {
     "en": {
         "title": "Funding stack",
-        "sub": "Seven sources feed Operations and R&D, then Products and Patents",
+        "sub": "Seven sources and their status as stated by the project (2026-Q2); patron gifts are support, not revenue",
         "tag": "ASRP · FUNDING",
-        "src": [("Patrons", ["(~$165k cumulative)", "● ACTIVE"]), ("Investors", ["(non-equity)", "○ OPEN"]),
-                ("Crowdfunding", ["(Inspira-X)", "○ PLANNED"]), ("Government", ["○ TARGET"]),
-                ("Research grants", ["◐ IN PIPELINE"]), ("B2B licensing", ["◐ IN PIPELINE"]),
-                ("Ads & Affiliate", ["● ACTIVE"])],
-        "ops": "Operations & R&D", "prod": "Products & Patents",
-        "legend": "dashed arrow: from Products & Patents back to Patrons",
-        "desc": ("Seven funding sources: Patrons (~$165k cumulative), Investors (non-equity), Crowdfunding "
-                 "(Inspira-X), Government, Research grants, B2B licensing, Ads and Affiliate. All seven feed "
-                 "Operations and R&D, which feeds Products and Patents. A dashed arrow leads from Products "
-                 "and Patents back to Patrons."),
+        # (source, detail, (status kind, status word)); statuses from the Funding Sources list in docs/FUNDING.md
+        "src": [("Patrons", ["≈$165k gifts, owner-reported, not verified"], ("live", "active (stated)")),
+                ("Investors", ["non-equity co-operation"], ("dev", "open")),
+                ("Crowdfunding", ["Inspira-X campaign"], ("plan", "planned")),
+                ("Government contracts", ["civilian and defense tenders"], ("plan", "target")),
+                ("Research grants", ["agri UA / MD · foundations"], ("dev", "in pipeline, not awarded")),
+                ("B2B licensing", ["talks, no agreement"], ("dev", "in pipeline")),
+                ("Ads & Affiliate", ["ASRP.media CPM / CPC · Amazon"], ("live", "active (stated)"))],
+        "ops": "Operations & R&D", "prod": "Products, studies & patent applications",
+        "loop": "results attract new patrons (intended, not measured)",
+        "note": ("HOW MONEY IS COUNTED", ["Patron gifts are support, not revenue or payment.",
+                                          "Open, pipeline, planned and target sources are not income.",
+                                          "Statuses and sums are the project's own, not independently verified."]),
+        "legend": [("arrow", MUTED, False, "money flow"), ("arrow", VIOLET, True, "intended loop"),
+                   ("glyph", "live", "active (stated)"), ("glyph", "dev", "open / in pipeline"),
+                   ("glyph", "plan", "planned / target (dashed)")],
+        "desc": ("Seven funding sources with their status as stated by the project (2026-Q2): Patrons (about $165k "
+                 "in gifts, owner-reported, not verified; active, stated), Investors (non-equity co-operation; "
+                 "open), Crowdfunding (Inspira-X campaign; planned), Government contracts (civilian and defense "
+                 "tenders; target), Research grants (agri UA / MD, foundations; in pipeline, not awarded), B2B "
+                 "licensing (talks, no agreement; in pipeline), Ads and Affiliate (ASRP.media CPM / CPC, Amazon; "
+                 "active, stated). All seven feed Operations and R&D, which feeds Products, studies and patent "
+                 "applications. A dashed arrow back to Patrons is the intended loop: results attract new patrons "
+                 "(not measured). Patron gifts are support, not revenue; open, pipeline, planned and target "
+                 "sources are not income."),
     },
     "ru": {
         "title": "Стек финансирования",
-        "sub": "Семь источников ведут в операции и R&D, затем продукты и патенты",
+        "sub": "Семь источников и их статус со слов проекта (2026-Q2); дары меценатов — поддержка, не выручка",
         "tag": "ASRP · ФИН",
-        "src": [("Меценаты", ["(~$165k накоплено)", "● АКТИВНО"]), ("Инвесторы", ["(без долей)", "○ ОТКРЫТО"]),
-                ("Краудфандинг", ["(Inspira-X)", "○ ПЛАНИРУЕТСЯ"]), ("Госзаказы", ["○ ЦЕЛЬ"]),
-                ("Научные гранты", ["◐ В РАБОТЕ"]), ("Лицензирование", ["◐ В РАБОТЕ"]),
-                ("Реклама и партнёрка", ["● АКТИВНО"])],
-        "ops": "Операции и R&D", "prod": "Продукты и патенты",
-        "legend": "пунктирная стрелка: от продуктов и патентов обратно к меценатам",
-        "desc": ("Семь источников финансирования: меценаты (~$165k накопленно), инвесторы (без долей), "
-                 "краудфандинг (Inspira-X), госзаказы, научные гранты, лицензирование, реклама и партнёрка. "
-                 "Все семь питают операции и R&D, которые питают продукты и патенты. Пунктирная стрелка "
-                 "ведёт от продуктов и патентов обратно к меценатам."),
+        "src": [("Меценаты", ["≈$165k даров, со слов владельца, не проверено"], ("live", "активно (заявлено)")),
+                ("Инвесторы", ["сотрудничество без долей"], ("dev", "открыто")),
+                ("Краудфандинг", ["кампания Inspira-X"], ("plan", "планируется")),
+                ("Госзаказы", ["гражданские и оборонные тендеры"], ("plan", "цель")),
+                ("Научные гранты", ["агро UA / MD · фонды"], ("dev", "в работе, не получены")),
+                ("Лицензирование B2B", ["переговоры, соглашения нет"], ("dev", "в работе")),
+                ("Реклама и партнёрка", ["ASRP.media CPM / CPC · Amazon"], ("live", "активно (заявлено)"))],
+        "ops": "Операции и R&D", "prod": "Продукты, исследования и патентные заявки",
+        "loop": "результаты привлекают новых меценатов (замысел, не измерено)",
+        "note": ("КАК СЧИТАЮТСЯ ДЕНЬГИ", ["Дары меценатов — поддержка, не выручка и не оплата.",
+                                         "Открытые, ожидаемые, планируемые и целевые источники — не доход.",
+                                         "Статусы и суммы — со слов проекта, независимо не проверены."]),
+        "legend": [("arrow", MUTED, False, "поток денег"), ("arrow", VIOLET, True, "задуманная петля"),
+                   ("glyph", "live", "активно (заявлено)"), ("glyph", "dev", "открыто / в работе"),
+                   ("glyph", "plan", "планируется / цель (пунктир)")],
+        "desc": ("Семь источников финансирования и их статус со слов проекта (2026-Q2): меценаты (около $165k "
+                 "даров, со слов владельца, не проверено; активно, заявлено), инвесторы (сотрудничество без "
+                 "долей; открыто), краудфандинг (кампания Inspira-X; планируется), госзаказы (гражданские и "
+                 "оборонные тендеры; цель), научные гранты (агро UA / MD, фонды; в работе, не получены), "
+                 "лицензирование B2B (переговоры, соглашения нет; в работе), реклама и партнёрка (ASRP.media "
+                 "CPM / CPC, Amazon; активно, заявлено). Все семь питают операции и R&D, которые питают продукты, "
+                 "исследования и патентные заявки. Пунктирная стрелка обратно к меценатам — задуманная петля: "
+                 "результаты привлекают новых меценатов (не измерено). Дары меценатов — поддержка, не выручка; "
+                 "открытые, ожидаемые, планируемые и целевые источники — не доход."),
     },
 }
 
 
+def fund_cards(cv, c, x, y, w, gap=10):
+    """The seven source cards, equal height, left-aligned text. Returns the rects."""
+    specs = [dict(title=t, lines=l, status=[s]) for t, l, s in c["src"]]
+    h = max(core.sbox(Canvas(10, 10, "t", "d"), 0, 0, w, title_size=16, **s)[3] for s in specs)
+    out = []
+    for s in specs:
+        out.append(core.sbox(cv, x, y, w, h=h, title_size=16, **s))
+        y += h + gap
+    return out
+
+
+def fund_note(cv, c, x, y, w):
+    t, lines = c["note"]
+    cv.add(text(x, y, t, FS_SMALL, MUTED, "start", 700, 1.2, w))
+    y += 28
+    for ln in lines:
+        for i, part in enumerate(wrap(ln, FS_SMALL, w - 18)):
+            if i == 0:
+                cv.add("<circle cx='%s' cy='%s' r='3' fill='%s'/>" % (x + 4, y - 5, MUTED))
+            cv.add(text(x + 18, y, part, FS_SMALL, INK))
+            y += 21
+        y += 4
+    return y
+
+
 def funding(lang):
     c = FUND[lang]
-    # Seven 100px source cards plus gaps reach y=912; keep a 48px bottom margin.
-    H = 960
-    cv = Canvas(W, H, c["title"], c["desc"], c["title"], c["sub"], c["tag"])
-    sx, sw, bh, gap, y0 = 60, 360, 100, 12, 140
-    bus = 500
-    ys = []
-    for i, (name, body) in enumerate(c["src"]):
-        y = y0 + i * (bh + gap)
-        # the last body line is the status word (from the funding table in docs/FUNDING.md)
-        tone = {"●": GREEN, "◐": TEAL, "○": AMBER}[body[-1][0]]
-        cv.box(sx, y, sw, name, body[:-1], [(body[-1], tone)], stroke=BLUE, h=bh, title_size=16, center=True)
-        ys.append(y + bh / 2)
-        cv.arrow([(sx + sw + 3, y + bh / 2), (bus - 3, y + bh / 2)], color=MUTED)
-    cv.add("<line x1='%s' y1='%s' x2='%s' y2='%s' stroke='%s' stroke-width='2'/>" % (bus, ys[0], bus, ys[-1], MUTED))
-    mid = (ys[0] + ys[-1]) / 2
-    ox, ow, oh = 600, 250, 100
-    ops = cv.box(ox, mid - oh / 2, ow, c["ops"], [], stroke=GREEN, h=oh, title_size=17, center=True)
-    cv.arrow([(bus, mid), (ox - 4, mid)], color=MUTED)
-    px, pw = 930, 240
-    prod = cv.box(px, mid - oh / 2, pw, c["prod"], [], stroke=AMBER, h=oh, title_size=17, center=True)
-    cv.arrow([(ox + ow + 3, mid), (px - 4, mid)], color=MUTED)
-    ry = 106
-    cv.arrow([(px + pw / 2, mid - oh / 2 - 4), (px + pw / 2, ry), (sx + sw / 2, ry), (sx + sw / 2, y0 - 4)],
-             color=VIOLET, dashed=True)
-    cv.legend(24, H - 24, [("dashed", VIOLET, c["legend"])])
+
+    def draw(cv):
+        sx, sw, y0, ry = 24, 440, 128, 104
+        cards = fund_cards(cv, c, sx, y0, sw)
+        bus = 500
+        ys = [b[1] + b[3] / 2 for b in cards]
+        for b, yy in zip(cards, ys):
+            cv.arrow([(sx + sw + 3, yy), (bus - 3, yy)], color=MUTED)
+        cv.add("<line x1='%s' y1='%s' x2='%s' y2='%s' stroke='%s' stroke-width='2'/>" % (bus, ys[0], bus, ys[-1], MUTED))
+        mid = ys[3]
+        ox, ow, oh = 540, 250, 96
+        ops = cv.box(ox, mid - oh / 2, ow, c["ops"], [], stroke=TEAL, h=oh, title_size=17, center=True)
+        cv.arrow([(bus, mid), (ox - 4, mid)], color=MUTED)
+        px = 830
+        pw = W - 24 - px
+        prod = cv.box(px, mid - oh / 2, pw, c["prod"], [], stroke=TEAL, h=oh, title_size=17, center=True)
+        cv.arrow([(ox + ow + 3, mid), (px - 4, mid)], color=MUTED)
+        cv.arrow([(px + pw / 2, mid - oh / 2 - 4), (px + pw / 2, ry), (sx + sw / 2, ry), (sx + sw / 2, y0 - 4)],
+                 color=VIOLET, dashed=True)
+        for i, ln in enumerate(wrap(c["loop"], FS_SMALL, px + pw / 2 - 12 - bus - 20, True)):
+            cv.label(px + pw / 2 - 12, ry + 24 + 20 * i, ln, FS_SMALL, VIOLET, "end", 600)
+        nb = cards[-1][1] + cards[-1][3]
+        nh = fund_note(Canvas(10, 10, "t", "d"), c, 0, 36, W - 24 - ox - 48) + 6  # fit the text, sit on the card baseline
+        slot = len(cv.o)
+        fund_note(cv, c, ox + 24, nb - nh + 36, W - 24 - ox - 48)
+        frag = cv.o[slot:]
+        del cv.o[slot:]
+        cv.panel(ox, nb - nh, W - 24 - ox, nh, None, LINE)
+        cv.o.extend(frag)
+        return core.legend_row(cv, 24, nb + 40, c["legend"], W - 48)
+
+    end = draw(Canvas(W, 2000, c["title"], c["desc"]))
+    cv = Canvas(W, int(end + 22), c["title"], c["desc"], c["title"], c["sub"], c["tag"])
+    draw(cv)
     cv.save(OUT + "06-funding-stack.%s.svg" % lang)
 
 

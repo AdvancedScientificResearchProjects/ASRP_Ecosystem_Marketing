@@ -53,13 +53,13 @@ See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publica
 
 ## Accreditations & Credentials
 
-**External credentials we hold — these are the trust signals an investor or prime contractor verifies before the first serious conversation.** The top-line headline is **active DARPA BAA proposal-portal access (U.S. defense R&D solicitations)** paired with a **Tesla Business Program accreditation (U.S. corporate enterprise)** — plus patent-office, copyright and peer-review signals below. The DARPA item grants authenticated access to submit and track Broad Agency Announcement proposals; it is not a merit-based award and should not be presented as one.
+**External registrations and accounts we hold. None is an award, certification, contract or endorsement.** They are **DARPA BAA proposal-portal access (an account to submit proposals to U.S. defense R&D solicitations; no ASRP proposal has been funded)** and a **Tesla Business Program registration (a business-customer programme, not an accreditation or partnership)** — plus patent-office, copyright and peer-review signals below. The DARPA item grants authenticated access to submit and track Broad Agency Announcement proposals; it is not a merit-based award and should not be presented as one.
 
 | Authority · Date | Program · Reference |
 |---|---|
 | 🇺🇸 **DARPA** (U.S. Defense Advanced Research Projects Agency)<br>**16 Sep 2025** | BAA Proposal-Portal Access<br>Extranet account active (login provided under NDA) |
 | 🇺🇸 **Tesla, Inc.**<br>**22 Aug 2025** | Tesla Business Program<br>Registered entity: ASRP LLC (FL) · Email: `info@asrp.tech` |
-| 🇰🇿 **Kazpatent** (Ministry of Justice of RK)<br>2024–2026 | 7 patent applications in 6 families, none granted (the PCT application deemed withdrawn)<br>See [Research and patent applications](#research-and-patent-applications) |
+| 🇰🇿 **Kazpatent** (Ministry of Justice of RK)<br>2025–2026 (first filing 20 Jun 2025) | 7 patent applications in 6 families, none granted (the PCT application deemed withdrawn)<br>See [Research and patent applications](#research-and-patent-applications) |
 | 🇺🇸 **U.S. Copyright Office**<br>2018–2026 | 3 registrations (works, not patents): Global Foresight System TXu002114560 · Body Food System TXu002116250 · Bearer of Souls (ASRP.art painting) VAu001586295 — per the [ASRP Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub) |
 | 🌐 **OSF Registry**<br>2026 | Yeast study preregistration<br>[osf.io/Jgt3h](https://osf.io/Jgt3h) |
 | 📝 **International Internal Medicine Journal**<br>2024 | ASRP.drift peer-reviewed publication<br>Linked from [asrp.drift page on asrp.tech](https://asrp.tech/ru/projects/asrp.drift) |
@@ -97,7 +97,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **STATED** · Inventors on the patent applications are Ovseannicova V.A., Kapustin M.M. and Banchenko D.Y.<br>*Evidence:* Project statement; repositories linked, contents not read
 - **NOT VERIFIED** · Application stages differ between the English and Russian versions (GFS, Inspira-X)<br>*Evidence:* The two language versions differ: Russian says reply to formal exam sent (GFS) and pending (Inspira-X); not resolved
 - **NOT VERIFIED** · DARPA BAA proposal-portal access, active, dated 16 Sep 2025<br>*Evidence:* Login provided under NDA; no public document
-- **NOT VERIFIED** · Tesla Business Program accreditation dated 22 Aug 2025, registered entity ASRP LLC (FL)<br>*Evidence:* none on this page beyond the entity name and a contact email
+- **NOT VERIFIED** · Tesla Business Program registration (a customer programme, not an accreditation) dated 22 Aug 2025, registered entity ASRP LLC (FL)<br>*Evidence:* none on this page beyond the entity name and a contact email
 - **STATED** · OSF preregistration of the Yeast study, 2026<br>*Evidence:* osf.io/Jgt3h returned 200; registration content not checked
 - **STATED** · Peer-reviewed ASRP.drift publication in the International Internal Medicine Journal, 2024<br>*Evidence:* Linked asrp.tech project page returned 200; the journal article itself is not linked
 - **STATED** · ResearchGate institutional lab page is active<br>*Evidence:* Lab URL returned 403 to the automated request

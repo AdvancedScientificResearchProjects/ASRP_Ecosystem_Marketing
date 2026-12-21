@@ -302,10 +302,10 @@ ICONS = {
     "ecosystem": (TEAL, "<circle cx='32' cy='32' r='6'/><circle cx='32' cy='14' r='4'/><circle cx='48' cy='41' r='4'/>"
                         "<circle cx='16' cy='41' r='4'/><path d='M32 26V18M37 35l8 4M27 35l-8 4'/>", "ecosystem"),
     "research": (GREEN, "<path d='M26 14h12M28 14v14L18 46a3 3 0 0 0 3 4h22a3 3 0 0 0 3-4L36 28V14'/><path d='M23 40h18'/>",
-                 "research and patents"),
+                 "research and patent applications"),
     "team": (BLUE, "<circle cx='24' cy='25' r='6'/><circle cx='42' cy='27' r='5'/><path d='M12 48c1-8 6-12 12-12s11 4 12 12"
                    "M38 38c7-1 12 3 13 10'/>", "team"),
-    "legal": (GOLD, "<path d='M32 14v36M22 50h20M16 22h32M16 22l-6 14h12zM48 22l-6 14h12z'/>", "legal entities"),
+    "legal": (TEAL, "<path d='M32 14v36M22 50h20M16 22h32M16 22l-6 14h12zM48 22l-6 14h12z'/>", "legal entities"),
     "money": (TEAL, "<circle cx='32' cy='32' r='17'/><path d='M38 25c-2-3-12-3-12 2s12 3 12 9-10 5-13 2M32 19v26'/>",
               "paths to money"),
     "products": (AMBER, "<path d='M32 12l18 9v22l-18 9-18-9V21z'/><path d='M14 21l18 9 18-9M32 30v22'/>", "products"),

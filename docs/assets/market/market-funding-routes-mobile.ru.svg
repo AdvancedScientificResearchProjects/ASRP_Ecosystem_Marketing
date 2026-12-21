@@ -1,144 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3110" width="480" height="3110" role="img" aria-labelledby="t d">
-<title id="t">Маршруты финансирования трёх юрлиц</title>
-<desc id="d">Маршруты финансирования трёх юрлиц. Потолки напечатаны в трёх валютах и не пересчитываются: 2,24 млн $ на грант SBIR фазы II (США), грантовая часть EIC до 2,5 млн € (британский маршрут), 250 млн тенге на проект Научного фонда (Казахстан). Доли успеха, напечатанные или рассчитанные по напечатанным числам, - от 2 % (QazInnovations, этап 1, 2024) до 27,7 % (Конкурсы Комитета науки, 2022-2025). Источник: Space Florida; SBIR.gov (SBA); European Innovation Council; HMRC / GOV.UK; UKRI; QazInnovations (маршрут КЗ); Science Fund JSC, Competition documentation 2026-2028; NIH Office of Extramural Research (RePORT); Committee of Science, Ministry of Science and Higher Education of Kazakhstan (строки R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037); получено 2026-12-08. Статус - по статусу строк: проверено: R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2632" width="480" height="2632" role="img" aria-labelledby="t d">
+<title id="t">Финансирование: шансы и потолки</title>
+<desc id="d">Финансирование: шансы и потолки. Деньги получают от 2 % до 27,7 % заявок; наибольшие суммы - 2,24 млн $ (SBIR, фаза II), 2,5 млн € (грант EIC) и 250 млн тенге (Научный фонд), без пересчёта. Источник: NIH Office of Extramural Research (RePORT); QazInnovations (маршрут КЗ); Committee of Science, Ministry of Science and Higher Education of Kazakhstan; Space Florida; SBIR.gov (SBA); European Innovation Council; HMRC / GOV.UK; UKRI; Science Fund JSC, Competition documentation 2026-2028 (строки R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037); получено 2026-12-08. Статус - по статусу строк: проверено: R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='3110' rx='12' fill='url(#bg)'/>
+<rect width='480' height='2632' rx='12' fill='url(#bg)'/>
+<text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='1.2'>ФИНАНСИРОВАНИЕ</text>
+<text x='16' y='58' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Финансирование: шансы и</text>
+<text x='16' y='85' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>потолки</text>
+<text x='16' y='107' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Доли успеха на одной шкале; потолки в своей валюте</text>
+<line x1='16' y1='119.0' x2='464' y2='119.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16' y='145' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Деньги получают от 2 % до 27,7 % заявок;</text>
+<text x='16' y='166' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>наибольшие суммы - 2,24 млн $ (SBIR, фаза II),</text>
+<text x='16' y='187' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2,5 млн € (грант EIC) и 250 млн тенге</text>
+<text x='16' y='208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>(Научный фонд), без пересчёта.</text>
+<text x='16' y='244' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>ДОЛЯ ЗАЯВОК, ПОЛУЧИВШИХ ДЕНЬГИ</text>
+<circle cx='24.0' cy='265.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='38' y='270' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>все строки: проверено</text>
+<text x='16' y='298' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>одна шкала, от 0 до 30 %</text>
+<rect x='16.0' y='308.0' width='448.0' height='80.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='330' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>США · гранты NIH, 2021 ф. г.</text>
+<text x='24' y='350' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-135</text>
+<rect x='24.0' y='360.0' width='229.4' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
+<text x='261.4' y='373' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>19,1 %</text>
 
-<text x='16.0' y='26.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='1.2'>ФИНАНСИРОВАНИЕ</text>
-<text x='16.0' y='58.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Маршруты финансирования трёх</text>
-<text x='16.0' y='84.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>юрлиц</text>
-<text x='16.0' y='105.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Суммы в своей валюте; доля успеха напечатана или</text>
-<text x='16.0' y='124.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>исчислена</text>
-<line x1='16.0' y1='136.0' x2='464.0' y2='136.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='16.0' y='162.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Потолки напечатаны в трёх валютах и не</text>
-<text x='16.0' y='183.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>пересчитываются: 2,24 млн $ на грант SBIR</text>
-<text x='16.0' y='204.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>фазы II (США), грантовая часть EIC до</text>
-<text x='16.0' y='225.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2,5 млн € (британский маршрут),</text>
-<text x='16.0' y='246.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>250 млн тенге на проект Научного фонда</text>
-<text x='16.0' y='267.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>(Казахстан). Доли успеха, напечатанные или</text>
-<text x='16.0' y='288.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>рассчитанные по напечатанным числам, - от</text>
-<text x='16.0' y='309.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2 % (QazInnovations, этап 1, 2024) до 27,7 %</text>
-<text x='16.0' y='330.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>(Конкурсы Комитета науки, 2022-2025).</text>
-<rect x='16.0' y='345.0' width='448.0' height='452.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e' stroke-width='1.4'/>
-<text x='28.0' y='380.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#e8eef8' text-anchor='start' font-weight='700'>Юрлицо в США</text>
-<text x='28.0' y='399.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>$ (совместный конкурс также в £, без пересчёта);</text>
-<text x='28.0' y='417.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>потолок на грант или деньги конкурса; не</text>
-<text x='28.0' y='435.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>бюджеты</text>
-<text x='28.0' y='462.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>SBIR/STTR, фаза I: наибольший грант без</text>
-<text x='28.0' y='484.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>разрешения SBA</text>
-<text x='28.0' y='515.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#38bdf8' text-anchor='start' font-weight='800'>335 937 $</text>
-<text x='28.0' y='539.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-122 · на 2026-10-16 · проверено</text>
-<text x='28.0' y='568.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>SBIR/STTR, фаза II: наибольший грант без</text>
-<text x='28.0' y='590.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>разрешения SBA</text>
-<text x='28.0' y='621.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#38bdf8' text-anchor='start' font-weight='800'>2,24 млн $</text>
-<text x='28.0' y='645.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-123 · на 2026-10-16 · проверено</text>
-<text x='28.0' y='674.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Совместный конкурс Space Florida + UK</text>
-<text x='28.0' y='696.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Space Agency</text>
-<text x='28.0' y='718.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='600'>200 000 $ + 150 000 £ всего, до двух</text>
-<text x='28.0' y='740.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='600'>проектов; на проект до 100 000 $ + 75 000 £</text>
-<text x='28.0' y='759.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-037 · страница прочитана 2026-12-08 ·</text>
-<text x='28.0' y='777.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='16.0' y='809.0' width='448.0' height='741.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e' stroke-width='1.4'/>
-<text x='28.0' y='844.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#e8eef8' text-anchor='start' font-weight='700'>Юрлицо в Великобритании</text>
-<text x='28.0' y='863.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>£ и €, без пересчёта; потолки разного рода</text>
-<text x='28.0' y='890.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>SEIS: максимум, который компания может</text>
-<text x='28.0' y='912.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>привлечь по схеме</text>
-<text x='28.0' y='943.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#38bdf8' text-anchor='start' font-weight='800'>250 000 £</text>
-<text x='28.0' y='967.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-016 · страница прочитана 2026-12-08 ·</text>
-<text x='28.0' y='985.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<text x='28.0' y='1014.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Innovate UK: потолок малой господдержки</text>
-<text x='28.0' y='1036.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>за 3 скользящих финансовых года</text>
-<text x='28.0' y='1067.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#38bdf8' text-anchor='start' font-weight='800'>315 000 £</text>
-<text x='28.0' y='1091.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-018 · страница прочитана 2026-12-08 ·</text>
-<text x='28.0' y='1109.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<text x='28.0' y='1138.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>EIC Accelerator (Великобритания как</text>
-<text x='28.0' y='1160.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ассоциированная страна Horizon Europe):</text>
-<text x='28.0' y='1182.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>грантовая часть, до</text>
-<text x='28.0' y='1213.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#38bdf8' text-anchor='start' font-weight='800'>2,5 млн €</text>
-<text x='28.0' y='1237.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-085 · 2026 · проверено</text>
-<text x='28.0' y='1266.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Доля от EIC Fund на компанию</text>
-<text x='28.0' y='1288.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='600'>от 0,5 млн € до 10 млн €</text>
-<text x='28.0' y='1307.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-086 · 2026 · проверено</text>
-<text x='28.0' y='1336.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>EIC Accelerator: заявки и отбор</text>
-<text x='28.0' y='1358.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='600'>923 полных заявок на срок подачи окт. 2025</text>
-<text x='28.0' y='1380.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='600'>(R22-078). 61 компаний отобрано в раунде,</text>
-<text x='28.0' y='1402.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='600'>объявленном 17 фев. 2026, срок подачи не</text>
-<text x='28.0' y='1424.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='600'>напечатан (R22-081); они запросили</text>
-<text x='28.0' y='1446.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='600'>467 млн € (R22-082).</text>
-<text x='28.0' y='1465.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-078, R22-081, R22-082 · проверено</text>
-<text x='28.0' y='1492.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>В строках британского маршрута доля успеха не</text>
-<text x='28.0' y='1511.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>напечатана; 923 и 61 взяты с разных страниц EIC и</text>
-<text x='28.0' y='1530.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>здесь не делятся.</text>
-<rect x='16.0' y='1562.0' width='448.0' height='408.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e' stroke-width='1.4'/>
-<text x='28.0' y='1597.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#e8eef8' text-anchor='start' font-weight='700'>Юрлицо в Казахстане</text>
-<text x='28.0' y='1616.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>тенге, без пересчёта; потолки на грант; проценты</text>
-<text x='28.0' y='1643.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>QazInnovations, инновационный грант, этап</text>
-<text x='28.0' y='1665.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2: до</text>
-<text x='28.0' y='1696.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#38bdf8' text-anchor='start' font-weight='800'>80 млн тенге</text>
-<text x='28.0' y='1720.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-024 · страница прочитана 2026-12-08 ·</text>
-<text x='28.0' y='1738.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<text x='28.0' y='1767.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Научный фонд: наибольший грант на</text>
-<text x='28.0' y='1789.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>проект</text>
-<text x='28.0' y='1820.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#38bdf8' text-anchor='start' font-weight='800'>250 млн тенге</text>
-<text x='28.0' y='1844.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-030 · конкурс 2026-2028 · проверено</text>
-<text x='28.0' y='1873.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Научный фонд: софинансирование</text>
-<text x='28.0' y='1895.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>действующей компании, не менее</text>
-<text x='28.0' y='1926.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#38bdf8' text-anchor='start' font-weight='800'>45 %</text>
-<text x='28.0' y='1950.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-032 · конкурс 2026-2028 · проверено</text>
-<rect x='16.0' y='1982.0' width='448.0' height='494.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e' stroke-width='1.4'/>
-<text x='28.0' y='2017.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#e8eef8' text-anchor='start' font-weight='700'>США: исследовательские гранты NIH,</text>
-<text x='28.0' y='2041.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#e8eef8' text-anchor='start' font-weight='700'>доля успеха</text>
-<text x='28.0' y='2060.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>% профинансированных конкурсных заявок, весь</text>
-<text x='28.0' y='2078.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>NIH (не только SBIR); шкала 0-100 %</text>
-<text x='28.0' y='2105.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2021 ф. г.</text>
-<text x='28.0' y='2124.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-135 · проверено</text>
-<rect x='28.0' y='2130.0' width='66.9' height='20.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='102.9' y='2146.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>19,1 %</text>
-<text x='28.0' y='2181.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2022 ф. г.</text>
-<text x='28.0' y='2200.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-139 · проверено</text>
-<rect x='28.0' y='2206.0' width='72.5' height='20.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='108.5' y='2222.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>20,7 %</text>
-<text x='28.0' y='2257.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2023 ф. г.</text>
-<text x='28.0' y='2276.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-143 · проверено</text>
-<rect x='28.0' y='2282.0' width='74.6' height='20.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='110.6' y='2298.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>21,3 %</text>
-<text x='28.0' y='2333.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2024 ф. г.</text>
-<text x='28.0' y='2352.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-147 · проверено</text>
-<rect x='28.0' y='2358.0' width='64.8' height='20.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='100.8' y='2374.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>18,5 %</text>
-<text x='28.0' y='2409.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2025 ф. г.</text>
-<text x='28.0' y='2428.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-151 · проверено · в файле до целого процента</text>
-<rect x='28.0' y='2434.0' width='47.8' height='20.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='83.8' y='2450.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>13 %</text>
-<rect x='16.0' y='2488.0' width='448.0' height='548.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e' stroke-width='1.4'/>
-<text x='28.0' y='2523.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#e8eef8' text-anchor='start' font-weight='700'>Казахстан: доля заявок, получивших</text>
-<text x='28.0' y='2547.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='18' fill='#e8eef8' text-anchor='start' font-weight='700'>деньги</text>
-<text x='28.0' y='2566.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>% заявок; доли QazInnovations - наше деление</text>
-<text x='28.0' y='2584.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>напечатанных чисел; на этап 2 подают прошедшие</text>
-<text x='28.0' y='2602.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>этап 1; программы разные (названы у столбцов);</text>
-<text x='28.0' y='2620.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>одна шкала 0-100 % только для чтения</text>
-<text x='28.0' y='2647.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>QazInnovations, этап 1, 2023</text>
-<text x='28.0' y='2666.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>21 из 268 · R29-027 · проверено</text>
-<rect x='28.0' y='2672.0' width='28.2' height='20.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='64.2' y='2688.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>7,8 %</text>
-<text x='28.0' y='2723.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>QazInnovations, этап 1, 2024</text>
-<text x='28.0' y='2742.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>20 из 990 · R29-026 · проверено</text>
-<rect x='28.0' y='2748.0' width='7.6' height='20.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='43.6' y='2764.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>2 %</text>
-<text x='28.0' y='2799.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>QazInnovations, этап 2, 2023</text>
-<text x='28.0' y='2818.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>7 из 33 · R29-029 · проверено</text>
-<rect x='28.0' y='2824.0' width='74.3' height='20.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='110.3' y='2840.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>21,2 %</text>
-<text x='28.0' y='2875.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>QazInnovations, этап 2, 2024</text>
-<text x='28.0' y='2894.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>5 из 115 · R29-028 · проверено</text>
-<rect x='28.0' y='2900.0' width='15.5' height='20.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='51.5' y='2916.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>4,3 %</text>
-<text x='28.0' y='2951.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Конкурсы Комитета науки, 2022-2025</text>
-<text x='28.0' y='2970.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2 121 из 7 659 проектов · R22-117, R22-118, R22-119</text>
-<text x='28.0' y='2988.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>· проверено</text>
-<rect x='28.0' y='2994.0' width='97.0' height='20.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='133.0' y='3010.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>27,7 %</text>
-<line x1='16.0' y1='3050.0' x2='464.0' y2='3050.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='16.0' y='3076.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: Space Florida; SBIR.gov (SBA); European</text>
-<text x='16.0' y='3094.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Innovation Council и другие; получено 2026-12-08.</text>
+<text x='24' y='410' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>США · гранты NIH, 2022 ф. г.</text>
+<text x='24' y='430' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-139</text>
+<rect x='24.0' y='440.0' width='248.6' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
+<text x='280.6' y='453' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>20,7 %</text>
+<rect x='16.0' y='468.0' width='448.0' height='80.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='490' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>США · гранты NIH, 2023 ф. г.</text>
+<text x='24' y='510' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-143</text>
+<rect x='24.0' y='520.0' width='255.8' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
+<text x='287.8' y='533' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>21,3 %</text>
+
+<text x='24' y='570' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>США · гранты NIH, 2024 ф. г.</text>
+<text x='24' y='590' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-147</text>
+<rect x='24.0' y='600.0' width='222.2' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
+<text x='254.2' y='613' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>18,5 %</text>
+<rect x='16.0' y='628.0' width='448.0' height='80.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='650' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>США · гранты NIH, 2025 ф. г.</text>
+<text x='24' y='670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-151 · в файле до целого процента</text>
+<rect x='24.0' y='680.0' width='163.7' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
+<text x='195.7' y='693' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>13 %</text>
+
+<text x='24' y='730' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Казахстан · QazInnovations, этап 1, 2023</text>
+<text x='24' y='750' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>21 из 268 · R29-027</text>
+<rect x='24.0' y='760.0' width='96.6' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
+<text x='128.6' y='773' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>7,8 %</text>
+<rect x='16.0' y='788.0' width='448.0' height='80.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='810' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Казахстан · QazInnovations, этап 1, 2024</text>
+<text x='24' y='830' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>20 из 990 · R29-026</text>
+<rect x='24.0' y='840.0' width='25.9' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
+<text x='57.9' y='853' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2 %</text>
+
+<text x='24' y='890' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Казахстан · QazInnovations, этап 2, 2023</text>
+<text x='24' y='910' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>7 из 33 · R29-029</text>
+<rect x='24.0' y='920.0' width='254.6' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
+<text x='286.6' y='933' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>21,2 %</text>
+<rect x='16.0' y='948.0' width='448.0' height='80.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='970' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Казахстан · QazInnovations, этап 2, 2024</text>
+<text x='24' y='990' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>5 из 115 · R29-028</text>
+<rect x='24.0' y='1000.0' width='53.3' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
+<text x='85.3' y='1013' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>4,3 %</text>
+
+<text x='24' y='1050' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Казахстан · гранты Комитета науки,</text>
+<text x='24' y='1071' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2022-2025</text>
+<text x='24' y='1091' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2 121 из 7 659 проектов · R22-117, R22-118, R22-119</text>
+<rect x='24.0' y='1101.0' width='332.7' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
+<text x='364.7' y='1114' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>27,7 %</text>
+<text x='16' y='1148' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>NIH: все конкурсные заявки, не только SBIR. Доли</text>
+<text x='16' y='1169' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>QazInnovations - наше деление напечатанных чисел; на</text>
+<text x='16' y='1190' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>этап 2 подают прошедшие этап 1.</text>
+<text x='16' y='1227' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>НАИБОЛЬШИЕ СУММЫ ПО ЮРЛИЦУ, КОТОРОЕ</text>
+<text x='16' y='1247' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>МОЖЕТ ПОДАТЬ ЗАЯВКУ</text>
+<circle cx='24.0' cy='1268.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='38' y='1273' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>все строки: проверено</text>
+<rect x='16.0' y='1286.0' width='448.0' height='103.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='1308' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>США · SBIR/STTR, фаза I: наибольший грант</text>
+<text x='24' y='1329' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>без разрешения SBA</text>
+<text x='24' y='1349' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-122 · на 2026-10-16</text>
+<text x='24' y='1374' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>335 937 $</text>
+
+<text x='24' y='1411' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>США · SBIR/STTR, фаза II: наибольший грант</text>
+<text x='24' y='1432' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>без разрешения SBA</text>
+<text x='24' y='1452' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-123 · на 2026-10-16</text>
+<text x='24' y='1477' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>2,24 млн $</text>
+<rect x='16.0' y='1492.0' width='448.0' height='124.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='1514' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>США · Совместный конкурс Space Florida +</text>
+<text x='24' y='1535' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>UK Space Agency, всего</text>
+<text x='24' y='1555' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>до двух проектов, каждый до 100 000 $ + 75 000 £ ·</text>
+<text x='24' y='1576' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-037</text>
+<text x='24' y='1601' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>200 000 $ + 150 000 £</text>
+
+<text x='24' y='1638' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Великобритания · SEIS: максимум, который</text>
+<text x='24' y='1659' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>компания может привлечь</text>
+<text x='24' y='1679' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-016 · страница прочитана 2026-12-08</text>
+<text x='24' y='1704' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>250 000 £</text>
+<rect x='16.0' y='1719.0' width='448.0' height='124.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='1741' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Великобритания · Innovate UK: потолок</text>
+<text x='24' y='1762' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>малой господдержки за 3 скользящих</text>
+<text x='24' y='1783' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>финансовых года</text>
+<text x='24' y='1803' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-018 · страница прочитана 2026-12-08</text>
+<text x='24' y='1828' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>315 000 £</text>
+
+<text x='24' y='1865' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Великобритания · EIC Accelerator, грантовая</text>
+<text x='24' y='1886' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>часть, до (Великобритания через Horizon</text>
+<text x='24' y='1907' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Europe)</text>
+<text x='24' y='1927' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-085 · 2026</text>
+<text x='24' y='1952' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>2,5 млн €</text>
+<rect x='16.0' y='1967.0' width='448.0' height='103.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='1989' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Великобритания · Доля EIC Fund на</text>
+<text x='24' y='2010' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>компанию</text>
+<text x='24' y='2030' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-086 · 2026</text>
+<text x='24' y='2055' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>от 0,5 млн € до 10 млн €</text>
+
+<text x='24' y='2092' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Великобритания · EIC Accelerator: запросили</text>
+<text x='24' y='2113' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>61 отобранных компаний</text>
+<text x='24' y='2133' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-081, R22-082 · раунд объявлен 17 фев. 2026</text>
+<text x='24' y='2158' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>467 млн €</text>
+<text x='24' y='2182' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>На срок подачи окт. 2025 пришло 923 полных заявок</text>
+<text x='24' y='2203' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(R22-078) - это другой раунд, поэтому доля успеха</text>
+<text x='24' y='2224' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>не считается.</text>
+<rect x='16.0' y='2236.0' width='448.0' height='103.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='2258' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Казахстан · QazInnovations, инновационный</text>
+<text x='24' y='2279' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>грант, этап 2, до</text>
+<text x='24' y='2299' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-024 · страница прочитана 2026-12-08</text>
+<text x='24' y='2324' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>80 млн тенге</text>
+
+<text x='24' y='2361' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Казахстан · Научный фонд: наибольший</text>
+<text x='24' y='2382' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>грант на проект</text>
+<text x='24' y='2402' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-030 · конкурс 2026-2028</text>
+<text x='24' y='2427' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>250 млн тенге</text>
+<rect x='16.0' y='2442.0' width='448.0' height='124.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='2464' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Казахстан · Научный фонд:</text>
+<text x='24' y='2485' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>софинансирование действующей компании,</text>
+<text x='24' y='2506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не менее</text>
+<text x='24' y='2526' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-032 · конкурс 2026-2028</text>
+<text x='24' y='2551' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>45 %</text>
+<line x1='16' y1='2576.0' x2='464' y2='2576.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16' y='2601' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: NIH Office of Extramural Research (RePORT) и</text>
+<text x='16' y='2619' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>другие; получено 2026-12-08.</text>
 </svg>

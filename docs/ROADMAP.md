@@ -16,7 +16,7 @@
 
 > Sourced figures on the horizon: [Market analysis — scheduled events and labelled forecasts, 2027–2030](market/BEYOND_MARKET_SIZE.md#f-horizon-20272030-scheduled-events-and-labelled-forecasts)
 
-**5 phases — from research proof-of-concept to pharma and defense-grade deployments.**
+**5 phases — from research proof-of-concept to pharma and defense-grade deployments.** Plans, not commitments: companies named in phases 2–5 are targets, and none has agreed to a pilot, partnership or joint research.
 
 ```text
 🧪 Phase 1  ·  0–3 months
@@ -26,8 +26,8 @@
 ├─ 🔄 Yeast study (OSF registered)
 ├─ 🔄 Agricultural field trials
 │     Day-4+
-├─ 🔄 Cortical Labs — ongoing talks
-│     continue
+├─ 🔄 Cortical Labs — talks, no
+│     agreement
 └─ 🎯 Reproducibility dataset +
       peer-review submission
 
@@ -47,17 +47,17 @@
    Body Food System MVP
 ├─ 🚀 BFS — genetics + microbiome
 │     integration
-├─ 🚀 Functional-drinks pilots:
-│     Nestlé Health Science, Danone
-├─ 🚀 Sports-nutrition pilots: Abbott
-│     Laboratories, DSM-Firmenich
+├─ 🚀 Functional-drinks pilots (targets:
+│     Nestlé Health Science, Danone)
+├─ 🚀 Sports-nutrition pilots (targets:
+│     Abbott, DSM-Firmenich)
 └─ 🚀 Arcanum12th.education full
       launch + subscription stack
 
 🧠 Phase 4  ·  12–24 months
    Neurogenesis & cognitive systems
 ├─ 🎯 Cortical Labs joint research
-│     (extension of active talks)
+│     (target; no agreement)
 ├─ 🎯 Koniku — biohybrid
 │     neural-silicon integration
 ├─ 🎯 ASRP.art institutional
@@ -91,5 +91,5 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **STATED** · Hyperbolic Field Blood Plasma Study: ✅ "published"<br>*Evidence:* The public GitHub repository Hyperbolic_Field_BloodPlasma_Study returned 200 (redirects to ASRP_Hyperbolic_Field_BloodPlasma_Study); the repository is not linked on this page; whitepaper/README.md lists no plasma-study journal article or preprint
 - **STATED** · Yeast study: 🔄 "OSF registered"<br>*Evidence:* osf.io/Jgt3h (cited in README.md) returned 200, which shows the page exists, not what it registers; the repository Hyperbolic_Field_SaccharomycesCerevisiae_Study returned 200; neither is linked on this page
 - **NOT VERIFIED** · Agricultural field trials Day-4+: 🔄 ongoing<br>*Evidence:* none on this page; the repository Hyperbolic_Field_Agricultural_Study returned 200 but is not linked here and its trial status was not checked
-- **NOT VERIFIED** · Cortical Labs: 🔄 "ongoing talks continue"<br>*Evidence:* none on this page; counterparty has not confirmed publicly
+- **NOT VERIFIED** · Cortical Labs: 🔄 "talks, no agreement"<br>*Evidence:* none on this page; counterparty has not confirmed publicly
 - **NOT VERIFIED** · Marketing operations (email campaigns, CRM rollout, YouTube AdSense, landing pages, annual reports) run in parallel<br>*Evidence:* none on this page; the page says they are tracked internally

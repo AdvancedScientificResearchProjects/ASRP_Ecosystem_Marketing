@@ -18,6 +18,7 @@ sys.path.insert(0, HERE)
 
 import diagrams_products as P  # noqa: E402
 import diagrams_timelines as T  # noqa: E402
+import diagrams_core as core  # noqa: E402
 from svgkit import (Canvas, text, wrap, ROOT, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, MUTED, INK,  # noqa: E402
                     LINE, FS_SMALL)
 
@@ -109,30 +110,31 @@ def render(stem, lang, title, desc, draw):
 # --- 08 cognitive stack -----------------------------------------------------------------------
 def f08(lang):
     c = P.STACK[lang]
-    note = {"en": "Outcomes are targets; full study results are pending",
-            "ru": "Результаты целевые; полные итоги исследования ожидаются"}[lang]
 
     def draw(cv):
-        y = head(cv, c["title"], note, c["tag"])
+        y = head(cv, c["title"], c["sub"], c["tag"])
         user = cv.box(BX, y, BW, c["user"][0], c["user"][1], stroke=INK, center=True, title_size=16)
         y += user[3] + 24
         ins = []
-        for t, ln, col in c["inp"]:
-            b = cv.box(BX, y, BW, t, ln, stroke=col, title_size=16)
+        for t, ln, s in c["inp"]:
+            b = core.sbox(cv, BX, y, BW, t, ln, [s], title_size=16)
             ins.append(b)
             y += b[3] + 14
         y += 12
-        ai = cv.box(BX, y, BW, c["ai"][0], c["ai"][1], stroke=VIOLET, title_size=17, center=True)
+        t, ln, s = c["ai"]
+        ai = core.sbox(cv, BX, y, BW, t, ln, [s], title_size=17, center=True)
         y += ai[3] + 24
         outs = []
-        for t, ln in c["out"]:
-            b = cv.box(BX, y, BW, t, ln, stroke=GREEN, title_size=16, center=True)
+        for t, ln, s in c["out"]:
+            b = core.sbox(cv, BX, y, BW, t, ln, [s], title_size=16, center=True)
             outs.append(b)
             y += b[3] + 14
         fan_out(cv, user, ins)
         fan_in(cv, ins, ai)
-        fan_out(cv, ai, outs)
-        return y
+        for t in outs:
+            cv.arrow([left(ai), (LRAIL, mid_y(ai)), (LRAIL, mid_y(t)), left(t)], color=MUTED, dashed=True,
+                     animate=False)
+        return core.legend_row(cv, 16, y + 20, c["leg"], 448) + 4
 
     return render("08-cognitive-stack", lang, c["title"], c["desc"], draw)
 
@@ -178,15 +180,16 @@ def f10(lang):
     c = P.BANCH[lang]
 
     def draw(cv):
-        y = head(cv, c["title"], None, c["tag"])
+        y = head(cv, c["title"], c["sub"], c["tag"])
         bs = []
-        for t, ln, col in c["n"]:
-            b = cv.box(BX, y, BW, t, ln, stroke=col, center=True, title_size=16)
+        for t, ln, s in c["n"]:
+            b = core.sbox(cv, BX, y, BW, t, ln, s, center=True, title_size=16)
             bs.append(b)
             y += b[3] + 32
-        for a, b in zip(bs, bs[1:]):
-            down(cv, a, b)
-        return y - 32
+        for i, (a, b) in enumerate(zip(bs, bs[1:])):
+            live = i == 0  # only the entry step runs today
+            down(cv, a, b, TEAL if live else MUTED, dashed=not live, animate=False)
+        return core.legend_row(cv, 16, y - 32 + 40, c["leg"], 448) + 4
 
     return render("10-banchenko-market", lang, c["title"], c["desc"], draw)
 
@@ -196,28 +199,36 @@ def f11(lang):
     c = P.PROMO[lang]
 
     def draw(cv):
-        y = head(cv, c["title"], None, c["tag"])
-        cont = cv.box(16, y, 448, c["content"][0], c["content"][1], stroke=BLUE, title_size=16)
-        y += cont[3] + 40
-        panel, rows = pan(cv, 16, y, 448, c["layer"], VIOLET,
-                          [[dict(title=c["int"][0], lines=c["int"][1], stroke=GREEN, title_size=16),
-                            dict(title=c["ext"][0], lines=c["ext"][1], stroke=AMBER, title_size=16)]])
-        ib, eb = rows[0]
-        y = panel[1] + panel[3] + 40
-        (buy, pbuy), y2 = row2(cv, y, [dict(title=c["buy"][0], lines=c["buy"][1], stroke=TEAL, title_size=16, center=True),
-                                       dict(title=c["pbuy"][0], lines=c["pbuy"][1], stroke=TEAL, title_size=16, center=True)],
-                               x0=ib[0], w=ib[2], gap=eb[0] - ib[0] - ib[2])
-        y = y2 + 40
-        (rev, fee), y3 = row2(cv, y, [dict(title=c["rev"][0], lines=c["rev"][1], stroke=VIOLET, title_size=16, center=True),
-                                      dict(title=c["fee"][0], lines=c["fee"][1], stroke=VIOLET, title_size=16, center=True)],
-                              x0=ib[0], w=ib[2], gap=eb[0] - ib[0] - ib[2])
-        for b in (ib, eb):
-            cv.arrow([(b[0] + b[2] / 2, cont[1] + cont[3] + 3), (b[0] + b[2] / 2, panel[1] - 4)])
-        down(cv, ib, buy)
-        down(cv, eb, pbuy)
-        down(cv, buy, rev)
-        down(cv, pbuy, fee)
-        return y3
+        y = head(cv, c["title"], c["sub"], c["tag"])
+        cont = core.sbox(cv, BX, y, BW, *c["content"], title_size=16)
+        y += cont[3] + 34
+        cv.add(text(BX, y, c["layer"], 15, VIOLET, "start", 700, 1.2, BW))
+        y += 14
+        banners = []
+        for kb, k1, k2 in (("int", "buy", "rev"), ("ext", "pbuy", "fee")):
+            b = core.sbox(cv, BX, y, BW, *c[kb], title_size=16)
+            banners.append(b)
+            y += b[3] + 30
+            (p, r), y2 = row2(cv, y, [dict(title=c[k1][0], lines=c[k1][1], stroke=TEAL, title_size=16, center=True),
+                                      dict(title=c[k2][0], lines=c[k2][1], stroke=TEAL, title_size=16, center=True)],
+                              x0=BX, w=188, gap=BW - 2 * 188)
+            cv.arrow([(p[0] + 40, b[1] + b[3] + 3), (p[0] + 40, p[1] - 4)])
+            cv.arrow([right(p), left(r)])
+            y = y2 + 34
+        fan_out(cv, cont, banners)
+        y -= 34
+        y += 28
+        t, lines = c["ex"]
+        slot = len(cv.o)
+        cv.add(text(36, y + 32, t, 15, MUTED, "start", 700, 1.2, 400))
+        yy = y + 56
+        for ln in lines:
+            yy = para(cv, 36, yy, ln, 408, INK, 15) + 6
+        frag = cv.o[slot:]
+        del cv.o[slot:]
+        cv.panel(16, y, 448, yy - y + 4, None, LINE)
+        cv.o.extend(frag)
+        return core.legend_row(cv, 16, yy + 40, c["leg"], 448) + 4
 
     return render("11-cross-promo", lang, c["title"], c["desc"], draw)
 
@@ -257,24 +268,30 @@ def f06(lang):
 
     def draw(cv):
         y = head(cv, c["title"], c["sub"], c["tag"])
-        srcs = []
-        for name, body in c["src"]:
-            tone = {"●": GREEN, "◐": TEAL, "○": AMBER}[body[-1][0]]
-            b = cv.box(BX, y, 390, name, body[:-1], [(body[-1], tone)], stroke=BLUE, title_size=16, center=True)
-            srcs.append(b)
-            y += b[3] + 12
-        y += 18
-        ops = cv.box(BX, y, 390, c["ops"], [], stroke=GREEN, title_size=17, center=True)
+        srcs = T.fund_cards(cv, c, BX, y, 402)
+        y = srcs[-1][1] + srcs[-1][3] + 30
+        ops = cv.box(BX, y, 402, c["ops"], [], stroke=TEAL, title_size=17, center=True)
         y += ops[3] + 30
-        prod = cv.box(BX, y, 390, c["prod"], [], stroke=AMBER, title_size=17, center=True)
+        prod = cv.box(BX, y, 402, c["prod"], [], stroke=TEAL, title_size=17, center=True)
         y += prod[3]
         for s in srcs:
-            cv.arrow([right(s), (456, mid_y(s))], color=MUTED)
-        cv.add("<line x1='456' y1='%s' x2='456' y2='%s' stroke='%s' stroke-width='2'/>" % (mid_y(srcs[0]), mid_y(ops), MUTED))
-        cv.arrow([(456, mid_y(ops)), into_right(ops)], color=MUTED)
+            cv.arrow([right(s), (460, mid_y(s))], color=MUTED)
+        cv.add("<line x1='460' y1='%s' x2='460' y2='%s' stroke='%s' stroke-width='2'/>" % (mid_y(srcs[0]), mid_y(ops), MUTED))
+        cv.arrow([(460, mid_y(ops)), into_right(ops)], color=MUTED)
         down(cv, ops, prod, MUTED)
         cv.arrow([left(prod), (LRAIL, mid_y(prod)), (LRAIL, mid_y(srcs[0])), left(srcs[0])], color=VIOLET, dashed=True)
-        return vlegend(cv, y + 34, [("dashed", VIOLET, c["legend"])])
+        y += 12
+        for ln in wrap(c["loop"], 15, 402, True):
+            y += 20
+            cv.add(text(BX, y, ln, 15, VIOLET, "start", 600))
+        y += 24
+        slot = len(cv.o)
+        end = T.fund_note(cv, c, 36, y + 36, 400)
+        frag = cv.o[slot:]
+        del cv.o[slot:]
+        cv.panel(16, y, 448, end - y, None, LINE)
+        cv.o.extend(frag)
+        return core.legend_row(cv, 16, end + 34, c["legend"], 448) + 4
 
     return render("06-funding-stack", lang, c["title"], c["desc"], draw)
 

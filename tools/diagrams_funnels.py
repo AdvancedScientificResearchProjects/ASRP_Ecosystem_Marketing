@@ -4,7 +4,9 @@ One grammar for all five: numbered stage cards, arrows between them, the final o
 gold outline, long chains wrapped onto a second row. Labels are transcribed from the source PNG;
 nothing is added. English and Russian are separate files. Run through tools/build_diagrams.py.
 """
-from svgkit import Canvas, text, TEAL, VIOLET, GOLD, AMBER, GREEN, INK, PANEL, BG0, FS_SMALL, FS_KICKER, RADIUS
+from svgkit import (Canvas, text, wrap, TEAL, VIOLET, GOLD, AMBER, GREEN, INK, MUTED, PANEL, BG0, FS_SMALL, FS_KICKER,
+                    RADIUS)
+import diagrams_core as core
 
 OUT = "docs/assets/diagrams/"
 W = 1200
@@ -35,6 +37,11 @@ def badge(cv, b, n, color):
 
 
 def stage(cv, x, y, w, h, n, title, lines=(), status=(), final=False):
+    if status and status[0][0] in core.GLYPH:
+        # status kinds (diagrams_core.GLYPH): glyph + word, outline from the first status (dashed = not reached)
+        b = core.sbox(cv, x, y, w, title, lines, status, h=h, title_size=15, center=True)
+        badge(cv, b, n, core.stroke_of(status[0][0])[0])
+        return b
     col = VIOLET if final else TEAL  # an outcome is a goal, not a built thing: never gold
     b = cv.box(x, y, w, title, lines, status, stroke=col, h=h, title_size=15, center=True)
     badge(cv, b, n, col)
@@ -77,33 +84,48 @@ def legend(cv, lang, y, extra=()):
 UAP = {
     "en": {
         "title": "UAP Reverse Engineering → Defense Contracts",
+        "sub": "A target route to defense R&D money; no contract or grant so far (2026-Q2)",
         "tag": "ASRP · FUNNEL",
-        "desc": ("Five-step funnel. 1 Open reverse-engineering on GitHub. 2 Scientific publication (ASRP.science). "
-                 "3 LinkedIn visibility. 4 Prime-contractor inbound. 5 Sub-contract / R&D grant "
-                 "(DoD, VA, DARPA-class), the final stage."),
-        "st": [("Open reverse-engineering", ["on GitHub"]), ("Scientific publication", ["(ASRP.science)"]),
-               ("LinkedIn visibility", []), ("Prime-contractor inbound", []),
-               ("Sub-contract / R&D grant", ["(DoD · VA · DARPA-class)"])],
+        "desc": ("Five-step target funnel; no contract or grant so far (2026-Q2). 1 Open reverse-engineering "
+                 "study: public repository on GitHub, no results yet. 2 Scientific publication (ASRP.science): "
+                 "target. 3 LinkedIn visibility: in use (stated). 4 Prime-contractor inbound: target. "
+                 "5 Sub-contract / R&D grant, the final stage: target, no contract; target buyers DoD, VA, "
+                 "DARPA-class."),
+        "st": [("Open reverse-engineering study", ["on GitHub"], [("check", "repo public"), ("plan", "no results yet")]),
+               ("Scientific publication", ["(ASRP.science)"], [("plan", "target")]),
+               ("LinkedIn visibility", [], [("live", "in use (stated)")]),
+               ("Prime-contractor inbound", [], [("plan", "target")]),
+               ("Sub-contract / R&D grant", ["target buyers: DoD · VA · DARPA-class"], [("plan", "target"), ("plan", "no contract")])],
+        "leg": [("arrow", TEAL, False, "next step"), ("glyph", "check", "public repo"),
+                ("glyph", "live", "in use (stated)"), ("glyph", "plan", "target / not yet (dashed)")],
     },
     "ru": {
         "title": "Реверс UAP → Оборонные подряды",
+        "sub": "Целевой маршрут к оборонным R&D-деньгам; контрактов и грантов пока нет (2026-Q2)",
         "tag": "ASRP · ВОРОНКА",
-        "desc": ("Воронка из пяти шагов. 1 Открытый реверс на GitHub. 2 Научная публикация (ASRP.science). "
-                 "3 Видимость в LinkedIn. 4 Входящие от крупных подрядчиков. 5 Субконтракт / R&D-грант "
-                 "(DoD, VA, уровня DARPA) — финальная стадия."),
-        "st": [("Открытый реверс", ["на GitHub"]), ("Научная публикация", ["(ASRP.science)"]),
-               ("Видимость в LinkedIn", []), ("Входящие от крупных подрядчиков", []),
-               ("Субконтракт / R&D-грант", ["(DoD · VA · уровня DARPA)"])],
+        "desc": ("Целевая воронка из пяти шагов; контрактов и грантов пока нет (2026-Q2). 1 Открытое "
+                 "исследование по реверс-инжинирингу: открытый репозиторий на GitHub, результатов пока нет. "
+                 "2 Научная публикация (ASRP.science): цель. 3 Видимость в LinkedIn: используется (заявлено). "
+                 "4 Входящие от крупных подрядчиков: цель. 5 Субконтракт / R&D-грант — финальная стадия: цель, "
+                 "контракта нет; целевые заказчики DoD, VA, уровня DARPA."),
+        "st": [("Открытый реверс-инжиниринг", ["на GitHub"], [("check", "репо открыт"), ("plan", "результатов нет")]),
+               ("Научная публикация", ["(ASRP.science)"], [("plan", "цель")]),
+               ("Видимость в LinkedIn", [], [("live", "используется")]),
+               ("Входящие от крупных подрядчиков", [], [("plan", "цель")]),
+               ("Субконтракт / R&D-грант", ["целевые заказчики: DoD · VA · уровня DARPA"],
+                [("plan", "цель"), ("plan", "контракта нет")])],
+        "leg": [("arrow", TEAL, False, "следующий шаг"), ("glyph", "check", "открытый репозиторий"),
+                ("glyph", "live", "используется (заявлено)"), ("glyph", "plan", "цель / ещё нет (пунктир)")],
     },
 }
 
 
 def uap(lang):
     c = UAP[lang]
-    H = 300
-    cv = Canvas(W, H, c["title"], c["desc"], c["title"], None, c["tag"])
-    chain(cv, [(str(i + 1), t, l, []) for i, (t, l) in enumerate(c["st"])], 5, 120, 116, 30, 0)
-    legend(cv, lang, H - 26)
+    H = 354
+    cv = Canvas(W, H, c["title"], c["desc"], c["title"], c["sub"], c["tag"])
+    chain(cv, [(str(i + 1), t, l, s) for i, (t, l, s) in enumerate(c["st"])], 5, 114, 182, 22, 0)
+    core.legend_row(cv, M, H - 26, c["leg"], W - 2 * M)
     cv.save(OUT + "04-uap-funnel.%s.svg" % lang)
 
 
@@ -172,39 +194,54 @@ def plasma(lang):
 # --- 14 agri ----------------------------------------------------------------------------------
 AGRI = {
     "en": {
-        "title": "Agricultural Study → Agri Grants & Food Security",
-        "head": "Agricultural Study", "sub": "→ Agri Grants & Food Security",
+        "title": "Agricultural study → agri grants & food security",
+        "head": "Agricultural study → agri grants & food security",
+        "sub": "A target route: the field trial is designed, with no results yet; every later step is a target (2026-Q2)",
         "tag": "ASRP · FUNNEL",
-        "desc": ("Six-step funnel in two rows. 1 Field trials (double-blind activation). 2 Day-4+ volume delta "
-                 "vs control. 3 Grant proposals (UA / MD post-conflict soil restoration). 4 Pilot with "
-                 "agri-holding. 5 Agri-holdings & food-security funds. 6 Royalty model, the final stage."),
-        "st": [("Field trials", ["(double-blind activation)"]), ("Day-4+ volume delta", ["vs control"]),
-               ("Grant proposals", ["(UA / MD post-conflict soil restoration)"]),
-               ("Pilot with agri-holding", []), ("Agri-holdings & food-security funds", []),
-               ("Royalty model", [])],
+        "desc": ("Six-step target funnel in two rows (2026-Q2). 1 Field trials (double-blind activation): public "
+                 "study repository; trial designed, no results yet. 2 Day-4+ volume delta vs control: early pilot "
+                 "data, stated, not verified. 3 Grant proposals (UA / MD post-conflict soil restoration): target. "
+                 "4 Pilot with agri-holding: target. 5 Agri-holdings & food-security funds as buyers: target. "
+                 "6 Royalty model, the final stage: target."),
+        "st": [("Field trials", ["double-blind activation"], [("plan", "designed, no results"), ("check", "public repo")]),
+               ("Day-4+ volume delta", ["vs control"], [("stated", "early pilot data, stated")]),
+               ("Grant proposals", ["UA / MD post-conflict soil restoration"], [("plan", "target")]),
+               ("Pilot with agri-holding", [], [("plan", "target")]),
+               ("Agri-holdings & food-security funds", ["as buyers"], [("plan", "target")]),
+               ("Royalty model", [], [("plan", "target")])],
+        "leg": [("arrow", TEAL, False, "next step"), ("glyph", "check", "public repo"),
+                ("glyph", "stated", "stated, not verified"), ("glyph", "plan", "target / no results yet (dashed)")],
     },
     "ru": {
-        "title": "Агро-исследование → Гранты и продовольственная безопасность",
-        "head": "Агро-исследование", "sub": "→ Гранты и продовольственная безопасность",
+        "title": "Агро-исследование → гранты и продовольственная безопасность",
+        "head": "Агро-исследование → гранты и продбезопасность",
+        "sub": "Целевой маршрут: полевое испытание спланировано, результатов пока нет; дальше — только цели (2026-Q2)",
         "tag": "ASRP · ВОРОНКА",
-        "desc": ("Воронка из шести шагов в два ряда. 1 Полевые испытания (двойная слепая активация). 2 Дельта "
-                 "объёма 4-й день+ к контролю. 3 Грантовые заявки (UA / MD, восстановление почв после "
-                 "конфликта). 4 Пилот с агрохолдингом. 5 Агрохолдинги и фонды продовольственной безопасности. "
-                 "6 Роялти-модель — финальная стадия."),
-        "st": [("Полевые испытания", ["(двойная слепая активация)"]), ("Дельта объёма 4-й день+", ["к контролю"]),
-               ("Грантовые заявки", ["(UA / MD: восстановление почв после конфликта)"]),
-               ("Пилот с агрохолдингом", []), ("Агрохолдинги · фонды продовольственной безопасности", []),
-               ("Роялти-модель", [])],
+        "desc": ("Целевая воронка из шести шагов в два ряда (2026-Q2). 1 Полевые испытания (двойная слепая "
+                 "активация): открытый репозиторий исследования; испытание спланировано, результатов пока нет. "
+                 "2 Дельта объёма 4-й день+ к контролю: ранние пилотные данные, заявлено, не проверено. "
+                 "3 Грантовые заявки (UA / MD, восстановление почв после конфликта): цель. 4 Пилот с "
+                 "агрохолдингом: цель. 5 Агрохолдинги и фонды продовольственной безопасности как покупатели: "
+                 "цель. 6 Роялти-модель — финальная стадия: цель."),
+        "st": [("Полевые испытания", ["двойная слепая активация"],
+                [("plan", "спланировано, без результатов"), ("check", "репо открыт")]),
+               ("Дельта объёма 4-й день+", ["к контролю"], [("stated", "ранние данные, заявлено")]),
+               ("Грантовые заявки", ["UA / MD: восстановление почв после конфликта"], [("plan", "цель")]),
+               ("Пилот с агрохолдингом", [], [("plan", "цель")]),
+               ("Агрохолдинги · фонды продбезопасности", ["как покупатели"], [("plan", "цель")]),
+               ("Роялти-модель", [], [("plan", "цель")])],
+        "leg": [("arrow", TEAL, False, "следующий шаг"), ("glyph", "check", "открытый репозиторий"),
+                ("glyph", "stated", "заявлено, не проверено"), ("glyph", "plan", "цель / результатов нет (пунктир)")],
     },
 }
 
 
 def agri(lang):
     c = AGRI[lang]
-    H = 450
+    H = 484
     cv = Canvas(W, H, c["title"], c["desc"], c["head"], c["sub"], c["tag"])
-    chain(cv, [(str(i + 1), t, l, []) for i, (t, l) in enumerate(c["st"])], 3, 112, 98, 60, 62)
-    legend(cv, lang, H - 26)
+    chain(cv, [(str(i + 1), t, l, s) for i, (t, l, s) in enumerate(c["st"])], 3, 112, 124, 60, 62)
+    core.legend_row(cv, M, H - 26, c["leg"], W - 2 * M)
     cv.save(OUT + "14-agri-funnel.%s.svg" % lang)
 
 
@@ -212,76 +249,117 @@ def agri(lang):
 GFS = {
     "en": {
         "title": "GFS — forecasts + funding inflows",
+        "sub": "Forecasts are not deployed and the buyers are targets; funding pays for development (2026-Q2)",
         "tag": "ASRP · FUNNEL",
-        "desc": ("Main chain: Arcanum12th_BOT (dream ingest) feeds the geo-tagged biosensor dataset, which feeds "
-                 "the GFS model. The GFS model produces forecasts, which go to two buyer groups: government "
-                 "buyers and private buyers. Funding inflows, shown as a separate dashed group, flow into the "
-                 "GFS model: patrons (asrp.tech/ru/patrons, about $165k cumulative), investors, non-equity "
-                 "(asrp.tech/ru/investors), grants and foundations (research grants), occasional donations "
-                 "(asrp.tech/ru/donate/asrp)."),
-        "bot": ("Arcanum12th_BOT", ["dream ingest"]), "ds": ("Geo-tagged biosensor dataset", []),
-        "model": ("GFS model", []), "fc": ("Forecasts", []),
-        "buy": [("Government buyers", []), ("Private buyers", [])],
-        "panel": "FUNDING INFLOWS",
-        "fund": [("Patrons", ["asrp.tech/ru/patrons", "(~$165k cumulative)"]),
-                 ("Investors (non-equity)", ["asrp.tech/ru/investors"]),
-                 ("Grants & foundations", ["research grants"]),
-                 ("Occasional donations", ["asrp.tech/ru/donate/asrp"])],
-        "leg": "funding inflow into the model",
+        "desc": ("Main chain (2026-Q2): Arcanum12th_BOT (dream ingest; live, stated) feeds the geo-tagged biosensor "
+                 "dataset (stated, not verified), which feeds the GFS model (in development, code private). The "
+                 "model is to produce forecasts (not deployed) for two target buyer groups: government buyers and "
+                 "private buyers. Below, the funding that pays for development flows into the model: patrons "
+                 "(asrp.tech/ru/patrons, about $165k cumulative, owner-reported, not verified; active, stated), "
+                 "investors, non-equity (asrp.tech/ru/investors; open), grants and foundations (research grants; "
+                 "in pipeline, not awarded), occasional donations (asrp.tech/ru/donate/asrp; link live)."),
+        "chain": [("1", "Arcanum12th_BOT", ["dream ingest"], [("live", "live (stated)")]),
+                  ("2", "Geo-tagged biosensor dataset", [], [("stated", "stated")]),
+                  ("3", "GFS model", ["code private"], [("dev", "in development")]),
+                  ("4", "Forecasts", [], [("plan", "not deployed")])],
+        "buy": [("5a", "Government buyers", [], [("plan", "target")]),
+                ("5b", "Private buyers", [], [("plan", "target")])],
+        "panel": "FUNDING THAT PAYS FOR DEVELOPMENT",
+        "fund": [("Patrons", ["asrp.tech/ru/patrons", "≈$165k, owner-reported, not verified"],
+                  [("live", "active (stated)")]),
+                 ("Investors (non-equity)", ["asrp.tech/ru/investors"], [("dev", "open")]),
+                 ("Grants & foundations", ["research grants"], [("dev", "in pipeline, not awarded")]),
+                 ("Occasional donations", ["asrp.tech/ru/donate/asrp"], [("live", "link live")])],
+        "funds": "funds development",
+        "leg": [("arrow", TEAL, False, "data / product"), ("arrow", MUTED, False, "money"),
+                ("glyph", "live", "live (stated)"), ("glyph", "dev", "in development / open"),
+                ("glyph", "stated", "stated, not verified"), ("glyph", "plan", "target (dashed)")],
     },
     "ru": {
         "title": "GFS — прогнозы и приток финансирования",
+        "sub": "Прогнозы не запущены, покупатели — цели; финансирование оплачивает разработку (2026-Q2)",
         "tag": "ASRP · ВОРОНКА",
-        "desc": ("Основная цепочка: Arcanum12th_BOT (ингест снов) поставляет геодатасет биодатчиков, который "
-                 "питает модель GFS. Модель GFS выдаёт прогнозы, которые идут двум группам покупателей: "
-                 "госзаказчикам и частным покупателям. Приток финансирования — отдельная пунктирная группа — "
-                 "поступает в модель GFS: меценаты (asrp.tech/ru/patrons, накоплено около $165k), инвесторы без "
-                 "долей (asrp.tech/ru/investors), гранты и фонды (научные гранты), разовые донаты "
-                 "(asrp.tech/ru/donate/asrp)."),
-        "bot": ("Arcanum12th_BOT", ["ингест снов"]), "ds": ("Геодатасет биодатчиков", []),
-        "model": ("Модель GFS", []), "fc": ("Прогнозы", []),
-        "buy": [("Госзаказчики", []), ("Частные покупатели", [])],
-        "panel": "ПРИТОК ФИНАНСИРОВАНИЯ",
-        "fund": [("Меценаты", ["asrp.tech/ru/patrons", "(накоплено ~$165k)"]),
-                 ("Инвесторы (без долей)", ["asrp.tech/ru/investors"]),
-                 ("Гранты и фонды", ["научные гранты"]),
-                 ("Разовые донаты", ["asrp.tech/ru/donate/asrp"])],
-        "leg": "приток финансирования в модель",
+        "desc": ("Основная цепочка (2026-Q2): Arcanum12th_BOT (ингест снов; работает, заявлено) поставляет "
+                 "геодатасет биодатчиков (заявлено, не проверено), который питает модель GFS (в разработке, код "
+                 "закрыт). Модель должна выдавать прогнозы (не запущены) для двух целевых групп покупателей: "
+                 "госзаказчиков и частных покупателей. Ниже — финансирование, которое оплачивает разработку и "
+                 "поступает в модель: меценаты (asrp.tech/ru/patrons, накоплено около $165k, со слов владельца, "
+                 "не проверено; активно, заявлено), инвесторы без долей (asrp.tech/ru/investors; открыто), гранты "
+                 "и фонды (научные гранты; в работе, не получены), разовые донаты (asrp.tech/ru/donate/asrp; "
+                 "ссылка работает)."),
+        "chain": [("1", "Arcanum12th_BOT", ["ингест снов"], [("live", "работает")]),
+                  ("2", "Геодатасет биодатчиков", [], [("stated", "заявлено")]),
+                  ("3", "Модель GFS", ["код закрыт"], [("dev", "в разработке")]),
+                  ("4", "Прогнозы", [], [("plan", "не запущены")])],
+        "buy": [("5a", "Госзаказчики", [], [("plan", "цель")]),
+                ("5b", "Частные покупатели", [], [("plan", "цель")])],
+        "panel": "ФИНАНСИРОВАНИЕ, КОТОРОЕ ОПЛАЧИВАЕТ РАЗРАБОТКУ",
+        "fund": [("Меценаты", ["asrp.tech/ru/patrons", "≈$165k, со слов владельца, не проверено"],
+                  [("live", "активно (заявлено)")]),
+                 ("Инвесторы (без долей)", ["asrp.tech/ru/investors"], [("dev", "открыто")]),
+                 ("Гранты и фонды", ["научные гранты"], [("dev", "в работе, не получены")]),
+                 ("Разовые донаты", ["asrp.tech/ru/donate/asrp"], [("live", "ссылка работает")])],
+        "funds": "оплачивает разработку",
+        "leg": [("arrow", TEAL, False, "данные / продукт"), ("arrow", MUTED, False, "деньги"),
+                ("glyph", "live", "работает (заявлено)"), ("glyph", "dev", "в разработке / открыто"),
+                ("glyph", "stated", "заявлено, не проверено"), ("glyph", "plan", "цель (пунктир)")],
     },
 }
 
 
+def gfs_panel(cv, x, y, w, c, cols):
+    """Funding panel: label + cards in `cols` columns. Returns (panel_rect, card_rects)."""
+    gap, pad = 16, 16
+    cw = (w - 2 * pad - (cols - 1) * gap) / cols
+    specs = [dict(title=t, lines=l, status=s) for t, l, s in c["fund"]]
+    rows = [specs[i:i + cols] for i in range(0, len(specs), cols)]
+    hs = [max(core.sbox(Canvas(10, 10, "t", "d"), 0, 0, cw, title_size=15, center=True, **s)[3] for s in r) for r in rows]
+    lab = wrap(c["panel"], FS_SMALL, w - 2 * pad - 1.2 * len(c["panel"]), True)
+    top = 48 + 20 * (len(lab) - 1)
+    ph = top + sum(hs) + gap * (len(rows) - 1) + pad
+    cv.panel(x, y, w, ph, None, MUTED)
+    for i, ln in enumerate(lab):
+        cv.add(text(x + pad, y + 30 + 20 * i, ln, FS_SMALL, MUTED, "start", 700, 1.2, w - 2 * pad))
+    cards, cy = [], y + top
+    for r, rh in zip(rows, hs):
+        for k, s in enumerate(r):
+            cards.append(core.sbox(cv, round(x + pad + k * (cw + gap), 1), cy, round(cw, 1), h=rh, title_size=15,
+                                   center=True, **s))
+        cy += rh + gap
+    return (x, y, w, ph), cards
+
+
 def gfs(lang):
     c = GFS[lang]
-    H, cardh, fh = 746, 76, 96
-    cv = Canvas(W, H, c["title"], c["desc"], c["title"], None, c["tag"])
-    # main chain
-    bot = stage(cv, M, 100, 260, cardh, "1", c["bot"][0], c["bot"][1])
-    ds = stage(cv, 520, 100, 300, cardh, "2", c["ds"][0], c["ds"][1])
-    cv.arrow([right(bot), left(ds)])
-    # funding group (dashed panel), 4 cards with straight arrows into the tall model card
-    py, ph = 204, 484
-    dashed_panel(cv, M, py, 424, ph, c["panel"], AMBER)
-    fy = []
-    for i, (t, l) in enumerate(c["fund"]):
-        y = py + 48 + i * (fh + 12)
-        b = cv.box(M + 16, y, 392, t, l, (), stroke=AMBER, h=fh, title_size=15, center=True)
-        fy.append(b)
-    my, mh = fy[0][1], fy[-1][1] + fy[-1][3] - fy[0][1]
-    model = stage(cv, 520, my, 200, mh, "3", c["model"][0], c["model"][1])
-    cv.arrow([(670, ds[1] + ds[3] + 3), (670, my - 4)])
-    for b in fy:
-        cv.arrow([right(b), (model[0] - 4, b[1] + b[3] / 2)], color=AMBER, dashed=True)
-    fc = stage(cv, 770, my + mh / 2 - cardh / 2, 150, cardh, "4", c["fc"][0], c["fc"][1])
-    cv.arrow([right(model), left(fc)])
-    bw, bx = 200, W - M - 200
-    cy = my + mh / 2
-    for k, (t, l) in enumerate(c["buy"]):
-        by = cy - 14 - cardh + k * (cardh + 28)
-        b = stage(cv, bx, by, bw, cardh, "5a" if k == 0 else "5b", t, l, final=True)
-        bus = (fc[0] + fc[2] + bx) / 2
-        cv.arrow([right(fc), (bus, cy), (bus, by + cardh / 2), (bx - 4, by + cardh / 2)])
-    legend(cv, lang, H - 24, [("dashed", AMBER, c["leg"])])
+
+    def draw(cv):
+        y0, ch, gap = 112, 158, 34
+        ws = [196, 210, 196, 176]
+        boxes, x = [], M
+        for (n, t, l, s), w in zip(c["chain"], ws):
+            boxes.append(stage(cv, x, y0, w, ch, n, t, l, s))
+            x += w + gap
+        for a, b in zip(boxes, boxes[1:]):
+            cv.arrow([right(a), left(b)])
+        fc = boxes[-1]
+        bx = x
+        bw = W - M - bx
+        bh = (ch - 14) / 2
+        bus = fc[0] + fc[2] + gap / 2
+        for k, (n, t, l, s) in enumerate(c["buy"]):
+            by = y0 + k * (bh + 14)
+            stage(cv, bx, by, bw, bh, n, t, l, s, final=True)
+            cv.arrow([right(fc), (bus, y0 + ch / 2), (bus, by + bh / 2), (bx - 4, by + bh / 2)])
+        model = boxes[2]
+        pr, _ = gfs_panel(cv, M, y0 + ch + 76, W - 2 * M, c, 4)
+        mx = model[0] + model[2] / 2
+        cv.arrow([(mx, pr[1] - 3), (mx, model[1] + model[3] + 4)], color=MUTED)
+        cv.label(mx + 12, pr[1] - 30, c["funds"], FS_SMALL, MUTED, "start", 600, 300)
+        return core.legend_row(cv, M, pr[1] + pr[3] + 36, c["leg"], W - 2 * M)
+
+    end = draw(Canvas(W, 2000, c["title"], c["desc"]))
+    cv = Canvas(W, int(end + 22), c["title"], c["desc"], c["title"], c["sub"], c["tag"])
+    draw(cv)
     cv.save(OUT + "15-gfs-with-funding.%s.svg" % lang)
 
 

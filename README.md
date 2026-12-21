@@ -203,7 +203,7 @@ Check status legend: **VERIFIED** = checked by an automated request on 17 Novemb
 - Interactive graph, 147 entities<br>*Evidence:* [`graph/asrp_kumu.json`](graph/asrp_kumu.json), [live viewer](https://asrp-graph.surge.sh/preview.html)<br>*Check status:* **VERIFIED** by counting the data file (147 entities, 246 connections)
 - Community support (patron gifts, not revenue): ≈$165 k from 22 named patrons, owner-reported, not verified<br>*Evidence:* [asrp.tech/en/patrons](https://asrp.tech/en/patrons), list in [Funding](docs/FUNDING.md)<br>*Check status:* **STATED**. The listed amounts add up to $164.1 k. The source speaks of 7 tiers; its table lists 6
 - DARPA BAA proposal-portal access (16 Sep 2025), Tesla Business Program registration (22 Aug 2025)<br>*Evidence:* [Accreditations](docs/RESEARCH_AND_IP.md#accreditations--credentials)<br>*Check status:* **NOT VERIFIED**. The DARPA item is access to submit proposals, not a merit-based award
-- External contacts: talks with Cortical Labs (last stated update: the company is reviewing the study), LinkedIn-level exchanges with individuals at NSWC IHD and Stanford / Nolan Lab, an inferred first read of the UAP repository from a U.S. Department of Energy network<br>*Evidence:* [Outreach](docs/OUTREACH.md), [Track record](docs/TRACK_RECORD.md)<br>*Check status:* **NOT VERIFIED**. No counterparty has confirmed these publicly; none is a partnership or a contract
+- External contacts: talks with Cortical Labs (last stated update: the company is reviewing the study), LinkedIn-level exchanges with individuals at NSWC IHD and a Stanford University laboratory (no response recorded), an inferred first read of the UAP repository from a U.S. Department of Energy network<br>*Evidence:* [Outreach](docs/OUTREACH.md), [Track record](docs/TRACK_RECORD.md)<br>*Check status:* **NOT VERIFIED**. No counterparty has confirmed these publicly; none is a partnership or a contract
 - Channel reach, e.g. TikTok `@asrp.tech` 6 014 followers<br>*Evidence:* [Media and channels](docs/MEDIA_AND_CHANNELS.md)<br>*Check status:* **STATED** as of 2026-Q2, not re-measured
 
 Every detail page ends with its own "Evidence status" section that does the same for the statements on that
@@ -227,7 +227,7 @@ All sub-products reinforce each other: the bot feeds data to the forecasting sys
 
 A meta-cluster — **Global Mental System (GMS)** — binds GFS, Arcanum12th, ASRP.Exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer.
 
-The organisation holds **active DARPA BAA proposal-portal access and a Tesla Business Program accreditation** (see [Accreditations](docs/RESEARCH_AND_IP.md) for the distinction), plus 7 patent applications in 6 families filed by ASRP researchers as individuals (6 national in Kazakhstan, 1 PCT deemed withdrawn; none granted), 3 US copyright registrations (works, not patents) and an ASRP.drift technical report. Studies, publications and patent applications are registered in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the source of truth for research.
+The organisation holds **DARPA BAA proposal-portal access (an account to submit proposals, not an award) and a Tesla Business Program registration (a customer programme, not an endorsement)** (see [Accreditations](docs/RESEARCH_AND_IP.md) for the distinction), plus 7 patent applications in 6 families filed by ASRP researchers as individuals (6 national in Kazakhstan, 1 PCT deemed withdrawn; none granted), 3 US copyright registrations (works, not patents) and an ASRP.drift technical report. Studies, publications and patent applications are registered in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the source of truth for research.
 
 ### Strategic thesis
 
@@ -267,7 +267,7 @@ Four columns with text status labels. Live (4): Arcanum12th\_BOT, ASRP.media, AS
 </div>
 
 "Live" means a public service that is online. "Active development" is the project's own label for components
-with a working prototype, IP protection or an active pilot; it includes a YouTube channel and research-stage
+with a working prototype, a patent application (not granted) or an active pilot; it includes a YouTube channel and research-stage
 programmes, and it is not the same as a shipped product. Five of the 14 studies in the
 [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) are shown, with the
 hub's status for each; two more lines are planned preregistrations, not studies yet. The lists below are the
@@ -287,13 +287,13 @@ project's own, dated 2026-Q2.
 
 ### Active Development
 
-> Products with working prototypes, IP protection, or active pilots.
+> Products with working prototypes, patent applications (not granted, so no patent protection yet), or active pilots.
 
 - 🎓 **Arcanum12th.education** — [arcanum12th.education](https://arcanum12th.education)<br>*Focus:* Educational platform<br>*Monetization Target:* Course sales, certification
 - ▶️ **YouTube @ASRPtech** — [@ASRPtech](https://www.youtube.com/@ASRPtech)<br>*Focus:* Science & research video<br>*Monetization Target:* AdSense, sponsorships
 - 🎨 **ASRP.art** — [asrp.tech/projects](https://asrp.tech/ru/projects) · repository private<br>*Focus:* Neurophysiological art valuation<br>*Monetization Target:* Art marketplaces, galleries
 - 🧠 **ASRP.drift (PlayOne)** — [asrp.tech/projects](https://asrp.tech/ru/projects)<br>*Focus:* Neurointegration for team synchronization<br>*Monetization Target:* B2B clinical, defense, sports
-- 🌐 **GFS — Global Forecasting System** — [asrp.tech/projects](https://asrp.tech/ru/projects) · [repo (code private)](https://github.com/AdvancedScientificResearchProjects/gfs-model)<br>*Focus:* Dream + biosensor analysis → forecasts · **product narrative fully public** (see [GFS path to money](docs/PATHS_TO_MONEY_RESEARCH.md)) · source code private for security<br>*Monetization Target:* B2G, B2B forecasts + Kapusta-rewarded user bets
+- 🌐 **GFS — Global Forecasting System** — [asrp.tech/projects](https://asrp.tech/ru/projects) · repository private (code not public)<br>*Focus:* Dream + biosensor analysis → forecasts · **product narrative fully public** (see [GFS path to money](docs/PATHS_TO_MONEY_RESEARCH.md)) · source code private for security<br>*Monetization Target:* B2G, B2B forecasts + Kapusta-rewarded user bets
 - 🧘 **Global Mental System** — [asrp.tech/projects](https://asrp.tech/ru/projects)<br>*Focus:* Cognitive process synchronization<br>*Monetization Target:* Enterprise performance, wellness
 - 🥗 **Body Food System** — [documentation repo](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent)<br>*Focus:* Genetics-based personalized nutrition (US Copyright TXu002116250; a copyright, not a patent)<br>*Monetization Target:* B2C, licensing
 - 💓 **Inspira-X** — [patent repo](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) · [asrp.tech](https://asrp.tech/ru/projects/inspira-x)<br>*Focus:* Dual-channel pneumograph + ECG, 22 breathing methodics · **primary placement: DAAT Crystal cognitive-enhancement stack** (respiratory biosensor) · also serves as an ASRP.drift module<br>*Monetization Target:* DAAT Crystal bundle + medical B2B + crowdfunding planned
@@ -355,7 +355,7 @@ Two separate views for clarity: **what we have** (taxonomy) and **how money move
 
 <details><summary>Figure description</summary>
 
-Single Sign-On (asrp.tech, arcanum12th) on top, linked to five clusters. Edu and Audience: Arcanum12th (school, bot), YouTube @ASRPtech. Content and Media: ASRP.science (journal), ASRP.media (news and ads). R&amp;D and Patents: UAP reverse engineering, ASRP.drift (PlayOne), ASRP.dance, Hyperbolic Field Studies (plasma, agri, yeast, crystals), Inspira-X, Biophotonic, Body Food System. GMS meta-cluster: GFS, Arcanum12th, ASRP.art, ASRP.exchange / ASRP Market (/stock planned), Kapusta.money. Commerce and Lifestyle: ASRP.fashion, DAAT Crystal (product), ASRPshop planned B2C storefront.
+Single Sign-On (asrp.tech, arcanum12th; one login for every service, stated, not verified) on top, linked to five clusters. Every item carries its status as stated by the project (2026-Q2). Edu and Audience: Arcanum12th\_BOT live; Arcanum12th school and YouTube @ASRPtech in development. Content and Media: ASRP.science (journal) and ASRP.media (news and ads) live. R&amp;D and patent applications: public studies UAP reverse engineering, blood plasma, agri and yeast; in development ASRP.drift (PlayOne), ASRP.dance, Inspira-X and Body Food System; patent applications, not granted, for Inspira-X, Biophotonic, ASRP.drift and GFS; the DAAT crystal study is private, with no results. GMS meta-cluster: GFS, ASRP.art, ASRP.exchange / ASRP Market and Arcanum12th (certification) in development; /stock subdomain planned; Kapusta.money a concept. Commerce and Lifestyle: ASRP.fashion and DAAT Crystal (product) in development; ASRPshop (B2C storefront) planned.
 
 </details>
 
@@ -447,13 +447,13 @@ Complete publication list: [whitepaper/README.md](whitepaper/README.md).
 <details><summary>Accreditations, registrations and the chronology of filings</summary>
 
 <!-- excerpt RESEARCH_AND_IP 2 -->
-**External credentials we hold — these are the trust signals an investor or prime contractor verifies before the first serious conversation.** The top-line headline is **active DARPA BAA proposal-portal access (U.S. defense R&D solicitations)** paired with a **Tesla Business Program accreditation (U.S. corporate enterprise)** — plus patent-office, copyright and peer-review signals below. The DARPA item grants authenticated access to submit and track Broad Agency Announcement proposals; it is not a merit-based award and should not be presented as one.
+**External registrations and accounts we hold. None is an award, certification, contract or endorsement.** They are **DARPA BAA proposal-portal access (an account to submit proposals to U.S. defense R&D solicitations; no ASRP proposal has been funded)** and a **Tesla Business Program registration (a business-customer programme, not an accreditation or partnership)** — plus patent-office, copyright and peer-review signals below. The DARPA item grants authenticated access to submit and track Broad Agency Announcement proposals; it is not a merit-based award and should not be presented as one.
 
 | Authority · Date | Program · Reference |
 |---|---|
 | 🇺🇸 **DARPA** (U.S. Defense Advanced Research Projects Agency)<br>**16 Sep 2025** | BAA Proposal-Portal Access<br>Extranet account active (login provided under NDA) |
 | 🇺🇸 **Tesla, Inc.**<br>**22 Aug 2025** | Tesla Business Program<br>Registered entity: ASRP LLC (FL) · Email: `info@asrp.tech` |
-| 🇰🇿 **Kazpatent** (Ministry of Justice of RK)<br>2024–2026 | 7 patent applications in 6 families, none granted (the PCT application deemed withdrawn)<br>See [Research and patent applications](docs/RESEARCH_AND_IP.md#research-and-patent-applications) |
+| 🇰🇿 **Kazpatent** (Ministry of Justice of RK)<br>2025–2026 (first filing 20 Jun 2025) | 7 patent applications in 6 families, none granted (the PCT application deemed withdrawn)<br>See [Research and patent applications](docs/RESEARCH_AND_IP.md#research-and-patent-applications) |
 | 🇺🇸 **U.S. Copyright Office**<br>2018–2026 | 3 registrations (works, not patents): Global Foresight System TXu002114560 · Body Food System TXu002116250 · Bearer of Souls (ASRP.art painting) VAu001586295 — per the [ASRP Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub) |
 | 🌐 **OSF Registry**<br>2026 | Yeast study preregistration<br>[osf.io/Jgt3h](https://osf.io/Jgt3h) |
 | 📝 **International Internal Medicine Journal**<br>2024 | ASRP.drift peer-reviewed publication<br>Linked from [asrp.drift page on asrp.tech](https://asrp.tech/ru/projects/asrp.drift) |
@@ -507,7 +507,7 @@ one to open the section with client, offer, proof and channel. Research tracks:
 
 <details><summary>Figure description</summary>
 
-Five-step funnel. 1 Open reverse-engineering on GitHub. 2 Scientific publication (ASRP.science). 3 LinkedIn visibility. 4 Prime-contractor inbound. 5 Sub-contract / R&amp;D grant (DoD, VA, DARPA-class), the final stage.
+Five-step target funnel; no contract or grant so far (2026-Q2). 1 Open reverse-engineering study: public repository on GitHub, no results yet. 2 Scientific publication (ASRP.science): target. 3 LinkedIn visibility: in use (stated). 4 Prime-contractor inbound: target. 5 Sub-contract / R&amp;D grant, the final stage: target, no contract; target buyers DoD, VA, DARPA-class.
 
 </details>
 
@@ -523,7 +523,7 @@ Three steps in a row, then three possible outcomes. 1 Blood plasma study, reprod
 
 <details><summary>Figure description</summary>
 
-Six-step funnel in two rows. 1 Field trials (double-blind activation). 2 Day-4+ volume delta vs control. 3 Grant proposals (UA / MD post-conflict soil restoration). 4 Pilot with agri-holding. 5 Agri-holdings &amp; food-security funds. 6 Royalty model, the final stage.
+Six-step target funnel in two rows (2026-Q2). 1 Field trials (double-blind activation): public study repository; trial designed, no results yet. 2 Day-4+ volume delta vs control: early pilot data, stated, not verified. 3 Grant proposals (UA / MD post-conflict soil restoration): target. 4 Pilot with agri-holding: target. 5 Agri-holdings &amp; food-security funds as buyers: target. 6 Royalty model, the final stage: target.
 
 </details>
 
@@ -531,7 +531,7 @@ Six-step funnel in two rows. 1 Field trials (double-blind activation). 2 Day-4+ 
 
 <details><summary>Figure description</summary>
 
-Main chain: Arcanum12th\_BOT (dream ingest) feeds the geo-tagged biosensor dataset, which feeds the GFS model. The GFS model produces forecasts, which go to two buyer groups: government buyers and private buyers. Funding inflows, shown as a separate dashed group, flow into the GFS model: patrons (asrp.tech/ru/patrons, about \$165k cumulative), investors, non-equity (asrp.tech/ru/investors), grants and foundations (research grants), occasional donations (asrp.tech/ru/donate/asrp).
+Main chain (2026-Q2): Arcanum12th\_BOT (dream ingest; live, stated) feeds the geo-tagged biosensor dataset (stated, not verified), which feeds the GFS model (in development, code private). The model is to produce forecasts (not deployed) for two target buyer groups: government buyers and private buyers. Below, the funding that pays for development flows into the model: patrons (asrp.tech/ru/patrons, about \$165k cumulative, owner-reported, not verified; active, stated), investors, non-equity (asrp.tech/ru/investors; open), grants and foundations (research grants; in pipeline, not awarded), occasional donations (asrp.tech/ru/donate/asrp; link live).
 
 </details>
 
@@ -555,7 +555,7 @@ Products and platforms:
 
 <details><summary>Figure description</summary>
 
-Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th) carries a banner from the Banner layer, which has two kinds. Internal banner: our product (direct sale; ASRPshop, Inspira-X, DAAT, courses), leading to Direct purchase and then to 100% revenue. External affiliate: partner product (% commission; Amazon, protein, equipment), leading to Partner purchase and then to a % affiliate fee.
+Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th; live, stated) carries a banner from the Banner layer, which has two kinds. Internal banner: our product (direct sale; Inspira-X, DAAT, courses; ASRPshop planned; some sales, stated), leading to Direct purchase and then to the whole sale price going to ASRP. External affiliate: partner product (% commission; Amazon, protein, equipment; active, stated), leading to Partner purchase and then to a % affiliate commission. Sums are not published. Examples from the page: an Arcanum12th course on lucid dreaming carries a banner for a DAAT Crystal; an ASRP.media article on sleep masks carries an Amazon affiliate link.
 
 </details>
 
@@ -566,7 +566,7 @@ Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, A
 
 <details><summary>Figure description</summary>
 
-The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + feedback): DAAT Crystal (focusing element, worn on chest), Inspira-X (neuro-breath interface), Neurointerface (EEG + GSR) and Cognitive commands (mental commands, attention, focus). The ASRP.drift AI leads to three outcomes: Working memory up, Mental noise down, Attention control up.
+The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + feedback; in development, patent application, not granted): DAAT Crystal (focusing element, worn on chest; in development), Inspira-X (neuro-breath interface; in development), Neurointerface (EEG + GSR; stated, not verified) and Cognitive commands (mental commands, attention, focus; a concept). Dashed arrows lead to three target outcomes, not measured: Working memory up, Mental noise down, Attention control up. The DAAT crystal study is private and has no results yet.
 
 </details>
 
@@ -585,7 +585,7 @@ DAAT Crystal (grown in hyperbolic field) is worn by user. The user is measured b
 
 <details><summary>Figure description</summary>
 
-A linear eight-step flow. 1: User in Arcanum12th. 2: Consciousness content (dreams, art, forecasts). 3: Objectification (EEG / MEG / fMRI patterns). 4: AI classification (stable pattern extraction). 5: Mental Object (new asset class). 6: Tokenization (Kapusta.money (QRL), quantum-resistant ledger). 7: ASRP.exchange / ASRP Market (marketplace + /stock DB). 8: Revenue (TX fees, commissions, premium subs).
+A linear eight-step concept flow (2026-Q2); only the entry runs today. 1: User in Arcanum12th (bot live, stated). 2: Consciousness content (dreams, art, forecasts; dreams via the bot, stated). 3: Objectification (EEG / MEG / fMRI patterns; concept). 4: AI classification (stable pattern extraction; concept). 5: Mental Object (a proposed new asset class; concept). 6: Tokenization (Kapusta.money (QRL), quantum-resistant ledger; concept). 7: ASRP.exchange / ASRP Market (marketplace + /stock DB; in development, /stock planned). 8: Intended income (TX fees, commissions, premium subs; target). Solid arrow: runs today; dashed arrows: planned.
 
 </details>
 
@@ -624,7 +624,7 @@ A linear eight-step flow. 1: User in Arcanum12th. 2: Consciousness content (drea
 - 🚀 **Crowdfunding**<br>*Status:* 🟡 Planned under Inspira-X<br>*Notes:* Kickstarter-class campaign in preparation; donate link already live at `asrp.tech/ru/donate/asrp`
 - 🏛️ **Government contracts**<br>*Status:* 🎯 Target<br>*Notes:* Civilian and defense tenders (DoD primes, VA, DARPA-class)
 - 📜 **Research grants**<br>*Status:* 🔄 In pipeline<br>*Notes:* Agri grants UA / MD; foundation outbound (neurodegenerative, cultured meat)
-- 💼 **B2B licensing**<br>*Status:* 🔄 In pipeline<br>*Notes:* Active talks — Cortical Labs (blood plasma)
+- 💼 **B2B licensing**<br>*Status:* 🔄 In pipeline<br>*Notes:* Talks, no agreement — Cortical Labs (blood plasma; owner-reported)
 - 📰 **Ads & Affiliate**<br>*Status:* ✅ Active<br>*Notes:* ASRP.media CPM / CPC + Amazon affiliate via banner placements
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
@@ -654,7 +654,7 @@ Projected contracts, tender envelopes and potential grants are targets, not clie
 
 <details><summary>Figure description</summary>
 
-Seven funding sources: Patrons (\~\$165k cumulative), Investors (non-equity), Crowdfunding (Inspira-X), Government, Research grants, B2B licensing, Ads and Affiliate. All seven feed Operations and R&amp;D, which feeds Products and Patents. A dashed arrow leads from Products and Patents back to Patrons.
+Seven funding sources with their status as stated by the project (2026-Q2): Patrons (about \$165k in gifts, owner-reported, not verified; active, stated), Investors (non-equity co-operation; open), Crowdfunding (Inspira-X campaign; planned), Government contracts (civilian and defense tenders; target), Research grants (agri UA / MD, foundations; in pipeline, not awarded), B2B licensing (talks, no agreement; in pipeline), Ads and Affiliate (ASRP.media CPM / CPC, Amazon; active, stated). All seven feed Operations and R&amp;D, which feeds Products, studies and patent applications. A dashed arrow back to Patrons is the intended loop: results attract new patrons (not measured). Patron gifts are support, not revenue; open, pipeline, planned and target sources are not income.
 
 </details>
 <!-- /excerpt -->
@@ -679,7 +679,7 @@ them publicly; see [Proof points](#proof-points).
 
 <!-- excerpt TRACK_RECORD 0 mode=headings -->
 - [1. UAP repo → U.S. Department of Energy first-reader](docs/TRACK_RECORD.md#1-uap-repo--us-department-of-energy-first-reader)
-- [2. Blood-plasma study → Cortical Labs negotiations](docs/TRACK_RECORD.md#2-blood-plasma-study--cortical-labs-negotiations)
+- [2. Blood-plasma study → Cortical Labs contact](docs/TRACK_RECORD.md#2-blood-plasma-study--cortical-labs-contact)
 - [3. GFS — early flags on major events](docs/TRACK_RECORD.md#3-gfs--early-flags-on-major-events)
 - [4. Agricultural Day-4 signal](docs/TRACK_RECORD.md#4-agricultural-day-4-signal)
 - [5. Kosmopoisk / Chernobrov archival cross-reference + Lazar lineage](docs/TRACK_RECORD.md#5-kosmopoisk--chernobrov-archival-cross-reference--lazar-lineage)
@@ -703,7 +703,7 @@ External reactions to ASRP publications and the engagement funnel behind them (n
 
 ### Engagement strategy
 
-**The same funnel drives every contact — reverse-engineering competence → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, Stanford / Nolan Lab) are instances of this pipeline at different stages.
+**The same funnel drives every contact — reverse-engineering competence → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, a Stanford University laboratory) are instances of this pipeline at different stages. Each is a contact only: none is a partnership, agreement, endorsement or negotiation confirmed by the other side. Private individuals are not named on this page.
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/16-engagement-funnel-mobile.en.svg"><img src="docs/assets/diagrams/16-engagement-funnel.en.svg" alt="Engagement funnel"></picture>
 
@@ -720,7 +720,7 @@ Logged cases:
 - [Engagement strategy](docs/OUTREACH.md#engagement-strategy)
 - [1. NSWCIHD (U.S. Navy) — April 2026](docs/OUTREACH.md#1-nswcihd-us-navy--april-2026)
 - [2. Cortical Labs — ongoing since 2025](docs/OUTREACH.md#2-cortical-labs--ongoing-since-2025)
-- [3. Stanford / Nolan Lab — LinkedIn inbound → admin follow-up (Feb 2026)](docs/OUTREACH.md#3-stanford--nolan-lab--linkedin-inbound--admin-follow-up-feb-2026)
+- [3. Stanford University laboratory — LinkedIn message → letter to the lab office (Feb 2026)](docs/OUTREACH.md#3-stanford-university-laboratory--linkedin-message--letter-to-the-lab-office-feb-2026)
 - [4. Investor outreach log — pending source list](docs/OUTREACH.md#4-investor-outreach-log--pending-source-list)
 <!-- /excerpt -->
 
@@ -775,7 +775,7 @@ Five-phase product and R&D rollout: [Roadmap](docs/ROADMAP.md).
 <!-- excerpt ROADMAP 0 -->
 > Sourced figures on the horizon: [Market analysis — scheduled events and labelled forecasts, 2027–2030](docs/market/BEYOND_MARKET_SIZE.md#f-horizon-20272030-scheduled-events-and-labelled-forecasts)
 
-**5 phases — from research proof-of-concept to pharma and defense-grade deployments.**
+**5 phases — from research proof-of-concept to pharma and defense-grade deployments.** Plans, not commitments: companies named in phases 2–5 are targets, and none has agreed to a pilot, partnership or joint research.
 
 ```text
 🧪 Phase 1  ·  0–3 months
@@ -785,8 +785,8 @@ Five-phase product and R&D rollout: [Roadmap](docs/ROADMAP.md).
 ├─ 🔄 Yeast study (OSF registered)
 ├─ 🔄 Agricultural field trials
 │     Day-4+
-├─ 🔄 Cortical Labs — ongoing talks
-│     continue
+├─ 🔄 Cortical Labs — talks, no
+│     agreement
 └─ 🎯 Reproducibility dataset +
       peer-review submission
 
@@ -806,17 +806,17 @@ Five-phase product and R&D rollout: [Roadmap](docs/ROADMAP.md).
    Body Food System MVP
 ├─ 🚀 BFS — genetics + microbiome
 │     integration
-├─ 🚀 Functional-drinks pilots:
-│     Nestlé Health Science, Danone
-├─ 🚀 Sports-nutrition pilots: Abbott
-│     Laboratories, DSM-Firmenich
+├─ 🚀 Functional-drinks pilots (targets:
+│     Nestlé Health Science, Danone)
+├─ 🚀 Sports-nutrition pilots (targets:
+│     Abbott, DSM-Firmenich)
 └─ 🚀 Arcanum12th.education full
       launch + subscription stack
 
 🧠 Phase 4  ·  12–24 months
    Neurogenesis & cognitive systems
 ├─ 🎯 Cortical Labs joint research
-│     (extension of active talks)
+│     (target; no agreement)
 ├─ 🎯 Koniku — biohybrid
 │     neural-silicon integration
 ├─ 🎯 ASRP.art institutional
@@ -900,7 +900,7 @@ Denis Banchenko (Founder & CEO), Valeria Ovseannicova (Founder), Mykhailo Kapust
 <!-- excerpt TEAM 0 -->
 > Source: [asrp.tech/ru/team](https://asrp.tech/ru/team) · the live site is the source of truth.
 >
-> **Relocation-ready.** Core team members are open to relocation contingent on partnership/funding outcomes — active tracks include Australia (via the Cortical Labs pipeline), United States (via DARPA BAA / Tesla / DoE tracks), United Kingdom (via the reinstated UK entity), and Canada.
+> **Relocation-ready.** Core team members are open to relocation contingent on partnership/funding outcomes — possible routes include Australia (if the Cortical Labs contact develops), United States (DARPA BAA solicitations / Tesla / DoE; none is a contract), United Kingdom (via the reinstated UK entity), and Canada.
 >
 > **Whitepaper authorship differs.** The flagship GMS/GFS and economic whitepapers credit seven co-authors — the four Leadership Team members listed here, plus Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). See [`whitepaper/README.md → Complete publication list`](whitepaper/README.md#-complete-publication-list--полный-список-публикаций) for every ASRP paper with authors and publication status.
 

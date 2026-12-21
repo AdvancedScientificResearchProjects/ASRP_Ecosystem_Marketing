@@ -72,11 +72,11 @@ Step-by-step:
 | `project` | 26 | All ASRP products as graph nodes: live (4), active-dev (13 nodes; the component list counts 12), planned (3), research repos (6 nodes; the ASRP Research Hub counts 14 studies in 8 families, 5 public) |
 | `channel` | 24 | Social channels — TikTok / YouTube / Telegram / LinkedIn / Facebook / X / IG / RG |
 | `institution` | 21 | DARPA, Tesla, NIH/NCI, DoE/LANL, Stanford, Cortical Labs, NSWC IHD, VA, Boeing, JINR Dubna, etc. |
-| `person · external` | 11 | Cardillo, Nolan, Dalton, Renwick, Natasha |
+| `person · external` | 11 | Contacts at NSWC IHD, Stanford (2), NIH/NCI and Cortical Labs, shown by role (private individuals are not named) |
 | `person · team` | 10 | Leadership team (Ovseannicova, Kapustin, Bilovodenko, Savelev, Sepehri, Grivtsova, Banchenko) |
 | `patent` | 9 | 6 KZ national applications listed in the ASRP Research Hub (none granted; the 7th, PCT/KZ2026/000010, deemed withdrawn, has no node) + GMS and Banchenko-Technology entries + 1 of the 3 US copyright registrations (works, not patents) |
 | `publication` | 8 | 8 canonical ASRP works on ResearchGate — the ResearchGate subset of the Research Hub's 11 publications and reports, 10 with a DOI (Inspira-X, BCI report, GMS/GFS, Grivtsova, Forecasting, Dream-sync, Banchenko-Market, Lucid-dream induction) |
-| `outreach` | 8 | Cortical Labs, NSWC IHD (Cardillo), Stanford/Nolan, NCI SBIR, DoE first-read, investor log |
+| `outreach` | 8 | Cortical Labs, NSWC IHD, a Stanford laboratory, NCI SBIR, DoE first-read (inferred), investor log — contacts, not partnerships |
 | `funding-source` | 7 | Patrons, investors, crowdfunding, gov-contracts, grants, affiliate, direct sales |
 | `theory-anchor` | 5 | Temporal-desync hypothesis, 3D-Time framework, Channel-19/21 taxonomy, hyperbolic-dispersion paper |
 | `cluster` | 5 | Target-company groups: cultured-meat, big-pharma / functional foods, bioreactor / algae producers, seeds & agri-inputs, sports nutrition |
@@ -105,7 +105,7 @@ Re-imports keep IDs stable, so Kumu / preview pick up only the deltas.
 ## What this is good for
 
 - **Investor / partner walk-throughs**: open the preview, click on Cortical Labs → see plasma study → see Valeria as reproducer → see GMS/GFS whitepaper → see Banchenko-Market commercial layer → all in one screen.
-- **OSINT-style exploration**: filter to just `outreach` + `person · external` + `institution` → see the engagement web (Cortical Labs / Stanford-Nolan / NSWC IHD / DoE / NCI).
+- **OSINT-style exploration**: filter to just `outreach` + `person · external` + `institution` → see the engagement web (Cortical Labs / Stanford / NSWC IHD / DoE / NCI; contacts, not partnerships).
 - **Coverage check**: filter to `patent` and verify each patent-application node links to its product project.
 - **Data completeness**: filter to `publication` and check authorship lines — every paper has at least Denis as co-author, plus the right team members.
 

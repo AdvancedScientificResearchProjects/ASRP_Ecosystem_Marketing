@@ -288,7 +288,7 @@ def p_mark_line(P, x, w, mk, tail):
         P.para(word, S_MIN, txt_col(mk["col"]), 700, x + 22, w - 22)
         P.para(tail, S_MIN, MUTED, 400, x, w)
         return
-    rest = " · " + G.loc(tail) if tail else ""
+    rest = "\u00a0· " + G.loc(tail) if tail else ""     # no-break space: a leading plain space is dropped at the tspan seam
     if rest and text_width(rest, S_MIN) + ww + 22 <= w:
         P.add("<text x='%.1f' y='%.1f' font-family=\"%s\" font-size='%d' text-anchor='start'><tspan fill='%s' font-weight='700'>%s</tspan>"
               "<tspan fill='%s' font-weight='400'>%s</tspan></text>" % (x + 22, P.y + S_MIN, FONT, S_MIN, txt_col(mk["col"]), esc(word), MUTED, esc(rest)))
@@ -411,7 +411,7 @@ def phone(fig, stem):
         p_section(P, s)
     cap_text = fig["cap"][lang]
     p_footer(P, cap_text, lang)
-    desc = "%s. %s %s %s" % (fig["title"], fig["take"], cap_text, fig["status"])
+    desc = "%s %s %s" % (fig["desc"], cap_text, fig["status"])
     H = int(math.ceil(P.y))
     rel = "%s/%s-mobile.%s.svg" % (G.OUT, stem, lang)
     p = os.path.join(ROOT, rel)
@@ -458,7 +458,8 @@ def outcomes(lang):
                          BLOCKED, G.neg_money(g("R10-054"), lang))]),
         dict(name="Bolt Threads (BSLK)", sub=T("bio-based materials, US", "биоматериалы, США"), mark=LOSS,
              cells=[empty(T("no revenue row in the register", "строки выручки в реестре нет")), empty(""),
-                    cell("R15-022", T("net loss, %s · R15-022", "чистый убыток, %s · R15-022") % per("R15-022"), BLOCKED)],
+                    cell("R15-022", T("net loss, %s · R15-022", "чистый убыток, %s · R15-022") % per("R15-022"), BLOCKED,
+                         "-" + G.fmt_row(g("R15-022"), lang))],      # filed as a positive "net loss"; signed like the other losses
              note=T("Accumulated deficit %s and cash %s at 2025-06-30 (R15-020, R15-021); Mylo leather dropped in early 2023 (R15-023).",
                     "Накопленный дефицит %s и денежные средства %s на 2025-06-30 (R15-020, R15-021); от кожи Mylo отказались в начале 2023 г. (R15-023).") % (
                  G.fmt_row(g("R15-020"), lang), G.fmt_row(g("R15-021"), lang))),
@@ -496,7 +497,7 @@ def outcomes(lang):
     cap, _ = G.captions(ctx, lang)
     return finish({}, lang, T("Closest comparables: who makes money", "Ближайшие аналоги: кто зарабатывает"),
                   T("As filed, each in its own currency; all rows VERIFIED; companies are not compared by amount",
-                    "По отчётности, каждая в своей валюте; все строки VERIFIED; суммы компаний не сравниваются"),
+                    "По отчётности, каждая в своей валюте; все строки проверены; суммы компаний не сравниваются"),
                   T("FROM FILINGS", "ИЗ ОТЧЁТНОСТИ"), take, [sec], ctx, cap, status)
 
 
@@ -507,7 +508,8 @@ def cultured(lang):
     ctx = G.Ctx()
     g = ctx.g
     d01 = g("D01")
-    per = lambda rid: G.period(g(rid)["period"], lang)
+    RU_CASE = (("с сентябрь", "с сентября"), ("к конец", "к концу"))      # period() gives the nominative; fix the two cases used here
+    per = lambda rid: __import__("functools").reduce(lambda s, ab: s.replace(*ab), RU_CASE if lang == "ru" else (), G.period(g(rid)["period"], lang))
     st = lambda rid: status_mark(g(rid)["status"], lang)
     one = lambda rid, lab: dict(segs=[(float(g(rid)["value"]), TEAL, False)], txt=G.fmt_row(g(rid), lang), lab=lab)
     rows_a = [
@@ -731,7 +733,7 @@ def gaps(lang):
     ac = Counter(r["act"] for r in VL)
     arows = [dict(name=lab, sub=e, bars=[dict(segs=[(ac[k], col, False)], txt=G.fnum(ac[k], lang, 0))])
              for k, lab, e, col in (("kept", T("kept in the register", "оставлено в реестре"), T("status kept, or kept with a corrected field", "статус сохранён или исправлено поле"), GREEN),
-                                    ("downgraded", T("downgraded to SECONDARY", "понижено до SECONDARY"), "", PLANNED),
+                                    ("downgraded", T("downgraded to SECONDARY", "понижено до «вторичного источника»"), "", PLANNED),
                                     ("removed", T("removed from the register", "исключено из реестра"), T("duplicates, unrelated keyword hits and mismatches; ids are in the log", "дубликаты, посторонние совпадения и расхождения; id - в журнале"), BLOCKED))
              if ac[k]]
     vmax = max(max(vc.values()), max(ac.values()))
@@ -815,10 +817,11 @@ def defense_caps(ctx, lang):
     g = ctx.g
     st = lambda rid: status_mark(g(rid)["status"], lang)
     d74, r7 = g("D74"), g("R6-007")
-    row = lambda rid, name, v=None, sub=None: dict(name=name, sub=sub or G.sub_of(g(rid), lang), cells=[dict(v=v or G.fmt_row(g(rid), lang), col=INK, sub="")], mark=st(rid))
+    idper = lambda rid: "%s · %s" % (rid, G.per_short(g(rid)["period"], lang))      # status is the mark, not repeated here
+    row = lambda rid, name, v=None, sub=None: dict(name=name, sub=sub or idper(rid), cells=[dict(v=v or G.fmt_row(g(rid), lang), col=INK, sub="")], mark=st(rid))
     rows = [row("R11-001", T("SBIR/STTR Phase I, limit per award", "SBIR/STTR, фаза I: лимит на грант")),
             row("R11-002", T("SBIR/STTR Phase II, limit per award", "SBIR/STTR, фаза II: лимит на грант"),
-                sub=G.sub_of(g("R11-002"), lang) + T("; Phase I + II = %s (D74)", "; фаза I + II = %s (D74)") % G.money(d74["value"], d74["unit"], lang)),
+                sub=idper("R11-002") + T(" · Phase I + II = %s (D74)", " · фаза I + II = %s (D74)") % G.money(d74["value"], d74["unit"], lang)),
             row("R11-011", T("European Defence Fund, 2026 earmark", "Европейский оборонный фонд, резерв 2026")),
             row("R11-009", T("NATO DIANA, contract per selected innovator", "NATO DIANA, контракт на одного инноватора")),
             row("R11-010", T("NATO DIANA, Phase 2, up to", "NATO DIANA, фаза 2, до")),

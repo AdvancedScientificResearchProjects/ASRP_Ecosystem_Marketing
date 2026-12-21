@@ -3,7 +3,10 @@
 Every label is transcribed from the source PNG; nothing is added. English and Russian versions
 are separate files. Run through tools/build_diagrams.py.
 """
-from svgkit import (Canvas, wrap, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, MUTED, INK, FS_SMALL)
+import re
+
+from svgkit import (Canvas, wrap, fit, text, text_width, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, MUTED, INK, FS_SMALL,
+                    PANEL, PLANNED, LINE)
 
 OUT = "docs/assets/diagrams/"
 
@@ -24,71 +27,264 @@ def bottom(b, dx=0):
     return (b[0] + b[2] / 2 + dx, b[1] + b[3] + 3)
 
 
+# --- status glyphs (figure system 01-concept.md, item 2): the same shape + word everywhere -----------------
+# kind -> (glyph, colour, box stroke dashed?). Live = filled gold, in development = sky outline,
+# planned / target / concept = slate dashed outline, public evidence = green check, stated = slate diamond,
+# patent application = violet triangle. The word always sits next to the glyph; colour never stands alone.
+GLYPH = {
+    "live": ("fill", GOLD, False), "dev": ("outline", TEAL, False), "plan": ("dash", PLANNED, True),
+    "check": ("check", GREEN, False), "stated": ("diamond", MUTED, False), "app": ("tri", VIOLET, False),
+}
+GW = 20  # glyph (13) + gap (7)
+
+
+def glyph(cv, kind, x, y):
+    """Draw a 13-unit status glyph with its left edge at x, sitting on text baseline y."""
+    g, col, _ = GLYPH[kind]
+    t = y - 12
+    if g == "fill":
+        cv.add("<rect x='%.1f' y='%.1f' width='13' height='13' rx='2' fill='%s'/>" % (x, t, col))
+    elif g == "outline":
+        cv.add("<rect x='%.1f' y='%.1f' width='12' height='12' rx='2' fill='none' stroke='%s' stroke-width='1.8'/>"
+               % (x + .5, t + .5, col))
+    elif g == "dash":
+        cv.add("<rect x='%.1f' y='%.1f' width='12' height='12' rx='2' fill='none' stroke='%s' stroke-width='1.6' "
+               "stroke-dasharray='3 2.4'/>" % (x + .5, t + .5, col))
+    elif g == "check":
+        cv.add("<path d='M%.1f,%.1f l4.2,4.4 l7.6,-9.4' fill='none' stroke='%s' stroke-width='2.4' "
+               "stroke-linecap='round' stroke-linejoin='round'/>" % (x + 1, t + 7.4, col))
+    elif g == "diamond":
+        cv.add("<path d='M%.1f,%.1f l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='%s'/>" % (x + 6.5, t, col))
+    elif g == "tri":
+        cv.add("<path d='M%.1f,%.1f l6.5,-12 l6.5,12z' fill='%s'/>" % (x, t + 13, col))
+
+
+def glue(s):
+    """Keep "·" and "/" with the item before them (no wrapped row starts with a separator) and keep
+    "ASRP Market" on one row."""
+    return s.replace(" · ", "\u00a0· ").replace(" / ", "\u00a0/ ").replace("ASRP Market", "ASRP\u00a0Market")
+
+
+def stroke_of(kind):
+    g, col, dashed = GLYPH[kind]
+    return (MUTED if g == "diamond" else col), dashed
+
+
+def sbox(cv, x, y, w, title=None, lines=(), status=(), stroke=None, dashed=None, h=None, title_size=16, pad=14,
+         center=False, valign="middle"):
+    """cv.box plus status rows drawn as glyph + bold word. status = [(kind, word), ...]. The box outline
+    follows the first status (dashed for planned / target / concept) unless stroke / dashed are given."""
+    if status:
+        s_col, s_dash = stroke_of(status[0][0])
+        stroke = stroke or s_col
+        dashed = s_dash if dashed is None else dashed
+    inner = w - 2 * pad - GW
+    for _, word in status:
+        fit(word, FS_SMALL, inner, True)
+    lines = [glue(ln) for ln in lines]
+    title = glue(title) if title else title
+    n = len(cv.o)
+    b = cv.box(x, y, w, title, lines, [(word, GLYPH[k][1] if GLYPH[k][0] != "dash" else MUTED) for k, word in status],
+               stroke=stroke or TEAL, h=h, title_size=title_size, pad=pad, fill=PANEL, center=center, valign=valign)
+    if dashed:
+        cv.o[n] = cv.o[n].replace("stroke-width='1.6'", "stroke-width='1.6' stroke-dasharray='7 5'")
+    k0 = len(cv.o) - len(status)
+    for i, (kind, word) in enumerate(status):
+        frag = cv.o[k0 + i]
+        tx = float(re.search(r"x='([\d.]+)'", frag).group(1))
+        ty = float(re.search(r"y='([\d.]+)'", frag).group(1))
+        if center:
+            # anchor at the start so the glyph keeps its 7-unit gap whatever font the reader has
+            tw = text_width(word, FS_SMALL, True)
+            gx = tx - (tw + GW) / 2
+            nx = gx + GW
+            frag = frag.replace("text-anchor='middle'", "text-anchor='start'")
+        else:
+            nx, gx = tx + GW, tx
+        cv.o[k0 + i] = re.sub(r"x='[\d.]+'", "x='%.1f'" % nx, frag, count=1)
+        glyph(cv, kind, gx, ty)
+    return b
+
+
+def head_w(word, size=16):
+    return GW + text_width(word + ":", size, True) + 12
+
+
+def status_line(cv, x, y, width, kind, word, items, size=16, lead=24, col_w=None):
+    """One row: glyph, bold status word in its colour, then the items in text colour, wrapped under
+    themselves (from x + col_w when given, so rows line up). Returns the baseline of the next row."""
+    col = GLYPH[kind][1] if GLYPH[kind][0] != "dash" else MUTED
+    glyph(cv, kind, x, y)
+    head = word + ":"
+    cv.add(text(x + GW, y, head, size, col, "start", 700, 0, width - GW))
+    ix = x + (col_w or head_w(word, size))
+    if col_w and items and head_w(word, size) > col_w:  # a long word takes its own row
+        y += lead
+        ix = x + GW
+    if items:
+        lines = wrap(glue(items), size, x + width - ix)
+        for ln in lines:
+            cv.add(text("%.1f" % ix, y, ln, size, INK, "start", 400))
+            y += lead
+        return y
+    return y + lead
+
+
+def legend_row(cv, x, y, items, width, gap=28):
+    """Mixed legend, wrapped to `width`: ('arrow', colour, dashed, word) or ('glyph', kind, word).
+    Returns the baseline of the last row."""
+    x0 = x
+    for it in items:
+        if it[0] == "arrow":
+            need = 50 + text_width(it[3], FS_SMALL)
+        else:
+            need = GW + text_width(it[2], FS_SMALL)
+        if x > x0 and x + need > x0 + width:
+            x, y = x0, y + 26
+        if it[0] == "arrow":
+            _, col, dashed, s = it
+            mid = cv._marker(col)
+            dash = " stroke-dasharray='7 6'" if dashed else ""
+            cv.add("<line x1='%s' y1='%s' x2='%s' y2='%s' stroke='%s' stroke-width='2'%s marker-end='url(#%s)'/>"
+                   % (x, y - 5, x + 38, y - 5, col, dash, mid))
+            cv.add(text(x + 50, y, s, FS_SMALL, MUTED))
+        else:
+            glyph(cv, it[1], x, y)
+            cv.add(text(x + GW, y, it[2], FS_SMALL, MUTED))
+        x += need + gap
+    return y
+
+
 # --- 01 taxonomy ------------------------------------------------------------------------------
 TAX = {
     "en": {
         "title": "ASRP ecosystem taxonomy",
-        "desc": ("Single Sign-On (asrp.tech, arcanum12th) on top, linked to five clusters. Edu and Audience: "
-                 "Arcanum12th (school, bot), YouTube @ASRPtech. Content and Media: ASRP.science (journal), "
-                 "ASRP.media (news and ads). R&D and Patents: UAP reverse engineering, ASRP.drift (PlayOne), "
-                 "ASRP.dance, Hyperbolic Field Studies (plasma, agri, yeast, crystals), Inspira-X, Biophotonic, "
-                 "Body Food System. GMS meta-cluster: GFS, Arcanum12th, ASRP.art, ASRP.exchange / ASRP Market "
-                 "(/stock planned), Kapusta.money. Commerce and Lifestyle: ASRP.fashion, DAAT Crystal (product), "
-                 "ASRPshop planned B2C storefront."),
-        "sub": "Main clusters under one account",
+        "desc": ("Single Sign-On (asrp.tech, arcanum12th; one login for every service, stated, not verified) on "
+                 "top, linked to five clusters. Every item carries its status as stated by the project (2026-Q2). "
+                 "Edu and Audience: Arcanum12th_BOT live; Arcanum12th school and YouTube @ASRPtech in development. "
+                 "Content and Media: ASRP.science (journal) and ASRP.media (news and ads) live. R&D and patent "
+                 "applications: public studies UAP reverse engineering, blood plasma, agri and yeast; in "
+                 "development ASRP.drift (PlayOne), ASRP.dance, Inspira-X and Body Food System; patent "
+                 "applications, not granted, for Inspira-X, Biophotonic, ASRP.drift and GFS; the DAAT crystal "
+                 "study is private, with no results. GMS meta-cluster: GFS, ASRP.art, ASRP.exchange / ASRP Market "
+                 "and Arcanum12th (certification) in development; /stock subdomain planned; Kapusta.money a "
+                 "concept. Commerce and Lifestyle: ASRP.fashion and DAAT Crystal (product) in development; "
+                 "ASRPshop (B2C storefront) planned."),
+        "sub": "Five clusters under one account; every item with its status as stated by the project (2026-Q2)",
         "tag": "ASRP · ECOSYSTEM",
-        "sso": ("Single Sign-On", ["one account · asrp.tech · arcanum12th"]),
+        "sso": ("Single Sign-On: one account", ["asrp.tech · arcanum12th"], "one login for every service"),
         "clusters": [
-            ("Edu & Audience", GREEN, ["Arcanum12th (school · bot)", "YouTube @ASRPtech"], []),
-            ("Content & Media", BLUE, ["ASRP.science (journal)", "ASRP.media (news + ads)"], []),
-            ("R&D & Patents", TEAL, ["UAP reverse engineering", "ASRP.drift (PlayOne) · ASRP.dance",
-                                     "Hyperbolic studies: plasma, agri, yeast, crystals",
-                                     "Inspira-X · Biophotonic · BFS"], []),
-            ("GMS meta-cluster", VIOLET, ["GFS · Arcanum12th · ASRP.art", "ASRP.exchange / ASRP Market",
-                                          "Kapusta.money"], [("○ PLANNED · /stock", AMBER)]),
-            ("Commerce & Lifestyle", AMBER, ["ASRP.fashion · DAAT Crystal (product)"],
-             [("○ PLANNED · ASRPshop, B2C storefront", AMBER)]),
+            ("Edu & Audience", [("live", "live", "Arcanum12th_BOT"),
+                                ("dev", "in development", "Arcanum12th school · YouTube @ASRPtech")]),
+            ("Content & Media", [("live", "live", "ASRP.science (journal) · ASRP.media (news\u00a0+\u00a0ads)")]),
+            ("R&D & patent applications", [
+                ("check", "public study", "UAP reverse engineering · blood plasma · agri · yeast"),
+                ("dev", "in development", "ASRP.drift (PlayOne) · ASRP.dance · Inspira-X · Body\u00a0Food\u00a0System"),
+                ("app", "patent application", "Inspira-X · Biophotonic · ASRP.drift · GFS (none granted)"),
+                ("plan", "private, no results", "DAAT crystal study")]),
+            ("GMS meta-cluster", [("dev", "in development", "GFS · ASRP.art · ASRP.exchange / ASRP Market · "
+                                                            "Arcanum12th\u00a0(certification)"),
+                                  ("plan", "planned", "/stock subdomain"),
+                                  ("plan", "concept", "Kapusta.money")]),
+            ("Commerce & Lifestyle", [("dev", "in development", "ASRP.fashion · DAAT Crystal (product)"),
+                                      ("plan", "planned", "ASRPshop (B2C storefront)")]),
         ],
+        "legend": [("glyph", "live", "live (stated)"), ("glyph", "dev", "in development"),
+                   ("glyph", "plan", "planned / concept (dashed)"), ("glyph", "check", "public study"),
+                   ("glyph", "app", "patent application"), ("glyph", "stated", "stated, not verified")],
     },
     "ru": {
         "title": "Таксономия экосистемы ASRP",
-        "desc": ("Сверху единая авторизация (asrp.tech, arcanum12th), связанная с пятью кластерами. Образование "
-                 "и аудитория: Arcanum12th (школа, бот), YouTube @ASRPtech. Контент и медиа: ASRP.science "
-                 "(журнал), ASRP.media (СМИ и реклама). R&D и патенты: реверс-инжиниринг UAP, ASRP.drift "
-                 "(PlayOne), ASRP.dance, исследования гиперболического поля (плазма, агро, дрожжи, кристаллы), "
-                 "Inspira-X, Biophotonic, BFS. Мета-кластер GMS: GFS, Arcanum12th, ASRP.art, "
-                 "ASRP.exchange / ASRP Market (/stock планируется), Kapusta.money. Коммерция и Lifestyle: "
-                 "ASRP.fashion, DAAT Crystal (продукт), ASRPshop — планируемая B2C-витрина."),
-        "sub": "Основные кластеры под одним аккаунтом",
+        "desc": ("Сверху единая авторизация (asrp.tech, arcanum12th; один вход во все сервисы — заявлено, не "
+                 "проверено), связанная с пятью кластерами. У каждого элемента статус со слов проекта (2026-Q2). "
+                 "Образование и аудитория: Arcanum12th_BOT работает; школа Arcanum12th и YouTube @ASRPtech в "
+                 "разработке. Контент и медиа: ASRP.science (журнал) и ASRP.media (СМИ и реклама) работают. R&D и "
+                 "патентные заявки: открытые исследования — реверс-инжиниринг UAP, плазма крови, агро и дрожжи; в "
+                 "разработке ASRP.drift (PlayOne), ASRP.dance, Inspira-X и Body Food System; патентные заявки "
+                 "(патенты не выданы) по Inspira-X, Biophotonic, ASRP.drift и GFS; исследование кристалла DAAT "
+                 "закрыто, результатов нет. Мета-кластер GMS: GFS, ASRP.art, ASRP.exchange / ASRP Market и "
+                 "Arcanum12th (сертификация) в разработке; поддомен /stock планируется; Kapusta.money — "
+                 "концепция. Коммерция и Lifestyle: ASRP.fashion и DAAT Crystal (продукт) в разработке; ASRPshop "
+                 "(B2C-витрина) планируется."),
+        "sub": "Пять кластеров под одним аккаунтом; у каждого элемента статус со слов проекта (2026-Q2)",
         "tag": "ASRP · ЭКОСИСТЕМА",
-        "sso": ("Единая авторизация", ["один аккаунт · asrp.tech · arcanum12th"]),
+        "sso": ("Единая авторизация: один аккаунт", ["asrp.tech · arcanum12th"], "один вход во все сервисы"),
         "clusters": [
-            ("Образование и аудитория", GREEN, ["Arcanum12th (школа · бот)", "YouTube @ASRPtech"], []),
-            ("Контент и медиа", BLUE, ["ASRP.science (журнал)", "ASRP.media (СМИ + реклама)"], []),
-            ("R&D и патенты", TEAL, ["Реверс-инжиниринг UAP", "ASRP.drift (PlayOne) · ASRP.dance",
-                                     "Исследования гиперболического поля (плазма, агро, дрожжи, кристаллы)",
-                                     "Inspira-X · Biophotonic · BFS"], []),
-            ("Мета-кластер GMS", VIOLET, ["GFS · Arcanum12th · ASRP.art", "ASRP.exchange / ASRP Market",
-                                          "Kapusta.money"], [("○ ПЛАНИРУЕТСЯ · /stock", AMBER)]),
-            ("Коммерция и Lifestyle", AMBER, ["ASRP.fashion · DAAT Crystal (продукт)"],
-             [("○ ПЛАНИРУЕТСЯ · ASRPshop, B2C-витрина", AMBER)]),
+            ("Образование и аудитория", [("live", "работает", "Arcanum12th_BOT"),
+                                         ("dev", "в разработке", "школа Arcanum12th · YouTube @ASRPtech")]),
+            ("Контент и медиа", [("live", "работает", "ASRP.science (журнал) · ASRP.media (СМИ\u00a0+\u00a0реклама)")]),
+            ("R&D и патентные заявки", [
+                ("check", "открытое исследование", "реверс-инжиниринг UAP · плазма крови · агро · дрожжи"),
+                ("dev", "в разработке", "ASRP.drift (PlayOne) · ASRP.dance · Inspira-X · Body\u00a0Food\u00a0System"),
+                ("app", "патентная заявка", "Inspira-X · Biophotonic · ASRP.drift · GFS (патенты не выданы)"),
+                ("plan", "закрыто, результатов нет", "исследование кристалла DAAT")]),
+            ("Мета-кластер GMS", [("dev", "в разработке", "GFS · ASRP.art · ASRP.exchange / ASRP Market · "
+                                                          "Arcanum12th\u00a0(сертификация)"),
+                                  ("plan", "планируется", "поддомен /stock"),
+                                  ("plan", "концепция", "Kapusta.money")]),
+            ("Коммерция и Lifestyle", [("dev", "в разработке", "ASRP.fashion · DAAT Crystal (продукт)"),
+                                       ("plan", "планируется", "ASRPshop (B2C-витрина)")]),
         ],
+        "legend": [("glyph", "live", "работает (заявлено)"), ("glyph", "dev", "в разработке"),
+                   ("glyph", "plan", "план / концепция (пунктир)"), ("glyph", "check", "открытое исследование"),
+                   ("glyph", "app", "патентная заявка"), ("glyph", "stated", "заявлено, не проверено")],
     },
 }
 
 
+def tax_band(cv, x, y, w, name, groups, name_w=None, size=16, col_w=None):
+    """One cluster as a panel: the cluster name (left column, or on top when name_w is None), then one
+    status row per group (glyph, status word, items). Returns the panel rect."""
+    slot = len(cv.o)
+    pad = 16
+    ny = y + pad + 18
+    nlines = wrap(name, 17, (name_w or w) - 2 * pad, True)
+    for i, ln in enumerate(nlines):
+        cv.add(text(x + pad, ny + i * 23, ln, 17, INK, "start", 700))
+    if name_w:
+        sx, sy = x + name_w, ny
+        name_bottom = ny + (len(nlines) - 1) * 23
+    else:
+        sx, sy = x + pad, ny + len(nlines) * 23 + 6
+        name_bottom = sy
+    yy = sy
+    for kind, word, items in groups:
+        yy = status_line(cv, sx, yy, x + w - pad - sx, kind, word, items, size, col_w=col_w)
+    bottom = max(yy - 24, name_bottom) + pad
+    frag = cv.o[slot:]
+    del cv.o[slot:]
+    cv.add("<rect x='%s' y='%s' width='%s' height='%.1f' rx='12' fill='%s' stroke='%s' stroke-width='1.2'/>"
+           % (x, y, w, bottom - y, PANEL, LINE))
+    cv.o.extend(frag)
+    return (x, y, w, bottom - y)
+
+
+def sso_status(lang, c):
+    return [("stated", c["sso"][2] + {"en": ", stated", "ru": ", заявлено"}[lang])]
+
+
 def taxonomy(lang):
     c = TAX[lang]
-    W, H = 1200, 562
-    cv = Canvas(W, H, c["title"], c["desc"], c["title"], c["sub"], c["tag"])
-    sso = cv.box(430, 96, 340, c["sso"][0], c["sso"][1], stroke=TEAL, center=True, title_size=17)
-    gap, x0, y0, bh = 14, 24, 244, 292
-    bw = (W - 2 * x0 - 4 * gap) / 5
-    for i, (name, col, lines, status) in enumerate(c["clusters"]):
-        x = x0 + i * (bw + gap)
-        b = cv.box(round(x, 1), y0, round(bw, 1), name, lines, status, stroke=col, h=bh, title_size=16, valign="top")
-        sx = sso[0] + sso[2] * (i + 1) / 6
-        cv.arrow([(sx, sso[1] + sso[3] + 3), (sx, 196), (x + bw / 2, 196), (x + bw / 2, y0 - 4)], color=col)
+    W = 1200
+
+    def draw(cv):
+        sso = sbox(cv, 24, 96, 420, c["sso"][0], c["sso"][1], sso_status(lang, c), stroke=TEAL, dashed=False,
+                   title_size=17)
+        y = sso[1] + sso[3] + 22
+        bus = 44
+        mids = []
+        col_w = max(head_w(wd) for _, g in c["clusters"] for _, wd, _ in g)
+        for name, groups in c["clusters"]:
+            b = tax_band(cv, 72, y, W - 96, name, groups, name_w=236, col_w=col_w)
+            mids.append(b[1] + min(b[3] / 2, 34))
+            y = b[1] + b[3] + 12
+        for m in mids:
+            cv.arrow([(bus, sso[1] + sso[3] + 3), (bus, m), (68, m)], color=TEAL)
+        return legend_row(cv, 24, y + 26, c["legend"], W - 48)
+
+    end = draw(Canvas(W, 2000, c["title"], c["desc"]))
+    cv = Canvas(W, int(end + 22), c["title"], c["desc"], c["title"], c["sub"], c["tag"])
+    draw(cv)
     cv.save(OUT + "01-taxonomy.%s.svg" % lang)
 
 

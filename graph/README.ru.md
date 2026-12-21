@@ -72,11 +72,11 @@ python3 -m http.server 8765
 | `project` | 26 | Все продукты ASRP как узлы графа: рабочие (4), в активной разработке (13 узлов; в списке компонентов 12), планируемые (3), исследовательские репозитории (6 узлов; Научный хаб ASRP насчитывает 14 исследований в 8 семействах, 5 публичных) |
 | `channel` | 24 | Соцканалы — TikTok / YouTube / Telegram / LinkedIn / Facebook / X / IG / RG |
 | `institution` | 21 | DARPA, Tesla, NIH/NCI, DoE/LANL, Stanford, Cortical Labs, NSWC IHD, VA, Boeing, JINR Dubna и др. |
-| `person · external` | 11 | Cardillo, Nolan, Dalton, Renwick, Natasha |
+| `person · external` | 11 | Контакты в NSWC IHD, Стэнфорде (2), NIH/NCI и Cortical Labs — по ролям (частные лица не называются) |
 | `person · team` | 10 | Руководящая команда (Ovseannicova, Kapustin, Bilovodenko, Savelev, Sepehri, Grivtsova, Banchenko) |
 | `patent` | 9 | 6 национальных заявок KZ из Научного хаба ASRP (ни одна не выдана; 7-я, PCT/KZ2026/000010, считается отозванной, узла нет) + записи GMS и Banchenko-Technology + 1 из 3 регистраций авторского права США (произведения, не патенты) |
 | `publication` | 8 | 8 канонических работ ASRP на ResearchGate — подмножество ResearchGate из 11 публикаций и отчётов Научного хаба, 10 с DOI (Inspira-X, BCI report, GMS/GFS, Grivtsova, Forecasting, Dream-sync, Banchenko-Market, Lucid-dream induction) |
-| `outreach` | 8 | Cortical Labs, NSWC IHD (Cardillo), Stanford/Nolan, NCI SBIR, DoE first-read, лог инвесторов |
+| `outreach` | 8 | Cortical Labs, NSWC IHD, лаборатория Стэнфорда, NCI SBIR, DoE first-read (вывод), лог инвесторов — контакты, не партнёрства |
 | `funding-source` | 7 | Меценаты, инвесторы, краудфандинг, госконтракты, гранты, партнёрские комиссии, прямые продажи |
 | `theory-anchor` | 5 | Гипотеза временной десинхронизации, фреймворк 3D-Time, таксономия Channel-19/21, статья о гиперболической дисперсии |
 | `cluster` | 5 | Группы целевых компаний: клеточное мясо, big-pharma / функциональное питание, биореакторы / производители водорослей, семена и агро-инпуты, спортивное питание |
@@ -105,7 +105,7 @@ python3 build_blueprint.py
 ## Для чего это полезно
 
 - **Разговоры с инвесторами и партнёрами**: откройте preview, кликните Cortical Labs → увидите исследование плазмы → Valeria как воспроизводящая → whitepaper GMS/GFS → коммерческий слой Banchenko-Market → всё на одном экране.
-- **Исследование в стиле OSINT**: отфильтруйте только `outreach` + `person · external` + `institution` → увидите сеть контактов (Cortical Labs / Stanford-Nolan / NSWC IHD / DoE / NCI).
+- **Исследование в стиле OSINT**: отфильтруйте только `outreach` + `person · external` + `institution` → увидите сеть контактов (Cortical Labs / Stanford / NSWC IHD / DoE / NCI; контакты, не партнёрства).
 - **Проверка покрытия**: отфильтруйте `patent` и убедитесь, что каждый узел патентной заявки связан со своим продуктовым проектом.
 - **Полнота данных**: отфильтруйте `publication` и проверьте авторство — у каждой статьи как минимум Denis в соавторах, плюс нужные члены команды.
 

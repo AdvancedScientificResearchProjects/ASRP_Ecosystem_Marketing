@@ -156,71 +156,71 @@
       ]
     },
     {
-      "id": "p-cardillo",
-      "label": "Robert Cardillo",
+      "id": "p-ext-nswc",
+      "label": "NSWC IHD staff member (name withheld)",
       "type": "person · external",
       "icon": "👥",
-      "role": "Configuration Management (CCMP·CISCM) at NSWC IHD",
+      "role": "LinkedIn author who lists NSWC IHD as employer",
       "location": "USA",
-      "description": "Posted the 11-case scientist-cluster LinkedIn analysis · April 2026",
-      "labelRu": "Роберт Кардилло",
-      "descriptionRu": "Опубликовал в LinkedIn анализ кластера 11 учёных · апрель 2026",
+      "description": "Public LinkedIn post, April 2026 · contact with one individual, not with NSWC IHD",
+      "labelRu": "Сотрудник NSWC IHD (имя не публикуется)",
+      "descriptionRu": "Публичный пост в LinkedIn, апрель 2026 · контакт с одним человеком, не с NSWC IHD",
       "tags": [
         "person · external"
       ]
     },
     {
-      "id": "p-nolan",
-      "label": "Dr. Garry Nolan",
+      "id": "p-ext-stanford-pi",
+      "label": "Stanford principal investigator (name withheld)",
       "type": "person · external",
       "icon": "👥",
-      "role": "Stanford · Life Sciences, Bioinformatics, Cancer Research",
+      "role": "Stanford University · life sciences",
       "location": "Stanford, USA",
-      "description": "UAP-adjacent oncology · *The Phenomenon of Disclosure*",
-      "labelRu": "Д-р Гарри Нолан",
-      "descriptionRu": "UAP-смежная онкология · фильм «The Phenomenon of Disclosure»",
+      "description": "Brief LinkedIn exchange, Feb 2026 · no response recorded · contact, not a collaboration",
+      "labelRu": "Руководитель лаборатории Стэнфорда (имя не публикуется)",
+      "descriptionRu": "Короткий обмен сообщениями в LinkedIn, фев. 2026 · ответа нет · контакт, не сотрудничество",
       "tags": [
         "person · external"
       ]
     },
     {
-      "id": "p-dalton",
-      "label": "Calendar admin (Stanford)",
+      "id": "p-ext-stanford-office",
+      "label": "Stanford lab office (name withheld)",
       "type": "person · external",
       "icon": "👥",
-      "role": "Admin to Dr. Garry Nolan",
+      "role": "Lab office",
       "location": "Stanford, USA",
-      "description": "Manages Dr. Nolan's calendar; contact provided on request under NDA",
-      "labelRu": "Дайан Долтон",
-      "descriptionRu": "Управляет календарём д-ра Nolan; контакт по запросу под NDA",
+      "description": "Received ASRP's letter, Feb 2026 · no response recorded",
+      "labelRu": "Офис лаборатории Стэнфорда (имя не публикуется)",
+      "descriptionRu": "Получил письмо ASRP, фев. 2026 · ответа нет",
       "tags": [
         "person · external"
       ]
     },
     {
-      "id": "p-renwick",
+      "id": "p-ext-nci",
       "label": "NIH/NCI Contracting Specialist",
       "type": "person · external",
       "icon": "👥",
       "role": "NIH/NCI Contracting Specialist",
       "location": "Bethesda MD, USA",
       "description": "Contact via official NIH SBIR portal · NCI SBIR FY26 track",
-      "labelRu": "Д-р Таня Ренвик",
+      "labelRu": "Контрактный специалист NIH/NCI",
       "descriptionRu": "Контакт через официальный портал NIH SBIR · трек NCI SBIR FY26",
       "tags": [
         "person · external"
       ]
     },
     {
-      "id": "p-natasha",
-      "label": "Natasha (Cortical Labs contact)",
+      "id": "p-ext-cortical",
+      "label": "Cortical Labs contact (name withheld)",
       "type": "person · external",
       "icon": "👥",
-      "role": "Cortical Labs · review lead",
+      "role": "Cortical Labs staff member",
       "location": "Melbourne, Australia",
-      "description": "Communicated 2026-Q2 about active review of ASRP plasma research",
-      "labelRu": "Наташа (Cortical Labs)",
-      "descriptionRu": "Сообщила в Q2 2026 о текущем рассмотрении плазма-исследования ASRP",
+      "description": "Said in 2026-Q2 that the company is reviewing ASRP's plasma study (owner-reported) · talks, no agreement",
+      "labelRu": "Контакт в Cortical Labs (имя не публикуется)",
+      "descriptionRu": "В Q2 2026 сообщил, что компания изучает плазменное исследование ASRP (со слов владельца) · переговоры, соглашения нет",
       "tags": [
         "person · external"
       ]
@@ -1093,12 +1093,12 @@
     },
     {
       "id": "or-cortical",
-      "label": "Cortical Labs — active negotiations (2026-Q2)",
+      "label": "Cortical Labs — talks, no agreement (2026-Q2)",
       "type": "outreach",
       "icon": "🤝",
-      "status": "🟢 active",
+      "status": "🟡 contact",
       "description": "Outreach playbook: capability built (Valeria reproduces) → repo published → LinkedIn content during DishBrain hype window → inbound → review (Q2 2026)",
-      "labelRu": "Cortical Labs — активные переговоры (Q2 2026)",
+      "labelRu": "Cortical Labs — переговоры, соглашения нет (Q2 2026)",
       "descriptionRu": "Playbook аутрича: компетенция выстроена (Валерия воспроизводит) → репо опубликован → LinkedIn-контент в окно хайпа DishBrain → входящий → review (Q2 2026)",
       "tags": [
         "outreach"
@@ -1106,26 +1106,26 @@
     },
     {
       "id": "or-nswc",
-      "label": "NSWC IHD — Cardillo LinkedIn engagement",
+      "label": "NSWC IHD — LinkedIn contact with one staff member",
       "type": "outreach",
       "icon": "🤝",
-      "status": "🟢 active",
-      "description": "April 2026 · Cardillo posted 11-case scientist-cluster analysis · ASRP responded with UAP + plasma repos · feedback received",
-      "labelRu": "NSWC IHD — взаимодействие через Cardillo (LinkedIn)",
-      "descriptionRu": "Апрель 2026 · Cardillo опубликовал анализ кластера 11 учёных · ASRP ответили UAP + плазма репозиториями · обратная связь получена",
+      "status": "🟡 contact",
+      "description": "April 2026 · a staff member posted an 11-case scientist-cluster analysis · ASRP responded with UAP + plasma repos · feedback received",
+      "labelRu": "NSWC IHD — контакт в LinkedIn с одним сотрудником",
+      "descriptionRu": "Апрель 2026 · сотрудник опубликовал анализ кластера 11 учёных · ASRP ответили UAP + плазма репозиториями · обратная связь получена",
       "tags": [
         "outreach"
       ]
     },
     {
       "id": "or-stanford",
-      "label": "Stanford / Nolan Lab — admin handoff (Feb 2026)",
+      "label": "Stanford laboratory — letter to the lab office (Feb 2026)",
       "type": "outreach",
       "icon": "🤝",
-      "status": "🟢 active",
-      "description": "Feb 4 2026 LinkedIn DM · Nolan replied 'Sounds interesting' · directed to admin Dyan Dalton · detailed letter sent + plasma fibrin photo with T₊/T₀/T₋ legend",
-      "labelRu": "Stanford / лаборатория Nolan — передача админу (фев. 2026)",
-      "descriptionRu": "4 февраля 2026 · LinkedIn-DM · Nolan ответил «Sounds interesting» в течение 3 минут · направил к админу Дайан Долтон · отправлено развёрнутое письмо + фото фибрина с легендой T₊/T₀/T₋",
+      "status": "🟡 contact, no response",
+      "description": "Feb 4 2026 LinkedIn message · brief reply referred ASRP to the lab office · detailed letter sent + plasma fibrin photo with T₊/T₀/T₋ legend",
+      "labelRu": "Лаборатория Стэнфорда — письмо в офис лаборатории (фев. 2026)",
+      "descriptionRu": "4 февраля 2026 · сообщение в LinkedIn · короткий ответ направил ASRP в офис лаборатории · отправлено развёрнутое письмо + фото фибрина с легендой T₊/T₀/T₋",
       "tags": [
         "outreach"
       ]
@@ -1162,9 +1162,9 @@
       "type": "outreach",
       "icon": "🤝",
       "status": "🟠 pending",
-      "description": "Approximately ten interested investors / family offices in conversation; deck prevents close. Source list to be shared by founder.",
+      "description": "About ten investors / family offices reported as interested (owner-reported; none named, nothing signed). Source list to be shared by founder.",
       "labelRu": "Журнал аутрича к инвесторам — ожидает материалов",
-      "descriptionRu": "≈десяток заинтересованных инвесторов / семейных офисов в переговорах; deck блокирует закрытие · список будет передан CEO",
+      "descriptionRu": "≈десяток инвесторов / семейных офисов, по словам владельца, заинтересованы (никто не назван, ничего не подписано) · список будет передан CEO",
       "tags": [
         "outreach"
       ]
@@ -1222,9 +1222,9 @@
       "label": "Stanford University",
       "type": "institution",
       "icon": "🏛️",
-      "description": "Garry Nolan Lab — UAP-adjacent oncology research",
+      "description": "One laboratory contacted (LinkedIn + letter); no response, no collaboration",
       "labelRu": "Стэнфордский университет",
-      "descriptionRu": "Лаборатория Гарри Нолана — UAP-смежные онкологические исследования",
+      "descriptionRu": "Одна лаборатория получила сообщение и письмо; ответа нет, сотрудничества нет",
       "tags": [
         "institution"
       ]
@@ -1527,9 +1527,9 @@
       "type": "theory-anchor",
       "icon": "💡",
       "scope": "ASRP-internal",
-      "description": "Channel-19 = acceleration kinetics (T₊, Δt > 0) · Channel-21 = deceleration kinetics (T₋, Δt < 0) · used internally; T-notation used in external correspondence (e.g. Nolan)",
+      "description": "Channel-19 = acceleration kinetics (T₊, Δt > 0) · Channel-21 = deceleration kinetics (T₋, Δt < 0) · used internally; T-notation used in external correspondence (e.g. the Stanford letter)",
       "labelRu": "Внутренняя таксономия Channel-19 / Channel-21",
-      "descriptionRu": "Channel-19 = ускоренная кинетика (T₊, Δt > 0) · Channel-21 = замедленная кинетика (T₋, Δt < 0) · внутреннее обозначение; T-нотация — для внешней переписки (например, с Nolan)",
+      "descriptionRu": "Channel-19 = ускоренная кинетика (T₊, Δt > 0) · Channel-21 = замедленная кинетика (T₋, Δt < 0) · внутреннее обозначение; T-нотация — для внешней переписки (например, в письме в Стэнфорд)",
       "tags": [
         "theory-anchor"
       ]
@@ -1578,8 +1578,8 @@
       "icon": "👥",
       "labelRu": "Александр Овсянников (ведущий меценат, $100k)",
       "role": "Principal Philanthropist (lead patron, $100k)",
-      "description": "Lead patron of ASRP — likely family relation to V. Ovseannicova",
-      "descriptionRu": "Ведущий меценат ASRP — вероятная семейная связь с В. Овсянниковой",
+      "description": "Lead patron of ASRP (listed on asrp.tech/ru/patrons)",
+      "descriptionRu": "Ведущий меценат ASRP (в списке на asrp.tech/ru/patrons)",
       "tags": [
         "person · external"
       ]
@@ -2547,31 +2547,31 @@
     },
     {
       "from": "or-cortical",
-      "to": "p-natasha",
+      "to": "p-ext-cortical",
       "type": "primary contact",
       "direction": "directed"
     },
     {
       "from": "or-stanford",
-      "to": "p-nolan",
+      "to": "p-ext-stanford-pi",
       "type": "target",
       "direction": "directed"
     },
     {
       "from": "or-stanford",
-      "to": "p-dalton",
+      "to": "p-ext-stanford-office",
       "type": "operational contact (admin)",
       "direction": "directed"
     },
     {
       "from": "or-nci",
-      "to": "p-renwick",
+      "to": "p-ext-nci",
       "type": "submission contact",
       "direction": "directed"
     },
     {
       "from": "or-nswc",
-      "to": "p-cardillo",
+      "to": "p-ext-nswc",
       "type": "engaged participant",
       "direction": "directed"
     },
@@ -2795,7 +2795,7 @@
     {
       "from": "or-stanford",
       "to": "th-temporal",
-      "type": "communicated to Nolan as core hypothesis",
+      "type": "sent as core hypothesis",
       "direction": "directed"
     },
     {
@@ -3269,7 +3269,7 @@
       "direction": "directed"
     },
     {
-      "from": "p-cardillo",
+      "from": "p-ext-nswc",
       "to": "inst-nswc",
       "type": "employed at",
       "direction": "directed"

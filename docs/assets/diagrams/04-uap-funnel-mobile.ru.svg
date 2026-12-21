@@ -1,42 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 626" width="480" height="626" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 859" width="480" height="859" role="img" aria-labelledby="t d">
 <title id="t">Реверс UAP → Оборонные подряды</title>
-<desc id="d">Воронка из пяти шагов. 1 Открытый реверс на GitHub. 2 Научная публикация (ASRP.science). 3 Видимость в LinkedIn. 4 Входящие от крупных подрядчиков. 5 Субконтракт / R&amp;D-грант (DoD, VA, уровня DARPA) — финальная стадия.</desc>
+<desc id="d">Целевая воронка из пяти шагов; контрактов и грантов пока нет (2026-Q2). 1 Открытое исследование по реверс-инжинирингу: открытый репозиторий на GitHub, результатов пока нет. 2 Научная публикация (ASRP.science): цель. 3 Видимость в LinkedIn: используется (заявлено). 4 Входящие от крупных подрядчиков: цель. 5 Субконтракт / R&amp;D-грант — финальная стадия: цель, контракта нет; целевые заказчики DoD, VA, уровня DARPA.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='626' rx='12' fill='url(#bg)'/>
+<rect width='480' height='859' rx='12' fill='url(#bg)'/>
 
 <text x='16' y='34' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · ВОРОНКА</text>
 <text x='16' y='66' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Реверс UAP → Оборонные</text>
 <text x='16' y='94' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>подряды</text>
-<rect x='16' y='136' width='448' height='68' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='240.0' y='167.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Открытый реверс</text>
-<text x='240.0' y='189.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>на GitHub</text>
-<circle cx='38' cy='136' r='13' fill='#0b1220' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='38' y='141' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>1</text>
-<rect x='16' y='234' width='448' height='68' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='240.0' y='265.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Научная публикация</text>
-<text x='240.0' y='287.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(ASRP.science)</text>
-<circle cx='38' cy='234' r='13' fill='#0b1220' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='38' y='239' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>2</text>
-<rect x='16' y='332' width='448' height='46' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='240.0' y='363.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Видимость в LinkedIn</text>
-<circle cx='38' cy='332' r='13' fill='#0b1220' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='38' y='337' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>3</text>
-<rect x='16' y='408' width='448' height='46' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='240.0' y='439.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Входящие от крупных подрядчиков</text>
-<circle cx='38' cy='408' r='13' fill='#0b1220' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='38' y='413' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>4</text>
-<rect x='16' y='484' width='448' height='68' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='240.0' y='515.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Субконтракт / R&amp;D-грант</text>
-<text x='240.0' y='537.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(DoD · VA · уровня DARPA)</text>
-<circle cx='38' cy='484' r='13' fill='#0b1220' stroke='#818cf8' stroke-width='1.6'/>
-<text x='38' y='489' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>5</text>
+<text x='16' y='116' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Целевой маршрут к оборонным R&amp;D-деньгам;</text>
+<text x='16' y='138' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>контрактов и грантов пока нет (2026-Q2)</text>
+<rect x='16' y='180' width='448' height='114' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='240.0' y='211.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Открытый реверс-инжиниринг</text>
+<text x='240.0' y='233.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>на GitHub</text>
+<text x='195.0' y='256.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>репо открыт</text>
+<text x='178.5' y='279.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>результатов нет</text>
+<path d='M176.0,251.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='159.0' y='267.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<circle cx='38' cy='180' r='13' fill='#0b1220' stroke='#34d399' stroke-width='1.6'/>
+<text x='38' y='185' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>1</text>
+<rect x='16' y='324' width='448' height='91' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='240.0' y='355.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Научная публикация</text>
+<text x='240.0' y='377.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(ASRP.science)</text>
+<text x='228.9' y='400.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>цель</text>
+<rect x='209.4' y='388.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<circle cx='38' cy='324' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='38' y='329' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>2</text>
+<rect x='16' y='445' width='448' height='69' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='240.0' y='476.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Видимость в LinkedIn</text>
+<text x='191.2' y='499.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>используется</text>
+<rect x='171.2' y='487.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<circle cx='38' cy='445' r='13' fill='#0b1220' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='38' y='450' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>3</text>
+<rect x='16' y='544' width='448' height='69' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='240.0' y='575.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Входящие от крупных подрядчиков</text>
+<text x='228.9' y='598.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>цель</text>
+<rect x='209.4' y='586.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<circle cx='38' cy='544' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='38' y='549' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>4</text>
+<rect x='16' y='643' width='448' height='114' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='240.0' y='674.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Субконтракт / R&amp;D-грант</text>
+<text x='240.0' y='696.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>целевые заказчики: DoD · VA · уровня DARPA</text>
+<text x='228.9' y='719.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>цель</text>
+<text x='187.4' y='742.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>контракта нет</text>
+<rect x='209.4' y='707.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='167.9' y='730.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<circle cx='38' cy='643' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='38' y='648' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>5</text>
 <defs><marker id='m38bdf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker></defs>
-<path d='M240.0,207.0 L240.0,230.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M240.0,305.0 L240.0,328.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M240.0,381.0 L240.0,404.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M240.0,457.0 L240.0,480.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<line x1='16' y1='570' x2='56' y2='570' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
-<text x='66' y='574' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>следующий шаг</text>
-<circle cx='22' cy='596' r='5' fill='#818cf8'/>
-<text x='36' y='600' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>финальная стадия (результат)</text>
+<path d='M240.0,297.0 L240.0,320.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M240.0,418.0 L240.0,441.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M240.0,517.0 L240.0,540.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M240.0,616.0 L240.0,639.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<line x1='16' y1='780' x2='54' y2='780' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
+<text x='66' y='785' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>следующий шаг</text>
+<path d='M224.4,780.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='243.41129999999998' y='785' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>открытый репозиторий</text>
+<rect x='16.0' y='799.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<text x='36' y='811' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>используется (заявлено)</text>
+<rect x='16.5' y='825.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<text x='36' y='837' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>цель / ещё нет (пунктир)</text>
 </svg>

@@ -120,16 +120,16 @@ C("p-is", "le-us", "officer", direction="directed")
 # 3. External persons (outreach + targets)
 # ────────────────────────────────────────────────────────────────────────────
 ext_persons = [
-    ("p-cardillo", "Robert Cardillo",       "Configuration Management (CCMP·CISCM) at NSWC IHD",
-     "USA",                  "Posted the 11-case scientist-cluster LinkedIn analysis · April 2026"),
-    ("p-nolan",    "Dr. Garry Nolan",       "Stanford · Life Sciences, Bioinformatics, Cancer Research",
-     "Stanford, USA",        "UAP-adjacent oncology · *The Phenomenon of Disclosure*"),
-    ("p-dalton",   "Calendar admin (Stanford)", "Admin to Dr. Garry Nolan",
-     "Stanford, USA",        "Manages Dr. Nolan's calendar; contact provided on request under NDA"),
-    ("p-renwick",  "NIH/NCI Contracting Specialist", "NIH/NCI Contracting Specialist",
+    ("p-ext-nswc", "NSWC IHD staff member (name withheld)", "LinkedIn author who lists NSWC IHD as employer",
+     "USA",                  "Public LinkedIn post, April 2026 · contact with one individual, not with NSWC IHD"),
+    ("p-ext-stanford-pi", "Stanford principal investigator (name withheld)", "Stanford University · life sciences",
+     "Stanford, USA",        "Brief LinkedIn exchange, Feb 2026 · no response recorded · contact, not a collaboration"),
+    ("p-ext-stanford-office", "Stanford lab office (name withheld)", "Lab office",
+     "Stanford, USA",        "Received ASRP's letter, Feb 2026 · no response recorded"),
+    ("p-ext-nci",  "NIH/NCI Contracting Specialist", "NIH/NCI Contracting Specialist",
      "Bethesda MD, USA",     "Contact via official NIH SBIR portal · NCI SBIR FY26 track"),
-    ("p-natasha",  "Natasha (Cortical Labs contact)", "Cortical Labs · review lead",
-     "Melbourne, Australia", "Communicated 2026-Q2 about active review of ASRP plasma research"),
+    ("p-ext-cortical", "Cortical Labs contact (name withheld)", "Cortical Labs staff member",
+     "Melbourne, Australia", "Said in 2026-Q2 that the company is reviewing ASRP's plasma study (owner-reported) · talks, no agreement"),
 ]
 for pid, label, role, loc, desc in ext_persons:
     E(pid, label, "person · external", role=role, location=loc, description=desc)
@@ -407,14 +407,14 @@ C("ch-rg",      "p-db",          "lab page hosted by", direction="directed")
 # 8. Outreach tracks
 # ────────────────────────────────────────────────────────────────────────────
 outreach = [
-    ("or-cortical",  "Cortical Labs — active negotiations (2026-Q2)", "🟢 active",
+    ("or-cortical",  "Cortical Labs — talks, no agreement (2026-Q2)", "🟡 contact",
      "Outreach playbook: capability built (Valeria reproduces) → repo published → "
      "LinkedIn content during DishBrain hype window → inbound → review (Q2 2026)"),
-    ("or-nswc",      "NSWC IHD — Cardillo LinkedIn engagement", "🟢 active",
-     "April 2026 · Cardillo posted 11-case scientist-cluster analysis · ASRP responded with "
+    ("or-nswc",      "NSWC IHD — LinkedIn contact with one staff member", "🟡 contact",
+     "April 2026 · a staff member posted an 11-case scientist-cluster analysis · ASRP responded with "
      "UAP + plasma repos · feedback received"),
-    ("or-stanford",  "Stanford / Nolan Lab — admin handoff (Feb 2026)", "🟢 active",
-     "Feb 4 2026 LinkedIn DM · Nolan replied 'Sounds interesting' · directed to admin Dyan Dalton · "
+    ("or-stanford",  "Stanford laboratory — letter to the lab office (Feb 2026)", "🟡 contact, no response",
+     "Feb 4 2026 LinkedIn message · brief reply referred ASRP to the lab office · "
      "detailed letter sent + plasma fibrin photo with T₊/T₀/T₋ legend"),
     ("or-nci",       "NCI SBIR FY26 — submission then systemic cancellation", "🟡 cancelled (not merit-based)",
      "Submitted 22 Aug 2025 (Notice 75N91025R00005) · NCI cancelled October 2025 due to "
@@ -423,18 +423,18 @@ outreach = [
      "U.S. Department of Energy / Los Alamos National Laboratory segment was the first federal "
      "reader of the UAP_Reverse_Engineering_Study repo within hours of publication"),
     ("or-investors", "Investor outreach log — pending material", "🟠 pending",
-     "Approximately ten interested investors / family offices in conversation; deck prevents close. "
+     "About ten investors / family offices reported as interested (owner-reported; none named, nothing signed). "
      "Source list to be shared by founder."),
 ]
 for oid, label, status, desc in outreach:
     E(oid, label, "outreach", status=status, description=desc)
 
 # Outreach → people / institutions
-C("or-cortical", "p-natasha",   "primary contact")
-C("or-stanford", "p-nolan",     "target")
-C("or-stanford", "p-dalton",    "operational contact (admin)")
-C("or-nci",      "p-renwick",   "submission contact")
-C("or-nswc",     "p-cardillo",  "engaged participant")
+C("or-cortical", "p-ext-cortical",   "primary contact")
+C("or-stanford", "p-ext-stanford-pi",     "target")
+C("or-stanford", "p-ext-stanford-office",    "operational contact (admin)")
+C("or-nci",      "p-ext-nci",   "submission contact")
+C("or-nswc",     "p-ext-nswc",  "engaged participant")
 
 # Outreach → projects (subject of)
 C("or-cortical", "pj-plasma",   "subject of engagement")
@@ -452,7 +452,7 @@ institutions = [
     ("inst-tesla",   "Tesla Inc.",              "Tesla Business Program · corporate enterprise accreditation"),
     ("inst-nih",     "NIH / NCI",               "National Institutes of Health · National Cancer Institute"),
     ("inst-doe",     "U.S. Department of Energy / LANL", "Los Alamos National Laboratory · UAP-adjacent reverse-engineering history"),
-    ("inst-stanford","Stanford University",     "Garry Nolan Lab — UAP-adjacent oncology research"),
+    ("inst-stanford","Stanford University",     "One laboratory contacted (LinkedIn + letter); no response, no collaboration"),
     ("inst-cortical","Cortical Labs",           "Melbourne biocomputing pioneer (DishBrain · neuron-silicon)"),
     ("inst-nswc",    "NSWC IHD / NAVSEA",       "Naval Surface Warfare Center Indian Head Division · DoD RDT&E"),
     ("inst-va",      "U.S. Department of Veterans Affairs", "Gulf War Syndrome veterans programmes"),
@@ -571,7 +571,7 @@ theory = [
      "T₊/T₀/T₋ kinetics notation"),
     ("th-channels",  "Channel-19 / Channel-21 taxonomy", "ASRP-internal",
      "Channel-19 = acceleration kinetics (T₊, Δt > 0) · Channel-21 = deceleration kinetics "
-     "(T₋, Δt < 0) · used internally; T-notation used in external correspondence (e.g. Nolan)"),
+     "(T₋, Δt < 0) · used internally; T-notation used in external correspondence (e.g. the Stanford letter)"),
     ("th-hyperbolic","Hyperbolic Dispersion Materials for Cancer Detection", "external",
      "External peer-reviewed paper supporting the hyperbolic-fields × oncology framing"),
 ]
@@ -587,7 +587,7 @@ C("th-hyperbolic","pj-plasma", "external support for")
 C("th-hyperbolic","pj-uap",    "external support for")
 
 # Stanford outreach uses the theory
-C("or-stanford", "th-temporal", "communicated to Nolan as core hypothesis")
+C("or-stanford", "th-temporal", "sent as core hypothesis")
 C("or-stanford", "th-channels", "communicated as plasma-fibrin T-notation")
 
 # ────────────────────────────────────────────────────────────────────────────
@@ -611,7 +611,7 @@ C("pat-art", "pj-art", "covers", direction="directed")
 # Lead patron + double-evidenced co-author/patrons
 E("p-aovs", "Alexander Ovsyannikov", "person · external",
   role="Principal Philanthropist (lead patron, $100k)",
-  description="Lead patron of ASRP — likely family relation to V. Ovseannicova",
+  description="Lead patron of ASRP (listed on asrp.tech/ru/patrons)",
   label_ru="Александр Овсянников")
 E("p-burilova", "Tatyana Burilova", "person · external",
   role="Co-author on pub-5 + pub-6 · patron ($5k)",
@@ -824,14 +824,14 @@ E("p-lazar", "Bob Lazar", "person · external",
 C("p-chernobrov", "pj-uap", "archive cross-reference (chernobrov-archive)")
 C("p-lazar",      "pj-uap", "research lineage anchor (S-4, element-115)")
 
-# Cardillo → NSWC IHD employment edge
-C("p-cardillo", "inst-nswc", "employed at", direction="directed")
+# NSWC IHD staff member → NSWC IHD employment edge (self-declared)
+C("p-ext-nswc", "inst-nswc", "employed at", direction="directed")
 
 # UBO covers all three entities (currently only le-uk linked)
 C("ubo-group", "le-us", "Group includes (US operational entity)", direction="directed")
 C("ubo-group", "le-kz", "Group includes (KZ patent-correspondence address)", direction="directed")
 
-# NCI submission — wire properly (currently only or-nci -> p-renwick exists)
+# NCI submission — wire properly (currently only or-nci -> p-ext-nci exists)
 C("or-nci", "fund-grants", "submitted to programme")
 C("or-nci", "inst-nih",    "submission to authority", direction="directed")
 
@@ -931,11 +931,11 @@ RU_LABELS = {
     "p-ig":          "Гривцова Ирина Владимировна",
     "p-db":          "Банченко Денис Юрьевич",
     # external persons
-    "p-cardillo":    "Роберт Кардилло",
-    "p-nolan":       "Д-р Гарри Нолан",
-    "p-dalton":      "Дайан Долтон",
-    "p-renwick":     "Д-р Таня Ренвик",
-    "p-natasha":     "Наташа (Cortical Labs)",
+    "p-ext-nswc":    "Сотрудник NSWC IHD (имя не публикуется)",
+    "p-ext-stanford-pi": "Руководитель лаборатории Стэнфорда (имя не публикуется)",
+    "p-ext-stanford-office": "Офис лаборатории Стэнфорда (имя не публикуется)",
+    "p-ext-nci":     "Контрактный специалист NIH/NCI",
+    "p-ext-cortical": "Контакт в Cortical Labs (имя не публикуется)",
     "p-aovs":        "Александр Овсянников (ведущий меценат, $100k)",
     "p-burilova":    "Татьяна Бурилова (соавтор pub-5/6 + меценат)",
     "p-shishkin":    "Лев Шишкин (соавтор pub-6 + меценат)",
@@ -1013,9 +1013,9 @@ RU_LABELS = {
     "ch-li-art":     "LinkedIn-группа — ASRP.art",
     "ch-li-science": "LinkedIn-группа — ASRP.science",
     # outreach
-    "or-cortical":   "Cortical Labs — активные переговоры (Q2 2026)",
-    "or-nswc":       "NSWC IHD — взаимодействие через Cardillo (LinkedIn)",
-    "or-stanford":   "Stanford / лаборатория Nolan — передача админу (фев. 2026)",
+    "or-cortical":   "Cortical Labs — переговоры, соглашения нет (Q2 2026)",
+    "or-nswc":       "NSWC IHD — контакт в LinkedIn с одним сотрудником",
+    "or-stanford":   "Лаборатория Стэнфорда — письмо в офис лаборатории (фев. 2026)",
     "or-nci":        "NCI SBIR FY26 — подача и системная отмена",
     "or-doe":        "DoE / Лос-Аламос — событие первого читателя",
     "or-investors":  "Журнал аутрича к инвесторам — ожидает материалов",
@@ -1090,12 +1090,12 @@ RU_DESCRIPTIONS = {
     "p-chernobrov": "Линия полевых исследований, упоминаемая внутри UAP-репо (chernobrov-archive)",
     "p-lazar": "Историческая линия для заявлений по реверс-инжинирингу UAP (S-4, элемент-115)",
     # External persons
-    "p-cardillo": "Опубликовал в LinkedIn анализ кластера 11 учёных · апрель 2026",
-    "p-nolan": "UAP-смежная онкология · фильм «The Phenomenon of Disclosure»",
-    "p-dalton": "Управляет календарём д-ра Nolan; контакт по запросу под NDA",
-    "p-renwick": "Контакт через официальный портал NIH SBIR · трек NCI SBIR FY26",
-    "p-natasha": "Сообщила в Q2 2026 о текущем рассмотрении плазма-исследования ASRP",
-    "p-aovs": "Ведущий меценат ASRP — вероятная семейная связь с В. Овсянниковой",
+    "p-ext-nswc": "Публичный пост в LinkedIn, апрель 2026 · контакт с одним человеком, не с NSWC IHD",
+    "p-ext-stanford-pi": "Короткий обмен сообщениями в LinkedIn, фев. 2026 · ответа нет · контакт, не сотрудничество",
+    "p-ext-stanford-office": "Получил письмо ASRP, фев. 2026 · ответа нет",
+    "p-ext-nci": "Контакт через официальный портал NIH SBIR · трек NCI SBIR FY26",
+    "p-ext-cortical": "В Q2 2026 сообщил, что компания изучает плазменное исследование ASRP (со слов владельца) · переговоры, соглашения нет",
+    "p-aovs": "Ведущий меценат ASRP (в списке на asrp.tech/ru/patrons)",
     "p-burilova": "Соавтор whitepaper (Banchenko-Technology + dream-sync) И меценат уровня $5k",
     "p-shishkin": "Соавтор статьи по синхронизации сновидений + меценат",
     "p-mutsalkhanova": "Соавтор Banchenko-Technology forecasting + меценат",
@@ -1172,11 +1172,11 @@ RU_DESCRIPTIONS = {
     "ch-vk":         "VK Clips + VK Video + VK Notes — русскоязычная аудитория",
     # Outreach
     "or-cortical":  "Playbook аутрича: компетенция выстроена (Валерия воспроизводит) → репо опубликован → LinkedIn-контент в окно хайпа DishBrain → входящий → review (Q2 2026)",
-    "or-nswc":      "Апрель 2026 · Cardillo опубликовал анализ кластера 11 учёных · ASRP ответили UAP + плазма репозиториями · обратная связь получена",
-    "or-stanford":  "4 февраля 2026 · LinkedIn-DM · Nolan ответил «Sounds interesting» в течение 3 минут · направил к админу Дайан Долтон · отправлено развёрнутое письмо + фото фибрина с легендой T₊/T₀/T₋",
+    "or-nswc":      "Апрель 2026 · сотрудник опубликовал анализ кластера 11 учёных · ASRP ответили UAP + плазма репозиториями · обратная связь получена",
+    "or-stanford":  "4 февраля 2026 · сообщение в LinkedIn · короткий ответ направил ASRP в офис лаборатории · отправлено развёрнутое письмо + фото фибрина с легендой T₊/T₀/T₋",
     "or-nci":       "Подача 22 августа 2025 (Notice 75N91025R00005) · NCI отменил конкурс в октябре 2025 из-за истечения авторизации SBIR/STTR · материалы сохранены для повторной подачи",
     "or-doe":       "Сегмент Минэнерго США / Лос-Аламосской национальной лаборатории стал первым федеральным читателем UAP_Reverse_Engineering_Study репозитория в течение нескольких часов после публикации",
-    "or-investors": "≈десяток заинтересованных инвесторов / семейных офисов в переговорах; deck блокирует закрытие · список будет передан CEO",
+    "or-investors": "≈десяток инвесторов / семейных офисов, по словам владельца, заинтересованы (никто не назван, ничего не подписано) · список будет передан CEO",
     "or-cmeat":     "Аутрич к FDA/EU-аккредитованным и масштабирующим производителям cultured meat · pitch: модуляция биологического отклика → меньшее время удвоения → ниже стоимость среды на кг",
     "or-mjff":      "Корреспонденция 28 фев / 2 мар 2026 · публичного сигнала пока нет",
     # Institutions
@@ -1184,7 +1184,7 @@ RU_DESCRIPTIONS = {
     "inst-tesla":   "Tesla Business Program · корпоративная аккредитация",
     "inst-nih":     "National Institutes of Health · National Cancer Institute",
     "inst-doe":     "Лос-Аламосская национальная лаборатория · историческая линия UAP-adjacent reverse-engineering",
-    "inst-stanford":"Лаборатория Гарри Нолана — UAP-смежные онкологические исследования",
+    "inst-stanford":"Одна лаборатория получила сообщение и письмо; ответа нет, сотрудничества нет",
     "inst-cortical":"Пионер биокомпьютинга в Мельбурне (DishBrain · нейрон-кремниевая платформа)",
     "inst-nswc":    "Naval Surface Warfare Center Indian Head Division · центр R&D ВМС США",
     "inst-va":      "Программы по Gulf War Syndrome для ветеранов",
@@ -1220,7 +1220,7 @@ RU_DESCRIPTIONS = {
     # Theory anchors
     "th-temporal": "Первичный патогенный фактор в UAP-смежной онкологии = темпоральная десинхронизация биологических процессов (НЕ классическое мутагенное повреждение); терапия = коррекция кинетики процессов, не цитотоксическое воздействие",
     "th-3dt":      "World Scientific · DOI 10.1142/S2424942425500045 · математический формализм, расширяющий физическое время с одной размерности до трёх; даёт теоретическую основу для нотации T₊/T₀/T₋ кинетики",
-    "th-channels": "Channel-19 = ускоренная кинетика (T₊, Δt > 0) · Channel-21 = замедленная кинетика (T₋, Δt < 0) · внутреннее обозначение; T-нотация — для внешней переписки (например, с Nolan)",
+    "th-channels": "Channel-19 = ускоренная кинетика (T₊, Δt > 0) · Channel-21 = замедленная кинетика (T₋, Δt < 0) · внутреннее обозначение; T-нотация — для внешней переписки (например, в письме в Стэнфорд)",
     "th-hyperbolic":"Внешняя рецензируемая статья, поддерживающая связку «гиперболические поля × онкология»",
     "th-qrl":       "Квантово-устойчивый блокчейн для безопасной передачи и хранения Ментальных Объектов · субстрат для расчётного слоя Kapusta.money",
     # Tooling classes

@@ -153,7 +153,7 @@ Platform restrictions force different handle forms for the same project — TikT
 
 ### Why LinkedIn gets special emphasis
 
-LinkedIn is the **highest-yield single channel** in the ASRP stack for three reasons: (1) the audience self-identifies by role and organisation, making prime-contractor/academic/investor targeting straightforward; (2) every published case lands in front of decision-makers by default — this is how the Cortical Labs, NSWC IHD (Cardillo) and Stanford / Nolan tracks all opened (see [Outreach Dynamics](OUTREACH.md)); (3) the platform rewards expert long-form content, which matches ASRP's research-heavy material. ASRP maintains **two LinkedIn company pages** plus **per-project groups** (`ASRP.art`, `ASRP.science`, etc.) — each acts as an independent discovery surface for a different segment.
+LinkedIn is the **highest-yield single channel** in the ASRP stack for three reasons: (1) the audience self-identifies by role and organisation, making prime-contractor/academic/investor targeting straightforward; (2) every published case lands in front of decision-makers by default — this is how the Cortical Labs, NSWC IHD and Stanford contacts all opened (contacts, not partnerships) (see [Outreach Dynamics](OUTREACH.md)); (3) the platform rewards expert long-form content, which matches ASRP's research-heavy material. ASRP maintains **two LinkedIn company pages** plus **per-project groups** (`ASRP.art`, `ASRP.science`, etc.) — each acts as an independent discovery surface for a different segment.
 
 ---
 
@@ -219,6 +219,6 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · Every project has its own presence on every available channel; the content factory runs as one system<br>*Evidence:* none on this page; the page's own Gaps note says several per-project channels are not yet launched
 - **NOT VERIFIED** · Pinterest automation runs hourly on 3 boards, US-heavy traffic, about 15 days to first measurable traffic<br>*Evidence:* none on this page; no traffic data
 - **NOT VERIFIED** · LLMs (ChatGPT, Perplexity, Gemini, Claude) cite ASRP research when asked about its fields<br>*Evidence:* none on this page; no captured answers
-- **NOT VERIFIED** · LinkedIn is the highest-yield channel; the Cortical Labs, NSWC IHD (Cardillo) and Stanford / Nolan contacts opened there<br>*Evidence:* none on this page; no yield data; the contacts are described on OUTREACH.md, not confirmed by the counterparties
+- **NOT VERIFIED** · LinkedIn is the highest-yield channel; the Cortical Labs, NSWC IHD and Stanford contacts opened there<br>*Evidence:* none on this page; no yield data; the contacts are described on OUTREACH.md, not confirmed by the counterparties
 - **STATED** · Seven topics were featured in external media (listed under «О нас говорят»)<br>*Evidence:* Link to asrp.tech/ru/about returned 200; the page names no outlet, author or date for any item
 - **NOT VERIFIED** · Press item 7: "The exchange — how it works and how you earn on it"<br>*Evidence:* The Russian version of the same row reads "виды площадок и как на них зарабатывать" (EN/RU divergence in the source); no outlet named

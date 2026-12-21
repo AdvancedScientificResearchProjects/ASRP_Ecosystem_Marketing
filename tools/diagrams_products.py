@@ -4,7 +4,9 @@ Every label is transcribed from the source PNG; nothing is added except the lege
 explain dashed arrows. English and Russian versions are separate files.
 Run through tools/build_diagrams.py.
 """
-from svgkit import (Canvas, wrap, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, MUTED, INK, FS_SMALL, FS_KICKER)
+from svgkit import (Canvas, wrap, text, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, MUTED, INK, LINE, FS_SMALL,
+                    FS_KICKER)
+import diagrams_core as core
 
 OUT = "docs/assets/diagrams/"
 
@@ -65,59 +67,87 @@ def pan(cv, x, y, w, title, color, rows, gap=12, pad=12):
 STACK = {
     "en": {
         "title": "Cognitive Enhancement Stack",
+        "sub": "The outcomes are targets, not measured: the DAAT crystal study is private and has no results yet",
         "tag": "ASRP · PRODUCTS",
-        "desc": ("The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + feedback): "
-                 "DAAT Crystal (focusing element, worn on chest), Inspira-X (neuro-breath interface), "
-                 "Neurointerface (EEG + GSR) and Cognitive commands (mental commands, attention, focus). "
-                 "The ASRP.drift AI leads to three outcomes: Working memory up, Mental noise down, "
-                 "Attention control up."),
+        "desc": ("The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + feedback; in "
+                 "development, patent application, not granted): DAAT Crystal (focusing element, worn on chest; "
+                 "in development), Inspira-X (neuro-breath interface; in development), Neurointerface (EEG + GSR; "
+                 "stated, not verified) and Cognitive commands (mental commands, attention, focus; a concept). "
+                 "Dashed arrows lead to three target outcomes, not measured: Working memory up, Mental noise "
+                 "down, Attention control up. The DAAT crystal study is private and has no results yet."),
         "user": ("User", []),
-        "inp": [("DAAT Crystal", ["focusing element", "(worn on chest)"], VIOLET),
-                ("Inspira-X", ["neuro-breath interface"], TEAL),
-                ("Neurointerface", ["EEG + GSR"], BLUE),
-                ("Cognitive commands", ["mental commands", "attention · focus"], GREEN)],
-        "ai": ("ASRP.drift AI", ["interpretation + feedback"]),
-        "out": [("Working memory ↑", []), ("Mental noise ↓", []), ("Attention control ↑", [])],
+        "inp": [("DAAT Crystal", ["focusing element, worn on chest"], ("dev", "in development")),
+                ("Inspira-X", ["neuro-breath interface"], ("dev", "in development")),
+                ("Neurointerface", ["EEG + GSR"], ("stated", "stated, not verified")),
+                ("Cognitive commands", ["mental commands · attention · focus"], ("plan", "concept"))],
+        "ai": ("ASRP.drift AI", ["interpretation + feedback", "patent application, not granted"],
+               ("dev", "in development")),
+        "out": [("Working memory ↑", [], ("plan", "target, not measured")),
+                ("Mental noise ↓", [], ("plan", "target, not measured")),
+                ("Attention control ↑", [], ("plan", "target, not measured"))],
+        "leg": [("arrow", TEAL, False, "input"), ("arrow", MUTED, True, "intended effect"),
+                ("glyph", "dev", "in development"), ("glyph", "stated", "stated, not verified"),
+                ("glyph", "plan", "concept / target (dashed)")],
     },
     "ru": {
         "title": "Стек когнитивного усиления",
+        "sub": "Результаты — цели, не замеры: исследование кристалла DAAT закрыто, результатов пока нет",
         "tag": "ASRP · ПРОДУКТЫ",
         "desc": ("Пользователь использует четыре входа, каждый ведёт к ASRP.drift AI (интерпретация и обратная "
-                 "связь): DAAT Crystal (фокусирующий элемент, носится на груди), Inspira-X (интерфейс "
-                 "управляемого дыхания), Neurointerface (ЭЭГ + КГР) и когнитивные команды (ментальные команды, "
-                 "внимание, фокус). ASRP.drift AI ведёт к трём результатам: рабочая память растёт, ментальный "
-                 "шум снижается, контроль внимания растёт."),
+                 "связь; в разработке, патентная заявка, патент не выдан): DAAT Crystal (фокусирующий элемент, "
+                 "носится на груди; в разработке), Inspira-X (интерфейс управляемого дыхания; в разработке), "
+                 "Neurointerface (ЭЭГ + КГР; заявлено, не проверено) и когнитивные команды (ментальные команды, "
+                 "внимание, фокус; концепция). Пунктирные стрелки ведут к трём целевым результатам, не "
+                 "измеренным: рабочая память растёт, ментальный шум снижается, контроль внимания растёт. "
+                 "Исследование кристалла DAAT закрыто, результатов пока нет."),
         "user": ("Пользователь", []),
-        "inp": [("DAAT Crystal", ["фокусирующий элемент", "(носится на груди)"], VIOLET),
-                ("Inspira-X", ["интерфейс управляемого дыхания"], TEAL),
-                ("Neurointerface", ["ЭЭГ + КГР"], BLUE),
-                ("Когнитивные команды", ["ментальные команды", "внимание · фокус"], GREEN)],
-        "ai": ("ASRP.drift AI", ["разбор и обратная связь"]),
-        "out": [("Рабочая память ↑", []), ("Ментальный шум ↓", []), ("Контроль внимания ↑", [])],
+        "inp": [("DAAT Crystal", ["фокусирующий элемент, носится на груди"], ("dev", "в разработке")),
+                ("Inspira-X", ["интерфейс управляемого дыхания"], ("dev", "в разработке")),
+                ("Neurointerface", ["ЭЭГ + КГР"], ("stated", "заявлено, не проверено")),
+                ("Когнитивные команды", ["ментальные команды · внимание · фокус"], ("plan", "концепция"))],
+        "ai": ("ASRP.drift AI", ["разбор и обратная связь", "патентная заявка, патент не выдан"],
+               ("dev", "в разработке")),
+        "out": [("Рабочая память ↑", [], ("plan", "цель, не измерено")),
+                ("Ментальный шум ↓", [], ("plan", "цель, не измерено")),
+                ("Контроль внимания ↑", [], ("plan", "цель, не измерено"))],
+        "leg": [("arrow", TEAL, False, "вход"), ("arrow", MUTED, True, "задуманный эффект"),
+                ("glyph", "dev", "в разработке"), ("glyph", "stated", "заявлено, не проверено"),
+                ("glyph", "plan", "концепция / цель (пунктир)")],
     },
 }
 
 
 def stack(lang):
     c = STACK[lang]
-    W, H = 1200, 660
-    cv = Canvas(W, H, c["title"], c["desc"], c["title"], {"en": "Outcomes are targets; full study results are pending", "ru": "Результаты целевые; полные итоги исследования ожидаются"}[lang], c["tag"])
-    bh, step, y0 = 96, 116, 96
-    ys = [y0 + i * step for i in range(4)]
-    mid = ys[0] + (ys[3] + bh - ys[0]) / 2
-    user = cv.box(24, mid - 40, 160, c["user"][0], c["user"][1], stroke=INK, h=80, center=True, title_size=16)
-    ins = []
-    for (t, ln, col), y in zip(c["inp"], ys):
-        ins.append(cv.box(250, y, 290, t, ln, stroke=col, h=bh, title_size=16))
-    ai = cv.box(640, mid - 58, 250, c["ai"][0], c["ai"][1], stroke=VIOLET, h=116, title_size=17, center=True)
-    oy = [mid - 130, mid - 40, mid + 50]
-    outs = [cv.box(946, y, 230, t, ln, stroke=GREEN, h=80, title_size=15, center=True)
-            for (t, ln), y in zip(c["out"], oy)]
-    for b in ins:
-        cv.arrow([right(user), (217, right(user)[1]), (217, b[1] + b[3] / 2), left(b)])
-        cv.arrow([right(b), (590, b[1] + b[3] / 2), (590, ai[1] + ai[3] / 2), left(ai)])
-    for b in outs:
-        cv.arrow([right(ai), (920, right(ai)[1]), (920, b[1] + b[3] / 2), left(b)])
+    W = 1200
+
+    def draw(cv):
+        y0, gap = 104, 14
+        iw = 320
+        specs = [dict(title=t, lines=ln, status=[s]) for t, ln, s in c["inp"]]
+        bh = max(core.sbox(Canvas(10, 10, "t", "d"), 0, 0, iw, title_size=16, **s)[3] for s in specs)
+        ys = [y0 + i * (bh + gap) for i in range(4)]
+        mid = ys[0] + (ys[3] + bh - ys[0]) / 2
+        user = cv.box(24, mid - 40, 160, c["user"][0], c["user"][1], stroke=INK, h=80, center=True, title_size=16,
+                      pad=10)
+        ins = [core.sbox(cv, 236, y, iw, h=bh, title_size=16, **s) for s, y in zip(specs, ys)]
+        t, ln, s = c["ai"]
+        ai = core.sbox(cv, 618, mid - 72, 278, t, ln, [s], h=144, title_size=17, center=True, pad=10)
+        oh = 76
+        oy = [mid - oh * 1.5 - 16, mid - oh / 2, mid + oh / 2 + 16]
+        outs = [core.sbox(cv, 936, y, 240, t, ln, [s], h=oh, title_size=16, center=True)
+                for (t, ln, s), y in zip(c["out"], oy)]
+        for b in ins:
+            cv.arrow([right(user), (205, right(user)[1]), (205, b[1] + b[3] / 2), left(b)])
+            cv.arrow([right(b), (592, b[1] + b[3] / 2), (592, ai[1] + ai[3] / 2), left(ai)])
+        for b in outs:
+            cv.arrow([right(ai), (910, right(ai)[1]), (910, b[1] + b[3] / 2), left(b)], color=MUTED, dashed=True,
+                     animate=False)
+        return core.legend_row(cv, 24, ys[3] + bh + 44, c["leg"], W - 48)
+
+    end = draw(Canvas(W, 2000, c["title"], c["desc"]))
+    cv = Canvas(W, int(end + 22), c["title"], c["desc"], c["title"], c["sub"], c["tag"])
+    draw(cv)
     cv.save(OUT + "08-cognitive-stack.%s.svg" % lang)
 
 
@@ -189,58 +219,82 @@ def loop(lang):
 BANCH = {
     "en": {
         "title": "Banchenko-Market flow",
+        "sub": "A concept: only the entry (Arcanum12th) runs today; the later steps are concepts or in development (2026-Q2)",
         "tag": "ASRP · GMS",
-        "desc": ("A linear eight-step flow. 1: User in Arcanum12th. 2: Consciousness content (dreams, art, "
-                 "forecasts). 3: Objectification (EEG / MEG / fMRI patterns). 4: AI classification (stable "
-                 "pattern extraction). 5: Mental Object (new asset class). 6: Tokenization (Kapusta.money "
-                 "(QRL), quantum-resistant ledger). 7: ASRP.exchange / ASRP Market (marketplace + /stock DB). "
-                 "8: Revenue (TX fees, commissions, premium subs)."),
-        "n": [("User in Arcanum12th", [], INK),
-              ("Consciousness content", ["dreams · art · forecasts"], VIOLET),
-              ("Objectification", ["EEG / MEG / fMRI patterns"], BLUE),
-              ("AI classification", ["stable pattern extraction"], TEAL),
-              ("Mental Object", ["new asset class"], VIOLET),
-              ("Tokenization", ["Kapusta.money (QRL)", "quantum-resistant ledger"], VIOLET),
-              ("ASRP.exchange / ASRP Market", ["marketplace + /stock DB"], VIOLET),
-              ("Revenue", ["TX fees · commissions · premium subs"], GREEN)],
+        "desc": ("A linear eight-step concept flow (2026-Q2); only the entry runs today. 1: User in Arcanum12th "
+                 "(bot live, stated). 2: Consciousness content (dreams, art, forecasts; dreams via the bot, "
+                 "stated). 3: Objectification (EEG / MEG / fMRI patterns; concept). 4: AI classification (stable "
+                 "pattern extraction; concept). 5: Mental Object (a proposed new asset class; concept). "
+                 "6: Tokenization (Kapusta.money (QRL), quantum-resistant ledger; concept). 7: ASRP.exchange / "
+                 "ASRP Market (marketplace + /stock DB; in development, /stock planned). 8: Intended income (TX "
+                 "fees, commissions, premium subs; target). Solid arrow: runs today; dashed arrows: planned."),
+        "n": [("User in Arcanum12th", [], [("live", "bot live (stated)")]),
+              ("Consciousness content", ["dreams · art · forecasts"], [("stated", "dreams via bot, stated")]),
+              ("Objectification", ["EEG / MEG / fMRI patterns"], [("plan", "concept")]),
+              ("AI classification", ["stable pattern extraction"], [("plan", "concept")]),
+              ("Mental Object", ["a proposed new asset class"], [("plan", "concept")]),
+              ("Tokenization", ["Kapusta.money (QRL)", "quantum-resistant ledger"], [("plan", "concept")]),
+              ("ASRP.exchange / ASRP Market", ["marketplace + /stock DB"],
+               [("dev", "in development"), ("plan", "/stock planned")]),
+              ("Intended income", ["TX fees · commissions · premium subs"], [("plan", "target")])],
+        "leg": [("arrow", TEAL, False, "runs today"), ("arrow", MUTED, True, "planned step"),
+                ("glyph", "live", "live (stated)"), ("glyph", "stated", "stated, not verified"),
+                ("glyph", "dev", "in development"), ("glyph", "plan", "concept / target (dashed)")],
     },
     "ru": {
         "title": "Поток Banchenko-Market",
+        "sub": "Концепция: сегодня работает только вход (Arcanum12th); дальше — концепции и разработка (2026-Q2)",
         "tag": "ASRP · GMS",
-        "desc": ("Линейный поток из восьми шагов. 1: пользователь в Arcanum12th. 2: контент сознания (сны, "
-                 "искусство, прогнозы). 3: объективизация (нейро-паттерны ЭЭГ / МЭГ / фМРТ). 4: AI-классификация "
-                 "(извлечение устойчивого паттерна). 5: Ментальный объект (новый класс активов). 6: токенизация "
-                 "(Kapusta.money (QRL), квантово-устойчивый ledger). 7: ASRP.exchange / ASRP Market (биржа + "
-                 "база /stock). 8: выручка (комиссии транзакций, комиссии, премиум-подписки)."),
-        "n": [("Пользователь в Arcanum12th", [], INK),
-              ("Контент сознания", ["сны · искусство · прогнозы"], VIOLET),
-              ("Объективизация", ["нейро-паттерны (ЭЭГ / МЭГ / фМРТ)"], BLUE),
-              ("AI-классификация + паттерн", ["извлечение устойчивого паттерна"], TEAL),
-              ("Ментальный объект", ["новый класс активов"], VIOLET),
-              ("Токенизация", ["Kapusta.money (QRL)", "квантово-устойчивый ledger"], VIOLET),
-              ("ASRP.exchange / ASRP Market", ["биржа + база /stock"], VIOLET),
-              ("Выручка", ["комиссии транзакций · комиссии · премиум-подписки"], GREEN)],
+        "desc": ("Линейный концептуальный поток из восьми шагов (2026-Q2); сегодня работает только вход. "
+                 "1: пользователь в Arcanum12th (бот работает, заявлено). 2: контент сознания (сны, искусство, "
+                 "прогнозы; сны через бота, заявлено). 3: объективизация (нейро-паттерны ЭЭГ / МЭГ / фМРТ; "
+                 "концепция). 4: AI-классификация (извлечение устойчивого паттерна; концепция). 5: Ментальный "
+                 "объект (предлагаемый новый класс активов; концепция). 6: токенизация (Kapusta.money (QRL), "
+                 "квантово-устойчивый ledger; концепция). 7: ASRP.exchange / ASRP Market (биржа + база /stock; в "
+                 "разработке, /stock планируется). 8: задуманный доход (комиссии транзакций, комиссии, "
+                 "премиум-подписки; цель). Сплошная стрелка — работает сегодня; пунктир — запланировано."),
+        "n": [("Пользователь в Arcanum12th", [], [("live", "бот работает")]),
+              ("Контент сознания", ["сны · искусство · прогнозы"], [("stated", "сны через бота")]),
+              ("Объективизация", ["нейро-паттерны (ЭЭГ / МЭГ / фМРТ)"], [("plan", "концепция")]),
+              ("AI-классификация", ["извлечение устойчивого паттерна"], [("plan", "концепция")]),
+              ("Ментальный объект", ["предлагаемый новый класс активов"], [("plan", "концепция")]),
+              ("Токенизация", ["Kapusta.money (QRL)", "квантово-устойчивый ledger"], [("plan", "концепция")]),
+              ("ASRP.exchange / ASRP Market", ["биржа + база /stock"],
+               [("dev", "в разработке"), ("plan", "/stock планируется")]),
+              ("Задуманный доход", ["комиссии транзакций · комиссии · премиум-подписки"], [("plan", "цель")])],
+        "leg": [("arrow", TEAL, False, "работает сегодня"), ("arrow", MUTED, True, "запланированный шаг"),
+                ("glyph", "live", "работает (заявлено)"), ("glyph", "stated", "заявлено, не проверено"),
+                ("glyph", "dev", "в разработке"), ("glyph", "plan", "концепция / цель (пунктир)")],
     },
 }
 
 
 def banchenko(lang):
     c = BANCH[lang]
-    W, H = 1200, 490
-    cv = Canvas(W, H, c["title"], c["desc"], c["title"], None, c["tag"])
-    bw, bh, gap = 252, 118, 48
-    rows = (100, 286)
-    bs = []
-    for i, (t, ln, col) in enumerate(c["n"]):
-        x, y = 24 + (i % 4) * (bw + gap), rows[i // 4]
-        bs.append(cv.box(x, y, bw, t, ln, stroke=col, h=bh, center=True, title_size=16))
-    for i in range(7):
-        if i == 3:
-            a, b = bs[3], bs[4]
-            yb = 236
-            cv.arrow([bottom(a), (a[0] + a[2] / 2, yb), (b[0] + b[2] / 2, yb), top(b)])
-        else:
-            cv.arrow([right(bs[i]), left(bs[i + 1])])
+    W = 1200
+
+    def draw(cv):
+        bw, gap, y0, rowgap = 252, 48, 108, 64
+        specs = [dict(title=t, lines=ln, status=s) for t, ln, s in c["n"]]
+        bh = max(core.sbox(Canvas(10, 10, "t", "d"), 0, 0, bw, title_size=16, center=True, **s)[3] for s in specs)
+        bs = []
+        for i, s in enumerate(specs):
+            x, y = 24 + (i % 4) * (bw + gap), y0 + (i // 4) * (bh + rowgap)
+            bs.append(core.sbox(cv, x, y, bw, h=bh, title_size=16, center=True, **s))
+        for i in range(7):
+            live = i == 0  # only the entry step runs today
+            kw = dict(color=TEAL if live else MUTED, dashed=not live, animate=False)
+            if i == 3:
+                a, b = bs[3], bs[4]
+                yb = a[1] + a[3] + rowgap / 2
+                cv.arrow([bottom(a), (a[0] + a[2] / 2, yb), (b[0] + b[2] / 2, yb), top(b)], **kw)
+            else:
+                cv.arrow([right(bs[i]), left(bs[i + 1])], **kw)
+        return core.legend_row(cv, 24, bs[-1][1] + bh + 44, c["leg"], W - 48)
+
+    end = draw(Canvas(W, 2000, c["title"], c["desc"]))
+    cv = Canvas(W, int(end + 22), c["title"], c["desc"], c["title"], c["sub"], c["tag"])
+    draw(cv)
     cv.save(OUT + "10-banchenko-market.%s.svg" % lang)
 
 
@@ -248,61 +302,113 @@ def banchenko(lang):
 PROMO = {
     "en": {
         "title": "Cross-Promotion money path",
+        "sub": "Every piece of content carries one banner of two kinds; statuses as stated by the project, sums not published",
         "tag": "ASRP · PRODUCTS",
-        "desc": ("Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th) "
-                 "carries a banner from the Banner layer, which has two kinds. Internal banner: our product "
-                 "(direct sale; ASRPshop, Inspira-X, DAAT, courses), leading to Direct purchase and then to "
-                 "100% revenue. External affiliate: partner product (% commission; Amazon, protein, "
-                 "equipment), leading to Partner purchase and then to a % affiliate fee."),
+        "desc": ("Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th; "
+                 "live, stated) carries a banner from the Banner layer, which has two kinds. Internal banner: our "
+                 "product (direct sale; Inspira-X, DAAT, courses; ASRPshop planned; some sales, stated), leading "
+                 "to Direct purchase and then to the whole sale price going to ASRP. External affiliate: partner "
+                 "product (% commission; Amazon, protein, equipment; active, stated), leading to Partner purchase "
+                 "and then to a % affiliate commission. Sums are not published. Examples from the page: an "
+                 "Arcanum12th course on lucid dreaming carries a banner for a DAAT Crystal; an ASRP.media article "
+                 "on sleep masks carries an Amazon affiliate link."),
         "content": ("Content", ["article · interview · video · course",
-                                "(ASRP.science · ASRP.media · YouTube · Arcanum12th)"]),
-        "layer": "Banner layer (two kinds)",
-        "int": ("Internal banner", ["our product (direct sale)", "(ASRPshop · Inspira-X · DAAT · courses)"]),
-        "ext": ("External affiliate", ["partner product (% commission)", "(Amazon · protein · equipment)"]),
+                                "ASRP.science · ASRP.media · YouTube · Arcanum12th"], [("live", "live (stated)")]),
+        "layer": "BANNER LAYER: TWO KINDS",
+        "int": ("Internal banner", ["our product, direct sale", "Inspira-X · DAAT · courses · ASRPshop (planned)"],
+                [("live", "some sales (stated)")]),
+        "ext": ("External affiliate", ["partner product, % commission", "Amazon · protein · equipment"],
+                [("live", "active (stated)")]),
         "buy": ("Direct purchase", []), "pbuy": ("Partner purchase", []),
-        "rev": ("100% revenue", []), "fee": ("% affiliate fee", []),
+        "rev": ("Whole sale price to ASRP", ["sums not published"]),
+        "fee": ("% affiliate commission", ["sums not published"]),
+        "ex": ("EXAMPLES FROM THE PAGE",
+               ["Arcanum12th course on lucid dreaming → banner → DAAT Crystal purchase",
+                "ASRP.media article on sleep masks → Amazon affiliate link → % commission"]),
+        "leg": [("arrow", TEAL, False, "reader's path"), ("glyph", "live", "live / active (stated)")],
     },
     "ru": {
         "title": "Кросс-промо: путь денег",
+        "sub": "Каждый материал несёт один баннер одного из двух видов; статусы со слов проекта, суммы не публикуются",
         "tag": "ASRP · ПРОДУКТЫ",
-        "desc": ("Контент (статья, интервью, видео, курс; ASRP.science, ASRP.media, YouTube, Arcanum12th) "
-                 "несёт баннер из слоя баннеров двух видов. Внутренний баннер: собственный продукт (прямая "
-                 "продажа; ASRPshop, Inspira-X, DAAT, курсы) ведёт к прямой покупке, затем к 100% дохода. "
-                 "Внешний партнёрский баннер: партнёрский продукт (% комиссии; Amazon, протеин, оборудование) "
-                 "ведёт к покупке у партнёра, затем к партнёрскому проценту."),
+        "desc": ("Контент (статья, интервью, видео, курс; ASRP.science, ASRP.media, YouTube, Arcanum12th; "
+                 "работает, заявлено) несёт баннер из слоя баннеров двух видов. Внутренний баннер: собственный "
+                 "продукт (прямая продажа; Inspira-X, DAAT, курсы; ASRPshop планируется; есть продажи, заявлено) "
+                 "ведёт к прямой покупке, затем вся цена продажи идёт ASRP. Внешний партнёрский баннер: "
+                 "партнёрский продукт (% комиссии; Amazon, протеин, оборудование; работает, заявлено) ведёт к "
+                 "покупке у партнёра, затем к партнёрской комиссии в %. Суммы не публикуются. Примеры со "
+                 "страницы: курс Arcanum12th об осознанных снах несёт баннер кристалла DAAT; статья ASRP.media о "
+                 "масках для сна несёт партнёрскую ссылку Amazon."),
         "content": ("Контент", ["статья · интервью · видео · курс",
-                                "(ASRP.science · ASRP.media · YouTube · Arcanum12th)"]),
-        "layer": "Слой баннеров (два вида)",
-        "int": ("Внутренний баннер", ["собственный продукт (прямая продажа)",
-                                      "(ASRPshop · Inspira-X · DAAT · курсы)"]),
-        "ext": ("Внешний партнёрский баннер", ["партнёрский продукт (% комиссии)",
-                                               "(Amazon · протеин · оборудование)"]),
+                                "ASRP.science · ASRP.media · YouTube · Arcanum12th"], [("live", "работает (заявлено)")]),
+        "layer": "СЛОЙ БАННЕРОВ: ДВА ВИДА",
+        "int": ("Внутренний баннер", ["собственный продукт, прямая продажа",
+                                      "Inspira-X · DAAT · курсы · ASRPshop (планируется)"],
+                [("live", "есть продажи (заявлено)")]),
+        "ext": ("Внешний партнёрский баннер", ["партнёрский продукт, % комиссии",
+                                               "Amazon · протеин · оборудование"],
+                [("live", "работает (заявлено)")]),
         "buy": ("Прямая покупка", []), "pbuy": ("Покупка у партнёра", []),
-        "rev": ("100% дохода", ["весь доход наш"]), "fee": ("Партнёрский процент (%)", []),
+        "rev": ("Вся цена — ASRP", ["суммы не публикуются"]),
+        "fee": ("Партнёрская комиссия, %", ["суммы не публикуются"]),
+        "ex": ("ПРИМЕРЫ СО СТРАНИЦЫ",
+               ["курс Arcanum12th об осознанных снах → баннер → покупка кристалла DAAT",
+                "статья ASRP.media о масках для сна → партнёрская ссылка Amazon → комиссия %"]),
+        "leg": [("arrow", TEAL, False, "путь читателя"), ("glyph", "live", "работает / активно (заявлено)")],
     },
 }
 
 
 def promo(lang):
     c = PROMO[lang]
-    W, H = 1200, 492
-    cv = Canvas(W, H, c["title"], c["desc"], c["title"], None, c["tag"])
-    cv.panel(350, 96, 340, 364, c["layer"], VIOLET)
-    cont = cv.box(24, 200, 290, c["content"][0], c["content"][1], stroke=BLUE, h=160, title_size=16)
-    ib = cv.box(366, 138, 308, c["int"][0], c["int"][1], stroke=GREEN, h=140, title_size=16)
-    eb = cv.box(366, 290, 308, c["ext"][0], c["ext"][1], stroke=AMBER, h=158, title_size=16)
-    yi, ye = ib[1] + ib[3] / 2, eb[1] + eb[3] / 2
-    buy = cv.box(740, yi - 40, 200, c["buy"][0], c["buy"][1], stroke=TEAL, h=80, title_size=16, center=True)
-    pbuy = cv.box(740, ye - 40, 200, c["pbuy"][0], c["pbuy"][1], stroke=TEAL, h=80, title_size=16, center=True)
-    rev = cv.box(980, yi - 40, 196, c["rev"][0], c["rev"][1], stroke=VIOLET, h=80, title_size=16, center=True)
-    fee = cv.box(980, ye - 40, 196, c["fee"][0], c["fee"][1], stroke=VIOLET, h=80, title_size=16, center=True)
-    cy = cont[1] + cont[3] / 2
-    cv.arrow([right(cont), (332, cy), (332, yi), left(ib)])
-    cv.arrow([right(cont), (332, cy), (332, ye), left(eb)])
-    cv.arrow([right(ib), left(buy)])
-    cv.arrow([right(eb), left(pbuy)])
-    cv.arrow([right(buy), left(rev)])
-    cv.arrow([right(pbuy), left(fee)])
+    W = 1200
+
+    def draw(cv):
+        px, pw, py = 346, 352, 104
+        bw = pw - 32
+        t, ln, s = c["int"]
+        h1 = core.sbox(Canvas(10, 10, "t", "d"), 0, 0, bw, t, ln, s, title_size=16)[3]
+        t, ln, s = c["ext"]
+        h2 = core.sbox(Canvas(10, 10, "t", "d"), 0, 0, bw, t, ln, s, title_size=16)[3]
+        bh = max(h1, h2)
+        ph = 48 + 2 * bh + 16 + 16
+        cv.panel(px, py, pw, ph, None, VIOLET)
+        cv.add(text(px + 16, py + 30, c["layer"], FS_SMALL, VIOLET, "start", 700, 1.2, pw - 32))
+        ib = core.sbox(cv, px + 16, py + 48, bw, *c["int"], h=bh, title_size=16)
+        eb = core.sbox(cv, px + 16, py + 48 + bh + 16, bw, *c["ext"], h=bh, title_size=16)
+        t, ln, s = c["content"]
+        ch = core.sbox(Canvas(10, 10, "t", "d"), 0, 0, 290, t, ln, s, title_size=16)[3]
+        cont = core.sbox(cv, 24, py + ph / 2 - ch / 2, 290, t, ln, s, h=ch, title_size=16)
+        yi, ye = ib[1] + ib[3] / 2, eb[1] + eb[3] / 2
+        buy = cv.box(738, yi - 40, 190, c["buy"][0], c["buy"][1], stroke=TEAL, h=80, title_size=16, center=True)
+        pbuy = cv.box(738, ye - 40, 190, c["pbuy"][0], c["pbuy"][1], stroke=TEAL, h=80, title_size=16, center=True)
+        rh = max(mh(210, dict(title=c[k][0], lines=c[k][1], title_size=16, center=True)) for k in ("rev", "fee"))
+        rev = cv.box(966, yi - rh / 2, 210, c["rev"][0], c["rev"][1], stroke=TEAL, h=rh, title_size=16, center=True)
+        fee = cv.box(966, ye - rh / 2, 210, c["fee"][0], c["fee"][1], stroke=TEAL, h=rh, title_size=16, center=True)
+        cy = cont[1] + cont[3] / 2
+        cv.arrow([right(cont), (330, cy), (330, yi), left(ib)])
+        cv.arrow([right(cont), (330, cy), (330, ye), left(eb)])
+        cv.arrow([right(ib), left(buy)])
+        cv.arrow([right(eb), left(pbuy)])
+        cv.arrow([right(buy), left(rev)])
+        cv.arrow([right(pbuy), left(fee)])
+        y = py + ph + 28
+        t, lines = c["ex"]
+        slot = len(cv.o)
+        cv.add(text(48, y + 32, t, FS_SMALL, MUTED, "start", 700, 1.2, 600))
+        yy = y + 58
+        for ln in lines:
+            cv.add(text(48, yy, ln, 16, INK, "start", 400, 0, W - 96))
+            yy += 24
+        frag = cv.o[slot:]
+        del cv.o[slot:]
+        cv.panel(24, y, W - 48, yy - y - 4, None, LINE)
+        cv.o.extend(frag)
+        return core.legend_row(cv, 24, yy + 34, c["leg"], W - 48)
+
+    end = draw(Canvas(W, 2000, c["title"], c["desc"]))
+    cv = Canvas(W, int(end + 22), c["title"], c["desc"], c["title"], c["sub"], c["tag"])
+    draw(cv)
     cv.save(OUT + "11-cross-promo.%s.svg" % lang)
 
 

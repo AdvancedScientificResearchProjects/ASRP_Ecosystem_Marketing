@@ -23,7 +23,7 @@
 - 🚀 **Crowdfunding**<br>*Status:* 🟡 Planned under Inspira-X<br>*Notes:* Kickstarter-class campaign in preparation; donate link already live at `asrp.tech/ru/donate/asrp`
 - 🏛️ **Government contracts**<br>*Status:* 🎯 Target<br>*Notes:* Civilian and defense tenders (DoD primes, VA, DARPA-class)
 - 📜 **Research grants**<br>*Status:* 🔄 In pipeline<br>*Notes:* Agri grants UA / MD; foundation outbound (neurodegenerative, cultured meat)
-- 💼 **B2B licensing**<br>*Status:* 🔄 In pipeline<br>*Notes:* Active talks — Cortical Labs (blood plasma)
+- 💼 **B2B licensing**<br>*Status:* 🔄 In pipeline<br>*Notes:* Talks, no agreement — Cortical Labs (blood plasma; owner-reported)
 - 📰 **Ads & Affiliate**<br>*Status:* ✅ Active<br>*Notes:* ASRP.media CPM / CPC + Amazon affiliate via banner placements
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
@@ -53,7 +53,7 @@ Projected contracts, tender envelopes and potential grants are targets, not clie
 
 <details><summary>Figure description</summary>
 
-Seven funding sources: Patrons (\~\$165k cumulative), Investors (non-equity), Crowdfunding (Inspira-X), Government, Research grants, B2B licensing, Ads and Affiliate. All seven feed Operations and R&amp;D, which feeds Products and Patents. A dashed arrow leads from Products and Patents back to Patrons.
+Seven funding sources with their status as stated by the project (2026-Q2): Patrons (about \$165k in gifts, owner-reported, not verified; active, stated), Investors (non-equity co-operation; open), Crowdfunding (Inspira-X campaign; planned), Government contracts (civilian and defense tenders; target), Research grants (agri UA / MD, foundations; in pipeline, not awarded), B2B licensing (talks, no agreement; in pipeline), Ads and Affiliate (ASRP.media CPM / CPC, Amazon; active, stated). All seven feed Operations and R&amp;D, which feeds Products, studies and patent applications. A dashed arrow back to Patrons is the intended loop: results attract new patrons (not measured). Patron gifts are support, not revenue; open, pipeline, planned and target sources are not income.
 
 </details>
 
@@ -100,6 +100,6 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **VERIFIED** · Crowdfunding donate link is live at asrp.tech/ru/donate/asrp<br>*Evidence:* URL returned 200 on 2026-11-17
 - **NOT VERIFIED** · A Kickstarter-class campaign under Inspira-X is in preparation<br>*Evidence:* none on this page; RU version says only "Кампания готовится" (EN/RU divergence in the source)
 - **NOT VERIFIED** · Research grants are in the pipeline (potential grants, not awarded and not income) (agri grants UA / MD; foundation outbound)<br>*Evidence:* none on this page; no application or grantor named; RU version says only "аутбаунд в профильные фонды" (EN/RU divergence)
-- **NOT VERIFIED** · B2B licensing: active talks with Cortical Labs (blood plasma)<br>*Evidence:* none on this page; counterparty has not confirmed publicly
+- **NOT VERIFIED** · B2B licensing: talks with Cortical Labs, no agreement (blood plasma)<br>*Evidence:* none on this page; counterparty has not confirmed publicly
 - **NOT VERIFIED** · ASRP.media ads (CPM / CPC) and Amazon affiliate are active<br>*Evidence:* none on this page; no revenue or placement data in this repository
 - **NOT VERIFIED** · Funding was diversified so ASRP "survived 3+ years" and is independent<br>*Evidence:* none on this page

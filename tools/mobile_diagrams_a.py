@@ -105,14 +105,18 @@ def taxonomy(lang):
     c = core.TAX[lang]
 
     def body(cv, y):
-        sso = cv.box(M, y, CW, c["sso"][0], c["sso"][1], stroke=TEAL, center=True, title_size=17)
-        y = sso[1] + sso[3] + 30
-        for i, (name, col, lines, status) in enumerate(c["clusters"]):
-            b = cv.box(56, y, 408, name, lines, status, stroke=col, title_size=16)
-            xb = 32 - 6 * i  # buses stay left of the arrowheads (tip at 52, head ~12 wide)
-            cv.arrow([(xb, sso[1] + sso[3] + 3), (xb, b[1] + b[3] / 2), (52, b[1] + b[3] / 2)], color=col)
-            y = b[1] + b[3] + 16
-        return y - 16
+        sso = core.sbox(cv, M, y, CW, c["sso"][0], c["sso"][1], core.sso_status(lang, c), stroke=TEAL,
+                        dashed=False, title_size=17)
+        y = sso[1] + sso[3] + 22
+        mids = []
+        for name, groups in c["clusters"]:
+            # status word on its own row, items under it: the phone column is too narrow for two columns
+            b = core.tax_band(cv, 44, y, W - M - 44, name, groups, size=16, col_w=core.GW + 1)
+            mids.append(b[1] + 30)
+            y = b[1] + b[3] + 12
+        for m in mids:
+            cv.arrow([(26, sso[1] + sso[3] + 3), (26, m), (40, m)], color=TEAL)
+        return core.legend_row(cv, M, y + 22, c["legend"], CW)
     return make("01-taxonomy", lang, c["title"], c["desc"], c["tag"], c["title"], c["sub"], body, [])
 
 
@@ -219,12 +223,17 @@ def fun_legend(lang, extra=()):
     return [("solid", TEAL, a), ("dot", VIOLET, b)] + list(extra)
 
 
+def status_legend(cv, y, items):
+    return core.legend_row(cv, M, y + 22, items, CW)
+
+
 def uap(lang):
     c = fun.UAP[lang]
 
     def body(cv, y):
-        return vchain(cv, y + 12, [(str(i + 1), t, l, []) for i, (t, l) in enumerate(c["st"])])[1]
-    return make("04-uap-funnel", lang, c["title"], c["desc"], c["tag"], c["title"], None, body, fun_legend(lang))
+        y = vchain(cv, y + 12, [(str(i + 1), t, l, s) for i, (t, l, s) in enumerate(c["st"])])[1]
+        return status_legend(cv, y + 6, c["leg"])
+    return make("04-uap-funnel", lang, c["title"], c["desc"], c["tag"], c["title"], c["sub"], body, [])
 
 
 def plasma(lang):
@@ -248,52 +257,31 @@ def agri(lang):
     c = fun.AGRI[lang]
 
     def body(cv, y):
-        return vchain(cv, y + 12, [(str(i + 1), t, l, []) for i, (t, l) in enumerate(c["st"])])[1]
-    return make("14-agri-funnel", lang, c["title"], c["desc"], c["tag"], c["head"], c["sub"], body, fun_legend(lang))
+        y = vchain(cv, y + 12, [(str(i + 1), t, l, s) for i, (t, l, s) in enumerate(c["st"])])[1]
+        return status_legend(cv, y + 6, c["leg"])
+    return make("14-agri-funnel", lang, c["title"], c["desc"], c["tag"], c["head"], c["sub"], body, [])
 
 
 def gfs(lang):
     c = fun.GFS[lang]
 
     def body(cv, y):
-        bw = 432
-        bot = fun.stage(cv, M, y + 12, bw, None, "1", c["bot"][0], c["bot"][1])
-        ds = fun.stage(cv, M, bot[1] + bot[3] + 30, bw, None, "2", c["ds"][0], c["ds"][1])
-        vstack_arrow(cv, bot, ds)
-        py = ds[1] + ds[3] + 30
-        slot = len(cv.o)
-        fy = []
-        yy = py + 44
-        for t, l in c["fund"]:
-            b = cv.box(44, yy, 380, t, l, (), stroke=AMBER, title_size=15, center=True)
-            fy.append(b)
-            yy = b[1] + b[3] + 12
-        pb = yy - 12 + 14
-        behind(cv, slot, fun.dashed_panel, cv, M, py, bw, pb - py, c["panel"], AMBER)
-        my = pb + 36
-        model = fun.stage(cv, M, my, bw, None, "3", c["model"][0], c["model"][1])
-        # one dashed trunk (drawn once, so overlapping dash phases never read as a solid line)
-        cy0 = fy[0][1] + fy[0][3] / 2
-        cv.arrow([(30, cy0), (30, my - 18), (110, my - 18), (110, my - 4)], color=AMBER, dashed=True)
-        for b in fy[1:]:
+        bw = 432  # leaves a rail at x = 464 for the money arrow into the model
+        boxes, y = vchain(cv, y + 12, c["chain"], w=bw, last_final=False)
+        model, fc = boxes[2], boxes[3]
+        y += 34
+        for n, t, l, s in c["buy"]:
+            b = fun.stage(cv, 56, y, bw - 40, None, n, t, l, s, final=True)
             cy = b[1] + b[3] / 2
-            cv.add("<path d='M%.1f,%.1f L30,%.1f' fill='none' stroke='%s' stroke-width='2' stroke-dasharray='7 6'/>"
-                   % (b[0] - 4, cy, cy, AMBER))
-        cv.add("<path d='M%.1f,%.1f L30,%.1f' fill='none' stroke='%s' stroke-width='2' stroke-dasharray='7 6'/>"
-               % (fy[0][0] - 4, cy0, cy0, AMBER))
-        dcy, mcy = ds[1] + ds[3] / 2, model[1] + model[3] / 2
-        cv.arrow([(ds[0] + ds[2] + 3, dcy), (464, dcy), (464, mcy), (model[0] + model[2] + 4, mcy)])
-        fc = fun.stage(cv, M, model[1] + model[3] + 30, bw, None, "4", c["fc"][0], c["fc"][1])
-        vstack_arrow(cv, model, fc)
-        y = fc[1] + fc[3] + 34
-        for k, (t, l) in enumerate(c["buy"]):
-            b = fun.stage(cv, 56, y, 408, None, "5a" if k == 0 else "5b", t, l, final=True)
-            cy = b[1] + b[3] / 2
-            cv.arrow([(40, fc[1] + fc[3] + 3), (40, cy), (52, cy)])
-            y = b[1] + b[3] + 26
-        return y - 26
-    return make("15-gfs-with-funding", lang, c["title"], c["desc"], c["tag"], c["title"], None, body,
-                fun_legend(lang, [("dashed", AMBER, c["leg"])]))
+            cv.arrow([(36, fc[1] + fc[3] + 3), (36, cy), (52, cy)])
+            y = b[1] + b[3] + 16
+        pr, _ = fun.gfs_panel(cv, M, y + 40, bw, c, 1)
+        mcy = model[1] + model[3] / 2
+        cv.arrow([(pr[0] + pr[2] + 3, pr[1] + 30), (464, pr[1] + 30), (464, mcy),
+                  (model[0] + model[2] + 4, mcy)], color=MUTED)
+        cv.label(pr[0] + pr[2] - 4, pr[1] - 12, c["funds"] + " ↑", FS_SMALL, MUTED, "end", 600, 300)
+        return status_legend(cv, pr[1] + pr[3] + 6, c["leg"])
+    return make("15-gfs-with-funding", lang, c["title"], c["desc"], c["tag"], c["title"], c["sub"], body, [])
 
 
 def engagement(lang):

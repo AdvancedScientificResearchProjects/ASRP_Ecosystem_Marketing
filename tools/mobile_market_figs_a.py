@@ -710,30 +710,13 @@ def fig_defense(lang):
     pts.sort(key=lambda p: -p["m"])
     if float(c17["value"]) <= max(float(g(i)["value"]) for i in ("R6-005", "R6-006")) or float(c17["value"]) <= float(d29["value"]):
         raise SystemExit("the takeaway sentence about C17 no longer holds")
-    note = T("Not on the axis: NATO DIANA (R6-007), %s: %s companies selected - a count, not a budget.",
-             "Не на оси: NATO DIANA (R6-007), %s: отобрано компаний - %s; это количество, а не бюджет.") % (
-        period(r7["period"], lang).split(" (")[0], fnum(r7["value"], lang, 0))
     lo_dec = math.log10(min(p["m"] for p in pts)) - 0.35
     hi_dec = math.log10(max(p["m"] for p in pts)) + 0.3
     take = T("Budget lines span %s orders of magnitude on this log axis: from %s (%s) to %s (%s); the %s claim C17 sits above every documented AAWSAP amount.",
              "Бюджетные строки охватывают %s порядка на логарифмической оси: от %s (%s) до %s (%s); заявление C17 (%s) выше любой документированной суммы AAWSAP.") % (
         fnum(math.log10(pts[0]["m"] / pts[-1]["m"]), lang, 1), pts[-1]["txt"], pts[-1]["id"], pts[0]["txt"], pts[0]["id"], c17_txt(lang, c17))
-    r3, r4 = g("R11-003"), g("R11-004")
-    rule_lines = []
-    for rr in (r3, r4):
-        rule_lines.append((cap1(reg_text(rr["id"], "metric", lang)) + " · " + sub_of(rr, lang), True))
-        rule_lines.append(("“%s”" % rr["value_text"].strip(), False))
-    d74 = g("D74")
-    limits = [bar_item(ctx, "R11-002", lang, label=T("Phase II", "Фаза II"), kind="solid"),
-              bar_item(ctx, "R11-001", lang, label=T("Phase I", "Фаза I"), kind="solid")]
-    limits[0]["note"] = T("Phase I + Phase II = %s (D74)", "Фаза I + фаза II = %s (D74)") % money(d74["value"], d74["unit"], lang)
-    eur = [num_item(ctx, "R11-011", lang, label=T("European Defence Fund, 2026 earmark", "Европейский оборонный фонд, резерв 2026"), sub=sub_of(g("R11-011"), lang)),
-           num_item(ctx, "R11-009", lang, label=T("NATO DIANA, contract per selected innovator", "NATO DIANA, контракт на одного инноватора"), sub=sub_of(g("R11-009"), lang)),
-           num_item(ctx, "R11-010", lang, label=T("NATO DIANA, Phase 2, up to", "NATO DIANA, фаза 2, до"), sub=sub_of(g("R11-010"), lang))]
-    Pn = lambda title, unit, items: dict(title=title, unit=unit, items=items, vmax=vmax_of(items))
-    prow = [Pn(T("SBIR/STTR award limits, per award", "Лимиты грантов SBIR/STTR, на один грант"),
-               T("USD; a cap per award, not a budget; own scale from 0", "$; предел на один грант, а не бюджет; своя шкала от 0"), limits),
-            Pn(T("European lines, in euro", "Европейские строки, в евро"), T("EUR; not converted, not on the USD axis", "€; не пересчитано, не на оси в долларах"), eur)]
+    import market_tables as mt              # round 2: per-award limits and euro lines in one table (same as desktop)
+    caps = mt.defense_caps(ctx, lang)
     cap, _ = captions(ctx, lang)
     status = stat_line("Status - per row, the marker shape and the word: ", "Статус - у каждой строки форма маркера и слово: ",
                        [i for i in ctx.ids if FIG_ID.match(i)], lang,
@@ -744,15 +727,6 @@ def fig_defense(lang):
     m = M()
     m.header(T("LOG AXIS", "ЛОГ. ШКАЛА"), title,
              T("USD, logarithmic axis: each gridline is 10 times the previous", "Логарифмическая ось: линия сетки = в 10 раз больше предыдущей"), take)
-    # key entry fact: ownership rule
-    tok = m.panel_open(TEAL)
-    m.para(T("KEY ENTRY FACT FOR US SMALL-BUSINESS DEFENCE R&D MONEY", "КЛЮЧЕВОЙ ФАКТ О ДОПУСКЕ К ОБОРОННЫМ НИОКР ДЛЯ МАЛОГО БИЗНЕСА США"), S_MIN, TEAL, 800, PX, PW, adv=18, gap=6)
-    for t_, b_ in rule_lines:
-        if b_:
-            m.para(t_, S_SMALL, MUTED, 700, PX, PW, gap=2)
-        else:
-            m.para(t_, S_BODY, INK, 400, PX, PW, gap=8)
-    m.panel_close(tok)
     # legend
     m.y += 2
     legend_rows(m, [(lambda cx, cy: glyph("circle", cx, cy, GREEN, 6), sword("VERIFIED", lang)),
@@ -808,9 +782,9 @@ def fig_defense(lang):
             m.rect(MX, y0, CW, m.y - y0, INK, 0.035, rx=4)
     tick_row(m, ticks, X)
     m.y += 6
-    m.para(note, S_MIN, MUTED, 400, adv=18, gap=10)
-    for p in prow:
-        kit_panel(m, p["title"], p["unit"], p["items"], p["vmax"])
+    P_ = mt.Phone(m.o, m.y)
+    mt.p_section(P_, caps)
+    m.y = P_.y
     return finish(m, "market-defense-rd", lang, title, desc, cap, status)
 
 

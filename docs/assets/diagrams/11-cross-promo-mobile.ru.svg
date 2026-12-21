@@ -1,48 +1,64 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 700" width="480" height="700" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1146" width="480" height="1146" role="img" aria-labelledby="t d">
 <title id="t">Кросс-промо: путь денег</title>
-<desc id="d">Контент (статья, интервью, видео, курс; ASRP.science, ASRP.media, YouTube, Arcanum12th) несёт баннер из слоя баннеров двух видов. Внутренний баннер: собственный продукт (прямая продажа; ASRPshop, Inspira-X, DAAT, курсы) ведёт к прямой покупке, затем к 100% дохода. Внешний партнёрский баннер: партнёрский продукт (% комиссии; Amazon, протеин, оборудование) ведёт к покупке у партнёра, затем к партнёрскому проценту.</desc>
+<desc id="d">Контент (статья, интервью, видео, курс; ASRP.science, ASRP.media, YouTube, Arcanum12th; работает, заявлено) несёт баннер из слоя баннеров двух видов. Внутренний баннер: собственный продукт (прямая продажа; Inspira-X, DAAT, курсы; ASRPshop планируется; есть продажи, заявлено) ведёт к прямой покупке, затем вся цена продажи идёт ASRP. Внешний партнёрский баннер: партнёрский продукт (% комиссии; Amazon, протеин, оборудование; работает, заявлено) ведёт к покупке у партнёра, затем к партнёрской комиссии в %. Суммы не публикуются. Примеры со страницы: курс Arcanum12th об осознанных снах несёт баннер кристалла DAAT; статья ASRP.media о масках для сна несёт партнёрскую ссылку Amazon.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='700' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1146' rx='12' fill='url(#bg)'/>
 
 <text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · ПРОДУКТЫ</text>
 <text x='16' y='56' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Кросс-промо: путь денег</text>
-<rect x='16' y='98' width='448' height='91' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='30' y='130.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Контент</text>
-<text x='30' y='152.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>статья · интервью · видео · курс</text>
-<text x='30' y='174.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(ASRP.science · ASRP.media · YouTube · Arcanum12th)</text>
-<rect x='16' y='229' width='448' height='235' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#818cf8'/>
-<text x='32' y='255' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>Слой баннеров (два вида)</text>
-<rect x='28' y='269' width='206.0' height='181' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='42' y='312.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Внутренний</text>
-<text x='42' y='335.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>баннер</text>
-<text x='42' y='357.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>собственный продукт</text>
-<text x='42' y='379.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(прямая продажа)</text>
-<text x='42' y='401.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(ASRPshop · Inspira-X ·</text>
-<text x='42' y='423.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>DAAT · курсы)</text>
-<rect x='246.0' y='269' width='206.0' height='181' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
-<text x='260.0' y='301.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Внешний</text>
-<text x='260.0' y='324.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>партнёрский</text>
-<text x='260.0' y='347.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>баннер</text>
-<text x='260.0' y='369.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>партнёрский продукт</text>
-<text x='260.0' y='391.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(% комиссии)</text>
-<text x='260.0' y='413.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(Amazon · протеин ·</text>
-<text x='260.0' y='435.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>оборудование)</text>
-<rect x='28.0' y='504' width='206.0' height='70' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='131.0' y='547.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Прямая покупка</text>
-<rect x='246.0' y='504' width='206.0' height='70' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='349.0' y='536.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Покупка у</text>
-<text x='349.0' y='559.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>партнёра</text>
-<rect x='28.0' y='614' width='206.0' height='70' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='131.0' y='646.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>100% дохода</text>
-<text x='131.0' y='668.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>весь доход наш</text>
-<rect x='246.0' y='614' width='206.0' height='70' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='349.0' y='646.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Партнёрский</text>
-<text x='349.0' y='669.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>процент (%)</text>
+<text x='16' y='78' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Каждый материал несёт один баннер одного из двух</text>
+<text x='16' y='97' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>видов; статусы со слов проекта, суммы не</text>
+<text x='16' y='116' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>публикуются</text>
+<rect x='36' y='151' width='408' height='136' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='50' y='183.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Контент</text>
+<text x='50' y='205.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>статья · интервью · видео · курс</text>
+<text x='50' y='227.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.science · ASRP.media · YouTube ·</text>
+<text x='50' y='249.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Arcanum12th</text>
+<text x='70.0' y='272.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>работает (заявлено)</text>
+<rect x='50.0' y='260.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<text x='36' y='321' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700' letter-spacing='1.2'>СЛОЙ БАННЕРОВ: ДВА ВИДА</text>
+<rect x='36' y='335' width='408' height='136' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='50' y='367.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Внутренний баннер</text>
+<text x='50' y='389.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>собственный продукт, прямая продажа</text>
+<text x='50' y='411.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Inspira-X · DAAT · курсы · ASRPshop</text>
+<text x='50' y='433.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(планируется)</text>
+<text x='70.0' y='456.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>есть продажи (заявлено)</text>
+<rect x='50.0' y='444.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<rect x='36' y='501' width='188' height='91' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='130.0' y='555.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Прямая покупка</text>
+<rect x='256' y='501' width='188' height='91' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='350.0' y='533.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Вся цена — ASRP</text>
+<text x='350.0' y='555.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>суммы не</text>
+<text x='350.0' y='577.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>публикуются</text>
 <defs><marker id='m38bdf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker></defs>
-<path d='M131.0,192.0 L131.0,225.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M349.0,192.0 L349.0,225.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M131.0,453.0 L131.0,500.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M349.0,453.0 L349.0,500.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M131.0,577.0 L131.0,610.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M349.0,577.0 L349.0,610.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M76.0,474.0 L76.0,497.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M227.0,546.5 L252.0,546.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<rect x='36' y='626' width='408' height='114' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='50' y='658.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Внешний партнёрский баннер</text>
+<text x='50' y='680.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>партнёрский продукт, % комиссии</text>
+<text x='50' y='702.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Amazon · протеин · оборудование</text>
+<text x='70.0' y='725.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>работает (заявлено)</text>
+<rect x='50.0' y='713.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<rect x='36' y='770' width='188' height='114' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='130.0' y='824.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Покупка у</text>
+<text x='130.0' y='847.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>партнёра</text>
+<rect x='256' y='770' width='188' height='114' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='350.0' y='802.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Партнёрская</text>
+<text x='350.0' y='825.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>комиссия, %</text>
+<text x='350.0' y='847.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>суммы не</text>
+<text x='350.0' y='869.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>публикуются</text>
+<path d='M76.0,743.0 L76.0,766.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M227.0,827.0 L252.0,827.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M32.0,219.0 L18.0,219.0 L18.0,403.0 L32.0,403.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M32.0,219.0 L18.0,219.0 L18.0,683.0 L32.0,683.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<rect x='16' y='912' width='448' height='152' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='36' y='944' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700' letter-spacing='1.2'>ПРИМЕРЫ СО СТРАНИЦЫ</text>
+<text x='36' y='968' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>курс Arcanum12th об осознанных снах → баннер →</text>
+<text x='36' y='988' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>покупка кристалла DAAT</text>
+<text x='36' y='1014' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>статья ASRP.media о масках для сна →</text>
+<text x='36' y='1034' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>партнёрская ссылка Amazon → комиссия %</text>
+<line x1='16' y1='1095' x2='54' y2='1095' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
+<text x='66' y='1100' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>путь читателя</text>
+<rect x='16.0' y='1114.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<text x='36' y='1126' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>работает / активно (заявлено)</text>
 </svg>
