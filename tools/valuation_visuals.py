@@ -23,6 +23,7 @@ from svgkit import (  # noqa: E402,F401,F403
     text, fit, wrap as _wrap_plain, svg_open, write, text_width,
 )
 import re as _re_w
+import svgkit as _svgkit  # noqa: E402
 
 _GLUE_UNIT = _re_w.compile(r"^(/|млн|млрд|тыс\.?|т\.?|м|к|B|M|K|%|мес\.?|год|лет|yr|mo|months?|years?)[,.;:)]*$")
 
@@ -74,6 +75,7 @@ CF_BASE = (50000, 250000)                # crowdfunding base goal, planned not l
 CONSERV = (1.2e6, 2.0e6)   # cost floor: core P10 + measured repos discounted (raw corpora)
 BASE = (4.0e6, 6.0e6)      # scorecard mid + measured portfolio $2.32M + patron validation
 UPSIDE = (10.0e6, 22.0e6)  # patents granted AND B2G/B2B contracts landed
+DASH_CONSERV = (1.5e6, 2.2e6)  # dashboard only: conservative as in docs/VALUATION.md scenario table (cost floor + IP mid)
 
 
 def fmt_usd(v):
@@ -131,7 +133,10 @@ def chip(o, x, y, w, s, color, box_extra=None):
 import random as _rnd
 
 def _shade(hex_color, f):
-    """f<1 darker, f>1 lighter."""
+    """f<1 darker, f>1 lighter. Outside the VALUATION-only figures the family palette has no derived shades: the
+    colour is returned as it is (flat faces; depth comes from opacity and outline)."""
+    if not _svgkit.LEGACY_MEASURE[0]:
+        return hex_color
     h = hex_color.lstrip('#')
     r, g, b = (int(h[i:i+2], 16) for i in (0, 2, 4))
     if f <= 1:
@@ -219,161 +224,262 @@ def credit(o, W, H, s_en):
 # --- dashboard --------------------------------------------------------------------------------
 VAL_DASH = {
     "en": {
-        "title": "ASRP ecosystem valuation — potential, not realized",
-        "desc": ("Valuation dashboard. Aggregate scenario ranges: conservative 0.8 to 1.5 million dollars "
-                 "(cost floor: computed core at P10 plus this repository's items at cost), base 3 to 5 million "
-                 "(scorecard mid plus computed core P50 plus patron validation), upside 10 to 22 million "
-                 "(only if patents are granted and B2G/B2B contracts are signed). Computed asset core from "
-                 "sibling repositories' live models, 2026-12-01: AION 739,287 dollars, Agents Hierarchy 425,308 "
-                 "dollars, other assets 118,000 dollars, total 1,282,595 dollars at P50; range 485,484 to "
-                 "2,224,216 dollars P10 to P90. Reference strips: tender envelope 5 to 25 million dollars per "
-                 "program if contracted; crowdfunding base goal 50 to 250 thousand dollars, planned; staffing "
-                 "equivalent 114.7 million dollars per year is a reference metric, never added to value."),
-        "sub": "Ranges from docs/VALUATION.md; core from sibling repositories' live models (2026-12-01)",
+        "title": "ASRP ecosystem valuation — modelled scenarios, not a market price",
+        "desc": ("Valuation dashboard. Modelled scenarios, not a market price: conservative 1.5 to 2.2 million "
+                 "dollars (cost floor: cost basis at floor plus the patent applications at cost, mid), base 4 to 6 "
+                 "million (scorecard mid plus a cost basis of about 1.95 million plus patron validation), upside 10 "
+                 "to 22 million (conditional: only if patents are granted and B2G/B2B contracts are signed). "
+                 "Computed asset core from the sibling repositories' live models, 2026-12-01: AION 739,287 dollars, "
+                 "Agents Hierarchy 425,308 dollars, other assets 118,000 dollars, total 1,282,595 dollars at P50; "
+                 "range 485,484 to 2,224,216 dollars P10 to P90. Cost basis and references: cost basis about 1.95 "
+                 "million dollars (human-team nominal 2.62 million); tender envelope 5 to 25 million dollars per "
+                 "program, only if contracted; staffing equivalent 114.7 million dollars per year is a reference "
+                 "metric, never added to value. The crowdfunding goal of 50 to 250 thousand dollars is planned and "
+                 "not shown."),
+        "sub": "Ranges from docs/VALUATION.md; asset core from the sibling repositories' live models (2026-12-01)",
         "tag": "ASRP · VALUATION",
-        "scen_lbl": "Aggregate ecosystem scenarios",
+        "scen_lbl": "MODELLED SCENARIOS — NOT A MARKET PRICE",
         "scen": [
-            ("Conservative — cost floor", "core P10 + raw corpora discounted", CONSERV, AMBER, "$1.2–2M"),
-            ("Base — scorecard + measured portfolio", "core P50 + $2.32M measured repos", BASE, GREEN, "$4–6M"),
-            ("Upside — patents granted + contracts landed", "conditional only", UPSIDE, VIOLET, "$10–22M"),
+            ("Conservative — cost floor", "cost basis at floor + patent applications at cost", DASH_CONSERV, "model",
+             "$1.5–2.2M"),
+            ("Base — scorecard + cost basis", "scorecard mid + ≈$1.95M cost basis", BASE, "model", "$4–6M"),
+            ("Upside — conditional", "only if patents are granted and contracts land", UPSIDE, "cond", "$10–22M"),
         ],
-        "core_lbl": "Computed asset core — live models (P50)",
-        "core_total": "P50 total",
+        "core_lbl": "COMPUTED ASSET CORE — LIVE MODELS, 2026-12-01",
+        "core_total": "P50 total, computed",
         "core_p10": "P10",
         "core_p50": "P50",
         "core_p90": "P90",
         "seg_lbl": ["AION", "Hierarchy", "Other"],
+        "other_note": "Other = UAP course · Vault curation · knowledge base · brand",
         "range_lbl": "P10 – P90 range of the core",
+        "ref_lbl": "COST BASIS AND REFERENCES",
         "chips": [
-            ("Tender envelope: $5–25M per program if contracted", GOLD),
-            ("Measured portfolio $1.86M · human-team $2.40M", TEAL),
-            ("Staffing equivalent $114.7M/yr — reference, never added", MUTED),
+            ("Cost basis ≈$1.95M", "measured, AI-calibrated · human-team nominal $2.62M", "computed"),
+            ("Tender envelope $5–25M", "per program, only if contracted", "cond"),
+            ("Staffing equivalent $114.7M/yr", "reference metric, never added to value", "ref"),
         ],
+        "legend": [("computed", "computed (live model)"), ("model", "modelled range"),
+                   ("cond", "conditional / only if contracted"), ("ref", "reference, never added")],
         "foot": "Potential, not realized. No revenue booked, no patent granted, no signed customer. Not a public offer.",
     },
     "ru": {
-        "title": "Капитализация экосистемы ASRP — потенциал",
-        "desc": ("Панель оценки. Диапазоны сводных сценариев: консервативный 0,8–1,5 млн долларов "
-                 "(затратный пол: ядро на P10 плюс статьи этого репозитория по себестоимости), базовый "
-                 "3–5 млн (середина скоринга плюс ядро на P50 плюс валидация меценатами), верхний "
-                 "10–22 млн (только при выданных патентах и подписанных контрактах B2G/B2B). Вычисленное "
-                 "ядро активов из живых моделей смежных репозиториев, 2026-12-01: AION 739 287 долларов, "
-                 "иерархия агентов 425 308 долларов, прочие активы 118 000 долларов, итого 1 282 595 "
-                 "доллара на P50; диапазон 485 484 – 2 224 216 долларов P10–P90. Справочные полосы: "
-                 "тендерный потенциал 5–25 млн долларов на программу при заключении контракта; цель "
-                 "краудфандинга 50–250 тыс. долларов, в планах; штатный эквивалент 114,7 млн долларов "
-                 "в год — справочная метрика, никогда не прибавляется к стоимости."),
-        "sub": "Диапазоны из docs/VALUATION.ru.md; ядро из живых моделей смежных репозиториев (2026-12-01)",
+        "title": "Оценка экосистемы ASRP — модельные сценарии, не рыночная цена",
+        "desc": ("Панель оценки. Модельные сценарии, не рыночная цена: консервативный 1,5–2,2 млн долларов "
+                 "(затратный пол: затратная база на полу плюс патентные заявки по затратам, середина), базовый "
+                 "4–6 млн (середина скоринга плюс затратная база около 1,95 млн плюс валидация меценатами), "
+                 "верхний 10–22 млн (условный: только при выданных патентах и подписанных контрактах B2G/B2B). "
+                 "Вычисленное ядро активов из живых моделей смежных репозиториев, 2026-12-01: AION 739 287 "
+                 "долларов, иерархия агентов 425 308 долларов, прочие активы 118 000 долларов, итого 1 282 595 "
+                 "доллара на P50; диапазон 485 484 – 2 224 216 долларов P10–P90. Затратная база и справочные "
+                 "цифры: затратная база около 1,95 млн долларов (номинал команды 2,62 млн); тендерный коридор "
+                 "5–25 млн долларов на программу, только при контракте; штатный эквивалент 114,7 млн долларов "
+                 "в год — справочная метрика, никогда не прибавляется к стоимости. Цель краудфандинга "
+                 "50–250 тыс. долларов в планах и не показана."),
+        "sub": "Диапазоны из docs/VALUATION.ru.md; ядро активов из живых моделей смежных репозиториев (2026-12-01)",
         "tag": "ASRP · ОЦЕНКА",
-        "scen_lbl": "Сводные сценарии экосистемы",
+        "scen_lbl": "МОДЕЛЬНЫЕ СЦЕНАРИИ — НЕ РЫНОЧНАЯ ЦЕНА",
         "scen": [
-            ("Консервативный — затратный пол", "ядро P10 + сырые корпуса с дисконтом", CONSERV, AMBER, "$1,2–2 млн"),
-            ("Базовый — скоринг + измеренные репо", "ядро P50 + $2,32 млн портфель", BASE, GREEN, "$4–6 млн"),
-            ("Верхний — патенты выданы + контракты", "только при условиях", UPSIDE, VIOLET, "$10–22 млн"),
+            ("Консервативный — затратный пол", "затратная база на полу + патентные заявки по затратам",
+             DASH_CONSERV, "model", "$1,5–2,2 млн"),
+            ("Базовый — скоринг + затратная база", "середина скоринга + затратная база ≈$1,95 млн", BASE, "model",
+             "$4–6 млн"),
+            ("Верхний — условный", "только если патенты выданы и есть контракты", UPSIDE, "cond", "$10–22 млн"),
         ],
-        "core_lbl": "Ядро активов — живые модели (P50)",
-        "core_total": "Итого P50",
+        "core_lbl": "ВЫЧИСЛЕННОЕ ЯДРО АКТИВОВ — ЖИВЫЕ МОДЕЛИ, 2026-12-01",
+        "core_total": "итого P50, вычислено",
         "core_p10": "P10",
         "core_p50": "P50",
         "core_p90": "P90",
-        "seg_lbl": ["AION", "Иерархия", "Др."],
-        "range_lbl": "Диапазон P10 – P90 ядра",
+        "seg_lbl": ["AION", "Иерархия", "Прочее"],
+        "other_note": "Прочее = курс UAP · курация Vault · база знаний · бренд",
+        "range_lbl": "Диапазон ядра P10 – P90",
+        "ref_lbl": "ЗАТРАТНАЯ БАЗА И СПРАВОЧНЫЕ ЦИФРЫ",
         "chips": [
-            ("Тендерный коридор: $5–25 млн/программа при контракте", GOLD),
-            ("Измерено $1,86 млн · номинал команды $2,40 млн", TEAL),
-            ("Штатный эквивалент $114,7 млн/год — справочно", MUTED),
+            ("Затратная база ≈$1,95 млн", "измерено, AI-калибровка · номинал команды $2,62 млн", "computed"),
+            ("Тендерный коридор $5–25 млн", "на программу, только при контракте", "cond"),
+            ("Штатный эквивалент $114,7\u00a0млн/год", "справочно, к стоимости не прибавляется", "ref"),
         ],
+        "legend": [("computed", "вычислено (живая модель)"), ("model", "модельный диапазон"),
+                   ("cond", "условно / только при контракте"), ("ref", "справочно, не прибавляется")],
         "foot": "Потенциал, не реализовано. Выручки нет, патенты не выданы, подписанных клиентов нет. Не публичная офферта.",
     },
 }
-SEG_COLORS = [BLUE, TEAL, GOLD]
+# --- family flat style (README figures: dashboard, lenses, map) -------------------------------
+# No starfield, glow, 3D or credit line: card gradient + PANEL cards with a border, flat bars, status = glyph + word.
+SEG_COLORS = [TEAL, VIOLET, MUTED]
+# kind -> colour of the glyph and of its word. computed = sky filled; model = violet outline; cond = slate dashed
+# (conditional / only if contracted / analogy); stated = slate diamond; app = violet triangle (patent application,
+# never "portfolio"); ref = slate hollow circle (reference metric, never added).
+VKIND = {"computed": TEAL, "model": VIOLET, "cond": MUTED, "stated": MUTED, "app": VIOLET, "ref": MUTED}
+VGW = 21   # glyph 13 + gap 8
+
+
+def usd(v, lang):
+    """$1,282,595 in English, $1 282 595 (NBSP) in Russian."""
+    s = "${:,}".format(int(round(v)))
+    return s if lang == "en" else s.replace(",", "\u00a0")
+
+
+def vglyph(o, kind, x, y):
+    """13-unit status glyph, left edge x, sitting on text baseline y."""
+    col, t = VKIND[kind], y - 12
+    if kind == "computed":
+        o.append("<rect x='%.1f' y='%.1f' width='13' height='13' rx='2' fill='%s'/>" % (x, t, col))
+    elif kind == "model":
+        o.append("<rect x='%.1f' y='%.1f' width='12' height='12' rx='2' fill='none' stroke='%s' stroke-width='1.8'/>"
+                 % (x + .5, t + .5, col))
+    elif kind == "cond":
+        o.append("<rect x='%.1f' y='%.1f' width='12' height='12' rx='2' fill='none' stroke='%s' stroke-width='1.6' "
+                 "stroke-dasharray='3 2.4'/>" % (x + .5, t + .5, AMBER))
+    elif kind == "stated":   # absolute points: the acceptance gate reads every pair as a position
+        o.append("<path d='M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f L%.1f,%.1f Z' fill='%s'/>"
+                 % (x + 6.5, t, x + 13, t + 6.5, x + 6.5, t + 13, x, t + 6.5, col))
+    elif kind == "app":
+        o.append("<path d='M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f Z' fill='%s'/>" % (x, t + 13, x + 6.5, t + 1, x + 13, t + 13, col))
+    elif kind == "ref":
+        o.append("<circle cx='%.1f' cy='%.1f' r='5.6' fill='none' stroke='%s' stroke-width='1.6'/>" % (x + 6.5, t + 6.5, col))
+
+
+def vstatus(o, kind, word, x, y, width, size=FS_SMALL):
+    """Glyph + bold status word in the status colour."""
+    vglyph(o, kind, x, y)
+    o.append(text(x + VGW, y, word, size, VKIND[kind] if kind not in ("cond", "ref", "stated") else MUTED,
+                  "start", 700, 0, width - VGW))
+
+
+def vpanel(o, x, y, w, h, dashed=False, stroke=LINE):
+    dash = " stroke-dasharray='7 5'" if dashed else ""
+    o.append("<rect x='%.1f' y='%.1f' width='%.1f' height='%.1f' rx='%d' fill='%s' stroke='%s' stroke-width='1.4'%s/>"
+             % (x, y, w, h, RADIUS, PANEL, AMBER if dashed else stroke, dash))
+
+
+def vbar(o, x, y, w, h, kind):
+    """Flat range bar: 25 % tint + outline in the status colour; conditional = dashed slate outline only."""
+    if kind == "cond":
+        o.append("<rect x='%.1f' y='%.1f' width='%.1f' height='%d' rx='4' fill='none' stroke='%s' stroke-width='1.8' "
+                 "stroke-dasharray='6 4'/>" % (x, y, w, h, AMBER))
+    else:
+        col = VKIND[kind]
+        o.append("<rect x='%.1f' y='%.1f' width='%.1f' height='%d' rx='4' fill='%s' fill-opacity='0.3' stroke='%s' "
+                 "stroke-width='1.8'/>" % (x, y, w, h, col, col))
+
+
+def vlegend(o, x, y, items, width, size=FS_SMALL, gap=28, pitch=24):
+    """One legend line (wraps when needed): glyph then word in muted. Returns the last baseline."""
+    x0 = x
+    for kind, word in items:
+        need = VGW + text_width(word, size)
+        if x > x0 and x + need > x0 + width:
+            x, y = x0, y + pitch
+        vglyph(o, kind, x, y)
+        o.append(text(x + VGW, y, word, size, MUTED, "start", 400, 0, need - VGW + 2))
+        x += need + gap
+    return y
+
+
+def vhead(o, c, W, tag_w=230):
+    """Title (26 bold, wraps to 2 lines), subtitle, tag top right. Returns the y below the subtitle."""
+    y = 46
+    for ln in wrap(c["title"], 26, W - 48 - tag_w - 24, True):
+        o.append(text(24, y, ln, 26, INK, "start", 700, 0, W - 48 - tag_w - 24))
+        y += 32
+    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, tag_w))
+    for ln in wrap(c["sub"], FS_KICKER, W - 48):
+        o.append(text(24, y - 6, ln, FS_KICKER, MUTED, "start", 400, 0, W - 48))
+        y += 24
+    return y
+
+
+def caps(o, x, y, s, width, col=MUTED):
+    o.append(text(x, y, s, FS_SMALL, col, "start", 700, 1.4, width))
 
 
 def dashboard(lang):
     c = VAL_DASH[lang]
-    W, H = 1200, 836
-    o = [svg_open(W, H, c["title"], c["desc"])]
-    # atmosphere
-    nebula = radial_glow(o, 950, 120, 300, VIOLET, 0.14)
-    nebula2 = radial_glow(o, 180, 620, 260, TEAL, 0.12)
-    starfield(o, W, H, n=130, seed=7)
-    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
-    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
-    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
+    W = 1200
+    o = []
+    y = vhead(o, c, W) + 14
 
-    # scenario 3D range bars
-    o.append(text(24, 128, c["scen_lbl"], FS_KICKER, TEAL, "start", 800, 1.2, 500))
-    tx0, tx1, vmax = 402, 1128, 24e6
+    # 1. modelled scenarios: label | value | flat bar on a 0-24M track
+    caps(o, 24, y, c["scen_lbl"], W - 48)
+    y += 14
+    lx, vx, tx0, tx1, vmax = 24, 536, 696, 1160, 24e6
     ppm = (tx1 - tx0) / vmax
-    y = 152
-    for i, (label, sub, (lo, hi), col, val) in enumerate(c["scen"]):
-        label_w = tx0 - 24 - 16
-        o.append(text(24, y + 22, label, 15, INK, "start", 700, 0, label_w))
-        o.append(text(24, y + 45, sub, FS_SMALL, MUTED, "start", 400, 0, label_w))
-        x0, x1 = tx0 + lo * ppm, tx0 + hi * ppm
-        o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-opacity='0.55' stroke-width='2'/>"
-                 % (tx0, y + 24, tx1, y + 24, LINE))
-        bar3d_h(o, x0, y + 14, x1 - x0, 24, col, depth=7, shimmer=True, glow=(i == 2))
-        vb = 1200 - (x1 + 12) - 24
-        if vb >= 120:
-            o.append(text("%.1f" % (x1 + 12), y + 31, val, 16, col, "start", 800, 0, vb))
-        else:
-            o.append(text("%.1f" % (x1 - 12), y + 31, val, 15, INK, "end", 800, 0, x1 - x0 - 24))
-        y += 88
-    axis_ticks(o, y + 6, vmax, tx0, tx1, "M", 5e6, lang == "ru")
+    for label, sub, (lo, hi), kind, val in c["scen"]:
+        vglyph(o, kind, lx, y + 26)
+        o.append(text(lx + VGW, y + 26, label, 16, INK, "start", 700, 0, vx - lx - VGW - 16))
+        o.append(text(lx + VGW, y + 48, sub, FS_SMALL, MUTED, "start", 400, 0, vx - lx - VGW - 16))
+        o.append(text(vx, y + 34, val, 18, INK, "start", 700, 0, tx0 - vx - 16))
+        o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-width='1.2'/>"
+                 % (tx0, y + 29, tx1, y + 29, LINE))
+        vbar(o, tx0 + lo * ppm, y + 18, (hi - lo) * ppm, 22, kind)
+        y += 66
+    for i in range(0, 5):
+        xx = tx0 + i * 5e6 * ppm
+        o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='1.2'/>" % (xx, y + 2, xx, y + 8, MUTED))
+        o.append(text("%.1f" % xx, y + 26, _tick_label(i * 5e6, lang == "ru"), FS_MIN, MUTED, "middle", 400, 0, 90))
+    y += 52
 
-    # computed core glass panel with 3D stacked segments
-    py, ph = 470, 172
-    glass(o, 24, py, W - 48, ph, LINE, 0.6, RADIUS + 2, glow_col=TEAL)
-    o.append(text(40, py + 30, c["core_lbl"], FS_KICKER, TEAL, "start", 800, 0.6, 700))
-    cx0, cw, seg_h, seg_d = 40, 620, 30, 8
+    # 2. computed asset core: stacked flat bar, P50 total, P10-P90 whisker
+    py, ph = y, 214
+    vpanel(o, 24, py, W - 48, ph)
+    vglyph(o, "computed", 48, py + 34)
+    caps(o, 48 + VGW, py + 34, c["core_lbl"], 760, TEAL)
+    cx0, cw = 48, 640
     total = CORE[1]
-    segs = [AION[1], HIER[1], OTHER[1]]
     x = cx0
-    for i, v in enumerate(segs):
+    for i, v in enumerate([AION[1], HIER[1], OTHER[1]]):
         w = cw * v / total
-        bar3d_h(o, x, py + 46, w - 3, seg_h, SEG_COLORS[i], depth=seg_d, shimmer=(i == 0))
-        o.append(text("%.1f" % (x + (w - 3) / 2), py + 100, c["seg_lbl"][i], FS_MIN, INK, "middle", 600, 0, max(w - 6, 56)))
+        o.append("<rect x='%.1f' y='%d' width='%.1f' height='26' rx='3' fill='%s'/>" % (x, py + 54, w - 3, SEG_COLORS[i]))
+        if i == 2:   # the narrow last segment: label right-aligned to its end
+            o.append(text("%.1f" % (x + w - 3), py + 102, c["seg_lbl"][i], FS_SMALL, INK, "end", 700, 0, 120))
+        else:
+            o.append(text("%.1f" % (x + (w - 3) / 2), py + 102, c["seg_lbl"][i], FS_SMALL, INK, "middle", 700, 0,
+                          max(w - 4, 60)))
         x += w
-    glow_num(o, cx0 + cw + 60, py + 72, fmt_usd(total), 26, GREEN, "start", 800, 230)
-    # animated underline sweep under the total (bounded, no collisions)
-    tw = text_width(fmt_usd(total), 26, True)
-    uid2 = _uid()
-    o.append("<defs><clipPath id='%s'><rect x='%.1f' y='%.1f' width='%.1f' height='6'/></clipPath></defs>"
-             % (uid2, cx0 + cw + 60, py + 82, tw + 8))
-    o.append("<g clip-path='url(#%s)'><rect data-decor='1' x='%.1f' y='%.1f' width='40' height='6' fill='%s' opacity='0.85'>"
-             "<animate attributeName='x' from='%.1f' to='%.1f' dur='2.8s' repeatCount='indefinite'/></rect></g>"
-             % (uid2, cx0 + cw + 60 - 40, py + 82, GREEN, cx0 + cw + 60 - 40, cx0 + cw + 60 + tw + 4))
-    o.append(text(cx0 + cw + 60, py + 108, c["core_total"], FS_SMALL, MUTED, "start", 400, 0, 220))
-    wy = py + 126
-    wvmax = 2.5e6
-    wx0, wx1 = cx0, cx0 + cw
-    o.append(text(cx0, wy - 10, c["range_lbl"], FS_MIN, MUTED, "start", 400, 0, 300))
-    o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-opacity='0.5'/>" % (wx0, wy, wx1, wy, LINE))
-    for v, lbl, col in ((CORE[0], c["core_p10"], MUTED), (CORE[1], c["core_p50"], GREEN), (CORE[2], c["core_p90"], MUTED)):
-        xx = wx0 + v * (wx1 - wx0) / wvmax
-        o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='2.4'/>" % (xx, wy - 3, xx, wy + 9, col))
-        o.append(text("%.1f" % xx, wy + 28, "%s %s" % (lbl, fmt_usd(v)), FS_MIN, col, "middle", 600, 0, 200))
+    rx = cx0 + cw + 48
+    o.append(text(rx, py + 82, usd(total, lang), 32, INK, "start", 800, 0, W - 48 - rx))
+    o.append(text(rx, py + 106, c["core_total"], FS_SMALL, TEAL, "start", 700, 0, W - 48 - rx))
+    for j, ln in enumerate(wrap(c["other_note"], FS_SMALL, W - 48 - rx - 16)):
+        o.append(text(rx, py + 140 + j * 21, ln, FS_SMALL, MUTED, "start", 400, 0, W - 48 - rx - 16))
+    wy, wvmax = py + 152, 2.5e6
+    o.append(text(cx0, wy - 18, c["range_lbl"], FS_SMALL, MUTED, "start", 400, 0, cw))
+    pos = [cx0 + v * cw / wvmax for v in CORE]
+    o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='1.8'/>" % (pos[0], wy, pos[2], wy, TEAL))
+    for xx, v, lbl in zip(pos, CORE, (c["core_p10"], c["core_p50"], c["core_p90"])):
+        o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='1.8'/>"
+                 % (xx, wy - 8, xx, wy + 8, TEAL))
+        o.append(text("%.1f" % xx, wy + 30, "%s %s" % (lbl, usd(v, lang)), FS_SMALL, INK, "middle", 700 if lbl == "P50" else 400,
+                      0, 190))
+    y = py + ph + 40
 
-    # scan beam sweeping the core panel
-    bid = _uid()
-    o.append("<defs><clipPath id='%s'><rect x='24' y='%d' width='%d' height='%d' rx='%d'/></clipPath></defs>"
-             % (bid, py, W - 48, ph, RADIUS + 2))
-    o.append("<g clip-path='url(#%s)'><rect data-decor='1' x='-140' y='%d' width='90' height='%d' fill='%s' opacity='0.10'>"
-             "<animate attributeName='x' from='-140' to='%d' dur='6s' repeatCount='indefinite'/></rect></g>"
-             % (bid, py, ph, TEAL, W + 40))
-    # glass chips (auto-wrap rows, acceptance-safe)
-    x, cy_row = 24, 676
-    for s_txt, col in c["chips"]:
-        w = int(text_width(s_txt, FS_SMALL, True)) + 30
-        if x + w > 1176:
-            x, cy_row = 24, cy_row + 44
-        glass(o, x, cy_row, w, 38, col, 0.5, 19)
-        o.append(text(x + w / 2, cy_row + 24, s_txt, FS_SMALL, INK, "middle", 700, 0, w - 22))
-        x += w + 12
-
-    o.append(text(24, H - 30, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
-    credit(o, W, H, 1)
+    # 3. cost basis and references: three flat cards
+    caps(o, 24, y, c["ref_lbl"], W - 48)
+    y += 14
+    gap = 16
+    bw = (W - 48 - 2 * gap) / 3
+    heads = [wrap(head, 17, bw - 32 - VGW, True) for head, _, _ in c["chips"]]
+    body = [wrap(sub, FS_SMALL, bw - 32) for _, sub, _ in c["chips"]]
+    nh = max(len(h) for h in heads)
+    bh = 62 + 23 * (nh - 1) + 21 * max(len(b) for b in body)
+    for i, (head, sub, kind) in enumerate(c["chips"]):
+        bx = 24 + i * (bw + gap)
+        vpanel(o, bx, y, bw, bh, dashed=(kind == "cond"))
+        vglyph(o, kind, bx + 16, y + 32)
+        for j, ln in enumerate(heads[i]):
+            o.append(text("%.1f" % (bx + 16 + VGW), y + 32 + j * 23, ln, 17, INK, "start", 700, 0, bw - 32 - VGW))
+        for j, ln in enumerate(body[i]):
+            o.append(text("%.1f" % (bx + 16), y + 58 + 23 * (len(heads[i]) - 1) + j * 21, ln, FS_SMALL, MUTED, "start", 400, 0,
+                          bw - 32))
+    y += bh + 36
+    y = vlegend(o, 24, y, c["legend"], W - 48)
+    y += 34
+    for ln in wrap(c["foot"], FS_SMALL, W - 48):
+        o.append(text(24, y, ln, FS_SMALL, MUTED, "start", 400, 0, W - 48))
+        y += 21
+    H = int(y + 6)
+    o.insert(0, svg_open(W, H, c["title"], c["desc"]))
     o.append("</svg>\n")
     return "\n".join(o)
 
@@ -908,82 +1014,108 @@ def crowdfunding(lang):
 # --- component cards (regenerated replacement for the hand-made valuation-map) ----------------
 VAL_MAP = {
     "en": {
-        "title": "Component valuation map v2 — potential, not realized",
-        "desc": ("Nine component cards with value ranges and methods. ASRP Agents Hierarchy: computed "
-                 "asset 425,308 dollars P50, live model, 837 agents, 810 tool-verified. AION Command "
-                 "Center: as-is 739,287 dollars P50, eleven methods, Monte Carlo 20 thousand runs; cured "
-                 "title 0.85 million. UAP course, Vault, knowledge base, brand: 64, 32, 20 and 2 thousand "
-                 "dollars. IP portfolio of 6 Kazpatent applications plus US copyright (PCT withdrawn): 30 to 100 "
-                 "thousand at cost, option value after grant. Research programs plasma, agri, yeast, DAAT: "
-                 "lab stage, funding-ceiling analogy only. UAP and defense-adjacent R&D: 5 to 25 million "
-                 "per program if contracted; revenue envelope, not equity value. Education and audience: "
-                 "0 to 250 thousand, media revenue not verified. Patron traction: about 165 thousand "
-                 "counted at 0.5 to 1 as validation. Commerce platforms and GFS: option value, "
-                 "pre-revenue. Every figure potential."),
-        "sub": "Computed rows from live sibling-repository models (2026-12-01); ranged rows from docs/VALUATION.md",
+        "title": "Component valuation map — computed and modelled, not a market price",
+        "desc": ("Nine component cards with value ranges, methods and a status each. Computed from live models: "
+                 "ASRP Agents Hierarchy, computed asset 425,308 dollars P50, 837 agents, 810 tool-verified; AION "
+                 "Command Center, as-is 739,287 dollars P50, eleven methods, Monte Carlo 20 thousand runs, 0.85 "
+                 "million if the chain of title is cured; UAP course, Vault, knowledge base, brand: 64, 32, 20 and "
+                 "2 thousand dollars. 7 patent applications in 6 families, none granted (6 Kazakhstan national "
+                 "applications plus PCT/KZ2026/000010, deemed withdrawn): 30 to 100 thousand dollars at cost, option "
+                 "value only after a grant; US copyright records are works, not patents. Research programs plasma, "
+                 "agri, yeast, DAAT: lab stage, funding-ceiling analogy only. UAP and defense-adjacent R&D: 5 to 25 "
+                 "million per program only if contracted; revenue envelope, not equity value. Education and "
+                 "audience: 0 to 250 thousand, media revenue not verified. Patron traction: about 165 thousand, "
+                 "stated, counted at 0.5 to 1 as validation. Commerce platforms and GFS: option value, pre-revenue, "
+                 "not quantified. Every figure is potential, not a market price."),
+        "sub": "Computed cards from live sibling-repository models (2026-12-01); ranged cards from docs/VALUATION.md",
         "tag": "ASRP · VALUATION",
         "cards": [
             ("ASRP Agents Hierarchy", ["837 agents · 810 tool-verified (96.8%)",
                                         "Computed asset: $425,308 P50",
-                                        "P10 $245K · P90 $714K (20k runs)"], "Method: COCOMO II AI-calibrated + contracts", TEAL),
+                                        "P10 $245K · P90 $714K (20k runs)"], "Method: COCOMO II AI-calibrated + contracts",
+             "computed", "computed, live model"),
             ("AION Command Center", ["Prototype 0.1.0-alpha.4",
                                       "As-is: $739,287 P50 (P10 $123K · P90 $1.39M)",
-                                      "Title cured: $0.85M P50"], "Method: 11 methods · Monte Carlo 20k", BLUE),
+                                      "Title cured: $0.85M P50"], "Method: 11 methods · Monte Carlo 20k",
+             "computed", "computed, live model"),
             ("UAP course · Vault · KB · brand", ["Course $64K · Vault curation $32K",
-                                                  "UAP knowledge base $20K · brand $2K"], "Method: cost + income halves (AION §A2)", GREEN),
-            ("IP portfolio (6 KZ + US ©)", ["At cost: $30–100K (grants: none yet)",
-                                                   "Post-grant $100K–1M+ — speculative"], "Method: cost-based + real options", GOLD),
+                                                  "UAP knowledge base $20K · brand $2K"],
+             "Method: cost + income halves (AION §A2)", "computed", "computed point values"),
+            ("7 patent applications · 6 families, not granted", ["6 KZ national + PCT (deemed withdrawn)",
+                                                                 "At cost: $30–100K · post-grant $100K–1M+, speculative"],
+             "Method: cost-based + real options", "app", "patent applications, none granted"),
             ("Research programs (plasma, agri, yeast)", ["Lab stage; no private comparables",
-                                                          "AAWSAP ~$10M/2yr is a program COST analogy"], "Method: funding-ceiling analogy", AMBER),
-            ("UAP / defense-adjacent R&D", ["Envelope if contracted: $5–25M per program",
-                                             "revenue over program years, not equity value"], "Method: program-cost comparables", VIOLET),
+                                                          "AAWSAP ~$10M/2yr is a program COST analogy"],
+             "Method: funding-ceiling analogy", "cond", "analogy only, not a value"),
+            ("UAP / defense-adjacent R&D", ["Envelope: $5–25M per program",
+                                             "revenue over program years, not equity value"],
+             "Method: program-cost comparables", "cond", "only if contracted"),
             ("Education & audience", ["$0–250K audience asset (mid $125K)",
-                                       "media revenue NOT VERIFIED"], "Method: scorecard audience factor", GOLD),
+                                       "media revenue not verified"], "Method: scorecard audience factor",
+             "model", "modelled range"),
             ("Patron traction", ["≈$165K cumulative ($164.1K repo-summed)",
-                                  "counted at 0.5–1× as validation only"], "Method: traction multiplier", GREEN),
+                                  "counted at 0.5–1× as validation only"], "Method: traction multiplier",
+             "stated", "stated, not audited"),
             ("Commerce platforms · GFS", ["Exchange, art, Kapusta: pre-revenue",
-                                           "GFS: back-solve needs revenue that does not exist"], "Method: real options — not quantified", AMBER),
+                                           "GFS: back-solve needs revenue that does not exist"],
+             "Method: real options", "cond", "option value, not quantified"),
         ],
+        "legend": [("computed", "computed (live model)"), ("model", "modelled range"),
+                   ("cond", "conditional / analogy / option"), ("stated", "stated, not audited"),
+                   ("app", "patent application, not granted")],
         "foot": "Round ranges only — uncertainty at this stage is measured in multiples, not percentages. Nothing realized; not a public offer.",
     },
     "ru": {
-        "title": "Карта оценки компонентов v2 — потенциал",
-        "desc": ("Девять карточек компонентов с диапазонами и методами. Иерархия агентов ASRP: "
-                 "вычисленный актив 425 308 долларов P50, живая модель, 837 агентов, 810 "
-                 "инструментально проверены. AION Command Center: как есть 739 287 долларов P50, одиннадцать "
-                 "методов, Монте-Карло 20 тыс. прогонов; с оформленными правами 0,85 млн. Курс UAP, Vault, "
-                 "база знаний, бренд: 64, 32, 20 и 2 тыс. долларов. Портфель ИС из 6 заявок Казпатента плюс "
-                 "авторское право США (PCT отозвана): 30–100 тыс. по себестоимости, опционная стоимость после "
-                 "выдачи. Исследовательские программы плазма, агро, дрожжи, DAAT: лабораторная стадия, "
-                 "только аналогия потолка финансирования. UAP и смежные оборонные НИОКР: 5–25 млн на "
-                 "программу при контракте; коридор выручки, не стоимость доли. Образование и аудитория: "
-                 "0–250 тыс., доходы медиа не проверены. Меценатская тракция: около 165 тыс. в пересчёте "
-                 "0,5–1 как валидация. Коммерческие платформы и GFS: опционная стоимость, без выручки. "
-                 "Каждая цифра — потенциал."),
-        "sub": "Вычисленные строки из живых моделей смежных репозиториев (2026-12-01); диапазонные из docs/VALUATION.ru.md",
+        "title": "Карта оценки компонентов — вычислено и смоделировано, не рыночная цена",
+        "desc": ("Девять карточек компонентов с диапазонами, методами и статусом. Вычислено живыми моделями: "
+                 "иерархия агентов ASRP, вычисленный актив 425 308 долларов P50, 837 агентов, 810 инструментально "
+                 "проверены; AION Command Center, как есть 739 287 долларов P50, одиннадцать методов, Монте-Карло "
+                 "20 тыс. прогонов, 0,85 млн при оформленных правах; курс UAP, Vault, база знаний, бренд: 64, 32, "
+                 "20 и 2 тыс. долларов. 7 патентных заявок в 6 семействах, патенты не выданы (6 национальных "
+                 "заявок Казахстана плюс PCT/KZ2026/000010, считается отозванной): 30–100 тыс. долларов по "
+                 "затратам, опционная стоимость только после выдачи; записи авторского права США — произведения, "
+                 "не патенты. Исследовательские программы плазма, агро, дрожжи, DAAT: лабораторная стадия, только "
+                 "аналогия потолка финансирования. UAP и смежные оборонные НИОКР: 5–25 млн на программу только при "
+                 "контракте; коридор выручки, не стоимость доли. Образование и аудитория: 0–250 тыс., доходы медиа "
+                 "не проверены. Меценатская тракция: около 165 тыс., заявлено, в пересчёте 0,5–1 как валидация. "
+                 "Коммерческие платформы и GFS: опционная стоимость, без выручки, не квантифицирована. Каждая "
+                 "цифра — потенциал, не рыночная цена."),
+        "sub": "Вычисленные карточки из живых моделей смежных репозиториев (2026-12-01); диапазонные из docs/VALUATION.ru.md",
         "tag": "ASRP · ОЦЕНКА",
         "cards": [
             ("Иерархия агентов ASRP", ["837 агентов · 810 проверены (96,8%)",
                                         "Вычисленный актив: $425 308 P50",
-                                        "P10 $245 тыс. · P90 $714 тыс. (20 тыс. прогонов)"], "Метод: COCOMO II с AI-калибровкой + контракты", TEAL),
+                                        "P10 $245 тыс. · P90 $714 тыс. (20 тыс. прогонов)"],
+             "Метод: COCOMO II с AI-калибровкой + контракты", "computed", "вычислено, живая модель"),
             ("AION Command Center", ["Прототип 0.1.0-alpha.4",
                                       "Как есть: $739 287 P50 (P10 $123 тыс. · P90 $1,39 млн)",
-                                      "Права оформлены: $0,85 млн P50"], "Метод: 11 методик · Монте-Карло 20 тыс.", BLUE),
+                                      "Права оформлены: $0,85 млн P50"], "Метод: 11 методик · Монте-Карло 20 тыс.",
+             "computed", "вычислено, живая модель"),
             ("Курс UAP · Vault · база · бренд", ["Курс $64 тыс. · курация Vault $32 тыс.",
-                                                  "База знаний UAP $20 тыс. · бренд $2 тыс."], "Метод: затраты + доход, пополам (AION §A2)", GREEN),
-            ("Портфель ИС (6 KZ + US ©)", ["По себестоимости: $30–100 тыс. (выдач нет)",
-                                                  "После выдачи $100 тыс.–1 млн+ — спекулятивно"], "Метод: затратный + реальные опционы", GOLD),
+                                                  "База знаний UAP $20 тыс. · бренд $2 тыс."],
+             "Метод: затраты + доход, пополам (AION §A2)", "computed", "вычисленные точечные значения"),
+            ("7 патентных заявок · 6 семейств, не выданы", ["6 национальных KZ + PCT (считается отозванной)",
+                                                            "По затратам: $30–100 тыс. · после выдачи $100\u00a0тыс.–1\u00a0млн+, спекулятивно"],
+             "Метод: затратный + реальные опционы", "app", "заявки, патенты не выданы"),
             ("Исследовательские программы (плазма, агро, дрожжи)", ["Лабораторная стадия; частных компараторов нет",
-                                                                     "AAWSAP ~$10 млн/2 года — аналогия ЗАТРАТ программы"], "Метод: аналогия потолка финансирования", AMBER),
-            ("UAP / смежные оборонные НИОКР", ["Коридор при контракте: $5–25 млн на программу",
-                                                "выручка на годы программы, не стоимость доли"], "Метод: компараторы затрат госпрограмм", VIOLET),
+                                                                     "AAWSAP ~$10 млн/2 года — аналогия ЗАТРАТ программы"],
+             "Метод: аналогия потолка финансирования", "cond", "только аналогия, не стоимость"),
+            ("UAP / смежные оборонные НИОКР", ["Коридор: $5–25 млн на программу",
+                                                "выручка на годы программы, не стоимость доли"],
+             "Метод: компараторы затрат госпрограмм", "cond", "только при контракте"),
             ("Образование и аудитория", ["Актив аудитории $0–250 тыс. (середина $125 тыс.)",
-                                          "доходы медиа НЕ ПРОВЕРЕНЫ"], "Метод: скоринг, фактор аудитории", GOLD),
-            ("Меценатская тракция", ["≈$165 тыс. накопленно (в репо $164,1 тыс.)",
-                                     "в пересчёте 0,5–1 — только валидация"], "Метод: мультипликатор тракции", GREEN),
+                                          "доходы медиа не проверены"], "Метод: скоринг, фактор аудитории",
+             "model", "модельный диапазон"),
+            ("Меценатская тракция", ["≈$165 тыс. накоплено (в репо $164,1 тыс.)",
+                                     "в пересчёте 0,5–1 — только валидация"], "Метод: мультипликатор тракции",
+             "stated", "заявлено, без аудита"),
             ("Коммерческие платформы · GFS", ["Биржа, арт, Kapusta: без выручки",
-                                               "GFS: обратный расчёт требует несуществующей выручки"], "Метод: реальные опционы — не квантифицировано", AMBER),
+                                               "GFS: обратный расчёт требует несуществующей выручки"],
+             "Метод: реальные опционы", "cond", "опцион, не квантифицировано"),
         ],
+        "legend": [("computed", "вычислено (живая модель)"), ("model", "модельный диапазон"),
+                   ("cond", "условно / аналогия / опцион"), ("stated", "заявлено, без аудита"),
+                   ("app", "патентная заявка, не выдана")],
         "foot": "Только округлённые диапазоны — неопределённость измеряется кратностями. Потенциал; не офферта.",
     },
 }
@@ -992,58 +1124,46 @@ VAL_MAP = {
 def comp_map(lang):
     c = VAL_MAP[lang]
     W = 1200
-    cw, gap = 372, 18
+    cw, gap, pad = 373, 16, 18
+    iw = cw - 2 * pad
 
     def _layout(title, lines, method):
         """Wrapped text blocks of one card and the card height they need."""
-        tl = wrap(title, 15, cw - 32, True)
-        ty = max(30 + 22 * len(tl) + 2, 56)
-        body = [ln for line in lines for ln in wrap(line, FS_SMALL, cw - 32)]
-        ty += 19 * len(body)
-        ml = wrap(method, FS_SMALL, cw - 32, True)
-        ty += 18 * len(ml)
-        return tl, body, ml, ty + 4
+        tl = wrap(title, 17, iw, True)
+        body = [ln for line in lines for ln in wrap(line, FS_SMALL, iw)]
+        ml = wrap(method, FS_SMALL, iw)
+        return tl, body, ml, 22 + 23 * len(tl) + 30 + 21 * len(body) + 21 * len(ml) + 14
 
-    lay = [_layout(t, ls, m) for (t, ls, m, _) in c["cards"]]
+    lay = [_layout(t, ls, m) for (t, ls, m, _, _) in c["cards"]]
+    o = []
+    y0 = vhead(o, c, W) + 10
     nrows = (len(lay) + 2) // 3
-    row_h = [max([lay[i][3] for i in range(r * 3, min(len(lay), r * 3 + 3))] + [152]) for r in range(nrows)]
-    row_y = [100 + sum(row_h[:r]) + 16 * r for r in range(nrows)]
-    H = max(680, row_y[-1] + row_h[-1] + 92)
-    o = [svg_open(W, H, c["title"], c["desc"])]
-    radial_glow(o, 980, 100, 260, TEAL, 0.13)
-    radial_glow(o, 160, H - 80, 250, VIOLET, 0.12)
-    starfield(o, W, H, n=95, seed=59)
-    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
-    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
-    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
-
-    for i, (title, lines, method, col) in enumerate(c["cards"]):
+    row_h = [max(lay[i][3] for i in range(r * 3, min(len(lay), r * 3 + 3))) for r in range(nrows)]
+    row_y = [y0 + sum(row_h[:r]) + gap * r for r in range(nrows)]
+    for i, (title, lines, method, kind, word) in enumerate(c["cards"]):
         row, col_i = divmod(i, 3)
-        ch = row_h[row]
-        x = 24 + col_i * (cw + gap)
-        y = row_y[row]
-        glass(o, x, y, cw, ch, col, 0.5, RADIUS, glow_col=col if i < 3 else None)
-        if i < 3:
-            o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='none' stroke='%s' "
-                     "stroke-width='1.4' stroke-dasharray='4 10' opacity='0.75'>"
-                     "<animate attributeName='stroke-dashoffset' from='56' to='0' dur='6s' repeatCount='indefinite'/>"
-                     "</rect>" % (x + 3, y + 3, cw - 6, ch - 6, RADIUS - 2, col))
-        o.append("<path d='M%d,%d L%d,%d L%d,%d L%d,%d Z' fill='%s' opacity='0.85'/>"
-                 % (x, y, x + cw, y, x + cw + 8, y - 8, x + 8, y - 8, _shade(col, 1.5)))
+        x, y, ch = 24 + col_i * (cw + gap), row_y[row], row_h[row]
+        vpanel(o, x, y, cw, ch, dashed=(kind == "cond"))
         tl, body, ml, _ = lay[i]
-        ty = y + 30
+        ty = y + 32
         for t in tl:
-            o.append(text(x + 16, ty, t, 15, INK, "start", 700, 0, cw - 32))
-            ty += 22
-        ty = max(ty + 2, y + 56)
+            o.append(text(x + pad, ty, t, 17, INK, "start", 700, 0, iw))
+            ty += 23
+        vstatus(o, kind, word, x + pad, ty + 4, iw)
+        ty += 32
         for ln in body:
-            o.append(text(x + 16, ty, ln, FS_SMALL, MUTED, "start", 400, 0, cw - 32))
-            ty += 19
+            o.append(text(x + pad, ty, ln, FS_SMALL, INK, "start", 400, 0, iw))
+            ty += 21
         for ln in ml:
-            o.append(text(x + 16, ty + 4, ln, FS_SMALL, col, "start", 800, 0, cw - 32))
-            ty += 18
-    o.append(text(24, H - 40, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
-    credit(o, W, H, 1)
+            o.append(text(x + pad, ty, ln, FS_SMALL, MUTED, "start", 400, 0, iw))
+            ty += 21
+    y = row_y[-1] + row_h[-1] + 34
+    y = vlegend(o, 24, y, c["legend"], W - 48) + 30
+    for ln in wrap(c["foot"], FS_SMALL, W - 48):
+        o.append(text(24, y, ln, FS_SMALL, MUTED, "start", 400, 0, W - 48))
+        y += 21
+    H = int(y + 6)
+    o.insert(0, svg_open(W, H, c["title"], c["desc"]))
     o.append("</svg>\n")
     return "\n".join(o)
 
@@ -1211,67 +1331,73 @@ VAL_LENSES = {
     "en": {
         "title": "Four lenses — four different questions, never one number",
         "desc": ("The valuation answers four different questions and keeps them separate. Lens 1 "
-                 "project cost: what has been built — measured grand 1.87 million dollars, human-team "
-                 "nominal 2.4 million, staffing equivalent 114.7 million per year. Lens 2 research "
+                 "project cost: what has been built — grand cost basis about 1.95 million dollars, "
+                 "human-team nominal 2.62 million, staffing equivalent 114.7 million per year. Lens 2 research "
                  "programs: measured analysis costs 54 thousand dollars, program envelope 5 to 25 "
-                 "million if contracted, validation envelopes up to 100 million. Lens 3 "
-                 "capitalization: potential scenarios 1.5 to 2.2, 4 to 6, 10 to 22 million. Lens 4 "
-                 "sales forecast: stated 38,240 dollars to date, store year-1 scenarios 61 to 595 "
-                 "thousand dollars, plus media, education, licensing lines. The lenses are never "
-                 "summed with each other; each names its own method and status."),
+                 "million only if contracted, validation envelopes up to 100 million. Lens 3 "
+                 "capitalization: modelled scenarios, not a market price — 1.5 to 2.2, 4 to 6, and 10 to 22 million "
+                 "(the last only if patents are granted and contracts land). Lens 4 sales forecast: 38,240 dollars "
+                 "to date, stated by the owner and not audited, store year-1 model scenarios 61 to 595 thousand "
+                 "dollars, plus media, education, licensing lines. The lenses are never summed with each other; "
+                 "each names its own method and status."),
         "sub": "Cost ≠ research ≠ capitalization ≠ sales — each lens has its own method and status",
         "tag": "ASRP · VALUATION",
         "cards": [
-            ("1 · PROJECT COST", "what has been built", ["Grand measured: $1.87M (repos $1.73M + web $0.14M)",
-                                                          "Human-team nominal: $2.40M",
+            ("1 · PROJECT COST", "what has been built", ["Cost basis: ≈$1.95M (repos $1.81M + web $0.14M)",
+                                                          "Human-team nominal: $2.62M",
                                                           "Staffing equivalent: $114.7M/yr — reference"],
-             "Method: COCOMO II AI-calibrated + pages", TEAL),
-            ("2 · RESEARCH PROGRAMS", "what research costs / pays", ["Measured analysis: $54K (DAAT, agri, emitter)",
-                                                                      "Program envelope IF contracted: $5–25M",
-                                                                      "Validation envelopes: up to $100M"],
-             "Method: program-cost comparables", AMBER),
+             "Method: COCOMO II AI-calibrated + pages", "computed", "cost basis, measured"),
+            ("2 · RESEARCH PROGRAMS", "what research costs / what contracts would pay",
+             ["Measured analysis: $54K (DAAT, agri, emitter)", "Program envelope, only if contracted: $5–25M",
+              "Validation envelopes: up to $100M"],
+             "Method: program-cost comparables", "cond", "envelopes only if contracted"),
             ("3 · CAPITALIZATION", "what it could be worth", ["Conservative: $1.5–2.2M",
                                                                "Base: $4–6M",
-                                                               "Upside: $10–22M (contracts + validation)"],
-             "Method: scorecard + VC + bridge", VIOLET),
-            ("4 · SALES FORECAST", "what products earn", ["Stated to date: $38,240",
-                                                           "Store yr-1: $61K / $191K / $595K",
+                                                               "Upside: $10–22M (only if patents granted + contracts)"],
+             "Method: scorecard + VC + bridge", "model", "modelled scenarios — not a market price"),
+            ("4 · SALES FORECAST", "what products earn", ["Stated to date: $38,240 (owner, not audited)",
+                                                           "Store yr-1: $61K / $191K / $595K (model)",
                                                            "Media · education · licensing lines"],
-             "Method: units ramp × price + lines model", GREEN),
+             "Method: units ramp × price + lines model", "stated", "stated sales + modelled forecast"),
         ],
+        "legend": [("computed", "measured / computed"), ("cond", "only if contracted"), ("model", "modelled range"),
+                   ("stated", "stated by the owner, not audited")],
         "foot": "Rule: a lens never borrows another lens's number. Machine-readable dump: docs/valuation/data/ (manifest.json).",
     },
     "ru": {
         "title": "Четыре линзы — четыре вопроса, не одно число",
         "desc": ("Оценка отвечает на четыре разных вопроса и держит их раздельно. Линза 1 стоимость "
-                 "проекта: что построено — измеренный итог 1,87 млн долларов, номинал человеческой "
-                 "команды 2,4 млн, штатный эквивалент 114,7 млн в год. Линза 2 исследовательские "
+                 "проекта: что построено — итоговая затратная база около 1,95 млн долларов, номинал "
+                 "человеческой команды 2,62 млн, штатный эквивалент 114,7 млн в год. Линза 2 исследовательские "
                  "программы: измеренные затраты на анализ 54 тыс. долларов, коридор программы 5–25 млн "
-                 "при контракте, коридоры подтверждения до 100 млн. Линза 3 капитализация: "
-                 "потенциальные сценарии 1,5–2,2, 4–6, 10–22 млн. Линза 4 прогноз продаж: заявлено "
-                 "38 240 долларов на сегодня, сценарии магазина года 1 — 61–595 тыс. долларов, плюс "
-                 "линии медиа, образования, лицензирования. Линзы никогда не суммируются между собой; "
-                 "каждая называет свою методику и статус."),
+                 "только при контракте, коридоры подтверждения до 100 млн. Линза 3 капитализация: модельные "
+                 "сценарии, не рыночная цена — 1,5–2,2, 4–6 и 10–22 млн (последний только при выданных патентах и "
+                 "контрактах). Линза 4 прогноз продаж: 38 240 долларов на сегодня со слов владельца, без аудита, "
+                 "модельные сценарии магазина года 1 — 61–595 тыс. долларов, плюс линии медиа, образования, "
+                 "лицензирования. Линзы никогда не суммируются между собой; каждая называет свою методику и "
+                 "статус."),
         "sub": "Стоимость ≠ исследования ≠ капитализация ≠ продажи — у каждой линзы своя методика",
         "tag": "ASRP · ОЦЕНКА",
         "cards": [
-            ("1 · СТОИМОСТЬ ПРОЕКТА", "что построено", ["Измеренный итог: $1,87 млн (репо $1,73 млн + веб $0,14 млн)",
-                                                         "Номинал команды: $2,40 млн",
+            ("1 · СТОИМОСТЬ ПРОЕКТА", "что построено", ["Затратная база: ≈$1,95 млн (репо $1,81 млн + веб $0,14 млн)",
+                                                         "Номинал команды: $2,62 млн",
                                                          "Штатный эквивалент: $114,7 млн/год — справочно"],
-             "Метод: COCOMO II AI-калибровка + страницы", TEAL),
-            ("2 · ИССЛЕДОВАНИЯ", "что стоит / что платят", ["Измеренный анализ: $54 тыс. (DAAT, агро, эмиттер)",
-                                                            "Коридор программы ПРИ КОНТРАКТЕ: $5–25 млн",
-                                                            "Коридоры подтверждения: до $100 млн"],
-             "Метод: компараторы затрат госпрограмм", AMBER),
+             "Метод: COCOMO II AI-калибровка + страницы", "computed", "затратная база, измерено"),
+            ("2 · ИССЛЕДОВАНИЯ", "что стоят исследования / что заплатили бы контракты",
+             ["Измеренный анализ: $54 тыс. (DAAT, агро, эмиттер)", "Коридор программы, только при контракте: $5–25 млн",
+              "Коридоры подтверждения: до $100 млн"],
+             "Метод: компараторы затрат госпрограмм", "cond", "коридоры только при контракте"),
             ("3 · КАПИТАЛИЗАЦИЯ", "чем это может стать", ["Консервативный: $1,5–2,2 млн",
-                                                           "База: $4–6 млн",
-                                                           "Верх: $10–22 млн (контракты + подтверждение)"],
-             "Метод: скоринг + VC + мост", VIOLET),
-            ("4 · ПРОГНОЗ ПРОДАЖ", "что заработают продукты", ["Заявлено на сегодня: $38 240",
-                                                               "Магазин год 1: $61 тыс. / $191 тыс. / $595 тыс.",
+                                                           "Базовый: $4–6 млн",
+                                                           "Верхний: $10–22 млн (только при выданных патентах + контрактах)"],
+             "Метод: скоринг + VC + мост", "model", "модельные сценарии — не рыночная цена"),
+            ("4 · ПРОГНОЗ ПРОДАЖ", "что заработают продукты", ["Заявлено на сегодня: $38 240 (владелец, без аудита)",
+                                                               "Магазин год 1: $61 тыс. / $191 тыс. / $595 тыс. (модель)",
                                                                "Линии: медиа · образование · лицензии"],
-             "Метод: разгон штук × цена + модель линий", GREEN),
+             "Метод: разгон штук × цена + модель линий", "stated", "заявленные продажи + модельный прогноз"),
         ],
+        "legend": [("computed", "измерено / вычислено"), ("cond", "только при контракте"), ("model", "модельный диапазон"),
+                   ("stated", "со слов владельца, без аудита")],
         "foot": "Правило: линза никогда не заимствует число другой линзы. Машиночитаемый дамп: docs/valuation/data/ (manifest.json).",
     },
 }
@@ -1361,32 +1487,43 @@ def bridge(lang):
 
 def lenses(lang):
     c = VAL_LENSES[lang]
-    W, H = 1200, 700
-    o = [svg_open(W, H, c["title"], c["desc"])]
-    radial_glow(o, 980, 100, 260, TEAL, 0.12)
-    radial_glow(o, 160, 600, 250, GOLD, 0.12)
-    starfield(o, W, H, n=100, seed=97)
-    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
-    o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
-    o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
+    W = 1200
+    o = []
+    y0 = vhead(o, c, W) + 10
+    cw, gap, pad = 568, 16, 20
+    iw = cw - 2 * pad
 
-    cw, ch, gap = 576, 208, 18
-    for i, (title, sub, lines, method, col) in enumerate(c["cards"]):
+    def body(card):
+        title, sub, lines, method, kind, word = card
+        return [wrap(ln, 16, iw) for ln in lines], wrap(method, FS_SMALL, iw)
+
+    lay = [body(cd) for cd in c["cards"]]
+    hs = [118 + 24 * sum(len(b) for b in ls) + 21 * len(ml) for ls, ml in lay]
+    row_h = [max(hs[0], hs[1]), max(hs[2], hs[3])]
+    for i, (title, sub, lines, method, kind, word) in enumerate(c["cards"]):
         row, col_i = divmod(i, 2)
         x = 24 + col_i * (cw + gap)
-        y = 100 + row * (ch + 18)
-        glass(o, x, y, cw, ch, col, 0.5, RADIUS, glow_col=col)
-        o.append("<path d='M%d,%d L%d,%d L%d,%d L%d,%d Z' fill='%s' opacity='0.85'/>"
-                 % (x, y, x + cw, y, x + cw + 8, y - 8, x + 8, y - 8, _shade(col, 1.5)))
-        o.append(text(x + 18, y + 30, title, 16, col, "start", 800, 1, cw - 36))
-        o.append(text(x + 18, y + 54, sub, FS_SMALL, MUTED, "start", 400, 0, cw - 36))
-        ty = y + 82
-        for line in lines:
-            o.append(text(x + 18, ty, line, FS_SMALL, INK, "start", 500, 0, cw - 36))
-            ty += 24
-        o.append(text(x + 18, y + ch - 16, method, FS_MIN, col, "start", 700, 0, cw - 36))
-    o.append(text(24, H - 40, c["foot"], FS_MIN, MUTED, "start", 400, 0, W - 48))
-    credit(o, W, H, 1)
+        y = y0 + (row_h[0] + gap) * row
+        ch = row_h[row]
+        vpanel(o, x, y, cw, ch, dashed=(kind == "cond"))
+        o.append(text(x + pad, y + 32, title, 17, INK, "start", 700, 1.2, iw))
+        o.append(text(x + pad, y + 54, sub, FS_SMALL, MUTED, "start", 400, 0, iw))
+        vstatus(o, kind, word, x + pad, y + 80, iw)
+        ty = y + 110
+        for block in lay[i][0]:
+            for ln in block:
+                o.append(text(x + pad, ty, ln, 16, INK, "start", 400, 0, iw))
+                ty += 24
+        for ln in lay[i][1]:
+            o.append(text(x + pad, ty + 2, ln, FS_SMALL, MUTED, "start", 400, 0, iw))
+            ty += 21
+    y = y0 + row_h[0] + gap + row_h[1] + 34
+    y = vlegend(o, 24, y, c["legend"], W - 48) + 30
+    for ln in wrap(c["foot"], FS_SMALL, W - 48):
+        o.append(text(24, y, ln, FS_SMALL, MUTED, "start", 400, 0, W - 48))
+        y += 21
+    H = int(y + 6)
+    o.insert(0, svg_open(W, H, c["title"], c["desc"]))
     o.append("</svg>\n")
     return "\n".join(o)
 
@@ -1643,6 +1780,11 @@ def banchenko(lang):
 
 
 # --- entry point ------------------------------------------------------------------------------
+# Figures shown only in docs/VALUATION*.md (owner's pages, layout not ours): keep the earlier text measurer so
+# their geometry does not move (see svgkit.LEGACY_MEASURE). dashboard, map and lenses are measured normally.
+VALUATION_ONLY = {"banchenko", "bridge", "crowdfunding", "funding", "scenarios", "store", "subsystems", "tenders"}
+
+
 def write_all():
     """Write every valuation infographic in both languages, with a geometry acceptance gate."""
     charts = {
@@ -1654,7 +1796,9 @@ def write_all():
     for lang in ("en", "ru"):
         for name, fn in charts.items():
             _DEFCOUNT[0] = 0  # ids restart per figure: a change in one figure never renumbers another
+            _svgkit.LEGACY_MEASURE[0] = name in VALUATION_ONLY
             svg = fn(lang)
+            _svgkit.LEGACY_MEASURE[0] = False
             vb = _re.search(r'viewBox="0 0 (\d+) (\d+)"', svg)
             if not acceptance_gate(svg, int(vb.group(1)), int(vb.group(2)), "%s.%s" % (name, lang)):
                 ok = False

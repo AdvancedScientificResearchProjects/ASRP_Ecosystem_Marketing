@@ -1,120 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1078" width="1200" height="1078" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 692" width="1200" height="692" role="img" aria-labelledby="t d">
 <title id="t">Legal entities: registration epochs</title>
-<desc id="d">Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): ■ Filed, 27 Jan 2024 · Baikonur | ★ Kazpatent filing, GFS · Nov 2024 | ★ Kazpatent filing, Inspira-X · Sep 2025 | ★ Kazpatent filings, Fractal + Biophotonic · Nov 2025 | ★ Kazpatent, ASRP.art PCT withdrawn · 2026 | ★ Kazpatent filing, ASRP.drift KZ 2026/0347.1 · Mar 2026. ASRP LLC (Florida): ■ Filed, 10 Oct 2017 | ◆ Name change, 28 Feb 2018 | ▲ Reinstatement, 10 Jun 2025 | ● Annual report, 2024 · filed 10 Jun 2025 | ● Annual report, 2025 · filed 10 Jun 2025 | ● Annual report, 2026 · filed 28 Feb 2026 | ◐ Address change, 28 Feb 2026 · St. Petersburg, FL.</desc>
-<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1078' rx='18' fill='url(#bg)'/>
+<desc id="d">Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): 27 Jan 2024, ■ filed · Baikonur. ASRP LLC (Florida): 10 Oct 2017, ■ filed | 28 Feb 2018, ◆ name change | 10 Jun 2025, ↺ reinstatement; ● annual reports 2024 + 2025 filed | 28 Feb 2026, ● annual report 2026 filed; ◐ address change · St. Petersburg, FL.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='692' rx='12' fill='url(#bg)'/>
 
-<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Legal entities: registration epochs</text>
-<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Two companies, their filings and registry events by date</text>
-<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · LEGAL</text>
-<rect x='24' y='96' width='188' height='510' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='34' y='336.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>TOO "PNIR"</text>
-<text x='34' y='359.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(Kazakhstan)</text>
-<text x='34' y='382.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>BIN 240140033296</text>
-<line x1='212' y1='352' x2='425.2307692307692' y2='352' stroke='#2a3b78' stroke-width='2'/>
-<line x1='465.2307692307692' y1='352' x2='1176' y2='352' stroke='#2a3b78' stroke-width='2'/>
-<line x1='485.8' y1='352' x2='485.8' y2='366' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='485.8' y='359' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#6f9bff' text-anchor='middle' font-weight='800'>■</text>
-<line x1='713.2' y1='352' x2='713.2' y2='366' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='713.2' y='359' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='middle' font-weight='800'>★</text>
-<line x1='950.1' y1='352' x2='950.1' y2='366' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='950.1' y='359' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='middle' font-weight='800'>★</text>
-<line x1='997.5' y1='352' x2='997.5' y2='338' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='997.5' y='359' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='middle' font-weight='800'>★</text>
-<line x1='1104.9' y1='352' x2='1104.9' y2='484' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
-<rect x='1033.8' y='348' width='142.2' height='8' rx='4' fill='#a78bfa' fill-opacity='0.7'/>
-<line x1='1092.3' y1='352' x2='1092.3' y2='220' stroke='#a78bfa' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='1092.3' y='359' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#a78bfa' text-anchor='middle' font-weight='800'>★</text>
-<rect x='396.8' y='368' width='178' height='108' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='404.8' y='394.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>■ Filed</text>
-<text x='404.8' y='417.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>27 Jan 2024 ·</text>
-<text x='404.8' y='440.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Baikonur</text>
-<rect x='624.2' y='368' width='178' height='108' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='632.2' y='394.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>★ Kazpatent filing</text>
-<text x='632.2' y='417.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>GFS · Nov 2024</text>
-<rect x='861.1' y='368' width='178' height='108' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='869.1' y='394.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>★ Kazpatent filing</text>
-<text x='869.1' y='417.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Inspira-X · Sep</text>
-<text x='869.1' y='440.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025</text>
-<rect x='908.5' y='228' width='178' height='108' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='916.5' y='254.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>★ Kazpatent filings</text>
-<text x='916.5' y='277.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Fractal +</text>
-<text x='916.5' y='300.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Biophotonic · Nov</text>
-<text x='916.5' y='323.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025</text>
-<rect x='998' y='486' width='178' height='108' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='1006' y='512.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>★ Kazpatent</text>
-<text x='1006' y='535.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ASRP.art PCT</text>
-<text x='1006' y='558.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>withdrawn · 2026</text>
-<rect x='998' y='110' width='178' height='108' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='1006' y='136.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>★ Kazpatent filing</text>
-<text x='1006' y='159.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ASRP.drift KZ</text>
-<text x='1006' y='182.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026/0347.1 · Mar</text>
-<text x='1006' y='205.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026</text>
-<rect x='24' y='614' width='188' height='320' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='34' y='759.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>ASRP LLC</text>
-<text x='34' y='782.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>(Florida)</text>
-<text x='34' y='805.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Doc L17000209665</text>
-<line x1='212' y1='728' x2='425.2307692307692' y2='728' stroke='#2a3b78' stroke-width='2'/>
-<line x1='465.2307692307692' y1='728' x2='1176' y2='728' stroke='#2a3b78' stroke-width='2'/>
-<line x1='290.2' y1='728' x2='290.2' y2='742' stroke='#6f9bff' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='290.2' y='735' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#6f9bff' text-anchor='middle' font-weight='800'>■</text>
-<line x1='399.2' y1='728' x2='399.2' y2='714' stroke='#ffcf5c' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='399.2' y='735' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#ffcf5c' text-anchor='middle' font-weight='800'>◆</text>
-<line x1='875.1' y1='728' x2='875.1' y2='742' stroke='#ffa657' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='860.1' y='735' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#ffa657' text-anchor='middle' font-weight='800'>▲</text>
-<line x1='875.1' y1='728' x2='875.1' y2='714' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='875.1' y='735' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>●</text>
-<line x1='875.1' y1='728' x2='875.1' y2='836' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='890.1' y='735' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>●</text>
-<line x1='1078.9' y1='728' x2='1078.9' y2='742' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='1071.4' y='735' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>●</text>
-<line x1='1078.9' y1='728' x2='1078.9' y2='714' stroke='#4ecdc4' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text x='1086.4' y='735' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#4ecdc4' text-anchor='middle' font-weight='800'>◐</text>
-<rect x='212' y='744' width='178' height='84' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='220' y='770.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>■ Filed</text>
-<text x='220' y='793.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>10 Oct 2017</text>
-<rect x='310.2' y='628' width='178' height='84' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='318.2' y='654.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>◆ Name change</text>
-<text x='318.2' y='677.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>28 Feb 2018</text>
-<rect x='786.1' y='744' width='178' height='84' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
-<text x='794.1' y='770.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>▲ Reinstatement</text>
-<text x='794.1' y='793.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>10 Jun 2025</text>
-<rect x='786.1' y='628' width='178' height='84' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='794.1' y='654.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>● Annual report</text>
-<text x='794.1' y='677.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2024 · filed 10 Jun</text>
-<text x='794.1' y='700.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025</text>
-<rect x='786.1' y='838' width='178' height='84' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='794.1' y='864.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>● Annual report</text>
-<text x='794.1' y='887.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025 · filed 10 Jun</text>
-<text x='794.1' y='910.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2025</text>
-<rect x='989.9' y='744' width='178' height='84' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='997.9' y='770.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>● Annual report</text>
-<text x='997.9' y='793.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026 · filed 28 Feb</text>
-<text x='997.9' y='816.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026</text>
-<rect x='989.9' y='628' width='178' height='84' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='997.9' y='654.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>◐ Address change</text>
-<text x='997.9' y='677.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>28 Feb 2026 · St.</text>
-<text x='997.9' y='700.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Petersburg, FL</text>
-<line x1='212' y1='944' x2='425.2307692307692' y2='944' stroke='#8ea0d6' stroke-width='2'/>
-<line x1='465.2307692307692' y1='944' x2='1176' y2='944' stroke='#8ea0d6' stroke-width='2'/>
-<line x1='536.3' y1='944' x2='536.3' y2='950' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='607.4' y1='944' x2='607.4' y2='950' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='678.5' y1='944' x2='678.5' y2='950' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='820.6' y1='944' x2='820.6' y2='950' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='891.7' y1='944' x2='891.7' y2='950' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='962.8' y1='944' x2='962.8' y2='950' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='1104.9' y1='944' x2='1104.9' y2='950' stroke='#8ea0d6' stroke-width='1.4'/>
-<line x1='354.2' y1='941' x2='354.2' y2='954' stroke='#e6ecff' stroke-width='2.4'/>
-<text x='354.2' y='972' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>2018</text>
-<line x1='465.2' y1='941' x2='465.2' y2='954' stroke='#e6ecff' stroke-width='2.4'/>
-<text x='465.2' y='972' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>2024</text>
-<line x1='749.5' y1='941' x2='749.5' y2='954' stroke='#e6ecff' stroke-width='2.4'/>
-<text x='749.5' y='972' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>2025</text>
-<line x1='1033.8' y1='941' x2='1033.8' y2='954' stroke='#e6ecff' stroke-width='2.4'/>
-<text x='1033.8' y='972' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>2026</text>
-<path d='M449.2,938 l-6,12 M457.2,938 l-6,12' stroke='#8ea0d6' stroke-width='2' fill='none'/>
-<text x='445.2307692307692' y='996' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>axis break</text>
-<text x='445.2307692307692' y='1013' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>2019–2023</text>
-<rect x='24' y='1034' width='40' height='8' rx='4' fill='#8ea0d6' fill-opacity='0.7'/>
-<text x='74' y='1042' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>bar over a year: only the year is given in the source</text>
+<text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>Legal entities: registration epochs</text>
+<text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Two companies and their registry events by date (patent applications are not company events)</text>
+<text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · LEGAL</text>
+<rect x='24' y='96' width='188' height='214' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
+<text x='34' y='123.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>TOO "PNIR"</text>
+<text x='34' y='145.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>(Kazakhstan)</text>
+<text x='34' y='167.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>BIN 240140033296</text>
+<text x='34' y='189.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Address for patent</text>
+<text x='34' y='211.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>correspondence only;</text>
+<text x='34' y='233.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>the applications were</text>
+<text x='34' y='255.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>filed by researchers</text>
+<text x='34' y='277.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>as individuals, not by</text>
+<text x='34' y='299.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>the company</text>
+<line x1='212' y1='171.0' x2='520.0' y2='171.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='560.0' y1='171.0' x2='1176' y2='171.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='577.8' y1='171.0' x2='577.8' y2='185.0' stroke='#38bdf8' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='577.8' y='178.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#38bdf8' text-anchor='middle' font-weight='800'>■</text>
+<rect x='413.8' y='187.0' width='178' height='56' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='421.8' y='212.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>27 Jan 2024</text>
+<text x='421.8' y='234.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>■ filed · Baikonur</text>
+<rect x='24' y='318' width='188' height='236' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='34' y='433.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP LLC (Florida)</text>
+<text x='34' y='455.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Doc L17000209665</text>
+<line x1='212' y1='404.0' x2='520.0' y2='404.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='560.0' y1='404.0' x2='1176' y2='404.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='279.8' y1='404.0' x2='279.8' y2='418.0' stroke='#38bdf8' stroke-width='1.6' stroke-dasharray='4 4'/>
+<line x1='374.2' y1='404.0' x2='374.2' y2='390.0' stroke='#38bdf8' stroke-width='1.6' stroke-dasharray='4 4'/>
+<line x1='915.2' y1='404.0' x2='915.2' y2='418.0' stroke='#a5b4ce' stroke-width='1.6' stroke-dasharray='4 4'/>
+<line x1='1091.8' y1='404.0' x2='1091.8' y2='418.0' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='279.8' y='411.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#38bdf8' text-anchor='middle' font-weight='800'>■</text>
+<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='374.2' y='411.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#38bdf8' text-anchor='middle' font-weight='800'>◆</text>
+<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='915.2' y='411.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#a5b4ce' text-anchor='middle' font-weight='800'>↺</text>
+<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='1091.8' y='411.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>●</text>
+<rect x='212' y='420.0' width='178' height='56' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='220' y='445.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>10 Oct 2017</text>
+<text x='220' y='467.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>■ filed</text>
+<rect x='212' y='332.0' width='178' height='56' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='220' y='357.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>28 Feb 2018</text>
+<text x='220' y='379.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>◆ name change</text>
+<rect x='751.2' y='420.0' width='178' height='100' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='759.2' y='445.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>10 Jun 2025</text>
+<text x='759.2' y='467.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>↺ reinstatement</text>
+<text x='759.2' y='489.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>● annual reports</text>
+<text x='759.2' y='511.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2024 + 2025 filed</text>
+<rect x='957.8' y='420.0' width='178' height='122' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='965.8' y='445.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>28 Feb 2026</text>
+<text x='965.8' y='467.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>● annual report</text>
+<text x='965.8' y='489.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2026 filed</text>
+<text x='965.8' y='511.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>◐ address change ·</text>
+<text x='965.8' y='533.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>St. Petersburg, FL</text>
+<line x1='212' y1='564' x2='520.0' y2='564' stroke='#a5b4ce' stroke-width='2'/>
+<line x1='560.0' y1='564' x2='1176' y2='564' stroke='#a5b4ce' stroke-width='2'/>
+<line x1='621.6' y1='564' x2='621.6' y2='570' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='683.2' y1='564' x2='683.2' y2='570' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='744.8' y1='564' x2='744.8' y2='570' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='868.0' y1='564' x2='868.0' y2='570' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='929.6' y1='564' x2='929.6' y2='570' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='991.2' y1='564' x2='991.2' y2='570' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='1114.4' y1='564' x2='1114.4' y2='570' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='335.2' y1='561' x2='335.2' y2='574' stroke='#e8eef8' stroke-width='2.4'/>
+<text x='335.2' y='592' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2018</text>
+<line x1='560.0' y1='561' x2='560.0' y2='574' stroke='#e8eef8' stroke-width='2.4'/>
+<text x='560.0' y='592' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2024</text>
+<line x1='806.4' y1='561' x2='806.4' y2='574' stroke='#e8eef8' stroke-width='2.4'/>
+<text x='806.4' y='592' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2025</text>
+<line x1='1052.8' y1='561' x2='1052.8' y2='574' stroke='#e8eef8' stroke-width='2.4'/>
+<text x='1052.8' y='592' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2026</text>
+<path d='M544.0,558 l-6,12 M552.0,558 l-6,12' stroke='#a5b4ce' stroke-width='2' fill='none'/>
+<text x='540.0' y='616' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>axis break</text>
+<text x='540.0' y='633' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2019–2023</text>
+<text x='31.0' y='670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='middle' font-weight='800'>■</text>
+<text x='46.0' y='670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>filed</text>
+<text x='113.7' y='670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='middle' font-weight='800'>◆</text>
+<text x='128.7' y='670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>name change</text>
+<text x='267.2' y='670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='middle' font-weight='800'>↺</text>
+<text x='282.2' y='670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>reinstatement</text>
+<text x='424.6' y='670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#34d399' text-anchor='middle' font-weight='800'>●</text>
+<text x='439.6' y='670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>annual report filed</text>
+<text x='615.1' y='670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#34d399' text-anchor='middle' font-weight='800'>◐</text>
+<text x='630.1' y='670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>address change</text>
 </svg>

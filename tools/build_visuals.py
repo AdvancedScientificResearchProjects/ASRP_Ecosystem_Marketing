@@ -4,7 +4,7 @@
     python3 tools/build_visuals.py
 
 Output
-    docs/assets/banner/hero-banner.{en,ru}.svg        generated illustration (not a product screenshot)
+    (the README header is built by tools/build_header.py)
     docs/assets/infographics/maturity-map.{en,ru}.svg component names and statuses copied from
                                                        docs/ECOSYSTEM.md (source dated 2026-Q2)
     docs/assets/infographics/ecosystem-flow.{en,ru}.svg  how the clusters feed each other, with statuses
@@ -21,6 +21,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from svgkit import *  # noqa: E402,F401,F403  (tokens, text(), fit(), svg_open(), write())
+import diagrams_core as core  # noqa: E402  (shared status glyphs)
 
 # --- hero banner -----------------------------------------------------------------------------
 BANNER = {
@@ -49,54 +50,9 @@ BANNER = {
         "chips": ["11 публикаций", "6 патентных заявок", "14 исследований"],
     },
 }
-NODE_COLORS = [GOLD, TEAL, VIOLET, GREEN, BLUE, AMBER]
+NODE_COLORS = [TEAL, VIOLET, GREEN, TEAL, VIOLET, GREEN]  # identity only (label + icon carry meaning); never gold
 
 
-def banner(lang):
-    c = BANNER[lang]
-    W, H = 1200, 330
-    o = [svg_open(W, H, c["title"], c["desc"])]
-    cx, cy, rx, ry = 232, 166, 150, 100
-    pts = []
-    for i in range(6):
-        ang = math.radians(-90 + 60 * i)
-        pts.append((cx + rx * math.cos(ang), cy + ry * math.sin(ang)))
-    # faint outer ring and spokes
-    ring = " ".join("%s%.1f,%.1f" % ("M" if i == 0 else "L", x, y) for i, (x, y) in enumerate(pts)) + " Z"
-    o.append("<path d='%s' fill='none' stroke='%s' stroke-opacity='0.55'/>" % (ring, LINE))
-    for i, (x, y) in enumerate(pts):
-        o.append("<line x1='%d' y1='%d' x2='%.1f' y2='%.1f' stroke='%s' stroke-width='1.6' stroke-opacity='0.75' "
-                 "stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='%.1fs' "
-                 "repeatCount='indefinite'/></line>" % (cx, cy, x, y, NODE_COLORS[i], 2.4 + 0.3 * i))
-    o.append("<circle cx='%d' cy='%d' r='36' fill='%s' stroke='%s' stroke-width='2' filter='url(#glow)'/>"
-             % (cx, cy, PANEL, TEAL))
-    o.append(text(cx, cy + 7, "ASRP", 20, INK, "middle", 800, 1))
-    for i, (x, y) in enumerate(pts):
-        o.append("<circle cx='%.1f' cy='%.1f' r='9' fill='%s' stroke='%s' stroke-width='2.4'/>"
-                 % (x, y, BG0, NODE_COLORS[i]))
-        label = c["nodes"][i]
-        w = fit(label, FS_SMALL, 2 * min(x, 470 - x) - 8)
-        ly = y - 18 if i == 0 else y + 27
-        o.append(text("%.1f" % x, "%.1f" % ly, label, FS_SMALL, INK, "middle", 600))
-    tx = 520
-    box = W - tx - 36
-    o.append(text(tx, 66, c["kicker"], FS_KICKER, TEAL, "start", 700, 2, box))
-    o.append(text(W - 36, 36, c["tag"], FS_SMALL, MUTED, "end", 700, 2, 420))
-    o.append(text(tx, 128, c["title"], 54, INK, "start", 800, 0, box))
-    for i, line in enumerate(c["sub"]):
-        o.append(text(tx, 170 + 28 * i, line, 21, MUTED, "start", 400, 0, box))
-    x = tx
-    for i, chip in enumerate(c["chips"]):
-        w = text_width(chip, FS_KICKER, True) + 28
-        if x + w > W - 30:
-            raise SystemExit("chips overflow the banner: %r" % chip)
-        col = [GOLD, TEAL, GREEN][i]
-        o.append("<rect x='%.1f' y='246' width='%.1f' height='38' rx='19' fill='%s' fill-opacity='0.08' stroke='%s'/>"
-                 % (x, w, col, col))
-        o.append(text("%.1f" % (x + w / 2), 271, chip, FS_KICKER, INK, "middle", 700))
-        x += w + 12
-    o.append("</svg>\n")
-    return "\n".join(o)
 
 
 # --- maturity map ----------------------------------------------------------------------------
@@ -110,28 +66,28 @@ MATURITY = {
                  "asrp.tech. Active development (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, "
                  "ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, "
                  "ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Planned (3): ASRPshop, ASRP Market "
-                 "/stock subdomain, Inspira-X crowdfunding. Studies shown (5 of the 14 in the ASRP Research Hub): "
-                 "UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast, DAAT Crystal Study, each with its "
-                 "status as given by the Research Hub; plus 2 planned preregistrations (Plants, Fish Caviar)."),
+                 "/stock subdomain, Inspira-X crowdfunding. Public studies (5 of the 14 in the ASRP Research Hub, "
+                 "status as the Research Hub gives it, checked 2026-12-21): UAP reverse engineering (planned, no "
+                 "results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA "
+                 "sensor array (available); the other 9 studies are private and not named."),
         "sub": "ASRP's own status labels (docs/ECOSYSTEM.md, 2026-Q2), not re-verified",
         "tag": "ASRP · ECOSYSTEM",
         "cols": [
-            ("LIVE", "4", "●", GREEN, "public services online"),
-            ("ACTIVE DEVELOPMENT", "12", "◐", GOLD, "prototype, IP filing or pilot"),
+            ("LIVE", "4", "●", GOLD, "public services online"),
+            ("ACTIVE DEVELOPMENT", "12", "◐", TEAL, "prototype, IP filing or pilot"),
             ("PLANNED", "3", "○", AMBER, "scope defined, launch pending"),
-            ("STUDIES SHOWN", "5", "◆", VIOLET, "of 14 in the Research Hub"),
+            ("PUBLIC STUDIES", "5", "◆", VIOLET, "of 14 in the Research Hub"),
         ],
         "research": [
-            ("UAP Reverse Engineering", "public · planned, no results"),
-            ("Blood Plasma", "public · pilot, inconclusive"),
-            ("Agricultural", "public · planned, no results"),
-            ("Yeast (S. cerevisiae)", "public · not yet reproducible"),
-            ("DAAT Crystal Study", "private · not yet published"),
-            ("Plants (prereg.)", "planned · not a study yet"),
-            ("Fish Caviar (prereg.)", "planned · not a study yet"),
+            ("UAP reverse engineering", "planned · no results"),
+            ("Blood plasma", "available"),
+            ("Agricultural", "planned · no results"),
+            ("Yeast (S. cerevisiae)", "available"),
+            ("QTDSA sensor array", "available"),
+            ("+ 9 private studies", "not named"),
         ],
         "planned": ["ASRPshop", "ASRP Market /stock", "Inspira-X crowdfunding"],
-        "foot": "Active development is not a shipped product. Repos checked 2026-11-17.",
+        "foot": "Active development is not a shipped product. Studies as in the ASRP Research Hub, checked 2026-12-21.",
     },
     "ru": {
         "title": "Экосистема ASRP: что есть и на какой стадии",
@@ -139,28 +95,28 @@ MATURITY = {
                  "ASRP.science, asrp.tech. В активной разработке (12): Arcanum12th.education, YouTube @ASRPtech, "
                  "ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, "
                  "ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Планируется (3): ASRPshop, "
-                 "субдомен /stock ASRP Market, краудфандинг Inspira-X. Показанные исследования (5 из 14 в Научном хабе ASRP): "
-                 "реверс-инжиниринг UAP, плазма крови, агроисследование, дрожжи, исследование DAAT-кристалла, "
-                 "у каждого статус по Научному хабу; плюс 2 запланированные предрегистрации (растения, икра рыбы)."),
+                 "субдомен /stock ASRP Market, краудфандинг Inspira-X. Открытые исследования (5 из 14 в Научном "
+                 "хабе ASRP, статус по хабу на 2026-12-21): реверс-инжиниринг UAP (запланировано, результатов нет), "
+                 "плазма крови (доступно), агроисследование (запланировано, результатов нет), дрожжи (доступно), "
+                 "сенсорная матрица QTDSA (доступно); остальные 9 исследований закрыты и не называются."),
         "sub": "Статусы как в docs/ECOSYSTEM.ru.md (2 кв. 2026), не перепроверялись",
         "tag": "ASRP · ЭКОСИСТЕМА",
         "cols": [
-            ("РАБОТАЕТ", "4", "●", GREEN, "публичные сервисы в сети"),
-            ("В РАЗРАБОТКЕ", "12", "◐", GOLD, "прототип · ИС · пилот"),
+            ("РАБОТАЕТ", "4", "●", GOLD, "публичные сервисы в сети"),
+            ("В РАЗРАБОТКЕ", "12", "◐", TEAL, "прототип · ИС · пилот"),
             ("ПЛАНИРУЕТСЯ", "3", "○", AMBER, "объём готов, запуск позже"),
-            ("ИССЛЕДОВАНИЯ", "5", "◆", VIOLET, "из 14 в Научном хабе"),
+            ("ОТКРЫТЫЕ ИССЛЕД.", "5", "◆", VIOLET, "из 14 в Научном хабе"),
         ],
         "research": [
-            ("Реверс UAP", "публ. · без результатов"),
-            ("Плазма крови", "публ. · пилот, неубедит."),
-            ("Агроисследование", "публ. · без результатов"),
-            ("Дрожжи (S. cerevisiae)", "публ. · не воспроизв."),
-            ("DAAT-кристалл", "закрыт. · не опубликован"),
-            ("Растения (предрег.)", "план · не исследование"),
-            ("Икра рыбы (предрег.)", "план · не исследование"),
+            ("Реверс UAP", "план · без результатов"),
+            ("Плазма крови", "доступно"),
+            ("Агроисследование", "план · без результатов"),
+            ("Дрожжи (S. cerevisiae)", "доступно"),
+            ("Сенсорная матрица QTDSA", "доступно"),
+            ("+ 9 закрытых исследований", "не называются"),
         ],
         "planned": ["ASRPshop", "ASRP Market /stock", "Краудфандинг Inspira-X"],
-        "foot": "Разработка — не готовый продукт. Репозитории проверены 17.11.2026.",
+        "foot": "Разработка — не готовый продукт. Исследования — по Научному хабу ASRP, проверено 2026-12-21.",
     },
 }
 LIVE = ["Arcanum12th_BOT", "ASRP.media", "ASRP.science", "asrp.tech"]
@@ -176,7 +132,7 @@ def maturity(lang):
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 860))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 280))
-    gap, x0, y0 = 16, 24, 94
+    gap, x0, y0 = 12, 20, 94
     cw = (W - 2 * x0 - 3 * gap) / 4
     ch = H - y0 - 50
     inner = cw - 36
@@ -188,15 +144,18 @@ def maturity(lang):
         o.append("<rect x='%.1f' y='%d' width='%.1f' height='%d' rx='%d' fill='%s' stroke='%s'/>"
                  % (x, y0, cw, ch, RADIUS, PANEL, LINE))
         o.append("<rect x='%.1f' y='%d' width='%.1f' height='5' rx='2.5' fill='%s'/>" % (x + 18, y0 + 14, cw - 36, col))
-        o.append(text("%.1f" % (x + 14), y0 + 47, "%s %s · %s" % (mark, name, count), FS_MIN, col, "start", 800, 0, cw - 26))
+        o.append(text("%.1f" % (x + 12), y0 + 47, "%s %s · %s" % (mark, name, count), FS_MIN, col, "start", 800, 0, cw - 20))
         o.append(text("%.1f" % (x + 18), y0 + 69, hint, FS_SMALL, MUTED, "start", 400, 0, inner))
         o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s'/>" % (x + 18, y0 + 84, x + cw - 18, y0 + 84, LINE))
         y = y0 + 110
         for item, subline in lists[i]:
-            o.append("<circle cx='%.1f' cy='%.1f' r='3' fill='%s'/>" % (x + 22, y - 5, col))
-            o.append(text("%.1f" % (x + 30), y, item, FS_KICKER, INK, "start", 600, 0, cw - 44))
+            o.append("<circle cx='%.1f' cy='%.1f' r='3' fill='%s'/>" % (x + 20, y - 5, col))
+            for k, ln in enumerate(wrap(item, FS_KICKER, cw - 38, True)):
+                if k:
+                    y += 22
+                o.append(text("%.1f" % (x + 28), y, ln, FS_KICKER, INK, "start", 600, 0, cw - 38))
             if subline:
-                o.append(text("%.1f" % (x + 30), y + 18, subline, FS_SMALL, MUTED, "start", 400, 0, cw - 44))
+                o.append(text("%.1f" % (x + 28), y + 18, subline, FS_SMALL, MUTED, "start", 400, 0, cw - 38))
                 y += 49
             else:
                 y += 29
@@ -218,18 +177,22 @@ FLOW = {
                  "applications: in development), which sends results to Science and media (papers, open repos, "
                  "ASRP.media: live). Dashed target arrows: trust and reach from Science and media to Commerce "
                  "(B2B / B2G, products, licensing: planned) and revenue from Commerce back to R&D. Funding "
-                 "(patrons: active; grants: in pipeline; investors: open) flows into R&D."),
+                 "(patrons: active, stated; grants: targets, none awarded; investors: open) flows into R&D."),
         "sub": "The project's own model. Every box states its status in words.",
         "tag": "ASRP · ECOSYSTEM",
+        # statuses use the shared figure grammar (diagrams_core.GLYPH): glyph + word, dashed card = planned
         "boxes": [
-            ("Education and audience", ["Telegram bot · school"], [("● LIVE · bot", GREEN), ("◐ PILOT · courses", GOLD)]),
-            ("R&D and deep tech", ["studies", "patent applications"], [("◐ IN DEVELOPMENT", GOLD)]),
-            ("Science and media", ["papers · open repositories", "ASRP.media"], [("● LIVE", GREEN)]),
-            ("Commerce", ["B2B / B2G · products", "licensing"], [("○ PLANNED", AMBER)]),
+            ("Education and audience", ["Telegram bot · school"], [("live", "live · bot"), ("dev", "pilot · courses")]),
+            ("R&D and deep tech", ["studies", "patent applications"], [("dev", "in development")]),
+            ("Science and media", ["papers · open repositories", "ASRP.media"], [("live", "live")]),
+            ("Commerce", ["B2B / B2G · products", "licensing"], [("plan", "planned")]),
         ],
-        "fund": ("Funding", [("● ACTIVE · patrons", GREEN), ("◐ IN PIPELINE · grants", GOLD), ("○ OPEN · investors", VIOLET)]),
+        "fund": ("Funding", [("live", "active (stated) · patrons"), ("plan", "targets, none awarded · grants"),
+                             ("dev", "open · investors")]),
         "edges": ["data + attention", "results", "trust + reach (target)", "revenue (target)", "funding"],
         "legend": ["solid: runs today", "dashed: target, not closed"],
+        "glegend": [("glyph", "live", "live / active (stated)"), ("glyph", "dev", "in development / pilot / open"),
+                    ("glyph", "plan", "planned / target (dashed card)")],
     },
     "ru": {
         "title": "Как связаны части",
@@ -238,26 +201,55 @@ FLOW = {
                  "(исследования, патентные заявки: в разработке), оттуда результаты идут в Науку и медиа "
                  "(статьи, открытые репозитории, ASRP.media: работает). Пунктирные целевые стрелки: доверие и "
                  "охват от Науки и медиа к Коммерции (B2B / B2G, продукты, лицензирование: планируется) и "
-                 "выручка от Коммерции обратно в R&D. Финансирование (меценаты: активно; гранты: в работе; "
+                 "выручка от Коммерции обратно в R&D. Финансирование (меценаты: активно, заявлено; гранты: цели, не присуждены; "
                  "инвесторы: открыто) поступает в R&D."),
         "sub": "Модель самого проекта. В каждом блоке статус написан словами.",
         "tag": "ASRP · ЭКОСИСТЕМА",
         "boxes": [
-            ("Образование и аудитория", ["Telegram-бот · школа"], [("● РАБОТАЕТ · бот", GREEN), ("◐ ПИЛОТ · курсы", GOLD)]),
-            ("R&D и deep tech", ["исследования", "патентные заявки"], [("◐ В РАЗРАБОТКЕ", GOLD)]),
-            ("Наука и медиа", ["статьи · репозитории", "ASRP.media"], [("● РАБОТАЕТ", GREEN)]),
-            ("Коммерция", ["B2B / B2G · продукты", "лицензирование"], [("○ ПЛАНИРУЕТСЯ", AMBER)]),
+            ("Образование и аудитория", ["Telegram-бот · школа"], [("live", "работает · бот"), ("dev", "пилот · курсы")]),
+            ("R&D и deep tech", ["исследования", "патентные заявки"], [("dev", "в разработке")]),
+            ("Наука и медиа", ["статьи · репозитории", "ASRP.media"], [("live", "работает")]),
+            ("Коммерция", ["B2B / B2G · продукты", "лицензирование"], [("plan", "планируется")]),
         ],
-        "fund": ("Финансирование", [("● АКТИВНО · меценаты", GREEN), ("◐ В РАБОТЕ · гранты", GOLD), ("○ ОТКРЫТО · инвесторы", VIOLET)]),
+        "fund": ("Финансирование", [("live", "активно (заявлено) · меценаты"), ("plan", "цели, не присуждены · гранты"),
+                                    ("dev", "открыто · инвесторы")]),
         "edges": ["данные+внимание", "результаты", "доверие+охват (цель)", "выручка (цель)", "финансы"],
         "legend": ["сплошная: работает сегодня", "пунктир: цель, не замкнуто"],
+        "glegend": [("glyph", "live", "работает / активно (заявлено)"),
+                    ("glyph", "dev", "в разработке / пилот / открыто"), ("glyph", "plan", "план / цель (пунктир)")],
     },
 }
 
 
+class _Sink:
+    """Minimal canvas stand-in so diagrams_core.glyph / legend_row can draw into a fragment list."""
+    def __init__(self, o=None):
+        self.o = [] if o is None else o
+
+    def add(self, frag):
+        self.o.append(frag)
+
+
+def status_rows(x, y, rows, width, size=FS_MIN, lead=24):
+    """Shared status grammar: glyph + bold word (wrapped under itself). Returns (fragments, next baseline)."""
+    s = _Sink()
+    for kind, word in rows:
+        col = core.GLYPH[kind][1] if core.GLYPH[kind][0] != "dash" else MUTED
+        core.glyph(s, kind, x, y)
+        for ln in wrap(word, size, width - core.GW, True):
+            s.add(text(x + core.GW, y, ln, size, col, "start", 800))
+            y += lead
+    return s.o, y
+
+
+def status_stroke(rows):
+    col, dashed = core.stroke_of(rows[0][0])
+    return col, (" stroke-dasharray='7 5'" if dashed else "")
+
+
 def flow(lang):
     c = FLOW[lang]
-    W, H = 1200, 470
+    W, H = 1200, 490
     o = [svg_open(W, H, c["title"], c["desc"])]
     o.append("<defs><marker id='as' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'>"
              "<path d='M0,0 L10,5 L0,10z' fill='%s'/></marker><marker id='ad' viewBox='0 0 10 10' refX='9' refY='5' "
@@ -266,21 +258,21 @@ def flow(lang):
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 700))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 280))
-    bw, bh, gap, x0, y0 = 244, 136, 44, 46, 128
+    bw, gap, x0, y0 = 256, 38, 31, 128
     xs = [x0 + i * (bw + gap) for i in range(4)]
-    strokes = [GREEN, GOLD, GREEN, AMBER]
+    bh = max(136, max(status_rows(0, 60 + 24 * len(body), stat, bw - 32)[1] - 24 + 20 for _, body, stat in c["boxes"]))
     for i, (title, body, stat) in enumerate(c["boxes"]):
         x = xs[i]
-        o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s' stroke-width='1.6'/>"
-                 % (x, y0, bw, bh, RADIUS, PANEL, strokes[i]))
-        o.append(text(x + 16, y0 + 34, title, 15, INK, "start", 700, 0, bw - 28))
+        col, dash = status_stroke(stat)
+        o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s' stroke-width='1.6'%s/>"
+                 % (x, y0, bw, bh, RADIUS, PANEL, col, dash))
+        o.append(text(x + 14, y0 + 34, title, 15, INK, "start", 700, 0, bw - 26))
         y = y0 + 60
         for line in body:
             o.append(text(x + 16, y, line, FS_SMALL, MUTED, "start", 400, 0, bw - 28))
             y += 24
-        for line, col in stat:
-            o.append(text(x + 16, y, line, FS_MIN, col, "start", 800, 0, bw - 28))
-            y += 24
+        f, y = status_rows(x + 16, y, stat, bw - 32)
+        o += f
     ym = y0 + bh / 2
     for i in range(3):
         xa, xb = xs[i] + bw + 4, xs[i + 1] - 5
@@ -298,15 +290,14 @@ def flow(lang):
         o.append("<line x1='%.0f' y1='%d' x2='%.0f' y2='%.0f' stroke='%s' stroke-opacity='0.6'/>"
                  % ((xa + xb) / 2, y0 - 8, (xa + xb) / 2, ym - 6, LINE))
     # funding box under the first column, elbow arrow into R&D
-    fx, fy, fh = xs[0], y0 + bh + 44, 122
     title, stat = c["fund"]
+    fx, fy = xs[0], y0 + bh + 44
+    fh = status_rows(0, 58, stat, bw - 32)[1] - 24 + 20
     o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s' stroke-width='1.6'/>"
-             % (fx, fy, bw, fh, RADIUS, PANEL, VIOLET))
+             % (fx, fy, bw, fh, RADIUS, PANEL, MUTED))
     o.append(text(fx + 16, fy + 32, title, 15, INK, "start", 700, 0, bw - 28))
-    y = fy + 58
-    for line, col in stat:
-        o.append(text(fx + 16, y, line, FS_MIN, col, "start", 800, 0, bw - 28))
-        y += 24
+    f, y = status_rows(fx + 16, fy + 58, stat, bw - 32)
+    o += f
     bx_in = xs[1] + 100
     yf = fy + 46
     o.append("<path d='M%d,%d H%d V%d' fill='none' stroke='%s' stroke-width='2.2' marker-end='url(#as)'/>"
@@ -318,8 +309,10 @@ def flow(lang):
              "marker-end='url(#ad)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' "
              "repeatCount='indefinite'/></path>" % (rx_out, y0 + bh + 4, yr, rx_in, y0 + bh + 6, AMBER))
     o.append(text("%.0f" % ((rx_out + rx_in) / 2), yr - 10, c["edges"][3], FS_SMALL, AMBER, "middle", 600, 0, 300))
-    # legend, in words
-    lx, ly = xs[1] + 40, H - 34
+    # legend, in words: status glyphs on the last line, arrows above it
+    gl = _Sink(o)
+    core.legend_row(gl, xs[1] + 40, H - 28, c["glegend"], W - xs[1] - 64)
+    lx, ly = xs[1] + 40, H - 60
     o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-width='2.2' marker-end='url(#as)'/>"
              % (lx, ly - 4, lx + 44, ly - 4, TEAL))
     o.append(text(lx + 54, ly, c["legend"][0], FS_SMALL, MUTED, "start", 400, 0, 300))
@@ -335,26 +328,26 @@ def flow(lang):
 # --- icons -----------------------------------------------------------------------------------
 def icon(col, body, title):
     return ("<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\">\n"
-            "<title>%s</title>\n<desc>Navigation icon: %s.</desc>\n<rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"12\" fill=\"#101826\" "
+            "<title>%s</title>\n<desc>Navigation icon: %s.</desc>\n<rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"%d\" fill=\"%s\" "
             "stroke=\"%s\" stroke-width=\"3\"/>\n<g fill='none' stroke='%s' stroke-width='2.6' stroke-linecap='round' "
-            "stroke-linejoin='round'>%s</g>\n</svg>\n" % (title, title, col, col, body))
+            "stroke-linejoin='round'>%s</g>\n</svg>\n" % (title, title, RADIUS, BG1, col, col, body))
 
 
 ICONS = {
     "ecosystem": (TEAL, "<circle cx='32' cy='32' r='6'/><circle cx='32' cy='14' r='4'/><circle cx='48' cy='41' r='4'/>"
                         "<circle cx='16' cy='41' r='4'/><path d='M32 26V18M37 35l8 4M27 35l-8 4'/>", "ecosystem"),
     "research": (GREEN, "<path d='M26 14h12M28 14v14L18 46a3 3 0 0 0 3 4h22a3 3 0 0 0 3-4L36 28V14'/><path d='M23 40h18'/>",
-                 "research and patents"),
+                 "research and patent applications"),
     "team": (BLUE, "<circle cx='24' cy='25' r='6'/><circle cx='42' cy='27' r='5'/><path d='M12 48c1-8 6-12 12-12s11 4 12 12"
                    "M38 38c7-1 12 3 13 10'/>", "team"),
-    "legal": (GOLD, "<path d='M32 14v36M22 50h20M16 22h32M16 22l-6 14h12zM48 22l-6 14h12z'/>", "legal entities"),
-    "money": (GOLD, "<circle cx='32' cy='32' r='17'/><path d='M38 25c-2-3-12-3-12 2s12 3 12 9-10 5-13 2M32 19v26'/>",
+    "legal": (TEAL, "<path d='M32 14v36M22 50h20M16 22h32M16 22l-6 14h12zM48 22l-6 14h12z'/>", "legal entities"),
+    "money": (TEAL, "<circle cx='32' cy='32' r='17'/><path d='M38 25c-2-3-12-3-12 2s12 3 12 9-10 5-13 2M32 19v26'/>",
               "paths to money"),
     "products": (AMBER, "<path d='M32 12l18 9v22l-18 9-18-9V21z'/><path d='M14 21l18 9 18-9M32 30v22'/>", "products"),
     "track": (GREEN, "<circle cx='32' cy='32' r='18'/><path d='M23 33l6 6 12-14'/>", "track record"),
     "outreach": (VIOLET, "<circle cx='32' cy='36' r='4'/><path d='M22 26a14 14 0 0 1 20 0M15 19a24 24 0 0 1 34 0M32 40v10'/>",
                  "outreach"),
-    "funding": (GOLD, "<path d='M32 49S13 38 13 25a9 9 0 0 1 19-4 9 9 0 0 1 19 4c0 13-19 24-19 24z'/>", "funding"),
+    "funding": (VIOLET, "<path d='M32 49S13 38 13 25a9 9 0 0 1 19-4 9 9 0 0 1 19 4c0 13-19 24-19 24z'/>", "funding"),
     "media": (VIOLET, "<rect x='12' y='17' width='40' height='28' rx='5'/><path d='M28 25v12l10-6z'/><path d='M24 51h16'/>",
               "media and channels"),
     "markets": (TEAL, "<circle cx='32' cy='32' r='18'/><circle cx='32' cy='32' r='10'/><circle cx='32' cy='32' r='2.5'/>",
@@ -374,13 +367,18 @@ ICONS = {
 
 def main():
     for lang in ("en", "ru"):
-        write("docs/assets/banner/hero-banner.%s.svg" % lang, banner(lang))
+        # the README header (docs/assets/banner/hero-banner*) is built by tools/build_header.py
         write("docs/assets/infographics/maturity-map.%s.svg" % lang, maturity(lang))
         write("docs/assets/infographics/ecosystem-flow.%s.svg" % lang, flow(lang))
     for name, (col, body, title) in ICONS.items():
         write("docs/assets/icons/%s.svg" % name, icon(col, body, title))
     from valuation_visuals import write_all as write_valuation  # noqa: E402  (same tools/ dir)
     write_valuation()
+    # static money-engine figures (the interactive app in docs/assets/interactive/ is not rebuilt here)
+    import money_engine_v2  # noqa: E402
+    import financial_flow_svg  # noqa: E402
+    money_engine_v2.write_static_svgs()
+    financial_flow_svg.build()
 
 
 if __name__ == "__main__":

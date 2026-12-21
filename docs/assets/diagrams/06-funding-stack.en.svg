@@ -1,53 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 960" width="1200" height="960" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 894" width="1200" height="894" role="img" aria-labelledby="t d">
 <title id="t">Funding stack</title>
-<desc id="d">Seven funding sources: Patrons (~$165k cumulative), Investors (non-equity), Crowdfunding (Inspira-X), Government, Research grants, B2B licensing, Ads and Affiliate. All seven feed Operations and R&amp;D, which feeds Products and Patents. A dashed arrow leads from Products and Patents back to Patrons.</desc>
-<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='960' rx='18' fill='url(#bg)'/>
+<desc id="d">Seven funding sources with their status as stated by the project (2026-Q2): Patrons (about $165k in gifts, owner-reported, not verified; active, stated), Investors (non-equity co-operation; open), Crowdfunding (Inspira-X campaign; planned), Government contracts (civilian and defense tenders; target), Research grants (agri UA / MD, foundations; in pipeline, not awarded), B2B licensing (talks, no agreement; in pipeline), Ads and Affiliate (ASRP.media CPM / CPC, Amazon; active, stated). All seven feed Operations and R&amp;D, which feeds Products, studies and patent applications. A dashed arrow back to Patrons is the intended loop: results attract new patrons (not measured). Patron gifts are support, not revenue; open, pipeline, planned and target sources are not income.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='894' rx='12' fill='url(#bg)'/>
 
-<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Funding stack</text>
-<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Seven sources feed Operations and R&amp;D, then Products and Patents</text>
-<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · FUNDING</text>
-<rect x='60' y='140' width='360' height='100' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='240.0' y='175.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Patrons</text>
-<text x='240.0' y='198.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>(~$165k cumulative)</text>
-<text x='240.0' y='222.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='middle' font-weight='800'>● ACTIVE</text>
-<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
-<path d='M423.0,190.0 L497.0,190.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
-<rect x='60' y='252' width='360' height='100' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='240.0' y='287.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Investors</text>
-<text x='240.0' y='310.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>(non-equity)</text>
-<text x='240.0' y='334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='middle' font-weight='800'>○ OPEN</text>
-<path d='M423.0,302.0 L497.0,302.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
-<rect x='60' y='364' width='360' height='100' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='240.0' y='399.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Crowdfunding</text>
-<text x='240.0' y='422.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>(Inspira-X)</text>
-<text x='240.0' y='446.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='middle' font-weight='800'>○ PLANNED</text>
-<path d='M423.0,414.0 L497.0,414.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
-<rect x='60' y='476' width='360' height='100' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='240.0' y='522.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Government</text>
-<text x='240.0' y='546.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='middle' font-weight='800'>○ TARGET</text>
-<path d='M423.0,526.0 L497.0,526.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
-<rect x='60' y='588' width='360' height='100' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='240.0' y='634.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Research grants</text>
-<text x='240.0' y='658.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='middle' font-weight='800'>◐ IN PIPELINE</text>
-<path d='M423.0,638.0 L497.0,638.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
-<rect x='60' y='700' width='360' height='100' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='240.0' y='746.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>B2B licensing</text>
-<text x='240.0' y='770.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='middle' font-weight='800'>◐ IN PIPELINE</text>
-<path d='M423.0,750.0 L497.0,750.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
-<rect x='60' y='812' width='360' height='100' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='240.0' y='858.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Ads &amp; Affiliate</text>
-<text x='240.0' y='882.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#34d399' text-anchor='middle' font-weight='800'>● ACTIVE</text>
-<path d='M423.0,862.0 L497.0,862.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
-<line x1='500' y1='190.0' x2='500' y2='862.0' stroke='#8ea0d6' stroke-width='2'/>
-<rect x='600' y='476.0' width='250' height='100' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='725.0' y='535.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>Operations &amp; R&amp;D</text>
-<path d='M500.0,526.0 L596.0,526.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
-<rect x='930' y='476.0' width='240' height='100' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
-<text x='1050.0' y='535.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>Products &amp; Patents</text>
-<path d='M853.0,526.0 L926.0,526.0' fill='none' stroke='#8ea0d6' stroke-width='2' marker-end='url(#m8ea0d6)'></path>
-<defs><marker id='mffcf5c' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffcf5c'/></marker></defs>
-<path d='M1050.0,472.0 L1050.0,106.0 L240.0,106.0 L240.0,136.0' fill='none' stroke='#ffcf5c' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffcf5c)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<line x1='24' y1='932' x2='64' y2='932' stroke='#ffcf5c' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffcf5c)'/>
-<text x='74' y='936' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>dashed arrow: from Products &amp; Patents back to Patrons</text>
+<text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>Funding stack</text>
+<text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Seven sources and their status as stated by the project (2026-Q2); patron gifts are support, not revenue</text>
+<text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · FUNDING</text>
+<rect x='24' y='128' width='440' height='92' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='38' y='160.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Patrons</text>
+<text x='38' y='182.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>≈$165k gifts, owner-reported, not verified</text>
+<text x='58.0' y='205.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>active (stated)</text>
+<rect x='38.0' y='193.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<rect x='24' y='230' width='440' height='92' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='38' y='262.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Investors</text>
+<text x='38' y='284.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>non-equity co-operation</text>
+<text x='58.0' y='307.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>open</text>
+<rect x='38.5' y='295.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<rect x='24' y='332' width='440' height='92' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='38' y='364.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Crowdfunding</text>
+<text x='38' y='386.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Inspira-X campaign</text>
+<text x='58.0' y='409.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>planned</text>
+<rect x='38.5' y='397.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='24' y='434' width='440' height='92' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='38' y='466.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Government contracts</text>
+<text x='38' y='488.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>civilian and defense tenders</text>
+<text x='58.0' y='511.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>target</text>
+<rect x='38.5' y='499.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='24' y='536' width='440' height='92' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='38' y='568.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Research grants</text>
+<text x='38' y='590.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>agri UA / MD · foundations</text>
+<text x='58.0' y='613.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>in pipeline, not awarded</text>
+<rect x='38.5' y='601.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<rect x='24' y='638' width='440' height='92' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='38' y='670.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2B licensing</text>
+<text x='38' y='692.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>talks, no agreement</text>
+<text x='58.0' y='715.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>in pipeline</text>
+<rect x='38.5' y='703.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<rect x='24' y='740' width='440' height='92' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='38' y='772.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Ads &amp; Affiliate</text>
+<text x='38' y='794.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.media CPM / CPC · Amazon</text>
+<text x='58.0' y='817.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>active (stated)</text>
+<rect x='38.0' y='805.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<defs><marker id='ma5b4ce' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a5b4ce'/></marker></defs>
+<path d='M467.0,174.0 L497.0,174.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<path d='M467.0,276.0 L497.0,276.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<path d='M467.0,378.0 L497.0,378.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<path d='M467.0,480.0 L497.0,480.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<path d='M467.0,582.0 L497.0,582.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<path d='M467.0,684.0 L497.0,684.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<path d='M467.0,786.0 L497.0,786.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<line x1='500' y1='174.0' x2='500' y2='786.0' stroke='#a5b4ce' stroke-width='2'/>
+<rect x='540' y='432.0' width='250' height='96' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='665.0' y='489.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='middle' font-weight='700'>Operations &amp; R&amp;D</text>
+<path d='M500.0,480.0 L536.0,480.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<rect x='830' y='432.0' width='346' height='96' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='1003.0' y='477.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='middle' font-weight='700'>Products, studies &amp; patent</text>
+<text x='1003.0' y='501.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='middle' font-weight='700'>applications</text>
+<path d='M793.0,480.0 L826.0,480.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<defs><marker id='m818cf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#818cf8'/></marker></defs>
+<path d='M1003.0,428.0 L1003.0,104.0 L244.0,104.0 L244.0,124.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<text x='991.0' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='end' font-weight='600'>results attract new patrons (intended, not measured)</text>
+<rect x='540' y='687' width='636' height='145' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='564' y='723' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700' letter-spacing='1.2'>HOW MONEY IS COUNTED</text>
+<circle cx='568' cy='746' r='3' fill='#a5b4ce'/>
+<text x='582' y='751' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Patron gifts are support, not revenue or payment.</text>
+<circle cx='568' cy='771' r='3' fill='#a5b4ce'/>
+<text x='582' y='776' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Open, pipeline, planned and target sources are not income.</text>
+<circle cx='568' cy='796' r='3' fill='#a5b4ce'/>
+<text x='582' y='801' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Statuses and sums are the project's own, not independently verified.</text>
+<line x1='24' y1='867' x2='62' y2='867' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'/>
+<text x='74' y='872' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>money flow</text>
+<line x1='189.94575' y1='867' x2='227.94575' y2='867' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'/>
+<text x='239.94575' y='872' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>intended loop</text>
+<rect x='372.4' y='860.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<text x='392.37469999999996' y='872' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>active (stated)</text>
+<rect x='531.6' y='860.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<text x='551.0606' y='872' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>open / in pipeline</text>
+<rect x='710.9' y='860.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<text x='730.36565' y='872' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>planned / target (dashed)</text>
 </svg>

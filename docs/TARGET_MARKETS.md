@@ -14,7 +14,7 @@
 
 ## Target Markets & Outreach
 
-**Concrete outreach targets for the core hyperbolic-field modulation platform** (commercial framing: *biological response modulation / kinetics* — acceleration / deceleration / tissue-healing tracks).
+**Outreach targets for the core hyperbolic-field modulation platform. Named companies are targets ASRP may approach: none is a partner, client or in talks unless a line says so, and no named company endorses ASRP** (commercial framing: *biological response modulation / kinetics* — acceleration / deceleration / tissue-healing tracks).
 
 > Market analysis: [hub](MARKET_ANALYSIS.md) · [Target verticals](market/VERTICALS.md) · [Ecosystem directions](market/ECOSYSTEM_DIRECTIONS.md)
 
@@ -73,9 +73,9 @@ Potential directions (each requires case-by-case IRB/regulatory design): scar-re
 
 > Sourced figures for this market: [Neurotechnology, BCI and biohybrid compute](market/markets/neurotech_bci.md)
 
-Strategic tech partners for the cognitive-enhancement stack (DAAT Crystal + Inspira-X + neurointerface).
+Target tech companies for the cognitive-enhancement stack (DAAT Crystal + Inspira-X + neurointerface); none is a partner.
 
-- **Cortical Labs** ([corticallabs.com](https://corticallabs.com)) — active negotiations (Blood Plasma Study → LinkedIn inbound)
+- **Cortical Labs** ([corticallabs.com](https://corticallabs.com)) — contact, talks, no agreement (owner-reported; Blood Plasma Study → LinkedIn inbound)
 - **Koniku** ([koniku.com](https://www.koniku.com)) — biohybrid neural-silicon systems
 - **Neurable** ([neurable.com](https://neurable.com)) — consumer neurointerfaces
 - **Paradromics** ([paradromics.com](https://www.paradromics.com)) — high-bandwidth BCI
@@ -84,13 +84,13 @@ Strategic tech partners for the cognitive-enhancement stack (DAAT Crystal + Insp
 
 > Sourced figures for this market: [Gut-health functional beverages](market/markets/gut_health_beverages.md)
 
-Tissue-healing **biological response (healing-kinetics track)** applied to beverages for gastrointestinal recovery (ulcers, inflammatory bowel conditions). Initial partner overlap with the pharma list above (Nestlé Health Science, Danone).
+Tissue-healing **biological response (healing-kinetics track)** applied to beverages for gastrointestinal recovery (ulcers, inflammatory bowel conditions). Target companies overlap with the pharma list above (Nestlé Health Science, Danone); no contact is documented. A research direction, not a medical claim.
 
 ### Military & defense wound-healing
 
 > Sourced figures for these markets: [Defense R&D funding](market/markets/defense_rd.md) · [Wound care (military and civilian)](market/markets/wound_care.md)
 
-Target: accelerated wound healing for service personnel, leveraging the acceleration-kinetics response. Entry through DARPA BAA pipeline (proposal-portal access already active), VA Gulf War Syndrome adjacency.
+Target: accelerated wound healing for service personnel, leveraging the acceleration-kinetics response. Possible entry through DARPA BAA solicitations (ASRP has a proposal-portal account; no proposal funded), VA Gulf War Syndrome adjacency. A research target, not a demonstrated effect.
 
 ### Sports nutrition — protein + recovery
 
@@ -107,7 +107,7 @@ Positioning: **not** «direct muscle-mass boost» — framed as **improved prote
 
 BFS stacks genetics + microbiome + biological-response modulation into an adaptive, personalized nutrition layer.
 
-> Potential flagship product: **«adaptive nutrition + cognitive modulation system»** — BFS + Cortical Labs / Koniku gut-brain axis + Nestlé Health Science functional drinks. Combines three revenue streams (B2C nutrition, B2B microbiome tech, B2B cognitive-enhancement licensing — *subject to clinical validation*).
+> Potential flagship product: **«adaptive nutrition + cognitive modulation system»** — BFS + a Cortical Labs / Koniku gut-brain axis + Nestlé Health Science-type functional drinks (a concept; none of these companies is a partner). Combines three revenue streams (B2C nutrition, B2B microbiome tech, B2B cognitive-enhancement licensing — *subject to clinical validation*).
 
 ---
 
@@ -119,7 +119,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 |---|---|
 | The named companies are outreach targets (their websites are linked)<br>**VERIFIED** | Of the linked company websites, upsidefoods.com, chr-hansen.com and mycotechnology.com gave no response (000) and cropscience.bayer.com returned 403 (bot blocking); the rest returned 200. This shows the sites exist, nothing about contact |
 | Czech pizza-meat partner: "contacted" (entry via existing relationship)<br>**NOT VERIFIED** | none on this page; company unnamed |
-| Cortical Labs: "active negotiations" (Blood Plasma Study, LinkedIn inbound)<br>**NOT VERIFIED** | none on this page; corticallabs.com returned 200 (site exists only); the counterparty has not confirmed any negotiation publicly |
+| Cortical Labs: talks, no agreement (Blood Plasma Study, LinkedIn inbound)<br>**NOT VERIFIED** | none on this page; corticallabs.com returned 200 (site exists only); the counterparty has not confirmed any negotiation publicly |
 | Gut-healing beverages: "initial partner overlap" with Nestlé Health Science and Danone<br>**NOT VERIFIED** | none on this page; no contact or agreement is documented |
 | Military wound healing: DARPA BAA proposal-portal access "already active"<br>**NOT VERIFIED** | none on this page; no portal record in this repository |
 | Third-party status of targets: UPSIDE Foods FDA-cleared; GOOD Meat first approval Singapore then USA; Meatly UK-approved; Promyc rebranded after a 2024 reorganisation<br>**NOT VERIFIED** | Only company home pages are linked, no regulator or registry source; not checked |

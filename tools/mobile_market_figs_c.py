@@ -25,7 +25,7 @@ import gen_market_figures as gmf  # noqa: E402
 from svgkit import FONT, esc  # noqa: E402
 from gen_market_figures import (  # noqa: E402
     ROOT, OUT, INK, MUTED, LINE, PANEL, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, FS_KICKER, FS_BODY, FS_SMALL, FS_MIN,
-    Canvas, text, wrap, text_width, tt, Ctx, put, lines_put, block_h, glyph, line, rect, banner, footer_lines, foot_h,
+    Canvas, text, wrap, text_width, tt, term, Ctx, put, lines_put, block_h, glyph, line, rect, banner, footer_lines, foot_h,
     draw_footer, sword, captions, fnum, pct, plain_money, kfmt, fmt_row, reg_text, stat_style, stat_line, der_note,
     status_legend, PAD,
 )
@@ -38,7 +38,7 @@ _DASH = "[\u2013\u2014-]"
 
 def _glue(s):
     """Non-breaking joins: multi-word statuses, number + unit, and a range 'a - b unit' stay on one line."""
-    for st in gmf.STATUS_WORD:
+    for st in gmf.STATUS_WORD + gmf.RU_GLUE:
         if " " in st:
             s = s.replace(st, st.replace(" ", NB))
     s = re.sub(r"(\d) (" + _UNITS + r")(?![\w])", lambda m: m.group(1) + NB + m.group(2), s)
@@ -52,6 +52,7 @@ from svgkit import fit as gmf_fit  # noqa: E402
 
 def _m_wrap_plain(s, size, width, bold=False):
     """Greedy word wrap; words joined with NBSP by _glue are never split (the generator's wrap, plus _glue)."""
+    s = gmf.loc(s)
     lines, cur = [], ""
     for w in _glue(s).split(" "):
         trial = (cur + " " + w).strip()
@@ -230,10 +231,10 @@ def m_draw_bar(c, x, y, w, it, vmax, bw):
     if x0 + wpx + 10 + vw <= x0 + inner:
         put(c, x0 + wpx + 10, y + 22, it["txt"], FS_SMALL, col, "start", 700, box=vw + 4)
     else:                                                      # long bar: the value sits inside its end
-        put(c, x0 + wpx - 8, y + 22, it["txt"], FS_SMALL, "#0b1020", "end", 700, box=vw + 4)
+        put(c, x0 + wpx - 8, y + 22, it["txt"], FS_SMALL, gmf.BG0, "end", 700, box=vw + 4)
     y += 28
     if it.get("note"):
-        y = lines_put(c, x0, y + 16, it["note"], inner, FS_MIN, GOLD, 700) - 4
+        y = lines_put(c, x0, y + 16, it["note"], inner, FS_MIN, TEAL, 700) - 4
     return y + 12        # the panel loop adds 8: 20 under the bar, ~24 to the next heading's cap line
 
 
@@ -244,7 +245,7 @@ def m_draw_panel(c, x, y, w, h, title, unit, items, vmax, col=LINE):
     ty = gmf.lines_put(c, x + PAD, ty - 2, unit, inner, FS_MIN, MUTED) + 4
     sc = scale_text(items, vmax, CUR["lang"])
     if sc:
-        ty = gmf.lines_put(c, x + PAD, ty - 2, sc, inner, FS_MIN, GOLD, 700) + 4
+        ty = gmf.lines_put(c, x + PAD, ty - 2, sc, inner, FS_MIN, TEAL, 700) + 4
     bars = [it for it in items if it["t"] == "bar"]
     bw = max(inner - max(text_width(it["txt"], FS_SMALL, True) + 12 for it in bars), 40) if bars else None
     for it in items:
@@ -300,27 +301,8 @@ def _unpatch():
 
 
 def make_series_fn():
-    src = inspect.getsource(gmf.fig_series)
-    for a, b in (("def fig_series(", "def mob_fig_series("),
-                 ("NC, GAPX = 3, 12", "NC, GAPX = 1, 12"),
-                 ("CH = 150", "CH = 125"),
-                 ("+ CH + 36 for rw in rows]", "+ CH + 48 for rw in rows]"),
-                 ("gy1 = y + h - 36 - 19 * len(p[\"il\"])", "gy1 = y + h - 48 - 19 * len(p[\"il\"])"),
-                 ("y + h - 12 - 19 * (len(p[\"il\"]) - 1 - j)", "y + h - 24 - 19 * (len(p[\"il\"]) - 1 - j)"),
-                 ("cand = [Y(p[\"vs\"][i]) - 12, Y(p[\"vs\"][i]) + 24]", "cand = [Y(p[\"vs\"][i]) - 12, Y(p[\"vs\"][i]) + 24]"),
-                 ("                x0_ = xl if anc == \"start\" else xl - wl if anc == \"end\" else xl - wl / 2\n",
-                  "                x0_ = xl if anc == \"start\" else xl - wl if anc == \"end\" else xl - wl / 2\n"
-                  "                if cut and i < cut and x0_ + wl > xb - 6:   # would run onto the method-break rule: right-align it to the left of the rule\n"
-                  "                    anc, xl = \"end\", xb - 6\n"
-                  "                    x0_ = xl - wl\n"),
-                 ("                    cand.reverse()\n", "                    cand.reverse()\n                cand += [Y(p[\"vs\"][i]) - 34, Y(p[\"vs\"][i]) + 46]\n"),
-                 ("or abs(yl - b[2]) > 19 for b in placed):", "or abs(yl - b[2]) > 19 for b in placed) and all(not (x0_ - 6 < XS(j) < x0_ + wl + 6 and abs(Y(p[\"vs\"][j]) - (yl - 5)) < 14) for j in range(n)) and (not cut or not (x0_ - 6 < xb < x0_ + wl + 6)):"),
-                 ("y0 = y_leg + 20\n", "y0 = y_leg + 20 + mob_leg_extra([s for s in STATUS_WORD if any(r['status'] == s for p in panels for r in p['rs'])], lang)\n")):
-        if a not in src:
-            raise SystemExit("series source changed: %r not found" % a)
-        src = src.replace(a, b, 1)
-    exec(compile(src, "<mob_fig_series>", "exec"), gmf.__dict__)
-    return gmf.mob_fig_series
+    """The desktop function at the phone width: it lays its panels out in one column when gmf.W is under 600."""
+    return gmf.fig_series
 
 
 # ---------------------------------------------------------------------------------------------------
@@ -418,20 +400,22 @@ def fig_scen_m(lang):
                 rl = T("repository model %s (%s): %s – %s", "модель репозитория %s (%s): %s – %s") % (
                     rid, scope, kfmt(lo, r["cur"], lang), kfmt(hi, r["cur"], lang))
                 ty = lines_put(c, 40, ty + 40, rl, IW, FS_MIN, VIOLET, 700)
-            return lines_put(c, 40, ty + 8, r["ftxt"], IW, FS_MIN, MUTED)
+            return ty
         return fn
 
     def draw(c):
-        y = banner(c, 106, take, AMBER) + 6
+        y = banner(c, 106, take) + 6
         for r in rows:
             y = card(c, y, row_fn(r), AMBER)
-        return y
+        for r in rows:          # round 6: the formulas are a footnote under the cards
+            y = lines_put(c, 24, y + 4, r["ftxt"], MW - 48, FS_MIN, MUTED) - 2
+        return y + 8
     probe = Canvas(MW, 10, "p", "p")
     ch = draw(probe)
     H = ch + foot_h(fl)
-    c = m_make_canvas(H, T("SCENARIO — not a fact: ASRP revenue lines", "SCENARIO — не факт: линии выручки ASRP"),
+    c = m_make_canvas(H, T("SCENARIO — not a fact: ASRP revenue lines", "Сценарий — не факт: линии выручки ASRP"),
                       T("Low / base / high; each row has its own linear scale from 0", "Низкий / базовый / высокий; у каждой строки своя шкала от 0"),
-                      sword("SCENARIO", lang), desc)
+                      sword("SCENARIO", lang).upper(), desc)
     draw(c)
     draw_footer(c, ch, fl)
     return c, ctx, cap
@@ -440,291 +424,25 @@ def fig_scen_m(lang):
 # ---------------------------------------------------------------------------------------------------
 # market-target-companies-N
 def fig_targets_m(lang, part):
-    T = tt(lang)
-    ctx = Ctx()
-    allrows = gmf.target_rows(ctx, lang)
-    parts = gmf.target_split()
-    mk = parts[part - 1]
-    mine = [(m, [x for x in allrows if x["p"]["market_id"] == m]) for m in mk]
-    own = [x for _, rs in mine for x in rs]
-    for x in allrows:           # the phone shows every fact whole (no clause cut), in both languages
-        x["full"] = gmf.enum_text(gmf.reg_text(x["p"]["id"], "fact", lang), lang)
-    n_hl = sum(1 for x in allrows if x["hl"])
-    cnt = Counter(x["p"]["status"] for x in allrows)
-    n_co = len({x["p"]["player"] for x in allrows})
-    take = T("%d register rows on %d companies named in TARGET_MARKETS; %d of the rows show a changed state or a contradicted or unconfirmed claim (gold). "
-             "Row status: %s.",
-             "%d строк реестра о %d компаниях, названных в TARGET_MARKETS; в %d строках - изменившееся состояние либо опровергнутое или неподтверждённое утверждение (золотом). "
-             "Статус строк: %s.") % (len(allrows), n_co, n_hl, ", ".join("%s %d" % (sword(k, lang), cnt[k]) for k in ("VERIFIED", "SECONDARY", "UNKNOWN") if k in cnt))
-    sub_ctx = gmf.ctx_sub(ctx, own)
-    cap, status = captions(sub_ctx, lang)
-    status = stat_line("Status - row status of each company in MARKET_PLAYERS.csv: ", "Статус - статус строки каждой компании в MARKET_PLAYERS.csv: ",
-                       [x["p"]["id"] for x in own], lang, [T("gold = state changed, or gap result CONTRADICTED / UNCONFIRMED", "золото = состояние изменилось либо результат пробела CONTRADICTED / UNCONFIRMED")])
-    fl = footer_lines(cap, status, lang)
-    N = len(parts)
-    desc = T("Companies named in TARGET_MARKETS, part %d of %d: ", "Компании, названные в TARGET_MARKETS, часть %d из %d: ") % (part, N) + "; ".join(
-        "%s (%s)%s" % (x["p"]["player"], sword(x["p"]["status"], lang), (" - " + x["tag"]) if x["tag"] else "") for x in own) + ". " + take
-    TW = MW - 40 - 20           # text width inside a company card (x 36 .. MW-24)
-
-    def one(c, y, x, k):
-        yy = y + 14
-        for ln in wrap(x["p"]["player"], FS_SMALL, TW, True):
-            put(c, 36, yy + 2, ln, FS_SMALL, GOLD if x["hl"] else INK, "start", 700, box=TW)
-            yy += 21
-        shp, col = stat_style(x["p"]["status"])
-        c.add(glyph(shp, 43, yy + 1, col, 6))
-        sw_ = sword(x["p"]["status"], lang)
-        text("0", 0, "%s · %s" % (sw_, x["p"]["id"]), FS_MIN, INK, "start", 700, 0, TW)      # fit check only
-        c.add("<text x='58' y='%s' font-family=\"%s\" font-size='%s' fill='%s' font-weight='700'>%s"
-              "<tspan dx='6' fill='%s' font-weight='400'>· %s</tspan></text>" % (yy + 6, FONT, FS_MIN, col, esc(sw_), MUTED, esc(x["p"]["id"])))
-        yy += 24
-        if x["tag"]:
-            tag = x["tag"]
-            if " · " in tag:            # "RESULT · GAP-ID": name it as the gap line, not a second status
-                res_, gid_ = tag.split(" · ", 1)
-                tag = T("gap %s: %s", "пробел %s: %s") % (gid_, gmf.gap_word(res_, lang))
-            for ln in wrap(tag, FS_MIN, TW, True):
-                put(c, 36, yy + 4, ln, FS_MIN, GOLD, "start", 700, box=TW)
-                yy += 20
-        for ln in wrap(x["full"], FS_MIN, TW):
-            put(c, 36, yy + 4, ln, FS_MIN, INK, "start", 400, box=TW)
-            yy += 20
-        return yy + 12
-
-    def draw(c):
-        y = banner(c, 106, take, GOLD) + 6
-        for m, rs in mine:
-            y = lines_put(c, 24, y + 22, "%s (%d)" % (gmf.rname(m, lang), len(rs)), MW - 48, FS_KICKER, TEAL, 800, 22) + 2
-            for k, x in enumerate(rs):
-                probe = Canvas(MW, 10, "p", "p")
-                ye = one(probe, y, x, k)
-                h = ye - y
-                if x["hl"]:
-                    rect(c, 20, y - 4, MW - 40, h, GOLD, 0.11, GOLD, 1.2, 4)
-                    rect(c, 20, y - 4, 5, h, GOLD, 1, "none", 1, 2)
-                else:
-                    rect(c, 20, y - 4, MW - 40, h, "#ffffff", 0.035 if k % 2 == 0 else 0.0, rx=4)
-                one(c, y, x, k)
-                y = ye + 2
-            y += 8
-        return y
-    probe = Canvas(MW, 10, "p", "p")
-    ch = draw(probe)
-    H = ch + foot_h(fl)
-    c = m_make_canvas(H, T("Target companies: current state (%d of %d)", "Целевые компании: текущее состояние (%d из %d)") % (part, N),
-                      T("Register fact per company; gold = changed or contradicted", "Факт реестра по компании; золото = изменилось или опровергнуто"),
-                      T("TARGET COMPANIES", "ЦЕЛЕВЫЕ КОМПАНИИ"), desc)
-    draw(c)
-    draw_footer(c, ch, fl)
-    return c, sub_ctx, cap
+    """The desktop function at the phone width (gmf.W = 480 while the phone figures are built): one row per company,
+    stacked; the fact text is cut at the same place as on the desktop figure."""
+    return gmf.fig_targets(lang, part)
 
 
 # ---------------------------------------------------------------------------------------------------
 # market-segment-outcomes
 def fig_segments_m(lang):
-    T = tt(lang)
-    ctx = Ctx()
-    en = gmf.page_sections("PRODUCT_SEGMENTS", "en")
-    ru = gmf.page_sections("PRODUCT_SEGMENTS", lang) if lang == "ru" else en
-    if [s[0] for s in en] != [s[0] for s in ru]:
-        raise SystemExit("PRODUCT_SEGMENTS: EN and RU headings differ")
-    rows = []
-    for (num, _, body), (_, title, _) in zip(en, ru):
-        ids = gmf.cited_ids(ctx, body)
-        pl = sorted((i for i in ids if i in gmf.PLY), key=lambda i: (gmf.OUTCOME_ORDER.index(gmf.PLY[i]["outcome"]), i))
-        gp = sorted((i for i in ids if i in gmf.GAP), key=lambda i: ([c for c, _ in gmf.GAP_CLASSES].index(gmf.gap_class(gmf.GAP[i]["result"])), i))
-        rows.append(dict(num=num.rstrip("."), name=title, pl=pl, gp=gp))
-    allp = [i for r in rows for i in r["pl"]]
-    allg = [i for r in rows for i in r["gp"]]
-    oc, gc = Counter(gmf.PLY[i]["outcome"] for i in allp), Counter(gmf.gap_class(gmf.GAP[i]["result"]) for i in allg)
-    none_p = sum(1 for r in rows if not r["pl"])
-    known = len(allp) - oc["unknown"]
-    take = T("%d segments: %d player rows are cited, %d with a known outcome and %d unknown; %d segments cite no player row. The page also cites %d gap rows, %d of them UNKNOWN. Rows, not companies; the cited rows are not a sample of any segment.",
-             "%d сегментов: процитировано %d строк игроков, у %d исход известен, у %d неизвестен; в %d сегментах нет ни одной строки игрока. Страница цитирует и %d строк пробелов, из них %d - UNKNOWN. Строки, а не компании; процитированные строки - не выборка сегмента.") % (
-        len(rows), len(allp), known, oc["unknown"], none_p, len(allg), gc["UNKNOWN"])
-    # phone cue besides the colour: a mark shape per outcome / gap class (unknown = hollow in both)
-    O_SHAPE = {"acquired": "diamond", "acquisition_agreed": "diamond"}
-    G_SHAPE = {"CONTRADICTED": "diamond", "UNCONFIRMED": "triangle", "SECONDARY only": "tri_down", "NOT DISCLOSED": "square"}
-    legA = [(gmf.OUT_COL[o], o == "unknown", O_SHAPE.get(o, "square"), "%s: %d" % (o, oc[o])) for o in gmf.OUTCOME_ORDER if oc[o]]
-    legB = [(col, k == "UNKNOWN", G_SHAPE.get(k, "circle"), "%s: %d" % (gmf.gap_word(k, lang), gc[k])) for k, col in gmf.GAP_CLASSES if gc[k]]
-
-    def m_legend(c, x, y, items, width, adv=24):
-        cx = x
-        for col, hollow, shp, lab in items:
-            w = 20 + text_width(lab, FS_SMALL) + 26
-            if cx > x and cx + w > x + width:
-                cx = x
-                y += adv
-            c.add(glyph(shp, cx + 6, y - 5, col, 4 if shp == "diamond" else 5, hollow))
-            put(c, cx + 20, y, lab, FS_SMALL, INK, box=width)
-            cx += w
-        return y + adv
-    cap = gmf.cap4(ctx, lang, "player rows and gap rows cited in each section of PRODUCT_SEGMENTS.md, by recorded outcome and by gap result",
-                   "строки игроков и пробелов, процитированные в каждом разделе PRODUCT_SEGMENTS.md, по записанному исходу и по результату пробела",
-                   lambda i: i in gmf.PLY or i in gmf.GAP)
-    fl = footer_lines(cap, gmf.status_counts(ctx, lang, lambda i: i in gmf.PLY), lang)
-    desc = T("Per product segment: player rows cited by recorded outcome, and gap rows cited by result. ", "По сегментам продуктов: процитированные строки игроков по исходу и строки пробелов по результату. ") + "; ".join(
-        "%s: %d player rows, %d gap rows" % (r["name"], len(r["pl"]), len(r["gp"])) if lang == "en" else
-        "%s: строк игроков %d, строк пробелов %d" % (r["name"], len(r["pl"]), len(r["gp"])) for r in rows) + ". " + take
-    IW = MW - 48 - 32
-    PITCH = 15
-    PER = int(IW // PITCH)
-
-    def seg(c, y, k, r):
-        nm = wrap("%s. %s" % (r["num"], gmf.cut_name(r["name"], FS_MIN, 10 ** 4)), FS_SMALL, IW, True)
-        ty = y + 26
-        for ln in nm:
-            put(c, 40, ty, ln, FS_SMALL, INK, "start", 700, box=IW)
-            ty += 21
-        # players
-        put(c, 40, ty + 4, T("players", "игроки") + ": ", FS_MIN, MUTED, box=100)
-        put(c, 40 + text_width(T("players", "игроки") + ": ", FS_MIN) + 4, ty + 4, str(len(r["pl"])), FS_SMALL, INK if r["pl"] else MUTED, "start", 700, box=60)
-        ty += 14
-        if not r["pl"]:
-            put(c, 40, ty + 10, T("no player row cited", "строк игроков не процитировано"), FS_MIN, MUTED, box=IW)
-            ty += 22
-        for j, i in enumerate(r["pl"]):
-            o = gmf.PLY[i]["outcome"]
-            xx, yy = 40 + (j % PER) * PITCH, ty + 8 + (j // PER) * 18
-            c.add(glyph(O_SHAPE.get(o, "square"), xx + 5, yy - 1, gmf.OUT_COL[o], 4 if o in O_SHAPE else 5, o == "unknown"))
-        if r["pl"]:
-            ty += 8 + ((len(r["pl"]) - 1) // PER) * 18 + 18
-        put(c, 40, ty + 14, T("gaps", "пробелы") + ": ", FS_MIN, MUTED, box=100)
-        put(c, 40 + text_width(T("gaps", "пробелы") + ": ", FS_MIN) + 4, ty + 14, str(len(r["gp"])), FS_SMALL, INK if r["gp"] else MUTED, "start", 700, box=60)
-        ty += 22
-        for j, i in enumerate(r["gp"]):
-            gk = gmf.gap_class(gmf.GAP[i]["result"])
-            col = dict(gmf.GAP_CLASSES)[gk]
-            c.add(glyph(G_SHAPE.get(gk, "circle"), 45 + (j % PER) * PITCH, ty + 8 + (j // PER) * 18 - 3, col, 4 if gk == "CONTRADICTED" else 5, gk == "UNKNOWN"))
-        if r["gp"]:
-            ty += 8 + ((len(r["gp"]) - 1) // PER) * 18 + 14
-        return ty + 4
-
-    def draw(c):
-        y = banner(c, 106, take, GOLD) + 6
-        y = lines_put(c, 24, y + 14, T("Player rows by outcome (colour and shape; hollow = unknown)", "Строки игроков по исходу (цвет и форма; пустой = unknown)"), MW - 48, FS_MIN, MUTED, 700) - 2
-        y = m_legend(c, 24, y + 14, legA, MW - 48)
-        y = lines_put(c, 24, y + 6, T("Gap rows by result (colour and shape; hollow = UNKNOWN)", "Строки пробелов по результату (цвет и форма; пустой = UNKNOWN)"), MW - 48, FS_MIN, MUTED, 700) - 2
-        y = m_legend(c, 24, y + 14, legB, MW - 48)
-        y = lines_put(c, 24, y + 6, T("one mark per player row or gap row", "один знак = строка игрока или строка пробела"), MW - 48, FS_MIN, MUTED) + 6
-        for k, r in enumerate(rows):
-            y = card(c, y, (lambda k, r: lambda cc, yy: seg(cc, yy, k, r))(k, r), LINE, 8)
-        return y
-    probe = Canvas(MW, 10, "p", "p")
-    ch = draw(probe)
-    H = ch + foot_h(fl)
-    c = m_make_canvas(H, T("Product segments: recorded outcomes and open gaps", "Сегменты: исходы игроков и пробелы"),
-                      T("One mark per register row the page cites in each segment", "Один знак на строку реестра, процитированную в сегменте"),
-                      T("SEGMENTS", "СЕГМЕНТЫ"), desc)
-    draw(c)
-    draw_footer(c, ch, fl)
-    return c, ctx, cap
+    """The desktop function at the phone width (gmf.W = 480 while the phone figures are built): segment name above
+    its two mark lines, the same five outcome classes and three gap classes, marks 15 units across."""
+    return gmf.fig_segments(lang)
 
 
 # ---------------------------------------------------------------------------------------------------
 # market-valuation-assumptions
 def fig_valuation_m(lang):
-    T = tt(lang)
-    ctx = Ctx()
-    md = gmf.md
-    en = gmf.page_sections("VALUATION_RECONCILIATION", "en", "###", r"6\.\d")
-    ru = gmf.page_sections("VALUATION_RECONCILIATION", lang, "###", r"6\.\d") if lang == "ru" else en
-    if [s[0] for s in en] != [s[0] for s in ru]:
-        raise SystemExit("VALUATION_RECONCILIATION: EN and RU section 6 headings differ")
-    vw_en = gmf.verdict_words("VALUATION_RECONCILIATION", "en", "Verdict words")
-    vw = gmf.verdict_words("VALUATION_RECONCILIATION", lang, "Verdict words" if lang == "en" else "Слова вердикта")
-    by_len = sorted(range(len(vw_en)), key=lambda k: -len(vw_en[k]))
-    groups = []
-    for (num, _, body), (_, title, _) in zip(en, ru):
-        paras = [m for m in re.finditer(r"^\*\*(.+?)\*\*(.*)$", body, re.M) if "VAL:" in m.group(1)]
-        if not paras:
-            raise SystemExit("VALUATION_RECONCILIATION %s: no assumption paragraphs found" % num)
-        cnt, opn = Counter(), Counter()
-        for m in paras:
-            ids = [i for i in gmf.cited_ids(ctx, m.group(0)) if i in gmf.CLM]
-            res = {gmf.CLM[i]["check_result"] for i in ids}
-            bad = res - set(md.CHECK_RESULTS)
-            if bad:
-                raise SystemExit("unknown check_result %s" % bad)
-            cnt[gmf.NOCLAIM if not res else gmf.MIXED if len(res) > 1 else next(iter(res))] += 1
-            lead = m.group(2).strip().lower()
-            hit = next((k for k in by_len if lead.startswith(vw_en[k].lower())), None)
-            opn[gmf.OTHER_OPEN if hit is None else hit] += 1
-        groups.append(dict(num=num, name=title, n=len(paras), cnt=cnt, opn=opn))
-    tot, otot = Counter(), Counter()
-    for g_ in groups:
-        tot.update(g_["cnt"])
-        otot.update(g_["opn"])
-    n_all = sum(g_["n"] for g_ in groups)
-    order = list(md.CHECK_RESULTS) + [gmf.MIXED, gmf.NOCLAIM]
-    col = dict(gmf.CHECK_COL, **{gmf.MIXED: TEAL, gmf.NOCLAIM: gmf.OTHER_COL})
-    word = lambda k: {gmf.MIXED: T("more than one result", "несколько результатов"), gmf.NOCLAIM: T("no repository-claim row", "нет строки заявления репозитория")}.get(k, k)
-    oorder = list(range(len(vw))) + [gmf.OTHER_OPEN]
-    ocol = lambda k: MUTED if k == gmf.OTHER_OPEN else gmf.VERDICT_COL[k]
-    oword = lambda k: T("opens otherwise", "иное начало") if k == gmf.OTHER_OPEN else vw[k]
-    legA = [(col[k], False, "%s: %d" % (word(k), tot[k])) for k in order]
-    legB = [(ocol(k), k == gmf.OTHER_OPEN, "%s: %d" % (oword(k), otot[k])) for k in oorder]
-    take = T("%d assumption paragraphs in %d groups. By check_result of the repository-claim rows they cite: %s; %d cite none. By the verdict word the paragraph opens with: %s. Opening words and check_result are two readings, and neither rates the valuation as a whole.",
-             "%d абзацев о допущениях в %d группах. По check_result цитируемых строк заявлений: %s; %d не цитируют ни одной. По слову вердикта в начале абзаца: %s. Начальное слово и check_result - два разных прочтения; ни одно не выносит вердикт по оценке стоимости в целом.") % (
-        n_all, len(groups), ", ".join("%s %d" % (word(k), tot[k]) for k in order if tot[k] and k != gmf.NOCLAIM), tot[gmf.NOCLAIM],
-        ", ".join("%s %d" % (oword(k), otot[k]) for k in oorder if otot[k]))
-    cap = gmf.cap4(ctx, lang, "assumption paragraphs of section 6 of VALUATION_RECONCILIATION.md (paragraphs that name a VAL line), classed by the check_result of the repository-claim rows they cite and by the verdict word they open with",
-                   "абзацы о допущениях раздела 6 VALUATION_RECONCILIATION.md (абзацы, называющие строку VAL), по check_result цитируемых ими строк заявлений репозитория и по слову вердикта в начале",
-                   lambda i: i in gmf.CLM)
-    cap = {k: v.replace("(ids ", "(claim rows ").replace("(id ", "(строки заявлений ") for k, v in cap.items()}
-    st = ("Status - the registers' check_result words and the page's verdict words are shown as written; neither is a valuation."
-          if lang == "en" else "Статус - слова check_result реестра и слова вердикта страницы даны как написаны; ни те, ни другие не являются оценкой стоимости.")
-    fl = footer_lines(cap, st, lang)
-    desc = T("Assumption paragraphs by group, by claim-check result and by opening verdict word. ", "Абзацы о допущениях по группам, по результату проверки заявлений и по начальному слову вердикта. ") + "; ".join(
-        "%s: %d (%s; %s)" % (g_["name"], g_["n"], ", ".join("%s %d" % (word(k), g_["cnt"][k]) for k in order if g_["cnt"][k]),
-                              ", ".join("%s %d" % (oword(k), g_["opn"][k]) for k in oorder if g_["opn"][k])) for g_ in groups) + ". " + take
-    IW = MW - 48 - 32
-    mx = max(g_["n"] for g_ in groups)
-    allrow = dict(num="", name=T("All of section 6", "Весь раздел 6"), n=n_all, cnt=tot, opn=otot)
-
-    def grp(c, y, g_, last):
-        lab = ("%s %s" % (g_["num"], g_["name"])).strip()
-        ty = y + 26
-        for ln in wrap(lab, FS_SMALL, IW, True):
-            put(c, 40, ty, ln, FS_SMALL, INK, "start", 700 if last else 400, box=IW)
-            ty += 21
-        put(c, 40, ty + 2, "%s: %d" % (T("paragraphs", "абзацев"), g_["n"]), FS_MIN, INK, "start", 700, box=IW)
-        ty += 14
-        sc = IW / (n_all if last else mx)
-        for keys, cnts, cf, hol in ((order, g_["cnt"], lambda q: col[q], False), (oorder, g_["opn"], ocol, True)):
-            x = 40
-            for key in keys:
-                n_ = cnts[key]
-                if not n_:
-                    continue
-                w_ = n_ * sc
-                bar_hollow = hol and key == gmf.OTHER_OPEN
-                rect(c, x, ty, w_, 26, cf(key), 0.0 if bar_hollow else 0.9, cf(key) if hol else "none", 1.4, 2)
-                if w_ >= 22:
-                    put(c, x + w_ / 2, ty + 19, str(n_), FS_SMALL, INK if bar_hollow else gmf.BG_LINE, "middle", 800, box=max(w_, 22))
-                x += w_
-            ty += 32
-        return ty
-
-    def draw(c):
-        y = banner(c, 106, take, GOLD) + 6
-        y = lines_put(c, 24, y + 14, T("Bar 1 - check_result of the claim rows cited", "Столбик 1 - check_result цитируемых строк заявлений"), MW - 48, FS_MIN, MUTED, 700) - 2
-        y = gmf.legend_block(c, 24, y + 14, legA, MW - 48)
-        y = lines_put(c, 24, y + 6, T("Bar 2 - verdict word the paragraph opens with (page vocabulary)", "Столбик 2 - слово вердикта в начале абзаца (словарь страницы)"), MW - 48, FS_MIN, MUTED, 700) - 2
-        y = gmf.legend_block(c, 24, y + 14, legB, MW - 48)
-        y = lines_put(c, 24, y + 6, T("group (page heading); paragraphs: bar 1 above, bar 2 below", "группа (заголовок страницы); абзацы: сверху столбик 1, снизу столбик 2"), MW - 48, FS_MIN, MUTED) + 6
-        for k, g_ in enumerate(groups + [allrow]):
-            y = card(c, y, (lambda g_, last: lambda cc, yy: grp(cc, yy, g_, last))(g_, k == len(groups)), LINE, 8)
-        return y
-    probe = Canvas(MW, 10, "p", "p")
-    ch = draw(probe)
-    H = ch + foot_h(fl)
-    c = m_make_canvas(H, T("Valuation assumptions: check result and verdict word", "Допущения оценки: проверка и слово вердикта"),
-                      T("Assumption paragraphs of section 6, two readings of each", "Абзацы о допущениях раздела 6, два прочтения каждого"),
-                      T("ASSUMPTIONS", "ДОПУЩЕНИЯ"), desc)
-    draw(c)
-    draw_footer(c, ch, fl)
-    return c, ctx, cap
+    """The desktop function at the phone width (gmf.W = 480 while the phone figures are built): group names above
+    their bars, the verdict-word tiles in three columns."""
+    return gmf.fig_valuation(lang)
 
 
 # ---------------------------------------------------------------------------------------------------

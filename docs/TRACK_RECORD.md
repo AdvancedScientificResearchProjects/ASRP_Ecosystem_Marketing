@@ -14,18 +14,18 @@
 
 ## Track Record & Case Studies
 
-> Concrete events that prove the ecosystem is not paper.
+> Events reported by the project. Most are owner-reported and not independently verified; see the evidence status below.
 
 ### 1. UAP repo → U.S. Department of Energy first-reader
-- Within hours of publishing `UAP_Reverse_Engineering_Study`, tracked access from a U.S. federal IP range was observed — identified as the **Department of Energy (DoE) / Los Alamos National Laboratory** segment (the same institutional track that historically commissioned IBM-supercomputer simulations on UAP-adjacent research). DoE was **the first federal reader**, landing on the repository nearly immediately after publication.
+- The project states that within hours of publishing `UAP_Reverse_Engineering_Study` it observed access from a U.S. federal IP range, which it attributes to the **Department of Energy (DoE) / Los Alamos National Laboratory** segment (the same institutional track that historically commissioned IBM-supercomputer simulations on UAP-adjacent research). On that reading, DoE was **the first federal reader**. This is an inference, not a confirmed visit: GitHub does not show repository owners who reads a repository, and DoE has not confirmed it.
 
-### 2. Blood-plasma study → Cortical Labs negotiations
+### 2. Blood-plasma study → Cortical Labs contact
 - V. Ovseannicova reproduced the hyperbolic-field protocol on blood plasma; raw data passed to analysis → unified public repo.
 - Repo initially sent to Cortical Labs (Australian biocomputing company) — no response at first.
-- When Cortical Labs announced their neuron-computing game and hype spiked, ASRP posted the plasma study as content on LinkedIn. Cortical Labs engaged, and negotiations are ongoing (last update: Cortical Labs is reviewing the study).
+- When Cortical Labs announced their neuron-computing game and hype spiked, ASRP posted the plasma study as content on LinkedIn. Cortical Labs engaged; talks, no agreement (owner-reported; last update: Cortical Labs is reviewing the study). Contact, not a partnership.
 
 ### 3. GFS — early flags on major events
-- Tactical nuclear weapon use — early flag matched subsequent public events.
+- Tactical nuclear weapon use — the project states an early flag matched subsequent public events (no dated forecast published).
 - Additional disclosure-class signals under observation.
 
 ### 4. Agricultural Day-4 signal
@@ -34,25 +34,25 @@
 
 ### 5. Kosmopoisk / Chernobrov archival cross-reference + Lazar lineage
 - `chernobrov-archive` inside UAP study cross-references Vadim Chernobrov's field data (post-landing measurements, **quartz-resonator frequency-deviation instrument** deployed at landing sites, time-dilation measurements with controls) with modern reverse-engineering work.
-- **Research lineage note.** Lazar worked directly on intact UAP craft (U.S. government programmes); Kosmopoisk (with Chernobrov) worked only on fragments and landing-site residue, documenting post-landing physical-field anomalies. Both paths converge on the same hyperbolic-field phenomena now investigated by ASRP — Lazar via the craft's power systems, Kosmopoisk via the environmental imprint. Chernobrov's later work documented prototype time-dilation apparatus (with measured deviations), continuing the Lazar-style reverse-engineering path on a materials-limited scale. Denis's relocation within Kazakhstan — to Baikonur (Kyzylorda region) — was an explicit move to continue that research trail.
+- **Research lineage note.** Lazar has claimed he worked on intact UAP craft in U.S. government programmes (his claims are disputed and unverified); Kosmopoisk (with Chernobrov) worked only on fragments and landing-site residue, documenting post-landing physical-field anomalies. Both paths converge on the same hyperbolic-field phenomena now investigated by ASRP — Lazar via the craft's power systems, Kosmopoisk via the environmental imprint. Chernobrov's later work documented prototype time-dilation apparatus (with measured deviations), continuing the Lazar-style reverse-engineering path on a materials-limited scale. Denis's relocation within Kazakhstan — to Baikonur (Kyzylorda region) — was an explicit move to continue that research trail.
 
 ### 6. Public events — GFS presentations
 - **Theta Network Hackathon**, Berlin, 11 Sep 2025 — GFS presented at European conference and hackathon.
 - **Industry 4.0 Pitch Battle** at AstanaHub (Digital Bridge 2025) — GFS submitted for industrial pitching; did not pass the selection stage. Application documented on project page.
 
 ### 7. DAAT Crystal pilots — bank executives + Forbes-list wearers
-- **Bank top-management pilot — testing phase.** Crystals acquired by the executive cohort of a financial institution (institution name undisclosed; under high-load concentration-support rationale).
+- **Bank top-management pilot — testing phase.** Crystals acquired by the executive cohort of a financial institution (owner-reported, not verified) (institution name undisclosed; under high-load concentration-support rationale).
 - **Forbes-list wearers.** Individual wearers include persons from the Forbes list — publicly announced by the founder in a broadcast Telegram channel post on 2026-04-20 (views: 288, forwards: 2). Names not disclosed.
 - Both are early pilot-tier signals, not revenue-stage pipelines.
 
 ### 8. Neurointerface affiliate sale — proof-of-mechanism for cross-promotion
-- ASRP.media ran a banner ad for a neurointerface device embedded in related editorial content; a reader converted through the banner and completed a purchase; ASRP received the affiliate commission. **This is the worked example** underpinning the [Cross-Promotion Pattern](PATHS_TO_MONEY_PRODUCTS.md) — the ecosystem monetisation mechanism is not theoretical.
+- ASRP.media ran a banner ad for a neurointerface device embedded in related editorial content; a reader converted through the banner and completed a purchase; ASRP received the affiliate commission (owner-reported; amount and record not published). **This is the worked example** underpinning the [Cross-Promotion Pattern](PATHS_TO_MONEY_PRODUCTS.md): one owner-reported sale, not verified, so the mechanism is illustrated, not proven.
 
 ### 9. NCI SBIR FY26 — Pediatric & Rare Cancers application (Aug 2025 → Oct 2025 systemic cancellation)
-- **Application.** On 22 Aug 2025, ASRP CEO Denis Banchenko formally contacted the NIH/NCI Contracting Specialist (via the official NIH SBIR portal) for the NCI SBIR Innovative Concept Award Program under **Notice ID `75N91025R00005`**, proposing a novel therapeutic approach for pediatric and rare cancers based on controlled interactions of hyperbolic fields and space-time curvature. The letter confirmed an existing experimental device prototype, preliminary tests, and opened IP/NDA discussion.
+- **Application.** On 22 Aug 2025, ASRP CEO Denis Banchenko formally contacted the NIH/NCI Contracting Specialist (via the official NIH SBIR portal) for the NCI SBIR Innovative Concept Award Program under **Notice ID `75N91025R00005`**, proposing a research concept for a novel therapeutic approach for pediatric and rare cancers (no clinical testing; no efficacy claim) based on controlled interactions of hyperbolic fields and space-time curvature. The letter confirmed an existing experimental device prototype, preliminary tests, and opened IP/NDA discussion.
 - **Progress.** Registration in the eCPS submission system was completed (screenshot on file, 2 Oct 2025); proposal preparation tracked against the official solicitation checklist (46-page solicitation + Attachment_1 Technical Proposal Form).
 - **Outcome.** In October 2025, NCI cancelled solicitation `75N91025R00005` system-wide following **expiration of the federal SBIR/STTR statutory authorization, effective 1 October 2025**. The cancellation was **systemic** — it affected every interested party and was **not based on merit, peer review or technical evaluation** of any submitted proposal. ASRP retains the fully prepared materials for re-submission once SBIR/STTR authorization is restored.
-- **Relevance.** This is a documented example of ASRP operating inside formal U.S. federal research-procurement processes. The same scientific position (temporal-desynchronization framing — see [Blood Plasma path](PATHS_TO_MONEY_RESEARCH.md)) is now being carried forward via the Dr. Garry Nolan / Stanford LinkedIn track (see [Outreach Dynamics](OUTREACH.md) below).
+- **Relevance.** An owner-reported example of ASRP working inside formal U.S. federal research-procurement processes; no award was made and no proposal was evaluated. The same scientific position (temporal-desynchronization framing — see [Blood Plasma path](PATHS_TO_MONEY_RESEARCH.md)) was later sent in a letter to a Stanford University laboratory (see [Outreach Dynamics](OUTREACH.md) below); no response is recorded.
 
 ---
 
@@ -64,7 +64,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · DoE / Los Alamos historically commissioned IBM-supercomputer simulations on UAP-adjacent research<br>*Evidence:* none on this page; no source cited
 - **VERIFIED** · UAP_Reverse_Engineering_Study repository is published<br>*Evidence:* GitHub URL returned 200 on 2026-11-17
 - **STATED** · V. Ovseannicova reproduced the protocol on blood plasma; unified public repository<br>*Evidence:* Hyperbolic_Field_BloodPlasma_Study returned 200 on 2026-11-17, so the repository exists; the reproduction itself is the project's statement
-- **NOT VERIFIED** · Cortical Labs did not respond at first, then engaged after the LinkedIn post, and negotiations are ongoing (reviewing the study)<br>*Evidence:* none on this page; no post URL, message or statement from Cortical Labs
+- **NOT VERIFIED** · Cortical Labs did not respond at first, then engaged after the LinkedIn post; talks, no agreement (reviewing the study)<br>*Evidence:* none on this page; no post URL, message or statement from Cortical Labs
 - **NOT VERIFIED** · GFS early flag on tactical nuclear weapon use "matched subsequent public events"<br>*Evidence:* none on this page; no dated forecast, no event named, gfs-model repository returned 404
 - **NOT VERIFIED** · Additional disclosure-class signals are under observation<br>*Evidence:* none on this page; no signal named
 - **STATED** · Agricultural Day-4 signal: double-blind activation, irradiated seeds show more volume and moisture than control<br>*Evidence:* Hyperbolic_Field_Agricultural_Study returned 200; data and blinding not re-checked

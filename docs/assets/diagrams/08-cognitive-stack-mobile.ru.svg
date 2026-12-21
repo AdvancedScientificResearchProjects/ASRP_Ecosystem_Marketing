@@ -1,48 +1,74 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 891" width="480" height="891" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1122" width="480" height="1122" role="img" aria-labelledby="t d">
 <title id="t">Стек когнитивного усиления</title>
-<desc id="d">Пользователь использует четыре входа, каждый ведёт к ASRP.drift AI (интерпретация и обратная связь): DAAT Crystal (фокусирующий элемент, носится на груди), Inspira-X (интерфейс управляемого дыхания), Neurointerface (ЭЭГ + КГР) и когнитивные команды (ментальные команды, внимание, фокус). ASRP.drift AI ведёт к трём результатам: рабочая память растёт, ментальный шум снижается, контроль внимания растёт.</desc>
-<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='891' rx='18' fill='url(#bg)'/>
+<desc id="d">Пользователь использует четыре входа, каждый ведёт к ASRP.drift AI (интерпретация и обратная связь; в разработке, патентная заявка, патент не выдан): DAAT Crystal (фокусирующий элемент, носится на груди; в разработке), Inspira-X (интерфейс управляемого дыхания; в разработке), Neurointerface (ЭЭГ + КГР; заявлено, не проверено) и когнитивные команды (ментальные команды, внимание, фокус; концепция). Пунктирные стрелки ведут к трём целевым результатам, не измеренным: рабочая память растёт, ментальный шум снижается, контроль внимания растёт. Исследование кристалла DAAT закрыто, результатов пока нет.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1122' rx='12' fill='url(#bg)'/>
 
-<text x='16' y='26' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · ПРОДУКТЫ</text>
-<text x='16' y='56' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Стек когнитивного усиления</text>
-<text x='16' y='78' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Результаты целевые; полные итоги исследования</text>
-<text x='16' y='97' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>ожидаются</text>
-<rect x='36' y='132' width='408' height='47' rx='12' fill='#0b1430' stroke='#e6ecff' stroke-width='1.6'/>
-<text x='240.0' y='164.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Пользователь</text>
-<rect x='36' y='203' width='408' height='93' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='50' y='235.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>DAAT Crystal</text>
-<text x='50' y='258.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>фокусирующий элемент</text>
-<text x='50' y='281.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>(носится на груди)</text>
-<rect x='36' y='310' width='408' height='70' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='50' y='342.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Inspira-X</text>
-<text x='50' y='365.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>интерфейс управляемого дыхания</text>
-<rect x='36' y='394' width='408' height='70' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='50' y='426.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Neurointerface</text>
-<text x='50' y='449.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ЭЭГ + КГР</text>
-<rect x='36' y='478' width='408' height='93' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='50' y='510.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Когнитивные команды</text>
-<text x='50' y='533.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ментальные команды</text>
-<text x='50' y='556.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>внимание · фокус</text>
-<rect x='36' y='597' width='408' height='71' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='240.0' y='630.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>ASRP.drift AI</text>
-<text x='240.0' y='653.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>разбор и обратная связь</text>
-<rect x='36' y='692' width='408' height='47' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='240.0' y='724.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Рабочая память ↑</text>
-<rect x='36' y='753' width='408' height='47' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='240.0' y='785.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Ментальный шум ↓</text>
-<rect x='36' y='814' width='408' height='47' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='240.0' y='846.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Контроль внимания ↑</text>
-<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
-<path d='M32.0,155.5 L18.0,155.5 L18.0,249.5 L32.0,249.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M32.0,155.5 L18.0,155.5 L18.0,345.0 L32.0,345.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M32.0,155.5 L18.0,155.5 L18.0,429.0 L32.0,429.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M32.0,155.5 L18.0,155.5 L18.0,524.5 L32.0,524.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M447.0,249.5 L462.0,249.5 L462.0,632.5 L448.0,632.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M447.0,345.0 L462.0,345.0 L462.0,632.5 L448.0,632.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M447.0,429.0 L462.0,429.0 L462.0,632.5 L448.0,632.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M447.0,524.5 L462.0,524.5 L462.0,632.5 L448.0,632.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M32.0,632.5 L18.0,632.5 L18.0,715.5 L32.0,715.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M32.0,632.5 L18.0,632.5 L18.0,776.5 L32.0,776.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M32.0,632.5 L18.0,632.5 L18.0,837.5 L32.0,837.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · ПРОДУКТЫ</text>
+<text x='16' y='56' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Стек когнитивного усиления</text>
+<text x='16' y='78' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Результаты — цели, не замеры: исследование</text>
+<text x='16' y='97' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>кристалла DAAT закрыто, результатов пока нет</text>
+<rect x='36' y='132' width='408' height='47' rx='12' fill='#121e34' stroke='#e8eef8' stroke-width='1.6'/>
+<text x='240.0' y='164.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Пользователь</text>
+<rect x='36' y='203' width='408' height='92' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='50' y='235.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>DAAT Crystal</text>
+<text x='50' y='257.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>фокусирующий элемент, носится на груди</text>
+<text x='70.0' y='280.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>в разработке</text>
+<rect x='50.5' y='268.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<rect x='36' y='309' width='408' height='92' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='50' y='341.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Inspira-X</text>
+<text x='50' y='363.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>интерфейс управляемого дыхания</text>
+<text x='70.0' y='386.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>в разработке</text>
+<rect x='50.5' y='374.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<rect x='36' y='415' width='408' height='92' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='50' y='447.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Neurointerface</text>
+<text x='50' y='469.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ЭЭГ + КГР</text>
+<text x='70.0' y='492.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>заявлено, не проверено</text>
+<path d='M56.5,480.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
+<rect x='36' y='521' width='408' height='92' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='50' y='553.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Когнитивные команды</text>
+<text x='50' y='575.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ментальные команды · внимание · фокус</text>
+<text x='70.0' y='598.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>концепция</text>
+<rect x='50.5' y='586.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='36' y='639' width='408' height='115' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='240.0' y='672.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='middle' font-weight='700'>ASRP.drift AI</text>
+<text x='240.0' y='694.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>разбор и обратная связь</text>
+<text x='240.0' y='716.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>патентная заявка, патент не выдан</text>
+<text x='191.9' y='739.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>в разработке</text>
+<rect x='172.4' y='727.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<rect x='36' y='778' width='408' height='70' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='240.0' y='810.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Рабочая память ↑</text>
+<text x='168.4' y='833.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>цель, не измерено</text>
+<rect x='148.9' y='821.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='36' y='862' width='408' height='70' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='240.0' y='894.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Ментальный шум ↓</text>
+<text x='168.4' y='917.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>цель, не измерено</text>
+<rect x='148.9' y='905.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='36' y='946' width='408' height='70' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='240.0' y='978.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Контроль внимания ↑</text>
+<text x='168.4' y='1001.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>цель, не измерено</text>
+<rect x='148.9' y='989.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<defs><marker id='m38bdf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker></defs>
+<path d='M32.0,155.5 L18.0,155.5 L18.0,249.0 L32.0,249.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M32.0,155.5 L18.0,155.5 L18.0,355.0 L32.0,355.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M32.0,155.5 L18.0,155.5 L18.0,461.0 L32.0,461.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M32.0,155.5 L18.0,155.5 L18.0,567.0 L32.0,567.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M447.0,249.0 L462.0,249.0 L462.0,696.5 L448.0,696.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M447.0,355.0 L462.0,355.0 L462.0,696.5 L448.0,696.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M447.0,461.0 L462.0,461.0 L462.0,696.5 L448.0,696.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M447.0,567.0 L462.0,567.0 L462.0,696.5 L448.0,696.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<defs><marker id='ma5b4ce' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a5b4ce'/></marker></defs>
+<path d='M32.0,696.5 L18.0,696.5 L18.0,813.0 L32.0,813.0' fill='none' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'></path>
+<path d='M32.0,696.5 L18.0,696.5 L18.0,897.0 L32.0,897.0' fill='none' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'></path>
+<path d='M32.0,696.5 L18.0,696.5 L18.0,981.0 L32.0,981.0' fill='none' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'></path>
+<line x1='16' y1='1045' x2='54' y2='1045' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
+<text x='66' y='1050' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>вход</text>
+<line x1='131.6326' y1='1045' x2='169.6326' y2='1045' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'/>
+<text x='181.6326' y='1050' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>задуманный эффект</text>
+<rect x='16.5' y='1064.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<text x='36' y='1076' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>в разработке</text>
+<path d='M176.0,1064.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
+<text x='189.5349' y='1076' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>заявлено, не проверено</text>
+<rect x='16.5' y='1090.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<text x='36' y='1102' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>концепция / цель (пунктир)</text>
 </svg>

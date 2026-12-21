@@ -1,48 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 450" width="1200" height="450" role="img" aria-labelledby="t d">
-<title id="t">Agricultural Study → Agri Grants &amp; Food Security</title>
-<desc id="d">Six-step funnel in two rows. 1 Field trials (double-blind activation). 2 Day-4+ volume delta vs control. 3 Grant proposals (UA / MD post-conflict soil restoration). 4 Pilot with agri-holding. 5 Agri-holdings &amp; food-security funds. 6 Royalty model, the final stage.</desc>
-<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='450' rx='18' fill='url(#bg)'/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 484" width="1200" height="484" role="img" aria-labelledby="t d">
+<title id="t">Agricultural study → agri grants &amp; food security</title>
+<desc id="d">Six-step target funnel in two rows (2026-Q2). 1 Field trials (double-blind activation): public study repository; trial designed, no results yet. 2 Day-4+ volume delta vs control: early pilot data, stated, not verified. 3 Grant proposals (UA / MD post-conflict soil restoration): target. 4 Pilot with agri-holding: target. 5 Agri-holdings &amp; food-security funds as buyers: target. 6 Royalty model, the final stage: target.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='484' rx='12' fill='url(#bg)'/>
 
-<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Agricultural Study</text>
-<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>→ Agri Grants &amp; Food Security</text>
-<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · FUNNEL</text>
-<rect x='24.0' y='112' width='344.0' height='98' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='196.0' y='157.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Field trials</text>
-<text x='196.0' y='180.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>(double-blind activation)</text>
-<circle cx='46.0' cy='112' r='13' fill='#070b18' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='46.0' y='117' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>1</text>
-<rect x='428.0' y='112' width='344.0' height='98' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='600.0' y='157.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Day-4+ volume delta</text>
-<text x='600.0' y='180.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>vs control</text>
-<circle cx='450.0' cy='112' r='13' fill='#070b18' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='450.0' y='117' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>2</text>
-<rect x='832.0' y='112' width='344.0' height='98' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='1004.0' y='146.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Grant proposals</text>
-<text x='1004.0' y='169.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>(UA / MD post-conflict soil</text>
-<text x='1004.0' y='192.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>restoration)</text>
-<circle cx='854.0' cy='112' r='13' fill='#070b18' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='854.0' y='117' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>3</text>
-<rect x='24.0' y='272' width='344.0' height='98' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='196.0' y='329.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Pilot with agri-holding</text>
-<circle cx='46.0' cy='272' r='13' fill='#070b18' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='46.0' y='277' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>4</text>
-<rect x='428.0' y='272' width='344.0' height='98' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='600.0' y='329.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Agri-holdings &amp; food-security funds</text>
-<circle cx='450.0' cy='272' r='13' fill='#070b18' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='450.0' y='277' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>5</text>
-<rect x='832.0' y='272' width='344.0' height='98' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='1004.0' y='329.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Royalty model</text>
-<circle cx='854.0' cy='272' r='13' fill='#070b18' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='854.0' y='277' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='800'>6</text>
-<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
-<path d='M371.0,161.0 L424.0,161.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M775.0,161.0 L828.0,161.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M1004.0,213.0 L1004.0,241.0 L196.0,241.0 L196.0,268.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M371.0,321.0 L424.0,321.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M775.0,321.0 L828.0,321.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<line x1='24' y1='420' x2='64' y2='420' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'/>
-<text x='74' y='424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>next step</text>
-<circle cx='186.48000000000002' cy='420' r='5' fill='#ffcf5c'/>
-<text x='200.48000000000002' y='424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>final stage (outcome)</text>
+<text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>Agricultural study → agri grants &amp; food security</text>
+<text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>A target route: the field trial is designed, with no results yet; every later step is a target (2026-Q2)</text>
+<text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · FUNNEL</text>
+<rect x='24.0' y='112' width='344.0' height='124' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='196.0' y='148.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Field trials</text>
+<text x='196.0' y='170.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>double-blind activation</text>
+<text x='118.7' y='193.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>designed, no results</text>
+<text x='157.9' y='216.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>public repo</text>
+<rect x='99.2' y='181.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<path d='M138.9,211.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='46.0' cy='112' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='46.0' y='117' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>1</text>
+<rect x='428.0' y='112' width='344.0' height='124' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='600.0' y='159.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Day-4+ volume delta</text>
+<text x='600.0' y='181.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>vs control</text>
+<text x='511.6' y='204.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>early pilot data, stated</text>
+<path d='M498.1,192.5 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
+<circle cx='450.0' cy='112' r='13' fill='#0b1220' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='450.0' y='117' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>2</text>
+<rect x='832.0' y='112' width='344.0' height='124' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='1004.0' y='159.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Grant proposals</text>
+<text x='1004.0' y='181.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>UA / MD post-conflict soil restoration</text>
+<text x='987.4' y='204.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>target</text>
+<rect x='967.9' y='193.0' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<circle cx='854.0' cy='112' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='854.0' y='117' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>3</text>
+<rect x='24.0' y='298' width='344.0' height='124' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='196.0' y='356.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Pilot with agri-holding</text>
+<text x='179.4' y='379.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>target</text>
+<rect x='159.9' y='368.0' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<circle cx='46.0' cy='298' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='46.0' y='303' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>4</text>
+<rect x='428.0' y='298' width='344.0' height='124' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='600.0' y='345.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Agri-holdings &amp; food-security funds</text>
+<text x='600.0' y='367.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>as buyers</text>
+<text x='583.4' y='390.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>target</text>
+<rect x='563.9' y='379.0' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<circle cx='450.0' cy='298' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='450.0' y='303' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>5</text>
+<rect x='832.0' y='298' width='344.0' height='124' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='1004.0' y='356.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Royalty model</text>
+<text x='987.4' y='379.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>target</text>
+<rect x='967.9' y='368.0' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<circle cx='854.0' cy='298' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='854.0' y='303' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>6</text>
+<defs><marker id='m38bdf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker></defs>
+<path d='M371.0,174.0 L424.0,174.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M775.0,174.0 L828.0,174.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M1004.0,239.0 L1004.0,267.0 L196.0,267.0 L196.0,294.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M371.0,360.0 L424.0,360.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M775.0,360.0 L828.0,360.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<line x1='24' y1='453' x2='62' y2='453' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
+<text x='74' y='458' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>next step</text>
+<path d='M174.4,453.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='193.4171' y='458' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>public repo</text>
+<path d='M312.8,446.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
+<text x='326.27225' y='458' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>stated, not verified</text>
+<rect x='499.2' y='446.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<text x='518.7426499999999' y='458' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>target / no results yet (dashed)</text>
 </svg>

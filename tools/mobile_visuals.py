@@ -17,7 +17,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_visuals as bv  # noqa: E402
 import money_engine_v2 as me  # noqa: E402
-from svgkit import (BG0, INK, MUTED, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, PANEL, LINE, RADIUS,  # noqa: E402
+from svgkit import (BG0, PANEL_HI, INK, MUTED, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, PANEL, LINE, RADIUS,  # noqa: E402
                     FS_SMALL, FS_KICKER, ROOT, svg_open, text, text_width, wrap, esc, FONT)
 
 W = 480
@@ -59,59 +59,6 @@ def finish(stem, lang, H, title, desc, body):
 
 
 # --- hero banner -----------------------------------------------------------------------------
-def banner(lang):
-    c = bv.BANNER[lang]
-    o = []
-    o.append(text(W / 2, 44, c["tag"], 15, MUTED, "middle", 700, 1.5, W - 2 * PAD))
-    f, y = block(W / 2, 90, c["kicker"],
-                 15, TEAL, 700, W - 2 * PAD - 20, 20, "middle", 1.2)
-    o += f
-    f, y = block(W / 2, y + 30, c["title"], 48, INK, 800, W - 2 * PAD, 54, "middle")
-    o += f
-    y -= 24
-    for line in c["sub"]:
-        f, y = block(W / 2, y + 22, line, 17, MUTED, 400, W - 2 * PAD, 23, "middle")
-        o += f
-        y -= 22
-    y += 36
-    cx, cy, rx, ry = W / 2, y + 30 + 125, 128, 112
-    pts = [(cx + rx * math.cos(math.radians(-90 + 60 * i)), cy + ry * math.sin(math.radians(-90 + 60 * i)))
-           for i in range(6)]
-    ring = " ".join("%s%.1f,%.1f" % ("M" if i == 0 else "L", px, py) for i, (px, py) in enumerate(pts)) + " Z"
-    o.append("<path d='%s' fill='none' stroke='%s' stroke-opacity='0.55'/>" % (ring, LINE))
-    for i, (px, py) in enumerate(pts):
-        o.append("<line x1='%.1f' y1='%.1f' x2='%.1f' y2='%.1f' stroke='%s' stroke-width='1.8' stroke-opacity='0.75' "
-                 "stroke-dasharray='5 7'/>" % (cx, cy, px, py, bv.NODE_COLORS[i]))
-    o.append("<circle cx='%.1f' cy='%.1f' r='38' fill='%s' stroke='%s' stroke-width='2' filter='url(#glow)'/>"
-             % (cx, cy, PANEL, TEAL))
-    o.append(text(cx, cy + 7, "ASRP", 20, INK, "middle", 800, 1))
-    for i, (px, py) in enumerate(pts):
-        o.append("<circle cx='%.1f' cy='%.1f' r='9' fill='%s' stroke='%s' stroke-width='2.4'/>"
-                 % (px, py, BG0, bv.NODE_COLORS[i]))
-        label = c["nodes"][i]
-        # side nodes: the label lies outward of the vertical hexagon edge (left nodes end at the node,
-        # right nodes start at it), above the upper node and below the lower one, so no line touches text
-        if i in (0, 3):
-            lx, anc, tw = px, "middle", 2 * min(px, W - px) - 8
-            ly = py - 18 if i == 0 else py + 28
-        elif i in (4, 5):
-            lx, anc, tw = px + 6, "end", px + 6 - 8
-            ly = py - 16 if i == 5 else py + 28
-        else:
-            lx, anc, tw = px - 6, "start", W - (px - 6) - 8
-            ly = py - 16 if i == 1 else py + 28
-        o.append(text("%.1f" % lx, "%.1f" % ly, label, 16, INK, anc, 600, 0, tw))
-    y = cy + ry + 70
-    # chips, one per row so that Russian fits
-    for i, chip in enumerate(c["chips"]):
-        w = text_width(chip, 17, True) + 40
-        col = [GOLD, TEAL, GREEN][i]
-        o.append("<rect x='%.1f' y='%.1f' width='%.1f' height='40' rx='20' fill='%s' fill-opacity='0.08' stroke='%s'/>"
-                 % (cx - w / 2, y, w, col, col))
-        o.append(text("%.1f" % cx, "%.1f" % (y + 26), chip, 17, INK, "middle", 700))
-        y += 52
-    H = int(y + 12)
-    return finish((BANNER_DIR, "hero-banner"), lang, H, c["title"], c["desc"], o)
 
 
 # --- maturity map ----------------------------------------------------------------------------
@@ -162,10 +109,9 @@ def flow(lang):
          % (TEAL, AMBER)] + hdr
     bx, bw = 52, 288
     ax = bx + 40  # x of vertical arrows
-    strokes = [GREEN, GOLD, GREEN, AMBER]
     y += 14
 
-    def card(x, y, title, body, stat, stroke):
+    def card(x, y, title, body, stat, stroke=None):
         g = []
         ty = 32
         f, ty = block(16, ty, title, 17, INK, 700, bw - 28, 22)
@@ -173,16 +119,16 @@ def flow(lang):
         for ln in body:
             f, ty = block(16, ty + 4, ln, 16, MUTED, 400, bw - 28, 21)
             g += f
-        for ln, col in stat:
-            f, ty = block(16, ty + 4, ln, 15, col, 800, bw - 28, 21)
-            g += f
+        f, ty = bv.status_rows(16, ty + 4, stat, bw - 28, 15, 21)  # glyph + word, shared grammar
+        g += f
         h = ty + 8
+        col, dash = bv.status_stroke(stat)
         return ("<g transform='translate(%d %d)'><rect width='%d' height='%d' rx='%d' fill='%s' stroke='%s' "
-                "stroke-width='1.6'/>%s</g>" % (x, y, bw, h, RADIUS, PANEL, stroke, "".join(g))), h
+                "stroke-width='1.6'%s/>%s</g>" % (x, y, bw, h, RADIUS, PANEL, stroke or col, dash, "".join(g))), h
 
     mids, tops, bots = [], [], []
     for i, (title, body, stat) in enumerate(c["boxes"]):
-        frag, h = card(bx, y, title, body, stat, strokes[i])
+        frag, h = card(bx, y, title, body, stat)
         o.append(frag)
         tops.append(y)
         bots.append(y + h)
@@ -204,7 +150,7 @@ def flow(lang):
     # funding box under Commerce
     y += 70
     ftitle, fstat = c["fund"]
-    frag, fh = card(bx, y, ftitle, [], fstat, VIOLET)
+    frag, fh = card(bx, y, ftitle, [], fstat, MUTED)
     o.append(frag)
     ftop = y
     # funding lane: left of the column, into R&D
@@ -237,70 +183,25 @@ def flow(lang):
              "marker-end='url(#ad)'/>" % (PAD, y - 5, PAD + 44, y - 5, AMBER))
     f, y1 = block(PAD + 58, y, c["legend"][1], 16, MUTED, 400, W - PAD - 58 - PAD, 21)
     o += f
+    y1 = bv.core.legend_row(bv._Sink(o), PAD, y1 + 8, c["glegend"], W - 2 * PAD) + 22
     return finish((INFO_DIR, "ecosystem-flow"), lang, int(y1 + 14), c["title"], c["desc"], o)
 
 
 # --- money engine v2 -------------------------------------------------------------------------
-# Strings below are the inline strings of money_engine_v2.svg_fallback(); parse them from the
-# desktop file so that the two cannot drift.
-def _me_texts(lang):
-    import re
-    import html
-    src = open(os.path.join(ROOT, INFO_DIR, "money-engine-v2.%s.svg" % lang), encoding="utf-8").read()
-    title = html.unescape(re.search(r'<title id="t">(.*?)</title>', src).group(1))
-    sub = html.unescape(re.search(r'<desc id="d">(.*?)</desc>', src).group(1))
-    tag = html.unescape(re.search(r'text-anchor="end"[^>]*>(.*?)</text>', src).group(1))
-    hub = [html.unescape(m) for m in re.findall(r'<text x="900"[^>]*>(.*?)</text>', src)]
-    foot = html.unescape(re.search(r'<text x="40" y="1050"[^>]*>(.*?)</text>', src).group(1))
-    nodes = []
-    for m in re.finditer(r'<line class="edge"[^>]*stroke="(#\w+)".*?<text[^>]*>(.*?)</text><text[^>]*>(.*?)</text>', src):
-        nodes.append((html.unescape(m.group(2)), html.unescape(m.group(3)), m.group(1)))
-    return title, sub, tag, hub, nodes, foot
-
-
 def money(lang):
-    title, sub, tag, hub, nodes, foot = _me_texts(lang)
-    assert len(nodes) == 8 and len(hub) == 2, (len(nodes), hub)
-    hdr, y = header(None, title, sub, tag)
-    o = list(hdr)
-    y += 22
-    # hub
-    cx = W / 2
-    o.append("<rect x='%d' y='%d' width='%d' height='86' rx='43' fill='#15284c' stroke='%s' stroke-width='3'/>"
-             % (PAD + 60, y, W - 2 * PAD - 120, GOLD))
-    o.append(text(cx, y + 38, hub[0], 22, "#ffffff", "middle", 700))
-    o.append(text(cx, y + 64, hub[1], 16, MUTED, "middle", 400, 0, W - 2 * PAD - 140))
-    hub_bottom = y + 86
-    y = hub_bottom + 30
-    sx = 40
-    top_spine = hub_bottom
-    for label, hint, col in nodes:
-        lines = wrap(label, 18, W - 2 * PAD - 70, True)
-        h = 18 + 24 * len(lines) + 26
-        o.append("<line x1='%d' y1='%.0f' x2='%d' y2='%.0f' stroke='%s' stroke-width='2.4' stroke-opacity='0.8' "
-                 "stroke-dasharray='9 8'/>" % (sx, y + h / 2, 64, y + h / 2, col))
-        o.append("<g transform='translate(64 %.0f)'><rect width='%d' height='%d' rx='14' fill='#101c37' stroke='%s' "
-                 "stroke-width='2'/>" % (y, W - 64 - PAD, h, col))
-        ty = 30
-        for ln in lines:
-            o.append(text(16, ty, ln, 18, INK, "start", 700))
-            ty += 24
-        o.append(text(16, ty, hint, 16, col, "start", 400, 0, W - 64 - PAD - 32))
-        o.append("</g>")
-        last_mid = y + h / 2
-        y += h + 14
-    o.insert(len(hdr), "<line x1='%d' y1='%.0f' x2='%d' y2='%.0f' stroke='#f2c14e' stroke-width='2.4' stroke-opacity='0.8'/>"
-             % (sx, top_spine, sx, last_mid))
-    y += 14
-    f, y = block(PAD, y, foot, 15, MUTED, 400, W - 2 * PAD, 21)
-    o += f
-    return finish((INFO_DIR, "money-engine-v2"), lang, int(y + 10), title, sub, o)
+    """Phone twin drawn by the same function as the desktop file (money_engine_v2.svg_fallback, phone=True)."""
+    rel = "%s/money-engine-v2-mobile.%s.svg" % (INFO_DIR, lang)
+    path = os.path.join(ROOT, rel)
+    open(path, "w", encoding="utf-8").write(me.svg_fallback(lang, phone=True))
+    png = path[:-4] + ".png"
+    subprocess.run(["rsvg-convert", "-w", "960", path, "-o", png], check=True)
+    return [path, png]
 
 
 def build():
     out = []
     for lang in ("en", "ru"):
-        for fn in (banner, maturity, flow, money):
+        for fn in (maturity, flow, money):  # header: tools/build_header.py
             out += fn(lang)
     return out
 

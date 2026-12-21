@@ -1,56 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 688" width="1200" height="688" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="t d">
 <title id="t">Поток денег: кто за что платит</title>
-<desc id="d">Слева кластеры, создающие ценность, справа — кто платит. За R&amp;D и патенты платят B2B (лицензии, R&amp;D-контракты) и B2G / оборонка (DoD, VA, госпрогнозы). За мета-кластер GMS платят B2G / оборонка и комиссии транзакций (Kapusta.money). За контент и медиа — реклама и партнёрка (CPM, CPC, Amazon). За образование и аудиторию и за коммерцию и Lifestyle — B2C (курсы, подписки, товары). Один пунктирный поток данных: Arcanum12th_BOT (данные снов) передаёт биосенсорные данные в GMS.</desc>
-<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='688' rx='18' fill='url(#bg)'/>
+<desc id="d">Слева кластеры, создающие ценность, справа — кто платит. За R&amp;D и патентные заявки платят B2B (лицензии, R&amp;D-контракты) и B2G / оборонка (DoD, VA, госпрогнозы). За мета-кластер GMS платят B2G / оборонка и комиссии транзакций (Kapusta.money). За контент и медиа — реклама и партнёрка (CPM, CPC, Amazon). За образование и аудиторию и за коммерцию и Lifestyle — B2C (курсы, подписки, товары). Один пунктирный поток данных: Arcanum12th_BOT (данные снов) передаёт биосенсорные данные в GMS. Статус: B2B и B2G — цели, комиссии транзакций — концепция, реклама и партнёрка работают (заявлено), в B2C есть продажи (заявлено).</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='720' rx='12' fill='url(#bg)'/>
 
-<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Поток денег: кто за что платит</text>
-<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Слева кластеры, справа источники выручки</text>
-<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ПОТОК ДЕНЕГ</text>
-<text x='40' y='108' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='800'>ЧТО СОЗДАЁТ ЦЕННОСТЬ</text>
-<text x='1160' y='108' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='end' font-weight='800'>КТО ПЛАТИТ</text>
-<rect x='860' y='124' width='300' height='104' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='874' y='173.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>B2B</text>
-<text x='874' y='196.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>лицензии · R&amp;D-контракты</text>
-<rect x='860' y='234' width='300' height='104' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='874' y='283.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>B2G / оборонка</text>
-<text x='874' y='306.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>DoD · VA · госпрогнозы</text>
-<rect x='860' y='344' width='300' height='104' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='874' y='393.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Комиссии транзакций</text>
-<text x='874' y='416.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Kapusta.money</text>
-<rect x='860' y='454' width='300' height='104' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='874' y='503.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Реклама и партнёрка</text>
-<text x='874' y='526.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>CPM · CPC · Amazon</text>
-<rect x='860' y='564' width='300' height='104' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='874' y='613.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>B2C</text>
-<text x='874' y='636.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>курсы · подписки · товары</text>
-<rect x='450' y='150' width='270' height='104' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='464' y='210.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>R&amp;D и патенты</text>
-<rect x='450' y='262' width='270' height='104' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='464' y='311.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>GMS</text>
-<text x='464' y='334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>мета-кластер</text>
-<rect x='40' y='262' width='270' height='104' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='54' y='311.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Arcanum12th_BOT</text>
-<text x='54' y='334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>данные снов</text>
-<rect x='40' y='370' width='270' height='104' rx='12' fill='#0b1430' stroke='#6f9bff' stroke-width='1.6'/>
-<text x='54' y='430.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Контент и медиа</text>
-<rect x='40' y='446' width='270' height='56' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='54' y='482.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Образование и аудитория</text>
-<rect x='40' y='512' width='270' height='56' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
-<text x='54' y='548.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Коммерция и Lifestyle</text>
-<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
-<path d='M723.0,202.0 L856.0,176.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M723.0,202.0 L856.0,286.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M723.0,314.0 L856.0,286.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M723.0,314.0 L856.0,396.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M313.0,422.0 L856.0,506.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M313.0,474.0 L856.0,616.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M313.0,540.0 L856.0,616.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<defs><marker id='mffcf5c' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffcf5c'/></marker></defs>
-<path d='M313.0,314.0 L446.0,314.0' fill='none' stroke='#ffcf5c' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffcf5c)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<text x='379.5' y='306.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffcf5c' text-anchor='middle' font-weight='600'>биосенсор</text>
-<line x1='450' y1='662' x2='490' y2='662' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'/>
-<text x='500' y='666' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>поток оплаты</text>
-<line x1='645.2' y1='662' x2='685.2' y2='662' stroke='#ffcf5c' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#mffcf5c)'/>
-<text x='695.2' y='666' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>поток данных, не оплата</text>
+<text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>Поток денег: кто за что платит</text>
+<text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Слева кластеры, справа задуманные источники выручки; статус у каждого</text>
+<text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ПОТОК ДЕНЕГ</text>
+<text x='40' y='108' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>ЧТО СОЗДАЁТ ЦЕННОСТЬ</text>
+<text x='1160' y='108' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='end' font-weight='800'>КТО ПЛАТИТ</text>
+<rect x='860' y='124' width='300' height='104' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='874' y='162.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2B</text>
+<text x='874' y='184.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>лицензии · R&amp;D-контракты</text>
+<text x='894.0' y='207.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>цель</text>
+<rect x='874.5' y='195.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='860' y='234' width='300' height='104' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='874' y='272.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2G / оборонка</text>
+<text x='874' y='294.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>DoD · VA · госпрогнозы</text>
+<text x='894.0' y='317.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>цель</text>
+<rect x='874.5' y='305.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='860' y='344' width='300' height='104' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='874' y='382.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Комиссии транзакций</text>
+<text x='874' y='404.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Kapusta.money</text>
+<text x='894.0' y='427.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>концепция</text>
+<rect x='874.5' y='415.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='860' y='454' width='300' height='104' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='874' y='492.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Реклама и партнёрка</text>
+<text x='874' y='514.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>CPM · CPC · Amazon</text>
+<text x='894.0' y='537.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>работает (заявлено)</text>
+<rect x='874.0' y='525.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<rect x='860' y='564' width='300' height='104' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='874' y='602.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2C</text>
+<text x='874' y='624.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>курсы · подписки · товары</text>
+<text x='894.0' y='647.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>есть продажи (заявлено)</text>
+<rect x='874.0' y='635.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<rect x='450' y='150' width='270' height='104' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='464' y='210.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>R&amp;D и патентные заявки</text>
+<rect x='450' y='262' width='270' height='104' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='464' y='311.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>GMS</text>
+<text x='464' y='333.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>мета-кластер</text>
+<rect x='40' y='262' width='270' height='104' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='54' y='311.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Arcanum12th_BOT</text>
+<text x='54' y='333.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>данные снов</text>
+<rect x='40' y='380' width='270' height='72' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='54' y='424.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Контент и медиа</text>
+<rect x='40' y='466' width='270' height='72' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='54' y='499.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Образование и</text>
+<text x='54' y='522.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>аудитория</text>
+<rect x='40' y='552' width='270' height='72' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='54' y='596.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Коммерция и Lifestyle</text>
+<defs><marker id='m38bdf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker></defs>
+<path d='M723.0,202.0 L856.0,176.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M723.0,202.0 L856.0,286.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M723.0,314.0 L856.0,286.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M723.0,314.0 L856.0,396.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M313.0,416.0 L856.0,506.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M313.0,502.0 L856.0,616.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M313.0,588.0 L856.0,616.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<defs><marker id='m818cf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#818cf8'/></marker></defs>
+<path d='M313.0,314.0 L446.0,314.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<text x='379.5' y='306.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='middle' font-weight='600'>биосенсор</text>
+<line x1='40' y1='693' x2='78' y2='693' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
+<text x='90' y='698' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>задуманный поток оплаты</text>
+<line x1='332.14525000000003' y1='693' x2='370.14525000000003' y2='693' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'/>
+<text x='382.14525000000003' y='698' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>поток данных, не оплата</text>
+<rect x='611.9' y='686.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<text x='631.85235' y='698' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>работает (заявлено)</text>
+<rect x='824.4' y='686.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<text x='843.8511' y='698' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>цель / концепция (пунктир)</text>
 </svg>

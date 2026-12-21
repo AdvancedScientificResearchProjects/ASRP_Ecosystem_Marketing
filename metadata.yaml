@@ -1,6 +1,7 @@
 # --- ASRP_All_Memory uniform passport (common keys; see ASRP_All_Memory index.md § Источники) ---
 id: ASRP_Ecosystem_Marketing
 title: "ASRP Ecosystem Map"
+ror: https://ror.org/03v7hjb52
 title_ru: "Карта экосистемы ASRP"
 organization: AdvancedScientificResearchProjects
 type: ecosystem-map
@@ -12,3 +13,126 @@ language: [en, ru]
 memory_path: sources/ecosystem-map
 last_updated: "2026-12-19"
 research_source_of_truth: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
+# --- ASRP ecosystem map ------------------------------------------------------------------------------------------
+# One source for "where what lives". tools/build_ecosystem.py renders it into README.md / README.ru.md (section
+# "Where things are"), llms.txt and docs/data/ecosystem.jsonld; `--check` fails when a generated file is stale.
+# public: false keeps a repository in the data with no link and no mention anywhere; set it to true when the repository
+# opens and rebuild. Private modules are never listed here.
+ecosystem:
+  as_of: "2026-12-21"
+  org: https://github.com/AdvancedScientificResearchProjects
+  site: https://asrp.tech
+  graph: https://asrp-graph.surge.sh/preview.html          # interactive graph, linked from the README block
+  self:
+    repo: ASRP_Ecosystem_Marketing
+    role_en: "the entry point: what ASRP has built, what it rests on and how to partner, support, study or read"
+    role_ru: "точка входа: что построено в ASRP, на чём это стоит и как стать партнёром, поддержать, учиться или читать"
+  # groups are rendered in this order (the order of the doors: Read, Study, Read, shared); the generator does not sort
+  groups:
+    - id: research
+      title_en: "Research and evidence"
+      title_ru: "Исследования и доказательная база"
+    - id: school
+      title_en: "School"
+      title_ru: "Школа"
+    - id: publishing
+      title_en: "Press and media"
+      title_ru: "Пресса и медиа"
+    - id: knowledge
+      title_en: "Shared knowledge"
+      title_ru: "Общие знания"
+  hubs:
+    - repo: ASRP_Research_Hub
+      group: research
+      public: true
+      data: docs/data/registry.jsonld
+      name_en: "Research Hub"
+      name_ru: "Научный хаб"
+      role_en: "registry of ASRP research: studies, publications, their status and links; the source of truth for every research figure here"
+      role_ru: "реестр исследований ASRP: исследования, публикации, их статус и ссылки; источник истины для всех научных цифр здесь"
+      go_en: "check what a study is and where it stands"
+      go_ru: "проверить, что за исследование и на какой оно стадии"
+    - repo: ASRP_Patents_Hub
+      group: research
+      public: true
+      data: docs/data/registry.jsonld
+      name_en: "Patents Hub"
+      name_ru: "Патентный хаб"
+      role_en: "registry of patent applications filed by ASRP researchers as individuals, and of US copyright records, with dated stages; an application is not a patent"
+      role_ru: "реестр патентных заявок, поданных исследователями ASRP как физическими лицами, и регистраций авторских прав в США, со стадиями и датами; заявка — не патент"
+      go_en: "see an application number, its filing date and its last stage"
+      go_ru: "найти номер заявки, дату подачи и последнюю стадию"
+    - repo: ASRP_All_Memory
+      group: knowledge
+      public: true
+      data: docs/data/memory.jsonld
+      name_en: "Shared memory"
+      name_ru: "Общая память"
+      role_en: "shared ASRP memory: curated entities, sourced facts with their status, and the links between them"
+      role_ru: "общая память ASRP: сущности, факты с источниками и статусом и связи между ними"
+      go_en: "look up a fact and where it comes from"
+      go_ru: "найти факт и его источник"
+    - repo: ASRP_ASRP.press_Documents
+      group: publishing
+      public: true
+      name_en: "Press archive"
+      name_ru: "Архив прессы"
+      role_en: "press archive: what other outlets wrote about ASRP, and what ASRP people published on other platforms"
+      role_ru: "архив прессы: что о ASRP писали другие издания и что люди ASRP публиковали на чужих площадках"
+      go_en: "read outside coverage, kept for the record"
+      go_ru: "прочитать внешние публикации, собранные для истории"
+    - repo: ASRP_ASRP.media_Documents
+      group: publishing
+      public: true
+      name_en: "Media catalogue"
+      name_ru: "Медиакаталог"
+      role_en: "media catalogue: interviews, articles and research pieces by ASRP media"
+      role_ru: "медиакаталог: интервью, статьи и материалы медиа ASRP"
+      go_en: "find an interview or an article"
+      go_ru: "найти интервью или статью"
+    - repo: ASRP_Arcanum12th_Documents
+      group: school
+      public: true
+      name_en: "School texts"
+      name_ru: "Тексты школы"
+      role_en: "free public texts of the Arcanum12th school: lectures, essays, memoirs and articles"
+      role_ru: "бесплатные открытые тексты школы Arcanum12th: лекции, эссе, воспоминания и статьи"
+      go_en: "read the school's public texts"
+      go_ru: "читать открытые тексты школы"
+    - repo: ASRP_Courses_Catalog
+      group: school
+      public: true
+      data: docs/data/catalog.jsonld
+      name_en: "Courses catalogue"
+      name_ru: "Каталог курсов"
+      role_en: "catalogue of the Arcanum12th school courses: what each course covers and what it builds on; the courses are sold by the school"
+      role_ru: "каталог курсов школы Arcanum12th: чему учит каждый курс и на чём он построен; сами курсы продаёт школа"
+      go_en: "choose a course"
+      go_ru: "выбрать курс"
+  # Public study repositories, as listed by ASRP_Research_Hub metadata.yaml (checked on GitHub 2026-12-21).
+  studies:
+    - repo: ASRP_Hyperbolic_Field_BloodPlasma_Study
+      public: true
+      hub_page: hyperbolic-blood-plasma          # ASRP_Research_Hub docs/studies/<hub_page>.md: status and findings
+      title_en: "Hyperbolic Field — Blood Plasma"
+      title_ru: "Hyperbolic Field — плазма крови"
+    - repo: ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
+      public: true
+      hub_page: hyperbolic-saccharomyces          # ASRP_Research_Hub docs/studies/<hub_page>.md: status and findings
+      title_en: "Hyperbolic Field — Saccharomyces cerevisiae"
+      title_ru: "Hyperbolic Field — дрожжи Saccharomyces cerevisiae"
+    - repo: ASRP_Hyperbolic_Field_Agricultural_Study
+      public: true
+      hub_page: hyperbolic-agricultural          # ASRP_Research_Hub docs/studies/<hub_page>.md: status and findings
+      title_en: "Hyperbolic Field — Agricultural"
+      title_ru: "Hyperbolic Field — сельскохозяйственное"
+    - repo: ASRP_UAP_Reverse_Engineering_Study
+      public: true
+      hub_page: uap-reverse-engineering          # ASRP_Research_Hub docs/studies/<hub_page>.md: status and findings
+      title_en: "UAP Reverse Engineering"
+      title_ru: "Реверс-инжиниринг UAP"
+    - repo: ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
+      public: true
+      hub_page: qtdsa          # ASRP_Research_Hub docs/studies/<hub_page>.md: status and findings
+      title_en: "Quantum-Grade Time Deviation Sensor Array (QTDSA)"
+      title_ru: "Квантовый массив сенсоров отклонения времени (QTDSA)"

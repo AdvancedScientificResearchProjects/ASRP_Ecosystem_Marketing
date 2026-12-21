@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
 <title>legal entities</title>
 <desc>Navigation icon: legal entities.</desc>
-<rect x="2" y="2" width="60" height="60" rx="12" fill="#101826" stroke="#ffcf5c" stroke-width="3"/>
-<g fill='none' stroke='#ffcf5c' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><path d='M32 14v36M22 50h20M16 22h32M16 22l-6 14h12zM48 22l-6 14h12z'/></g>
+<rect x="2" y="2" width="60" height="60" rx="12" fill="#0f1a2e" stroke="#38bdf8" stroke-width="3"/>
+<g fill='none' stroke='#38bdf8' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><path d='M32 14v36M22 50h20M16 22h32M16 22l-6 14h12zM48 22l-6 14h12z'/></g>
 </svg>

@@ -3105,16 +3105,16 @@
   "market-cultured-meat": {
    "register_ids": [
     "D01",
-    "R1-002",
     "R1-001",
+    "R1-002",
     "R1-003",
-    "R1-006",
     "R1-005",
+    "R1-006",
     "R1-007",
     "R1-008",
-    "R1-009",
     "R10-037",
     "R10-038",
+    "R1-009",
     "R10-039",
     "R10-040",
     "R10-041",
@@ -3146,21 +3146,13 @@
     "R6-019",
     "R6-020",
     "R6-021",
-    "R6-023",
-    "R11-023",
-    "R11-024",
-    "D72",
-    "R11-028",
-    "R11-026",
-    "R11-027",
     "R11-015",
     "R11-018",
-    "R11-021",
-    "R11-022"
+    "R11-021"
    ],
    "source_caption": {
-    "en": "Source: Smith+Nephew plc; Solventum Corp.; Convatec Group plc; Organogenesis Holdings Inc.; MIMEDX Group, Inc.; Centers for Medicare & Medicaid Services; Mölnlycke Health Care; Coloplast A/S; IMARC Group; P&S Intelligence; Search-engine summary attributed to Grand View Research (rows R11-015, R11-018, R11-021…R11-024, R11-026…R11-028, R6-008, R6-013, R6-015, R6-018…R6-021, R6-023); derived D33, D34, D72; retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: Smith+Nephew plc; Solventum Corp.; Convatec Group plc; Organogenesis Holdings Inc.; MIMEDX Group, Inc.; Centers for Medicare & Medicaid Services; Mölnlycke Health Care; Coloplast A/S; IMARC Group; P&S Intelligence; Сводка поисковой системы со ссылкой на Grand View Research (строки R11-015, R11-018, R11-021…R11-024, R11-026…R11-028, R6-008, R6-013, R6-015, R6-018…R6-021, R6-023); расчёт D33, D34, D72; получено 2026-12-07 и 2026-12-08."
+    "en": "Source: Smith+Nephew plc; Solventum Corp.; Convatec Group plc; Organogenesis Holdings Inc.; MIMEDX Group, Inc.; IMARC Group; P&S Intelligence; Search-engine summary attributed to Grand View Research (rows R11-015, R11-018, R11-021, R6-008, R6-013, R6-015, R6-018…R6-021); derived D33, D34; retrieved 2026-12-07 and 2026-12-08.",
+    "ru": "Источник: Smith+Nephew plc; Solventum Corp.; Convatec Group plc; Organogenesis Holdings Inc.; MIMEDX Group, Inc.; IMARC Group; P&S Intelligence; Сводка поисковой системы со ссылкой на Grand View Research (строки R11-015, R11-018, R11-021, R6-008, R6-013, R6-015, R6-018…R6-021); расчёт D33, D34; получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-wound-care.en.svg",
@@ -3213,18 +3205,16 @@
     "D29",
     "C17",
     "R6-007",
-    "R11-003",
-    "R11-004",
+    "D74",
     "R11-001",
     "R11-002",
-    "D74",
     "R11-011",
     "R11-009",
     "R11-010"
    ],
    "source_caption": {
-    "en": "Source: Congressional Research Service; US Defense Intelligence Agency; Congressional Research Service (IF10349); CDMRP; DARPA (via search-result summary); VA Budget in Brief (search-result summary); NATO DIANA; eCFR (Office of the Federal Register / GPO); Cornell LII (13 CFR 121.105); SBIR.gov (US Small Business Administration); European Commission DG DEFIS; Janes (search-result summary) (rows R11-001…R11-011, R11-013, R6-001…R6-007); repository claims C17; derived D29, D74; retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: Congressional Research Service; US Defense Intelligence Agency; Congressional Research Service (IF10349); CDMRP; DARPA (по сводке результатов поиска); VA Budget in Brief (сводка результатов поиска); NATO DIANA; eCFR (Office of the Federal Register / GPO); Cornell LII (13 CFR 121.105); SBIR.gov (US Small Business Administration); European Commission DG DEFIS; Janes (сводка результатов поиска) (строки R11-001…R11-011, R11-013, R6-001…R6-007); заявления репозитория C17; расчёт D29, D74; получено 2026-12-07 и 2026-12-08."
+    "en": "Source: Congressional Research Service; US Defense Intelligence Agency; Congressional Research Service (IF10349); CDMRP; DARPA (via search-result summary); VA Budget in Brief (search-result summary); NATO DIANA; SBIR.gov (US Small Business Administration); European Commission DG DEFIS; Janes (search-result summary) (rows R11-001, R11-002, R11-005…R11-011, R11-013, R6-001…R6-007); repository claims C17; derived D29, D74; retrieved 2026-12-07 and 2026-12-08.",
+    "ru": "Источник: Congressional Research Service; US Defense Intelligence Agency; Congressional Research Service (IF10349); CDMRP; DARPA (по сводке результатов поиска); VA Budget in Brief (сводка результатов поиска); NATO DIANA; SBIR.gov (US Small Business Administration); European Commission DG DEFIS; Janes (сводка результатов поиска) (строки R11-001, R11-002, R11-005…R11-011, R11-013, R6-001…R6-007); заявления репозитория C17; расчёт D29, D74; получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-defense-rd.en.svg",
@@ -3241,55 +3231,17 @@
     "R5-032",
     "D66",
     "D67",
-    "R5-035",
-    "R5-036",
-    "R5-037",
-    "R12-001",
-    "R19-029",
-    "R12-002",
-    "R12-003",
     "R12-004",
-    "R12-006",
     "R12-007",
-    "R12-008",
-    "R12-009",
-    "R12-010",
-    "R19-008",
-    "R19-018",
-    "R19-027",
-    "R19-028",
-    "R19-030",
-    "R19-031",
-    "R19-032",
-    "R19-033",
-    "R28-050",
-    "R28-051",
     "R12-011",
-    "R12-012",
     "R12-013",
-    "R12-005",
-    "R20-1296",
-    "R19-009",
-    "R19-010",
-    "R19-011",
-    "R20-1297",
-    "R23-082",
-    "R20-1295",
-    "R5-027",
-    "R5-028",
-    "R5-029",
     "D64",
-    "D65",
     "R12-015",
-    "R12-014",
-    "R12-016",
-    "R12-017",
-    "R12-018",
-    "R12-019"
+    "R12-014"
    ],
    "source_caption": {
-    "en": "Source: Oura; HeartMath; Apollo Neuro; Interaxon (Muse); Muse (Interaxon); Hapbee; Sens.ai; Healy (us.healy.shop); Eight Sleep; Neurable; Apollo Neuroscience; OmniPEMF; Prophetic; Therabody; Mineral Miners; Oura Inc.; WHOOP; ICMR (GfK-Rus); Garmin Ltd.; Oura Inc. (SEC Form S-1/A) (rows R12-001…R12-019, R19-008…R19-011, R19-018, R19-027…R19-033, R20-1295…R20-1297, R23-082, R28-050, R28-051, R5-027…R5-029, R5-032, R5-035…R5-037); repository claims C09; derived D28, D64…D67; retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: Oura; HeartMath; Apollo Neuro; Interaxon (Muse); Muse (Interaxon); Hapbee; Sens.ai; Healy (us.healy.shop); Eight Sleep; Neurable; Apollo Neuroscience; OmniPEMF; Prophetic; Therabody; Mineral Miners; Oura Inc.; WHOOP; ICMR (GfK-Rus); Garmin Ltd.; Oura Inc. (SEC Form S-1/A) (строки R12-001…R12-019, R19-008…R19-011, R19-018, R19-027…R19-033, R20-1295…R20-1297, R23-082, R28-050, R28-051, R5-027…R5-029, R5-032, R5-035…R5-037); заявления репозитория C09; расчёт D28, D64…D67; получено 2026-12-07 и 2026-12-08."
+    "en": "Source: Oura; Sens.ai; Healy (us.healy.shop); Mineral Miners; Oura Inc. (SEC Form S-1/A) (rows R12-004, R12-007, R12-011, R12-013…R12-015, R5-032); repository claims C09; derived D28, D64, D66, D67; retrieved 2026-12-07 and 2026-12-08.",
+    "ru": "Источник: Oura; Sens.ai; Healy (us.healy.shop); Mineral Miners; Oura Inc. (SEC Form S-1/A) (строки R12-004, R12-007, R12-011, R12-013…R12-015, R5-032); заявления репозитория C09; расчёт D28, D64, D66, D67; получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-wearable-prices.en.svg",
@@ -3303,29 +3255,29 @@
    "register_ids": [
     "R1-P01",
     "R1-G11",
-    "R1-P02",
-    "R1-P03",
-    "R1-P04",
-    "R1-P05",
-    "R1-P06",
-    "R1-P07",
     "R10-P01",
     "R1-G11",
-    "R10-P02",
-    "R10-P03",
+    "R1-P04",
     "R10-P04",
     "R10-G05",
-    "R10-P05",
-    "R10-P11",
+    "R1-P02",
+    "R10-P02",
+    "R1-P03",
     "R10-P12",
+    "R1-P05",
+    "R10-P03",
+    "R1-P06",
+    "R10-P05",
+    "R1-P07",
+    "R10-P11",
+    "R1-P11",
+    "R10-P14",
+    "R20-P12",
     "R1-P09",
     "R1-P10",
-    "R1-P11",
-    "R1-P12",
     "R10-P13",
-    "R10-P14",
-    "R10-P15",
-    "R20-P12"
+    "R1-P12",
+    "R10-P15"
    ],
    "source_caption": {
     "en": "Source: company, regulator and press pages named in MARKET_PLAYERS.csv rows R1-P01…R1-P07, R1-P09…R1-P12, R10-P01…R10-P05, R10-P11…R10-P15, R20-P12; MARKET_GAPS.csv rows R1-G11, R10-G05; retrieved 2026-12-07 and 2026-12-08.",
@@ -3343,25 +3295,25 @@
    "register_ids": [
     "R1-P14",
     "R10-P16",
-    "R1-P17",
     "R1-P18",
     "R1-G10",
+    "R1-P17",
     "R1-P19",
     "R10-P23",
-    "R2-P01",
     "R2-P03",
     "R2-G25",
-    "R2-P04",
-    "R13-P02",
     "R13-P03",
-    "R13-P04",
+    "R2-P01",
+    "R13-P02",
     "R20-P01",
     "R27-P02",
+    "R2-P04",
+    "R13-P04",
     "R3-P05",
+    "R13-P13",
     "R3-P06",
     "R3-P07",
-    "R3-P08",
-    "R13-P13"
+    "R3-P08"
    ],
    "source_caption": {
     "en": "Source: company, regulator and press pages named in MARKET_PLAYERS.csv rows R1-P14, R1-P17…R1-P19, R10-P16, R10-P23, R13-P02…R13-P04, R13-P13, R2-P01, R2-P03, R2-P04, R20-P01, R27-P02, R3-P05…R3-P08; MARKET_GAPS.csv rows R1-G10, R2-G25; retrieved 2026-12-07 and 2026-12-08.",
@@ -3384,15 +3336,15 @@
     "R13-P07",
     "R5-P01",
     "R5-G01",
-    "R5-P02",
-    "R5-G02",
-    "R5-P03",
-    "R5-P04",
     "R11-P13",
     "R5-G01",
+    "R5-P02",
+    "R5-G02",
     "R11-P14",
     "R5-G02",
+    "R5-P03",
     "R11-P15",
+    "R5-P04",
     "R11-P16",
     "R3-P20",
     "R6-P01",
@@ -3400,8 +3352,8 @@
     "R11-P01",
     "R11-G03",
     "R4-P01",
-    "R4-P02",
-    "R4-P03"
+    "R4-P03",
+    "R4-P02"
    ],
    "source_caption": {
     "en": "Source: company, regulator and press pages named in MARKET_PLAYERS.csv rows R11-P01, R11-P13…R11-P16, R13-P07, R3-P01, R3-P03, R3-P04, R3-P20, R4-P01…R4-P03, R5-P01…R5-P04, R6-P01; MARKET_GAPS.csv rows R11-G03, R3-G20, R5-G01, R5-G02; retrieved 2026-12-07 and 2026-12-08.",
@@ -3812,8 +3764,8 @@
     "R34-G13"
    ],
    "source_caption": {
-    "en": "Source: MARKET_GAPS.csv, rows R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (all 393); MARKET_VERIFICATION_LOG.csv, all 2600 verdict rows (three rounds); retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: MARKET_GAPS.csv, строки R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (все 393); MARKET_VERIFICATION_LOG.csv, все 2600 строк вердиктов (три раунда); получено 2026-12-07 и 2026-12-08."
+    "en": "Source: MARKET_GAPS.csv, rows R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (all 393); MARKET_VERIFICATION_LOG.csv, all 2,600 verdict rows (three rounds); retrieved 2026-12-07 and 2026-12-08.",
+    "ru": "Источник: MARKET_GAPS.csv, строки R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (все 393); MARKET_VERIFICATION_LOG.csv, все 2 600 строк вердиктов (три раунда); получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-gaps-and-verification.en.svg",
@@ -4019,22 +3971,22 @@
     "R10-V01",
     "R27-V02",
     "R13-V01",
-    "R20-V01",
+    "R12-V07",
     "R12-V01",
     "R15-V01",
-    "R26-V01",
-    "R19-V09",
-    "R20-V04",
-    "R17-V07",
-    "R17-V06",
+    "R15-V02",
+    "R13-V12",
+    "R13-V13",
+    "R10-V11",
+    "R10-V09",
     "R23-V01",
-    "R17-V01",
+    "R11-V02",
     "R14-V02",
-    "R25-V01"
+    "R14-V03"
    ],
    "source_caption": {
-    "en": "Source: sourced positions in MARKET_VIEWS.csv rows R10-V01, R10-V02, R12-V01, R13-V01, R14-V02, R15-V01, R17-V01, R17-V06, R17-V07, R19-V09, R20-V01, R20-V04, R23-V01, R25-V01, R26-V01, R27-V02; retrieved 2026-12-08.",
-    "ru": "Источник: позиции из источников в MARKET_VIEWS.csv, строки R10-V01, R10-V02, R12-V01, R13-V01, R14-V02, R15-V01, R17-V01, R17-V06, R17-V07, R19-V09, R20-V01, R20-V04, R23-V01, R25-V01, R26-V01, R27-V02; получено 2026-12-08."
+    "en": "Source: sourced positions in MARKET_VIEWS.csv rows R10-V01, R10-V02, R10-V09, R10-V11, R11-V02, R12-V01, R12-V07, R13-V01, R13-V12, R13-V13, R14-V02, R14-V03, R15-V01, R15-V02, R23-V01, R27-V02; retrieved 2026-12-08.",
+    "ru": "Источник: позиции из источников в MARKET_VIEWS.csv, строки R10-V01, R10-V02, R10-V09, R10-V11, R11-V02, R12-V01, R12-V07, R13-V01, R13-V12, R13-V13, R14-V02, R14-V03, R15-V01, R15-V02, R23-V01, R27-V02; получено 2026-12-08."
    },
    "files": [
     "market-opposing-views-positions.en.svg",
@@ -4093,24 +4045,12 @@
     "R14-003",
     "R14-009",
     "R14-005",
-    "R14-007",
-    "R14-008",
-    "R14-004",
-    "R14-006",
-    "R14-013",
-    "R14-014",
-    "R14-019",
     "R14-010",
-    "R14-012",
-    "R14-011",
-    "R14-015",
-    "R14-016",
-    "R14-017",
-    "R14-018"
+    "R14-012"
    ],
    "source_caption": {
-    "en": "Source: AKAR; Smart Ranking; Skillbox Media (citing Smart Ranking) (rows R14-001…R14-019); derived D71; retrieved 2026-12-08.",
-    "ru": "Источник: АКАР; Smart Ranking; Skillbox Media (со ссылкой на Smart Ranking) (строки R14-001…R14-019); расчёт D71; получено 2026-12-08."
+    "en": "Source: AKAR; Smart Ranking (rows R14-001…R14-003, R14-005, R14-009, R14-010, R14-012); derived D71; retrieved 2026-12-08.",
+    "ru": "Источник: АКАР; Smart Ranking (строки R14-001…R14-003, R14-005, R14-009, R14-010, R14-012); расчёт D71; получено 2026-12-08."
    },
    "files": [
     "market-russian-market.en.svg",
@@ -4125,33 +4065,32 @@
     "D63",
     "D64",
     "D69",
-    "R12-025",
-    "R12-024",
-    "R12-023",
-    "R12-026",
     "R12-027",
-    "R12-015",
-    "R12-014",
+    "R15-023",
     "R12-016",
-    "R10-053",
+    "R12-014",
+    "R12-023",
+    "R12-024",
+    "R12-026",
     "R10-052",
+    "R10-053",
     "R10-054",
+    "R15-022",
     "R15-020",
     "R15-021",
-    "R15-022",
-    "R15-023",
+    "R12-015",
     "R12-028",
-    "R12-029",
-    "R12-030",
     "R12-031",
+    "R12-030",
+    "R12-029",
     "R15-043",
     "R15-044",
     "R15-045",
     "R15-046"
    ],
    "source_caption": {
-    "en": "Source: Companies House (ZOE Limited group accounts); Oura Inc. (SEC Form S-1/A); Companies House (filed group accounts); Bolt Threads, Inc. (SEC filing); Lindt & Sprüngli; Chocoladefabriken Lindt & Sprüngli AG; Hangzhou Qiandaohu Xunlong Sci-tech Co., Ltd. (rows R10-052…R10-054, R12-014…R12-016, R12-023…R12-031, R15-020…R15-023, R15-043…R15-046); derived D63, D64, D69; retrieved 2026-12-08.",
-    "ru": "Источник: Companies House (ZOE Limited group accounts); Oura Inc. (SEC Form S-1/A); Companies House (поданная консолидированная отчётность); Bolt Threads, Inc. (документ SEC); Lindt & Sprüngli; Chocoladefabriken Lindt & Sprüngli AG; Hangzhou Qiandaohu Xunlong Sci-tech Co., Ltd. (строки R10-052…R10-054, R12-014…R12-016, R12-023…R12-031, R15-020…R15-023, R15-043…R15-046); расчёт D63, D64, D69; получено 2026-12-08."
+    "en": "Source: Companies House (ZOE Limited group accounts); Bolt Threads, Inc. (SEC filing); Oura Inc. (SEC Form S-1/A); Companies House (filed group accounts); Lindt & Sprüngli; Chocoladefabriken Lindt & Sprüngli AG; Hangzhou Qiandaohu Xunlong Sci-tech Co., Ltd. (rows R10-052…R10-054, R12-014…R12-016, R12-023, R12-024, R12-026…R12-031, R15-020…R15-023, R15-043…R15-046); derived D63, D64, D69; retrieved 2026-12-08.",
+    "ru": "Источник: Companies House (ZOE Limited group accounts); Bolt Threads, Inc. (документ SEC); Oura Inc. (SEC Form S-1/A); Companies House (поданная консолидированная отчётность); Lindt & Sprüngli; Chocoladefabriken Lindt & Sprüngli AG; Hangzhou Qiandaohu Xunlong Sci-tech Co., Ltd. (строки R10-052…R10-054, R12-014…R12-016, R12-023, R12-024, R12-026…R12-031, R15-020…R15-023, R15-043…R15-046); расчёт D63, D64, D69; получено 2026-12-08."
    },
    "files": [
     "market-company-outcomes.en.svg",
@@ -4163,6 +4102,18 @@
   },
   "market-funding-routes": {
    "register_ids": [
+    "R22-135",
+    "R22-139",
+    "R22-143",
+    "R22-147",
+    "R22-151",
+    "R29-027",
+    "R29-026",
+    "R29-029",
+    "R29-028",
+    "R22-119",
+    "R22-117",
+    "R22-118",
     "R29-037",
     "R22-122",
     "R22-123",
@@ -4175,23 +4126,11 @@
     "R22-085",
     "R29-024",
     "R29-030",
-    "R29-032",
-    "R22-135",
-    "R22-139",
-    "R22-143",
-    "R22-147",
-    "R22-151",
-    "R29-027",
-    "R29-026",
-    "R29-029",
-    "R29-028",
-    "R22-119",
-    "R22-117",
-    "R22-118"
+    "R29-032"
    ],
    "source_caption": {
-    "en": "Source: Space Florida; SBIR.gov (SBA); European Innovation Council; HMRC / GOV.UK; UKRI; QazInnovations (KZ route); Science Fund JSC, Competition documentation 2026-2028; NIH Office of Extramural Research (RePORT); Committee of Science, Ministry of Science and Higher Education of Kazakhstan (rows R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037); retrieved 2026-12-08.",
-    "ru": "Источник: Space Florida; SBIR.gov (SBA); European Innovation Council; HMRC / GOV.UK; UKRI; QazInnovations (маршрут КЗ); Science Fund JSC, Competition documentation 2026-2028; NIH Office of Extramural Research (RePORT); Committee of Science, Ministry of Science and Higher Education of Kazakhstan (строки R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037); получено 2026-12-08."
+    "en": "Source: NIH Office of Extramural Research (RePORT); QazInnovations (KZ route); Committee of Science, Ministry of Science and Higher Education of Kazakhstan; Space Florida; SBIR.gov (SBA); European Innovation Council; HMRC / GOV.UK; UKRI; Science Fund JSC, Competition documentation 2026-2028 (rows R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037); retrieved 2026-12-08.",
+    "ru": "Источник: NIH Office of Extramural Research (RePORT); QazInnovations (маршрут КЗ); Committee of Science, Ministry of Science and Higher Education of Kazakhstan; Space Florida; SBIR.gov (SBA); European Innovation Council; HMRC / GOV.UK; UKRI; Science Fund JSC, Competition documentation 2026-2028 (строки R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037); получено 2026-12-08."
    },
    "files": [
     "market-funding-routes.en.svg",
@@ -5790,8 +5729,8 @@
     "R31-045"
    ],
    "source_caption": {
-    "en": "Source: assumption paragraphs of section 6 of VALUATION_RECONCILIATION.md (paragraphs that name a VAL line), classed by the check_result of the repository-claim rows they cite and by the verdict word they open with; registers MARKET_REPO_CLAIMS.csv (claim rows C02…C12, C14…C19); retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: абзацы о допущениях раздела 6 VALUATION_RECONCILIATION.md (абзацы, называющие строку VAL), по check_result цитируемых ими строк заявлений репозитория и по слову вердикта в начале; реестры MARKET_REPO_CLAIMS.csv (строки заявлений C02…C12, C14…C19); получено 2026-12-07 и 2026-12-08."
+    "en": "Source: assumption paragraphs of section 6 of VALUATION_RECONCILIATION.md (paragraphs that name a VAL line), classed by the check result of the repository-claim rows they cite and by the verdict word they open with; registers MARKET_REPO_CLAIMS.csv (claim rows C02…C12, C14…C19); retrieved 2026-12-07 and 2026-12-08.",
+    "ru": "Источник: абзацы о допущениях раздела 6 VALUATION_RECONCILIATION.md (абзацы, называющие строку VAL), по результату проверки цитируемых ими строк заявлений репозитория и по слову вердикта в начале; реестры MARKET_REPO_CLAIMS.csv (строки заявлений C02…C12, C14…C19); получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-valuation-assumptions.en.svg",
@@ -5848,8 +5787,8 @@
     "R11-G02"
    ],
    "source_caption": {
-    "en": "Source: the 19 rows of MARKET_REPO_CLAIMS.csv, by repo_status and check_result; registers MARKET_REPO_CLAIMS.csv (ids C01…C19); retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: 19 строк MARKET_REPO_CLAIMS.csv по repo_status и check_result; реестры MARKET_REPO_CLAIMS.csv (id C01…C19); получено 2026-12-07 и 2026-12-08."
+    "en": "Source: the 19 rows of MARKET_REPO_CLAIMS.csv, by the repository's status and the check result; registers MARKET_REPO_CLAIMS.csv (ids C01…C19); retrieved 2026-12-07 and 2026-12-08.",
+    "ru": "Источник: 19 строк MARKET_REPO_CLAIMS.csv по статусу в репозитории и результату проверки; реестры MARKET_REPO_CLAIMS.csv (id C01…C19); получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-claim-check-results.en.svg",

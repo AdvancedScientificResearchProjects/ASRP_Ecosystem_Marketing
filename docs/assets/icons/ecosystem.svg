@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
 <title>ecosystem</title>
 <desc>Navigation icon: ecosystem.</desc>
-<rect x="2" y="2" width="60" height="60" rx="12" fill="#101826" stroke="#4ecdc4" stroke-width="3"/>
-<g fill='none' stroke='#4ecdc4' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='6'/><circle cx='32' cy='14' r='4'/><circle cx='48' cy='41' r='4'/><circle cx='16' cy='41' r='4'/><path d='M32 26V18M37 35l8 4M27 35l-8 4'/></g>
+<rect x="2" y="2" width="60" height="60" rx="12" fill="#0f1a2e" stroke="#38bdf8" stroke-width="3"/>
+<g fill='none' stroke='#38bdf8' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='6'/><circle cx='32' cy='14' r='4'/><circle cx='48' cy='41' r='4'/><circle cx='16' cy='41' r='4'/><path d='M32 26V18M37 35l8 4M27 35l-8 4'/></g>
 </svg>

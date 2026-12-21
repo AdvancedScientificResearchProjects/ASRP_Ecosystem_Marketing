@@ -16,11 +16,11 @@
 
 **Same research, different complexity, different audience.**
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-mobile.en.svg"><img src="assets/diagrams/07-frequency-ladder.en.svg" alt="Frequency Ladder"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-mobile.en.svg"><img src="assets/diagrams/07-frequency-ladder.en.svg" alt="Frequency ladder of content"></picture>
 
 <details><summary>Figure description</summary>
 
-Frequency ladder of content. ASRP.science: Peer-reviewed paper, \~1K readers; ASRP.media: Science-popularising article, \~100K readers; YouTube @ASRPtech: Explainer video, \~1M viewers; TikTok / Shorts / Reels: 30-sec hook, \~10M views; Arcanum12th\_BOT: Funnel entry; Arcanum12th.education: Course. Affiliate sale (Amazon affiliate banners).
+Frequency ladder of content. ASRP.science: Peer-reviewed paper, target: \~1K readers (live (stated)); ASRP.media: Science-popularising article, target: \~100K readers (live (stated)); YouTube @ASRPtech: Explainer video, target: \~1M viewers (in development); TikTok / Shorts / Reels: 30-sec hook, target: \~10M views (channels exist (stated)); Arcanum12th\_BOT: Funnel entry (live (stated)); Arcanum12th.education: Course (in development). Affiliate sale (Amazon affiliate banners; active (stated)).
 
 </details>
 
@@ -38,11 +38,11 @@ Frequency ladder of content. ASRP.science: Peer-reviewed paper, \~1K readers; AS
 
 **Not one channel — one system.** ASRP's media surface is not a collection of independent accounts; it is a **cross-platform content factory** in which every project (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money, BFS) has its own presence on every available channel, and the channels are orchestrated to feed a single discovery-and-monetisation funnel.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/17-media-strategy-mobile.en.svg"><img src="assets/diagrams/17-media-strategy.en.svg" alt="ASRP Media Strategy — Unified Content Factory"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/17-media-strategy-mobile.en.svg"><img src="assets/diagrams/17-media-strategy.en.svg" alt="ASRP media strategy: one asset, many channels"></picture>
 
 <details><summary>Figure description</summary>
 
-Raw assets (1 research event, 1 shoot, 1 publication: research event, product release, milestone / shoot) are ingested by the AI production layer (Vidrush-class): text prompt, script, footage, voice + SFX, edit-via-chat timeline. It produces for the Multi-platform publisher (DOHOO-class): 1 source asset to about 11 platform-specific units (7 video-class plus 4 text-class, automated). Video-class fan-out, 7 units: Pinterest Video, YouTube Shorts, Instagram Reels, Threads Video, LinkedIn Video, Facebook Reels, TikTok. Text-class fan-out, 4 units via Video-to-Text and ChatGPT: Facebook posts and groups, Telegram, Threads text posts, WordPress project blogs. Parallel human-curated tracks, not part of the automated fan-out, are fed by the raw assets: YouTube and VK Video long-form video; Medium, ASRP.science, X (Twitter) and VK long-form text; LinkedIn long-form posts. Fan-out units and the parallel tracks feed the Discovery layer: Pinterest automation, Platform discovery, Classical SEO, AI-SEO (LLMs). Discovery leads to the Monetisation funnel: asrp.tech and project subdomains, ASRPshop (planned B2C storefront), Arcanum12th paid courses and certification, ASRP.media affiliate banners, ASRP.exchange / ASRP Market / stock.asrp.\*, B2B / B2G direct pipelines. LinkedIn long-form posts also go to the funnel as B2B direct.
+Target workflow of the content factory; reach is not measured. 1 One source asset: a research event, product release, milestone or shoot. 2 AI production with a Vidrush-class tool: prompt, script, footage, voice, edit. 3 A DOHOO-class publisher turns the asset into about 11 platform units, automatically. 4 Seven video units (TikTok, YouTube Shorts, Instagram Reels, Facebook Reels, LinkedIn video, Threads video, Pinterest video) and four text units (Facebook, Telegram, Threads, WordPress). A manual long-form track outside the automation (channels exist, stated) takes the same asset: YouTube, VK Video, Medium, ASRP.science, X, VK, LinkedIn articles. Both feed discovery: platform feeds (TikTok FYP, YouTube recommendations), Pinterest automation, classic SEO (Google, Yandex) and the aim of being cited in AI answers (ChatGPT, Perplexity, Gemini, Claude). Discovery leads to asrp.tech and project sites, Arcanum12th courses, affiliate banners and B2B / B2G contacts; ASRPshop and the ASRP Market /stock subdomain are planned.
 
 </details>
 
@@ -153,7 +153,7 @@ Platform restrictions force different handle forms for the same project — TikT
 
 ### Why LinkedIn gets special emphasis
 
-LinkedIn is the **highest-yield single channel** in the ASRP stack for three reasons: (1) the audience self-identifies by role and organisation, making prime-contractor/academic/investor targeting straightforward; (2) every published case lands in front of decision-makers by default — this is how the Cortical Labs, NSWC IHD (Cardillo) and Stanford / Nolan tracks all opened (see [Outreach Dynamics](OUTREACH.md)); (3) the platform rewards expert long-form content, which matches ASRP's research-heavy material. ASRP maintains **two LinkedIn company pages** plus **per-project groups** (`ASRP.art`, `ASRP.science`, etc.) — each acts as an independent discovery surface for a different segment.
+LinkedIn is the **highest-yield single channel** in the ASRP stack for three reasons: (1) the audience self-identifies by role and organisation, making prime-contractor/academic/investor targeting straightforward; (2) every published case lands in front of decision-makers by default — this is how the Cortical Labs, NSWC IHD and Stanford contacts all opened (contacts, not partnerships) (see [Outreach Dynamics](OUTREACH.md)); (3) the platform rewards expert long-form content, which matches ASRP's research-heavy material. ASRP maintains **two LinkedIn company pages** plus **per-project groups** (`ASRP.art`, `ASRP.science`, etc.) — each acts as an independent discovery surface for a different segment.
 
 ---
 
@@ -219,6 +219,6 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · Every project has its own presence on every available channel; the content factory runs as one system<br>*Evidence:* none on this page; the page's own Gaps note says several per-project channels are not yet launched
 - **NOT VERIFIED** · Pinterest automation runs hourly on 3 boards, US-heavy traffic, about 15 days to first measurable traffic<br>*Evidence:* none on this page; no traffic data
 - **NOT VERIFIED** · LLMs (ChatGPT, Perplexity, Gemini, Claude) cite ASRP research when asked about its fields<br>*Evidence:* none on this page; no captured answers
-- **NOT VERIFIED** · LinkedIn is the highest-yield channel; the Cortical Labs, NSWC IHD (Cardillo) and Stanford / Nolan contacts opened there<br>*Evidence:* none on this page; no yield data; the contacts are described on OUTREACH.md, not confirmed by the counterparties
+- **NOT VERIFIED** · LinkedIn is the highest-yield channel; the Cortical Labs, NSWC IHD and Stanford contacts opened there<br>*Evidence:* none on this page; no yield data; the contacts are described on OUTREACH.md, not confirmed by the counterparties
 - **STATED** · Seven topics were featured in external media (listed under «О нас говорят»)<br>*Evidence:* Link to asrp.tech/ru/about returned 200; the page names no outlet, author or date for any item
 - **NOT VERIFIED** · Press item 7: "The exchange — how it works and how you earn on it"<br>*Evidence:* The Russian version of the same row reads "виды площадок и как на них зарабатывать" (EN/RU divergence in the source); no outlet named

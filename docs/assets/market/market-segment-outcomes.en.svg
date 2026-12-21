@@ -1,244 +1,240 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1050" width="1200" height="1050" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1160" width="1200" height="1160" role="img" aria-labelledby="t d">
 <title id="t">Product segments: recorded outcomes and open gaps</title>
-<desc id="d">Per product segment: player rows cited by recorded outcome, and gap rows cited by result. DAAT Crystal (store item): 0 player rows, 9 gap rows; 19-channel irradiated chocolate, 80 g bar (store item): 0 player rows, 6 gap rows; ASRPshop storefront and ASRP.fashion items: 0 player rows, 5 gap rows; Arcanum12th school (courses, subscriptions, certificates, author revenue share): 1 player rows, 8 gap rows; ASRP.media (ads and affiliate): 1 player rows, 2 gap rows; ASRP.science journal: 6 player rows, 5 gap rows; Tokens, NFT, GMS marketplace (ASRP.exchange, Kapusta.money) and GFS forecasts: 4 player rows, 13 gap rows; ASRP.art (SPR certification for artworks): 0 player rows, 5 gap rows; ASRP.drift, ASRP.dance and corporate wellness (B2B neuro and movement offers): 4 player rows, 4 gap rows; Research services and B2B verticals from TARGET_MARKETS.md: 37 player rows, 35 gap rows. 10 segments: 53 player rows are cited, 17 with a known outcome and 36 unknown; 4 segments cite no player row. The page also cites 92 gap rows, 51 of them UNKNOWN. Rows, not companies; the cited rows are not a sample of any segment.</desc>
-<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1050' rx='18' fill='url(#bg)'/>
+<desc id="d">Per product segment: player rows cited by recorded outcome, and gap rows cited by result. DAAT Crystal (store item): 0 player rows (-), 9 gap rows (closed or partly closed 2, checked, still open 2, unknown 5); 19-channel irradiated chocolate, 80 g bar (store item): 0 player rows (-), 6 gap rows (closed or partly closed 1, checked, still open 2, unknown 3); ASRPshop storefront and ASRP.fashion items: 0 player rows (-), 5 gap rows (unknown 5); Arcanum12th school (courses, subscriptions, certificates, author revenue share): 1 player rows (unknown 1), 8 gap rows (checked, still open 3, unknown 5); ASRP.media (ads and affiliate): 1 player rows (profitable 1), 2 gap rows (unknown 2); ASRP.science journal: 6 player rows (unknown 6), 5 gap rows (closed or partly closed 1, checked, still open 2, unknown 2); Tokens, NFT, GMS marketplace (ASRP.exchange, Kapusta.money) and GFS forecasts: 4 player rows (unknown 4), 13 gap rows (closed or partly closed 3, checked, still open 6, unknown 4); ASRP.art (SPR certification for artworks): 0 player rows (-), 5 gap rows (checked, still open 3, unknown 2); ASRP.drift, ASRP.dance and corporate wellness (B2B neuro and movement offers): 4 player rows (unknown 4), 4 gap rows (checked, still open 1, unknown 3); Research services and B2B verticals from TARGET_MARKETS.md: 37 player rows (profitable 7, acquired or deal agreed 3, loss-making, restructured or failed 6, unknown 21), 35 gap rows (closed or partly closed 1, checked, still open 14, unknown 20). 10 segments cite 53 player rows: 17 with a known outcome, 36 unknown; 4 segments cite none. They also cite 92 gap rows: 8 closed or partly closed, 33 checked but still open, 51 unknown. Rows, not companies, and not a sample of any segment. Source: player rows and gap rows cited in each section of PRODUCT_SEGMENTS.md, by recorded outcome and by gap result; registers MARKET_GAPS.csv, MARKET_PLAYERS.csv (ids R1-G01…R1-G04, R1-G06, R1-G11, R1-P01…R1-P03, R1-P06, R1-P09…R1-P11, R1-P14, R1-P18, R10-G01, R10-G03, R10-P02, R11-G03, R11-G04, R11-G13, R11-G14, R11-P05, R11-P11, R11-P13, R12-G08, R12-G09, R12-G14, R12-G17, R13-G03, R13-G05, R13-G08, R13-G12, R13-P03, R13-P08, R14-G02, R14-G05, R14-G06, R14-G08, R14-G09, R14-P09, R15-G02, R15-G07, R15-G08, R15-G10, R15-G12, R15-G15, R17-P02, R18-G01, R18-P04, R18-P12, R18-P15, R2-G01, R2-G03, R2-G25, R2-P01, R2-P03, R2-P04, R20-G06, R21-G07…R21-G09, R22-P09, R22-P10, R23-G02…R23-G04, R23-G06, R25-G04, R26-G06, R27-G01, R27-P04, R28-G03, R29-G01, R29-G06, R29-G07, R3-G15, R3-G19, R3-G21, R3-P01, R3-P03…R3-P08, R3-P14, R30-G07, R30-G09, R31-G02, R31-G04, R4-G01, R4-G02, R4-G13, R4-G14, R4-G21, R4-P01, R4-P07, R4-P18, R5-G01, R5-G07, R5-G14, R5-G16, R5-P01, R5-P02, R5-P04, R6-G06, R6-G10, R6-G13, R6-G14, R6-P01, R6-P03, R6-P04, R6-P19, R7-G01, R7-G03, R7-G06, R7-G08, R7-G10, R7-G14, R7-G16, R7-G23, R7-P04, R7-P16…R7-P18, R7-P21, R8-G04, R8-G10, R8-G12, R8-G14, R8-G15, R8-P10, R8-P16, R9-G08, R9-G10, R9-G11, R9-G14, R9-G15, R9-P02); retrieved 2026-12-07 and 2026-12-08. Status - rows read by status: VERIFIED: 45; SECONDARY: 7.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='1160' rx='12' fill='url(#bg)'/>
 
-<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Product segments: recorded outcomes and open gaps</text>
-<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>One mark per register row the page cites in each segment</text>
-<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700'>SEGMENTS</text>
-<text x='24' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>10 segments: 53 player rows are cited, 17 with a known outcome and 36 unknown; 4 segments cite no player row. The page</text>
-<text x='24' y='128' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffcf5c' text-anchor='start' font-weight='700'>also cites 92 gap rows, 51 of them UNKNOWN. Rows, not companies; the cited rows are not a sample of any segment.</text>
-<text x='24' y='158' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='700'>Player rows by outcome (square; hollow = unknown)</text>
-<rect x='25.0' y='174.0' width='10' height='10' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='44' y='184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>profitable: 8</text>
-<rect x='172.8' y='174.0' width='10' height='10' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
-<text x='191.8' y='184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>loss_making: 2</text>
-<rect x='334.9' y='174.0' width='10' height='10' fill='#ff6b6b' stroke='#ff6b6b' stroke-width='2'/>
-<text x='353.9' y='184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>bankrupt_or_ch11: 2</text>
-<rect x='548.6' y='174.0' width='10' height='10' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
-<text x='567.6' y='184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>acquired: 3</text>
-<rect x='682.6' y='174.0' width='10' height='10' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<text x='701.6' y='184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>restructuring: 2</text>
-<rect x='861.4' y='174.0' width='10' height='10' fill='none' stroke='#8ea0d6' stroke-width='2'/>
-<text x='880.4' y='184' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>unknown: 36</text>
-<text x='24' y='208' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='700'>Gap rows by result (circle)</text>
-<circle cx='30.0' cy='227.0' r='5' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
-<text x='44' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>CONTRADICTED: 2</text>
-<circle cx='227.0' cy='227.0' r='5' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<text x='241.0' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>UNCONFIRMED: 16</text>
-<circle cx='427.6' cy='227.0' r='5' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
-<text x='441.6' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>SECONDARY only: 7</text>
-<circle cx='628.5' cy='227.0' r='5' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
-<text x='642.5' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>NOT DISCLOSED: 8</text>
-<circle cx='830.3' cy='227.0' r='5' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<text x='844.3' y='232' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>UNKNOWN: 51</text>
-<circle cx='30.0' cy='251.0' r='5' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
-<text x='44' y='256' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='400'>PARTLY CLOSED: 8</text>
-<text x='24' y='306' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>segment</text>
-<text x='320' y='306' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>players</text>
-<text x='332' y='306' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>one square per player row</text>
-<text x='760' y='306' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='end' font-weight='400'>gaps</text>
-<text x='772' y='306' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>one circle per gap row</text>
-<rect x='20.0' y='319.0' width='1160.0' height='44.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='24' y='343.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>1. DAAT Crystal</text>
-<text x='320' y='347.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='end' font-weight='700'>0</text>
-<text x='760' y='347.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>9</text>
-<text x='332' y='347.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>no player row cited</text>
-<circle cx='776.0' cy='341.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='786.0' cy='341.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='796.0' cy='341.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='806.0' cy='341.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='816.0' cy='341.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='826.0' cy='341.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='836.0' cy='341.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='846.0' cy='341.0' r='4' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
-<circle cx='856.0' cy='341.0' r='4' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
-<text x='24' y='377.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>2. 19-channel irradiated chocolate, 80</text>
-<text x='24' y='396.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>g bar</text>
-<text x='320' y='391.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='end' font-weight='700'>0</text>
-<text x='760' y='391.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>6</text>
-<text x='332' y='391.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>no player row cited</text>
-<circle cx='776.0' cy='385.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='786.0' cy='385.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='796.0' cy='385.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='806.0' cy='385.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='816.0' cy='385.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='826.0' cy='385.0' r='4' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
-<rect x='20.0' y='407.0' width='1160.0' height='44.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='24' y='421.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>3. ASRPshop storefront and</text>
-<text x='24' y='440.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>ASRP.fashion items</text>
-<text x='320' y='435.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='end' font-weight='700'>0</text>
-<text x='760' y='435.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>5</text>
-<text x='332' y='435.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>no player row cited</text>
-<circle cx='776.0' cy='429.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='786.0' cy='429.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='796.0' cy='429.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='806.0' cy='429.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='816.0' cy='429.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<text x='24' y='475.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>4. Arcanum12th school</text>
-<text x='320' y='479.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>1</text>
-<text x='760' y='479.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>8</text>
-<rect x='332.0' y='468.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<circle cx='776.0' cy='473.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='786.0' cy='473.0' r='4' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
-<circle cx='796.0' cy='473.0' r='4' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
-<circle cx='806.0' cy='473.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='816.0' cy='473.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='826.0' cy='473.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='836.0' cy='473.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='846.0' cy='473.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<rect x='20.0' y='495.0' width='1160.0' height='44.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='24' y='519.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>5. ASRP.media</text>
-<text x='320' y='523.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>1</text>
-<text x='760' y='523.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>2</text>
-<rect x='332.0' y='512.0' width='8.0' height='10.0' rx='1' fill='#34d399' fill-opacity='0.95' stroke='#34d399' stroke-width='1.4'/>
-<circle cx='776.0' cy='517.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='786.0' cy='517.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<text x='24' y='563.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>6. ASRP.science journal</text>
-<text x='320' y='567.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>6</text>
-<text x='760' y='567.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>5</text>
-<rect x='332.0' y='556.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='342.0' y='556.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='352.0' y='556.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='362.0' y='556.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='372.0' y='556.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='382.0' y='556.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<circle cx='776.0' cy='561.0' r='4' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
-<circle cx='786.0' cy='561.0' r='4' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
-<circle cx='796.0' cy='561.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='806.0' cy='561.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='816.0' cy='561.0' r='4' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
-<rect x='20.0' y='583.0' width='1160.0' height='44.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='24' y='607.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>7. Tokens, NFT, GMS marketplace</text>
-<text x='320' y='611.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>4</text>
-<text x='760' y='611.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>13</text>
-<rect x='332.0' y='600.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='342.0' y='600.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='352.0' y='600.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='362.0' y='600.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<circle cx='776.0' cy='605.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='786.0' cy='605.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='796.0' cy='605.0' r='4' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
-<circle cx='806.0' cy='605.0' r='4' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
-<circle cx='816.0' cy='605.0' r='4' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
-<circle cx='826.0' cy='605.0' r='4' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
-<circle cx='836.0' cy='605.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='846.0' cy='605.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='856.0' cy='605.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='866.0' cy='605.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='876.0' cy='605.0' r='4' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
-<circle cx='886.0' cy='605.0' r='4' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
-<circle cx='896.0' cy='605.0' r='4' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
-<text x='24' y='651.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>8. ASRP.art</text>
-<text x='320' y='655.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='end' font-weight='700'>0</text>
-<text x='760' y='655.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>5</text>
-<text x='332' y='655.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>no player row cited</text>
-<circle cx='776.0' cy='649.0' r='4' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
-<circle cx='786.0' cy='649.0' r='4' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
-<circle cx='796.0' cy='649.0' r='4' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
-<circle cx='806.0' cy='649.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='816.0' cy='649.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<rect x='20.0' y='671.0' width='1160.0' height='44.0' rx='4' fill='#ffffff' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='24' y='685.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>9. ASRP.drift, ASRP.dance and</text>
-<text x='24' y='704.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>corporate wellness</text>
-<text x='320' y='699.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>4</text>
-<text x='760' y='699.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>4</text>
-<rect x='332.0' y='688.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='342.0' y='688.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='352.0' y='688.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='362.0' y='688.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<circle cx='776.0' cy='693.0' r='4' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
-<circle cx='786.0' cy='693.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='796.0' cy='693.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='806.0' cy='693.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<text x='24' y='729.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>10. Research services and B2B</text>
-<text x='24' y='748.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='400'>verticals from TARGET_MARKETS.md</text>
-<text x='320' y='743.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>37</text>
-<text x='760' y='743.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='700'>35</text>
-<rect x='332.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#34d399' fill-opacity='0.95' stroke='#34d399' stroke-width='1.4'/>
-<rect x='342.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#34d399' fill-opacity='0.95' stroke='#34d399' stroke-width='1.4'/>
-<rect x='352.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#34d399' fill-opacity='0.95' stroke='#34d399' stroke-width='1.4'/>
-<rect x='362.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#34d399' fill-opacity='0.95' stroke='#34d399' stroke-width='1.4'/>
-<rect x='372.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#34d399' fill-opacity='0.95' stroke='#34d399' stroke-width='1.4'/>
-<rect x='382.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#34d399' fill-opacity='0.95' stroke='#34d399' stroke-width='1.4'/>
-<rect x='392.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#34d399' fill-opacity='0.95' stroke='#34d399' stroke-width='1.4'/>
-<rect x='402.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#ffcf5c' fill-opacity='0.95' stroke='#ffcf5c' stroke-width='1.4'/>
-<rect x='412.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#ffcf5c' fill-opacity='0.95' stroke='#ffcf5c' stroke-width='1.4'/>
-<rect x='422.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#ff6b6b' fill-opacity='0.95' stroke='#ff6b6b' stroke-width='1.4'/>
-<rect x='432.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#ff6b6b' fill-opacity='0.95' stroke='#ff6b6b' stroke-width='1.4'/>
-<rect x='442.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#4ecdc4' fill-opacity='0.95' stroke='#4ecdc4' stroke-width='1.4'/>
-<rect x='452.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#4ecdc4' fill-opacity='0.95' stroke='#4ecdc4' stroke-width='1.4'/>
-<rect x='462.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#4ecdc4' fill-opacity='0.95' stroke='#4ecdc4' stroke-width='1.4'/>
-<rect x='472.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#a78bfa' fill-opacity='0.95' stroke='#a78bfa' stroke-width='1.4'/>
-<rect x='482.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#a78bfa' fill-opacity='0.95' stroke='#a78bfa' stroke-width='1.4'/>
-<rect x='492.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='502.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='512.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='522.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='532.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='542.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='552.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='562.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='572.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='582.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='592.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='602.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='612.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='622.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='632.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='642.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='652.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='662.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='672.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='682.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<rect x='692.0' y='732.0' width='8.0' height='10.0' rx='1' fill='#8ea0d6' fill-opacity='0.0' stroke='#8ea0d6' stroke-width='1.4'/>
-<circle cx='776.0' cy='737.0' r='4' fill='#ffcf5c' stroke='#ffcf5c' stroke-width='2'/>
-<circle cx='786.0' cy='737.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='796.0' cy='737.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='806.0' cy='737.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='816.0' cy='737.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='826.0' cy='737.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='836.0' cy='737.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='846.0' cy='737.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='856.0' cy='737.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='866.0' cy='737.0' r='4' fill='#a78bfa' stroke='#a78bfa' stroke-width='2'/>
-<circle cx='876.0' cy='737.0' r='4' fill='#ffa657' stroke='#ffa657' stroke-width='2'/>
-<circle cx='886.0' cy='737.0' r='4' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
-<circle cx='896.0' cy='737.0' r='4' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
-<circle cx='906.0' cy='737.0' r='4' fill='#6f9bff' stroke='#6f9bff' stroke-width='2'/>
-<circle cx='916.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='926.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='936.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='946.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='956.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='966.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='976.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='986.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='996.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='1006.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='1016.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='1026.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='1036.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='1046.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='1056.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='1066.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='1076.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='1086.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='1096.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='1106.0' cy='737.0' r='4' fill='#8ea0d6' stroke='#8ea0d6' stroke-width='2'/>
-<circle cx='1116.0' cy='737.0' r='4' fill='#4ecdc4' stroke='#4ecdc4' stroke-width='2'/>
-<line x1='24.0' y1='774.0' x2='1176.0' y2='774.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='798' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: player rows and gap rows cited in each section of PRODUCT_SEGMENTS.md, by recorded outcome and by gap result; registers</text>
-<text x='24' y='819' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>MARKET_GAPS.csv, MARKET_PLAYERS.csv (ids R1-G01…R1-G04, R1-G06, R1-G11, R1-P01…R1-P03, R1-P06, R1-P09…R1-P11, R1-P14, R1-P18,</text>
-<text x='24' y='840' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-G01, R10-G03, R10-P02, R11-G03, R11-G04, R11-G13, R11-G14, R11-P05, R11-P11, R11-P13, R12-G08, R12-G09, R12-G14, R12-G17,</text>
-<text x='24' y='861' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R13-G03, R13-G05, R13-G08, R13-G12, R13-P03, R13-P08, R14-G02, R14-G05, R14-G06, R14-G08, R14-G09, R14-P09, R15-G02, R15-G07,</text>
-<text x='24' y='882' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R15-G08, R15-G10, R15-G12, R15-G15, R17-P02, R18-G01, R18-P04, R18-P12, R18-P15, R2-G01, R2-G03, R2-G25, R2-P01, R2-P03, R2-P04,</text>
-<text x='24' y='903' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R20-G06, R21-G07…R21-G09, R22-P09, R22-P10, R23-G02…R23-G04, R23-G06, R25-G04, R26-G06, R27-G01, R27-P04, R28-G03, R29-G01,</text>
-<text x='24' y='924' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R29-G06, R29-G07, R3-G15, R3-G19, R3-G21, R3-P01, R3-P03…R3-P08, R3-P14, R30-G07, R30-G09, R31-G02, R31-G04, R4-G01, R4-G02, R4-G13,</text>
-<text x='24' y='945' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R4-G14, R4-G21, R4-P01, R4-P07, R4-P18, R5-G01, R5-G07, R5-G14, R5-G16, R5-P01, R5-P02, R5-P04, R6-G06, R6-G10, R6-G13, R6-G14,</text>
-<text x='24' y='966' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R6-P01, R6-P03, R6-P04, R6-P19, R7-G01, R7-G03, R7-G06, R7-G08, R7-G10, R7-G14, R7-G16, R7-G23, R7-P04, R7-P16…R7-P18, R7-P21,</text>
-<text x='24' y='987' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>R8-G04, R8-G10, R8-G12, R8-G14, R8-G15, R8-P10, R8-P16, R9-G08, R9-G10, R9-G11, R9-G14, R9-G15, R9-P02); retrieved 2026-12-07 and</text>
-<text x='24' y='1008' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08.</text>
-<text x='24' y='1029' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - rows read by status: VERIFIED: 45; SECONDARY: 7.</text>
+<text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>Product segments: recorded outcomes and open gaps</text>
+<text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>One mark per register row the page cites in each segment</text>
+<text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700'>SEGMENTS</text>
+<text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>10 segments cite 53 player rows: 17 with a known outcome, 36 unknown; 4 segments cite none. They also cite 92 gap</text>
+<text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>rows: 8 closed or partly closed, 33 checked but still open, 51 unknown. Rows, not companies, and not a sample of any</text>
+<text x='24' y='150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>segment.</text>
+<text x='24' y='192' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700' letter-spacing='1.2'>PLAYER ROWS BY RECORDED OUTCOME</text>
+<circle cx='33.0' cy='208.0' r='7.5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='50' y='213' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>profitable: 8</text>
+<path d='M181.6,200.5 L189.1,208.0 L181.6,215.5 L174.1,208.0 Z' fill='#38bdf8' stroke='#38bdf8' stroke-width='2'/>
+<text x='198.6' y='213' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>acquired or deal agreed: 3</text>
+<path d='M439.2,215.5 L446.7,201.5 L431.7,201.5 Z' fill='#f87171' stroke='#f87171' stroke-width='2' stroke-linejoin='round'/>
+<text x='456.2' y='213' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>loss-making, restructured or failed: 6</text>
+<circle cx='776.7' cy='208.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='793.7' y='213' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>unknown: 36</text>
+<text x='24' y='247' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700' letter-spacing='1.2'>GAP ROWS BY RESULT</text>
+<rect x='25.5' y='255.5' width='15.0' height='15.0' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='50' y='268' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>closed or partly closed: 8</text>
+<path d='M280.1,255.5 L287.6,269.5 L272.6,269.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<text x='297.1' y='268' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>checked, still open: 33</text>
+<rect x='499.8' y='255.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='524.3' y='268' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>unknown: 51</text>
+<text x='24' y='294' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>One mark per register row the page cites in the segment.</text>
+<text x='340' y='350' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>players</text>
+<text x='444' y='350' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='700'>0</text>
+<text x='458' y='350' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>none cited</text>
+<text x='340' y='376' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>gaps</text>
+<text x='444' y='376' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>9</text>
+<rect x='458.0' y='363.5' width='15.0' height='15.0' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<rect x='477.0' y='363.5' width='15.0' height='15.0' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<path d='M503.5,363.5 L511.0,377.5 L496.0,377.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M522.5,363.5 L530.0,377.5 L515.0,377.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<rect x='534.0' y='363.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='553.0' y='363.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='572.0' y='363.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='591.0' y='363.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='610.0' y='363.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='32' y='350' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>1. DAAT Crystal</text>
+<rect x='20.0' y='325.0' width='1160.0' height='74.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='340' y='428' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>players</text>
+<text x='444' y='428' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='700'>0</text>
+<text x='458' y='428' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>none cited</text>
+<text x='340' y='454' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>gaps</text>
+<text x='444' y='454' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>6</text>
+<rect x='458.0' y='441.5' width='15.0' height='15.0' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<path d='M484.5,441.5 L492.0,455.5 L477.0,455.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M503.5,441.5 L511.0,455.5 L496.0,455.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<rect x='515.0' y='441.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='534.0' y='441.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='553.0' y='441.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='32' y='428' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>2. 19-channel irradiated chocolate,</text>
+<text x='32' y='448' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>80 g bar</text>
+<text x='340' y='506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>players</text>
+<text x='444' y='506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='700'>0</text>
+<text x='458' y='506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>none cited</text>
+<text x='340' y='532' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>gaps</text>
+<text x='444' y='532' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>5</text>
+<rect x='458.0' y='519.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='477.0' y='519.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='496.0' y='519.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='515.0' y='519.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='534.0' y='519.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='32' y='506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>3. ASRPshop storefront and</text>
+<text x='32' y='526' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>ASRP.fashion items</text>
+<rect x='20.0' y='481.0' width='1160.0' height='74.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='340' y='584' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>players</text>
+<text x='444' y='584' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>1</text>
+<circle cx='465.5' cy='579.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='340' y='610' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>gaps</text>
+<text x='444' y='610' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>8</text>
+<path d='M465.5,597.5 L473.0,611.5 L458.0,611.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M484.5,597.5 L492.0,611.5 L477.0,611.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M503.5,597.5 L511.0,611.5 L496.0,611.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<rect x='515.0' y='597.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='534.0' y='597.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='553.0' y='597.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='572.0' y='597.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='591.0' y='597.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='32' y='584' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>4. Arcanum12th school</text>
+<text x='340' y='662' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>players</text>
+<text x='444' y='662' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>1</text>
+<circle cx='465.5' cy='657.0' r='7.5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='340' y='688' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>gaps</text>
+<text x='444' y='688' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>2</text>
+<rect x='458.0' y='675.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='477.0' y='675.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='32' y='662' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>5. ASRP.media</text>
+<rect x='20.0' y='637.0' width='1160.0' height='74.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='340' y='740' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>players</text>
+<text x='444' y='740' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>6</text>
+<circle cx='465.5' cy='735.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='484.5' cy='735.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='503.5' cy='735.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='522.5' cy='735.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='541.5' cy='735.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='560.5' cy='735.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='340' y='766' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>gaps</text>
+<text x='444' y='766' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>5</text>
+<rect x='458.0' y='753.5' width='15.0' height='15.0' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<path d='M484.5,753.5 L492.0,767.5 L477.0,767.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M503.5,753.5 L511.0,767.5 L496.0,767.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<rect x='515.0' y='753.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='534.0' y='753.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='32' y='740' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>6. ASRP.science journal</text>
+<text x='340' y='818' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>players</text>
+<text x='444' y='818' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>4</text>
+<circle cx='465.5' cy='813.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='484.5' cy='813.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='503.5' cy='813.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='522.5' cy='813.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='340' y='844' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>gaps</text>
+<text x='444' y='844' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>13</text>
+<rect x='458.0' y='831.5' width='15.0' height='15.0' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<rect x='477.0' y='831.5' width='15.0' height='15.0' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<rect x='496.0' y='831.5' width='15.0' height='15.0' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<path d='M522.5,831.5 L530.0,845.5 L515.0,845.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M541.5,831.5 L549.0,845.5 L534.0,845.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M560.5,831.5 L568.0,845.5 L553.0,845.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M579.5,831.5 L587.0,845.5 L572.0,845.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M598.5,831.5 L606.0,845.5 L591.0,845.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M617.5,831.5 L625.0,845.5 L610.0,845.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<rect x='629.0' y='831.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='648.0' y='831.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='667.0' y='831.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='686.0' y='831.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='32' y='818' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>7. Tokens, NFT, GMS marketplace</text>
+<rect x='20.0' y='793.0' width='1160.0' height='74.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='340' y='896' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>players</text>
+<text x='444' y='896' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='700'>0</text>
+<text x='458' y='896' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>none cited</text>
+<text x='340' y='922' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>gaps</text>
+<text x='444' y='922' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>5</text>
+<path d='M465.5,909.5 L473.0,923.5 L458.0,923.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M484.5,909.5 L492.0,923.5 L477.0,923.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M503.5,909.5 L511.0,923.5 L496.0,923.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<rect x='515.0' y='909.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='534.0' y='909.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='32' y='896' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>8. ASRP.art</text>
+<text x='340' y='974' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>players</text>
+<text x='444' y='974' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>4</text>
+<circle cx='465.5' cy='969.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='484.5' cy='969.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='503.5' cy='969.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='522.5' cy='969.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='340' y='1000' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>gaps</text>
+<text x='444' y='1000' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>4</text>
+<path d='M465.5,987.5 L473.0,1001.5 L458.0,1001.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<rect x='477.0' y='987.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='496.0' y='987.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='515.0' y='987.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='32' y='974' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>9. ASRP.drift, ASRP.dance and</text>
+<text x='32' y='994' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>corporate wellness</text>
+<rect x='20.0' y='949.0' width='1160.0' height='74.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='340' y='1052' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>players</text>
+<text x='444' y='1052' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>37</text>
+<circle cx='465.5' cy='1047.0' r='7.5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='484.5' cy='1047.0' r='7.5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='503.5' cy='1047.0' r='7.5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='522.5' cy='1047.0' r='7.5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='541.5' cy='1047.0' r='7.5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='560.5' cy='1047.0' r='7.5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='579.5' cy='1047.0' r='7.5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<path d='M598.5,1039.5 L606.0,1047.0 L598.5,1054.5 L591.0,1047.0 Z' fill='#38bdf8' stroke='#38bdf8' stroke-width='2'/>
+<path d='M617.5,1039.5 L625.0,1047.0 L617.5,1054.5 L610.0,1047.0 Z' fill='#38bdf8' stroke='#38bdf8' stroke-width='2'/>
+<path d='M636.5,1039.5 L644.0,1047.0 L636.5,1054.5 L629.0,1047.0 Z' fill='#38bdf8' stroke='#38bdf8' stroke-width='2'/>
+<path d='M655.5,1054.5 L663.0,1040.5 L648.0,1040.5 Z' fill='#f87171' stroke='#f87171' stroke-width='2' stroke-linejoin='round'/>
+<path d='M674.5,1054.5 L682.0,1040.5 L667.0,1040.5 Z' fill='#f87171' stroke='#f87171' stroke-width='2' stroke-linejoin='round'/>
+<path d='M693.5,1054.5 L701.0,1040.5 L686.0,1040.5 Z' fill='#f87171' stroke='#f87171' stroke-width='2' stroke-linejoin='round'/>
+<path d='M712.5,1054.5 L720.0,1040.5 L705.0,1040.5 Z' fill='#f87171' stroke='#f87171' stroke-width='2' stroke-linejoin='round'/>
+<path d='M731.5,1054.5 L739.0,1040.5 L724.0,1040.5 Z' fill='#f87171' stroke='#f87171' stroke-width='2' stroke-linejoin='round'/>
+<path d='M750.5,1054.5 L758.0,1040.5 L743.0,1040.5 Z' fill='#f87171' stroke='#f87171' stroke-width='2' stroke-linejoin='round'/>
+<circle cx='769.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='788.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='807.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='826.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='845.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='864.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='883.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='902.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='921.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='940.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='959.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='978.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='997.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='1016.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='1035.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='1054.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='1073.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='1092.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='1111.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='1130.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='1149.5' cy='1047.0' r='7.5' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='340' y='1078' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>gaps</text>
+<text x='444' y='1078' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>35</text>
+<rect x='458.0' y='1065.5' width='15.0' height='15.0' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<path d='M484.5,1065.5 L492.0,1079.5 L477.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M503.5,1065.5 L511.0,1079.5 L496.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M522.5,1065.5 L530.0,1079.5 L515.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M541.5,1065.5 L549.0,1079.5 L534.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M560.5,1065.5 L568.0,1079.5 L553.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M579.5,1065.5 L587.0,1079.5 L572.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M598.5,1065.5 L606.0,1079.5 L591.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M617.5,1065.5 L625.0,1079.5 L610.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M636.5,1065.5 L644.0,1079.5 L629.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M655.5,1065.5 L663.0,1079.5 L648.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M674.5,1065.5 L682.0,1079.5 L667.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M693.5,1065.5 L701.0,1079.5 L686.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M712.5,1065.5 L720.0,1079.5 L705.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<path d='M731.5,1065.5 L739.0,1079.5 L724.0,1079.5 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
+<rect x='743.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='762.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='781.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='800.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='819.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='838.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='857.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='876.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='895.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='914.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='933.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='952.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='971.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='990.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='1009.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='1028.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='1047.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='1066.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='1085.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<rect x='1104.0' y='1065.5' width='15.0' height='15.0' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='32' y='1052' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>10. Research services and B2B</text>
+<text x='32' y='1072' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>verticals from TARGET_MARKETS.md</text>
+<line x1='24.0' y1='1115.0' x2='1176.0' y2='1115.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1139' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: register rows listed in the figure description; retrieved 2026-12-07 and 2026-12-08.</text>
 </svg>

@@ -8,7 +8,8 @@
 
 - Research figures and statuses now follow the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub),
   linked as the research source of truth: 14 studies in 8 families (5 public), 11 publications and
-  reports (3 under the 10.66082 imprint), 6 patent applications in Kazakhstan, none granted.
+  reports (10 with a DOI, 3 under the 10.66082 imprint), 7 patent applications in 6 families (6 national in
+  Kazakhstan + PCT/KZ2026/000010, deemed withdrawn 2026-05-12), none granted.
 - Study statuses softened to the hub's wording (Blood Plasma: exploratory pilot, inconclusive;
   Agricultural and UAP: planned, no results); study links use the current `ASRP_…` repository names;
   private repositories (DAAT Crystal, Axionetic) are named, not linked.

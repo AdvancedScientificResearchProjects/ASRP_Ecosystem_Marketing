@@ -18,11 +18,11 @@
 
 **One account = access to every service** — the moment a user registers in ASRP.media, they simultaneously gain access to the journal (ASRP.science), the school (Arcanum12th), the bot, and the marketplace layer.
 
-All sub-products reinforce each other: the bot feeds data to the forecasting system, the journal links to project repos, the media turns research into mass content, and B2B/B2G contracts convert the R&D into revenue.
+All sub-products reinforce each other: the bot feeds data to the forecasting system, the journal links to project repos, the media turns research into mass content, and B2B/B2G contracts are meant to convert the R&D into revenue (none signed yet).
 
 A meta-cluster — **Global Mental System (GMS)** — binds GFS, Arcanum12th, ASRP.Exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer.
 
-The organisation holds **active DARPA BAA proposal-portal access and a Tesla Business Program accreditation** (see [Accreditations](RESEARCH_AND_IP.md) for the distinction), plus 7 patent applications in 6 families filed by ASRP researchers as individuals (6 national in Kazakhstan, 1 PCT deemed withdrawn; none granted), 3 US copyright registrations (works, not patents) and an ASRP.drift technical report. Studies, publications and patent applications are registered in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the source of truth for research.
+The organisation holds **DARPA BAA proposal-portal access (an account to submit proposals, not an award) and a Tesla Business Program registration (a customer programme, not an endorsement)** (see [Accreditations](RESEARCH_AND_IP.md) for the distinction), plus 7 patent applications in 6 families filed by ASRP researchers as individuals (6 national in Kazakhstan, 1 PCT deemed withdrawn; none granted), 3 US copyright registrations (works, not patents) and an ASRP.drift technical report. Studies, publications and patent applications are registered in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the source of truth for research.
 
 ### Strategic thesis
 
@@ -53,33 +53,33 @@ Two separate views for clarity: **what we have** (taxonomy) and **how money move
 
 ### A. Taxonomy — main clusters
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/01-taxonomy-mobile.en.svg"><img src="assets/diagrams/01-taxonomy.en.svg" alt="ASRP Ecosystem Taxonomy"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/01-taxonomy-mobile.en.svg"><img src="assets/diagrams/01-taxonomy.en.svg" alt="ASRP ecosystem taxonomy"></picture>
 
 <details><summary>Figure description</summary>
 
-Single Sign-On (asrp.tech, arcanum12th) on top, linked to five clusters. Edu and Audience: Arcanum12th (school, bot), YouTube @ASRPtech. Content and Media: ASRP.science (journal), ASRP.media (news and ads). R&amp;D and Patents: UAP reverse engineering, ASRP.drift (PlayOne), ASRP.dance, Hyperbolic Field Studies (plasma, agri, yeast, crystals), Inspira-X, Biophotonic, Body Food System. GMS meta-cluster: GFS, Arcanum12th, ASRP.art, ASRP.exchange / ASRP Market (/stock planned), Kapusta.money. Commerce and Lifestyle: ASRP.fashion, DAAT Crystal (product), ASRPshop planned B2C storefront.
+Single Sign-On (asrp.tech, arcanum12th; one login for every service, stated, not verified) on top, linked to five clusters. Every item carries its status as stated by the project (2026-Q2). Edu and Audience: Arcanum12th\_BOT live; Arcanum12th school and YouTube @ASRPtech in development. Content and Media: ASRP.science (journal) and ASRP.media (news and ads) live. R&amp;D and patent applications: public studies UAP reverse engineering, blood plasma, agri and yeast; in development ASRP.drift (PlayOne), ASRP.dance, Inspira-X and Body Food System; patent applications, not granted, for Inspira-X, Biophotonic, ASRP.drift and GFS; the DAAT crystal study is private, with no results. GMS meta-cluster: GFS, ASRP.art, ASRP.exchange / ASRP Market and Arcanum12th (certification) in development; /stock subdomain planned; Kapusta.money a concept. Commerce and Lifestyle: ASRP.fashion and DAAT Crystal (product) in development; ASRPshop (B2C storefront) planned.
 
 </details>
 
-> **Edu & Audience is also a raw-data source for the ecosystem.** Arcanum12th courses (extrasensory perception, expanded cognitive perception, TORO, bodybuilding, etc.) collect **raw biological data** from enrolled students: genetic analysis, EEG, electrodermal / skin-galvanic response, parasympathetic / autonomic nervous-system metrics, medical workup. Together with the Arcanum12th_BOT dream-and-biosensor stream, these flows feed the analytical layer that produces **scientific publications, GFS forecasts, and GMS consciousness-state tokens**. The clusters are not isolated silos — Edu → R&D → Content & Media → Commerce is a single data-and-revenue pipeline.
+> **Edu & Audience is also a raw-data source for the ecosystem.** Arcanum12th courses (extrasensory perception, expanded cognitive perception, TORO, bodybuilding, etc.) collect **raw biological data** from enrolled students (stated by the project, not verified): genetic analysis, EEG, electrodermal / skin-galvanic response, parasympathetic / autonomic nervous-system metrics, medical workup. Together with the Arcanum12th_BOT dream-and-biosensor stream, these flows feed the analytical layer that produces **scientific publications, GFS forecasts, and GMS consciousness-state tokens**. The clusters are not isolated silos — Edu → R&D → Content & Media → Commerce is designed as a single data-and-revenue pipeline (no recognised revenue published).
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/18-data-flow-mobile.en.svg"><img src="assets/diagrams/18-data-flow.en.svg" alt="ASRP Data Flow — Raw Biosignals → Analytics → Outputs"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/18-data-flow-mobile.en.svg"><img src="assets/diagrams/18-data-flow.en.svg" alt="ASRP data flow: raw biosignals → analytics → outputs"></picture>
 
 <details><summary>Figure description</summary>
 
-Raw-data sources: Arcanum12th courses (extrasensory perception, expanded cognitive perception, TORO, bodybuilding, etc.; students upload on enrolment genetic analysis, EEG, electrodermal GSR, parasympathetic / ANS, medical workup) and Arcanum12th\_BOT (dream journal, biosensor stream, geo-distributed, users worldwide). They send raw biological data and the dream and biosensor stream to the analytical layer (AI classification, pattern matching, Kapustin Dream Match Search AI Model, Banchenko Algorithm Extended). Downstream outputs: scientific publications (ResearchGate and journal articles, 8 canonical works), GFS forecasts (geopolitical, markets, geophysical events; sold B2G, B2B, B2C via ASRP Market) and GMS tokens (Mental Objects on QRL, stable neural patterns EEG / MEG / fMRI, tokenised consciousness states; traded on ASRP.exchange / ASRP Market / stock.asrp.\*). Prediction outcomes go to the Kapusta rating substrate (motivation, stimulation, filtering), which feeds back: promotes contributors, filters low-quality forecasts, motivates biosensors. Documented in the GFS patent.
+Data design; what runs and what is a concept is marked. Sources: Arcanum12th courses (extrasensory and expanded cognitive perception, TORO, bodybuilding; students upload on enrolment genetics, EEG, GSR, ANS data and a medical workup; data upload stated, not verified) and Arcanum12th\_BOT (dream journal, biosensor stream, users worldwide; live, stated). Both feed the analytical layer (AI classification and pattern matching, Kapustin Dream Match Search AI Model, Banchenko Algorithm Extended; stated, not verified). Outputs: scientific publications (8 on ResearchGate; the ASRP Research Hub lists 11 publications and reports), GFS forecasts (geopolitics, markets, geophysical events; target buyers B2G, B2B, B2C via ASRP Market; concept, not deployed) and GMS tokens (mental objects on QRL, stable EEG / MEG / fMRI patterns; to be traded on ASRP.exchange / ASRP Market; concept). Forecast outcomes go to the Kapusta rating (concept): an accurate forecast raises a contributor's status and Kapusta, an inaccurate one lowers it; stated to be described in the GFS patent application (not granted). The rating feeds back to the sources: it promotes contributors, filters forecasts and motivates biosensor use.
 
 </details>
 
-> The diagram above shows the **data semantics the taxonomy above does not**: Arcanum12 courses + Arcanum12th_BOT feed the analytical layer → three downstream outputs (publications, GFS forecasts, GMS tokens) → the **Kapusta rating substrate** closes the loop by filtering low-quality forecasts, promoting accurate contributors, and motivating biological sensors (documented in the GFS patent).
+> The diagram above shows the **data semantics the taxonomy above does not**: Arcanum12 courses + Arcanum12th_BOT feed the analytical layer → three downstream outputs (publications, GFS forecasts, GMS tokens) → the **Kapusta rating substrate** closes the loop by filtering low-quality forecasts, promoting accurate contributors, and motivating biological sensors (described in the GFS patent application, not granted).
 
 ### B. Money flow — who pays for what
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/02-money-flow-mobile.en.svg"><img src="assets/diagrams/02-money-flow.en.svg" alt="Money flow"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/02-money-flow-mobile.en.svg"><img src="assets/diagrams/02-money-flow.en.svg" alt="Money flow: who pays for what"></picture>
 
 <details><summary>Figure description</summary>
 
-Left: clusters that generate value. Right: who pays. R&amp;D and Patents is paid by B2B (licensing, R&amp;D contracts) and B2G / Defense (DoD, VA, government forecasts). GMS meta-cluster is paid by B2G / Defense and by transaction fees (Kapusta.money). Content and Media is paid by Ads and Affiliate (CPM, CPC, Amazon). Edu and Audience and Commerce and Lifestyle are paid by B2C (courses, subscriptions, products). One dashed data flow: Arcanum12th\_BOT (dream data) feeds biosensor data into GMS.
+Left: clusters that generate value. Right: who pays. R&amp;D and patent applications are paid by B2B (licensing, R&amp;D contracts) and B2G / Defense (DoD, VA, government forecasts). GMS meta-cluster is paid by B2G / Defense and by transaction fees (Kapusta.money). Content and Media is paid by Ads and Affiliate (CPM, CPC, Amazon). Edu and Audience and Commerce and Lifestyle are paid by B2C (courses, subscriptions, products). One dashed data flow: Arcanum12th\_BOT (dream data) feeds biosensor data into GMS. Status: B2B and B2G are targets, transaction fees a concept, ads and affiliate active (stated), B2C has some sales (stated).
 
 </details>
 
@@ -94,19 +94,19 @@ Left: clusters that generate value. Right: who pays. R&amp;D and Patents is paid
 - 🤖 **Arcanum12th_BOT** — [@Arcanum12th_BOT](https://t.me/Arcanum12th_BOT)<br>*Purpose:* Dreams journal → lead & biosensor data for GFS<br>*Monetization:* Lead gen, tripwire
 - 📰 **ASRP.media** — [asrp.media](https://asrp.media)<br>*Purpose:* Official media, science-popularising content<br>*Monetization:* CPM/CPC ads, native, Amazon affiliate
 - 🔬 **ASRP.science** — [asrp.science](https://asrp.science)<br>*Purpose:* Peer-review scientific journal<br>*Monetization:* Paid publications, subscriptions
-- ⚙️ **asrp.tech** — [asrp.tech](https://asrp.tech)<br>*Purpose:* Projects & patents portfolio<br>*Monetization:* B2B leads, licensing inquiries
+- ⚙️ **asrp.tech** — [asrp.tech](https://asrp.tech)<br>*Purpose:* Projects and patent applications<br>*Monetization:* B2B leads, licensing inquiries
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
 
 ### Active Development
 
-> Products with working prototypes, IP protection, or active pilots.
+> Products with working prototypes, patent applications (not granted, so no patent protection yet), or active pilots.
 
 - 🎓 **Arcanum12th.education** — [arcanum12th.education](https://arcanum12th.education)<br>*Focus:* Educational platform<br>*Monetization Target:* Course sales, certification
 - ▶️ **YouTube @ASRPtech** — [@ASRPtech](https://www.youtube.com/@ASRPtech)<br>*Focus:* Science & research video<br>*Monetization Target:* AdSense, sponsorships
 - 🎨 **ASRP.art** — [asrp.tech/projects](https://asrp.tech/ru/projects) · repository private<br>*Focus:* Neurophysiological art valuation<br>*Monetization Target:* Art marketplaces, galleries
 - 🧠 **ASRP.drift (PlayOne)** — [asrp.tech/projects](https://asrp.tech/ru/projects)<br>*Focus:* Neurointegration for team synchronization<br>*Monetization Target:* B2B clinical, defense, sports
-- 🌐 **GFS — Global Forecasting System** — [asrp.tech/projects](https://asrp.tech/ru/projects) · [repo (code private)](https://github.com/AdvancedScientificResearchProjects/gfs-model)<br>*Focus:* Dream + biosensor analysis → forecasts · **product narrative fully public** (see [GFS path to money](PATHS_TO_MONEY_RESEARCH.md)) · source code private for security<br>*Monetization Target:* B2G, B2B forecasts + Kapusta-rewarded user bets
+- 🌐 **GFS — Global Forecasting System** — [asrp.tech/projects](https://asrp.tech/ru/projects) · repository private (code not public)<br>*Focus:* Dream + biosensor analysis → forecasts · **product narrative fully public** (see [GFS path to money](PATHS_TO_MONEY_RESEARCH.md)) · source code private for security<br>*Monetization Target:* B2G, B2B forecasts + Kapusta-rewarded user bets
 - 🧘 **Global Mental System** — [asrp.tech/projects](https://asrp.tech/ru/projects)<br>*Focus:* Cognitive process synchronization<br>*Monetization Target:* Enterprise performance, wellness
 - 🥗 **Body Food System** — [documentation repo](https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent)<br>*Focus:* Genetics-based personalized nutrition (US Copyright TXu002116250; a copyright, not a patent)<br>*Monetization Target:* B2C, licensing
 - 💓 **Inspira-X** — [patent repo](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) · [asrp.tech](https://asrp.tech/ru/projects/inspira-x)<br>*Focus:* Dual-channel pneumograph + ECG, 22 breathing methodics · **primary placement: DAAT Crystal cognitive-enhancement stack** (respiratory biosensor) · also serves as an ASRP.drift module<br>*Monetization Target:* DAAT Crystal bundle + medical B2B + crowdfunding planned
@@ -131,7 +131,7 @@ Left: clusters that generate value. Right: who pays. R&amp;D and Patents is paid
 - 🎓 **Arcanum12th** — [asrp.tech](https://asrp.tech/ru/projects/arcanum12th)<br>*Role in GMS:* Certification of consciousness specialists
 - 🔄 **ASRP.exchange** — [asrp.tech](https://asrp.tech/ru/projects/asrp.exchange)<br>*Role in GMS:* Mental-state exchange (dreams, predictions, art)
 - 🎨 **ASRP.art** — [asrp.tech](https://asrp.tech/ru/projects/asrp.art)<br>*Role in GMS:* Consciousness-state art certification
-- 💰 **Kapusta.money** — [asrp.tech](https://asrp.tech/ru/projects/kapusta.money)<br>*Role in GMS:* **Rating-system substrate** (not just a settlement currency) — centralised + decentralised layers; status rises with accurate forecasts (+ more Kapusta credited), falls with inaccurate ones; produces three outcomes at scale: (a) accurate forecasts, (b) high-precision biological sensors (humans), (c) system reliability · mechanism documented in the GFS patent
+- 💰 **Kapusta.money** — [asrp.tech](https://asrp.tech/ru/projects/kapusta.money)<br>*Role in GMS:* **Rating-system substrate** (not just a settlement currency) — centralised + decentralised layers; status rises with accurate forecasts (+ more Kapusta credited), falls with inaccurate ones; produces three outcomes at scale: (a) accurate forecasts, (b) high-precision biological sensors (humans), (c) system reliability · mechanism described in the GFS patent application (not granted)
 
 ### Research Repositories
 
@@ -158,19 +158,19 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **STATED** · asrp.media, asrp.science, asrp.tech, Arcanum12th_BOT, Arcanum12th.education and YouTube @ASRPtech are live<br>*Evidence:* The listed URLs returned HTTP 200 on 2026-11-17; this shows the pages exist, not what they contain or their usage
 - **NOT VERIFIED** · One account gives access to every service (media, journal, school, bot, marketplace layer)<br>*Evidence:* none on this page
 - **STATED** · ASRP.science is a peer-review scientific journal<br>*Evidence:* Link asrp.science returned 200; no review process, issues or editorial board shown on this page
-- **NOT VERIFIED** · The organisation holds active DARPA BAA proposal-portal access and a Tesla Business Program accreditation<br>*Evidence:* Refers to the Research and IP page; there the DARPA login is described as provided under NDA and no public document is linked
+- **NOT VERIFIED** · The organisation holds DARPA BAA proposal-portal access (not an award) and a Tesla Business Program registration<br>*Evidence:* Refers to the Research and IP page; there the DARPA login is described as provided under NDA and no public document is linked
 - **STATED** · 7 patent applications in 6 families (6 national with Kazpatent, none granted; the ASRP.art PCT application was deemed withdrawn on 12 May 2026), 3 US copyright registrations (works, not patents) and an ASRP.drift technical report<br>*Evidence:* Figures as in the ASRP Research Hub; patent repositories and the asrp.drift page (200) are linked from the Research and IP page; no registry record was checked
 - **VERIFIED** · Public repositories exist for the Inspira-X patent application and the Body Food System copyright<br>*Evidence:* Both GitHub URLs returned 200 on 2026-11-17
 - **NOT VERIFIED** · Arcanum12th courses collect raw biological data from students (genetic analysis, EEG, skin-galvanic response, autonomic metrics, medical workup) that feeds publications, GFS forecasts and GMS tokens<br>*Evidence:* none on this page
-- **NOT VERIFIED** · The Kapusta rating mechanism (accuracy raises status, inaccuracy lowers it) is documented in the GFS patent<br>*Evidence:* The GFS patent text is not on this page and was not read; the GFS patent repository is linked on the Research and IP page
+- **NOT VERIFIED** · The Kapusta rating mechanism (accuracy raises status, inaccuracy lowers it) is described in the GFS patent application<br>*Evidence:* The GFS application text is not on this page and was not read; the GFS patent-application repository is linked on the Research and IP page
 - **NOT VERIFIED** · GFS product narrative is fully public and its source code is private<br>*Evidence:* Linked repository gfs-model not publicly reachable (404); no public evidence of the code or of its privacy reasons
 - **NOT VERIFIED** · The ASRP.art repository and the DAAT Crystal Study repository exist; the DAAT study is at the recruitment stage<br>*Evidence:* Both repositories not publicly reachable (404); recruitment is not evidenced
-- **NOT VERIFIED** · Products under Active Development have working prototypes, IP protection or active pilots<br>*Evidence:* Only asrp.tech project pages (200) are linked; no prototype, pilot or protection document is shown
+- **NOT VERIFIED** · Products under Active Development have working prototypes, patent applications or active pilots<br>*Evidence:* Only asrp.tech project pages (200) are linked; no prototype, pilot or protection document is shown
 - **STATED** · Inspira-X is a dual-channel pneumograph plus ECG with 22 breathing methodics<br>*Evidence:* Project page asrp.tech/ru/projects/inspira-x and patent repository returned 200; specifications not re-checked
-- **VERIFIED** · Four study repositories are public: UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast<br>*Evidence:* All four GitHub URLs returned 200 on 2026-11-17
+- **VERIFIED** · Four study repositories marketed here are public: UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast; the ASRP Research Hub counts 5 public of 14 (the fifth is [QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA))<br>*Evidence:* All four GitHub URLs returned 200 on 2026-11-17; the count of 5 is the hub's (2026-12-21)
 - **STATED** · Blood plasma study: exploratory pilot, best result suggestive but inconclusive; Agricultural study: planned, no results; UAP study: planned, no results<br>*Evidence:* Statuses as given by the ASRP Research Hub on 2026-12-19
 - **NOT VERIFIED** · UAP study is public with NDA-tier materials<br>*Evidence:* Repository exists (200); the NDA-tier materials cannot be checked from public sources
 - **STATED** · Yeast study is registered on OSF<br>*Evidence:* Registry link osf.io/Jgt3h (given on the Research and IP page) returned 200; registration content not checked
 - **NOT VERIFIED** · OSF preregistration of the Plants and Fish Caviar studies is planned for 2026-04-22<br>*Evidence:* Planned date is before the check date; no registration or link on this page
 - **NOT VERIFIED** · Domains for ASRPshop, the /stock subdomain and Inspira-X crowdfunding are acquired and product scope is defined<br>*Evidence:* none on this page
-- **NOT VERIFIED** · Three passages (lines 35, 81, 136) are marked as differing between the English and Russian source texts<br>*Evidence:* The two language versions differ; see the report linked in the page notes; the differing wording was not resolved
+- **NOT VERIFIED** · Three passages (each marked ⚠️ on this page) are marked as differing between the English and Russian source texts<br>*Evidence:* The two language versions differ; see the report linked in the page notes; the differing wording was not resolved

@@ -17,7 +17,7 @@ where every money flow is visually traced through the ecosystem.
 
 ## 1. Eight money-generation contours
 
-The ASRP ecosystem generates revenue not along one line but through **eight closed loops**. Each
+The ASRP ecosystem is designed to generate revenue not along one line but through **eight closed loops** (a model; no recognised revenue is published — see [How money is counted](FUNDING.md#how-money-is-counted-on-these-pages)). Each
 loop starts from a source of value (research, publication, product, event, consciousness state),
 passes through several monetisation nodes, and returns to the start amplified — new data, newly
 certified people, new reputation, new orders.
@@ -35,7 +35,9 @@ crystal grown
       verification
   → crystal sold as an artwork
     ($3,500)
-    → 10 sold (stated, $35,000)
+    → 10 ordered (contracts/prepayments,
+      ≤$35,000; shipment pending;
+      owner-reported, not verified)
   → buyer receives a discount on the
     Arcanum12th course (referral
     programme)
@@ -225,13 +227,13 @@ Publications and open research = trust
 
 ## 2. Summary of all money flows
 
-- **1 · DAAT Crystal**<br>*Value source:* Hyperbolic field<br>*Monetisation nodes:* Sale $3,500 + course + certification<br>*Status:* 10 sold<br>*Year-1 EV:* $35K stated
+- **1 · DAAT Crystal**<br>*Value source:* Hyperbolic field<br>*Monetisation nodes:* Sale $3,500 + course + certification<br>*Status:* 10 ordered, shipment pending (owner-reported, not verified)<br>*Year-1 EV:* ≤$35K of orders, not revenue
 - **2 · Journal → news → course → product**<br>*Value source:* Publication<br>*Monetisation nodes:* APC + ads + course + product<br>*Status:* Live<br>*Year-1 EV:* $10–100K
 - **3 · Banner → partners**<br>*Value source:* Media content<br>*Monetisation nodes:* CPM/CPC + affiliate % + ASRP.shop<br>*Status:* Live<br>*Year-1 EV:* $10–50K
 - **4 · Dreams → GMS → GFS → forecasts**<br>*Value source:* Biosensor data<br>*Monetisation nodes:* Forecast sales + fees<br>*Status:* In development<br>*Year-1 EV:* $50–250K
 - **5 · UAP → training → defence contract**<br>*Value source:* Reverse engineering<br>*Monetisation nodes:* Course + certification + contract<br>*Status:* Target<br>*Year-1 EV:* $5–25M/programme
 - **6 · Banchenko Market → NFT/Kapusta**<br>*Value source:* Market concept<br>*Monetisation nodes:* Fees + emission + NFT<br>*Status:* Concept<br>*Year-1 EV:* $0–250K
-- **7 · Chocolate 19-ch**<br>*Value source:* Hyperbolic field<br>*Monetisation nodes:* Sale €50/bar<br>*Status:* 60 sold<br>*Year-1 EV:* $3.2K stated
+- **7 · Chocolate 19-ch**<br>*Value source:* Hyperbolic field<br>*Monetisation nodes:* Sale €50/bar<br>*Status:* 60 reported sold (owner-reported, not verified)<br>*Year-1 EV:* $3.2K, not recognised revenue
 - **8 · Grants and foundations**<br>*Value source:* Publications and trust<br>*Monetisation nodes:* Grants $50K–$5M<br>*Status:* Pipeline<br>*Year-1 EV:* $372K EV
 
 ---

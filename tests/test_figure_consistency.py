@@ -124,26 +124,8 @@ KNOWN_MISMATCHES.update(both_sizes("infographics/valuation-subsystems", {
     # the largest-bar value $739,287 is not stated.
     "why": "RU footer drops 'AION $739,287' (largest bar) and 'cost approach'",
 }))
-KNOWN_MISMATCHES.update(both_sizes("diagrams/03-accreditations-timeline", {
-    "en": {"4": 1}, "ru": {},
-    # EN event label "AstanaHub · Industry 4.0 Pitch" (visible '4.0 Pitch'), RU label "AstanaHub · Pitch GFS":
-    # the RU event name has no "Industry 4.0".  Generator: tools/diagrams_timelines.py (events row).
-    "why": "event named 'Industry 4.0 Pitch' in EN, 'Pitch GFS' in RU",
-}))
-KNOWN_MISMATCHES["market/market-target-companies-2"] = {
-    "en": {"180000": 1}, "ru": {},
-    # Register row R13-P03 (Earthrise Nutritionals): EN desktop shows "grows spirulina outdoors in California on
-    # 180,000 square metres", RU desktop clips that fact to "Дочерняя компания DIC в полной собственности …" so
-    # "180 000 кв. м" is missing; RU phone shows it.  Generator: tools/gen_market_figures.py (fact clipping to 3 lines).
-    "why": "RU desktop clips the 180,000 m2 fact of R13-P03 (RU phone shows it)",
-}
-KNOWN_MISMATCHES["market/market-time-series"] = {
-    "en": {"1130000000": 1}, "ru": {},
-    # NIH microbiome panel (R23-026..030): EN desktop labels the peak "$1.13 B" besides the first and last values;
-    # RU desktop omits the peak label (tools/gen_market_figures.py ~4058: "first/last first, max only if it fits"; the
-    # RU label is wider).  Phones show it in both languages.
-    "why": "RU desktop omits the $1.13 B peak label of the NIH microbiome panel (RU phone shows it)",
-}
+# (fixed 2026-12-21: market-target-companies-2 now cuts each fact so EN and RU keep the same numbers, and
+# market-time-series writes first/last/peak values as text, so no label is dropped for width)
 
 # Explained differences that are notation or layout, not content.  Same shape as KNOWN_MISMATCHES.
 ALLOWED_LANGUAGE_DIFFS = {}
@@ -208,21 +190,10 @@ ALLOWED_VARIANT_DIFFS = {
         "both": {"desktop": {"10", "20", "30"}, "phone": set(),
                  "why": "desktop has a y-axis with gridlines 0/10/20/30; the phone prints every year's count "
                         "as a row instead and has no axis"}},
-    "market/market-outcome-coverage": {
-        "both": {"desktop": set(), "phone": {"3", "21", "27"},
-                 "why": "phone prints cell counts and totals as numbers; the desktop heat map encodes them by "
-                        "colour only (its text holds no standalone numeral)"}},
     "market/market-deals": {
         "en": {"desktop": {"2000000000"}, "phone": set(),
                "why": "desktop log axis labels a '$2 B' tick, the phone axis labels only 100M/1B/5B; the RU "
                       "desktop lacks that label too (see ALLOWED_LANGUAGE_DIFFS)"}},
-    "market/market-target-companies-2": {
-        "ru": {"desktop": set(), "phone": {"180000"},
-               "why": "phone shows the full R13-P03 fact (180 000 m2) that RU desktop clips with '…'; this is the "
-                      "same defect as in KNOWN_MISMATCHES"}},
-    "market/market-time-series": {
-        "ru": {"desktop": set(), "phone": {"1130000000"},
-               "why": "phone shows the $1.13 B peak label that RU desktop drops; same defect as in KNOWN_MISMATCHES"}},
 }
 
 
@@ -296,16 +267,6 @@ KNOWN_FIGURE_VS_PAGE.update(both_sizes("infographics/valuation-bridge", {
     2140000: "'As-is floor ≈$2.14M' (= 2,140,369); capitalization.json bridge gives 2,223,671 (+83,302, the same "
              "gap as the repos step)",
 }))
-KNOWN_FIGURE_VS_PAGE.update(both_sizes("infographics/valuation-dashboard", {
-    2320000: "'core P50 + $2.32M measured repos': page has no $2.32M (nearest: core $1,282,595 + $1,032,193 "
-             "measured this run = $2.31M)",
-    2400000: "'human-team $2.40M': page and capitalization.json say human-team nominal $2.62M ($2,616,497)",
-}))
-KNOWN_FIGURE_VS_PAGE.update(both_sizes("infographics/valuation-lenses", {
-    1730000: "'repos $1.73M': page says $1,810,908 (see valuation-bridge)",
-    1870000: "'Grand measured $1.87M': page says $1.86M / $1.95M (see valuation-bridge)",
-    2400000: "'Human-team nominal $2.40M': page says $2.62M",
-}))
 KNOWN_FIGURE_VS_PAGE.update(both_sizes("infographics/valuation-scenarios", {
     800000: "Conservative bar '$0.8-1.5M': page says $1.5-2.2M (the dashboard chart says $1.2-2M, "
             "tools/valuation_visuals.py:541 vs CONSERV at :74)",
@@ -374,6 +335,10 @@ DESC_ONLY = {
     "infographics/valuation-store": {
         "values": {4800, 18000, 19440, 20000, 42000, 60000, 240000, 259200, 336000},
         "why": "desc gives the arithmetic inputs (bars x EUR 50 x 1.08, units x $3,500) the chart shows as results"},
+    "market/market-defense-rd": {
+        "values": {10349},
+        "why": "the full source caption, moved from the picture into the <desc> on 2026-12-21, names the CRS report "
+               "IF10349; the picture keeps one short source line"},
     "market/market-nft-volume": {
         "values": "*",
         "why": "desc lists every yearly volume of the CryptoSlam and DappRadar series; the chart labels only some"},
@@ -383,11 +348,6 @@ DESC_ONLY = {
 }
 # REAL: the description says something the chart contradicts.
 KNOWN_DESC_CONTRADICTIONS = {
-    "infographics/valuation-dashboard": {
-        "values": {800000, 1500000, 3000000},
-        "why": "desc (EN and RU) gives 'conservative 0.8 to 1.5 million, base 3 to 5 million', while the dashboard "
-               "chart itself shows '$1.2-2M' and '$4-6M' (CONSERV/BASE, tools/valuation_visuals.py:74-75) and the "
-               "page says $1.5-2.2M / $4-6M"},
 }
 
 

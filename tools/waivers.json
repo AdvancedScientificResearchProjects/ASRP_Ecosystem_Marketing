@@ -74,6 +74,31 @@
    "check": "H3_numbers_missing",
    "match": "245",
    "reason": "Stale connection count of the graph. The graph now has 246 connections, computed from graph/asrp_kumu.json after the le-kz 'owns' and 'IP licensed via' edges were removed (the KZ entity is the patent-correspondence address, not the patent holder). The old count stays in the archived original."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "https://www.linkedin.com/posts/robert-cardillo-63893234_11-case-cluster-of-missing-and-deceased-scientists-activity-7452502607727845376-sHGl",
+   "reason": "privacy: the URL names a private individual (an NSWC IHD employee who is not an ASRP officer and did not consent to be named). OUTREACH now describes the contact by role only. The archived original keeps the link."
+  },
+  {
+   "check": "H3_numbers_missing",
+   "match": "11:39",
+   "reason": "privacy: timestamp of a quoted private LinkedIn message to a named private individual; the private correspondence is no longer quoted. Kept in the archived original."
+  },
+  {
+   "check": "H3_numbers_missing",
+   "match": "11:42",
+   "reason": "privacy: timestamp of a quoted private LinkedIn reply from a private individual; the private correspondence is no longer quoted. Kept in the archived original."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "https://github.com/AdvancedScientificResearchProjects/gfs-model",
+   "reason": "private repository: gfs-model is private and returns 404 to readers; public pages no longer link private repositories. The page still says the GFS code is private."
+  },
+  {
+   "check": "H3_numbers_missing",
+   "match": "2024–2026",
+   "reason": "fact correction: the first Kazpatent filing is 20 Jun 2025 (ASRP Patents Hub), so the Kazpatent range is 2025–2026, not 2024–2026."
   }
  ]
 }

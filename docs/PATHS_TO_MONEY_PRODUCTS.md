@@ -76,11 +76,11 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 **Every piece of content — article, interview, video, course — carries a targeted banner. Two kinds:**
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-mobile.en.svg"><img src="assets/diagrams/11-cross-promo.en.svg" alt="Cross-promotion money path"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-mobile.en.svg"><img src="assets/diagrams/11-cross-promo.en.svg" alt="Cross-Promotion money path"></picture>
 
 <details><summary>Figure description</summary>
 
-Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th) carries a banner from the Banner layer, which has two kinds. Internal banner: our product (direct sale; ASRPshop, Inspira-X, DAAT, courses), leading to Direct purchase and then to 100% revenue. External affiliate: partner product (% commission; Amazon, protein, equipment), leading to Partner purchase and then to a % affiliate fee.
+Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th; live, stated) carries a banner from the Banner layer, which has two kinds. Internal banner: our product (direct sale; Inspira-X, DAAT, courses; ASRPshop planned; some sales, stated), leading to Direct purchase and then to the full sale price going to ASRP. External affiliate: partner product (% commission; Amazon, protein, equipment; active, stated), leading to Partner purchase and then to a % affiliate commission. Sums are not published. Examples from the page: an Arcanum12th course on lucid dreaming carries a banner for a DAAT Crystal; an ASRP.media article on sleep masks carries an Amazon affiliate link.
 
 </details>
 
@@ -95,7 +95,7 @@ Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, A
 
 This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Arcanum12th, ASRP.art** — every content channel becomes a funnel for either own-product sales or commission income.
 
-> **Proof-of-mechanism (already realised):** ASRP.media ran a banner ad for a neurointerface device; a reader clicked through and completed a purchase; ASRP received the affiliate commission. This is the canonical worked example of the cross-promotion model — the mechanism is not theoretical.
+> **Proof-of-mechanism (owner-reported, not verified):** ASRP.media ran a banner ad for a neurointerface device; a reader clicked through and completed a purchase; ASRP received the affiliate commission (amount not published). This is the worked example of the cross-promotion model: one unverified sale illustrates the mechanism; it does not prove it at scale.
 
 ## ASRP.dance → Movement Neuroscience
 
@@ -114,10 +114,10 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 
 **Concept.** ASRP.fashion produces **fully-living biocompatible textiles** — not biodegradable, but *actively alive* — grown from plants, bacteria and fungal mycelium under hyperbolic- and quantum-field exposure. Garments retain the "field signature" imprint and interact with the wearer's body throughout use; dedicated designers handle the aesthetic layer.
 
-- **Client:** Premium fashion brands, wellness retail, medical textiles (anti-thrombosis apparel), space/defense textile R&D.
+- **Client:** Premium fashion brands, wellness retail, medical textiles (anti-thrombosis apparel is a hypothesis only, not a medical claim), space/defense textile R&D.
 - **Offer:** Fabrics grown from plants, bacteria and fungi under hyperbolic + quantum field exposure — bioenergetic, biocompatible, **charge-preserving**.
-- **Scientific rationale (founder-stated mechanism):** Synthetic garments accumulate triboelectric positive charge during wear; this charge draws negative charge from skin cells and, by extension, from the surface of erythrocytes in blood. Erythrocytes rely on their native negative surface charge to repel one another and pass single-file through narrow capillaries. Loss of that charge reduces mutual electrostatic repulsion, increases aggregation risk and contributes to thrombotic events (the "anti-thrombosis apparel" positioning follows from this mechanism). Plant/bacterium/mycelium living textiles preserve erythrocyte charge stability by design — "living cloth on living body". Supporting literature citation pending.
-- **Proof:** Project page [asrp.tech/ru/projects/asrp.fashion](https://asrp.tech/ru/projects/asrp.fashion) · YouTube [@ASRPfashion](https://www.youtube.com/@ASRPfashion) · scientific base via Fractal Biomedical Hyperbolic Field System patent (KZ 2025/1095.1).
+- **Founder's hypothesis (untested; not a medical claim):** Synthetic garments accumulate triboelectric positive charge during wear; this charge draws negative charge from skin cells and, by extension, from the surface of erythrocytes in blood. Erythrocytes rely on their native negative surface charge to repel one another and pass single-file through narrow capillaries. Loss of that charge reduces mutual electrostatic repulsion, increases aggregation risk and contributes to thrombotic events (the "anti-thrombosis apparel" positioning follows from this mechanism). Plant/bacterium/mycelium living textiles preserve erythrocyte charge stability by design — "living cloth on living body". Supporting literature citation pending. No study has tested this, and ASRP does not claim that any garment prevents or treats thrombosis.
+- **Proof:** Project page [asrp.tech/ru/projects/asrp.fashion](https://asrp.tech/ru/projects/asrp.fashion) · YouTube [@ASRPfashion](https://www.youtube.com/@ASRPfashion) · scientific base via the Fractal Biomedical Hyperbolic Field System patent application (KZ 2025/1095.1, not granted).
 - **Channel:** Pilot collections with independent designers → bio-fabric technology licensing.
 
 ## DAAT Crystals → Premium Cognitive Enhancement
@@ -128,18 +128,18 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 
 - **Client:** Premium B2C (high-load professionals, tech visionaries) + B2B corporate (executive wellness programs for top management, high-performance teams).
 - **Offer:** Certified DAAT crystal (grown over ~1 month from copper sulfate in a non-stop hyperbolic-geometry field, preserves "field signature") integrated with Inspira-X respiratory biosensor + neurointerface (EEG, electrodermal/skin-galvanic response) + ASRP.drift AI interpretation. **Measured endpoints** (monitored during use): EEG waveform analysis (gamma/alpha ratio), heart-rate variability (HRV), electrodermal response, autonomic nervous system (SNS/PNS) balance, pre/post cognitive tests. **Target outcomes: working-memory expansion, mental-noise reduction, cognitive-load capacity increase** — still pending full study results, but measurement instrumentation is concrete, not aspirational.
-- **Pricing tier:** Premium tier — the crystal is **not a low-cost product**. Individual B2C purchase for high-load professionals; emerging corporate-buyer pattern where companies acquire crystals for their top-manager cohort (so executives can sustain elevated cognitive load). Specific dollar range pending founder confirmation.
-- **B2B pilots (public signal):** Bank-executive testing programme — crystals already acquired by top-management at a financial institution (institution name undisclosed; testing phase). Individual wearers include persons **on the Forbes list** (publicly announced by the founder in a broadcast Telegram post on 2026-04-20, views:288 · forwards:2 — names not disclosed). These are early pilot signals, not revenue-stage pipelines.
-- **Scientific basis:** neuroplasticity (LTP, gamma oscillations, synaptic reinforcement), adult neurogenesis (BDNF, NGF, IGF-1, VEGF surrogate markers), heart-brain coherence (HRV), neuroendocrine axes (pineal, pituitary, thalamus, vagus nerve).
-- **Proof:** ASRP_Hyperbolic_Field_DAAT_Crystal_Study (private repository; recruitment phase per the project), patent applications KZ 2025/1095.1 (FBHFS) + KZ 2026/0347.1 (ASRP.drift), not granted.
+- **Pricing tier:** Premium tier — the crystal is **not a low-cost product**. Individual B2C purchase for high-load professionals; emerging corporate-buyer pattern where companies acquire crystals for their top-manager cohort (owner-reported; buyers' stated aim is sustaining cognitive load, no effect is demonstrated). Specific dollar range pending founder confirmation.
+- **B2B pilots (public signal):** Bank-executive testing programme — crystals already acquired by top-management at a financial institution (owner-reported, not verified; institution name undisclosed; testing phase). Individual wearers include persons **on the Forbes list** (publicly announced by the founder in a broadcast Telegram post on 2026-04-20, views:288 · forwards:2 — names not disclosed). These are early pilot signals, not revenue-stage pipelines.
+- **Hypothesised mechanisms (not tested for this product; no effect shown):** neuroplasticity (LTP, gamma oscillations, synaptic reinforcement), adult neurogenesis (BDNF, NGF, IGF-1, VEGF surrogate markers), heart-brain coherence (HRV), neuroendocrine axes (pineal, pituitary, thalamus, vagus nerve).
+- **Evidence so far:** no results published; ASRP_Hyperbolic_Field_DAAT_Crystal_Study (private repository; recruitment phase per the project), patent applications KZ 2025/1095.1 (FBHFS) + KZ 2026/0347.1 (ASRP.drift), not granted.
 - **Channel:** Premium direct sales via `asrp.tech` + **ASRPshop** (🟡 domain reportedly acquired, final URL pending · B2C storefront for crystals and ASRP.fashion items) + Arcanum12th community + ASRP.media / ASRP.art content marketing.
-- **Strategic positioning:** As AI advances displace cognitive-routine labour, DAAT Crystal + Inspira-X + neurointerface becomes a **mass-market candidate for biological-intelligence amplification** — one of the highest-potential monetisable technologies inside ASRP's portfolio.
+- **Strategic positioning:** As AI advances displace cognitive-routine labour, DAAT Crystal + Inspira-X + neurointerface could become a **mass-market candidate for biological-intelligence amplification** if the study shows an effect — in the project's view one of the highest-potential monetisable technologies inside ASRP.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/08-cognitive-stack-mobile.en.svg"><img src="assets/diagrams/08-cognitive-stack.en.svg" alt="Cognitive Enhancement Stack"></picture>
 
 <details><summary>Figure description</summary>
 
-The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + feedback): DAAT Crystal (focusing element, worn on chest), Inspira-X (neuro-breath interface), Neurointerface (EEG + GSR) and Cognitive commands (mental commands, attention, focus). The ASRP.drift AI leads to three outcomes: Working memory up, Mental noise down, Attention control up.
+The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + feedback; in development, patent application, not granted): DAAT Crystal (focusing element, worn on chest; in development), Inspira-X (neuro-breath interface; in development), Neurointerface (EEG + GSR; stated, not verified) and Cognitive commands (mental commands, attention, focus; a concept). Dashed arrows lead to three target outcomes, not measured: Working memory up, Mental noise down, Attention control up. The DAAT crystal study is private and has no results yet.
 
 </details>
 
@@ -147,7 +147,7 @@ The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + 
 
 <details><summary>Figure description</summary>
 
-DAAT Crystal (grown in hyperbolic field) is worn by user. The user is measured by four sensors: EEG (gamma / alpha ratio), HRV (heart-brain coherence), GSR (SNS / PNS balance) and Inspira-X (respiratory biosensor). All four go into the ASRP.drift AI (interpretation), which produces Metrics: plus working memory, minus mental noise, plus cognitive load. Metrics lead to Premium B2C + B2B (individuals, executives).
+DAAT Crystal (grown in hyperbolic field; in development) is worn by user. The user is measured by four sensors: EEG (gamma / alpha ratio), HRV (heart-brain coherence) and GSR (SNS / PNS balance), stated, not verified, and Inspira-X (respiratory biosensor; in development). All four go into the ASRP.drift AI (interpretation; in development), which is meant to produce Metrics: plus working memory, minus mental noise, plus cognitive load (target, not measured). Metrics lead to Premium B2C + B2B (individuals, executives; target market). Full study results are pending.
 
 </details>
 
@@ -163,7 +163,7 @@ DAAT Crystal (grown in hyperbolic field) is worn by user. The user is measured b
 
 <details><summary>Figure description</summary>
 
-A linear eight-step flow. 1: User in Arcanum12th. 2: Consciousness content (dreams, art, forecasts). 3: Objectification (EEG / MEG / fMRI patterns). 4: AI classification (stable pattern extraction). 5: Mental Object (new asset class). 6: Tokenization (Kapusta.money (QRL), quantum-resistant ledger). 7: ASRP.exchange / ASRP Market (marketplace + /stock DB). 8: Revenue (TX fees, commissions, premium subs).
+A linear eight-step concept flow (2026-Q2); only the entry runs today. 1: User in Arcanum12th (bot live, stated). 2: Consciousness content (dreams, art, forecasts; dreams via the bot, stated). 3: Objectification (EEG / MEG / fMRI patterns; concept). 4: AI classification (stable pattern extraction; concept). 5: Mental Object (a proposed new asset class; concept). 6: Tokenization (Kapusta.money (QRL), quantum-resistant ledger; concept). 7: ASRP.exchange / ASRP Market (marketplace + /stock DB; in development, /stock planned). 8: Intended income (TX fees, commissions, premium subs; target). Solid arrow: runs today; dashed arrows: planned.
 
 </details>
 
@@ -190,7 +190,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **STATED** · ASRP.dance is at research-project stage with no published study; target is activation of normally inactive cortical areas<br>*Evidence:* asrp.tech project page returned 200; the page itself says no study is published; activation is a target, not a result
 - **STATED** · ASRP.fashion produces fully living biocompatible textiles grown from plants, bacteria and mycelium under hyperbolic and quantum fields<br>*Evidence:* project page and YouTube @ASRPfashion returned 200; existence of the textiles not re-checked
 - **NOT VERIFIED** · Synthetic garments strip charge from erythrocytes, raising thrombosis risk; living textiles preserve it ("anti-thrombosis apparel")<br>*Evidence:* none on this page; the page says the supporting literature citation is pending and calls it a founder-stated mechanism
-- **STATED** · Scientific base for ASRP.fashion is Patent KZ 2025/1095.1 (FBHFS)<br>*Evidence:* listed in RESEARCH_AND_IP.md with a public patent repository (200), status "Formal exam done → Substantive"
+- **STATED** · Scientific base for ASRP.fashion is patent application KZ 2025/1095.1 (FBHFS, not granted)<br>*Evidence:* listed in RESEARCH_AND_IP.md with a public patent repository (200), status "Formal exam done → Substantive"
 - **NOT VERIFIED** · DAAT crystal is grown in about one month from copper sulfate in a non-stop hyperbolic-geometry field and preserves a "field signature"<br>*Evidence:* none on this page; no protocol or measurement of a "field signature"
 - **NOT VERIFIED** · DAAT crystal study (recruitment phase); target outcomes are working-memory expansion, noise reduction, cognitive-load capacity, results pending<br>*Evidence:* Hyperbolic_Field_DAAT_Crystal_Study repository not publicly reachable (404); no results exist on this page
 - **NOT VERIFIED** · Crystals already acquired by top management at a bank (testing phase, name undisclosed)<br>*Evidence:* none on this page; institution unnamed, no purchase record

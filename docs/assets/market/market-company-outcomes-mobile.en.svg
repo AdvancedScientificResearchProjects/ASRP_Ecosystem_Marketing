@@ -1,135 +1,119 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3022" width="480" height="3022" role="img" aria-labelledby="t d">
-<title id="t">Closest comparables: what they reported</title>
-<desc id="d">Closest comparables: what they reported. Closest comparables, as filed: ZOE revenue £34,070 K in FY2025 vs £66,108 K in FY2024 (-48.5%, D63), Oura $907.9 M in fiscal 2025 vs $406.8 M (+123%, D64), Marlow Foods £14.5 M operating loss on £184.5 M revenue (D69). Each panel has its own currency; no comparison across companies.</desc>
-<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='3022' rx='18' fill='url(#bg)'/>
-<text x='16.0' y='31.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#4ecdc4' text-anchor='start' font-weight='700' letter-spacing='1.2'>FROM FILINGS</text>
-<text x='16.0' y='64.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>Closest comparables: what they</text>
-<text x='16.0' y='92.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='22' fill='#e6ecff' text-anchor='start' font-weight='700'>reported</text>
-<text x='16.0' y='116.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#8ea0d6' text-anchor='start' font-weight='400'>One panel per company, in its own currency and scale</text>
-<text x='16.0' y='144.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>Closest comparables, as filed: ZOE revenue</text>
-<text x='16.0' y='164.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>£34,070 K in FY2025 vs £66,108 K in FY2024</text>
-<text x='16.0' y='184.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>(-48.5%, D63), Oura $907.9 M in fiscal 2025 vs</text>
-<text x='16.0' y='204.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>$406.8 M (+123%, D64), Marlow Foods £14.5 M</text>
-<text x='16.0' y='224.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>operating loss on £184.5 M revenue (D69). Each</text>
-<text x='16.0' y='244.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>panel has its own currency; no comparison across</text>
-<text x='16.0' y='264.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='700'>companies.</text>
-<rect x='16' y='281.0' width='448' height='508.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
-<text x='28.0' y='312.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>ZOE (personalised nutrition)</text>
-<text x='28.0' y='331.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>GBP thousand, as filed; own scale</text>
-<text x='28.0' y='357.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Revenue</text>
-<text x='28.0' y='375.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-025 · year to 31 Aug 2023 · VERIFIED</text>
-<rect x='28.0' y='382.0' width='140.4' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='176.4' y='399.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>£28,774 K</text>
-<text x='28.0' y='433.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Revenue</text>
-<text x='28.0' y='451.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-024 · year to 31 Aug 2024 · VERIFIED</text>
-<rect x='28.0' y='458.0' width='322.5' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='358.5' y='475.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>£66,108 K</text>
-<text x='28.0' y='509.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Revenue</text>
-<text x='28.0' y='527.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-023 · year to 31 Aug 2025 · VERIFIED</text>
-<rect x='28.0' y='534.0' width='166.2' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='202.2' y='551.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>£34,070 K</text>
-<text x='28.0' y='576.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#ffcf5c' text-anchor='start' font-weight='700'>Change vs prior year: -48.5% (D63)</text>
-<text x='28.0' y='606.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Operating loss</text>
-<text x='28.0' y='639.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#ffcf5c' text-anchor='start' font-weight='800'>-£21,368 K</text>
-<text x='28.0' y='666.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-026 · year to 31 Aug 2025 · VERIFIED</text>
-<text x='28.0' y='694.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Reason stated by ZOE</text>
-<text x='28.0' y='714.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>Revenue decreased year-over-year mainly due to a</text>
-<text x='28.0' y='734.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>reduction in membership pricing during the year.</text>
-<text x='28.0' y='752.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Stated reason for FY2025 revenue decline · R12-027 · year</text>
-<text x='28.0' y='770.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>to 31 Aug 2025 · VERIFIED</text>
-<rect x='16' y='801.0' width='448' height='316.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
-<text x='28.0' y='832.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Oura (smart ring)</text>
-<text x='28.0' y='851.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD million; own scale</text>
-<text x='28.0' y='877.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Revenue, fiscal 2024</text>
-<text x='28.0' y='895.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-015 · FY2024 (to 30 Sep 2024) · VERIFIED</text>
-<rect x='28.0' y='902.0' width='105.1' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='141.1' y='919.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>$406.8 M</text>
-<text x='28.0' y='953.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Revenue, fiscal 2025</text>
-<text x='28.0' y='971.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-014 · FY2025 (to 30 Sep 2025) · VERIFIED</text>
-<rect x='28.0' y='978.0' width='234.6' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='270.6' y='995.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>$907.9 M</text>
-<text x='28.0' y='1020.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#ffcf5c' text-anchor='start' font-weight='700'>Growth fiscal 2025 vs 2024: +123% (D64)</text>
-<text x='28.0' y='1050.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Revenue, nine months only</text>
-<text x='28.0' y='1068.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-016 · 9 months to 30 Jun 2026 · VERIFIED</text>
-<rect x='28.0' y='1075.0' width='313.9' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='349.9' y='1092.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>$1,214.5 M</text>
-<rect x='16' y='1129.0' width='448' height='334.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
-<text x='28.0' y='1160.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Marlow Foods (Quorn)</text>
-<text x='28.0' y='1179.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>GBP million; own scale</text>
-<text x='28.0' y='1205.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Revenue, 2024</text>
-<text x='28.0' y='1223.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-053 · FY2024 · VERIFIED</text>
-<rect x='28.0' y='1230.0' width='330.2' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='366.2' y='1247.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>£186.7 M</text>
-<text x='28.0' y='1281.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Revenue, 2025</text>
-<text x='28.0' y='1299.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-052 · FY2025 (calendar 2025) · VERIFIED</text>
-<rect x='28.0' y='1306.0' width='326.3' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='362.3' y='1323.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>£184.5 M</text>
-<text x='28.0' y='1357.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Operating loss, 2025</text>
-<text x='28.0' y='1390.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#ffcf5c' text-anchor='start' font-weight='800'>-£14.5 M</text>
-<text x='28.0' y='1417.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R10-054 · FY2025 · VERIFIED</text>
-<text x='28.0' y='1444.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='14' fill='#ffcf5c' text-anchor='start' font-weight='700'>Operating margin 2025: -7.86% (D69)</text>
-<rect x='16' y='1475.0' width='448' height='453.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
-<text x='28.0' y='1506.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Bolt Threads (BSLK)</text>
-<text x='28.0' y='1525.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>USD million; a deficit, cash and a half-year loss: no common</text>
-<text x='28.0' y='1543.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>scale</text>
-<text x='28.0' y='1569.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Accumulated deficit</text>
-<text x='28.0' y='1602.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>$472.3 M</text>
-<text x='28.0' y='1629.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R15-020 · as of 2025-06-30 · VERIFIED</text>
-<text x='28.0' y='1657.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Cash and equivalents</text>
-<text x='28.0' y='1690.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>$1.0 M</text>
-<text x='28.0' y='1717.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R15-021 · as of 2025-06-30 · VERIFIED</text>
-<text x='28.0' y='1745.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Net loss, six months</text>
-<text x='28.0' y='1778.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#ffcf5c' text-anchor='start' font-weight='800'>$10.5 M</text>
-<text x='28.0' y='1805.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R15-022 · six months ended 2025-06-30 · VERIFIED</text>
-<text x='28.0' y='1833.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Mylo leather</text>
-<text x='28.0' y='1853.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>In early 2023, we decided to discontinue the</text>
-<text x='28.0' y='1873.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='600'>commercial development of Mylo</text>
-<text x='28.0' y='1891.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Mylo mycelium leather status · R15-023 · early 2023</text>
-<text x='28.0' y='1909.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>decision, filing 2025 · VERIFIED</text>
-<rect x='16' y='1940.0' width='448' height='419.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
-<text x='28.0' y='1971.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Lindt &amp; Sprüngli</text>
-<text x='28.0' y='1990.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>CHF billion, CHF million and per cent: no common scale</text>
-<text x='28.0' y='2016.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Group sales, 2025</text>
-<text x='28.0' y='2049.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>CHF 5.92 B</text>
-<text x='28.0' y='2076.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-028 · FY2025 · VERIFIED</text>
-<text x='28.0' y='2104.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>EBIT, 2025</text>
-<text x='28.0' y='2137.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>CHF 971 M</text>
-<text x='28.0' y='2164.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-029 · FY2025 · VERIFIED</text>
-<text x='28.0' y='2192.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Price effect in organic growth</text>
-<text x='28.0' y='2225.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>+19%</text>
-<text x='28.0' y='2252.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-030 · FY2025 · VERIFIED</text>
-<text x='28.0' y='2280.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Volume / mix effect</text>
-<text x='28.0' y='2313.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#ffcf5c' text-anchor='start' font-weight='800'>-6.6%</text>
-<text x='28.0' y='2340.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-031 · FY2025 · VERIFIED</text>
-<rect x='16' y='2371.0' width='448' height='395.0' rx='14' fill='#0b1430' fill-opacity='1' stroke='#2a3b78'/>
-<text x='28.0' y='2402.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='start' font-weight='700'>Kaluga Queen (caviar)</text>
-<text x='28.0' y='2421.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>RMB million, per cent and kg; own scale for the bars</text>
-<text x='28.0' y='2447.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Revenue, 2025</text>
-<text x='28.0' y='2465.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R15-043 · calendar 2025 · VERIFIED</text>
-<rect x='28.0' y='2472.0' width='308.8' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='344.8' y='2489.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>RMB 769 M</text>
-<text x='28.0' y='2523.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Net profit, 2025</text>
-<text x='28.0' y='2541.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R15-044 · calendar 2025 · VERIFIED</text>
-<rect x='28.0' y='2548.0' width='146.6' height='22.0' rx='4' fill='#4ecdc4' fill-opacity='0.9' stroke='#4ecdc4' stroke-width='1'/>
-<text x='182.6' y='2565.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>RMB 365 M</text>
-<text x='28.0' y='2599.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Caviar share of revenue</text>
-<text x='28.0' y='2632.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>90.8%</text>
-<text x='28.0' y='2659.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R15-045 · calendar 2025 · VERIFIED</text>
-<text x='28.0' y='2687.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Caviar sales volume</text>
-<text x='28.0' y='2720.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='28' fill='#4ecdc4' text-anchor='start' font-weight='800'>291,461 kg</text>
-<text x='28.0' y='2747.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R15-046 · calendar 2025 · VERIFIED</text>
-<line x1='16.0' y1='2778.0' x2='464.0' y2='2778.0' stroke='#2a3b78' stroke-width='1' stroke-opacity='0.9'/>
-<text x='16.0' y='2801.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Source: Companies House (ZOE Limited group accounts); Oura</text>
-<text x='16.0' y='2819.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Inc. (SEC Form S-1/A); Companies House (filed group accounts);</text>
-<text x='16.0' y='2837.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Bolt Threads, Inc. (SEC filing); Lindt &amp; Sprüngli;</text>
-<text x='16.0' y='2855.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Chocoladefabriken Lindt &amp; Sprüngli AG; Hangzhou Qiandaohu</text>
-<text x='16.0' y='2873.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>Xunlong Sci-tech Co., Ltd. (rows R10-052…R10-054,</text>
-<text x='16.0' y='2891.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R12-014…R12-016, R12-023…R12-031, R15-020…R15-023,</text>
-<text x='16.0' y='2909.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>R15-043…R15-046); derived D63, D64, D69; retrieved</text>
-<text x='16.0' y='2927.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-12-08.</text>
-<text x='16.0' y='2949.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>Status - results from company filings, by row status:</text>
-<text x='16.0' y='2967.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>VERIFIED: R10-052…R10-054, R12-014…R12-016,</text>
-<text x='16.0' y='2985.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>R12-023…R12-031, R15-020…R15-023,</text>
-<text x='16.0' y='3003.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='13' fill='#ffcf5c' text-anchor='start' font-weight='700'>R15-043…R15-046; D63, D64, D69: VERIFIED inputs.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1837" width="480" height="1837" role="img" aria-labelledby="t d">
+<title id="t">Closest comparables: who makes money</title>
+<desc id="d">Closest comparables: who makes money. Of 6 closest comparables, 3 report a loss (ZOE, Marlow Foods, Bolt Threads) and 2 a profit (Lindt &amp; Sprüngli, Kaluga Queen); Oura's revenue grew +123%, but no profit figure is filed. Source: Companies House (ZOE Limited group accounts); Bolt Threads, Inc. (SEC filing); Oura Inc. (SEC Form S-1/A); Companies House (filed group accounts); Lindt &amp; Sprüngli; Chocoladefabriken Lindt &amp; Sprüngli AG; Hangzhou Qiandaohu Xunlong Sci-tech Co., Ltd. (rows R10-052…R10-054, R12-014…R12-016, R12-023, R12-024, R12-026…R12-031, R15-020…R15-023, R15-043…R15-046); derived D63, D64, D69; retrieved 2026-12-08. Status – results from company filings, by row status: VERIFIED: R10-052…R10-054, R12-014…R12-016, R12-023, R12-024, R12-026…R12-031, R15-020…R15-023, R15-043…R15-046; D63, D64, D69: VERIFIED inputs.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1837' rx='12' fill='url(#bg)'/>
+<text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='1.2'>FROM FILINGS</text>
+<text x='16' y='58' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Closest comparables: who makes</text>
+<text x='16' y='85' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>money</text>
+<text x='16' y='107' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>As filed, each in its own currency; all rows VERIFIED;</text>
+<text x='16' y='126' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>companies are not compared by amount</text>
+<line x1='16' y1='138.0' x2='464' y2='138.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16' y='164' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Of 6 closest comparables, 3 report a loss (ZOE,</text>
+<text x='16' y='185' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Marlow Foods, Bolt Threads) and 2 a profit</text>
+<text x='16' y='206' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>(Lindt &amp; Sprüngli, Kaluga Queen); Oura's</text>
+<text x='16' y='227' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>revenue grew +123%, but no profit figure is</text>
+<text x='16' y='248' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>filed.</text>
+<text x='16' y='284' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>RESULTS AS FILED, LATEST YEAR</text>
+<rect x='16.0' y='295.0' width='448.0' height='247.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='317' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ZOE</text>
+<path d='M25.5,326.5 L36.5,337.5 M25.5,337.5 L36.5,326.5' stroke='#f87171' stroke-width='2.6' stroke-linecap='round'/>
+<text x='46.0' y='337.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#f87171' font-weight='700'>loss</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· personalised nutrition, UK</tspan></text>
+<text x='24.0' y='360' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Revenue, latest</text>
+<text x='24.0' y='381' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>£34,070 K</text>
+<text x='24.0' y='401' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>year to 31 Aug 2025 ·</text>
+<text x='24.0' y='420' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-023</text>
+<text x='248.0' y='360' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Earlier, or change</text>
+<text x='248.0' y='381' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>£66,108 K</text>
+<text x='248.0' y='401' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>year to 31 Aug 2024 ·</text>
+<text x='248.0' y='420' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>change -48.5% (D63)</text>
+<text x='24.0' y='445' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Profit or loss</text>
+<text x='24.0' y='466' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#f87171' text-anchor='start' font-weight='700'>-£21,368 K</text>
+<text x='24.0' y='486' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>operating loss · R12-026</text>
+<text x='24' y='509' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Reason given by ZOE: revenue fell mainly because</text>
+<text x='24' y='530' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>membership prices were cut (R12-027).</text>
+
+<text x='24' y='564' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Marlow Foods (Quorn)</text>
+<path d='M25.5,573.5 L36.5,584.5 M25.5,584.5 L36.5,573.5' stroke='#f87171' stroke-width='2.6' stroke-linecap='round'/>
+<text x='46.0' y='584.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#f87171' font-weight='700'>loss</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· mycoprotein foods, UK</tspan></text>
+<text x='24.0' y='607' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Revenue, latest</text>
+<text x='24.0' y='628' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>£184.5 M</text>
+<text x='24.0' y='648' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>FY2025 (calendar 2025) ·</text>
+<text x='24.0' y='667' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R10-052</text>
+<text x='248.0' y='607' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Earlier, or change</text>
+<text x='248.0' y='628' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>£186.7 M</text>
+<text x='248.0' y='648' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>FY2024 · R10-053</text>
+<text x='24.0' y='692' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Profit or loss</text>
+<text x='24.0' y='713' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#f87171' text-anchor='start' font-weight='700'>-£14.5 M</text>
+<text x='24.0' y='733' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>operating loss; margin</text>
+<text x='24.0' y='752' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>-7.86% (D69) · R10-054</text>
+<rect x='16.0' y='766.0' width='448.0' height='287.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='788' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Bolt Threads (BSLK)</text>
+<path d='M25.5,797.5 L36.5,808.5 M25.5,808.5 L36.5,797.5' stroke='#f87171' stroke-width='2.6' stroke-linecap='round'/>
+<text x='46.0' y='808.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#f87171' font-weight='700'>loss</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· bio-based materials, US</tspan></text>
+<text x='24.0' y='831' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Revenue, latest</text>
+<text x='24.0' y='852' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='700'>—</text>
+<text x='24.0' y='872' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>no revenue row in the</text>
+<text x='24.0' y='891' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>register</text>
+<text x='248.0' y='831' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Earlier, or change</text>
+<text x='248.0' y='852' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='700'>—</text>
+<text x='24.0' y='916' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Profit or loss</text>
+<text x='24.0' y='937' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#f87171' text-anchor='start' font-weight='700'>-$10.5 M</text>
+<text x='24.0' y='957' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>net loss, six months ended</text>
+<text x='24.0' y='976' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2025-06-30 · R15-022</text>
+<text x='24' y='999' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Accumulated deficit $472.3 M and cash $1.0 M at</text>
+<text x='24' y='1020' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2025-06-30 (R15-020, R15-021); Mylo leather dropped</text>
+<text x='24' y='1041' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>in early 2023 (R15-023).</text>
+
+<text x='24' y='1075' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Oura</text>
+<circle cx='31.0' cy='1090.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='46.0' y='1095.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#94a3b8' font-weight='700'>profit not filed</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· smart ring</tspan></text>
+<text x='24.0' y='1118' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Revenue, latest</text>
+<text x='24.0' y='1139' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>$907.9 M</text>
+<text x='24.0' y='1159' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>FY2025 (to 30 Sep 2025) ·</text>
+<text x='24.0' y='1178' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-014</text>
+<text x='248.0' y='1118' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Earlier, or change</text>
+<text x='248.0' y='1139' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>$406.8 M</text>
+<text x='248.0' y='1159' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>FY2024 (to 30 Sep 2024) ·</text>
+<text x='248.0' y='1178' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>change +123% (D64)</text>
+<text x='24.0' y='1203' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Profit or loss</text>
+<text x='24.0' y='1224' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='700'>—</text>
+<text x='24.0' y='1244' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>no profit row in the</text>
+<text x='24.0' y='1263' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>register</text>
+<text x='24' y='1286' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Nine months to 30 Jun 2026: $1,214.5 M (R12-016),</text>
+<text x='24' y='1307' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>already more than the whole of fiscal 2025.</text>
+<rect x='16.0' y='1319.0' width='448.0' height='224.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='1341' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Lindt &amp; Sprüngli</text>
+<path d='M25.0,1356.0 L29.5,1361.0 L37.5,1350.5' fill='none' stroke='#34d399' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='46.0' y='1361.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>profit</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· chocolate, Switzerland</tspan></text>
+<text x='24.0' y='1384' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Revenue, latest</text>
+<text x='24.0' y='1405' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>CHF 5.92 B</text>
+<text x='24.0' y='1425' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>group sales, FY2025 ·</text>
+<text x='24.0' y='1444' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-028</text>
+<text x='248.0' y='1384' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Earlier, or change</text>
+<text x='248.0' y='1405' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>+19%</text>
+<text x='248.0' y='1425' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>price effect in organic</text>
+<text x='248.0' y='1444' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>growth; volume / mix</text>
+<text x='248.0' y='1463' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>-6.6% (R12-030, R12-031)</text>
+<text x='24.0' y='1488' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Profit or loss</text>
+<text x='24.0' y='1509' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#34d399' text-anchor='start' font-weight='700'>CHF 971 M</text>
+<text x='24.0' y='1529' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>EBIT, FY2025 · R12-029</text>
+
+<text x='24' y='1565' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Kaluga Queen</text>
+<path d='M25.0,1580.0 L29.5,1585.0 L37.5,1574.5' fill='none' stroke='#34d399' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='46.0' y='1585.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>profit</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· caviar, China</tspan></text>
+<text x='24.0' y='1608' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Revenue, latest</text>
+<text x='24.0' y='1629' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>RMB 769 M</text>
+<text x='24.0' y='1649' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>calendar 2025 · R15-043</text>
+<text x='248.0' y='1608' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Earlier, or change</text>
+<text x='248.0' y='1629' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='700'>—</text>
+<text x='248.0' y='1649' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>no prior-year row</text>
+<text x='24.0' y='1674' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Profit or loss</text>
+<text x='24.0' y='1695' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#34d399' text-anchor='start' font-weight='700'>RMB 365 M</text>
+<text x='24.0' y='1715' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>net profit · R15-044</text>
+<text x='24' y='1738' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Caviar is 90.8% of revenue; 291,461 kg sold in 2025</text>
+<text x='24' y='1759' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(R15-045, R15-046).</text>
+<line x1='16' y1='1781.0' x2='464' y2='1781.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16' y='1806' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: Companies House (ZOE Limited group accounts)</text>
+<text x='16' y='1824' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>and others; retrieved 2026-12-08.</text>
 </svg>

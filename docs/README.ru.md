@@ -1,10 +1,10 @@
 **[English](README.md) | Русский**
 
-[← Экосистема ASRP](../README.ru.md)
+[← Карта экосистемы ASRP](../README.ru.md)
 
 <div align="center">
 
-# Экосистема ASRP — Указатель документации
+# Карта экосистемы ASRP — Карта сайта (указатель документации)
 
 </div>
 
@@ -17,14 +17,14 @@
 | | Страница |
 |---|---|
 | <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Карта экосистемы и статус компонентов](ECOSYSTEM.ru.md)<br>О проекте, стратегический тезис, ключевые кластеры, карта экосистемы, статус компонентов, мета-кластер GMS, исследовательские репозитории |
-| <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [Исследования, патенты и аккредитации](RESEARCH_AND_IP.ru.md)<br>Научные статьи, портфель исследований и патентов, аккредитации и регистрации, хронология эпох |
+| <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [Исследования, патентные заявки и аккредитации](RESEARCH_AND_IP.ru.md)<br>Научные статьи, исследования и патентные заявки (7 в 6 семействах, не выданы), аккредитации и регистрации, хронология эпох |
 | <picture><img src="assets/icons/team.svg" width="30" alt=""></picture> | [Команда руководства](TEAM.ru.md)<br>Команда руководства |
 | <picture><img src="assets/icons/legal.svg" width="30" alt=""></picture> | [Юридические лица и публичная верификация](LEGAL_ENTITIES.ru.md)<br>Florida LLC, ТОО ПНИР (адрес для патентной переписки), оговорка о владении и UBO |
 | <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Пути к деньгам: исследовательские направления](PATHS_TO_MONEY_RESEARCH.ru.md)<br>Реверс UAP, плазма крови и гиперболический биомед, агроисследование, GFS |
 | <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Пути к деньгам: продукты и платформы](PATHS_TO_MONEY_PRODUCTS.ru.md)<br>ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, паттерн кросс-промо, ASRP.dance, ASRP.fashion, DAAT-кристаллы, GMS → Banchenko-Market |
-| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Потенциальная капитализация и прогноз сбора средств](VALUATION.ru.md)<br>главное: измерено $1,93 млн (репо $1,81 млн + веб $137 тыс.) · номинал команды $2,4 млн · база $4–6 млн / верх $10–22 млн, карта подсистем с учётом смежных репозиториев, методики, модель годовой выручки, тендерный конвейер, прогноз краудфандинга, лестница роста, пограничные опционы, оговорки, источники |
+| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Потенциальная капитализация и прогноз сбора средств](VALUATION.ru.md)<br>главное: вычисленное ядро активов $1,28 млн (P50) · затратная база репозиториев $1,81 млн · общая затратная база ≈$1,95 млн (оценка затрат на воссоздание, не рыночная стоимость; репо + веб $141 тыс.; середина ИС не включена) · номинал команды $2,62 млн · модельные сценарии оценки $4–6 млн база / $10–22 млн верх (внутренние модели, не независимая оценка и не рыночная цена), карта подсистем с учётом смежных репозиториев, методики, модель потенциальной годовой выручки, тендерный конвейер, прогноз краудфандинга, лестница роста, пограничные опционы, оговорки, источники |
 | <picture><img src="assets/icons/track.svg" width="30" alt=""></picture> | [Кейсы и доказательства](TRACK_RECORD.ru.md)<br>Кейсы и доказательства (девять кейсов) |
-| <picture><img src="assets/icons/outreach.svg" width="30" alt=""></picture> | [Динамика аутрича](OUTREACH.ru.md)<br>Стратегия аутрича, NSWC IHD, Cortical Labs, Stanford / лаборатория Nolan, журнал аутрича к инвесторам |
+| <picture><img src="assets/icons/outreach.svg" width="30" alt=""></picture> | [Динамика аутрича](OUTREACH.ru.md)<br>Стратегия аутрича, контакты (не партнёрства): NSWC IHD, Cortical Labs, лаборатория Стэнфорда; журнал аутрича к инвесторам |
 | <picture><img src="assets/icons/funding.svg" width="30" alt=""></picture> | [Источники финансирования и меценаты](FUNDING.ru.md)<br>Источники финансирования, стек финансирования, текущие меценаты, поддержать |
 | <picture><img src="assets/icons/media.svg" width="30" alt=""></picture> | [Медиа-стратегия и каналы дистрибуции](MEDIA_AND_CHANNELS.ru.md)<br>Частотная лестница, медиа-стратегия, каналы дистрибуции, упоминания в прессе |
 | <picture><img src="assets/icons/markets.svg" width="30" alt=""></picture> | [Целевые рынки и цели аутрича](TARGET_MARKETS.ru.md)<br>Целевые рынки и аутрич |
@@ -40,7 +40,7 @@
 | | ↳ [Реестры данных](market/data/README.ru.md) · файлы реестров: что такое строка, число строк, ключевые столбцы |
 | | ↳ [Карта папки](market/README.ru.md) · страницы папки по группам |
 | <picture><img src="assets/icons/roadmap.svg" width="30" alt=""></picture> | [Продуктовая и R&D дорожная карта](ROADMAP.ru.md)<br>Продуктовая и R&D дорожная карта |
-| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Интерактивный генератор денег](assets/interactive/money-engine/index.html) · [ТЗ](MONEY_ENGINE_TZ.ru.md)<br>Доказательный WebGL-граф: школа, согласия, нейроданные, публикации, медиа, продукты, выпускники, UAP, темпоральная инженерия, гранты, контракты и отдельные финансовые статусы |
+| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Интерактивный генератор денег](assets/interactive/money-engine/index.html) · [техническое задание (ТЗ)](MONEY_ENGINE_TZ.ru.md)<br>Доказательный WebGL-граф: школа, согласия, нейроданные, публикации, медиа, продукты, выпускники, UAP, темпоральная инженерия, гранты, контракты и отдельные финансовые статусы |
 | <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Рейд агентов — рекомендации по репозиториям](RECOMMENDATIONS.ru.md)<br>находки по каждому репо, правки и их влияние на оценку (17 репо, приоритеты) |
 | <picture><img src="assets/icons/terms.svg" width="30" alt=""></picture> | [Партнёрство, контакты и условия](PARTNERSHIPS_AND_TERMS.ru.md)<br>Партнёрство и контакты, важные примечания, лицензия |
 
@@ -48,9 +48,11 @@
 
 | | Материал |
 |---|---|
-| <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [whitepaper/README.ru.md](../whitepaper/README.ru.md)<br>полный список публикаций, аннотации, авторы, внешние научные ссылки |
-| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [graph/README.ru.md](../graph/README.ru.md) · [graph/MONEY_FLOW.ru.md](../graph/MONEY_FLOW.ru.md)<br>интерактивный граф, его данные и генератор; заметки о потоках денег |
-| <picture><img src="assets/icons/archive.svg" width="30" alt=""></picture> | [archive/](../archive/README_2026-11-17_pre-marketing-update.md)<br>прежняя версия README, сохранена для истории |
+| <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Экосистема ASRP (соседние репозитории)](../README.ru.md#где-что-лежит)<br>что лежит в каком открытом репозитории ASRP: Научный хаб, Патентный хаб, общая память, пресса, медиа, тексты школы, курсы, 5 репозиториев исследований |
+| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | Для ИИ-читателей: [llms.txt](../llms.txt) · [metadata.yaml](../metadata.yaml) · [data/ecosystem.jsonld](data/ecosystem.jsonld)<br>краткая карта для языковых моделей, источник данных экосистемы (важнее текста), JSON-LD schema.org |
+| <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [Указатель публикаций](../whitepaper/README.ru.md)<br>полный список публикаций, аннотации, авторы, внешние научные ссылки |
+| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [Интерактивный граф](../graph/README.ru.md) · [Заметки о потоках денег](../graph/MONEY_FLOW.ru.md)<br>интерактивный граф, его данные и генератор; заметки о потоках денег |
+| <picture><img src="assets/icons/archive.svg" width="30" alt=""></picture> | [Архивный README, 2026-11-17](../archive/README_2026-11-17_pre-marketing-update.md)<br>прежняя версия README, сохранена для истории |
 
 ## Графика
 
