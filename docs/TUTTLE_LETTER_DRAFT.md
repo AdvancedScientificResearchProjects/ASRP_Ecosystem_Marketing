@@ -4,7 +4,7 @@
 
 # Letter to Tuttle Capital Management (UFOD ETF) — draft for owner review
 
-**Date:** 20 November 2026 · **Status:** DRAFT — not sent · **Author position:** CEO, ASRP
+**Date:** 20 November 2026 · **Status:** DRAFT — not sent · **Author position:** Founder & CEO, ASRP
 **Addressee:** Matthew Tuttle, CEO, Tuttle Capital Management · Fund: Tuttle Capital UFO Disclosure ETF (UFOD) — thetruthisoutthereufod.com
 
 > This is a draft prepared for the owner to send personally. It has not been sent. Verify the current contact address on the fund site before sending. Evidence status of every ASRP claim cited here: see the "Proof points" list in the repository README.
@@ -15,7 +15,7 @@
 
 Dear Mr. Tuttle and the Tuttle Capital Management Team,
 
-My name is Denis Banchenko. I am the CEO of Advanced Scientific Research Projects LLC (ASRP), a U.S.-registered scientific research and technology development company established in 2017.
+My name is Denis Banchenko. I am the Founder and CEO of Advanced Scientific Research Projects LLC (ASRP), a U.S.-registered scientific research and technology development company established in 2017.
 
 I am contacting you regarding the Tuttle Capital UFO Disclosure ETF (UFOD) and your investment strategy focused on the potential technological and economic implications of unidentified anomalous phenomena (UAP) disclosure.
 
@@ -60,7 +60,7 @@ I look forward to your response.
 Respectfully,
 
 Denis Banchenko
-Chief Executive Officer
+Founder & Chief Executive Officer
 Advanced Scientific Research Projects LLC (ASRP)
 United States of America
 

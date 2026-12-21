@@ -3,7 +3,7 @@
 # absolute local checkout path the generator records is replaced by a relative one, and the Agent
 # Hierarchy path is given as a sibling checkout. Statuses are the ones the generator reported.
 schema: asrp.project_bootstrap.v1
-asrp_attribution: Created and architected for ASRP by Denis Banchenko, CEO of Advanced Scientific Research Projects LLC.
+asrp_attribution: Created and architected for ASRP by Denis Banchenko, Founder & CEO of Advanced Scientific Research Projects LLC.
 generated_at: '2026-11-17T13:16:54+00:00'
 project:
   name: ASRP_Ecosystem_Marketing

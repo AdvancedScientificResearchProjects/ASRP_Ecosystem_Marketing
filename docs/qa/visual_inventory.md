@@ -64,7 +64,7 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/11-cross-promo.ru.svg` | PASS | `0 0 1200 600` | 25 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/12-company-epochs-mobile.en.svg` | PASS | `0 0 480 1543` | 36 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/12-company-epochs-mobile.ru.svg` | PASS | `0 0 480 1543` | 36 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/12-company-epochs.en.svg` | PASS | `0 0 1200 1078` | 64 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/12-company-epochs.en.svg` | PASS | `0 0 1200 1078` | 65 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/12-company-epochs.ru.svg` | PASS | `0 0 1200 1174` | 69 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/13-plasma-funnel-mobile.en.svg` | PASS | `0 0 480 705` | 21 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/13-plasma-funnel-mobile.ru.svg` | PASS | `0 0 480 705` | 21 | 0 | 15.0 | yes | no_svg_animation_tag |

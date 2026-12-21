@@ -56,7 +56,7 @@ Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): ■ Filed, 27 Jan 
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
 
-> The patent applications (6 Kazpatent filings, none granted) are filed by the individual inventors; no assignment to an ASRP company is documented, and «ТОО ПНИР» is only the **address for patent correspondence**. The Florida LLC, ASRP LLC, is the **legal and operational / commercial** entity (Tesla Business Program, DARPA BAA, USD contracting).
+> The patent applications (7 applications in 6 families: 6 national with Kazpatent and 1 PCT, deemed withdrawn; none granted) are filed by the individual inventors; no assignment to an ASRP company is documented, and «ТОО ПНИР» is only the **address for patent correspondence**. The Florida LLC, ASRP LLC, is the **legal and operational / commercial** entity (Tesla Business Program, DARPA BAA, USD contracting).
 
 #### Ownership, UBO and corporate-affiliation disclaimer
 
@@ -92,7 +92,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · Kazakhstan entity: BIN 240140033296, registered 27 Jan 2024, OKED 72199, KATO 431910000, Baikonur address, director Banchenko<br>*Evidence:* Registry links not reachable: infostats.co no response, kyc.kz 410
 - **NOT VERIFIED** · Name of the Kazakhstan entity: «ТОО ПНИР», in full ТОО «Перспективные Научно-Исследовательские Разработки»; no official English name is used<br>*Evidence:* The full name is not yet confirmed against the registration certificate
 - **NOT VERIFIED** · A United Kingdom entity exists and is under corporate-status reinstatement<br>*Evidence:* none on this page; no registry link
-- **NOT VERIFIED** · The Kazakhstan entity is the address for patent correspondence; the 6 Kazpatent applications are filed by the individual inventors<br>*Evidence:* Owner statement of 2026-12-19 and the ASRP Research Hub; no Kazpatent record or assignment document is linked
+- **NOT VERIFIED** · The Kazakhstan entity is the address for patent correspondence; the 7 patent applications (6 national with Kazpatent, 1 PCT) are filed by the individual inventors<br>*Evidence:* Owner statement of 2026-12-19 and the ASRP Research Hub; no Kazpatent record or assignment document is linked
 - **NOT VERIFIED** · The Florida LLC is the operational entity (Tesla Business Program, DARPA BAA, USD contracting)<br>*Evidence:* none on this page
 - **NOT VERIFIED** · The KZ entity is formally registered on Banchenko because of founder-residency and corporate-law constraints<br>*Evidence:* none on this page; no legal opinion or registry extract
 - **NOT VERIFIED** · The actual beneficial owners (UBO) are Ovseannicova, Kapustin and Banchenko, acting as co-owners<br>*Evidence:* none on this page; no shareholder agreement, register entry or UBO declaration is linked

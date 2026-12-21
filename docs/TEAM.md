@@ -28,7 +28,7 @@
 | **SAIE**<br>Kyryl Zmiienko | Senior AI Engineer — research analysis, repositories, AI pipelines |
 | **LFED**<br>Andrii Kryliuk | Lead Front-End Developer |
 | **LBED**<br>Aleksandr Gromyko | Lead Backend Developer |
-| **CEO**<br>Denis Banchenko | Strategic direction |
+| **Founder & CEO**<br>Denis Banchenko | Founder, strategic direction |
 
 ---
 

@@ -98,7 +98,7 @@ team = [
      "Iran",                "physics co-author · whitepaper"),
     ("p-ig",  "Irina V. Grivtsova",       "Founder & CEO of Stress Relief Center «Strategy»",
      "Tomsk, Russia",       "Scientific European Society Hanover member · stress diagnostics"),
-    ("p-db",  "Denis Y. Banchenko",       "CEO of ASRP",
+    ("p-db",  "Denis Y. Banchenko",       "Founder & CEO of ASRP",
      "Baikonur, Kazakhstan","Banchenko-Technology architect · UAP-adjacent oncology hypothesis"),
 ]
 for pid, label, role, loc, desc in team:

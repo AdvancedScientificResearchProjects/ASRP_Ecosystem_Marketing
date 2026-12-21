@@ -22,7 +22,7 @@ All sub-products reinforce each other: the bot feeds data to the forecasting sys
 
 A meta-cluster — **Global Mental System (GMS)** — binds GFS, Arcanum12th, ASRP.Exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer.
 
-The organisation holds **active DARPA BAA proposal-portal access and a Tesla Business Program accreditation** (see [Accreditations](RESEARCH_AND_IP.md) for the distinction), plus 6 patent applications filed in Kazakhstan (none granted), 1 US Copyright registration and an ASRP.drift technical report. Studies, publications and patent applications are registered in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the source of truth for research.
+The organisation holds **active DARPA BAA proposal-portal access and a Tesla Business Program accreditation** (see [Accreditations](RESEARCH_AND_IP.md) for the distinction), plus 7 patent applications in 6 families filed by ASRP researchers as individuals (6 national in Kazakhstan, 1 PCT deemed withdrawn; none granted), 3 US copyright registrations (works, not patents) and an ASRP.drift technical report. Studies, publications and patent applications are registered in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the source of truth for research.
 
 ### Strategic thesis
 
@@ -37,7 +37,7 @@ ASRP's public surface is fragmented across sites, repos, papers and social chann
 **Core clusters:**
 
 - 🎓 **Education** — Arcanum12th platform, Telegram bot, courses, certification.
-- 🔬 **Science** — peer-reviewed journal, research repositories, IP portfolio (6 KZ patent applications, none granted, + 1 US copyright).
+- 🔬 **Science** — peer-reviewed journal, research repositories, patent applications by ASRP researchers (7 in 6 families, none granted) and 3 US copyright registrations.
 - 📰 **Media** — official media outlet with ad-based monetization and affiliate integrations.
 - ⚙️ **R&D / Deep Tech** — UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI.
 - 🎨 **Consciousness Technology** — ASRP.art, ASRP.drift (PlayOne), Global Mental System, ASRP.dance.
@@ -159,7 +159,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · One account gives access to every service (media, journal, school, bot, marketplace layer)<br>*Evidence:* none on this page
 - **STATED** · ASRP.science is a peer-review scientific journal<br>*Evidence:* Link asrp.science returned 200; no review process, issues or editorial board shown on this page
 - **NOT VERIFIED** · The organisation holds active DARPA BAA proposal-portal access and a Tesla Business Program accreditation<br>*Evidence:* Refers to the Research and IP page; there the DARPA login is described as provided under NDA and no public document is linked
-- **STATED** · 6 Kazpatent applications (none granted; the ASRP.art PCT application was deemed withdrawn on 12 May 2026), 1 US Copyright and an ASRP.drift technical report<br>*Evidence:* Figures as in the ASRP Research Hub; patent repositories and the asrp.drift page (200) are linked from the Research and IP page; no registry record was checked
+- **STATED** · 7 patent applications in 6 families (6 national with Kazpatent, none granted; the ASRP.art PCT application was deemed withdrawn on 12 May 2026), 3 US copyright registrations (works, not patents) and an ASRP.drift technical report<br>*Evidence:* Figures as in the ASRP Research Hub; patent repositories and the asrp.drift page (200) are linked from the Research and IP page; no registry record was checked
 - **VERIFIED** · Public repositories exist for the Inspira-X patent application and the Body Food System copyright<br>*Evidence:* Both GitHub URLs returned 200 on 2026-11-17
 - **NOT VERIFIED** · Arcanum12th courses collect raw biological data from students (genetic analysis, EEG, skin-galvanic response, autonomic metrics, medical workup) that feeds publications, GFS forecasts and GMS tokens<br>*Evidence:* none on this page
 - **NOT VERIFIED** · The Kapusta rating mechanism (accuracy raises status, inaccuracy lowers it) is documented in the GFS patent<br>*Evidence:* The GFS patent text is not on this page and was not read; the GFS patent repository is linked on the Research and IP page

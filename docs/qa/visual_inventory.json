@@ -16,7 +16,7 @@
     {
       "path": "docs/assets/banner/hero-banner-mobile.en.svg",
       "format": "SVG",
-      "bytes": 5877,
+      "bytes": 5906,
       "xml_valid": true,
       "width": "480",
       "height": "811",
@@ -40,7 +40,7 @@
     {
       "path": "docs/assets/banner/hero-banner-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 6271,
+      "bytes": 6305,
       "xml_valid": true,
       "width": "480",
       "height": "811",
@@ -64,7 +64,7 @@
     {
       "path": "docs/assets/banner/hero-banner.en.svg",
       "format": "SVG",
-      "bytes": 6271,
+      "bytes": 6300,
       "xml_valid": true,
       "width": "1200",
       "height": "330",
@@ -86,7 +86,7 @@
     {
       "path": "docs/assets/banner/hero-banner.ru.svg",
       "format": "SVG",
-      "bytes": 6666,
+      "bytes": 6700,
       "xml_valid": true,
       "width": "1200",
       "height": "330",
@@ -292,7 +292,7 @@
     {
       "path": "docs/assets/diagrams/03-accreditations-timeline-mobile.en.svg",
       "format": "SVG",
-      "bytes": 16328,
+      "bytes": 16322,
       "xml_valid": true,
       "width": "480",
       "height": "2399",
@@ -316,7 +316,7 @@
     {
       "path": "docs/assets/diagrams/03-accreditations-timeline-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 17143,
+      "bytes": 17145,
       "xml_valid": true,
       "width": "480",
       "height": "2399",
@@ -340,7 +340,7 @@
     {
       "path": "docs/assets/diagrams/03-accreditations-timeline.en.svg",
       "format": "SVG",
-      "bytes": 27393,
+      "bytes": 27387,
       "xml_valid": true,
       "width": "1200",
       "height": "1828",
@@ -364,7 +364,7 @@
     {
       "path": "docs/assets/diagrams/03-accreditations-timeline.ru.svg",
       "format": "SVG",
-      "bytes": 28577,
+      "bytes": 28579,
       "xml_valid": true,
       "width": "1200",
       "height": "1900",
@@ -1044,7 +1044,7 @@
     {
       "path": "docs/assets/diagrams/12-company-epochs-mobile.en.svg",
       "format": "SVG",
-      "bytes": 10251,
+      "bytes": 10267,
       "xml_valid": true,
       "width": "480",
       "height": "1543",
@@ -1068,7 +1068,7 @@
     {
       "path": "docs/assets/diagrams/12-company-epochs-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 11078,
+      "bytes": 11108,
       "xml_valid": true,
       "width": "480",
       "height": "1543",
@@ -1092,12 +1092,12 @@
     {
       "path": "docs/assets/diagrams/12-company-epochs.en.svg",
       "format": "SVG",
-      "bytes": 17841,
+      "bytes": 18027,
       "xml_valid": true,
       "width": "1200",
       "height": "1078",
       "viewBox": "0 0 1200 1078",
-      "text_count": 64,
+      "text_count": 65,
       "path_count": 31,
       "rect_count": 18,
       "animation_count": 0,
@@ -1116,7 +1116,7 @@
     {
       "path": "docs/assets/diagrams/12-company-epochs.ru.svg",
       "format": "SVG",
-      "bytes": 19552,
+      "bytes": 19582,
       "xml_valid": true,
       "width": "1200",
       "height": "1174",
@@ -2286,7 +2286,7 @@
     {
       "path": "docs/assets/infographics/maturity-map-mobile.en.svg",
       "format": "SVG",
-      "bytes": 12351,
+      "bytes": 12420,
       "xml_valid": true,
       "width": "480",
       "height": "1551",
@@ -2310,7 +2310,7 @@
     {
       "path": "docs/assets/infographics/maturity-map-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 13015,
+      "bytes": 13121,
       "xml_valid": true,
       "width": "480",
       "height": "1551",
@@ -2334,7 +2334,7 @@
     {
       "path": "docs/assets/infographics/maturity-map.en.svg",
       "format": "SVG",
-      "bytes": 12104,
+      "bytes": 12173,
       "xml_valid": true,
       "width": "1200",
       "height": "600",
@@ -2358,7 +2358,7 @@
     {
       "path": "docs/assets/infographics/maturity-map.ru.svg",
       "format": "SVG",
-      "bytes": 12768,
+      "bytes": 12874,
       "xml_valid": true,
       "width": "1200",
       "height": "600",
@@ -3138,7 +3138,7 @@
     {
       "path": "docs/assets/infographics/valuation-map-mobile.en.svg",
       "format": "SVG",
-      "bytes": 35510,
+      "bytes": 35511,
       "xml_valid": true,
       "width": "480",
       "height": "1512",
@@ -3160,7 +3160,7 @@
     {
       "path": "docs/assets/infographics/valuation-map-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 40092,
+      "bytes": 40096,
       "xml_valid": true,
       "width": "480",
       "height": "1634",
@@ -3182,7 +3182,7 @@
     {
       "path": "docs/assets/infographics/valuation-map.en.svg",
       "format": "SVG",
-      "bytes": 36379,
+      "bytes": 36380,
       "xml_valid": true,
       "width": "1200",
       "height": "684",
@@ -3204,7 +3204,7 @@
     {
       "path": "docs/assets/infographics/valuation-map.ru.svg",
       "format": "SVG",
-      "bytes": 40325,
+      "bytes": 40329,
       "xml_valid": true,
       "width": "1200",
       "height": "741",

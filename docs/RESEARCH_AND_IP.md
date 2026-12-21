@@ -32,7 +32,7 @@ See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publica
 
 ## Research & Patents Portfolio
 
-**Six patent applications are filed with Kazpatent (Republic of Kazakhstan); none has been granted.** The applicants are the individual inventors; no assignment to an ASRP company is documented, and «ТОО ПНИР» is the address for patent correspondence. Application numbers and statuses follow the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md). Public documentation repositories are listed below.
+**Seven patent applications in six families: six national applications with Kazpatent (Republic of Kazakhstan) and one PCT application (PCT/KZ2026/000010, deemed withdrawn on 12 May 2026); none has been granted.** The applicants are the individual inventors; no assignment to an ASRP company is documented, and «ТОО ПНИР» is the address for patent correspondence. Application numbers and statuses follow the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md). Public documentation repositories are listed below.
 
 | # · Patent | App № · Status · Public Repo |
 |---|---|
@@ -58,7 +58,7 @@ See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publica
 |---|---|
 | 🇺🇸 **DARPA** (U.S. Defense Advanced Research Projects Agency)<br>**16 Sep 2025** | BAA Proposal-Portal Access<br>Extranet account active (login provided under NDA) |
 | 🇺🇸 **Tesla, Inc.**<br>**22 Aug 2025** | Tesla Business Program<br>Registered entity: ASRP LLC (FL) · Email: `info@asrp.tech` |
-| 🇰🇿 **Kazpatent** (Ministry of Justice of RK)<br>2024–2026 | 6 patent applications, none granted (PCT withdrawn)<br>See [Research & Patents Portfolio](#research--patents-portfolio) |
+| 🇰🇿 **Kazpatent** (Ministry of Justice of RK)<br>2024–2026 | 7 patent applications in 6 families, none granted (the PCT application deemed withdrawn)<br>See [Research & Patents Portfolio](#research--patents-portfolio) |
 | 🇺🇸 **U.S. Copyright Office**<br>2024 | Body Food System<br>TXu002116250 |
 | 🌐 **OSF Registry**<br>2026 | Yeast study preregistration<br>[osf.io/Jgt3h](https://osf.io/Jgt3h) |
 | 📝 **International Internal Medicine Journal**<br>2024 | ASRP.drift peer-reviewed publication<br>Linked from [asrp.drift page on asrp.tech](https://asrp.tech/ru/projects/asrp.drift) |
