@@ -1,0 +1,463 @@
+{
+ "about": "Marketing claim -> ASRP_All_Memory fact. Source of truth for tools/check_memory_sync.py (--check, --write). Map: marketing-fact-map 2026-12-21; facts from docs/data/memory.json (see memory.source.json).",
+ "fact_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/<neuron>.md#<fact-id>",
+ "claims": [
+  {
+   "id": "C01",
+   "fact": "patrons.c4-165k",
+   "claim_en": "Patrons: about $165k from 22 named patrons",
+   "claim_ru": "Меценаты: около $165 тыс. от 22 названных меценатов",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "≈$165 k from 22 named patrons",
+     "needle_ru": "≈$165 тыс. от 22 названных меценатов"
+    },
+    {
+     "en": "docs/FUNDING.md",
+     "ru": "docs/FUNDING.ru.md",
+     "needle_en": "≈$165 k from 22 named patrons",
+     "needle_ru": "≈$165 тыс. от 22 поимённых меценатов"
+    }
+   ]
+  },
+  {
+   "id": "C02",
+   "fact": "patrons.table-sums-164k",
+   "claim_en": "Patrons: the public list adds up to $164.1k",
+   "claim_ru": "Меценаты: публичный список даёт $164,1 тыс.",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "sums to $164.1 k",
+     "needle_ru": "$164,1 тыс."
+    },
+    {
+     "en": "docs/FUNDING.md",
+     "ru": "docs/FUNDING.ru.md",
+     "needle_en": "adds up to $164.1 k",
+     "needle_ru": "даёт в сумме $164,1 тыс."
+    }
+   ]
+  },
+  {
+   "id": "C03",
+   "fact": "research-hub.registry-14-studies",
+   "claim_en": "Studies: 14 in the Research Hub registry",
+   "claim_ru": "Исследования: 14 в реестре Научного хаба",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "14 studies in 8 families",
+     "needle_ru": "14 исследований в 8 семействах"
+    },
+    {
+     "en": "docs/ECOSYSTEM.md",
+     "ru": "docs/ECOSYSTEM.ru.md",
+     "needle_en": "14 studies in 8 families",
+     "needle_ru": "14 исследований в 8 семействах"
+    }
+   ]
+  },
+  {
+   "id": "C04",
+   "fact": "research-hub.registry-8-families",
+   "claim_en": "Study families: 8",
+   "claim_ru": "Семейства исследований: 8",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "in 8 families",
+     "needle_ru": "в 8 семействах"
+    },
+    {
+     "en": "docs/ECOSYSTEM.md",
+     "ru": "docs/ECOSYSTEM.ru.md",
+     "needle_en": "in 8 families",
+     "needle_ru": "в 8 семействах"
+    }
+   ]
+  },
+  {
+   "id": "C05",
+   "fact": "research-hub.registry-5-public-studies",
+   "claim_en": "Public studies: 5 of 14",
+   "claim_ru": "Публичные исследования: 5 из 14",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "5 of them with a public repository",
+     "needle_ru": "у 5 из них публичный"
+    },
+    {
+     "en": "docs/ECOSYSTEM.md",
+     "ru": "docs/ECOSYSTEM.ru.md",
+     "needle_en": "5 of them with a public repository",
+     "needle_ru": "у 5 из них публичный"
+    }
+   ]
+  },
+  {
+   "id": "C06",
+   "fact": "asrp-ecosystem-map.studies-seven-stated",
+   "claim_en": "Studies in the project's own 2026-Q2 list: 7 (4 open repositories)",
+   "claim_ru": "Исследования в собственном списке проекта (2026-Q2): 7 (4 открытых репозитория)",
+   "pages": [],
+   "no_pages_en": "not stated on these pages any more; the pages use the Research Hub figures (14 · 8 · 5)",
+   "no_pages_ru": "на этих страницах больше не утверждается; страницы приводят цифры Научного хаба (14 · 8 · 5)"
+  },
+  {
+   "id": "C07",
+   "fact": "research-hub.registry-10-dois",
+   "claim_en": "Publications: 11 works, 10 with a DOI",
+   "claim_ru": "Публикации: 11 работ, 10 с DOI",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "lists 11 publications and reports in all",
+     "needle_ru": "перечисляет 11 публикаций и отчётов"
+    },
+    {
+     "en": "docs/RESEARCH_AND_IP.md",
+     "ru": "docs/RESEARCH_AND_IP.ru.md",
+     "needle_en": "11 publications and reports, 10 with a DOI",
+     "needle_ru": "11 публикаций и отчётов, 10 с DOI"
+    }
+   ]
+  },
+  {
+   "id": "C08",
+   "fact": "kazpatent.hub-7-applications-6-families",
+   "claim_en": "Patent applications: 7 in 6 families (6 KZ + 1 PCT)",
+   "claim_ru": "Патентные заявки: 7 в 6 семействах (6 KZ + 1 PCT)",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "7 patent applications in 6 families",
+     "needle_ru": "7 патентных заявок в 6 семействах"
+    },
+    {
+     "en": "docs/RESEARCH_AND_IP.md",
+     "ru": "docs/RESEARCH_AND_IP.ru.md",
+     "needle_en": "7 patent applications in 6 families",
+     "needle_ru": "7 патентных заявок в 6 семействах"
+    }
+   ]
+  },
+  {
+   "id": "C09",
+   "fact": "kazpatent.pct-deemed-withdrawn-2026-05-12",
+   "claim_en": "PCT/KZ2026/000010 deemed withdrawn on 12 May 2026",
+   "claim_ru": "PCT/KZ2026/000010 считается отозванной с 12.05.2026",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "deemed withdrawn on 12 May 2026",
+     "needle_ru": "считается отозванной с 12.05.2026"
+    },
+    {
+     "en": "docs/RESEARCH_AND_IP.md",
+     "ru": "docs/RESEARCH_AND_IP.ru.md",
+     "needle_en": "deemed withdrawn on 12 May 2026",
+     "needle_ru": "считается отозванной с 12.05.2026"
+    }
+   ]
+  },
+  {
+   "id": "C10",
+   "fact": "kazpatent.no-grant-documented",
+   "claim_en": "No patent granted: applications, not patents",
+   "claim_ru": "Ни один патент не выдан: это заявки, а не патенты",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "none granted",
+     "needle_ru": "ни одна не выдана"
+    },
+    {
+     "en": "docs/RESEARCH_AND_IP.md",
+     "ru": "docs/RESEARCH_AND_IP.ru.md",
+     "needle_en": "none has been granted",
+     "needle_ru": "ни одна не выдана"
+    }
+   ]
+  },
+  {
+   "id": "C11",
+   "fact": "kazpatent.filed-by-individuals-no-assignment",
+   "claim_en": "Filed by researchers as individuals; no assignment to the company documented",
+   "claim_ru": "Поданы исследователями как физическими лицами; уступка прав компании не задокументирована",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "filed by ASRP researchers as individuals",
+     "needle_ru": "поданных исследователями ASRP как физическими лицами"
+    },
+    {
+     "en": "docs/RESEARCH_AND_IP.md",
+     "ru": "docs/RESEARCH_AND_IP.ru.md",
+     "needle_en": "no assignment to an ASRP company is documented",
+     "needle_ru": "уступка прав компании ASRP не задокументирована"
+    }
+   ]
+  },
+  {
+   "id": "C12",
+   "fact": "us-copyrights.hub-three-related",
+   "claim_en": "US copyrights: 3 registrations (works, not patents)",
+   "claim_ru": "Авторское право США: 3 регистрации (произведения, не патенты)",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "3 US copyright registrations, works, not patents",
+     "needle_ru": "3 регистрации авторского права в США — произведения, не патенты"
+    },
+    {
+     "en": "docs/RESEARCH_AND_IP.md",
+     "ru": "docs/RESEARCH_AND_IP.ru.md",
+     "needle_en": "3 registrations (works, not patents)",
+     "needle_ru": "3 регистрации (произведения, не патенты)"
+    }
+   ]
+  },
+  {
+   "id": "C13",
+   "fact": "denis-banchenko.role-founder-ceo",
+   "claim_en": "Denis Banchenko: Founder & CEO",
+   "claim_ru": "Денис Банченко: основатель и генеральный директор (CEO)",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "Denis Banchenko (Founder & CEO)",
+     "needle_ru": "Денис Банченко (основатель и генеральный директор (CEO))"
+    },
+    {
+     "en": "docs/TEAM.md",
+     "ru": "docs/TEAM.ru.md",
+     "needle_en": "**Founder & CEO**<br>Denis Banchenko",
+     "needle_ru": "**Основатель и генеральный директор (CEO)**<br>Денис Банченко"
+    }
+   ]
+  },
+  {
+   "id": "C14",
+   "fact": "mykhailo-kapustin.role-cto",
+   "claim_en": "Mykhailo Kapustin: co-founder, CTO",
+   "claim_ru": "Михаил Капустин: сооснователь, CTO",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "CTO: Mykhailo Kapustin",
+     "needle_ru": "CTO: Михаил Капустин"
+    },
+    {
+     "en": "docs/TEAM.md",
+     "ru": "docs/TEAM.ru.md",
+     "needle_en": "**CTO, Co-Founder**<br>Mykhailo Kapustin",
+     "needle_ru": "**CTO, сооснователь**<br>Михаил Капустин"
+    }
+   ]
+  },
+  {
+   "id": "C15",
+   "fact": "asrp.team-cbe-cofounder",
+   "claim_en": "Valeria Ovseannicova: co-founder, CBE",
+   "claim_ru": "Валерия Овсянникова: сооснователь, CBE",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "Valeria Ovseannicova (Founder)",
+     "needle_ru": "Валерия Овсянникова (основатель)"
+    },
+    {
+     "en": "docs/TEAM.md",
+     "ru": "docs/TEAM.ru.md",
+     "needle_en": "**Founder, CBE**<br>Valeria Ovseannicova",
+     "needle_ru": "**Основатель, CBE**<br>Валерия Овсянникова"
+    }
+   ]
+  },
+  {
+   "id": "C16",
+   "fact": "asrp-ecosystem-map.components-live-4",
+   "claim_en": "Components live: 4 (project's own list)",
+   "claim_ru": "Работают: 4 компонента (собственный список проекта)",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "4 public services online",
+     "needle_ru": "4 публичных сервиса в сети"
+    }
+   ]
+  },
+  {
+   "id": "C17",
+   "fact": "asrp-ecosystem-map.components-active-development-12",
+   "claim_en": "Components in active development: 12 (own label, not shipped products)",
+   "claim_ru": "В активной разработке: 12 компонентов (собственная метка, не готовые продукты)",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "12 components listed as in active development",
+     "needle_ru": "12 компонентов, которые проект относит к активной"
+    }
+   ]
+  },
+  {
+   "id": "C18",
+   "fact": "asrp-ecosystem-map.components-planned-3",
+   "claim_en": "Components planned: 3",
+   "claim_ru": "В планах: 3 компонента",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "Planned (3): ASRPshop",
+     "needle_ru": "Планируется (3): ASRPshop"
+    }
+   ]
+  },
+  {
+   "id": "C19",
+   "fact": "direct-sales-daat.stated-10-units-prepaid",
+   "claim_en": "DAAT: 10 crystals on contracts/prepayments, shipment pending (owner-stated, not verified)",
+   "claim_ru": "DAAT: 10 кристаллов по контрактам/предоплатам, не отгружены (со слов владельца, не проверено)",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "10 DAAT crystals ordered at the $3,500 list price (3 of 10 below full price)",
+     "needle_ru": "10 кристаллов DAAT заказаны по прейскурантной цене $3,5 тыс. (3 из 10 ниже полной цены)"
+    },
+    {
+     "en": "docs/FUNDING.md",
+     "ru": "docs/FUNDING.ru.md",
+     "needle_en": "10 units at the $3,500 list price",
+     "needle_ru": "10 шт. по прейскурантной цене $3 500"
+    }
+   ]
+  },
+  {
+   "id": "C20",
+   "fact": "asrp-ecosystem-map.stated-chocolate-60-bars",
+   "claim_en": "Chocolate: 60 bars × €50 (owner-stated, not verified)",
+   "claim_ru": "Шоколад: 60 плиток × €50 (со слов владельца, не проверено)",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "60 bars of 19-channel irradiated chocolate × €50",
+     "needle_ru": "60 плиток шоколада, облучённого 19-каналом, × €50"
+    },
+    {
+     "en": "docs/FUNDING.md",
+     "ru": "docs/FUNDING.ru.md",
+     "needle_en": "60 bars × €50",
+     "needle_ru": "60 плиток × €50"
+    }
+   ]
+  },
+  {
+   "id": "C21",
+   "fact": "asrp-ecosystem-map.stated-product-revenue-38240",
+   "claim_en": "Stated product sales $38,240 ($35k of it prepayments; owner-stated, not verified)",
+   "claim_ru": "Заявленные продажи продуктов $38 240 (из них $35 тыс. предоплаты; со слов владельца, не проверено)",
+   "pages": [
+    {
+     "en": "graph/MONEY_FLOW.md",
+     "ru": "graph/MONEY_FLOW.ru.md",
+     "needle_en": "$38,240 stated product sales",
+     "needle_ru": "$38 240 продаж продуктов"
+    }
+   ]
+  },
+  {
+   "id": "C22",
+   "fact": "asrp-ecosystem-map.model-repo-portfolio-1-81m",
+   "claim_en": "Model: repositories' cost basis $1.81M (cost, not market value)",
+   "claim_ru": "Модель: затратная база репозиториев $1,81 млн (затраты, не рыночная стоимость)",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "repositories $1.81M",
+     "needle_ru": "репозитории $1,81 млн"
+    }
+   ]
+  },
+  {
+   "id": "C23",
+   "fact": "asrp-ecosystem-map.model-web-properties-140-7k",
+   "claim_en": "Estimate: web properties $140.7k",
+   "claim_ru": "Оценка: веб-ресурсы $140,7 тыс.",
+   "pages": [],
+   "no_pages_en": "stated only on the valuation page, which this check does not edit",
+   "no_pages_ru": "приводится только на странице оценки, которую эта проверка не редактирует"
+  },
+  {
+   "id": "C24",
+   "fact": "asrp-ecosystem-map.model-asset-core-1-28m",
+   "claim_en": "Model: computed asset core $1.28M (P50)",
+   "claim_ru": "Модель: вычисленное ядро активов $1,28 млн (P50)",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "computed asset core $1.28M",
+     "needle_ru": "вычисленное ядро активов $1,28 млн"
+    }
+   ]
+  },
+  {
+   "id": "C25",
+   "fact": "asrp-ecosystem-map.model-base-scenario-4-6m",
+   "claim_en": "Model scenario: base $4–6M",
+   "claim_ru": "Модельный сценарий: базовый $4–6 млн",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "base $4–6M",
+     "needle_ru": "базовый $4–6 млн"
+    }
+   ]
+  },
+  {
+   "id": "C26",
+   "fact": "asrp-ecosystem-map.model-upside-scenario-10-22m",
+   "claim_en": "Model scenario: upside $10–22M, conditional",
+   "claim_ru": "Модельный сценарий: верхний $10–22 млн, условный",
+   "pages": [
+    {
+     "en": "README.md",
+     "ru": "README.ru.md",
+     "needle_en": "upside $10–22M (only if patents are granted",
+     "needle_ru": "верхний $10–22 млн (только если патенты выдадут"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "claim_en": "Team roles (seven leaders; no names)",
+   "fact": "asrp.team-roles-stated",
+   "reason": "memory marks this fact external: no; it is not claimed or linked"
+  }
+ ]
+}
