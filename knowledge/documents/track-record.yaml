@@ -1,0 +1,149 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+document:
+  id: d-track-record
+  path: docs/TRACK_RECORD.md
+  title_en: 'ASRP Ecosystem: Track Record and Case Studies'
+  title_ru: 'Экосистема ASRP: опыт и кейсы'
+  genre: reference
+  topic: research-ip
+  thesis_en: The page offers nine 'concrete events' as proof that the ecosystem is not paper, while its header says all statuses
+    are stated by the project and not independently re-verified.
+  thesis_ru: Страница приводит девять «конкретных событий» как доказательство, что экосистема не бумажная, а её заголовок
+    говорит, что все статусы заявлены проектом и независимо не перепроверялись.
+  author_en: null
+  series: null
+  shielding_en: The page labels the DAAT items 'early pilot-tier signals, not revenue-stage pipelines' and the NCI cancellation
+    'not based on merit'; its header says statuses are not independently re-verified.
+  shielding_ru: Страница называет пункты о DAAT «сигналами раннего пилотного уровня, а не воронками стадии выручки», а отмену
+    NCI - «не основанной на заслугах»; шапка говорит, что статусы независимо не перепроверялись.
+  rests_on:
+  - finding: tr-doe-first-reader
+    relation: supports
+  - finding: tr-cortical-labs-negotiations
+    relation: supports
+  - finding: tr-gfs-nuclear-flag
+    relation: supports
+  - finding: tr-agri-day4
+    relation: supports
+  - finding: tr-nci-contact
+    relation: supports
+  - finding: tr-affiliate-sale
+    relation: supports
+  - finding: tr-nci-cancelled-systemic
+    relation: qualifies
+  source_base_en: The page's own voice plus named ASRP study repositories that were not opened. The tally of the page's evidence
+    table (18 lines) and the UAP-repository item failed verification and are not used here. The repository's market work independently
+    found Cortical Labs negotiations and DARPA-related claims unconfirmed.
+  source_base_ru: Собственный голос страницы плюс названные репозитории исследований ASRP, которые не открывались. Подсчёт
+    таблицы доказательств страницы (18 строк) и пункт о репозитории UAP не прошли проверку и здесь не используются. Рыночная
+    работа репозитория независимо нашла переговоры с Cortical Labs и связанные с DARPA утверждения неподтверждёнными.
+  links_internal:
+  - document: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+    relation: related
+    note_en: 'Cortical Labs negotiations: nothing found to change NOT VERIFIED.'
+    note_ru: 'Переговоры с Cortical Labs: ничего, что изменило бы NOT VERIFIED, не найдено.'
+    evidence: 'thematic: R2-G24'
+  - document: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md
+    relation: related
+    note_en: R2-G24, R5-G01, R15-G20 (Cortical Labs) and R6-G02 (UAP programmes) check statements of this page.
+    note_ru: R2-G24, R5-G01, R15-G20 (Cortical Labs) и R6-G02 (программы НЛО) проверяют утверждения этой страницы.
+    evidence: thematic
+  - document: docs/market/FINDINGS.md
+    relation: related
+    note_en: Finding 11 on SBIR ownership conditions bears on the NCI SBIR case.
+    note_ru: Находка 11 об условиях владения для SBIR относится к кейсу NCI SBIR.
+    evidence: docs/market/FINDINGS.md:65
+  links_research:
+  - target: uap-reverse-engineering:t-main
+    relation: qualifies
+    strength: direct
+    finding: tr-doe-first-reader
+    note_en: 'Hub: exploratory multi-track hub, descriptive results, no validation; it says nothing about DoE readers.'
+    note_ru: 'Хаб: поисковой многотрековый хаб, описательные результаты, без валидации; о читателях из DoE не говорит.'
+  - target: hyperbolic-blood-plasma:t-main
+    relation: disputed_by
+    strength: direct
+    finding: tr-plasma-reproduced
+    note_en: 'Hub: the study''s own reports do not show a clotting effect; primary outcomes were never measured.'
+    note_ru: 'Хаб: собственные отчёты исследования не показывают эффекта на свёртывание; первичные исходы не измерялись.'
+  - target: research-hub:c-no-independent-replication-all-in-house
+    relation: disputed_by
+    strength: direct
+    finding: tr-plasma-reproduced
+    note_en: 'Hub: all evidence for the emitter effects comes from one ASRP group chain; no independent lab replicated any.'
+    note_ru: 'Хаб: все свидетельства эффектов эмиттера из одной цепочки группы ASRP; ни одна независимая лаборатория не воспроизвела.'
+  - target: hyperbolic-agricultural:t-main
+    relation: disputed_by
+    strength: direct
+    finding: tr-agri-day4
+    note_en: 'Hub: the study is the design of an unexecuted randomized trial plus a small pilot; no effect is established.'
+    note_ru: 'Хаб: исследование - проект невыполненного рандомизированного испытания и малый пилот; эффект не установлен.'
+  - target: research-hub:c-gfs-no-forecast-accuracy-shown
+    relation: disputed_by
+    strength: direct
+    finding: tr-gfs-nuclear-flag
+    note_en: 'Hub: no aggregate forecast accuracy exists for dream-based forecasting by GFS.'
+    note_ru: 'Хаб: агрегированной точности прогнозов GFS по снам не существует.'
+  - target: research-hub:c-dreams-forecast-events-unproven
+    relation: disputed_by
+    strength: direct
+    finding: tr-gfs-nuclear-flag
+    note_en: 'Hub: forecasting events from dreams is claimed, not shown.'
+    note_ru: 'Хаб: прогноз событий по снам заявлен, но не показан.'
+  - target: hyperbolic-daat-crystal:t-main
+    relation: qualifies
+    strength: direct
+    finding: tr-daat-bank-pilot
+    note_en: 'Hub: no human data exist yet; the test is planned (randomised Stage A, double-blind Stage B).'
+    note_ru: 'Хаб: данных на людях пока нет; проверка запланирована (рандомизированная стадия A, двойная слепая стадия B).'
+  - target: research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+    relation: qualifies
+    strength: thematic
+    finding: tr-daat-not-revenue
+    note_en: 'Hub: reported crystal and biofield effects on subjective outcomes follow belief and expectation.'
+    note_ru: 'Хаб: сообщаемые эффекты кристаллов и биополя на субъективные исходы следуют вере и ожиданию.'
+  - target: research-hub:c-hfield-shifts-kinetics-across-substrates
+    relation: qualifies
+    strength: thematic
+    finding: tr-nci-contact
+    note_en: 'Hub: the cross-substrate H-field claim is a programme claim; no cancer or clinical data exist.'
+    note_ru: 'Хаб: межсубстратное утверждение о H-поле - утверждение программы; данных по раку и клинических данных нет.'
+  links_code:
+  - target: gfs-gms-exchange:st-gfs-no-prediction-record
+    relation: undecided
+    note_en: The analysis route stores no prediction record; a separate predictions CRUD can store one, but nothing is sealed
+      before an outcome, so an early flag cannot be settled from code.
+    note_ru: Маршрут анализа не сохраняет прогноз; отдельный CRUD прогнозов может его сохранить, но до исхода ничего не запечатывается,
+      поэтому «ранний флаг» из кода не решить.
+  - target: gfs-gms-exchange:st-gfs-no-accuracy
+    relation: contradicted_by
+    note_en: No aggregate forecast accuracy exists in code or docs; the 'matched subsequent events' statement has no measurement
+      behind it.
+    note_ru: Агрегированной точности нет ни в коде, ни в документах; у утверждения о «совпадении с событиями» нет измерения.
+  - target: gfs-gms-exchange:cap-gfs-prediction-store
+    relation: undecided
+    note_en: A prediction store exists but is not wired to the analyze route.
+    note_ru: Хранилище прогнозов есть, но не подключено к маршруту анализа.
+  - target: media-science:cap-media-nfts-sales
+    relation: undecided
+    note_en: No affiliate-commission code is found in the media platform (only a marginal NFT sales module); a manually placed
+      banner cannot be judged from code.
+    note_ru: Кода партнёрских комиссий в платформе медиа не найдено (лишь второстепенный модуль продаж NFT); баннер, поставленный
+      вручную, по коду не оценить.
+  links_other_hubs: []
+  open_questions_en:
+  - Can any DoE / Los Alamos access, Cortical Labs correspondence or NCI submission be shown in a public or documentary form?
+  - Is the Telegram post of 2026-04-20 still available, and does it say what the page says?
+  open_questions_ru:
+  - Можно ли показать в публичной или документальной форме доступ из DoE / Los Alamos, переписку с Cortical Labs или подачу
+    в NCI?
+  - Доступен ли пост в Telegram от 20.04.2026 и говорит ли он то, что сказано на странице?
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    notes: '[assemble] thesis/source base made consistent with verification (removed or failed findings no longer cited; counts
+      recomputed on the recorded findings).'

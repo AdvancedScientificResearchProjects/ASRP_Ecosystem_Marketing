@@ -1,0 +1,790 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+findings:
+- id: rd-what-it-is
+  claim_en: 'The README calls ASRP an early-stage private research group whose research lines are unconventional: hyperbolic-field
+    effects on blood plasma, seeds and yeast, forecasting from dream and biosensor data (GFS), and UAP reverse engineering;
+    around them it runs education, a journal site, media and commerce as one cross-linked system.'
+  claim_ru: 'README называет ASRP частной исследовательской группой на ранней стадии с нетрадиционными направлениями: эффекты
+    гиперболического поля на плазму крови, семена и дрожжи, прогнозирование по данным снов и биосенсоров (GFS), реверс-инжиниринг
+    UAP; вокруг них - образование, сайт журнала, медиа и коммерция как одна связанная система.'
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:40
+    quote: ASRP is an early-stage private research group
+    relation: supports
+  - source: self
+    locator: README.md:42
+    quote: Its research lines are unconventional
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-01'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: rd-exists-today
+  claim_en: 'What exists today, as counted by the README: 4 public services online, 12 components in active development, 3
+    planned, and 7 research studies (4 with open GitHub repositories, 1 in a private repository, 2 at the planned-preregistration
+    stage).'
+  claim_ru: 'Что существует сегодня по подсчёту README: 4 публичных сервиса онлайн, 12 компонентов в активной разработке,
+    3 запланированных и 7 исследований (4 с открытыми репозиториями GitHub, 1 в закрытом, 2 на стадии планируемой предрегистрации).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:45
+    quote: 4 public services online, 12 components listed as in active development, 3
+    relation: supports
+  - source: self
+    locator: README.md:46
+    quote: 'planned, and 7 research studies: 4 with open repositories on GitHub, 1 in a private repository, 2 at the'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-01'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  quantity:
+  - value: 4
+    unit: public services online
+    period: null
+    basis_as_printed: README count of the component list
+    text: 4 public services online
+  - value: 12
+    unit: components in active development
+    period: null
+    basis_as_printed: README count of the component list
+    text: 12 components listed as in active development
+  - value: 3
+    unit: planned components
+    period: null
+    basis_as_printed: README count of the component list
+    text: 3 planned
+  - value: 7
+    unit: research studies
+    period: null
+    basis_as_printed: 4 open + 1 private + 2 planned preregistration
+    text: 7 research studies
+- id: rd-repos-checked
+  claim_en: 'Checked on 17 November 2026: 4 public study repositories and 7 public patent-documentation repositories exist.'
+  claim_ru: 'Проверено 17 ноября 2026: существуют 4 публичных репозитория исследований и 7 публичных репозиториев документации
+    патентов.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:48
+    quote: 'Checked on 17 November 2026: 4 public study repositories and 7 public'
+    relation: supports
+  - source: self
+    locator: README.md:210
+    quote: Open study repositories
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-11-17'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: VERIFIED
+    how_en: all four study URLs and all seven patent-repository URLs returned HTTP 200; scientific results inside were not
+      reviewed
+    how_ru: "все четыре URL исследований и все семь URL патентных репозиториев вернули HTTP 200; научные результаты внутри не рецензировались"
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 4
+    unit: public study repositories
+    period: '2026-11-17'
+    basis_as_printed: HTTP 200
+    text: 4 public study repositories
+  - value: 7
+    unit: public patent-documentation repositories
+    period: '2026-11-17'
+    basis_as_printed: HTTP 200
+    text: 7 public
+- id: rd-publications
+  claim_en: 8 publications are listed on ResearchGate (7 journal articles, 1 technical report); stated by the project and
+    linked, not re-checked; the OSF DOI opens and the second DOI redirects to the publisher, while ResearchGate refuses automated
+    checks.
+  claim_ru: На ResearchGate указано 8 публикаций (7 журнальных статей, 1 технический отчёт); заявлено проектом и со ссылками,
+    не перепроверено; DOI OSF открывается, второй DOI перенаправляет на издателя, ResearchGate отказывает автозапросам.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:212
+    quote: 8 canonical publications
+    relation: supports
+  - source: self
+    locator: README.md:50
+    quote: listed on ResearchGate (7 journal articles, 1 technical report)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: '8 rows in the list: 7 journal articles, 1 technical report. The OSF DOI opens and the second DOI redirects to
+      the publisher; ResearchGate refuses automated checks'
+    how_ru: "8 строк в списке: 7 журнальных статей, 1 технический отчёт. DOI OSF открывается, второй DOI перенаправляет на издателя; ResearchGate отклоняет автоматические проверки"
+    checked_on: '2026-11-17'
+  quantity:
+    value: 8
+    unit: canonical publications
+    period: null
+    basis_as_printed: '8 rows in the list: 7 journal articles, 1 technical report'
+    text: 8 canonical publications
+- id: rd-ip-counts
+  claim_en: 'The README counts 6 Kazpatent applications, 1 PCT and 1 US copyright (TXu002116250): the repositories are verified
+    public, but the registry status of each application is only stated.'
+  claim_ru: 'README насчитывает 6 заявок в Kazpatent, 1 PCT и 1 авторское право США (TXu002116250): репозитории подтверждены
+    как публичные, статус каждой заявки в реестре лишь заявлен.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:211
+    quote: 6 Kazpatent applications + 1 PCT, 1 US copyright (TXu002116250)
+    relation: supports
+  - source: self
+    locator: README.md:50
+    quote: 6 Kazpatent applications + 1 PCT + 1 US
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: repositories VERIFIED public; registry status of each application STATED
+    how_ru: "репозитории VERIFIED публичны; реестровый статус каждой заявки STATED"
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 6
+    unit: Kazpatent applications
+    period: null
+    basis_as_printed: project statement
+    text: 6 Kazpatent applications
+  - value: 1
+    unit: PCT
+    period: null
+    basis_as_printed: project statement
+    text: 1 PCT
+  - value: 1
+    unit: US copyright
+    period: null
+    basis_as_printed: project statement
+    text: 1 US copyright
+- id: rd-not-claimed
+  claim_en: The README says it does not claim audited revenue, signed customers or clinical or regulatory claims.
+  claim_ru: README заявляет, что не утверждает ни аудированной выручки, ни подписанных клиентов, ни клинических или регуляторных
+    утверждений.
+  type: epistemic-stance
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:53
+    quote: No audited revenue, no signed customers, no clinical or regulatory
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-01'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: rd-owner-stated-sales
+  claim_en: The README labels the first product sales as owner-stated and not independently verified (amounts are on the valuation
+    page and not copied here).
+  claim_ru: README помечает первые продажи продуктов как заявленные владельцем и независимо не проверенные (суммы на странице
+    оценки, здесь не копируются).
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:54
+    quote: First product sales are owner-stated, not independently verified
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-01'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: rd-darpa-portal
+  claim_en: The README says the DARPA item is portal access, not an award, and grades DARPA BAA proposal-portal access (16
+    Sep 2025) and Tesla Business Program registration (22 Aug 2025) NOT VERIFIED.
+  claim_ru: README говорит, что пункт DARPA - доступ к порталу, а не награда, и оценивает доступ к порталу DARPA BAA (16.09.2025)
+    и регистрацию в Tesla Business Program (22.08.2025) как NOT VERIFIED.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:216
+    quote: DARPA BAA proposal-portal access (16 Sep 2025), Tesla Business Program registration (22 Aug 2025)
+    relation: supports
+  - source: self
+    locator: README.md:57
+    quote: item is portal access, not an award
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2025-09-16'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: the DARPA item is access to submit proposals, not a merit-based award
+    how_ru: "пункт DARPA — это доступ к подаче заявок, а не награда по заслугам"
+    checked_on: '2026-11-17'
+- id: rd-contacts-not-confirmed
+  claim_en: 'The README lists external contacts (talks with Cortical Labs, LinkedIn-level exchanges with individuals at NSWC
+    IHD and Stanford / Nolan Lab, an inferred first read of the UAP repository from a U.S. Department of Energy network) and
+    grades them NOT VERIFIED: no counterparty has confirmed them publicly and none is a partnership or contract.'
+  claim_ru: 'README перечисляет внешние контакты (переговоры с Cortical Labs, обмен в LinkedIn с людьми из NSWC IHD и Stanford
+    / Nolan Lab, предполагаемое первое чтение репозитория UAP из сети Министерства энергетики США) и оценивает их как NOT
+    VERIFIED: никто из контрагентов публично не подтвердил, ничто из этого не партнёрство и не контракт.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:217
+    quote: 'External contacts: talks with Cortical Labs'
+    relation: supports
+  - source: self
+    locator: README.md:57
+    quote: Outreach targets are targets, contacts are contacts
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: NOT VERIFIED
+    how_en: no counterparty has confirmed these publicly; none is a partnership or a contract
+    how_ru: "никто из контрагентов публично этого не подтвердил; ни одно из них не является партнёрством или контрактом"
+    checked_on: '2026-11-17'
+- id: rd-graph-counts
+  claim_en: The interactive graph has 147 entities and 256 connections, counted from the data file (earlier texts said 245
+    connections).
+  claim_ru: Интерактивный граф содержит 147 сущностей и 256 связей, посчитано по файлу данных (ранние тексты говорили о 245
+    связях).
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:214
+    quote: Interactive graph, 147 entities
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-11-17'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: VERIFIED
+    how_en: VERIFIED by counting the data file (147 entities, 256 connections; earlier texts said 245 connections)
+    how_ru: "ПРОВЕРЕНО подсчётом по файлу данных (147 сущностей, 256 связей; ранние тексты говорили о 245 связях)"
+    checked_on: '2026-11-17'
+  quantity:
+  - value: 147
+    unit: entities
+    period: null
+    basis_as_printed: count of graph/asrp_kumu.json
+    text: 147 entities
+  - value: 256
+    unit: connections
+    period: null
+    basis_as_printed: count of graph/asrp_kumu.json
+    text: 256 connections
+- id: rd-channel-reach
+  claim_en: TikTok @asrp.tech is cited at 6 014 followers, graded STATED as of 2026-Q2 and not re-measured.
+  claim_ru: TikTok @asrp.tech указан с 6 014 подписчиками, оценено как STATED на 2026-Q2, не перемерено.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:218
+    quote: Channel reach, e.g. TikTok `@asrp.tech` 6 014 followers
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+  repo_check:
+    status: STATED
+    how_en: stated as of 2026-Q2, not re-measured
+    how_ru: "заявлено на 2026-Q2, заново не измерялось"
+    checked_on: '2026-11-17'
+  quantity:
+    value: 6014
+    unit: followers
+    period: 2026-Q2
+    basis_as_printed: stated, not re-measured
+    text: 6 014 followers
+- id: rd-model-flow
+  claim_en: 'The README describes its model: solid arrows are flows that already run (the bot and pilot courses feed research,
+    research is published), dashed arrows are the commercial loop; the project reports first isolated sales but publishes
+    no revenue figures.'
+  claim_ru: 'README описывает свою модель: сплошные стрелки - уже работающие потоки (бот и пилотные курсы питают исследования,
+    исследования публикуются), пунктирные - коммерческий контур; проект сообщает о первых единичных продажах, но не публикует
+    выручку.'
+  type: mechanism
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:77
+    quote: Solid
+    relation: supports
+  - source: self
+    locator: README.md:78
+    quote: 'arrows are flows that already run: the bot and pilot courses feed research'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: rd-stance-legend
+  claim_en: 'The README''s proof points use three grades: VERIFIED (checked by an automated request on 17 November 2026),
+    STATED (from source documents with a public link, not re-checked), NOT VERIFIED (no public evidence in the repository).'
+  claim_ru: 'Пункты доказательств в README используют три оценки: VERIFIED (проверено автозапросом 17 ноября 2026), STATED
+    (из исходных документов со ссылкой, не перепроверено), NOT VERIFIED (публичных доказательств в репозитории нет).'
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:206
+    quote: VERIFIED** = checked by an automated request on 17 November 2026
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-11-17'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: rd-legend-vs-graph
+  claim_en: The legend defines VERIFIED as an automated request, but the graph row is graded VERIFIED by counting a file;
+    the detail pages define VERIFIED more widely (a request or a file in the repository).
+  claim_ru: Легенда определяет VERIFIED как автозапрос, но строка графа оценена VERIFIED по подсчёту файла; страницы определяют
+    VERIFIED шире (запрос или файл репозитория).
+  type: internal-inconsistency
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  tier: core
+  basis: own-text
+  record_status: proven
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:214
+    quote: VERIFIED** by counting the data file
+    relation: supports
+  - source: self
+    locator: README.md:206
+    quote: VERIFIED** = checked by an automated request on 17 November 2026
+    relation: undermines
+  - source: self
+    locator: docs/ECOSYSTEM.md:154
+    quote: VERIFIED** = confirmed by an automated request or by a file in this repository
+    relation: undermines
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: 2026-Q2
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101
+- id: rd-disclaimer
+  claim_en: The README disclaimer says the described research hypotheses, including biomedical ones, are working hypotheses
+    with no regulatory or clinical-efficacy claim, and that the detail pages carry wording that in places is stronger than
+    the evidence shown.
+  claim_ru: Дисклеймер README говорит, что описанные исследовательские гипотезы, включая биомедицинские, - рабочие гипотезы
+    без регуляторных и клинических утверждений, а страницы деталей местами формулируют сильнее, чем показывают доказательства.
+  type: epistemic-stance
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  tier: raw
+  basis: own-text
+  record_status: proven
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: self
+    locator: README.md:1001
+    quote: which in places is stronger than the evidence shown
+    relation: supports
+  - source: self
+    locator: README.md:999
+    quote: are working hypotheses, and this page makes no regulatory or clinical-efficacy claim
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-ecosystem-map-0601
+    verified_at: '2026-12-09'
+    signed_by: []
+    spot_checked: 'no'
+    notes: null
+  external: 'no'
+  as_of: '2026-12-01'
+  checked: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0101

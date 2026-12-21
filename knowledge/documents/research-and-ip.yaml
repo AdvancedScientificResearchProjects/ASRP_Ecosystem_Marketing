@@ -1,0 +1,170 @@
+standard: asrp-knowledge/1.2
+corner: ecosystem-map
+document:
+  id: d-research-and-ip
+  path: docs/RESEARCH_AND_IP.md
+  title_en: 'ASRP Ecosystem: Research, Patents and Accreditations'
+  title_ru: 'Экосистема ASRP: исследования, патенты и аккредитации'
+  genre: reference
+  topic: research-ip
+  thesis_en: ASRP lists three flagship papers, a table of six Kazpatent applications plus a PCT and one US copyright, and
+    DARPA/Tesla accreditations as its research and IP credentials; the page itself grades most of this STATED or NOT VERIFIED
+    and warns that the DARPA item is access, not an award.
+  thesis_ru: ASRP называет в качестве научных и ИС-регалий три ключевые статьи, таблицу из шести заявок в Казпатент плюс PCT
+    и одно авторское право США, а также аккредитации DARPA/Tesla; сама страница оценивает большую часть как STATED или NOT
+    VERIFIED и предупреждает, что пункт DARPA - доступ, а не награда.
+  author_en: null
+  series: null
+  shielding_en: The page says its figures are stated by the project and not re-verified and warns against presenting DARPA
+    access as an award; it does not otherwise protect the thesis.
+  shielding_ru: Страница говорит, что цифры заявлены проектом и не перепроверялись, и предупреждает не подавать доступ DARPA
+    как награду; иных защит тезиса нет.
+  rests_on:
+  - finding: rip-peer-reviewed-family
+    relation: supports
+  - finding: rip-gmsgfs-paper-facts
+    relation: supports
+  - finding: rip-all-filed-through-kazpatent
+    relation: supports
+  - finding: rip-ip-counts
+    relation: supports
+  - finding: rip-darpa-access
+    relation: supports
+  - finding: rip-tesla-accreditation
+    relation: supports
+  - finding: rip-darpa-not-award
+    relation: qualifies
+  - finding: rip-kazpatent-vs-us-copyright
+    relation: undermines
+  source_base_en: Almost everything is the project's own voice. Of 18 graded evidence lines, 2 are VERIFIED (a publication
+    count in the project's own file; repositories exist), 11 STATED and 5 NOT VERIFIED (rejection history, EN/RU stage difference,
+    DARPA, Tesla, economic-paper refusals). Papers are named but not opened; patents are application numbers with no register
+    record checked.
+  source_base_ru: Почти всё - собственный голос проекта. Из 18 оценённых строк 2 VERIFIED (число публикаций в собственном
+    файле; репозитории существуют), 11 STATED и 5 NOT VERIFIED (история отказов, расхождение EN/RU по стадиям, DARPA, Tesla,
+    отказы экономической статье). Статьи названы, но не открывались; патенты - номера заявок без проверки реестра.
+  links_internal:
+  - document: docs/market/FINDINGS.md
+    relation: related
+    note_en: External check of the DARPA access statement.
+    note_ru: Внешняя проверка заявления о доступе DARPA.
+    evidence: 'thematic: finding 11 (R6-G03, R11-G03)'
+  - document: whitepaper/README.md
+    relation: cites
+    note_en: Publication list.
+    note_ru: Список публикаций.
+    evidence: docs/RESEARCH_AND_IP.md:3
+  - document: whitepaper/README.md
+    relation: expands
+    note_en: The complete publication list and abstracts live there.
+    note_ru: Полный список публикаций и аннотации - там.
+    evidence: docs/RESEARCH_AND_IP.md:17
+  - document: docs/ECOSYSTEM.md
+    relation: related
+    note_en: The ecosystem page repeats the IP counts and DARPA/Tesla access.
+    note_ru: Страница экосистемы повторяет счёт ИС и доступ DARPA/Tesla.
+    evidence: thematic
+  - document: docs/market/FINDINGS.md
+    relation: contradicts
+    note_en: Finding 11 found no public source for 'already active' DARPA portal access.
+    note_ru: Находка 11 не нашла публичного источника «уже активного» доступа к порталу DARPA.
+    evidence: docs/market/FINDINGS.md:65
+  links_research:
+  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    relation: qualifies
+    strength: direct
+    finding: rip-all-filed-through-kazpatent
+    note_en: 'Hub: every ASRP ecosystem patent item is a pending or lapsed application, not a granted patent.'
+    note_ru: 'Хаб: каждая патентная позиция ASRP - поданная или утратившая силу заявка, а не выданный патент.'
+  - target: research-hub:c-gfs-patent-applicants-individuals-not-llp
+    relation: qualifies
+    strength: direct
+    finding: rip-inventors-individuals
+    note_en: 'Hub: the GFS application names three individuals as applicants, not the LLP; the page names inventors only.'
+    note_ru: 'Хаб: в заявке GFS заявители - три физических лица, не LLP; страница называет только изобретателей.'
+  - target: research-hub:c-patent-application-is-not-validation
+    relation: qualifies
+    strength: direct
+    finding: rip-ip-counts
+    note_en: A filing is an IP claim, not scientific validation.
+    note_ru: Подача заявки - ИС-притязание, а не научное подтверждение.
+  - target: research-hub:c-gfs-patent-row-is-template-boilerplate
+    relation: qualifies
+    strength: thematic
+    finding: rip-app-gfs
+    note_en: 'Hub: the GFS patent row in other READMEs is copied template text.'
+    note_ru: 'Хаб: строка патента GFS в других README - скопированный шаблонный текст.'
+  - target: research-hub:c-patent-exam-stage-substantive-examination
+    relation: same_topic
+    strength: direct
+    finding: rip-app-fractal
+    note_en: Hub tracks the stage statement for KZ 2025/1095.1 separately.
+    note_ru: Хаб отдельно отслеживает утверждение о стадии для KZ 2025/1095.1.
+  - target: research-hub:c-asrp-doi-misattribution-recurring
+    relation: disputed_by
+    strength: direct
+    finding: rip-gmsgfs-doi-osf
+    note_en: 'Hub: an OSF project DOI is cited as the whitepaper DOI; the IIMJ DOI belongs to the dream paper, not drift.'
+    note_ru: 'Хаб: DOI проекта OSF указан как DOI белой книги; DOI IIMJ принадлежит статье о снах, а не drift.'
+  - target: research-hub:c-asrp-doi-misattribution-recurring
+    relation: disputed_by
+    strength: direct
+    finding: rip-drift-iimj-publication
+    note_en: 'Same hub claim: the drift publication in IIMJ is not found; the IIMJ item is the dream paper.'
+    note_ru: 'Тот же вывод хаба: публикация drift в IIMJ не найдена; работа IIMJ - статья о снах.'
+  - target: research-hub:c-asrp-self-published-work-is-not-independent-validation
+    relation: qualifies
+    strength: direct
+    finding: rip-peer-reviewed-family
+    note_en: 'Hub: ASRP papers with shared authors and self-citation are not independent validation; OpenAlex shows only self-citations.'
+    note_ru: 'Хаб: работы ASRP с общими авторами и самоцитированием не независимое подтверждение; в OpenAlex только самоцитаты.'
+  - target: research-hub:c-gms-gfs-single-shared-whitepaper
+    relation: explains
+    strength: direct
+    finding: rip-gmsgfs-paper-facts
+    note_en: 'Hub: GMS and GFS rest on one shared whitepaper (DOI 10.33140/JIBF.03.01.03).'
+    note_ru: 'Хаб: GMS и GFS опираются на одну общую белую книгу (DOI 10.33140/JIBF.03.01.03).'
+  - target: research-hub:c-preregistration-did-not-fix-analysis-before-data
+    relation: qualifies
+    strength: direct
+    finding: rip-osf-yeast-prereg
+    note_en: 'Hub: ASRP preregistrations do not show outcomes fixed before data.'
+    note_ru: 'Хаб: предрегистрации ASRP не показывают фиксации исходов до данных.'
+  - target: banchenko-dream-research:t-main
+    relation: explains
+    strength: direct
+    finding: rip-dream-sync-paper
+    note_en: The study is the methodological hub for this paper.
+    note_ru: Исследование - методологический хаб этой статьи.
+  links_code:
+  - target: media-science:st-science-peer-reviewed
+    relation: contradicted_by
+    note_en: 'Code read 2026-12-09: ASRP.science has only an internal staff review, no external reviewers; this bears on any
+      ASRP Science item the page counts as peer-reviewed.'
+    note_ru: 'Код на 2026-12-09: у ASRP.science только внутренний штатный просмотр, внешних рецензентов нет; это касается
+      любых материалов ASRP Science, названных рецензируемыми.'
+  - target: media-science:st-science-self-published-doi-own-prefix
+    relation: contradicted_by
+    note_en: Code confirms ASRP Science DOIs are under ASRP's own prefix and typed 'dataset', which contradicts calling such
+      an item journal-published.
+    note_ru: Код подтверждает, что DOI ASRP Science - под собственным префиксом и типа «dataset», что противоречит названию
+      такого материала журнальной публикацией.
+  - target: gfs-gms-exchange:st-gms-whitepaper-implemented
+    relation: undecided
+    note_en: The GMS/GFS whitepaper's feasibility claims are not carried by this page; code shows no GMS code.
+    note_ru: Утверждения о выполнимости из белой книги GMS/GFS страница не несёт; в коде GMS нет.
+  links_other_hubs: []
+  open_questions_en:
+  - Who are the applicants of each application, and what do the Kazpatent registers show for the six numbers and the PCT?
+  - Which paper is the IIMJ publication of ASRP.drift, if any?
+  - Does the GFS date of 27 Nov 2024 in the timeline refer to the application of number 2025/1096.1?
+  open_questions_ru:
+  - Кто заявители каждой заявки и что показывают реестры Казпатент по шести номерам и PCT?
+  - Какая статья является публикацией ASRP.drift в IIMJ, если она есть?
+  - Относится ли дата GFS 27.11.2024 в хронологии к заявке номер 2025/1096.1?
+  as_of: '2026-12-09'
+  origin: agent:2026-12-09:run-ecosystem-map-0102
+  verification:
+    semantic: pending
+    verified_by: null
+    verified_at: null

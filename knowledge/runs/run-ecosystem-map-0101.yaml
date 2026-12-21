@@ -1,0 +1,24 @@
+standard: asrp-knowledge/1.2
+run_id: run-ecosystem-map-0101
+date: '2026-12-09'
+corner: ecosystem-map
+step: extract
+models: {}
+prompt_version: knowledge-extract/1.2 (run/BRIEF.md)
+inputs:
+- path: docs/ECOSYSTEM.md
+  sha256: null
+- path: docs/MEDIA_AND_CHANNELS.md
+  sha256: null
+- path: README.md
+  sha256: null
+outputs:
+- path: knowledge/findings/ecosystem.yaml
+  sha256: null
+- path: knowledge/findings/media-and-channels.yaml
+  sha256: null
+- path: knowledge/findings/readme.yaml
+  sha256: null
+counts:
+  findings: 77
+notes: Writer run; the model is not recorded in `origin`.
