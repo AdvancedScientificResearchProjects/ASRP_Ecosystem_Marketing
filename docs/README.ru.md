@@ -18,6 +18,7 @@
 |---|---|
 | <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Карта экосистемы и статус компонентов](ECOSYSTEM.ru.md)<br>О проекте, стратегический тезис, ключевые кластеры, карта экосистемы, статус компонентов, мета-кластер GMS, исследовательские репозитории |
 | <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [Исследования, патентные заявки и аккредитации](RESEARCH_AND_IP.ru.md)<br>Научные статьи, исследования и патентные заявки (7 в 6 семействах, не выданы), аккредитации и регистрации, хронология эпох |
+| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Факты в памяти](MEMORY_FACTS.ru.md)<br>каждая цифра, патентная заявка, роль и денежное утверждение рядом со своим фактом в ASRP_All_Memory: статус, источник, как мы это формулируем |
 | <picture><img src="assets/icons/team.svg" width="30" alt=""></picture> | [Команда руководства](TEAM.ru.md)<br>Команда руководства |
 | <picture><img src="assets/icons/legal.svg" width="30" alt=""></picture> | [Юридические лица и публичная верификация](LEGAL_ENTITIES.ru.md)<br>Florida LLC, ТОО ПНИР (адрес для патентной переписки), оговорка о владении и UBO |
 | <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Пути к деньгам: исследовательские направления](PATHS_TO_MONEY_RESEARCH.ru.md)<br>Реверс UAP, плазма крови и гиперболический биомед, агроисследование, GFS |

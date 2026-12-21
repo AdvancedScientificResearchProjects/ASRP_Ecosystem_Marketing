@@ -18,6 +18,7 @@ Detail pages behind the [front-page README](../README.md). Statuses and figures 
 |---|---|
 | <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Ecosystem map and component status](ECOSYSTEM.md)<br>About, strategic thesis, core clusters, ecosystem map, component status, GMS meta-cluster, research repositories |
 | <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [Research, patent applications and accreditations](RESEARCH_AND_IP.md)<br>Scientific whitepapers, research and patent applications (7 in 6 families, not granted), accreditations and credentials, epochs timeline |
+| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Memory facts](MEMORY_FACTS.md)<br>each figure, patent, role and money claim beside its fact in ASRP_All_Memory: status, source, how we word it |
 | <picture><img src="assets/icons/team.svg" width="30" alt=""></picture> | [Leadership team](TEAM.md)<br>Leadership team |
 | <picture><img src="assets/icons/legal.svg" width="30" alt=""></picture> | [Legal entities and registry verification](LEGAL_ENTITIES.md)<br>Florida LLC, ТОО ПНИР (patent-correspondence address), ownership / UBO disclaimer |
 | <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Paths to money: research tracks](PATHS_TO_MONEY_RESEARCH.md)<br>UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS |
