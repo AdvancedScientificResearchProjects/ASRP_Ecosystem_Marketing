@@ -197,6 +197,8 @@ def money_engine(lang):
 
 
 def main():
+    import svgkit
+    svgkit.LEGACY_MEASURE[0] = True  # VALUATION-only figure: geometry kept as the owner left it
     ok = True
     for lang in ("en", "ru"):
         svg = money_engine(lang)

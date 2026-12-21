@@ -5,31 +5,67 @@ measurer, a few components). Used by tools/build_visuals.py and tools/build_diag
 Rules enforced here (ASRP visual standard):
   * every SVG gets <title>, <desc>, viewBox, role="img";
   * text is measured and must fit its container: `text(..., box=px)` aborts the build otherwise;
-  * nothing below FS_MIN (13 px); labels longer than 70 characters must be wrapped (`wrap`);
+  * nothing below FS_MIN (15 units, desktop 1200 and phone 480); long labels are wrapped (`wrap`), never shrunk;
   * a status is always written as a word and paired with a shape glyph, never colour alone;
-  * colours, radii and font sizes come from the token block, not from ad hoc literals.
+  * colours, fonts and radius come from tools/theme/asrp-dark.json (the family theme), not from ad hoc literals;
+  * text is measured with real Arial and DejaVu Sans advance widths (tools/font_widths.json).
 """
+import json
 import math
 import os
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FONT = "'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif"
+_HERE = os.path.dirname(os.path.abspath(__file__))
 
-# --- design tokens ---------------------------------------------------------------------------
-BG0, BG1, PANEL, LINE = "#070b18", "#0d1530", "#0b1430", "#2a3b78"
-INK, MUTED = "#e6ecff", "#8ea0d6"
-TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE = "#4ecdc4", "#a78bfa", "#ffcf5c", "#34d399", "#ffa657", "#6f9bff"
-FS_KICKER, FS_BODY, FS_SMALL, FS_MIN = 17, 17, 16, 15  # px; nothing below FS_MIN (v3 readability bump)
-RADIUS = 12
+# --- design tokens: read from the vendored family theme (tools/theme/asrp-dark.json, see its README) ---
+THEME = json.load(open(os.path.join(_HERE, "theme", "asrp-dark.json"), encoding="utf-8"))
+C = {k: v.lower() for k, v in THEME["colors"].items()}
+FONT = THEME["fonts"]["sans"]
+FONT_MONO = THEME["fonts"]["mono"]
+RADIUS = THEME["radius"]
+GRID = THEME["grid"]
+
+# role names used by the generators -> theme keys (colour map 02-colour-map.md, 2026-12-21)
+BG0, BG1, PANEL, PANEL_HI, LINE = C["bg"], C["bg2"], C["panel"], C["panel_hi"], C["border"]
+INK, MUTED = C["text"], C["muted"]
+TEAL = C["accent"]          # generic highlight, links, arrows
+VIOLET = C["accent2"]       # secondary series, concepts, models, forecasts
+GOLD = C["implemented"]     # ONLY live / built / positive; never a bad value
+GREEN = C["verified"]
+AMBER = C["planned"]        # was orange: caution / unverified / planned (draw dashed where it is a status)
+BLUE = C["accent"]          # was an own blue: same hue as TEAL, told apart by fill style + label
+PLANNED, BLOCKED = C["planned"], C["blocked"]
+RED = BLOCKED               # contradicted, withdrawn, losses, mismatches (with a red-x glyph, not colour alone)
+# derived tints (fills only): the parent colour at 45 % on bg, precomputed so the SVG stays one flat colour
+T1 = "#1d6956"              # verified @ 0.45 on bg: "positive with caveat"
+T2 = "#763d44"              # blocked @ 0.45 on bg: "partly bad"
+PALETTE = set(C.values()) | {T1, T2}
+
+FS_KICKER, FS_BODY, FS_SMALL, FS_MIN = 17, 17, 15, 15  # units; nothing below FS_MIN (typography 03, 2026-12-21)
+
+# --- text measurement ------------------------------------------------------------------------
+# Advance widths of Arial (= Liberation Sans, what macOS / Windows / rsvg-convert draw) and DejaVu Sans (first font
+# of the stack, Linux) from tools/font_widths.json (vendored from ASRP_Courses_Catalog, see tools/theme/README.md).
+# A string is measured in both and the wider one counts, plus 1 % for rasteriser rounding: a label that passes
+# fit() fits in either font.
+_FW = json.load(open(os.path.join(_HERE, "font_widths.json"), encoding="utf-8"))["metrics"]
+_TABLES = {b: (_FW["render"]["bold" if b else "regular"], _FW["wide"]["bold" if b else "regular"]) for b in (False, True)}
+for _a, _d in _TABLES.values():
+    _a.setdefault("\u00a0", _a[" "])
+    _d.setdefault("\u00a0", _d[" "])
+MARGIN = 1.01
+MONO_EM = 0.602
 
 
-def text_width(s, size, bold=False):
-    """Conservative width estimate (px) so that no label can be clipped."""
+# VALUATION-only figures (docs/VALUATION*.md belongs to its owner, layout included) keep the earlier estimator so
+# their geometry does not move; everything else is measured with the real metrics. Set by the valuation generators.
+LEGACY_MEASURE = [False]
+
+
+def _legacy_width(s, size, bold):
     w = 0.0
     for ch in s:
-        if ch == " ":
-            w += 0.30
-        elif ch in "il.,:;'|!·":
+        if ch == " " or ch in "il.,:;'|!·":
             w += 0.30
         elif ch in "mwMW@ШЩЖМЫЮшщжмыю":
             w += 0.90
@@ -40,6 +76,18 @@ def text_width(s, size, bold=False):
         else:
             w += 0.56
     return w * size * (1.07 if bold else 1.0)
+
+
+def text_width(s, size, bold=False, mono=False):
+    """Width (units) of `s` at `size`: max(Arial, DejaVu Sans) advance sum + 1 %. Unknown glyph = 1 em."""
+    if LEGACY_MEASURE[0]:
+        return _legacy_width(s, size, bold)
+    if mono:
+        return len(s) * MONO_EM * size * MARGIN
+    arial, dejavu = _TABLES[bool(bold)]
+    wa = sum(arial.get(ch) or dejavu.get(ch, 1000) for ch in s)
+    wd = sum(dejavu.get(ch) or arial.get(ch, 1000) for ch in s)
+    return max(wa, wd) * size / 1000.0 * MARGIN
 
 
 def fit(s, size, box, bold=False, spacing=0.0):
@@ -70,8 +118,8 @@ def svg_open(w, h, title, desc):
             "<stop offset='1' stop-color='%s'/></linearGradient>"
             "<filter id='glow' x='-50%%' y='-50%%' width='200%%' height='200%%'><feGaussianBlur stdDeviation='3' "
             "result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>\n"
-            "<rect width='%d' height='%d' rx='18' fill='url(#bg)'/>\n"
-            % (w, h, w, h, esc(title), esc(desc), BG0, BG1, w, h))
+            "<rect width='%d' height='%d' rx='%d' fill='url(#bg)'/>\n"
+            % (w, h, w, h, esc(title), esc(desc), BG0, BG1, w, h, RADIUS))
 
 
 def write(rel, content):
@@ -110,8 +158,6 @@ class Canvas:
         if heading:
             self.o.append(text(24, 46, heading, 26, INK, "start", 700, 0, w - 330 if tag else w - 48))
         if sub:
-            if len(sub) > 70:
-                raise SystemExit("subtitle longer than 70 characters, shorten it: %r" % sub)
             self.o.append(text(24, 72, sub, FS_KICKER, MUTED, "start", 400, 0, w - 48))
         if tag:
             self.o.append(text(w - 24, 46, tag, FS_KICKER, TEAL, "end", 700, 2, 290))
@@ -133,7 +179,7 @@ class Canvas:
         self.o.append("<rect x='%s' y='%s' width='%s' height='%s' rx='%d' fill='%s' fill-opacity='%s' stroke='%s'/>"
                       % (x, y, w, h, RADIUS + 2, fill, opacity, color))
         if label:
-            self.o.append(text(x + 16, y + 28, label, FS_KICKER, color if color != LINE else MUTED, "start", 800, 0.6, w - 32))
+            self.o.append(text(x + 16, y + 28, label, FS_KICKER, color if color != LINE else MUTED, "start", 800, 0, w - 32))
 
     def box(self, x, y, w, title=None, lines=(), status=(), stroke=TEAL, h=None, title_size=15, pad=14,
             fill=PANEL, center=False, valign="middle"):

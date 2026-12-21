@@ -154,60 +154,81 @@ def readme_block(eco: dict, lang: str) -> str:
     return "\n".join(out)
 
 
+HUB = "ASRP_Research_Hub"
+PATENT_LINE = ("Patent entries are applications, not granted patents: 7 applications in 6 families (6 national "
+               "Kazakhstan applications plus PCT/KZ2026/000010, deemed withdrawn 2026-05-12), filed by ASRP researchers "
+               "as individuals; no assignment to the company is documented. The 3 US copyright registrations cover works, "
+               "not inventions.")
+
+
 def llms_txt(meta: dict, eco: dict) -> str:
     org = eco["org"]
-    base = f"{org}/{eco['self']['repo']}/blob/main"
-    out = [f"# {eco['self']['repo']}", "",
-           f"> {meta.get('title', 'ASRP Ecosystem')}: {eco['self']['role_en']}. Advanced Scientific Research Projects "
-           "(ASRP) is an early-stage private research group. Bilingual (English and Russian).", "",
-           "## Start here",
+    me = eco["self"]["repo"]
+    base = f"{org}/{me}/blob/main"
+    shown = {h["repo"] for h in visible(eco.get("hubs"))}
+    out = [f"# {meta.get('title', 'ASRP Ecosystem Map')}", "",
+           "> Entry point to the ASRP ecosystem: what Advanced Scientific Research Projects LLC (ASRP) has built, what it "
+           "rests on and how to partner, support, study or read. Bilingual (EN/RU). Machine-readable data: "
+           f"{base}/docs/data/ecosystem.jsonld.", "",
+           "## Read first",
            f"- [README]({base}/README.md): what ASRP has built, what backs it, how to partner or support "
            f"(Russian: [README.ru.md]({base}/README.ru.md))",
            f"- [Ecosystem]({base}/docs/ECOSYSTEM.md): clusters, component status, money flow",
            f"- [Research and IP]({base}/docs/RESEARCH_AND_IP.md): publications, patent applications, accreditations",
+           f"- [Partnerships and terms]({base}/docs/PARTNERSHIPS_AND_TERMS.md): what ASRP offers and seeks per partner type",
            f"- [Funding]({base}/docs/FUNDING.md): funding streams and patrons",
-           f"- [Ecosystem as JSON-LD]({base}/docs/data/ecosystem.jsonld): machine-readable map of the repositories", "",
+           f"- [Ecosystem as JSON-LD]({base}/docs/data/ecosystem.jsonld): machine-readable map of the repositories",
+           f"- [Ecosystem source]({base}/metadata.yaml): wins over prose when they disagree", "",
            "## ASRP ecosystem"]
     for h in visible(eco.get("hubs")):
         out.append(f"- [{h['repo']}]({org}/{h['repo']}): {h['role_en']}")
     out += ["", "## Public study repositories"]
-    for s in visible(eco.get("studies")):
-        out.append(f"- [{s['repo']}]({org}/{s['repo']}): {s['title_en']}")
-    shown = {h["repo"] for h in visible(eco.get("hubs"))}
-    research = "ASRP_Research_Hub" if "ASRP_Research_Hub" in shown else "the ASRP research registry"
-    patents = " (see ASRP_Patents_Hub)" if "ASRP_Patents_Hub" in shown else ""
-    out += ["", "## Caveats",
-            f"- Research figures and statuses defer to {research}; patent applications are applications, not "
-            f"granted patents{patents}.",
-            "- Money figures (valuation, sales, patrons) are stated by the project or modelled; none is audited.",
+    for st in visible(eco.get("studies")):
+        line = f"- [{st['repo']}]({org}/{st['repo']}): {st['title_en']}"
+        if HUB in shown and st.get("hub_page"):
+            line += f"; status and findings: {org}/{HUB}/blob/main/docs/studies/{st['hub_page']}.md"
+        out.append(line)
+    research = HUB if HUB in shown else "the ASRP research registry"
+    out += ["", "## Checks", f"- Repositories checked on GitHub: {eco['as_of']}", "",
+            "## Caveats",
+            f"- Research figures and statuses defer to {research}.",
+            "- " + PATENT_LINE + (" Full registry: ASRP_Patents_Hub." if "ASRP_Patents_Hub" in shown else ""),
+            "- Money figures (valuation, sales, patrons) are stated by the project or modelled; none is audited. "
+            f"Investor and money terms only as on {eco['site']}.",
+            "- No claim here is clinically validated; nothing is medical advice.",
+            "- Licence: proprietary, all rights reserved; see LICENSE. Publication grants no licence.",
             f"- Website: {eco['site']}", ""]
     return "\n".join(out)
 
 
 def jsonld(meta: dict, eco: dict) -> str:
     org = eco["org"]
-
-    def repo(r, desc):
-        return {"@type": "SoftwareSourceCode", "@id": f"{org}/{r}", "name": r, "url": f"{org}/{r}",
-                "codeRepository": f"{org}/{r}", "description": desc}
-
-    parts = [repo(h["repo"], h["role_en"]) for h in visible(eco.get("hubs"))]
-    parts += [repo(s["repo"], s["title_en"]) for s in visible(eco.get("studies"))]
-    doc = {
-        "@context": "https://schema.org",
-        "@type": "CreativeWork",
-        "@id": f"{org}/{eco['self']['repo']}",
-        "name": meta.get("title", "ASRP Ecosystem"),
-        "alternateName": meta.get("title_ru"),
-        "url": f"{org}/{eco['self']['repo']}",
-        "description": eco["self"]["role_en"],
-        "inLanguage": ["en", "ru"],
-        "dateModified": eco["as_of"],
-        "publisher": {"@type": "Organization", "name": "Advanced Scientific Research Projects LLC",
-                      "alternateName": "ASRP", "url": eco["site"]},
-        "hasPart": parts,
-    }
-    return json.dumps(doc, ensure_ascii=False, indent=2) + "\n"
+    me = f"{org}/{eco['self']['repo']}"
+    shown = {h["repo"] for h in visible(eco.get("hubs"))}
+    ror = meta.get("ror")
+    orgnode = {"@type": "Organization", "@id": ror, "name": "Advanced Scientific Research Projects",
+               "legalName": "Advanced Scientific Research Projects LLC", "alternateName": "ASRP", "url": eco["site"],
+               "identifier": ror, "sameAs": ror}
+    graph = [{
+        "@type": "CreativeWork", "@id": f"{me}#map", "name": meta.get("title", "ASRP Ecosystem Map"),
+        "alternateName": meta.get("title_ru"), "url": me, "description": eco["self"]["role_en"],
+        "inLanguage": ["en", "ru"], "dateModified": eco["as_of"], "creator": {"@id": ror}, "publisher": {"@id": ror},
+    }, orgnode]
+    for h in visible(eco.get("hubs")):
+        node = {"@type": "CreativeWork", "@id": f"{org}/{h['repo']}", "name": h["name_en"],
+                "alternateName": h["name_ru"], "url": f"{org}/{h['repo']}", "description": h["role_en"],
+                "additionalType": h["group"], "isPartOf": {"@id": f"{me}#map"}, "publisher": {"@id": ror}}
+        if h.get("data"):
+            node["subjectOf"] = {"@id": f"{org}/{h['repo']}/blob/main/{h['data']}"}
+        graph.append(node)
+    for st in visible(eco.get("studies")):
+        node = {"@type": "CreativeWork", "@id": f"{org}/{st['repo']}", "name": st["title_en"],
+                "alternateName": st["title_ru"], "url": f"{org}/{st['repo']}", "additionalType": "study-repository",
+                "isPartOf": {"@id": f"{me}#map"}, "publisher": {"@id": ror}}
+        if HUB in shown and st.get("hub_page"):
+            node["sameAs"] = f"{org}/{HUB}/blob/main/docs/studies/{st['hub_page']}.md"
+        graph.append(node)
+    return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=2) + "\n"
 
 
 def splice(text: str, block: str, path: Path) -> str:

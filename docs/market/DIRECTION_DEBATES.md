@@ -81,7 +81,7 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 <details><summary>Figure description</summary>
 
-Per direction, register rows cited under For, under Against and as open items. Online education: 30 / 24 / 4; Scholarly publishing: 22 / 12 / 2; Digital media and advertising: 23 / 13 / 3; Forecasting and prediction markets: 16 / 14 / 5; Blood plasma products and haemostasis: 25 / 13 / 2; Yeast and industrial fermentation: 19 / 7 / 1; Aquaculture and caviar: 11 / 8 / 2; Artificial intelligence: 16 / 9 / 3; Art market: 10 / 11 / 1; Sleep economy and lucid dreaming: 25 / 17 / 3; Wellness economy, workplace wellness and neurofeedback: 29 / 18 / 2; Wellness wearables and crystals: 20 / 16 / 3; NFTs, tokenised assets and token issuance: 28 / 23 / 4; Bio-based materials and fashion: 9 / 9 / 2; E-commerce and crowdfunding: 23 / 16 / 3; Premium chocolate and cocoa: 16 / 10 / 2. 16 directions: 322 register rows cited under For and 220 under Against (per direction, summed). For has more rows in 14 directions, Against in 1, equal in 1. A count of citations is not a measure of the strength of an argument.
+Per direction, register rows cited under For, under Against and as open items. Online education: 30 / 24 / 4; Scholarly publishing: 22 / 12 / 2; Digital media and advertising: 23 / 13 / 3; Forecasting and prediction markets: 16 / 14 / 5; Blood plasma products and haemostasis: 25 / 13 / 2; Yeast and industrial fermentation: 19 / 7 / 1; Aquaculture and caviar: 11 / 8 / 2; Artificial intelligence: 16 / 9 / 3; Art market: 10 / 11 / 1; Sleep economy and lucid dreaming: 25 / 17 / 3; Wellness economy, workplace wellness and neurofeedback: 29 / 18 / 2; Wellness wearables and crystals: 20 / 16 / 3; NFTs, tokenised assets and token issuance: 28 / 23 / 4; Bio-based materials and fashion: 9 / 9 / 2; E-commerce and crowdfunding: 23 / 16 / 3; Premium chocolate and cocoa: 16 / 10 / 2. 16 directions: 322 register rows cited under For and 220 under Against (per direction, summed). For has more rows in 14 directions, Against in 1, equal in 1. A count of citations is not a measure of the strength of an argument. Source: register ids cited on DIRECTION\_DEBATES.md under For, Against and in the rows-cannot-decide and next-steps lines of Reading, counted once per direction and side; registers MARKET\_SOURCE\_CACHE.csv, MARKET\_DERIVED.csv, MARKET\_REPO\_CLAIMS.csv, MARKET\_VIEWS.csv, MARKET\_GAPS.csv, MARKET\_PLAYERS.csv, MARKET\_COMPANY\_ACCOUNTS.csv (player rows R12-P02, R12-P06, R12-P19, R12-P20, R12-P22, R14-P07, R15-P05…R15-P10, R15-P12, R15-P13, R18-P01, R18-P04, R18-P05, R19-P07, R2-P07…R2-P09, R2-P11, R2-P12, R2-P14, R2-P17, R20-P15, R20-P18, R20-P20, R20-P21, R20-P24, R20-P26, R20-P27, R20-P29, R20-P30, R20-P37, R20-P40, R21-P05, R21-P07, R21-P08, R25-P05, R27-P07, R27-P08, R4-P30, R5-P11, R5-P12, R6-P22, R7-P02, R7-P03, R7-P07, R7-P11…R7-P13, R7-P19…R7-P21, R8-P01…R8-P06, R8-P08, R8-P18, R8-P20, R9-P07…R9-P10, R9-P12…R9-P15); retrieved 2026-12-07 and 2026-12-08. Status - rows read by status: VERIFIED: 410; SECONDARY: 33; THIRD-PARTY ESTIMATE: 18; PUBLIC BUT OLD: 2; UNKNOWN: 4.
 
 </details>
 
@@ -511,7 +511,7 @@ Per direction, register rows cited under For, under Against and as open items. O
 
 ## 12. Wellness wearables and crystals
 
-*Project components: the DAAT Crystal and the Inspira-X breathing sensor. The project states 10 crystals sold at $3,500 as contracts or prepayments with shipment pending (`docs/VALUATION.md`, NOT VERIFIED there) and prices the crystal at $3,500 [C09]. Outcomes are recorded for about two fifths of the player rows: Oura and Garmin profitable [R5-P11, R5-P12], WHOOP operating without published accounts [R12-P02] and Hapbee under a failure-to-file cease trade order since May 2026 [R12-P06, R32-077].*
+*Project components: the DAAT Crystal and the Inspira-X breathing sensor. The project states 10 crystals ordered at $3,500 under contracts or prepayments, shipment pending (owner-reported, not verified; not delivered, so not recognised revenue) (`docs/VALUATION.md`, NOT VERIFIED there) and prices the crystal at $3,500 [C09]. Outcomes are recorded for about two fifths of the player rows: Oura and Garmin profitable [R5-P11, R5-P12], WHOOP operating without published accounts [R12-P02] and Hapbee under a failure-to-file cease trade order since May 2026 [R12-P06, R32-077].*
 
 ### For
 
@@ -539,7 +539,7 @@ Per direction, register rows cited under For, under Against and as open items. O
 
 - **Holds up on the for side:** the growth of measuring wearables [R12-014, D64, R24-190]; a defined wellness-only lane in the US [R21-V01].
 - **Holds up on the against side:** claim-driven enforcement in the US and the UK and restrictive rules in Kazakhstan [R12-045, R26-100, R31-093]; the absence of any comparable for the crystal [R12-G08].
-- **The rows cannot decide:** whether the stated sales occurred, and whether the crystal has any measurable effect.
+- **The rows cannot decide:** whether the owner-reported orders and sales occurred, and whether the crystal has any measurable effect.
 - **Next steps:** (1) results of the crystal study, which the project says is recruiting; (2) sales data for comparable crystal or energy devices [R5-G14, R12-G08]; (3) Kazakhstan's device registration route [R31-G04].
 
 

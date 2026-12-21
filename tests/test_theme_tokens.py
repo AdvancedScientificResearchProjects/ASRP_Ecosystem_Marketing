@@ -1,0 +1,78 @@
+"""Every generated figure draws in the family theme (tools/theme/asrp-dark.json, vendored from ASRP_Research_Hub).
+
+  T1  colours: every colour in a generated SVG under docs/assets is a theme colour, one of the two derived tints of
+      tools/svgkit.py (T1 = verified, T2 = blocked, both at 45 % on bg), white or black; case is ignored, opacity is
+      free (fill-opacity, stroke-opacity, opacity) and so are none / url(#...) / currentColor
+  T2  fonts: every font-family (attribute or CSS) is the theme's sans or mono stack
+
+docs/assets/interactive (the WebGL app) and the figures shown only on docs/VALUATION*.md (not ours: their generators
+are left as their owner wrote them) are not checked.
+"""
+import html
+import json
+import os
+import re
+import unittest
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ASSETS = os.path.join(ROOT, "docs", "assets")
+THEME = json.load(open(os.path.join(ROOT, "tools", "theme", "asrp-dark.json"), encoding="utf-8"))
+ALLOWED = {c.lower() for c in THEME["colors"].values()} | {"#1d6956", "#763d44"} | {"#ffffff", "#fff", "#000000", "#000"}
+NAMED_OK = {"none", "white", "black", "currentcolor", "transparent", "inherit"}
+FONTS = {THEME["fonts"]["sans"], THEME["fonts"]["mono"]}
+VALUATION_ONLY = re.compile(r"^(valuation-(banchenko|bridge|crowdfunding|funding|scenarios|store|subsystems|tenders)(-mobile)?"
+                            r"|money-engine|money-engine-full)\.(en|ru)\.svg$")
+COLOR_ATTR = re.compile(r"\b(fill|stroke|stop-color|flood-color|lighting-color)\s*[=:]\s*['\"]?\s*([^'\";)}\s>]+(?:\([^)]*\))?)")
+HEX = re.compile(r"#[0-9a-fA-F]{3,8}\b")
+FONT_ATTR = re.compile(r"font-family\s*=\s*\"([^\"]*)\"|font-family\s*=\s*'([^']*)'|font-family\s*:\s*([^;}\"]+)")
+
+
+def figures():
+    for d, _, files in os.walk(ASSETS):
+        if "interactive" in os.path.relpath(d, ASSETS).split(os.sep):
+            continue
+        for f in sorted(files):
+            if f.endswith(".svg") and not VALUATION_ONLY.match(f):
+                yield os.path.join(d, f)
+
+
+def markup(p):
+    """Markup only: <title>, <desc> and text content may say anything; ids and url(#...) references are not colours."""
+    with open(p, encoding="utf-8") as f:
+        svg = f.read()
+    svg = re.sub(r"<(title|desc)\b[^>]*>.*?</\1>", "", svg, flags=re.S)
+    svg = re.sub(r">[^<]*<", "><", svg)
+    return re.sub(r"(\bid=['\"][^'\"]*['\"]|url\(#[^)]*\)|href=['\"]#[^'\"]*['\"])", "", svg)
+
+
+class ThemeTokens(unittest.TestCase):
+    def test_colours_are_theme_colours(self):
+        bad = set()
+        for p in figures():
+            m = markup(p)
+            for attr, val in COLOR_ATTR.findall(m):
+                v = val.strip().lower()
+                if v in NAMED_OK or v == "":
+                    continue
+                if v not in ALLOWED:
+                    bad.add("%s: %s=%s" % (os.path.relpath(p, ASSETS), attr, val))
+            for h in HEX.findall(m):
+                if h.lower() not in ALLOWED:
+                    bad.add("%s: %s" % (os.path.relpath(p, ASSETS), h))
+        self.assertEqual(sorted(bad)[:40], [], "%d off-theme colours" % len(bad))
+
+    def test_fonts_are_the_theme_stack(self):
+        bad = set()
+        for p in figures():
+            for a, b, c in FONT_ATTR.findall(markup(p)):
+                f = html.unescape((a or b or c).strip())
+                if f not in FONTS:
+                    bad.add("%s: %s" % (os.path.relpath(p, ASSETS), f))
+        self.assertEqual(sorted(bad)[:40], [], "%d off-theme font stacks" % len(bad))
+
+    def test_checked_set_is_not_empty(self):
+        self.assertGreater(len(list(figures())), 200)
+
+
+if __name__ == "__main__":
+    unittest.main()

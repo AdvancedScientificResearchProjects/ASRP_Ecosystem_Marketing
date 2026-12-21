@@ -1,6 +1,7 @@
 # --- ASRP_All_Memory uniform passport (common keys; see ASRP_All_Memory index.md § Источники) ---
 id: ASRP_Ecosystem_Marketing
 title: "ASRP Ecosystem Map"
+ror: https://ror.org/03v7hjb52
 title_ru: "Карта экосистемы ASRP"
 organization: AdvancedScientificResearchProjects
 type: ecosystem-map
@@ -42,6 +43,7 @@ ecosystem:
     - repo: ASRP_Research_Hub
       group: research
       public: true
+      data: docs/data/registry.jsonld
       name_en: "Research Hub"
       name_ru: "Научный хаб"
       role_en: "registry of ASRP research: studies, publications, their status and links; the source of truth for every research figure here"
@@ -51,6 +53,7 @@ ecosystem:
     - repo: ASRP_Patents_Hub
       group: research
       public: true
+      data: docs/data/registry.jsonld
       name_en: "Patents Hub"
       name_ru: "Патентный хаб"
       role_en: "registry of patent applications filed by ASRP researchers as individuals, and of US copyright records, with dated stages; an application is not a patent"
@@ -60,6 +63,7 @@ ecosystem:
     - repo: ASRP_All_Memory
       group: knowledge
       public: true
+      data: docs/data/memory.jsonld
       name_en: "Shared memory"
       name_ru: "Общая память"
       role_en: "shared ASRP memory: curated entities, sourced facts with their status, and the links between them"
@@ -96,6 +100,7 @@ ecosystem:
     - repo: ASRP_Courses_Catalog
       group: school
       public: true
+      data: docs/data/catalog.jsonld
       name_en: "Courses catalogue"
       name_ru: "Каталог курсов"
       role_en: "catalogue of the Arcanum12th school courses: what each course covers and what it builds on; the courses are sold by the school"
@@ -106,21 +111,26 @@ ecosystem:
   studies:
     - repo: ASRP_Hyperbolic_Field_BloodPlasma_Study
       public: true
+      hub_page: hyperbolic-blood-plasma          # ASRP_Research_Hub docs/studies/<hub_page>.md: status and findings
       title_en: "Hyperbolic Field — Blood Plasma"
       title_ru: "Hyperbolic Field — плазма крови"
     - repo: ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
       public: true
+      hub_page: hyperbolic-saccharomyces          # ASRP_Research_Hub docs/studies/<hub_page>.md: status and findings
       title_en: "Hyperbolic Field — Saccharomyces cerevisiae"
       title_ru: "Hyperbolic Field — дрожжи Saccharomyces cerevisiae"
     - repo: ASRP_Hyperbolic_Field_Agricultural_Study
       public: true
+      hub_page: hyperbolic-agricultural          # ASRP_Research_Hub docs/studies/<hub_page>.md: status and findings
       title_en: "Hyperbolic Field — Agricultural"
       title_ru: "Hyperbolic Field — сельскохозяйственное"
     - repo: ASRP_UAP_Reverse_Engineering_Study
       public: true
+      hub_page: uap-reverse-engineering          # ASRP_Research_Hub docs/studies/<hub_page>.md: status and findings
       title_en: "UAP Reverse Engineering"
       title_ru: "Реверс-инжиниринг UAP"
     - repo: ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
       public: true
+      hub_page: qtdsa          # ASRP_Research_Hub docs/studies/<hub_page>.md: status and findings
       title_en: "Quantum-Grade Time Deviation Sensor Array (QTDSA)"
       title_ru: "Квантовый массив сенсоров отклонения времени (QTDSA)"

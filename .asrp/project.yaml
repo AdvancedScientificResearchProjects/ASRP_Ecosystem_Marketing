@@ -33,7 +33,8 @@ related:
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   memory:
     name: ASRP_All_Memory
-    visibility: private
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory
+    visibility: public
   media:
     name: ASRP_ASRP.media_Documents
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents

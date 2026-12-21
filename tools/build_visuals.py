@@ -4,7 +4,7 @@
     python3 tools/build_visuals.py
 
 Output
-    docs/assets/banner/hero-banner.{en,ru}.svg        generated illustration (not a product screenshot)
+    (the README header is built by tools/build_header.py)
     docs/assets/infographics/maturity-map.{en,ru}.svg component names and statuses copied from
                                                        docs/ECOSYSTEM.md (source dated 2026-Q2)
     docs/assets/infographics/ecosystem-flow.{en,ru}.svg  how the clusters feed each other, with statuses
@@ -49,54 +49,9 @@ BANNER = {
         "chips": ["11 публикаций", "6 патентных заявок", "14 исследований"],
     },
 }
-NODE_COLORS = [GOLD, TEAL, VIOLET, GREEN, BLUE, AMBER]
+NODE_COLORS = [TEAL, VIOLET, GREEN, TEAL, VIOLET, GREEN]  # identity only (label + icon carry meaning); never gold
 
 
-def banner(lang):
-    c = BANNER[lang]
-    W, H = 1200, 330
-    o = [svg_open(W, H, c["title"], c["desc"])]
-    cx, cy, rx, ry = 232, 166, 150, 100
-    pts = []
-    for i in range(6):
-        ang = math.radians(-90 + 60 * i)
-        pts.append((cx + rx * math.cos(ang), cy + ry * math.sin(ang)))
-    # faint outer ring and spokes
-    ring = " ".join("%s%.1f,%.1f" % ("M" if i == 0 else "L", x, y) for i, (x, y) in enumerate(pts)) + " Z"
-    o.append("<path d='%s' fill='none' stroke='%s' stroke-opacity='0.55'/>" % (ring, LINE))
-    for i, (x, y) in enumerate(pts):
-        o.append("<line x1='%d' y1='%d' x2='%.1f' y2='%.1f' stroke='%s' stroke-width='1.6' stroke-opacity='0.75' "
-                 "stroke-dasharray='5 7'><animate attributeName='stroke-dashoffset' from='24' to='0' dur='%.1fs' "
-                 "repeatCount='indefinite'/></line>" % (cx, cy, x, y, NODE_COLORS[i], 2.4 + 0.3 * i))
-    o.append("<circle cx='%d' cy='%d' r='36' fill='%s' stroke='%s' stroke-width='2' filter='url(#glow)'/>"
-             % (cx, cy, PANEL, TEAL))
-    o.append(text(cx, cy + 7, "ASRP", 20, INK, "middle", 800, 1))
-    for i, (x, y) in enumerate(pts):
-        o.append("<circle cx='%.1f' cy='%.1f' r='9' fill='%s' stroke='%s' stroke-width='2.4'/>"
-                 % (x, y, BG0, NODE_COLORS[i]))
-        label = c["nodes"][i]
-        w = fit(label, FS_SMALL, 2 * min(x, 470 - x) - 8)
-        ly = y - 18 if i == 0 else y + 27
-        o.append(text("%.1f" % x, "%.1f" % ly, label, FS_SMALL, INK, "middle", 600))
-    tx = 520
-    box = W - tx - 36
-    o.append(text(tx, 66, c["kicker"], FS_KICKER, TEAL, "start", 700, 2, box))
-    o.append(text(W - 36, 36, c["tag"], FS_SMALL, MUTED, "end", 700, 2, 420))
-    o.append(text(tx, 128, c["title"], 54, INK, "start", 800, 0, box))
-    for i, line in enumerate(c["sub"]):
-        o.append(text(tx, 170 + 28 * i, line, 21, MUTED, "start", 400, 0, box))
-    x = tx
-    for i, chip in enumerate(c["chips"]):
-        w = text_width(chip, FS_KICKER, True) + 28
-        if x + w > W - 30:
-            raise SystemExit("chips overflow the banner: %r" % chip)
-        col = [GOLD, TEAL, GREEN][i]
-        o.append("<rect x='%.1f' y='246' width='%.1f' height='38' rx='19' fill='%s' fill-opacity='0.08' stroke='%s'/>"
-                 % (x, w, col, col))
-        o.append(text("%.1f" % (x + w / 2), 271, chip, FS_KICKER, INK, "middle", 700))
-        x += w + 12
-    o.append("</svg>\n")
-    return "\n".join(o)
 
 
 # --- maturity map ----------------------------------------------------------------------------
@@ -117,7 +72,7 @@ MATURITY = {
         "tag": "ASRP · ECOSYSTEM",
         "cols": [
             ("LIVE", "4", "●", GREEN, "public services online"),
-            ("ACTIVE DEVELOPMENT", "12", "◐", GOLD, "prototype, IP filing or pilot"),
+            ("ACTIVE DEVELOPMENT", "12", "◐", TEAL, "prototype, IP filing or pilot"),
             ("PLANNED", "3", "○", AMBER, "scope defined, launch pending"),
             ("STUDIES SHOWN", "5", "◆", VIOLET, "of 14 in the Research Hub"),
         ],
@@ -146,7 +101,7 @@ MATURITY = {
         "tag": "ASRP · ЭКОСИСТЕМА",
         "cols": [
             ("РАБОТАЕТ", "4", "●", GREEN, "публичные сервисы в сети"),
-            ("В РАЗРАБОТКЕ", "12", "◐", GOLD, "прототип · ИС · пилот"),
+            ("В РАЗРАБОТКЕ", "12", "◐", TEAL, "прототип · ИС · пилот"),
             ("ПЛАНИРУЕТСЯ", "3", "○", AMBER, "объём готов, запуск позже"),
             ("ИССЛЕДОВАНИЯ", "5", "◆", VIOLET, "из 14 в Научном хабе"),
         ],
@@ -176,7 +131,7 @@ def maturity(lang):
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 860))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 280))
-    gap, x0, y0 = 16, 24, 94
+    gap, x0, y0 = 12, 20, 94
     cw = (W - 2 * x0 - 3 * gap) / 4
     ch = H - y0 - 50
     inner = cw - 36
@@ -188,15 +143,18 @@ def maturity(lang):
         o.append("<rect x='%.1f' y='%d' width='%.1f' height='%d' rx='%d' fill='%s' stroke='%s'/>"
                  % (x, y0, cw, ch, RADIUS, PANEL, LINE))
         o.append("<rect x='%.1f' y='%d' width='%.1f' height='5' rx='2.5' fill='%s'/>" % (x + 18, y0 + 14, cw - 36, col))
-        o.append(text("%.1f" % (x + 14), y0 + 47, "%s %s · %s" % (mark, name, count), FS_MIN, col, "start", 800, 0, cw - 26))
+        o.append(text("%.1f" % (x + 12), y0 + 47, "%s %s · %s" % (mark, name, count), FS_MIN, col, "start", 800, 0, cw - 20))
         o.append(text("%.1f" % (x + 18), y0 + 69, hint, FS_SMALL, MUTED, "start", 400, 0, inner))
         o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s'/>" % (x + 18, y0 + 84, x + cw - 18, y0 + 84, LINE))
         y = y0 + 110
         for item, subline in lists[i]:
-            o.append("<circle cx='%.1f' cy='%.1f' r='3' fill='%s'/>" % (x + 22, y - 5, col))
-            o.append(text("%.1f" % (x + 30), y, item, FS_KICKER, INK, "start", 600, 0, cw - 44))
+            o.append("<circle cx='%.1f' cy='%.1f' r='3' fill='%s'/>" % (x + 20, y - 5, col))
+            for k, ln in enumerate(wrap(item, FS_KICKER, cw - 38, True)):
+                if k:
+                    y += 22
+                o.append(text("%.1f" % (x + 28), y, ln, FS_KICKER, INK, "start", 600, 0, cw - 38))
             if subline:
-                o.append(text("%.1f" % (x + 30), y + 18, subline, FS_SMALL, MUTED, "start", 400, 0, cw - 44))
+                o.append(text("%.1f" % (x + 28), y + 18, subline, FS_SMALL, MUTED, "start", 400, 0, cw - 38))
                 y += 49
             else:
                 y += 29
@@ -222,12 +180,12 @@ FLOW = {
         "sub": "The project's own model. Every box states its status in words.",
         "tag": "ASRP · ECOSYSTEM",
         "boxes": [
-            ("Education and audience", ["Telegram bot · school"], [("● LIVE · bot", GREEN), ("◐ PILOT · courses", GOLD)]),
-            ("R&D and deep tech", ["studies", "patent applications"], [("◐ IN DEVELOPMENT", GOLD)]),
+            ("Education and audience", ["Telegram bot · school"], [("● LIVE · bot", GREEN), ("◐ PILOT · courses", TEAL)]),
+            ("R&D and deep tech", ["studies", "patent applications"], [("◐ IN DEVELOPMENT", TEAL)]),
             ("Science and media", ["papers · open repositories", "ASRP.media"], [("● LIVE", GREEN)]),
             ("Commerce", ["B2B / B2G · products", "licensing"], [("○ PLANNED", AMBER)]),
         ],
-        "fund": ("Funding", [("● ACTIVE · patrons", GREEN), ("◐ IN PIPELINE · grants", GOLD), ("○ OPEN · investors", VIOLET)]),
+        "fund": ("Funding", [("● ACTIVE · patrons", GREEN), ("◐ IN PIPELINE · grants", TEAL), ("○ OPEN · investors", VIOLET)]),
         "edges": ["data + attention", "results", "trust + reach (target)", "revenue (target)", "funding"],
         "legend": ["solid: runs today", "dashed: target, not closed"],
     },
@@ -243,12 +201,12 @@ FLOW = {
         "sub": "Модель самого проекта. В каждом блоке статус написан словами.",
         "tag": "ASRP · ЭКОСИСТЕМА",
         "boxes": [
-            ("Образование и аудитория", ["Telegram-бот · школа"], [("● РАБОТАЕТ · бот", GREEN), ("◐ ПИЛОТ · курсы", GOLD)]),
-            ("R&D и deep tech", ["исследования", "патентные заявки"], [("◐ В РАЗРАБОТКЕ", GOLD)]),
+            ("Образование и аудитория", ["Telegram-бот · школа"], [("● РАБОТАЕТ · бот", GREEN), ("◐ ПИЛОТ · курсы", TEAL)]),
+            ("R&D и deep tech", ["исследования", "патентные заявки"], [("◐ В РАЗРАБОТКЕ", TEAL)]),
             ("Наука и медиа", ["статьи · репозитории", "ASRP.media"], [("● РАБОТАЕТ", GREEN)]),
             ("Коммерция", ["B2B / B2G · продукты", "лицензирование"], [("○ ПЛАНИРУЕТСЯ", AMBER)]),
         ],
-        "fund": ("Финансирование", [("● АКТИВНО · меценаты", GREEN), ("◐ В РАБОТЕ · гранты", GOLD), ("○ ОТКРЫТО · инвесторы", VIOLET)]),
+        "fund": ("Финансирование", [("● АКТИВНО · меценаты", GREEN), ("◐ В РАБОТЕ · гранты", TEAL), ("○ ОТКРЫТО · инвесторы", VIOLET)]),
         "edges": ["данные+внимание", "результаты", "доверие+охват (цель)", "выручка (цель)", "финансы"],
         "legend": ["сплошная: работает сегодня", "пунктир: цель, не замкнуто"],
     },
@@ -266,14 +224,14 @@ def flow(lang):
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 700))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 280))
-    bw, bh, gap, x0, y0 = 244, 136, 44, 46, 128
+    bw, bh, gap, x0, y0 = 256, 136, 38, 31, 128
     xs = [x0 + i * (bw + gap) for i in range(4)]
-    strokes = [GREEN, GOLD, GREEN, AMBER]
+    strokes = [GREEN, TEAL, GREEN, AMBER]
     for i, (title, body, stat) in enumerate(c["boxes"]):
         x = xs[i]
         o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s' stroke-width='1.6'/>"
                  % (x, y0, bw, bh, RADIUS, PANEL, strokes[i]))
-        o.append(text(x + 16, y0 + 34, title, 15, INK, "start", 700, 0, bw - 28))
+        o.append(text(x + 14, y0 + 34, title, 15, INK, "start", 700, 0, bw - 26))
         y = y0 + 60
         for line in body:
             o.append(text(x + 16, y, line, FS_SMALL, MUTED, "start", 400, 0, bw - 28))
@@ -335,9 +293,9 @@ def flow(lang):
 # --- icons -----------------------------------------------------------------------------------
 def icon(col, body, title):
     return ("<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 64 64\" width=\"64\" height=\"64\" role=\"img\">\n"
-            "<title>%s</title>\n<desc>Navigation icon: %s.</desc>\n<rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"12\" fill=\"#101826\" "
+            "<title>%s</title>\n<desc>Navigation icon: %s.</desc>\n<rect x=\"2\" y=\"2\" width=\"60\" height=\"60\" rx=\"%d\" fill=\"%s\" "
             "stroke=\"%s\" stroke-width=\"3\"/>\n<g fill='none' stroke='%s' stroke-width='2.6' stroke-linecap='round' "
-            "stroke-linejoin='round'>%s</g>\n</svg>\n" % (title, title, col, col, body))
+            "stroke-linejoin='round'>%s</g>\n</svg>\n" % (title, title, RADIUS, BG1, col, col, body))
 
 
 ICONS = {
@@ -348,13 +306,13 @@ ICONS = {
     "team": (BLUE, "<circle cx='24' cy='25' r='6'/><circle cx='42' cy='27' r='5'/><path d='M12 48c1-8 6-12 12-12s11 4 12 12"
                    "M38 38c7-1 12 3 13 10'/>", "team"),
     "legal": (GOLD, "<path d='M32 14v36M22 50h20M16 22h32M16 22l-6 14h12zM48 22l-6 14h12z'/>", "legal entities"),
-    "money": (GOLD, "<circle cx='32' cy='32' r='17'/><path d='M38 25c-2-3-12-3-12 2s12 3 12 9-10 5-13 2M32 19v26'/>",
+    "money": (TEAL, "<circle cx='32' cy='32' r='17'/><path d='M38 25c-2-3-12-3-12 2s12 3 12 9-10 5-13 2M32 19v26'/>",
               "paths to money"),
     "products": (AMBER, "<path d='M32 12l18 9v22l-18 9-18-9V21z'/><path d='M14 21l18 9 18-9M32 30v22'/>", "products"),
     "track": (GREEN, "<circle cx='32' cy='32' r='18'/><path d='M23 33l6 6 12-14'/>", "track record"),
     "outreach": (VIOLET, "<circle cx='32' cy='36' r='4'/><path d='M22 26a14 14 0 0 1 20 0M15 19a24 24 0 0 1 34 0M32 40v10'/>",
                  "outreach"),
-    "funding": (GOLD, "<path d='M32 49S13 38 13 25a9 9 0 0 1 19-4 9 9 0 0 1 19 4c0 13-19 24-19 24z'/>", "funding"),
+    "funding": (VIOLET, "<path d='M32 49S13 38 13 25a9 9 0 0 1 19-4 9 9 0 0 1 19 4c0 13-19 24-19 24z'/>", "funding"),
     "media": (VIOLET, "<rect x='12' y='17' width='40' height='28' rx='5'/><path d='M28 25v12l10-6z'/><path d='M24 51h16'/>",
               "media and channels"),
     "markets": (TEAL, "<circle cx='32' cy='32' r='18'/><circle cx='32' cy='32' r='10'/><circle cx='32' cy='32' r='2.5'/>",
@@ -374,7 +332,7 @@ ICONS = {
 
 def main():
     for lang in ("en", "ru"):
-        write("docs/assets/banner/hero-banner.%s.svg" % lang, banner(lang))
+        # the README header (docs/assets/banner/hero-banner*) is built by tools/build_header.py
         write("docs/assets/infographics/maturity-map.%s.svg" % lang, maturity(lang))
         write("docs/assets/infographics/ecosystem-flow.%s.svg" % lang, flow(lang))
     for name, (col, body, title) in ICONS.items():

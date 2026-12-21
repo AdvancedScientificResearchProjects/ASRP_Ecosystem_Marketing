@@ -41,12 +41,12 @@ h1,h2,h3,h4{margin:24px 0 16px;line-height:1.25}
 p,ul,ol,table,pre,blockquote,details{margin:0 0 16px}
 ul,ol{padding-left:2em}
 table{display:block;width:max-content;max-width:100%;overflow:auto;border-collapse:collapse;border-spacing:0}
-th,td{padding:6px 13px;border:1px solid #d0d7de}
+th,td{padding:6px 13px;border:1px solid #2a3b5e}
 img{max-width:100%;box-sizing:content-box}
 pre{padding:16px;overflow:auto;font-size:85%;line-height:1.45}
 code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:85%}
 pre code{font-size:100%}
-blockquote{padding:0 1em;margin-left:0;border-left:.25em solid #d0d7de}
+blockquote{padding:0 1em;margin-left:0;border-left:.25em solid #2a3b5e}
 """
 
 JS = """

@@ -46,7 +46,7 @@ Views differ on how open the indexed system is. Clarivate says new journals can 
 
 <details><summary>Figure description</summary>
 
-Scholarly publishing: fees, prices and publisher revenue. 62.4% of DOAJ journals charge no APC (D39); the average APC actually paid in OpenAPC is €2,108 (D40); USD APC prices in the sources run from \$2,511 to \$7,350.
+Scholarly publishing: fees, prices and publisher revenue. 62.4% of DOAJ journals charge no APC (D39); the average APC actually paid in OpenAPC is €2,108 (D40); USD APC prices in the sources run from \$2,511 to \$7,350. Source: DOAJ; Springer Nature; Frontiers; MDPI; OpenAPC (Bielefeld University Library et al.); OpenAPC (institutional APC cost data); RELX PLC; John Wiley &amp; Sons (rows R7-047, R7-051, R7-055…R7-060, R7-069, R7-070); derived D39, D40; retrieved 2026-12-07. Status - VERIFIED: R7-047, R7-051, R7-055…R7-060, R7-069, R7-070; D39, D40: VERIFIED inputs.
 
 </details>
 

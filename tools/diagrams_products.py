@@ -109,7 +109,7 @@ def stack(lang):
     ins = []
     for (t, ln, col), y in zip(c["inp"], ys):
         ins.append(cv.box(250, y, 290, t, ln, stroke=col, h=bh, title_size=16))
-    ai = cv.box(640, mid - 58, 250, c["ai"][0], c["ai"][1], stroke=GOLD, h=116, title_size=17, center=True)
+    ai = cv.box(640, mid - 58, 250, c["ai"][0], c["ai"][1], stroke=VIOLET, h=116, title_size=17, center=True)
     oy = [mid - 130, mid - 40, mid + 50]
     outs = [cv.box(946, y, 230, t, ln, stroke=GREEN, h=80, title_size=15, center=True)
             for (t, ln), y in zip(c["out"], oy)]
@@ -166,9 +166,9 @@ def loop(lang):
     ys = [y0 + i * (sh + sg) for i in range(4)]
     mid = y0 + (4 * sh + 3 * sg) / 2
     dc = cv.box(24, mid - 62, 150, c["dc"][0], c["dc"][1], stroke=VIOLET, h=116, center=True, title_size=16)
-    worn = cv.box(200, mid - 55, 170, c["worn"][0], c["worn"][1], stroke=INK, h=116, center=True, title_size=16)
+    worn = cv.box(200, mid - 55, 176, c["worn"][0], c["worn"][1], stroke=INK, h=116, center=True, title_size=16)
     sens = [cv.box(404, y, 215, t, ln, stroke=col, h=sh, title_size=16) for (t, ln, col), y in zip(c["sens"], ys)]
-    ai = cv.box(656, mid - 62, 150, c["ai"][0], c["ai"][1], stroke=GOLD, h=116, center=True, title_size=15)
+    ai = cv.box(656, mid - 62, 150, c["ai"][0], c["ai"][1], stroke=VIOLET, h=116, center=True, title_size=15)
     met = cv.box(840, mid - 116, 140, c["met"][0], c["met"][1], stroke=AMBER, h=232, center=True, title_size=16)
     prem = cv.box(1008, mid - 92, 168, c["prem"][0], c["prem"][1], stroke=GREEN, h=184, center=True, title_size=16)
     cv.arrow([right(dc), left(worn)])
@@ -195,7 +195,7 @@ BANCH = {
               ("Consciousness content", ["dreams · art · forecasts"], VIOLET),
               ("Objectification", ["EEG / MEG / fMRI patterns"], BLUE),
               ("AI classification", ["stable pattern extraction"], TEAL),
-              ("Mental Object", ["new asset class"], GOLD),
+              ("Mental Object", ["new asset class"], VIOLET),
               ("Tokenization", ["Kapusta.money (QRL)", "quantum-resistant ledger"], VIOLET),
               ("ASRP.exchange / ASRP Market", ["marketplace + /stock DB"], VIOLET),
               ("Revenue", ["TX fees · commissions · premium subs"], GREEN)],
@@ -212,7 +212,7 @@ BANCH = {
               ("Контент сознания", ["сны · искусство · прогнозы"], VIOLET),
               ("Объективизация", ["нейро-паттерны (ЭЭГ / МЭГ / фМРТ)"], BLUE),
               ("AI-классификация + паттерн", ["извлечение устойчивого паттерна"], TEAL),
-              ("Ментальный объект", ["новый класс активов"], GOLD),
+              ("Ментальный объект", ["новый класс активов"], VIOLET),
               ("Токенизация", ["Kapusta.money (QRL)", "квантово-устойчивый ledger"], VIOLET),
               ("ASRP.exchange / ASRP Market", ["биржа + база /stock"], VIOLET),
               ("Выручка", ["комиссии транзакций · комиссии · премиум-подписки"], GREEN)],
@@ -281,17 +281,17 @@ PROMO = {
 
 def promo(lang):
     c = PROMO[lang]
-    W, H = 1200, 600
+    W, H = 1200, 492
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], None, c["tag"])
-    cv.panel(350, 96, 340, 320, c["layer"], VIOLET)
+    cv.panel(350, 96, 340, 364, c["layer"], VIOLET)
     cont = cv.box(24, 200, 290, c["content"][0], c["content"][1], stroke=BLUE, h=160, title_size=16)
-    ib = cv.box(366, 156, 308, c["int"][0], c["int"][1], stroke=GREEN, h=140, title_size=16)
-    eb = cv.box(366, 316, 308, c["ext"][0], c["ext"][1], stroke=AMBER, h=140, title_size=16)
+    ib = cv.box(366, 138, 308, c["int"][0], c["int"][1], stroke=GREEN, h=140, title_size=16)
+    eb = cv.box(366, 290, 308, c["ext"][0], c["ext"][1], stroke=AMBER, h=158, title_size=16)
     yi, ye = ib[1] + ib[3] / 2, eb[1] + eb[3] / 2
     buy = cv.box(740, yi - 40, 200, c["buy"][0], c["buy"][1], stroke=TEAL, h=80, title_size=16, center=True)
     pbuy = cv.box(740, ye - 40, 200, c["pbuy"][0], c["pbuy"][1], stroke=TEAL, h=80, title_size=16, center=True)
-    rev = cv.box(980, yi - 40, 196, c["rev"][0], c["rev"][1], stroke=GOLD, h=80, title_size=16, center=True)
-    fee = cv.box(980, ye - 40, 196, c["fee"][0], c["fee"][1], stroke=GOLD, h=80, title_size=16, center=True)
+    rev = cv.box(980, yi - 40, 196, c["rev"][0], c["rev"][1], stroke=VIOLET, h=80, title_size=16, center=True)
+    fee = cv.box(980, ye - 40, 196, c["fee"][0], c["fee"][1], stroke=VIOLET, h=80, title_size=16, center=True)
     cy = cont[1] + cont[3] / 2
     cv.arrow([right(cont), (332, cy), (332, yi), left(ib)])
     cv.arrow([right(cont), (332, cy), (332, ye), left(eb)])

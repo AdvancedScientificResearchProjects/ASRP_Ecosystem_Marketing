@@ -35,7 +35,7 @@ def badge(cv, b, n, color):
 
 
 def stage(cv, x, y, w, h, n, title, lines=(), status=(), final=False):
-    col = GOLD if final else TEAL
+    col = VIOLET if final else TEAL  # an outcome is a goal, not a built thing: never gold
     b = cv.box(x, y, w, title, lines, status, stroke=col, h=h, title_size=15, center=True)
     badge(cv, b, n, col)
     return b
@@ -70,7 +70,7 @@ LEG_STEP = {"en": ("next step", "final stage (outcome)"), "ru": ("следующ
 
 def legend(cv, lang, y, extra=()):
     a, b = LEG_STEP[lang]
-    cv.legend(M, y, [("solid", TEAL, a), ("dot", GOLD, b)] + list(extra))
+    cv.legend(M, y, [("solid", TEAL, a), ("dot", VIOLET, b)] + list(extra))
 
 
 # --- 04 UAP ----------------------------------------------------------------------------------
@@ -102,7 +102,7 @@ def uap(lang):
     c = UAP[lang]
     H = 300
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], None, c["tag"])
-    chain(cv, [(str(i + 1), t, l, []) for i, (t, l) in enumerate(c["st"])], 5, 120, 116, 40, 0)
+    chain(cv, [(str(i + 1), t, l, []) for i, (t, l) in enumerate(c["st"])], 5, 120, 116, 30, 0)
     legend(cv, lang, H - 26)
     cv.save(OUT + "04-uap-funnel.%s.svg" % lang)
 
@@ -119,7 +119,7 @@ PLASMA = {
         "st": [("Blood plasma study", ["(reproduced by V. Ovseannicova)"]),
                ("Open repo + analysis", ["(ASRP.science · LinkedIn)"]),
                ("LinkedIn content in hype peaks", [])],
-        "out": [("4a", "Cortical Labs engaged", [], [("● active negotiations", GOLD)]),
+        "out": [("4a", "Cortical Labs engaged", [], [("● active negotiations", TEAL)]),
                 ("4b", "Stanford-class medical centers", ["top-tier medical centers · pharma"], []),
                 ("4c", "Biocomputing companies", [], [])],
     },
@@ -134,7 +134,7 @@ PLASMA = {
         "st": [("Исследование плазмы крови", ["(воспроизведено В. Овсянниковой)"]),
                ("Открытый репо + анализ", ["(ASRP.science · LinkedIn)"]),
                ("LinkedIn-контент в пики хайпа", [])],
-        "out": [("4a", "Cortical Labs вышла на связь", [], [("● активные переговоры", GOLD)]),
+        "out": [("4a", "Cortical Labs вышла на связь", [], [("● активные переговоры", TEAL)]),
                 ("4b", "Медцентры класса Stanford", ["Медцентры топ-уровня · фарма"], []),
                 ("4c", "Биокомпьютерные компании", [], [])],
     },
@@ -301,7 +301,7 @@ ENG = {
                ("Bilateral messaging", []), ("Negotiation / contract", [])],
         "cur": "current stage",
         "case6": ("CASE · NSWC IHD (Cardillo)", ["Apr 2026 · LinkedIn comment"], [("○ feedback pending", AMBER)]),
-        "case7": ("CASE · Cortical Labs", ["2025–2026 · Blood Plasma study"], [("● active negotiations", GOLD)]),
+        "case7": ("CASE · Cortical Labs", ["2025–2026 · Blood Plasma study"], [("● active negotiations", TEAL)]),
         "leg": "logged case at its current stage",
     },
     "ru": {
@@ -324,7 +324,7 @@ ENG = {
                ("Двусторонняя переписка", []), ("Переговоры / контракт", [])],
         "cur": "текущая стадия",
         "case6": ("КЕЙС · NSWC IHD (Cardillo)", ["Апр 2026 · комментарий в LinkedIn"], [("○ отклик ожидается", AMBER)]),
-        "case7": ("КЕЙС · Cortical Labs", ["2025–2026 · исследование плазмы крови"], [("● активные переговоры", GOLD)]),
+        "case7": ("КЕЙС · Cortical Labs", ["2025–2026 · исследование плазмы крови"], [("● активные переговоры", TEAL)]),
         "leg": "зафиксированный кейс на текущей стадии",
     },
 }
@@ -335,7 +335,7 @@ def engagement(lang):
     H = 610
     cv = Canvas(W, H, c["title"], c["desc"], c["head"], c["sub"], c["tag"])
     boxes = chain(cv, [(str(i + 1), t, l, []) for i, (t, l) in enumerate(c["st"])], 4, 112, 100, 42, 54)
-    ch = 122
+    ch = 136
     H = 622
     for idx, key in ((5, "case6"), (6, "case7")):
         s = boxes[idx]

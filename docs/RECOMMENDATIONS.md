@@ -38,7 +38,7 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 
 - *Finding:* Store is planned but has no repository or product pages
 - *Recommendation:* Create the storefront repo: product pages for DAAT Crystal ($3,500) and chocolate (€50), units-sold counter, order flow
-- *Valuation impact:* Store is the year-1 revenue engine ($61K–$595K scenarios); without a repo it does not exist for investors
+- *Valuation impact:* Store is the year-1 sales channel of the model ($61K–$595K modelled scenarios, not revenue); without a repo it does not exist for investors
 
 **5.** **Hypercomplexs repo** · Priority: 🟡 medium
 
@@ -68,7 +68,7 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 
 - *Finding:* Campaign plans exist but Inspira-X is not launched
 - *Recommendation:* Ship the campaign: the research is done ($85K measured), the storefront is recommendation #4
-- *Valuation impact:* Launch converts research into the revenue-model base line ($50–250K goal)
+- *Valuation impact:* Launch converts research into the modelled base line ($50–250K goal — a target, not income)
 
 **10.** **ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields** · Priority: 🟢 low
 

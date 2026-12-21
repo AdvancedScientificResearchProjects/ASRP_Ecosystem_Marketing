@@ -125,7 +125,7 @@ def money(lang):
 
     def body(cv, y):
         cv.label(LX, y, c["cols"][0], FS_SMALL, MUTED, "start", 800, 250)
-        cv.label(W - 12, y, c["cols"][1], FS_SMALL, GOLD, "end", 800, 150)
+        cv.label(W - 12, y, c["cols"][1], FS_SMALL, TEAL, "end", 800, 150)
         y0 = y + 14
         tops = []
         t = y0
@@ -147,15 +147,15 @@ def money(lang):
             cv.box(LX, yy, BW, tl, ln, stroke=col, h=hh, title_size=16)
         for (tl, ln), a, b in spec_r:
             yy, hh = span(a, b)
-            cv.box(RX, yy, BW, tl, ln, stroke=GOLD, h=hh, title_size=16)
+            cv.box(RX, yy, BW, tl, ln, stroke=TEAL, h=hh, title_size=16)
         xa, xb = LX + BW + 3, RX - 4
         for r in (0, 1, 3, 4, 5, 6, 7):
             cv.arrow([(xa, cy(r)), (xb, cy(r))], color=TEAL)
         # data feed: bot (row 2) -> GMS (row 3), dashed, in the left column
         bx = 40
-        cv.arrow([(bx, tops[2] + U + 3), (bx, tops[3] - 4)], color=GOLD, dashed=True)
+        cv.arrow([(bx, tops[2] + U + 3), (bx, tops[3] - 4)], color=VIOLET, dashed=True)
         for i, ln in enumerate(wrap(c["feed"], FS_SMALL, 140)):
-            cv.label(bx + 12, tops[2] + U + 33 + i * 17 - 8 * 0, ln, FS_SMALL, GOLD, "start", 600)
+            cv.label(bx + 12, tops[2] + U + 33 + i * 17 - 8 * 0, ln, FS_SMALL, VIOLET, "start", 600)
         return tops[7] + U
     return make("02-money-flow", lang, c["title"], c["desc"], c["tag"], c["title"], c["sub"], body, c["legend"])
 
@@ -197,11 +197,11 @@ def data_flow(lang):
         outs = []
         yy = oy + 74
         for key in ("pubs", "gfs", "gms"):
-            b = cv.box(CX, yy, CWD, c[key][0], c[key][1], stroke=GOLD)
+            b = cv.box(CX, yy, CWD, c[key][0], c[key][1], stroke=VIOLET)
             outs.append(b)
             yy = b[1] + b[3] + 40
         ob = outs[-1][1] + outs[-1][3] + 12
-        behind(cv, slot, cv.panel, PX, oy, PW, ob - oy, c["p_out"], GOLD)
+        behind(cv, slot, cv.panel, PX, oy, PW, ob - oy, c["p_out"], VIOLET)
         lcy = layer[1] + layer[3] / 2
         for b, lab in zip(outs, e[2:5]):
             yh = b[1] - 22
@@ -237,7 +237,7 @@ def data_flow(lang):
 # --- funnels --------------------------------------------------------------------------------
 def fun_legend(lang, extra=()):
     a, b = fun.LEG_STEP[lang]
-    return [("solid", TEAL, a), ("dot", GOLD, b)] + list(extra)
+    return [("solid", TEAL, a), ("dot", VIOLET, b)] + list(extra)
 
 
 def uap(lang):

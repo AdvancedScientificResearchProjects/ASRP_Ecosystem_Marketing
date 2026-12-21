@@ -48,7 +48,7 @@ On views, CMS expects the CY2026 payment change to cut Medicare skin-substitute 
 
 <details><summary>Figure description</summary>
 
-Wound care: leaders' revenue and Medicare spending. Segment revenue: Solventum (ex-3M Health Care) \$1,883 M, Smith+Nephew plc \$1,793 M, Convatec Group \$753 M; the midpoint of Organogenesis's own 2026 guidance is 31.6% below its 2025 revenue, MiMedx's 16.5% (D33, D34); agencies put the advanced wound-care market at \$11.7 B to \$12.1 B - segments and estimates, not a market total.
+Wound care: leaders' revenue and Medicare spending. Segment revenue: Solventum (ex-3M Health Care) \$1,883 M, Smith+Nephew plc \$1,793 M, Convatec Group \$753 M; the midpoint of Organogenesis's own 2026 guidance is 31.6% below its 2025 revenue, MiMedx's 16.5% (D33, D34); agencies put the advanced wound-care market at \$11.7 B to \$12.1 B - segments and estimates, not a market total. Source: Smith+Nephew plc; Solventum Corp.; Convatec Group plc; Organogenesis Holdings Inc.; MIMEDX Group, Inc.; Centers for Medicare &amp; Medicaid Services; Mölnlycke Health Care; Coloplast A/S; IMARC Group; P&amp;S Intelligence; Search-engine summary attributed to Grand View Research (rows R11-015, R11-018, R11-021…R11-024, R11-026…R11-028, R6-008, R6-013, R6-015, R6-018…R6-021, R6-023); derived D33, D34, D72; retrieved 2026-12-07 and 2026-12-08. Status - by row status: VERIFIED: R11-022…R11-024, R11-026…R11-028, R6-008, R6-013, R6-015, R6-018…R6-021, R6-023; SECONDARY: R11-021; THIRD-PARTY ESTIMATE: R11-015, R11-018; D33, D34, D72: VERIFIED inputs.
 
 </details>
 

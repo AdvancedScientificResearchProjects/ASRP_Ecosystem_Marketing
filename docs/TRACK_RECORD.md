@@ -41,12 +41,12 @@
 - **Industry 4.0 Pitch Battle** at AstanaHub (Digital Bridge 2025) — GFS submitted for industrial pitching; did not pass the selection stage. Application documented on project page.
 
 ### 7. DAAT Crystal pilots — bank executives + Forbes-list wearers
-- **Bank top-management pilot — testing phase.** Crystals acquired by the executive cohort of a financial institution (institution name undisclosed; under high-load concentration-support rationale).
+- **Bank top-management pilot — testing phase.** Crystals acquired by the executive cohort of a financial institution (owner-reported, not verified) (institution name undisclosed; under high-load concentration-support rationale).
 - **Forbes-list wearers.** Individual wearers include persons from the Forbes list — publicly announced by the founder in a broadcast Telegram channel post on 2026-04-20 (views: 288, forwards: 2). Names not disclosed.
 - Both are early pilot-tier signals, not revenue-stage pipelines.
 
 ### 8. Neurointerface affiliate sale — proof-of-mechanism for cross-promotion
-- ASRP.media ran a banner ad for a neurointerface device embedded in related editorial content; a reader converted through the banner and completed a purchase; ASRP received the affiliate commission. **This is the worked example** underpinning the [Cross-Promotion Pattern](PATHS_TO_MONEY_PRODUCTS.md) — the ecosystem monetisation mechanism is not theoretical.
+- ASRP.media ran a banner ad for a neurointerface device embedded in related editorial content; a reader converted through the banner and completed a purchase; ASRP received the affiliate commission (owner-reported; amount and record not published). **This is the worked example** underpinning the [Cross-Promotion Pattern](PATHS_TO_MONEY_PRODUCTS.md) — the ecosystem monetisation mechanism is not theoretical.
 
 ### 9. NCI SBIR FY26 — Pediatric & Rare Cancers application (Aug 2025 → Oct 2025 systemic cancellation)
 - **Application.** On 22 Aug 2025, ASRP CEO Denis Banchenko formally contacted the NIH/NCI Contracting Specialist (via the official NIH SBIR portal) for the NCI SBIR Innovative Concept Award Program under **Notice ID `75N91025R00005`**, proposing a novel therapeutic approach for pediatric and rare cancers based on controlled interactions of hyperbolic fields and space-time curvature. The letter confirmed an existing experimental device prototype, preliminary tests, and opened IP/NDA discussion.

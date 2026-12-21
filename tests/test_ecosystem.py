@@ -38,7 +38,17 @@ class EcosystemMap(unittest.TestCase):
     def test_jsonld_parses(self):
         doc = json.loads((ROOT / "docs/data/ecosystem.jsonld").read_text(encoding="utf-8"))
         self.assertEqual(doc["@context"], "https://schema.org")
-        self.assertGreaterEqual(len(doc["hasPart"]), 7)
+        graph = doc["@graph"]
+        self.assertGreaterEqual(len(graph), 14)
+        org = [n for n in graph if n["@type"] == "Organization"][0]
+        self.assertEqual(org["@id"], "https://ror.org/03v7hjb52")
+
+    def test_llms_and_studies(self):
+        meta = be.load_yaml(ROOT / "metadata.yaml")
+        first = (ROOT / "llms.txt").read_text(encoding="utf-8").splitlines()[0]
+        self.assertNotEqual(first, "# " + meta["id"])
+        for s in meta["ecosystem"]["studies"]:
+            self.assertTrue(s.get("hub_page"), s["repo"])
 
 
 if __name__ == "__main__":

@@ -122,7 +122,7 @@ def f08(lang):
             ins.append(b)
             y += b[3] + 14
         y += 12
-        ai = cv.box(BX, y, BW, c["ai"][0], c["ai"][1], stroke=GOLD, title_size=17, center=True)
+        ai = cv.box(BX, y, BW, c["ai"][0], c["ai"][1], stroke=VIOLET, title_size=17, center=True)
         y += ai[3] + 24
         outs = []
         for t, ln in c["out"]:
@@ -155,7 +155,7 @@ def f09(lang):
             sens.append(b)
             y += b[3] + 14
         y += 12
-        ai = cv.box(BX, y, BW, c["ai"][0], c["ai"][1], stroke=GOLD, center=True, title_size=16)
+        ai = cv.box(BX, y, BW, c["ai"][0], c["ai"][1], stroke=VIOLET, center=True, title_size=16)
         y += ai[3] + 30
         met = cv.box(BX, y, BW, c["met"][0], c["met"][1], stroke=AMBER, center=True, title_size=16)
         y += met[3] + 30
@@ -206,8 +206,8 @@ def f11(lang):
                                        dict(title=c["pbuy"][0], lines=c["pbuy"][1], stroke=TEAL, title_size=16, center=True)],
                                x0=ib[0], w=ib[2], gap=eb[0] - ib[0] - ib[2])
         y = y2 + 40
-        (rev, fee), y3 = row2(cv, y, [dict(title=c["rev"][0], lines=c["rev"][1], stroke=GOLD, title_size=16, center=True),
-                                      dict(title=c["fee"][0], lines=c["fee"][1], stroke=GOLD, title_size=16, center=True)],
+        (rev, fee), y3 = row2(cv, y, [dict(title=c["rev"][0], lines=c["rev"][1], stroke=VIOLET, title_size=16, center=True),
+                                      dict(title=c["fee"][0], lines=c["fee"][1], stroke=VIOLET, title_size=16, center=True)],
                               x0=ib[0], w=ib[2], gap=eb[0] - ib[0] - ib[2])
         for b in (ib, eb):
             cv.arrow([(b[0] + b[2] / 2, cont[1] + cont[3] + 3), (b[0] + b[2] / 2, panel[1] - 4)])
@@ -278,7 +278,7 @@ def f06(lang):
         y = head(cv, c["title"], c["sub"], c["tag"])
         srcs = []
         for name, body in c["src"]:
-            tone = {"●": GREEN, "◐": GOLD, "○": AMBER}[body[-1][0]]
+            tone = {"●": GREEN, "◐": TEAL, "○": AMBER}[body[-1][0]]
             b = cv.box(BX, y, 390, name, body[:-1], [(body[-1], tone)], stroke=BLUE, title_size=16, center=True)
             srcs.append(b)
             y += b[3] + 12
@@ -292,8 +292,8 @@ def f06(lang):
         cv.add("<line x1='456' y1='%s' x2='456' y2='%s' stroke='%s' stroke-width='2'/>" % (mid_y(srcs[0]), mid_y(ops), MUTED))
         cv.arrow([(456, mid_y(ops)), into_right(ops)], color=MUTED)
         down(cv, ops, prod, MUTED)
-        cv.arrow([left(prod), (LRAIL, mid_y(prod)), (LRAIL, mid_y(srcs[0])), left(srcs[0])], color=GOLD, dashed=True)
-        return vlegend(cv, y + 34, [("dashed", GOLD, c["legend"])])
+        cv.arrow([left(prod), (LRAIL, mid_y(prod)), (LRAIL, mid_y(srcs[0])), left(srcs[0])], color=VIOLET, dashed=True)
+        return vlegend(cv, y + 34, [("dashed", VIOLET, c["legend"])])
 
     return render("06-funding-stack", lang, c["title"], c["desc"], draw)
 
@@ -318,11 +318,11 @@ def f07(lang):
         y += 14 + 26   # clear gap: the affiliate sale is not a rung, only the dashed arrow links it
         aff = cv.box(16, y, 260, c["aff"][0], c["aff"][1], stroke=AMBER, title_size=16, center=True)
         m = bs[1]
-        cv.arrow([right(m), (RRAIL + 4, mid_y(m)), (RRAIL + 4, mid_y(aff)), into_right(aff)], color=GOLD, dashed=True)
+        cv.arrow([right(m), (RRAIL + 4, mid_y(m)), (RRAIL + 4, mid_y(aff)), into_right(aff)], color=VIOLET, dashed=True)
         for i, ln in enumerate(c["aff_lab"]):
             cv.label(362, mid_y(aff) - 26 + i * 17, ln, FS_SMALL, INK, "middle", 600, 184)
         y += aff[3]
-        return vlegend(cv, y + 34, [("dashed", GOLD, c["legend"])])
+        return vlegend(cv, y + 34, [("dashed", VIOLET, c["legend"])])
 
     return render("07-frequency-ladder", lang, c["title"], desc, draw)
 

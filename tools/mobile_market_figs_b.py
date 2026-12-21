@@ -23,13 +23,13 @@ from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gen_market_figures as G  # noqa: E402
 from svgkit import (  # noqa: E402
-    ROOT, FONT, INK, MUTED, LINE, PANEL, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, Canvas, esc, text_width, wrap as _wrap, fit,
+    ROOT, FONT, INK, MUTED, LINE, PANEL, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, BG0, Canvas, esc, text_width, wrap as _wrap, fit,
 )
 
 W = 480
 MX = 16                      # side margin
 CW = W - 2 * MX              # 448: the readable column
-S_TITLE, S_BODY, S_SMALL, S_MIN = 20, 15, 14, 13
+S_TITLE, S_BODY, S_SMALL, S_MIN = 22, 16, 15, 15   # typography 03: phone body 16, floor 15 (12.2 px at 390)
 FRAME_L, FRAME_R = 8, 470    # build-time frame check: no text may start before 8 or end beyond 470
 OUT = G.OUT
 tt = G.tt
@@ -39,12 +39,13 @@ tt = G.tt
 # page kit
 NB_ = "\u00a0"
 _STATS = sorted(G.STATUS_WORD, key=len, reverse=True)
-_STAT_MULTI = re.compile("|".join(re.escape(x) for x in _STATS if " " in x or "-" in x))
+_STAT_MULTI = re.compile("|".join(re.escape(x) for x in sorted(_STATS + list(G.RU_GLUE), key=len, reverse=True) if " " in x or "-" in x))
 _STAT_CNT = re.compile(r"(?<=\d) (?=(?:%s)(?![\w-]))" % "|".join(re.escape(x) for x in _STATS))
 
 
 def wrap(s, size, width, bold=False):
     """svgkit.wrap, but a status token and a count with its status word ('17 VERIFIED') never break."""
+    s = G.loc(s)
     s = _STAT_CNT.sub(NB_, _STAT_MULTI.sub(lambda mo: mo.group(0).replace(" ", NB_), s))
     out = []
     for ln in _wrap(s, size, width, bold):
@@ -77,6 +78,7 @@ class Page:
 
     def put(self, x, y, s, size=S_BODY, fill=INK, anchor="start", weight=400, box=None, spacing=0):
         """One line of text with its baseline at y; aborts when it does not fit (nothing is ever cut)."""
+        s = G.loc(s)
         if size < S_MIN:
             raise SystemExit("font below minimum: %r" % s)
         if box is None:
@@ -107,7 +109,7 @@ class Page:
         self.add(G.glyph(kind, cx, cy, col, r, hollow))
 
     def stripe(self, y, h):
-        self.rect(MX - 4, y, CW + 8, h, "#ffffff", 0.035, rx=4)
+        self.rect(MX - 4, y, CW + 8, h, INK, 0.035, rx=4)
 
     def legend(self, y, items, size=S_SMALL, adv=24):
         """items: [(shape or None, colour, hollow, label)]; flows over lines; returns y after."""
@@ -129,7 +131,7 @@ class Page:
             x += w
         return y + adv
 
-    def header(self, tag, title, sub, take, take_col=GOLD):
+    def header(self, tag, title, sub, take, take_col=INK):
         """Tag, title (20, bold), subtitle and the one-line takeaway; returns y."""
         self.put(MX, 26, tag, S_MIN, TEAL, "start", 700, spacing=1.2)
         y = self.para(36, title, S_TITLE, INK, 700, adv=26)
@@ -138,13 +140,17 @@ class Page:
         return self.para(y + 18, take, S_BODY, take_col, 700, adv=21, gap=10)
 
     def footer(self, y, cap_text, status):
+        """One short muted source line in the picture; the full caption and the status line go to <desc>."""
         self.line(MX, y, W - MX, y, LINE, 1, 0.9)
-        y = self.para(y + 12, cap_text, S_MIN, MUTED, adv=18)
-        y = self.para(y + 4, status, S_MIN, GOLD, 700, adv=18)
+        lang = "ru" if cap_text.startswith("Источник") else "en"
+        y = self.para(y + 12, G.short_source(cap_text, lang, CW, S_MIN), S_MIN, MUTED, adv=18)
+        self.desc_tail = "%s %s" % (cap_text, status)
         return y + 12
 
     def save(self, stem, lang, y_end, title, desc):
         H = int(math.ceil(y_end))
+        if getattr(self, "desc_tail", None):
+            desc = "%s %s" % (desc, self.desc_tail)
         cv = Canvas(W, H, title, desc)
         cv.o += self.o
         rel = "%s/%s-mobile.%s.svg" % (OUT, stem, lang)
@@ -154,7 +160,7 @@ class Page:
 
 
 STRIPE_DEF = ("<defs><pattern id='stripe' width='6' height='6' patternUnits='userSpaceOnUse' patternTransform='rotate(45)'>"
-              "<line x1='0' y1='0' x2='0' y2='6' stroke='#0b1220' stroke-opacity='0.55' stroke-width='2'/></pattern></defs>")
+              "<line x1='0' y1='0' x2='0' y2='6' stroke='%s' stroke-opacity='0.55' stroke-width='2'/></pattern></defs>" % BG0)
 
 
 def capfoot(P, y, ctx, lang, cap=None, status=None):
@@ -191,7 +197,7 @@ def stacked_rows(P, y, rows, scale_max, top_hint=None):
             if stripe:
                 P.add("<rect x='%.1f' y='%.1f' width='%.1f' height='14' rx='2' fill='url(#stripe)'/>" % (x, yy + 3, w_))
             if lab and w_ >= 17:
-                P.put(x + w_ / 2, yy + 15, str(n), S_MIN, "#0b1220" if not hollow else INK, "middle", 800, box=w_)
+                P.put(x + w_ / 2, yy + 15, str(n), S_MIN, BG0 if not hollow else INK, "middle", 800, box=w_)
             x += w_
         if r.get("counts"):
             cx, step = MX + 4, CW / len(r["counts"])
@@ -252,9 +258,10 @@ def fig_coverage(lang):
     title = T("How much evidence each market has", "Сколько данных собрано по каждому рынку")
     P = Page()
     y = P.header(T("SOURCED FIGURES BY STATUS", "ЦИФРЫ ПО СТАТУСАМ"), title,
-                 T("Register figures per market by status (count)", "Цифры реестра по рынкам и статусам (штук)"), take)
+                 T("Register figures per market by status (count; %d in all)", "Цифры реестра по рынкам и статусам (штук; всего %d)") % len(G.FIG), take)
     oth = ", ".join(sorted({f["status"] for f in G.FIG.values()} - {k for k, _, _ in G.CAT}))
-    y = P.legend(y, [(shp, col, False, G.sword(key, lang) if key != "other" else T("other: %s", "прочее: %s") % oth)
+    y = P.legend(y, [(shp, col, False, "%s: %d" % (G.sword(key, lang) if key != "other" else T("other (%s)", "прочее (%s)") % oth,
+                                                   sum(cc[key] for cc in cnt.values())))
                      for key, shp, col in G.CAT])
     y += 4
     P.put(MX, y + 14, T("market · stacked bar · count per status, tier, total", "рынок · столбик · счёт по статусам, уровень, всего"),
@@ -442,16 +449,18 @@ def fig_gaps(lang):
     for k, col in G.GAP_CLASSES:
         if k == "other" and not others:
             continue
-        leg.append(("bar", col, False, G.gap_word(k, lang) if k != "other" else T("other", "прочее")))
+        leg.append(("bar", col, k in G.GAP_HOLLOW, G.gap_word(k, lang) if k != "other" else T("other", "прочее")))
     y = P.legend(y, leg, S_SMALL, 24)
     if others:
         y = P.para(y + 2, T("other = %s", "прочее = %s") % ", ".join(G.gap_word(o, lang) for o in others), S_MIN, MUTED, adv=18, gap=6)
     mx = max(tot.values())
-    grows = [dict(name=nm(m), right=str(tot[m]), segs=[(per[m][cl], col, False) for cl, col in G.GAP_CLASSES], counts=None) for m in order]
+    grows = [dict(name=nm(m), right=str(tot[m]), segs=[(per[m][cl], col, cl in G.GAP_HOLLOW) for cl, col in G.GAP_CLASSES], counts=None) for m in order]
     y = stacked_rows(P, y, grows, mx) + 10
     # --- verification table
     P.line(MX, y, W - MX, y, LINE, 1, 0.9)
-    P.put(MX, y + 28, T("VERIFICATION LOG: VERDICT ROWS PER ROUND", "ЖУРНАЛ ПРОВЕРКИ: СТРОКИ ВЕРДИКТОВ ПО РАУНДАМ"), S_MIN, TEAL, "start", 800, box=CW)
+    for k, ln in enumerate(_wrap(T("VERIFICATION LOG: %s VERDICT ROWS, PER ROUND", "ЖУРНАЛ ПРОВЕРКИ: %s СТРОК ВЕРДИКТОВ ПО РАУНДАМ") % G.fnum(len(VL), lang), S_MIN, CW, True)):
+        P.put(MX, y + 28, ln, S_MIN, TEAL, "start", 800, box=CW)
+        y += 20 if k else 0
     y += 40
     gname = lambda gk: "%s %d %s" % (T("round", "раунд"), gk[0], T("figures", "цифры") if gk[1] == "fig" else T("positions", "позиции"))
     tmax = max([sum(1 for r in VL if pred(r)) for _, _, pred, _, _ in rows] + [sum(1 for r in VL if r["act"] == k) for k, _, _, _ in act_rows])
@@ -462,8 +471,8 @@ def fig_gaps(lang):
         if not ind:
             P.rect(x0, y + 4, 12, 12, col, 0.95, "none", 1, 2)
         lx = x0 + (20 if not ind else 0)
-        P.put(W - MX, y + 16, str(n_), S_BODY, col, "end", 800, box=60)
-        y = P.para(y + 2, lab, S_BODY if not ind else S_SMALL, INK if not ind else col, 700, x=lx, width=W - MX - lx - 64, adv=20)
+        P.put(W - MX, y + 16, str(n_), S_BODY, G.TINT_TEXT.get(col, col), "end", 800, box=60)
+        y = P.para(y + 2, lab, S_BODY if not ind else S_SMALL, INK if not ind else G.TINT_TEXT.get(col, col), 700, x=lx, width=W - MX - lx - 64, adv=20)
         P.rect(lx, y + 2, max(n_ / tmax * (W - MX - lx), 2), 10, col, 0.9, "none", 1, 2)
         y += 18
         if e:
@@ -662,12 +671,12 @@ def fig_lucid(lang):
         P.line(bx, ya_, bx, yb_, col, 2, 1)
         P.line(bx - 6, ya_, bx, ya_, col, 2, 1)
         P.line(bx - 6, yb_, bx, yb_, col, 2, 1)
-    bracket(y_start, y_end, W - MX - 14, GOLD)
+    bracket(y_start, y_end, W - MX - 14, TEAL)
     bracket(y52a, y52b, W - MX - 3, GREEN)
     y += 8
-    P.line(MX, y, MX + 26, y, GOLD, 2, 1)
+    P.line(MX, y, MX + 26, y, TEAL, 2, 1)
     y = P.para(y - 9, T("D51: %s per year, compound, %s → %s", "D51: %s в год, сложный процент, %s → %s") % (G.pct(d51["value"], lang), y_start, y_end),
-               S_SMALL, GOLD, 700, x=MX + 34, width=CW - 34, adv=19, gap=4)
+               S_SMALL, TEAL, 700, x=MX + 34, width=CW - 34, adv=19, gap=4)
     P.line(MX, y + 10, MX + 26, y + 10, GREEN, 2, 1)
     y = P.para(y + 1, T("D52: %s records, %s–%s", "D52: %s записей, %s–%s") % (G.fnum(d52["value"], lang, 0), y52a, y52b),
                S_SMALL, GREEN, 700, x=MX + 34, width=CW - 34, adv=19, gap=4)
@@ -881,15 +890,14 @@ def fig_outcome_cover(lang):
     P.add(STRIPE_DEF)
     y = P.header(T("OUTCOME COVERAGE", "ПОКРЫТИЕ ИСХОДАМИ"), title,
                  T("Player rows per market, known outcome against unknown (rows)", "Строки игроков по рынкам: известный и неизвестный исход"), take)
-    y = P.legend(y, [("bar", G.OUT_COL[o], o == "unknown", "%s: %d" % (o, allc[o]), o == "acquired") for o in G.OUTCOME_ORDER if allc[o]])
+    y = P.legend(y, [("bar", G.OUT_COL[o], o in G.OUT_HOLLOW, "%s: %d" % (G.term(o, lang), allc[o]), o == "acquired") for o in G.OUTCOME_ORDER if allc[o]])
     y = P.para(y + 2, T("Cues: acquired is striped, profitable is plain; unknown is hollow with a dashed edge; the number on a segment is its row count.",
                         "Признаки: acquired - полосатый, profitable - сплошной; unknown - пустой, с пунктирной рамкой; число на отрезке - число строк."),
                S_SMALL, MUTED, adv=19, gap=4)
-    P.put(MX, y + 14, T("market (sorted by share of known outcomes) · known / rows", "рынок (по доле известных исходов) · известно / строк"), S_MIN, MUTED, box=CW)
-    y += 26
+    y = P.para(y, T("market (sorted by share of known outcomes) · known / rows", "рынок (по доле известных исходов) · известно / строк"), S_MIN, MUTED, adv=19, gap=7)
     mxr = max(tot.values())
     rows = [dict(name=G.rname(m, lang), right="%d / %d" % (kn[m], tot[m]),
-                 segs=[(per[m][o], G.OUT_COL[o], o == "unknown", o == "acquired", True) for o in G.OUTCOME_ORDER], counts=None) for m in order]
+                 segs=[(per[m][o], G.OUT_COL[o], o in G.OUT_HOLLOW, o == "acquired", True) for o in G.OUTCOME_ORDER], counts=None) for m in order]
     y = stacked_rows(P, y, rows, mxr)
     y, cap = capfoot(P, y + 8, ctx, lang, cap, status)
     return P.save("market-outcome-coverage", lang, y, title, desc), ctx, cap

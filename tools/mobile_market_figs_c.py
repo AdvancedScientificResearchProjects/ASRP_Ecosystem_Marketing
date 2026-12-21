@@ -25,7 +25,7 @@ import gen_market_figures as gmf  # noqa: E402
 from svgkit import FONT, esc  # noqa: E402
 from gen_market_figures import (  # noqa: E402
     ROOT, OUT, INK, MUTED, LINE, PANEL, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, FS_KICKER, FS_BODY, FS_SMALL, FS_MIN,
-    Canvas, text, wrap, text_width, tt, Ctx, put, lines_put, block_h, glyph, line, rect, banner, footer_lines, foot_h,
+    Canvas, text, wrap, text_width, tt, term, Ctx, put, lines_put, block_h, glyph, line, rect, banner, footer_lines, foot_h,
     draw_footer, sword, captions, fnum, pct, plain_money, kfmt, fmt_row, reg_text, stat_style, stat_line, der_note,
     status_legend, PAD,
 )
@@ -38,7 +38,7 @@ _DASH = "[\u2013\u2014-]"
 
 def _glue(s):
     """Non-breaking joins: multi-word statuses, number + unit, and a range 'a - b unit' stay on one line."""
-    for st in gmf.STATUS_WORD:
+    for st in gmf.STATUS_WORD + gmf.RU_GLUE:
         if " " in st:
             s = s.replace(st, st.replace(" ", NB))
     s = re.sub(r"(\d) (" + _UNITS + r")(?![\w])", lambda m: m.group(1) + NB + m.group(2), s)
@@ -52,6 +52,7 @@ from svgkit import fit as gmf_fit  # noqa: E402
 
 def _m_wrap_plain(s, size, width, bold=False):
     """Greedy word wrap; words joined with NBSP by _glue are never split (the generator's wrap, plus _glue)."""
+    s = gmf.loc(s)
     lines, cur = [], ""
     for w in _glue(s).split(" "):
         trial = (cur + " " + w).strip()
@@ -230,10 +231,10 @@ def m_draw_bar(c, x, y, w, it, vmax, bw):
     if x0 + wpx + 10 + vw <= x0 + inner:
         put(c, x0 + wpx + 10, y + 22, it["txt"], FS_SMALL, col, "start", 700, box=vw + 4)
     else:                                                      # long bar: the value sits inside its end
-        put(c, x0 + wpx - 8, y + 22, it["txt"], FS_SMALL, "#0b1020", "end", 700, box=vw + 4)
+        put(c, x0 + wpx - 8, y + 22, it["txt"], FS_SMALL, gmf.BG0, "end", 700, box=vw + 4)
     y += 28
     if it.get("note"):
-        y = lines_put(c, x0, y + 16, it["note"], inner, FS_MIN, GOLD, 700) - 4
+        y = lines_put(c, x0, y + 16, it["note"], inner, FS_MIN, TEAL, 700) - 4
     return y + 12        # the panel loop adds 8: 20 under the bar, ~24 to the next heading's cap line
 
 
@@ -244,7 +245,7 @@ def m_draw_panel(c, x, y, w, h, title, unit, items, vmax, col=LINE):
     ty = gmf.lines_put(c, x + PAD, ty - 2, unit, inner, FS_MIN, MUTED) + 4
     sc = scale_text(items, vmax, CUR["lang"])
     if sc:
-        ty = gmf.lines_put(c, x + PAD, ty - 2, sc, inner, FS_MIN, GOLD, 700) + 4
+        ty = gmf.lines_put(c, x + PAD, ty - 2, sc, inner, FS_MIN, TEAL, 700) + 4
     bars = [it for it in items if it["t"] == "bar"]
     bw = max(inner - max(text_width(it["txt"], FS_SMALL, True) + 12 for it in bars), 40) if bars else None
     for it in items:
@@ -422,7 +423,7 @@ def fig_scen_m(lang):
         return fn
 
     def draw(c):
-        y = banner(c, 106, take, AMBER) + 6
+        y = banner(c, 106, take) + 6
         for r in rows:
             y = card(c, y, row_fn(r), AMBER)
         return y
@@ -452,14 +453,14 @@ def fig_targets_m(lang, part):
     n_hl = sum(1 for x in allrows if x["hl"])
     cnt = Counter(x["p"]["status"] for x in allrows)
     n_co = len({x["p"]["player"] for x in allrows})
-    take = T("%d register rows on %d companies named in TARGET_MARKETS; %d of the rows show a changed state or a contradicted or unconfirmed claim (gold). "
+    take = T("%d register rows on %d companies named in TARGET_MARKETS; %d of the rows show a changed state or a contradicted or unconfirmed claim (highlighted). "
              "Row status: %s.",
-             "%d строк реестра о %d компаниях, названных в TARGET_MARKETS; в %d строках - изменившееся состояние либо опровергнутое или неподтверждённое утверждение (золотом). "
+             "%d строк реестра о %d компаниях, названных в TARGET_MARKETS; в %d строках - изменившееся состояние либо опровергнутое или неподтверждённое утверждение (выделено). "
              "Статус строк: %s.") % (len(allrows), n_co, n_hl, ", ".join("%s %d" % (sword(k, lang), cnt[k]) for k in ("VERIFIED", "SECONDARY", "UNKNOWN") if k in cnt))
     sub_ctx = gmf.ctx_sub(ctx, own)
     cap, status = captions(sub_ctx, lang)
     status = stat_line("Status - row status of each company in MARKET_PLAYERS.csv: ", "Статус - статус строки каждой компании в MARKET_PLAYERS.csv: ",
-                       [x["p"]["id"] for x in own], lang, [T("gold = state changed, or gap result CONTRADICTED / UNCONFIRMED", "золото = состояние изменилось либо результат пробела CONTRADICTED / UNCONFIRMED")])
+                       [x["p"]["id"] for x in own], lang, [T("highlighted = state changed, or gap result CONTRADICTED / UNCONFIRMED", "выделено = состояние изменилось либо результат пробела CONTRADICTED / UNCONFIRMED")])
     fl = footer_lines(cap, status, lang)
     N = len(parts)
     desc = T("Companies named in TARGET_MARKETS, part %d of %d: ", "Компании, названные в TARGET_MARKETS, часть %d из %d: ") % (part, N) + "; ".join(
@@ -469,7 +470,7 @@ def fig_targets_m(lang, part):
     def one(c, y, x, k):
         yy = y + 14
         for ln in wrap(x["p"]["player"], FS_SMALL, TW, True):
-            put(c, 36, yy + 2, ln, FS_SMALL, GOLD if x["hl"] else INK, "start", 700, box=TW)
+            put(c, 36, yy + 2, ln, FS_SMALL, TEAL if x["hl"] else INK, "start", 700, box=TW)
             yy += 21
         shp, col = stat_style(x["p"]["status"])
         c.add(glyph(shp, 43, yy + 1, col, 6))
@@ -484,7 +485,7 @@ def fig_targets_m(lang, part):
                 res_, gid_ = tag.split(" · ", 1)
                 tag = T("gap %s: %s", "пробел %s: %s") % (gid_, gmf.gap_word(res_, lang))
             for ln in wrap(tag, FS_MIN, TW, True):
-                put(c, 36, yy + 4, ln, FS_MIN, GOLD, "start", 700, box=TW)
+                put(c, 36, yy + 4, ln, FS_MIN, TEAL, "start", 700, box=TW)
                 yy += 20
         for ln in wrap(x["full"], FS_MIN, TW):
             put(c, 36, yy + 4, ln, FS_MIN, INK, "start", 400, box=TW)
@@ -492,7 +493,7 @@ def fig_targets_m(lang, part):
         return yy + 12
 
     def draw(c):
-        y = banner(c, 106, take, GOLD) + 6
+        y = banner(c, 106, take) + 6
         for m, rs in mine:
             y = lines_put(c, 24, y + 22, "%s (%d)" % (gmf.rname(m, lang), len(rs)), MW - 48, FS_KICKER, TEAL, 800, 22) + 2
             for k, x in enumerate(rs):
@@ -500,10 +501,10 @@ def fig_targets_m(lang, part):
                 ye = one(probe, y, x, k)
                 h = ye - y
                 if x["hl"]:
-                    rect(c, 20, y - 4, MW - 40, h, GOLD, 0.11, GOLD, 1.2, 4)
-                    rect(c, 20, y - 4, 5, h, GOLD, 1, "none", 1, 2)
+                    rect(c, 20, y - 4, MW - 40, h, TEAL, 0.11, TEAL, 1.2, 4)
+                    rect(c, 20, y - 4, 5, h, TEAL, 1, "none", 1, 2)
                 else:
-                    rect(c, 20, y - 4, MW - 40, h, "#ffffff", 0.035 if k % 2 == 0 else 0.0, rx=4)
+                    rect(c, 20, y - 4, MW - 40, h, INK, 0.035 if k % 2 == 0 else 0.0, rx=4)
                 one(c, y, x, k)
                 y = ye + 2
             y += 8
@@ -512,7 +513,7 @@ def fig_targets_m(lang, part):
     ch = draw(probe)
     H = ch + foot_h(fl)
     c = m_make_canvas(H, T("Target companies: current state (%d of %d)", "Целевые компании: текущее состояние (%d из %d)") % (part, N),
-                      T("Register fact per company; gold = changed or contradicted", "Факт реестра по компании; золото = изменилось или опровергнуто"),
+                      T("Register fact per company; highlighted = changed or contradicted", "Факт реестра по компании; выделено = изменилось или опровергнуто"),
                       T("TARGET COMPANIES", "ЦЕЛЕВЫЕ КОМПАНИИ"), desc)
     draw(c)
     draw_footer(c, ch, fl)
@@ -545,8 +546,8 @@ def fig_segments_m(lang):
     # phone cue besides the colour: a mark shape per outcome / gap class (unknown = hollow in both)
     O_SHAPE = {"acquired": "diamond", "acquisition_agreed": "diamond"}
     G_SHAPE = {"CONTRADICTED": "diamond", "UNCONFIRMED": "triangle", "SECONDARY only": "tri_down", "NOT DISCLOSED": "square"}
-    legA = [(gmf.OUT_COL[o], o == "unknown", O_SHAPE.get(o, "square"), "%s: %d" % (o, oc[o])) for o in gmf.OUTCOME_ORDER if oc[o]]
-    legB = [(col, k == "UNKNOWN", G_SHAPE.get(k, "circle"), "%s: %d" % (gmf.gap_word(k, lang), gc[k])) for k, col in gmf.GAP_CLASSES if gc[k]]
+    legA = [(gmf.OUT_COL[o], o in gmf.OUT_HOLLOW, O_SHAPE.get(o, "square"), "%s: %d" % (gmf.term(o, lang), oc[o])) for o in gmf.OUTCOME_ORDER if oc[o]]
+    legB = [(col, k in gmf.GAP_HOLLOW, G_SHAPE.get(k, "circle"), "%s: %d" % (gmf.gap_word(k, lang), gc[k])) for k, col in gmf.GAP_CLASSES if gc[k]]
 
     def m_legend(c, x, y, items, width, adv=24):
         cx = x
@@ -586,7 +587,7 @@ def fig_segments_m(lang):
         for j, i in enumerate(r["pl"]):
             o = gmf.PLY[i]["outcome"]
             xx, yy = 40 + (j % PER) * PITCH, ty + 8 + (j // PER) * 18
-            c.add(glyph(O_SHAPE.get(o, "square"), xx + 5, yy - 1, gmf.OUT_COL[o], 4 if o in O_SHAPE else 5, o == "unknown"))
+            c.add(glyph(O_SHAPE.get(o, "square"), xx + 5, yy - 1, gmf.OUT_COL[o], 4 if o in O_SHAPE else 5, o in gmf.OUT_HOLLOW))
         if r["pl"]:
             ty += 8 + ((len(r["pl"]) - 1) // PER) * 18 + 18
         put(c, 40, ty + 14, T("gaps", "пробелы") + ": ", FS_MIN, MUTED, box=100)
@@ -595,13 +596,13 @@ def fig_segments_m(lang):
         for j, i in enumerate(r["gp"]):
             gk = gmf.gap_class(gmf.GAP[i]["result"])
             col = dict(gmf.GAP_CLASSES)[gk]
-            c.add(glyph(G_SHAPE.get(gk, "circle"), 45 + (j % PER) * PITCH, ty + 8 + (j // PER) * 18 - 3, col, 4 if gk == "CONTRADICTED" else 5, gk == "UNKNOWN"))
+            c.add(glyph(G_SHAPE.get(gk, "circle"), 45 + (j % PER) * PITCH, ty + 8 + (j // PER) * 18 - 3, col, 4 if gk == "CONTRADICTED" else 5, gk in gmf.GAP_HOLLOW))
         if r["gp"]:
             ty += 8 + ((len(r["gp"]) - 1) // PER) * 18 + 14
         return ty + 4
 
     def draw(c):
-        y = banner(c, 106, take, GOLD) + 6
+        y = banner(c, 106, take) + 6
         y = lines_put(c, 24, y + 14, T("Player rows by outcome (colour and shape; hollow = unknown)", "Строки игроков по исходу (цвет и форма; пустой = unknown)"), MW - 48, FS_MIN, MUTED, 700) - 2
         y = m_legend(c, 24, y + 14, legA, MW - 48)
         y = lines_put(c, 24, y + 6, T("Gap rows by result (colour and shape; hollow = UNKNOWN)", "Строки пробелов по результату (цвет и форма; пустой = UNKNOWN)"), MW - 48, FS_MIN, MUTED, 700) - 2
@@ -658,7 +659,7 @@ def fig_valuation_m(lang):
     n_all = sum(g_["n"] for g_ in groups)
     order = list(md.CHECK_RESULTS) + [gmf.MIXED, gmf.NOCLAIM]
     col = dict(gmf.CHECK_COL, **{gmf.MIXED: TEAL, gmf.NOCLAIM: gmf.OTHER_COL})
-    word = lambda k: {gmf.MIXED: T("more than one result", "несколько результатов"), gmf.NOCLAIM: T("no repository-claim row", "нет строки заявления репозитория")}.get(k, k)
+    word = lambda k: {gmf.MIXED: T("more than one result", "несколько результатов"), gmf.NOCLAIM: T("no repository-claim row", "нет строки заявления репозитория")}.get(k, term(k, lang))
     oorder = list(range(len(vw))) + [gmf.OTHER_OPEN]
     ocol = lambda k: MUTED if k == gmf.OTHER_OPEN else gmf.VERDICT_COL[k]
     oword = lambda k: T("opens otherwise", "иное начало") if k == gmf.OTHER_OPEN else vw[k]
@@ -707,7 +708,7 @@ def fig_valuation_m(lang):
         return ty
 
     def draw(c):
-        y = banner(c, 106, take, GOLD) + 6
+        y = banner(c, 106, take) + 6
         y = lines_put(c, 24, y + 14, T("Bar 1 - check_result of the claim rows cited", "Столбик 1 - check_result цитируемых строк заявлений"), MW - 48, FS_MIN, MUTED, 700) - 2
         y = gmf.legend_block(c, 24, y + 14, legA, MW - 48)
         y = lines_put(c, 24, y + 6, T("Bar 2 - verdict word the paragraph opens with (page vocabulary)", "Столбик 2 - слово вердикта в начале абзаца (словарь страницы)"), MW - 48, FS_MIN, MUTED, 700) - 2

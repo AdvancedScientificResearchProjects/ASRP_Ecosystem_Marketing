@@ -1,118 +1,226 @@
 {
   "@context": "https://schema.org",
-  "@type": "CreativeWork",
-  "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing",
-  "name": "ASRP Ecosystem Map",
-  "alternateName": "Карта экосистемы ASRP",
-  "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing",
-  "description": "the entry point: what ASRP has built, what it rests on and how to partner, support, study or read",
-  "inLanguage": [
-    "en",
-    "ru"
-  ],
-  "dateModified": "2026-12-21",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "alternateName": "ASRP",
-    "url": "https://asrp.tech"
-  },
-  "hasPart": [
+  "@graph": [
     {
-      "@type": "SoftwareSourceCode",
+      "@type": "CreativeWork",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map",
+      "name": "ASRP Ecosystem Map",
+      "alternateName": "Карта экосистемы ASRP",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing",
+      "description": "the entry point: what ASRP has built, what it rests on and how to partner, support, study or read",
+      "inLanguage": [
+        "en",
+        "ru"
+      ],
+      "dateModified": "2026-12-21",
+      "creator": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://ror.org/03v7hjb52",
+      "name": "Advanced Scientific Research Projects",
+      "legalName": "Advanced Scientific Research Projects LLC",
+      "alternateName": "ASRP",
+      "url": "https://asrp.tech",
+      "identifier": "https://ror.org/03v7hjb52",
+      "sameAs": "https://ror.org/03v7hjb52"
+    },
+    {
+      "@type": "CreativeWork",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub",
-      "name": "ASRP_Research_Hub",
+      "name": "Research Hub",
+      "alternateName": "Научный хаб",
       "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub",
-      "codeRepository": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub",
-      "description": "registry of ASRP research: studies, publications, their status and links; the source of truth for every research figure here"
+      "description": "registry of ASRP research: studies, publications, their status and links; the source of truth for every research figure here",
+      "additionalType": "research",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "subjectOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/data/registry.jsonld"
+      }
     },
     {
-      "@type": "SoftwareSourceCode",
+      "@type": "CreativeWork",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub",
-      "name": "ASRP_Patents_Hub",
+      "name": "Patents Hub",
+      "alternateName": "Патентный хаб",
       "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub",
-      "codeRepository": "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub",
-      "description": "registry of patent applications filed by ASRP researchers as individuals, and of US copyright records, with dated stages; an application is not a patent"
+      "description": "registry of patent applications filed by ASRP researchers as individuals, and of US copyright records, with dated stages; an application is not a patent",
+      "additionalType": "research",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "subjectOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/docs/data/registry.jsonld"
+      }
     },
     {
-      "@type": "SoftwareSourceCode",
+      "@type": "CreativeWork",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory",
-      "name": "ASRP_All_Memory",
+      "name": "Shared memory",
+      "alternateName": "Общая память",
       "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory",
-      "codeRepository": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory",
-      "description": "shared ASRP memory: curated entities, sourced facts with their status, and the links between them"
+      "description": "shared ASRP memory: curated entities, sourced facts with their status, and the links between them",
+      "additionalType": "knowledge",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "subjectOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/data/memory.jsonld"
+      }
     },
     {
-      "@type": "SoftwareSourceCode",
+      "@type": "CreativeWork",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents",
-      "name": "ASRP_ASRP.press_Documents",
+      "name": "Press archive",
+      "alternateName": "Архив прессы",
       "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents",
-      "codeRepository": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents",
-      "description": "press archive: what other outlets wrote about ASRP, and what ASRP people published on other platforms"
+      "description": "press archive: what other outlets wrote about ASRP, and what ASRP people published on other platforms",
+      "additionalType": "publishing",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      }
     },
     {
-      "@type": "SoftwareSourceCode",
+      "@type": "CreativeWork",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents",
-      "name": "ASRP_ASRP.media_Documents",
+      "name": "Media catalogue",
+      "alternateName": "Медиакаталог",
       "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents",
-      "codeRepository": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents",
-      "description": "media catalogue: interviews, articles and research pieces by ASRP media"
+      "description": "media catalogue: interviews, articles and research pieces by ASRP media",
+      "additionalType": "publishing",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      }
     },
     {
-      "@type": "SoftwareSourceCode",
+      "@type": "CreativeWork",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents",
-      "name": "ASRP_Arcanum12th_Documents",
+      "name": "School texts",
+      "alternateName": "Тексты школы",
       "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents",
-      "codeRepository": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents",
-      "description": "free public texts of the Arcanum12th school: lectures, essays, memoirs and articles"
+      "description": "free public texts of the Arcanum12th school: lectures, essays, memoirs and articles",
+      "additionalType": "school",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      }
     },
     {
-      "@type": "SoftwareSourceCode",
+      "@type": "CreativeWork",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog",
-      "name": "ASRP_Courses_Catalog",
+      "name": "Courses catalogue",
+      "alternateName": "Каталог курсов",
       "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog",
-      "codeRepository": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog",
-      "description": "catalogue of the Arcanum12th school courses: what each course covers and what it builds on; the courses are sold by the school"
+      "description": "catalogue of the Arcanum12th school courses: what each course covers and what it builds on; the courses are sold by the school",
+      "additionalType": "school",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "subjectOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/data/catalog.jsonld"
+      }
     },
     {
-      "@type": "SoftwareSourceCode",
+      "@type": "CreativeWork",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study",
-      "name": "ASRP_Hyperbolic_Field_BloodPlasma_Study",
+      "name": "Hyperbolic Field — Blood Plasma",
+      "alternateName": "Hyperbolic Field — плазма крови",
       "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study",
-      "codeRepository": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study",
-      "description": "Hyperbolic Field — Blood Plasma"
+      "additionalType": "study-repository",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md"
     },
     {
-      "@type": "SoftwareSourceCode",
+      "@type": "CreativeWork",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study",
-      "name": "ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study",
+      "name": "Hyperbolic Field — Saccharomyces cerevisiae",
+      "alternateName": "Hyperbolic Field — дрожжи Saccharomyces cerevisiae",
       "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study",
-      "codeRepository": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study",
-      "description": "Hyperbolic Field — Saccharomyces cerevisiae"
+      "additionalType": "study-repository",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md"
     },
     {
-      "@type": "SoftwareSourceCode",
+      "@type": "CreativeWork",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study",
-      "name": "ASRP_Hyperbolic_Field_Agricultural_Study",
+      "name": "Hyperbolic Field — Agricultural",
+      "alternateName": "Hyperbolic Field — сельскохозяйственное",
       "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study",
-      "codeRepository": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study",
-      "description": "Hyperbolic Field — Agricultural"
+      "additionalType": "study-repository",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md"
     },
     {
-      "@type": "SoftwareSourceCode",
+      "@type": "CreativeWork",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study",
-      "name": "ASRP_UAP_Reverse_Engineering_Study",
+      "name": "UAP Reverse Engineering",
+      "alternateName": "Реверс-инжиниринг UAP",
       "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study",
-      "codeRepository": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study",
-      "description": "UAP Reverse Engineering"
+      "additionalType": "study-repository",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md"
     },
     {
-      "@type": "SoftwareSourceCode",
+      "@type": "CreativeWork",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA",
-      "name": "ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA",
+      "name": "Quantum-Grade Time Deviation Sensor Array (QTDSA)",
+      "alternateName": "Квантовый массив сенсоров отклонения времени (QTDSA)",
       "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA",
-      "codeRepository": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA",
-      "description": "Quantum-Grade Time Deviation Sensor Array (QTDSA)"
+      "additionalType": "study-repository",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      },
+      "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/qtdsa.md"
     }
   ]
 }

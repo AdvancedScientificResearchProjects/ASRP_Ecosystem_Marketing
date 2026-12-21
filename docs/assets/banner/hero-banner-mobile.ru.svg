@@ -1,39 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 811" width="480" height="811" role="img" aria-labelledby="t d">
-<title id="t">Экосистема ASRP</title>
-<desc id="d">Сгенерированная иллюстрация, не скриншот продукта. Шесть кластеров (образование, наука, медиа, R&amp;D и deep tech, технологии сознания, коммерция) связаны с одним узлом ASRP; заголовок; три числа из Научного хаба ASRP: 11 публикаций и отчётов, 6 патентных заявок (KZ, ни одна не выдана), 14 исследований в 8 семействах.</desc>
-<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='811' rx='18' fill='url(#bg)'/>
-<text x='240.0' y='44' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='700' letter-spacing='1.5'>ХАБ МАРКЕТИНГА И МОНЕТИЗАЦИИ</text>
-<text x='240.0' y='90' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='middle' font-weight='700' letter-spacing='1.2'>ADVANCED SCIENTIFIC RESEARCH PROJECTS</text>
-<text x='240.0' y='140' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='48' fill='#e6ecff' text-anchor='middle' font-weight='800'>Экосистема</text>
-<text x='240.0' y='194' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='48' fill='#e6ecff' text-anchor='middle' font-weight='800'>ASRP</text>
-<text x='240.0' y='246' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Исследования, образование, медиа и deep tech</text>
-<text x='240.0' y='269' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='middle' font-weight='400'>в одной связанной системе</text>
-<path d='M240.0,349.0 L350.9,405.0 L350.9,517.0 L240.0,573.0 L129.1,517.0 L129.1,405.0 Z' fill='none' stroke='#2a3b78' stroke-opacity='0.55'/>
-<line x1='240.0' y1='461.0' x2='240.0' y2='349.0' stroke='#ffcf5c' stroke-width='1.8' stroke-opacity='0.75' stroke-dasharray='5 7'/>
-<line x1='240.0' y1='461.0' x2='350.9' y2='405.0' stroke='#4ecdc4' stroke-width='1.8' stroke-opacity='0.75' stroke-dasharray='5 7'/>
-<line x1='240.0' y1='461.0' x2='350.9' y2='517.0' stroke='#a78bfa' stroke-width='1.8' stroke-opacity='0.75' stroke-dasharray='5 7'/>
-<line x1='240.0' y1='461.0' x2='240.0' y2='573.0' stroke='#34d399' stroke-width='1.8' stroke-opacity='0.75' stroke-dasharray='5 7'/>
-<line x1='240.0' y1='461.0' x2='129.1' y2='517.0' stroke='#6f9bff' stroke-width='1.8' stroke-opacity='0.75' stroke-dasharray='5 7'/>
-<line x1='240.0' y1='461.0' x2='129.1' y2='405.0' stroke='#ffa657' stroke-width='1.8' stroke-opacity='0.75' stroke-dasharray='5 7'/>
-<circle cx='240.0' cy='461.0' r='38' fill='#0b1430' stroke='#4ecdc4' stroke-width='2' filter='url(#glow)'/>
-<text x='240.0' y='468' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='20' fill='#e6ecff' text-anchor='middle' font-weight='800' letter-spacing='1'>ASRP</text>
-<circle cx='240.0' cy='349.0' r='9' fill='#070b18' stroke='#ffcf5c' stroke-width='2.4'/>
-<text x='240.0' y='331.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>Образование</text>
-<circle cx='350.9' cy='405.0' r='9' fill='#070b18' stroke='#4ecdc4' stroke-width='2.4'/>
-<text x='344.9' y='389.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Наука</text>
-<circle cx='350.9' cy='517.0' r='9' fill='#070b18' stroke='#a78bfa' stroke-width='2.4'/>
-<text x='344.9' y='545.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>Медиа</text>
-<circle cx='240.0' cy='573.0' r='9' fill='#070b18' stroke='#34d399' stroke-width='2.4'/>
-<text x='240.0' y='601.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>R&amp;D · Deep Tech</text>
-<circle cx='129.1' cy='517.0' r='9' fill='#070b18' stroke='#6f9bff' stroke-width='2.4'/>
-<text x='135.1' y='545.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='600'>Сознание-тех</text>
-<circle cx='129.1' cy='405.0' r='9' fill='#070b18' stroke='#ffa657' stroke-width='2.4'/>
-<text x='135.1' y='389.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='end' font-weight='600'>Коммерция</text>
-<rect x='150.3' y='643.0' width='179.3' height='40' rx='20' fill='#ffcf5c' fill-opacity='0.08' stroke='#ffcf5c'/>
-<text x='240.0' y='669.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>11 публикаций</text>
-<rect x='123.8' y='695.0' width='232.5' height='40' rx='20' fill='#4ecdc4' fill-opacity='0.08' stroke='#4ecdc4'/>
-<text x='240.0' y='721.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>6 патентных заявок</text>
-<rect x='139.4' y='747.0' width='201.2' height='40' rx='20' fill='#34d399' fill-opacity='0.08' stroke='#34d399'/>
-<text x='240.0' y='773.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#e6ecff' text-anchor='middle' font-weight='700'>14 исследований</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1012" viewBox="0 0 480 1012" role="img" aria-labelledby="t d" font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" lang="ru">
+<title id="t">Экосистема ASRP: что построено, на чём стоит и как подключиться</title>
+<desc id="d">Шапка «Экосистема ASRP» нарисована как здание в разрезе. Над линией улицы то, что построено: 4 работающих компонента (горящие золотые окна), 12 в разработке (голубые контуры) и 3 в планах (пунктирный верхний этаж), по данным проекта в docs/ECOSYSTEM.ru.md, «Статус компонентов», 2026-Q2. Сваи, уходящие в грунт, показывают, на чём это стоит: 5 открытых исследований и 11 публикаций и отчётов (реестр ASRP Research Hub, проверено 2026-12-21), 7 патентных заявок в 6 семействах, ни одна не выдана (6 национальных заявок в Казахстане и PCT/KZ2026/000010, считается отозванной), и 2 юрлица (ASRP LLC, Флорида, США; ТОО ПНИР, Казахстан; британское юрлицо в процессе восстановления не считается). Четыре двери на уровне улицы — 4 способа подключиться: партнёрство, поддержка, учёба, чтение.</desc>
+<defs><linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#0F1A2E"/></linearGradient><pattern id="earth" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#121E34"/><line x1="0" y1="0" x2="0" y2="10" stroke="#2A3B5E" stroke-width="2"/></pattern></defs>
+<rect x="1" y="1" width="478" height="1010" rx="22" fill="url(#bgg)" stroke="#2A3B5E" stroke-width="1.5"/>
+<text x="456" y="40" font-size="16" font-weight="700" fill="#38BDF8" text-anchor="end" letter-spacing="2">ASRP</text>
+<text x="24" y="48" font-size="15" font-weight="700" fill="#818CF8" letter-spacing="1.2">ADVANCED SCIENTIFIC</text>
+<text x="24" y="69" font-size="15" font-weight="700" fill="#818CF8" letter-spacing="1.2">RESEARCH PROJECTS · ASRP</text>
+<text x="24" y="113" font-size="30" font-weight="700" fill="#FFFFFF">Экосистема ASRP</text>
+<text x="24" y="141" font-size="16" fill="#A5B4CE">Вход в ASRP: что построено, на чём стоит и как</text>
+<text x="24" y="163" font-size="16" fill="#A5B4CE">подключиться.</text>
+<text x="24" y="199" font-size="15" font-weight="700" fill="#A5B4CE" letter-spacing="1.2">ЧТО ПОСТРОЕНО</text>
+<rect x="16" y="511" width="448" height="218" rx="12" fill="url(#earth)"/>
+<line x1="32" y1="477" x2="32" y2="511" stroke="#A5B4CE" stroke-width="1.2"/><line x1="448" y1="477" x2="448" y2="511" stroke="#A5B4CE" stroke-width="1.2"/>
+<rect x="26" y="511" width="428" height="10" rx="2" fill="#18284A" stroke="#A5B4CE" stroke-width="1.2"/>
+<path d="M59.5 521V561L62.5 571L65.5 561V521z" fill="#38BDF8"/>
+<path d="M69.5 521V561L72.5 571L75.5 561V521z" fill="#38BDF8"/>
+<path d="M79.5 521V561L82.5 571L85.5 561V521z" fill="#38BDF8"/>
+<path d="M89.5 521V561L92.5 571L95.5 561V521z" fill="#38BDF8"/>
+<path d="M99.5 521V561L102.5 571L105.5 561V521z" fill="#38BDF8"/>
+<path d="M161.5 521V561L164.5 571L167.5 561V521z" fill="#818CF8"/>
+<path d="M171.5 521V561L174.5 571L177.5 561V521z" fill="#818CF8"/>
+<path d="M181.5 521V561L184.5 571L187.5 561V521z" fill="#818CF8"/>
+<path d="M191.5 521V561L194.5 571L197.5 561V521z" fill="#818CF8"/>
+<path d="M201.5 521V561L204.5 571L207.5 561V521z" fill="#818CF8"/>
+<path d="M211.5 521V561L214.5 571L217.5 561V521z" fill="#818CF8"/>
+<path d="M221.5 521V561L224.5 571L227.5 561V521z" fill="#818CF8"/>
+<path d="M261.5 521V561L263.5 569L265.5 561V521z" fill="#E8EEF8"/>
+<path d="M269.5 521V561L271.5 569L273.5 561V521z" fill="#E8EEF8"/>
+<path d="M277.5 521V561L279.5 569L281.5 561V521z" fill="#E8EEF8"/>
+<path d="M285.5 521V561L287.5 569L289.5 561V521z" fill="#E8EEF8"/>
+<path d="M293.5 521V561L295.5 569L297.5 561V521z" fill="#E8EEF8"/>
+<path d="M301.5 521V561L303.5 569L305.5 561V521z" fill="#E8EEF8"/>
+<path d="M309.5 521V561L311.5 569L313.5 561V521z" fill="#E8EEF8"/>
+<path d="M317.5 521V561L319.5 569L321.5 561V521z" fill="#E8EEF8"/>
+<path d="M325.5 521V561L327.5 569L329.5 561V521z" fill="#E8EEF8"/>
+<path d="M333.5 521V561L335.5 569L337.5 561V521z" fill="#E8EEF8"/>
+<path d="M341.5 521V561L343.5 569L345.5 561V521z" fill="#E8EEF8"/>
+<path d="M395.0 521V561L401.0 577L407.0 561V521z" fill="#0B1220" stroke="#A5B4CE" stroke-width="1.6"/>
+<path d="M413.0 521V561L419.0 577L425.0 561V521z" fill="#0B1220" stroke="#A5B4CE" stroke-width="1.6"/>
+<text x="82.5" y="601" font-size="20" font-weight="700" fill="#38BDF8" text-anchor="middle">5</text>
+<text x="82.5" y="623" font-size="15" fill="#E8EEF8" text-anchor="middle">открытых</text>
+<text x="82.5" y="643" font-size="15" fill="#E8EEF8" text-anchor="middle">исследований</text>
+<text x="82.5" y="663" font-size="15" fill="#A5B4CE" text-anchor="middle">GitHub</text>
+<text x="194.5" y="601" font-size="20" font-weight="700" fill="#818CF8" text-anchor="middle">7</text>
+<text x="194.5" y="623" font-size="15" fill="#E8EEF8" text-anchor="middle">патентных</text>
+<text x="194.5" y="643" font-size="15" fill="#E8EEF8" text-anchor="middle">заявок</text>
+<text x="194.5" y="663" font-size="15" fill="#A5B4CE" text-anchor="middle">6 семейств</text>
+<text x="194.5" y="683" font-size="15" fill="#A5B4CE" text-anchor="middle">не выданы</text>
+<text x="303.5" y="601" font-size="20" font-weight="700" fill="#E8EEF8" text-anchor="middle">11</text>
+<text x="303.5" y="623" font-size="15" fill="#E8EEF8" text-anchor="middle">публикаций</text>
+<text x="303.5" y="643" font-size="15" fill="#E8EEF8" text-anchor="middle">и отчётов</text>
+<text x="303.5" y="663" font-size="15" fill="#A5B4CE" text-anchor="middle">Research Hub</text>
+<text x="410" y="601" font-size="20" font-weight="700" fill="#A5B4CE" text-anchor="middle">2</text>
+<text x="410" y="623" font-size="15" fill="#E8EEF8" text-anchor="middle">юрлица</text>
+<text x="410" y="643" font-size="15" fill="#A5B4CE" text-anchor="middle">США</text>
+<text x="410" y="663" font-size="15" fill="#A5B4CE" text-anchor="middle">Казахстан</text>
+<rect x="52" y="215" width="376" height="46" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="6 5"/>
+<rect x="65.5" y="227.0" width="44" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="136.0" y="227.0" width="44" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="206.5" y="227.0" width="44" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="32" y="261" width="416" height="216" fill="#121E34" stroke="#A5B4CE" stroke-width="1.2"/>
+<line x1="32" y1="373" x2="448" y2="373" stroke="#2A3B5E" stroke-width="1.2"/>
+<line x1="32" y1="419" x2="448" y2="419" stroke="#2A3B5E" stroke-width="1.2"/>
+<rect x="48.0" y="275.0" width="40" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+<rect x="104.0" y="275.0" width="40" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+<rect x="160.0" y="275.0" width="40" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+<rect x="216.0" y="275.0" width="40" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+<rect x="48.0" y="309.0" width="40" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+<rect x="104.0" y="309.0" width="40" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+<rect x="160.0" y="309.0" width="40" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+<rect x="216.0" y="309.0" width="40" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+<rect x="48.0" y="343.0" width="40" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+<rect x="104.0" y="343.0" width="40" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+<rect x="160.0" y="343.0" width="40" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+<rect x="216.0" y="343.0" width="40" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
+<rect x="48.0" y="386.0" width="40" height="20" rx="3" fill="#FBBF24"/>
+<rect x="104.0" y="386.0" width="40" height="20" rx="3" fill="#FBBF24"/>
+<rect x="160.0" y="386.0" width="40" height="20" rx="3" fill="#FBBF24"/>
+<rect x="216.0" y="386.0" width="40" height="20" rx="3" fill="#FBBF24"/>
+<text x="276" y="236" font-size="20" font-weight="700" fill="#94A3B8">3</text>
+<text x="276" y="256" font-size="15" fill="#A5B4CE">в планах</text>
+<text x="276" y="315" font-size="20" font-weight="700" fill="#38BDF8">12</text>
+<text x="276" y="335" font-size="15" fill="#A5B4CE">в разработке</text>
+<text x="276" y="394" font-size="20" font-weight="700" fill="#FBBF24">4</text>
+<text x="276" y="414" font-size="15" fill="#A5B4CE">работают</text>
+<path d="M75.0 477V451.0a18 18 0 0 1 36 0V477z" fill="#0B1220" stroke="#34D399" stroke-width="1.8"/>
+<path d="M204.5 477V451.0a18 18 0 0 1 36 0V477z" fill="#0B1220" stroke="#34D399" stroke-width="1.8"/>
+<path d="M312.5 477V451.0a18 18 0 0 1 36 0V477z" fill="#0B1220" stroke="#34D399" stroke-width="1.8"/>
+<path d="M394.5 477V451.0a18 18 0 0 1 36 0V477z" fill="#0B1220" stroke="#34D399" stroke-width="1.8"/>
+<line x1="16" y1="477" x2="464" y2="477" stroke="#A5B4CE" stroke-width="1.8"/>
+<text x="93" y="499" font-size="15" font-weight="700" fill="#34D399" text-anchor="middle">Партнёрство</text>
+<text x="222.5" y="499" font-size="15" font-weight="700" fill="#34D399" text-anchor="middle">Поддержать</text>
+<text x="330.5" y="499" font-size="15" font-weight="700" fill="#34D399" text-anchor="middle">Учиться</text>
+<text x="412.5" y="499" font-size="15" font-weight="700" fill="#34D399" text-anchor="middle">Читать</text>
+<text x="28" y="713" font-size="15" font-weight="700" fill="#A5B4CE" letter-spacing="1.2">НА ЧЁМ СТОИТ</text>
+<rect x="24.0" y="753.0" width="432.0" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#FBBF24" stroke-width="1.6"/>
+<rect x="40.0" y="765.0" width="14" height="14" rx="2" fill="#FBBF24"/>
+<text x="64" y="777.5" font-size="15" font-weight="700" fill="#FBBF24">4 работают · 12 в разработке</text>
+<rect x="24.0" y="801.0" width="432.0" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#38BDF8" stroke-width="1.6"/>
+<rect x="39.0" y="815.0" width="16" height="10" rx="2" fill="#38BDF8"/>
+<text x="64" y="825.5" font-size="15" font-weight="700" fill="#38BDF8">5 открытых исследований</text>
+<rect x="24.0" y="849.0" width="432.0" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#818CF8" stroke-width="1.6"/>
+<path d="M39.0 875.0L47.0 861.0L55.0 875.0z" fill="#818CF8"/>
+<text x="64" y="873.5" font-size="15" font-weight="700" fill="#818CF8">7 патентных заявок · не выданы</text>
+<rect x="24.0" y="897.0" width="432.0" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#34D399" stroke-width="1.6"/>
+<path d="M41.0 924.0V915.0a6 6 0 0 1 12 0V924.0" fill="none" stroke="#34D399" stroke-width="1.8"/>
+<text x="64" y="921.5" font-size="15" font-weight="700" fill="#34D399">4 способа подключиться</text>
+<text x="24" y="963" font-size="15" fill="#FBBF24">По состоянию на 2026-Q2 (компоненты) · 2026-12-21</text>
+<text x="24" y="984" font-size="15" fill="#FBBF24">(репозитории)</text>
 </svg>

@@ -1,151 +1,149 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1556" width="1200" height="1556" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1509" width="1200" height="1509" role="img" aria-labelledby="t d">
 <title id="t">Медиа-стратегия ASRP — единый контент-завод</title>
 <desc id="d">Исходные ассеты (1 исследовательское событие, 1 съёмка, 1 публикация: исследовательское событие, релиз продукта, веха / съёмка) поступают в слой AI-производства (класс Vidrush): текстовый промпт, сценарий, футаж, голос + SFX, таймлайн монтажа через чат. Он передаёт результат мультиплатформенному паблишеру (класс DOHOO): 1 исходный ассет превращается в ≈11 платформенных единиц (7 видеокласса + 4 текстового, автоматически). Видеоединицы, 7 штук: Pinterest Video, YouTube Shorts, Instagram Reels, Threads Video, LinkedIn Video, Facebook Reels, TikTok. Текстовые, 4 штуки через Video-to-Text и ChatGPT: посты и группы Facebook, Telegram, текстовые посты Threads, блоги проектов на WordPress. Параллельные треки с ручной курацией, не входящие в автоматический веер, получают исходные ассеты: длинное видео на YouTube и VK Video; длинные тексты на Medium, ASRP.science, X (Twitter) и VK; длинные посты LinkedIn. Единицы веера и параллельные треки питают слой открытия: автоматизация Pinterest, открытие на платформах, классическое SEO, AI-SEO (LLM). Открытие ведёт в воронку монетизации: asrp.tech и поддомены проектов, ASRPshop (планируемая B2C-витрина), платные курсы Arcanum12th и сертификация, партнёрские баннеры ASRP.media, ASRP.exchange / ASRP Market / stock.asrp.*, прямые B2B / B2G-каналы. Длинные посты LinkedIn идут в воронку и напрямую как B2B direct.</desc>
-<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1556' rx='18' fill='url(#bg)'/>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='1509' rx='12' fill='url(#bg)'/>
 
-<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Медиа-стратегия ASRP — единый контент-завод</text>
-<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · МЕДИА</text>
-<rect x='24' y='90' width='300' height='201' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#8ea0d6'/>
-<text x='40' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800'>Исходные ассеты (1</text>
-<text x='40' y='134' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800'>исследовательское</text>
-<text x='40' y='152' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800'>событие · 1 съёмка · 1</text>
-<text x='40' y='170' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800'>публикация)</text>
-<rect x='36' y='184' width='276.0' height='93' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='50' y='216.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Исследовательское событие</text>
-<text x='50' y='239.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Релиз продукта</text>
-<text x='50' y='262.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Веха / съёмка</text>
-<rect x='24' y='331' width='300' height='188' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#6f9bff'/>
-<text x='40' y='357' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#6f9bff' text-anchor='start' font-weight='800'>Слой AI-производства</text>
-<text x='40' y='375' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#6f9bff' text-anchor='start' font-weight='800'>(класс Vidrush)</text>
-<rect x='36' y='389' width='276.0' height='116' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='50' y='421.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Текстовый промпт →</text>
-<text x='50' y='444.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>сценарий → футаж → голос +</text>
-<text x='50' y='467.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>SFX → таймлайн монтажа</text>
-<text x='50' y='490.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>через чат</text>
-<rect x='24' y='559' width='300' height='188' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
-<text x='40' y='585' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='800'>Мультиплатформенный</text>
-<text x='40' y='603' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='800'>паблишер (класс DOHOO)</text>
-<rect x='36' y='617' width='276.0' height='116' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='50' y='649.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>1 исходный ассет → ≈11</text>
-<text x='50' y='672.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>платформенных единиц (7</text>
-<text x='50' y='695.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>видеокласса + 4 текстового,</text>
-<text x='50' y='718.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>автоматически)</text>
-<rect x='24' y='787' width='300' height='431' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#8ea0d6'/>
-<text x='40' y='813' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800'>Параллельные треки с</text>
-<text x='40' y='831' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800'>ручной курацией (не</text>
-<text x='40' y='849' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800'>входят в автоматический</text>
-<text x='40' y='867' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='800'>веер)</text>
-<rect x='36' y='881' width='276.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='50' y='912.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>YouTube · VK Video</text>
-<text x='50' y='935.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>длинное видео</text>
-<text x='50' y='958.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>(@ASRPtech и по проектам)</text>
-<rect x='36' y='985' width='276.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='50' y='1016.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Medium · ASRP.science</text>
-<text x='50' y='1039.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>X (Twitter) · VK</text>
-<text x='50' y='1062.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>длинные тексты</text>
-<rect x='36' y='1089' width='276.0' height='115' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='50' y='1120.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Длинные посты LinkedIn</text>
-<text x='50' y='1143.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2 компании + группы</text>
-<text x='50' y='1166.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>проектов</text>
-<text x='50' y='1189.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>(ASRP.art · ASRP.science · ...)</text>
-<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
-<path d='M174.0,294.0 L174.0,327.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<text x='186.0' y='316.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='600'>приём</text>
-<path d='M174.0,522.0 L174.0,555.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<text x='186.0' y='544.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='600'>производство</text>
-<defs><marker id='m8ea0d6' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#8ea0d6'/></marker></defs>
-<path d='M21.0,130.0 L11.0,130.0 L11.0,847.0 L20.0,847.0' fill='none' stroke='#8ea0d6' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m8ea0d6)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<rect x='356' y='90' width='770' height='400' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#34d399'/>
-<text x='372' y='116' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#34d399' text-anchor='start' font-weight='800'>Видеоединицы — 7 штук</text>
-<rect x='368' y='130' width='240.7' height='138' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='382' y='195.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Pinterest Video</text>
-<text x='382' y='218.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@asrp.art · @asrp.fashion</text>
-<rect x='620.7' y='130' width='240.7' height='138' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='634.7' y='161.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>YouTube Shorts</text>
-<text x='634.7' y='184.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@ASRPtech · @ASRPart ·</text>
-<text x='634.7' y='207.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@ASRPmedia ·</text>
-<text x='634.7' y='230.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@ASRPfashion ·</text>
-<text x='634.7' y='253.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@Arcanum12th</text>
-<rect x='873.3' y='130' width='240.7' height='138' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='887.3' y='184.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Instagram Reels</text>
-<text x='887.3' y='207.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@asrp.media · по</text>
-<text x='887.3' y='230.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>проектам</text>
-<rect x='368' y='280' width='240.7' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='382' y='322.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Threads Video</text>
-<text x='382' y='345.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>по проектам</text>
-<rect x='620.7' y='280' width='240.7' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='634.7' y='311.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>LinkedIn Video</text>
-<text x='634.7' y='334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>2 страницы компаний +</text>
-<text x='634.7' y='357.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>группы проектов</text>
-<rect x='873.3' y='280' width='240.7' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='887.3' y='322.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Facebook Reels</text>
-<text x='887.3' y='345.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>страницы по проектам</text>
-<rect x='368' y='384' width='746.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='382' y='415.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>TikTok</text>
-<text x='382' y='438.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@asrp.tech · @asrp.media · @asrp.science</text>
-<text x='382' y='461.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@asrp.art · @arcanum12th · @ovseannikova</text>
-<rect x='356' y='524' width='770' height='169' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
-<text x='372' y='550' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='800'>Текстовые — 4 штуки (через Video-to-Text → ChatGPT)</text>
-<rect x='368' y='564' width='161.4' height='115' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='382' y='606.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Facebook</text>
-<text x='382' y='629.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>посты +</text>
-<text x='382' y='652.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>группы</text>
-<rect x='541.4' y='564' width='225.9' height='115' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='555.4' y='595.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Telegram</text>
-<text x='555.4' y='618.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@ASRPtech ·</text>
-<text x='555.4' y='641.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>@electronics_MD ·</text>
-<text x='555.4' y='664.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>каналы по проектам</text>
-<rect x='779.3' y='564' width='161.4' height='115' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='793.3' y='606.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Threads</text>
-<text x='793.3' y='629.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>текстовые</text>
-<text x='793.3' y='652.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>посты</text>
-<rect x='952.6' y='564' width='161.4' height='115' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='966.6' y='618.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>WordPress</text>
-<text x='966.6' y='641.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>блоги проектов</text>
-<rect x='356' y='727' width='770' height='296' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#a78bfa'/>
-<text x='372' y='753' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#a78bfa' text-anchor='start' font-weight='800'>Слой открытия</text>
-<rect x='368' y='767' width='367.0' height='138' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='382' y='798.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Автоматизация Pinterest</text>
-<text x='382' y='821.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>почасовой cron · SEO-ключевые слова →</text>
-<text x='382' y='844.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>генерация AI-изображений → 3 доски</text>
-<text x='382' y='867.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>параллельно</text>
-<text x='382' y='890.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>разгон ≈15 дней до трафика из США</text>
-<rect x='747.0' y='767' width='367.0' height='138' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='761.0' y='832.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Открытие на платформах</text>
-<text x='761.0' y='855.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>TikTok FYP · рекомендации YouTube</text>
-<rect x='368' y='917' width='367.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='382' y='948.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Классическое SEO</text>
-<text x='382' y='971.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Google · Yandex</text>
-<text x='382' y='994.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>карта сайта + перекрёстные ссылки</text>
-<rect x='747.0' y='917' width='367.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='761.0' y='948.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>AI-SEO (LLM)</text>
-<text x='761.0' y='971.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ChatGPT · Perplexity · Gemini · Claude</text>
-<text x='761.0' y='994.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>цитируют ASRP</text>
-<path d='M327.0,653.0 L340.0,653.0 L340.0,290.0 L352.0,290.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<path d='M327.0,653.0 L340.0,653.0 L340.0,608.5 L352.0,608.5' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
-<defs><marker id='ma78bfa' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a78bfa'/></marker></defs>
-<path d='M741.0,696.0 L741.0,723.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<path d='M1129.0,290.0 L1150.0,290.0 L1150.0,875.0 L1130.0,875.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<path d='M327.0,875.0 L352.0,875.0' fill='none' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<rect x='24' y='1262' width='1152' height='240' rx='14' fill='#0b1430' fill-opacity='1.0' stroke='#ffa657'/>
-<text x='40' y='1288' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#ffa657' text-anchor='start' font-weight='800'>Воронка монетизации</text>
-<rect x='36' y='1302' width='1128.0' height='186' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
-<text x='600.0' y='1334.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>asrp.tech + поддомены проектов</text>
-<text x='600.0' y='1357.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Платные курсы Arcanum12th + сертификация</text>
-<text x='600.0' y='1380.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Партнёрские баннеры (Amazon…)</text>
-<text x='600.0' y='1403.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>ASRP.exchange / ASRP Market / stock.asrp.*</text>
-<text x='600.0' y='1426.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Прямые B2B / B2G-каналы</text>
-<text x='600.0' y='1449.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='middle' font-weight='400'>(оборонка · фарма · корпоративный wellness · агро)</text>
-<text x='600.0' y='1473.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='middle' font-weight='800'>○ ПЛАНИРУЕТСЯ: ASRPshop (B2C-витрина)</text>
-<defs><marker id='mffa657' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffa657'/></marker></defs>
-<path d='M174.0,1207.0 L174.0,1258.0' fill='none' stroke='#ffa657' stroke-width='2' marker-end='url(#mffa657)'></path>
-<text x='186.0' y='1246.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='start' font-weight='600'>B2B direct</text>
-<path d='M741.0,1026.0 L741.0,1258.0' fill='none' stroke='#ffa657' stroke-width='2' marker-end='url(#mffa657)'></path>
-<line x1='24' y1='1536' x2='64' y2='1536' stroke='#a78bfa' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma78bfa)'/>
-<text x='74' y='1540' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>пунктир: питает слой открытия</text>
-<line x1='367.99999999999994' y1='1536' x2='407.99999999999994' y2='1536' stroke='#8ea0d6' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m8ea0d6)'/>
-<text x='417.99999999999994' y='1540' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>пунктир: ручной трек вне веера</text>
-<line x1='711.9999999999999' y1='1536' x2='751.9999999999999' y2='1536' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'/>
-<text x='761.9999999999999' y='1540' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>сплошная: шаг конвейера</text>
+<text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>Медиа-стратегия ASRP — единый контент-завод</text>
+<text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · МЕДИА</text>
+<rect x='24' y='90' width='300' height='198' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#a5b4ce'/>
+<text x='40' y='116' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>Исходные ассеты (1</text>
+<text x='40' y='134' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>исследовательское</text>
+<text x='40' y='152' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>событие · 1 съёмка · 1</text>
+<text x='40' y='170' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>публикация)</text>
+<rect x='36' y='184' width='276.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='50' y='215.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Исследовательское событие</text>
+<text x='50' y='237.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Релиз продукта</text>
+<text x='50' y='259.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Веха / съёмка</text>
+<rect x='24' y='328' width='300' height='162' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#38bdf8'/>
+<text x='40' y='354' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Слой AI-производства</text>
+<text x='40' y='372' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>(класс Vidrush)</text>
+<rect x='36' y='386' width='276.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='50' y='417.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Текстовый промпт → сценарий</text>
+<text x='50' y='439.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>→ футаж → голос + SFX →</text>
+<text x='50' y='461.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>таймлайн монтажа через чат</text>
+<rect x='24' y='530' width='300' height='184' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
+<text x='40' y='556' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>Мультиплатформенный</text>
+<text x='40' y='574' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>паблишер (класс DOHOO)</text>
+<rect x='36' y='588' width='276.0' height='112' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='50' y='619.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>1 исходный ассет → ≈11</text>
+<text x='50' y='641.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>платформенных единиц (7</text>
+<text x='50' y='663.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>видеокласса + 4 текстового,</text>
+<text x='50' y='685.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>автоматически)</text>
+<rect x='24' y='754' width='300' height='424' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#a5b4ce'/>
+<text x='40' y='780' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>Параллельные треки с</text>
+<text x='40' y='798' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>ручной курацией (не</text>
+<text x='40' y='816' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>входят в автоматический</text>
+<text x='40' y='834' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>веер)</text>
+<rect x='36' y='848' width='276.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='50' y='879.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>YouTube · VK Video</text>
+<text x='50' y='901.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>длинное видео</text>
+<text x='50' y='923.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(@ASRPtech и по проектам)</text>
+<rect x='36' y='950' width='276.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='50' y='981.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Medium · ASRP.science</text>
+<text x='50' y='1003.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>X (Twitter) · VK</text>
+<text x='50' y='1025.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>длинные тексты</text>
+<rect x='36' y='1052' width='276.0' height='112' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='50' y='1083.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Длинные посты LinkedIn</text>
+<text x='50' y='1105.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2 компании + группы</text>
+<text x='50' y='1127.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проектов</text>
+<text x='50' y='1149.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(ASRP.art · ASRP.science · ...)</text>
+<defs><marker id='m38bdf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker></defs>
+<path d='M174.0,291.0 L174.0,324.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<text x='186.0' y='313.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='600'>приём</text>
+<path d='M174.0,493.0 L174.0,526.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<text x='186.0' y='515.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='600'>производство</text>
+<defs><marker id='ma5b4ce' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a5b4ce'/></marker></defs>
+<path d='M21.0,130.0 L11.0,130.0 L11.0,814.0 L20.0,814.0' fill='none' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<rect x='356' y='90' width='770' height='392' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#34d399'/>
+<text x='372' y='116' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#34d399' text-anchor='start' font-weight='800'>Видеоединицы — 7 штук</text>
+<rect x='368' y='130' width='240.7' height='134' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='382' y='194.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Pinterest Video</text>
+<text x='382' y='216.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@asrp.art · @asrp.fashion</text>
+<rect x='620.7' y='130' width='240.7' height='134' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='634.7' y='161.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>YouTube Shorts</text>
+<text x='634.7' y='183.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@ASRPtech · @ASRPart ·</text>
+<text x='634.7' y='205.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@ASRPmedia ·</text>
+<text x='634.7' y='227.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@ASRPfashion ·</text>
+<text x='634.7' y='249.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@Arcanum12th</text>
+<rect x='873.3' y='130' width='240.7' height='134' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='887.3' y='183.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Instagram Reels</text>
+<text x='887.3' y='205.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@asrp.media · по</text>
+<text x='887.3' y='227.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проектам</text>
+<rect x='368' y='276' width='240.7' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='382' y='318.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Threads Video</text>
+<text x='382' y='340.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>по проектам</text>
+<rect x='620.7' y='276' width='240.7' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='634.7' y='307.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>LinkedIn Video</text>
+<text x='634.7' y='329.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2 страницы компаний +</text>
+<text x='634.7' y='351.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>группы проектов</text>
+<rect x='873.3' y='276' width='240.7' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='887.3' y='318.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Facebook Reels</text>
+<text x='887.3' y='340.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>страницы по проектам</text>
+<rect x='368' y='378' width='746.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='382' y='409.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>TikTok</text>
+<text x='382' y='431.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@asrp.tech · @asrp.media · @asrp.science</text>
+<text x='382' y='453.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@asrp.art · @arcanum12th · @ovseannikova</text>
+<rect x='356' y='516' width='770' height='166' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
+<text x='372' y='542' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>Текстовые — 4 штуки (через Video-to-Text → ChatGPT)</text>
+<rect x='368' y='556' width='161.4' height='112' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='382' y='609.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Facebook</text>
+<text x='382' y='631.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>посты + группы</text>
+<rect x='541.4' y='556' width='225.9' height='112' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='555.4' y='587.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Telegram</text>
+<text x='555.4' y='609.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@ASRPtech ·</text>
+<text x='555.4' y='631.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@electronics_MD ·</text>
+<text x='555.4' y='653.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>каналы по проектам</text>
+<rect x='779.3' y='556' width='161.4' height='112' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='793.3' y='598.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Threads</text>
+<text x='793.3' y='620.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>текстовые</text>
+<text x='793.3' y='642.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>посты</text>
+<rect x='952.6' y='556' width='161.4' height='112' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='966.6' y='609.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>WordPress</text>
+<text x='966.6' y='631.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>блоги проектов</text>
+<rect x='356' y='716' width='770' height='290' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#818cf8'/>
+<text x='372' y='742' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>Слой открытия</text>
+<rect x='368' y='756' width='367.0' height='134' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='382' y='787.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Автоматизация Pinterest</text>
+<text x='382' y='809.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>почасовой cron · SEO-ключевые слова →</text>
+<text x='382' y='831.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>генерация AI-изображений → 3 доски</text>
+<text x='382' y='853.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>параллельно</text>
+<text x='382' y='875.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>разгон ≈15 дней до трафика из США</text>
+<rect x='747.0' y='756' width='367.0' height='134' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='761.0' y='820.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Открытие на платформах</text>
+<text x='761.0' y='842.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>TikTok FYP · рекомендации YouTube</text>
+<rect x='368' y='902' width='367.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='382' y='933.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Классическое SEO</text>
+<text x='382' y='955.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Google · Yandex</text>
+<text x='382' y='977.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>карта сайта + перекрёстные ссылки</text>
+<rect x='747.0' y='902' width='367.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='761.0' y='933.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>AI-SEO (LLM)</text>
+<text x='761.0' y='955.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ChatGPT · Perplexity · Gemini · Claude</text>
+<text x='761.0' y='977.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>цитируют ASRP</text>
+<path d='M327.0,622.0 L340.0,622.0 L340.0,286.0 L352.0,286.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M327.0,622.0 L340.0,622.0 L340.0,599.0 L352.0,599.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<defs><marker id='m818cf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#818cf8'/></marker></defs>
+<path d='M741.0,685.0 L741.0,712.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<path d='M1129.0,286.0 L1150.0,286.0 L1150.0,861.0 L1130.0,861.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<path d='M327.0,861.0 L352.0,861.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<rect x='24' y='1222' width='1152' height='233' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
+<text x='40' y='1248' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>Воронка монетизации</text>
+<rect x='36' y='1262' width='1128.0' height='179' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='600.0' y='1293.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>asrp.tech + поддомены проектов</text>
+<text x='600.0' y='1315.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Платные курсы Arcanum12th + сертификация</text>
+<text x='600.0' y='1337.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Партнёрские баннеры (Amazon…)</text>
+<text x='600.0' y='1359.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>ASRP.exchange / ASRP Market / stock.asrp.*</text>
+<text x='600.0' y='1381.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Прямые B2B / B2G-каналы</text>
+<text x='600.0' y='1403.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(оборонка · фарма · корпоративный wellness · агро)</text>
+<text x='600.0' y='1426.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='middle' font-weight='800'>○ ПЛАНИРУЕТСЯ: ASRPshop (B2C-витрина)</text>
+<defs><marker id='m94a3b8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#94a3b8'/></marker></defs>
+<path d='M174.0,1167.0 L174.0,1218.0' fill='none' stroke='#94a3b8' stroke-width='2' marker-end='url(#m94a3b8)'></path>
+<text x='186.0' y='1206.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='600'>B2B direct</text>
+<path d='M741.0,1009.0 L741.0,1218.0' fill='none' stroke='#94a3b8' stroke-width='2' marker-end='url(#m94a3b8)'></path>
+<line x1='24' y1='1489' x2='64' y2='1489' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'/>
+<text x='74' y='1493' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>пунктир: питает слой открытия</text>
+<line x1='359.59565' y1='1489' x2='399.59565' y2='1489' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'/>
+<text x='409.59565' y='1493' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>пунктир: ручной трек вне веера</text>
+<line x1='698.3122' y1='1489' x2='738.3122' y2='1489' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
+<text x='748.3122' y='1493' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>сплошная: шаг конвейера</text>
 </svg>

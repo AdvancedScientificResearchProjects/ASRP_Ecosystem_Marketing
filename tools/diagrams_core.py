@@ -41,7 +41,7 @@ TAX = {
         "clusters": [
             ("Edu & Audience", GREEN, ["Arcanum12th (school · bot)", "YouTube @ASRPtech"], []),
             ("Content & Media", BLUE, ["ASRP.science (journal)", "ASRP.media (news + ads)"], []),
-            ("R&D & Patents", GOLD, ["UAP reverse engineering", "ASRP.drift (PlayOne) · ASRP.dance",
+            ("R&D & Patents", TEAL, ["UAP reverse engineering", "ASRP.drift (PlayOne) · ASRP.dance",
                                      "Hyperbolic studies: plasma, agri, yeast, crystals",
                                      "Inspira-X · Biophotonic · BFS"], []),
             ("GMS meta-cluster", VIOLET, ["GFS · Arcanum12th · ASRP.art", "ASRP.exchange / ASRP Market",
@@ -65,7 +65,7 @@ TAX = {
         "clusters": [
             ("Образование и аудитория", GREEN, ["Arcanum12th (школа · бот)", "YouTube @ASRPtech"], []),
             ("Контент и медиа", BLUE, ["ASRP.science (журнал)", "ASRP.media (СМИ + реклама)"], []),
-            ("R&D и патенты", GOLD, ["Реверс-инжиниринг UAP", "ASRP.drift (PlayOne) · ASRP.dance",
+            ("R&D и патенты", TEAL, ["Реверс-инжиниринг UAP", "ASRP.drift (PlayOne) · ASRP.dance",
                                      "Исследования гиперболического поля (плазма, агро, дрожжи, кристаллы)",
                                      "Inspira-X · Biophotonic · BFS"], []),
             ("Мета-кластер GMS", VIOLET, ["GFS · Arcanum12th · ASRP.art", "ASRP.exchange / ASRP Market",
@@ -112,7 +112,7 @@ MONEY = {
                 ("TX fees", ["transaction fees (Kapusta.money)"]), ("Ads & Affiliate", ["CPM · CPC · Amazon"]),
                 ("B2C", ["courses · subs · products"])],
         "feed": "biosensor feed",
-        "legend": [("solid", TEAL, "payment flow"), ("dashed", GOLD, "data feed, not a payment")],
+        "legend": [("solid", TEAL, "payment flow"), ("dashed", VIOLET, "data feed, not a payment")],
     },
     "ru": {
         "title": "Поток денег: кто за что платит",
@@ -132,7 +132,7 @@ MONEY = {
                 ("Комиссии транзакций", ["Kapusta.money"]), ("Реклама и партнёрка", ["CPM · CPC · Amazon"]),
                 ("B2C", ["курсы · подписки · товары"])],
         "feed": "биосенсор",
-        "legend": [("solid", TEAL, "поток оплаты"), ("dashed", GOLD, "поток данных, не оплата")],
+        "legend": [("solid", TEAL, "поток оплаты"), ("dashed", VIOLET, "поток данных, не оплата")],
     },
 }
 
@@ -142,20 +142,20 @@ def money(lang):
     W, H = 1200, 688
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], c["sub"], c["tag"])
     cv.label(40, 108, c["cols"][0], FS_SMALL, MUTED, "start", 800)
-    cv.label(W - 40, 108, c["cols"][1], FS_SMALL, GOLD, "end", 800)
+    cv.label(W - 40, 108, c["cols"][1], FS_SMALL, TEAL, "end", 800)
     bw, bh = 270, 104
     ys_pay = [124, 234, 344, 454, 564]
-    pay = [cv.box(W - 40 - 300, ys_pay[i], 300, t, ln, stroke=GOLD, h=bh, title_size=16) for i, (t, ln) in enumerate(c["pay"])]
+    pay = [cv.box(W - 40 - 300, ys_pay[i], 300, t, ln, stroke=TEAL, h=bh, title_size=16) for i, (t, ln) in enumerate(c["pay"])]
     rd = cv.box(450, 150, bw, c["mid"][0][0], c["mid"][0][1], stroke=TEAL, h=bh, title_size=16)
     gms = cv.box(450, 262, bw, c["mid"][1][0], c["mid"][1][1], stroke=VIOLET, h=bh, title_size=16)
     bot = cv.box(40, 262, bw, c["src"][0][0], c["src"][0][1], stroke=GREEN, h=bh, title_size=16)
-    media = cv.box(40, 370, bw, c["src"][1][0], c["src"][1][1], stroke=BLUE, h=bh, title_size=16)
-    edu = cv.box(40, 432 + 14, bw, c["src"][2][0], c["src"][2][1], stroke=GREEN, h=56, title_size=16)
-    com = cv.box(40, 512, bw, c["src"][3][0], c["src"][3][1], stroke=AMBER, h=56, title_size=16)
+    media = cv.box(40, 380, bw, c["src"][1][0], c["src"][1][1], stroke=TEAL, h=72, title_size=16)
+    edu = cv.box(40, 466, bw, c["src"][2][0], c["src"][2][1], stroke=GREEN, h=72, title_size=16)
+    com = cv.box(40, 552, bw, c["src"][3][0], c["src"][3][1], stroke=AMBER, h=72, title_size=16)
     for a, b in ((rd, pay[0]), (rd, pay[1]), (gms, pay[1]), (gms, pay[2]), (media, pay[3]), (edu, pay[4]), (com, pay[4])):
         cv.arrow([right(a), left(b)], color=TEAL)
-    cv.arrow([right(bot), left(gms)], color=GOLD, dashed=True, label=c["feed"], label_color=GOLD)
-    cv.legend(450, H - 22, c["legend"])
+    cv.arrow([right(bot), left(gms)], color=VIOLET, dashed=True, label=c["feed"], label_color=VIOLET)
+    cv.legend(40, H - 22, c["legend"])
     cv.save(OUT + "02-money-flow.%s.svg" % lang)
 
 
@@ -254,13 +254,13 @@ def data_flow(lang):
     courses = cv.box(30, 136, 232, c["courses"][0], c["courses"][1], stroke=GREEN)
     bot = cv.box(30, courses[1] + courses[3] + 16, 232, c["bot"][0], c["bot"][1], stroke=GREEN)
     layer = cv.box(366, 250, 214, c["layer"][0], c["layer"][1], stroke=TEAL, title_size=16)
-    pubs = cv.box(728, 136, 220, c["pubs"][0], c["pubs"][1], stroke=GOLD)
-    gfs = cv.box(728, pubs[1] + pubs[3] + 16, 220, c["gfs"][0], c["gfs"][1], stroke=GOLD)
-    gms = cv.box(728, gfs[1] + gfs[3] + 16, 220, c["gms"][0], c["gms"][1], stroke=GOLD)
+    pubs = cv.box(728, 136, 220, c["pubs"][0], c["pubs"][1], stroke=VIOLET)
+    gfs = cv.box(728, pubs[1] + pubs[3] + 16, 220, c["gfs"][0], c["gfs"][1], stroke=VIOLET)
+    gms = cv.box(728, gfs[1] + gfs[3] + 16, 220, c["gms"][0], c["gms"][1], stroke=VIOLET)
     kap = cv.box(952, 292, 218, c["kap"][0], c["kap"][1], stroke=VIOLET, title_size=15)
     boxes, cv.o = cv.o[slot:], cv.o[:slot]
     cv.panel(24, 96, 244, bot[1] + bot[3] + 8 - 96, c["p_src"], GREEN)
-    cv.panel(722, 96, 232, gms[1] + gms[3] + 8 - 96, c["p_out"], GOLD)
+    cv.panel(722, 96, 232, gms[1] + gms[3] + 8 - 96, c["p_out"], VIOLET)
     cv.panel(946, 250, 230, kap[1] + kap[3] + 8 - 250, c["p_kap"], VIOLET)
     cv.o += boxes
     e = c["e"]

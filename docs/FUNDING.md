@@ -18,7 +18,7 @@
 
 **ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent.**
 
-- 💝 **Patrons**<br>*Status:* ✅ Active<br>*Notes:* 7 tiers on [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons); lead patron $100 k; cumulative confirmed ≈$165 k
+- 💝 **Patrons**<br>*Status:* ✅ Active<br>*Notes:* 7 tiers on [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons); lead patron $100 k; community support ≈$165 k stated (self-reported; the list below sums to $164.1 k) — gifts, not revenue
 - 💼 **Investors (non-equity)**<br>*Status:* ✅ Open<br>*Notes:* Co-operation models without share transfer — [asrp.tech/ru/investors](https://asrp.tech/ru/investors)
 - 🚀 **Crowdfunding**<br>*Status:* 🟡 Planned under Inspira-X<br>*Notes:* Kickstarter-class campaign in preparation; donate link already live at `asrp.tech/ru/donate/asrp`
 - 🏛️ **Government contracts**<br>*Status:* 🎯 Target<br>*Notes:* Civilian and defense tenders (DoD primes, VA, DARPA-class)
@@ -27,6 +27,25 @@
 - 📰 **Ads & Affiliate**<br>*Status:* ✅ Active<br>*Notes:* ASRP.media CPM / CPC + Amazon affiliate via banner placements
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
+
+### How money is counted on these pages
+
+Three separate metrics. They are never added together, and patron gifts are never called revenue.
+
+| Metric | What counts | Figure today | Status |
+|---|---|---|---|
+| **Community support** | patron gifts — not payment for goods or services | ≈$165 k from 22 named patrons, the project's figure on asrp.tech; the itemised list below adds up to $164.1 k (the ≈$165 k is that sum rounded, or includes gifts not itemised — to be confirmed by the owner) | owner-reported, not verified (self-reported by the project; no payment records in this repository) |
+| **Commercial validation** | paid orders, prepayments, delivered products, repeat purchases | DAAT Crystal: 10 units at the $3,500 list price under contracts/prepayments, shipment pending — at most $35,000, since 3 of 10 were below full price; 19-channel chocolate: 60 bars × €50 (€3,000 ≈ $3,240) reported as sold; repeat purchases not reported | owner-reported, not verified |
+| **Operating performance** | recognised revenue, costs, margin, cash flow | not published | — |
+
+Terms used for ASRP's own product money:
+
+- *owner-reported transaction* — an order, contract or prepayment the owner states; no document in this repository;
+- *received cash* — money that has reached an ASRP account (prepayment or full payment);
+- *delivered sale* — the product has been handed to the buyer;
+- *recognised revenue* — a delivered sale booked in the accounts. ASRP publishes none, so these pages do not call ASRP's own money "revenue"; "first revenue" in plans is a target.
+
+Projected contracts, tender envelopes and potential grants are targets, not clients and not income.
 
 ### Funding stack
 
@@ -80,7 +99,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **STATED** · Non-equity investor co-operation models are open<br>*Evidence:* asrp.tech/ru/investors returned 200 (page exists; terms not checked)
 - **VERIFIED** · Crowdfunding donate link is live at asrp.tech/ru/donate/asrp<br>*Evidence:* URL returned 200 on 2026-11-17
 - **NOT VERIFIED** · A Kickstarter-class campaign under Inspira-X is in preparation<br>*Evidence:* none on this page; RU version says only "Кампания готовится" (EN/RU divergence in the source)
-- **NOT VERIFIED** · Research grants are in the pipeline (agri grants UA / MD; foundation outbound)<br>*Evidence:* none on this page; no application or grantor named; RU version says only "аутбаунд в профильные фонды" (EN/RU divergence)
+- **NOT VERIFIED** · Research grants are in the pipeline (potential grants, not awarded and not income) (agri grants UA / MD; foundation outbound)<br>*Evidence:* none on this page; no application or grantor named; RU version says only "аутбаунд в профильные фонды" (EN/RU divergence)
 - **NOT VERIFIED** · B2B licensing: active talks with Cortical Labs (blood plasma)<br>*Evidence:* none on this page; counterparty has not confirmed publicly
 - **NOT VERIFIED** · ASRP.media ads (CPM / CPC) and Amazon affiliate are active<br>*Evidence:* none on this page; no revenue or placement data in this repository
 - **NOT VERIFIED** · Funding was diversified so ASRP "survived 3+ years" and is independent<br>*Evidence:* none on this page

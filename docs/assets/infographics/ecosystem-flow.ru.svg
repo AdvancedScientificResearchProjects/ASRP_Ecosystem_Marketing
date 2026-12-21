@@ -1,53 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 470" width="1200" height="470" role="img" aria-labelledby="t d">
 <title id="t">Как связаны части</title>
 <desc id="d">Схема потоков, в каждом блоке статус написан словами. Образование и аудитория (Telegram-бот: работает; курсы Arcanum12th: пилот) передаёт данные и внимание в R&amp;D и deep tech (исследования, патентные заявки: в разработке), оттуда результаты идут в Науку и медиа (статьи, открытые репозитории, ASRP.media: работает). Пунктирные целевые стрелки: доверие и охват от Науки и медиа к Коммерции (B2B / B2G, продукты, лицензирование: планируется) и выручка от Коммерции обратно в R&amp;D. Финансирование (меценаты: активно; гранты: в работе; инвесторы: открыто) поступает в R&amp;D.</desc>
-<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='470' rx='18' fill='url(#bg)'/>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='1200' height='470' rx='12' fill='url(#bg)'/>
 
-<defs><marker id='as' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker><marker id='ad' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffa657'/></marker></defs>
-<text x='24' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='26' fill='#e6ecff' text-anchor='start' font-weight='700'>Как связаны части</text>
-<text x='24' y='72' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#8ea0d6' text-anchor='start' font-weight='400'>Модель самого проекта. В каждом блоке статус написан словами.</text>
-<text x='1176' y='46' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='17' fill='#4ecdc4' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ЭКОСИСТЕМА</text>
-<rect x='46' y='128' width='244' height='136' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='62' y='162' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Образование и аудитория</text>
-<text x='62' y='188' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>Telegram-бот · школа</text>
-<text x='62' y='212' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>● РАБОТАЕТ · бот</text>
-<text x='62' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>◐ ПИЛОТ · курсы</text>
-<rect x='334' y='128' width='244' height='136' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
-<text x='350' y='162' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>R&amp;D и deep tech</text>
-<text x='350' y='188' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>исследования</text>
-<text x='350' y='212' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>патентные заявки</text>
-<text x='350' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>◐ В РАЗРАБОТКЕ</text>
-<rect x='622' y='128' width='244' height='136' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
-<text x='638' y='162' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Наука и медиа</text>
-<text x='638' y='188' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>статьи · репозитории</text>
-<text x='638' y='212' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>ASRP.media</text>
-<text x='638' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>● РАБОТАЕТ</text>
-<rect x='910' y='128' width='244' height='136' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
-<text x='926' y='162' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Коммерция</text>
-<text x='926' y='188' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>B2B / B2G · продукты</text>
-<text x='926' y='212' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>лицензирование</text>
-<text x='926' y='236' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffa657' text-anchor='start' font-weight='800'>○ ПЛАНИРУЕТСЯ</text>
-<line x1='294' y1='196' x2='329' y2='196' stroke='#4ecdc4' stroke-width='2.2' marker-end='url(#as)'/>
-<text x='312' y='114' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>данные+внимание</text>
-<line x1='312' y1='120' x2='312' y2='190' stroke='#2a3b78' stroke-opacity='0.6'/>
-<line x1='582' y1='196' x2='617' y2='196' stroke='#4ecdc4' stroke-width='2.2' marker-end='url(#as)'/>
-<text x='600' y='114' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='600'>результаты</text>
-<line x1='600' y1='120' x2='600' y2='190' stroke='#2a3b78' stroke-opacity='0.6'/>
-<line x1='870' y1='196' x2='905' y2='196' stroke='#ffa657' stroke-width='2.2' stroke-dasharray='7 6' marker-end='url(#ad)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></line>
-<text x='888' y='114' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='middle' font-weight='600'>доверие+охват (цель)</text>
-<line x1='888' y1='120' x2='888' y2='190' stroke='#2a3b78' stroke-opacity='0.6'/>
-<rect x='46' y='308' width='244' height='122' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
-<text x='62' y='340' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Финансирование</text>
-<text x='62' y='366' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>● АКТИВНО · меценаты</text>
-<text x='62' y='390' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>◐ В РАБОТЕ · гранты</text>
-<text x='62' y='414' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#a78bfa' text-anchor='start' font-weight='800'>○ ОТКРЫТО · инвесторы</text>
-<path d='M294,354 H434 V270' fill='none' stroke='#4ecdc4' stroke-width='2.2' marker-end='url(#as)'/>
-<text x='302' y='344' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='600'>финансы</text>
-<path d='M1032,268 V342 H508 V270' fill='none' stroke='#ffa657' stroke-width='2.2' stroke-dasharray='7 6' marker-end='url(#ad)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<text x='770' y='332' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#ffa657' text-anchor='middle' font-weight='600'>выручка (цель)</text>
-<line x1='374' y1='432' x2='418' y2='432' stroke='#4ecdc4' stroke-width='2.2' marker-end='url(#as)'/>
-<text x='428' y='436' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>сплошная: работает сегодня</text>
-<line x1='704' y1='432' x2='748' y2='432' stroke='#ffa657' stroke-width='2.2' stroke-dasharray='7 6' marker-end='url(#ad)'/>
-<text x='758' y='436' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#8ea0d6' text-anchor='start' font-weight='400'>пунктир: цель, не замкнуто</text>
+<defs><marker id='as' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker><marker id='ad' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#94a3b8'/></marker></defs>
+<text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>Как связаны части</text>
+<text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Модель самого проекта. В каждом блоке статус написан словами.</text>
+<text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ЭКОСИСТЕМА</text>
+<rect x='31' y='128' width='256' height='136' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='45' y='162' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Образование и аудитория</text>
+<text x='47' y='188' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Telegram-бот · школа</text>
+<text x='47' y='212' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>● РАБОТАЕТ · бот</text>
+<text x='47' y='236' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>◐ ПИЛОТ · курсы</text>
+<rect x='325' y='128' width='256' height='136' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='339' y='162' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>R&amp;D и deep tech</text>
+<text x='341' y='188' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>исследования</text>
+<text x='341' y='212' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>патентные заявки</text>
+<text x='341' y='236' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>◐ В РАЗРАБОТКЕ</text>
+<rect x='619' y='128' width='256' height='136' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='633' y='162' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Наука и медиа</text>
+<text x='635' y='188' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>статьи · репозитории</text>
+<text x='635' y='212' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.media</text>
+<text x='635' y='236' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>● РАБОТАЕТ</text>
+<rect x='913' y='128' width='256' height='136' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='927' y='162' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Коммерция</text>
+<text x='929' y='188' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>B2B / B2G · продукты</text>
+<text x='929' y='212' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>лицензирование</text>
+<text x='929' y='236' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>○ ПЛАНИРУЕТСЯ</text>
+<line x1='291' y1='196' x2='320' y2='196' stroke='#38bdf8' stroke-width='2.2' marker-end='url(#as)'/>
+<text x='306' y='114' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='600'>данные+внимание</text>
+<line x1='306' y1='120' x2='306' y2='190' stroke='#2a3b5e' stroke-opacity='0.6'/>
+<line x1='585' y1='196' x2='614' y2='196' stroke='#38bdf8' stroke-width='2.2' marker-end='url(#as)'/>
+<text x='600' y='114' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='600'>результаты</text>
+<line x1='600' y1='120' x2='600' y2='190' stroke='#2a3b5e' stroke-opacity='0.6'/>
+<line x1='879' y1='196' x2='908' y2='196' stroke='#94a3b8' stroke-width='2.2' stroke-dasharray='7 6' marker-end='url(#ad)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></line>
+<text x='894' y='114' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='middle' font-weight='600'>доверие+охват (цель)</text>
+<line x1='894' y1='120' x2='894' y2='190' stroke='#2a3b5e' stroke-opacity='0.6'/>
+<rect x='31' y='308' width='256' height='122' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
+<text x='47' y='340' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Финансирование</text>
+<text x='47' y='366' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>● АКТИВНО · меценаты</text>
+<text x='47' y='390' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>◐ В РАБОТЕ · гранты</text>
+<text x='47' y='414' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='800'>○ ОТКРЫТО · инвесторы</text>
+<path d='M291,354 H425 V270' fill='none' stroke='#38bdf8' stroke-width='2.2' marker-end='url(#as)'/>
+<text x='299' y='344' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='600'>финансы</text>
+<path d='M1041,268 V342 H511 V270' fill='none' stroke='#94a3b8' stroke-width='2.2' stroke-dasharray='7 6' marker-end='url(#ad)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<text x='776' y='332' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='middle' font-weight='600'>выручка (цель)</text>
+<line x1='365' y1='432' x2='409' y2='432' stroke='#38bdf8' stroke-width='2.2' marker-end='url(#as)'/>
+<text x='419' y='436' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>сплошная: работает сегодня</text>
+<line x1='687' y1='432' x2='731' y2='432' stroke='#94a3b8' stroke-width='2.2' stroke-dasharray='7 6' marker-end='url(#ad)'/>
+<text x='741' y='436' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>пунктир: цель, не замкнуто</text>
 </svg>

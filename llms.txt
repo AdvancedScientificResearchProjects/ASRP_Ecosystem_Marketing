@@ -1,13 +1,15 @@
-# ASRP_Ecosystem_Marketing
+# ASRP Ecosystem Map
 
-> ASRP Ecosystem Map: the entry point: what ASRP has built, what it rests on and how to partner, support, study or read. Advanced Scientific Research Projects (ASRP) is an early-stage private research group. Bilingual (English and Russian).
+> Entry point to the ASRP ecosystem: what Advanced Scientific Research Projects LLC (ASRP) has built, what it rests on and how to partner, support, study or read. Bilingual (EN/RU). Machine-readable data: https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/data/ecosystem.jsonld.
 
-## Start here
+## Read first
 - [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.md): what ASRP has built, what backs it, how to partner or support (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.ru.md))
 - [Ecosystem](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/ECOSYSTEM.md): clusters, component status, money flow
 - [Research and IP](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/RESEARCH_AND_IP.md): publications, patent applications, accreditations
+- [Partnerships and terms](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PARTNERSHIPS_AND_TERMS.md): what ASRP offers and seeks per partner type
 - [Funding](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/FUNDING.md): funding streams and patrons
 - [Ecosystem as JSON-LD](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/data/ecosystem.jsonld): machine-readable map of the repositories
+- [Ecosystem source](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/metadata.yaml): wins over prose when they disagree
 
 ## ASRP ecosystem
 - [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP research: studies, publications, their status and links; the source of truth for every research figure here
@@ -19,13 +21,19 @@
 - [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog): catalogue of the Arcanum12th school courses: what each course covers and what it builds on; the courses are sold by the school
 
 ## Public study repositories
-- [ASRP_Hyperbolic_Field_BloodPlasma_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study): Hyperbolic Field — Blood Plasma
-- [ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study): Hyperbolic Field — Saccharomyces cerevisiae
-- [ASRP_Hyperbolic_Field_Agricultural_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study): Hyperbolic Field — Agricultural
-- [ASRP_UAP_Reverse_Engineering_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study): UAP Reverse Engineering
-- [ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA): Quantum-Grade Time Deviation Sensor Array (QTDSA)
+- [ASRP_Hyperbolic_Field_BloodPlasma_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study): Hyperbolic Field — Blood Plasma; status and findings: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md
+- [ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study): Hyperbolic Field — Saccharomyces cerevisiae; status and findings: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md
+- [ASRP_Hyperbolic_Field_Agricultural_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study): Hyperbolic Field — Agricultural; status and findings: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md
+- [ASRP_UAP_Reverse_Engineering_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study): UAP Reverse Engineering; status and findings: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md
+- [ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA): Quantum-Grade Time Deviation Sensor Array (QTDSA); status and findings: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/qtdsa.md
+
+## Checks
+- Repositories checked on GitHub: 2026-12-21
 
 ## Caveats
-- Research figures and statuses defer to ASRP_Research_Hub; patent applications are applications, not granted patents (see ASRP_Patents_Hub).
-- Money figures (valuation, sales, patrons) are stated by the project or modelled; none is audited.
+- Research figures and statuses defer to ASRP_Research_Hub.
+- Patent entries are applications, not granted patents: 7 applications in 6 families (6 national Kazakhstan applications plus PCT/KZ2026/000010, deemed withdrawn 2026-05-12), filed by ASRP researchers as individuals; no assignment to the company is documented. The 3 US copyright registrations cover works, not inventions. Full registry: ASRP_Patents_Hub.
+- Money figures (valuation, sales, patrons) are stated by the project or modelled; none is audited. Investor and money terms only as on https://asrp.tech.
+- No claim here is clinically validated; nothing is medical advice.
+- Licence: proprietary, all rights reserved; see LICENSE. Publication grants no licence.
 - Website: https://asrp.tech

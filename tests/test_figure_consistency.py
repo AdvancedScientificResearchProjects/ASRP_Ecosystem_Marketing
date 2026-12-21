@@ -374,6 +374,10 @@ DESC_ONLY = {
     "infographics/valuation-store": {
         "values": {4800, 18000, 19440, 20000, 42000, 60000, 240000, 259200, 336000},
         "why": "desc gives the arithmetic inputs (bars x EUR 50 x 1.08, units x $3,500) the chart shows as results"},
+    "market/market-defense-rd": {
+        "values": {10349},
+        "why": "the full source caption, moved from the picture into the <desc> on 2026-12-21, names the CRS report "
+               "IF10349; the picture keeps one short source line"},
     "market/market-nft-volume": {
         "values": "*",
         "why": "desc lists every yearly volume of the CryptoSlam and DappRadar series; the chart labels only some"},

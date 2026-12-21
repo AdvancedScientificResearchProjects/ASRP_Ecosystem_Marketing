@@ -25,8 +25,9 @@ import datetime as _dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import market_data as md  # noqa: E402
 from svgkit import (  # noqa: E402
-    ROOT, INK, MUTED, LINE, PANEL, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE,
-    FS_KICKER, FS_BODY, FS_SMALL, FS_MIN, Canvas, text, wrap as _wrap_base, fit, text_width,
+    ROOT, INK, MUTED, LINE, PANEL, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, BG0,
+    FS_KICKER, FS_BODY, FS_SMALL, FS_MIN, Canvas, text, wrap as _wrap_base, fit, text_width, esc,
+    BLOCKED, PLANNED, T1, T2, PANEL_HI,
 )
 
 W = 1200
@@ -59,7 +60,7 @@ def sep_wrap(s, size, width, bold, base):
 
 
 def wrap(s, size, width, bold=False):
-    return sep_wrap(s, size, width, bold, _wrap_base)
+    return sep_wrap(loc(s), size, width, bold, _wrap_base)
 
 
 # ---------------------------------------------------------------------------------------------------
@@ -113,8 +114,52 @@ class Ctx:
         return s
 
 
+# Status, gap-result, verdict, check-result and outcome words in Russian figures (design decision 2026-12-21: the RU
+# figures say them in Russian; row ids stay as they are). The registers and the RU pages keep the Latin codes; the
+# code -> word table is here, and every RU literal passes through ru_terms() via tt().
+RU_TERM = {
+    "VERIFIED": "проверено", "NOT VERIFIED": "не проверено", "SECONDARY": "вторичный источник",
+    "THIRD-PARTY ESTIMATE": "оценка третьей стороны", "REPOSITORY CLAIM": "заявление репозитория", "SCENARIO": "сценарий",
+    "PUBLIC BUT OLD": "публично, но устарело", "NOT DISCLOSED": "не раскрыто", "UNKNOWN": "неизвестно",
+    "CONTRADICTED": "опровергнуто", "UNCONFIRMED": "не подтверждено", "SECONDARY only": "только вторичный источник",
+    "PARTLY CLOSED": "частично закрыто", "CLOSED": "закрыто",
+    "CONFIRMED": "подтверждено", "CONFIRMED_WITH_CORRECTION": "подтверждено с поправкой", "NOT_PRIMARY": "не первоисточник",
+    "SOURCE_UNREACHABLE": "источник недоступен", "SCOPE_MISMATCH": "другой охват", "VALUE_MISMATCH": "значение не совпало",
+    "QUOTE_NOT_FOUND": "цитата не найдена",
+    "contradicted": "опровергнуто", "unconfirmed": "не подтверждено", "consistent": "согласуется",
+    "not_comparable": "несопоставимо", "not_checked": "не проверялось",
+    "profitable": "прибыльна", "loss_making": "убыточна", "bankrupt_or_ch11": "банкротство / гл. 11", "wound_down": "свёрнута",
+    "acquired": "поглощена", "acquisition_agreed": "поглощение согласовано", "restructuring": "реструктуризация",
+    "write_down": "списание", "operating_no_accounts": "работает, без цифр", "unknown": "неизвестно",
+}
+_RU_TERM_RX = re.compile(r"(?<![\w-])(" + "|".join(re.escape(k) for k in sorted(RU_TERM, key=len, reverse=True)) + r")(?![\w-])")
+RU_GLUE = tuple(sorted({v for v in RU_TERM.values() if " " in v}, key=len, reverse=True))   # never broken by a wrap
+
+
+def ru_terms(s):
+    return _RU_TERM_RX.sub(lambda mo: RU_TERM[mo.group(1)], s)
+
+
+def term(k, lang):
+    """A register code (status, verdict, check result, outcome) as the figure language says it."""
+    return k if lang == "en" else RU_TERM.get(k, k)
+
+
+# Codes inserted into RU text from the registers (counts, lists, row statuses) are translated where the text is
+# wrapped or put, so it is measured in Russian. Only codes that cannot be an English word in a quotation are
+# translated there (capitals or an underscore); plain lower-case codes go through term() at their call site.
+LANG_NOW = ["en"]
+_RU_CODE_RX = re.compile(r"(?<![\w-])(" + "|".join(re.escape(k) for k in sorted(RU_TERM, key=len, reverse=True)
+                                                    if k.upper() == k or "_" in k or k == "SECONDARY only") + r")(?![\w-])")
+
+
+def loc(s):
+    return _RU_CODE_RX.sub(lambda mo: RU_TERM[mo.group(1)], s) if LANG_NOW[0] == "ru" and isinstance(s, str) else s
+
+
 def tt(lang):
-    return lambda en, ru: en if lang == "en" else ru
+    LANG_NOW[0] = lang          # every figure function starts with T = tt(lang)
+    return lambda en, ru: en if lang == "en" else ru_terms(ru)
 
 
 # ---------------------------------------------------------------------------------------------------
@@ -235,7 +280,7 @@ STATUS_WORD = ("VERIFIED", "SECONDARY", "THIRD-PARTY ESTIMATE", "REPOSITORY CLAI
 def sword(status, lang):
     if status not in STATUS_WORD:
         raise SystemExit("unknown status %r" % status)
-    return status
+    return term(status, lang)
 
 
 MONTHS = {"en": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
@@ -451,7 +496,7 @@ def put(c, x, y, s, size=FS_SMALL, fill=MUTED, anchor="start", weight=400, box=N
             box = x - 24
         else:
             box = 2 * min(x - 24, W - 24 - x)
-    c.add(text(round(x, 1), round(y, 1), s, size, fill, anchor, weight, spacing, box))
+    c.add(text(round(x, 1), round(y, 1), loc(s), size, fill, anchor, weight, spacing, box))
 
 
 def lines_put(c, x, y, s, width, size=FS_SMALL, fill=MUTED, weight=400, adv=None):
@@ -579,26 +624,79 @@ def fmt_dates(dates, lang):
     return "%s…%s" % (dates[0], dates[-1])
 
 
+_ID_ONE = r"(?:R\d+-[PGV]?\d{2,4}|[CDSA]\d{2})"
+_ID_LIST = _ID_ONE + r"(?:\s*(?:,\s*|…|–|-)\s*" + _ID_ONE + r")*"
+DESC_MARK = "\x00desc"      # a footer entry that is not drawn: its text goes into the figure's <desc>
+
+
+def short_source(text, lang, width, size=FS_MIN, max_lines=None):
+    """One short muted source line for inside the picture: the publishers / registers of the full caption without
+    the row-id lists, cut to the line width with 'and others'; the full caption and the status counts go to <desc>.
+    A desktop figure gets one line; a phone figure (width under 600) may take two."""
+    if max_lines is None:
+        max_lines = 1 if width >= 600 else 2
+    fits = lambda t: len(wrap(t, size, width)) <= max_lines
+    head, ret = ("Source: ", "; retrieved ") if lang == "en" else ("Источник: ", "; получено ")
+    body = text[len(head):] if text.startswith(head) else text
+    date = ""
+    if ret in body:
+        body, date = body.rsplit(ret, 1)
+        date = date.rstrip(".")
+    body = re.sub(r"\s*\((?:[^()]|\([^()]*\))*" + _ID_ONE + r"(?:[^()]|\([^()]*\))*\)", "", body)
+    body = re.sub(r"\s*(?:player |claim |gap )?(?:rows|ids|строки|id)\s+" + _ID_LIST, "", body)
+    body = re.sub(r",?\s*" + _ID_LIST, "", body).replace(", (", " (")
+    body = re.sub(r"\s*\((?:all|все) [^()]*\)|,\s*(?:all|все) \d[^;()]*", "", body)     # 'all 2,600 verdict rows': counts stay in <desc>
+    body = re.sub(r"(\S)\(", r"\1 (", body)
+    segs = []
+    for seg in body.split("; "):
+        seg = re.sub(r"\s*\([^()]*\d[^()]*\)", "", seg).strip(" ,")      # '(SEC Form S-1/A)', '(IF10349)': no stray numbers
+        if seg and seg not in segs and not re.search(r"\d", seg):
+            segs.append(seg)
+    tail = (ret + date + ".") if date else "."
+    more = " and others" if lang == "en" else " и другие"      # no count: the line carries no number of its own
+    for k in range(len(segs), 0, -1):
+        s = head + "; ".join(segs[:k]) + (more if k < len(segs) else "") + tail
+        if fits(s):
+            return s
+    s = head + ("register rows listed in the figure description" if lang == "en" else "строки реестров - в описании рисунка") + tail
+    if fits(s):
+        return s
+    return head + ("see the figure description" if lang == "en" else "в описании рисунка") + tail
+
+
 def footer_lines(cap, status, lang):
-    out = [(ln, MUTED, 400) for ln in wrap(cap[lang], FS_MIN, W - 48)]
-    out += [(ln, GOLD, 700) for ln in wrap(status, FS_MIN, W - 48, True)]
-    return out
+    """The picture keeps one short source line; the full caption (publishers, row ids) and the status line are
+    written into the figure description instead (tools/mobile_pictures.py shows it under the figure on the page)."""
+    full = cap[lang] if isinstance(cap, dict) else cap
+    return [(ln, MUTED, 400) for ln in wrap(short_source(full, lang, W - 48), FS_MIN, W - 48)] + \
+        [(DESC_MARK, "%s %s" % (full, status), None)]
 
 
 def foot_h(lines):
-    return 14 + 21 * len(lines) + 10
+    return 14 + 21 * len([ln for ln in lines if ln[0] != DESC_MARK]) + 10
+
+
+def add_to_desc(c, s):
+    """Append `s` to the <desc> of canvas `c` (written by svg_open as its first fragment)."""
+    head = c.o[0]
+    i = head.index("</desc>")
+    c.o[0] = head[:i] + " " + esc(s) + head[i:]
 
 
 def draw_footer(c, ytop, lines):
     line(c, 24, ytop, W - 24, ytop, LINE, 1, 0.9)
     y = ytop + 24
     for s, col, wgt in lines:
+        if s == DESC_MARK:
+            add_to_desc(c, col)
+            continue
         put(c, 24, y, s, FS_MIN, col, "start", wgt, box=W - 48)
         y += 21
 
 
 def make_canvas(H, title, sub, tag, desc):
-    fit(title, 26, W - 24 - 24 - 360, True)
+    tag_w = text_width(tag, FS_KICKER, True)
+    fit(title, 26, W - 24 - 24 - max(tag_w, 200) - 32, True)    # the title may run up to the tag, 32 units clear
     c = Canvas(W, H, title, desc, heading=title, sub=sub)
     put(c, W - 24, 46, tag, FS_KICKER, TEAL, "end", 700, box=340)
     return c
@@ -611,7 +709,7 @@ def manifest_entry(ctx, cap, extra=None):
     return e
 
 
-def banner(c, y, s, col=GOLD):
+def banner(c, y, s, col=INK):
     """One-line takeaway, possibly wrapped; returns y after it."""
     return lines_put(c, 24, y, s, W - 48, FS_BODY, col, 700, 22)
 
@@ -674,14 +772,15 @@ def fig_coverage(lang):
              "Покрытие данными по %d рынкам: всего %d цифр в реестре, из них %d со статусом VERIFIED. %s") % (
         n_mk, len(FIG), ver_total, take)
     c = make_canvas(H, T("How much evidence each market has", "Сколько данных собрано по каждому рынку"),
-                    T("Register figures per market by status (count)", "Цифры реестра по рынкам и статусам (штук)"),
+                    T("Register figures per market by status (count; %d in all)", "Цифры реестра по рынкам и статусам (штук; всего %d)") % len(FIG),
                     T("SOURCED FIGURES BY STATUS", "ЦИФРЫ ПО СТАТУСАМ"), desc)
     banner(c, 106, take)
     # legend
     x = 24
     for key, shape, col in CAT:
         oth = ", ".join(sorted({f["status"] for f in FIG.values()} - {k for k, _, _ in CAT}))
-        lab = (sword(key, lang) if key != "other" else T("other: %s", "прочее: %s") % oth)
+        lab = loc("%s: %d" % (sword(key, lang) if key != "other" else T("other (%s)", "прочее (%s)") % oth,
+                              sum(cc[key] for cc in cnt.values())))
         c.add(glyph(shape, x + 8, y_leg - 5, col))
         put(c, x + 24, y_leg, lab, FS_SMALL, INK, box=400)
         x += 24 + text_width(lab, FS_SMALL) + 32
@@ -700,7 +799,7 @@ def fig_coverage(lang):
         y += GH
         for k, m in enumerate(ms):
             if k % 2 == 0:
-                rect(c, 20, y - 2, W - 40, RH, "#ffffff", 0.035, rx=4)
+                rect(c, 20, y - 2, W - 40, RH, INK, 0.035, rx=4)
             put(c, 24, y + 17, short_name(nm(m), FS_SMALL, 480), FS_SMALL, INK, box=480)
             tier = REG_BY[m]["tier"]
             tword = {"core": T("core", "ядро"), "context": T("context", "контекст")}[tier]
@@ -873,7 +972,7 @@ def fig_claims(lang):
         c.panel(24, y, W - 48, h)
         ty = y + 28
         ty = lines_put(c, 44, ty, p["title"], LW, FS_BODY, INK, 700, 22) + 0
-        ty = lines_put(c, 44, ty, p["ratio"], LW, FS_SMALL, GOLD, 700) + 2
+        ty = lines_put(c, 44, ty, p["ratio"], LW, FS_SMALL, TEAL, 700) + 2
         lines_put(c, 44, ty, p["status"], LW, FS_MIN, MUTED)
         vmax = max(b["val"] for b in p["bars"])
         by = y + 14
@@ -906,7 +1005,7 @@ def fig_claims(lang):
     return c, ctx, cap
 
 
-BG_LINE = "#070b18"
+BG_LINE = BG0
 
 
 # ===================================================================================================
@@ -965,7 +1064,7 @@ def fig_cocoa(lang):
                     T("USD per kg, %s to %s" % (mon(per[0], "en"), mon(per[-1], "en")),
                       "Долл. США за кг, %s - %s" % (mon(per[0], "ru"), mon(per[-1], "ru"))),
                     sword("VERIFIED", lang), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     # axes
     k = 0
     while k * step <= vmax + 1e-9:
@@ -984,7 +1083,7 @@ def fig_cocoa(lang):
     c.add("<polyline points='%s' fill='none' stroke='%s' stroke-width='2.6' stroke-linejoin='round'/>" % (pts, TEAL))
     # labelled points: (index, up/down, anchor, colour, line1, line2)
     labels = [
-        (iaug, "down", "start", GOLD, "%s: %s" % (mon(per[iaug], lang), usd(iaug)),
+        (iaug, "down", "start", VIOLET, "%s: %s" % (mon(per[iaug], lang), usd(iaug)),
          [T("2023 article (vol. 8 no. 8), claim %s", "статья 2023 г. (т. 8, № 8), заявление %s") % c06,
           T("start of windows %s", "начало окон %s") % ", ".join(starts)]),
         (ipk, "up", "middle", GREEN, "%s: %s" % (mon(per[ipk], lang), usd(ipk)), [T("series peak", "максимум ряда")]),
@@ -1010,7 +1109,7 @@ def fig_cocoa(lang):
     c.panel(24, qy, W - 48, qh, T("WHAT THE WORLD BANK STATES AS THE CAUSE", "ЧТО ВСЕМИРНЫЙ БАНК НАЗЫВАЕТ ПРИЧИНОЙ"), LINE)
     yy = qy + 56
     for lead, body in qlines:
-        put(c, 44, yy, lead, FS_SMALL, GOLD, "start", 700, box=QW)
+        put(c, 44, yy, lead, FS_SMALL, TEAL, "start", 700, box=QW)
         yy += 22
         for ln in body:
             put(c, 44, yy, ln, FS_SMALL, INK, "start", 400, box=QW)
@@ -1066,7 +1165,7 @@ def fig_nft(lang):
     c = make_canvas(H, T("NFT market by year", "Рынок NFT по годам"),
                     T("Annual volume, USD billion; two trackers, two definitions", "Годовой объём, млрд $; два трекера, два определения"),
                     sword("SECONDARY", lang), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     ly = 96 + th + 14 + 14
     # legend
     lx = 24
@@ -1183,7 +1282,7 @@ def fig_spread(lang):
     c = make_canvas(H, T("Where research agencies disagree", "Где агентства расходятся в оценках"),
                     T("2025 market size, USD billion, log axis; min and max per market", "Размер рынка 2025, млрд $, логарифмическая шкала; мин. и макс."),
                     sword("THIRD-PARTY ESTIMATE", lang), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     # decade grid
     d = lo_dec
     while d <= hi_dec:
@@ -1194,18 +1293,18 @@ def fig_spread(lang):
     y = ytop
     for k, e in enumerate(ents):
         if k % 2 == 0:
-            rect(c, 20, y + 2, W - 40, EH - 4, "#ffffff", 0.035, rx=6)
+            rect(c, 20, y + 2, W - 40, EH - 4, INK, 0.035, rx=6)
         flag = e["spread"] > SPREAD_RULE
         put(c, 36, y + 26, e["name"], FS_BODY, INK, "start", 700, box=520)
         sp = times(DER[e["d"]]["value"], lang) + " " + T("spread", "разброс") + " (%s)" % e["d"]
         if flag:
             sp += " · " + T("definitions differ", "определения различаются")
-        put(c, W - 36, y + 26, sp, FS_SMALL, GOLD if flag else MUTED, "end", 800 if flag else 400, box=560)
+        put(c, W - 36, y + 26, sp, FS_SMALL, BLOCKED if flag else MUTED, "end", 800 if flag else 400, box=560)
         cy = y + 48
         xa, xb = X(e["vlo"]), X(e["vhi"])
-        line(c, xa, cy, xb, cy, GOLD if flag else VIOLET, 3.5, 0.9)
-        c.add(glyph("circle", xa, cy, GOLD if flag else VIOLET, 7, hollow=True))
-        c.add(glyph("circle", xb, cy, GOLD if flag else VIOLET, 7))
+        line(c, xa, cy, xb, cy, BLOCKED if flag else VIOLET, 3.5, 0.9)
+        c.add(glyph("circle", xa, cy, BLOCKED if flag else VIOLET, 7, hollow=True))
+        c.add(glyph("circle", xb, cy, BLOCKED if flag else VIOLET, 7))
         la = "%s · %s" % (short_pub(e["lo"]["publisher"]), money(e["lo"]["value"], e["lo"]["unit"], lang))
         lb = "%s · %s" % (short_pub(e["hi"]["publisher"]), money(e["hi"]["value"], e["hi"]["unit"], lang))
         put(c, xa - 14, cy + 5, la, FS_SMALL, INK, "end", 400, box=xa - 14 - 30)
@@ -1218,8 +1317,8 @@ def fig_spread(lang):
     put(c, 46, ybot + 55, T("lower estimate", "нижняя оценка"), FS_MIN, MUTED, box=180)
     c.add(glyph("circle", 250, ybot + 50, VIOLET, 6))
     put(c, 264, ybot + 55, T("higher estimate", "верхняя оценка"), FS_MIN, MUTED, box=180)
-    put(c, 470, ybot + 55, T("gold = spread above about %s× (rule of thumb)", "золотой цвет - разброс больше примерно %s× (эмпирическое правило)")
-        % fnum(SPREAD_RULE, lang, 0), FS_MIN, GOLD, box=W - 494)
+    put(c, 470, ybot + 55, T("red = spread above about %s× (rule of thumb)", "красный цвет - разброс больше примерно %s× (эмпирическое правило)")
+        % fnum(SPREAD_RULE, lang, 0), FS_MIN, BLOCKED, box=W - 494)
     return c, ctx, cap
 
 
@@ -1382,7 +1481,7 @@ def fig_lucid(lang):
                     T("PubMed records per year for “lucid dream*” (count)", "Записи PubMed в год по «lucid dream*» (штук)"),
                     sword("VERIFIED", lang), desc)
     c.add(HATCH_DEF)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     c.panel(24, yn, W - 48, nh + 24, None, AMBER)
     lines_put(c, 44, yn + 26, note, W - 80, FS_SMALL, INK)
     step = nice_step(max(cnts), 5)
@@ -1425,7 +1524,7 @@ def fig_lucid(lang):
         mx = min(max(mid, 24 + wd / 2), W - 24 - wd / 2)
         put(c, mx, yy + 22, label, FS_SMALL, col, "middle", 700, box=wd + 4)
     bracket(y_start, y_end, ybot + 46, T("D51: %s per year, compound, %s → %s", "D51: %s в год, сложный процент, %s → %s") % (
-        pct(d51["value"], lang), y_start, y_end), GOLD)
+        pct(d51["value"], lang), y_start, y_end), TEAL)
     bracket(y52a, y52b, ybot + 100, T("D52: %s records, %s–%s", "D52: %s записей, %s–%s") % (
         fnum(d52["value"], lang, 0), y52a, y52b), GREEN)
     draw_footer(c, ch, fl)
@@ -1703,7 +1802,7 @@ def draw_item(c, x, y, w, it, vmax, bw=None):
         put(c, x0 + wpx + 10, y + 22, it["txt"], FS_SMALL, col, "start", 700, box=inner - wpx - 10)
         y += 34
         if it.get("note"):
-            y = lines_put(c, x0, y + 10, it["note"], inner, FS_MIN, GOLD, 700) - 4
+            y = lines_put(c, x0, y + 10, it["note"], inner, FS_MIN, TEAL, 700) - 4
         return y
     if t == "num":
         y = lines_put(c, x0, y + 16, it["label"], inner, FS_SMALL, INK, 700)
@@ -1903,7 +2002,7 @@ def fig_anchors(lang):
     c = make_canvas(H, T("One headline figure per market", "Одна заголовочная цифра на рынок"),
                     T("As registered; kinds of number differ, no bars", "По реестру; виды цифр разные, столбцов нет"),
                     T("ANCHOR FIGURES", "ОПОРНЫЕ ЦИФРЫ"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     hd = lambda x, s, anc="start": put(c, x, y_col + 12, s, FS_MIN, MUTED, anc, 400, box=230)
     put(c, cols["name"], y_col + 12, T("market (bold = core tier)", "рынок (жирным - уровень «ядро»)"), FS_MIN, MUTED, box=NW)
     hd(cols["fig_r"], T("headline figure", "заголовочная цифра"), "end")
@@ -1917,7 +2016,7 @@ def fig_anchors(lang):
         for k, x in enumerate(rs):
             RH = x["h"]
             if k % 2 == 0:
-                rect(c, 20, y - 3, W - 40, RH, "#ffffff", 0.035, rx=4)
+                rect(c, 20, y - 3, W - 40, RH, INK, 0.035, rx=4)
             for j, ln in enumerate(x["name_l"]):
                 put(c, cols["name"], y + 17 + 19 * j, ln, FS_SMALL, INK, "start", 600 if x["m"]["tier"] == "core" else 400, box=NW)
             f = x["f"]
@@ -1931,10 +2030,10 @@ def fig_anchors(lang):
                 c.add(glyph(shp, cols["stat"] + 7, y + 11, col, 6))
                 put(c, cols["stat"] + 20, y + 17, sword(f["status"], lang), FS_SMALL, col, "start", 700, box=W - 24 - cols["stat"] - 20)
             else:
-                put(c, cols["fig_r"], y + 17, T("no sourced size", "нет размера"), FS_SMALL, GOLD, "end", 800, box=170)
-                put(c, cols["kind"], y + 17, x["kind_l"][0], FS_SMALL, GOLD, box=KW)
+                put(c, cols["fig_r"], y + 17, T("no sourced size", "нет размера"), FS_SMALL, PLANNED, "end", 800, box=170)
+                put(c, cols["kind"], y + 17, x["kind_l"][0], FS_SMALL, PLANNED, box=KW)
                 put(c, cols["per"], y + 17, "—", FS_SMALL, MUTED, box=PW)
-                put(c, cols["stat"] + 20, y + 17, idspan(x["gap"]), FS_SMALL, GOLD, box=200)
+                put(c, cols["stat"] + 20, y + 17, idspan(x["gap"]), FS_SMALL, PLANNED, box=200)
             y += RH
     draw_footer(c, ch, fl)
     return c, ctx, cap
@@ -1965,7 +2064,7 @@ def fig_cultured(lang):
     r47, r48 = g("R10-047"), g("R10-048")
     cost = [num_item(ctx, "R10-047", lang, label=T("CE Delft model, lowest scenario", "Модель CE Delft, самый низкий сценарий"),
                      sub=sub_of(r47, lang, False)),
-            num_item(ctx, "R10-048", lang, label=T("Pasitka et al., 50,000 L perfusion plant", "Pasitka и др., перфузионный завод на 50 000 л"),
+            num_item(ctx, "R10-048", lang, label=T("Pasitka et al., 50,000 L perfusion plant", "Pasitka и др., перфузионный завод на 50\u00a0000\u00a0л"),
                      sub=sub_of(r48, lang, False)),
             fact_item(ctx, "R10-046", lang, 2, pw((2, 1), 1))]
     rows = [[P(2, T("Private investment in cultivated meat and seafood, per year", "Частные инвестиции в клеточное мясо и морепродукты, за год"),
@@ -1994,7 +2093,7 @@ def fig_cultured(lang):
                        [i for i in ctx.ids if FIG_ID.match(i)], lang, [der_note(["D01"], lang)])
     c, ctx, cap = figure_frame(lang, T("Cultivated meat: investment, approvals, cost", "Клеточное мясо: инвестиции, допуск, затраты"),
                                T("Each panel has its own unit and its own scale", "У каждой панели своя единица и своя шкала"),
-                               T("SOURCED FIGURES", "ЦИФРЫ ИЗ ИСТОЧНИКОВ"), take, GOLD, rows, ctx, status)
+                               T("SOURCED FIGURES", "ЦИФРЫ ИЗ ИСТОЧНИКОВ"), take, INK, rows, ctx, status)
     return c, ctx, cap
 
 
@@ -2043,7 +2142,7 @@ def fig_wound(lang):
                                "Сегменты компаний - не размер рынка. Цифры сегментов относятся к разным компаниям и определениям, "
                                "в трёх валютах (USD, EUR, DKK), которые не пересчитаны; панель прогнозов - выручка компаний; "
                                "расходы Medicare - бюджет плательщика; цифры агентств - оценки на разные годы. "
-                               "Ни одна панель не даёт размер рынка ухода за ранами, и панели не суммируются."), col=GOLD, w=700)]
+                               "Ни одна панель не даёт размер рынка ухода за ранами, и панели не суммируются."), col=TEAL, w=700)]
     P = lambda wt, title, unit, items, col=LINE: dict(wt=wt, title=title, unit=unit, items=items, vmax=vmax_of(items), col=col)
     rows = [[P(1, T("Segment revenue of the leaders", "Выручка сегментов лидеров"),
                T("USD million; linear scale from 0; segment of each company", "млн $; линейная шкала от 0; сегмент каждой компании"), seg),
@@ -2059,7 +2158,7 @@ def fig_wound(lang):
                T("USD billion; estimates for 2024 and 2025; own scale", "млрд $; оценки на 2024 и 2025 год; своя шкала"), agency),
              P(1, T("Coloplast's own market estimate", "Собственная оценка рынка у Coloplast"),
                T("DKK billion; an estimate by a company; own scale", "млрд DKK; оценка компании; своя шкала"), own_est),
-             P(1, T("How to read this figure", "Как читать этот рисунок"), T("scope", "границы"), note, GOLD)]]
+             P(1, T("How to read this figure", "Как читать этот рисунок"), T("scope", "границы"), note, TEAL)]]
     ag_lo, ag_hi = min(agency, key=lambda b: b["val"]), max(agency, key=lambda b: b["val"])
     take = T("Segment revenue: %s %s, %s %s, %s %s; the midpoint of Organogenesis's own 2026 guidance is %s below its 2025 revenue, MiMedx's %s (%s, %s); "
              "agencies put the advanced wound-care market at %s to %s - segments and estimates, not a market total.",
@@ -2071,7 +2170,7 @@ def fig_wound(lang):
                        [der_note(["D33", "D34", "D72"], lang)])
     return figure_frame(lang, T("Wound care: leaders' revenue and Medicare spending", "Уход за ранами: выручка лидеров и расходы Medicare"),
                         T("Company segments, estimates and a payer budget; not a market total", "Сегменты, оценки и бюджет плательщика; не размер рынка"),
-                        T("NOT A MARKET TOTAL", "НЕ РАЗМЕР РЫНКА"), take, GOLD, rows, ctx, status)
+                        T("NOT A MARKET TOTAL", "НЕ РАЗМЕР РЫНКА"), take, INK, rows, ctx, status)
 
 
 # ---------------------------------------------------------------------------------------------------
@@ -2109,7 +2208,7 @@ def fig_scholarly(lang):
                                "end in different fiscal years.",
                                "Цены и выручка - разные величины, и валюты разные (USD, CHF, EUR, GBP). "
                                "Ничего не пересчитано, не суммировано и не нарисовано на общей шкале; сегменты определены по-разному "
-                               "и заканчиваются в разные финансовые годы."), col=GOLD, w=700)]
+                               "и заканчиваются в разные финансовые годы."), col=TEAL, w=700)]
     rows = [[P(1, T("Journals with no publication fee", "Журналы без платы за публикацию"), T("share of journals; full bar = all indexed journals", "доля журналов; полный столбец - все журналы в индексе"), share),
              P(1, T("APC price, USD", "Цена APC, долл. США"), T("USD per article; linear scale from 0", "долл. США за статью; линейная шкала от 0"), usd)],
             [P(1, T("APC price, CHF", "Цена APC, швейц. франки"), T("CHF per article; one journal's list price", "CHF за статью; прайс одного журнала"), chf),
@@ -2117,7 +2216,7 @@ def fig_scholarly(lang):
              P(1, T("Publisher segment revenue, GBP", "Выручка издательского сегмента, фунты"), T("GBP million; one segment, one fiscal year", "млн £; один сегмент, один финансовый год"), rev[:1])],
             [P(1, T("Publisher segment revenue, EUR", "Выручка издательского сегмента, евро"), T("EUR million; one segment, one fiscal year", "млн €; один сегмент, один финансовый год"), rev[1:2]),
              P(1, T("Publisher segment revenue, USD", "Выручка издательского сегмента, долл. США"), T("USD million; one segment, one fiscal year", "млн $; один сегмент, один финансовый год"), rev[2:]),
-             P(1, T("How to read this figure", "Как читать этот рисунок"), T("scope", "границы"), note, GOLD)]]
+             P(1, T("How to read this figure", "Как читать этот рисунок"), T("scope", "границы"), note, TEAL)]]
     take = T("%s of DOAJ journals charge no APC (D39); the average APC actually paid in OpenAPC is %s (D40); USD APC prices in the sources run from %s to %s.",
              "%s журналов DOAJ не берут APC (D39); средний фактически уплаченный APC в OpenAPC - %s (D40); цены APC в долларах в источниках - от %s до %s.") % (
         pct(d39["value"], lang), eur[0]["txt"], usd[-1]["txt"], usd[0]["txt"])
@@ -2125,7 +2224,7 @@ def fig_scholarly(lang):
                        [der_note(["D39", "D40"], lang)])
     return figure_frame(lang, T("Scholarly publishing: fees, prices and publisher revenue", "Научное издательство: APC, цены, выручка"),
                         T("Panels by unit and currency; nothing is converted or summed", "Панели по единицам и валютам; ничего не пересчитано"),
-                        sword("VERIFIED", lang), take, GOLD, rows, ctx, status)
+                        sword("VERIFIED", lang), take, INK, rows, ctx, status)
 
 
 def period_free(d, lang):
@@ -2211,10 +2310,10 @@ def fig_defense(lang):
     c = make_canvas(H, T("Defence R&D: budget lines on a log axis", "Оборонные НИОКР: бюджеты, лог. шкала"),
                     T("USD, logarithmic axis: each gridline is 10 times the previous", "Логарифмическая ось: линия сетки = в 10 раз больше предыдущей"),
                     T("LOG AXIS", "ЛОГ. ШКАЛА"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     # key entry fact: ownership rule
-    c.panel(24, y_rule, W - 48, rule_h, None, GOLD)
-    put(c, 44, y_rule + 30, T("KEY ENTRY FACT FOR US SMALL-BUSINESS DEFENCE R&D MONEY", "КЛЮЧЕВОЙ ФАКТ О ДОПУСКЕ К ОБОРОННЫМ НИОКР ДЛЯ МАЛОГО БИЗНЕСА США"), FS_KICKER, GOLD, "start", 800, box=W - 88, spacing=0.4)
+    c.panel(24, y_rule, W - 48, rule_h, None, TEAL)
+    put(c, 44, y_rule + 30, T("KEY ENTRY FACT FOR US SMALL-BUSINESS DEFENCE R&D MONEY", "КЛЮЧЕВОЙ ФАКТ О ДОПУСКЕ К ОБОРОННЫМ НИОКР ДЛЯ МАЛОГО БИЗНЕСА США"), FS_KICKER, TEAL, "start", 800, box=W - 88, spacing=0.4)
     yy = y_rule + 56
     for t_, b_ in rule_lines:
         yy = lines_put(c, 44, yy, t_, W - 76, FS_SMALL if b_ else FS_BODY, MUTED if b_ else INK, 700 if b_ else 400, 20 if b_ else 22) + 4
@@ -2239,7 +2338,7 @@ def fig_defense(lang):
     y = ytop
     for k, (p, h) in enumerate(zip(pts, hts)):
         if k % 2 == 0:
-            rect(c, 20, y - 2, W - 40, h, "#ffffff", 0.035, rx=4)
+            rect(c, 20, y - 2, W - 40, h, INK, 0.035, rx=4)
         yy = y + 22
         for ln in wrap(p["label"], FS_SMALL, LW, True):
             put(c, 36, yy, ln, FS_SMALL, INK, "start", 700, box=LW)
@@ -2403,7 +2502,7 @@ def fig_wearables(lang):
                                "Цены - за изделие в долларах; выручка - цифра компании в млн долларов. Они не нарисованы на одной шкале "
                                "и не делятся друг на друга. D28, D66 и D67 сравнивают только ценники; продукты не эквивалентны. "
                                "Членство с оплатой в месяц или в год - регулярный платёж, а не цена покупки; у него свои панели; "
-                               "цена комплекта включает срок членства. Сборы, билеты, курсы и отдельное членство - не цены устройств и не показаны."), col=GOLD, w=700)]
+                               "цена комплекта включает срок членства. Сборы, билеты, курсы и отдельное членство - не цены устройств и не показаны."), col=TEAL, w=700)]
     if lo_txt:
         note.append(dict(t="note", s=T("Not drawn: ", "Не нарисовано: ") + lo_txt + ".", col=MUTED))
     P = lambda wt, title, unit, items, col=LINE: dict(wt=wt, title=title, unit=unit, items=items, vmax=vmax_of(items), col=col)
@@ -2415,7 +2514,7 @@ def fig_wearables(lang):
             [P(2, T("Price of a crystal", "Цена кристалла"), T("USD per piece; online dealer list prices; own scale", "долл. США за штуку; прайс онлайн-дилера; своя шкала"), cry_items),
              P(1, T("Membership, per month", "Членство, в месяц"), T("USD per month; recurring, not a purchase price; own scale", "долл. США в месяц; регулярный платёж, не цена покупки; своя шкала"), mon_items),
              P(1, T("Membership, per year", "Членство, в год"), T("USD per year; recurring, not a purchase price; own scale", "долл. США в год; регулярный платёж, не цена покупки; своя шкала"), yr_items)],
-            [P(1, T("How to read this figure", "Как читать этот рисунок"), T("scope", "границы"), note, GOLD)]]
+            [P(1, T("How to read this figure", "Как читать этот рисунок"), T("scope", "границы"), note, TEAL)]]
     for row_ in rows:                       # a wrapped line neither starts nor ends with "·": the separator is dropped at a break
         for pn_ in row_:
             for it_ in pn_["items"]:
@@ -2436,7 +2535,7 @@ def fig_wearables(lang):
                         T("D28, D66, D67: derived from C09 and a price row", "D28, D66, D67: расчёт по C09 и строке цены"), der_note(["D64", "D65"], lang)])
     return figure_frame(lang, T("Wearables: price tags and the DAAT Crystal claim", "Носимые устройства: ценники и цена DAAT Crystal"),
                         T("Prices and revenues in separate panels; never one scale", "Цены и выручка в отдельных панелях; общей шкалы нет"),
-                        T("PRICES VS CLAIM", "ЦЕНЫ И ЗАЯВЛЕНИЕ"), take, GOLD, rows, ctx, status)
+                        T("PRICES VS CLAIM", "ЦЕНЫ И ЗАЯВЛЕНИЕ"), take, INK, rows, ctx, status)
 
 
 # ---------------------------------------------------------------------------------------------------
@@ -2584,9 +2683,9 @@ def fig_targets(lang, part):
     n_hl = sum(1 for x in allrows if x["hl"])
     cnt = Counter(x["p"]["status"] for x in allrows)
     n_co = len({x["p"]["player"] for x in allrows})
-    take = T("%d register rows on %d companies named in TARGET_MARKETS; %d of the rows show a changed state or a contradicted or unconfirmed claim (gold). "
+    take = T("%d register rows on %d companies named in TARGET_MARKETS; %d of the rows show a changed state or a contradicted or unconfirmed claim (highlighted). "
              "Row status: %s.",
-             "%d строк реестра о %d компаниях, названных в TARGET_MARKETS; в %d строках - изменившееся состояние либо опровергнутое или неподтверждённое утверждение (золотом). "
+             "%d строк реестра о %d компаниях, названных в TARGET_MARKETS; в %d строках - изменившееся состояние либо опровергнутое или неподтверждённое утверждение (выделено). "
              "Статус строк: %s.") % (len(allrows), n_co, n_hl, ", ".join("%s %d" % (sword(k, lang), cnt[k]) for k in ("VERIFIED", "SECONDARY", "UNKNOWN") if k in cnt))
     th = block_h(take, W - 48, FS_BODY, 700, 22)
     y_hdr = 96 + th + 26
@@ -2595,16 +2694,16 @@ def fig_targets(lang, part):
     sub_ctx = ctx_sub(ctx, own)
     cap, status = captions(sub_ctx, lang)
     status = stat_line("Status - row status of each company in MARKET_PLAYERS.csv: ", "Статус - статус строки каждой компании в MARKET_PLAYERS.csv: ",
-                       [x["p"]["id"] for x in own], lang, [T("gold = state changed, or gap result CONTRADICTED / UNCONFIRMED", "золото = состояние изменилось либо результат пробела CONTRADICTED / UNCONFIRMED")])
+                       [x["p"]["id"] for x in own], lang, [T("highlighted = state changed, or gap result CONTRADICTED / UNCONFIRMED", "выделено = состояние изменилось либо результат пробела CONTRADICTED / UNCONFIRMED")])
     fl = footer_lines(cap, status, lang)
     H = ch + foot_h(fl)
     N = len(parts)
     desc = T("Companies named in TARGET_MARKETS, part %d of %d: ", "Компании, названные в TARGET_MARKETS, часть %d из %d: ") % (part, N) + "; ".join(
         "%s (%s)%s" % (x["p"]["player"], sword(x["p"]["status"], lang), (" - " + x["tag"]) if x["tag"] else "") for x in own) + ". " + take
     c = make_canvas(H, T("Target companies: current state (%d of %d)", "Целевые компании: текущее состояние (%d из %d)") % (part, N),
-                    T("Register fact per company; gold = changed or contradicted", "Факт реестра по компании; золото = изменилось или опровергнуто"),
+                    T("Register fact per company; highlighted = changed or contradicted", "Факт реестра по компании; выделено = изменилось или опровергнуто"),
                     T("TARGET COMPANIES", "ЦЕЛЕВЫЕ КОМПАНИИ"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     put(c, 24, y_hdr, T("company", "компания"), FS_MIN, MUTED, box=200)
     put(c, 24 + NAME_W + 26, y_hdr, T("current state, as registered", "текущее состояние по реестру"), FS_MIN, MUTED, box=400)
     put(c, 24 + NAME_W + 26 + FACT_W + 26, y_hdr, T("row status", "статус строки"), FS_MIN, MUTED, box=250)
@@ -2615,13 +2714,13 @@ def fig_targets(lang, part):
         for k, x in enumerate(rs):
             h = tgt_h(x, lang)
             if x["hl"]:
-                rect(c, 20, y - 4, W - 40, h, GOLD, 0.11, GOLD, 1.2, 4)
-                rect(c, 20, y - 4, 5, h, GOLD, 1, "none", 1, 2)
+                rect(c, 20, y - 4, W - 40, h, TEAL, 0.11, TEAL, 1.2, 4)
+                rect(c, 20, y - 4, 5, h, TEAL, 1, "none", 1, 2)
             elif k % 2 == 0:
-                rect(c, 20, y - 4, W - 40, h, "#ffffff", 0.035, rx=4)
+                rect(c, 20, y - 4, W - 40, h, INK, 0.035, rx=4)
             yy = y + 14
             for ln in wrap(x["p"]["player"], FS_SMALL, NAME_W, True):
-                put(c, 36, yy, ln, FS_SMALL, GOLD if x["hl"] else INK, "start", 700, box=NAME_W)
+                put(c, 36, yy, ln, FS_SMALL, TEAL if x["hl"] else INK, "start", 700, box=NAME_W)
                 yy += 20
             yy = y + 14
             for ln in wrap(x["fact"], FS_MIN, FACT_W):
@@ -2635,7 +2734,7 @@ def fig_targets(lang, part):
             if x["tag"]:
                 yy = y + 54
                 for ln in wrap(x["tag"], FS_MIN, W - 24 - sx, True):
-                    put(c, sx, yy, ln, FS_MIN, GOLD, "start", 700, box=W - 24 - sx)
+                    put(c, sx, yy, ln, FS_MIN, TEAL, "start", 700, box=W - 24 - sx)
                     yy += 20
             y += h
     draw_footer(c, ch, fl)
@@ -2659,11 +2758,13 @@ def ctx_sub(ctx, own):
 
 # ---------------------------------------------------------------------------------------------------
 # 8h. gaps per market and verification verdicts
-OTHER_COL = "#d9def5"
-GAP_CLASSES = [("CONTRADICTED", GOLD), ("UNCONFIRMED", VIOLET), ("SECONDARY only", AMBER), ("NOT DISCLOSED", BLUE),
-               ("UNKNOWN", MUTED), ("PARTLY CLOSED", TEAL), ("CLOSED", GREEN), ("other", OTHER_COL)]
-VERDICTS = [("CONFIRMED", GREEN), ("CONFIRMED_WITH_CORRECTION", TEAL), ("NOT_PRIMARY", AMBER), ("SOURCE_UNREACHABLE", BLUE),
-            ("SCOPE_MISMATCH", GOLD), ("QUOTE_NOT_FOUND", VIOLET)]
+OTHER_COL = MUTED            # "other": muted, drawn hollow where the chart supports it
+TINT_TEXT = {T1: GREEN, T2: BLOCKED}      # a dark tint fills a swatch or bar; text in that class takes the parent hue
+GAP_CLASSES = [("CONTRADICTED", BLOCKED), ("UNCONFIRMED", PLANNED), ("SECONDARY only", VIOLET), ("NOT DISCLOSED", TEAL),
+               ("UNKNOWN", PLANNED), ("PARTLY CLOSED", T1), ("CLOSED", GREEN), ("other", OTHER_COL)]
+GAP_HOLLOW = {"UNKNOWN", "other"}       # outline only: unknown is not bad
+VERDICTS = [("CONFIRMED", GREEN), ("CONFIRMED_WITH_CORRECTION", T1), ("NOT_PRIMARY", VIOLET), ("SOURCE_UNREACHABLE", PLANNED),
+            ("SCOPE_MISMATCH", T2), ("QUOTE_NOT_FOUND", BLOCKED)]
 VIEW_ID = re.compile(r"R\d+-V\d+")
 
 
@@ -2676,7 +2777,7 @@ def gap_word(k, lang):
     """A gap result in the figure language: the status words stay, the English qualifiers are translated."""
     if lang == "en":
         return k
-    return k.replace("SECONDARY only", "только SECONDARY").replace(" with caveat", " с оговоркой")
+    return ru_terms(k.replace(" with caveat", " с оговоркой"))
 
 
 def gap_class(res):
@@ -2685,8 +2786,8 @@ def gap_class(res):
     return res if res in [c for c, _ in GAP_CLASSES if c != "other"] else "other"
 
 
-VCOL = {"CONFIRMED": GREEN, "CONFIRMED_WITH_CORRECTION": TEAL, "SOURCE_UNREACHABLE": BLUE, "NOT_PRIMARY": AMBER,
-        "VALUE_MISMATCH": "#ff6b6b", "SCOPE_MISMATCH": GOLD, "QUOTE_NOT_FOUND": VIOLET}
+VCOL = {"CONFIRMED": GREEN, "CONFIRMED_WITH_CORRECTION": T1, "SOURCE_UNREACHABLE": PLANNED, "NOT_PRIMARY": VIOLET,
+        "VALUE_MISMATCH": BLOCKED, "SCOPE_MISMATCH": T2, "QUOTE_NOT_FOUND": BLOCKED}
 VORDER = ["CONFIRMED", "CONFIRMED_WITH_CORRECTION", "SOURCE_UNREACHABLE", "NOT_PRIMARY", "VALUE_MISMATCH", "SCOPE_MISMATCH", "QUOTE_NOT_FOUND"]
 
 
@@ -2754,7 +2855,7 @@ def fig_gaps(lang):
                              VCOL.get(o, MUTED), 1))
     act_rows = [("kept", T("kept in the register", "оставлено в реестре"), T("status kept, or kept with a corrected field", "статус сохранён или исправлено поле"), GREEN),
                 ("downgraded", T("downgraded to SECONDARY", "понижено до SECONDARY"), "", AMBER),
-                ("removed", T("removed from the register", "исключено из реестра"), T("duplicates, unrelated keyword hits and mismatches; ids are in the log", "дубликаты, посторонние совпадения и расхождения; id - в журнале"), "#ff6b6b")]
+                ("removed", T("removed from the register", "исключено из реестра"), T("duplicates, unrelated keyword hits and mismatches; ids are in the log", "дубликаты, посторонние совпадения и расхождения; id - в журнале"), BLOCKED)]
     n_fig = sum(1 for r in VL if r["kind"] == "fig")
     ok_fig = sum(1 for r in VL if r["kind"] == "fig" and r["verdict"] == "CONFIRMED")
     su = [r for r in VL if r["verdict"] == "SOURCE_UNREACHABLE" and r["rnd"] == max(rounds)]
@@ -2770,7 +2871,17 @@ def fig_gaps(lang):
     RH = 23
     y0 = 96 + th + 16
     other_txt = T("other = %s", "прочее = %s") % ", ".join(gap_word(o, lang) for o in others) if others else ""
-    leg_h = 24 + (block_h(other_txt, W - 84, FS_MIN) + 4 if others else 0)
+    leg_items, lx, ly_ = [], 42, 0                       # gap legend, wrapped inside the panel
+    for k, col in GAP_CLASSES:
+        if k == "other" and not others:
+            continue
+        lab = gap_word(k, lang) if k != "other" else T("other", "прочее")
+        wd = 20 + text_width(lab, FS_MIN)
+        if lx + wd > W - 42:
+            lx, ly_ = 42, ly_ + 24
+        leg_items.append((k, col, lab, lx, ly_))
+        lx += wd + 20
+    leg_h = 24 + ly_ + (block_h(other_txt, W - 84, FS_MIN) + 4 if others else 0)
     gp_h = 54 + leg_h + len(order) * RH + 14
     LBW = 470
     CX = [600 + 82 * k for k in range(len(groups))]
@@ -2793,36 +2904,34 @@ def fig_gaps(lang):
     c = make_canvas(H, T("What is still unknown, and how figures were checked", "Что неизвестно и как проверялись цифры"),
                     T("Top: gap rows per market. Bottom: verdicts by round", "Вверху: пробелы по рынкам. Внизу: вердикты по раундам"),
                     T("GAPS AND CHECKS", "ПРОБЕЛЫ И ПРОВЕРКИ"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     c.panel(24, y0, W - 48, gp_h, T("GAP ROWS PER MARKET, BY RESULT", "СТРОКИ ПРОБЕЛОВ ПО РЫНКАМ И РЕЗУЛЬТАТУ"))
-    lx, ly = 42, y0 + 54
-    for k, col in GAP_CLASSES:
-        if k == "other" and not others:
-            continue
-        lab = gap_word(k, lang) if k != "other" else T("other", "прочее")
-        rect(c, lx, ly - 12, 14, 14, col, 0.95, "none", 1, 2)
-        put(c, lx + 20, ly, lab, FS_MIN, INK, box=300)
-        lx += 22 + text_width(lab, FS_MIN) + 18
+    ly = y0 + 54
+    for k, col, lab, lx, dy in leg_items:
+        hol = k in GAP_HOLLOW
+        rect(c, lx, ly + dy - 12, 14, 14, col, 0.0 if hol else 0.95, col if hol else "none", 1.4 if hol else 1, 2)
+        put(c, lx + 20, ly + dy, lab, FS_MIN, INK, box=300)
     if others:
-        lines_put(c, 42, ly + 24, other_txt, W - 84, FS_MIN, MUTED)
+        lines_put(c, 42, ly + leg_items[-1][4] + 24, other_txt, W - 84, FS_MIN, MUTED)
     y = y0 + 54 + leg_h
     mx = max(tot.values())
     bx0, bmax = 520, W - 24 - 18 - 520 - 60
     for k, m in enumerate(order):
         if k % 2 == 0:
-            rect(c, 30, y - 3, W - 60, RH, "#ffffff", 0.035, rx=4)
+            rect(c, 30, y - 3, W - 60, RH, INK, 0.035, rx=4)
         put(c, 42, y + 14, short_name(nm(m), FS_MIN, 460), FS_MIN, INK, box=460)
         xx = bx0
         for cl, col in GAP_CLASSES:
             n_ = per[m][cl]
             if n_:
                 w_ = n_ / mx * bmax
-                rect(c, xx, y + 2, w_, 14, col, 0.95, "none", 1, 2)
+                hol = cl in GAP_HOLLOW
+                rect(c, xx, y + 2, w_, 14, col, 0.0 if hol else 0.95, col if hol else "none", 1.4 if hol else 1, 2)
                 xx += w_
         put(c, xx + 8, y + 14, str(tot[m]), FS_MIN, INK, "start", 700, box=60)
         y += RH
     # --- verdict table
-    c.panel(24, y1, W - 48, vt_h, T("VERIFICATION LOG: VERDICT ROWS PER ROUND", "ЖУРНАЛ ПРОВЕРКИ: СТРОКИ ВЕРДИКТОВ ПО РАУНДАМ"))
+    c.panel(24, y1, W - 48, vt_h, T("VERIFICATION LOG: %s VERDICT ROWS, PER ROUND", "ЖУРНАЛ ПРОВЕРКИ: %s СТРОК ВЕРДИКТОВ ПО РАУНДАМ") % fnum(len(VL), lang))
     hy = y1 + 58
     put(c, 42, hy + 18, T("verdict, then what it means", "вердикт и что он значит"), FS_MIN, MUTED, box=LBW)
     for (k, kind), cx in zip(groups, CX):
@@ -2836,12 +2945,13 @@ def fig_gaps(lang):
         x0 = 42 + 22 * ind
         if not ind:
             rect(c, x0, y + 4, 12, 12, col, 0.95, "none", 1, 2)
-        put(c, x0 + (20 if not ind else 0), y + 15, lab, FS_SMALL if not ind else FS_MIN, INK if not ind else col, "start", 700, box=LBW - 20 * (1 - ind) - 22 * ind)
+        tcol = TINT_TEXT.get(col, col)
+        put(c, x0 + (20 if not ind else 0), y + 15, lab, FS_SMALL if not ind else FS_MIN, INK if not ind else tcol, "start", 700, box=LBW - 20 * (1 - ind) - 22 * ind)
         for gk, cx in zip(groups, CX):
             n_ = cnt(pred, gk)
             put(c, cx, y + 15, str(n_) if n_ else "–", FS_MIN, INK if n_ else MUTED, "middle", 700 if n_ else 400, box=78)
         n_ = sum(1 for r in VL if pred(r))
-        put(c, TX, y + 15, str(n_), FS_MIN, col, "middle", 800, box=60)
+        put(c, TX, y + 15, str(n_), FS_MIN, tcol, "middle", 800, box=60)
         rect(c, BX0, y + 4, max(n_ / tmax * BW, 2), 12, col, 0.9, "none", 1, 2)
         yy = y + 26
         if e:
@@ -2924,7 +3034,7 @@ def fig_russian(lang):
                        [i for i in ctx.ids if FIG_ID.match(i)], lang, [der_note(["D71"], lang)])
     return figure_frame(lang, T("The Russian market: advertising and online education", "Российский рынок: реклама и онлайн-образование"),
                         T("Rows in roubles from AKAR and Smart Ranking; panels by unit", "Строки в рублях: АКАР и Smart Ranking; панели по единицам"),
-                        T("RUB, BY UNIT", "РУБЛИ, ПО ЕДИНИЦАМ"), take, GOLD, rows, ctx, status)
+                        T("RUB, BY UNIT", "РУБЛИ, ПО ЕДИНИЦАМ"), take, INK, rows, ctx, status)
 
 
 def fig_outcomes(lang):
@@ -2936,7 +3046,7 @@ def fig_outcomes(lang):
     zoe = [bar_item(ctx, rid, lang, label=T("Revenue", "Выручка")) for rid in ("R12-025", "R12-024", "R12-023")]
     zoe[2]["note"] = T("Change vs prior year: %s (D63)", "Изменение к прошлому году: %s (D63)") % pct(d63["value"], lang, True)
     r26 = g("R12-026")
-    zoe.append(num_item(ctx, "R12-026", lang, label=T("Operating loss", "Операционный убыток"), txt=neg_money(r26, lang), col=GOLD))
+    zoe.append(num_item(ctx, "R12-026", lang, label=T("Operating loss", "Операционный убыток"), txt=neg_money(r26, lang), col=BLOCKED))
     zoe.append(fact_item(ctx, "R12-027", lang, 3, pw((1, 1, 1), 0), label=T("Reason stated by ZOE", "Причина по словам ZOE (цитата)")))
     oura = [bar_item(ctx, "R12-015", lang, label=T("Revenue, fiscal 2024", "Выручка, фискальный 2024")),
             bar_item(ctx, "R12-014", lang, label=T("Revenue, fiscal 2025", "Выручка, фискальный 2025")),
@@ -2944,16 +3054,16 @@ def fig_outcomes(lang):
     oura[1]["note"] = T("Growth fiscal 2025 vs 2024: %s (D64)", "Рост фискального 2025 к 2024: %s (D64)") % pct(d64["value"], lang, True)
     mar = [bar_item(ctx, "R10-053", lang, label=T("Revenue, 2024", "Выручка, 2024")), bar_item(ctx, "R10-052", lang, label=T("Revenue, 2025", "Выручка, 2025"))]
     r54 = g("R10-054")
-    mar.append(num_item(ctx, "R10-054", lang, label=T("Operating loss, 2025", "Операционный убыток, 2025"), txt=neg_money(r54, lang), col=GOLD))
-    mar.append(dict(t="note", s=T("Operating margin 2025: %s (D69)", "Операционная маржа 2025: %s (D69)") % pct(d69["value"], lang), col=GOLD, w=700))
+    mar.append(num_item(ctx, "R10-054", lang, label=T("Operating loss, 2025", "Операционный убыток, 2025"), txt=neg_money(r54, lang), col=BLOCKED))
+    mar.append(dict(t="note", s=T("Operating margin 2025: %s (D69)", "Операционная маржа 2025: %s (D69)") % pct(d69["value"], lang), col=BLOCKED, w=700))
     bolt = [num_item(ctx, "R15-020", lang, label=T("Accumulated deficit", "Накопленный дефицит")),
             num_item(ctx, "R15-021", lang, label=T("Cash and equivalents", "Денежные средства")),
-            num_item(ctx, "R15-022", lang, label=T("Net loss, six months", "Чистый убыток, шесть месяцев"), col=GOLD),
+            num_item(ctx, "R15-022", lang, label=T("Net loss, six months", "Чистый убыток, шесть месяцев"), col=BLOCKED),
             fact_item(ctx, "R15-023", lang, 3, pw((1, 1, 1), 1), label=T("Mylo leather", "Кожа Mylo (цитата)"))]
     lin = [num_item(ctx, "R12-028", lang, label=T("Group sales, 2025", "Продажи группы, 2025")),
            num_item(ctx, "R12-029", lang, label=T("EBIT, 2025", "EBIT, 2025")),
            num_item(ctx, "R12-030", lang, label=T("Price effect in organic growth", "Ценовой эффект в органическом росте"), txt=pct(g("R12-030")["value"], lang, True)),
-           num_item(ctx, "R12-031", lang, label=T("Volume / mix effect", "Эффект объёма и ассортимента"), txt=pct(g("R12-031")["value"], lang, True), col=GOLD)]
+           num_item(ctx, "R12-031", lang, label=T("Volume / mix effect", "Эффект объёма и ассортимента"), txt=pct(g("R12-031")["value"], lang, True), col=BLOCKED)]
     kal = [bar_item(ctx, "R15-043", lang, label=T("Revenue, 2025", "Выручка, 2025")), bar_item(ctx, "R15-044", lang, label=T("Net profit, 2025", "Чистая прибыль, 2025")),
            num_item(ctx, "R15-045", lang, label=T("Caviar share of revenue", "Доля икры в выручке")),
            num_item(ctx, "R15-046", lang, label=T("Caviar sales volume", "Объём продаж икры"))]
@@ -2971,7 +3081,7 @@ def fig_outcomes(lang):
                        [i for i in ctx.ids if FIG_ID.match(i)], lang, [der_note(["D63", "D64", "D69"], lang)])
     return figure_frame(lang, T("Closest comparables: what they reported", "Ближайшие аналоги: что они сообщили"),
                         T("One panel per company, in its own currency and scale", "Одна панель на компанию, своя валюта и шкала"),
-                        T("FROM FILINGS", "ИЗ ОТЧЁТНОСТИ"), take, GOLD, rows, ctx, status)
+                        T("FROM FILINGS", "ИЗ ОТЧЁТНОСТИ"), take, INK, rows, ctx, status)
 
 
 GATES = ["R11-003", "R11-004", "R11-012", "R13-013", "R13-014", "R13-015", "R13-003", "R13-012", "R13-005", "R10-017", "R10-018", "R10-019",
@@ -3013,7 +3123,7 @@ def fig_gates(lang):
     c = make_canvas(H, T("Regulatory gates that decide entry", "Регуляторные условия, от которых зависит вход"),
                     T("One row per rule or eligibility fact, as registered", "Одна строка на правило или условие допуска, как в реестре"),
                     T("ENTRY GATES", "УСЛОВИЯ ДОПУСКА"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     put(c, TX, y_hdr, T("market, then the gate: what the rule says", "рынок, затем условие: что говорит правило (цитата на языке источника)"), FS_MIN, MUTED, box=800)
     put(c, SX, y_hdr, T("row and status", "строка и статус"), FS_MIN, MUTED, box=220)
     y = y_hdr + 14
@@ -3024,7 +3134,7 @@ def fig_gates(lang):
         for k, x in enumerate(rs):
             r = x["r"]
             if k % 2 == 0:
-                rect(c, 20, y - 4, W - 40, x["h"], "#ffffff", 0.035, rx=4)
+                rect(c, 20, y - 4, W - 40, x["h"], INK, 0.035, rx=4)
             yy = y + 14
             for ln in x["head"]:
                 put(c, TX, yy, ln, FS_SMALL, INK, "start", 700, box=TW)
@@ -3090,7 +3200,7 @@ def fig_views(lang):
     c = make_canvas(H, T("Opposing views: positions per market", "Противоположные взгляды: счёт по рынкам"),
                     T("Bull, mixed and bear positions in MARKET_VIEWS (count)", "Бычьи, смешанные и медвежьи позиции (штук)"),
                     T("OPPOSING VIEWS", "ВЗГЛЯДЫ"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     x = 24
     for k in ("bull", "mixed", "bear"):
         lab = "%s: %d" % (stance_word(k, lang), allc[k])
@@ -3108,7 +3218,7 @@ def fig_views(lang):
     y = y0
     for k, m in enumerate(order):
         if k % 2 == 0:
-            rect(c, 20, y - 2, W - 40, RH, "#ffffff", 0.035, rx=4)
+            rect(c, 20, y - 2, W - 40, RH, INK, 0.035, rx=4)
         put(c, 24, y + 17, short_name(nm(m), FS_SMALL, 480), FS_SMALL, INK, box=480)
         xx = bx0
         for st in ("bull", "mixed", "bear"):
@@ -3163,7 +3273,7 @@ def fig_view_pairs(lang):
     c = make_canvas(H, T("Opposing views: one bull, one bear per market", "Бычья и медвежья позиции по рынкам"),
                     T("Who says it, what the claim is, and the register id", "Кто говорит, в чём утверждение, и id строки"),
                     T("BULL AND BEAR", "БЫЧЬИ И МЕДВЕЖЬИ"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     y = y0
     for m, pair, h in blocks:
         put(c, 24, y + 24, rname(m, lang), FS_KICKER, TEAL, "start", 800, box=900)
@@ -3193,7 +3303,7 @@ def fig_view_pairs(lang):
 # ---------------------------------------------------------------------------------------------------
 # 10. round-3 figures: funding routes, adjacent demand, platform rules, deals, horizon, time series
 
-RED = "#ff6b6b"
+RED = BLOCKED
 
 
 def cur_amt(v, code, lang):
@@ -3334,7 +3444,7 @@ def fig_funding(lang):
     status = stat_line("Status - by row status: ", "Статус - по статусу строк: ", [i for i in ctx.ids if FIG_ID.match(i)], lang)
     return figure_frame(lang, T("Funding routes for the three entities", "Маршруты финансирования трёх юрлиц"),
                         T("Own-currency amounts; success rates printed or counted", "Суммы в своей валюте; доля успеха напечатана или исчислена"),
-                        T("FUNDING ROUTES", "ФИНАНСИРОВАНИЕ"), take, GOLD, rows, ctx, status)
+                        T("FUNDING ROUTES", "ФИНАНСИРОВАНИЕ"), take, INK, rows, ctx, status)
 
 
 # --- 10b. adjacent demand ----------------------------------------------------------------------------
@@ -3400,7 +3510,7 @@ def fig_demand(lang):
     c = make_canvas(H, T("Who already does the adjacent thing", "Кто уже делает смежное"),
                     T("Share of respondents, per survey; one 0-100% axis, no common market", "Доля опрошенных по каждому опросу; ось 0-100 %, без общего рынка"),
                     T("ADJACENT DEMAND", "СМЕЖНЫЙ СПРОС"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     status_legend(c, 24, y_leg, sorted({i["r"]["status"] for i in items}, key=STATUS_WORD.index), lang)
     X = lambda v: BX0 + v / 100.0 * (BX1 - BX0)
     for v in (0, 25, 50, 75, 100):
@@ -3555,7 +3665,7 @@ def fig_platforms(lang):
     c = make_canvas(H, T("Platform rules for what the group would sell", "Правила площадок для товаров группы"),
                     T("Ad, payment and marketplace rules; each cell cites its rows", "Реклама, платежи, маркетплейсы; у ячейки - её строки"),
                     T("PLATFORM RULES", "ПРАВИЛА ПЛОЩАДОК"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     x = 24
     for v in ("A", "C", "B", "N"):
         en, ru, col, shp, hol = PVERD[v]
@@ -3680,7 +3790,7 @@ def fig_deals(lang):
     c = make_canvas(H, T("Deals and comparables: what buyers paid", "Сделки и аналоги: сколько заплатили"),
                     T("USD, logarithmic axis: each gridline step is a fixed multiple", "Доллары, лог. ось: шаг сетки - постоянный множитель"),
                     T("LOG AXIS", "ЛОГ. ШКАЛА"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     x = status_legend(c, 24, y_leg, [s for s in STATUS_WORD if any(p["st"] == s for p in pts)], lang)
     c.add(glyph("circle", x + 8, y_leg - 5, TEAL, 6, True))
     put(c, x + 22, y_leg, T("net price, where printed", "нетто-цена, где напечатана"), FS_SMALL, INK, box=W - 24 - x - 22)
@@ -3697,7 +3807,7 @@ def fig_deals(lang):
     y = ytop
     for k, p in enumerate(pts):
         if k % 2 == 0:
-            rect(c, 20, y - 2, W - 40, p["h"], "#ffffff", 0.035, rx=4)
+            rect(c, 20, y - 2, W - 40, p["h"], INK, 0.035, rx=4)
         yy = y + 20
         for ln in p["l1"]:
             put(c, 30, yy, ln, FS_SMALL, INK, "start", 700, box=LW)
@@ -3831,7 +3941,7 @@ def fig_horizon(lang):
     c = make_canvas(H, T("Horizon: dated rules and programme deadlines", "Горизонт: даты правил и сроки программ"),
                     T("Dates as printed in the registers; no forecasts", "Даты как напечатаны в реестрах; без прогнозов"),
                     T("HORIZON TO %d" % (a1.year - 1), "ГОРИЗОНТ ДО %d" % (a1.year - 1)), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     x = 24
     for shp, col, hol, lab in (("diamond", TEAL, False, T("dated event", "событие с датой")), ("diamond", AMBER, True, T("proposal", "предложение")),
                                ("diamond", MUTED, True, T("already applies", "уже применяется"))):
@@ -3859,7 +3969,7 @@ def fig_horizon(lang):
         y += 34
         for k, e in enumerate(es):
             if k % 2 == 0:
-                rect(c, 20, y - 2, W - 40, e["h"], "#ffffff", 0.035, rx=4)
+                rect(c, 20, y - 2, W - 40, e["h"], INK, 0.035, rx=4)
             yy = y + 20
             for s in e["l1"]:
                 put(c, 30, yy, s, FS_SMALL, INK, "start", 700, box=LW)
@@ -4011,7 +4121,7 @@ def fig_series(lang):
     c = make_canvas(H, T("Series with three or more years", "Ряды из трёх и более лет"),
                     T("Small multiples: every panel has its own axis and unit", "Малые панели: у каждой своя ось и единица"),
                     T("SMALL MULTIPLES", "МАЛЫЕ ПАНЕЛИ"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     status_legend(c, 24, y_leg, [s for s in STATUS_WORD if any(r["status"] == s for p in panels for r in p["rs"])], lang)
     y = y0 + 4
     for rw, h in zip(rows, rh):
@@ -4048,8 +4158,8 @@ def fig_series(lang):
                         " ".join("%.1f,%.1f" % (XS(i), Y(p["vs"][i])) for i in seg), TEAL))
             if cut:                     # the definition changes here: a dashed rule, no line across it
                 xb = (XS(cut - 1) + XS(cut)) / 2
-                line(c, xb, gy0, xb, gy1, GOLD, 1.4, 0.9, "4 4")
-                put(c, xb + 4, gy0 + 4, T("method break", "смена метода"), FS_MIN, GOLD, "start", 700, box=gx1 + 30 - xb)
+                line(c, xb, gy0, xb, gy1, PLANNED, 1.4, 0.9, "4 4")
+                put(c, xb + 4, gy0 + 4, T("method break", "смена метода"), FS_MIN, PLANNED, "start", 700, box=gx1 + 30 - xb)
             for i, (yy, vv, r) in enumerate(zip(p["ys"], p["vs"], p["rs"])):
                 shp, col = stat_style(r["status"])
                 c.add(glyph(shp, XS(i), Y(vv), col, 5))
@@ -4089,12 +4199,14 @@ OUTCOME_ORDER = ["profitable", "loss_making", "bankrupt_or_ch11", "wound_down", 
                  "restructuring", "write_down", "operating_no_accounts", "unknown"]
 if set(OUTCOME_ORDER) != set(md.OUTCOMES):
     raise SystemExit("outcome vocabulary changed in market_data.py: update OUTCOME_ORDER")
-PINK = "#f78fb3"
+PINK = T2                    # wound_down: a tint of blocked (no pink in the family palette)
 # one colour per outcome, used by every figure that shows outcomes; unknown is always drawn hollow
-OUT_COL = {"profitable": GREEN, "loss_making": GOLD, "bankrupt_or_ch11": RED, "wound_down": PINK, "acquired": TEAL,
-           "acquisition_agreed": BLUE, "restructuring": VIOLET, "write_down": AMBER, "operating_no_accounts": OTHER_COL,
-           "unknown": MUTED}
-CHECK_COL = {"contradicted": GOLD, "unconfirmed": VIOLET, "consistent": GREEN, "not_comparable": BLUE, "not_checked": MUTED}
+OUT_COL = {"profitable": GREEN, "loss_making": T2, "bankrupt_or_ch11": BLOCKED, "wound_down": BLOCKED, "acquired": TEAL,
+           "acquisition_agreed": TEAL, "restructuring": VIOLET, "write_down": T2, "operating_no_accounts": PLANNED,
+           "unknown": PLANNED}
+# drawn as an outline only (colour map 02: hue + fill style + a text label; unknown is never red)
+OUT_HOLLOW = {"wound_down", "acquisition_agreed", "write_down", "unknown"}
+CHECK_COL = {"contradicted": BLOCKED, "unconfirmed": PLANNED, "consistent": GREEN, "not_comparable": TEAL, "not_checked": PLANNED}
 if set(CHECK_COL) != set(md.CHECK_RESULTS):
     raise SystemExit("check_result vocabulary changed in market_data.py: update CHECK_COL")
 REGFILE = [(re.compile(r"R\d+-P\d+$"), "MARKET_PLAYERS.csv"), (re.compile(r"R\d+-G\d+$"), "MARKET_GAPS.csv"),
@@ -4270,7 +4382,7 @@ def fig_balance(lang):
     c = make_canvas(H, T("Direction debates: register rows cited per side", "Дебаты: строки реестров по сторонам"),
                     T("Distinct ids cited per direction on the debates page (rows)", "Разные id, процитированные по направлениям (строк)"),
                     T("DEBATES", "ДЕБАТЫ"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     legend = [("bull", T("For: rows cited", "За: процитировано строк"), GREEN, "triangle"),
               ("bear", T("Against: rows cited", "Против: процитировано строк"), AMBER, "tri_down"),
               ("mixed", T("Open: rows named in cannot-decide and next steps", "Открыто: строки в «не позволяют решить» и «шагах»"), BLUE, "diamond")]
@@ -4287,7 +4399,7 @@ def fig_balance(lang):
     y = y0
     for k, r in enumerate(rows):
         if k % 2 == 0:
-            rect(c, 20, y - 3, W - 40, RH, "#ffffff", 0.035, rx=4)
+            rect(c, 20, y - 3, W - 40, RH, INK, 0.035, rx=4)
         nm = wrap("%s. %s" % (r["num"], r["name"]), FS_MIN, 372)
         if len(nm) > 2:
             raise SystemExit("direction name needs more than two lines: %r" % r["name"])
@@ -4336,8 +4448,8 @@ def fig_segments(lang):
         len(rows), len(allp), known, oc["unknown"], none_p, len(allg), gc["UNKNOWN"])
     th = block_h(take, W - 48, FS_BODY, 700, 22)
     y_leg = 96 + th + 16
-    legA = [(OUT_COL[o], o == "unknown", "%s: %d" % (o, oc[o])) for o in OUTCOME_ORDER if oc[o]]
-    legB = [(col, False, "%s: %d" % (gap_word(k, lang), gc[k])) for k, col in GAP_CLASSES if gc[k]]
+    legA = [(OUT_COL[o], o in OUT_HOLLOW, "%s: %d" % (term(o, lang), oc[o])) for o in OUTCOME_ORDER if oc[o]]
+    legB = [(col, k in GAP_HOLLOW, "%s: %d" % (gap_word(k, lang), gc[k])) for k, col in GAP_CLASSES if gc[k]]
     # measure legends on a throw-away canvas
     probe = Canvas(W, 100, "p", "p")
     yL = legend_block(probe, 24, y_leg + 24, legA, W - 48)
@@ -4360,7 +4472,7 @@ def fig_segments(lang):
     c = make_canvas(H, T("Product segments: recorded outcomes and open gaps", "Сегменты: исходы игроков и пробелы"),
                     T("One mark per register row the page cites in each segment", "Один знак на строку реестра, процитированную в сегменте"),
                     T("SEGMENTS", "СЕГМЕНТЫ"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     yy = y_leg + 24
     put(c, 24, y_leg + 2, T("Player rows by outcome (square; hollow = unknown)", "Строки игроков по исходу (квадрат; пустой = unknown)"), FS_MIN, MUTED, "start", 700, box=W - 48)
     yy = legend_block(c, 24, y_leg + 24 + 4, legA, W - 48)
@@ -4375,7 +4487,7 @@ def fig_segments(lang):
     y = y0
     for k, r in enumerate(rows):
         if k % 2 == 0:
-            rect(c, 20, y - 3, W - 40, RH, "#ffffff", 0.035, rx=4)
+            rect(c, 20, y - 3, W - 40, RH, INK, 0.035, rx=4)
         nm = wrap("%s. %s" % (r["num"], cut_name(r["name"], FS_MIN, 10 ** 4)), FS_MIN, 290)
         ty = y + RH / 2 - 3 + 5 - 9.5 * (len(nm) - 1) - 3
         for ln in nm:
@@ -4388,10 +4500,10 @@ def fig_segments(lang):
             put(c, AX, cy + 6, T("no player row cited", "строк игроков не процитировано"), FS_MIN, MUTED, box=380)
         for j, i in enumerate(r["pl"]):
             o = PLY[i]["outcome"]
-            rect(c, AX + j * P, cy - 5, 8, 10, OUT_COL[o], 0.0 if o == "unknown" else 0.95, OUT_COL[o], 1.4, 1)
+            rect(c, AX + j * P, cy - 5, 8, 10, OUT_COL[o], 0.0 if o in OUT_HOLLOW else 0.95, OUT_COL[o], 1.4, 1)
         for j, i in enumerate(r["gp"]):
-            col = dict(GAP_CLASSES)[gap_class(GAP[i]["result"])]
-            c.add(glyph("circle", BX + j * P + 4, cy, col, 4))
+            gk = gap_class(GAP[i]["result"])
+            c.add(glyph("circle", BX + j * P + 4, cy, dict(GAP_CLASSES)[gk], 4, gk in GAP_HOLLOW))
         y += RH
     draw_footer(c, ch, fl)
     return c, ctx, cap
@@ -4402,7 +4514,7 @@ def fig_segments(lang):
 MIXED = "mixed"
 NOCLAIM = "none"
 OTHER_OPEN = "other"
-VERDICT_COL = [GREEN, TEAL, GOLD, AMBER, BLUE]      # in the page's own order of verdict words
+VERDICT_COL = [GREEN, T1, BLOCKED, PLANNED, VIOLET]  # page order: supported, partly supported, contradicted, no evidence, owner assumption
 
 
 def verdict_words(name, lang, lead):
@@ -4449,7 +4561,7 @@ def fig_valuation(lang):
     n_all = sum(g_["n"] for g_ in groups)
     order = list(md.CHECK_RESULTS) + [MIXED, NOCLAIM]
     col = dict(CHECK_COL, **{MIXED: TEAL, NOCLAIM: OTHER_COL})
-    word = lambda k: {MIXED: T("more than one result", "несколько результатов"), NOCLAIM: T("no repository-claim row", "нет строки заявления репозитория")}.get(k, k)
+    word = lambda k: {MIXED: T("more than one result", "несколько результатов"), NOCLAIM: T("no repository-claim row", "нет строки заявления репозитория")}.get(k, term(k, lang))
     oorder = list(range(len(vw))) + [OTHER_OPEN]
     ocol = lambda k: MUTED if k == OTHER_OPEN else VERDICT_COL[k]
     oword = lambda k: T("opens otherwise", "иное начало") if k == OTHER_OPEN else vw[k]
@@ -4482,7 +4594,7 @@ def fig_valuation(lang):
     c = make_canvas(H, T("Valuation assumptions: check result and verdict word", "Допущения оценки: проверка и слово вердикта"),
                     T("Assumption paragraphs of section 6, two readings of each", "Абзацы о допущениях раздела 6, два прочтения каждого"),
                     T("ASSUMPTIONS", "ДОПУЩЕНИЯ"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     put(c, 24, y_leg + 2, T("Bar 1 - check_result of the claim rows cited", "Столбик 1 - check_result цитируемых строк заявлений"), FS_MIN, MUTED, "start", 700, box=W - 48)
     yy = legend_block(c, 24, y_leg + 26, legA, W - 48)
     put(c, 24, yy - 2, T("Bar 2 - verdict word the paragraph opens with (page vocabulary)", "Столбик 2 - слово вердикта в начале абзаца (словарь страницы)"), FS_MIN, MUTED, "start", 700, box=W - 48)
@@ -4498,7 +4610,7 @@ def fig_valuation(lang):
     for k, g_ in enumerate(groups + [allrow]):
         last = k == len(groups)
         if k % 2 == 0:
-            rect(c, 20, y - 3, W - 40, RH, "#ffffff", 0.035, rx=4)
+            rect(c, 20, y - 3, W - 40, RH, INK, 0.035, rx=4)
         lab = ("%s %s" % (g_["num"], g_["name"])).strip()
         nm = wrap(lab, FS_SMALL, 380, last)
         if len(nm) > 2:
@@ -4555,7 +4667,7 @@ def fig_claim_matrix(lang):
     n = len(CLM)
     take = T("%d repository claims: %s. Of the %d claims the repository presents as sourced, %d are consistent, %d unconfirmed and %d contradicted; %d judgement and model claims are not_checked. A check result compares a claim with register rows; it does not rate the project.",
              "%d заявлений репозитория: %s. Из %d заявлений, представленных как подтверждённые источником, consistent - %d, unconfirmed - %d, contradicted - %d; суждения и модельные строки (%d) имеют not_checked. Результат проверки сравнивает заявление со строками реестров и не оценивает проект.") % (
-        n, ", ".join("%s %d" % (k, colsum[k]) for k in md.CHECK_RESULTS if colsum[k]),
+        n, ", ".join("%s %d" % (term(k, lang), colsum[k]) for k in md.CHECK_RESULTS if colsum[k]),
         len([i for i, r in CLM.items() if r["repo_status"] == "presented as sourced"]),
         len(cell[("presented as sourced", "consistent")]), len(cell[("presented as sourced", "unconfirmed")]), len(cell[("presented as sourced", "contradicted")]),
         sum(len(cell[(s, "not_checked")]) for s in stats if s in ("judgement", "model")))
@@ -4569,7 +4681,8 @@ def fig_claim_matrix(lang):
         mh = max(len(wrap(", ".join(cell[(s, k)]), FS_SMALL, CW - 16)) for k in cols)
         lh = len(wrap(STATUS_EN.get(s, s) if lang == "en" else STATUS_RU[s], FS_SMALL, LW - 16, True))
         rowh.append(max(52 + 0, 14 + 40 + (mh - 1) * 20 if mh else 52, 14 + 20 * lh) )
-    y0 = y_head + 40
+    hdr = {k: wrap(term(k, lang), FS_MIN, CW - 30, True) for k in cols}       # a column head may wrap (RU words)
+    y0 = y_head + 40 + 18 * (max(len(v) for v in hdr.values()) - 1)
     ch = y0 + sum(rowh) + 12 + 40
     cap = cap4(ctx, lang, "the %d rows of MARKET_REPO_CLAIMS.csv, by repo_status and check_result" % n,
                "%d строк MARKET_REPO_CLAIMS.csv по repo_status и check_result" % n, lambda i: i in CLM)
@@ -4581,17 +4694,18 @@ def fig_claim_matrix(lang):
     c = make_canvas(H, T("Repository claims: status stated against check result", "Заявления репозитория: статус и проверка"),
                     T("Claim ids by repo_status (rows) and check_result (columns)", "Id заявлений: repo_status (строки), check_result (столбцы)"),
                     T("CLAIM CHECKS", "ПРОВЕРКА ЗАЯВЛЕНИЙ"), desc)
-    banner(c, 106, take, GOLD)
+    banner(c, 106, take)
     put(c, 24, y_head + 18, T("repository's own status", "статус в репозитории"), FS_MIN, MUTED, box=LW - 10)
     for j, k in enumerate(cols):
         cx = x0 + j * CW
         c.add(glyph("square", cx + 14, y_head + 12, CHECK_COL[k], 6, k == "not_checked"))
-        put(c, cx + 28, y_head + 18, k, FS_MIN, INK, "start", 700, box=CW - 30)
+        for i_, ln in enumerate(hdr[k]):
+            put(c, cx + 28, y_head + 18 + 18 * i_, ln, FS_MIN, INK, "start", 700, box=CW - 30)
     y = y0
     for r_, s in enumerate(stats):
         h = rowh[r_]
         if r_ % 2 == 0:
-            rect(c, 20, y - 6, W - 40, h, "#ffffff", 0.035, rx=4)
+            rect(c, 20, y - 6, W - 40, h, INK, 0.035, rx=4)
         yy = y + 14
         for ln in wrap(STATUS_EN.get(s, s) if lang == "en" else STATUS_RU[s], FS_SMALL, LW - 16, True):
             put(c, 24, yy, ln, FS_SMALL, INK, "start", 700, box=LW - 16)
@@ -4643,7 +4757,7 @@ def fig_outcome_cover(lang):
     th = block_h(take, W - 48, FS_BODY, 700, 22)
     y_leg = 96 + th + 16
     probe = Canvas(W, 100, "p", "p")
-    yL = legend_block(probe, 24, y_leg + 24, [(OUT_COL[o], o == "unknown", "%s: %d" % (o, allc[o])) for o in OUTCOME_ORDER if allc[o]], W - 48)
+    yL = legend_block(probe, 24, y_leg + 24, [(OUT_COL[o], o in OUT_HOLLOW, "%s: %d" % (term(o, lang), allc[o])) for o in OUTCOME_ORDER if allc[o]], W - 48)
     y_col = yL + 6
     RH = 29
     y0 = y_col + 30
@@ -4658,8 +4772,8 @@ def fig_outcome_cover(lang):
     c = make_canvas(H, T("Recorded outcomes: %d of %d player rows", "Записанные исходы: %d из %d строк игроков") % (allk, alln),
                     T("Player rows per market, known outcome against unknown (rows)", "Строки игроков по рынкам: известный и неизвестный исход"),
                     T("OUTCOME COVERAGE", "ПОКРЫТИЕ ИСХОДАМИ"), desc)
-    banner(c, 106, take, GOLD)
-    legend_block(c, 24, y_leg + 24, [(OUT_COL[o], o == "unknown", "%s: %d" % (o, allc[o])) for o in OUTCOME_ORDER if allc[o]], W - 48)
+    banner(c, 106, take)
+    legend_block(c, 24, y_leg + 24, [(OUT_COL[o], o in OUT_HOLLOW, "%s: %d" % (term(o, lang), allc[o])) for o in OUTCOME_ORDER if allc[o]], W - 48)
     BX = 470
     mxr = max(tot.values())
     UNIT = 560.0 / mxr
@@ -4669,7 +4783,7 @@ def fig_outcome_cover(lang):
     y = y0
     for k, m in enumerate(order):
         if k % 2 == 0:
-            rect(c, 20, y - 3, W - 40, RH, "#ffffff", 0.035, rx=4)
+            rect(c, 20, y - 3, W - 40, RH, INK, 0.035, rx=4)
         put(c, 24, y + 17, short_name(rname(m, lang), FS_SMALL, 430), FS_SMALL, INK, box=430)
         x = BX
         for o in OUTCOME_ORDER:
@@ -4677,7 +4791,7 @@ def fig_outcome_cover(lang):
             if not n_:
                 continue
             w_ = n_ * UNIT
-            rect(c, x, y + 3, w_, 16, OUT_COL[o], 0.0 if o == "unknown" else 0.92, OUT_COL[o], 1.4, 2)
+            rect(c, x, y + 3, w_, 16, OUT_COL[o], 0.0 if o in OUT_HOLLOW else 0.92, OUT_COL[o], 1.4, 2)
             x += w_
         put(c, W - 24, y + 17, "%d / %d" % (kn[m], tot[m]), FS_SMALL, INK, "end", 700, box=120)
         y += RH

@@ -32,7 +32,7 @@
       peer-review submission
 
 💰 Phase 2  ·  3–9 months
-   First revenue
+   First revenue (target)
 ├─ 🎯 Probiotics & fermentation
 │     partnerships
 ├─ 🎯 Sports-nutrition licensing

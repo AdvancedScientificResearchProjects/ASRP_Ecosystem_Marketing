@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img">
 <title>paths to money</title>
 <desc>Navigation icon: paths to money.</desc>
-<rect x="2" y="2" width="60" height="60" rx="12" fill="#101826" stroke="#ffcf5c" stroke-width="3"/>
-<g fill='none' stroke='#ffcf5c' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='17'/><path d='M38 25c-2-3-12-3-12 2s12 3 12 9-10 5-13 2M32 19v26'/></g>
+<rect x="2" y="2" width="60" height="60" rx="12" fill="#0f1a2e" stroke="#38bdf8" stroke-width="3"/>
+<g fill='none' stroke='#38bdf8' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'><circle cx='32' cy='32' r='17'/><path d='M38 25c-2-3-12-3-12 2s12 3 12 9-10 5-13 2M32 19v26'/></g>
 </svg>

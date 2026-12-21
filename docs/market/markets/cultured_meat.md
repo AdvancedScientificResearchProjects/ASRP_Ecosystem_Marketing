@@ -48,7 +48,7 @@ The views are split on cost and on the rules. Humbird's independent analysis con
 
 <details><summary>Figure description</summary>
 
-Cultivated meat: investment, approvals, cost. Private investment fell 46.8%, from \$139 M in 2024 to \$73.9 M in 2025 (D01), and the company count went from 155 to 142; 7 companies are cleared to sell and 3 sell consistently. Modelled production cost: \$6.43/kg (VERIFIED) and \$6.2/lb (VERIFIED).
+Cultivated meat: investment, approvals, cost. Private investment fell 46.8%, from \$139 M in 2024 to \$73.9 M in 2025 (D01), and the company count went from 155 to 142; 7 companies are cleared to sell and 3 sell consistently. Modelled production cost: \$6.43/kg (VERIFIED) and \$6.2/lb (VERIFIED). Source: Good Food Institute; Food Standards Australia New Zealand; European Food Safety Authority; UK Food Standards Agency; Good Food Institute (reporting SFA guidance); CE Delft (techno-economic assessment); Nature Food; CE Delft (techno-economic assessment, commissioned by GFI and others) (rows R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041, R10-046…R10-048); derived D01; retrieved 2026-12-07 and 2026-12-08. Status - by row status: VERIFIED: R1-005…R1-009, R10-035, R10-037…R10-040, R10-046…R10-048; SECONDARY: R10-041; THIRD-PARTY ESTIMATE: R1-001…R1-003; D01: THIRD-PARTY ESTIMATE inputs.
 
 </details>
 

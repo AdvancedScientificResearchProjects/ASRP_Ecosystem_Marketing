@@ -26,6 +26,7 @@ from valuation_visuals import (  # noqa: E402
     CORE, AION, HIER, OTHER, SEG_COLORS,
 )
 from svgkit import ROOT  # noqa: E402
+import svgkit as _svgkit  # noqa: E402
 
 W, M = 480, 16
 CW = W - 2 * M          # 448
@@ -505,7 +506,9 @@ def build():
     paths = []
     for lang in ("en", "ru"):
         for stem, fn in CHARTS.items():
+            _svgkit.LEGACY_MEASURE[0] = stem in V.VALUATION_ONLY
             svg, H = fn(lang)
+            _svgkit.LEGACY_MEASURE[0] = False
             rel = "%s/valuation-%s-mobile.%s.svg" % (OUT, stem, lang)
             write(rel, svg)
             ET.fromstring(svg.encode("utf-8"))          # must parse

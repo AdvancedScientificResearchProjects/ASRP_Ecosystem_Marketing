@@ -1,7 +1,7 @@
 **English | [Русский](README.ru.md)**
 
 <!-- asrp.memory:passport -->
-> **Passport / Паспорт:** `ASRP_Ecosystem_Marketing` · status `active` · classification `PUBLIC` · mounted in `ASRP_All_Memory` (private) at `sources/ecosystem-map` · research source of truth: [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · machine-readable: [`metadata.yaml`](./metadata.yaml)
+> **Passport / Паспорт:** `ASRP_Ecosystem_Marketing` · status `active` · classification `PUBLIC` · mounted in [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory) at `sources/ecosystem-map` · research source of truth: [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · machine-readable: [`metadata.yaml`](./metadata.yaml)
 
 <div align="center">
 
@@ -9,7 +9,7 @@
 
 <details><summary>Figure description</summary>
 
-Generated illustration, not a product screenshot. Six clusters (Education, Science, Media, R&amp;D and Deep Tech, Consciousness Tech, Commerce) linked to one ASRP hub; headline; three figures taken from the ASRP Research Hub: 11 publications and reports, 6 patent applications (KZ, none granted), 14 studies in 8 families.
+ASRP Ecosystem header drawn as a building in section. Above the street line is what is built: 4 live components (lit gold windows), 12 in development (sky outlines) and 3 planned (dashed top floor), as stated by the project in docs/ECOSYSTEM.md, Component Status, 2026-Q2. Piles going into the ground show what it rests on: 5 public studies and 11 publications and reports (ASRP Research Hub registry, checked 2026-12-21), 7 patent applications in 6 families, none granted (6 Kazakhstan national applications and PCT/KZ2026/000010, deemed withdrawn), and 2 legal entities (ASRP LLC, Florida, USA; TOO PNIR, Kazakhstan; the UK entity being reinstated is not counted). Four doors at street level are the 4 ways to join: Partner, Support, Study, Read.
 
 </details>
 
@@ -20,7 +20,6 @@ Generated illustration, not a product screenshot. Six clusters (Education, Scien
 ![Status: early stage](https://img.shields.io/badge/status-early__stage-yellow?style=flat-square)
 ![Content as of: 2026-Q2](https://img.shields.io/badge/content_as_of-2026--Q2-ffa657?style=flat-square)
 ![Structure updated: 2026-12](https://img.shields.io/badge/structure_updated-2026--12-2ea043?style=flat-square)
-![Potential valuation: measured $1.93M · stated sales $38K](https://img.shields.io/badge/potential_valuation-measured_%241.93M_·_stated_sales_%2438K-ffcf5c?style=flat-square)
 ![Language: EN/RU](https://img.shields.io/badge/Language-EN%2FRU-brightgreen?style=flat-square)
 ![License: proprietary](https://img.shields.io/badge/license-proprietary-blue?style=flat-square)
 
@@ -49,12 +48,15 @@ Generated illustration, not a product screenshot. Six clusters (Education, Scien
 - **What backs it.** Checked on 21 December 2026: 5 public study repositories and 7 public
   patent-documentation repositories. Stated by the project and linked, not re-checked: 11 publications
   and reports in the Research Hub (3 under ASRP's own 10.66082 imprint), 7 patent applications in 6 families
-  (6 national in Kazakhstan, none granted; the ASRP.art PCT application was deemed withdrawn in May 2026), 3 US copyright registrations (works, not patents), two legal entities with registry numbers, ≈$165 k from 22 named patrons. Evidence and check
+  (6 national in Kazakhstan, none granted; the ASRP.art PCT application was deemed withdrawn in May 2026), 3 US copyright registrations (works, not patents), two legal entities with registry numbers, community support of ≈$165 k from 22 named patrons (owner-reported, not verified; the itemised list sums to $164.1 k; gifts, not revenue). Evidence and check
   status per item: [Proof points](#proof-points).
-- **What this page does not claim.** No audited revenue, no signed customers, no clinical or regulatory
-  claims. First product sales are owner-stated, not independently verified: 10 DAAT crystals × $3,500
-  (contracts/prepayments, shipment pending) and 60 bars of 19-channel irradiated chocolate × €50 —
-  see [Valuation → Stated product sales](docs/VALUATION.md#stated-product-sales-owner-disclosure).
+- **What this page does not claim.** No recognised revenue is published (costs, margin and cash flow are
+  not published either), no B2B/B2G contract is signed, no clinical or regulatory claims. Commercial
+  validation is owner-reported, not verified: 10 DAAT crystals ordered at $3,500 under contracts/prepayments,
+  shipment pending, and 60 bars of 19-channel irradiated chocolate × €50 reported sold —
+  see [Valuation → Stated product sales](docs/VALUATION.md#stated-product-sales-owner-disclosure) and
+  [how money is counted](docs/FUNDING.md#how-money-is-counted-on-these-pages). Cost figures are replacement
+  cost; $4–6M / $10–22M are modelled valuation scenarios, not an independent valuation or a market price.
   Outreach targets are targets, contacts are contacts, and the DARPA
   item is portal access, not an award. The detail pages carry the project's own wording, dated 2026-Q2.
 - **Who is behind it.** Founders: Denis Banchenko (Founder & CEO) and Valeria Ovseannicova (Founder). CTO: Mykhailo Kapustin.
@@ -78,7 +80,7 @@ Flow diagram with a text status in every box. Education and audience (Telegram b
 *How the pieces fit, as the project describes its own model.* Each box carries its status in words. Solid
 arrows are flows that already run: the bot and pilot courses feed research, research is published, patrons
 fund the work. Dashed arrows are the commercial loop the ecosystem is built for; the project reports first
-isolated sales but publishes no revenue figures. Details:
+isolated orders and sales (owner-reported, not verified) but publishes no recognised revenue. Details:
 [Ecosystem map and component status](docs/ECOSYSTEM.md).
 
 > 💛 **If this work is useful to you — support us:** **<https://asrp.tech/en/patrons>** · 7 patron tiers from
@@ -213,7 +215,7 @@ Check status legend: **VERIFIED** = checked by an automated request on 17 Novemb
 - 8 canonical publications on ResearchGate; the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) lists 11 publications and reports in all<br>*Evidence:* ResearchGate records and DOIs in [whitepaper/README.md](whitepaper/README.md)<br>*Check status:* **STATED**. 8 rows in the list: 7 journal articles, 1 technical report. The OSF DOI opens and the second DOI redirects to the publisher; ResearchGate refuses automated checks
 - Legal entities: Florida LLC `L17000209665`; «ТОО ПНИР» BIN `240140033296` (address for patent correspondence)<br>*Evidence:* registry links in [Legal entities](docs/LEGAL_ENTITIES.md)<br>*Check status:* **STATED**. No registry link could be opened automatically (SunBiz refuses automated requests, one Kazakhstan link is gone, the other did not respond); a manual look-up is required
 - Interactive graph, 147 entities<br>*Evidence:* [`graph/asrp_kumu.json`](graph/asrp_kumu.json), [live viewer](https://asrp-graph.surge.sh/preview.html)<br>*Check status:* **VERIFIED** by counting the data file (147 entities, 246 connections)
-- Patron funding, cumulative ≈$165 k from 22 named patrons<br>*Evidence:* [asrp.tech/en/patrons](https://asrp.tech/en/patrons), list in [Funding](docs/FUNDING.md)<br>*Check status:* **STATED**. The listed amounts add up to $164.1 k. The source speaks of 7 tiers; its table lists 6
+- Community support (patron gifts, not revenue): ≈$165 k from 22 named patrons, owner-reported, not verified<br>*Evidence:* [asrp.tech/en/patrons](https://asrp.tech/en/patrons), list in [Funding](docs/FUNDING.md)<br>*Check status:* **STATED**. The listed amounts add up to $164.1 k. The source speaks of 7 tiers; its table lists 6
 - DARPA BAA proposal-portal access (16 Sep 2025), Tesla Business Program registration (22 Aug 2025)<br>*Evidence:* [Accreditations](docs/RESEARCH_AND_IP.md#accreditations--credentials)<br>*Check status:* **NOT VERIFIED**. The DARPA item is access to submit proposals, not a merit-based award
 - External contacts: talks with Cortical Labs (last stated update: the company is reviewing the study), LinkedIn-level exchanges with individuals at NSWC IHD and Stanford / Nolan Lab, an inferred first read of the UAP repository from a U.S. Department of Energy network<br>*Evidence:* [Outreach](docs/OUTREACH.md), [Track record](docs/TRACK_RECORD.md)<br>*Check status:* **NOT VERIFIED**. No counterparty has confirmed these publicly; none is a partnership or a contract
 - Channel reach, e.g. TikTok `@asrp.tech` 6 014 followers<br>*Evidence:* [Media and channels](docs/MEDIA_AND_CHANNELS.md)<br>*Check status:* **STATED** as of 2026-Q2, not re-measured
@@ -690,7 +692,7 @@ Logged cases:
 
 **ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent.**
 
-- 💝 **Patrons**<br>*Status:* ✅ Active<br>*Notes:* 7 tiers on [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons); lead patron $100 k; cumulative confirmed ≈$165 k
+- 💝 **Patrons**<br>*Status:* ✅ Active<br>*Notes:* 7 tiers on [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons); lead patron $100 k; community support ≈$165 k stated (self-reported; the list below sums to $164.1 k) — gifts, not revenue
 - 💼 **Investors (non-equity)**<br>*Status:* ✅ Open<br>*Notes:* Co-operation models without share transfer — [asrp.tech/ru/investors](https://asrp.tech/ru/investors)
 - 🚀 **Crowdfunding**<br>*Status:* 🟡 Planned under Inspira-X<br>*Notes:* Kickstarter-class campaign in preparation; donate link already live at `asrp.tech/ru/donate/asrp`
 - 🏛️ **Government contracts**<br>*Status:* 🎯 Target<br>*Notes:* Civilian and defense tenders (DoD primes, VA, DARPA-class)
@@ -699,6 +701,25 @@ Logged cases:
 - 📰 **Ads & Affiliate**<br>*Status:* ✅ Active<br>*Notes:* ASRP.media CPM / CPC + Amazon affiliate via banner placements
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
+
+### How money is counted on these pages
+
+Three separate metrics. They are never added together, and patron gifts are never called revenue.
+
+| Metric | What counts · Figure today · Status |
+|---|---|
+| **Community support** | patron gifts — not payment for goods or services<br>≈$165 k from 22 named patrons, the project's figure on asrp.tech; the itemised list below adds up to $164.1 k (the ≈$165 k is that sum rounded, or includes gifts not itemised — to be confirmed by the owner)<br>*Status:* owner-reported, not verified (self-reported by the project; no payment records in this repository) |
+| **Commercial validation** | paid orders, prepayments, delivered products, repeat purchases<br>DAAT Crystal: 10 units at the $3,500 list price under contracts/prepayments, shipment pending — at most $35,000, since 3 of 10 were below full price; 19-channel chocolate: 60 bars × €50 (€3,000 ≈ $3,240) reported as sold; repeat purchases not reported<br>*Status:* owner-reported, not verified |
+| **Operating performance** | recognised revenue, costs, margin, cash flow<br>not published<br>*Status:* — |
+
+Terms used for ASRP's own product money:
+
+- *owner-reported transaction* — an order, contract or prepayment the owner states; no document in this repository;
+- *received cash* — money that has reached an ASRP account (prepayment or full payment);
+- *delivered sale* — the product has been handed to the buyer;
+- *recognised revenue* — a delivered sale booked in the accounts. ASRP publishes none, so these pages do not call ASRP's own money "revenue"; "first revenue" in plans is a target.
+
+Projected contracts, tender envelopes and potential grants are targets, not clients and not income.
 
 ### Funding stack
 
@@ -814,7 +835,7 @@ Folder map: [docs/market/](docs/market/README.md).
       peer-review submission
 
 💰 Phase 2  ·  3–9 months
-   First revenue
+   First revenue (target)
 ├─ 🎯 Probiotics & fermentation
 │     partnerships
 ├─ 🎯 Sports-nutrition licensing

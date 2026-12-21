@@ -23,6 +23,7 @@ from svgkit import (  # noqa: E402,F401,F403
     text, fit, wrap as _wrap_plain, svg_open, write, text_width,
 )
 import re as _re_w
+import svgkit as _svgkit  # noqa: E402
 
 _GLUE_UNIT = _re_w.compile(r"^(/|млн|млрд|тыс\.?|т\.?|м|к|B|M|K|%|мес\.?|год|лет|yr|mo|months?|years?)[,.;:)]*$")
 
@@ -131,7 +132,10 @@ def chip(o, x, y, w, s, color, box_extra=None):
 import random as _rnd
 
 def _shade(hex_color, f):
-    """f<1 darker, f>1 lighter."""
+    """f<1 darker, f>1 lighter. Outside the VALUATION-only figures the family palette has no derived shades: the
+    colour is returned as it is (flat faces; depth comes from opacity and outline)."""
+    if not _svgkit.LEGACY_MEASURE[0]:
+        return hex_color
     h = hex_color.lstrip('#')
     r, g, b = (int(h[i:i+2], 16) for i in (0, 2, 4))
     if f <= 1:
@@ -245,7 +249,7 @@ VAL_DASH = {
         "seg_lbl": ["AION", "Hierarchy", "Other"],
         "range_lbl": "P10 – P90 range of the core",
         "chips": [
-            ("Tender envelope: $5–25M per program if contracted", GOLD),
+            ("Tender envelope: $5–25M per program if contracted", TEAL),
             ("Measured portfolio $1.86M · human-team $2.40M", TEAL),
             ("Staffing equivalent $114.7M/yr — reference, never added", MUTED),
         ],
@@ -279,14 +283,14 @@ VAL_DASH = {
         "seg_lbl": ["AION", "Иерархия", "Др."],
         "range_lbl": "Диапазон P10 – P90 ядра",
         "chips": [
-            ("Тендерный коридор: $5–25 млн/программа при контракте", GOLD),
+            ("Тендерный коридор: $5–25 млн/программа при контракте", TEAL),
             ("Измерено $1,86 млн · номинал команды $2,40 млн", TEAL),
             ("Штатный эквивалент $114,7 млн/год — справочно", MUTED),
         ],
         "foot": "Потенциал, не реализовано. Выручки нет, патенты не выданы, подписанных клиентов нет. Не публичная офферта.",
     },
 }
-SEG_COLORS = [BLUE, TEAL, GOLD]
+SEG_COLORS = [VIOLET, TEAL, GOLD]
 
 
 def dashboard(lang):
@@ -303,7 +307,7 @@ def dashboard(lang):
 
     # scenario 3D range bars
     o.append(text(24, 128, c["scen_lbl"], FS_KICKER, TEAL, "start", 800, 1.2, 500))
-    tx0, tx1, vmax = 402, 1128, 24e6
+    tx0, tx1, vmax = 432, 1128, 24e6
     ppm = (tx1 - tx0) / vmax
     y = 152
     for i, (label, sub, (lo, hi), col, val) in enumerate(c["scen"]):
@@ -1366,7 +1370,7 @@ def lenses(lang):
     radial_glow(o, 980, 100, 260, TEAL, 0.12)
     radial_glow(o, 160, 600, 250, GOLD, 0.12)
     starfield(o, W, H, n=100, seed=97)
-    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 830))
+    o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 900))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 290))
 
@@ -1643,6 +1647,11 @@ def banchenko(lang):
 
 
 # --- entry point ------------------------------------------------------------------------------
+# Figures shown only in docs/VALUATION*.md (owner's pages, layout not ours): keep the earlier text measurer so
+# their geometry does not move (see svgkit.LEGACY_MEASURE). dashboard, map and lenses are measured normally.
+VALUATION_ONLY = {"banchenko", "bridge", "crowdfunding", "funding", "scenarios", "store", "subsystems", "tenders"}
+
+
 def write_all():
     """Write every valuation infographic in both languages, with a geometry acceptance gate."""
     charts = {
@@ -1654,7 +1663,9 @@ def write_all():
     for lang in ("en", "ru"):
         for name, fn in charts.items():
             _DEFCOUNT[0] = 0  # ids restart per figure: a change in one figure never renumbers another
+            _svgkit.LEGACY_MEASURE[0] = name in VALUATION_ONLY
             svg = fn(lang)
+            _svgkit.LEGACY_MEASURE[0] = False
             vb = _re.search(r'viewBox="0 0 (\d+) (\d+)"', svg)
             if not acceptance_gate(svg, int(vb.group(1)), int(vb.group(2)), "%s.%s" % (name, lang)):
                 ok = False

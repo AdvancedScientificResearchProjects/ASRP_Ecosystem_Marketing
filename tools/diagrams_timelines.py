@@ -421,7 +421,7 @@ def funding(lang):
     for i, (name, body) in enumerate(c["src"]):
         y = y0 + i * (bh + gap)
         # the last body line is the status word (from the funding table in docs/FUNDING.md)
-        tone = {"●": GREEN, "◐": GOLD, "○": AMBER}[body[-1][0]]
+        tone = {"●": GREEN, "◐": TEAL, "○": AMBER}[body[-1][0]]
         cv.box(sx, y, sw, name, body[:-1], [(body[-1], tone)], stroke=BLUE, h=bh, title_size=16, center=True)
         ys.append(y + bh / 2)
         cv.arrow([(sx + sw + 3, y + bh / 2), (bus - 3, y + bh / 2)], color=MUTED)
@@ -435,8 +435,8 @@ def funding(lang):
     cv.arrow([(ox + ow + 3, mid), (px - 4, mid)], color=MUTED)
     ry = 106
     cv.arrow([(px + pw / 2, mid - oh / 2 - 4), (px + pw / 2, ry), (sx + sw / 2, ry), (sx + sw / 2, y0 - 4)],
-             color=GOLD, dashed=True)
-    cv.legend(24, H - 24, [("dashed", GOLD, c["legend"])])
+             color=VIOLET, dashed=True)
+    cv.legend(24, H - 24, [("dashed", VIOLET, c["legend"])])
     cv.save(OUT + "06-funding-stack.%s.svg" % lang)
 
 
@@ -491,10 +491,10 @@ def ladder(lang):
     m = boxes[1]
     ax_x = m[0] + m[2] + 160
     aff = cv.box(ax_x, m[1], 300, c["aff"][0], c["aff"][1], stroke=AMBER, h=bh, title_size=16, center=True)
-    cv.arrow([(m[0] + m[2] + 3, m[1] + m[3] / 2), (ax_x - 4, m[1] + m[3] / 2)], color=GOLD, dashed=True)
+    cv.arrow([(m[0] + m[2] + 3, m[1] + m[3] / 2), (ax_x - 4, m[1] + m[3] / 2)], color=VIOLET, dashed=True)
     for i, ln in enumerate(c["aff_lab"]):
         cv.label(m[0] + m[2] + 80, m[1] + m[3] / 2 - 26 + i * 17, ln, FS_SMALL, INK, "middle", 600, 210)
-    cv.legend(24, H - 22, [("dashed", GOLD, c["legend"])])
+    cv.legend(24, H - 22, [("dashed", VIOLET, c["legend"])])
     cv.save(OUT + "07-frequency-ladder.%s.svg" % lang)
 
 
