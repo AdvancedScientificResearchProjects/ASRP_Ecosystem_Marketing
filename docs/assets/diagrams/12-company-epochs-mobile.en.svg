@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1182" width="480" height="1182" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1017" width="480" height="1017" role="img" aria-labelledby="t d">
 <title id="t">Legal entities: registration epochs</title>
-<desc id="d">Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): ■ Filed, 27 Jan 2024 · Baikonur. ASRP LLC (Florida): ■ Filed, 10 Oct 2017 | ◆ Name change, 28 Feb 2018 | ▲ Reinstatement, 10 Jun 2025 | ● Annual report, 2024 · filed 10 Jun 2025 | ● Annual report, 2025 · filed 10 Jun 2025 | ● Annual report, 2026 · filed 28 Feb 2026 | ◐ Address change, 28 Feb 2026 · St. Petersburg, FL.</desc>
+<desc id="d">Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): 27 Jan 2024, ■ filed · Baikonur. ASRP LLC (Florida): 10 Oct 2017, ■ filed | 28 Feb 2018, ◆ name change | 10 Jun 2025, ↺ reinstatement; ● annual reports 2024 + 2025 filed | 28 Feb 2026, ● annual report 2026 filed; ◐ address change · St. Petersburg, FL.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='1182' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1017' rx='12' fill='url(#bg)'/>
 
 <text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · LEGAL</text>
 <text x='16' y='56' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Legal entities: registration epochs</text>
@@ -16,34 +16,37 @@
 <text x='42' y='247.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>applications were filed by researchers as</text>
 <text x='42' y='269.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>individuals, not by the company</text>
 <rect x='28' y='296' width='424.0' height='69' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='42' y='328.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>■ Filed</text>
-<text x='42' y='350.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>27 Jan 2024 · Baikonur</text>
-<rect x='16' y='399' width='448' height='747' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#38bdf8'/>
+<text x='42' y='328.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>27 Jan 2024</text>
+<text x='42' y='350.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>■ filed · Baikonur</text>
+<rect x='16' y='399' width='448' height='548' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#38bdf8'/>
 <text x='32' y='425' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>ASRP LLC (Florida)</text>
 <rect x='28' y='439' width='424.0' height='46' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
 <text x='42' y='470.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Doc L17000209665</text>
 <rect x='28' y='497' width='424.0' height='69' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='42' y='529.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>■ Filed</text>
-<text x='42' y='551.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>10 Oct 2017</text>
-<rect x='28' y='578' width='424.0' height='69' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
-<text x='42' y='610.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>◆ Name change</text>
-<text x='42' y='632.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>28 Feb 2018</text>
+<text x='42' y='529.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>10 Oct 2017</text>
+<text x='42' y='551.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>■ filed</text>
+<rect x='28' y='578' width='424.0' height='69' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='42' y='610.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>28 Feb 2018</text>
+<text x='42' y='632.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>◆ name change</text>
 <rect x='28' y='659' width='424.0' height='68' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
 <text x='42' y='690.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2019–2023</text>
 <text x='42' y='712.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(no events)</text>
-<rect x='28' y='739' width='424.0' height='69' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
-<text x='42' y='771.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>▲ Reinstatement</text>
-<text x='42' y='793.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>10 Jun 2025</text>
-<rect x='28' y='820' width='424.0' height='69' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='42' y='852.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>● Annual report</text>
-<text x='42' y='874.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2024 · filed 10 Jun 2025</text>
-<rect x='28' y='901' width='424.0' height='69' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='42' y='933.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>● Annual report</text>
-<text x='42' y='955.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2025 · filed 10 Jun 2025</text>
-<rect x='28' y='982' width='424.0' height='69' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='42' y='1014.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>● Annual report</text>
-<text x='42' y='1036.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2026 · filed 28 Feb 2026</text>
-<rect x='28' y='1063' width='424.0' height='69' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='42' y='1095.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>◐ Address change</text>
-<text x='42' y='1117.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>28 Feb 2026 · St. Petersburg, FL</text>
+<rect x='28' y='739' width='424.0' height='91' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='42' y='771.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>10 Jun 2025</text>
+<text x='42' y='793.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>↺ reinstatement</text>
+<text x='42' y='815.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>● annual reports 2024 + 2025 filed</text>
+<rect x='28' y='842' width='424.0' height='91' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='42' y='874.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>28 Feb 2026</text>
+<text x='42' y='896.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>● annual report 2026 filed</text>
+<text x='42' y='918.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>◐ address change · St. Petersburg, FL</text>
+<text x='23.0' y='971' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='middle' font-weight='800'>■</text>
+<text x='38.0' y='971' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>filed</text>
+<text x='105.7' y='971' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='middle' font-weight='800'>◆</text>
+<text x='120.7' y='971' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>name change</text>
+<text x='259.2' y='971' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='middle' font-weight='800'>↺</text>
+<text x='274.2' y='971' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>reinstatement</text>
+<text x='23.0' y='997' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#34d399' text-anchor='middle' font-weight='800'>●</text>
+<text x='38.0' y='997' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>annual report filed</text>
+<text x='213.5' y='997' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#34d399' text-anchor='middle' font-weight='800'>◐</text>
+<text x='228.5' y='997' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>address change</text>
 </svg>

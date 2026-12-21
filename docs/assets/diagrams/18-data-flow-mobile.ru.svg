@@ -1,72 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1465" width="480" height="1465" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1505" width="480" height="1505" role="img" aria-labelledby="t d">
 <title id="t">Поток данных ASRP: сырые биосигналы → аналитика → результаты</title>
 <desc id="d">Схема данных; отмечено, что работает, а что — концепция. Источники: курсы Arcanum12th (экстрасенсорное и расширенное когнитивное восприятие, ТОРО, бодибилдинг; при записи студенты загружают генетику, ЭЭГ, КГР, данные ВНС и анализы; загрузка данных заявлена, не проверена) и Arcanum12th_BOT (дневник снов, биосенсорный поток, пользователи по всему миру; работает, заявлено). Оба питают аналитический слой (AI-классификация и поиск паттернов, Kapustin Dream Match Search AI Model, Banchenko Algorithm Extended; заявлено, не проверено). Результаты: научные публикации (8 на ResearchGate; в ASRP Research Hub — 11 публикаций и отчётов), прогнозы GFS (геополитика, рынки, геофизические события; целевые покупатели B2G, B2B, B2C через ASRP Market; концепция, не развёрнута) и GMS-токены (ментальные объекты на QRL, устойчивые паттерны ЭЭГ / МЭГ / фМРТ; торговля на ASRP.exchange / ASRP Market; концепция). Итоги прогнозов идут в рейтинг Kapusta (концепция): точный прогноз повышает статус контрибьютора и Kapusta, неточный — понижает; заявлено, что механизм описан в патентной заявке GFS (патент не выдан). Рейтинг возвращается к источникам: продвигает контрибьюторов, фильтрует прогнозы и мотивирует пользоваться биодатчиками.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='1465' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1505' rx='12' fill='url(#bg)'/>
 
 <text x='16' y='34' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · ПОТОК ДАННЫХ</text>
 <text x='16' y='66' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Поток данных ASRP</text>
 <text x='16' y='88' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Сырые биосигналы → аналитика → результаты;</text>
 <text x='16' y='110' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>концепции отмечены</text>
 <text x='44' y='144' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>ИСТОЧНИКИ</text>
-<rect x='44' y='158' width='400' height='136' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<rect x='44' y='158' width='400' height='136' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
 <text x='58' y='190.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Курсы Arcanum12th</text>
-<text x='58' y='212.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>восприятие · ТОРО · бодибилдинг</text>
-<text x='58' y='234.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>при записи: генетика · ЭЭГ · КГР · ВНС ·</text>
+<text x='58' y='212.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>восприятие · ТОРО · бодибилдинг</text>
+<text x='58' y='234.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>при записи: генетика · ЭЭГ · КГР · ВНС ·</text>
 <text x='58' y='256.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>анализы</text>
-<text x='58' y='279.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>○ загрузка данных: заявлено</text>
-<rect x='44' y='310' width='400' height='114' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='78.0' y='279.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>загрузка данных: заявлено</text>
+<path d='M64.5,267.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
+<rect x='44' y='310' width='400' height='114' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
 <text x='58' y='342.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Arcanum12th_BOT</text>
-<text x='58' y='364.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>дневник снов · биосенсорный поток ·</text>
+<text x='58' y='364.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>дневник снов · биосенсорный поток ·</text>
 <text x='58' y='386.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>пользователи по всему миру</text>
-<text x='58' y='409.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>● работает (заявлено)</text>
+<text x='78.0' y='409.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>работает (заявлено)</text>
+<rect x='58.0' y='397.0' width='13' height='13' rx='2' fill='#fbbf24'/>
 <text x='44' y='464' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>АНАЛИЗ</text>
-<rect x='44' y='478' width='400' height='136' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<rect x='44' y='478' width='400' height='136' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
 <text x='58' y='510.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Аналитический слой</text>
-<text x='58' y='532.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>AI-классификация · поиск паттернов</text>
+<text x='58' y='532.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>AI-классификация · поиск паттернов</text>
 <text x='58' y='554.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Kapustin Dream Match Search AI Model</text>
 <text x='58' y='576.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Banchenko Algorithm Extended</text>
-<text x='58' y='599.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>○ заявлено, не проверено</text>
+<text x='78.0' y='599.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>заявлено, не проверено</text>
+<path d='M64.5,587.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
 <defs><marker id='m38bdf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker></defs>
 <path d='M384.0,427.0 L384.0,474.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
 <path d='M447.0,226.0 L458.0,226.0 L458.0,546.0 L448.0,546.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
 <text x='44' y='654' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>РЕЗУЛЬТАТЫ</text>
-<rect x='44' y='668' width='400' height='115' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
+<rect x='44' y='668' width='400' height='115' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
 <text x='58' y='700.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Научные публикации</text>
 <text x='58' y='722.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ResearchGate + журналы</text>
-<text x='58' y='745.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>● 8 на ResearchGate (Research Hub: 11</text>
-<text x='58' y='768.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>публикаций и отчётов)</text>
-<rect x='44' y='799' width='400' height='136' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
+<text x='78.0' y='745.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>8 на ResearchGate (Research Hub: 11</text>
+<text x='78.0' y='768.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>публикаций и отчётов)</text>
+<path d='M59.0,740.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='44' y='799' width='400' height='136' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
 <text x='58' y='831.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>GMS-токены</text>
-<text x='58' y='853.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ментальные объекты на QRL · устойчивые</text>
-<text x='58' y='875.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>паттерны ЭЭГ / МЭГ / фМРТ</text>
-<text x='58' y='897.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>торговля на ASRP.exchange / ASRP Market</text>
-<text x='58' y='920.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>○ концепция</text>
-<rect x='44' y='951' width='400' height='136' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
+<text x='58' y='853.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ментальные объекты на QRL · устойчивые</text>
+<text x='58' y='875.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>паттерны ЭЭГ / МЭГ / фМРТ</text>
+<text x='58' y='897.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>торговля на ASRP.exchange / ASRP Market</text>
+<text x='78.0' y='920.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>концепция</text>
+<rect x='58.5' y='908.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<rect x='44' y='951' width='400' height='136' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
 <text x='58' y='983.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Прогнозы GFS</text>
-<text x='58' y='1005.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>геополитика · рынки · геофизические</text>
+<text x='58' y='1005.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>геополитика · рынки · геофизические</text>
 <text x='58' y='1027.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>события</text>
 <text x='58' y='1049.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>целевые покупатели: B2G, B2B, B2C</text>
-<text x='58' y='1072.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>○ концепция, не развёрнута</text>
+<text x='78.0' y='1072.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>концепция, не развёрнута</text>
+<rect x='58.5' y='1060.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
 <path d='M384.0,617.0 L384.0,636.0 L452.0,636.0 L452.0,725.5 L448.0,725.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
 <path d='M384.0,617.0 L384.0,636.0 L452.0,636.0 L452.0,867.0 L448.0,867.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
 <path d='M384.0,617.0 L384.0,636.0 L452.0,636.0 L452.0,1019.0 L448.0,1019.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
 <text x='44' y='1127' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>РЕЙТИНГ</text>
-<rect x='44' y='1169' width='400' height='158' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
+<rect x='44' y='1169' width='400' height='158' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
 <text x='58' y='1201.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Рейтинг Kapusta</text>
 <text x='58' y='1223.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>точный прогноз → статус и Kapusta растут</text>
 <text x='58' y='1245.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>неточный → статус падает</text>
 <text x='58' y='1267.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>заявлено: описан в патентной заявке GFS</text>
 <text x='58' y='1289.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(патент не выдан)</text>
-<text x='58' y='1312.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>○ концепция</text>
+<text x='78.0' y='1312.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>концепция</text>
+<rect x='58.5' y='1300.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
 <defs><marker id='m818cf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#818cf8'/></marker></defs>
 <path d='M164.0,1090.0 L164.0,1165.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
 <text x='176' y='1159' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='600'>итоги прогнозов</text>
 <path d='M40.0,1248.0 L20.0,1248.0 L20.0,367.0 L40.0,367.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
 <text x='16' y='1351' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='600'>обратная связь: продвигает контрибьюторов ·</text>
 <text x='16' y='1371' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='600'>фильтрует прогнозы · мотивирует биодатчики</text>
-<line x1='16' y1='1409' x2='56' y2='1409' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
-<text x='66' y='1413' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>данные и результаты</text>
-<line x1='16' y1='1435' x2='56' y2='1435' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'/>
-<text x='66' y='1439' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>обратная связь рейтинга (концепция)</text>
+<line x1='16' y1='1400' x2='54' y2='1400' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
+<text x='66' y='1405' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>данные и результаты</text>
+<line x1='16' y1='1426' x2='54' y2='1426' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'/>
+<text x='66' y='1431' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>обратная связь рейтинга (концепция)</text>
+<rect x='16.0' y='1445.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<text x='36' y='1457' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>работает (заявлено)</text>
+<path d='M229.0,1452.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='247.99875' y='1457' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>открытая запись</text>
+<path d='M22.5,1471.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
+<text x='36' y='1483' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>заявлено, не проверено</text>
+<rect x='256.9' y='1471.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<text x='276.405' y='1483' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>концепция (пунктир)</text>
 </svg>

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 692" width="1200" height="692" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 716" width="1200" height="716" role="img" aria-labelledby="t d">
 <title id="t">ASRP money engine: eight money loops by evidence status</title>
-<desc id="d">ASRP money engine: eight money loops by evidence status. How value is meant to circulate. No loop has produced verified cash yet; each carries its status. 1. School → neurodata → publication → media → students (modelled potential). 2. DAAT crystal → censor → certification → sale → referral (owner-stated, not verified). 3. Journal → APC → news → course → product (modelled potential). 4. Media → affiliate → partner products → ASRP.market (modelled potential). 5. Dreams → GMS → GFS → forecast → rewards (concept). 6. UAP → training → certification → contract (target, not awarded). 7. Consciousness economy → NFT/Kapusta/exchange (concept). 8. Grants → research → publications → new grants (modelled potential).</desc>
+<desc id="d">ASRP money engine: eight money loops by evidence status. How value is meant to circulate. No loop has produced verified cash yet; each carries its status. 1. School → neurodata → publication → media → students (modelled potential). 2. DAAT crystal → certified censor (expert reviewer) → certification → sale → referral (owner-stated, not verified). 3. Journal → APC → news → course → product (modelled potential). 4. Media → affiliate → partner products → ASRP.market (modelled potential). 5. Dreams → GMS → GFS → forecast → rewards (concept). 6. UAP → training → certification → contract (target, not awarded). 7. Consciousness economy → NFT/Kapusta/exchange (concept). 8. Grants → research → publications → new grants (modelled potential).</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='692' rx='12' fill='url(#bg)'/>
+<rect width='1200' height='716' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='34' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='1.5'>MONEY ENGINE</text>
 <text x='24' y='68' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP money engine: eight money loops by evidence status</text>
@@ -12,49 +12,58 @@
 <circle cx='58' cy='164.0' r='15' fill='#0b1220' stroke='#818cf8' stroke-width='1.6'/>
 <text x='58' y='169.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>1</text>
 <text x='86' y='174.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>School → neurodata → publication → media → students</text>
-<text x='1160' y='170.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='end' font-weight='800'>◇ modelled potential</text>
-<rect x='24' y='198.0' width='1152' height='52.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='24' y='198.0' width='5' height='52.0' rx='2' fill='#94a3b8'/>
+<path d='M985.0,158.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='none' stroke='#818cf8' stroke-width='1.8'/>
+<text x='998.5' y='170.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='800'>modelled potential</text>
+<rect x='24' y='198.0' width='1152' height='76.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='24' y='198.0' width='5' height='76.0' rx='2' fill='#94a3b8'/>
 <circle cx='58' cy='226.0' r='15' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
 <text x='58' y='231.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>2</text>
-<text x='86' y='236.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>DAAT crystal → censor → certification → sale → referral</text>
-<text x='1160' y='232.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='end' font-weight='800'>◌ owner-stated, not verified</text>
-<rect x='24' y='260.0' width='1152' height='52.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='24' y='260.0' width='5' height='52.0' rx='2' fill='#818cf8'/>
-<circle cx='58' cy='288.0' r='15' fill='#0b1220' stroke='#818cf8' stroke-width='1.6'/>
-<text x='58' y='293.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>3</text>
-<text x='86' y='298.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Journal → APC → news → course → product</text>
-<text x='1160' y='294.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='end' font-weight='800'>◇ modelled potential</text>
-<rect x='24' y='322.0' width='1152' height='52.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='24' y='322.0' width='5' height='52.0' rx='2' fill='#818cf8'/>
-<circle cx='58' cy='350.0' r='15' fill='#0b1220' stroke='#818cf8' stroke-width='1.6'/>
-<text x='58' y='355.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>4</text>
-<text x='86' y='360.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Media → affiliate → partner products → ASRP.market</text>
-<text x='1160' y='356.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='end' font-weight='800'>◇ modelled potential</text>
-<rect x='24' y='384.0' width='1152' height='52.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='24' y='384.0' width='5' height='52.0' rx='2' fill='#818cf8'/>
-<circle cx='58' cy='412.0' r='15' fill='#0b1220' stroke='#818cf8' stroke-width='1.6'/>
-<text x='58' y='417.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>5</text>
-<text x='86' y='422.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Dreams → GMS → GFS → forecast → rewards</text>
-<text x='1160' y='418.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='end' font-weight='800'>△ concept</text>
-<rect x='24' y='446.0' width='1152' height='52.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='24' y='446.0' width='5' height='52.0' rx='2' fill='#38bdf8'/>
-<circle cx='58' cy='474.0' r='15' fill='#0b1220' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='58' y='479.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>6</text>
-<text x='86' y='484.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>UAP → training → certification → contract</text>
-<text x='1160' y='480.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='end' font-weight='800'>○ target, not awarded</text>
-<rect x='24' y='508.0' width='1152' height='52.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='24' y='508.0' width='5' height='52.0' rx='2' fill='#818cf8'/>
-<circle cx='58' cy='536.0' r='15' fill='#0b1220' stroke='#818cf8' stroke-width='1.6'/>
-<text x='58' y='541.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>7</text>
-<text x='86' y='546.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Consciousness economy → NFT/Kapusta/exchange</text>
-<text x='1160' y='542.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='end' font-weight='800'>△ concept</text>
-<rect x='24' y='570.0' width='1152' height='52.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='24' y='570.0' width='5' height='52.0' rx='2' fill='#818cf8'/>
-<circle cx='58' cy='598.0' r='15' fill='#0b1220' stroke='#818cf8' stroke-width='1.6'/>
-<text x='58' y='603.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>8</text>
-<text x='86' y='608.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Grants → research → publications → new grants</text>
-<text x='1160' y='604.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='end' font-weight='800'>◇ modelled potential</text>
-<text x='24' y='642' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Owner-stated = not verified · modelled = potential · target and concept ≠ received cash. Nodes, sources and amounts: the interactive graph</text>
-<text x='24' y='663' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(docs/assets/interactive/money-engine).</text>
+<text x='86' y='236.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>DAAT crystal → certified censor (expert reviewer) → certification → sale →</text>
+<text x='86' y='260.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>referral</text>
+<path d='M922.0,220.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
+<text x='935.5' y='232.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>owner-stated, not verified</text>
+<rect x='24' y='284.0' width='1152' height='52.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='24' y='284.0' width='5' height='52.0' rx='2' fill='#818cf8'/>
+<circle cx='58' cy='312.0' r='15' fill='#0b1220' stroke='#818cf8' stroke-width='1.6'/>
+<text x='58' y='317.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>3</text>
+<text x='86' y='322.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Journal → APC → news → course → product</text>
+<path d='M985.0,306.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='none' stroke='#818cf8' stroke-width='1.8'/>
+<text x='998.5' y='318.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='800'>modelled potential</text>
+<rect x='24' y='346.0' width='1152' height='52.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='24' y='346.0' width='5' height='52.0' rx='2' fill='#818cf8'/>
+<circle cx='58' cy='374.0' r='15' fill='#0b1220' stroke='#818cf8' stroke-width='1.6'/>
+<text x='58' y='379.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>4</text>
+<text x='86' y='384.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Media → affiliate → partner products → ASRP.market</text>
+<path d='M985.0,368.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='none' stroke='#818cf8' stroke-width='1.8'/>
+<text x='998.5' y='380.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='800'>modelled potential</text>
+<rect x='24' y='408.0' width='1152' height='52.0' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<rect x='24' y='408.0' width='5' height='52.0' rx='2' fill='#94a3b8'/>
+<circle cx='58' cy='436.0' r='15' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='58' y='441.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>5</text>
+<text x='86' y='446.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Dreams → GMS → GFS → forecast → rewards</text>
+<rect x='1073.0' y='430.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<text x='1092.5' y='442.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>concept</text>
+<rect x='24' y='470.0' width='1152' height='52.0' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<rect x='24' y='470.0' width='5' height='52.0' rx='2' fill='#94a3b8'/>
+<circle cx='58' cy='498.0' r='15' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='58' y='503.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>6</text>
+<text x='86' y='508.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>UAP → training → certification → contract</text>
+<rect x='968.6' y='492.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<text x='988.1' y='504.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>target, not awarded</text>
+<rect x='24' y='532.0' width='1152' height='52.0' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<rect x='24' y='532.0' width='5' height='52.0' rx='2' fill='#94a3b8'/>
+<circle cx='58' cy='560.0' r='15' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='58' y='565.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>7</text>
+<text x='86' y='570.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Consciousness economy → NFT/Kapusta/exchange</text>
+<rect x='1073.0' y='554.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<text x='1092.5' y='566.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>concept</text>
+<rect x='24' y='594.0' width='1152' height='52.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='24' y='594.0' width='5' height='52.0' rx='2' fill='#818cf8'/>
+<circle cx='58' cy='622.0' r='15' fill='#0b1220' stroke='#818cf8' stroke-width='1.6'/>
+<text x='58' y='627.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>8</text>
+<text x='86' y='632.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Grants → research → publications → new grants</text>
+<path d='M985.0,616.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='none' stroke='#818cf8' stroke-width='1.8'/>
+<text x='998.5' y='628.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='800'>modelled potential</text>
+<text x='24' y='666' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Owner-stated = not verified · modelled = potential · target and concept ≠ received cash. Nodes, sources and amounts: the interactive graph</text>
+<text x='24' y='687' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(docs/assets/interactive/money-engine).</text>
 </svg>

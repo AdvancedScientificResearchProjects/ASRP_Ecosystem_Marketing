@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1888" width="480" height="1888" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1910" width="480" height="1910" role="img" aria-labelledby="t d">
 <title id="t">ASRP money engine: financial lines by evidence status</title>
 <desc id="d">ASRP money engine: financial lines by evidence status. One row per line. Amounts are not added across statuses. Received cash so far: $0. RECEIVED CASH $0 (verified only); OWNER-STATED $38,240 (not verified); MODELLED BASE $562,624 (potential, not cash); TARGET $5–25M (not awarded). DAAT Crystal stated sales: $35,000, owner-stated, not verified; 10 × $3,500 | Chocolate stated sales: $3,240, owner-stated, not verified; 60 × €50; conversion used in existing valuation | Course fees: unknown, modelled potential, not cash; price and paid enrolment count not located | Media CPM/CPC/video/sponsorship: unknown, modelled potential, not cash; model requires traffic, rate cards and platform eligibility | ASRP.science APC/subscription: unknown, modelled potential, not cash; official price list and payment records not located | Funding participation expected value: $371,824, modelled potential, not cash; probability-weighted model; 12 submissions, 0 awards calibration | ASRP.shop year-one scenarios: $61,440–$595,200 · base $190,800, modelled potential, not cash; existing store model scenarios; not realized sales | UAP/defence programme target: $5–25M, target, not awarded; target envelope per programme | Neurointerface dealer commission: unknown, unknown, no rate invented; percentage and executed agreement unknown | Sleep partner affiliate commission: unknown, unknown, no rate invented; affiliate terms not located.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='1888' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1910' rx='12' fill='url(#bg)'/>
 
 <text x='16' y='40' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP money engine: financial lines</text>
 <text x='16' y='70' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>by evidence status</text>
@@ -32,72 +32,73 @@
 <rect x='16' y='406.0' width='448' height='113.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
 <rect x='16' y='406.0' width='5' height='113.0' rx='2' fill='#94a3b8'/>
 <text x='32' y='434.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>DAAT Crystal stated sales</text>
-<text x='32' y='456.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>DAAT Crystal → Product/store revenue</text>
+<text x='32' y='456.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>DAAT Crystal → Product/store sales (owner-reported)</text>
 <text x='32' y='480.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>$35,000</text>
 <text x='32' y='502.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>10 × $3,500</text>
-<rect x='16' y='527.0' width='448' height='113.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='16' y='527.0' width='5' height='113.0' rx='2' fill='#94a3b8'/>
+<rect x='16' y='527.0' width='448' height='135.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='16' y='527.0' width='5' height='135.0' rx='2' fill='#94a3b8'/>
 <text x='32' y='555.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Chocolate stated sales</text>
-<text x='32' y='577.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>19-channel chocolate → Product/store revenue</text>
-<text x='32' y='601.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>$3,240</text>
-<text x='32' y='623.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>60 × €50; conversion used in existing valuation</text>
-<text x='16' y='662' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='800' letter-spacing='1'>◇ MODELLED POTENTIAL, NOT CASH</text>
-<rect x='16' y='674.0' width='448' height='113.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='16' y='674.0' width='5' height='113.0' rx='2' fill='#818cf8'/>
-<text x='32' y='702.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Course fees</text>
-<text x='32' y='724.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Arcanum12th School → Course revenue</text>
-<text x='32' y='748.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>unknown</text>
-<text x='32' y='770.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>price and paid enrolment count not located</text>
-<rect x='16' y='795.0' width='448' height='135.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='16' y='795.0' width='5' height='135.0' rx='2' fill='#818cf8'/>
-<text x='32' y='823.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Media CPM/CPC/video/sponsorship</text>
-<text x='32' y='845.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.media / video → Media/video/advertising revenue</text>
-<text x='32' y='869.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>unknown</text>
-<text x='32' y='891.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>model requires traffic, rate cards and platform</text>
-<text x='32' y='913.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>eligibility</text>
-<rect x='16' y='938.0' width='448' height='113.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='16' y='938.0' width='5' height='113.0' rx='2' fill='#818cf8'/>
-<text x='32' y='966.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.science APC/subscription</text>
-<text x='32' y='988.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.science / papers → APC / subscription revenue</text>
-<text x='32' y='1012.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>unknown</text>
-<text x='32' y='1034.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>official price list and payment records not located</text>
-<rect x='16' y='1059.0' width='448' height='135.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='16' y='1059.0' width='5' height='135.0' rx='2' fill='#818cf8'/>
-<text x='32' y='1087.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Funding participation expected value</text>
-<text x='32' y='1109.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Grants / foundations → Research programme</text>
-<text x='32' y='1133.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>$371,824</text>
-<text x='32' y='1155.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>probability-weighted model; 12 submissions, 0 awards</text>
-<text x='32' y='1177.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>calibration</text>
-<rect x='16' y='1202.0' width='448' height='113.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='16' y='1202.0' width='5' height='113.0' rx='2' fill='#818cf8'/>
-<text x='32' y='1230.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.shop year-one scenarios</text>
-<text x='32' y='1252.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.market / ASRP.shop → Product/store revenue</text>
-<text x='32' y='1276.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>$61,440–$595,200 · base $190,800</text>
-<text x='32' y='1298.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>existing store model scenarios; not realized sales</text>
-<text x='16' y='1337' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800' letter-spacing='1'>○ TARGET, NOT AWARDED</text>
-<rect x='16' y='1349.0' width='448' height='135.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='16' y='1349.0' width='5' height='135.0' rx='2' fill='#38bdf8'/>
-<text x='32' y='1377.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>UAP/defence programme target</text>
-<text x='32' y='1399.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Tenders / defence contracts → Contract/licensing</text>
-<text x='32' y='1421.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>revenue</text>
-<text x='32' y='1445.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>$5–25M</text>
-<text x='32' y='1467.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>target envelope per programme</text>
-<text x='16' y='1506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800' letter-spacing='1'>? UNKNOWN, NO RATE INVENTED</text>
-<rect x='16' y='1518.0' width='448' height='135.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='16' y='1518.0' width='5' height='135.0' rx='2' fill='#94a3b8'/>
-<text x='32' y='1546.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Neurointerface dealer commission</text>
-<text x='32' y='1568.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Neurointerfaces / biosensors → Dealer / affiliate</text>
-<text x='32' y='1590.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>commission</text>
-<text x='32' y='1614.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>unknown</text>
-<text x='32' y='1636.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>percentage and executed agreement unknown</text>
-<rect x='16' y='1661.0' width='448' height='135.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='16' y='1661.0' width='5' height='135.0' rx='2' fill='#94a3b8'/>
-<text x='32' y='1689.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Sleep partner affiliate commission</text>
-<text x='32' y='1711.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Sleep ecosystem products → Dealer / affiliate</text>
-<text x='32' y='1733.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>commission</text>
-<text x='32' y='1757.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>unknown</text>
-<text x='32' y='1779.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>affiliate terms not located</text>
-<text x='16' y='1818' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Owner-stated ≠ verified · modelled ≠ received · target ≠</text>
-<text x='16' y='1838' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>awarded · unknown = no rate invented. Data:</text>
-<text x='16' y='1858' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>docs/valuation/data/money_engine_financial_edges.json</text>
+<text x='32' y='577.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>19-channel chocolate → Product/store sales</text>
+<text x='32' y='599.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(owner-reported)</text>
+<text x='32' y='623.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>$3,240</text>
+<text x='32' y='645.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>60 × €50; conversion used in existing valuation</text>
+<text x='16' y='684' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='800' letter-spacing='1'>◇ MODELLED POTENTIAL, NOT CASH</text>
+<rect x='16' y='696.0' width='448' height='113.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='16' y='696.0' width='5' height='113.0' rx='2' fill='#818cf8'/>
+<text x='32' y='724.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Course fees</text>
+<text x='32' y='746.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Arcanum12th School → Course revenue</text>
+<text x='32' y='770.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>unknown</text>
+<text x='32' y='792.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>price and paid enrolment count not located</text>
+<rect x='16' y='817.0' width='448' height='135.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='16' y='817.0' width='5' height='135.0' rx='2' fill='#818cf8'/>
+<text x='32' y='845.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Media CPM/CPC/video/sponsorship</text>
+<text x='32' y='867.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.media / video → Media/video/advertising revenue</text>
+<text x='32' y='891.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>unknown</text>
+<text x='32' y='913.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>model requires traffic, rate cards and platform</text>
+<text x='32' y='935.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>eligibility</text>
+<rect x='16' y='960.0' width='448' height='113.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='16' y='960.0' width='5' height='113.0' rx='2' fill='#818cf8'/>
+<text x='32' y='988.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.science APC/subscription</text>
+<text x='32' y='1010.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.science / papers → APC / subscription revenue</text>
+<text x='32' y='1034.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>unknown</text>
+<text x='32' y='1056.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>official price list and payment records not located</text>
+<rect x='16' y='1081.0' width='448' height='135.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='16' y='1081.0' width='5' height='135.0' rx='2' fill='#818cf8'/>
+<text x='32' y='1109.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Funding participation expected value</text>
+<text x='32' y='1131.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Grants / foundations → Research programme</text>
+<text x='32' y='1155.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>$371,824</text>
+<text x='32' y='1177.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>probability-weighted model; 12 submissions, 0 awards</text>
+<text x='32' y='1199.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>calibration</text>
+<rect x='16' y='1224.0' width='448' height='113.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='16' y='1224.0' width='5' height='113.0' rx='2' fill='#818cf8'/>
+<text x='32' y='1252.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.shop year-one scenarios</text>
+<text x='32' y='1274.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.market / ASRP.shop → Product/store sales</text>
+<text x='32' y='1298.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>$61,440–$595,200 · base $190,800</text>
+<text x='32' y='1320.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>existing store model scenarios; not realized sales</text>
+<text x='16' y='1359' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800' letter-spacing='1'>○ TARGET, NOT AWARDED</text>
+<rect x='16' y='1371.0' width='448' height='135.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='16' y='1371.0' width='5' height='135.0' rx='2' fill='#38bdf8'/>
+<text x='32' y='1399.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>UAP/defence programme target</text>
+<text x='32' y='1421.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Tenders / defence contracts → Contract/licensing</text>
+<text x='32' y='1443.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>revenue</text>
+<text x='32' y='1467.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>$5–25M</text>
+<text x='32' y='1489.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>target envelope per programme</text>
+<text x='16' y='1528' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800' letter-spacing='1'>? UNKNOWN, NO RATE INVENTED</text>
+<rect x='16' y='1540.0' width='448' height='135.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='16' y='1540.0' width='5' height='135.0' rx='2' fill='#94a3b8'/>
+<text x='32' y='1568.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Neurointerface dealer commission</text>
+<text x='32' y='1590.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Neurointerfaces / biosensors → Dealer / affiliate</text>
+<text x='32' y='1612.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>commission</text>
+<text x='32' y='1636.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>unknown</text>
+<text x='32' y='1658.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>percentage and executed agreement unknown</text>
+<rect x='16' y='1683.0' width='448' height='135.0' rx='12' fill='#121e34' stroke='#2a3b5e'/>
+<rect x='16' y='1683.0' width='5' height='135.0' rx='2' fill='#94a3b8'/>
+<text x='32' y='1711.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Sleep partner affiliate commission</text>
+<text x='32' y='1733.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Sleep ecosystem products → Dealer / affiliate</text>
+<text x='32' y='1755.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>commission</text>
+<text x='32' y='1779.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>unknown</text>
+<text x='32' y='1801.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>affiliate terms not located</text>
+<text x='16' y='1840' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Owner-stated ≠ verified · modelled ≠ received · target ≠</text>
+<text x='16' y='1860' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>awarded · unknown = no rate invented. Data:</text>
+<text x='16' y='1880' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>docs/valuation/data/money_engine_financial_edges.json</text>
 </svg>
