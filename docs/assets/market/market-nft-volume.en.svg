@@ -38,7 +38,7 @@
 <rect x='340.0' y='290.0' width='72.0' height='316.0' rx='3' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
 <text x='376.0' y='282.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='middle' font-weight='800'>23.7</text>
 <path d='M456.0,263.7 L465.0,272.7 L456.0,281.7 L447.0,272.7 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2'/>
-<text x='456.0' y='252.7' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='middle' font-weight='800'>25</text>
+<text x='456.0' y='252.7' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='middle' font-weight='800'>&gt;25</text>
 <text x='615.0' y='632' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2023</text>
 <rect x='546.0' y='490.0' width='72.0' height='116.0' rx='3' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
 <text x='582.0' y='482.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='middle' font-weight='800'>8.7</text>

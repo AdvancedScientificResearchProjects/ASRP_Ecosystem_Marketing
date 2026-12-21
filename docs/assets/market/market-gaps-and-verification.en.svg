@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1966" width="1200" height="1966" role="img" aria-labelledby="t d">
 <title id="t">What is still unknown, and how figures were checked</title>
-<desc id="d">What is still unknown, and how figures were checked. 297 of 393 gap rows are still open, 87 are closed or partly closed and 9 contradicted. Of 2,421 figure checks, 1,740 were CONFIRMED; 45 checked rows were removed. confirmed: 1,824; confirmed with correction: 428; source unreachable: 299; not primary: 33; value mismatch: 9; scope mismatch: 4; quote not found: 3; kept in the register: 2,511; downgraded to SECONDARY: 44; removed from the register: 45. Source: MARKET_GAPS.csv, rows R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (all 393); MARKET_VERIFICATION_LOG.csv, all 2600 verdict rows (three rounds); retrieved 2026-12-07 and 2026-12-08. Status - register bookkeeping, not market figures: gap rows counted by result; verification verdicts and actions counted as logged.</desc>
+<desc id="d">What is still unknown, and how figures were checked. 297 of 393 gap rows are still open, 87 are closed or partly closed and 9 contradicted. Of 2,600 logged verdicts (3 rounds), 1,824 were CONFIRMED; 45 checked rows were removed. confirmed: 1,824; confirmed with correction: 428; source unreachable: 299; not primary: 33; value mismatch: 9; scope mismatch: 4; quote not found: 3; kept in the register: 2,511; downgraded to SECONDARY: 44; removed from the register: 45. Source: MARKET_GAPS.csv, rows R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (all 393); MARKET_VERIFICATION_LOG.csv, all 2,600 verdict rows (three rounds); retrieved 2026-12-07 and 2026-12-08. Status – register bookkeeping, not market figures: gap rows counted by result; verification verdicts and actions counted as logged.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='1966' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>What is still unknown, and how figures were checked</text>
 <text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Gap rows per market, then the verification verdicts</text>
 <text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700'>GAPS AND CHECKS</text>
-<text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>297 of 393 gap rows are still open, 87 are closed or partly closed and 9 contradicted. Of 2,421 figure checks, 1,740</text>
-<text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>were CONFIRMED; 45 checked rows were removed.</text>
+<text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>297 of 393 gap rows are still open, 87 are closed or partly closed and 9 contradicted. Of 2,600 logged verdicts (3</text>
+<text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>rounds), 1,824 were CONFIRMED; 45 checked rows were removed.</text>
 <rect x='24' y='156' width='1152' height='998' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
 <text x='38' y='184' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700' letter-spacing='1.2'>GAP ROWS PER MARKET</text>
 <rect x='38.0' y='197.0' width='16.0' height='12.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
 <text x='60' y='208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>closed 58</text>
-<rect x='158.7' y='197.0' width='16.0' height='12.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='158.7' y='197.0' width='16.0' height='12.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <text x='180.7' y='208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>partly closed 29</text>
 <rect x='329.2' y='197.7' width='14.6' height='10.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='350.5' y='208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>still open 297</text>
@@ -21,22 +21,22 @@
 <text x='501.4' y='208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>contradicted 9</text>
 <rect x='30.0' y='220.0' width='1140.0' height='28.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='38' y='236' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Online education</text>
-<rect x='526.0' y='223.0' width='86.8' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='526.0' y='223.0' width='86.8' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='613.5' y='223.7' width='490.7' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='1112.9' y='236' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>20</text>
 <text x='38' y='264' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>E-commerce and crowdfunding</text>
-<rect x='526.0' y='251.0' width='57.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='526.0' y='251.0' width='57.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='584.6' y='251.7' width='490.7' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='1084.0' y='264' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>19</text>
 <rect x='30.0' y='276.0' width='1140.0' height='28.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='38' y='292' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>NFTs, tokenised assets and token issuance</text>
-<rect x='526.0' y='279.0' width='115.8' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='526.0' y='279.0' width='115.8' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='642.5' y='279.7' width='403.8' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <rect x='1047.0' y='279.0' width='28.9' height='16.0' rx='2' fill='#f87171' fill-opacity='0.95'/>
 <text x='1084.0' y='292' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>19</text>
 <text x='38' y='320' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Neurotechnology, BCI and biohybrid compute</text>
 <rect x='526.0' y='307.0' width='144.7' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='670.7' y='307.0' width='57.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='670.7' y='307.0' width='57.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='729.3' y='307.7' width='345.9' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='1084.0' y='320' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>19</text>
 <rect x='30.0' y='332.0' width='1140.0' height='28.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
@@ -52,18 +52,18 @@
 <rect x='30.0' y='388.0' width='1140.0' height='28.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='38' y='404' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Wellness wearables and crystals</text>
 <rect x='526.0' y='391.0' width='144.7' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='670.7' y='391.0' width='86.8' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='670.7' y='391.0' width='86.8' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='758.3' y='391.7' width='259.1' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='1026.1' y='404' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>17</text>
 <text x='38' y='432' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Dietary supplements and nutrition ingredients</text>
 <rect x='526.0' y='419.0' width='144.7' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='670.7' y='419.0' width='57.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='670.7' y='419.0' width='57.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='729.3' y='419.7' width='259.1' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='997.1' y='432' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>16</text>
 <rect x='30.0' y='444.0' width='1140.0' height='28.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='38' y='460' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Sleep economy and lucid dreaming</text>
 <rect x='526.0' y='447.0' width='28.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='554.9' y='447.0' width='28.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='554.9' y='447.0' width='28.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='584.6' y='447.7' width='345.9' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <rect x='931.2' y='447.0' width='57.9' height='16.0' rx='2' fill='#f87171' fill-opacity='0.95'/>
 <text x='997.1' y='460' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>16</text>
@@ -75,7 +75,7 @@
 <rect x='30.0' y='500.0' width='1140.0' height='28.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='38' y='516' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Scholarly publishing</text>
 <rect x='526.0' y='503.0' width='86.8' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='612.8' y='503.0' width='28.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='612.8' y='503.0' width='28.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='642.5' y='503.7' width='288.1' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='939.2' y='516' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>14</text>
 <text x='38' y='544' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Sports nutrition</text>
@@ -85,7 +85,7 @@
 <rect x='30.0' y='556.0' width='1140.0' height='28.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='38' y='572' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Bioreactors: spirulina, chlorella, microalgae</text>
 <rect x='526.0' y='559.0' width='57.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='583.9' y='559.0' width='86.8' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='583.9' y='559.0' width='86.8' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='671.4' y='559.7' width='201.2' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <rect x='873.3' y='559.0' width='28.9' height='16.0' rx='2' fill='#f87171' fill-opacity='0.95'/>
 <text x='910.3' y='572' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>13</text>
@@ -96,7 +96,7 @@
 <rect x='30.0' y='612.0' width='1140.0' height='28.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='38' y='628' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Aquaculture and caviar</text>
 <rect x='526.0' y='615.0' width='115.8' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='641.8' y='615.0' width='28.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='641.8' y='615.0' width='28.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='671.4' y='615.7' width='201.2' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='881.3' y='628' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>12</text>
 <text x='38' y='656' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Digital media and advertising</text>
@@ -109,13 +109,13 @@
 <rect x='555.6' y='671.7' width='317.0' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='881.3' y='684' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>12</text>
 <text x='38' y='712' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Wellness economy, workplace wellness, neurofeedback</text>
-<rect x='526.0' y='699.0' width='28.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='526.0' y='699.0' width='28.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='555.6' y='699.7' width='317.0' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='881.3' y='712' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>12</text>
 <rect x='30.0' y='724.0' width='1140.0' height='28.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='38' y='740' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Wound care (military and civilian)</text>
 <rect x='526.0' y='727.0' width='57.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='583.9' y='727.0' width='28.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='583.9' y='727.0' width='28.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='613.5' y='727.7' width='259.1' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='881.3' y='740' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>12</text>
 <text x='38' y='768' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Agri-holdings: seeds, crop protection, biostimulants</text>
@@ -132,12 +132,12 @@
 <text x='852.4' y='824' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>11</text>
 <rect x='30.0' y='836.0' width='1140.0' height='28.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='38' y='852' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Forecasting and prediction markets</text>
-<rect x='526.0' y='839.0' width='28.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='526.0' y='839.0' width='28.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='555.6' y='839.7' width='288.1' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='852.4' y='852' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>11</text>
 <text x='38' y='880' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Premium chocolate and cocoa</text>
 <rect x='526.0' y='867.0' width='28.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='554.9' y='867.0' width='57.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='554.9' y='867.0' width='57.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='613.5' y='867.7' width='230.2' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='852.4' y='880' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>11</text>
 <rect x='30.0' y='892.0' width='1140.0' height='28.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
@@ -152,11 +152,11 @@
 <rect x='30.0' y='948.0' width='1140.0' height='28.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='38' y='964' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Gut-health functional beverages</text>
 <rect x='526.0' y='951.0' width='29.5' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='555.5' y='951.0' width='29.5' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='555.5' y='951.0' width='29.5' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='585.6' y='951.7' width='175.4' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='769.8' y='964' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>8</text>
 <text x='38' y='992' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Mushrooms and mycoprotein</text>
-<rect x='526.0' y='979.0' width='29.5' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='526.0' y='979.0' width='29.5' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='556.2' y='979.7' width='175.4' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <rect x='732.3' y='979.0' width='29.5' height='16.0' rx='2' fill='#f87171' fill-opacity='0.95'/>
 <text x='769.8' y='992' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>8</text>
@@ -185,7 +185,7 @@
 <text x='38' y='1280' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>confirmed with correction</text>
 <text x='38' y='1301' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>figure kept; a descriptive field corrected, most often scope</text>
 <text x='38' y='1322' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(148), quote (81), source_locator (73)</text>
-<rect x='526.0' y='1267.0' width='96.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='526.0' y='1267.0' width='96.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <text x='630.9' y='1280' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>428</text>
 <rect x='30.0' y='1341.0' width='1140.0' height='75.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='38' y='1359' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>source unreachable</text>
@@ -204,7 +204,7 @@
 <text x='536.1' y='1496' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>9</text>
 <text x='38' y='1554' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>scope mismatch</text>
 <text x='38' y='1575' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>the row did not match its source text</text>
-<rect x='526.0' y='1541.0' width='2.0' height='16.0' rx='2' fill='#763d44' fill-opacity='0.95'/>
+<rect x='526.0' y='1541.0' width='2.0' height='16.0' rx='2' fill='#f87171' fill-opacity='0.45'/>
 <text x='534.9' y='1554' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>4</text>
 <rect x='30.0' y='1594.0' width='1140.0' height='54.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
 <text x='38' y='1612' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>quote not found</text>

@@ -1,106 +1,120 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1097" width="1200" height="1097" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1233" width="1200" height="1233" role="img" aria-labelledby="t d">
 <title id="t">Target companies: current state (2 of 3)</title>
-<desc id="d">Companies named in TARGET_MARKETS, part 2 of 3, one row per company (rows of several research rounds merged): AeroFarms (SECONDARY; R1-P14, R10-P16) - state changed · R1-P14; Promyc (Naplasol, VEOS Group; ex-Mycorena) (SECONDARY; R1-P18) - contradicted · R1-G10; Monterey Mushrooms (VERIFIED; R1-P17); MycoTechnology (SECONDARY; R1-P19, R10-P23); AlgaTechnologies (Algatech), Kibbutz Ketura, Israel (VERIFIED; R2-P03, R13-P03) - contradicted · R2-G25; Cyanotech Corporation (VERIFIED; R2-P01, R13-P02, R20-P01, R27-P02) - state changed · R2-P01; DIC Corporation / Earthrise Nutritionals, LLC (VERIFIED; R2-P04, R13-P04); Nestlé Health Science (VERIFIED; R3-P05, R13-P13); Abbott Laboratories (Nutrition) (VERIFIED; R3-P06); dsm-firmenich (VERIFIED; R3-P07); BASF Nutrition &amp; Health (VERIFIED; R3-P08). 4 of these 11 companies carry a flag (2 contradicted, 2 changed state); the rest are shown as last registered. Source: company, regulator and press pages named in MARKET_PLAYERS.csv rows R1-P14, R1-P17…R1-P19, R10-P16, R10-P23, R13-P02…R13-P04, R13-P13, R2-P01, R2-P03, R2-P04, R20-P01, R27-P02, R3-P05…R3-P08; MARKET_GAPS.csv rows R1-G10, R2-G25; retrieved 2026-12-07 and 2026-12-08. Status - row status of each company in MARKET_PLAYERS.csv: VERIFIED: R1-P17, R13-P02…R13-P04, R13-P13, R2-P01, R2-P03, R2-P04, R20-P01, R27-P02, R3-P06…R3-P08; SECONDARY: R1-P14, R1-P18, R10-P16, R10-P23, R3-P05; UNKNOWN: R1-P19; one row per company: the latest row that is not UNKNOWN; flag = state changed, or gap result CONTRADICTED / UNCONFIRMED.</desc>
+<desc id="d">Companies named in TARGET_MARKETS, part 2 of 3, one row per company (rows of several research rounds merged): AeroFarms (SECONDARY; R1-P14, R10-P16) - state changed · outcome now: bankrupt or Chapter 11 · R1-P14; Promyc (Naplasol, VEOS Group; ex-Mycorena) (SECONDARY; R1-P18) - contradicted · R1-G10; Monterey Mushrooms (VERIFIED; R1-P17); MycoTechnology (SECONDARY; R1-P19, R10-P23); AlgaTechnologies (Algatech), Kibbutz Ketura, Israel (VERIFIED; R2-P03, R13-P03) - contradicted · R2-G25; Cyanotech Corporation (VERIFIED; R2-P01, R13-P02, R20-P01, R27-P02) - state changed · outcome now: loss-making · R2-P01; DIC Corporation / Earthrise Nutritionals, LLC (VERIFIED; R2-P04, R13-P04); Nestlé Health Science (VERIFIED; R3-P05, R13-P13); Abbott Laboratories (Nutrition) (VERIFIED; R3-P06); dsm-firmenich (VERIFIED; R3-P07); BASF Nutrition &amp; Health (VERIFIED; R3-P08). 4 of these 11 companies carry a flag (2 contradicted, 2 changed state); the rest are shown as last registered. Source: company, regulator and press pages named in MARKET_PLAYERS.csv rows R1-P14, R1-P17…R1-P19, R10-P16, R10-P23, R13-P02…R13-P04, R13-P13, R2-P01, R2-P03, R2-P04, R20-P01, R27-P02, R3-P05…R3-P08; MARKET_GAPS.csv rows R1-G10, R2-G25; retrieved 2026-12-07 and 2026-12-08. Status - row status of each company in MARKET_PLAYERS.csv: VERIFIED: R1-P17, R13-P02…R13-P04, R13-P13, R2-P01, R2-P03, R2-P04, R20-P01, R27-P02, R3-P06…R3-P08; SECONDARY: R1-P14, R1-P18, R10-P16, R10-P23, R3-P05; UNKNOWN: R1-P19; one row per company: the latest row that is not UNKNOWN; flag = state changed, or gap result CONTRADICTED / UNCONFIRMED.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1097' rx='12' fill='url(#bg)'/>
+<rect width='1200' height='1233' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>Target companies: current state (2 of 3)</text>
-<text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>One row per company, rounds merged; 35 companies in all 3 parts</text>
+<text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>One row per company in each market, rounds merged; 35 rows for 30 companies in 3 parts</text>
 <text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700'>TARGET COMPANIES</text>
 <text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>4 of these 11 companies carry a flag (2 contradicted, 2 changed state); the rest are shown as last registered.</text>
 <text x='36' y='140' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>company · register rows</text>
 <text x='342' y='140' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>status · flag</text>
 <text x='608' y='140' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>latest registered fact</text>
-<text x='24' y='174' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Vertical farming · 1 companies</text>
-<rect x='20.0' y='184.0' width='1160.0' height='56.0' rx='6' fill='#38bdf8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
-<rect x='20.0' y='184.0' width='4.0' height='56.0' rx='2' fill='#38bdf8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
+<text x='24' y='174' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Vertical farming · 1 company</text>
+<rect x='20.0' y='184.0' width='1160.0' height='94.0' rx='6' fill='#38bdf8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
+<rect x='20.0' y='184.0' width='4.0' height='94.0' rx='2' fill='#38bdf8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
 <text x='36' y='204' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>AeroFarms</text>
 <text x='36' y='224' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P14, R10-P16</text>
 <rect x='343.0' y='193.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
 <text x='360' y='203' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>SECONDARY</text>
 <path d='M348.0,225.0 L354.0,214.0 L342.0,214.0 Z' fill='#38bdf8' stroke='#38bdf8' stroke-width='2' stroke-linejoin='round'/>
-<text x='360' y='224' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>state changed · R1-P14</text>
-<text x='608' y='203' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Chapter 11 in 2023 (Case No. 23-10737), emerged 18 Sep 2023 …</text>
-<text x='24' y='272' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Mushrooms and mycoprotein · 3 companies</text>
-<rect x='20.0' y='282.0' width='1160.0' height='78.0' rx='6' fill='#f87171' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
-<rect x='20.0' y='282.0' width='4.0' height='78.0' rx='2' fill='#f87171' fill-opacity='1' stroke='none' stroke-width='1.6'/>
-<text x='36' y='302' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Promyc (Naplasol, VEOS</text>
-<text x='36' y='324' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Group; ex-Mycorena)</text>
-<text x='36' y='344' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P18</text>
-<rect x='343.0' y='291.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='360' y='301' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>SECONDARY</text>
-<path d='M343.0,312.0 L353.0,322.0 M343.0,322.0 L353.0,312.0' stroke='#f87171' stroke-width='2.4' stroke-linecap='round'/>
-<text x='360' y='322' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#f87171' text-anchor='start' font-weight='700'>contradicted · R1-G10</text>
-<text x='608' y='301' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Mycorena went bankrupt in 2024 and was acquired by Naplasol (VEOS</text>
-<text x='608' y='321' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Group) …</text>
-<text x='36' y='384' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Monterey Mushrooms</text>
-<text x='36' y='404' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P17</text>
-<circle cx='348.0' cy='378.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='360' y='383' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
-<text x='608' y='383' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Describes itself as 'a leading mushroom grower in North America' …</text>
-<rect x='20.0' y='424.0' width='1160.0' height='56.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='444' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>MycoTechnology</text>
-<text x='36' y='464' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P19, R10-P23</text>
-<rect x='343.0' y='433.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='360' y='443' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>SECONDARY</text>
-<text x='608' y='443' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Series E of $85M closed March 2022 (total over $200M); no 2025-2026</text>
-<text x='608' y='463' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>news found …</text>
-<text x='24' y='512' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Bioreactors: spirulina, chlorella, microalgae · 3 companies</text>
-<rect x='20.0' y='522.0' width='1160.0' height='78.0' rx='6' fill='#f87171' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
-<rect x='20.0' y='522.0' width='4.0' height='78.0' rx='2' fill='#f87171' fill-opacity='1' stroke='none' stroke-width='1.6'/>
-<text x='36' y='542' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>AlgaTechnologies (Algatech),</text>
-<text x='36' y='564' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Kibbutz Ketura, Israel</text>
-<text x='36' y='584' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R2-P03, R13-P03</text>
-<circle cx='348.0' cy='536.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='360' y='541' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
-<path d='M343.0,552.0 L353.0,562.0 M343.0,562.0 L353.0,552.0' stroke='#f87171' stroke-width='2.4' stroke-linecap='round'/>
-<text x='360' y='562' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#f87171' text-anchor='start' font-weight='700'>contradicted · R2-G25</text>
-<text x='608' y='541' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Acquired by Solabia Group, announced 2019-05-22; Kibbutz Ketura</text>
-<text x='608' y='561' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>keeps a minority share …</text>
-<rect x='20.0' y='604.0' width='1160.0' height='56.0' rx='6' fill='#38bdf8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
-<rect x='20.0' y='604.0' width='4.0' height='56.0' rx='2' fill='#38bdf8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
-<text x='36' y='624' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Cyanotech Corporation</text>
-<text x='36' y='644' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R2-P01, R13-P02, R20-P01, R27-P02</text>
-<circle cx='348.0' cy='618.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='360' y='623' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
-<path d='M348.0,645.0 L354.0,634.0 L342.0,634.0 Z' fill='#38bdf8' stroke='#38bdf8' stroke-width='2' stroke-linejoin='round'/>
-<text x='360' y='644' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>state changed · R2-P01</text>
-<text x='608' y='623' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Spirulina and astaxanthin producer; net loss in FY2025 and FY2024;</text>
-<text x='608' y='643' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>outcome loss-making …</text>
-<rect x='20.0' y='664.0' width='1160.0' height='78.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='684' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>DIC Corporation / Earthrise</text>
-<text x='36' y='706' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Nutritionals, LLC</text>
-<text x='36' y='726' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R2-P04, R13-P04</text>
-<circle cx='348.0' cy='678.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='360' y='683' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
-<text x='608' y='683' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Wholly owned DIC subsidiary …</text>
-<text x='24' y='774' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Dietary supplements and nutrition ingredients · 4 companies</text>
-<rect x='20.0' y='784.0' width='1160.0' height='56.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='804' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Nestlé Health Science</text>
-<text x='36' y='824' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P05, R13-P13</text>
-<circle cx='348.0' cy='798.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='360' y='803' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
-<text x='608' y='803' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Sales CHF 6,551 million in 2025 …</text>
-<text x='36' y='864' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Abbott Laboratories</text>
-<text x='36' y='886' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>(Nutrition)</text>
-<text x='36' y='906' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P06</text>
-<circle cx='348.0' cy='858.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='360' y='863' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
-<text x='608' y='863' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Nutrition is one of four segments; FY2025 Nutrition net sales USD 8,451</text>
-<text x='608' y='883' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>m, approx flat vs 2024.</text>
-<rect x='20.0' y='926.0' width='1160.0' height='56.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='946' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>dsm-firmenich</text>
-<text x='36' y='966' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P07</text>
-<circle cx='348.0' cy='940.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='360' y='945' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
-<text x='608' y='945' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>HNC segment net sales EUR 2,102 m in 2025; Animal Nutrition &amp; Health</text>
-<text x='608' y='965' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>being divested (discontinued ops).</text>
-<text x='36' y='1006' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>BASF Nutrition &amp; Health</text>
-<text x='36' y='1026' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P08</text>
-<circle cx='348.0' cy='1000.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='360' y='1005' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
-<text x='608' y='1005' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>A division inside BASF's Nutrition &amp; Care segment (not a standalone</text>
-<text x='608' y='1025' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>segment) …</text>
-<line x1='24.0' y1='1052.0' x2='1176.0' y2='1052.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='1076' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: company, regulator and press pages named in MARKET_PLAYERS.csv; MARKET_GAPS.csv; retrieved 2026-12-07 and 2026-12-08.</text>
+<text x='360' y='224' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>state changed · outcome</text>
+<text x='360' y='244' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>now: bankrupt or Chapter</text>
+<text x='360' y='264' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>11 · R1-P14</text>
+<text x='608' y='203' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Chapter 11 in 2023 (Case No. 23-10737), emerged 18 Sep 2023; in 2026</text>
+<text x='608' y='223' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>owners were negotiating a sale and had warned of closure of the</text>
+<text x='608' y='243' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Virginia farm; later notice rescinded per search excerpt only.</text>
+<text x='24' y='310' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Mushrooms and mycoprotein · 3 companies</text>
+<rect x='20.0' y='320.0' width='1160.0' height='78.0' rx='6' fill='#f87171' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
+<rect x='20.0' y='320.0' width='4.0' height='78.0' rx='2' fill='#f87171' fill-opacity='1' stroke='none' stroke-width='1.6'/>
+<text x='36' y='340' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Promyc (Naplasol, VEOS</text>
+<text x='36' y='362' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Group; ex-Mycorena)</text>
+<text x='36' y='382' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P18</text>
+<rect x='343.0' y='329.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='360' y='339' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>SECONDARY</text>
+<path d='M343.0,350.0 L353.0,360.0 M343.0,360.0 L353.0,350.0' stroke='#f87171' stroke-width='2.4' stroke-linecap='round'/>
+<text x='360' y='360' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#f87171' text-anchor='start' font-weight='700'>contradicted · R1-G10</text>
+<text x='608' y='339' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Mycorena went bankrupt in 2024 and was acquired by Naplasol (VEOS</text>
+<text x='608' y='359' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Group); Promyc is now made in Bree, Belgium. TARGET_MARKETS calls</text>
+<text x='608' y='379' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>this a 'reorganisation'.</text>
+<text x='36' y='422' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Monterey Mushrooms</text>
+<text x='36' y='442' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P17</text>
+<circle cx='348.0' cy='416.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='360' y='421' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='608' y='421' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Describes itself as 'a leading mushroom grower in North America';</text>
+<text x='608' y='441' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>'vertical mushroom leader' is not the company's wording.</text>
+<rect x='20.0' y='462.0' width='1160.0' height='56.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='482' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>MycoTechnology</text>
+<text x='36' y='502' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P19, R10-P23</text>
+<rect x='343.0' y='471.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='360' y='481' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>SECONDARY</text>
+<text x='608' y='481' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Series E of $85M closed March 2022 (total over $200M); no 2025-2026</text>
+<text x='608' y='501' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>news found; company website did not respond.</text>
+<text x='24' y='550' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Bioreactors: spirulina, chlorella, microalgae · 3 companies</text>
+<rect x='20.0' y='560.0' width='1160.0' height='78.0' rx='6' fill='#f87171' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
+<rect x='20.0' y='560.0' width='4.0' height='78.0' rx='2' fill='#f87171' fill-opacity='1' stroke='none' stroke-width='1.6'/>
+<text x='36' y='580' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>AlgaTechnologies (Algatech),</text>
+<text x='36' y='602' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Kibbutz Ketura, Israel</text>
+<text x='36' y='622' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R2-P03, R13-P03</text>
+<circle cx='348.0' cy='574.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='360' y='579' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<path d='M343.0,590.0 L353.0,600.0 M343.0,600.0 L353.0,590.0' stroke='#f87171' stroke-width='2.4' stroke-linecap='round'/>
+<text x='360' y='600' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#f87171' text-anchor='start' font-weight='700'>contradicted · R2-G25</text>
+<text x='608' y='579' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Acquired by Solabia Group, announced 2019-05-22; Kibbutz Ketura</text>
+<text x='608' y='599' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>keeps a minority share; financial terms were not disclosed.</text>
+<rect x='20.0' y='642.0' width='1160.0' height='74.0' rx='6' fill='#38bdf8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
+<rect x='20.0' y='642.0' width='4.0' height='74.0' rx='2' fill='#38bdf8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
+<text x='36' y='662' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Cyanotech Corporation</text>
+<text x='36' y='682' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R2-P01, R13-P02, R20-P01, R27-P02</text>
+<circle cx='348.0' cy='656.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='360' y='661' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<path d='M348.0,683.0 L354.0,672.0 L342.0,672.0 Z' fill='#38bdf8' stroke='#38bdf8' stroke-width='2' stroke-linejoin='round'/>
+<text x='360' y='682' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>state changed · outcome</text>
+<text x='360' y='702' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>now: loss-making · R2-P01</text>
+<text x='608' y='661' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Spirulina and astaxanthin producer; net loss in FY2025 and FY2024;</text>
+<text x='608' y='681' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>outcome loss-making. See R27-106.</text>
+<rect x='20.0' y='720.0' width='1160.0' height='78.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='740' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>DIC Corporation / Earthrise</text>
+<text x='36' y='762' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Nutritionals, LLC</text>
+<text x='36' y='782' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R2-P04, R13-P04</text>
+<circle cx='348.0' cy='734.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='360' y='739' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='608' y='739' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Wholly owned DIC subsidiary; DIC page says it grows spirulina outdoors</text>
+<text x='608' y='759' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>in California on 180,000 square metres and calls the facility the world's</text>
+<text x='608' y='779' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>largest.</text>
+<text x='24' y='830' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Dietary supplements and nutrition ingredients · 4 companies</text>
+<rect x='20.0' y='840.0' width='1160.0' height='76.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='860' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Nestlé Health Science</text>
+<text x='36' y='880' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P05, R13-P13</text>
+<text x='36' y='900' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>also under: Probiotics</text>
+<circle cx='348.0' cy='854.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='360' y='859' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='608' y='859' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Sales CHF 6,551 million in 2025; Nestlé is integrating it with Nutrition</text>
+<text x='608' y='879' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>into one business and removing its globally managed structure.</text>
+<text x='36' y='940' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Abbott Laboratories</text>
+<text x='36' y='962' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>(Nutrition)</text>
+<text x='36' y='982' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P06</text>
+<text x='36' y='1002' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>also under: Sports nutrition;</text>
+<text x='36' y='1022' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>Probiotics</text>
+<circle cx='348.0' cy='934.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='360' y='939' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='608' y='939' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Nutrition is one of four segments; FY2025 Nutrition net sales USD 8,451</text>
+<text x='608' y='959' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>m, approx flat vs 2024.</text>
+<rect x='20.0' y='1042.0' width='1160.0' height='76.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1062' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>dsm-firmenich</text>
+<text x='36' y='1082' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P07</text>
+<text x='36' y='1102' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>also under: Sports nutrition</text>
+<circle cx='348.0' cy='1056.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='360' y='1061' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='608' y='1061' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>HNC segment net sales EUR 2,102 m in 2025; Animal Nutrition &amp; Health</text>
+<text x='608' y='1081' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>being divested (discontinued ops).</text>
+<text x='36' y='1142' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>BASF Nutrition &amp; Health</text>
+<text x='36' y='1162' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P08</text>
+<circle cx='348.0' cy='1136.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='360' y='1141' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='608' y='1141' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>A division inside BASF's Nutrition &amp; Care segment (not a standalone</text>
+<text x='608' y='1161' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>segment); sales to third parties EUR 1,744 m in 2025, -11.8%.</text>
+<line x1='24.0' y1='1188.0' x2='1176.0' y2='1188.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1212' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: company, regulator and press pages named in MARKET_PLAYERS.csv; MARKET_GAPS.csv; retrieved 2026-12-07 and 2026-12-08.</text>
 </svg>

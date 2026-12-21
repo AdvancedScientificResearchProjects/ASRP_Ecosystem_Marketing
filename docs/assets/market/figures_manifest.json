@@ -3764,8 +3764,8 @@
     "R34-G13"
    ],
    "source_caption": {
-    "en": "Source: MARKET_GAPS.csv, rows R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (all 393); MARKET_VERIFICATION_LOG.csv, all 2600 verdict rows (three rounds); retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: MARKET_GAPS.csv, строки R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (все 393); MARKET_VERIFICATION_LOG.csv, все 2600 строк вердиктов (три раунда); получено 2026-12-07 и 2026-12-08."
+    "en": "Source: MARKET_GAPS.csv, rows R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (all 393); MARKET_VERIFICATION_LOG.csv, all 2,600 verdict rows (three rounds); retrieved 2026-12-07 and 2026-12-08.",
+    "ru": "Источник: MARKET_GAPS.csv, строки R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (все 393); MARKET_VERIFICATION_LOG.csv, все 2 600 строк вердиктов (три раунда); получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-gaps-and-verification.en.svg",
@@ -3971,22 +3971,22 @@
     "R10-V01",
     "R27-V02",
     "R13-V01",
-    "R20-V01",
+    "R12-V07",
     "R12-V01",
     "R15-V01",
-    "R26-V01",
-    "R19-V09",
-    "R20-V04",
-    "R17-V07",
-    "R17-V06",
+    "R15-V02",
+    "R13-V12",
+    "R13-V13",
+    "R10-V11",
+    "R10-V09",
     "R23-V01",
-    "R17-V01",
+    "R11-V02",
     "R14-V02",
-    "R25-V01"
+    "R14-V03"
    ],
    "source_caption": {
-    "en": "Source: sourced positions in MARKET_VIEWS.csv rows R10-V01, R10-V02, R12-V01, R13-V01, R14-V02, R15-V01, R17-V01, R17-V06, R17-V07, R19-V09, R20-V01, R20-V04, R23-V01, R25-V01, R26-V01, R27-V02; retrieved 2026-12-08.",
-    "ru": "Источник: позиции из источников в MARKET_VIEWS.csv, строки R10-V01, R10-V02, R12-V01, R13-V01, R14-V02, R15-V01, R17-V01, R17-V06, R17-V07, R19-V09, R20-V01, R20-V04, R23-V01, R25-V01, R26-V01, R27-V02; получено 2026-12-08."
+    "en": "Source: sourced positions in MARKET_VIEWS.csv rows R10-V01, R10-V02, R10-V09, R10-V11, R11-V02, R12-V01, R12-V07, R13-V01, R13-V12, R13-V13, R14-V02, R14-V03, R15-V01, R15-V02, R23-V01, R27-V02; retrieved 2026-12-08.",
+    "ru": "Источник: позиции из источников в MARKET_VIEWS.csv, строки R10-V01, R10-V02, R10-V09, R10-V11, R11-V02, R12-V01, R12-V07, R13-V01, R13-V12, R13-V13, R14-V02, R14-V03, R15-V01, R15-V02, R23-V01, R27-V02; получено 2026-12-08."
    },
    "files": [
     "market-opposing-views-positions.en.svg",
@@ -5729,8 +5729,8 @@
     "R31-045"
    ],
    "source_caption": {
-    "en": "Source: assumption paragraphs of section 6 of VALUATION_RECONCILIATION.md (paragraphs that name a VAL line), classed by the check_result of the repository-claim rows they cite and by the verdict word they open with; registers MARKET_REPO_CLAIMS.csv (claim rows C02…C12, C14…C19); retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: абзацы о допущениях раздела 6 VALUATION_RECONCILIATION.md (абзацы, называющие строку VAL), по check_result цитируемых ими строк заявлений репозитория и по слову вердикта в начале; реестры MARKET_REPO_CLAIMS.csv (строки заявлений C02…C12, C14…C19); получено 2026-12-07 и 2026-12-08."
+    "en": "Source: assumption paragraphs of section 6 of VALUATION_RECONCILIATION.md (paragraphs that name a VAL line), classed by the check result of the repository-claim rows they cite and by the verdict word they open with; registers MARKET_REPO_CLAIMS.csv (claim rows C02…C12, C14…C19); retrieved 2026-12-07 and 2026-12-08.",
+    "ru": "Источник: абзацы о допущениях раздела 6 VALUATION_RECONCILIATION.md (абзацы, называющие строку VAL), по результату проверки цитируемых ими строк заявлений репозитория и по слову вердикта в начале; реестры MARKET_REPO_CLAIMS.csv (строки заявлений C02…C12, C14…C19); получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-valuation-assumptions.en.svg",
@@ -5787,8 +5787,8 @@
     "R11-G02"
    ],
    "source_caption": {
-    "en": "Source: the 19 rows of MARKET_REPO_CLAIMS.csv, by repo_status and check_result; registers MARKET_REPO_CLAIMS.csv (ids C01…C19); retrieved 2026-12-07 and 2026-12-08.",
-    "ru": "Источник: 19 строк MARKET_REPO_CLAIMS.csv по repo_status и check_result; реестры MARKET_REPO_CLAIMS.csv (id C01…C19); получено 2026-12-07 и 2026-12-08."
+    "en": "Source: the 19 rows of MARKET_REPO_CLAIMS.csv, by the repository's status and the check result; registers MARKET_REPO_CLAIMS.csv (ids C01…C19); retrieved 2026-12-07 and 2026-12-08.",
+    "ru": "Источник: 19 строк MARKET_REPO_CLAIMS.csv по статусу в репозитории и результату проверки; реестры MARKET_REPO_CLAIMS.csv (id C01…C19); получено 2026-12-07 и 2026-12-08."
    },
    "files": [
     "market-claim-check-results.en.svg",

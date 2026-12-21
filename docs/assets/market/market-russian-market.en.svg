@@ -1,56 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 681" width="1200" height="681" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 864" width="1200" height="864" role="img" aria-labelledby="t d">
 <title id="t">The Russian market: advertising and online education</title>
 <desc id="d">The Russian market: advertising and online education. Internet services took 52.0% of Russian media advertising in 2025 (D71: ₽510.1 B of ₽981.6 B, AKAR); the top-100 online-education companies earned ₽43.5 B in Q3 2026 (Smart Ranking, THIRD-PARTY ESTIMATE).  Source: AKAR; Smart Ranking (rows R14-001…R14-003, R14-005, R14-009, R14-010, R14-012); derived D71; retrieved 2026-12-08. Status - AKAR company rows are VERIFIED, Smart Ranking is a rating agency; by row status: VERIFIED: R14-001…R14-003, R14-005, R14-009; THIRD-PARTY ESTIMATE: R14-010, R14-012; D71: VERIFIED inputs.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='681' rx='12' fill='url(#bg)'/>
+<rect width='1200' height='864' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>The Russian market: advertising and online education</text>
 <text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Rows in roubles from AKAR and Smart Ranking; panels by unit</text>
 <text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700'>RUB, BY UNIT</text>
 <text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Internet services took 52.0% of Russian media advertising in 2025 (D71: ₽510.1 B of ₽981.6 B, AKAR); the top-100</text>
 <text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>online-education companies earned ₽43.5 B in Q3 2026 (Smart Ranking, THIRD-PARTY ESTIMATE).</text>
-<rect x='24' y='156' width='684.0' height='468' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<rect x='24' y='156' width='1152.0' height='426' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
 <text x='42' y='188' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>AKAR: advertising volume in 2025</text>
-<text x='42' y='208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>RUB billion; one year; linear scale from 0; the regional figure excludes Moscow</text>
-<text x='42' y='249' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Total advertising volume in main</text>
-<text x='42' y='270' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>distribution segments (media ads)</text>
+<text x='42' y='208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>RUB billion; one year; linear scale from 0; the regional figure excludes Moscow; scale 0–₽981.6 B (this panel only)</text>
+<text x='42' y='249' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Total advertising volume in main distribution segments (media</text>
+<text x='42' y='270' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>ads)</text>
 <text x='42' y='291' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-001 · 2025 · VERIFIED</text>
-<rect x='382.0' y='256.5' width='214.1' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='606.1' y='274.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽981.6 B</text>
-<text x='42' y='334' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Internet services segment</text>
-<text x='42' y='355' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>advertising volume</text>
-<text x='42' y='376' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-002 · 2025 · VERIFIED</text>
-<rect x='382.0' y='341.5' width='111.3' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='503.3' y='359.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽510.1 B</text>
-<text x='42' y='419' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Video (TV+OLV) segment volume</text>
-<text x='42' y='440' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-003 · 2025 · VERIFIED</text>
-<rect x='382.0' y='416.0' width='68.1' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='460.1' y='434.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽312 B</text>
-<text x='42' y='483' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Regional ad market excluding</text>
-<text x='42' y='504' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Moscow, 2025</text>
-<text x='42' y='525' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-009 · 2025 · VERIFIED</text>
-<rect x='382.0' y='490.5' width='27.4' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='419.4' y='508.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽125.4 B</text>
-<text x='42' y='568' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Promo industry volume</text>
-<text x='42' y='589' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-005 · 2025 · VERIFIED</text>
-<rect x='382.0' y='565.0' width='13.3' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='405.3' y='583.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽60.9 B</text>
-<rect x='720.0' y='156' width='456.0' height='468' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='738.0' y='188' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Smart Ranking: online education, Q3 2026</text>
-<text x='738.0' y='208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>RUB billion; one quarter; linear scale from 0; a rating</text>
-<text x='738.0' y='229' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>agency's estimate</text>
-<text x='738.0' y='270' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Revenue of top-100</text>
-<text x='738.0' y='291' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>companies, Q3 2026</text>
-<text x='738.0' y='312' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-010 · Q3 2026 ·</text>
-<text x='738.0' y='333' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>THIRD-PARTY ESTIMATE</text>
-<rect x='964.0' y='288.0' width='110.6' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='1084.6' y='306.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽43.5 B</text>
-<text x='738.0' y='376' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Adult DPO segment</text>
-<text x='738.0' y='397' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>revenue Q3 2026</text>
-<text x='738.0' y='418' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-012 · Q3 2026 ·</text>
-<text x='738.0' y='439' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>THIRD-PARTY ESTIMATE</text>
-<rect x='964.0' y='394.0' width='28.0' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='1002.0' y='412.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽11 B</text>
-<line x1='24.0' y1='636.0' x2='1176.0' y2='636.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='660' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: AKAR; Smart Ranking; derived; retrieved 2026-12-08.</text>
+<rect x='616.0' y='256.5' width='448.1' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='1074.1' y='274.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽981.6 B</text>
+<text x='42' y='334' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Internet services segment advertising volume</text>
+<text x='42' y='355' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-002 · 2025 · VERIFIED</text>
+<rect x='616.0' y='331.0' width='232.9' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='858.9' y='349.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽510.1 B</text>
+<text x='42' y='398' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Video (TV+OLV) segment volume</text>
+<text x='42' y='419' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-003 · 2025 · VERIFIED</text>
+<rect x='616.0' y='395.0' width='142.4' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='768.4' y='413.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽312 B</text>
+<text x='42' y='462' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Regional ad market excluding Moscow, 2025</text>
+<text x='42' y='483' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-009 · 2025 · VERIFIED</text>
+<rect x='616.0' y='459.0' width='57.2' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='683.2' y='477.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽125.4 B</text>
+<text x='42' y='526' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Promo industry volume</text>
+<text x='42' y='547' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-005 · 2025 · VERIFIED</text>
+<rect x='616.0' y='523.0' width='27.8' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='653.8' y='541.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽60.9 B</text>
+<rect x='24' y='594' width='1152.0' height='213' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42' y='626' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Smart Ranking: online education, Q3 2026</text>
+<text x='42' y='646' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>RUB billion; one quarter; linear scale from 0; a rating agency's estimate; scale 0–₽43.5 B (this panel only)</text>
+<text x='42' y='687' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Revenue of top-100 companies, Q3 2026</text>
+<text x='42' y='708' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-010 · Q3 2026 · THIRD-PARTY ESTIMATE</text>
+<rect x='616.0' y='684.0' width='458.6' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='1084.6' y='702.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽43.5 B</text>
+<text x='42' y='751' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Adult DPO segment revenue Q3 2026</text>
+<text x='42' y='772' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-012 · Q3 2026 · THIRD-PARTY ESTIMATE</text>
+<rect x='616.0' y='748.0' width='116.0' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='742.0' y='766.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>₽11 B</text>
+<line x1='24.0' y1='819.0' x2='1176.0' y2='819.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='843' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: AKAR; Smart Ranking; derived; retrieved 2026-12-08.</text>
 </svg>
