@@ -20,7 +20,7 @@
 
 <details><summary>Figure description</summary>
 
-Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): ■ Filed, 27 Jan 2024 · Baikonur \| ★ Kazpatent filing, GFS · Nov 2024 \| ★ Kazpatent filing, Inspira-X · Sep 2025 \| ★ Kazpatent filings, Fractal + Biophotonic · Nov 2025 \| ★ Kazpatent, ASRP.art PCT withdrawn · 2026 \| ★ Kazpatent filing, ASRP.drift KZ 2026/0347.1 · Mar 2026. ASRP LLC (Florida): ■ Filed, 10 Oct 2017 \| ◆ Name change, 28 Feb 2018 \| ▲ Reinstatement, 10 Jun 2025 \| ● Annual report, 2024 · filed 10 Jun 2025 \| ● Annual report, 2025 · filed 10 Jun 2025 \| ● Annual report, 2026 · filed 28 Feb 2026 \| ◐ Address change, 28 Feb 2026 · St. Petersburg, FL.
+Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): ■ Filed, 27 Jan 2024 · Baikonur. ASRP LLC (Florida): ■ Filed, 10 Oct 2017 \| ◆ Name change, 28 Feb 2018 \| ▲ Reinstatement, 10 Jun 2025 \| ● Annual report, 2024 · filed 10 Jun 2025 \| ● Annual report, 2025 · filed 10 Jun 2025 \| ● Annual report, 2026 · filed 28 Feb 2026 \| ◐ Address change, 28 Feb 2026 · St. Petersburg, FL.
 
 </details>
 

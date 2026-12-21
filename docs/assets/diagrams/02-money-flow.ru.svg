@@ -1,29 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 688" width="1200" height="688" role="img" aria-labelledby="t d">
 <title id="t">Поток денег: кто за что платит</title>
-<desc id="d">Слева кластеры, создающие ценность, справа — кто платит. За R&amp;D и патенты платят B2B (лицензии, R&amp;D-контракты) и B2G / оборонка (DoD, VA, госпрогнозы). За мета-кластер GMS платят B2G / оборонка и комиссии транзакций (Kapusta.money). За контент и медиа — реклама и партнёрка (CPM, CPC, Amazon). За образование и аудиторию и за коммерцию и Lifestyle — B2C (курсы, подписки, товары). Один пунктирный поток данных: Arcanum12th_BOT (данные снов) передаёт биосенсорные данные в GMS.</desc>
+<desc id="d">Слева кластеры, создающие ценность, справа — кто платит. За R&amp;D и патенты платят B2B (лицензии, R&amp;D-контракты) и B2G / оборонка (DoD, VA, госпрогнозы). За мета-кластер GMS платят B2G / оборонка и комиссии транзакций (Kapusta.money). За контент и медиа — реклама и партнёрка (CPM, CPC, Amazon). За образование и аудиторию и за коммерцию и Lifestyle — B2C (курсы, подписки, товары). Один пунктирный поток данных: Arcanum12th_BOT (данные снов) передаёт биосенсорные данные в GMS. Статус: B2B и B2G — цели, комиссии транзакций — концепция, реклама и партнёрка работают (заявлено), в B2C есть продажи (заявлено).</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='688' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>Поток денег: кто за что платит</text>
-<text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Слева кластеры, справа источники выручки</text>
+<text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Слева кластеры, справа задуманные источники выручки; статус у каждого</text>
 <text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ПОТОК ДЕНЕГ</text>
 <text x='40' y='108' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>ЧТО СОЗДАЁТ ЦЕННОСТЬ</text>
 <text x='1160' y='108' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='end' font-weight='800'>КТО ПЛАТИТ</text>
 <rect x='860' y='124' width='300' height='104' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='874' y='173.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2B</text>
-<text x='874' y='195.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>лицензии · R&amp;D-контракты</text>
+<text x='874' y='162.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2B</text>
+<text x='874' y='184.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>лицензии · R&amp;D-контракты</text>
+<text x='874' y='207.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>○ цель</text>
 <rect x='860' y='234' width='300' height='104' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='874' y='283.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2G / оборонка</text>
-<text x='874' y='305.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>DoD · VA · госпрогнозы</text>
+<text x='874' y='272.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2G / оборонка</text>
+<text x='874' y='294.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>DoD · VA · госпрогнозы</text>
+<text x='874' y='317.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>○ цель</text>
 <rect x='860' y='344' width='300' height='104' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='874' y='393.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Комиссии транзакций</text>
-<text x='874' y='415.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Kapusta.money</text>
+<text x='874' y='382.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Комиссии транзакций</text>
+<text x='874' y='404.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Kapusta.money</text>
+<text x='874' y='427.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>○ концепция</text>
 <rect x='860' y='454' width='300' height='104' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='874' y='503.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Реклама и партнёрка</text>
-<text x='874' y='525.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>CPM · CPC · Amazon</text>
+<text x='874' y='492.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Реклама и партнёрка</text>
+<text x='874' y='514.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>CPM · CPC · Amazon</text>
+<text x='874' y='537.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>● работает (заявлено)</text>
 <rect x='860' y='564' width='300' height='104' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='874' y='613.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2C</text>
-<text x='874' y='635.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>курсы · подписки · товары</text>
+<text x='874' y='602.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2C</text>
+<text x='874' y='624.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>курсы · подписки · товары</text>
+<text x='874' y='647.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>● есть продажи (заявлено)</text>
 <rect x='450' y='150' width='270' height='104' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='464' y='210.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>R&amp;D и патенты</text>
 <rect x='450' y='262' width='270' height='104' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
@@ -51,7 +56,7 @@
 <path d='M313.0,314.0 L446.0,314.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
 <text x='379.5' y='306.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='middle' font-weight='600'>биосенсор</text>
 <line x1='40' y1='662' x2='80' y2='662' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
-<text x='90' y='666' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>поток оплаты</text>
-<line x1='230.2011' y1='662' x2='270.2011' y2='662' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'/>
-<text x='280.2011' y='666' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>поток данных, не оплата</text>
+<text x='90' y='666' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>задуманный поток оплаты</text>
+<line x1='334.14525000000003' y1='662' x2='374.14525000000003' y2='662' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'/>
+<text x='384.14525000000003' y='666' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>поток данных, не оплата</text>
 </svg>

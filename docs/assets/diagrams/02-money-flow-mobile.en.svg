@@ -1,61 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1164" width="480" height="1164" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1158" width="480" height="1158" role="img" aria-labelledby="t d">
 <title id="t">Money flow: who pays for what</title>
-<desc id="d">Left: clusters that generate value. Right: who pays. R&amp;D and Patents is paid by B2B (licensing, R&amp;D contracts) and B2G / Defense (DoD, VA, government forecasts). GMS meta-cluster is paid by B2G / Defense and by transaction fees (Kapusta.money). Content and Media is paid by Ads and Affiliate (CPM, CPC, Amazon). Edu and Audience and Commerce and Lifestyle are paid by B2C (courses, subscriptions, products). One dashed data flow: Arcanum12th_BOT (dream data) feeds biosensor data into GMS.</desc>
+<desc id="d">Left: clusters that generate value. Right: who pays. R&amp;D and Patents is paid by B2B (licensing, R&amp;D contracts) and B2G / Defense (DoD, VA, government forecasts). GMS meta-cluster is paid by B2G / Defense and by transaction fees (Kapusta.money). Content and Media is paid by Ads and Affiliate (CPM, CPC, Amazon). Edu and Audience and Commerce and Lifestyle are paid by B2C (courses, subscriptions, products). One dashed data flow: Arcanum12th_BOT (dream data) feeds biosensor data into GMS. Status: B2B and B2G are targets, transaction fees a concept, ads and affiliate active (stated), B2C has some sales (stated).</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='1164' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1158' rx='12' fill='url(#bg)'/>
 
 <text x='16' y='34' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · MONEY FLOW</text>
 <text x='16' y='66' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Money flow: who pays for what</text>
-<text x='16' y='88' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Clusters on the left, revenue sources on the right</text>
-<text x='12' y='118' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>WHAT CREATES VALUE</text>
-<text x='468' y='118' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='end' font-weight='800'>WHO PAYS</text>
-<rect x='12' y='132' width='196' height='214' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='26' y='247.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>R&amp;D &amp; Patents</text>
-<rect x='12' y='368' width='196' height='96' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='26' y='413.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Arcanum12th_BOT</text>
-<text x='26' y='435.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>dream data</text>
-<rect x='12' y='522' width='196' height='214' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='26' y='626.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>GMS</text>
-<text x='26' y='648.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>meta-cluster</text>
-<rect x='12' y='758' width='196' height='96' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='26' y='814.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Content &amp; Media</text>
-<rect x='12' y='876' width='196' height='96' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='26' y='932.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Edu &amp; Audience</text>
-<rect x='12' y='994' width='196' height='96' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='16' y='88' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Clusters on the left, intended revenue sources on the</text>
+<text x='16' y='110' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>right; status per source</text>
+<text x='12' y='140' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>WHAT CREATES VALUE</text>
+<text x='468' y='140' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='end' font-weight='800'>WHO PAYS</text>
+<rect x='12' y='154' width='204' height='220' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='26' y='272.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>R&amp;D &amp; Patents</text>
+<rect x='12' y='396' width='204' height='84' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='26' y='435.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Arcanum12th_BOT</text>
+<text x='26' y='457.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>dream data</text>
+<rect x='12' y='538' width='204' height='220' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
+<text x='26' y='645.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>GMS</text>
+<text x='26' y='667.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>meta-cluster</text>
+<rect x='12' y='780' width='204' height='92' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='26' y='834.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Content &amp; Media</text>
+<rect x='12' y='894' width='204' height='84' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='26' y='944.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Edu &amp; Audience</text>
+<rect x='12' y='1000' width='204' height='84' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
 <text x='26' y='1039.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Commerce &amp;</text>
 <text x='26' y='1062.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Lifestyle</text>
-<rect x='272' y='132' width='196' height='96' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='286' y='166.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2B</text>
-<text x='286' y='188.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>licensing · R&amp;D</text>
-<text x='286' y='210.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>contracts</text>
-<rect x='272' y='250' width='196' height='368' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='286' y='420.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2G / Defense</text>
-<text x='286' y='442.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>DoD · VA · gov</text>
-<text x='286' y='464.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>forecasts</text>
-<rect x='272' y='640' width='196' height='96' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='286' y='674.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>TX fees</text>
-<text x='286' y='696.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>transaction fees</text>
-<text x='286' y='718.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(Kapusta.money)</text>
-<rect x='272' y='758' width='196' height='96' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='286' y='803.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Ads &amp; Affiliate</text>
-<text x='286' y='825.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>CPM · CPC · Amazon</text>
-<rect x='272' y='876' width='196' height='214' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='286' y='969.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2C</text>
-<text x='286' y='991.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>courses · subs ·</text>
-<text x='286' y='1013.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>products</text>
+<rect x='264' y='154' width='204' height='114' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='278' y='186.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2B</text>
+<text x='278' y='208.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>licensing · R&amp;D</text>
+<text x='278' y='230.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>contracts</text>
+<text x='278' y='253.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>○ target</text>
+<rect x='264' y='290' width='204' height='332' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='278' y='431.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2G / Defense</text>
+<text x='278' y='453.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>DoD · VA · gov</text>
+<text x='278' y='475.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>forecasts</text>
+<text x='278' y='498.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>○ target</text>
+<rect x='264' y='644' width='204' height='114' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='278' y='676.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>TX fees</text>
+<text x='278' y='698.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>transaction fees</text>
+<text x='278' y='720.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(Kapusta.money)</text>
+<text x='278' y='743.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>○ concept</text>
+<rect x='264' y='780' width='204' height='92' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='278' y='812.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Ads &amp; Affiliate</text>
+<text x='278' y='834.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>CPM · CPC · Amazon</text>
+<text x='278' y='857.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>● active (stated)</text>
+<rect x='264' y='894' width='204' height='190' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='278' y='952.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>B2C</text>
+<text x='278' y='974.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>courses · subs ·</text>
+<text x='278' y='996.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>products</text>
+<text x='278' y='1019.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>● some sales</text>
+<text x='278' y='1042.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>(stated)</text>
 <defs><marker id='m38bdf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker></defs>
-<path d='M211.0,180.0 L268.0,180.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M211.0,298.0 L268.0,298.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M211.0,570.0 L268.0,570.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M211.0,688.0 L268.0,688.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M211.0,806.0 L268.0,806.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M211.0,924.0 L268.0,924.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M211.0,1042.0 L268.0,1042.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M219.0,211.0 L260.0,211.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M219.0,332.0 L260.0,332.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M219.0,580.0 L260.0,580.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M219.0,701.0 L260.0,701.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M219.0,826.0 L260.0,826.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M219.0,936.0 L260.0,936.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M219.0,1042.0 L260.0,1042.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
 <defs><marker id='m818cf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#818cf8'/></marker></defs>
-<path d='M40.0,467.0 L40.0,518.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<text x='52' y='497' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='600'>biosensor feed</text>
-<line x1='16' y1='1108' x2='56' y2='1108' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
-<text x='66' y='1112' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>payment flow</text>
-<line x1='16' y1='1134' x2='56' y2='1134' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'/>
-<text x='66' y='1138' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>data feed, not a payment</text>
+<path d='M40.0,483.0 L40.0,534.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<text x='52' y='513' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='600'>biosensor feed</text>
+<line x1='16' y1='1102' x2='56' y2='1102' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
+<text x='66' y='1106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>intended payment flow</text>
+<line x1='16' y1='1128' x2='56' y2='1128' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'/>
+<text x='66' y='1132' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>data feed, not a payment</text>
 </svg>

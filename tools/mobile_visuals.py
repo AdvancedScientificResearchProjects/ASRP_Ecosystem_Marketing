@@ -188,60 +188,14 @@ def flow(lang):
 
 
 # --- money engine v2 -------------------------------------------------------------------------
-# Strings below are the inline strings of money_engine_v2.svg_fallback(); parse them from the
-# desktop file so that the two cannot drift.
-def _me_texts(lang):
-    import re
-    import html
-    src = open(os.path.join(ROOT, INFO_DIR, "money-engine-v2.%s.svg" % lang), encoding="utf-8").read()
-    title = html.unescape(re.search(r'<title id="t">(.*?)</title>', src).group(1))
-    sub = html.unescape(re.search(r'<desc id="d">(.*?)</desc>', src).group(1))
-    tag = html.unescape(re.search(r'text-anchor="end"[^>]*>(.*?)</text>', src).group(1))
-    hub = [html.unescape(m) for m in re.findall(r'<text x="900"[^>]*>(.*?)</text>', src)]
-    foot = html.unescape(re.search(r'<text x="40" y="1050"[^>]*>(.*?)</text>', src).group(1))
-    nodes = []
-    for m in re.finditer(r'<line class="edge"[^>]*stroke="(#\w+)".*?<text[^>]*>(.*?)</text><text[^>]*>(.*?)</text>', src):
-        nodes.append((html.unescape(m.group(2)), html.unescape(m.group(3)), m.group(1)))
-    return title, sub, tag, hub, nodes, foot
-
-
 def money(lang):
-    title, sub, tag, hub, nodes, foot = _me_texts(lang)
-    assert len(nodes) == 8 and len(hub) == 2, (len(nodes), hub)
-    hdr, y = header(None, title, sub, tag)
-    o = list(hdr)
-    y += 22
-    # hub
-    cx = W / 2
-    o.append("<rect x='%d' y='%d' width='%d' height='86' rx='43' fill='%s' stroke='%s' stroke-width='3'/>"
-             % (PAD + 60, y, W - 2 * PAD - 120, PANEL_HI, GOLD))
-    o.append(text(cx, y + 38, hub[0], 22, INK, "middle", 700))
-    o.append(text(cx, y + 64, hub[1], 16, MUTED, "middle", 400, 0, W - 2 * PAD - 140))
-    hub_bottom = y + 86
-    y = hub_bottom + 30
-    sx = 40
-    top_spine = hub_bottom
-    for label, hint, col in nodes:
-        lines = wrap(label, 18, W - 2 * PAD - 70, True)
-        h = 18 + 24 * len(lines) + 26
-        o.append("<line x1='%d' y1='%.0f' x2='%d' y2='%.0f' stroke='%s' stroke-width='2.4' stroke-opacity='0.8' "
-                 "stroke-dasharray='9 8'/>" % (sx, y + h / 2, 64, y + h / 2, col))
-        o.append("<g transform='translate(64 %.0f)'><rect width='%d' height='%d' rx='14' fill='%s' stroke='%s' "
-                 "stroke-width='2'/>" % (y, W - 64 - PAD, h, PANEL, col))
-        ty = 30
-        for ln in lines:
-            o.append(text(16, ty, ln, 18, INK, "start", 700))
-            ty += 24
-        o.append(text(16, ty, hint, 16, col, "start", 400, 0, W - 64 - PAD - 32))
-        o.append("</g>")
-        last_mid = y + h / 2
-        y += h + 14
-    o.insert(len(hdr), "<line x1='%d' y1='%.0f' x2='%d' y2='%.0f' stroke='%s' stroke-width='2.4' stroke-opacity='0.8'/>"
-             % (sx, top_spine, sx, last_mid, GOLD))
-    y += 14
-    f, y = block(PAD, y, foot, 15, MUTED, 400, W - 2 * PAD, 21)
-    o += f
-    return finish((INFO_DIR, "money-engine-v2"), lang, int(y + 10), title, sub, o)
+    """Phone twin drawn by the same function as the desktop file (money_engine_v2.svg_fallback, phone=True)."""
+    rel = "%s/money-engine-v2-mobile.%s.svg" % (INFO_DIR, lang)
+    path = os.path.join(ROOT, rel)
+    open(path, "w", encoding="utf-8").write(me.svg_fallback(lang, phone=True))
+    png = path[:-4] + ".png"
+    subprocess.run(["rsvg-convert", "-w", "960", path, "-o", png], check=True)
+    return [path, png]
 
 
 def build():

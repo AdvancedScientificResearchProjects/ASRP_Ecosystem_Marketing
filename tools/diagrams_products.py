@@ -138,6 +138,7 @@ LOOP = {
         "ai": ("ASRP.drift AI", ["data readout"]),
         "met": ("Metrics", ["+ working memory", "− mental noise", "+ cognitive load"]),
         "prem": ("Premium B2C + B2B", ["individuals · executives"]),
+        "met_st": "○ target, not measured", "prem_st": "○ target market",
     },
     "ru": {
         "title": "Измерительная петля DAAT",
@@ -154,6 +155,7 @@ LOOP = {
         "ai": ("ASRP.drift AI", ["разбор данных"]),
         "met": ("Метрики", ["+ рабочая память", "− ментальный шум", "+ когнитивная нагрузка"]),
         "prem": ("Премиум B2C + B2B", ["физлица · C-level"]),
+        "met_st": "○ цель, не измерено", "prem_st": "○ целевой рынок",
     },
 }
 
@@ -165,17 +167,19 @@ def loop(lang):
     sh, sg, y0 = 104, 16, 96
     ys = [y0 + i * (sh + sg) for i in range(4)]
     mid = y0 + (4 * sh + 3 * sg) / 2
-    dc = cv.box(24, mid - 62, 150, c["dc"][0], c["dc"][1], stroke=VIOLET, h=116, center=True, title_size=16)
-    worn = cv.box(200, mid - 55, 176, c["worn"][0], c["worn"][1], stroke=INK, h=116, center=True, title_size=16)
-    sens = [cv.box(404, y, 215, t, ln, stroke=col, h=sh, title_size=16) for (t, ln, col), y in zip(c["sens"], ys)]
-    ai = cv.box(656, mid - 62, 150, c["ai"][0], c["ai"][1], stroke=VIOLET, h=116, center=True, title_size=15)
-    met = cv.box(840, mid - 116, 140, c["met"][0], c["met"][1], stroke=AMBER, h=232, center=True, title_size=16)
-    prem = cv.box(1008, mid - 92, 168, c["prem"][0], c["prem"][1], stroke=GREEN, h=184, center=True, title_size=16)
+    dc = cv.box(24, mid - 70, 142, c["dc"][0], c["dc"][1], stroke=VIOLET, h=140, center=True, title_size=16)
+    worn = cv.box(190, mid - 58, 172, c["worn"][0], c["worn"][1], stroke=INK, h=116, center=True, title_size=16)
+    sens = [cv.box(392, y, 196, t, ln, stroke=col, h=sh, title_size=16) for (t, ln, col), y in zip(c["sens"], ys)]
+    ai = cv.box(622, mid - 58, 140, c["ai"][0], c["ai"][1], stroke=VIOLET, h=116, center=True, title_size=15)
+    met = cv.box(790, mid - 100, 196, c["met"][0], c["met"][1], [(c["met_st"], AMBER)], stroke=AMBER, h=200,
+                 center=True, title_size=16)
+    prem = cv.box(1014, mid - 90, 162, c["prem"][0], c["prem"][1], [(c["prem_st"], AMBER)], stroke=VIOLET, h=180,
+                  center=True, title_size=16)
     cv.arrow([right(dc), left(worn)])
     for b in sens:
         yb = b[1] + b[3] / 2
-        cv.arrow([right(worn), (387, right(worn)[1]), (387, yb), left(b)])
-        cv.arrow([right(b), (637, yb), (637, mid), left(ai)])
+        cv.arrow([right(worn), (376, right(worn)[1]), (376, yb), left(b)])
+        cv.arrow([right(b), (606, yb), (606, mid), left(ai)])
     cv.arrow([right(ai), left(met)])
     cv.arrow([right(met), left(prem)])
     cv.save(OUT + "09-daat-loop.%s.svg" % lang)
@@ -305,184 +309,112 @@ def promo(lang):
 # --- 17 media strategy ------------------------------------------------------------------------
 MEDIA = {
     "en": {
-        "title": "ASRP Media Strategy — Unified Content Factory",
+        "title": "ASRP media strategy: one asset, many channels",
+        "sub": "Target workflow: one source asset becomes about 11 platform posts; reach is not measured",
         "tag": "ASRP · MEDIA",
-        "desc": ("Raw assets (1 research event, 1 shoot, 1 publication: research event, product release, "
-                 "milestone / shoot) are ingested by the AI production layer (Vidrush-class): text prompt, "
-                 "script, footage, voice + SFX, edit-via-chat timeline. It produces for the Multi-platform "
-                 "publisher (DOHOO-class): 1 source asset to about 11 platform-specific units (7 video-class "
-                 "plus 4 text-class, automated). Video-class fan-out, 7 units: Pinterest Video, YouTube Shorts, "
-                 "Instagram Reels, Threads Video, LinkedIn Video, Facebook Reels, TikTok. Text-class fan-out, "
-                 "4 units via Video-to-Text and ChatGPT: Facebook posts and groups, Telegram, Threads text "
-                 "posts, WordPress project blogs. Parallel human-curated tracks, not part of the automated "
-                 "fan-out, are fed by the raw assets: YouTube and VK Video long-form video; Medium, "
-                 "ASRP.science, X (Twitter) and VK long-form text; LinkedIn long-form posts. Fan-out units "
-                 "and the parallel tracks feed the Discovery layer: Pinterest automation, Platform discovery, "
-                 "Classical SEO, AI-SEO (LLMs). Discovery leads to the Monetisation funnel: asrp.tech and "
-                 "project subdomains, ASRPshop (planned B2C storefront), Arcanum12th paid courses and "
-                 "certification, ASRP.media affiliate banners, ASRP.exchange / ASRP Market / stock.asrp.*, "
-                 "B2B / B2G direct pipelines. LinkedIn long-form posts also go to the funnel as B2B direct."),
-        "raw": ("Raw assets (1 research event · 1 shoot · 1 publication)",
-                [dict(lines=["Research event", "Product release", "Milestone / shoot"])]),
-        "ai": ("AI production layer (Vidrush-class)",
-               [dict(lines=["Text prompt → script → footage → voice + SFX → edit-via-chat timeline"])]),
-        "pub": ("Multi-platform publisher (DOHOO-class)",
-                [dict(lines=["1 source asset → ≈11 platform-specific units (7 video-class + 4 text-class, "
-                             "automated)"])]),
-        "par": ("Parallel human-curated tracks (not part of automated fan-out)",
-                [dict(title="YouTube · VK Video", lines=["long-form video", "(@ASRPtech and per-project)"]),
-                 dict(title="Medium · ASRP.science", lines=["X (Twitter) · VK", "long-form text"]),
-                 dict(title="LinkedIn long-form posts", lines=["2 companies + project groups",
-                                                               "(ASRP.art · ASRP.science · ...)"])]),
-        "vid": ("Video-class fan-out — 7 units",
-                [[dict(title="Pinterest Video", lines=["@asrp.art · @asrp.fashion"]),
-                  dict(title="YouTube Shorts", lines=["@ASRPtech · @ASRPart · @ASRPmedia · @ASRPfashion · "
-                                                      "@Arcanum12th"]),
-                  dict(title="Instagram Reels", lines=["@asrp.media · per-project"])],
-                 [dict(title="Threads Video", lines=["per-project"]),
-                  dict(title="LinkedIn Video", lines=["2 company pages + project groups"]),
-                  dict(title="Facebook Reels", lines=["per-project pages"])],
-                 [dict(title="TikTok", lines=["@asrp.tech · @asrp.media · @asrp.science",
-                                              "@asrp.art · @arcanum12th · @ovseannikova"])]]),
-        "txt": ("Text-class fan-out — 4 units (via Video-to-Text → ChatGPT)",
-                [[dict(title="Facebook", lines=["posts + groups"]),
-                  dict(title="Telegram", lines=["@ASRPtech · @electronics_MD · per-project channels"], w=1.4),
-                  dict(title="Threads", lines=["text posts"]),
-                  dict(title="WordPress", lines=["project blogs"])]]),
-        "dis": ("Discovery layer",
-                [[dict(title="Pinterest automation", lines=["hourly cron · SEO-keywords → AI image gen → "
-                                                            "3 boards parallel", "≈15-day US-traffic ramp-up"]),
-                  dict(title="Platform discovery", lines=["TikTok FYP · YouTube recs"])],
-                 [dict(title="Classical SEO", lines=["Google · Yandex", "site-map + cross-links"]),
-                  dict(title="AI-SEO (LLMs)", lines=["ChatGPT · Perplexity · Gemini · Claude cite ASRP"])]]),
-        "fun": ("Monetisation funnel",
-                [dict(lines=["asrp.tech + project subdomains", "Arcanum12th paid courses + certification",
-                             "ASRP.media affiliate banners (Amazon etc.)",
-                             "ASRP.exchange / ASRP Market / stock.asrp.*",
-                             "B2B / B2G direct pipelines", "(defense · pharma · corporate-wellness · agri)"],
-                      status=[("○ PLANNED: ASRPshop (B2C storefront)", AMBER)], center=True)]),
-        "ingest": "ingest", "produce": "produce", "b2b": "B2B direct",
-        "leg": ["dashed: feeds the discovery layer", "dashed: manual track, outside the fan-out",
-                "solid: pipeline step"],
+        "desc": ("Target workflow of the content factory; reach is not measured. 1 One source asset: a research "
+                 "event, product release, milestone or shoot. 2 AI production with a Vidrush-class tool: prompt, "
+                 "script, footage, voice, edit. 3 A DOHOO-class publisher turns the asset into about 11 platform "
+                 "units, automatically. 4 Seven video units (TikTok, YouTube Shorts, Instagram Reels, Facebook "
+                 "Reels, LinkedIn video, Threads video, Pinterest video) and four text units (Facebook, Telegram, "
+                 "Threads, WordPress). A manual long-form track outside the automation takes the same asset: "
+                 "YouTube, VK Video, Medium, ASRP.science, X, VK, LinkedIn articles. Both feed discovery: platform "
+                 "feeds (TikTok FYP, YouTube recommendations), Pinterest automation, classic SEO (Google, Yandex) "
+                 "and the aim of being cited in AI answers (ChatGPT, Perplexity, Gemini, Claude). Discovery leads "
+                 "to asrp.tech and project sites, Arcanum12th courses, affiliate banners and B2B / B2G contacts; "
+                 "ASRPshop and the ASRP Market /stock subdomain are planned."),
+        "boxes": [
+            ("1 · One source asset", ["research event · product release · milestone or shoot"]),
+            ("2 · AI production", ["Vidrush-class tool", "prompt → script → footage → voice → edit"]),
+            ("3 · Publisher: ≈11 units", ["DOHOO-class tool, automated, from one asset"]),
+            ("4 · 7 video + 4 text units", ["Video: TikTok · YouTube Shorts · Instagram Reels · Facebook Reels · "
+                                            "LinkedIn · Threads · Pinterest", "Text: Facebook · Telegram · Threads · "
+                                            "WordPress"]),
+        ],
+        "manual": ("Manual long-form (outside the automation)", ["YouTube · VK Video · Medium · ASRP.science · X · "
+                                                                 "VK · LinkedIn articles"]),
+        "dis": ("5 · Discovery", ["platform feeds: TikTok FYP, YouTube recommendations",
+                                  "Pinterest automation · classic SEO (Google, Yandex)",
+                                  "aim: cited in AI answers (ChatGPT, Perplexity, Gemini, Claude)"]),
+        "lead": ("6 · Where it leads", ["asrp.tech + project sites", "Arcanum12th courses", "affiliate banners",
+                                        "B2B / B2G contacts"]),
+        "planned": "○ planned: ASRPshop, ASRP\u00a0Market\u00a0/stock",
+        "leg": [("solid", TEAL, "pipeline step"), ("dashed", MUTED, "manual track, outside the automation")],
     },
     "ru": {
-        "title": "Медиа-стратегия ASRP — единый контент-завод",
+        "title": "Медиа-стратегия ASRP: один ассет, много каналов",
+        "sub": "Целевой процесс: один исходный ассет даёт около 11 публикаций; охват не измерен",
         "tag": "ASRP · МЕДИА",
-        "desc": ("Исходные ассеты (1 исследовательское событие, 1 съёмка, 1 публикация: исследовательское "
-                 "событие, релиз продукта, веха / съёмка) поступают в слой AI-производства (класс Vidrush): "
-                 "текстовый промпт, сценарий, футаж, голос + SFX, таймлайн монтажа через чат. Он передаёт "
-                 "результат мультиплатформенному паблишеру (класс DOHOO): 1 исходный ассет превращается в "
-                 "≈11 платформенных единиц (7 видеокласса + 4 текстового, автоматически). Видеоединицы, "
-                 "7 штук: Pinterest Video, YouTube Shorts, Instagram Reels, Threads Video, LinkedIn Video, "
-                 "Facebook Reels, TikTok. Текстовые, 4 штуки через Video-to-Text и ChatGPT: посты и группы "
-                 "Facebook, Telegram, текстовые посты Threads, блоги проектов на WordPress. Параллельные "
-                 "треки с ручной курацией, не входящие в автоматический веер, получают исходные ассеты: "
-                 "длинное видео на YouTube и VK Video; длинные тексты на Medium, ASRP.science, X (Twitter) "
-                 "и VK; длинные посты LinkedIn. Единицы веера и параллельные треки питают слой открытия: "
-                 "автоматизация Pinterest, открытие на платформах, классическое SEO, AI-SEO (LLM). Открытие "
-                 "ведёт в воронку монетизации: asrp.tech и поддомены проектов, ASRPshop (планируемая "
-                 "B2C-витрина), платные курсы Arcanum12th и сертификация, партнёрские баннеры ASRP.media, "
-                 "ASRP.exchange / ASRP Market / stock.asrp.*, прямые B2B / B2G-каналы. Длинные посты LinkedIn "
-                 "идут в воронку и напрямую как B2B direct."),
-        "raw": ("Исходные ассеты (1 исследовательское событие · 1 съёмка · 1 публикация)",
-                [dict(lines=["Исследовательское событие", "Релиз продукта", "Веха / съёмка"])]),
-        "ai": ("Слой AI-производства (класс Vidrush)",
-               [dict(lines=["Текстовый промпт → сценарий → футаж → голос + SFX → таймлайн монтажа через чат"])]),
-        "pub": ("Мультиплатформенный паблишер (класс DOHOO)",
-                [dict(lines=["1 исходный ассет → ≈11 платформенных единиц (7 видеокласса + 4 текстового, "
-                             "автоматически)"])]),
-        "par": ("Параллельные треки с ручной курацией (не входят в автоматический веер)",
-                [dict(title="YouTube · VK Video", lines=["длинное видео", "(@ASRPtech и по проектам)"]),
-                 dict(title="Medium · ASRP.science", lines=["X (Twitter) · VK", "длинные тексты"]),
-                 dict(title="Длинные посты LinkedIn", lines=["2 компании + группы проектов",
-                                                             "(ASRP.art · ASRP.science · ...)"])]),
-        "vid": ("Видеоединицы — 7 штук",
-                [[dict(title="Pinterest Video", lines=["@asrp.art · @asrp.fashion"]),
-                  dict(title="YouTube Shorts", lines=["@ASRPtech · @ASRPart · @ASRPmedia · @ASRPfashion · "
-                                                      "@Arcanum12th"]),
-                  dict(title="Instagram Reels", lines=["@asrp.media · по проектам"])],
-                 [dict(title="Threads Video", lines=["по проектам"]),
-                  dict(title="LinkedIn Video", lines=["2 страницы компаний + группы проектов"]),
-                  dict(title="Facebook Reels", lines=["страницы по проектам"])],
-                 [dict(title="TikTok", lines=["@asrp.tech · @asrp.media · @asrp.science",
-                                              "@asrp.art · @arcanum12th · @ovseannikova"])]]),
-        "txt": ("Текстовые — 4 штуки (через Video-to-Text → ChatGPT)",
-                [[dict(title="Facebook", lines=["посты + группы"]),
-                  dict(title="Telegram", lines=["@ASRPtech · @electronics_MD · каналы по проектам"], w=1.4),
-                  dict(title="Threads", lines=["текстовые посты"]),
-                  dict(title="WordPress", lines=["блоги проектов"])]]),
-        "dis": ("Слой открытия",
-                [[dict(title="Автоматизация Pinterest", lines=["почасовой cron · SEO-ключевые слова → "
-                                                               "генерация AI-изображений → 3 доски параллельно",
-                                                               "разгон ≈15 дней до трафика из США"]),
-                  dict(title="Открытие на платформах", lines=["TikTok FYP · рекомендации YouTube"])],
-                 [dict(title="Классическое SEO", lines=["Google · Yandex", "карта сайта + перекрёстные ссылки"]),
-                  dict(title="AI-SEO (LLM)", lines=["ChatGPT · Perplexity · Gemini · Claude цитируют ASRP"])]]),
-        "fun": ("Воронка монетизации",
-                [dict(lines=["asrp.tech + поддомены проектов", "Платные курсы Arcanum12th + сертификация",
-                             "Партнёрские баннеры (Amazon…)",
-                             "ASRP.exchange / ASRP Market / stock.asrp.*",
-                             "Прямые B2B / B2G-каналы", "(оборонка · фарма · корпоративный wellness · агро)"],
-                      status=[("○ ПЛАНИРУЕТСЯ: ASRPshop (B2C-витрина)", AMBER)], center=True)]),
-        "ingest": "приём", "produce": "производство", "b2b": "B2B direct",
-        "leg": ["пунктир: питает слой открытия", "пунктир: ручной трек вне веера", "сплошная: шаг конвейера"],
+        "desc": ("Целевой процесс контент-завода; охват не измерен. 1 Один исходный ассет: исследовательское "
+                 "событие, релиз продукта, веха или съёмка. 2 AI-производство инструментом класса Vidrush: промпт, "
+                 "сценарий, футаж, голос, монтаж. 3 Паблишер класса DOHOO автоматически превращает ассет примерно "
+                 "в 11 платформенных единиц. 4 Семь видеоединиц (TikTok, YouTube Shorts, Instagram Reels, "
+                 "Facebook Reels, видео LinkedIn, видео Threads, видео Pinterest) и четыре текстовые (Facebook, "
+                 "Telegram, Threads, WordPress). Ручной трек длинных форматов вне автоматизации берёт тот же "
+                 "ассет: YouTube, VK Video, Medium, ASRP.science, X, VK, статьи LinkedIn. Оба питают открытие: "
+                 "ленты платформ (TikTok FYP, рекомендации YouTube), автоматизация Pinterest, классическое SEO "
+                 "(Google, Yandex) и цель — цитирование в ответах ИИ (ChatGPT, Perplexity, Gemini, Claude). "
+                 "Открытие ведёт на asrp.tech и сайты проектов, к курсам Arcanum12th, партнёрским баннерам и "
+                 "B2B / B2G-контактам; ASRPshop и поддомен ASRP Market /stock планируются."),
+        "boxes": [
+            ("1 · Один исходный ассет", ["исследовательское событие · релиз продукта · веха или съёмка"]),
+            ("2 · AI-производство", ["инструмент класса Vidrush", "промпт → сценарий → футаж → голос → монтаж"]),
+            ("3 · Паблишер: ≈11 единиц", ["инструмент класса DOHOO, автоматически, из одного ассета"]),
+            ("4 · 7 видео + 4 текста", ["Видео: TikTok · YouTube Shorts · Instagram Reels · Facebook Reels · "
+                                        "LinkedIn · Threads · Pinterest", "Текст: Facebook · Telegram · Threads · "
+                                        "WordPress"]),
+        ],
+        "manual": ("Длинные форматы вручную (вне автоматизации)", ["YouTube · VK Video · Medium · ASRP.science · X · "
+                                                                   "VK · статьи LinkedIn"]),
+        "dis": ("5 · Открытие", ["ленты платформ: TikTok FYP, рекомендации YouTube",
+                                 "автоматизация Pinterest · классическое SEO (Google, Yandex)",
+                                 "цель: цитирование в ответах ИИ (ChatGPT, Perplexity, Gemini, Claude)"]),
+        "lead": ("6 · Куда это ведёт", ["asrp.tech + сайты проектов", "курсы Arcanum12th", "партнёрские баннеры",
+                                        "B2B / B2G-контакты"]),
+        "planned": "○ планируется: ASRPshop, ASRP\u00a0Market\u00a0/stock",
+        "leg": [("solid", TEAL, "шаг конвейера"), ("dashed", MUTED, "ручной трек вне автоматизации")],
     },
 }
+
+
+def media_layout(cv, c, x0, y0, width, cols=4, gap=40, rowgap=56):
+    """Two rows: the automated chain 1 → 4, then manual track · discovery · where it leads.
+    Returns the bottom y. Shared by the desktop file (cols=4)."""
+    bw = (width - (cols - 1) * gap) / cols
+    specs = [dict(title=t, lines=l, stroke=TEAL, title_size=16, valign="top") for t, l in c["boxes"]]
+    hA = max(mh(bw, sp) for sp in specs)
+    row = [cv.box(round(x0 + i * (bw + gap), 1), y0, round(bw, 1), h=hA, **sp) for i, sp in enumerate(specs)]
+    for a, b in zip(row, row[1:]):
+        cv.arrow([right(a), left(b)])
+    yB = y0 + hA + rowgap
+    man = dict(title=c["manual"][0], lines=c["manual"][1], stroke=MUTED, title_size=16, valign="top")
+    dis = dict(title=c["dis"][0], lines=c["dis"][1], stroke=VIOLET, title_size=16, valign="top")
+    lead = dict(title=c["lead"][0], lines=c["lead"][1], status=[(c["planned"], AMBER)], stroke=VIOLET,
+                title_size=16, valign="top")
+    wd = 2 * bw + gap
+    hB = max(mh(bw, man), mh(wd, dis), mh(bw, lead))
+    m = cv.box(round(x0, 1), yB, round(bw, 1), h=hB, **man)
+    d = cv.box(round(x0 + bw + gap, 1), yB, round(wd, 1), h=hB, **dis)
+    l = cv.box(round(x0 + 3 * (bw + gap), 1), yB, round(bw, 1), h=hB, **lead)
+    # asset -> manual track (dashed), manual -> discovery, fan-out -> discovery, discovery -> leads
+    cv.arrow([bottom(row[0]), top(m)], color=MUTED, dashed=True)
+    cv.arrow([right(m), left(d)], color=MUTED, dashed=True)
+    f = row[3]
+    ym = y0 + hA + rowgap / 2
+    cv.arrow([bottom(f), (f[0] + f[2] / 2, ym), (d[0] + d[2] * 0.75, ym), (d[0] + d[2] * 0.75, d[1] - 4)])
+    cv.arrow([right(d), left(l)])
+    return yB + hB
 
 
 def media(lang):
     c = MEDIA[lang]
     W = 1200
-    cv = Canvas(W, 1300, c["title"], c["desc"], c["title"], None, c["tag"])
-    LX, LW, RX, RW = 24, 300, 356, 770
-    y = 90
-
-    raw, rb = pan(cv, LX, y, LW, c["raw"][0], MUTED, [c["raw"][1]])
-    ai_y = raw[1] + raw[3] + 40
-    ai, ab = pan(cv, LX, ai_y, LW, c["ai"][0], BLUE, [c["ai"][1]])
-    pub_y = ai[1] + ai[3] + 40
-    pub, pb = pan(cv, LX, pub_y, LW, c["pub"][0], AMBER, [c["pub"][1]])
-    par_y = pub[1] + pub[3] + 40
-    par, qb = pan(cv, LX, par_y, LW, c["par"][0], MUTED, [[s] for s in c["par"][1]])
-    # raw -> AI, AI -> publisher
-    cx = LX + LW / 2
-    cv.arrow([(cx, raw[1] + raw[3] + 3), (cx, ai[1] - 4)], label=c["ingest"], label_at=(cx + 12, raw[1] + raw[3] + 25),
-             anchor="start", label_color=MUTED, label_box=120)
-    cv.arrow([(cx, ai[1] + ai[3] + 3), (cx, pub[1] - 4)], label=c["produce"],
-             label_at=(cx + 12, ai[1] + ai[3] + 25), anchor="start", label_color=MUTED, label_box=130)
-    # raw -> parallel tracks (manual): left margin lane
-    cv.arrow([(LX - 3, raw[1] + 40), (11, raw[1] + 40), (11, par[1] + 60), (LX - 4, par[1] + 60)],
-             color=MUTED, dashed=True)
-
-    vid, vb = pan(cv, RX, 90, RW, c["vid"][0], GREEN, c["vid"][1])
-    txt, tb = pan(cv, RX, vid[1] + vid[3] + 34, RW, c["txt"][0], AMBER, c["txt"][1])
-    dis, db = pan(cv, RX, txt[1] + txt[3] + 34, RW, c["dis"][0], VIOLET, c["dis"][1])
-    # publisher -> fan-outs
-    py = pub[1] + pub[3] / 2
-    bx = LX + LW + 16
-    for tgt in (vid, txt):
-        ty = tgt[1] + tgt[3] / 2
-        cv.arrow([(LX + LW + 3, py), (bx, py), (bx, ty), (RX - 4, ty)])
-    # fan-outs -> discovery
-    cv.arrow([(txt[0] + txt[2] / 2, txt[1] + txt[3] + 3), (txt[0] + txt[2] / 2, dis[1] - 4)], color=VIOLET, dashed=True)
-    ry = RX + RW + 24
-    vy = vid[1] + vid[3] / 2
-    dy = dis[1] + dis[3] / 2
-    cv.arrow([(RX + RW + 3, vy), (ry, vy), (ry, dy), (RX + RW + 4, dy)], color=VIOLET, dashed=True)
-    cv.arrow([(LX + LW + 3, dy), (RX - 4, dy)], color=VIOLET, dashed=True)
-    # funnel
-    fy = max(par[1] + par[3], dis[1] + dis[3]) + 44
-    fun, fb = pan(cv, LX, fy, W - 2 * LX, c["fun"][0], AMBER, [c["fun"][1]])
-    qx = LX + LW / 2
-    cv.arrow([(qx, qb[2][0][1] + qb[2][0][3] + 3), (qx, fun[1] - 4)], color=AMBER, label=c["b2b"],
-             label_at=(qx + 12, par[1] + par[3] + 28), anchor="start", label_color=AMBER, label_box=110)
-    cv.arrow([(dis[0] + dis[2] / 2, dis[1] + dis[3] + 3), (dis[0] + dis[2] / 2, fun[1] - 4)], color=AMBER)
-    ly = fun[1] + fun[3] + 34
-    H = int(ly + 20)
-    cv.h = H
-    cv.o[0] = cv.o[0].replace('viewBox="0 0 1200 1300"', 'viewBox="0 0 1200 %d"' % H).replace(
-        'height="1300"', 'height="%d"' % H).replace("height='1300'", "height='%d'" % H)
-    cv.legend(24, H - 16, [("dashed", VIOLET, c["leg"][0]), ("dashed", MUTED, c["leg"][1]), ("solid", TEAL, c["leg"][2])])
+    probe = Canvas(W, 2000, c["title"], c["desc"], c["title"], c["sub"], c["tag"])
+    end = media_layout(probe, c, 24, 104, W - 48)
+    H = int(end + 64)
+    cv = Canvas(W, H, c["title"], c["desc"], c["title"], c["sub"], c["tag"])
+    media_layout(cv, c, 24, 104, W - 48)
+    cv.legend(24, H - 22, c["leg"])
     cv.save(OUT + "17-media-strategy.%s.svg" % lang)
 
 

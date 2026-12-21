@@ -75,6 +75,7 @@ CF_BASE = (50000, 250000)                # crowdfunding base goal, planned not l
 CONSERV = (1.2e6, 2.0e6)   # cost floor: core P10 + measured repos discounted (raw corpora)
 BASE = (4.0e6, 6.0e6)      # scorecard mid + measured portfolio $2.32M + patron validation
 UPSIDE = (10.0e6, 22.0e6)  # patents granted AND B2G/B2B contracts landed
+DASH_CONSERV = (1.5e6, 2.2e6)  # dashboard only: conservative as in docs/VALUATION.md scenario table (cost floor + IP mid)
 
 
 def fmt_usd(v):
@@ -224,9 +225,9 @@ def credit(o, W, H, s_en):
 VAL_DASH = {
     "en": {
         "title": "ASRP ecosystem valuation — potential, not realized",
-        "desc": ("Valuation dashboard. Aggregate scenario ranges: conservative 0.8 to 1.5 million dollars "
-                 "(cost floor: computed core at P10 plus this repository's items at cost), base 3 to 5 million "
-                 "(scorecard mid plus computed core P50 plus patron validation), upside 10 to 22 million "
+        "desc": ("Valuation dashboard. Aggregate scenario ranges: conservative 1.5 to 2.2 million dollars "
+                 "(cost floor: grand cost basis at floor plus IP mid), base 4 to 6 million "
+                 "(scorecard mid plus grand cost basis of about 1.95 million plus patron validation), upside 10 to 22 million "
                  "(only if patents are granted and B2G/B2B contracts are signed). Computed asset core from "
                  "sibling repositories' live models, 2026-12-01: AION 739,287 dollars, Agents Hierarchy 425,308 "
                  "dollars, other assets 118,000 dollars, total 1,282,595 dollars at P50; range 485,484 to "
@@ -237,8 +238,8 @@ VAL_DASH = {
         "tag": "ASRP · VALUATION",
         "scen_lbl": "Aggregate ecosystem scenarios",
         "scen": [
-            ("Conservative — cost floor", "core P10 + raw corpora discounted", CONSERV, AMBER, "$1.2–2M"),
-            ("Base — scorecard + measured portfolio", "core P50 + $2.32M measured repos", BASE, GREEN, "$4–6M"),
+            ("Conservative — cost floor", "cost basis at floor + IP mid", DASH_CONSERV, AMBER, "$1.5–2.2M"),
+            ("Base — scorecard + cost basis", "scorecard mid + ≈$1.95M cost basis", BASE, GREEN, "$4–6M"),
             ("Upside — patents granted + contracts landed", "conditional only", UPSIDE, VIOLET, "$10–22M"),
         ],
         "core_lbl": "Computed asset core — live models (P50)",
@@ -250,16 +251,17 @@ VAL_DASH = {
         "range_lbl": "P10 – P90 range of the core",
         "chips": [
             ("Tender envelope: $5–25M per program if contracted", TEAL),
-            ("Measured portfolio $1.86M · human-team $2.40M", TEAL),
+            ("Cost basis ≈$1.95M · human-team $2.62M", TEAL),
             ("Staffing equivalent $114.7M/yr — reference, never added", MUTED),
         ],
         "foot": "Potential, not realized. No revenue booked, no patent granted, no signed customer. Not a public offer.",
     },
     "ru": {
         "title": "Капитализация экосистемы ASRP — потенциал",
-        "desc": ("Панель оценки. Диапазоны сводных сценариев: консервативный 0,8–1,5 млн долларов "
-                 "(затратный пол: ядро на P10 плюс статьи этого репозитория по себестоимости), базовый "
-                 "3–5 млн (середина скоринга плюс ядро на P50 плюс валидация меценатами), верхний "
+        "desc": ("Панель оценки. Диапазоны сводных сценариев: консервативный 1,5–2,2 млн долларов "
+                 "(затратный пол: итоговая затратная база на полу плюс середина ИС), базовый "
+                 "4–6 млн (середина скоринга плюс итоговая затратная база около 1,95 млн плюс валидация "
+                 "меценатами), верхний "
                  "10–22 млн (только при выданных патентах и подписанных контрактах B2G/B2B). Вычисленное "
                  "ядро активов из живых моделей смежных репозиториев, 2026-12-01: AION 739 287 долларов, "
                  "иерархия агентов 425 308 долларов, прочие активы 118 000 долларов, итого 1 282 595 "
@@ -271,8 +273,8 @@ VAL_DASH = {
         "tag": "ASRP · ОЦЕНКА",
         "scen_lbl": "Сводные сценарии экосистемы",
         "scen": [
-            ("Консервативный — затратный пол", "ядро P10 + сырые корпуса с дисконтом", CONSERV, AMBER, "$1,2–2 млн"),
-            ("Базовый — скоринг + измеренные репо", "ядро P50 + $2,32 млн портфель", BASE, GREEN, "$4–6 млн"),
+            ("Консервативный — затратный пол", "затратная база на полу + середина ИС", DASH_CONSERV, AMBER, "$1,5–2,2 млн"),
+            ("Базовый — скоринг + затратная база", "середина скоринга + ≈$1,95 млн", BASE, GREEN, "$4–6 млн"),
             ("Верхний — патенты выданы + контракты", "только при условиях", UPSIDE, VIOLET, "$10–22 млн"),
         ],
         "core_lbl": "Ядро активов — живые модели (P50)",
@@ -284,7 +286,7 @@ VAL_DASH = {
         "range_lbl": "Диапазон P10 – P90 ядра",
         "chips": [
             ("Тендерный коридор: $5–25 млн/программа при контракте", TEAL),
-            ("Измерено $1,86 млн · номинал команды $2,40 млн", TEAL),
+            ("Затратная база ≈$1,95 млн · номинал команды $2,62 млн", TEAL),
             ("Штатный эквивалент $114,7 млн/год — справочно", MUTED),
         ],
         "foot": "Потенциал, не реализовано. Выручки нет, патенты не выданы, подписанных клиентов нет. Не публичная офферта.",
@@ -1215,8 +1217,8 @@ VAL_LENSES = {
     "en": {
         "title": "Four lenses — four different questions, never one number",
         "desc": ("The valuation answers four different questions and keeps them separate. Lens 1 "
-                 "project cost: what has been built — measured grand 1.87 million dollars, human-team "
-                 "nominal 2.4 million, staffing equivalent 114.7 million per year. Lens 2 research "
+                 "project cost: what has been built — grand cost basis about 1.95 million dollars, "
+                 "human-team nominal 2.62 million, staffing equivalent 114.7 million per year. Lens 2 research "
                  "programs: measured analysis costs 54 thousand dollars, program envelope 5 to 25 "
                  "million if contracted, validation envelopes up to 100 million. Lens 3 "
                  "capitalization: potential scenarios 1.5 to 2.2, 4 to 6, 10 to 22 million. Lens 4 "
@@ -1226,8 +1228,8 @@ VAL_LENSES = {
         "sub": "Cost ≠ research ≠ capitalization ≠ sales — each lens has its own method and status",
         "tag": "ASRP · VALUATION",
         "cards": [
-            ("1 · PROJECT COST", "what has been built", ["Grand measured: $1.87M (repos $1.73M + web $0.14M)",
-                                                          "Human-team nominal: $2.40M",
+            ("1 · PROJECT COST", "what has been built", ["Cost basis: ≈$1.95M (repos $1.81M + web $0.14M)",
+                                                          "Human-team nominal: $2.62M",
                                                           "Staffing equivalent: $114.7M/yr — reference"],
              "Method: COCOMO II AI-calibrated + pages", TEAL),
             ("2 · RESEARCH PROGRAMS", "what research costs / pays", ["Measured analysis: $54K (DAAT, agri, emitter)",
@@ -1248,8 +1250,8 @@ VAL_LENSES = {
     "ru": {
         "title": "Четыре линзы — четыре вопроса, не одно число",
         "desc": ("Оценка отвечает на четыре разных вопроса и держит их раздельно. Линза 1 стоимость "
-                 "проекта: что построено — измеренный итог 1,87 млн долларов, номинал человеческой "
-                 "команды 2,4 млн, штатный эквивалент 114,7 млн в год. Линза 2 исследовательские "
+                 "проекта: что построено — итоговая затратная база около 1,95 млн долларов, номинал "
+                 "человеческой команды 2,62 млн, штатный эквивалент 114,7 млн в год. Линза 2 исследовательские "
                  "программы: измеренные затраты на анализ 54 тыс. долларов, коридор программы 5–25 млн "
                  "при контракте, коридоры подтверждения до 100 млн. Линза 3 капитализация: "
                  "потенциальные сценарии 1,5–2,2, 4–6, 10–22 млн. Линза 4 прогноз продаж: заявлено "
@@ -1259,8 +1261,8 @@ VAL_LENSES = {
         "sub": "Стоимость ≠ исследования ≠ капитализация ≠ продажи — у каждой линзы своя методика",
         "tag": "ASRP · ОЦЕНКА",
         "cards": [
-            ("1 · СТОИМОСТЬ ПРОЕКТА", "что построено", ["Измеренный итог: $1,87 млн (репо $1,73 млн + веб $0,14 млн)",
-                                                         "Номинал команды: $2,40 млн",
+            ("1 · СТОИМОСТЬ ПРОЕКТА", "что построено", ["Затратная база: ≈$1,95 млн (репо $1,81 млн + веб $0,14 млн)",
+                                                         "Номинал команды: $2,62 млн",
                                                          "Штатный эквивалент: $114,7 млн/год — справочно"],
              "Метод: COCOMO II AI-калибровка + страницы", TEAL),
             ("2 · ИССЛЕДОВАНИЯ", "что стоит / что платят", ["Измеренный анализ: $54 тыс. (DAAT, агро, эмиттер)",

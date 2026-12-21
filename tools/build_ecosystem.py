@@ -5,7 +5,8 @@
     python3 tools/build_ecosystem.py --check    exit 1 if any generated file differs from what it would write
 
 Writes:
-  README.md / README.ru.md   the block between <!-- ecosystem:start --> and <!-- ecosystem:end -->
+  README.md / README.ru.md   the block between <!-- ecosystem:start --> and <!-- ecosystem:end --> (section "Where things
+                             are"): one visible line per group, then the per-group tables folded in <details>
   llms.txt                   the whole file (a short map of the repository for language models)
   docs/data/ecosystem.jsonld the ecosystem as schema.org JSON-LD
 A repository with `public: false` is kept in the data but appears nowhere (no link, no name) until it is set to true.
@@ -105,19 +106,23 @@ def load_yaml(path: Path) -> dict:
 # --- rendering --------------------------------------------------------------------------------------------------
 T = {
     "en": {
-        "lead": "This repository is the entry point. Each part of the ecosystem keeps its own material in its own public "
-                "repository; this one links them and does not copy them. Research figures and statuses here defer to "
-                "the Research Hub.",
-        "col_repo": "Repository", "col_what": "What lives there", "col_go": "Go there to",
+        "lead": "Each part of ASRP keeps its own material in its own public repository; this one only links them. "
+                "Research figures defer to the Research Hub.",
+        "studies_short": "{n} public studies (list below)",
+        "here_short": "*You are here:* entry point · [Interactive graph]({graph})",
+        "details": "Details: what lives where",
+        "col_repo": "Repository", "col_what": "What lives there · go there to", "go": "Go there to",
         "studies": "Public study repositories ({n}), each with its own code, data and method:",
         "here": "You are here",
         "asof": "Repositories checked on GitHub on {d}. Private modules are not listed.",
     },
     "ru": {
-        "lead": "Этот репозиторий — точка входа. Каждая часть экосистемы хранит свои материалы в собственном открытом "
-                "репозитории; здесь на них даны ссылки, без копий. Научные цифры и статусы здесь берутся из "
-                "Научного хаба.",
-        "col_repo": "Репозиторий", "col_what": "Что там лежит", "col_go": "Зачем идти",
+        "lead": "Каждая часть ASRP хранит свои материалы в собственном открытом репозитории; этот репозиторий только "
+                "даёт на них ссылки. Научные цифры — по Научному хабу.",
+        "studies_short": "{n} открытых исследований (список ниже)",
+        "here_short": "*Вы здесь:* точка входа · [Интерактивный граф]({graph})",
+        "details": "Подробно: что где лежит",
+        "col_repo": "Репозиторий", "col_what": "Что там лежит · зачем идти", "go": "Зачем идти",
         "studies": "Открытые репозитории исследований ({n}), у каждого свой код, данные и метод:",
         "here": "Вы здесь",
         "asof": "Репозитории проверены на GitHub {d}. Закрытые модули не указаны.",
@@ -130,26 +135,32 @@ def visible(items):
 
 
 def readme_block(eco: dict, lang: str) -> str:
+    """Compact part (one line per group, visible on a phone) and the detail tables folded under it."""
     t, org = T[lang], eco["org"]
     hubs = visible(eco.get("hubs"))
     studies = visible(eco.get("studies"))
-    out = [START, GEN_NOTE, "", t["lead"], ""]
     self_ = eco["self"]
-    for g in eco["groups"]:
-        rows = [h for h in hubs if h["group"] == g["id"]]
-        if not rows:
-            continue
-        out += [f"**{g['title_' + lang]}**", "",
-                f"| {t['col_repo']} | {t['col_what']} | {t['col_go']} |", "|---|---|---|"]
+    groups = [(g, [h for h in hubs if h["group"] == g["id"]]) for g in eco["groups"]]
+    groups = [(g, rows) for g, rows in groups if rows]
+    out = [START, GEN_NOTE, "", t["lead"], ""]
+    for g, rows in groups:
+        links = [f"[{h['name_' + lang]}]({org}/{h['repo']})" for h in rows]
+        if g["id"] == "research" and studies:
+            links.append(t["studies_short"].format(n=len(studies)))
+        out.append(f"- **{g['title_' + lang]}:** " + " · ".join(links))
+    out.append("- " + t["here_short"].format(graph=eco.get("graph", eco["site"])))
+    out += ["", f"<details><summary>{t['details']}</summary>", ""]
+    for g, rows in groups:
+        out += [f"**{g['title_' + lang]}**", "", f"| {t['col_repo']} | {t['col_what']} |", "|---|---|"]
         for h in rows:
-            out.append(f"| [{h['name_' + lang]}]({org}/{h['repo']})<br>`{h['repo']}` | {h['role_' + lang]} | "
-                       f"{h['go_' + lang]} |")
+            out.append(f"| [{h['name_' + lang]}]({org}/{h['repo']})<br>`{h['repo']}` | {h['role_' + lang]}<br>"
+                       f"*{t['go']}:* {h['go_' + lang]} |")
         out.append("")
         if g["id"] == "research" and studies:
             out.append(t["studies"].format(n=len(studies)))
             out += [f"- [{s['title_' + lang]}]({org}/{s['repo']})" for s in studies]
             out.append("")
-    out += [f"*{t['here']}:* `{self_['repo']}` — {self_['role_' + lang]}.", "",
+    out += [f"*{t['here']}:* `{self_['repo']}` — {self_['role_' + lang]}.", "", "</details>", "",
             f"<sub>{t['asof'].format(d=eco['as_of'])}</sub>", END]
     return "\n".join(out)
 

@@ -101,8 +101,9 @@ MONEY = {
                  "is paid by B2G / Defense and by transaction fees (Kapusta.money). Content and Media is paid by "
                  "Ads and Affiliate (CPM, CPC, Amazon). Edu and Audience and Commerce and Lifestyle are paid by "
                  "B2C (courses, subscriptions, products). One dashed data flow: Arcanum12th_BOT (dream data) "
-                 "feeds biosensor data into GMS."),
-        "sub": "Clusters on the left, revenue sources on the right",
+                 "feeds biosensor data into GMS. Status: B2B and B2G are targets, transaction fees a concept, ads and "
+                 "affiliate active (stated), B2C has some sales (stated)."),
+        "sub": "Clusters on the left, intended revenue sources on the right; status per source",
         "tag": "ASRP · MONEY FLOW",
         "cols": ["WHAT CREATES VALUE", "WHO PAYS"],
         "src": [("Arcanum12th_BOT", ["dream data"]), ("Content & Media", []), ("Edu & Audience", []),
@@ -112,7 +113,9 @@ MONEY = {
                 ("TX fees", ["transaction fees (Kapusta.money)"]), ("Ads & Affiliate", ["CPM · CPC · Amazon"]),
                 ("B2C", ["courses · subs · products"])],
         "feed": "biosensor feed",
-        "legend": [("solid", TEAL, "payment flow"), ("dashed", VIOLET, "data feed, not a payment")],
+        "pay_st": [("○ target", AMBER), ("○ target", AMBER), ("○ concept", AMBER), ("● active (stated)", GOLD),
+                   ("● some sales (stated)", GOLD)],
+        "legend": [("solid", TEAL, "intended payment flow"), ("dashed", VIOLET, "data feed, not a payment")],
     },
     "ru": {
         "title": "Поток денег: кто за что платит",
@@ -121,8 +124,9 @@ MONEY = {
                  "B2G / оборонка и комиссии транзакций (Kapusta.money). За контент и медиа — реклама и "
                  "партнёрка (CPM, CPC, Amazon). За образование и аудиторию и за коммерцию и Lifestyle — B2C "
                  "(курсы, подписки, товары). Один пунктирный поток данных: Arcanum12th_BOT (данные снов) "
-                 "передаёт биосенсорные данные в GMS."),
-        "sub": "Слева кластеры, справа источники выручки",
+                 "передаёт биосенсорные данные в GMS. Статус: B2B и B2G — цели, комиссии транзакций — концепция, "
+                 "реклама и партнёрка работают (заявлено), в B2C есть продажи (заявлено)."),
+        "sub": "Слева кластеры, справа задуманные источники выручки; статус у каждого",
         "tag": "ASRP · ПОТОК ДЕНЕГ",
         "cols": ["ЧТО СОЗДАЁТ ЦЕННОСТЬ", "КТО ПЛАТИТ"],
         "src": [("Arcanum12th_BOT", ["данные снов"]), ("Контент и медиа", []), ("Образование и аудитория", []),
@@ -132,7 +136,9 @@ MONEY = {
                 ("Комиссии транзакций", ["Kapusta.money"]), ("Реклама и партнёрка", ["CPM · CPC · Amazon"]),
                 ("B2C", ["курсы · подписки · товары"])],
         "feed": "биосенсор",
-        "legend": [("solid", TEAL, "поток оплаты"), ("dashed", VIOLET, "поток данных, не оплата")],
+        "pay_st": [("○ цель", AMBER), ("○ цель", AMBER), ("○ концепция", AMBER), ("● работает (заявлено)", GOLD),
+                   ("● есть продажи (заявлено)", GOLD)],
+        "legend": [("solid", TEAL, "задуманный поток оплаты"), ("dashed", VIOLET, "поток данных, не оплата")],
     },
 }
 
@@ -145,7 +151,8 @@ def money(lang):
     cv.label(W - 40, 108, c["cols"][1], FS_SMALL, TEAL, "end", 800)
     bw, bh = 270, 104
     ys_pay = [124, 234, 344, 454, 564]
-    pay = [cv.box(W - 40 - 300, ys_pay[i], 300, t, ln, stroke=TEAL, h=bh, title_size=16) for i, (t, ln) in enumerate(c["pay"])]
+    pay = [cv.box(W - 40 - 300, ys_pay[i], 300, t, ln, [c["pay_st"][i]], stroke=TEAL, h=bh, title_size=16)
+           for i, (t, ln) in enumerate(c["pay"])]
     rd = cv.box(450, 150, bw, c["mid"][0][0], c["mid"][0][1], stroke=TEAL, h=bh, title_size=16)
     gms = cv.box(450, 262, bw, c["mid"][1][0], c["mid"][1][1], stroke=VIOLET, h=bh, title_size=16)
     bot = cv.box(40, 262, bw, c["src"][0][0], c["src"][0][1], stroke=GREEN, h=bh, title_size=16)
@@ -160,143 +167,138 @@ def money(lang):
 
 
 # --- 18 data flow -----------------------------------------------------------------------------
+# Statuses: Arcanum12th_BOT live (stated, docs/ECOSYSTEM.md evidence list); GFS proposed and conceptual, not
+# deployed (ASRP_Research_Hub); publications: 11 publications and reports (ASRP_Research_Hub); the Kapusta
+# mechanism "is described in the GFS patent application" is a project statement (application text not read).
 DATA = {
     "en": {
         "title": "ASRP data flow: raw biosignals → analytics → outputs",
-        "desc": ("Raw-data sources: Arcanum12th courses (extrasensory perception, expanded cognitive "
-                 "perception, TORO, bodybuilding, etc.; students upload on enrolment genetic analysis, EEG, "
-                 "electrodermal GSR, parasympathetic / ANS, medical workup) and Arcanum12th_BOT (dream journal, "
-                 "biosensor stream, geo-distributed, users worldwide). They send raw biological data and the "
-                 "dream and biosensor stream to the analytical layer (AI classification, pattern matching, "
-                 "Kapustin Dream Match Search AI Model, Banchenko Algorithm Extended). Downstream outputs: "
-                 "scientific publications (ResearchGate and journal articles, 8 canonical works), GFS forecasts "
-                 "(geopolitical, markets, geophysical events; sold B2G, B2B, B2C via ASRP Market) and GMS tokens "
-                 "(Mental Objects on QRL, stable neural patterns EEG / MEG / fMRI, tokenised consciousness "
-                 "states; traded on ASRP.exchange / ASRP Market / stock.asrp.*). Prediction outcomes go to the "
-                 "Kapusta rating substrate (motivation, stimulation, filtering), which feeds back: promotes "
-                 "contributors, filters low-quality forecasts, motivates biosensors. Documented in the GFS patent."),
-        "head": "ASRP data flow", "sub": "Raw biosignals → analytics → outputs",
+        "desc": ("Data design; what runs and what is a concept is marked. Sources: Arcanum12th courses "
+                 "(extrasensory and expanded cognitive perception, TORO, bodybuilding; students upload on enrolment "
+                 "genetics, EEG, GSR, ANS data and a medical workup; data upload stated, not verified) and "
+                 "Arcanum12th_BOT (dream journal, biosensor stream, users worldwide; live, stated). Both feed the "
+                 "analytical layer (AI classification and pattern matching, Kapustin Dream Match Search AI Model, "
+                 "Banchenko Algorithm Extended; stated, not verified). Outputs: scientific publications (8 on "
+                 "ResearchGate; the ASRP Research Hub lists 11 publications and reports), GFS forecasts (geopolitics, markets, "
+                 "geophysical events; target buyers B2G, B2B, B2C via ASRP Market; concept, not deployed) and GMS "
+                 "tokens (mental objects on QRL, stable EEG / MEG / fMRI patterns; to be traded on ASRP.exchange / "
+                 "ASRP Market; concept). Forecast outcomes go to the Kapusta rating (concept): an accurate forecast "
+                 "raises a contributor's status and Kapusta, an inaccurate one lowers it; stated to be described "
+                 "in the GFS patent application (not granted). The rating feeds back to the sources: it promotes contributors, "
+                 "filters forecasts and motivates biosensor use."),
+        "head": "ASRP data flow", "sub": "Raw biosignals → analytics → outputs; concepts are marked",
         "tag": "ASRP · DATA FLOW",
-        "p_src": "RAW DATA", "p_out": "OUTPUTS", "p_kap": "KAPUSTA",
-        "courses": ("Arcanum12th — courses", ["Extrasensory perception · Expanded cognitive perception · TORO · bodybuilding · etc.",
-                                              "Students upload on enrolment:",
-                                              "Genetic analysis · EEG · Electrodermal (GSR) · Parasympathetic / ANS · Medical workup"]),
-        "bot": ("Arcanum12th_BOT", ["Dream journal · Biosensor stream · Geo-distributed", "Users worldwide"]),
-        "layer": ("Analytical layer", ["AI classification · patterns", "Pattern matching", "Kapustin Dream Match Search AI Model",
-                                       "Banchenko Algorithm Extended"]),
-        "pubs": ("Scientific publications", ["ResearchGate + journal articles (see Complete publication list — 8 canonical works)"]),
-        "gfs": ("GFS forecasts", ["Geopolitical · Markets · Geophysical events", "Sold B2G, B2B, B2C via ASRP Market"]),
-        "gms": ("GMS tokens", ["Mental Objects on QRL · Stable neural patterns (EEG / MEG / fMRI) · Tokenised consciousness states",
-                               "Traded on ASRP.exchange / ASRP Market / stock.asrp.*"]),
-        "kap": ("Rating substrate: motivation + stimulation + filtering", ["Forecast accuracy ↑ → contributor status ↑, more Kapusta credited",
-                                                         "Forecast accuracy ↓ → contributor status ↓",
-                                                         "Documented in the GFS patent"]),
-        "e": ["raw biological data", "dream + biosensor stream", "paper drafts", "forecast candidates",
-              "objectified states", "prediction outcomes", "promotes contributors", "filters low-quality forecasts",
-              "motivates biosensors"],
-        "legend": [("solid", TEAL, "data and results"), ("dashed", VIOLET, "rating feedback loop")],
+        "cols": ["SOURCES", "ANALYSIS", "OUTPUTS", "RATING"],
+        "courses": ("Arcanum12th courses", ["perception · TORO · bodybuilding",
+                                            "on enrolment: genetics · EEG · GSR · ANS · medical workup"],
+                    [("○ data upload: stated", AMBER)]),
+        "bot": ("Arcanum12th_BOT", ["dream journal · biosensor stream · users worldwide"], [("● live (stated)", GOLD)]),
+        "layer": ("Analytical layer", ["AI classification · pattern matching", "Kapustin Dream Match Search AI Model",
+                                       "Banchenko Algorithm Extended"], [("○ stated, not verified", AMBER)]),
+        "pubs": ("Scientific publications", ["ResearchGate + journals"],
+                 [("● 8 on ResearchGate (Research Hub: 11 publications and reports)", GREEN)]),
+        "gfs": ("GFS forecasts", ["geopolitics · markets · geophysical events", "target buyers: B2G, B2B, B2C"],
+                [("○ concept, not deployed", AMBER)]),
+        "gms": ("GMS tokens", ["mental objects on QRL · stable EEG / MEG / fMRI patterns",
+                               "to trade on ASRP.exchange / ASRP Market"], [("○ concept", AMBER)]),
+        "kap": ("Kapusta rating", ["accurate forecast → status and Kapusta up", "inaccurate → status down",
+                                   "stated: described in the GFS patent application (not granted)"], [("○ concept", AMBER)]),
+        "e_out": "forecast outcomes",
+        "e_back": "feedback: promotes contributors · filters forecasts · motivates biosensor use",
+        "legend": [("solid", TEAL, "data and results"), ("dashed", VIOLET, "rating feedback (concept)")],
     },
     "ru": {
         "title": "Поток данных ASRP: сырые биосигналы → аналитика → результаты",
-        "desc": ("Источники сырых данных: курсы Arcanum12th (экстрасенсорное восприятие, расширенное "
-                 "когнитивное восприятие, ТОРО, бодибилдинг и т. д.; студенты загружают при записи генетику, "
-                 "ЭЭГ, КГР, показатели ВНС, анализы) и Arcanum12th_BOT (дневник снов, биосенсорный поток, "
-                 "гео-распределённый, пользователи по всему миру). Сырые биоданные и поток снов и биосенсоров "
-                 "идут в аналитический слой (AI-классификация, поиск паттернов, Kapustin Dream Match Search AI "
-                 "Model, Banchenko Algorithm Extended). Результаты: научные публикации (ResearchGate и "
-                 "журнальные статьи, 8 канонических работ), прогнозы GFS (геополитика, рынки, геофизические "
-                 "события; продаются B2G, B2B, B2C через ASRP Market) и GMS-токены (ментальные объекты на QRL, "
-                 "устойчивые нейропаттерны ЭЭГ / МЭГ / фМРТ, токенизированные состояния сознания; торгуются на "
-                 "ASRP.exchange / ASRP Market / stock.asrp.*). Результаты прогнозов поступают в субстрат "
-                 "рейтингов Kapusta (мотивация, стимуляция, фильтрация), который даёт обратную связь: "
-                 "продвижение контрибьюторов, фильтрация прогнозов, мотивация биодатчиков. Документировано в "
-                 "патенте GFS."),
-        "head": "Поток данных ASRP", "sub": "Сырые биосигналы → аналитика → результаты",
+        "desc": ("Схема данных; отмечено, что работает, а что — концепция. Источники: курсы Arcanum12th "
+                 "(экстрасенсорное и расширенное когнитивное восприятие, ТОРО, бодибилдинг; при записи студенты "
+                 "загружают генетику, ЭЭГ, КГР, данные ВНС и анализы; загрузка данных заявлена, не проверена) и "
+                 "Arcanum12th_BOT (дневник снов, биосенсорный поток, пользователи по всему миру; работает, "
+                 "заявлено). Оба питают аналитический слой (AI-классификация и поиск паттернов, Kapustin Dream "
+                 "Match Search AI Model, Banchenko Algorithm Extended; заявлено, не проверено). Результаты: "
+                 "научные публикации (8 на ResearchGate; в ASRP Research Hub — 11 публикаций и отчётов), прогнозы GFS (геополитика, "
+                 "рынки, геофизические события; целевые покупатели B2G, B2B, B2C через ASRP Market; концепция, "
+                 "не развёрнута) и GMS-токены (ментальные объекты на QRL, устойчивые паттерны ЭЭГ / МЭГ / фМРТ; "
+                 "торговля на ASRP.exchange / ASRP Market; концепция). Итоги прогнозов идут в рейтинг Kapusta "
+                 "(концепция): точный прогноз повышает статус контрибьютора и Kapusta, неточный — понижает; "
+                 "заявлено, что механизм описан в патентной заявке GFS (патент не выдан). Рейтинг возвращается к источникам: "
+                 "продвигает контрибьюторов, фильтрует прогнозы и мотивирует пользоваться биодатчиками."),
+        "head": "Поток данных ASRP", "sub": "Сырые биосигналы → аналитика → результаты; концепции отмечены",
         "tag": "ASRP · ПОТОК ДАННЫХ",
-        "p_src": "СЫРЫЕ ДАННЫЕ", "p_out": "РЕЗУЛЬТАТЫ", "p_kap": "РЕЙТИНГИ",
-        "courses": ("Arcanum12th — курсы", ["Экстрасенсорное восприятие · Расширенное когнитивное восприятие · ТОРО · бодибилдинг · и т. д.",
-                                            "Студенты загружают при записи:",
-                                            "Генетика · ЭЭГ · КГР · ВНС · Анализы"]),
-        "bot": ("Arcanum12th_BOT", ["Дневник снов · Биосенсорный поток · Гео-распределённый", "Пользователи по всему миру"]),
-        "layer": ("Аналитический слой", ["AI-классификация + поиск паттернов", "Kapustin Dream Match Search AI Model",
-                                         "Banchenko Algorithm Extended"]),
-        "pubs": ("Научные публикации", ["ResearchGate + журнальные статьи (см. полный список публикаций — 8 канонических работ)"]),
-        "gfs": ("Прогнозы GFS", ["Геополитика · Рынки · Геофизические события", "Продаются B2G, B2B, B2C через ASRP Market"]),
-        "gms": ("GMS-токены", ["Ментальные объекты на QRL · Устойчивые нейропаттерны (ЭЭГ / МЭГ / фМРТ) · Токенизированные состояния сознания",
-                               "Торгуются на ASRP.exchange / ASRP Market / stock.asrp.*"]),
-        "kap": ("Субстрат рейтингов: мотивация, стимуляция, фильтрация", ["Точность прогноза ↑ → статус контрибьютора ↑, больше Kapusta",
-                                                        "Точность прогноза ↓ → статус контрибьютора ↓",
-                                                        "Документировано в патенте GFS"]),
-        "e": ["сырые биоданные", "сны + биосенсорный поток", "черновики статей", "кандидаты в прогнозы",
-              "объективные состояния", "результаты прогнозов", "продвижение контрибьюторов",
-              "фильтрация прогнозов", "мотивация датчиков"],
-        "legend": [("solid", TEAL, "данные и результаты"), ("dashed", VIOLET, "обратная связь рейтинга")],
+        "cols": ["ИСТОЧНИКИ", "АНАЛИЗ", "РЕЗУЛЬТАТЫ", "РЕЙТИНГ"],
+        "courses": ("Курсы Arcanum12th", ["восприятие · ТОРО · бодибилдинг",
+                                          "при записи: генетика · ЭЭГ · КГР · ВНС · анализы"],
+                    [("○ загрузка данных: заявлено", AMBER)]),
+        "bot": ("Arcanum12th_BOT", ["дневник снов · биосенсорный поток · пользователи по всему миру"],
+                [("● работает (заявлено)", GOLD)]),
+        "layer": ("Аналитический слой", ["AI-классификация · поиск паттернов", "Kapustin Dream Match Search AI Model",
+                                         "Banchenko Algorithm Extended"], [("○ заявлено, не проверено", AMBER)]),
+        "pubs": ("Научные публикации", ["ResearchGate + журналы"],
+                 [("● 8 на ResearchGate (Research Hub: 11 публикаций и отчётов)", GREEN)]),
+        "gfs": ("Прогнозы GFS", ["геополитика · рынки · геофизические события", "целевые покупатели: B2G, B2B, B2C"],
+                [("○ концепция, не развёрнута", AMBER)]),
+        "gms": ("GMS-токены", ["ментальные объекты на QRL · устойчивые паттерны ЭЭГ / МЭГ / фМРТ",
+                               "торговля на ASRP.exchange / ASRP Market"], [("○ концепция", AMBER)]),
+        "kap": ("Рейтинг Kapusta", ["точный прогноз → статус и Kapusta растут", "неточный → статус падает",
+                                    "заявлено: описан в патентной заявке GFS (патент не выдан)"], [("○ концепция", AMBER)]),
+        "e_out": "итоги прогнозов",
+        "e_back": "обратная связь: продвигает контрибьюторов · фильтрует прогнозы · мотивирует биодатчики",
+        "legend": [("solid", TEAL, "данные и результаты"), ("dashed", VIOLET, "обратная связь рейтинга (концепция)")],
     },
 }
 
 
-# canvas heights follow the content (Russian wraps into more lines)
-DATA_H = {"en": 860, "ru": 920}
-
-
-def gap_label(cv, cx, y_bottom, s, width, color=INK):
-    """Wrapped edge label centred on cx whose last line sits just above y_bottom."""
-    lines = wrap(s, FS_SMALL, width)
-    for i, ln in enumerate(lines):
-        cv.label("%.1f" % cx, "%.1f" % (y_bottom - 8 - (len(lines) - 1 - i) * 16), ln, FS_SMALL, color, "middle", 600)
+def _bh(w, title, lines, status, ts=16):
+    return Canvas(10, 10, "t", "d").box(0, 0, w, title, lines, status, title_size=ts)[3]
 
 
 def data_flow(lang):
     c = DATA[lang]
-    W, H = 1200, DATA_H[lang]
+    W = 1200
+    cols = [(24, 270), (338, 240), (646, 290), (982, 194)]  # (x, w): sources, analysis, outputs, rating
+    top = 124
+    # heights first, so every column is laid out before drawing
+    hs = [_bh(cols[0][1], *c[k]) for k in ("courses", "bot")]
+    ho = [_bh(cols[2][1], *c[k]) for k in ("pubs", "gfs", "gms")]
+    gap = 20
+    out_h = sum(ho) + gap * 2
+    src_h = sum(hs) + gap
+    body_h = max(out_h, src_h)
+    base = top + body_h + 56
+    H = base + 76
     cv = Canvas(W, H, c["title"], c["desc"], c["head"], c["sub"], c["tag"])
-    slot = len(cv.o)  # panels are sized to their boxes and inserted behind them below
-    courses = cv.box(30, 136, 232, c["courses"][0], c["courses"][1], stroke=GREEN)
-    bot = cv.box(30, courses[1] + courses[3] + 16, 232, c["bot"][0], c["bot"][1], stroke=GREEN)
-    layer = cv.box(366, 250, 214, c["layer"][0], c["layer"][1], stroke=TEAL, title_size=16)
-    pubs = cv.box(728, 136, 220, c["pubs"][0], c["pubs"][1], stroke=VIOLET)
-    gfs = cv.box(728, pubs[1] + pubs[3] + 16, 220, c["gfs"][0], c["gfs"][1], stroke=VIOLET)
-    gms = cv.box(728, gfs[1] + gfs[3] + 16, 220, c["gms"][0], c["gms"][1], stroke=VIOLET)
-    kap = cv.box(952, 292, 218, c["kap"][0], c["kap"][1], stroke=VIOLET, title_size=15)
-    boxes, cv.o = cv.o[slot:], cv.o[:slot]
-    cv.panel(24, 96, 244, bot[1] + bot[3] + 8 - 96, c["p_src"], GREEN)
-    cv.panel(722, 96, 232, gms[1] + gms[3] + 8 - 96, c["p_out"], VIOLET)
-    cv.panel(946, 250, 230, kap[1] + kap[3] + 8 - 250, c["p_kap"], VIOLET)
-    cv.o += boxes
-    e = c["e"]
-    lt, lb = layer[1], layer[1] + layer[3]
-    # sources -> analytical layer (labels sit in the gap, above each arrow)
-    ya, yb = lt + 34, lb - 34
-    cv.arrow([(courses[0] + courses[2] + 3, ya), (layer[0] - 4, ya)])
-    gap_label(cv, 323, ya, e[0], 104)
-    ybot = bot[1] + bot[3] / 2
-    cv.arrow([(bot[0] + bot[2] + 3, ybot), (358, ybot), (358, yb), (layer[0] - 4, yb)])
-    under = wrap(e[1], FS_SMALL, 120)
-    gap_label(cv, 312, ybot + 14 + 16 * len(under), e[1], 120)
-    # analytical layer -> outputs
-    bus = 566
-    for box, lab, y1 in ((pubs, e[2], lt + 26), (gfs, e[3], (lt + lb) / 2), (gms, e[4], lb - 26)):
-        y2 = box[1] + box[3] / 2
-        cv.arrow([(layer[0] + layer[2] + 3, y1), (bus, y1), (bus, y2), (box[0] - 4, y2)])
-        gap_label(cv, (bus + box[0]) / 2 - 2, y2, lab, 188)
-    # GFS forecasts -> Kapusta ratings
-    yk = gfs[1] + gfs[3] / 2
-    cv.arrow([(gfs[0] + gfs[2] + 3, yk), (960, yk), (960, kap[1] + 30), (kap[0] - 4, kap[1] + 30)], color=VIOLET, dashed=True)
-    cv.label(1071, 240, e[5], FS_SMALL, VIOLET, "middle", 600, 206)
-    # feedback lanes from Kapusta back to the left
-    kb = kap[1] + kap[3] + 3
-    base = max(bot[1] + bot[3], gms[1] + gms[3], kap[1] + kap[3]) + 44
-    y1, y2, y3 = base, base + 26, base + 52
-    lanes = ((-60, y1, [(8, y1), (8, courses[1] + 40), (courses[0] - 4, courses[1] + 40)], e[6]),
-             (0, y2, [(layer[0] + layer[2] / 2, y2), (layer[0] + layer[2] / 2, lb + 3)], e[7]),
-             (60, y3, [(bot[0] + 116, y3), (bot[0] + 116, bot[1] + bot[3] + 3)], e[8]))
-    for dx, yl, tail, lab in lanes:
-        x = kap[0] + kap[2] / 2 + dx
-        cv.arrow([(x, kb), (x, yl)] + tail, color=VIOLET, dashed=True)
-        cv.label(950, yl - 7, lab, FS_SMALL, VIOLET, "end", 600, 320)
-    if y3 + 40 > H:
-        raise SystemExit("data flow: canvas too short, needs %d" % (y3 + 40))
-    cv.legend(24, H - 16, c["legend"])
+    for (x, w), lab in zip(cols, c["cols"]):
+        cv.label(x, top - 16, lab, FS_SMALL, MUTED, "start", 700, w)
+    sy = top + (body_h - src_h) / 2
+    courses = cv.box(cols[0][0], sy, cols[0][1], *c["courses"], stroke=GREEN, title_size=16)
+    bot = cv.box(cols[0][0], sy + hs[0] + gap, cols[0][1], *c["bot"], stroke=GREEN, title_size=16)
+    lh = _bh(cols[1][1], *c["layer"])
+    layer = cv.box(cols[1][0], top + (body_h - lh) / 2, cols[1][1], *c["layer"], stroke=TEAL, title_size=16)
+    oy = top + (body_h - out_h) / 2
+    outs = []
+    for k, h in zip(("pubs", "gfs", "gms"), ho):
+        outs.append(cv.box(cols[2][0], oy, cols[2][1], *c[k], stroke=VIOLET, title_size=16))
+        oy += h + gap
+    kh = _bh(cols[3][1], *c["kap"])
+    g = outs[1]
+    kap = cv.box(cols[3][0], g[1] + g[3] / 2 - kh / 2, cols[3][1], *c["kap"], stroke=VIOLET, title_size=16)
+    # sources -> layer: two arrows into a short bus left of the layer
+    bus1 = cols[1][0] - 26
+    for b in (courses, bot):
+        cv.arrow([right(b), (bus1, b[1] + b[3] / 2), (bus1, layer[1] + layer[3] / 2), left(layer)]
+                 if abs(b[1] + b[3] / 2 - (layer[1] + layer[3] / 2)) > 1 else [right(b), left(layer)])
+    bus2 = cols[2][0] - 28
+    for b in outs:
+        cv.arrow([right(layer), (bus2, layer[1] + layer[3] / 2), (bus2, b[1] + b[3] / 2), left(b)])
+    # GFS -> Kapusta, label above the arrow in the gap
+    cv.arrow([right(g), left(kap)], color=VIOLET, dashed=True)
+    for i, ln in enumerate(reversed(wrap("→ " + c["e_out"], FS_SMALL, kap[2]))):
+        cv.label(kap[0], "%.1f" % (kap[1] - 10 - i * 18), ln, FS_SMALL, VIOLET, "start", 600)
+    # one feedback path: Kapusta -> under everything -> back up into the sources
+    kx = kap[0] + kap[2] / 2
+    sx = cols[0][0] + 60
+    cv.arrow([(kx, kap[1] + kap[3] + 3), (kx, base), (sx, base), (sx, bot[1] + bot[3] + 3)], color=VIOLET, dashed=True)
+    cv.label(sx + 16, base - 10, c["e_back"], FS_SMALL, VIOLET, "start", 600, kx - sx - 32)
+    cv.legend(24, H - 22, c["legend"])
     cv.save(OUT + "18-data-flow.%s.svg" % lang)
 
 

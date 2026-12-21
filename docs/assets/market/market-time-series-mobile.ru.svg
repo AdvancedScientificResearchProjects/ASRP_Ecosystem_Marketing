@@ -1,351 +1,241 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3842" width="480" height="3842" role="img" aria-labelledby="t d">
-<title id="t">Ряды из трёх и более лет</title>
-<desc id="d">Годовые ряды раунда 3, по панели на ряд: NIH: исследования сна: 2021 493 млн $, 2022 520 млн $, 2023 580 млн $, 2024 573 млн $, 2025 614 млн $; NIH: нейронауки: 2021 10,7 млрд $, 2022 11,3 млрд $, 2023 11,9 млрд $, 2024 11,8 млрд $, 2025 11,9 млрд $; NIH: комплементарная и интегративная медицина: 2021 551 млн $, 2022 577 млн $, 2023 608 млн $, 2024 672 млн $, 2025 696 млн $; NIH: микробиом: 2021 864 млн $, 2022 917 млн $, 2023 957 млн $, 2024 1,00 млрд $, 2025 1,09 млрд $; NIH: БАД: 2021 284 млн $, 2022 270 млн $, 2023 286 млн $, 2024 263 млн $, 2025 250 млн $; NIH: регенеративная медицина: 2021 1,09 млрд $, 2022 1,06 млрд $, 2023 1,13 млрд $, 2024 1,09 млрд $, 2025 1,09 млрд $; Гранты NIH: доля успеха: 2021 19,1 %, 2022 20,7 %, 2023 21,3 %, 2024 18,5 %, 2025 13 %; Бюджет NIH BRAIN Initiative: 2023 680 млн $, 2024 402 млн $, 2025 321 млн $, 2026 429 млн $; Apple: носимые, дом и аксессуары: 2022 41,2 млрд $, 2023 39,8 млрд $, 2024 37,0 млрд $, 2025 35,7 млрд $, 2026 35,6 млрд $; Казахстан: доля онлайна в рознице: 2021 3,6 %, 2022 12,5 %, 2023 12,7 %, 2024 14,1 %, 2025 14,3 %; IONS (некоммерческая): общий доход: 2019 5,71 млн $, 2020 5,36 млн $, 2021 4,2 млн $, 2022 12,87 млн $, 2023 5,36 млн $, 2024 4,32 млн $; IASD (некоммерческая): общий доход: 2019 375 тыс. $, 2020 245 тыс. $, 2021 324 тыс. $, 2022 266 тыс. $, 2023 324 тыс. $, 2024 295 тыс. $. NIH: микробиом: 864 млн $ (2021) → 1,09 млрд $ (2025); NIH: БАД: 284 млн $ (2021) → 250 млн $ (2025); Казахстан: доля онлайна в рознице: 12,5 % (2022) → 14,3 % (2025) с учётом маркетплейсов; 3,6 % (2021) - без них (R34-038). У каждой панели своя ось и единица. Источник: US National Institutes of Health (RePORT); NIH Office of Extramural Research (RePORT); NIH BRAIN Initiative; Apple Inc. (SEC Form 10-K); Bureau of National Statistics, Agency for Strategic Planning and Reforms of Kazakhstan; Bureau of National Statistics (Казахстан); ProPublica Nonprofit Explorer (строки R19-012…R19-015, R19-022…R19-026, R21-035, R21-037, R21-039, R21-041, R21-043, R22-135, R22-139, R22-143, R22-147, R22-151, R23-001…R23-030, R29-051, R29-055, R29-059, R29-063, R29-067, R29-071, R29-099, R29-103, R29-107, R29-111, R29-115, R29-119, R34-038); получено 2026-12-08. Статус - у каждой точки форма маркера и слово: проверено: R19-012…R19-015, R19-022…R19-026, R21-035, R21-037, R21-039, R21-041, R21-043, R22-135, R22-139, R22-143, R22-147, R22-151, R23-001…R23-030, R34-038; вторичный источник: R29-051, R29-055, R29-059, R29-063, R29-067, R29-071, R29-099, R29-103, R29-107, R29-111, R29-115, R29-119.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2600" width="480" height="2600" role="img" aria-labelledby="t d">
+<title id="t">Расходы NIH на науку и другие многолетние ряды</title>
+<desc id="d">Годовые ряды, по панели на ряд: NIH: исследования сна: 2021 493 млн $, 2022 520 млн $, 2023 580 млн $, 2024 573 млн $, 2025 614 млн $; NIH: нейронауки: 2021 10,7 млрд $, 2022 11,3 млрд $, 2023 11,9 млрд $, 2024 11,8 млрд $, 2025 11,9 млрд $; NIH: комплементарная и интегративная медицина: 2021 551 млн $, 2022 577 млн $, 2023 608 млн $, 2024 672 млн $, 2025 696 млн $; NIH: микробиом: 2021 864 млн $, 2022 917 млн $, 2023 957 млн $, 2024 1,00 млрд $, 2025 1,09 млрд $; NIH: БАД: 2021 284 млн $, 2022 270 млн $, 2023 286 млн $, 2024 263 млн $, 2025 250 млн $; NIH: регенеративная медицина: 2021 1,09 млрд $, 2022 1,06 млрд $, 2023 1,13 млрд $, 2024 1,09 млрд $, 2025 1,09 млрд $; Гранты NIH: доля успеха: 2021 19,1 %, 2022 20,7 %, 2023 21,3 %, 2024 18,5 %, 2025 13 %; Бюджет NIH BRAIN Initiative: 2023 680 млн $, 2024 402 млн $, 2025 321 млн $, 2026 429 млн $; Apple: носимые, дом и аксессуары: 2022 41,2 млрд $, 2023 39,8 млрд $, 2024 37,0 млрд $, 2025 35,7 млрд $, 2026 35,6 млрд $; Казахстан: доля онлайна в рознице: 2021 3,6 %, 2022 12,5 %, 2023 12,7 %, 2024 14,1 %, 2025 14,3 %; IONS (некоммерческая): общий доход: 2019 5,71 млн $, 2020 5,36 млн $, 2021 4,2 млн $, 2022 12,87 млн $, 2023 5,36 млн $, 2024 4,32 млн $; IASD (некоммерческая): общий доход: 2019 375 тыс. $, 2020 245 тыс. $, 2021 324 тыс. $, 2022 266 тыс. $, 2023 324 тыс. $, 2024 295 тыс. $. Расходы NIH в областях, ближайших к работе ASRP, 2021-2025 ф. г.: выросли в 4 из 6 областей, не изменились в области «регенеративная медицина» и снизились в области «БАД» (284 млн $ → 250 млн $). Источник: US National Institutes of Health (RePORT); NIH Office of Extramural Research (RePORT); NIH BRAIN Initiative; Apple Inc. (SEC Form 10-K); Bureau of National Statistics, Agency for Strategic Planning and Reforms of Kazakhstan; Bureau of National Statistics (Казахстан); ProPublica Nonprofit Explorer (строки R19-012…R19-015, R19-022…R19-026, R21-035, R21-037, R21-039, R21-041, R21-043, R22-135, R22-139, R22-143, R22-147, R22-151, R23-001…R23-030, R29-051, R29-055, R29-059, R29-063, R29-067, R29-071, R29-099, R29-103, R29-107, R29-111, R29-115, R29-119, R34-038); получено 2026-12-08. Статус - у каждой точки форма маркера и слово: проверено: R19-012…R19-015, R19-022…R19-026, R21-035, R21-037, R21-039, R21-041, R21-043, R22-135, R22-139, R22-143, R22-147, R22-151, R23-001…R23-030, R34-038; вторичный источник: R29-051, R29-055, R29-059, R29-063, R29-067, R29-071, R29-099, R29-103, R29-107, R29-111, R29-115, R29-119.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='3842' rx='12' fill='url(#bg)'/>
+<rect width='480' height='2600' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='32' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>МАЛЫЕ ПАНЕЛИ</text>
-<text x='24' y='68' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Ряды из трёх и более лет</text>
-<text x='24' y='96' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Малые панели: у каждой своя ось и единица</text>
-<g transform='translate(0,18)'>
-<text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: микробиом: 864 млн $ (2021) →</text>
-<text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>1,09 млрд $ (2025); NIH: БАД: 284 млн $</text>
-<text x='24' y='150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>(2021) → 250 млн $ (2025); Казахстан:</text>
-<text x='24' y='172' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>доля онлайна в рознице: 12,5 % (2022) →</text>
-<text x='24' y='194' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>14,3 % (2025) с учётом маркетплейсов;</text>
-<text x='24' y='216' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>3,6 % (2021) - без них (R34-038). У каждой</text>
-<text x='24' y='238' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>панели своя ось и единица.</text>
-<circle cx='32.0' cy='259.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46' y='264' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='161.2' y='253.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='181.2' y='264' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>вторичный источник</text>
-<rect x='24.0' y='288' width='432.0' height='263' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='318' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: исследования сна</text>
-<text x='42.0' y='340' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
-<line x1='142.0' y1='484.0' x2='418.0' y2='484.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='134.0' y='489.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<line x1='142.0' y1='442.3' x2='418.0' y2='442.3' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='447.3' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>250 млн $</text>
-<line x1='142.0' y1='400.7' x2='418.0' y2='400.7' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='405.7' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>500 млн $</text>
-<line x1='142.0' y1='359.0' x2='418.0' y2='359.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='364.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>750 млн $</text>
-<polyline points='152.0,401.8 216.0,397.3 280.0,387.3 344.0,388.5 408.0,381.7' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='152.0' cy='401.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='152.0' y='506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2021</text>
-<circle cx='216.0' cy='397.3' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='216.0' y='506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2022</text>
-<circle cx='280.0' cy='387.3' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='280.0' y='506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2023</text>
-<circle cx='344.0' cy='388.5' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='344.0' y='506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2024</text>
-<circle cx='408.0' cy='381.7' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='408.0' y='506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2025</text>
-<text x='146.0' y='425.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>493 млн $</text>
-<text x='414.0' y='369.7' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>614 млн $</text>
-<text x='42.0' y='527' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R23-001…R23-005</text>
-<rect x='24.0' y='563' width='432.0' height='263' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='593' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: нейронауки</text>
-<text x='42.0' y='615' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
-<line x1='142.0' y1='759.0' x2='418.0' y2='759.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='134.0' y='764.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<line x1='142.0' y1='717.3' x2='418.0' y2='717.3' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='722.3' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>5 млрд $</text>
-<line x1='142.0' y1='675.7' x2='418.0' y2='675.7' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='680.7' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>10 млрд $</text>
-<line x1='142.0' y1='634.0' x2='418.0' y2='634.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='639.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>15 млрд $</text>
-<polyline points='152.0,669.7 216.0,664.9 280.0,660.1 344.0,660.6 408.0,659.8' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='152.0' cy='669.7' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='152.0' y='781' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2021</text>
-<circle cx='216.0' cy='664.9' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='216.0' y='781' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2022</text>
-<circle cx='280.0' cy='660.1' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='280.0' y='781' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2023</text>
-<circle cx='344.0' cy='660.6' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='344.0' y='781' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2024</text>
-<circle cx='408.0' cy='659.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='408.0' y='781' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2025</text>
-<text x='146.0' y='693.7' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>10,7 млрд $</text>
-<text x='414.0' y='647.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>11,9 млрд $</text>
-<text x='42.0' y='802' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R23-006…R23-010</text>
-<rect x='24.0' y='838' width='432.0' height='285' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='868' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: комплементарная и</text>
-<text x='42.0' y='890' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>интегративная медицина</text>
-<text x='42.0' y='912' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
-<line x1='142.0' y1='1056.0' x2='418.0' y2='1056.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='134.0' y='1061.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<line x1='142.0' y1='1024.8' x2='418.0' y2='1024.8' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='1029.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>250 млн $</text>
-<line x1='142.0' y1='993.5' x2='418.0' y2='993.5' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='998.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>500 млн $</text>
-<line x1='142.0' y1='962.2' x2='418.0' y2='962.2' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='967.2' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>750 млн $</text>
-<line x1='142.0' y1='931.0' x2='418.0' y2='931.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='936.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>1 млрд $</text>
-<polyline points='152.0,987.1 216.0,983.9 280.0,980.0 344.0,972.0 408.0,969.0' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='152.0' cy='987.1' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='152.0' y='1078' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2021</text>
-<circle cx='216.0' cy='983.9' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='216.0' y='1078' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2022</text>
-<circle cx='280.0' cy='980.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='280.0' y='1078' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2023</text>
-<circle cx='344.0' cy='972.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='344.0' y='1078' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2024</text>
-<circle cx='408.0' cy='969.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='408.0' y='1078' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2025</text>
-<text x='146.0' y='1011.1' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>551 млн $</text>
-<text x='414.0' y='957.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>696 млн $</text>
-<text x='42.0' y='1099' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R23-011…R23-015</text>
-<rect x='24.0' y='1135' width='432.0' height='263' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='1165' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: микробиом</text>
-<text x='42.0' y='1187' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
-<line x1='142.0' y1='1331.0' x2='418.0' y2='1331.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='134.0' y='1336.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<line x1='142.0' y1='1289.3' x2='418.0' y2='1289.3' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='1294.3' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>500 млн $</text>
-<line x1='142.0' y1='1247.7' x2='418.0' y2='1247.7' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='1252.7' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>1 млрд $</text>
-<line x1='142.0' y1='1206.0' x2='418.0' y2='1206.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='1211.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>1,5 млрд $</text>
-<polyline points='152.0,1259.0 216.0,1254.6 280.0,1251.2 344.0,1247.3 408.0,1239.8' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='152.0' cy='1259.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='152.0' y='1353' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2021</text>
-<circle cx='216.0' cy='1254.6' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='216.0' y='1353' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2022</text>
-<circle cx='280.0' cy='1251.2' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='280.0' y='1353' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2023</text>
-<circle cx='344.0' cy='1247.3' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='344.0' y='1353' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2024</text>
-<circle cx='408.0' cy='1239.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='408.0' y='1353' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2025</text>
-<text x='146.0' y='1283.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>864 млн $</text>
-<text x='414.0' y='1227.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>1,09 млрд $</text>
-<text x='42.0' y='1374' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R23-016…R23-020</text>
-<rect x='24.0' y='1410' width='432.0' height='263' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='1440' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: БАД</text>
-<text x='42.0' y='1462' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
-<line x1='142.0' y1='1606.0' x2='418.0' y2='1606.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='134.0' y='1611.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<line x1='142.0' y1='1574.8' x2='418.0' y2='1574.8' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='1579.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>100 млн $</text>
-<line x1='142.0' y1='1543.5' x2='418.0' y2='1543.5' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='1548.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>200 млн $</text>
-<line x1='142.0' y1='1512.2' x2='418.0' y2='1512.2' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='1517.2' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>300 млн $</text>
-<line x1='142.0' y1='1481.0' x2='418.0' y2='1481.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='1486.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>400 млн $</text>
-<polyline points='152.0,1517.2 216.0,1521.6 280.0,1516.6 344.0,1523.8 408.0,1527.9' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='152.0' cy='1517.2' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='152.0' y='1628' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2021</text>
-<circle cx='216.0' cy='1521.6' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='216.0' y='1628' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2022</text>
-<circle cx='280.0' cy='1516.6' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='280.0' y='1628' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2023</text>
-<circle cx='344.0' cy='1523.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='344.0' y='1628' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2024</text>
-<circle cx='408.0' cy='1527.9' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='408.0' y='1628' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2025</text>
-<text x='146.0' y='1505.2' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>284 млн $</text>
-<text x='414.0' y='1551.9' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>250 млн $</text>
-<text x='280.0' y='1482.6' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>286 млн $</text>
-<text x='42.0' y='1649' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R23-021…R23-025</text>
-<rect x='24.0' y='1685' width='432.0' height='263' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='1715' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: регенеративная медицина</text>
-<text x='42.0' y='1737' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
-<line x1='142.0' y1='1881.0' x2='418.0' y2='1881.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='134.0' y='1886.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<line x1='142.0' y1='1839.3' x2='418.0' y2='1839.3' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='1844.3' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>500 млн $</text>
-<line x1='142.0' y1='1797.7' x2='418.0' y2='1797.7' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='1802.7' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>1 млрд $</text>
-<line x1='142.0' y1='1756.0' x2='418.0' y2='1756.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='1761.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>1,5 млрд $</text>
-<polyline points='152.0,1789.8 216.0,1792.8 280.0,1786.8 344.0,1790.2 408.0,1790.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='152.0' cy='1789.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='152.0' y='1903' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2021</text>
-<circle cx='216.0' cy='1792.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='216.0' y='1903' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2022</text>
-<circle cx='280.0' cy='1786.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='280.0' y='1903' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2023</text>
-<circle cx='344.0' cy='1790.2' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='344.0' y='1903' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2024</text>
-<circle cx='408.0' cy='1790.4' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='408.0' y='1903' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2025</text>
-<text x='146.0' y='1777.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>1,09 млрд $</text>
-<text x='414.0' y='1778.4' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>1,09 млрд $</text>
-<text x='280.0' y='1810.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>1,13 млрд $</text>
-<text x='42.0' y='1924' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R23-026…R23-030</text>
-<rect x='24.0' y='1960' width='432.0' height='282' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='1990' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Гранты NIH: доля успеха</text>
-<text x='42.0' y='2012' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проценты; ось от 0; 2025 ф. г. - до целого</text>
-<text x='42.0' y='2031' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>процента</text>
-<line x1='142.0' y1='2175.0' x2='418.0' y2='2175.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='134.0' y='2180.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<line x1='142.0' y1='2133.3' x2='418.0' y2='2133.3' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='2138.3' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>10 %</text>
-<line x1='142.0' y1='2091.7' x2='418.0' y2='2091.7' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='2096.7' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>20 %</text>
-<line x1='142.0' y1='2050.0' x2='418.0' y2='2050.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='2055.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>30 %</text>
-<polyline points='152.0,2095.4 216.0,2088.8 280.0,2086.2 344.0,2097.9 408.0,2120.8' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='152.0' cy='2095.4' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='152.0' y='2197' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2021</text>
-<circle cx='216.0' cy='2088.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='216.0' y='2197' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2022</text>
-<circle cx='280.0' cy='2086.2' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='280.0' y='2197' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2023</text>
-<circle cx='344.0' cy='2097.9' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='344.0' y='2197' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2024</text>
-<circle cx='408.0' cy='2120.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='408.0' y='2197' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2025</text>
-<text x='146.0' y='2083.4' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>19,1 %</text>
-<text x='414.0' y='2144.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>13 %</text>
-<text x='280.0' y='2074.2' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>21,3 %</text>
-<text x='42.0' y='2218' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-135, R22-139, R22-143, R22-147, R22-151</text>
-<rect x='24.0' y='2254' width='432.0' height='301' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='2284' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Бюджет NIH BRAIN Initiative</text>
-<text x='42.0' y='2306' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0; 2023-24 ф.</text>
-<text x='42.0' y='2325' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>г. - «распределение», 2025-26 ф. г. -</text>
-<text x='42.0' y='2344' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>«утверждённый бюджет», как напечатано</text>
-<line x1='142.0' y1='2488.0' x2='418.0' y2='2488.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='134.0' y='2493.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<line x1='142.0' y1='2456.8' x2='418.0' y2='2456.8' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='2461.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>250 млн $</text>
-<line x1='142.0' y1='2425.5' x2='418.0' y2='2425.5' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='2430.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>500 млн $</text>
-<line x1='142.0' y1='2394.2' x2='418.0' y2='2394.2' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='2399.2' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>750 млн $</text>
-<line x1='142.0' y1='2363.0' x2='418.0' y2='2363.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='2368.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>1 млрд $</text>
-<polyline points='152.0,2403.0 237.3,2437.8 322.7,2447.9 408.0,2434.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='152.0' cy='2403.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='152.0' y='2510' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2023</text>
-<circle cx='237.3' cy='2437.8' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='237.3' y='2510' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2024</text>
-<circle cx='322.7' cy='2447.9' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='322.7' y='2510' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2025</text>
-<circle cx='408.0' cy='2434.4' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='408.0' y='2510' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2026</text>
-<text x='146.0' y='2391.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>680 млн $</text>
-<text x='414.0' y='2422.4' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>429 млн $</text>
-<text x='42.0' y='2531' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R19-012…R19-015</text>
-<rect x='24.0' y='2567' width='432.0' height='263' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='2597' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Apple: носимые, дом и аксессуары</text>
-<text x='42.0' y='2619' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары, финансовые годы; ось от 0</text>
-<line x1='142.0' y1='2763.0' x2='418.0' y2='2763.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='134.0' y='2768.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<line x1='142.0' y1='2721.3' x2='418.0' y2='2721.3' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='2726.3' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>20 млрд $</text>
-<line x1='142.0' y1='2679.7' x2='418.0' y2='2679.7' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='2684.7' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>40 млрд $</text>
-<line x1='142.0' y1='2638.0' x2='418.0' y2='2638.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='2643.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>60 млрд $</text>
-<polyline points='152.0,2677.1 216.0,2680.0 280.0,2685.9 344.0,2688.7 408.0,2688.9' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='152.0' cy='2677.1' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='152.0' y='2785' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2022</text>
-<circle cx='216.0' cy='2680.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='216.0' y='2785' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2023</text>
-<circle cx='280.0' cy='2685.9' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='280.0' y='2785' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2024</text>
-<circle cx='344.0' cy='2688.7' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='344.0' y='2785' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2025</text>
-<circle cx='408.0' cy='2688.9' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='408.0' y='2785' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2026</text>
-<text x='146.0' y='2665.1' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>41,2 млрд $</text>
-<text x='414.0' y='2676.9' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>35,6 млрд $</text>
-<text x='42.0' y='2806' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R19-022…R19-026</text>
-<rect x='24.0' y='2842' width='432.0' height='282' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='2872' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Казахстан: доля онлайна в рознице</text>
-<text x='42.0' y='2894' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проценты; ось от 0; маркетплейсы учтены с</text>
-<text x='42.0' y='2913' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2022 г. (R34-038); ранние годы несопоставимы</text>
-<line x1='142.0' y1='3057.0' x2='418.0' y2='3057.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='134.0' y='3062.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<line x1='142.0' y1='3025.8' x2='418.0' y2='3025.8' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='3030.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>5 %</text>
-<line x1='142.0' y1='2994.5' x2='418.0' y2='2994.5' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='2999.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>10 %</text>
-<line x1='142.0' y1='2963.2' x2='418.0' y2='2963.2' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='2968.2' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>15 %</text>
-<line x1='142.0' y1='2932.0' x2='418.0' y2='2932.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='2937.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>20 %</text>
-<polyline points='216.0,2978.9 280.0,2977.6 344.0,2968.9 408.0,2967.6' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<line x1='184.0' y1='2932.0' x2='184.0' y2='3057.0' stroke='#94a3b8' stroke-width='1.4' stroke-opacity='0.9' stroke-dasharray='4 4'/>
-<text x='188.0' y='2936' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>смена метода</text>
-<circle cx='152.0' cy='3034.5' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='152.0' y='3079' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2021</text>
-<circle cx='216.0' cy='2978.9' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='216.0' y='3079' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2022</text>
-<circle cx='280.0' cy='2977.6' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='280.0' y='3079' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2023</text>
-<circle cx='344.0' cy='2968.9' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='344.0' y='3079' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2024</text>
-<circle cx='408.0' cy='2967.6' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='408.0' y='3079' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2025</text>
-<text x='178.0' y='3022.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>3,6 %</text>
-<text x='414.0' y='2955.6' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>14,3 %</text>
-<text x='42.0' y='3100' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R21-035, R21-037, R21-039, R21-041, R21-043</text>
-<rect x='24.0' y='3136' width='432.0' height='301' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='3166' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>IONS (некоммерческая): общий доход</text>
-<text x='42.0' y='3188' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары, налоговые годы; ось от 0; IRS Form 990</text>
-<text x='42.0' y='3207' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>через ProPublica; налоговый год до июня</text>
-<line x1='142.0' y1='3351.0' x2='418.0' y2='3351.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='134.0' y='3356.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<line x1='142.0' y1='3309.3' x2='418.0' y2='3309.3' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='3314.3' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>5 млн $</text>
-<line x1='142.0' y1='3267.7' x2='418.0' y2='3267.7' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='3272.7' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>10 млн $</text>
-<line x1='142.0' y1='3226.0' x2='418.0' y2='3226.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='3231.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>15 млн $</text>
-<polyline points='152.0,3303.4 203.2,3306.4 254.4,3316.0 305.6,3243.7 356.8,3306.3 408.0,3315.0' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<rect x='147.0' y='3298.4' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='152.0' y='3373' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>'19</text>
-<rect x='198.2' y='3301.4' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='203.2' y='3373' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>'20</text>
-<rect x='249.4' y='3311.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='254.4' y='3373' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>'21</text>
-<rect x='300.6' y='3238.7' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='305.6' y='3373' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>'22</text>
-<rect x='351.8' y='3301.3' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='356.8' y='3373' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>'23</text>
-<rect x='403.0' y='3310.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='408.0' y='3373' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>'24</text>
-<text x='146.0' y='3291.4' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>5,71 млн $</text>
-<text x='414.0' y='3339.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>4,32 млн $</text>
-<text x='305.6' y='3231.7' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>12,87 млн $</text>
-<text x='42.0' y='3394' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-051, R29-055, R29-059, R29-063, R29-067,</text>
-<text x='42.0' y='3413' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-071</text>
-<rect x='24.0' y='3449' width='432.0' height='301' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='3479' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>IASD (некоммерческая): общий доход</text>
-<text x='42.0' y='3501' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары, налоговые годы; ось от 0; IRS Form 990</text>
-<text x='42.0' y='3520' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>через ProPublica; календарный налоговый год</text>
-<line x1='142.0' y1='3664.0' x2='418.0' y2='3664.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='134.0' y='3669.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<line x1='142.0' y1='3622.3' x2='418.0' y2='3622.3' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='3627.3' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>200 тыс. $</text>
-<line x1='142.0' y1='3580.7' x2='418.0' y2='3580.7' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='3585.7' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>400 тыс. $</text>
-<line x1='142.0' y1='3539.0' x2='418.0' y2='3539.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.45'/>
-<text x='134.0' y='3544.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>600 тыс. $</text>
-<polyline points='152.0,3586.0 203.2,3612.9 254.4,3596.6 305.6,3608.5 356.8,3596.6 408.0,3602.6' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<rect x='147.0' y='3581.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='152.0' y='3686' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>'19</text>
-<rect x='198.2' y='3607.9' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='203.2' y='3686' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>'20</text>
-<rect x='249.4' y='3591.6' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='254.4' y='3686' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>'21</text>
-<rect x='300.6' y='3603.5' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='305.6' y='3686' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>'22</text>
-<rect x='351.8' y='3591.6' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='356.8' y='3686' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>'23</text>
-<rect x='403.0' y='3597.6' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='408.0' y='3686' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>'24</text>
-<text x='146.0' y='3574.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>375 тыс. $</text>
-<text x='414.0' y='3626.6' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='end' font-weight='700'>295 тыс. $</text>
-<text x='42.0' y='3707' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-099, R29-103, R29-107, R29-111, R29-115,</text>
-<text x='42.0' y='3726' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-119</text>
-<line x1='24.0' y1='3758.0' x2='456.0' y2='3758.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='3782' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: US National Institutes of Health (RePORT) и</text>
-<text x='24' y='3803' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>другие; получено 2026-12-08.</text>
+<text x='24' y='68' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Расходы NIH на науку и другие</text>
+<text x='24' y='96' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>многолетние ряды</text>
+<text x='24' y='124' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Малые панели: у каждой своя ось от 0 и своя</text>
+<text x='24' y='144' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>единица</text>
+<g transform='translate(0,66)'>
+<text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Расходы NIH в областях, ближайших к</text>
+<text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>работе ASRP, 2021-2025 ф. г.: выросли в 4</text>
+<text x='24' y='150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>из 6 областей, не изменились в области</text>
+<text x='24' y='172' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>«регенеративная медицина» и снизились в</text>
+<text x='24' y='194' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>области «БАД» (284 млн $ → 250 млн $).</text>
+<circle cx='32.0' cy='215.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46' y='220' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>проверено</text>
+<rect x='161.2' y='209.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='181.2' y='220' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>вторичный источник</text>
+<text x='24' y='268' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Расходы NIH по областям исследований</text>
+<text x='24' y='290' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>(категории RCDC)</text>
+<rect x='24.0' y='306' width='210.0' height='259' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='336' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: исследования</text>
+<text x='42.0' y='358' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>сна</text>
+<text x='42.0' y='380' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары; фин. годы</text>
+<line x1='42.0' y1='481.0' x2='216.0' y2='481.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,430.7 89.5,428.0 129.0,421.9 168.5,422.6 208.0,418.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='430.7' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='89.5' cy='428.0' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='129.0' cy='421.9' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='168.5' cy='422.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='208.0' cy='418.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='501' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='212.0' y='501' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='42.0' y='527' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>493 млн $ →</text>
+<text x='42.0' y='549' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>614 млн $</text>
+<rect x='246.0' y='306' width='210.0' height='259' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='264.0' y='336' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: нейронауки</text>
+<text x='264.0' y='358' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары; фин. годы</text>
+<line x1='264.0' y1='459.0' x2='438.0' y2='459.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='272.0,402.6 311.5,399.6 351.0,396.6 390.5,396.9 430.0,396.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='272.0' cy='402.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='311.5' cy='399.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='351.0' cy='396.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='390.5' cy='396.9' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='396.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='268.0' y='479' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='434.0' y='479' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='264.0' y='505' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>10,7 млрд $ →</text>
+<text x='264.0' y='527' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>11,9 млрд $</text>
+<rect x='24.0' y='577' width='210.0' height='303' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='607' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH:</text>
+<text x='42.0' y='629' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>комплементарная</text>
+<text x='42.0' y='651' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>и интегративная</text>
+<text x='42.0' y='673' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>медицина</text>
+<text x='42.0' y='695' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары; фин. годы</text>
+<line x1='42.0' y1='796.0' x2='216.0' y2='796.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,746.4 89.5,744.1 129.0,741.3 168.5,735.6 208.0,733.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='746.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='89.5' cy='744.1' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='129.0' cy='741.3' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='168.5' cy='735.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='208.0' cy='733.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='816' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='212.0' y='816' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='42.0' y='842' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>551 млн $ →</text>
+<text x='42.0' y='864' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>696 млн $</text>
+<rect x='246.0' y='577' width='210.0' height='303' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='264.0' y='607' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: микробиом</text>
+<text x='264.0' y='629' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары; фин. годы</text>
+<line x1='264.0' y1='730.0' x2='438.0' y2='730.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='272.0,680.6 311.5,677.6 351.0,675.3 390.5,672.6 430.0,667.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='272.0' cy='680.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='311.5' cy='677.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='351.0' cy='675.3' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='390.5' cy='672.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='667.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='268.0' y='750' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='434.0' y='750' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='264.0' y='776' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>864 млн $ →</text>
+<text x='264.0' y='798' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>1,09 млрд $</text>
+<rect x='24.0' y='892' width='210.0' height='319' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='922' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: БАД</text>
+<text x='42.0' y='944' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары; фин. годы</text>
+<line x1='42.0' y1='1045.0' x2='216.0' y2='1045.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,982.8 89.5,985.9 129.0,982.4 168.5,987.4 208.0,990.3' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='982.8' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='89.5' cy='985.9' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='129.0' cy='982.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='168.5' cy='987.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='208.0' cy='990.3' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='1065' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='212.0' y='1065' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='42.0' y='1091' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>284 млн $ →</text>
+<text x='42.0' y='1113' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>250 млн $</text>
+<text x='42.0' y='1133' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>пик 2023: 286 млн $</text>
+<rect x='246.0' y='892' width='210.0' height='319' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='264.0' y='922' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH:</text>
+<text x='264.0' y='944' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>регенеративная</text>
+<text x='264.0' y='966' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>медицина</text>
+<text x='264.0' y='988' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары; фин. годы</text>
+<line x1='264.0' y1='1089.0' x2='438.0' y2='1089.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='272.0,1028.4 311.5,1030.4 351.0,1026.4 390.5,1028.7 430.0,1028.8' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='272.0' cy='1028.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='311.5' cy='1030.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='351.0' cy='1026.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='390.5' cy='1028.7' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='1028.8' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='268.0' y='1109' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='434.0' y='1109' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='264.0' y='1135' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>1,09 млрд $ →</text>
+<text x='264.0' y='1157' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>1,09 млрд $</text>
+<text x='264.0' y='1177' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>пик 2023:</text>
+<text x='264.0' y='1196' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>1,13 млрд $</text>
+<text x='24' y='1247' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Другие ряды: шансы на грант, бюджет</text>
+<text x='24' y='1269' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>программы, продажи, розница и две</text>
+<text x='24' y='1291' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>некоммерческие организации</text>
+<rect x='24.0' y='1307' width='210.0' height='373' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='1337' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Гранты NIH: доля</text>
+<text x='42.0' y='1359' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>успеха</text>
+<text x='42.0' y='1381' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проценты; 2025 ф. г.</text>
+<text x='42.0' y='1400' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>- до целого процента</text>
+<line x1='42.0' y1='1501.0' x2='216.0' y2='1501.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,1444.9 89.5,1440.2 129.0,1438.4 168.5,1446.6 208.0,1462.8' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='1444.9' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='89.5' cy='1440.2' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='129.0' cy='1438.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='168.5' cy='1446.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='208.0' cy='1462.8' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='1521' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='212.0' y='1521' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='42.0' y='1547' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>19,1 % → 13 %</text>
+<text x='42.0' y='1567' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>пик 2023: 21,3 %</text>
+<rect x='246.0' y='1307' width='210.0' height='373' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='264.0' y='1337' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Бюджет NIH BRAIN</text>
+<text x='264.0' y='1359' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Initiative</text>
+<text x='264.0' y='1381' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары; фин. годы;</text>
+<text x='264.0' y='1400' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2023-24 ф. г. -</text>
+<text x='264.0' y='1419' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>«распределение»,</text>
+<text x='264.0' y='1438' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2025-26 ф. г. -</text>
+<text x='264.0' y='1457' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>«утверждённый</text>
+<text x='264.0' y='1476' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>бюджет», как</text>
+<text x='264.0' y='1495' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>напечатано</text>
+<line x1='264.0' y1='1596.0' x2='438.0' y2='1596.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='272.0,1533.4 324.7,1559.0 377.3,1566.4 430.0,1556.5' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='272.0' cy='1533.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='324.7' cy='1559.0' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='377.3' cy='1566.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='1556.5' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='268.0' y='1616' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2023</text>
+<text x='434.0' y='1616' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2026</text>
+<text x='264.0' y='1642' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>680 млн $ →</text>
+<text x='264.0' y='1664' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>429 млн $</text>
+<rect x='24.0' y='1692' width='210.0' height='357' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='1722' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Apple: носимые,</text>
+<text x='42.0' y='1744' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>дом и аксессуары</text>
+<text x='42.0' y='1766' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары; фин. годы</text>
+<line x1='42.0' y1='1867.0' x2='216.0' y2='1867.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,1804.4 89.5,1806.5 129.0,1810.8 168.5,1812.8 208.0,1813.0' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='1804.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='89.5' cy='1806.5' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='129.0' cy='1810.8' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='168.5' cy='1812.8' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='208.0' cy='1813.0' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='1887' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2022</text>
+<text x='212.0' y='1887' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2026</text>
+<text x='42.0' y='1913' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>41,2 млрд $ →</text>
+<text x='42.0' y='1935' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>35,6 млрд $</text>
+<rect x='246.0' y='1692' width='210.0' height='357' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='264.0' y='1722' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Казахстан: доля</text>
+<text x='264.0' y='1744' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>онлайна в рознице</text>
+<text x='264.0' y='1766' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проценты;</text>
+<text x='264.0' y='1785' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>маркетплейсы</text>
+<text x='264.0' y='1804' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>учтены с 2022 г.</text>
+<text x='264.0' y='1823' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(R34-038); ранние</text>
+<text x='264.0' y='1842' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>годы несопоставимы</text>
+<line x1='264.0' y1='1943.0' x2='438.0' y2='1943.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='311.5,1888.3 351.0,1887.4 390.5,1881.3 430.0,1880.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<line x1='291.8' y1='1867.0' x2='291.8' y2='1943.0' stroke='#94a3b8' stroke-width='1.4' stroke-opacity='0.9' stroke-dasharray='4 4'/>
+<text x='295.8' y='1935' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>смена метода</text>
+<circle cx='272.0' cy='1927.2' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='311.5' cy='1888.3' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='351.0' cy='1887.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='390.5' cy='1881.3' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='1880.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='268.0' y='1963' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='434.0' y='1963' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='264.0' y='1989' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>12,5 % → 14,3 %</text>
+<text x='264.0' y='2011' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>(2021: 3,6 %,</text>
+<text x='264.0' y='2033' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>старый метод)</text>
+<rect x='24.0' y='2061' width='210.0' height='395' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='2091' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>IONS</text>
+<text x='42.0' y='2113' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>(некоммерческая):</text>
+<text x='42.0' y='2135' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>общий доход</text>
+<text x='42.0' y='2157' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары; налог.</text>
+<text x='42.0' y='2176' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>годы; IRS Form 990</text>
+<text x='42.0' y='2195' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>через ProPublica;</text>
+<text x='42.0' y='2214' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>налоговый год до</text>
+<text x='42.0' y='2233' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>июня</text>
+<line x1='42.0' y1='2334.0' x2='216.0' y2='2334.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,2306.2 81.6,2308.0 113.2,2313.6 144.8,2271.4 176.4,2307.9 208.0,2313.0' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<rect x='46.0' y='2302.2' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='77.6' y='2304.0' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='109.2' y='2309.6' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='140.8' y='2267.4' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='172.4' y='2303.9' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='204.0' y='2309.0' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='46.0' y='2354' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2019</text>
+<text x='212.0' y='2354' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2024</text>
+<text x='42.0' y='2380' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>5,71 млн $ →</text>
+<text x='42.0' y='2402' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>4,32 млн $</text>
+<text x='42.0' y='2422' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>пик 2022:</text>
+<text x='42.0' y='2441' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>12,87 млн $</text>
+<rect x='246.0' y='2061' width='210.0' height='395' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='264.0' y='2091' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>IASD</text>
+<text x='264.0' y='2113' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>(некоммерческая):</text>
+<text x='264.0' y='2135' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>общий доход</text>
+<text x='264.0' y='2157' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доллары; налог.</text>
+<text x='264.0' y='2176' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>годы; IRS Form 990</text>
+<text x='264.0' y='2195' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>через ProPublica;</text>
+<text x='264.0' y='2214' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>календарный</text>
+<text x='264.0' y='2233' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>налоговый год</text>
+<line x1='264.0' y1='2334.0' x2='438.0' y2='2334.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='272.0,2271.4 303.6,2293.0 335.2,2279.9 366.8,2289.5 398.4,2279.9 430.0,2284.8' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<rect x='268.0' y='2267.4' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='299.6' y='2289.0' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='331.2' y='2275.9' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='362.8' y='2285.5' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='394.4' y='2275.9' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='426.0' y='2280.8' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='268.0' y='2354' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2019</text>
+<text x='434.0' y='2354' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2024</text>
+<text x='264.0' y='2380' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>375 тыс. $ →</text>
+<text x='264.0' y='2402' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>295 тыс. $</text>
+<line x1='24.0' y1='2468.0' x2='456.0' y2='2468.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='2492' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: US National Institutes of Health (RePORT) и</text>
+<text x='24' y='2513' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>другие; получено 2026-12-08.</text>
 </g>
 </svg>

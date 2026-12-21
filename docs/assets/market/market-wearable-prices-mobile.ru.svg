@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 7044" width="480" height="7044" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1544" width="480" height="1544" role="img" aria-labelledby="t d">
 <title id="t">Носимые устройства: ценники и цена DAAT Crystal</title>
-<desc id="d">Носимые устройства: ценники и цена DAAT Crystal. Репозиторий называет цену DAAT Crystal 3 500 $: это 8,77× от цены Oura Ring 5, 399 $ (D28), 2,33× от Sens.ai (D66) и 0,86× от цены Healy Pro «От» (D67); ценники устройств - от 89,99 $ (цена распродажи, R28-050) до 6 400 $, прайс кристаллов - от 3 125 $ до 11 205 $.  Источник: Oura; HeartMath; Apollo Neuro; Interaxon (Muse); Muse (Interaxon); Hapbee; Sens.ai; Healy (us.healy.shop); Eight Sleep; Neurable; Apollo Neuroscience; OmniPEMF; Prophetic; Therabody; Mineral Miners; Oura Inc.; WHOOP; ICMR (GfK-Rus); Garmin Ltd.; Oura Inc. (SEC Form S-1/A) (строки R12-001…R12-019, R19-008…R19-011, R19-018, R19-027…R19-033, R20-1295…R20-1297, R23-082, R28-050, R28-051, R5-027…R5-029, R5-032, R5-035…R5-037); заявления репозитория C09; расчёт D28, D64…D67; получено 2026-12-07 и 2026-12-08. Статус - проверено: R12-001…R12-019, R19-008…R19-011, R19-018, R19-027…R19-033, R20-1295…R20-1297, R28-050, R28-051, R5-027…R5-029, R5-032, R5-035…R5-037; вторичный источник: R23-082; C09: заявление репозитория (названо владельцем); D28, D66, D67: расчёт по C09 и строке цены; D64, D65: проверено исходные данные. Строки без своей даты: страница на 2026-12-08.</desc>
+<desc id="d">Носимые устройства: ценники и цена DAAT Crystal. Заявленная репозиторием цена DAAT Crystal 3 500 $ - это 8,77× от Oura Ring 5 (399 $, D28) и 2,33× от гарнитуры Sens.ai (D66), ниже Healy Pro (0,86×, D67) и внутри диапазона кристаллов у дилера: от 3 125 $ до 11 205 $.  Источник: Oura; Sens.ai; Healy (us.healy.shop); Mineral Miners; Oura Inc. (SEC Form S-1/A) (строки R12-004, R12-007, R12-011, R12-013…R12-015, R5-032); заявления репозитория C09; расчёт D28, D64, D66, D67; получено 2026-12-07 и 2026-12-08. Статус - проверено: R12-004, R12-007, R12-011, R12-013…R12-015, R5-032; C09: заявление репозитория (названо владельцем); D28, D66, D67: расчёт по C09 и строке цены; D64: проверено исходные данные. Строки без своей даты: страница на 2026-12-08.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='7044' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1544' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='32' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ЦЕНЫ И ЗАЯВЛЕНИЕ</text>
 <text x='24' y='68' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Носимые устройства: ценники и</text>
@@ -10,288 +10,61 @@
 <text x='24' y='124' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цены и выручка в отдельных панелях; общей шкалы</text>
 <text x='24' y='144' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>нет</text>
 <g transform='translate(0,66)'>
-<text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Репозиторий называет цену DAAT Crystal</text>
-<text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>3 500 $: это 8,77× от цены Oura Ring 5,</text>
-<text x='24' y='150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>399 $ (D28), 2,33× от Sens.ai (D66) и 0,86×</text>
-<text x='24' y='172' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>от цены Healy Pro «От» (D67); ценники</text>
-<text x='24' y='194' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>устройств - от 89,99 $ (цена распродажи,</text>
-<text x='24' y='216' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>R28-050) до 6 400 $, прайс кристаллов - от</text>
-<text x='24' y='238' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>3 125 $ до 11 205 $.</text>
-<rect x='24' y='266' width='432.0' height='3153' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42' y='298' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Разовая цена устройства или изделия</text>
-<text x='42' y='318' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>долл. США за единицу; цена по прайсу или</text>
-<text x='42' y='339' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>обычная, если в подписи не указана цена</text>
-<text x='42' y='360' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>распродажи или акционная; линейная шкала от</text>
-<text x='42' y='381' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>0; контур с пунктиром - заявленная</text>
-<text x='42' y='402' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>репозиторием цена</text>
-<text x='42' y='425' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>шкала: 0–6 400 $</text>
-<text x='42' y='466' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Healy Ultimate Obsidian Bundle (магазин в</text>
-<text x='42' y='487' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>США)</text>
-<text x='42' y='508' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена комплекта по прайс-листу · R12-009</text>
-<text x='42' y='529' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='42.0' y='544.0' width='309.7' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='361.7' y='562' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>6 400 $</text>
-<text x='42' y='604' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Healy Obsidian edition (магазин в США)</text>
-<text x='42' y='625' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена по прайс-листу, «От» · R12-008 · проверено</text>
-<rect x='42.0' y='640.0' width='222.6' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='274.6' y='658' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>4 599 $</text>
-<text x='42' y='700' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Healy Pro edition (магазин в США)</text>
-<text x='42' y='721' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена по прайс-листу, «От» · R12-007 · проверено</text>
-<rect x='42.0' y='736.0' width='195.9' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='247.9' y='754' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>4 049 $</text>
-<text x='42' y='796' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Заявление репозитория: цена DAAT Crystal</text>
-<text x='42' y='817' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C09 · заявленная цена единицы</text>
-<text x='42' y='838' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>заявление репозитория</text>
-<text x='42' y='859' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>8,77× от цены Oura Ring 5 (D28), 2,33× от</text>
-<text x='42' y='880' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Sens.ai (D66), 0,86× от Healy Pro «От» (D67)</text>
-<rect x='42.0' y='895.0' width='169.4' height='24.0' rx='4' fill='#94a3b8' fill-opacity='0.14' stroke='#94a3b8' stroke-width='2' stroke-dasharray='6 4'/>
-<text x='221.4' y='913' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>3 500 $</text>
-<text x='42' y='955' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Eight Sleep · рынок сна</text>
-<text x='42' y='976' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена Pod 6 по прайс-листу, чехол на всю</text>
-<text x='42' y='997' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>кровать (стандартный) · R19-008 · 2026-12-08</text>
-<text x='42' y='1018' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='42.0' y='1033.0' width='140.3' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='192.3' y='1051' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>2 899 $</text>
-<text x='42' y='1093' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Sens.ai Brain Training System</text>
-<text x='42' y='1114' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена гарнитуры по прайс-листу · R12-004</text>
-<text x='42' y='1135' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='42.0' y='1150.0' width='72.6' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='124.6' y='1168' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>1 500 $</text>
-<text x='42' y='1210' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Prophetic (ультразвуковая повязка для сна)</text>
-<text x='42' y='1231' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>рынок сна</text>
-<text x='42' y='1252' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена повязки Prophetic Phase по прайс-листу</text>
-<text x='42' y='1273' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R19-033 · 2026-12-08 · проверено</text>
-<rect x='42.0' y='1288.0' width='62.9' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='114.9' y='1306' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>1 299 $</text>
-<text x='42' y='1348' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Healy Discover edition (магазин в США)</text>
-<text x='42' y='1369' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена по прайс-листу, «От» · R12-006 · проверено</text>
-<rect x='42.0' y='1384.0' width='38.7' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='90.7' y='1402' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>799 $</text>
-<text x='42' y='1444' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Interaxon (Muse) (комплект с членством)</text>
-<text x='42' y='1465' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена комплекта Muse S Athena + 1 год Premium</text>
-<text x='42' y='1486' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R19-028 · 2026-12-08 · проверено</text>
-<rect x='42.0' y='1501.0' width='26.1' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='78.1' y='1519' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>539 $</text>
-<text x='42' y='1561' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Oura Ring 5 (золотое покрытие)</text>
-<text x='42' y='1582' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена по прайс-листу · R12-010 · проверено</text>
-<rect x='42.0' y='1597.0' width='24.1' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='76.1' y='1615' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>499 $</text>
-<text x='42' y='1657' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Neurable</text>
-<text x='42' y='1678' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена ЭЭГ-наушников Neurable One по</text>
-<text x='42' y='1699' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>прайс-листу · R19-018 · 2026-12-08 · проверено</text>
-<rect x='42.0' y='1714.0' width='24.1' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='76.1' y='1732' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>499 $</text>
-<text x='42' y='1774' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Interaxon (Muse)</text>
-<text x='42' y='1795' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена по прайс-листу только за повязку Muse S</text>
-<text x='42' y='1816' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Athena · R19-027 · 2026-12-08 · проверено</text>
-<rect x='42.0' y='1831.0' width='23.0' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='75.0' y='1849' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>474,99 $</text>
-<text x='42' y='1891' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Prophetic (ультразвуковая повязка для сна)</text>
-<text x='42' y='1912' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>рынок сна</text>
-<text x='42' y='1933' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена повязки Prophetic Dual по прайс-листу</text>
-<text x='42' y='1954' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R19-032 · 2026-12-08 · проверено</text>
-<rect x='42.0' y='1969.0' width='21.7' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='73.7' y='1987' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>449 $</text>
-<text x='42' y='2029' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Apollo Neuroscience (Apollo wearable)</text>
-<text x='42' y='2050' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>(комплект с членством)</text>
-<text x='42' y='2071' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Носимое устройство Apollo + 1 год членства</text>
-<text x='42' y='2092' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>SmartVibes AI, обычная цена · R19-030</text>
-<text x='42' y='2113' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2026-12-08 · проверено</text>
-<rect x='42.0' y='2128.0' width='21.7' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='73.7' y='2146' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>448 $</text>
-<text x='42' y='2188' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Oura</text>
-<text x='42' y='2209' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена Oura Ring 5 · R5-032</text>
-<text x='42' y='2230' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>текущая розничная цена 2026-12 · проверено</text>
-<rect x='42.0' y='2245.0' width='19.3' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='71.3' y='2263' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>399 $</text>
-<text x='42' y='2305' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>HeartMath</text>
-<text x='42' y='2326' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена emWave Pro Multi-user · R5-036</text>
-<text x='42' y='2347' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>прайс-лист 2026-12 · проверено</text>
-<rect x='42.0' y='2362.0' width='19.3' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='71.3' y='2380' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>399 $</text>
-<text x='42' y='2422' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Hapbee, шейная повязка</text>
-<text x='42' y='2443' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Указанная цена по прайс-листу («От») · R12-003</text>
-<text x='42' y='2464' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='42.0' y='2479.0' width='19.3' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='71.3' y='2497' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>399 $</text>
-<text x='42' y='2539' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>OmniPEMF (NeoRhythm)</text>
-<text x='42' y='2560' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена носимого устройства NeoRhythm PEMF по</text>
-<text x='42' y='2581' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>прайс-листу · R19-031 · 2026-12-08 · проверено</text>
-<rect x='42.0' y='2596.0' width='19.3' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='71.3' y='2614' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>399 $</text>
-<text x='42' y='2656' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Hapbee, накладка для сна</text>
-<text x='42' y='2677' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Указанная цена по прайс-листу («От») · R12-002</text>
-<text x='42' y='2698' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='42.0' y='2713.0' width='16.9' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='68.9' y='2731' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>349 $</text>
-<text x='42' y='2773' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Apollo Neuro (комплект с членством)</text>
-<text x='42' y='2794' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>акционная цена</text>
-<text x='42' y='2815' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена комплекта Apollo Wearable + подписка</text>
-<text x='42' y='2836' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>SmartVibes AI · R5-037 · акционная цена 2026-12</text>
-<text x='42' y='2857' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='42.0' y='2872.0' width='16.8' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='68.8' y='2890' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>348 $</text>
-<text x='42' y='2932' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Muse (Interaxon) Muse 2</text>
-<text x='42' y='2953' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Прайс-лист, только головная повязка</text>
-<text x='42' y='2974' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-001, R19-029 · проверено</text>
-<rect x='42.0' y='2989.0' width='12.1' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='64.1' y='3007' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>249,99 $</text>
-<text x='42' y='3049' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>HeartMath</text>
-<text x='42' y='3070' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена Inner Balance Coherence Plus · R5-035</text>
-<text x='42' y='3091' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>прайс-лист 2026-12 · проверено</text>
-<rect x='42.0' y='3106.0' width='12.0' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='64.0' y='3124' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>249 $</text>
-<text x='42' y='3166' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Therabody Smart Goggles 2-е поколение</text>
-<text x='42' y='3187' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>цена распродажи</text>
-<text x='42' y='3208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена продажи (со скидкой / обычная) · R28-051</text>
-<text x='42' y='3229' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>цены распродажи на 2026-12-08 · проверено</text>
-<rect x='42.0' y='3244.0' width='8.2' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='60.2' y='3262' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>169,99 $</text>
-<text x='42' y='3304' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Therabody SleepMask · цена распродажи</text>
-<text x='42' y='3325' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена продажи (со скидкой / обычная) · R28-050</text>
-<text x='42' y='3346' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>цены распродажи на 2026-12-08 · проверено</text>
-<rect x='42.0' y='3361.0' width='4.4' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='56.4' y='3379' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>89,99 $</text>
-<rect x='24' y='3431' width='432.0' height='919' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42' y='3463' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Выручка Oura</text>
-<text x='42' y='3483' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>млн $; Oura Inc., по её отчётности; периоды</text>
-<text x='42' y='3504' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>разные, см. строки; своя шкала</text>
-<text x='42' y='3527' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>шкала: 0–1 214,5 млн $</text>
-<text x='42' y='3568' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Выручка, фискальный 2024</text>
-<text x='42' y='3589' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-015 · 2024 ф. г. (по 30 сен. 2024)</text>
-<text x='42' y='3610' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='42.0' y='3625.0' width='88.8' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='140.8' y='3643' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>406,8 млн $</text>
-<text x='42' y='3685' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Выручка, фискальный 2025</text>
-<text x='42' y='3706' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-014 · 2025 ф. г. (по 30 сен. 2025)</text>
-<text x='42' y='3727' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='42.0' y='3742.0' width='198.3' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='250.3' y='3760' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>907,9 млн $</text>
-<text x='42' y='3782' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>Рост фискального 2025 к 2024: +123 %</text>
-<text x='42' y='3803' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>(D64)</text>
-<text x='42' y='3856' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Выручка, только девять месяцев</text>
-<text x='42' y='3877' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-016 · 9 мес. по 30 июн. 2026 · проверено</text>
-<rect x='42.0' y='3892.0' width='265.2' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='317.2' y='3910' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>1 214,5 млн $</text>
-<text x='42' y='3952' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>из неё оборудование, фискальный 2025</text>
-<text x='42' y='3973' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-017 · 2025 ф. г. (по 30 сен. 2025)</text>
-<text x='42' y='3994' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='42.0' y='4009.0' width='163.7' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='215.7' y='4027' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>749,4 млн $</text>
-<text x='42' y='4069' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>из неё подписка, фискальный 2025</text>
-<text x='42' y='4090' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-018 · 2025 ф. г. (по 30 сен. 2025)</text>
-<text x='42' y='4111' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='42.0' y='4126.0' width='34.6' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='86.6' y='4144' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>158,5 млн $</text>
-<text x='42' y='4166' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>Доля подписки в выручке фискального</text>
-<text x='42' y='4187' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>2025: 17,5 % (D65)</text>
-<text x='42' y='4240' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Чистая прибыль, девять месяцев</text>
-<text x='42' y='4283' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='28' fill='#38bdf8' text-anchor='start' font-weight='800'>60,8 млн $</text>
-<text x='42' y='4307' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-019 · 9 мес. по 30 июн. 2026 · проверено</text>
-<rect x='24' y='4362' width='432.0' height='381' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42' y='4394' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Выручка сегмента Fitness у Garmin</text>
-<text x='42' y='4414' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>млн $; сегмент одной компании; своя шкала</text>
-<text x='42' y='4437' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>шкала: 0–2 357 млн $</text>
-<text x='42' y='4478' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Чистые продажи сегмента Fitness в</text>
-<text x='42' y='4499' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>2024 ф. г.</text>
-<text x='42' y='4520' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R5-028 · 2024 ф. г. · проверено</text>
-<rect x='42.0' y='4535.0' width='211.9' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='263.9' y='4553' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>1 774 млн $</text>
-<text x='42' y='4595' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Чистые продажи сегмента Fitness в</text>
-<text x='42' y='4616' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>2025 ф. г.</text>
-<text x='42' y='4637' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R5-027 · ф. г. по 2025-12-27 · проверено</text>
-<rect x='42.0' y='4652.0' width='281.5' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='333.5' y='4670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>2 357 млн $</text>
-<text x='42' y='4692' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>Рост 2025 ф. г. к 2024 ф. г.: +33 % (R5-029)</text>
-<rect x='24' y='4755' width='432.0' height='666' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42' y='4787' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Цена кристалла</text>
-<text x='42' y='4807' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>долл. США за штуку; прайс онлайн-дилера; своя</text>
-<text x='42' y='4828' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>шкала</text>
-<text x='42' y='4851' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>шкала: 0–11 205 $</text>
-<text x='42' y='4892' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Mineral Miners (онлайн-дилер кристаллов)</text>
-<text x='42' y='4913' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена по прайс-листу, 16,6 фунта полированный</text>
-<text x='42' y='4934' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>elestial цитрин (самая высокая цена на странице</text>
-<text x='42' y='4955' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>кварца) · R12-013 · проверено</text>
-<rect x='42.0' y='4970.0' width='310.2' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='362.2' y='4988' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>11 205 $</text>
-<text x='42' y='5030' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Заявление репозитория: цена DAAT Crystal</text>
-<text x='42' y='5051' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C09 · заявленная цена единицы</text>
-<text x='42' y='5072' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>заявление репозитория</text>
-<rect x='42.0' y='5087.0' width='96.9' height='24.0' rx='4' fill='#94a3b8' fill-opacity='0.14' stroke='#94a3b8' stroke-width='2' stroke-dasharray='6 4'/>
-<text x='148.9' y='5105' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>3 500 $</text>
-<text x='42' y='5147' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Mineral Miners (онлайн-дилер кристаллов)</text>
-<text x='42' y='5168' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена по прайс-листу, 21,8 фунта полированный</text>
-<text x='42' y='5189' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>elestial дымчатый кварц (код smqp183) · R12-012</text>
-<text x='42' y='5210' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='42.0' y='5225.0' width='93.4' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='145.4' y='5243' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>3 375 $</text>
-<text x='42' y='5285' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Mineral Miners (онлайн-дилер кристаллов)</text>
-<text x='42' y='5306' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена по прайс-листу, 37,4 фунта кластер</text>
-<text x='42' y='5327' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>натурального кварца (код rkxm622) · R12-011</text>
-<text x='42' y='5348' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='42.0' y='5363.0' width='86.5' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='138.5' y='5381' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>3 125 $</text>
-<rect x='24' y='5433' width='432.0' height='369' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42' y='5465' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Членство, в месяц</text>
-<text x='42' y='5485' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>долл. США в месяц; регулярный платёж, не</text>
-<text x='42' y='5506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>цена покупки; своя шкала</text>
-<text x='42' y='5529' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>шкала: 0–29 $ в мес.</text>
-<text x='42' y='5570' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Членство Sens.ai (Personal)</text>
-<text x='42' y='5591' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Ежемесячное членство после пробного периода</text>
-<text x='42' y='5612' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-005 · проверено</text>
-<rect x='42.0' y='5627.0' width='273.3' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='325.3' y='5645' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>29 $ в мес.</text>
-<text x='42' y='5687' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Oura Inc.</text>
-<text x='42' y='5708' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена подписки на членство (в месяц) · R20-1296</text>
-<text x='42' y='5729' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2026 (США) · проверено</text>
-<rect x='42.0' y='5744.0' width='56.4' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='108.4' y='5762' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>5,99 $ в мес.</text>
-<rect x='24' y='5814' width='432.0' height='624' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42' y='5846' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Членство, в год</text>
-<text x='42' y='5866' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>долл. США в год; регулярный платёж, не цена</text>
-<text x='42' y='5887' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>покупки; своя шкала</text>
-<text x='42' y='5910' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>шкала: 0–359 $ в год</text>
-<text x='42' y='5951' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>WHOOP</text>
-<text x='42' y='5972' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена членства WHOOP Life (устройство WHOOP</text>
-<text x='42' y='5993' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>MG) · R19-011 · 2026-12-08 · проверено</text>
-<rect x='42.0' y='6008.0' width='269.6' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='321.6' y='6026' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>359 $ в год</text>
-<text x='42' y='6068' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>WHOOP</text>
-<text x='42' y='6089' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена членства WHOOP Peak · R19-010</text>
-<text x='42' y='6110' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2026-12-08 · проверено</text>
-<rect x='42.0' y='6125.0' width='179.5' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='231.5' y='6143' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>239 $ в год</text>
-<text x='42' y='6185' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>WHOOP</text>
-<text x='42' y='6206' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена членства WHOOP One (включает</text>
-<text x='42' y='6227' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>устройство WHOOP 5.0) · R19-009 · 2026-12-08</text>
-<text x='42' y='6248' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<rect x='42.0' y='6263.0' width='149.4' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='201.4' y='6281' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>199 $ в год</text>
-<text x='42' y='6323' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Oura Inc.</text>
-<text x='42' y='6344' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Цена подписки на членство (в год) · R20-1297</text>
-<text x='42' y='6365' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2026 (США) · проверено</text>
-<rect x='42.0' y='6380.0' width='52.6' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='104.6' y='6398' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>69,99 $ в год</text>
-<rect x='24' y='6450' width='432.0' height='450' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#38bdf8'/>
-<text x='42' y='6482' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Как читать этот рисунок</text>
-<text x='42' y='6502' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>границы</text>
-<text x='42' y='6541' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>Цены - за изделие в долларах; выручка -</text>
-<text x='42' y='6562' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>цифра компании в млн долларов. Они не</text>
-<text x='42' y='6583' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>нарисованы на одной шкале и не делятся</text>
-<text x='42' y='6604' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>друг на друга. D28, D66 и D67 сравнивают</text>
-<text x='42' y='6625' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>только ценники; продукты не</text>
-<text x='42' y='6646' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>эквивалентны. Членство с оплатой в месяц</text>
-<text x='42' y='6667' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>или в год - регулярный платёж, а не цена</text>
-<text x='42' y='6688' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>покупки; у него свои панели; цена</text>
-<text x='42' y='6709' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>комплекта включает срок членства. Сборы,</text>
-<text x='42' y='6730' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>билеты, курсы и отдельное членство - не</text>
-<text x='42' y='6751' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>цены устройств и не показаны.</text>
-<text x='42' y='6794' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Не нарисовано: R23-082 (ICMR (бывш. GfK-Rus),</text>
-<text x='42' y='6815' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>розничная панель: умные часы и</text>
-<text x='42' y='6836' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>фитнес-браслеты в России, RUB); R20-1295 (Oura</text>
-<text x='42' y='6857' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Inc.: диапазон, одного значения нет).</text>
-<line x1='24.0' y1='6912.0' x2='456.0' y2='6912.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='6936' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: Oura; HeartMath; Apollo Neuro; Interaxon</text>
-<text x='24' y='6957' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(Muse) и другие; получено 2026-12-07 и 2026-12-08.</text>
+<text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Заявленная репозиторием цена DAAT</text>
+<text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Crystal 3 500 $ - это 8,77× от Oura Ring 5</text>
+<text x='24' y='150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>(399 $, D28) и 2,33× от гарнитуры Sens.ai</text>
+<text x='24' y='172' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>(D66), ниже Healy Pro (0,86×, D67) и</text>
+<text x='24' y='194' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>внутри диапазона кристаллов у дилера:</text>
+<text x='24' y='216' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>от 3 125 $ до 11 205 $.</text>
+<rect x='24' y='244' width='432.0' height='796' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42' y='276' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Цена за единицу: заявление и пять</text>
+<text x='42' y='298' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>ориентиров</text>
+<text x='42' y='318' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>долл. США; цены по прайсу; линейная шкала от</text>
+<text x='42' y='339' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>0; пунктир - цена, заявленная репозиторием</text>
+<text x='42' y='362' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>шкала: 0–11 205 $</text>
+<text x='42' y='403' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Кристалл кварца, прайс дилера (максимум)</text>
+<text x='42' y='424' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-013 · проверено</text>
+<rect x='42.0' y='439.0' width='310.2' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='362.2' y='457' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>11 205 $</text>
+<text x='42' y='499' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Healy Pro edition (магазин в США)</text>
+<text x='42' y='520' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-007 · проверено</text>
+<text x='42' y='541' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>заявление = 0,86× этой цены (D67)</text>
+<rect x='42.0' y='556.0' width='112.1' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='164.1' y='574' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>4 049 $</text>
+<text x='42' y='616' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>DAAT Crystal, цена из репозитория</text>
+<text x='42' y='637' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C09 · заявление репозитория · не рыночная цена</text>
+<rect x='42.0' y='652.0' width='96.9' height='24.0' rx='4' fill='#94a3b8' fill-opacity='0.14' stroke='#94a3b8' stroke-width='2' stroke-dasharray='6 4'/>
+<text x='148.9' y='670' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>3 500 $</text>
+<text x='42' y='712' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Кристалл кварца, прайс дилера (минимум)</text>
+<text x='42' y='733' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-011 · проверено</text>
+<rect x='42.0' y='748.0' width='86.5' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='138.5' y='766' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>3 125 $</text>
+<text x='42' y='808' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Sens.ai Brain Training System</text>
+<text x='42' y='829' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-004 · проверено</text>
+<text x='42' y='850' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>заявление = 2,33× этой цены (D66)</text>
+<rect x='42.0' y='865.0' width='41.5' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='93.5' y='883' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>1 500 $</text>
+<text x='42' y='925' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Oura Ring 5</text>
+<text x='42' y='946' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R5-032 · проверено</text>
+<text x='42' y='967' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>заявление = 8,77× этой цены (D28)</text>
+<rect x='42.0' y='982.0' width='11.0' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='63.0' y='1000' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>399 $</text>
+<rect x='24' y='1052' width='432.0' height='348' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42' y='1084' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Выручка Oura: масштаб лидера</text>
+<text x='42' y='1104' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>млн $; отчётность Oura Inc.; рост +123 % (D64)</text>
+<text x='42' y='1127' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>шкала: 0–907,9 млн $</text>
+<text x='42' y='1168' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Фискальный 2024</text>
+<text x='42' y='1189' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-015 · 2024 ф. г. (по 30 сен. 2024)</text>
+<text x='42' y='1210' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
+<rect x='42.0' y='1225.0' width='125.9' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='177.9' y='1243' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>406,8 млн $</text>
+<text x='42' y='1285' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Фискальный 2025</text>
+<text x='42' y='1306' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R12-014 · 2025 ф. г. (по 30 сен. 2025)</text>
+<text x='42' y='1327' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
+<rect x='42.0' y='1342.0' width='281.0' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='333.0' y='1360' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>907,9 млн $</text>
+<line x1='24.0' y1='1412.0' x2='456.0' y2='1412.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1436' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: Oura; Sens.ai; Healy (us.healy.shop); Mineral</text>
+<text x='24' y='1457' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Miners и другие; получено 2026-12-07 и 2026-12-08.</text>
 </g>
 </svg>

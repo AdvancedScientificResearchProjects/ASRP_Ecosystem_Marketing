@@ -119,118 +119,97 @@ def taxonomy(lang):
 # --- 02 money flow --------------------------------------------------------------------------
 def money(lang):
     c = core.MONEY[lang]
-    LX, RX, BW = 12, 272, 196
-    U = 96
+    LX, RX, BW = 12, 264, 204
     gaps = [22, 22, 58, 22, 22, 22, 22]
+
+    def need(t, ln, st=()):
+        return Canvas(10, 10, "t", "d").box(0, 0, BW, t, ln, st, title_size=16)[3]
 
     def body(cv, y):
         cv.label(LX, y, c["cols"][0], FS_SMALL, MUTED, "start", 800, 250)
         cv.label(W - 12, y, c["cols"][1], FS_SMALL, TEAL, "end", 800, 150)
         y0 = y + 14
+        pay, st = c["pay"], c["pay_st"]
+        # row heights: single-row cards set their row; spanning cards get at least 84 per row
+        hr = [84] * 8
+        for k, row in ((0, 0), (2, 4), (3, 5)):
+            hr[row] = max(hr[row], need(pay[k][0], pay[k][1], [st[k]]))
+        for t_, ln_, row in ((c["src"][0][0], c["src"][0][1], 2), (c["src"][1][0], c["src"][1][1], 5),
+                             (c["src"][2][0], c["src"][2][1], 6), (c["src"][3][0], c["src"][3][1], 7)):
+            hr[row] = max(hr[row], need(t_, ln_))
         tops = []
         t = y0
         for i in range(8):
             tops.append(t)
-            t += U + (gaps[i] if i < 7 else 0)
+            t += hr[i] + (gaps[i] if i < 7 else 0)
 
         def span(a, b):
-            return tops[a], tops[b] + U - tops[a]
+            return tops[a], tops[b] + hr[b] - tops[a]
 
         def cy(i):
-            return tops[i] + U / 2
-        src, mid, pay = c["src"], c["mid"], c["pay"]
+            return tops[i] + hr[i] / 2
+        src, mid = c["src"], c["mid"]
         spec_l = [(mid[0], 0, 1, TEAL), (src[0], 2, 2, GREEN), (mid[1], 3, 4, VIOLET), (src[1], 5, 5, BLUE),
                   (src[2], 6, 6, GREEN), (src[3], 7, 7, AMBER)]
         spec_r = [(pay[0], 0, 0), (pay[1], 1, 3), (pay[2], 4, 4), (pay[3], 5, 5), (pay[4], 6, 7)]
         for (tl, ln), a, b, col in spec_l:
             yy, hh = span(a, b)
             cv.box(LX, yy, BW, tl, ln, stroke=col, h=hh, title_size=16)
-        for (tl, ln), a, b in spec_r:
+        for k, ((tl, ln), a, b) in enumerate(spec_r):
             yy, hh = span(a, b)
-            cv.box(RX, yy, BW, tl, ln, stroke=TEAL, h=hh, title_size=16)
+            cv.box(RX, yy, BW, tl, ln, [c["pay_st"][k]], stroke=TEAL, h=hh, title_size=16)
         xa, xb = LX + BW + 3, RX - 4
         for r in (0, 1, 3, 4, 5, 6, 7):
             cv.arrow([(xa, cy(r)), (xb, cy(r))], color=TEAL)
         # data feed: bot (row 2) -> GMS (row 3), dashed, in the left column
         bx = 40
-        cv.arrow([(bx, tops[2] + U + 3), (bx, tops[3] - 4)], color=VIOLET, dashed=True)
+        cv.arrow([(bx, tops[2] + hr[2] + 3), (bx, tops[3] - 4)], color=VIOLET, dashed=True)
         for i, ln in enumerate(wrap(c["feed"], FS_SMALL, 140)):
-            cv.label(bx + 12, tops[2] + U + 33 + i * 17 - 8 * 0, ln, FS_SMALL, VIOLET, "start", 600)
-        return tops[7] + U
+            cv.label(bx + 12, tops[2] + hr[2] + 33 + i * 17, ln, FS_SMALL, VIOLET, "start", 600)
+        return tops[7] + hr[7]
     return make("02-money-flow", lang, c["title"], c["desc"], c["tag"], c["title"], c["sub"], body, c["legend"])
 
 
 # --- 18 data flow ---------------------------------------------------------------------------
 def data_flow(lang):
     c = core.DATA[lang]
-    e = c["e"]
-    CX, CWD = 28, 396          # card column inside panels
-    PX, PW = 12, 428           # panels
+    X, BWD = 44, 400           # card column; left rail: feedback path, right rail: layer -> outputs
 
     def body(cv, y):
-        # RAW DATA panel
-        slot = len(cv.o)
-        y0 = y
-        courses = cv.box(CX, y + 40, CWD, c["courses"][0], c["courses"][1], stroke=GREEN)
-        bot = cv.box(CX, courses[1] + courses[3] + 16, CWD, c["bot"][0], c["bot"][1], stroke=GREEN)
-        pb = bot[1] + bot[3] + 12
-        behind(cv, slot, cv.panel, PX, y0, PW, pb - y0, c["p_src"], GREEN)
-        # analytical layer
-        gap = 78
-        lt = pb + gap
-        layer = cv.box(CX, lt, CWD, c["layer"][0], c["layer"][1], stroke=TEAL, title_size=16)
-        ym = pb + gap / 2
-        # courses -> layer (left gutter), label right of the run
-        cv.arrow([(CX - 4, courses[1] + courses[3] / 2), (20, courses[1] + courses[3] / 2), (20, ym),
-                  (60, ym), (60, lt - 4)])
-        for i, ln in enumerate(wrap(e[0], FS_SMALL, 200)):
-            cv.label(72, ym - 6 + i * 17, ln, FS_SMALL, INK, "start", 600)
-        # bot -> layer
-        bxa = 300
-        cv.arrow([(bxa, bot[1] + bot[3] + 3), (bxa, lt - 4)])
-        lab = wrap(e[1], FS_SMALL, 150)
-        for i, ln in enumerate(lab):
-            cv.label(bxa + 12, pb + gap / 2 - 4 + i * 17 + (-8 if len(lab) > 1 else 0) + 4, ln, FS_SMALL, INK, "start", 600)
-        # OUTPUTS panel
-        oy = layer[1] + layer[3] + 34
-        slot = len(cv.o)
+        def col_label(y, s):
+            cv.label(X, y, s, FS_SMALL, MUTED, "start", 700, BWD)
+            return y + 14
+        y = col_label(y + 4, c["cols"][0])
+        courses = cv.box(X, y, BWD, *c["courses"], stroke=GREEN, title_size=16)
+        bot = cv.box(X, courses[1] + courses[3] + 16, BWD, *c["bot"], stroke=GREEN, title_size=16)
+        y = col_label(bot[1] + bot[3] + 40, c["cols"][1])
+        layer = cv.box(X, y, BWD, *c["layer"], stroke=TEAL, title_size=16)
+        vstack_arrow(cv, bot, layer, x=X + BWD - 60)
+        cy, ly = courses[1] + courses[3] / 2, layer[1] + layer[3] / 2
+        cv.arrow([(X + BWD + 3, cy), (X + BWD + 14, cy), (X + BWD + 14, ly), (X + BWD + 4, ly)])
+        y = col_label(layer[1] + layer[3] + 40, c["cols"][2])
         outs = []
-        yy = oy + 74
-        for key in ("pubs", "gfs", "gms"):
-            b = cv.box(CX, yy, CWD, c[key][0], c[key][1], stroke=VIOLET)
+        for k in ("pubs", "gms", "gfs"):  # GFS last: its arrow to the rating then crosses no card
+            b = cv.box(X, y, BWD, *c[k], stroke=VIOLET, title_size=16)
             outs.append(b)
-            yy = b[1] + b[3] + 40
-        ob = outs[-1][1] + outs[-1][3] + 12
-        behind(cv, slot, cv.panel, PX, oy, PW, ob - oy, c["p_out"], VIOLET)
-        lcy = layer[1] + layer[3] / 2
-        for b, lab in zip(outs, e[2:5]):
-            yh = b[1] - 22
-            cv.arrow([(CX - 4, lcy), (20, lcy), (20, yh), (90, yh), (90, b[1] - 4)])
-            cv.label(102, b[1] - 9, lab, FS_SMALL, INK, "start", 600, 300)
-        # KAPUSTA panel
-        ky = ob + 64
-        slot = len(cv.o)
-        kap = cv.box(CX, ky + 44, CWD, c["kap"][0], c["kap"][1], stroke=VIOLET, title_size=15)
-        rows = []
-        ry = kap[1] + kap[3] + 36
-        lane_for = [(e[7], layer, 448), (e[8], bot, 458), (e[6], courses, 468)]
-        for lab, target, lx in lane_for:
-            fit(lab, FS_SMALL, 300, True)
-            cv.label(CX, ry, lab, FS_SMALL, VIOLET, "start", 600)
-            from svgkit import text_width
-            x0 = CX + text_width(lab, FS_SMALL, True) + 10
-            ty = target[1] + target[3] / 2
-            cv.arrow([(x0, ry - 5), (lx, ry - 5), (lx, ty), (target[0] + target[2] + 4, ty)], color=VIOLET, dashed=True)
-            ry += 30
-        kb = ry - 30 + 16
-        behind(cv, slot, cv.panel, PX, ky, PW, kb - ky, c["p_kap"], VIOLET)
-        # GFS forecasts -> Kapusta
-        g = outs[1]
-        ygap = (ob + ky) / 2
-        cv.arrow([(g[0] + g[2] + 3, g[1] + g[3] / 2), (434, g[1] + g[3] / 2), (434, ygap), (400, ygap), (400, kap[1] - 4)],
-                 color=VIOLET, dashed=True)
-        cv.label(390, ygap - 7, e[5], FS_SMALL, VIOLET, "end", 600, 300)
-        return kb
+            y = b[1] + b[3] + 16
+        rail = X + BWD + 8
+        for b in outs:
+            cv.arrow([(X + BWD - 60, layer[1] + layer[3] + 3), (X + BWD - 60, layer[1] + layer[3] + 22),
+                      (rail, layer[1] + layer[3] + 22), (rail, b[1] + b[3] / 2), (X + BWD + 4, b[1] + b[3] / 2)])
+        y = col_label(y + 24, c["cols"][3])
+        kap = cv.box(X, y + 28, BWD, *c["kap"], stroke=VIOLET, title_size=16)
+        g = outs[2]
+        cv.arrow([(X + 120, g[1] + g[3] + 3), (X + 120, kap[1] - 4)], color=VIOLET, dashed=True)
+        cv.label(X + 132, kap[1] - 10, c["e_out"], FS_SMALL, VIOLET, "start", 600, 280)
+        # feedback: from the rating up the left rail into the sources
+        cv.arrow([(X - 4, kap[1] + kap[3] / 2), (20, kap[1] + kap[3] / 2), (20, bot[1] + bot[3] / 2),
+                  (X - 4, bot[1] + bot[3] / 2)], color=VIOLET, dashed=True)
+        y = kap[1] + kap[3] + 24
+        for ln in wrap(c["e_back"], FS_SMALL, CW):
+            cv.label(M, y, ln, FS_SMALL, VIOLET, "start", 600)
+            y += 20
+        return y
     return make("18-data-flow", lang, c["title"], c["desc"], c["tag"], c["head"], c["sub"], body, c["legend"])
 
 
@@ -252,7 +231,8 @@ def plasma(lang):
     c = fun.PLASMA[lang]
 
     def body(cv, y):
-        boxes, y = vchain(cv, y + 12, [(str(i + 1), t, l, []) for i, (t, l) in enumerate(c["st"])], last_final=False)
+        boxes, y = vchain(cv, y + 12, [(str(i + 1), t, l, st) for i, (t, l, st) in enumerate(c["st"])],
+                          last_final=False)
         last = boxes[-1]
         y += 34
         for n, t, l, s in c["out"]:
@@ -261,7 +241,7 @@ def plasma(lang):
             cv.arrow([(40, last[1] + last[3] + 3), (40, cy), (52, cy)])
             y = b[1] + b[3] + 16
         return y - 16
-    return make("13-plasma-funnel", lang, c["title"], c["desc"], c["tag"], c["title"], None, body, fun_legend(lang))
+    return make("13-plasma-funnel", lang, c["title"], c["desc"], c["tag"], c["title"], c["sub"], body, fun_legend(lang))
 
 
 def agri(lang):
@@ -326,7 +306,8 @@ def engagement(lang):
         prev = None
         AX = 90
         for i, (t, l) in enumerate(c["st"]):
-            b = fun.stage(cv, M, y, CW, None, str(i + 1), t, l, final=(i == len(c["st"]) - 1))
+            last = i == len(c["st"]) - 1
+            b = fun.stage(cv, M, y, CW, None, str(i + 1), t, l, [(c["goal"], AMBER)] if last else (), final=last)
             boxes.append(b)
             if prev is not None:
                 cv.arrow([(AX, prev[1] + prev[3] + 3), (AX, b[1] - 4)])

@@ -2,7 +2,7 @@
   "schema": "asrp.visual_audit.v1",
   "structural_status": "PASS",
   "human_browser_review": "PASS_WITH_RENDERER_WARNING",
-  "svg_count": 283,
+  "svg_count": 285,
   "errors": [],
   "warnings": [],
   "files": [
@@ -84,7 +84,7 @@
       "png": true,
       "animations": 1,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1164",
+      "viewBox": "0 0 480 1158",
       "min_font": 15.0
     },
     {
@@ -93,7 +93,7 @@
       "png": true,
       "animations": 1,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1164",
+      "viewBox": "0 0 480 1205",
       "min_font": 15.0
     },
     {
@@ -120,7 +120,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 2377",
+      "viewBox": "0 0 480 2786",
       "min_font": 15.0
     },
     {
@@ -129,7 +129,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 2397",
+      "viewBox": "0 0 480 2783",
       "min_font": 15.0
     },
     {
@@ -138,7 +138,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1828",
+      "viewBox": "0 0 1200 2066",
       "min_font": 15.0
     },
     {
@@ -147,7 +147,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1852",
+      "viewBox": "0 0 1200 2138",
       "min_font": 15.0
     },
     {
@@ -300,7 +300,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 954",
+      "viewBox": "0 0 480 1000",
       "min_font": 15.0
     },
     {
@@ -309,7 +309,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 973",
+      "viewBox": "0 0 480 1019",
       "min_font": 15.0
     },
     {
@@ -408,7 +408,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1526",
+      "viewBox": "0 0 480 1182",
       "min_font": 15.0
     },
     {
@@ -417,7 +417,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1574",
+      "viewBox": "0 0 480 1210",
       "min_font": 15.0
     },
     {
@@ -426,7 +426,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1174",
+      "viewBox": "0 0 1200 782",
       "min_font": 15.0
     },
     {
@@ -435,7 +435,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1174",
+      "viewBox": "0 0 1200 804",
       "min_font": 15.0
     },
     {
@@ -444,7 +444,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 701",
+      "viewBox": "0 0 480 814",
       "min_font": 15.0
     },
     {
@@ -453,7 +453,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 701",
+      "viewBox": "0 0 480 814",
       "min_font": 15.0
     },
     {
@@ -462,7 +462,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 480",
+      "viewBox": "0 0 1200 530",
       "min_font": 15.0
     },
     {
@@ -471,7 +471,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 480",
+      "viewBox": "0 0 1200 530",
       "min_font": 15.0
     },
     {
@@ -552,7 +552,7 @@
       "png": true,
       "animations": 2,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1214",
+      "viewBox": "0 0 480 1281",
       "min_font": 15.0
     },
     {
@@ -561,7 +561,7 @@
       "png": true,
       "animations": 2,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1236",
+      "viewBox": "0 0 480 1303",
       "min_font": 15.0
     },
     {
@@ -570,7 +570,7 @@
       "png": true,
       "animations": 2,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 610",
+      "viewBox": "0 0 1200 646",
       "min_font": 15.0
     },
     {
@@ -579,79 +579,79 @@
       "png": true,
       "animations": 2,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 610",
+      "viewBox": "0 0 1200 646",
       "min_font": 15.0
     },
     {
       "path": "docs/assets/diagrams/17-media-strategy-mobile.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 4,
+      "animations": 2,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3154",
+      "viewBox": "0 0 480 1257",
       "min_font": 15.0
     },
     {
       "path": "docs/assets/diagrams/17-media-strategy-mobile.ru.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 4,
+      "animations": 2,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3296",
+      "viewBox": "0 0 480 1368",
       "min_font": 15.0
     },
     {
       "path": "docs/assets/diagrams/17-media-strategy.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 4,
+      "animations": 2,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1451",
+      "viewBox": "0 0 1200 584",
       "min_font": 15.0
     },
     {
       "path": "docs/assets/diagrams/17-media-strategy.ru.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 4,
+      "animations": 2,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1509",
+      "viewBox": "0 0 1200 607",
       "min_font": 15.0
     },
     {
       "path": "docs/assets/diagrams/18-data-flow-mobile.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 4,
+      "animations": 2,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1653",
+      "viewBox": "0 0 480 1443",
       "min_font": 15.0
     },
     {
       "path": "docs/assets/diagrams/18-data-flow-mobile.ru.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 4,
+      "animations": 2,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1697",
+      "viewBox": "0 0 480 1465",
       "min_font": 15.0
     },
     {
       "path": "docs/assets/diagrams/18-data-flow.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 4,
+      "animations": 2,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 860",
+      "viewBox": "0 0 1200 728",
       "min_font": 15.0
     },
     {
       "path": "docs/assets/diagrams/18-data-flow.ru.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 4,
+      "animations": 2,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 920",
+      "viewBox": "0 0 1200 772",
       "min_font": 15.0
     },
     {
@@ -849,7 +849,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1551",
+      "viewBox": "0 0 480 1504",
       "min_font": 15.0
     },
     {
@@ -858,7 +858,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1551",
+      "viewBox": "0 0 480 1504",
       "min_font": 15.0
     },
     {
@@ -880,12 +880,30 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/infographics/money-engine-financial-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1888",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/money-engine-financial-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1983",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/infographics/money-engine-financial.en.svg",
       "xml_valid": true,
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 2400 1540",
+      "viewBox": "0 0 1200 1198",
       "min_font": 15.0
     },
     {
@@ -894,7 +912,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 2400 1540",
+      "viewBox": "0 0 1200 1244",
       "min_font": 15.0
     },
     {
@@ -921,7 +939,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1038",
+      "viewBox": "0 0 480 1180",
       "min_font": 15.0
     },
     {
@@ -930,25 +948,25 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1059",
+      "viewBox": "0 0 480 1254",
       "min_font": 15.0
     },
     {
       "path": "docs/assets/infographics/money-engine-v2.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 8,
+      "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1800 1100",
+      "viewBox": "0 0 1200 692",
       "min_font": 15.0
     },
     {
       "path": "docs/assets/infographics/money-engine-v2.ru.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 8,
+      "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1800 1100",
+      "viewBox": "0 0 1200 692",
       "min_font": 15.0
     },
     {
@@ -1081,9 +1099,9 @@
       "path": "docs/assets/infographics/valuation-dashboard-mobile.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 78,
+      "animations": 77,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1220",
+      "viewBox": "0 0 480 1200",
       "min_font": 15.0
     },
     {
@@ -1153,9 +1171,9 @@
       "path": "docs/assets/infographics/valuation-lenses-mobile.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 63,
+      "animations": 62,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 1022",
+      "viewBox": "0 0 480 1002",
       "min_font": 15.0
     },
     {
@@ -2163,7 +2181,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3380",
+      "viewBox": "0 0 480 1385",
       "min_font": 15.0
     },
     {
@@ -2172,7 +2190,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3571",
+      "viewBox": "0 0 480 1491",
       "min_font": 15.0
     },
     {
@@ -2181,7 +2199,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1435",
+      "viewBox": "0 0 1200 681",
       "min_font": 15.0
     },
     {
@@ -2190,7 +2208,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1516",
+      "viewBox": "0 0 1200 724",
       "min_font": 15.0
     },
     {
@@ -2307,7 +2325,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3212",
+      "viewBox": "0 0 480 1658",
       "min_font": 15.0
     },
     {
@@ -2316,7 +2334,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3596",
+      "viewBox": "0 0 480 1698",
       "min_font": 15.0
     },
     {
@@ -2325,7 +2343,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1661",
+      "viewBox": "0 0 1200 933",
       "min_font": 15.0
     },
     {
@@ -2334,7 +2352,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1803",
+      "viewBox": "0 0 1200 1026",
       "min_font": 15.0
     },
     {
@@ -2343,7 +2361,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3324",
+      "viewBox": "0 0 480 1741",
       "min_font": 15.0
     },
     {
@@ -2352,7 +2370,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3604",
+      "viewBox": "0 0 480 1801",
       "min_font": 15.0
     },
     {
@@ -2361,7 +2379,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1669",
+      "viewBox": "0 0 1200 1097",
       "min_font": 15.0
     },
     {
@@ -2370,7 +2388,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1771",
+      "viewBox": "0 0 1200 1155",
       "min_font": 15.0
     },
     {
@@ -2379,7 +2397,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3242",
+      "viewBox": "0 0 480 2021",
       "min_font": 15.0
     },
     {
@@ -2388,7 +2406,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3504",
+      "viewBox": "0 0 480 2041",
       "min_font": 15.0
     },
     {
@@ -2397,7 +2415,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1691",
+      "viewBox": "0 0 1200 1272",
       "min_font": 15.0
     },
     {
@@ -2406,7 +2424,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1793",
+      "viewBox": "0 0 1200 1365",
       "min_font": 15.0
     },
     {
@@ -2415,7 +2433,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3886",
+      "viewBox": "0 0 480 2285",
       "min_font": 15.0
     },
     {
@@ -2424,7 +2442,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3842",
+      "viewBox": "0 0 480 2600",
       "min_font": 15.0
     },
     {
@@ -2433,7 +2451,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1510",
+      "viewBox": "0 0 1200 1411",
       "min_font": 15.0
     },
     {
@@ -2442,7 +2460,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1551",
+      "viewBox": "0 0 1200 1468",
       "min_font": 15.0
     },
     {
@@ -2487,7 +2505,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 6562",
+      "viewBox": "0 0 480 1419",
       "min_font": 15.0
     },
     {
@@ -2496,7 +2514,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 7044",
+      "viewBox": "0 0 480 1544",
       "min_font": 15.0
     },
     {
@@ -2505,7 +2523,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 3872",
+      "viewBox": "0 0 1200 745",
       "min_font": 15.0
     },
     {
@@ -2514,7 +2532,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 4143",
+      "viewBox": "0 0 1200 829",
       "min_font": 15.0
     },
     {
@@ -2523,7 +2541,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3531",
+      "viewBox": "0 0 480 1908",
       "min_font": 15.0
     },
     {
@@ -2532,7 +2550,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3661",
+      "viewBox": "0 0 480 1951",
       "min_font": 15.0
     },
     {
@@ -2541,7 +2559,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1592",
+      "viewBox": "0 0 1200 800",
       "min_font": 15.0
     },
     {
@@ -2550,7 +2568,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1658",
+      "viewBox": "0 0 1200 864",
       "min_font": 15.0
     }
   ]

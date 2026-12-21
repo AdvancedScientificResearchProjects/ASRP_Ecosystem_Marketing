@@ -1,10 +1,10 @@
 **English | [Русский](README.ru.md)**
 
-[← ASRP Ecosystem](../README.md)
+[← ASRP Ecosystem Map](../README.md)
 
 <div align="center">
 
-# ASRP Ecosystem — Documentation Index
+# ASRP Ecosystem Map — Site map (documentation index)
 
 </div>
 
@@ -17,12 +17,12 @@ Detail pages behind the [front-page README](../README.md). Statuses and figures 
 | | Page |
 |---|---|
 | <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Ecosystem map and component status](ECOSYSTEM.md)<br>About, strategic thesis, core clusters, ecosystem map, component status, GMS meta-cluster, research repositories |
-| <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [Research, patents and accreditations](RESEARCH_AND_IP.md)<br>Scientific whitepapers, research and patents portfolio, accreditations and credentials, epochs timeline |
+| <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [Research, patent applications and accreditations](RESEARCH_AND_IP.md)<br>Scientific whitepapers, research and patent applications (7 in 6 families, not granted), accreditations and credentials, epochs timeline |
 | <picture><img src="assets/icons/team.svg" width="30" alt=""></picture> | [Leadership team](TEAM.md)<br>Leadership team |
 | <picture><img src="assets/icons/legal.svg" width="30" alt=""></picture> | [Legal entities and registry verification](LEGAL_ENTITIES.md)<br>Florida LLC, ТОО ПНИР (patent-correspondence address), ownership / UBO disclaimer |
 | <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Paths to money: research tracks](PATHS_TO_MONEY_RESEARCH.md)<br>UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS |
 | <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Paths to money: products and platforms](PATHS_TO_MONEY_PRODUCTS.md)<br>ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross-promotion pattern, ASRP.dance, ASRP.fashion, DAAT Crystals, GMS → Banchenko-Market |
-| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Potential valuation and funding forecast](VALUATION.md)<br>headline: estimated reconstruction (replacement) cost ≈$1.95M (repos $1.81M + web $141K) · human-team nominal $2.62M · modelled valuation scenarios $4–6M base / $10–22M upside (internal models, not an independent valuation or a market price), subsystem map incl. sibling repositories, methodologies, modelled annual revenue, tender pipeline, crowdfunding forecast, uplift ladder, frontier options, caveats, sources |
+| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Potential valuation and funding forecast](VALUATION.md)<br>headline: computed asset core $1.28M (P50) · repositories' cost basis $1.81M · replacement cost (estimated reconstruction cost) ≈$1.95M (repos + web $141K; IP mid not included) · human-team nominal $2.62M · modelled valuation scenarios $4–6M base / $10–22M upside (internal models, not an independent valuation or a market price), subsystem map incl. sibling repositories, methodologies, modelled annual revenue, tender pipeline, crowdfunding forecast, uplift ladder, frontier options, caveats, sources |
 | <picture><img src="assets/icons/track.svg" width="30" alt=""></picture> | [Track record and case studies](TRACK_RECORD.md)<br>Track record and case studies (nine cases) |
 | <picture><img src="assets/icons/outreach.svg" width="30" alt=""></picture> | [Outreach dynamics](OUTREACH.md)<br>Engagement strategy, NSWC IHD, Cortical Labs, Stanford / Nolan Lab, investor outreach log |
 | <picture><img src="assets/icons/funding.svg" width="30" alt=""></picture> | [Funding sources and patrons](FUNDING.md)<br>Funding sources, funding stack, current patrons, support |
@@ -48,6 +48,8 @@ Detail pages behind the [front-page README](../README.md). Statuses and figures 
 
 | | Material |
 |---|---|
+| <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [ASRP ecosystem (sibling repositories)](../README.md#where-things-are)<br>what lives in which public ASRP repository: Research Hub, Patents Hub, shared memory, press, media, school texts, courses, 5 study repositories |
+| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | For AI readers: [llms.txt](../llms.txt) · [metadata.yaml](../metadata.yaml) · [data/ecosystem.jsonld](data/ecosystem.jsonld)<br>short map for language models, the ecosystem source (wins over prose), schema.org JSON-LD |
 | <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [whitepaper/README.md](../whitepaper/README.md)<br>complete publication list, abstracts, authors, external scientific references |
 | <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [graph/README.md](../graph/README.md) · [graph/MONEY_FLOW.md](../graph/MONEY_FLOW.md)<br>interactive graph, its data and generator; money-flow notes |
 | <picture><img src="assets/icons/archive.svg" width="30" alt=""></picture> | [archive/](../archive/README_2026-11-17_pre-marketing-update.md)<br>earlier README version, kept for the record |

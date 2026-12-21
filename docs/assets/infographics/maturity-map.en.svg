@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t d">
 <title id="t">ASRP ecosystem: what exists and at what stage</title>
-<desc id="d">Four columns with text status labels. Live (4): Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech. Active development (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Planned (3): ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding. Studies shown (5 of the 14 in the ASRP Research Hub): UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast, DAAT Crystal Study, each with its status as given by the Research Hub; plus 2 planned preregistrations (Plants, Fish Caviar).</desc>
+<desc id="d">Four columns with text status labels. Live (4): Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech. Active development (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Planned (3): ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding. Public studies (5 of the 14 in the ASRP Research Hub, status as the Research Hub gives it, checked 2026-12-21): UAP reverse engineering (planned, no results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA sensor array (available); the other 9 studies are private and not named.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='600' rx='12' fill='url(#bg)'/>
 
@@ -8,17 +8,17 @@
 <text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP's own status labels (docs/ECOSYSTEM.md, 2026-Q2), not re-verified</text>
 <text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ECOSYSTEM</text>
 <rect x='20.0' y='94' width='281.0' height='456' rx='12' fill='#121e34' stroke='#2a3b5e'/>
-<rect x='38.0' y='108' width='245.0' height='5' rx='2.5' fill='#34d399'/>
-<text x='32.0' y='141' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>● LIVE · 4</text>
+<rect x='38.0' y='108' width='245.0' height='5' rx='2.5' fill='#fbbf24'/>
+<text x='32.0' y='141' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>● LIVE · 4</text>
 <text x='38.0' y='163' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>public services online</text>
 <line x1='38.0' y1='178' x2='283.0' y2='178' stroke='#2a3b5e'/>
-<circle cx='40.0' cy='199.0' r='3' fill='#34d399'/>
+<circle cx='40.0' cy='199.0' r='3' fill='#fbbf24'/>
 <text x='48.0' y='204' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Arcanum12th_BOT</text>
-<circle cx='40.0' cy='228.0' r='3' fill='#34d399'/>
+<circle cx='40.0' cy='228.0' r='3' fill='#fbbf24'/>
 <text x='48.0' y='233' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>ASRP.media</text>
-<circle cx='40.0' cy='257.0' r='3' fill='#34d399'/>
+<circle cx='40.0' cy='257.0' r='3' fill='#fbbf24'/>
 <text x='48.0' y='262' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>ASRP.science</text>
-<circle cx='40.0' cy='286.0' r='3' fill='#34d399'/>
+<circle cx='40.0' cy='286.0' r='3' fill='#fbbf24'/>
 <text x='48.0' y='291' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>asrp.tech</text>
 <rect x='313.0' y='94' width='281.0' height='456' rx='12' fill='#121e34' stroke='#2a3b5e'/>
 <rect x='331.0' y='108' width='245.0' height='5' rx='2.5' fill='#38bdf8'/>
@@ -62,30 +62,26 @@
 <text x='634.0' y='262' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Inspira-X crowdfunding</text>
 <rect x='899.0' y='94' width='281.0' height='456' rx='12' fill='#121e34' stroke='#2a3b5e'/>
 <rect x='917.0' y='108' width='245.0' height='5' rx='2.5' fill='#818cf8'/>
-<text x='911.0' y='141' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='800'>◆ STUDIES SHOWN · 5</text>
+<text x='911.0' y='141' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='800'>◆ PUBLIC STUDIES · 5</text>
 <text x='917.0' y='163' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>of 14 in the Research Hub</text>
 <line x1='917.0' y1='178' x2='1162.0' y2='178' stroke='#2a3b5e'/>
 <circle cx='919.0' cy='199.0' r='3' fill='#818cf8'/>
-<text x='927.0' y='204' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>UAP Reverse</text>
-<text x='927.0' y='226' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Engineering</text>
-<text x='927.0' y='244' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>public · planned, no results</text>
-<circle cx='919.0' cy='270.0' r='3' fill='#818cf8'/>
-<text x='927.0' y='275' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Blood Plasma</text>
-<text x='927.0' y='293' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>public · pilot, inconclusive</text>
-<circle cx='919.0' cy='319.0' r='3' fill='#818cf8'/>
-<text x='927.0' y='324' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Agricultural</text>
-<text x='927.0' y='342' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>public · planned, no results</text>
-<circle cx='919.0' cy='368.0' r='3' fill='#818cf8'/>
-<text x='927.0' y='373' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Yeast (S. cerevisiae)</text>
-<text x='927.0' y='391' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>public · not yet reproducible</text>
-<circle cx='919.0' cy='417.0' r='3' fill='#818cf8'/>
-<text x='927.0' y='422' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>DAAT Crystal Study</text>
-<text x='927.0' y='440' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>private · not yet published</text>
-<circle cx='919.0' cy='466.0' r='3' fill='#818cf8'/>
-<text x='927.0' y='471' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Plants (prereg.)</text>
-<text x='927.0' y='489' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>planned · not a study yet</text>
-<circle cx='919.0' cy='515.0' r='3' fill='#818cf8'/>
-<text x='927.0' y='520' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Fish Caviar (prereg.)</text>
-<text x='927.0' y='538' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>planned · not a study yet</text>
-<text x='24' y='580' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Active development is not a shipped product. Repos checked 2026-11-17.</text>
+<text x='927.0' y='204' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>UAP reverse engineering</text>
+<text x='927.0' y='222' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>planned · no results</text>
+<circle cx='919.0' cy='248.0' r='3' fill='#818cf8'/>
+<text x='927.0' y='253' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Blood plasma</text>
+<text x='927.0' y='271' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>available</text>
+<circle cx='919.0' cy='297.0' r='3' fill='#818cf8'/>
+<text x='927.0' y='302' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Agricultural</text>
+<text x='927.0' y='320' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>planned · no results</text>
+<circle cx='919.0' cy='346.0' r='3' fill='#818cf8'/>
+<text x='927.0' y='351' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Yeast (S. cerevisiae)</text>
+<text x='927.0' y='369' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>available</text>
+<circle cx='919.0' cy='395.0' r='3' fill='#818cf8'/>
+<text x='927.0' y='400' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>QTDSA sensor array</text>
+<text x='927.0' y='418' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>available</text>
+<circle cx='919.0' cy='444.0' r='3' fill='#818cf8'/>
+<text x='927.0' y='449' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>+ 9 private studies</text>
+<text x='927.0' y='467' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>not named</text>
+<text x='24' y='580' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Active development is not a shipped product. Studies as in the ASRP Research Hub, checked 2026-12-21.</text>
 </svg>

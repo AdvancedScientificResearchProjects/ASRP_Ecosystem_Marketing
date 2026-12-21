@@ -24,7 +24,7 @@
 
 <details><summary>Figure description</summary>
 
-Eight-step funnel in two rows. 1 Reverse engineering (internal competence). 2 Open scientific repo (GitHub + ResearchGate). 3 Peer-preprint publication (preprint / journal). 4 LinkedIn content wave (aligned with target hype). 5 Comment / direct outreach (on target's post). 6 Feedback / inbound (visible signal). 7 Bilateral messaging. 8 Negotiation / contract, the final stage. Two logged cases sit at their current stage, shown as dashed links. Case NSWC IHD (Cardillo), April 2026, LinkedIn comment, feedback pending, at step 6. Case Cortical Labs, 2025-2026, Blood Plasma study, active negotiations, at step 7.
+Eight-step funnel in two rows. 1 Reverse engineering (internal competence). 2 Open scientific repo (GitHub + ResearchGate). 3 Peer-preprint publication (preprint / journal). 4 LinkedIn content wave (aligned with target hype). 5 Comment / direct outreach (on target's post). 6 Feedback / inbound (visible signal). 7 Bilateral messaging. 8 Negotiation / contract, the final stage; no contract signed. Two logged cases sit at their current stage, shown as dashed links; both are contacts, not partnerships. Case NSWC IHD, April 2026, LinkedIn comment, feedback pending, at step 6. Case Cortical Labs, 2025-2026, Blood Plasma study, talks, no agreement, at step 7.
 
 </details>
 

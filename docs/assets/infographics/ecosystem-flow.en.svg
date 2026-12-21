@@ -11,7 +11,7 @@
 <rect x='31' y='128' width='256' height='136' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
 <text x='45' y='162' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Education and audience</text>
 <text x='47' y='188' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Telegram bot · school</text>
-<text x='47' y='212' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>● LIVE · bot</text>
+<text x='47' y='212' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>● LIVE · bot</text>
 <text x='47' y='236' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>◐ PILOT · courses</text>
 <rect x='325' y='128' width='256' height='136' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='339' y='162' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>R&amp;D and deep tech</text>
@@ -22,7 +22,7 @@
 <text x='633' y='162' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Science and media</text>
 <text x='635' y='188' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>papers · open repositories</text>
 <text x='635' y='212' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.media</text>
-<text x='635' y='236' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>● LIVE</text>
+<text x='635' y='236' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>● LIVE</text>
 <rect x='913' y='128' width='256' height='136' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
 <text x='927' y='162' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Commerce</text>
 <text x='929' y='188' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>B2B / B2G · products</text>

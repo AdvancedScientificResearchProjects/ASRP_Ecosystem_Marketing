@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 997" width="480" height="997" role="img" aria-labelledby="t d">
 <title id="t">Частотная лестница контента</title>
-<desc id="d">Частотная лестница контента. ASRP.science: Рецензируемая статья, 1K читателей; ASRP.media: Научпоп-статья, 100K читателей; YouTube @ASRPtech: Видео-разбор, 1M зрителей; TikTok / Shorts / Reels: 30-сек хук, 10M просмотров; Arcanum12th_BOT: Вход в воронку; Arcanum12th.education: Курс. Партнёрская продажа (Баннеры партнёров Amazon).</desc>
+<desc id="d">Частотная лестница контента. ASRP.science: Рецензируемая статья, цель: ~1K читателей; ASRP.media: Научпоп-статья, цель: ~100K читателей; YouTube @ASRPtech: Видео-разбор, цель: ~1M зрителей; TikTok / Shorts / Reels: 30-сек хук, цель: ~10M просмотров; Arcanum12th_BOT: Вход в воронку; Arcanum12th.education: Курс. Партнёрская продажа (Баннеры партнёров Amazon).</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='480' height='997' rx='12' fill='url(#bg)'/>
 
 <text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · ЛЕСТНИЦА</text>
 <text x='16' y='56' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Частотная лестница контента</text>
-<text x='16' y='78' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>От статьи в журнале вниз до короткого видео, бота и</text>
-<text x='16' y='97' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>курса</text>
+<text x='16' y='78' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>От статьи в журнале до короткого видео, бота и</text>
+<text x='16' y='97' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>курса; размеры аудитории — цели, не замеры</text>
 <rect x='16' y='132' width='300' height='91' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='166.0' y='164.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>ASRP.science</text>
 <text x='166.0' y='186.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Рецензируемая статья</text>
-<text x='166.0' y='208.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>1K читателей</text>
+<text x='166.0' y='208.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>цель: ~1K читателей</text>
 <rect x='36' y='253' width='300' height='91' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='186.0' y='285.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>ASRP.media</text>
 <text x='186.0' y='307.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Научпоп-статья</text>
-<text x='186.0' y='329.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>100K читателей</text>
+<text x='186.0' y='329.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>цель: ~100K читателей</text>
 <rect x='56' y='374' width='300' height='91' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
 <text x='206.0' y='406.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>YouTube @ASRPtech</text>
 <text x='206.0' y='428.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Видео-разбор</text>
-<text x='206.0' y='450.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>1M зрителей</text>
+<text x='206.0' y='450.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>цель: ~1M зрителей</text>
 <rect x='76' y='495' width='300' height='91' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
 <text x='226.0' y='527.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>TikTok / Shorts / Reels</text>
 <text x='226.0' y='549.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>30-сек хук</text>
-<text x='226.0' y='571.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>10M просмотров</text>
+<text x='226.0' y='571.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>цель: ~10M просмотров</text>
 <rect x='96' y='616' width='300' height='69' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
 <text x='246.0' y='648.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Arcanum12th_BOT</text>
 <text x='246.0' y='670.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Вход в воронку</text>

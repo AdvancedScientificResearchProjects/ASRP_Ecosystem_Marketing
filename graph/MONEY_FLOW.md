@@ -19,7 +19,7 @@
 
 ASRP operates as a multi-jurisdiction group.
 - **ASRP LLC (Florida)** — `#L17000209665`, active since 2017 (reinstated 10 Jun 2025) — the operational and commercial entity. Carries the Tesla Business Program enrolment, the DARPA BAA proposal-portal access, and all USD contracting (target counterparties: DARPA, DoD primes, VA, Tesla).
-- **ТОО ПНИР** (Baikonur, BIN 240140033296, 27 Jan 2024) — the address for patent correspondence. The 6 Kazpatent applications (none granted) are filed by the individual inventors; no assignment to an ASRP company is documented. KZ jurisdiction is driven by founder-residency requirements + KZ corporate-regulation specifics; phased consolidation (holding companies, shareholder agreements, joint-activity agreements) is in progress.
+- **ТОО ПНИР** (Baikonur, BIN 240140033296, 27 Jan 2024) — the address for patent correspondence. The 7 patent applications in 6 families (6 national with Kazpatent + PCT/KZ2026/000010, deemed withdrawn 2026-05-12; none granted) are filed by the individual inventors; no assignment to an ASRP company is documented. KZ jurisdiction is driven by founder-residency requirements + KZ corporate-regulation specifics; phased consolidation (holding companies, shareholder agreements, joint-activity agreements) is in progress.
 - **ASRP UK entity** — undergoing corporate-status reinstatement.
 - Formal registration on Denis Banchenko in Kazakhstan is **legal-technical only**; the actual UBO triad is **V. Ovseannicova · M. Kapustin · D. Banchenko**, regardless of jurisdiction.
 
@@ -27,9 +27,9 @@ ASRP operates as a multi-jurisdiction group.
 
 | # | Stream | Status | Mechanism / scale |
 |---|---|---|---|
-| 1 | 💝 Patrons | ✅ active | 7 tiers · lead $100k (Alexander Ovsyannikov) · cumulative ≈$165k confirmed |
+| 1 | 💝 Patrons | ✅ active | 7 tiers · lead $100k (Alexander Ovsyannikov) · cumulative ≈$165k as listed on asrp.tech (self-reported by the project; the public list re-adds to $164.1k) |
 | 2 | 📰 Ads & affiliate | ✅ realised | ASRP.media CPM/CPC + Amazon affiliate via banner placements; **proof-of-mechanism: neurointerface affiliate sale already realised** through ASRP.media banner |
-| 3 | 💎 Direct sales | ✅ realised | DAAT crystals (premium tier) to bank top-management cohort + Forbes-list individual wearers (founder-disclosed; institution and names not disclosed) |
+| 3 | 💎 Direct sales | 🟡 orders, shipment pending | 10 DAAT crystals at $3,500 list under contracts/prepayments (≤$35k of the $38,240 stated product sales), not yet shipped — owner-reported, not verified; DAAT crystals (premium tier) to bank top-management cohort + Forbes-list individual wearers (founder-disclosed; institution and names not disclosed) |
 | 4 | 💼 Investors (non-equity) | ✅ open | Co-operation models without share transfer — `asrp.tech/ru/investors` |
 | 5 | 🚀 Crowdfunding | 🟡 planned | Kickstarter-class campaign on Inspira-X; donate link live at `asrp.tech/ru/donate/asrp` |
 | 6 | 🏛️ Government contracts | 🎯 target | DoD primes (Boeing-class), VA (Gulf War Syndrome), DARPA-class R&D (BAA portal active), NCI SBIR FY26 ready for re-submission |
@@ -48,14 +48,14 @@ ASRP operates as a multi-jurisdiction group.
 - 🎓 **Arcanum12th** — B2C learners pay $9–499 courses + $5–50/mo subs + $29–99 certs; 30–70% rev-share with authors · 🟡 active-dev
 - 💃 **ASRP.dance** — neuro/rehab clinics + high-perf sports + wellness studios + cog-neuro labs pay for movement-cortex protocols via institutional pilots → whitelabel + Arcanum12th cert · 🟡 active-dev
 - 👗 **ASRP.fashion** — premium fashion + wellness retail + medical textiles + space/defense R&D pay for living biocompatible textiles via designer pilots → bio-fabric licensing · 🟡 active-dev
-- 💎 **DAAT Crystals** — premium B2C + B2B corporate-wellness pay for crystal+Inspira-X+neurointerface+ASRP.drift stack via asrp.tech / ASRPshop / Arcanum12th community · ✅ realised (founder-disclosed pilots)
+- 💎 **DAAT Crystals** — premium B2C + B2B corporate-wellness pay for crystal+Inspira-X+neurointerface+ASRP.drift stack via asrp.tech / ASRPshop / Arcanum12th community · 🟡 orders/prepayments, shipment pending (owner-reported, not verified)
 - 🧘 **Global Mental System / Banchenko-Market** — end-users + content platforms + GMS-program enterprises pay tx fees on Kapusta.money + exchange commissions + Arcanum12th cert fees + premium subs · 🟡 active-dev
 - 🔁 **ASRP.exchange / ASRP Market** — bettors + Mental-Object holders + governments pay forecast/stake fees + listing/cert + B2G subscriptions; settled in Kapusta.money · 🟡 active-dev
 - 🛒 **ASRPshop** — premium B2C buyers pay direct for DAAT crystals + ASRP.fashion items via own storefront · 🟠 planned
 - 🚀 **Inspira-X crowdfunding** — backers pre-pay for the dual-channel pneumograph+ECG via Kickstarter-class campaign · 🟡 in preparation
 - 🫁 **Inspira-X (product)** — backers + B2C wellness + B2B clinics pay for the biofeedback device + DAAT-stack component via crowdfunding launch + direct sales · 🟡 active-dev
 
-## 4. Patent → product → revenue chain
+## 4. Patent application → product → revenue chain
 
 > Reads top-to-bottom: each IP asset ladders to a product line and a revenue stream. The Kazakhstan applications are filed by the individual inventors; ТОО ПНИР is only the address for patent correspondence, and no assignment to an ASRP company is documented. None of the applications is granted.
 
@@ -80,7 +80,7 @@ The cross-promotion model is **not theoretical**. ASRP.media ran a banner ad for
 | Line | Today | Next 12 months |
 |---|---|---|
 | Patrons | ≈$165k cumulative (7 tiers · 22+ named contributors) | Maintain inflow; new lead-tier conversion |
-| Direct sales | ✅ DAAT pilots (founder-disclosed) | ASRPshop launch · scale crystal production |
+| Direct sales | 🟡 DAAT orders/prepayments, shipment pending (owner-reported, not verified) | ASRPshop launch · scale crystal production |
 | Affiliate | ✅ Proof-of-mechanism logged | Scale via Pinterest US-traffic engine + AI-SEO citations |
 | B2B licensing | Cortical Labs Q2 2026 negotiations | First licensing revenue |
 | Government | DARPA BAA portal access · NCI SBIR re-submission ready | First BAA / VA submission cycle |

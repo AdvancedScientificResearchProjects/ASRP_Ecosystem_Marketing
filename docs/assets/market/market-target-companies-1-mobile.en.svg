@@ -1,173 +1,108 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3212" width="480" height="3212" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1658" width="480" height="1658" role="img" aria-labelledby="t d">
 <title id="t">Target companies: current state (1 of 3)</title>
-<desc id="d">Companies named in TARGET_MARKETS, part 1 of 3: UPSIDE Foods (VERIFIED) - UNCONFIRMED · R1-G11; GOOD Meat (Eat Just) (VERIFIED); BlueNalu (VERIFIED); Mosa Meat (VERIFIED); Aleph Farms (VERIFIED); Meatly (VERIFIED); MIRAI Foods AG (UNKNOWN); UPSIDE Foods (VERIFIED) - UNCONFIRMED · R1-G11; GOOD Meat (Eat Just) (VERIFIED); Aleph Farms (VERIFIED); Mosa Meat (VERIFIED) - UNCONFIRMED · R10-G05; Meatly (VERIFIED); MIRAI Foods AG (UNKNOWN); BlueNalu (UNKNOWN); Syngenta Group (VERIFIED); Bayer Crop Science (SECONDARY); Corteva Agriscience (SECONDARY) - state changed; Limagrain (VERIFIED); Bayer Crop Science (VERIFIED); Corteva Agriscience (SECONDARY); Limagrain / Vilmorin &amp; Cie (VERIFIED); Corteva, Inc. (VERIFIED). 59 register rows on 37 companies named in TARGET_MARKETS; 15 of the rows show a changed state or a contradicted or unconfirmed claim (highlighted). Row status: VERIFIED 41, SECONDARY 13, UNKNOWN 5. Source: company, regulator and press pages named in MARKET_PLAYERS.csv rows R1-P01…R1-P07, R1-P09…R1-P12, R10-P01…R10-P05, R10-P11…R10-P15, R20-P12; MARKET_GAPS.csv rows R1-G11, R10-G05; retrieved 2026-12-07 and 2026-12-08. Status - row status of each company in MARKET_PLAYERS.csv: VERIFIED: R1-P01…R1-P06, R1-P09, R1-P12, R10-P01…R10-P05, R10-P13, R10-P15, R20-P12; SECONDARY: R1-P10, R1-P11, R10-P14; UNKNOWN: R1-P07, R10-P11, R10-P12; highlighted = state changed, or gap result CONTRADICTED / UNCONFIRMED.</desc>
+<desc id="d">Companies named in TARGET_MARKETS, part 1 of 3, one row per company (rows of several research rounds merged): UPSIDE Foods (VERIFIED; R1-P01, R10-P01) - unconfirmed · R1-G11; Mosa Meat (VERIFIED; R1-P04, R10-P04) - unconfirmed · R10-G05; GOOD Meat (Eat Just) (VERIFIED; R1-P02, R10-P02); BlueNalu (VERIFIED; R1-P03, R10-P12); Aleph Farms (VERIFIED; R1-P05, R10-P03); Meatly (VERIFIED; R1-P06, R10-P05); MIRAI Foods AG (UNKNOWN; R1-P07, R10-P11); Corteva Agriscience (VERIFIED; R1-P11, R10-P14, R20-P12) - state changed · R1-P11; Syngenta Group (VERIFIED; R1-P09); Bayer Crop Science (VERIFIED; R1-P10, R10-P13); Limagrain (VERIFIED; R1-P12, R10-P15). 3 of these 11 companies carry a flag (2 unconfirmed, 1 changed state); the rest are shown as last registered. Source: company, regulator and press pages named in MARKET_PLAYERS.csv rows R1-P01…R1-P07, R1-P09…R1-P12, R10-P01…R10-P05, R10-P11…R10-P15, R20-P12; MARKET_GAPS.csv rows R1-G11, R10-G05; retrieved 2026-12-07 and 2026-12-08. Status - row status of each company in MARKET_PLAYERS.csv: VERIFIED: R1-P01…R1-P06, R1-P09, R1-P12, R10-P01…R10-P05, R10-P13, R10-P15, R20-P12; SECONDARY: R1-P10, R1-P11, R10-P14; UNKNOWN: R1-P07, R10-P11, R10-P12; one row per company: the latest row that is not UNKNOWN; flag = state changed, or gap result CONTRADICTED / UNCONFIRMED.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='3212' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1658' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='32' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>TARGET COMPANIES</text>
 <text x='24' y='68' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Target companies: current state</text>
 <text x='24' y='96' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>(1 of 3)</text>
-<text x='24' y='124' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Register fact per company; highlighted = changed or</text>
-<text x='24' y='144' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>contradicted</text>
+<text x='24' y='124' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>One row per company, rounds merged; 35 companies in</text>
+<text x='24' y='144' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>all 3 parts</text>
 <g transform='translate(0,66)'>
-<text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>59 register rows on 37 companies named in</text>
-<text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>TARGET_MARKETS; 15 of the rows show a</text>
-<text x='24' y='150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>changed state or a contradicted or</text>
-<text x='24' y='172' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>unconfirmed claim (highlighted). Row</text>
-<text x='24' y='194' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>status: VERIFIED 41, SECONDARY 13,</text>
-<text x='24' y='216' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>UNKNOWN 5.</text>
-<text x='24' y='266' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Cultured meat and cell-based nutrition (14)</text>
-<rect x='20.0' y='286.0' width='440.0' height='151.0' rx='4' fill='#38bdf8' fill-opacity='0.11' stroke='#38bdf8' stroke-width='1.2'/>
-<rect x='20.0' y='286.0' width='5.0' height='151.0' rx='2' fill='#38bdf8' fill-opacity='1' stroke='none' stroke-width='1'/>
-<text x='36' y='306' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>UPSIDE Foods</text>
-<circle cx='43.0' cy='326.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='331' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R1-P01</tspan></text>
-<text x='36' y='353' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>gap R1-G11: UNCONFIRMED</text>
-<text x='36' y='373' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>First FDA pre-market consultation completed 16 Nov</text>
-<text x='36' y='393' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>2022 (FDA page does not name the firm); repeated</text>
-<text x='36' y='413' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>layoffs in 2024; litigating state bans.</text>
-<rect x='20.0' y='439.0' width='440.0' height='131.0' rx='4' fill='#e8eef8' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
-<text x='36' y='459' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>GOOD Meat (Eat Just)</text>
-<circle cx='43.0' cy='479.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='484' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R1-P02</tspan></text>
-<text x='36' y='506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>One of three companies with consistently sustained</text>
-<text x='36' y='526' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>sales in 2025; FDA consultation file 000001 response</text>
-<text x='36' y='546' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>letter dated 2023-03-20.</text>
-<rect x='20.0' y='572.0' width='440.0' height='111.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='592' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>BlueNalu</text>
-<circle cx='43.0' cy='612.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='617' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R1-P03</tspan></text>
-<text x='36' y='639' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Raised $11M in 2025; accepted into the UK FSA</text>
-<text x='36' y='659' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>regulatory sandbox; no product on sale.</text>
-<rect x='20.0' y='685.0' width='440.0' height='91.0' rx='4' fill='#e8eef8' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
-<text x='36' y='705' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Mosa Meat</text>
-<circle cx='43.0' cy='725.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='730' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R1-P04</tspan></text>
-<text x='36' y='752' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Raised $17.6M in 2025 with Invest-NL participating.</text>
-<rect x='20.0' y='778.0' width='440.0' height='111.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='798' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Aleph Farms</text>
-<circle cx='43.0' cy='818.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='823' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R1-P05</tspan></text>
-<text x='36' y='845' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Largest 2025 round ($29M); approval application</text>
-<text x='36' y='865' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>pending in Thailand.</text>
-<rect x='20.0' y='891.0' width='440.0' height='111.0' rx='4' fill='#e8eef8' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
-<text x='36' y='911' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Meatly</text>
-<circle cx='43.0' cy='931.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='936' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R1-P06</tspan></text>
-<text x='36' y='958' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>UK clearance for cultivated chicken for pet food (July</text>
-<text x='36' y='978' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>2024); first retail sale 7 Feb 2025.</text>
-<rect x='20.0' y='1004.0' width='440.0' height='111.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1024' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>MIRAI Foods AG</text>
-<path d='M43.0,1036.0 L51.0,1044.0 L43.0,1052.0 L35.0,1044.0 Z' fill='#a5b4ce' stroke='#a5b4ce' stroke-width='2'/>
-<text x='58' y='1049' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' font-weight='700'>UNKNOWN<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R1-P07</tspan></text>
-<text x='36' y='1071' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Current status not established: miraifoods.com</text>
-<text x='36' y='1091' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>redirects to miraiint.com; no 2025-2026 news found.</text>
-<rect x='20.0' y='1117.0' width='440.0' height='151.0' rx='4' fill='#38bdf8' fill-opacity='0.11' stroke='#38bdf8' stroke-width='1.2'/>
-<rect x='20.0' y='1117.0' width='5.0' height='151.0' rx='2' fill='#38bdf8' fill-opacity='1' stroke='none' stroke-width='1'/>
-<text x='36' y='1137' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>UPSIDE Foods</text>
-<circle cx='43.0' cy='1157.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='1162' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R10-P01</tspan></text>
-<text x='36' y='1184' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>gap R1-G11: UNCONFIRMED</text>
-<text x='36' y='1204' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Still active in 2025: is a plaintiff, with Institute for</text>
-<text x='36' y='1224' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Justice, in challenges to the Florida ban and the Texas</text>
-<text x='36' y='1244' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>moratorium.</text>
-<rect x='20.0' y='1270.0' width='440.0' height='111.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1290' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>GOOD Meat (Eat Just)</text>
-<circle cx='43.0' cy='1310.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='1315' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R10-P02</tspan></text>
-<text x='36' y='1337' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>One of three companies with consistently sustained</text>
-<text x='36' y='1357' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>cultivated-meat sales in 2025 per GFI.</text>
-<rect x='20.0' y='1383.0' width='440.0' height='131.0' rx='4' fill='#e8eef8' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1403' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Aleph Farms</text>
-<circle cx='43.0' cy='1423.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='1428' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R10-P03</tspan></text>
-<text x='36' y='1450' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Application for cultivated beef under Thailand's novel</text>
-<text x='36' y='1470' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>food regulation (submitted December 2024) was under</text>
-<text x='36' y='1490' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>assessment in 2025.</text>
-<rect x='20.0' y='1516.0' width='440.0' height='151.0' rx='4' fill='#38bdf8' fill-opacity='0.11' stroke='#38bdf8' stroke-width='1.2'/>
-<rect x='20.0' y='1516.0' width='5.0' height='151.0' rx='2' fill='#38bdf8' fill-opacity='1' stroke='none' stroke-width='1'/>
-<text x='36' y='1536' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>Mosa Meat</text>
-<circle cx='43.0' cy='1556.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='1561' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R10-P04</tspan></text>
-<text x='36' y='1583' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>gap R10-G05: UNCONFIRMED</text>
-<text x='36' y='1603' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Partner in the Dutch public-private Cultivate at Scale</text>
-<text x='36' y='1623' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>facility in Maastricht (EUR 12.5 million National Growth</text>
-<text x='36' y='1643' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Fund grant).</text>
-<rect x='20.0' y='1669.0' width='440.0' height='111.0' rx='4' fill='#e8eef8' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1689' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Meatly</text>
-<circle cx='43.0' cy='1709.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='1714' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R10-P05</tspan></text>
-<text x='36' y='1736' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Launched cultivated pet food product with plant-based</text>
-<text x='36' y='1756' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>pet food company THE PACK (UK).</text>
-<rect x='20.0' y='1782.0' width='440.0' height='111.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1802' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>MIRAI Foods AG</text>
-<path d='M43.0,1814.0 L51.0,1822.0 L43.0,1830.0 L35.0,1822.0 Z' fill='#a5b4ce' stroke='#a5b4ce' stroke-width='2'/>
-<text x='58' y='1827' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' font-weight='700'>UNKNOWN<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R10-P11</tspan></text>
-<text x='36' y='1849' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Not found in the 2026 GFI cultivated meat report text</text>
-<text x='36' y='1869' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>searched for company names; status unknown.</text>
-<rect x='20.0' y='1895.0' width='440.0' height='91.0' rx='4' fill='#e8eef8' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1915' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>BlueNalu</text>
-<path d='M43.0,1927.0 L51.0,1935.0 L43.0,1943.0 L35.0,1935.0 Z' fill='#a5b4ce' stroke='#a5b4ce' stroke-width='2'/>
-<text x='58' y='1940' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' font-weight='700'>UNKNOWN<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R10-P12</tspan></text>
-<text x='36' y='1962' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>No new 2026 fact found beyond round 1 (R1-P03).</text>
-<text x='24' y='2022' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Agri-holdings: seeds, crop protection,</text>
-<text x='24' y='2044' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>biostimulants (8)</text>
-<rect x='20.0' y='2064.0' width='440.0' height='111.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='2084' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Syngenta Group</text>
-<circle cx='43.0' cy='2104.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='2109' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R1-P09</tspan></text>
-<text x='36' y='2131' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>$28.4B group sales in 2025; biologicals (incl.</text>
-<text x='36' y='2151' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>biostimulants) growing double-digit.</text>
-<rect x='20.0' y='2177.0' width='440.0' height='111.0' rx='4' fill='#e8eef8' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
-<text x='36' y='2197' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Bayer Crop Science</text>
-<rect x='37.0' y='2211.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='58' y='2222' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' font-weight='700'>SECONDARY<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R1-P10</tspan></text>
-<text x='36' y='2244' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>EUR 21.6B division sales in 2025, the largest of the</text>
-<text x='36' y='2264' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>named targets.</text>
-<rect x='20.0' y='2290.0' width='440.0' height='131.0' rx='4' fill='#38bdf8' fill-opacity='0.11' stroke='#38bdf8' stroke-width='1.2'/>
-<rect x='20.0' y='2290.0' width='5.0' height='131.0' rx='2' fill='#38bdf8' fill-opacity='1' stroke='none' stroke-width='1'/>
-<text x='36' y='2310' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>Corteva Agriscience</text>
-<rect x='37.0' y='2324.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='58' y='2335' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' font-weight='700'>SECONDARY<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R1-P11</tspan></text>
-<text x='36' y='2357' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>state changed</text>
-<text x='36' y='2377' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Announced on 1 Oct 2025 its intent to separate Seed</text>
-<text x='36' y='2397' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>and Crop Protection into two companies.</text>
-<rect x='20.0' y='2423.0' width='440.0' height='131.0' rx='4' fill='#e8eef8' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
-<text x='36' y='2443' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Limagrain</text>
-<circle cx='43.0' cy='2463.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='2468' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R1-P12</tspan></text>
-<text x='36' y='2490' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Farmer-owned cooperative; calls itself the 4th largest</text>
-<text x='36' y='2510' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>seed company in the world. 'Seed-fund supplier' in</text>
-<text x='36' y='2530' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>TARGET_MARKETS has no basis on the company site.</text>
-<rect x='20.0' y='2556.0' width='440.0' height='131.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='2576' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Bayer Crop Science</text>
-<circle cx='43.0' cy='2596.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='2601' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R10-P13</tspan></text>
-<text x='36' y='2623' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Crop Science division sales of EUR 21.622 billion in</text>
-<text x='36' y='2643' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>2025; group net income negative because of litigation</text>
-<text x='36' y='2663' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>special charges.</text>
-<rect x='20.0' y='2689.0' width='440.0' height='111.0' rx='4' fill='#e8eef8' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
-<text x='36' y='2709' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Corteva Agriscience</text>
-<rect x='37.0' y='2723.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='58' y='2734' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' font-weight='700'>SECONDARY<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R10-P14</tspan></text>
-<text x='36' y='2756' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>FY2025 Seed net sales of $9,898 million and Crop</text>
-<text x='36' y='2776' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Protection of $7,503 million (press release mirror).</text>
-<rect x='20.0' y='2802.0' width='440.0' height='131.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='2822' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Limagrain / Vilmorin &amp; Cie</text>
-<circle cx='43.0' cy='2842.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='2847' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R10-P15</tspan></text>
-<text x='36' y='2869' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Vilmorin &amp; Cie (listed seed arm) FY2024-25 sales of</text>
-<text x='36' y='2889' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>1,949 million euros; Vegetable Seeds up, Field Seeds</text>
-<text x='36' y='2909' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>down.</text>
-<rect x='20.0' y='2935.0' width='440.0' height='131.0' rx='4' fill='#e8eef8' fill-opacity='0.0' stroke='none' stroke-width='1.6'/>
-<text x='36' y='2955' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Corteva, Inc.</text>
-<circle cx='43.0' cy='2975.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='58' y='2980' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' font-weight='700'>VERIFIED<tspan dx='6' fill='#a5b4ce' font-weight='400'>· R20-P12</tspan></text>
-<text x='36' y='3002' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Listed seed/crop-protection company; bought Stoller</text>
-<text x='36' y='3022' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>and Symborg (biologicals). Latest revenue row in R20</text>
-<text x='36' y='3042' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>figures: R20-258.</text>
-<line x1='24.0' y1='3080.0' x2='456.0' y2='3080.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='3104' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: register rows listed in the figure description;</text>
-<text x='24' y='3125' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>retrieved 2026-12-07 and 2026-12-08.</text>
+<text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>3 of these 11 companies carry a flag (2</text>
+<text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>unconfirmed, 1 changed state); the rest are</text>
+<text x='24' y='150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>shown as last registered.</text>
+<text x='24' y='192' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Cultured meat and cell-based nutrition · 7</text>
+<text x='24' y='214' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>companies</text>
+<rect x='20.0' y='224.0' width='440.0' height='120.0' rx='6' fill='#94a3b8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
+<rect x='20.0' y='224.0' width='4.0' height='120.0' rx='2' fill='#94a3b8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
+<text x='36' y='244' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>UPSIDE Foods</text>
+<circle cx='42.0' cy='261.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='266' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='144.3' y='266' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P01, R10-P01</text>
+<circle cx='42.0' cy='282.0' r='6' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='3 2'/>
+<text x='54' y='287' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>unconfirmed · R1-G11</text>
+<text x='36' y='308' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Still active in 2025: is a plaintiff, with Institute for</text>
+<text x='36' y='328' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Justice …</text>
+<rect x='20.0' y='348.0' width='440.0' height='140.0' rx='6' fill='#94a3b8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
+<rect x='20.0' y='348.0' width='4.0' height='140.0' rx='2' fill='#94a3b8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
+<text x='36' y='368' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Mosa Meat</text>
+<circle cx='42.0' cy='385.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='390' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='144.3' y='390' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P04, R10-P04</text>
+<circle cx='42.0' cy='406.0' r='6' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='3 2'/>
+<text x='54' y='411' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>unconfirmed · R10-G05</text>
+<text x='36' y='432' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Partner in the Dutch public-private Cultivate at Scale</text>
+<text x='36' y='452' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>facility in Maastricht (EUR 12.5 million National</text>
+<text x='36' y='472' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Growth Fund grant).</text>
+<rect x='20.0' y='492.0' width='440.0' height='99.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='512' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>GOOD Meat (Eat Just)</text>
+<circle cx='42.0' cy='529.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='534' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='144.3' y='534' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P02, R10-P02</text>
+<text x='36' y='555' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>One of three companies with consistently sustained</text>
+<text x='36' y='575' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>cultivated-meat sales in 2025 per GFI.</text>
+<text x='36' y='615' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>BlueNalu</text>
+<circle cx='42.0' cy='632.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='637' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='144.3' y='637' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P03, R10-P12</text>
+<text x='36' y='658' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Raised $11M in 2025; accepted into the UK FSA</text>
+<text x='36' y='678' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>regulatory sandbox; no product on sale.</text>
+<rect x='20.0' y='698.0' width='440.0' height='119.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='718' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Aleph Farms</text>
+<circle cx='42.0' cy='735.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='740' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='144.3' y='740' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P05, R10-P03</text>
+<text x='36' y='761' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Application for cultivated beef under Thailand's novel</text>
+<text x='36' y='781' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>food regulation (submitted December 2024) was</text>
+<text x='36' y='801' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>under assessment in 2025.</text>
+<text x='36' y='841' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Meatly</text>
+<circle cx='42.0' cy='858.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='863' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='144.3' y='863' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P06, R10-P05</text>
+<text x='36' y='884' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Launched cultivated pet food product with</text>
+<text x='36' y='904' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>plant-based pet food company THE PACK (UK).</text>
+<rect x='20.0' y='924.0' width='440.0' height='99.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='944' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>MIRAI Foods AG</text>
+<path d='M42.0,954.0 L49.0,961.0 L42.0,968.0 L35.0,961.0 Z' fill='#a5b4ce' stroke='#a5b4ce' stroke-width='2'/>
+<text x='54' y='966' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>UNKNOWN</text>
+<text x='157.7' y='966' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P07, R10-P11</text>
+<text x='36' y='987' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Not found in the 2026 GFI cultivated meat report text</text>
+<text x='36' y='1007' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>searched for company names; status unknown.</text>
+<text x='24' y='1055' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Agri-holdings: seeds, crop protection,</text>
+<text x='24' y='1077' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>biostimulants · 4 companies</text>
+<rect x='20.0' y='1087.0' width='440.0' height='120.0' rx='6' fill='#38bdf8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
+<rect x='20.0' y='1087.0' width='4.0' height='120.0' rx='2' fill='#38bdf8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1107' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Corteva Agriscience</text>
+<circle cx='42.0' cy='1124.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='1129' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='144.3' y='1129' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P11, R10-P14, R20-P12</text>
+<path d='M42.0,1151.0 L48.0,1140.0 L36.0,1140.0 Z' fill='#38bdf8' stroke='#38bdf8' stroke-width='2' stroke-linejoin='round'/>
+<text x='54' y='1150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>state changed · R1-P11</text>
+<text x='36' y='1171' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Listed seed/crop-protection company; bought Stoller</text>
+<text x='36' y='1191' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>and Symborg (biologicals) …</text>
+<text x='36' y='1231' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Syngenta Group</text>
+<circle cx='42.0' cy='1248.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='1253' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='144.3' y='1253' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P09</text>
+<text x='36' y='1274' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>$28.4B group sales in 2025; biologicals (incl.</text>
+<text x='36' y='1294' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>biostimulants) growing double-digit.</text>
+<rect x='20.0' y='1314.0' width='440.0' height='99.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1334' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Bayer Crop Science</text>
+<circle cx='42.0' cy='1351.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='1356' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='144.3' y='1356' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P10, R10-P13</text>
+<text x='36' y='1377' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Crop Science division sales of EUR 21.622 billion in</text>
+<text x='36' y='1397' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>2025 …</text>
+<text x='36' y='1437' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Limagrain</text>
+<circle cx='42.0' cy='1454.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='1459' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>VERIFIED</text>
+<text x='144.3' y='1459' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P12, R10-P15</text>
+<text x='36' y='1480' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Vilmorin &amp; Cie (listed seed arm) FY2024-25 sales of</text>
+<text x='36' y='1500' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>1,949 million euros …</text>
+<line x1='24.0' y1='1526.0' x2='456.0' y2='1526.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1550' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: register rows listed in the figure description;</text>
+<text x='24' y='1571' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>retrieved 2026-12-07 and 2026-12-08.</text>
 </g>
 </svg>

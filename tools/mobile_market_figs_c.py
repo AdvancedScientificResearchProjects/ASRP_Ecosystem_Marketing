@@ -301,27 +301,8 @@ def _unpatch():
 
 
 def make_series_fn():
-    src = inspect.getsource(gmf.fig_series)
-    for a, b in (("def fig_series(", "def mob_fig_series("),
-                 ("NC, GAPX = 3, 12", "NC, GAPX = 1, 12"),
-                 ("CH = 150", "CH = 125"),
-                 ("+ CH + 36 for rw in rows]", "+ CH + 48 for rw in rows]"),
-                 ("gy1 = y + h - 36 - 19 * len(p[\"il\"])", "gy1 = y + h - 48 - 19 * len(p[\"il\"])"),
-                 ("y + h - 12 - 19 * (len(p[\"il\"]) - 1 - j)", "y + h - 24 - 19 * (len(p[\"il\"]) - 1 - j)"),
-                 ("cand = [Y(p[\"vs\"][i]) - 12, Y(p[\"vs\"][i]) + 24]", "cand = [Y(p[\"vs\"][i]) - 12, Y(p[\"vs\"][i]) + 24]"),
-                 ("                x0_ = xl if anc == \"start\" else xl - wl if anc == \"end\" else xl - wl / 2\n",
-                  "                x0_ = xl if anc == \"start\" else xl - wl if anc == \"end\" else xl - wl / 2\n"
-                  "                if cut and i < cut and x0_ + wl > xb - 6:   # would run onto the method-break rule: right-align it to the left of the rule\n"
-                  "                    anc, xl = \"end\", xb - 6\n"
-                  "                    x0_ = xl - wl\n"),
-                 ("                    cand.reverse()\n", "                    cand.reverse()\n                cand += [Y(p[\"vs\"][i]) - 34, Y(p[\"vs\"][i]) + 46]\n"),
-                 ("or abs(yl - b[2]) > 19 for b in placed):", "or abs(yl - b[2]) > 19 for b in placed) and all(not (x0_ - 6 < XS(j) < x0_ + wl + 6 and abs(Y(p[\"vs\"][j]) - (yl - 5)) < 14) for j in range(n)) and (not cut or not (x0_ - 6 < xb < x0_ + wl + 6)):"),
-                 ("y0 = y_leg + 20\n", "y0 = y_leg + 20 + mob_leg_extra([s for s in STATUS_WORD if any(r['status'] == s for p in panels for r in p['rs'])], lang)\n")):
-        if a not in src:
-            raise SystemExit("series source changed: %r not found" % a)
-        src = src.replace(a, b, 1)
-    exec(compile(src, "<mob_fig_series>", "exec"), gmf.__dict__)
-    return gmf.mob_fig_series
+    """The desktop function at the phone width: it lays its panels out in two columns when gmf.W is under 600."""
+    return gmf.fig_series
 
 
 # ---------------------------------------------------------------------------------------------------
@@ -441,83 +422,9 @@ def fig_scen_m(lang):
 # ---------------------------------------------------------------------------------------------------
 # market-target-companies-N
 def fig_targets_m(lang, part):
-    T = tt(lang)
-    ctx = Ctx()
-    allrows = gmf.target_rows(ctx, lang)
-    parts = gmf.target_split()
-    mk = parts[part - 1]
-    mine = [(m, [x for x in allrows if x["p"]["market_id"] == m]) for m in mk]
-    own = [x for _, rs in mine for x in rs]
-    for x in allrows:           # the phone shows every fact whole (no clause cut), in both languages
-        x["full"] = gmf.enum_text(gmf.reg_text(x["p"]["id"], "fact", lang), lang)
-    n_hl = sum(1 for x in allrows if x["hl"])
-    cnt = Counter(x["p"]["status"] for x in allrows)
-    n_co = len({x["p"]["player"] for x in allrows})
-    take = T("%d register rows on %d companies named in TARGET_MARKETS; %d of the rows show a changed state or a contradicted or unconfirmed claim (highlighted). "
-             "Row status: %s.",
-             "%d строк реестра о %d компаниях, названных в TARGET_MARKETS; в %d строках - изменившееся состояние либо опровергнутое или неподтверждённое утверждение (выделено). "
-             "Статус строк: %s.") % (len(allrows), n_co, n_hl, ", ".join("%s %d" % (sword(k, lang), cnt[k]) for k in ("VERIFIED", "SECONDARY", "UNKNOWN") if k in cnt))
-    sub_ctx = gmf.ctx_sub(ctx, own)
-    cap, status = captions(sub_ctx, lang)
-    status = stat_line("Status - row status of each company in MARKET_PLAYERS.csv: ", "Статус - статус строки каждой компании в MARKET_PLAYERS.csv: ",
-                       [x["p"]["id"] for x in own], lang, [T("highlighted = state changed, or gap result CONTRADICTED / UNCONFIRMED", "выделено = состояние изменилось либо результат пробела CONTRADICTED / UNCONFIRMED")])
-    fl = footer_lines(cap, status, lang)
-    N = len(parts)
-    desc = T("Companies named in TARGET_MARKETS, part %d of %d: ", "Компании, названные в TARGET_MARKETS, часть %d из %d: ") % (part, N) + "; ".join(
-        "%s (%s)%s" % (x["p"]["player"], sword(x["p"]["status"], lang), (" - " + x["tag"]) if x["tag"] else "") for x in own) + ". " + take
-    TW = MW - 40 - 20           # text width inside a company card (x 36 .. MW-24)
-
-    def one(c, y, x, k):
-        yy = y + 14
-        for ln in wrap(x["p"]["player"], FS_SMALL, TW, True):
-            put(c, 36, yy + 2, ln, FS_SMALL, TEAL if x["hl"] else INK, "start", 700, box=TW)
-            yy += 21
-        shp, col = stat_style(x["p"]["status"])
-        c.add(glyph(shp, 43, yy + 1, col, 6))
-        sw_ = sword(x["p"]["status"], lang)
-        text("0", 0, "%s · %s" % (sw_, x["p"]["id"]), FS_MIN, INK, "start", 700, 0, TW)      # fit check only
-        c.add("<text x='58' y='%s' font-family=\"%s\" font-size='%s' fill='%s' font-weight='700'>%s"
-              "<tspan dx='6' fill='%s' font-weight='400'>· %s</tspan></text>" % (yy + 6, FONT, FS_MIN, col, esc(sw_), MUTED, esc(x["p"]["id"])))
-        yy += 24
-        if x["tag"]:
-            tag = x["tag"]
-            if " · " in tag:            # "RESULT · GAP-ID": name it as the gap line, not a second status
-                res_, gid_ = tag.split(" · ", 1)
-                tag = T("gap %s: %s", "пробел %s: %s") % (gid_, gmf.gap_word(res_, lang))
-            for ln in wrap(tag, FS_MIN, TW, True):
-                put(c, 36, yy + 4, ln, FS_MIN, TEAL, "start", 700, box=TW)
-                yy += 20
-        for ln in wrap(x["full"], FS_MIN, TW):
-            put(c, 36, yy + 4, ln, FS_MIN, INK, "start", 400, box=TW)
-            yy += 20
-        return yy + 12
-
-    def draw(c):
-        y = banner(c, 106, take) + 6
-        for m, rs in mine:
-            y = lines_put(c, 24, y + 22, "%s (%d)" % (gmf.rname(m, lang), len(rs)), MW - 48, FS_KICKER, TEAL, 800, 22) + 2
-            for k, x in enumerate(rs):
-                probe = Canvas(MW, 10, "p", "p")
-                ye = one(probe, y, x, k)
-                h = ye - y
-                if x["hl"]:
-                    rect(c, 20, y - 4, MW - 40, h, TEAL, 0.11, TEAL, 1.2, 4)
-                    rect(c, 20, y - 4, 5, h, TEAL, 1, "none", 1, 2)
-                else:
-                    rect(c, 20, y - 4, MW - 40, h, INK, 0.035 if k % 2 == 0 else 0.0, rx=4)
-                one(c, y, x, k)
-                y = ye + 2
-            y += 8
-        return y
-    probe = Canvas(MW, 10, "p", "p")
-    ch = draw(probe)
-    H = ch + foot_h(fl)
-    c = m_make_canvas(H, T("Target companies: current state (%d of %d)", "Целевые компании: текущее состояние (%d из %d)") % (part, N),
-                      T("Register fact per company; highlighted = changed or contradicted", "Факт реестра по компании; выделено = изменилось или опровергнуто"),
-                      T("TARGET COMPANIES", "ЦЕЛЕВЫЕ КОМПАНИИ"), desc)
-    draw(c)
-    draw_footer(c, ch, fl)
-    return c, sub_ctx, cap
+    """The desktop function at the phone width (gmf.W = 480 while the phone figures are built): one row per company,
+    stacked; the fact text is cut at the same place as on the desktop figure."""
+    return gmf.fig_targets(lang, part)
 
 
 # ---------------------------------------------------------------------------------------------------

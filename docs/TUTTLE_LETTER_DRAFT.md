@@ -69,5 +69,5 @@ United States of America
 ## Owner notes before sending
 
 - The dictated draft contained the honorific "Lord Denis Banchenko". I recommend sending without the honorific unless it is a legally verified title; US institutional counterparties read it as a red flag.
-- Public evidence the recipient may check immediately: the public study repositories, seven patent and copyright documentation repositories, and this ecosystem hub. Anything marked NOT VERIFIED in the README "Proof points" list should not be presented as fact in follow-up materials.
+- Public evidence the recipient may check immediately: the 5 public study repositories, seven documentation repositories for the patent applications and the copyright, and this ecosystem hub. Anything marked NOT VERIFIED in the README "Proof points" list should not be presented as fact in follow-up materials.
 - UFOD is an ETF, not a venture fund: question 1 is the decisive one — the rest of the letter stays useful even if the answer is no.

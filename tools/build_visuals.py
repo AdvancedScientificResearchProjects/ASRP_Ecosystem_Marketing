@@ -65,28 +65,28 @@ MATURITY = {
                  "asrp.tech. Active development (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, "
                  "ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, "
                  "ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Planned (3): ASRPshop, ASRP Market "
-                 "/stock subdomain, Inspira-X crowdfunding. Studies shown (5 of the 14 in the ASRP Research Hub): "
-                 "UAP Reverse Engineering, Blood Plasma, Agricultural, Yeast, DAAT Crystal Study, each with its "
-                 "status as given by the Research Hub; plus 2 planned preregistrations (Plants, Fish Caviar)."),
+                 "/stock subdomain, Inspira-X crowdfunding. Public studies (5 of the 14 in the ASRP Research Hub, "
+                 "status as the Research Hub gives it, checked 2026-12-21): UAP reverse engineering (planned, no "
+                 "results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA "
+                 "sensor array (available); the other 9 studies are private and not named."),
         "sub": "ASRP's own status labels (docs/ECOSYSTEM.md, 2026-Q2), not re-verified",
         "tag": "ASRP · ECOSYSTEM",
         "cols": [
-            ("LIVE", "4", "●", GREEN, "public services online"),
+            ("LIVE", "4", "●", GOLD, "public services online"),
             ("ACTIVE DEVELOPMENT", "12", "◐", TEAL, "prototype, IP filing or pilot"),
             ("PLANNED", "3", "○", AMBER, "scope defined, launch pending"),
-            ("STUDIES SHOWN", "5", "◆", VIOLET, "of 14 in the Research Hub"),
+            ("PUBLIC STUDIES", "5", "◆", VIOLET, "of 14 in the Research Hub"),
         ],
         "research": [
-            ("UAP Reverse Engineering", "public · planned, no results"),
-            ("Blood Plasma", "public · pilot, inconclusive"),
-            ("Agricultural", "public · planned, no results"),
-            ("Yeast (S. cerevisiae)", "public · not yet reproducible"),
-            ("DAAT Crystal Study", "private · not yet published"),
-            ("Plants (prereg.)", "planned · not a study yet"),
-            ("Fish Caviar (prereg.)", "planned · not a study yet"),
+            ("UAP reverse engineering", "planned · no results"),
+            ("Blood plasma", "available"),
+            ("Agricultural", "planned · no results"),
+            ("Yeast (S. cerevisiae)", "available"),
+            ("QTDSA sensor array", "available"),
+            ("+ 9 private studies", "not named"),
         ],
         "planned": ["ASRPshop", "ASRP Market /stock", "Inspira-X crowdfunding"],
-        "foot": "Active development is not a shipped product. Repos checked 2026-11-17.",
+        "foot": "Active development is not a shipped product. Studies as in the ASRP Research Hub, checked 2026-12-21.",
     },
     "ru": {
         "title": "Экосистема ASRP: что есть и на какой стадии",
@@ -94,28 +94,28 @@ MATURITY = {
                  "ASRP.science, asrp.tech. В активной разработке (12): Arcanum12th.education, YouTube @ASRPtech, "
                  "ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, "
                  "ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Планируется (3): ASRPshop, "
-                 "субдомен /stock ASRP Market, краудфандинг Inspira-X. Показанные исследования (5 из 14 в Научном хабе ASRP): "
-                 "реверс-инжиниринг UAP, плазма крови, агроисследование, дрожжи, исследование DAAT-кристалла, "
-                 "у каждого статус по Научному хабу; плюс 2 запланированные предрегистрации (растения, икра рыбы)."),
+                 "субдомен /stock ASRP Market, краудфандинг Inspira-X. Открытые исследования (5 из 14 в Научном "
+                 "хабе ASRP, статус по хабу на 2026-12-21): реверс-инжиниринг UAP (запланировано, результатов нет), "
+                 "плазма крови (доступно), агроисследование (запланировано, результатов нет), дрожжи (доступно), "
+                 "сенсорная матрица QTDSA (доступно); остальные 9 исследований закрыты и не называются."),
         "sub": "Статусы как в docs/ECOSYSTEM.ru.md (2 кв. 2026), не перепроверялись",
         "tag": "ASRP · ЭКОСИСТЕМА",
         "cols": [
-            ("РАБОТАЕТ", "4", "●", GREEN, "публичные сервисы в сети"),
+            ("РАБОТАЕТ", "4", "●", GOLD, "публичные сервисы в сети"),
             ("В РАЗРАБОТКЕ", "12", "◐", TEAL, "прототип · ИС · пилот"),
             ("ПЛАНИРУЕТСЯ", "3", "○", AMBER, "объём готов, запуск позже"),
-            ("ИССЛЕДОВАНИЯ", "5", "◆", VIOLET, "из 14 в Научном хабе"),
+            ("ОТКРЫТЫЕ ИССЛЕД.", "5", "◆", VIOLET, "из 14 в Научном хабе"),
         ],
         "research": [
-            ("Реверс UAP", "публ. · без результатов"),
-            ("Плазма крови", "публ. · пилот, неубедит."),
-            ("Агроисследование", "публ. · без результатов"),
-            ("Дрожжи (S. cerevisiae)", "публ. · не воспроизв."),
-            ("DAAT-кристалл", "закрыт. · не опубликован"),
-            ("Растения (предрег.)", "план · не исследование"),
-            ("Икра рыбы (предрег.)", "план · не исследование"),
+            ("Реверс UAP", "план · без результатов"),
+            ("Плазма крови", "доступно"),
+            ("Агроисследование", "план · без результатов"),
+            ("Дрожжи (S. cerevisiae)", "доступно"),
+            ("Сенсорная матрица QTDSA", "доступно"),
+            ("+ 9 закрытых исследований", "не называются"),
         ],
         "planned": ["ASRPshop", "ASRP Market /stock", "Краудфандинг Inspira-X"],
-        "foot": "Разработка — не готовый продукт. Репозитории проверены 17.11.2026.",
+        "foot": "Разработка — не готовый продукт. Исследования — по Научному хабу ASRP, проверено 2026-12-21.",
     },
 }
 LIVE = ["Arcanum12th_BOT", "ASRP.media", "ASRP.science", "asrp.tech"]
@@ -180,9 +180,9 @@ FLOW = {
         "sub": "The project's own model. Every box states its status in words.",
         "tag": "ASRP · ECOSYSTEM",
         "boxes": [
-            ("Education and audience", ["Telegram bot · school"], [("● LIVE · bot", GREEN), ("◐ PILOT · courses", TEAL)]),
+            ("Education and audience", ["Telegram bot · school"], [("● LIVE · bot", GOLD), ("◐ PILOT · courses", TEAL)]),
             ("R&D and deep tech", ["studies", "patent applications"], [("◐ IN DEVELOPMENT", TEAL)]),
-            ("Science and media", ["papers · open repositories", "ASRP.media"], [("● LIVE", GREEN)]),
+            ("Science and media", ["papers · open repositories", "ASRP.media"], [("● LIVE", GOLD)]),
             ("Commerce", ["B2B / B2G · products", "licensing"], [("○ PLANNED", AMBER)]),
         ],
         "fund": ("Funding", [("● ACTIVE · patrons", GREEN), ("◐ IN PIPELINE · grants", TEAL), ("○ OPEN · investors", VIOLET)]),
@@ -201,9 +201,9 @@ FLOW = {
         "sub": "Модель самого проекта. В каждом блоке статус написан словами.",
         "tag": "ASRP · ЭКОСИСТЕМА",
         "boxes": [
-            ("Образование и аудитория", ["Telegram-бот · школа"], [("● РАБОТАЕТ · бот", GREEN), ("◐ ПИЛОТ · курсы", TEAL)]),
+            ("Образование и аудитория", ["Telegram-бот · школа"], [("● РАБОТАЕТ · бот", GOLD), ("◐ ПИЛОТ · курсы", TEAL)]),
             ("R&D и deep tech", ["исследования", "патентные заявки"], [("◐ В РАЗРАБОТКЕ", TEAL)]),
-            ("Наука и медиа", ["статьи · репозитории", "ASRP.media"], [("● РАБОТАЕТ", GREEN)]),
+            ("Наука и медиа", ["статьи · репозитории", "ASRP.media"], [("● РАБОТАЕТ", GOLD)]),
             ("Коммерция", ["B2B / B2G · продукты", "лицензирование"], [("○ ПЛАНИРУЕТСЯ", AMBER)]),
         ],
         "fund": ("Финансирование", [("● АКТИВНО · меценаты", GREEN), ("◐ В РАБОТЕ · гранты", TEAL), ("○ ОТКРЫТО · инвесторы", VIOLET)]),
@@ -339,6 +339,11 @@ def main():
         write("docs/assets/icons/%s.svg" % name, icon(col, body, title))
     from valuation_visuals import write_all as write_valuation  # noqa: E402  (same tools/ dir)
     write_valuation()
+    # static money-engine figures (the interactive app in docs/assets/interactive/ is not rebuilt here)
+    import money_engine_v2  # noqa: E402
+    import financial_flow_svg  # noqa: E402
+    money_engine_v2.write_static_svgs()
+    financial_flow_svg.build()
 
 
 if __name__ == "__main__":

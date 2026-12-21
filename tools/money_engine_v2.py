@@ -218,20 +218,98 @@ document.querySelectorAll('[data-flow]').forEach(x=>x.onchange=()=>{const allCon
 APP_CSS=r'''*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#e8eef8;font:16px/1.4 Inter,system-ui,sans-serif;overflow:hidden}header{height:88px;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;border-bottom:1px solid #121e34;background:#0b1220}h1{margin:0;font-size:26px}h2{font-size:18px;margin:0 0 10px}h3{font-size:15px;color:#a5b4ce;margin:18px 0 6px}.kicker{font-size:13px;letter-spacing:.16em;color:#fbbf24;font-weight:800}.actions button,.contour{background:#0f1a2e;border:1px solid #2a3b5e;color:#e8eef8;border-radius:8px;padding:8px 11px;margin-left:6px;cursor:pointer}.actions button:hover,.contour:hover{border-color:#38bdf8}.actions{white-space:nowrap}header p{margin:2px 0 0;color:#a5b4ce}main{height:calc(100vh - 88px);display:grid;grid-template-columns:230px 1fr 280px}.panel{background:#0b1220;padding:18px;border-right:1px solid #121e34;overflow:auto}.panel.right{border-right:0;border-left:1px solid #121e34}.contour{display:block;width:100%;text-align:left;margin:0 0 7px;font-size:14px}.contour i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}.legend{margin-top:20px;color:#a5b4ce;font-size:13px;line-height:2}.legend span{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.live{background:#34d399}.model{background:#fbbf24}.target{background:#38bdf8}.unknown{background:#f87171}#viewport{position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,#18284a 0,#0b1220 52%,#0b1220 100%);touch-action:none}#viewport:before{content:'';position:absolute;inset:0;background-image:radial-gradient(#a5b4ce 1px,transparent 1px);background-size:43px 43px;opacity:.18}#scene{position:absolute;width:1000px;height:700px;left:50%;top:50%;margin-left:-500px;margin-top:-350px;transform-style:preserve-3d;transition:transform .12s ease-out}#edges{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform:translateZ(-10px)}.edge{stroke-width:2;stroke-dasharray:8 8;opacity:.55;animation:dash 2.4s linear infinite}.edge.data{stroke-dasharray:3 7}.edge.attention{stroke-width:1.5}.edge.selected{stroke:#e8eef8;stroke-width:4;opacity:1}.particle{opacity:.9}.node{position:absolute;width:156px;min-height:56px;padding:9px 10px;background:linear-gradient(145deg,rgba(35,52,88,.94),rgba(9,15,32,.96));border:1px solid var(--node-color);border-radius:12px;color:#e8eef8;text-align:left;cursor:pointer;transform-style:preserve-3d;box-shadow:0 8px 25px rgba(0,0,0,.32),0 0 16px color-mix(in srgb,var(--node-color) 20%,transparent);transition:box-shadow .2s,background .2s}.node:hover,.node:focus{z-index:20;background:#18284a;box-shadow:0 0 25px var(--node-color)}.node.hub{width:190px;min-height:80px;text-align:center;background:radial-gradient(circle,#2a3b5e,#0f1a2e);border-width:2px}.node-title{display:block;font-weight:800;font-size:15px;line-height:1.15}.node-status{display:block;margin-top:5px;color:var(--node-color);font-size:11px;font-weight:800;letter-spacing:.04em}.hint{position:absolute;bottom:15px;left:50%;transform:translateX(-50%);color:#a5b4ce;font-size:13px;background:#091124cc;padding:7px 12px;border-radius:20px}.status{font-size:12px;letter-spacing:.1em;font-weight:800}.right p,.right li{color:#a5b4ce;font-size:14px}.right ul{padding-left:18px}.warning{border-left:3px solid #fbbf24;padding-left:9px!important;color:#fbbf24!important}.paused *{animation-play-state:paused!important}@media(max-width:1000px){main{grid-template-columns:190px 1fr}.panel.right{position:absolute;right:0;top:88px;bottom:0;width:280px;z-index:30;transform:translateX(100%);transition:transform .2s}.panel.right:focus-within,.panel.right:hover{transform:translateX(0)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;transition:none!important}}
 '''
 
-def svg_fallback(lang):
-    is_en=lang=='en'; title='ASRP Money Engine — evidence-linked ecosystem' if is_en else 'Генератор денег ASRP — доказательная экосистема'; sub='Sources → research → products → revenue → reinvestment' if is_en else 'Источники → исследования → продукты → доход → реинвест'; tag='EVIDENCE GRAPH' if is_en else 'ГРАФ ДОКАЗАТЕЛЬСТВ'
-    W,H=1800,1100; out=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-labelledby="t d"><title id="t">{html.escape(title)}</title><desc id="d">{html.escape(sub)}</desc><style>text{{font-family:&apos;DejaVu Sans&apos;, &apos;Liberation Sans&apos;, Arial, Helvetica, &apos;Segoe UI&apos;, sans-serif}}.edge{{stroke-dasharray:9 8;animation:d 3s linear infinite}}@keyframes d{{to{{stroke-dashoffset:-34}}}}</style><rect width="100%" height="100%" fill="#0b1220"/>']
-    out.append(f'<text x="40" y="52" fill="#e8eef8" font-size="30" font-weight="700">{html.escape(title)}</text><text x="40" y="82" fill="#a5b4ce" font-size="17">{html.escape(sub)}</text><text x="1760" y="52" text-anchor="end" fill="#fbbf24" font-size="15" font-weight="700">{html.escape(tag)}</text>')
-    # Use a spacious radial macro view; labels are short and detail lives in interactive panel.
-    cx,cy=900,540
-    out.append(f'<circle cx="{cx}" cy="{cy}" r="115" fill="#18284a" stroke="#fbbf24" stroke-width="3"/><text x="{cx}" y="{cy-5}" fill="#e8eef8" text-anchor="middle" font-size="21" font-weight="700">ASRP</text><text x="{cx}" y="{cy+25}" fill="#a5b4ce" text-anchor="middle" font-size="15">{html.escape("evidence hub" if is_en else "доказательный хаб")}</text>')
-    points=[('school','School' if is_en else 'Школа',430,230,'#fbbf24'),('data','Data' if is_en else 'Данные',700,170,'#38bdf8'),('research','Research' if is_en else 'Исследования',1050,170,'#34d399'),('media','Media' if is_en else 'Медиа',1370,260,'#38bdf8'),('market','ASRP.market',1430,610,'#38bdf8'),('fund','Grants / tenders' if is_en else 'Гранты / тендеры',1160,860,'#38bdf8'),('roles','Graduates / roles' if is_en else 'Выпускники / роли',700,900,'#818cf8'),('products','Products' if is_en else 'Продукты',380,720,'#34d399')]
-    for id,label,x,y,c in points:
-        d=math.hypot(x-cx,y-cy); sx=cx+115*(x-cx)/d; sy=cy+115*(y-cy)/d   # spoke starts on the hub circle's edge
-        out.append(f'<line class="edge" x1="{sx:.1f}" y1="{sy:.1f}" x2="{x}" y2="{y}" stroke="{c}" stroke-width="3" opacity=".7"><animate attributeName="stroke-dashoffset" from="0" to="-34" dur="3s" repeatCount="indefinite"/></line><circle cx="{x}" cy="{y}" r="86" fill="#121e34" stroke="{c}" stroke-width="2"/><text x="{x}" y="{y-4}" fill="#e8eef8" text-anchor="middle" font-size="17" font-weight="700">{html.escape(label)}</text><text x="{x}" y="{y+23}" fill="{c}" text-anchor="middle" font-size="15">{html.escape('select / inspect' if is_en else 'выбрать / изучить')}</text>')
-    out.append(f'<text x="40" y="1050" fill="#a5b4ce" font-size="15">{html.escape("OWNER-STATED = NOT VERIFIED · MODELLED = POTENTIAL · TARGET/CONCEPT ≠ RECEIVED CASH" if is_en else "ЗАЯВЛЕНО ВЛАДЕЛЬЦЕМ = НЕ ПРОВЕРЕНО · МОДЕЛЬ = ПОТЕНЦИАЛ · ЦЕЛЬ/КОНЦЕПЦИЯ ≠ ПОЛУЧЕННЫЕ ДЕНЬГИ")}</text></svg>')
-    return '\n'.join(out)
+V2_STATUS = {  # glyph + word, colour (never colour alone)
+    "MODELLED_POTENTIAL": ("◇ modelled potential", "◇ модельный потенциал", "accent2"),
+    "OWNER_STATED_NOT_VERIFIED": ("◌ owner-stated, not verified", "◌ заявлено, не проверено", "planned"),
+    "CONCEPT": ("△ concept", "△ концепция", "accent2"),
+    "TARGET": ("○ target, not awarded", "○ цель, не присуждено", "accent"),
+}
+V2_TEXT = {
+    "en": {"title": "ASRP money engine: eight money loops by evidence status",
+           "sub": "How value is meant to circulate. No loop has produced verified cash yet; each carries its status.",
+           "tag": "MONEY ENGINE",
+           "foot": "Owner-stated = not verified · modelled = potential · target and concept ≠ received cash. "
+                   "Nodes, sources and amounts: the interactive graph (docs/assets/interactive/money-engine)."},
+    "ru": {"title": "Денежный двигатель ASRP: восемь денежных контуров по статусу",
+           "sub": "Как задумано движение ценности. Ни один контур пока не дал проверенных денег; у каждого свой статус.",
+           "tag": "ДЕНЕЖНЫЙ ДВИГАТЕЛЬ",
+           "foot": "Заявлено = не проверено · модель = потенциал · цель и концепция ≠ полученные деньги. "
+                   "Узлы, источники и суммы — в интерактивном графе (docs/assets/interactive/money-engine)."},
+}
+
+
+def svg_fallback(lang, phone=False):
+    """Static stand-in for the interactive graph: the 8 contours of DATASET as rows, each with its status."""
+    import svgkit as K
+    t = V2_TEXT[lang]
+    W = 480 if phone else 1200
+    pad = 16 if phone else 24
+    rows = DATASET["contours"]
+    desc = "%s. %s %s" % (t["title"], t["sub"], " ".join(
+        "%d. %s (%s)." % (r["id"], r["en" if lang == "en" else "ru"],
+                          V2_STATUS[r["status"]][0 if lang == "en" else 1][2:]) for r in rows))
+
+    def draw(cv):
+        y = 34
+        cv.add(K.text(pad, y, t["tag"], 15, K.TEAL, "start", 700, 1.5, W - 2 * pad))
+        y += 34
+        size = 22 if phone else 26
+        for ln in K.wrap(t["title"], size, W - 2 * pad, True):
+            cv.add(K.text(pad, y, ln, size, K.INK, "start", 700))
+            y += size + 6
+        for ln in K.wrap(t["sub"], 15 if phone else 17, W - 2 * pad):
+            cv.add(K.text(pad, y, ln, 15 if phone else 17, K.MUTED))
+            y += 22
+        y += 14
+        sw = 0 if phone else 300           # status column (desktop)
+        for r in rows:
+            word = V2_STATUS[r["status"]][0 if lang == "en" else 1]
+            col = K.C[V2_STATUS[r["status"]][2]]
+            route = r["en" if lang == "en" else "ru"]
+            inner = W - 2 * pad - 64 - sw
+            lines = K.wrap(route, 17, inner, True)
+            h = 20 + 24 * len(lines) + (26 if phone else 0) + 8
+            cv.add("<rect x='%d' y='%.1f' width='%d' height='%.1f' rx='%d' fill='%s' stroke='%s'/>"
+                   % (pad, y, W - 2 * pad, h, K.RADIUS, K.PANEL, K.LINE))
+            cv.add("<rect x='%d' y='%.1f' width='5' height='%.1f' rx='2' fill='%s'/>" % (pad, y, h, col))
+            cv.add("<circle cx='%d' cy='%.1f' r='15' fill='%s' stroke='%s' stroke-width='1.6'/>" % (pad + 34, y + 28, K.BG0, col))
+            cv.add(K.text(pad + 34, "%.1f" % (y + 33), str(r["id"]), 15, K.INK, "middle", 800))
+            yy = y + 20
+            for ln in lines:
+                yy += 24
+                cv.add(K.text(pad + 62, "%.1f" % (yy - 6), ln, 17, K.INK, "start", 600))
+            if phone:
+                cv.add(K.text(pad + 62, "%.1f" % (yy + 18), word, 15, col, "start", 800, 0, inner))
+            else:
+                cv.add(K.text(W - pad - 16, "%.1f" % (y + 34), word, 15, col, "end", 800, 0, sw - 20))
+            y += h + 10
+        y += 10
+        for ln in K.wrap(t["foot"], 15, W - 2 * pad):
+            cv.add(K.text(pad, y, ln, 15, K.MUTED))
+            y += 21
+        return y
+
+    probe = K.Canvas(W, 3000, t["title"], desc)
+    H = int(draw(probe) + 8)
+    cv = K.Canvas(W, H, t["title"], desc)
+    draw(cv)
+    return "\n".join(cv.o + ["</svg>\n"])
+
+
+def write_static_svgs():
+    """Desktop + phone static figures (EN/RU) and PNG twins; the interactive app is not touched."""
+    import subprocess
+    out = []
+    for lang in ("en", "ru"):
+        for phone in (False, True):
+            p = INFO / ("money-engine-v2%s.%s.svg" % ("-mobile" if phone else "", lang))
+            p.write_text(svg_fallback(lang, phone), encoding="utf-8")
+            subprocess.run(["rsvg-convert", "-w", "960" if phone else "1200", str(p), "-o", str(p.with_suffix(".png"))],
+                           check=True)
+            out += [p]
+    return out
+
 
 if __name__=='__main__':
-    write_json(); html_app(); (INFO/'money-engine-v2.en.svg').write_text(svg_fallback('en'),encoding='utf-8'); (INFO/'money-engine-v2.ru.svg').write_text(svg_fallback('ru'),encoding='utf-8')
+    write_json(); html_app(); write_static_svgs()
     print(f'written graph: {len(N)} nodes, {len(E)} edges, {len(FIN)} financial edges, {len(SOURCES)} sources')

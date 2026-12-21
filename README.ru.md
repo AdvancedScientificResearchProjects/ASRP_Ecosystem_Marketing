@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/banner/hero-banner-mobile.ru.svg"><img src="docs/assets/banner/hero-banner.ru.svg" width="100%" alt="Экосистема ASRP: шесть кластеров, связанных с одним узлом (сгенерированная иллюстрация)"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/banner/hero-banner-mobile.ru.svg"><img src="docs/assets/banner/hero-banner.ru.svg" width="100%" alt="Карта экосистемы ASRP: экосистема как здание в разрезе. Над улицей — что построено (4 работают, 12 в разработке, 3 в планах); под ней — сваи, на которых это стоит (5 открытых исследований, 11 публикаций и отчётов, 7 патентных заявок, не выданы, 2 юрлица); четыре двери: партнёрство, поддержка, учёба, чтение"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -10,25 +10,75 @@
 
 </details>
 
-# Экосистема ASRP — Маркетинг и монетизация
+</div>
 
-**Advanced Scientific Research Projects (ASRP)** — единая экосистема исследований, образования, науки, медиа и глубоких технологий.
+<!-- legacy-anchors --><a name="экосистема-asrp--маркетинг-и-монетизация"></a>
+# Карта экосистемы ASRP
 
-![Статус: ранняя стадия](https://img.shields.io/badge/статус-ранняя_стадия-yellow?style=flat-square)
-![Содержание на: 2 кв. 2026](https://img.shields.io/badge/содержание_на-2_кв._2026-ffa657?style=flat-square)
-![Структура обновлена: 2026-12](https://img.shields.io/badge/структура_обновлена-2026--12-2ea043?style=flat-square)
-![Language: EN/RU](https://img.shields.io/badge/Language-EN%2FRU-brightgreen?style=flat-square)
-![Лицензия: проприетарная](https://img.shields.io/badge/лицензия-проприетарная-blue?style=flat-square)
+**Advanced Scientific Research Projects (ASRP)** — частная исследовательская группа на ранней стадии, которая ведёт исследования, образование, медиа и коммерцию как одну связанную экосистему. Эта страница — точка входа: что построено, на чём это стоит и как стать партнёром, поддержать, учиться или читать. Результаты предварительные, клинической валидации нет, патентные записи — заявки, а не патенты.
 
-[![Публикации и отчёты: 11 (Научный хаб)](https://img.shields.io/badge/Публикации_и_отчёты-11_(Научный_хаб)-34d399?style=flat-square)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md)
-![Патентные заявки: 7 в 6 семействах, не выданы](https://img.shields.io/badge/патентные_заявки-7_в_6_семействах,_не_выданы-818CF8?style=flat-square)
-[![Исследования: 14 в 8 семействах, 5 публичных](https://img.shields.io/badge/Исследования-14_в_8_семействах,_5_публичных-8957e5?style=flat-square)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md)
-[![ASRP: Ecosystem](https://img.shields.io/badge/ASRP-Ecosystem-purple?style=flat-square)](https://asrp.tech)
-[![Interactive Graph: asrp-graph.surge.sh](https://img.shields.io/badge/Interactive%20Graph-asrp--graph.surge.sh-blue?logo=cytoscape&style=flat-square)](https://asrp-graph.surge.sh/preview.html)
+<div align="center">
 
-[![Поддержать нашу работу: asrp.tech/patrons](https://img.shields.io/badge/💛%20Поддержать%20нашу%20работу-asrp.tech%2Fpatrons-FBBF24?style=for-the-badge)](https://asrp.tech/ru/patrons)
+![Статус: ранняя стадия](https://img.shields.io/badge/статус-ранняя_стадия-94A3B8?style=flat-square&labelColor=121E34)
+![Актуально: компоненты 2026-Q2, репозитории 2026-12-21](https://img.shields.io/badge/актуально-компоненты_2026--Q2_%C2%B7_репозитории_2026--12--21-FBBF24?style=flat-square&labelColor=121E34)
+[![Исследования: 5 открытых](https://img.shields.io/badge/исследования-5_открытых-38BDF8?style=flat-square&labelColor=121E34)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md)
+[![Патентные заявки: 7, не выданы](https://img.shields.io/badge/патентные_заявки-7%2C_не_выданы-818CF8?style=flat-square&labelColor=121E34)](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)
+[![Язык: EN / RU](https://img.shields.io/badge/язык-EN_%2F_RU-A5B4CE?style=flat-square&labelColor=121E34)](README.md)
+[![Лицензия: проприетарная](https://img.shields.io/badge/лицензия-проприетарная-A5B4CE?style=flat-square&labelColor=121E34)](LICENSE)
 
 </div>
+
+<!-- legacy-anchors --><a name="быстрая-навигация"></a><a name="для-кого-это"></a><a name="язык"></a>
+## С чего начать
+
+| | Как подключиться |
+|---|---|
+| <picture><img src="docs/assets/icons/terms.svg" width="44" alt=""></picture> | **[Партнёрство](docs/PARTNERSHIPS_AND_TERMS.ru.md)**<br>модели сотрудничества без передачи долей (раунд с продажей долей здесь не описан); пути к деньгам по [исследованиям](docs/PATHS_TO_MONEY_RESEARCH.ru.md) и [продуктам](docs/PATHS_TO_MONEY_PRODUCTS.ru.md); пишите на `info@asrp.tech` |
+| <picture><img src="docs/assets/icons/funding.svg" width="44" alt=""></picture> | **[Поддержать](https://asrp.tech/ru/patrons)**<br>уровни меценатства на asrp.tech; потоки финансирования — в разделе [Финансирование](docs/FUNDING.ru.md); разовые пожертвования: <https://asrp.tech/ru/donate/asrp> |
+| <picture><img src="docs/assets/icons/whitepaper.svg" width="44" alt=""></picture> | **[Учиться](https://arcanum12th.education)** · [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog)<br>курсы школы и её бесплатные тексты ([ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents)) |
+| <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **[Читать](docs/RESEARCH_AND_IP.ru.md)** · [научные статьи](whitepaper/README.ru.md)<br>5 открытых исследований и 7 патентных заявок (не выданы); реестр — [Научный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md) |
+| <picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Карта экосистемы](docs/ECOSYSTEM.ru.md)**<br>кластеры, статус компонентов, потоки денег; [интерактивный граф](https://asrp-graph.surge.sh/preview.html) |
+| <picture><img src="docs/assets/icons/archive.svg" width="44" alt=""></picture> | **[Карта сайта](docs/README.ru.md)**<br>все страницы этого репозитория на русском и английском |
+
+<details><summary>Для кого это: инвестор, партнёр, меценат, исследователь, медиа</summary>
+
+- **Инвестор**<br>*С чего начать:* [Коротко](#коротко), [Подтверждения](#подтверждения)<br>*Дальше:* [Пути к деньгам: исследования](docs/PATHS_TO_MONEY_RESEARCH.ru.md) и [продукты](docs/PATHS_TO_MONEY_PRODUCTS.ru.md), [Финансирование](docs/FUNDING.ru.md), [Юридические лица](docs/LEGAL_ENTITIES.ru.md)
+- **Партнёр B2B / B2G**<br>*С чего начать:* [Целевые рынки](docs/TARGET_MARKETS.ru.md), [Партнёрство и условия](docs/PARTNERSHIPS_AND_TERMS.ru.md)<br>*Дальше:* [Кейсы](docs/TRACK_RECORD.ru.md), [Дорожная карта](docs/ROADMAP.ru.md)
+- **Меценат**<br>*С чего начать:* [Финансирование и меценаты](docs/FUNDING.ru.md)<br>*Дальше:* <https://asrp.tech/ru/patrons> · разовые пожертвования: <https://asrp.tech/ru/donate/asrp>
+- **Исследователь**<br>*С чего начать:* [Исследования и ИС](docs/RESEARCH_AND_IP.ru.md), [научные статьи](whitepaper/README.ru.md)<br>*Дальше:* открытые репозитории исследований из раздела [Подтверждения](#подтверждения)
+- **Медиа, автор курса**<br>*С чего начать:* [Медиа и каналы](docs/MEDIA_AND_CHANNELS.ru.md)<br>*Дальше:* [Партнёрство и условия](docs/PARTNERSHIPS_AND_TERMS.ru.md)
+
+</details>
+
+<details><summary>Все подробные страницы (17)</summary>
+
+| | Страница |
+|---|---|
+| <picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Экосистема](docs/ECOSYSTEM.ru.md)**<br>стратегический тезис, шесть кластеров, схемы таксономии, потоков данных и денег, статус каждого компонента |
+| <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **[Исследования и ИС](docs/RESEARCH_AND_IP.ru.md)**<br>флагманские статьи, патентные заявки с номерами и стадией экспертизы, аккредитации, хронология |
+| <picture><img src="docs/assets/icons/whitepaper.svg" width="44" alt=""></picture> | **[Научные статьи](whitepaper/README.ru.md)**<br>полный список публикаций, аннотации, авторы, внешние научные ссылки |
+| <picture><img src="docs/assets/icons/money.svg" width="44" alt=""></picture> | **[Пути к деньгам: исследования](docs/PATHS_TO_MONEY_RESEARCH.ru.md)**<br>реверс-инжиниринг UAP, плазма крови и гиперболический биомед, агроисследование, прогнозирование GFS |
+| <picture><img src="docs/assets/icons/products.svg" width="44" alt=""></picture> | **[Пути к деньгам: продукты](docs/PATHS_TO_MONEY_PRODUCTS.ru.md)**<br>ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, кросс-промо, ASRP.dance, ASRP.fashion, кристаллы DAAT, GMS |
+| <picture><img src="docs/assets/icons/money.svg" width="44" alt=""></picture> | **[Потенциальная капитализация и прогноз сбора средств](docs/VALUATION.ru.md)**<br>потенциальная оценка, не реализована; затратная база (репозитории $1,81 млн; вычисленное ядро активов $1,28 млн) и модельные сценарии, а не рыночная цена; оговорки |
+| <picture><img src="docs/assets/icons/track.svg" width="44" alt=""></picture> | **[Кейсы](docs/TRACK_RECORD.ru.md)**<br>девять задокументированных случаев, включая те, что не получились |
+| <picture><img src="docs/assets/icons/outreach.svg" width="44" alt=""></picture> | **[Аутрич](docs/OUTREACH.ru.md)**<br>воронка аутрича и журнал внешних реакций |
+| <picture><img src="docs/assets/icons/funding.svg" width="44" alt=""></picture> | **[Финансирование и меценаты](docs/FUNDING.ru.md)**<br>семь потоков финансирования со статусом, уровни меценатства и текущие меценаты, как поддержать |
+| <picture><img src="docs/assets/icons/media.svg" width="44" alt=""></picture> | **[Медиа и каналы](docs/MEDIA_AND_CHANNELS.ru.md)**<br>частотная лестница, конвейер контент-завода, перечень каналов с охватом, темы в прессе |
+| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Целевые рынки](docs/TARGET_MARKETS.ru.md)**<br>компании, к которым ASRP намерена выходить, по вертикалям (цели, а не партнёры) |
+| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Анализ рынков](docs/MARKET_ANALYSIS.ru.md)**<br>цифры из источников по 30 рынкам и страницы за ними; точки входа — в разделе [Анализ рынков](#анализ-рынков) ниже |
+| <picture><img src="docs/assets/icons/roadmap.svg" width="44" alt=""></picture> | **[Дорожная карта](docs/ROADMAP.ru.md)**<br>пять этапов вывода продуктов и R&D |
+| <picture><img src="docs/assets/icons/team.svg" width="44" alt=""></picture> | **[Команда](docs/TEAM.ru.md)**<br>команда руководства и роли |
+| <picture><img src="docs/assets/icons/legal.svg" width="44" alt=""></picture> | **[Юридические лица](docs/LEGAL_ENTITIES.ru.md)**<br>данные реестра по Florida LLC, ТОО ПНИР (адрес для патентной переписки), примечание о владении и UBO |
+| <picture><img src="docs/assets/icons/terms.svg" width="44" alt=""></picture> | **[Партнёрство и условия](docs/PARTNERSHIPS_AND_TERMS.ru.md)**<br>что предлагаем и что ищем по типам партнёров, контакты, важные примечания, лицензия |
+| <picture><img src="docs/assets/icons/graph.svg" width="44" alt=""></picture> | **[Интерактивный граф](graph/README.ru.md)**<br>карта сущностей и связей в браузере, заметки о потоках денег, исходные данные |
+
+</details>
+
+Полный список: [указатель документации](docs/README.ru.md).
+
+**На этой странице:** [Коротко](#коротко) · [Где что лежит](#где-что-лежит) · [Подтверждения](#подтверждения) · [Статус компонентов](#статус-компонентов) · [Исследования и патенты](#исследования-и-патенты) · [Партнёрство](#партнёрство) · [Пути к деньгам](#пути-к-деньгам) · [Финансирование](#финансирование) · [Подробнее](#подробнее) · [Контакты](#контактная-информация)
+
+---
 
 ## Коротко
 
@@ -56,18 +106,13 @@
   контрактам/предоплатам, отгрузка не произведена, и 60 плиток шоколада, облучённого 19-каналом, × €50
   заявлены как проданные — см. [Оценка → Заявленные продажи](docs/VALUATION.ru.md#заявленные-продажи-раскрытие-владельца)
   и [как считаются деньги](docs/FUNDING.ru.md#как-на-этих-страницах-считаются-деньги). Затратные цифры —
-  восстановительная стоимость; $4–6 млн / $10–22 млн — модельные сценарии оценки, а не независимая оценка
+  затратная база (репозитории $1,81 млн; вычисленное ядро активов $1,28 млн); $4–6 млн / $10–22 млн — модельные сценарии оценки, а не независимая оценка
   и не рыночная цена.
   Цели аутрича остаются целями, контакты — контактами, а пункт DARPA — это доступ к порталу подачи
   заявок, а не награда. Подробные
   страницы написаны словами самого проекта, на 2 квартал 2026.
 - **Кто за этим стоит.** Основатели: Денис Банченко (основатель и генеральный директор (CEO)) и Валерия Овсянникова (основатель). CTO: Михаил Капустин.
   [Команда](docs/TEAM.ru.md).
-- **Что делать дальше.** Напишите на `info@asrp.tech`. Инвесторам и партнёрам B2B / B2G: пути к деньгам по
-  [исследованиям](docs/PATHS_TO_MONEY_RESEARCH.ru.md) и [продуктам](docs/PATHS_TO_MONEY_PRODUCTS.ru.md);
-  раунд с продажей долей здесь не описан, только модели сотрудничества без передачи долей. Меценатам:
-  [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons). Исследователям:
-  [Исследования, патенты и аккредитации](docs/RESEARCH_AND_IP.ru.md) и [научные статьи](whitepaper/README.ru.md).
 
 <div align="center">
 <picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/ecosystem-flow-mobile.ru.svg"><img src="docs/assets/infographics/ecosystem-flow.ru.svg" width="100%" alt="Схема потоков: образование и аудитория питают R&amp;D, результаты R&amp;D идут в науку и медиа; доверие и охват к коммерции и выручка обратно в R&amp;D показаны пунктирными целевыми стрелками; финансирование от меценатов, грантов и инвесторов поступает в R&amp;D. В каждом блоке статус написан словами"></picture>
@@ -86,123 +131,66 @@
 но признанную выручку не публикует.
 Подробнее: [Карта экосистемы и статус компонентов](docs/ECOSYSTEM.ru.md).
 
-> 💛 **Если эта работа вам полезна — поддержите нас:** **<https://asrp.tech/ru/patrons>** · 7 уровней
-> меценатства — от Главного Филантропа до Индивидуального Вкладчика.
-> Инвесторам (модели сотрудничества без передачи долей): <https://asrp.tech/ru/investors>
-
 ---
 
-## Оценка экосистемы (потенциал, не реализовано)
+<!-- legacy-anchors --><a name="экосистема-asrp"></a><a name="интерактивный-граф"></a>
+## Где что лежит
 
-<!-- excerpt VALUATION 0 -->
-**Что это за страница.** Прозрачная оценка на основе признанных методик: сколько может стоить вся
-экосистема ASRP — по каждой подсистеме, с вычисленными значениями там, где есть живые модели оценки,
-и диапазонами там, где применимы только методики, — плюс тендерный конвейер и прогноз краудфандинга.
-**Все цифры — потенциал, не реализованная стоимость.** Выручки нет, патенты не выданы, подписанных
-клиентов нет, и это не публичная офферта.
+<!-- ecosystem:start -->
+<!-- generated by tools/build_ecosystem.py from metadata.yaml (ecosystem:); do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/valuation-dashboard-mobile.ru.svg"><img src="docs/assets/infographics/valuation-dashboard.ru.svg" alt="Панель оценки экосистемы"></picture>
+Каждая часть ASRP хранит свои материалы в собственном открытом репозитории; этот репозиторий только даёт на них ссылки. Научные цифры — по Научному хабу.
 
-<details><summary>Описание рисунка</summary>
+- **Исследования и доказательная база:** [Научный хаб](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) · [Патентный хаб](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub) · 5 открытых исследований (список ниже)
+- **Школа:** [Тексты школы](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) · [Каталог курсов](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog)
+- **Пресса и медиа:** [Архив прессы](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) · [Медиакаталог](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents)
+- **Общие знания:** [Общая память](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory)
+- *Вы здесь:* точка входа · [Интерактивный граф](https://asrp-graph.surge.sh/preview.html)
 
-Панель оценки. Диапазоны сводных сценариев: консервативный 0,8–1,5 млн долларов (затратный пол: ядро на P10 плюс статьи этого репозитория по себестоимости), базовый 3–5 млн (середина скоринга плюс ядро на P50 плюс валидация меценатами), верхний 10–22 млн (только при выданных патентах и подписанных контрактах B2G/B2B). Вычисленное ядро активов из живых моделей смежных репозиториев, 2026-12-01: AION 739 287 долларов, иерархия агентов 425 308 долларов, прочие активы 118 000 долларов, итого 1 282 595 доллара на P50; диапазон 485 484 – 2 224 216 долларов P10–P90. Справочные полосы: тендерный потенциал 5–25 млн долларов на программу при заключении контракта; цель краудфандинга 50–250 тыс. долларов, в планах; штатный эквивалент 114,7 млн долларов в год — справочная метрика, никогда не прибавляется к стоимости.
+<details><summary>Подробно: что где лежит</summary>
+
+**Исследования и доказательная база**
+
+| Репозиторий | Что там лежит · зачем идти |
+|---|---|
+| [Научный хаб](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub)<br>`ASRP_Research_Hub` | реестр исследований ASRP: исследования, публикации, их статус и ссылки; источник истины для всех научных цифр здесь<br>*Зачем идти:* проверить, что за исследование и на какой оно стадии |
+| [Патентный хаб](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)<br>`ASRP_Patents_Hub` | реестр патентных заявок, поданных исследователями ASRP как физическими лицами, и регистраций авторских прав в США, со стадиями и датами; заявка — не патент<br>*Зачем идти:* найти номер заявки, дату подачи и последнюю стадию |
+
+Открытые репозитории исследований (5), у каждого свой код, данные и метод:
+- [Hyperbolic Field — плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study)
+- [Hyperbolic Field — дрожжи Saccharomyces cerevisiae](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study)
+- [Hyperbolic Field — сельскохозяйственное](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study)
+- [Реверс-инжиниринг UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study)
+- [Квантовый массив сенсоров отклонения времени (QTDSA)](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA)
+
+**Школа**
+
+| Репозиторий | Что там лежит · зачем идти |
+|---|---|
+| [Тексты школы](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents)<br>`ASRP_Arcanum12th_Documents` | бесплатные открытые тексты школы Arcanum12th: лекции, эссе, воспоминания и статьи<br>*Зачем идти:* читать открытые тексты школы |
+| [Каталог курсов](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog)<br>`ASRP_Courses_Catalog` | каталог курсов школы Arcanum12th: чему учит каждый курс и на чём он построен; сами курсы продаёт школа<br>*Зачем идти:* выбрать курс |
+
+**Пресса и медиа**
+
+| Репозиторий | Что там лежит · зачем идти |
+|---|---|
+| [Архив прессы](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents)<br>`ASRP_ASRP.press_Documents` | архив прессы: что о ASRP писали другие издания и что люди ASRP публиковали на чужих площадках<br>*Зачем идти:* прочитать внешние публикации, собранные для истории |
+| [Медиакаталог](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents)<br>`ASRP_ASRP.media_Documents` | медиакаталог: интервью, статьи и материалы медиа ASRP<br>*Зачем идти:* найти интервью или статью |
+
+**Общие знания**
+
+| Репозиторий | Что там лежит · зачем идти |
+|---|---|
+| [Общая память](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory)<br>`ASRP_All_Memory` | общая память ASRP: сущности, факты с источниками и статусом и связи между ними<br>*Зачем идти:* найти факт и его источник |
+
+*Вы здесь:* `ASRP_Ecosystem_Marketing` — точка входа: что построено в ASRP, на чём это стоит и как стать партнёром, поддержать, учиться или читать.
 
 </details>
 
-*Две раскрытые затратные базы. Рыночная (AI-калиброванная) — сколько заплатил бы участник рынка
-сегодня; номинал человеческой команды — сколько те же активы стоили бы команде людей без AI
-(штатный эквивалент иерархии агентов, $114,7 млн/год, — третья, ещё большая справочная база).
-Ни одна не является рыночной ценой: нет выручки, выданных патентов и подписанных клиентов.*
+<sub>Репозитории проверены на GitHub 2026-12-21. Закрытые модули не указаны.</sub>
+<!-- ecosystem:end -->
 
-*Показатель · Значение · Основа*
-
-- **Вычисленное ядро активов** (иерархия агентов + AION + 4 меньших актива)<br>**$1,28 млн на P50** ($0,49–2,22 млн на P10–P90)<br>живые модели оценки смежных репозиториев, 2026-12-01 — [Подсистемы](docs/VALUATION.ru.md#карта-оценки-подсистем)
-- **Измеренный портфель репозиториев** (16 смежных + этот)<br>**$1,81 млн затратная база** ($986,8 тыс. измерено заново)<br>`tools/ecosystem_valuation.py` по локальным клонам — [Карта репо](docs/VALUATION.ru.md#измеренная-оценка-по-репозиториям)
-- **Веб-имущество** (asrp.tech, журнал asrp.science, asrp.media, arcanum12th.education)<br>**$140,7 тыс.** (контент измерен + аналогии платформ)<br>живой краул + названные аналогии — [Веб](docs/VALUATION.ru.md#веб-имущество-asrptech-asrpscience-asrpmedia-arcanum12theducation)
-- **Заявленная продуктовая выручка (владелец, 2026-12-01)**<br>**$38 240**<br>10 кристаллов DAAT × $3 500 (контракты/предоплаты, отгрузка не произведена) + 60 плиток шоколада × €50 — [Продажи](docs/VALUATION.ru.md#заявленные-продажи-раскрытие-владельца)
-- Номинал человеческой команды, репо (без AI-скидки)<br>**$2,62 млн**<br>COCOMO номинал, вторая раскрытая база — никогда не суммируется в рыночную стоимость
-- **Сводная оценка экосистемы, базовый сценарий**<br>**$4–6 млн**<br>середина скоринга + измеренный портфель + валидация меценатами — [Сценарии](docs/VALUATION.ru.md#сводные-сценарии)
-- **Сводная оценка, верхний сценарий**<br>**$10–22 млн**<br>только ЕСЛИ патенты выданы И контракты B2G/B2B заключены — условный, не прогноз
-- Тендерный коридор при выигрыше программы<br>$5–25 млн на программу<br>компаратор затрат госпрограмм класса AAWSAP — выручка на годы программы, **не** стоимость актива
-- Цель краудфандинга (Inspira-X, в планах)<br>$50–250 тыс. базово<br>бенчмарк сопоставимых кампаний — [Краудфандинг](docs/VALUATION.ru.md#прогноз-краудфандинга-inspira-x)
-- Штатный эквивалент иерархии агентов<br>$114,7 млн/год<br>справочная метрика (стоимость такой же команды людей) — **никогда не прибавляется**
-
-### Заявленные продажи (раскрытие владельца)
-
-| Продукт | Штук × цена · Заявленная выручка · Статус |
-|---|---|
-| **DAAT Crystal** | 10 × $3 500<br>**$35 000**<br>*Статус:* контракты/предоплаты зафиксированы; **отгрузка не произведена**; 3 из 10 не по полной цене / на условиях предоплаты; заявлено владельцем, **НЕ ПРОВЕРЕНО** |
-| **Шоколад, облучённый 19-каналом** (плитка 80 г, для практикующих осознанные сновидения) | 60 × €50<br>**≈$3 240** (€3 000)<br>*Статус:* продан; заявлено владельцем, **НЕ ПРОВЕРЕНО** |
-| **Итого заявлено** | *Заявленная выручка:* **$38 240**<br>*Статус:* первая продуктовая выручка; не аудирована, не отражена в финотчётности |
-
-### Четыре линзы — стоимость ≠ исследования ≠ капитализация ≠ продажи
-
-<picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/valuation-lenses-mobile.ru.svg"><img src="docs/assets/infographics/valuation-lenses.ru.svg" alt="Четыре линзы"></picture>
-
-<details><summary>Описание рисунка</summary>
-
-Оценка отвечает на четыре разных вопроса и держит их раздельно. Линза 1 стоимость проекта: что построено — измеренный итог 1,87 млн долларов, номинал человеческой команды 2,4 млн, штатный эквивалент 114,7 млн в год. Линза 2 исследовательские программы: измеренные затраты на анализ 54 тыс. долларов, коридор программы 5–25 млн при контракте, коридоры подтверждения до 100 млн. Линза 3 капитализация: потенциальные сценарии 1,5–2,2, 4–6, 10–22 млн. Линза 4 прогноз продаж: заявлено 38 240 долларов на сегодня, сценарии магазина года 1 — 61–595 тыс. долларов, плюс линии медиа, образования, лицензирования. Линзы никогда не суммируются между собой; каждая называет свою методику и статус.
-
-</details>
-
-**Это четыре разных вопроса и четыре разных числа; линзы никогда не суммируются между собой.**
-Страница устроена так, что каждый раздел отвечает ровно на одну линзу:
-
-| Линза | Вопрос · Где на странице |
-|---|---|
-| 1 · Стоимость проекта | Что построено?<br>[Подсистемы](docs/VALUATION.ru.md#карта-оценки-подсистем) + [Карта репо](docs/VALUATION.ru.md#измеренная-оценка-по-репозиториям) + [Веб](docs/VALUATION.ru.md#веб-имущество-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
-| 2 · Исследования | Что стоит / что заплатят за исследования?<br>[Строки исследований](docs/VALUATION.ru.md#карта-оценки-подсистем) + [Тендеры](docs/VALUATION.ru.md#тендеры-и-контрактный-конвейер) + [Сценарии подтверждения](docs/VALUATION.ru.md#сценарии-подтверждения-гиперболическая-медицина--медицина-времени) |
-| 3 · Капитализация | Чем это может стать?<br>[Сценарии](docs/VALUATION.ru.md#сводные-сценарии) + [Мост](docs/VALUATION.ru.md#мост-капитализации--от-измеренного-пола-к-сценариям) |
-| 4 · Прогноз продаж | Что заработают продукты?<br>[Продажи](docs/VALUATION.ru.md#заявленные-продажи-раскрытие-владельца) + [Магазин](docs/VALUATION.ru.md#потенциал-магазина-asrpshop-сценарии-года-1) + [Модель выручки](docs/VALUATION.ru.md#потенциальная-годовая-выручка-модель-а-не-утверждения) |
-
-Навигация по странице: [Объём и чтение диапазонов](docs/VALUATION.ru.md#объём-стандарт-стоимости-и-как-читать-диапазоны) ·
-[Как подготовлена оценка](docs/VALUATION.ru.md#как-подготовлена-оценка) · [Методики](docs/VALUATION.ru.md#применённые-методики) ·
-[Подсистемы](docs/VALUATION.ru.md#карта-оценки-подсистем) · [Карта репо](docs/VALUATION.ru.md#измеренная-оценка-по-репозиториям) · [Веб](docs/VALUATION.ru.md#веб-имущество-asrptech-asrpscience-asrpmedia-arcanum12theducation) · [Сценарии](docs/VALUATION.ru.md#сводные-сценарии) · [Модель выручки](docs/VALUATION.ru.md#потенциальная-годовая-выручка-модель-а-не-утверждения) ·
-[Продажи](docs/VALUATION.ru.md#заявленные-продажи-раскрытие-владельца) · [Журнал](docs/VALUATION.ru.md#оценка-журнала-asrpscience-отдельный-взгляд) · [Подтверждение](docs/VALUATION.ru.md#сценарии-подтверждения-гиперболическая-медицина--медицина-времени) ·
-[Тендеры](docs/VALUATION.ru.md#тендеры-и-контрактный-конвейер) · [Прогноз финансирования](docs/VALUATION.ru.md#прогноз-участия-в-финансировании--тендеры-darpa-tesla-фонды) · [Экономика сознания](docs/VALUATION.ru.md#экономика-сознания--рынок-банченко-капуста-и-баннерно-партнёрская-модель) · [Краудфандинг](docs/VALUATION.ru.md#прогноз-краудфандинга-inspira-x) ·
-[Лестница роста](docs/VALUATION.ru.md#лестница-роста-стоимости-модельные-шаги) · [Пограничные опционы](docs/VALUATION.ru.md#пограничные-опционы-вне-диапазона) ·
-[Доказательства](docs/VALUATION.ru.md#статус-доказательств) · [Оговорки](docs/VALUATION.ru.md#обязательные-оговорки) · [Источники](docs/VALUATION.ru.md#источники)
-<!-- /excerpt -->
-
----
-
-## Язык
-
-**[English](README.md) | Русский.** Каждая страница существует в двух языковых версиях: `*.md` (английская) и
-`*.ru.md` (русская); графика — `*.en.svg` / `*.ru.svg`. Языки в тексте не смешиваются.
-
----
-
-## Быстрая навигация
-
-| | Страница |
-|---|---|
-| <picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Экосистема](docs/ECOSYSTEM.ru.md)**<br>стратегический тезис, шесть кластеров, схемы таксономии, потоков данных и денег, статус каждого компонента |
-| <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **[Исследования и ИС](docs/RESEARCH_AND_IP.ru.md)**<br>флагманские статьи, патентные заявки с номерами и стадией экспертизы, аккредитации, хронология |
-| <picture><img src="docs/assets/icons/whitepaper.svg" width="44" alt=""></picture> | **[Научные статьи](whitepaper/README.ru.md)**<br>полный список публикаций, аннотации, авторы, внешние научные ссылки |
-| <picture><img src="docs/assets/icons/money.svg" width="44" alt=""></picture> | **[Пути к деньгам: исследования](docs/PATHS_TO_MONEY_RESEARCH.ru.md)**<br>реверс-инжиниринг UAP, плазма крови и гиперболический биомед, агроисследование, прогнозирование GFS |
-| <picture><img src="docs/assets/icons/products.svg" width="44" alt=""></picture> | **[Пути к деньгам: продукты](docs/PATHS_TO_MONEY_PRODUCTS.ru.md)**<br>ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, кросс-промо, ASRP.dance, ASRP.fashion, кристаллы DAAT, GMS |
-| <picture><img src="docs/assets/icons/money.svg" width="44" alt=""></picture> | **[Потенциальная капитализация и прогноз сбора средств](docs/VALUATION.ru.md)**<br>вычисленное ядро активов (иерархия агентов $425 тыс. P50 · AION $739 тыс. P50 · ядро $1,28 млн), карта подсистем, сводные сценарии ($1,5–2,2 млн / $4–6 млн / $10–22 млн — потенциал), измеренная карта репо, веб-имущество, номинал команды $2,4 млн, модель годовой выручки, тендерный конвейер, прогноз краудфандинга Inspira-X (базовая цель $50–250 тыс.), лестница роста, пограничные опционы, оговорки |
-| <picture><img src="docs/assets/icons/track.svg" width="44" alt=""></picture> | **[Кейсы](docs/TRACK_RECORD.ru.md)**<br>девять задокументированных случаев, включая те, что не получились |
-| <picture><img src="docs/assets/icons/outreach.svg" width="44" alt=""></picture> | **[Аутрич](docs/OUTREACH.ru.md)**<br>воронка аутрича и журнал внешних реакций |
-| <picture><img src="docs/assets/icons/funding.svg" width="44" alt=""></picture> | **[Финансирование и меценаты](docs/FUNDING.ru.md)**<br>семь потоков финансирования со статусом, уровни меценатства и текущие меценаты, как поддержать |
-| <picture><img src="docs/assets/icons/media.svg" width="44" alt=""></picture> | **[Медиа и каналы](docs/MEDIA_AND_CHANNELS.ru.md)**<br>частотная лестница, конвейер контент-завода, перечень каналов с охватом, темы в прессе |
-| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Целевые рынки](docs/TARGET_MARKETS.ru.md)**<br>компании, к которым ASRP намерена выходить, по вертикалям (цели, а не партнёры) |
-| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Анализ рынков](docs/MARKET_ANALYSIS.ru.md)**<br>цифры из источников по 30 рынкам и страницы за ними; точки входа — в разделе [Анализ рынков](#анализ-рынков) ниже |
-| <picture><img src="docs/assets/icons/roadmap.svg" width="44" alt=""></picture> | **[Дорожная карта](docs/ROADMAP.ru.md)**<br>пять этапов вывода продуктов и R&D |
-| <picture><img src="docs/assets/icons/team.svg" width="44" alt=""></picture> | **[Команда](docs/TEAM.ru.md)**<br>команда руководства и роли |
-| <picture><img src="docs/assets/icons/legal.svg" width="44" alt=""></picture> | **[Юридические лица](docs/LEGAL_ENTITIES.ru.md)**<br>данные реестра по Florida LLC, ТОО ПНИР (адрес для патентной переписки), примечание о владении и UBO |
-| <picture><img src="docs/assets/icons/terms.svg" width="44" alt=""></picture> | **[Партнёрство и условия](docs/PARTNERSHIPS_AND_TERMS.ru.md)**<br>что предлагаем и что ищем по типам партнёров, контакты, важные примечания, лицензия |
-| <picture><img src="docs/assets/icons/graph.svg" width="44" alt=""></picture> | **[Интерактивный граф](graph/README.ru.md)**<br>карта сущностей и связей в браузере, заметки о потоках денег, исходные данные |
-
-Полный список: [указатель документации](docs/README.ru.md).
-
-**На этой странице:** [Подтверждения](#подтверждения) · [Оценка экосистемы](#оценка-экосистемы-потенциал-не-реализовано) · [О проекте](#о-проекте) · [Карта экосистемы](#карта-экосистемы) ·
-[Статус компонентов](#статус-компонентов) · [Исследования и патенты](#исследования-и-патенты) ·
-[Аккредитации и хронология](#аккредитации-и-хронология) · [Юридические лица](#юридические-лица) ·
-[Пути к деньгам](#пути-к-деньгам) · [Кейсы](#кейсы) · [Аутрич](#аутрич) · [Финансирование](#финансирование) ·
-[Медиа и каналы](#медиа-и-каналы) · [Целевые рынки](#целевые-рынки) · [Анализ рынков](#анализ-рынков) · [Дорожная карта](#дорожная-карта) ·
-[Команда](#команда) · [Партнёрство](#партнёрство) · [Интерактивный граф](#интерактивный-граф) · [Контакты](#контакты)
+Интерактивный граф: 147 сущностей · 246 связей, в браузере (EN/RU): кликни для изучения связей, фильтр по типу, поиск, экспорт в PNG; исходники — [`graph/`](graph/). Тот же граф с точки зрения потоков денег — в [`graph/MONEY_FLOW.ru.md`](graph/MONEY_FLOW.ru.md).
 
 ---
 
@@ -212,7 +200,7 @@
 **ЗАЯВЛЕНО** — взято из исходных документов, есть публичная ссылка, повторно не проверялось;
 **НЕ ПРОВЕРЕНО** — публичного подтверждения в этом репозитории нет.
 
-- Открытые репозитории исследований: [реверс-инжиниринг UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study), [плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study), [агроисследование](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study), [дрожжи](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study)<br>*Подтверждение:* публичные репозитории GitHub<br>*Статус проверки:* **ПРОВЕРЕНО**: публичные. Научные результаты внутри них здесь не рецензировались
+- Открытые репозитории исследований: [реверс-инжиниринг UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study), [плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study), [агроисследование](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study), [дрожжи](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study), [QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA) (публичный; проверено на GitHub 2026-12-21)<br>*Подтверждение:* публичные репозитории GitHub<br>*Статус проверки:* **ПРОВЕРЕНО**: публичные. Научные результаты внутри них здесь не рецензировались
 - 7 патентных заявок в 6 семействах (6 национальных в Казпатент, ни одна не выдана; заявка PCT по ASRP.art считается отозванной с 12.05.2026), 3 регистрации авторского права в США — произведения, не патенты (TXu002114560, TXu002116250, VAu001586295; см. [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub))<br>*Подтверждение:* номера заявок, совпадающие с [Научным хабом ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.ru.md), и 7 публичных репозиториев с документацией в разделе [Исследования и ИС](docs/RESEARCH_AND_IP.ru.md#портфель-исследований-и-патентов)<br>*Статус проверки:* Репозитории **ПРОВЕРЕНО**: публичные. Статус каждой заявки в реестре: **ЗАЯВЛЕНО**
 - 8 канонических публикаций на ResearchGate; всего [Научный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md) перечисляет 11 публикаций и отчётов<br>*Подтверждение:* записи ResearchGate и DOI в [whitepaper/README.ru.md](whitepaper/README.ru.md)<br>*Статус проверки:* **ЗАЯВЛЕНО**. В списке 8 строк: 7 журнальных статей и 1 технический отчёт. DOI на OSF открывается, второй DOI перенаправляет на сайт издателя; ResearchGate отклоняет автоматические запросы
 - Юридические лица: Florida LLC `L17000209665`; «ТОО ПНИР», БИН `240140033296` (адрес для патентной переписки)<br>*Подтверждение:* ссылки на реестры в разделе [Юридические лица](docs/LEGAL_ENTITIES.ru.md)<br>*Статус проверки:* **ЗАЯВЛЕНО**. Ни одну ссылку на реестр не удалось открыть автоматически (SunBiz отклоняет автоматические запросы, одна казахстанская ссылка удалена, вторая не ответила); нужна ручная проверка
@@ -227,17 +215,11 @@
 
 ---
 
-## Для кого это
-
-- **Инвестор**<br>*С чего начать:* [Коротко](#коротко), [Подтверждения](#подтверждения)<br>*Дальше:* [Пути к деньгам: исследования](docs/PATHS_TO_MONEY_RESEARCH.ru.md) и [продукты](docs/PATHS_TO_MONEY_PRODUCTS.ru.md), [Финансирование](docs/FUNDING.ru.md), [Юридические лица](docs/LEGAL_ENTITIES.ru.md)
-- **Партнёр B2B / B2G**<br>*С чего начать:* [Целевые рынки](docs/TARGET_MARKETS.ru.md), [Партнёрство и условия](docs/PARTNERSHIPS_AND_TERMS.ru.md)<br>*Дальше:* [Кейсы](docs/TRACK_RECORD.ru.md), [Дорожная карта](docs/ROADMAP.ru.md)
-- **Меценат**<br>*С чего начать:* [Финансирование и меценаты](docs/FUNDING.ru.md)<br>*Дальше:* <https://asrp.tech/ru/patrons> · разовые пожертвования: <https://asrp.tech/ru/donate/asrp>
-- **Исследователь**<br>*С чего начать:* [Исследования и ИС](docs/RESEARCH_AND_IP.ru.md), [научные статьи](whitepaper/README.ru.md)<br>*Дальше:* открытые репозитории исследований из раздела [Подтверждения](#подтверждения)
-- **Медиа, автор курса**<br>*С чего начать:* [Медиа и каналы](docs/MEDIA_AND_CHANNELS.ru.md)<br>*Дальше:* [Партнёрство и условия](docs/PARTNERSHIPS_AND_TERMS.ru.md)
-
----
-
 ## О проекте
+
+Что такое ASRP, как её части усиливают друг друга, стратегический тезис и зачем нужна эта точка входа — словами самого проекта.
+
+<details><summary>О проекте: один аккаунт, мета-кластер GMS, стратегический тезис</summary>
 
 <!-- excerpt ECOSYSTEM 0 -->
 **ASRP (Перспективные Научно-Исследовательские Разработки)** — модульная экосистема, соединяющая образование, науку, медиа, R&D / deep tech, технологии сознания и коммерцию в одну связанную систему.
@@ -270,51 +252,7 @@
 - 💱 **Коммерция и Lifestyle** — ASRP.exchange, ASRP.fashion, Kapusta.money, Body Food System.
 <!-- /excerpt -->
 
----
-
-## Карта экосистемы
-
-<!-- excerpt ECOSYSTEM 1 -->
-> Цифры из источников по направлениям экосистемы: [Направления экосистемы — указатель](docs/market/ECOSYSTEM_DIRECTIONS.ru.md)
-
-Две отдельные схемы для ясности: **что у нас есть** (таксономия) и **как идут деньги** (поток).
-
-### A. Таксономия — основные кластеры
-
-<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/01-taxonomy-mobile.ru.svg"><img src="docs/assets/diagrams/01-taxonomy.ru.svg" alt="Таксономия экосистемы ASRP"></picture>
-
-<details><summary>Описание рисунка</summary>
-
-Сверху единая авторизация (asrp.tech, arcanum12th), связанная с пятью кластерами. Образование и аудитория: Arcanum12th (школа, бот), YouTube @ASRPtech. Контент и медиа: ASRP.science (журнал), ASRP.media (СМИ и реклама). R&amp;D и патенты: реверс-инжиниринг UAP, ASRP.drift (PlayOne), ASRP.dance, исследования гиперболического поля (плазма, агро, дрожжи, кристаллы), Inspira-X, Biophotonic, BFS. Мета-кластер GMS: GFS, Arcanum12th, ASRP.art, ASRP.exchange / ASRP Market (/stock планируется), Kapusta.money. Коммерция и Lifestyle: ASRP.fashion, DAAT Crystal (продукт), ASRPshop — планируемая B2C-витрина.
-
 </details>
-
-> **Edu & Audience — это также источник сырых данных для экосистемы.** Курсы Arcanum12th (экстрасенсорное восприятие, расширенное когнитивное восприятие, ТОРО, бодибилдинг и т.д.) собирают **сырые биологические данные** со студентов: генетический анализ, ЭЭГ, кожно-гальваническая реакция, показатели парасимпатической и автономной нервной системы, медицинское обследование. Вместе с потоком снов и биосенсоров из Arcanum12th_BOT эти данные питают аналитический слой, производящий **научные публикации, прогнозы GFS и токены состояний сознания GMS**. Кластеры не изолированы — Edu → R&D → Content & Media → Commerce — это единый конвейер данных и выручки.
-
-<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/18-data-flow-mobile.ru.svg"><img src="docs/assets/diagrams/18-data-flow.ru.svg" alt="Поток данных ASRP — сырые биосигналы → аналитика → результаты"></picture>
-
-<details><summary>Описание рисунка</summary>
-
-Источники сырых данных: курсы Arcanum12th (экстрасенсорное восприятие, расширенное когнитивное восприятие, ТОРО, бодибилдинг и т. д.; студенты загружают при записи генетику, ЭЭГ, КГР, показатели ВНС, анализы) и Arcanum12th\_BOT (дневник снов, биосенсорный поток, гео-распределённый, пользователи по всему миру). Сырые биоданные и поток снов и биосенсоров идут в аналитический слой (AI-классификация, поиск паттернов, Kapustin Dream Match Search AI Model, Banchenko Algorithm Extended). Результаты: научные публикации (ResearchGate и журнальные статьи, 8 канонических работ), прогнозы GFS (геополитика, рынки, геофизические события; продаются B2G, B2B, B2C через ASRP Market) и GMS-токены (ментальные объекты на QRL, устойчивые нейропаттерны ЭЭГ / МЭГ / фМРТ, токенизированные состояния сознания; торгуются на ASRP.exchange / ASRP Market / stock.asrp.\*). Результаты прогнозов поступают в субстрат рейтингов Kapusta (мотивация, стимуляция, фильтрация), который даёт обратную связь: продвижение контрибьюторов, фильтрация прогнозов, мотивация биодатчиков. Документировано в патенте GFS.
-
-</details>
-
-> Диаграмма выше показывает **семантику данных, которой нет в таксономии**: курсы Arcanum12 + бот питают аналитический слой → три результата на выходе (публикации, прогнозы GFS, GMS-токены) → **субстрат рейтингов Kapusta** замыкает петлю — фильтрует слабые прогнозы, продвигает точных контрибьюторов, мотивирует биологические датчики (задокументировано в патенте GFS).
-
-### B. Поток денег — кто за что платит
-
-<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/02-money-flow-mobile.ru.svg"><img src="docs/assets/diagrams/02-money-flow.ru.svg" alt="Поток денег"></picture>
-
-<details><summary>Описание рисунка</summary>
-
-Слева кластеры, создающие ценность, справа — кто платит. За R&amp;D и патенты платят B2B (лицензии, R&amp;D-контракты) и B2G / оборонка (DoD, VA, госпрогнозы). За мета-кластер GMS платят B2G / оборонка и комиссии транзакций (Kapusta.money). За контент и медиа — реклама и партнёрка (CPM, CPC, Amazon). За образование и аудиторию и за коммерцию и Lifestyle — B2C (курсы, подписки, товары). Один пунктирный поток данных: Arcanum12th\_BOT (данные снов) передаёт биосенсорные данные в GMS.
-
-</details>
-
-> Пунктиром показан единственный кросс-поток: бот кормит R&D-блок биосенсорными данными (для GFS). Полная цепочка от исследования к медиа и аудитории — в отдельной схеме [Частотная лестница контента](docs/MEDIA_AND_CHANNELS.ru.md) ниже.
-<!-- /excerpt -->
-
-Полная страница: [Карта экосистемы и статус компонентов](docs/ECOSYSTEM.ru.md).
 
 ---
 
@@ -325,7 +263,7 @@
 
 <details><summary>Описание рисунка</summary>
 
-Четыре колонки с текстовыми статусами. Работает (4): Arcanum12th\_BOT, ASRP.media, ASRP.science, asrp.tech. В активной разработке (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Планируется (3): ASRPshop, субдомен /stock ASRP Market, краудфандинг Inspira-X. Показанные исследования (5 из 14 в Научном хабе ASRP): реверс-инжиниринг UAP, плазма крови, агроисследование, дрожжи, исследование DAAT-кристалла, у каждого статус по Научному хабу; плюс 2 запланированные предрегистрации (растения, икра рыбы).
+Четыре колонки с текстовыми статусами. Работает (4): Arcanum12th\_BOT, ASRP.media, ASRP.science, asrp.tech. В активной разработке (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Планируется (3): ASRPshop, субдомен /stock ASRP Market, краудфандинг Inspira-X. Открытые исследования (5 из 14 в Научном хабе ASRP, статус по хабу на 2026-12-21): реверс-инжиниринг UAP (запланировано, результатов нет), плазма крови (доступно), агроисследование (запланировано, результатов нет), дрожжи (доступно), сенсорная матрица QTDSA (доступно); остальные 9 исследований закрыты и не называются.
 
 </details>
 </div>
@@ -336,13 +274,15 @@ YouTube-канал и программы на исследовательской
 из 14 исследований [Научного хаба ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md)
 со статусами по хабу; ещё две линии — запланированные предрегистрации, пока не исследования. Списки ниже — собственные списки проекта на 2 квартал 2026.
 
+<details><summary>Списки компонентов (собственные списки проекта, 2026-Q2): работает, в разработке, в планах, GMS, исследовательские репозитории</summary>
+
 <!-- excerpt ECOSYSTEM 2 -->
 ### Работает и готово к масштабированию
 
 - 🤖 **Arcanum12th_BOT** — [@Arcanum12th_BOT](https://t.me/Arcanum12th_BOT)<br>*Назначение:* Дневник снов → лид + биодатчик для GFS<br>*Монетизация:* Лид-ген, трипваер
 - 📰 **ASRP.media** — [asrp.media](https://asrp.media)<br>*Назначение:* СМИ, популяризация науки<br>*Монетизация:* Реклама, нативка, Amazon
 - 🔬 **ASRP.science** — [asrp.science](https://asrp.science)<br>*Назначение:* Рецензируемый научный журнал<br>*Монетизация:* Платные публикации, подписка
-- ⚙️ **asrp.tech** — [asrp.tech](https://asrp.tech)<br>*Назначение:* Портфолио проектов и патентов<br>*Монетизация:* B2B-лиды, лицензирование
+- ⚙️ **asrp.tech** — [asrp.tech](https://asrp.tech)<br>*Назначение:* Проекты и патентные заявки<br>*Монетизация:* B2B-лиды, лицензирование
 
 > ⚠️ Русская и английская версии этого места в исходнике расходятся.
 
@@ -379,7 +319,7 @@ YouTube-канал и программы на исследовательской
 - 🎓 **Arcanum12th** — [asrp.tech](https://asrp.tech/ru/projects/arcanum12th)<br>*Роль в GMS:* Сертификация специалистов сознания
 - 🔄 **ASRP.exchange** — [asrp.tech](https://asrp.tech/ru/projects/asrp.exchange)<br>*Роль в GMS:* Биржа ментальных состояний (сны, прогнозы, искусство)
 - 🎨 **ASRP.art** — [asrp.tech](https://asrp.tech/ru/projects/asrp.art)<br>*Роль в GMS:* Сертификация искусства в ИСС
-- 💰 **Kapusta.money** — [asrp.tech](https://asrp.tech/ru/projects/kapusta.money)<br>*Роль в GMS:* **Субстрат системы рейтингов** (не просто расчётная валюта) — централизованный + децентрализованный слои; статус повышается за точные прогнозы (+ больше Kapusta), понижается за неточные; на больших данных даёт (а) точные прогнозы, (б) высокоточные биологические датчики (люди), (в) надёжность системы · механизм задокументирован в патенте GFS
+- 💰 **Kapusta.money** — [asrp.tech](https://asrp.tech/ru/projects/kapusta.money)<br>*Роль в GMS:* **Субстрат системы рейтингов** (не просто расчётная валюта) — централизованный + децентрализованный слои; статус повышается за точные прогнозы (+ больше Kapusta), понижается за неточные; на больших данных даёт (а) точные прогнозы, (б) высокоточные биологические датчики (люди), (в) надёжность системы · механизм описан в патентной заявке GFS (патент не выдан)
 
 ### Исследовательские репозитории
 
@@ -398,14 +338,66 @@ YouTube-канал и программы на исследовательской
 > 🔐 Часть материалов требует NDA.
 <!-- /excerpt -->
 
+</details>
+
+### Карта экосистемы
+
+<details><summary>Схемы таксономии и потоков денег</summary>
+
+<!-- excerpt ECOSYSTEM 1 -->
+> Цифры из источников по направлениям экосистемы: [Направления экосистемы — указатель](docs/market/ECOSYSTEM_DIRECTIONS.ru.md)
+
+Две отдельные схемы для ясности: **что у нас есть** (таксономия) и **как идут деньги** (поток).
+
+### A. Таксономия — основные кластеры
+
+<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/01-taxonomy-mobile.ru.svg"><img src="docs/assets/diagrams/01-taxonomy.ru.svg" alt="Таксономия экосистемы ASRP"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Сверху единая авторизация (asrp.tech, arcanum12th), связанная с пятью кластерами. Образование и аудитория: Arcanum12th (школа, бот), YouTube @ASRPtech. Контент и медиа: ASRP.science (журнал), ASRP.media (СМИ и реклама). R&amp;D и патенты: реверс-инжиниринг UAP, ASRP.drift (PlayOne), ASRP.dance, исследования гиперболического поля (плазма, агро, дрожжи, кристаллы), Inspira-X, Biophotonic, BFS. Мета-кластер GMS: GFS, Arcanum12th, ASRP.art, ASRP.exchange / ASRP Market (/stock планируется), Kapusta.money. Коммерция и Lifestyle: ASRP.fashion, DAAT Crystal (продукт), ASRPshop — планируемая B2C-витрина.
+
+</details>
+
+> **Edu & Audience — это также источник сырых данных для экосистемы.** Курсы Arcanum12th (экстрасенсорное восприятие, расширенное когнитивное восприятие, ТОРО, бодибилдинг и т.д.) собирают **сырые биологические данные** со студентов: генетический анализ, ЭЭГ, кожно-гальваническая реакция, показатели парасимпатической и автономной нервной системы, медицинское обследование. Вместе с потоком снов и биосенсоров из Arcanum12th_BOT эти данные питают аналитический слой, производящий **научные публикации, прогнозы GFS и токены состояний сознания GMS**. Кластеры не изолированы — Edu → R&D → Content & Media → Commerce — это единый конвейер данных и выручки.
+
+<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/18-data-flow-mobile.ru.svg"><img src="docs/assets/diagrams/18-data-flow.ru.svg" alt="Поток данных ASRP — сырые биосигналы → аналитика → результаты"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Схема данных; отмечено, что работает, а что — концепция. Источники: курсы Arcanum12th (экстрасенсорное и расширенное когнитивное восприятие, ТОРО, бодибилдинг; при записи студенты загружают генетику, ЭЭГ, КГР, данные ВНС и анализы; загрузка данных заявлена, не проверена) и Arcanum12th\_BOT (дневник снов, биосенсорный поток, пользователи по всему миру; работает, заявлено). Оба питают аналитический слой (AI-классификация и поиск паттернов, Kapustin Dream Match Search AI Model, Banchenko Algorithm Extended; заявлено, не проверено). Результаты: научные публикации (8 на ResearchGate; в ASRP Research Hub — 11 публикаций и отчётов), прогнозы GFS (геополитика, рынки, геофизические события; целевые покупатели B2G, B2B, B2C через ASRP Market; концепция, не развёрнута) и GMS-токены (ментальные объекты на QRL, устойчивые паттерны ЭЭГ / МЭГ / фМРТ; торговля на ASRP.exchange / ASRP Market; концепция). Итоги прогнозов идут в рейтинг Kapusta (концепция): точный прогноз повышает статус контрибьютора и Kapusta, неточный — понижает; заявлено, что механизм описан в патентной заявке GFS (патент не выдан). Рейтинг возвращается к источникам: продвигает контрибьюторов, фильтрует прогнозы и мотивирует пользоваться биодатчиками.
+
+</details>
+
+> Диаграмма выше показывает **семантику данных, которой нет в таксономии**: курсы Arcanum12 + бот питают аналитический слой → три результата на выходе (публикации, прогнозы GFS, GMS-токены) → **субстрат рейтингов Kapusta** замыкает петлю — фильтрует слабые прогнозы, продвигает точных контрибьюторов, мотивирует биологические датчики (описано в патентной заявке GFS, патент не выдан).
+
+### B. Поток денег — кто за что платит
+
+<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/02-money-flow-mobile.ru.svg"><img src="docs/assets/diagrams/02-money-flow.ru.svg" alt="Поток денег"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Слева кластеры, создающие ценность, справа — кто платит. За R&amp;D и патенты платят B2B (лицензии, R&amp;D-контракты) и B2G / оборонка (DoD, VA, госпрогнозы). За мета-кластер GMS платят B2G / оборонка и комиссии транзакций (Kapusta.money). За контент и медиа — реклама и партнёрка (CPM, CPC, Amazon). За образование и аудиторию и за коммерцию и Lifestyle — B2C (курсы, подписки, товары). Один пунктирный поток данных: Arcanum12th\_BOT (данные снов) передаёт биосенсорные данные в GMS. Статус: B2B и B2G — цели, комиссии транзакций — концепция, реклама и партнёрка работают (заявлено), в B2C есть продажи (заявлено).
+
+</details>
+
+> Пунктиром показан единственный кросс-поток: бот кормит R&D-блок биосенсорными данными (для GFS). Полная цепочка от исследования к медиа и аудитории — в отдельной схеме [Частотная лестница контента](docs/MEDIA_AND_CHANNELS.ru.md) ниже.
+<!-- /excerpt -->
+
+</details>
+
+Полная страница: [Карта экосистемы и статус компонентов](docs/ECOSYSTEM.ru.md).
+
 ---
 
 ## Исследования и патенты
 
 ### Научные статьи
 
+<details><summary>Флагманские статьи</summary>
+
 <!-- excerpt RESEARCH_AND_IP 0 -->
-Бизнес-модель и научная основа ASRP задокументированы **семьёй рецензируемых публикаций на ResearchGate** — у каждой работы полный историй отказов (обычно 4–5 штук) до принятия в журнал. **Все канонические работы опубликованы в журналах**, кроме **технического отчёта по BCI / нейроинтерфейсам**, который сейчас выпущен как отчёт и в скором времени будет опубликован как статья. Три флагманских работы — ниже; полный список публикаций (8+ канонических работ с учётом разных версий) — в [`whitepaper/README.ru.md → Полный список публикаций`](whitepaper/README.ru.md#-complete-publication-list--полный-список-публикаций).
+Бизнес-модель и научная основа ASRP задокументированы **семьёй рецензируемых публикаций на ResearchGate** — у каждой работы полный историй отказов (обычно 4–5 штук) до принятия в журнал. **Все канонические работы опубликованы в журналах**, кроме **технического отчёта по BCI / нейроинтерфейсам**, который сейчас выпущен как отчёт и в скором времени будет опубликован как статья. Три флагманских работы — ниже; список ResearchGate (8 канонических работ с учётом разных версий — подмножество ResearchGate из 11 публикаций и отчётов [Научного хаба ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.ru.md), 10 с DOI) — в [`whitepaper/README.ru.md → Полный список публикаций`](whitepaper/README.ru.md#-complete-publication-list--полный-список-публикаций).
 
 **Архитектурная статья GMS / GFS (октябрь 2024 → январь 2025):**
 > Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. *«Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — right-brain technologies based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)»* · Препринт: [RG 384668260](https://www.researchgate.net/publication/384668260) (October 2024) · Расширенный препринт: [RG 384706504](https://www.researchgate.net/publication/384706504) · **Опубликованная статья: [RG 388438082](https://www.researchgate.net/publication/388438082)** в *Journal of Investment Banking and Finance*, January 2025 · [DOI: 10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) · Лицензия: CC BY-NC-ND 4.0.
@@ -418,14 +410,20 @@ YouTube-канал и программы на исследовательской
 > Banchenko D., Kapustin M., Burilova T., Shishkin L. *«Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including Lucid Dreams) within the Blokhin Dream Network Concept and Analysis of Results based on the Kapustin Dream Match Search AI Model»* · Препринт: [RG 377492383](https://www.researchgate.net/publication/377492383) (January 2024) · **Опубликованная статья: [RG 378492219](https://www.researchgate.net/publication/378492219)** · Лицензия: CC BY-NC-ND 4.0.
 
 Полный список публикаций, полные двуязычные абстракты, роли авторов, карта соответствия с README и список фундаментальных методов — в [`whitepaper/README.ru.md`](whitepaper/README.ru.md).
+
+---
+
+<a name="портфель-исследований-и-патентов"></a>
 <!-- /excerpt -->
+
+</details>
 
 ### Патентные заявки и авторское право
 
 <!-- excerpt RESEARCH_AND_IP 1 -->
 **Семь патентных заявок в шести семействах: шесть национальных заявок в Казпатент (Республика Казахстан) и одна заявка PCT (PCT/KZ2026/000010, считается отозванной с 12.05.2026); ни одна не выдана.** Заявители — сами изобретатели; уступка прав компании ASRP не задокументирована, «ТОО ПНИР» — адрес для патентной переписки. Номера и статусы заявок — по [Научному хабу ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.ru.md). Публичные репозитории с документацией ниже.
 
-| # · Патент | № заявки · Статус · Публичный репо |
+| # · Патентная заявка | № заявки · Статус · Публичный репо |
 |---|---|
 | 1. **ГСП** (GFS — Global Forecasting System) | KZ 2025/1096.1<br>Ответ на формальную экспертизу отправлен<br>[репозиторий патента](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
 | 2. **ПНИР.дрифт** (ASRP.drift — Advanced Synchro Resonance Platform) | KZ 2026/0347.1 (входящий № 413554)<br>🟡 Статус после срока ответа 18.08.2026 не подтверждён<br>[репозиторий патента](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
@@ -437,14 +435,14 @@ YouTube-канал и программы на исследовательской
 
 > ⚠️ Русская и английская версии этого места в исходнике расходятся.
 
-**Авторы патентов:** Овсянникова В.А. (MD), Капустин М.М. (DE), Банченко Д.Ю. (KZ).
+**Изобретатели в патентных заявках:** Овсянникова В.А. (MD), Капустин М.М. (DE), Банченко Д.Ю. (KZ).
 <!-- /excerpt -->
 
 Полный список публикаций: [whitepaper/README.ru.md](whitepaper/README.ru.md).
 
----
+### Аккредитации и хронология
 
-## Аккредитации и хронология
+<details><summary>Аккредитации, регистрации и хронология подач</summary>
 
 <!-- excerpt RESEARCH_AND_IP 2 -->
 **Внешние регистрации и аккредитации — это доверительные сигналы, которые инвестор или подрядчик проверяет до первого серьёзного разговора.** Главный заголовок — **активный доступ к порталу подачи заявок DARPA BAA (оборонные R&D-конкурсы США)** плюс **аккредитация Tesla Business Program (корпоративный сегмент США)** — плюс патентные, авторско-правовые и рецензионные сигналы ниже. DARPA-пункт даёт аутентифицированный доступ для подачи и трекинга предложений по BAA; это не merit-based награда и не должно подаваться как она.
@@ -453,77 +451,43 @@ YouTube-канал и программы на исследовательской
 |---|---|
 | 🇺🇸 **DARPA** (Агентство передовых оборонных исследовательских проектов США)<br>**16 сен. 2025** | Доступ к порталу подачи заявок BAA<br>Экстранет-аккаунт активен (логин предоставляется под NDA) |
 | 🇺🇸 **Tesla, Inc.**<br>**22 авг. 2025** | Бизнес-программа Tesla<br>Зарегистрированное юрлицо: ASRP LLC (FL) · Email: `info@asrp.tech` |
-| 🇰🇿 **Казпатент** (Минюст РК)<br>2024–2026 | 7 патентных заявок в 6 семействах, ни одна не выдана (заявка PCT считается отозванной)<br>см. раздел [«Портфель исследований и патентов»](docs/RESEARCH_AND_IP.ru.md#портфель-исследований-и-патентов) |
-| 🇺🇸 **Бюро по авторским правам США**<br>2024 | Система Питания Тела<br>TXu002116250 |
+| 🇰🇿 **Казпатент** (Минюст РК)<br>2024–2026 | 7 патентных заявок в 6 семействах, ни одна не выдана (заявка PCT считается отозванной)<br>см. раздел [«Исследования и патентные заявки»](docs/RESEARCH_AND_IP.ru.md#исследования-и-патентные-заявки) |
+| 🇺🇸 **Бюро по авторским правам США**<br>2018–2026 | 3 регистрации (произведения, не патенты): Global Foresight System TXu002114560 · Система Питания Тела TXu002116250 · Bearer of Souls (картина ASRP.art) VAu001586295 — по [Хабу патентов ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub) |
 | 🌐 **Реестр OSF**<br>2026 | Предрегистрация дрожжевого исследования<br>[osf.io/Jgt3h](https://osf.io/Jgt3h) |
 | 📝 **Международный журнал внутренней медицины**<br>2024 | Рецензируемая публикация ASRP.drift<br>ссылка с [страница asrp.drift на asrp.tech](https://asrp.tech/ru/projects/asrp.drift) |
 | 🧪 **ResearchGate**<br>Активно | Страница лаборатории<br>[researchgate.net](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) |
 
 ### Эпохи — хронология регистраций, подач и событий
 
-> Ниже показаны **пять классов событий** — регистрации и восстановления компаний (реестры SunBiz и КЗ), подачи патентов и регистрации авторских прав, научные публикации и предрегистрации, аккредитации (DARPA · Tesla · OSF), публичные события (хакатоны, pitch-battle).
+> Ниже показаны **пять классов событий** — регистрации и восстановления компаний (реестры SunBiz и КЗ), подачи патентных заявок и регистрации авторских прав, научные публикации и предрегистрации, аккредитации (DARPA · Tesla · OSF), публичные события (хакатоны, pitch-battle).
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/03-accreditations-timeline-mobile.ru.svg"><img src="docs/assets/diagrams/03-accreditations-timeline.ru.svg" alt="Хронология аккредитаций и эпох"></picture>
 
 <details><summary>Описание рисунка</summary>
 
-Хронология аккредитаций ASRP. Юр. лицо: 10 октября 2017, ASRP LLC зарегистрирована \| 28 февраля 2018, Смена названия FL \| 27 января 2024, ТОО зарегистрирована (Байконур) \| 10 июня 2025, FL LLC восстановлена \| 28 февраля 2026, Отчёт FL LLC 2026 + смена адреса. Патент: 2024, Авт. право США · BFS \| 27 ноября 2024, Патент · GFS \| 20 сентября 2025, Патент · Inspira-X \| 8 ноября 2025, Патенты · Fractal + Биофотон. \| 2026, ASRP.art PCT отозвана \| 24 марта 2026, Патент · ASRP.drift. Статьи: Январь 2024, Препринт · Мнемоника \| 2024, Публикация · ASRP.drift \| Октябрь 2024, Whitepaper · GMS/GFS \| Январь 2025, Журнал · JIBF. Аккредитации: 22 августа 2025, Бизнес-программа Tesla \| 16 сентября 2025, Аккредитация DARPA BAA. Событие: 11 сентября 2025, Хакатон · Берлин \| Ноябрь 2025, AstanaHub · Pitch GFS. Предрегистрация: Апрель 2026, OSF · Предрегистрация: дрожжи.
+Хронология аккредитаций ASRP. Юр. лицо: 10 октября 2017, ASRP LLC зарегистрирована \| 28 февраля 2018, Смена названия FL \| 27 января 2024, ТОО зарегистрирована (Байконур) \| 10 июня 2025, FL LLC восстановлена \| 28 февраля 2026, Отчёт FL LLC 2026 + смена адреса. Патентные заявки: 20 июня 2025, ASRP.art; KZ 2025/0592.1 \| 20 сентября 2025, Inspira-X; KZ 2025/0914.1 \| 8 ноября 2025, FBHFS, GFS, Биофотон.; KZ 2025/1095.1–1097.1 \| Март 2026, × 7 мар. · PCT ASRP.art, отозвана 12 мая; ▲ 24 мар. · ASRP.drift. Авторское право США: Авг.–сент. 2018, 27 авг. · Global Foresight System; 8 сент. · Body Food System \| 4 января 2026, «Bearer of Souls» (картина, ASRP.art). Статьи: Январь 2024, Препринт · Мнемоника \| 2024, Публикация · ASRP.drift \| Октябрь 2024, Whitepaper · GMS/GFS \| Январь 2025, Журнал · JIBF. Аккредитации: 22 августа 2025, Бизнес-программа Tesla \| 16 сентября 2025, Доступ к порталу заявок DARPA BAA. Событие: 11 сентября 2025, Хакатон Theta · Берлин \| Ноябрь 2025, AstanaHub · питч Industry 4.0. Предрег. OSF: Апрель 2026, OSF · Предрегистрация: дрожжи.
 
 </details>
 <!-- /excerpt -->
+
+</details>
 
 ---
 
-## Юридические лица
+## Партнёрство
 
-<!-- excerpt LEGAL_ENTITIES 0 stop=^#### -->
-**ASRP — мультиюрисдикционная группа.** В текущий периметр входят три юрлица: операционный US LLC **ASRP LLC** (Флорида, с 2017), **ТОО ПНИР** в Казахстане (Байконур, 2024) — адрес для патентной переписки и компания в **Великобритании** (на стадии восстановления корпоративного статуса — reinstatement). Florida LLC и ТОО проверяются через публичные реестры; UK-компания — на стадии восстановления и отражена здесь в рамках продолжающейся консолидации группы (см. UBO-примечание ниже).
-
-<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/12-company-epochs-mobile.ru.svg"><img src="docs/assets/diagrams/12-company-epochs.ru.svg" alt="Хронология юрлиц"></picture>
-
-<details><summary>Описание рисунка</summary>
-
-Юр. лица: хронология регистраций. TOO "PNIR" (Казахстан): ■ Регистрация, 27 января 2024 · Байконур \| ★ Заявка в Казпатент, GFS · Ноябрь 2024 \| ★ Заявка в Казпатент, Inspira-X · Сентябрь 2025 \| ★ Заявки в Казпатент, Fractal + Biophotonic · Ноябрь 2025 \| ★ Казпатент, ASRP.art PCT отозвана · 2026 \| ★ Заявка в Казпатент, ASRP.drift KZ 2026/0347.1 · Март 2026. ASRP LLC (Флорида): ■ Регистрация, 10 октября 2017 \| ◆ Смена названия, 28 февраля 2018 \| ▲ Восстановление, 10 июня 2025 \| ● Годовой отчёт, 2024 · подан 10 июня 2025 \| ● Годовой отчёт, 2025 · подан 10 июня 2025 \| ● Годовой отчёт, 2026 · подан 28 февраля 2026 \| ◐ Смена адреса, 28 февраля 2026 · St. Petersburg, FL.
-
-</details>
-
-### ООО «ASRP» (Флорида, США)
-
-| Поле | Значение |
+<!-- excerpt PARTNERSHIPS_AND_TERMS 0 stop=^\*\*Контакты -->
+| Тип партнёрства | Предлагаем · Ищем |
 |---|---|
-| **Тип** | Компания с ограниченной ответственностью штата Флорида |
-| **Номер (Document #)** | L17000209665 |
-| **FEI / EIN** | предоставляется проверенным контрагентам · публично доступен через реестр Florida SunBiz |
-| **Дата регистрации** | **10 октября 2017** |
-| **Статус** | ДЕЙСТВУЮЩАЯ |
-| **Последнее событие** | Восстановление — 10 июня 2025 |
-| **Смена названия** | 28 февраля 2018 |
-| **Юр. адрес** | 7901 4th St N, Ste 300, St. Petersburg, FL 33702 (изменён 28 февраля 2026) |
-| **Регистрационный агент** | Registered Agents Inc |
-| **Учредители** | Valeria Ovseannicova · Mykhailo Kapustin · Denis Banchenko |
-| **Годовые отчёты** | 2024 (подан 10 июня 2025) · 2025 (подан 10 июня 2025) · 2026 (подан 28 февраля 2026) |
-| **Публичный реестр** | [search.sunbiz.org — Florida Division of Corporations](https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=ADVANCEDSCIENTIFICRESEARCHPROJ%20L170002096650&aggregateId=flal-l17000209665-9ae2294a-abd3-46c7-944f-b49e0eb2f7f4&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC&listNameOrder=ADVANCEDSCIENTIFICRESEARCHPROJ%20L170002096650) |
-
-### ТОО «Перспективные Научно-Исследовательские Разработки» (Казахстан)
-
-| Поле | Значение |
-|---|---|
-| **Тип** | Товарищество с ограниченной ответственностью |
-| **БИН** | 240140033296 |
-| **Регистрация** | **27 января 2024** |
-| **ОКЭД** | 72199 — Прочие исследования и разработки в естественных и технических науках |
-| **Юр. адрес** | ул. Комарова, 37, кв. 56, г. Байконыр, Кызылординская обл., Республика Казахстан |
-| **Код КАТО** | 431910000 (Байконур) |
-| **Руководитель** | Банченко Денис Юрьевич |
-| **Публичные реестры** | [infostats.co](https://infostats.co/companies/kz/3235213) · [kyc.kz](https://kyc.kz/search/bin/240140033296) |
-
-> ⚠️ Русская и английская версии этого места в исходнике расходятся.
-
-> Патентные заявки (7 заявок в 6 семействах: 6 национальных в Казпатент и 1 PCT, считается отозванной; ни одна не выдана) поданы самими изобретателями; уступка прав компании ASRP не задокументирована, а «ТОО ПНИР» — только **адрес для патентной переписки**. Florida LLC, ASRP LLC, — **юридическое и операционное/коммерческое** лицо (Tesla Business Program, DARPA BAA, расчёты в USD).
+| 🎓 Авторы курсов | *Предлагаем:* Аудитория, платформа, продвижение<br>*Ищем:* Эксперты с уникальным знанием |
+| 🔬 Учёные | *Предлагаем:* Журнал, рецензирование, индексация<br>*Ищем:* Качественные работы, рецензенты |
+| 💼 Бизнес и инвесторы | *Предлагаем:* Технологии, в т. ч. 7 патентных заявок (патенты не выданы), пилоты<br>*Ищем:* Финансирование, внедрение, масштаб |
+| 📢 Медиа и инфлюенсеры | *Предлагаем:* Эксклюзивный контент, темы<br>*Ищем:* Охват, продвижение, кросс-коллабы |
+| 🏛️ Госсектор и оборонка | *Предлагаем:* Реверс, прогнозирование, биомед<br>*Ищем:* Контракты, гранты, доступ к объектам |
 <!-- /excerpt -->
 
-Оговорка о структуре владения, бенефициарном контроле и корпоративной принадлежности — на полной странице:
-[Юридические лица и публичная верификация](docs/LEGAL_ENTITIES.ru.md#оговорка-о-структуре-владения-бенефициарном-контроле-и-корпоративной-принадлежности).
+Контакты — [ниже](#контактная-информация); важные примечания и лицензия — на странице
+[Партнёрство, контакты и условия](docs/PARTNERSHIPS_AND_TERMS.ru.md#важные-примечания).
 
 ---
 
@@ -531,6 +495,8 @@ YouTube-канал и программы на исследовательской
 
 У каждого направления своя воронка от исследования к выручке. Схемы ниже — собственные схемы проекта; по
 клику открывается раздел с клиентом, оффером, доказательством и каналом. Исследовательские направления:
+
+<details><summary>Воронки исследований (4 схемы)</summary>
 
 <!-- excerpt PATHS_TO_MONEY_RESEARCH 0 mode=images -->
 <a href="docs/PATHS_TO_MONEY_RESEARCH.ru.md#реверс-uap--оборонные-подряды"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/04-uap-funnel-mobile.ru.svg"><img src="docs/assets/diagrams/04-uap-funnel.ru.svg" width="100%" alt="Воронка UAP → Оборонные подряды"></picture></a>
@@ -545,7 +511,7 @@ YouTube-канал и программы на исследовательской
 
 <details><summary>Описание рисунка</summary>
 
-Три шага подряд, затем три параллельных результата. 1 Исследование плазмы крови (воспроизведено В. Овсянниковой). 2 Открытый репо + анализ (ASRP.science, LinkedIn). 3 LinkedIn-контент в пики хайпа. Шаг 3 ведёт к трём результатам: 4a Cortical Labs вышла на связь (статус: активные переговоры), 4b Медцентры класса Stanford (медцентры топ-уровня, фарма), 4c Биокомпьютерные компании.
+Три шага подряд, затем три возможных результата. 1 Исследование плазмы крови, воспроизведено командой ASRP (открытое исследование). 2 Открытый репо + анализ (ASRP.science, LinkedIn). 3 Посты в LinkedIn на пике интереса к теме. Шаг 3 ведёт к трём результатам: 4a Cortical Labs — контакт, не партнёрство (переговоры, соглашения нет); 4b медцентры и фарма (цель); 4c биокомпьютерные компании (цель).
 
 </details>
 
@@ -567,6 +533,8 @@ YouTube-канал и программы на исследовательской
 
 <!-- /excerpt -->
 
+</details>
+
 <!-- excerpt PATHS_TO_MONEY_RESEARCH 0 mode=headings -->
 - [Реверс UAP → Оборонные подряды](docs/PATHS_TO_MONEY_RESEARCH.ru.md#реверс-uap--оборонные-подряды)
 - [Плазма крови / Гиперболический биомед → Медцентры](docs/PATHS_TO_MONEY_RESEARCH.ru.md#плазма-крови--гиперболический-биомед--медцентры)
@@ -575,6 +543,8 @@ YouTube-канал и программы на исследовательской
 <!-- /excerpt -->
 
 Продукты и платформы:
+
+<details><summary>Воронки продуктов (4 схемы)</summary>
 
 <!-- excerpt PATHS_TO_MONEY_PRODUCTS 4 mode=images -->
 <a href="docs/PATHS_TO_MONEY_PRODUCTS.ru.md#паттерн-кросс-промо"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/11-cross-promo-mobile.ru.svg"><img src="docs/assets/diagrams/11-cross-promo.ru.svg" width="100%" alt="Путь денег кросс-промо"></picture></a>
@@ -586,6 +556,7 @@ YouTube-канал и программы на исследовательской
 </details>
 
 <!-- /excerpt -->
+
 <!-- excerpt PATHS_TO_MONEY_PRODUCTS 7 mode=images -->
 <a href="docs/PATHS_TO_MONEY_PRODUCTS.ru.md#daat-кристаллы--премиум-когнитивное-усиление"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/08-cognitive-stack-mobile.ru.svg"><img src="docs/assets/diagrams/08-cognitive-stack.ru.svg" width="100%" alt="Стек когнитивного усиления"></picture></a>
 
@@ -604,6 +575,7 @@ YouTube-канал и программы на исследовательской
 </details>
 
 <!-- /excerpt -->
+
 <!-- excerpt PATHS_TO_MONEY_PRODUCTS 8 mode=images -->
 <a href="docs/PATHS_TO_MONEY_PRODUCTS.ru.md#gms--banchenko-market"><picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/10-banchenko-market-mobile.ru.svg"><img src="docs/assets/diagrams/10-banchenko-market.ru.svg" width="100%" alt="Поток Banchenko-Market"></picture></a>
 
@@ -614,6 +586,8 @@ YouTube-канал и программы на исследовательской
 </details>
 
 <!-- /excerpt -->
+
+</details>
 
 - [ASRP.art → Объективная оценка искусства](docs/PATHS_TO_MONEY_PRODUCTS.ru.md#asrpart--объективная-оценка-искусства)
 - [ASRP.drift → Нейроинтегративная платформа](docs/PATHS_TO_MONEY_PRODUCTS.ru.md#asrpdrift--нейроинтегративная-платформа)
@@ -627,56 +601,13 @@ YouTube-канал и программы на исследовательской
 
 ---
 
-## Кейсы
-
-Девять задокументированных случаев, включая те, что не получились. Ни одна из внешних сторон не подтверждала
-их публично; см. [Подтверждения](#подтверждения).
-
-<!-- excerpt TRACK_RECORD 0 mode=headings -->
-- [1. Репозиторий UAP → первый читатель из Минэнерго США](docs/TRACK_RECORD.ru.md#1-репозиторий-uap--первый-читатель-из-минэнерго-сша)
-- [2. Исследование плазмы крови → переговоры с Cortical Labs](docs/TRACK_RECORD.ru.md#2-исследование-плазмы-крови--переговоры-с-cortical-labs)
-- [3. GFS — ранние флаги по крупным событиям](docs/TRACK_RECORD.ru.md#3-gfs--ранние-флаги-по-крупным-событиям)
-- [4. Сигнал 4-го дня в агроисследовании](docs/TRACK_RECORD.ru.md#4-сигнал-4-го-дня-в-агроисследовании)
-- [5. Архивные перекрёстные ссылки «Космопоиск» / Чернобров + линия Lazar](docs/TRACK_RECORD.ru.md#5-архивные-перекрёстные-ссылки-космопоиск--чернобров--линия-lazar)
-- [6. Публичные события — презентации GFS](docs/TRACK_RECORD.ru.md#6-публичные-события--презентации-gfs)
-- [7. Пилоты DAAT Crystal — руководители банка и носители из списка Forbes](docs/TRACK_RECORD.ru.md#7-пилоты-daat-crystal--руководители-банка-и-носители-из-списка-forbes)
-- [8. Партнёрская продажа нейроинтерфейса — доказательство механизма кросс-промо](docs/TRACK_RECORD.ru.md#8-партнёрская-продажа-нейроинтерфейса--доказательство-механизма-кросс-промо)
-- [9. NCI SBIR FY26 — заявка по детским и редким формам рака (август 2025 → системная отмена в октябре 2025)](docs/TRACK_RECORD.ru.md#9-nci-sbir-fy26--заявка-по-детским-и-редким-формам-рака-август-2025--системная-отмена-в-октябре-2025)
-<!-- /excerpt -->
-
----
-
-## Аутрич
-
-<!-- excerpt OUTREACH 0 stop=^###\s1\. -->
-**Внешние реакции на публикации ASRP — профильные игроки, взаимодействовавшие с нашими репозиториями. Журнал публично наблюдаемых сигналов, обновляется по мере новых событий.**
-
-### Стратегия аутрича
-
-**Одна и та же воронка работает на каждый контакт:** компетенция реверс-инжиниринга → открытый научный репозиторий → препринт/журнальная публикация → волна LinkedIn-контента в момент профильного хайпа цели → комментарий или прямой аутрич → входящий отклик → двусторонняя переписка → переговоры. Три кейса ниже (NSWC IHD, Cortical Labs, Stanford / лаборатория Nolan) — воплощения этой воронки на разных стадиях.
-
-<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/16-engagement-funnel-mobile.ru.svg"><img src="docs/assets/diagrams/16-engagement-funnel.ru.svg" alt="Воронка аутрича"></picture>
-
-<details><summary>Описание рисунка</summary>
-
-Воронка из восьми шагов в два ряда. 1 Реверс-инжиниринг (внутренняя компетенция). 2 Открытый научный репозиторий (GitHub + ResearchGate). 3 Научная публикация (препринт / журнал). 4 Волна контента в LinkedIn (в момент хайпа цели). 5 Комментарий / прямой аутрич (под постом цели). 6 Отклик / входящее (видимый сигнал). 7 Двусторонняя переписка. 8 Переговоры / контракт — финальная стадия. Два зафиксированных кейса показаны на текущей стадии пунктирными связями. Кейс NSWC IHD (Cardillo), апрель 2026, комментарий в LinkedIn, отклик ожидается, на шаге 6. Кейс Cortical Labs, 2025–2026, исследование плазмы крови, активные переговоры, на шаге 7.
-
-</details>
-<!-- /excerpt -->
-
-Записанные случаи:
-
-<!-- excerpt OUTREACH 0 mode=headings -->
-- [Стратегия аутрича](docs/OUTREACH.ru.md#стратегия-аутрича)
-- [1. NSWCIHD (ВМС США) — апрель 2026](docs/OUTREACH.ru.md#1-nswcihd-вмс-сша--апрель-2026)
-- [2. Cortical Labs — с 2025 (в процессе)](docs/OUTREACH.ru.md#2-cortical-labs--с-2025-в-процессе)
-- [3. Stanford / лаборатория Nolan — входящий в LinkedIn → переписка с админом (февраль 2026)](docs/OUTREACH.ru.md#3-stanford--лаборатория-nolan--входящий-в-linkedin--переписка-с-админом-февраль-2026)
-- [4. Журнал аутрича к инвесторам — ожидает исходного списка](docs/OUTREACH.ru.md#4-журнал-аутрича-к-инвесторам--ожидает-исходного-списка)
-<!-- /excerpt -->
-
----
-
 ## Финансирование
+
+> **Если эта работа вам полезна — поддержите нас:** **<https://asrp.tech/ru/patrons>** · 7 уровней
+> меценатства — от Главного Филантропа до Индивидуального Вкладчика.
+> Инвесторам (модели сотрудничества без передачи долей): <https://asrp.tech/ru/investors>
+
+<details><summary>Потоки финансирования, как считаются деньги, стек финансирования</summary>
 
 <!-- excerpt FUNDING 0 stop=^###\sТекущие -->
 > Цифры из источников по путям финансирования: [Анализ рынков — капитал: гранты, венчурные деньги, цены сделок](docs/market/BEYOND_MARKET_SIZE.ru.md#d-капитал-гранты-венчурные-деньги-цены-сделок-и-юнит-экономика) · [Оценка стоимости и реестры](docs/market/VALUATION_RECONCILIATION.ru.md)
@@ -723,12 +654,78 @@ YouTube-канал и программы на исследовательской
 </details>
 <!-- /excerpt -->
 
+</details>
+
 Уровни меценатства, текущие меценаты и способы поддержать:
 [Источники финансирования и меценаты](docs/FUNDING.ru.md#текущие-меценаты).
 
 ---
 
-## Медиа и каналы
+## Подробнее
+
+Каждый блок ниже раскрывается на месте и ведёт на свою полную страницу.
+
+### Кейсы
+
+Девять задокументированных случаев, включая те, что не получились. Ни одна из внешних сторон не подтверждала
+их публично; см. [Подтверждения](#подтверждения).
+
+<details><summary>Девять кейсов</summary>
+
+<!-- excerpt TRACK_RECORD 0 mode=headings -->
+- [1. Репозиторий UAP → первый читатель из Минэнерго США](docs/TRACK_RECORD.ru.md#1-репозиторий-uap--первый-читатель-из-минэнерго-сша)
+- [2. Исследование плазмы крови → переговоры с Cortical Labs](docs/TRACK_RECORD.ru.md#2-исследование-плазмы-крови--переговоры-с-cortical-labs)
+- [3. GFS — ранние флаги по крупным событиям](docs/TRACK_RECORD.ru.md#3-gfs--ранние-флаги-по-крупным-событиям)
+- [4. Сигнал 4-го дня в агроисследовании](docs/TRACK_RECORD.ru.md#4-сигнал-4-го-дня-в-агроисследовании)
+- [5. Архивные перекрёстные ссылки «Космопоиск» / Чернобров + линия Lazar](docs/TRACK_RECORD.ru.md#5-архивные-перекрёстные-ссылки-космопоиск--чернобров--линия-lazar)
+- [6. Публичные события — презентации GFS](docs/TRACK_RECORD.ru.md#6-публичные-события--презентации-gfs)
+- [7. Пилоты DAAT Crystal — руководители банка и носители из списка Forbes](docs/TRACK_RECORD.ru.md#7-пилоты-daat-crystal--руководители-банка-и-носители-из-списка-forbes)
+- [8. Партнёрская продажа нейроинтерфейса — доказательство механизма кросс-промо](docs/TRACK_RECORD.ru.md#8-партнёрская-продажа-нейроинтерфейса--доказательство-механизма-кросс-промо)
+- [9. NCI SBIR FY26 — заявка по детским и редким формам рака (август 2025 → системная отмена в октябре 2025)](docs/TRACK_RECORD.ru.md#9-nci-sbir-fy26--заявка-по-детским-и-редким-формам-рака-август-2025--системная-отмена-в-октябре-2025)
+<!-- /excerpt -->
+
+</details>
+
+### Аутрич
+
+Внешние реакции на публикации ASRP и воронка аутрича за ними (публично никем не подтверждены).
+
+<details><summary>Стратегия аутрича и журнал случаев</summary>
+
+<!-- excerpt OUTREACH 0 stop=^###\s1\. -->
+**Внешние реакции на публикации ASRP — профильные игроки, взаимодействовавшие с нашими репозиториями. Журнал публично наблюдаемых сигналов, обновляется по мере новых событий.**
+
+### Стратегия аутрича
+
+**Одна и та же воронка работает на каждый контакт:** компетенция реверс-инжиниринга → открытый научный репозиторий → препринт/журнальная публикация → волна LinkedIn-контента в момент профильного хайпа цели → комментарий или прямой аутрич → входящий отклик → двусторонняя переписка → переговоры. Три кейса ниже (NSWC IHD, Cortical Labs, Stanford / лаборатория Nolan) — воплощения этой воронки на разных стадиях.
+
+<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/16-engagement-funnel-mobile.ru.svg"><img src="docs/assets/diagrams/16-engagement-funnel.ru.svg" alt="Воронка аутрича"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Воронка из восьми шагов в два ряда. 1 Реверс-инжиниринг (внутренняя компетенция). 2 Открытый научный репозиторий (GitHub + ResearchGate). 3 Научная публикация (препринт / журнал). 4 Волна контента в LinkedIn (в момент хайпа цели). 5 Комментарий / прямой аутрич (под постом цели). 6 Отклик / входящее (видимый сигнал). 7 Двусторонняя переписка. 8 Переговоры / контракт — финальная стадия; контракт не подписан. Два зафиксированных кейса показаны на текущей стадии пунктирными связями; оба — контакты, не партнёрства. Кейс NSWC IHD, апрель 2026, комментарий в LinkedIn, отклик ожидается, на шаге 6. Кейс Cortical Labs, 2025–2026, исследование плазмы крови, переговоры, соглашения нет, на шаге 7.
+
+</details>
+<!-- /excerpt -->
+
+Записанные случаи:
+
+<!-- excerpt OUTREACH 0 mode=headings -->
+- [Стратегия аутрича](docs/OUTREACH.ru.md#стратегия-аутрича)
+- [1. NSWCIHD (ВМС США) — апрель 2026](docs/OUTREACH.ru.md#1-nswcihd-вмс-сша--апрель-2026)
+- [2. Cortical Labs — с 2025 (в процессе)](docs/OUTREACH.ru.md#2-cortical-labs--с-2025-в-процессе)
+- [3. Stanford / лаборатория Nolan — входящий в LinkedIn → переписка с админом (февраль 2026)](docs/OUTREACH.ru.md#3-stanford--лаборатория-nolan--входящий-в-linkedin--переписка-с-админом-февраль-2026)
+- [4. Журнал аутрича к инвесторам — ожидает исходного списка](docs/OUTREACH.ru.md#4-журнал-аутрича-к-инвесторам--ожидает-исходного-списка)
+<!-- /excerpt -->
+
+</details>
+
+### Медиа и каналы
+
+Конвейер контент-завода, перечень каналов с охватами и темы в прессе:
+[Медиа-стратегия и каналы дистрибуции](docs/MEDIA_AND_CHANNELS.ru.md).
+
+<details><summary>Частотная лестница и контент-завод</summary>
 
 <!-- excerpt MEDIA_AND_CHANNELS 0 -->
 **Одно и то же исследование, разная сложность, разная аудитория.**
@@ -737,7 +734,7 @@ YouTube-канал и программы на исследовательской
 
 <details><summary>Описание рисунка</summary>
 
-Частотная лестница контента. ASRP.science: Рецензируемая статья, 1K читателей; ASRP.media: Научпоп-статья, 100K читателей; YouTube @ASRPtech: Видео-разбор, 1M зрителей; TikTok / Shorts / Reels: 30-сек хук, 10M просмотров; Arcanum12th\_BOT: Вход в воронку; Arcanum12th.education: Курс. Партнёрская продажа (Баннеры партнёров Amazon).
+Частотная лестница контента. ASRP.science: Рецензируемая статья, цель: \~1K читателей; ASRP.media: Научпоп-статья, цель: \~100K читателей; YouTube @ASRPtech: Видео-разбор, цель: \~1M зрителей; TikTok / Shorts / Reels: 30-сек хук, цель: \~10M просмотров; Arcanum12th\_BOT: Вход в воронку; Arcanum12th.education: Курс. Партнёрская продажа (Баннеры партнёров Amazon).
 
 </details>
 
@@ -753,57 +750,19 @@ YouTube-канал и программы на исследовательской
 
 <details><summary>Описание рисунка</summary>
 
-Исходные ассеты (1 исследовательское событие, 1 съёмка, 1 публикация: исследовательское событие, релиз продукта, веха / съёмка) поступают в слой AI-производства (класс Vidrush): текстовый промпт, сценарий, футаж, голос + SFX, таймлайн монтажа через чат. Он передаёт результат мультиплатформенному паблишеру (класс DOHOO): 1 исходный ассет превращается в ≈11 платформенных единиц (7 видеокласса + 4 текстового, автоматически). Видеоединицы, 7 штук: Pinterest Video, YouTube Shorts, Instagram Reels, Threads Video, LinkedIn Video, Facebook Reels, TikTok. Текстовые, 4 штуки через Video-to-Text и ChatGPT: посты и группы Facebook, Telegram, текстовые посты Threads, блоги проектов на WordPress. Параллельные треки с ручной курацией, не входящие в автоматический веер, получают исходные ассеты: длинное видео на YouTube и VK Video; длинные тексты на Medium, ASRP.science, X (Twitter) и VK; длинные посты LinkedIn. Единицы веера и параллельные треки питают слой открытия: автоматизация Pinterest, открытие на платформах, классическое SEO, AI-SEO (LLM). Открытие ведёт в воронку монетизации: asrp.tech и поддомены проектов, ASRPshop (планируемая B2C-витрина), платные курсы Arcanum12th и сертификация, партнёрские баннеры ASRP.media, ASRP.exchange / ASRP Market / stock.asrp.\*, прямые B2B / B2G-каналы. Длинные посты LinkedIn идут в воронку и напрямую как B2B direct.
+Целевой процесс контент-завода; охват не измерен. 1 Один исходный ассет: исследовательское событие, релиз продукта, веха или съёмка. 2 AI-производство инструментом класса Vidrush: промпт, сценарий, футаж, голос, монтаж. 3 Паблишер класса DOHOO автоматически превращает ассет примерно в 11 платформенных единиц. 4 Семь видеоединиц (TikTok, YouTube Shorts, Instagram Reels, Facebook Reels, видео LinkedIn, видео Threads, видео Pinterest) и четыре текстовые (Facebook, Telegram, Threads, WordPress). Ручной трек длинных форматов вне автоматизации берёт тот же ассет: YouTube, VK Video, Medium, ASRP.science, X, VK, статьи LinkedIn. Оба питают открытие: ленты платформ (TikTok FYP, рекомендации YouTube), автоматизация Pinterest, классическое SEO (Google, Yandex) и цель — цитирование в ответах ИИ (ChatGPT, Perplexity, Gemini, Claude). Открытие ведёт на asrp.tech и сайты проектов, к курсам Arcanum12th, партнёрским баннерам и B2B / B2G-контактам; ASRPshop и поддомен ASRP Market /stock планируются.
 
 </details>
 
 <!-- /excerpt -->
 
-Конвейер контент-завода, перечень каналов с охватами и темы в прессе:
-[Медиа-стратегия и каналы дистрибуции](docs/MEDIA_AND_CHANNELS.ru.md).
+</details>
 
----
+### Дорожная карта
 
-## Целевые рынки
+Пять этапов вывода продуктов и R&D: [Дорожная карта](docs/ROADMAP.ru.md).
 
-Компании, к которым ASRP намерена выходить, по вертикалям. Это цели аутрича, а не партнёры и не клиенты.
-
-<!-- excerpt TARGET_MARKETS 0 mode=headings -->
-- [Клеточное мясо и клеточное питание](docs/TARGET_MARKETS.ru.md#клеточное-мясо-и-клеточное-питание)
-- [Агрохолдинги, семена и грибные вертикальные фермы](docs/TARGET_MARKETS.ru.md#агрохолдинги-семена-и-грибные-вертикальные-фермы)
-- [Биореакторы — спирулина, хлорелла, микроводоросли](docs/TARGET_MARKETS.ru.md#биореакторы--спирулина-хлорелла-микроводоросли)
-- [Фарма, БАД и пробиотики](docs/TARGET_MARKETS.ru.md#фарма-бад-и-пробиотики)
-- [Нейрогенез и биогибридные вычисления](docs/TARGET_MARKETS.ru.md#нейрогенез-и-биогибридные-вычисления)
-- [Функциональные напитки для ЖКТ](docs/TARGET_MARKETS.ru.md#функциональные-напитки-для-жкт)
-- [Военные технологии заживления](docs/TARGET_MARKETS.ru.md#военные-технологии-заживления)
-- [Спортивное питание — протеин и восстановление](docs/TARGET_MARKETS.ru.md#спортивное-питание--протеин-и-восстановление)
-- [Синергия с Body Food System](docs/TARGET_MARKETS.ru.md#синергия-с-body-food-system)
-<!-- /excerpt -->
-
----
-
-## Анализ рынков
-
-Цифры из источников по 30 рынкам; у каждой цифры в реестре есть цитата. Блок только указывает на страницы и ничего не говорит об их выводах.
-
-| | Страница |
-|---|---|
-| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Хаб анализа рынков (начать здесь)](docs/MARKET_ANALYSIS.ru.md)**<br>карта анализа: что он охватывает, с чего начать, таблица всех рынков |
-| <picture><img src="docs/assets/icons/report.svg" width="44" alt=""></picture> | **[Выводы](docs/market/FINDINGS.ru.md)**<br>шестнадцать выводов, у каждого — идентификаторы строк реестров |
-| <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **[За пределами размера рынка](docs/market/BEYOND_MARKET_SIZE.ru.md)**<br>спрос, правила платформ и каналы, аудитории, капитал, юридические риски, события до 2030 года |
-| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Целевые вертикали (указатель)](docs/market/VERTICALS.ru.md)**<br>14 рынков-вертикалей, по строке на рынок, со ссылкой на страницу |
-| <picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Направления экосистемы (указатель)](docs/market/ECOSYSTEM_DIRECTIONS.ru.md)**<br>16 рынков-направлений, по строке на рынок, со ссылкой на страницу |
-| <picture><img src="docs/assets/icons/graph.svg" width="44" alt=""></picture> | **[Дебаты по направлениям](docs/market/DIRECTION_DEBATES.ru.md)**<br>доводы за и против каждого направления рядом, с идентификаторами реестров |
-| <picture><img src="docs/assets/icons/products.svg" width="44" alt=""></picture> | **[Сегменты продуктов](docs/market/PRODUCT_SEGMENTS.ru.md)**<br>каждый продукт рядом со смежными покупателями, каналами, ценами и недостающими данными |
-| <picture><img src="docs/assets/icons/money.svg" width="44" alt=""></picture> | **[Сверка оценки стоимости](docs/market/VALUATION_RECONCILIATION.ru.md)**<br>рыночные допущения оценки стоимости рядом с реестрами данных |
-| <picture><img src="docs/assets/icons/whitepaper.svg" width="44" alt=""></picture> | **[Методология](docs/market/MARKET_METHODOLOGY.ru.md)**<br>правило доказательности, словарь статусов, шаги пересборки |
-| <picture><img src="docs/assets/icons/archive.svg" width="44" alt=""></picture> | **[Реестры данных](docs/market/data/README.ru.md)**<br>файлы реестров: что такое строка, число строк, ключевые столбцы |
-
-Карта папки: [docs/market/](docs/market/README.ru.md).
-
----
-
-## Дорожная карта
+<details><summary>Этапы дорожной карты</summary>
 
 <!-- excerpt ROADMAP 0 -->
 > Цифры из источников по горизонту: [Анализ рынков — запланированные события и обозначенные прогнозы, 2027–2030](docs/market/BEYOND_MARKET_SIZE.ru.md#f-горизонт-20272030-запланированные-события-и-обозначенные-прогнозы)
@@ -880,9 +839,58 @@ YouTube-канал и программы на исследовательской
 > Маркетинговые операции (email-кампании, CRM, YouTube AdSense, лендинги, годовые отчёты) идут параллельно всем этапам и трекаются внутренне, чтобы не дублировать здесь.
 <!-- /excerpt -->
 
----
+</details>
 
-## Команда
+### Целевые рынки
+
+Компании, к которым ASRP намерена выходить, по вертикалям. Это цели аутрича, а не партнёры и не клиенты.
+
+<details><summary>Вертикали</summary>
+
+<!-- excerpt TARGET_MARKETS 0 mode=headings -->
+- [Клеточное мясо и клеточное питание](docs/TARGET_MARKETS.ru.md#клеточное-мясо-и-клеточное-питание)
+- [Агрохолдинги, семена и грибные вертикальные фермы](docs/TARGET_MARKETS.ru.md#агрохолдинги-семена-и-грибные-вертикальные-фермы)
+- [Биореакторы — спирулина, хлорелла, микроводоросли](docs/TARGET_MARKETS.ru.md#биореакторы--спирулина-хлорелла-микроводоросли)
+- [Фарма, БАД и пробиотики](docs/TARGET_MARKETS.ru.md#фарма-бад-и-пробиотики)
+- [Нейрогенез и биогибридные вычисления](docs/TARGET_MARKETS.ru.md#нейрогенез-и-биогибридные-вычисления)
+- [Функциональные напитки для ЖКТ](docs/TARGET_MARKETS.ru.md#функциональные-напитки-для-жкт)
+- [Военные технологии заживления](docs/TARGET_MARKETS.ru.md#военные-технологии-заживления)
+- [Спортивное питание — протеин и восстановление](docs/TARGET_MARKETS.ru.md#спортивное-питание--протеин-и-восстановление)
+- [Синергия с Body Food System](docs/TARGET_MARKETS.ru.md#синергия-с-body-food-system)
+<!-- /excerpt -->
+
+</details>
+
+### Анализ рынков
+
+Цифры из источников по 30 рынкам: начните с [хаба анализа рынков](docs/MARKET_ANALYSIS.ru.md).
+
+<details><summary>Точки входа в анализ рынков</summary>
+
+Цифры из источников по 30 рынкам; у каждой цифры в реестре есть цитата. Блок только указывает на страницы и ничего не говорит об их выводах.
+
+| | Страница |
+|---|---|
+| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Хаб анализа рынков (начать здесь)](docs/MARKET_ANALYSIS.ru.md)**<br>карта анализа: что он охватывает, с чего начать, таблица всех рынков |
+| <picture><img src="docs/assets/icons/report.svg" width="44" alt=""></picture> | **[Выводы](docs/market/FINDINGS.ru.md)**<br>шестнадцать выводов, у каждого — идентификаторы строк реестров |
+| <picture><img src="docs/assets/icons/research.svg" width="44" alt=""></picture> | **[За пределами размера рынка](docs/market/BEYOND_MARKET_SIZE.ru.md)**<br>спрос, правила платформ и каналы, аудитории, капитал, юридические риски, события до 2030 года |
+| <picture><img src="docs/assets/icons/markets.svg" width="44" alt=""></picture> | **[Целевые вертикали (указатель)](docs/market/VERTICALS.ru.md)**<br>14 рынков-вертикалей, по строке на рынок, со ссылкой на страницу |
+| <picture><img src="docs/assets/icons/ecosystem.svg" width="44" alt=""></picture> | **[Направления экосистемы (указатель)](docs/market/ECOSYSTEM_DIRECTIONS.ru.md)**<br>16 рынков-направлений, по строке на рынок, со ссылкой на страницу |
+| <picture><img src="docs/assets/icons/graph.svg" width="44" alt=""></picture> | **[Дебаты по направлениям](docs/market/DIRECTION_DEBATES.ru.md)**<br>доводы за и против каждого направления рядом, с идентификаторами реестров |
+| <picture><img src="docs/assets/icons/products.svg" width="44" alt=""></picture> | **[Сегменты продуктов](docs/market/PRODUCT_SEGMENTS.ru.md)**<br>каждый продукт рядом со смежными покупателями, каналами, ценами и недостающими данными |
+| <picture><img src="docs/assets/icons/money.svg" width="44" alt=""></picture> | **[Сверка оценки стоимости](docs/market/VALUATION_RECONCILIATION.ru.md)**<br>рыночные допущения оценки стоимости рядом с реестрами данных |
+| <picture><img src="docs/assets/icons/whitepaper.svg" width="44" alt=""></picture> | **[Методология](docs/market/MARKET_METHODOLOGY.ru.md)**<br>правило доказательности, словарь статусов, шаги пересборки |
+| <picture><img src="docs/assets/icons/archive.svg" width="44" alt=""></picture> | **[Реестры данных](docs/market/data/README.ru.md)**<br>файлы реестров: что такое строка, число строк, ключевые столбцы |
+
+Карта папки: [docs/market/](docs/market/README.ru.md).
+
+</details>
+
+### Команда
+
+Денис Банченко (основатель и генеральный директор (CEO)), Валерия Овсянникова (основатель), Михаил Капустин (CTO): [Команда](docs/TEAM.ru.md).
+
+<details><summary>Команда руководства</summary>
 
 <!-- excerpt TEAM 0 -->
 > Источник: [asrp.tech/ru/team](https://asrp.tech/ru/team) · Актуальные данные — на сайте.
@@ -902,83 +910,145 @@ YouTube-канал и программы на исследовательской
 | **Основатель и генеральный директор (CEO)**<br>Денис Банченко | Основатель, стратегия |
 <!-- /excerpt -->
 
----
+</details>
 
-## Партнёрство
+### Юридические лица
 
-<!-- excerpt PARTNERSHIPS_AND_TERMS 0 stop=^\*\*Контакты -->
-| Тип партнёрства | Предлагаем · Ищем |
+Номера в реестрах — в разделе [Подтверждения](#подтверждения). Оговорка о структуре владения, бенефициарном контроле и корпоративной принадлежности — на полной странице: [Юридические лица и публичная верификация](docs/LEGAL_ENTITIES.ru.md#оговорка-о-структуре-владения-бенефициарном-контроле-и-корпоративной-принадлежности).
+
+<details><summary>Данные реестров по обоим юрлицам</summary>
+
+<!-- excerpt LEGAL_ENTITIES 0 stop=^#### -->
+**ASRP — мультиюрисдикционная группа.** В текущий периметр входят три юрлица: операционный US LLC **ASRP LLC** (Флорида, с 2017), **ТОО ПНИР** в Казахстане (Байконур, 2024) — адрес для патентной переписки и компания в **Великобритании** (на стадии восстановления корпоративного статуса — reinstatement). Florida LLC и ТОО проверяются через публичные реестры; UK-компания — на стадии восстановления и отражена здесь в рамках продолжающейся консолидации группы (см. UBO-примечание ниже).
+
+<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/12-company-epochs-mobile.ru.svg"><img src="docs/assets/diagrams/12-company-epochs.ru.svg" alt="Хронология юрлиц"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Юр. лица: хронология регистраций. TOO "PNIR" (Казахстан): ■ Регистрация, 27 января 2024 · Байконур. ASRP LLC (Флорида): ■ Регистрация, 10 октября 2017 \| ◆ Смена названия, 28 февраля 2018 \| ▲ Восстановление, 10 июня 2025 \| ● Годовой отчёт, 2024 · подан 10 июня 2025 \| ● Годовой отчёт, 2025 · подан 10 июня 2025 \| ● Годовой отчёт, 2026 · подан 28 февраля 2026 \| ◐ Смена адреса, 28 февраля 2026 · St. Petersburg, FL.
+
+</details>
+
+### ООО «ASRP» (Флорида, США)
+
+| Поле | Значение |
 |---|---|
-| 🎓 Авторы курсов | *Предлагаем:* Аудитория, платформа, продвижение<br>*Ищем:* Эксперты с уникальным знанием |
-| 🔬 Учёные | *Предлагаем:* Журнал, рецензирование, индексация<br>*Ищем:* Качественные работы, рецензенты |
-| 💼 Бизнес и инвесторы | *Предлагаем:* Патенты, технологии, пилоты<br>*Ищем:* Финансирование, внедрение, масштаб |
-| 📢 Медиа и инфлюенсеры | *Предлагаем:* Эксклюзивный контент, темы<br>*Ищем:* Охват, продвижение, кросс-коллабы |
-| 🏛️ Госсектор и оборонка | *Предлагаем:* Реверс, прогнозирование, биомед<br>*Ищем:* Контракты, гранты, доступ к объектам |
+| **Тип** | Компания с ограниченной ответственностью штата Флорида |
+| **Номер (Document #)** | L17000209665 |
+| **FEI / EIN** | предоставляется проверенным контрагентам · публично доступен через реестр Florida SunBiz |
+| **Дата регистрации** | **10 октября 2017** |
+| **Статус** | ДЕЙСТВУЮЩАЯ |
+| **Последнее событие** | Восстановление — 10 июня 2025 |
+| **Смена названия** | 28 февраля 2018 |
+| **Юр. адрес** | 7901 4th St N, Ste 300, St. Petersburg, FL 33702 (изменён 28 февраля 2026) |
+| **Регистрационный агент** | Registered Agents Inc |
+| **Учредители** | Valeria Ovseannicova · Mykhailo Kapustin · Denis Banchenko |
+| **Годовые отчёты** | 2024 (подан 10 июня 2025) · 2025 (подан 10 июня 2025) · 2026 (подан 28 февраля 2026) |
+| **Публичный реестр** | [search.sunbiz.org — Florida Division of Corporations](https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=ADVANCEDSCIENTIFICRESEARCHPROJ%20L170002096650&aggregateId=flal-l17000209665-9ae2294a-abd3-46c7-944f-b49e0eb2f7f4&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC&listNameOrder=ADVANCEDSCIENTIFICRESEARCHPROJ%20L170002096650) |
+
+### ТОО «Перспективные Научно-Исследовательские Разработки» (Казахстан)
+
+| Поле | Значение |
+|---|---|
+| **Тип** | Товарищество с ограниченной ответственностью |
+| **БИН** | 240140033296 |
+| **Регистрация** | **27 января 2024** |
+| **ОКЭД** | 72199 — Прочие исследования и разработки в естественных и технических науках |
+| **Юр. адрес** | ул. Комарова, 37, кв. 56, г. Байконыр, Кызылординская обл., Республика Казахстан |
+| **Код КАТО** | 431910000 (Байконур) |
+| **Руководитель** | Банченко Денис Юрьевич |
+| **Публичные реестры** | [infostats.co](https://infostats.co/companies/kz/3235213) · [kyc.kz](https://kyc.kz/search/bin/240140033296) |
+
+> ⚠️ Русская и английская версии этого места в исходнике расходятся.
+
+> Патентные заявки (7 заявок в 6 семействах: 6 национальных в Казпатент и 1 PCT, считается отозванной; ни одна не выдана) поданы самими изобретателями; уступка прав компании ASRP не задокументирована, а «ТОО ПНИР» — только **адрес для патентной переписки**. Florida LLC, ASRP LLC, — **юридическое и операционное/коммерческое** лицо (Tesla Business Program, DARPA BAA, расчёты в USD).
 <!-- /excerpt -->
 
-Контакты — [ниже](#контакты); важные примечания и лицензия — на странице
-[Партнёрство, контакты и условия](docs/PARTNERSHIPS_AND_TERMS.ru.md#важные-примечания).
+</details>
+
+### Оценка экосистемы (потенциал, не реализовано)
+
+Потенциал, не реализовано; продажи со слов владельца; оговорки внутри →
+
+<details><summary>Оценка экосистемы: методы, диапазоны и оговорки</summary>
+
+<!-- excerpt VALUATION 0 -->
+**Что это за страница.** Прозрачная оценка на основе признанных методик: сколько может стоить вся
+экосистема ASRP — по каждой подсистеме, с вычисленными значениями там, где есть живые модели оценки,
+и диапазонами там, где применимы только методики, — плюс тендерный конвейер и прогноз краудфандинга.
+**Все цифры — потенциал, не реализованная стоимость.** Выручки нет, патенты не выданы, подписанных
+клиентов нет, и это не публичная офферта.
+
+<picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/valuation-dashboard-mobile.ru.svg"><img src="docs/assets/infographics/valuation-dashboard.ru.svg" alt="Панель оценки экосистемы"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Панель оценки. Диапазоны сводных сценариев: консервативный 1,5–2,2 млн долларов (затратный пол: итоговая затратная база на полу плюс середина ИС), базовый 4–6 млн (середина скоринга плюс итоговая затратная база около 1,95 млн плюс валидация меценатами), верхний 10–22 млн (только при выданных патентах и подписанных контрактах B2G/B2B). Вычисленное ядро активов из живых моделей смежных репозиториев, 2026-12-01: AION 739 287 долларов, иерархия агентов 425 308 долларов, прочие активы 118 000 долларов, итого 1 282 595 доллара на P50; диапазон 485 484 – 2 224 216 долларов P10–P90. Справочные полосы: тендерный потенциал 5–25 млн долларов на программу при заключении контракта; цель краудфандинга 50–250 тыс. долларов, в планах; штатный эквивалент 114,7 млн долларов в год — справочная метрика, никогда не прибавляется к стоимости.
+
+</details>
+
+*Две раскрытые затратные базы. Рыночная (AI-калиброванная) — сколько заплатил бы участник рынка
+сегодня; номинал человеческой команды — сколько те же активы стоили бы команде людей без AI
+(штатный эквивалент иерархии агентов, $114,7 млн/год, — третья, ещё большая справочная база).
+Ни одна не является рыночной ценой: нет выручки, выданных патентов и подписанных клиентов.*
+
+*Показатель · Значение · Основа*
+
+- **Вычисленное ядро активов** (иерархия агентов + AION + 4 меньших актива)<br>**$1,28 млн на P50** ($0,49–2,22 млн на P10–P90)<br>живые модели оценки смежных репозиториев, 2026-12-01 — [Подсистемы](docs/VALUATION.ru.md#карта-оценки-подсистем)
+- **Измеренный портфель репозиториев** (16 смежных + этот)<br>**$1,81 млн затратная база** ($986,8 тыс. измерено заново)<br>`tools/ecosystem_valuation.py` по локальным клонам — [Карта репо](docs/VALUATION.ru.md#измеренная-оценка-по-репозиториям)
+- **Веб-имущество** (asrp.tech, журнал asrp.science, asrp.media, arcanum12th.education)<br>**$140,7 тыс.** (контент измерен + аналогии платформ)<br>живой краул + названные аналогии — [Веб](docs/VALUATION.ru.md#веб-имущество-asrptech-asrpscience-asrpmedia-arcanum12theducation)
+- **Заявленная продуктовая выручка (владелец, 2026-12-01)**<br>**$38 240**<br>10 кристаллов DAAT × $3 500 (контракты/предоплаты, отгрузка не произведена) + 60 плиток шоколада × €50 — [Продажи](docs/VALUATION.ru.md#заявленные-продажи-раскрытие-владельца)
+- Номинал человеческой команды, репо (без AI-скидки)<br>**$2,62 млн**<br>COCOMO номинал, вторая раскрытая база — никогда не суммируется в рыночную стоимость
+- **Сводная оценка экосистемы, базовый сценарий**<br>**$4–6 млн**<br>середина скоринга + измеренный портфель + валидация меценатами — [Сценарии](docs/VALUATION.ru.md#сводные-сценарии)
+- **Сводная оценка, верхний сценарий**<br>**$10–22 млн**<br>только ЕСЛИ патенты выданы И контракты B2G/B2B заключены — условный, не прогноз
+- Тендерный коридор при выигрыше программы<br>$5–25 млн на программу<br>компаратор затрат госпрограмм класса AAWSAP — выручка на годы программы, **не** стоимость актива
+- Цель краудфандинга (Inspira-X, в планах)<br>$50–250 тыс. базово<br>бенчмарк сопоставимых кампаний — [Краудфандинг](docs/VALUATION.ru.md#прогноз-краудфандинга-inspira-x)
+- Штатный эквивалент иерархии агентов<br>$114,7 млн/год<br>справочная метрика (стоимость такой же команды людей) — **никогда не прибавляется**
+
+### Заявленные продажи (раскрытие владельца)
+
+| Продукт | Штук × цена · Заявленная выручка · Статус |
+|---|---|
+| **DAAT Crystal** | 10 × $3 500<br>**$35 000**<br>*Статус:* контракты/предоплаты зафиксированы; **отгрузка не произведена**; 3 из 10 не по полной цене / на условиях предоплаты; заявлено владельцем, **НЕ ПРОВЕРЕНО** |
+| **Шоколад, облучённый 19-каналом** (плитка 80 г, для практикующих осознанные сновидения) | 60 × €50<br>**≈$3 240** (€3 000)<br>*Статус:* продан; заявлено владельцем, **НЕ ПРОВЕРЕНО** |
+| **Итого заявлено** | *Заявленная выручка:* **$38 240**<br>*Статус:* первая продуктовая выручка; не аудирована, не отражена в финотчётности |
+
+### Четыре линзы — стоимость ≠ исследования ≠ капитализация ≠ продажи
+
+<picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/valuation-lenses-mobile.ru.svg"><img src="docs/assets/infographics/valuation-lenses.ru.svg" alt="Четыре линзы"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Оценка отвечает на четыре разных вопроса и держит их раздельно. Линза 1 стоимость проекта: что построено — итоговая затратная база около 1,95 млн долларов, номинал человеческой команды 2,62 млн, штатный эквивалент 114,7 млн в год. Линза 2 исследовательские программы: измеренные затраты на анализ 54 тыс. долларов, коридор программы 5–25 млн при контракте, коридоры подтверждения до 100 млн. Линза 3 капитализация: потенциальные сценарии 1,5–2,2, 4–6, 10–22 млн. Линза 4 прогноз продаж: заявлено 38 240 долларов на сегодня, сценарии магазина года 1 — 61–595 тыс. долларов, плюс линии медиа, образования, лицензирования. Линзы никогда не суммируются между собой; каждая называет свою методику и статус.
+
+</details>
+
+**Это четыре разных вопроса и четыре разных числа; линзы никогда не суммируются между собой.**
+Страница устроена так, что каждый раздел отвечает ровно на одну линзу:
+
+| Линза | Вопрос · Где на странице |
+|---|---|
+| 1 · Стоимость проекта | Что построено?<br>[Подсистемы](docs/VALUATION.ru.md#карта-оценки-подсистем) + [Карта репо](docs/VALUATION.ru.md#измеренная-оценка-по-репозиториям) + [Веб](docs/VALUATION.ru.md#веб-имущество-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
+| 2 · Исследования | Что стоит / что заплатят за исследования?<br>[Строки исследований](docs/VALUATION.ru.md#карта-оценки-подсистем) + [Тендеры](docs/VALUATION.ru.md#тендеры-и-контрактный-конвейер) + [Сценарии подтверждения](docs/VALUATION.ru.md#сценарии-подтверждения-гиперболическая-медицина--медицина-времени) |
+| 3 · Капитализация | Чем это может стать?<br>[Сценарии](docs/VALUATION.ru.md#сводные-сценарии) + [Мост](docs/VALUATION.ru.md#мост-капитализации--от-измеренного-пола-к-сценариям) |
+| 4 · Прогноз продаж | Что заработают продукты?<br>[Продажи](docs/VALUATION.ru.md#заявленные-продажи-раскрытие-владельца) + [Магазин](docs/VALUATION.ru.md#потенциал-магазина-asrpshop-сценарии-года-1) + [Модель выручки](docs/VALUATION.ru.md#потенциальная-годовая-выручка-модель-а-не-утверждения) |
+
+Навигация по странице: [Объём и чтение диапазонов](docs/VALUATION.ru.md#объём-стандарт-стоимости-и-как-читать-диапазоны) ·
+[Как подготовлена оценка](docs/VALUATION.ru.md#как-подготовлена-оценка) · [Методики](docs/VALUATION.ru.md#применённые-методики) ·
+[Подсистемы](docs/VALUATION.ru.md#карта-оценки-подсистем) · [Карта репо](docs/VALUATION.ru.md#измеренная-оценка-по-репозиториям) · [Веб](docs/VALUATION.ru.md#веб-имущество-asrptech-asrpscience-asrpmedia-arcanum12theducation) · [Сценарии](docs/VALUATION.ru.md#сводные-сценарии) · [Модель выручки](docs/VALUATION.ru.md#потенциальная-годовая-выручка-модель-а-не-утверждения) ·
+[Продажи](docs/VALUATION.ru.md#заявленные-продажи-раскрытие-владельца) · [Журнал](docs/VALUATION.ru.md#оценка-журнала-asrpscience-отдельный-взгляд) · [Подтверждение](docs/VALUATION.ru.md#сценарии-подтверждения-гиперболическая-медицина--медицина-времени) ·
+[Тендеры](docs/VALUATION.ru.md#тендеры-и-контрактный-конвейер) · [Прогноз финансирования](docs/VALUATION.ru.md#прогноз-участия-в-финансировании--тендеры-darpa-tesla-фонды) · [Экономика сознания](docs/VALUATION.ru.md#экономика-сознания--рынок-банченко-капуста-и-баннерно-партнёрская-модель) · [Краудфандинг](docs/VALUATION.ru.md#прогноз-краудфандинга-inspira-x) ·
+[Лестница роста](docs/VALUATION.ru.md#лестница-роста-стоимости-модельные-шаги) · [Пограничные опционы](docs/VALUATION.ru.md#пограничные-опционы-вне-диапазона) ·
+[Доказательства](docs/VALUATION.ru.md#статус-доказательств) · [Оговорки](docs/VALUATION.ru.md#обязательные-оговорки) · [Источники](docs/VALUATION.ru.md#источники)
+<!-- /excerpt -->
+
+</details>
 
 ---
 
-## Экосистема ASRP
+<!-- legacy-anchors --><a name="структура-репозитория"></a>
 
-<!-- ecosystem:start -->
-<!-- generated by tools/build_ecosystem.py from metadata.yaml (ecosystem:); do not edit by hand -->
-
-Этот репозиторий — точка входа. Каждая часть экосистемы хранит свои материалы в собственном открытом репозитории; здесь на них даны ссылки, без копий. Научные цифры и статусы здесь берутся из Научного хаба.
-
-**Исследования и доказательная база**
-
-| Репозиторий | Что там лежит | Зачем идти |
-|---|---|---|
-| [Научный хаб](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub)<br>`ASRP_Research_Hub` | реестр исследований ASRP: исследования, публикации, их статус и ссылки; источник истины для всех научных цифр здесь | проверить, что за исследование и на какой оно стадии |
-| [Патентный хаб](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)<br>`ASRP_Patents_Hub` | реестр патентных заявок, поданных исследователями ASRP как физическими лицами, и регистраций авторских прав в США, со стадиями и датами; заявка — не патент | найти номер заявки, дату подачи и последнюю стадию |
-
-Открытые репозитории исследований (5), у каждого свой код, данные и метод:
-- [Hyperbolic Field — плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study)
-- [Hyperbolic Field — дрожжи Saccharomyces cerevisiae](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study)
-- [Hyperbolic Field — сельскохозяйственное](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study)
-- [Реверс-инжиниринг UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study)
-- [Квантовый массив сенсоров отклонения времени (QTDSA)](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA)
-
-**Общие знания**
-
-| Репозиторий | Что там лежит | Зачем идти |
-|---|---|---|
-| [Общая память](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory)<br>`ASRP_All_Memory` | общая память ASRP: сущности, факты с источниками и статусом и связи между ними | найти факт и его источник |
-
-**Пресса и медиа**
-
-| Репозиторий | Что там лежит | Зачем идти |
-|---|---|---|
-| [Архив прессы](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents)<br>`ASRP_ASRP.press_Documents` | архив прессы: что о ASRP писали другие издания и что люди ASRP публиковали на чужих площадках | прочитать внешние публикации, собранные для истории |
-| [Медиакаталог](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents)<br>`ASRP_ASRP.media_Documents` | медиакаталог: интервью, статьи и материалы медиа ASRP | найти интервью или статью |
-
-**Школа**
-
-| Репозиторий | Что там лежит | Зачем идти |
-|---|---|---|
-| [Тексты школы](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents)<br>`ASRP_Arcanum12th_Documents` | бесплатные открытые тексты школы Arcanum12th: лекции, эссе, воспоминания и статьи | читать открытые тексты школы |
-| [Каталог курсов](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog)<br>`ASRP_Courses_Catalog` | каталог курсов школы Arcanum12th: чему учит каждый курс и на чём он построен; сами курсы продаёт школа | выбрать курс |
-
-*Вы здесь:* `ASRP_Ecosystem_Marketing` — точка входа: что построено в ASRP, на чём это стоит и как стать партнёром, поддержать, учиться или читать.
-
-<sub>Репозитории проверены на GitHub 2026-12-21. Закрытые модули не указаны.</sub>
-<!-- ecosystem:end -->
-
----
-
-## Интерактивный граф
-
-> 🌐 **Интерактивный граф экосистемы (браузер, EN/RU):** **<https://asrp-graph.surge.sh/preview.html>** — 147
-> сущностей · 246 связей · кликни для изучения связей, фильтр по типу, поиск, экспорт в PNG. Исходники: [`graph/`](graph/).
-
-Тот же граф с точки зрения потоков денег — в [`graph/MONEY_FLOW.ru.md`](graph/MONEY_FLOW.ru.md).
-
----
-
-## Структура репозитория
+<details><summary>Для сопровождающих: структура репозитория и пересборка</summary>
 
 ```
 ASRP_Ecosystem_Marketing/
@@ -1056,9 +1126,49 @@ ASRP_Ecosystem_Marketing/
 Пересобрать графику: `python3 tools/build_visuals.py` и `python3 tools/build_diagrams.py`, затем телефонные варианты рисунков — `python3 tools/gen_mobile_figures.py`. Повторить проверку на потери:
 `python3 tools/verify_no_loss.py`. Запустить тесты: `python3 -m unittest discover -s tests`.
 
+Пересобрать блок экосистемы, llms.txt и JSON-LD: `python3 tools/build_ecosystem.py`; выдержки: `python3 tools/build_readme_excerpts.py`.
+
+Строка значков до 2026-12-21 (заменена шестью значками в стиле семейства вверху; сохранена здесь для истории и проверки на потери):
+
+```text
+![Статус: ранняя стадия](https://img.shields.io/badge/статус-ранняя_стадия-yellow?style=flat-square)
+![Содержание на: 2 кв. 2026](https://img.shields.io/badge/содержание_на-2_кв._2026-ffa657?style=flat-square)
+![Структура обновлена: 2026-12](https://img.shields.io/badge/структура_обновлена-2026--12-2ea043?style=flat-square)
+![Language: EN/RU](https://img.shields.io/badge/Language-EN%2FRU-brightgreen?style=flat-square)
+![Лицензия: проприетарная](https://img.shields.io/badge/лицензия-проприетарная-blue?style=flat-square)
+[![Публикации и отчёты: 11 (Научный хаб)](https://img.shields.io/badge/Публикации_и_отчёты-11_(Научный_хаб)-34d399?style=flat-square)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md)
+![Патентные заявки: 7 в 6 семействах, не выданы](https://img.shields.io/badge/патентные_заявки-7_в_6_семействах,_не_выданы-818CF8?style=flat-square)
+[![Исследования: 14 в 8 семействах, 5 публичных](https://img.shields.io/badge/Исследования-14_в_8_семействах,_5_публичных-8957e5?style=flat-square)](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md)
+[![ASRP: Ecosystem](https://img.shields.io/badge/ASRP-Ecosystem-purple?style=flat-square)](https://asrp.tech)
+[![Interactive Graph: asrp-graph.surge.sh](https://img.shields.io/badge/Interactive%20Graph-asrp--graph.surge.sh-blue?logo=cytoscape&style=flat-square)](https://asrp-graph.surge.sh/preview.html)
+[![Поддержать нашу работу: asrp.tech/patrons](https://img.shields.io/badge/💛%20Поддержать%20нашу%20работу-asrp.tech%2Fpatrons-FBBF24?style=for-the-badge)](https://asrp.tech/ru/patrons)
+```
+
+</details>
+
 ---
 
+## Лицензия
+
+Проприетарная, все права защищены: см. [LICENSE](LICENSE), там же перечислены исключения. Она распространяется на тексты, рисунки, данные и инструменты этого репозитория; публикация не даёт лицензии. © 2023–2026 ASRP LLC + ТОО «Перспективные Научно-Исследовательские Разработки».
+
+<!-- legacy-anchors --><a name="контакты"></a>
+## Контактная информация
+
+| | |
+|---|---|
+| **Организация** | Advanced Scientific Research Projects LLC (ASRP LLC), Флорида, США |
+| **В Казахстане** | ТОО «Перспективные Научно-Исследовательские Разработки» (ТОО ПНИР) |
+| **Сайт** | [asrp.tech](https://asrp.tech) |
+| **E-mail** | `info@asrp.tech` |
+| **Telegram** | [@Arcanum12th_BOT](https://t.me/Arcanum12th_BOT) |
+| **GitHub** | [AdvancedScientificResearchProjects](https://github.com/AdvancedScientificResearchProjects) |
+| **Меценатам** | <https://asrp.tech/ru/patrons> · <https://asrp.tech/en/patrons> |
+| **Инвесторам** | <https://asrp.tech/ru/investors> · <https://asrp.tech/en/investors> |
+
 ## Оговорка
+
+Этот репозиторий — **точка входа в экосистему ASRP**, а не реестр, архив прессы или оферта: записи об исследованиях ведутся в [Научном хабе ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md), патентные записи — в [ASRP Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub), а эта страница даёт на них ссылки.
 
 Этот репозиторий описывает экосистему на ранней стадии. Это не публичная оферта; использование
 интеллектуальной собственности возможно только с письменного согласия. Исследовательские гипотезы на
@@ -1068,21 +1178,11 @@ ASRP_Ecosystem_Marketing/
 «Статус подтверждений» в конце каждой страницы. Часть оборонных материалов требует NDA. Полный текст примечаний — в разделе
 [Партнёрство и условия](docs/PARTNERSHIPS_AND_TERMS.ru.md#важные-примечания).
 
-## Контакты
-
-- *Сайт:* [asrp.tech](https://asrp.tech)
-- *Email:* `info@asrp.tech`
-- *Telegram:* [@Arcanum12th_BOT](https://t.me/Arcanum12th_BOT)
-- *GitHub:* [AdvancedScientificResearchProjects](https://github.com/AdvancedScientificResearchProjects)
-- *Меценатам:* <https://asrp.tech/ru/patrons> · <https://asrp.tech/en/patrons>
-- *Инвесторам:* <https://asrp.tech/ru/investors>
+**[English](README.md) | Русский.** Каждая страница существует в двух языковых версиях: `*.md` (английская) и
+`*.ru.md` (русская); графика — `*.en.svg` / `*.ru.svg`. Языки в тексте не смешиваются.
 
 ---
 
-<div align="center">
+**Последнее обновление:** 2026-12-21 · [↑ Наверх](#карта-экосистемы-asrp) · [EN](README.md) · [RU](README.ru.md)
 
-**© 2023–2026 ASRP LLC + ТОО «Перспективные Научно-Исследовательские Разработки». Все права защищены.**
-
-Последнее обновление: 1 декабря 2026 · **Языки:** [EN](README.md) · [RU](README.ru.md)
-
-</div>
+**Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)

@@ -4,7 +4,7 @@
 
 <div align="center">
 
-# ASRP Ecosystem — Research, Patents and Accreditations
+# ASRP Ecosystem — Research, Patent Applications and Accreditations
 
 </div>
 
@@ -14,7 +14,7 @@
 
 ## Scientific whitepapers
 
-The ASRP business model and scientific foundation are documented across **a family of peer-reviewed publications on ResearchGate** — each carrying a complete history of rejections (typically 4–5) before acceptance. Every canonical work has been published in a journal **except the BCI / Neural-Interfaces Technical Report**, which is currently issued as a report and will be released as a journal article shortly. Three flagship works are summarised below; the complete publication list (8+ canonical works including multiple versions) lives in [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций).
+The ASRP business model and scientific foundation are documented across **a family of peer-reviewed publications on ResearchGate** — each carrying a complete history of rejections (typically 4–5) before acceptance. Every canonical work has been published in a journal **except the BCI / Neural-Interfaces Technical Report**, which is currently issued as a report and will be released as a journal article shortly. Three flagship works are summarised below; the ResearchGate list (8 canonical works, including multiple versions — the ResearchGate subset of the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md)'s 11 publications and reports, 10 with a DOI) lives in [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций).
 
 **GMS / GFS architectural whitepaper (October 2024 → January 2025):**
 > Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. *«Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — right-brain technologies based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)»* · Preprint: [RG 384668260](https://www.researchgate.net/publication/384668260) (October 2024) · Extended preprint: [RG 384706504](https://www.researchgate.net/publication/384706504) · **Published article: [RG 388438082](https://www.researchgate.net/publication/388438082)** in *Journal of Investment Banking and Finance*, January 2025 · [DOI: 10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) · License: CC BY-NC-ND 4.0.
@@ -30,11 +30,12 @@ See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publica
 
 ---
 
-## Research & Patents Portfolio
+<a name="research--patents-portfolio"></a>
+## Research and patent applications
 
 **Seven patent applications in six families: six national applications with Kazpatent (Republic of Kazakhstan) and one PCT application (PCT/KZ2026/000010, deemed withdrawn on 12 May 2026); none has been granted.** The applicants are the individual inventors; no assignment to an ASRP company is documented, and «ТОО ПНИР» is the address for patent correspondence. Application numbers and statuses follow the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md). Public documentation repositories are listed below.
 
-| # · Patent | App № · Status · Public Repo |
+| # · Patent application | App № · Status · Public Repo |
 |---|---|
 | 1. **GFS — Global Forecasting System** | KZ 2025/1096.1<br>✅ Formal exam done → Substantive exam<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
 | 2. **ASRP.drift — Advanced Synchro Resonance Platform** | KZ 2026/0347.1 (incoming no. 413554)<br>🟡 Status after the 18 Aug 2026 reply deadline unconfirmed<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
@@ -46,7 +47,7 @@ See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publica
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
 
-**Inventors on patents:** Ovseannicova V.A. (MD), Kapustin M.M. (DE), Banchenko D.Y. (KZ).
+**Inventors on the patent applications:** Ovseannicova V.A. (MD), Kapustin M.M. (DE), Banchenko D.Y. (KZ).
 
 ---
 
@@ -58,8 +59,8 @@ See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publica
 |---|---|
 | 🇺🇸 **DARPA** (U.S. Defense Advanced Research Projects Agency)<br>**16 Sep 2025** | BAA Proposal-Portal Access<br>Extranet account active (login provided under NDA) |
 | 🇺🇸 **Tesla, Inc.**<br>**22 Aug 2025** | Tesla Business Program<br>Registered entity: ASRP LLC (FL) · Email: `info@asrp.tech` |
-| 🇰🇿 **Kazpatent** (Ministry of Justice of RK)<br>2024–2026 | 7 patent applications in 6 families, none granted (the PCT application deemed withdrawn)<br>See [Research & Patents Portfolio](#research--patents-portfolio) |
-| 🇺🇸 **U.S. Copyright Office**<br>2024 | Body Food System<br>TXu002116250 |
+| 🇰🇿 **Kazpatent** (Ministry of Justice of RK)<br>2024–2026 | 7 patent applications in 6 families, none granted (the PCT application deemed withdrawn)<br>See [Research and patent applications](#research-and-patent-applications) |
+| 🇺🇸 **U.S. Copyright Office**<br>2018–2026 | 3 registrations (works, not patents): Global Foresight System TXu002114560 · Body Food System TXu002116250 · Bearer of Souls (ASRP.art painting) VAu001586295 — per the [ASRP Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub) |
 | 🌐 **OSF Registry**<br>2026 | Yeast study preregistration<br>[osf.io/Jgt3h](https://osf.io/Jgt3h) |
 | 📝 **International Internal Medicine Journal**<br>2024 | ASRP.drift peer-reviewed publication<br>Linked from [asrp.drift page on asrp.tech](https://asrp.tech/ru/projects/asrp.drift) |
 | 🧪 **ResearchGate**<br>Active | Institutional lab page<br>[researchgate.net](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) |
@@ -72,7 +73,7 @@ See [`whitepaper/README.md`](../whitepaper/README.md) for the **complete publica
 
 <details><summary>Figure description</summary>
 
-ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) \| 28 Feb 2018, FL LLC name change \| 27 Jan 2024, KZ TOO filed (Baikonur) \| 10 Jun 2025, FL LLC reinstated \| 28 Feb 2026, FL LLC 2026 report + address change. Patent / Copyright: 2024, US Copyright · BFS \| 27 Nov 2024, Kazpatent · GFS \| 20 Sep 2025, Kazpatent · Inspira-X \| 8 Nov 2025, Kazpatent · Fractal + Biophotonic \| 2026, ASRP.art PCT withdrawn \| 24 Mar 2026, Kazpatent · ASRP.drift. Paper / preprint: Jan 2024, Preprint · Dream Sync \| 2024, Peer-review · ASRP.drift \| Oct 2024, Whitepaper · GMS/GFS \| Jan 2025, Journal pub. · JIBF. Accreditation: 22 Aug 2025, Tesla Business Program \| 16 Sep 2025, DARPA BAA accredited. Event: 11 Sep 2025, Theta Hackathon · Berlin \| Nov 2025, AstanaHub · Industry 4.0 Pitch. OSF preregistration: Apr 2026, OSF · Yeast preregistration.
+ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) \| 28 Feb 2018, FL LLC name change \| 27 Jan 2024, KZ TOO filed (Baikonur) \| 10 Jun 2025, FL LLC reinstated \| 28 Feb 2026, FL LLC 2026 report + address change. Patent applications: 20 Jun 2025, ASRP.art; KZ 2025/0592.1 \| 20 Sep 2025, Inspira-X; KZ 2025/0914.1 \| 8 Nov 2025, FBHFS, GFS, Biophotonic; KZ 2025/1095.1–1097.1 \| Mar 2026, × 7 Mar · PCT ASRP.art, withdrawn 12 May; ▲ 24 Mar · ASRP.drift. US copyright (works): Aug–Sep 2018, 27 Aug · Global Foresight System; 8 Sep · Body Food System \| 4 Jan 2026, Bearer of Souls (painting, ASRP.art). Paper / preprint: Jan 2024, Preprint · Dream Sync \| 2024, Peer-review · ASRP.drift \| Oct 2024, Whitepaper · GMS/GFS \| Jan 2025, Journal pub. · JIBF. Accreditation: 22 Aug 2025, Tesla Business Program \| 16 Sep 2025, DARPA BAA proposal-portal access. Event: 11 Sep 2025, Theta Hackathon · Berlin \| Nov 2025, AstanaHub · Industry 4.0 Pitch. OSF preregistration: Apr 2026, OSF · Yeast preregistration.
 
 </details>
 
@@ -84,17 +85,17 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 
 - **STATED** · The business model and science are documented in peer-reviewed publications on ResearchGate<br>*Evidence:* Six ResearchGate links on the page returned 403 to the automated request; review status not checked
 - **NOT VERIFIED** · Each canonical work was rejected typically 4-5 times before acceptance<br>*Evidence:* none on this page
-- **VERIFIED** · The complete publication list has 8+ canonical works<br>*Evidence:* whitepaper/README.md lists 8 canonical works (table rows 1-8)
+- **VERIFIED** · The ResearchGate list has 8 canonical works (a subset; the ASRP Research Hub lists 11 publications and reports, 10 with a DOI)<br>*Evidence:* whitepaper/README.md lists 8 canonical works (table rows 1-8); hub total as of 2026-12-21
 - **STATED** · Every canonical work is journal-published except the BCI / Neural-Interfaces Technical Report<br>*Evidence:* The status column of whitepaper/README.md says so; the file is the project's own, journal pages not checked
 - **STATED** · GMS / GFS whitepaper: preprint October 2024, article in Journal of Investment Banking and Finance in January 2025, DOI 10.17605/OSF.IO/P9KHU<br>*Evidence:* DOI link returned 200 (an OSF record); RG 384668260, 384706504, 388438082 returned 403; journal issue not linked
 - **NOT VERIFIED** · Banchenko-Market economic whitepaper (2024) was refused by venues in KZ, UA, US (Stanford-affiliated) and UK (Oxford-affiliated) before acceptance<br>*Evidence:* RG 378492156 returned 403; no refusal letters or named venues
 - **STATED** · Dream-synchronisation methodology: preprint January 2024, then a published article<br>*Evidence:* RG 377492383 and 378492219 returned 403; journal not named on this page
-- **VERIFIED** · Seven public documentation repositories exist for the patents and the copyright<br>*Evidence:* All seven denisbanchenko/Kazpatent_* URLs returned 200 on 2026-11-17
-- **STATED** · All patents are filed through Kazpatent under the listed application numbers (KZ 2025/1096.1, 2026/0347.1, 2025/0592.1, 2025/1097.1, 2025/1095.1, 2025/0914.1); the ASRP.art PCT application PCT/KZ2026/000010 was deemed withdrawn on 12 May 2026<br>*Evidence:* Numbers match the ASRP Research Hub; repositories are the project's own; no Kazpatent register record is linked and none was checked
+- **VERIFIED** · Seven public documentation repositories exist for the six patent applications and the Body Food System copyright<br>*Evidence:* All seven denisbanchenko/Kazpatent_* URLs returned 200 on 2026-11-17
+- **STATED** · All six national applications are filed through Kazpatent under the listed application numbers (KZ 2025/1096.1, 2026/0347.1, 2025/0592.1, 2025/1097.1, 2025/1095.1, 2025/0914.1); the ASRP.art PCT application PCT/KZ2026/000010 was deemed withdrawn on 12 May 2026<br>*Evidence:* Numbers match the ASRP Research Hub; repositories are the project's own; no Kazpatent register record is linked and none was checked
 - **STATED** · Examination stages: GFS, Biophotonic, Fractal and Inspira-X formal exam done; ASRP.art substantive exam; ASRP.drift status after the August 2026 reply deadline unconfirmed<br>*Evidence:* Project statement as of 2026-Q2, repositories linked (200); no Kazpatent correspondence shown
-- **STATED** · Body Food System is registered as US Copyright TXu002116250 (2024)<br>*Evidence:* Number given; repository returned 200; no U.S. Copyright Office record linked or checked
-- **STATED** · Inventors on the patents are Ovseannicova V.A., Kapustin M.M. and Banchenko D.Y.<br>*Evidence:* Project statement; repositories linked, contents not read
-- **NOT VERIFIED** · Patent stages differ between the English and Russian versions (GFS, Inspira-X)<br>*Evidence:* The two language versions differ: Russian says reply to formal exam sent (GFS) and pending (Inspira-X); not resolved
+- **STATED** · Body Food System is registered as US Copyright TXu002116250 (registered 2018-09-08 per the ASRP Patents Hub; earlier given here as 2024)<br>*Evidence:* Number given; repository returned 200; no U.S. Copyright Office record linked or checked
+- **STATED** · Inventors on the patent applications are Ovseannicova V.A., Kapustin M.M. and Banchenko D.Y.<br>*Evidence:* Project statement; repositories linked, contents not read
+- **NOT VERIFIED** · Application stages differ between the English and Russian versions (GFS, Inspira-X)<br>*Evidence:* The two language versions differ: Russian says reply to formal exam sent (GFS) and pending (Inspira-X); not resolved
 - **NOT VERIFIED** · DARPA BAA proposal-portal access, active, dated 16 Sep 2025<br>*Evidence:* Login provided under NDA; no public document
 - **NOT VERIFIED** · Tesla Business Program accreditation dated 22 Aug 2025, registered entity ASRP LLC (FL)<br>*Evidence:* none on this page beyond the entity name and a contact email
 - **STATED** · OSF preregistration of the Yeast study, 2026<br>*Evidence:* osf.io/Jgt3h returned 200; registration content not checked

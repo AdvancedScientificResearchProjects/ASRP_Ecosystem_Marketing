@@ -157,9 +157,11 @@ def f09(lang):
         y += 12
         ai = cv.box(BX, y, BW, c["ai"][0], c["ai"][1], stroke=VIOLET, center=True, title_size=16)
         y += ai[3] + 30
-        met = cv.box(BX, y, BW, c["met"][0], c["met"][1], stroke=AMBER, center=True, title_size=16)
+        met = cv.box(BX, y, BW, c["met"][0], c["met"][1], [(c["met_st"], AMBER)], stroke=AMBER, center=True,
+                     title_size=16)
         y += met[3] + 30
-        prem = cv.box(BX, y, BW, c["prem"][0], c["prem"][1], stroke=GREEN, center=True, title_size=16)
+        prem = cv.box(BX, y, BW, c["prem"][0], c["prem"][1], [(c["prem_st"], AMBER)], stroke=VIOLET, center=True,
+                      title_size=16)
         y += prem[3]
         down(cv, dc, worn)
         fan_out(cv, worn, sens)
@@ -222,50 +224,29 @@ def f11(lang):
 
 # --- 17 media strategy ------------------------------------------------------------------------
 def f17(lang):
-    c = dict(P.MEDIA[lang])
-    # a number stays with the word it counts (no line break between them)
-    c["raw"] = (re.sub(r"(\d) (?=[^\W\d])", "\\1\u00a0", c["raw"][0]), c["raw"][1])
-    X, PW = 52, 384   # left lane is wide enough for the turned 'B2B direct' label beside its arrowhead
-    rows1 = lambda spec_rows: [[s] for r in spec_rows for s in (r if isinstance(r, list) else [r])]
+    c = P.MEDIA[lang]
 
     def draw(cv):
-        y = head(cv, c["title"], None, c["tag"])
-        raw, rb = pan(cv, X, y, PW, c["raw"][0], MUTED, [c["raw"][1]])
-        ai, ab = pan(cv, X, raw[1] + raw[3] + 40, PW, c["ai"][0], BLUE, [c["ai"][1]])
-        pub, pb = pan(cv, X, ai[1] + ai[3] + 40, PW, c["pub"][0], AMBER, [c["pub"][1]])
-        vid, vb = pan(cv, X, pub[1] + pub[3] + 40, PW, c["vid"][0], GREEN, rows1(c["vid"][1]))
-        txt, tb = pan(cv, X, vid[1] + vid[3] + 34, PW, c["txt"][0], AMBER, rows1(c["txt"][1]))
-        par, qb = pan(cv, X, txt[1] + txt[3] + 34, PW, c["par"][0], MUTED, rows1(c["par"][1]))
-        dis, db = pan(cv, X, par[1] + par[3] + 40, PW, c["dis"][0], VIOLET, rows1(c["dis"][1]))
-        fun, fb = pan(cv, X, dis[1] + dis[3] + 40, PW, c["fun"][0], AMBER, [c["fun"][1]])
-        cx = X + PW / 2
-        # raw -> AI -> publisher -> video fan-out
-        cv.arrow([(cx, raw[1] + raw[3] + 3), (cx, ai[1] - 4)], label=c["ingest"],
-                 label_at=(cx + 12, raw[1] + raw[3] + 25), anchor="start", label_color=MUTED, label_box=120)
-        cv.arrow([(cx, ai[1] + ai[3] + 3), (cx, pub[1] - 4)], label=c["produce"],
-                 label_at=(cx + 12, ai[1] + ai[3] + 25), anchor="start", label_color=MUTED, label_box=130)
-        cv.arrow([(cx, pub[1] + pub[3] + 3), (cx, vid[1] - 4)])
-        # publisher -> text fan-out (left lane)
-        py, ty = pub[1] + pub[3] / 2, txt[1] + txt[3] / 2
-        cv.arrow([(X - 3, py), (22, py), (22, ty), (X - 4, ty)])
-        # raw -> parallel tracks (manual, left margin lane)
-        cv.arrow([(X - 3, raw[1] + 40), (8, raw[1] + 40), (8, par[1] + 60), (X - 4, par[1] + 60)], color=MUTED, dashed=True)
-        # fan-outs -> discovery (right lane), parallel tracks -> discovery
-        dy = dis[1] + dis[3] / 2
-        for tgt in (vid, txt):
-            ym = tgt[1] + tgt[3] / 2
-            cv.arrow([(X + PW + 3, ym), (456, ym), (456, dy), (X + PW + 4, dy)], color=VIOLET, dashed=True)
-        cv.arrow([(cx, par[1] + par[3] + 3), (cx, dis[1] - 4)], color=VIOLET, dashed=True)
-        # discovery -> funnel; LinkedIn long-form -> funnel as B2B direct
-        cv.arrow([(cx, dis[1] + dis[3] + 3), (cx, fun[1] - 4)], color=AMBER)
-        li = qb[2][0]
-        fy = fun[1] + fun[3] / 2
-        cv.arrow([(li[0] - 4, mid_y(li)), (22, mid_y(li)), (22, fy), (X - 4, fy)], color=AMBER)
-        cv.add("<g transform='translate(%d %.0f) rotate(-90)'>%s</g>"
-               % (X - 7, fy - 48, text(0, 0, c["b2b"], FS_SMALL, AMBER, "middle", 600, 0, 110)))
-        y = fun[1] + fun[3] + 34
-        return vlegend(cv, y, [("dashed", VIOLET, c["leg"][0]), ("dashed", MUTED, c["leg"][1]),
-                               ("solid", TEAL, c["leg"][2])])
+        y = head(cv, c["title"], c["sub"], c["tag"])
+        boxes = []
+        for t, l in c["boxes"]:
+            b = cv.box(BX, y, BW, t, l, stroke=TEAL, title_size=16)
+            if boxes:
+                down(cv, boxes[-1], b)
+            boxes.append(b)
+            y = b[1] + b[3] + 30
+        d = cv.box(BX, y, BW, c["dis"][0], c["dis"][1], stroke=VIOLET, title_size=16)
+        down(cv, boxes[-1], d)
+        y = d[1] + d[3] + 30
+        l = cv.box(BX, y, BW, c["lead"][0], c["lead"][1], [(c["planned"], AMBER)], stroke=VIOLET, title_size=16)
+        down(cv, d, l)
+        y = l[1] + l[3] + 30
+        m = cv.box(BX, y, BW, c["manual"][0], c["manual"][1], stroke=MUTED, title_size=16)
+        # asset -> manual track (left rail, dashed); manual -> discovery (right rail, dashed, upwards)
+        cv.arrow([left(boxes[0]), (LRAIL, mid_y(boxes[0])), (LRAIL, mid_y(m)), left(m)], color=MUTED, dashed=True)
+        cv.arrow([right(m), (RRAIL, mid_y(m)), (RRAIL, mid_y(d)), into_right(d)], color=MUTED, dashed=True)
+        y = m[1] + m[3] + 34
+        return vlegend(cv, y, c["leg"])
 
     return render("17-media-strategy", lang, c["title"], c["desc"], draw)
 
@@ -345,7 +326,7 @@ def lane_panels(cv, y, lanes, lang, break_txt, with_sub=False):
                 specs.append([dict(lines=break_txt, stroke=LINE)])
                 meta.append(None)
                 crossed = True
-            title = e["title"] if e["title"][:1] in "■▲●◆★○◐" else ((e["glyph"] + " " + e["title"]).strip())
+            title = e["title"] if e["title"][:1] in "■▲●◆★○◐×©" else ((e["glyph"] + " " + e["title"]).strip())
             specs.append([dict(title=title, lines=e["lines"], stroke=e.get("color", lane["color"]), title_size=16)])
             meta.append(e)
         title = (lane["glyph"] + " " + lane["name"]).strip()
@@ -378,7 +359,7 @@ def f03(lang):
             _, y = row2(cv, y, specs)
             y += 12
         y += 12
-        y, has_bar = lane_panels(cv, y, T.acc_lanes(lang), lang, c["break"])
+        y, has_bar = lane_panels(cv, y, T.acc_lanes(lang), lang, c["break"], with_sub=True)
         if has_bar:
             y = bar_note(cv, y + 4, c["bar"])
         return y

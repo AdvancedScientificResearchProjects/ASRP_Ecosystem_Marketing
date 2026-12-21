@@ -1,65 +1,50 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1574" width="480" height="1574" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1210" width="480" height="1210" role="img" aria-labelledby="t d">
 <title id="t">Юр. лица: хронология регистраций</title>
-<desc id="d">Юр. лица: хронология регистраций. TOO "PNIR" (Казахстан): ■ Регистрация, 27 января 2024 · Байконур | ★ Заявка в Казпатент, GFS · Ноябрь 2024 | ★ Заявка в Казпатент, Inspira-X · Сентябрь 2025 | ★ Заявки в Казпатент, Fractal + Biophotonic · Ноябрь 2025 | ★ Казпатент, ASRP.art PCT отозвана · 2026 | ★ Заявка в Казпатент, ASRP.drift KZ 2026/0347.1 · Март 2026. ASRP LLC (Флорида): ■ Регистрация, 10 октября 2017 | ◆ Смена названия, 28 февраля 2018 | ▲ Восстановление, 10 июня 2025 | ● Годовой отчёт, 2024 · подан 10 июня 2025 | ● Годовой отчёт, 2025 · подан 10 июня 2025 | ● Годовой отчёт, 2026 · подан 28 февраля 2026 | ◐ Смена адреса, 28 февраля 2026 · St. Petersburg, FL.</desc>
+<desc id="d">Юр. лица: хронология регистраций. TOO "PNIR" (Казахстан): ■ Регистрация, 27 января 2024 · Байконур. ASRP LLC (Флорида): ■ Регистрация, 10 октября 2017 | ◆ Смена названия, 28 февраля 2018 | ▲ Восстановление, 10 июня 2025 | ● Годовой отчёт, 2024 · подан 10 июня 2025 | ● Годовой отчёт, 2025 · подан 10 июня 2025 | ● Годовой отчёт, 2026 · подан 28 февраля 2026 | ◐ Смена адреса, 28 февраля 2026 · St. Petersburg, FL.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='1574' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1210' rx='12' fill='url(#bg)'/>
 
 <text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · ЮР. ЛИЦА</text>
 <text x='16' y='56' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Юр. лица: хронология</text>
 <text x='16' y='84' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>регистраций</text>
-<text x='16' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Две компании, их подачи и события реестров по датам</text>
-<rect x='16' y='141' width='448' height='586' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#818cf8'/>
-<text x='32' y='167' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>TOO "PNIR" (Казахстан)</text>
-<rect x='28' y='181' width='424.0' height='46' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
-<text x='42' y='212.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>BIN 240140033296</text>
-<rect x='28' y='239' width='424.0' height='69' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='42' y='271.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>■ Регистрация</text>
-<text x='42' y='293.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>27 января 2024 · Байконур</text>
-<rect x='28' y='320' width='424.0' height='69' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='42' y='352.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>★ Заявка в Казпатент</text>
-<text x='42' y='374.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>GFS · Ноябрь 2024</text>
-<rect x='28' y='401' width='424.0' height='69' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='42' y='433.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>★ Заявка в Казпатент</text>
-<text x='42' y='455.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Inspira-X · Сентябрь 2025</text>
-<rect x='28' y='482' width='424.0' height='69' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='42' y='514.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>★ Заявки в Казпатент</text>
-<text x='42' y='536.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Fractal + Biophotonic · Ноябрь 2025</text>
-<rect x='28' y='563' width='424.0' height='69' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='42' y='595.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>★ Казпатент</text>
-<text x='42' y='617.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.art PCT отозвана · 2026</text>
-<rect x='28' y='644' width='424.0' height='69' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
-<text x='42' y='676.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>★ Заявка в Казпатент</text>
-<text x='42' y='698.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.drift KZ 2026/0347.1 · Март 2026</text>
-<rect x='398.0' y='577.0' width='40' height='8' rx='4' fill='#818cf8' fill-opacity='0.7'/>
-<rect x='16' y='747' width='448' height='747' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#38bdf8'/>
-<text x='32' y='773' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>ASRP LLC (Флорида)</text>
-<rect x='28' y='787' width='424.0' height='46' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
-<text x='42' y='818.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Doc L17000209665</text>
-<rect x='28' y='845' width='424.0' height='69' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='42' y='877.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>■ Регистрация</text>
-<text x='42' y='899.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>10 октября 2017</text>
-<rect x='28' y='926' width='424.0' height='69' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
-<text x='42' y='958.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>◆ Смена названия</text>
-<text x='42' y='980.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>28 февраля 2018</text>
-<rect x='28' y='1007' width='424.0' height='68' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
-<text x='42' y='1038.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2019–2023</text>
-<text x='42' y='1060.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(событий нет)</text>
-<rect x='28' y='1087' width='424.0' height='69' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
-<text x='42' y='1119.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>▲ Восстановление</text>
-<text x='42' y='1141.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>10 июня 2025</text>
-<rect x='28' y='1168' width='424.0' height='69' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='42' y='1200.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>● Годовой отчёт</text>
-<text x='42' y='1222.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2024 · подан 10 июня 2025</text>
-<rect x='28' y='1249' width='424.0' height='69' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='42' y='1281.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>● Годовой отчёт</text>
-<text x='42' y='1303.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2025 · подан 10 июня 2025</text>
-<rect x='28' y='1330' width='424.0' height='69' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='42' y='1362.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>● Годовой отчёт</text>
-<text x='42' y='1384.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2026 · подан 28 февраля 2026</text>
-<rect x='28' y='1411' width='424.0' height='69' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='42' y='1443.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>◐ Смена адреса</text>
-<text x='42' y='1465.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>28 февраля 2026 · St. Petersburg, FL</text>
-<rect x='16' y='1510' width='40' height='8' rx='4' fill='#a5b4ce' fill-opacity='0.7'/>
-<text x='66' y='1518' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>полоса над годом: в источнике указан только</text>
-<text x='66' y='1538' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>год</text>
+<text x='16' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Две компании и события их реестров по датам</text>
+<text x='16' y='125' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(патентные заявки — не события компаний)</text>
+<rect x='16' y='160' width='448' height='247' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#818cf8'/>
+<text x='32' y='186' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>TOO "PNIR" (Казахстан)</text>
+<rect x='28' y='200' width='424.0' height='112' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
+<text x='42' y='231.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>BIN 240140033296</text>
+<text x='42' y='253.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Только адрес для патентной переписки; заявки</text>
+<text x='42' y='275.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>поданы исследователями как физлицами, не</text>
+<text x='42' y='297.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>компанией</text>
+<rect x='28' y='324' width='424.0' height='69' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='42' y='356.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>■ Регистрация</text>
+<text x='42' y='378.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>27 января 2024 · Байконур</text>
+<rect x='16' y='427' width='448' height='747' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#38bdf8'/>
+<text x='32' y='453' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>ASRP LLC (Флорида)</text>
+<rect x='28' y='467' width='424.0' height='46' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
+<text x='42' y='498.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Doc L17000209665</text>
+<rect x='28' y='525' width='424.0' height='69' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='42' y='557.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>■ Регистрация</text>
+<text x='42' y='579.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>10 октября 2017</text>
+<rect x='28' y='606' width='424.0' height='69' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='42' y='638.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>◆ Смена названия</text>
+<text x='42' y='660.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>28 февраля 2018</text>
+<rect x='28' y='687' width='424.0' height='68' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.6'/>
+<text x='42' y='718.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2019–2023</text>
+<text x='42' y='740.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(событий нет)</text>
+<rect x='28' y='767' width='424.0' height='69' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='42' y='799.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>▲ Восстановление</text>
+<text x='42' y='821.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>10 июня 2025</text>
+<rect x='28' y='848' width='424.0' height='69' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='42' y='880.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>● Годовой отчёт</text>
+<text x='42' y='902.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2024 · подан 10 июня 2025</text>
+<rect x='28' y='929' width='424.0' height='69' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='42' y='961.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>● Годовой отчёт</text>
+<text x='42' y='983.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2025 · подан 10 июня 2025</text>
+<rect x='28' y='1010' width='424.0' height='69' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='42' y='1042.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>● Годовой отчёт</text>
+<text x='42' y='1064.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2026 · подан 28 февраля 2026</text>
+<rect x='28' y='1091' width='424.0' height='69' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='42' y='1123.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>◐ Смена адреса</text>
+<text x='42' y='1145.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>28 февраля 2026 · St. Petersburg, FL</text>
 </svg>

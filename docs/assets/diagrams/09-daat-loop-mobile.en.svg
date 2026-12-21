@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 954" width="480" height="954" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1000" width="480" height="1000" role="img" aria-labelledby="t d">
 <title id="t">DAAT Crystal measurement loop</title>
 <desc id="d">DAAT Crystal (grown in hyperbolic field) is worn by user. The user is measured by four sensors: EEG (gamma / alpha ratio), HRV (heart-brain coherence), GSR (SNS / PNS balance) and Inspira-X (respiratory biosensor). All four go into the ASRP.drift AI (interpretation), which produces Metrics: plus working memory, minus mental noise, plus cognitive load. Metrics lead to Premium B2C + B2B (individuals, executives).</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='954' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1000' rx='12' fill='url(#bg)'/>
 
 <text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · PRODUCTS</text>
 <text x='16' y='56' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>DAAT Crystal measurement loop</text>
@@ -27,14 +27,16 @@
 <rect x='36' y='627' width='408' height='69' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
 <text x='240.0' y='659.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>ASRP.drift AI</text>
 <text x='240.0' y='681.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>data readout</text>
-<rect x='36' y='726' width='408' height='113' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
+<rect x='36' y='726' width='408' height='136' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
 <text x='240.0' y='758.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Metrics</text>
 <text x='240.0' y='780.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>+ working memory</text>
 <text x='240.0' y='802.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>− mental noise</text>
 <text x='240.0' y='824.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>+ cognitive load</text>
-<rect x='36' y='869' width='408' height='69' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='240.0' y='901.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Premium B2C + B2B</text>
-<text x='240.0' y='923.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>individuals · executives</text>
+<text x='240.0' y='847.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='middle' font-weight='800'>○ target, not measured</text>
+<rect x='36' y='892' width='408' height='92' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
+<text x='240.0' y='924.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Premium B2C + B2B</text>
+<text x='240.0' y='946.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>individuals · executives</text>
+<text x='240.0' y='969.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='middle' font-weight='800'>○ target market</text>
 <defs><marker id='m38bdf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker></defs>
 <path d='M240.0,185.0 L240.0,208.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
 <path d='M32.0,235.5 L18.0,235.5 L18.0,317.5 L32.0,317.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
@@ -46,5 +48,5 @@
 <path d='M447.0,483.5 L462.0,483.5 L462.0,661.5 L448.0,661.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
 <path d='M447.0,566.5 L462.0,566.5 L462.0,661.5 L448.0,661.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
 <path d='M240.0,699.0 L240.0,722.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M240.0,842.0 L240.0,865.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M240.0,865.0 L240.0,888.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
 </svg>

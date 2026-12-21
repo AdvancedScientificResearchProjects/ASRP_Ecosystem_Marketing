@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3571" width="480" height="3571" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1491" width="480" height="1491" role="img" aria-labelledby="t d">
 <title id="t">Российский рынок: реклама и онлайн-образование</title>
-<desc id="d">Российский рынок: реклама и онлайн-образование. Интернет-сервисы - 52,0 % объёма медийной рекламы 2025 года по данным АКАР (D71: 510,1 млрд ₽ из 981,6 млрд ₽); выручка топ-100 российских компаний онлайн-образования - 43,5 млрд ₽ в III кв. 2026 (Smart Ranking, THIRD-PARTY ESTIMATE).  Источник: АКАР; Smart Ranking; Skillbox Media (со ссылкой на Smart Ranking) (строки R14-001…R14-019); расчёт D71; получено 2026-12-08. Статус - строки АКАР - VERIFIED, Smart Ranking - рейтинговое агентство; по статусу строк: проверено: R14-001…R14-009; вторичный источник: R14-015…R14-019; оценка третьей стороны: R14-010…R14-014; D71: проверено исходные данные.</desc>
+<desc id="d">Российский рынок: реклама и онлайн-образование. Интернет-сервисы получили 52,0 % медийной рекламы России в 2025 году (D71: 510,1 млрд ₽ из 981,6 млрд ₽, АКАР); топ-100 компаний онлайн-образования заработали 43,5 млрд ₽ в III кв. 2026 (Smart Ranking, оценка третьей стороны).  Источник: АКАР; Smart Ranking (строки R14-001…R14-003, R14-005, R14-009, R14-010, R14-012); расчёт D71; получено 2026-12-08. Статус - строки АКАР - VERIFIED, Smart Ranking - рейтинговое агентство; по статусу строк: проверено: R14-001…R14-003, R14-005, R14-009; оценка третьей стороны: R14-010, R14-012; D71: проверено исходные данные.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='3571' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1491' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='32' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>РУБЛИ, ПО ЕДИНИЦАМ</text>
 <text x='24' y='68' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Российский рынок: реклама и</text>
@@ -10,12 +10,12 @@
 <text x='24' y='124' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Строки в рублях: АКАР и Smart Ranking; панели по</text>
 <text x='24' y='144' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>единицам</text>
 <g transform='translate(0,66)'>
-<text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Интернет-сервисы - 52,0 % объёма</text>
-<text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>медийной рекламы 2025 года по данным</text>
-<text x='24' y='150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>АКАР (D71: 510,1 млрд ₽ из</text>
-<text x='24' y='172' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>981,6 млрд ₽); выручка топ-100</text>
-<text x='24' y='194' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>российских компаний онлайн-образования</text>
-<text x='24' y='216' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>- 43,5 млрд ₽ в III кв. 2026 (Smart Ranking,</text>
+<text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Интернет-сервисы получили 52,0 %</text>
+<text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>медийной рекламы России в 2025 году</text>
+<text x='24' y='150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>(D71: 510,1 млрд ₽ из 981,6 млрд ₽,</text>
+<text x='24' y='172' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>АКАР); топ-100 компаний</text>
+<text x='24' y='194' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>онлайн-образования заработали</text>
+<text x='24' y='216' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>43,5 млрд ₽ в III кв. 2026 (Smart Ranking,</text>
 <text x='24' y='238' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>оценка третьей стороны).</text>
 <rect x='24' y='266' width='432.0' height='699' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
 <text x='42' y='298' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>АКАР: объём рекламы в 2025 году</text>
@@ -46,94 +46,23 @@
 <text x='42' y='892' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-005 · 2025 · проверено</text>
 <rect x='42.0' y='907.0' width='16.4' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
 <text x='68.4' y='925' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>60,9 млрд ₽</text>
-<rect x='24' y='977' width='432.0' height='336' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42' y='1009' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>АКАР: части 2026 года</text>
-<text x='42' y='1029' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>млрд ₽; диапазоны как опубликованы; периоды</text>
-<text x='42' y='1050' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>короче года</text>
-<text x='42' y='1091' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Объём рекламы январь-сентябрь 2026</text>
-<text x='42' y='1134' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='28' fill='#38bdf8' text-anchor='start' font-weight='800'>723–728 млрд ₽</text>
-<text x='42' y='1158' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-007 · янв.-сен. 2026 · проверено</text>
-<text x='42' y='1203' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Сегмент интернет-сервисов, I кв. 2026</text>
-<text x='42' y='1246' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='28' fill='#38bdf8' text-anchor='start' font-weight='800'>117,0–118,0 млрд ₽</text>
-<text x='42' y='1270' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-008 · I кв. 2026 · проверено</text>
-<rect x='24' y='1325' width='432.0' height='224' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42' y='1357' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>АКАР: маркетинговые коммуникации</text>
-<text x='42' y='1377' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>трлн ₽; 2025 год</text>
-<text x='42' y='1418' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Общий рынок маркетинговых</text>
-<text x='42' y='1439' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>коммуникаций</text>
-<text x='42' y='1482' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='28' fill='#38bdf8' text-anchor='start' font-weight='800'>&gt;2,4 трлн ₽</text>
-<text x='42' y='1506' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-004 · 2025 · проверено</text>
-<rect x='24' y='1561' width='432.0' height='260' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42' y='1593' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>АКАР: рост рекламного рынка</text>
-<text x='42' y='1613' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проценты; текст как в источнике</text>
-<text x='42' y='1654' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Динамика роста рекламного рынка (2023,</text>
-<text x='42' y='1675' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>2024, 2025, I кв. 2026)</text>
-<text x='42' y='1696' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='600'>+5 % в I кв. 2026 (2023 +30 %, 2024 +24 %,</text>
-<text x='42' y='1717' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='600'>2025 +8,5 %)</text>
-<text x='42' y='1738' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Динамика роста рекламного рынка (2023, 2024,</text>
-<text x='42' y='1759' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2025, I кв. 2026) · R14-006 · I кв. 2026 к I кв. 2025</text>
-<text x='42' y='1780' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>· проверено</text>
-<rect x='24' y='1833' width='432.0' height='503' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42' y='1865' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Smart Ranking: топ-100</text>
-<text x='42' y='1887' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>онлайн-образования</text>
-<text x='42' y='1907' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>млрд ₽; столбцы за квартал на одной шкале;</text>
-<text x='42' y='1928' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>девять месяцев - другой период</text>
-<text x='42' y='1951' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>шкала: 0–43,5 млрд ₽</text>
-<text x='42' y='1992' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Выручка топ-100 компаний, III кв. 2026</text>
-<text x='42' y='2013' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-010 · III кв. 2026 · оценка третьей стороны</text>
-<rect x='42.0' y='2028.0' width='274.4' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='326.4' y='2046' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>43,5 млрд ₽</text>
-<text x='42' y='2088' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Выручка сегмента взрослого ДПО, III кв.</text>
-<text x='42' y='2109' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>2026</text>
-<text x='42' y='2130' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-012 · III кв. 2026 · оценка третьей стороны</text>
-<rect x='42.0' y='2145.0' width='69.4' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='121.4' y='2163' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>11 млрд ₽</text>
-<text x='42' y='2205' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Выручка топ-100 компаний, 9 месяцев 2026</text>
-<text x='42' y='2248' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='28' fill='#38bdf8' text-anchor='start' font-weight='800'>119 млрд ₽</text>
-<text x='42' y='2272' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-011 · янв.-сен. 2026 ·</text>
-<text x='42' y='2293' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>оценка третьей стороны</text>
-<rect x='24' y='2348' width='432.0' height='526' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42' y='2380' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Smart Ranking: доли и рост</text>
-<text x='42' y='2400' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проценты; текст как в источнике</text>
-<text x='42' y='2441' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Доля повторных продаж среди опрошенных</text>
-<text x='42' y='2462' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>участников рейтинга</text>
-<text x='42' y='2505' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='28' fill='#38bdf8' text-anchor='start' font-weight='800'>60 %</text>
-<text x='42' y='2529' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-013 · 2026 к году ранее ·</text>
-<text x='42' y='2550' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>оценка третьей стороны</text>
-<text x='42' y='2595' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Ряд квартального роста выручки г/г</text>
-<text x='42' y='2616' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>I кв. 2021 - III кв. 2026</text>
-<text x='42' y='2659' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='28' fill='#38bdf8' text-anchor='start' font-weight='800'>12 %</text>
-<text x='42' y='2683' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-014 · III кв. 2026 · оценка третьей стороны</text>
-<text x='42' y='2728' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Рост выручки по сегментам 2025: детское и</text>
-<text x='42' y='2749' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>взрослое ДПО</text>
-<text x='42' y='2770' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='600'>20 % и 6 %</text>
-<text x='42' y='2791' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Рост выручки по сегментам 2025: детское и</text>
-<text x='42' y='2812' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>взрослое ДПО · R14-019 · 2025 к 2024 ·</text>
-<text x='42' y='2833' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>вторичный источник</text>
-<rect x='24' y='2886' width='432.0' height='541' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42' y='2918' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Smart Ranking: крупнейшие компании,</text>
-<text x='42' y='2940' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>2025</text>
-<text x='42' y='2960' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>млрд ₽; выручка от профильного продукта;</text>
-<text x='42' y='2981' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>своя шкала</text>
-<text x='42' y='3004' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>шкала: 0–12,7 млрд ₽</text>
-<text x='42' y='3045' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Skyeng (Smart Ranking top-10)</text>
-<text x='42' y='3066' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-015 · 2025 · вторичный источник</text>
-<rect x='42.0' y='3081.0' width='274.4' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='326.4' y='3099' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>12,7 млрд ₽</text>
-<text x='42' y='3141' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Yandex Praktikum (Smart Ranking top-10)</text>
-<text x='42' y='3162' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-016 · 2025 · вторичный источник</text>
-<rect x='42.0' y='3177.0' width='190.1' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='242.1' y='3195' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>8,8 млрд ₽</text>
-<text x='42' y='3237' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Uchi.ru (Smart Ranking top-10)</text>
-<text x='42' y='3258' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-017 · 2025 · вторичный источник</text>
-<rect x='42.0' y='3273.0' width='155.5' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='207.5' y='3291' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>7,2 млрд ₽</text>
-<text x='42' y='3333' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Foxford (Smart Ranking top-10)</text>
-<text x='42' y='3354' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-018 · 2025 · вторичный источник</text>
-<rect x='42.0' y='3369.0' width='125.3' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
-<text x='177.3' y='3387' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>5,8 млрд ₽</text>
-<line x1='24.0' y1='3439.0' x2='456.0' y2='3439.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='3463' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: АКАР; Smart Ranking и другие; получено</text>
-<text x='24' y='3484' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2026-12-08.</text>
+<rect x='24' y='977' width='432.0' height='370' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42' y='1009' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Smart Ranking: онлайн-образование, III</text>
+<text x='42' y='1031' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>кв. 2026</text>
+<text x='42' y='1051' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>млрд ₽; один квартал; линейная шкала от 0;</text>
+<text x='42' y='1072' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>оценка рейтингового агентства</text>
+<text x='42' y='1095' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>шкала: 0–43,5 млрд ₽</text>
+<text x='42' y='1136' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Выручка топ-100 компаний, III кв. 2026</text>
+<text x='42' y='1157' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-010 · III кв. 2026 · оценка третьей стороны</text>
+<rect x='42.0' y='1172.0' width='274.4' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='326.4' y='1190' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>43,5 млрд ₽</text>
+<text x='42' y='1232' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Выручка сегмента взрослого ДПО, III кв.</text>
+<text x='42' y='1253' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>2026</text>
+<text x='42' y='1274' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R14-012 · III кв. 2026 · оценка третьей стороны</text>
+<rect x='42.0' y='1289.0' width='69.4' height='24.0' rx='4' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
+<text x='121.4' y='1307' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>11 млрд ₽</text>
+<line x1='24.0' y1='1359.0' x2='456.0' y2='1359.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1383' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: АКАР; Smart Ranking; расчёт; получено</text>
+<text x='24' y='1404' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2026-12-08.</text>
 </g>
 </svg>

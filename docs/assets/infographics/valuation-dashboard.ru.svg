@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 836" width="1200" height="836" role="img" aria-labelledby="t d">
 <title id="t">Капитализация экосистемы ASRP — потенциал</title>
-<desc id="d">Панель оценки. Диапазоны сводных сценариев: консервативный 0,8–1,5 млн долларов (затратный пол: ядро на P10 плюс статьи этого репозитория по себестоимости), базовый 3–5 млн (середина скоринга плюс ядро на P50 плюс валидация меценатами), верхний 10–22 млн (только при выданных патентах и подписанных контрактах B2G/B2B). Вычисленное ядро активов из живых моделей смежных репозиториев, 2026-12-01: AION 739 287 долларов, иерархия агентов 425 308 долларов, прочие активы 118 000 долларов, итого 1 282 595 доллара на P50; диапазон 485 484 – 2 224 216 долларов P10–P90. Справочные полосы: тендерный потенциал 5–25 млн долларов на программу при заключении контракта; цель краудфандинга 50–250 тыс. долларов, в планах; штатный эквивалент 114,7 млн долларов в год — справочная метрика, никогда не прибавляется к стоимости.</desc>
+<desc id="d">Панель оценки. Диапазоны сводных сценариев: консервативный 1,5–2,2 млн долларов (затратный пол: итоговая затратная база на полу плюс середина ИС), базовый 4–6 млн (середина скоринга плюс итоговая затратная база около 1,95 млн плюс валидация меценатами), верхний 10–22 млн (только при выданных патентах и подписанных контрактах B2G/B2B). Вычисленное ядро активов из живых моделей смежных репозиториев, 2026-12-01: AION 739 287 долларов, иерархия агентов 425 308 долларов, прочие активы 118 000 долларов, итого 1 282 595 доллара на P50; диапазон 485 484 – 2 224 216 долларов P10–P90. Справочные полосы: тендерный потенциал 5–25 млн долларов на программу при заключении контракта; цель краудфандинга 50–250 тыс. долларов, в планах; штатный эквивалент 114,7 млн долларов в год — справочная метрика, никогда не прибавляется к стоимости.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='836' rx='12' fill='url(#bg)'/>
 
@@ -145,16 +145,16 @@
 <text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · ОЦЕНКА</text>
 <text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800' letter-spacing='1.2'>Сводные сценарии экосистемы</text>
 <text x='24' y='174' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Консервативный — затратный пол</text>
-<text x='24' y='197' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ядро P10 + сырые корпуса с дисконтом</text>
+<text x='24' y='197' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>затратная база на полу + середина ИС</text>
 <line x1='432' y1='176' x2='1128' y2='176' stroke='#2a3b5e' stroke-opacity='0.55' stroke-width='2'/>
 <defs><linearGradient id='g3' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#94a3b8'/><stop offset='1' stop-color='#94a3b8'/></linearGradient></defs>
-<rect x='466' y='166' width='23.2' height='24' fill='url(#g3)' stroke='#94a3b8' stroke-width='1'/>
-<rect x='467' y='167' width='21.2' height='7.7' fill='#ffffff' opacity='0.16'/>
-<path d='M466,166 L490.0,166 L497.0,159 L473.8,159 Z' fill='#94a3b8'/>
-<path d='M490.0,166 L497.0,159 L497.0,183 L490.0,190 Z' fill='#94a3b8'/>
-<text x='502.0' y='183' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='800'>$1,2–2 млн</text>
-<text x='24' y='262' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Базовый — скоринг + измеренные репо</text>
-<text x='24' y='285' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ядро P50 + $2,32 млн портфель</text>
+<rect x='475' y='166' width='20.3' height='24' fill='url(#g3)' stroke='#94a3b8' stroke-width='1'/>
+<rect x='476' y='167' width='18.3' height='7.7' fill='#ffffff' opacity='0.16'/>
+<path d='M475,166 L495.8,166 L502.8,159 L482.5,159 Z' fill='#94a3b8'/>
+<path d='M495.8,166 L502.8,159 L502.8,183 L495.8,190 Z' fill='#94a3b8'/>
+<text x='507.8' y='183' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='800'>$1,5–2,2 млн</text>
+<text x='24' y='262' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Базовый — скоринг + затратная база</text>
+<text x='24' y='285' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>середина скоринга + ≈$1,95 млн</text>
 <line x1='432' y1='264' x2='1128' y2='264' stroke='#2a3b5e' stroke-opacity='0.55' stroke-width='2'/>
 <defs><linearGradient id='g4' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#34d399'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>
 <rect x='548' y='254' width='58.0' height='24' fill='url(#g4)' stroke='#34d399' stroke-width='1'/>
@@ -224,9 +224,9 @@
 <rect x='26' y='678' width='540' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
 <text x='296.0' y='700' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Тендерный коридор: $5–25 млн/программа при контракте</text>
 <defs><linearGradient id='g15' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#38bdf8'/><stop offset='1' stop-color='#38bdf8'/></linearGradient></defs>
-<rect x='580' y='676' width='477' height='38' rx='19' fill='#121e34' fill-opacity='0.50' stroke='url(#g15)' stroke-width='1.4'/>
-<rect x='582' y='678' width='473' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
-<text x='818.5' y='700' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Измерено $1,86 млн · номинал команды $2,40 млн</text>
+<rect x='580' y='676' width='542' height='38' rx='19' fill='#121e34' fill-opacity='0.50' stroke='url(#g15)' stroke-width='1.4'/>
+<rect x='582' y='678' width='538' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>
+<text x='851.0' y='700' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Затратная база ≈$1,95 млн · номинал команды $2,62 млн</text>
 <defs><linearGradient id='g16' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#a5b4ce'/><stop offset='1' stop-color='#a5b4ce'/></linearGradient></defs>
 <rect x='24' y='720' width='473' height='38' rx='19' fill='#121e34' fill-opacity='0.50' stroke='url(#g16)' stroke-width='1.4'/>
 <rect x='26' y='722' width='469' height='6.1' rx='17' fill='#ffffff' opacity='0.05'/>

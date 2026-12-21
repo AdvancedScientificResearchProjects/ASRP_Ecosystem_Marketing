@@ -4,7 +4,7 @@ One grammar for all five: numbered stage cards, arrows between them, the final o
 gold outline, long chains wrapped onto a second row. Labels are transcribed from the source PNG;
 nothing is added. English and Russian are separate files. Run through tools/build_diagrams.py.
 """
-from svgkit import Canvas, text, TEAL, VIOLET, GOLD, AMBER, INK, PANEL, BG0, FS_SMALL, FS_KICKER, RADIUS
+from svgkit import Canvas, text, TEAL, VIOLET, GOLD, AMBER, GREEN, INK, PANEL, BG0, FS_SMALL, FS_KICKER, RADIUS
 
 OUT = "docs/assets/diagrams/"
 W = 1200
@@ -111,51 +111,55 @@ def uap(lang):
 PLASMA = {
     "en": {
         "title": "Blood Plasma / Hyperbolic Biomed → Medical Centers",
+        "sub": "Three steps, then three possible outcomes: targets, no agreement signed",
         "tag": "ASRP · FUNNEL",
-        "desc": ("Three steps in a row, then three parallel outcomes. 1 Blood plasma study (reproduced by "
-                 "V. Ovseannicova). 2 Open repo + analysis (ASRP.science, LinkedIn). 3 LinkedIn content in hype "
-                 "peaks. Step 3 leads to three outcomes: 4a Cortical Labs engaged (status: active negotiations), "
-                 "4b Stanford-class medical centers (top-tier medical centers, pharma), 4c Biocomputing companies."),
-        "st": [("Blood plasma study", ["(reproduced by V. Ovseannicova)"]),
-               ("Open repo + analysis", ["(ASRP.science · LinkedIn)"]),
-               ("LinkedIn content in hype peaks", [])],
-        "out": [("4a", "Cortical Labs engaged", [], [("● active negotiations", TEAL)]),
-                ("4b", "Stanford-class medical centers", ["top-tier medical centers · pharma"], []),
-                ("4c", "Biocomputing companies", [], [])],
+        "desc": ("Three steps in a row, then three possible outcomes. 1 Blood plasma study, reproduced by the ASRP "
+                 "team (public study). 2 Open repo + analysis (ASRP.science, LinkedIn). 3 LinkedIn posts timed to "
+                 "topic interest. Step 3 leads to three outcomes: 4a Cortical Labs, a contact, not a partnership "
+                 "(talks, no agreement); 4b medical centers and pharma (target); 4c biocomputing companies (target)."),
+        "st": [("Blood plasma study", ["(reproduced by the ASRP team)"], [("● public study", GREEN)]),
+               ("Open repo + analysis", ["(ASRP.science · LinkedIn)"], []),
+               ("LinkedIn posts timed to topic interest", [], [])],
+        "out": [("4a", "Cortical Labs", ["contact, not a partnership"], [("○ talks, no agreement", AMBER)]),
+                ("4b", "Medical centers · pharma", [], [("○ target", AMBER)]),
+                ("4c", "Biocomputing companies", [], [("○ target", AMBER)])],
+        "leg": "○ = not reached: target or talks without agreement",
     },
     "ru": {
         "title": "Плазма крови / Hyperbolic Biomed → Медцентры",
+        "sub": "Три шага, затем три возможных результата: цели, соглашений нет",
         "tag": "ASRP · ВОРОНКА",
-        "desc": ("Три шага подряд, затем три параллельных результата. 1 Исследование плазмы крови "
-                 "(воспроизведено В. Овсянниковой). 2 Открытый репо + анализ (ASRP.science, LinkedIn). "
-                 "3 LinkedIn-контент в пики хайпа. Шаг 3 ведёт к трём результатам: 4a Cortical Labs вышла на "
-                 "связь (статус: активные переговоры), 4b Медцентры класса Stanford (медцентры топ-уровня, "
-                 "фарма), 4c Биокомпьютерные компании."),
-        "st": [("Исследование плазмы крови", ["(воспроизведено В. Овсянниковой)"]),
-               ("Открытый репо + анализ", ["(ASRP.science · LinkedIn)"]),
-               ("LinkedIn-контент в пики хайпа", [])],
-        "out": [("4a", "Cortical Labs вышла на связь", [], [("● активные переговоры", TEAL)]),
-                ("4b", "Медцентры класса Stanford", ["Медцентры топ-уровня · фарма"], []),
-                ("4c", "Биокомпьютерные компании", [], [])],
+        "desc": ("Три шага подряд, затем три возможных результата. 1 Исследование плазмы крови, воспроизведено "
+                 "командой ASRP (открытое исследование). 2 Открытый репо + анализ (ASRP.science, LinkedIn). "
+                 "3 Посты в LinkedIn на пике интереса к теме. Шаг 3 ведёт к трём результатам: 4a Cortical Labs — "
+                 "контакт, не партнёрство (переговоры, соглашения нет); 4b медцентры и фарма (цель); "
+                 "4c биокомпьютерные компании (цель)."),
+        "st": [("Исследование плазмы крови", ["(воспроизведено командой ASRP)"], [("● открытое исследование", GREEN)]),
+               ("Открытый репо + анализ", ["(ASRP.science · LinkedIn)"], []),
+               ("Посты в LinkedIn на пике интереса к теме", [], [])],
+        "out": [("4a", "Cortical Labs", ["контакт, не партнёрство"], [("○ переговоры, соглашения нет", AMBER)]),
+                ("4b", "Медцентры · фарма", [], [("○ цель", AMBER)]),
+                ("4c", "Биокомпьютерные компании", [], [("○ цель", AMBER)])],
+        "leg": "○ = не достигнуто: цель или переговоры без соглашения",
     },
 }
 
 
 def plasma(lang):
     c = PLASMA[lang]
-    H = 480
-    cv = Canvas(W, H, c["title"], c["desc"], c["title"], None, c["tag"])
-    w, h, gap = 244, 116, 44
-    ymid = 275
+    H = 530
+    cv = Canvas(W, H, c["title"], c["desc"], c["title"], c["sub"], c["tag"])
+    w, h, gap = 236, 160, 40
+    ymid = 290
     boxes = []
-    for i, (t, l) in enumerate(c["st"]):
-        boxes.append(stage(cv, M + i * (w + gap), ymid - h / 2, w, h, str(i + 1), t, l))
+    for i, (t, l, st) in enumerate(c["st"]):
+        boxes.append(stage(cv, M + i * (w + gap), ymid - h / 2, w, h, str(i + 1), t, l, st))
     for a, b in zip(boxes, boxes[1:]):
         cv.arrow([right(a), left(b)])
-    ow, oh, ox = 300, 98, W - M - 300
+    ow, oh, ox = 320, 116, W - M - 320
     last = boxes[-1]
     for k, (n, t, l, s) in enumerate(c["out"]):
-        oy = 108 + k * (oh + 20)
+        oy = 104 + k * (oh + 16)
         o = stage(cv, ox, oy, ow, oh, n, t, l, s, final=True)
         cy = oy + oh / 2
         sx = last[0] + last[2] + 3
@@ -291,18 +295,22 @@ ENG = {
                  "repo (GitHub + ResearchGate). 3 Peer-preprint publication (preprint / journal). 4 LinkedIn "
                  "content wave (aligned with target hype). 5 Comment / direct outreach (on target's post). "
                  "6 Feedback / inbound (visible signal). 7 Bilateral messaging. 8 Negotiation / contract, the "
-                 "final stage. Two logged cases sit at their current stage, shown as dashed links. Case NSWC IHD "
-                 "(Cardillo), April 2026, LinkedIn comment, feedback pending, at step 6. Case Cortical Labs, "
-                 "2025-2026, Blood Plasma study, active negotiations, at step 7."),
+                 "final stage; no contract signed. Two logged cases sit at their current stage, shown as dashed "
+                 "links; both are contacts, not partnerships. Case NSWC IHD, April 2026, LinkedIn comment, "
+                 "feedback pending, at step 6. Case Cortical Labs, 2025-2026, Blood Plasma study, talks, no "
+                 "agreement, at step 7."),
         "st": [("Reverse engineering", ["(internal competence)"]), ("Open scientific repo", ["(GitHub + ResearchGate)"]),
                ("Peer-preprint publication", ["(preprint / journal)"]),
-               ("LinkedIn content wave", ["(aligned with target hype)"]),
+               ("LinkedIn content wave", ["(timed to topic interest)"]),
                ("Comment / direct outreach", ["(on target's post)"]), ("Feedback / inbound", ["(visible signal)"]),
                ("Bilateral messaging", []), ("Negotiation / contract", [])],
         "cur": "current stage",
-        "case6": ("CASE · NSWC IHD (Cardillo)", ["Apr 2026 · LinkedIn comment"], [("○ feedback pending", AMBER)]),
-        "case7": ("CASE · Cortical Labs", ["2025–2026 · Blood Plasma study"], [("● active negotiations", TEAL)]),
+        "case6": ("CASE · NSWC IHD", ["Apr 2026 · LinkedIn comment", "contact, not a partnership"],
+                  [("○ feedback pending", AMBER)]),
+        "case7": ("CASE · Cortical Labs", ["2025–2026 · Blood Plasma study", "contact, not a partnership"],
+                  [("○ talks, no agreement", AMBER)]),
         "leg": "logged case at its current stage",
+        "goal": "○ not reached",
     },
     "ru": {
         "title": "Стратегия аутрича ASRP — открытое исследование → LinkedIn → переговоры",
@@ -312,31 +320,35 @@ ENG = {
                  "научный репозиторий (GitHub + ResearchGate). 3 Научная публикация (препринт / журнал). "
                  "4 Волна контента в LinkedIn (в момент хайпа цели). 5 Комментарий / прямой аутрич (под постом "
                  "цели). 6 Отклик / входящее (видимый сигнал). 7 Двусторонняя переписка. 8 Переговоры / "
-                 "контракт — финальная стадия. Два зафиксированных кейса показаны на текущей стадии "
-                 "пунктирными связями. Кейс NSWC IHD (Cardillo), апрель 2026, комментарий в LinkedIn, отклик "
-                 "ожидается, на шаге 6. Кейс Cortical Labs, 2025–2026, исследование плазмы крови, активные "
-                 "переговоры, на шаге 7."),
+                 "контракт — финальная стадия; контракт не подписан. Два зафиксированных кейса показаны на "
+                 "текущей стадии пунктирными связями; оба — контакты, не партнёрства. Кейс NSWC IHD, апрель 2026, "
+                 "комментарий в LinkedIn, отклик ожидается, на шаге 6. Кейс Cortical Labs, 2025–2026, "
+                 "исследование плазмы крови, переговоры, соглашения нет, на шаге 7."),
         "st": [("Реверс-инжиниринг", ["(внутренняя компетенция)"]),
                ("Открытый научный репозиторий", ["(GitHub + ResearchGate)"]),
                ("Научная публикация", ["(препринт / журнал)"]),
-               ("Волна контента в LinkedIn", ["(в момент хайпа цели)"]),
+               ("Волна контента в LinkedIn", ["(на пике интереса к теме)"]),
                ("Комментарий / прямой аутрич", ["(под постом цели)"]), ("Отклик / входящее", ["(видимый сигнал)"]),
                ("Двусторонняя переписка", []), ("Переговоры / контракт", [])],
         "cur": "текущая стадия",
-        "case6": ("КЕЙС · NSWC IHD (Cardillo)", ["Апр 2026 · комментарий в LinkedIn"], [("○ отклик ожидается", AMBER)]),
-        "case7": ("КЕЙС · Cortical Labs", ["2025–2026 · исследование плазмы крови"], [("● активные переговоры", TEAL)]),
+        "case6": ("КЕЙС · NSWC IHD", ["Апр 2026 · комментарий в LinkedIn", "контакт, не партнёрство"],
+                  [("○ отклик ожидается", AMBER)]),
+        "case7": ("КЕЙС · Cortical Labs", ["2025–2026 · исследование плазмы крови", "контакт, не партнёрство"],
+                  [("○ переговоры, соглашения нет", AMBER)]),
         "leg": "зафиксированный кейс на текущей стадии",
+        "goal": "○ не достигнуто",
     },
 }
 
 
 def engagement(lang):
     c = ENG[lang]
-    H = 610
+    H = 646
     cv = Canvas(W, H, c["title"], c["desc"], c["head"], c["sub"], c["tag"])
-    boxes = chain(cv, [(str(i + 1), t, l, []) for i, (t, l) in enumerate(c["st"])], 4, 112, 100, 42, 54)
-    ch = 136
-    H = 622
+    boxes = chain(cv, [(str(i + 1), t, l, [(c["goal"], AMBER)] if i == len(c["st"]) - 1 else [])
+                       for i, (t, l) in enumerate(c["st"])], 4, 112, 100, 42, 54)
+    ch = 160
+    H = 646
     for idx, key in ((5, "case6"), (6, "case7")):
         s = boxes[idx]
         t, l, st = c[key]

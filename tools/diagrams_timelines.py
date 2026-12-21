@@ -8,7 +8,7 @@ source gives only a year are drawn as a bar over that year on the lane, never as
 invented month; events with a month only sit at mid-month.
 """
 from svgkit import (Canvas, text, wrap, text_width, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, MUTED, INK,
-                    LINE, PANEL, BG1, FS_SMALL)
+                    LINE, PANEL, BG1, FS_SMALL, RED)
 
 OUT = "docs/assets/diagrams/"
 W = 1200
@@ -33,7 +33,7 @@ def dt(lang, y, m=None, d=None):
 
 # --- timeline engine --------------------------------------------------------------------------
 PLOT_L, PLOT_R = 212, 1176
-SEG_A = (6.0, 15.0)      # month index (months since Jan 2017): 15 Aug 2017 .. 1 Apr 2018
+SEG_A = (6.0, 21.0)      # month index (months since Jan 2017): 1 Jul 2017 .. 1 Oct 2018 (2018 copyrights)
 SEG_B = (84.0, 114.0)    # 1 Jan 2024 .. 1 Jul 2026
 GAP = 40
 SCALE = (PLOT_R - PLOT_L - GAP) / ((SEG_A[1] - SEG_A[0]) + (SEG_B[1] - SEG_B[0]))
@@ -95,9 +95,9 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
             else:
                 mx = x
             ok = False
-            for row in range(4):
+            for row in range(6):
                 for side in (1, -1):
-                    for off in (0, -45, 45, -90, 90, -lw / 2 + 14, lw / 2 - 14):
+                    for off in (-lw / 2 + 14, -90, -45, 0, 45, 90, lw / 2 - 14):  # left first: room for later events
                         lx0 = mx - lw / 2 + off
                         lx0 = max(PLOT_L, min(PLOT_R - lw, lx0))
                         if not (lx0 + 6 <= mx <= lx0 + lw - 6):
@@ -127,6 +127,10 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
         na = max([-p[0] for p in placed if p[0] < 0] + [0])
         rh = max(label_h(p[3], lw) for p in placed)
         lane_h = 24 + (na + nb) * (rh + 10) + 14
+        inner = lane_w - 8 - 20  # the lane's own label box (title + sub lines) must fit too
+        lab_rows = len(wrap((lane["glyph"] + "\u00a0" + lane["name"]).strip(), FS_SMALL, inner, True)) * 22
+        lab_rows += sum(len(wrap(s, FS_SMALL, inner)) * 22 for s in lane.get("sub", []))
+        lane_h = max(lane_h, 10 + lab_rows + 10 - 4)
         lane_layout.append((lane, placed, na, nb, rh, lane_h))
 
     # epoch strip
@@ -146,9 +150,9 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
                        % (round(a, 1), body_top, round(b - a, 1), total_h, BG1))
     for lane, placed, na, nb, rh, lane_h in lane_layout:
         col = lane["color"]
-        cv.box(24, y, lane_w - 8, (lane["glyph"] + " " + lane["name"]).strip(), lane.get("sub", []), stroke=col,
+        cv.box(24, y, lane_w - 8, (lane["glyph"] + "\u00a0" + lane["name"]).strip(), lane.get("sub", []), stroke=col,
                h=lane_h, title_size=FS_SMALL, pad=10, valign="middle")
-        track = y + 12 + na * (rh + 10) + 8
+        track = y + 12 + na * (rh + 10) + 8 + (lane_h - (24 + (na + nb) * (rh + 10) + 14)) / 2
         cv.add("<line x1='%s' y1='%s' x2='%s' y2='%s' stroke='%s' stroke-width='2'/>" % (XA0, track, XA1, track, LINE))
         cv.add("<line x1='%s' y1='%s' x2='%s' y2='%s' stroke='%s' stroke-width='2'/>" % (XB0, track, XB1, track, LINE))
         boxes = []
@@ -165,7 +169,10 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
             same = [q for q in placed if abs(q[4] - mx) <= 1]
             k = same.index((row, a0, a1, ev, mx))
             gx = mx + (k - (len(same) - 1) / 2.0) * 15
-            if "_bar" not in ev:
+            if "marks" in ev:  # one label for several close dates: a glyph at each exact date
+                for (my, mm, md), mg, mc in ev["marks"]:
+                    cv.add(text("%.1f" % xpos(mi(my, mm, md)), track + 7, mg, 20, mc, "middle", 800))
+            elif "_bar" not in ev:
                 cv.add(text("%.1f" % gx, track + 7, ev["glyph"], 20, col_e, "middle", 800))
             boxes.append((a0, ly, ev, col_e))
         for a0, ly, ev, col_e in boxes:
@@ -215,12 +222,14 @@ def words(lang, lanes):
 # --- 03 accreditations timeline ---------------------------------------------------------------
 def ev3(lang, date, tr, glyph, en, ru):
     """date = (y, m, d); label = date + wording."""
-    return {"date": date, "glyph": glyph, "title": dt(lang, *date), "lines": [en if lang == "en" else ru]}
+    return {"date": date, "glyph": glyph, "title": dt(lang, *date), "lines": (en if lang == "en" else ru).split("|")}
 
 
 def acc_lanes(lang):
-    e = lambda date, gl, en, ru: ev3(lang, date, None, gl, en, ru)
+    e = lambda date, gl, en, ru, **kw: dict(ev3(lang, date, None, gl, en, ru), **kw)
     L = lang == "en"
+    # Patent applications and copyrights: ASRP_Patents_Hub README + metadata.yaml (checked 2026-12-21).
+    # Filed by ASRP researchers as individuals, not company events; 7 applications in 6 families, none granted.
     return [
         {"name": "Legal entity" if L else "Юр. лицо", "glyph": "■", "color": BLUE, "events": [
             e((2017, 10, 10), "■", "ASRP LLC filed (FL)", "ASRP LLC зарегистрирована"),
@@ -229,13 +238,23 @@ def acc_lanes(lang):
             e((2025, 6, 10), "■", "FL LLC reinstated", "FL LLC восстановлена"),
             e((2026, 2, 28), "■", "FL LLC 2026 report + address change", "Отчёт FL LLC 2026 + смена адреса"),
         ]},
-        {"name": "Patent / Copyright" if L else "Патент", "glyph": "▲", "color": VIOLET, "events": [
-            e((2024, None, None), "▲", "US Copyright · BFS", "Авт. право США · BFS"),
-            e((2024, 11, 27), "▲", "Kazpatent · GFS", "Патент · GFS"),
-            e((2025, 9, 20), "▲", "Kazpatent · Inspira-X", "Патент · Inspira-X"),
-            e((2025, 11, 8), "▲", "Kazpatent · Fractal + Biophotonic", "Патенты · Fractal + Биофотон."),
-            e((2026, None, None), "▲", "ASRP.art PCT withdrawn", "ASRP.art PCT отозвана"),
-            e((2026, 3, 24), "▲", "Kazpatent · ASRP.drift", "Патент · ASRP.drift"),
+        {"name": "Patent applications" if L else "Патентные заявки", "glyph": "▲", "color": VIOLET,
+         "sub": ["7 in 6\u00a0families · none granted · filed by researchers as individuals" if L else
+                 "7 в 6\u00a0семействах · не выданы · поданы исследователями как физлицами"], "events": [
+            e((2025, 6, 20), "▲", "ASRP.art|KZ 2025/0592.1", "ASRP.art|KZ 2025/0592.1"),
+            e((2025, 9, 20), "▲", "Inspira-X|KZ 2025/0914.1", "Inspira-X|KZ 2025/0914.1"),
+            e((2025, 11, 8), "▲", "FBHFS, GFS, Biophotonic|KZ 2025/1095.1–1097.1",
+              "FBHFS, GFS, Биофотон.|KZ 2025/1095.1–1097.1"),
+            dict(e((2026, 3, None), "▲", "× 7 Mar · PCT ASRP.art, withdrawn 12\u00a0May|▲ 24 Mar · ASRP.drift",
+                   "× 7 мар. · PCT ASRP.art, отозвана 12\u00a0мая|▲ 24 мар. · ASRP.drift"),
+                 marks=[((2026, 3, 7), "×", RED), ((2026, 3, 24), "▲", VIOLET)]),
+        ]},
+        {"name": "US copyright (works)" if L else "Авторское право США", "glyph": "©", "color": TEAL,
+         "sub": ["works, not patents" if L else "произведения, не патенты"], "events": [
+            dict(e((2018, 9, None), "©", "27 Aug · Global Foresight System|8 Sep · Body Food System",
+                   "27 авг. · Global Foresight System|8 сент. · Body Food System"),
+                 title="Aug–Sep 2018" if L else "Авг.–сент. 2018", marks=[((2018, 9, 1), "©", TEAL)]),
+            e((2026, 1, 4), "©", "Bearer of Souls (painting, ASRP.art)", "«Bearer of Souls» (картина, ASRP.art)"),
         ]},
         {"name": "Paper / preprint" if L else "Статьи", "glyph": "●", "color": TEAL, "events": [
             e((2024, 1, None), "●", "Preprint · Dream Sync", "Препринт · Мнемоника"),
@@ -245,13 +264,13 @@ def acc_lanes(lang):
         ]},
         {"name": "Accreditation" if L else "Аккредитации", "glyph": "◆", "color": GOLD, "events": [
             e((2025, 8, 22), "◆", "Tesla Business Program", "Бизнес-программа Tesla"),
-            e((2025, 9, 16), "◆", "DARPA BAA accredited", "Аккредитация DARPA BAA"),
+            e((2025, 9, 16), "◆", "DARPA BAA proposal-portal access", "Доступ к порталу заявок DARPA BAA"),
         ]},
         {"name": "Event" if L else "Событие", "glyph": "★", "color": GREEN, "events": [
-            e((2025, 9, 11), "★", "Theta Hackathon · Berlin", "Хакатон · Берлин"),
-            e((2025, 11, None), "★", "AstanaHub · Industry 4.0 Pitch", "AstanaHub · Pitch GFS"),
+            e((2025, 9, 11), "★", "Theta Hackathon · Berlin", "Хакатон Theta · Берлин"),
+            e((2025, 11, None), "★", "AstanaHub · Industry 4.0 Pitch", "AstanaHub · питч Industry 4.0"),
         ]},
-        {"name": "OSF preregistration" if L else "Предрегистрация", "glyph": "○", "color": AMBER, "events": [
+        {"name": "OSF preregistration" if L else "Предрег. OSF", "glyph": "○", "color": AMBER, "events": [
             e((2026, 4, None), "○", "OSF · Yeast preregistration", "OSF · Предрегистрация: дрожжи"),
         ]},
     ]
@@ -260,23 +279,23 @@ def acc_lanes(lang):
 ACC = {
     "en": {
         "title": "ASRP credentials timeline",
-        "sub": "Legal entities, patents, papers, accreditations and events",
+        "sub": "Legal entities, patent applications (not patents), copyrights, papers, accreditations, events",
         "tag": "ASRP · CREDENTIALS",
         "epochs": [(["2017–2018 · Foundation"], XA0, XA1),
                    (["2024 · Science & KZ entity"], XB0, xpos(mi(2025, 1, 1))),
                    (["2025 · Accreditations"], xpos(mi(2025, 1, 1)), xpos(mi(2026, 1, 1))),
-                   (["2026 · Patents + OSF prereg"], xpos(mi(2026, 1, 1)), XB1)],
+                   (["2026 · Applications + OSF"], xpos(mi(2026, 1, 1)), XB1)],
         "break": ["2019–2023", "(no events)"],
         "bar": "bar over a year: only the year is given in the source",
     },
     "ru": {
         "title": "Хронология аккредитаций ASRP",
-        "sub": "Юр. лица, патенты, статьи, аккредитации и события",
+        "sub": "Юр. лица, патентные заявки (не патенты), авторские права, статьи, аккредитации, события",
         "tag": "ASRP · АККРЕДИТАЦИИ",
         "epochs": [(["2017–2018 · Основание"], XA0, XA1),
                    (["2024 · Наука и KZ"], XB0, xpos(mi(2025, 1, 1))),
                    (["2025 · Аккредитации"], xpos(mi(2025, 1, 1)), xpos(mi(2026, 1, 1))),
-                   (["2026 · Патенты + OSF-предрег"], xpos(mi(2026, 1, 1)), XB1)],
+                   (["2026 · Заявки + OSF"], xpos(mi(2026, 1, 1)), XB1)],
         "break": ["2019–2023", "(событий нет)"],
         "bar": "полоса над годом: в источнике указан только год",
     },
@@ -306,21 +325,6 @@ def company_lanes(lang):
     kz = [
         {"date": (2024, 1, 27), "glyph": "■", "color": BLUE, "title": "■ " + ("Filed" if L else "Регистрация"),
          "lines": ["%s · %s" % (d(2024, 1, 27), "Baikonur" if L else "Байконур")]},
-        {"date": (2024, 11, None), "glyph": "★", "color": VIOLET,
-         "title": "★ " + ("Kazpatent filing" if L else "Заявка в Казпатент"),
-         "lines": ["GFS · %s" % d(2024, 11)]},
-        {"date": (2025, 9, None), "glyph": "★", "color": VIOLET,
-         "title": "★ " + ("Kazpatent filing" if L else "Заявка в Казпатент"),
-         "lines": ["Inspira-X · %s" % d(2025, 9)]},
-        {"date": (2025, 11, None), "glyph": "★", "color": VIOLET,
-         "title": "★ " + ("Kazpatent filings" if L else "Заявки в Казпатент"),
-         "lines": ["Fractal + Biophotonic · %s" % d(2025, 11)]},
-        {"date": (2026, None, None), "glyph": "★", "color": VIOLET,
-         "title": "★ " + ("Kazpatent" if L else "Казпатент"),
-         "lines": [("ASRP.art PCT withdrawn" if L else "ASRP.art PCT отозвана") + " · 2026"]},
-        {"date": (2026, 3, None), "glyph": "★", "color": VIOLET,
-         "title": "★ " + ("Kazpatent filing" if L else "Заявка в Казпатент"),
-         "lines": ["ASRP.drift KZ 2026/0347.1 · %s" % d(2026, 3)]},
     ]
     fl = [
         {"date": (2017, 10, 10), "glyph": "■", "color": BLUE, "title": "■ " + ("Filed" if L else "Регистрация"),
@@ -344,7 +348,10 @@ def company_lanes(lang):
     ]
     return [
         {"name": 'TOO "PNIR" (%s)' % ("Kazakhstan" if L else "Казахстан"), "glyph": "", "color": VIOLET,
-         "sub": ["BIN 240140033296"], "events": kz},
+         "sub": ["BIN 240140033296", "Address for patent correspondence only; the applications were filed by "
+                 "researchers as individuals, not by the company" if L else
+                 "Только адрес для патентной переписки; заявки поданы исследователями как физлицами, не компанией"],
+         "events": kz},
         {"name": "ASRP LLC (Florida)" if L else "ASRP LLC (Флорида)", "glyph": "", "color": BLUE,
          "sub": ["Doc L17000209665"], "events": fl},
     ]
@@ -352,11 +359,11 @@ def company_lanes(lang):
 
 EPOCH12 = {
     "en": {"title": "Legal entities: registration epochs",
-           "sub": "Two companies, their filings and registry events by date",
+           "sub": "Two companies and their registry events by date (patent applications are not company events)",
            "tag": "ASRP · LEGAL", "break": ["axis break", "2019–2023"],
            "bar": "bar over a year: only the year is given in the source"},
     "ru": {"title": "Юр. лица: хронология регистраций",
-           "sub": "Две компании, их подачи и события реестров по датам",
+           "sub": "Две компании и события их реестров по датам (патентные заявки — не события компаний)",
            "tag": "ASRP · ЮР. ЛИЦА", "break": ["разрыв оси", "2019–2023"],
            "bar": "полоса над годом: в источнике указан только год"},
 }
@@ -444,12 +451,12 @@ def funding(lang):
 LAD = {
     "en": {
         "title": "Frequency ladder of content",
-        "sub": "From a journal paper down to short-form video, bot and course",
+        "sub": "From a journal paper down to short video, bot and course; audience sizes are targets, not measured",
         "tag": "ASRP · LADDER",
-        "rungs": [("ASRP.science", ["Peer-reviewed paper", "~1K readers"], BLUE),
-                  ("ASRP.media", ["Science-popularising article", "~100K readers"], BLUE),
-                  ("YouTube @ASRPtech", ["Explainer video", "~1M viewers"], GREEN),
-                  ("TikTok / Shorts / Reels", ["30-sec hook", "~10M views"], GREEN),
+        "rungs": [("ASRP.science", ["Peer-reviewed paper", "target: ~1K readers"], BLUE),
+                  ("ASRP.media", ["Science-popularising article", "target: ~100K readers"], BLUE),
+                  ("YouTube @ASRPtech", ["Explainer video", "target: ~1M viewers"], GREEN),
+                  ("TikTok / Shorts / Reels", ["30-sec hook", "target: ~10M views"], GREEN),
                   ("Arcanum12th_BOT", ["Funnel entry"], GREEN),
                   ("Arcanum12th.education", ["Course"], AMBER)],
         "aff": ("Affiliate sale", []), "aff_lab": ["Amazon affiliate", "banners"],
@@ -457,12 +464,12 @@ LAD = {
     },
     "ru": {
         "title": "Частотная лестница контента",
-        "sub": "От статьи в журнале вниз до короткого видео, бота и курса",
+        "sub": "От статьи в журнале до короткого видео, бота и курса; размеры аудитории — цели, не замеры",
         "tag": "ASRP · ЛЕСТНИЦА",
-        "rungs": [("ASRP.science", ["Рецензируемая статья", "1K читателей"], BLUE),
-                  ("ASRP.media", ["Научпоп-статья", "100K читателей"], BLUE),
-                  ("YouTube @ASRPtech", ["Видео-разбор", "1M зрителей"], GREEN),
-                  ("TikTok / Shorts / Reels", ["30-сек хук", "10M просмотров"], GREEN),
+        "rungs": [("ASRP.science", ["Рецензируемая статья", "цель: ~1K читателей"], BLUE),
+                  ("ASRP.media", ["Научпоп-статья", "цель: ~100K читателей"], BLUE),
+                  ("YouTube @ASRPtech", ["Видео-разбор", "цель: ~1M зрителей"], GREEN),
+                  ("TikTok / Shorts / Reels", ["30-сек хук", "цель: ~10M просмотров"], GREEN),
                   ("Arcanum12th_BOT", ["Вход в воронку"], GREEN),
                   ("Arcanum12th.education", ["Курс"], AMBER)],
         "aff": ("Партнёрская продажа", []), "aff_lab": ["Баннеры партнёров", "Amazon"],
@@ -492,8 +499,11 @@ def ladder(lang):
     ax_x = m[0] + m[2] + 160
     aff = cv.box(ax_x, m[1], 300, c["aff"][0], c["aff"][1], stroke=AMBER, h=bh, title_size=16, center=True)
     cv.arrow([(m[0] + m[2] + 3, m[1] + m[3] / 2), (ax_x - 4, m[1] + m[3] / 2)], color=VIOLET, dashed=True)
-    for i, ln in enumerate(c["aff_lab"]):
-        cv.label(m[0] + m[2] + 80, m[1] + m[3] / 2 - 26 + i * 17, ln, FS_SMALL, INK, "middle", 600, 210)
+    gapw = ax_x - (m[0] + m[2]) - 16
+    lab = wrap(" ".join(c["aff_lab"]), FS_SMALL, gapw, True)
+    for i, ln in enumerate(lab):  # stacked above the arrow, inside the gap between the two cards
+        cv.label("%.1f" % ((m[0] + m[2] + ax_x) / 2), "%.1f" % (m[1] + m[3] / 2 - 12 - (len(lab) - 1 - i) * 18),
+                 ln, FS_SMALL, INK, "middle", 600)
     cv.legend(24, H - 22, [("dashed", VIOLET, c["legend"])])
     cv.save(OUT + "07-frequency-ladder.%s.svg" % lang)
 

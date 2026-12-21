@@ -1,143 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1451" width="1200" height="1451" role="img" aria-labelledby="t d">
-<title id="t">ASRP Media Strategy — Unified Content Factory</title>
-<desc id="d">Raw assets (1 research event, 1 shoot, 1 publication: research event, product release, milestone / shoot) are ingested by the AI production layer (Vidrush-class): text prompt, script, footage, voice + SFX, edit-via-chat timeline. It produces for the Multi-platform publisher (DOHOO-class): 1 source asset to about 11 platform-specific units (7 video-class plus 4 text-class, automated). Video-class fan-out, 7 units: Pinterest Video, YouTube Shorts, Instagram Reels, Threads Video, LinkedIn Video, Facebook Reels, TikTok. Text-class fan-out, 4 units via Video-to-Text and ChatGPT: Facebook posts and groups, Telegram, Threads text posts, WordPress project blogs. Parallel human-curated tracks, not part of the automated fan-out, are fed by the raw assets: YouTube and VK Video long-form video; Medium, ASRP.science, X (Twitter) and VK long-form text; LinkedIn long-form posts. Fan-out units and the parallel tracks feed the Discovery layer: Pinterest automation, Platform discovery, Classical SEO, AI-SEO (LLMs). Discovery leads to the Monetisation funnel: asrp.tech and project subdomains, ASRPshop (planned B2C storefront), Arcanum12th paid courses and certification, ASRP.media affiliate banners, ASRP.exchange / ASRP Market / stock.asrp.*, B2B / B2G direct pipelines. LinkedIn long-form posts also go to the funnel as B2B direct.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 584" width="1200" height="584" role="img" aria-labelledby="t d">
+<title id="t">ASRP media strategy: one asset, many channels</title>
+<desc id="d">Target workflow of the content factory; reach is not measured. 1 One source asset: a research event, product release, milestone or shoot. 2 AI production with a Vidrush-class tool: prompt, script, footage, voice, edit. 3 A DOHOO-class publisher turns the asset into about 11 platform units, automatically. 4 Seven video units (TikTok, YouTube Shorts, Instagram Reels, Facebook Reels, LinkedIn video, Threads video, Pinterest video) and four text units (Facebook, Telegram, Threads, WordPress). A manual long-form track outside the automation takes the same asset: YouTube, VK Video, Medium, ASRP.science, X, VK, LinkedIn articles. Both feed discovery: platform feeds (TikTok FYP, YouTube recommendations), Pinterest automation, classic SEO (Google, Yandex) and the aim of being cited in AI answers (ChatGPT, Perplexity, Gemini, Claude). Discovery leads to asrp.tech and project sites, Arcanum12th courses, affiliate banners and B2B / B2G contacts; ASRPshop and the ASRP Market /stock subdomain are planned.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1451' rx='12' fill='url(#bg)'/>
+<rect width='1200' height='584' rx='12' fill='url(#bg)'/>
 
-<text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP Media Strategy — Unified Content Factory</text>
+<text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP media strategy: one asset, many channels</text>
+<text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Target workflow: one source asset becomes about 11 platform posts; reach is not measured</text>
 <text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · MEDIA</text>
-<rect x='24' y='90' width='300' height='180' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#a5b4ce'/>
-<text x='40' y='116' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>Raw assets (1 research</text>
-<text x='40' y='134' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>event · 1 shoot · 1</text>
-<text x='40' y='152' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>publication)</text>
-<rect x='36' y='166' width='276.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='50' y='197.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Research event</text>
-<text x='50' y='219.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Product release</text>
-<text x='50' y='241.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Milestone / shoot</text>
-<rect x='24' y='310' width='300' height='162' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#38bdf8'/>
-<text x='40' y='336' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>AI production layer</text>
-<text x='40' y='354' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>(Vidrush-class)</text>
-<rect x='36' y='368' width='276.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='50' y='399.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Text prompt → script → footage</text>
-<text x='50' y='421.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>→ voice + SFX → edit-via-chat</text>
-<text x='50' y='443.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>timeline</text>
-<rect x='24' y='512' width='300' height='184' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
-<text x='40' y='538' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>Multi-platform publisher</text>
-<text x='40' y='556' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>(DOHOO-class)</text>
-<rect x='36' y='570' width='276.0' height='112' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='50' y='601.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>1 source asset → ≈11</text>
-<text x='50' y='623.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>platform-specific units (7</text>
-<text x='50' y='645.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>video-class + 4 text-class,</text>
-<text x='50' y='667.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>automated)</text>
-<rect x='24' y='736' width='300' height='384' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#a5b4ce'/>
-<text x='40' y='762' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>Parallel human-curated</text>
-<text x='40' y='780' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>tracks (not part of</text>
-<text x='40' y='798' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='800'>automated fan-out)</text>
-<rect x='36' y='812' width='276.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='50' y='843.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>YouTube · VK Video</text>
-<text x='50' y='865.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>long-form video</text>
-<text x='50' y='887.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(@ASRPtech and per-project)</text>
-<rect x='36' y='914' width='276.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='50' y='945.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Medium · ASRP.science</text>
-<text x='50' y='967.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>X (Twitter) · VK</text>
-<text x='50' y='989.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>long-form text</text>
-<rect x='36' y='1016' width='276.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='50' y='1047.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>LinkedIn long-form posts</text>
-<text x='50' y='1069.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2 companies + project groups</text>
-<text x='50' y='1091.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(ASRP.art · ASRP.science · ...)</text>
+<rect x='24.0' y='104' width='258.0' height='179' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='38.0' y='136.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>1 · One source asset</text>
+<text x='38.0' y='158.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>research event · product</text>
+<text x='38.0' y='180.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>release · milestone or shoot</text>
+<rect x='322.0' y='104' width='258.0' height='179' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='336.0' y='136.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2 · AI production</text>
+<text x='336.0' y='158.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Vidrush-class tool</text>
+<text x='336.0' y='180.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>prompt → script → footage →</text>
+<text x='336.0' y='202.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>voice → edit</text>
+<rect x='620.0' y='104' width='258.0' height='179' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='634.0' y='136.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>3 · Publisher: ≈11 units</text>
+<text x='634.0' y='158.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>DOHOO-class tool,</text>
+<text x='634.0' y='180.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>automated, from one asset</text>
+<rect x='918.0' y='104' width='258.0' height='179' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='932.0' y='136.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>4 · 7 video + 4 text units</text>
+<text x='932.0' y='158.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Video: TikTok · YouTube</text>
+<text x='932.0' y='180.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Shorts · Instagram Reels ·</text>
+<text x='932.0' y='202.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Facebook Reels · LinkedIn ·</text>
+<text x='932.0' y='224.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Threads · Pinterest</text>
+<text x='932.0' y='246.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Text: Facebook · Telegram ·</text>
+<text x='932.0' y='268.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Threads · WordPress</text>
 <defs><marker id='m38bdf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker></defs>
-<path d='M174.0,273.0 L174.0,306.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<text x='186.0' y='295.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='600'>ingest</text>
-<path d='M174.0,475.0 L174.0,508.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<text x='186.0' y='497.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='600'>produce</text>
+<path d='M285.0,193.5 L318.0,193.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M583.0,193.5 L616.0,193.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M881.0,193.5 L914.0,193.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<rect x='24' y='339' width='258.0' height='181' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='38' y='371.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Manual long-form</text>
+<text x='38' y='394.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>(outside the automation)</text>
+<text x='38' y='416.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>YouTube · VK Video · Medium</text>
+<text x='38' y='438.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>· ASRP.science · X · VK ·</text>
+<text x='38' y='460.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>LinkedIn articles</text>
+<rect x='322.0' y='339' width='556.0' height='181' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
+<text x='336.0' y='371.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>5 · Discovery</text>
+<text x='336.0' y='393.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>platform feeds: TikTok FYP, YouTube recommendations</text>
+<text x='336.0' y='415.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Pinterest automation · classic SEO (Google, Yandex)</text>
+<text x='336.0' y='437.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>aim: cited in AI answers (ChatGPT, Perplexity, Gemini, Claude)</text>
+<rect x='918.0' y='339' width='258.0' height='181' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.6'/>
+<text x='932.0' y='371.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>6 · Where it leads</text>
+<text x='932.0' y='393.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>asrp.tech + project sites</text>
+<text x='932.0' y='415.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Arcanum12th courses</text>
+<text x='932.0' y='437.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>affiliate banners</text>
+<text x='932.0' y='459.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>B2B / B2G contacts</text>
+<text x='932.0' y='482.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>○ planned: ASRPshop,</text>
+<text x='932.0' y='505.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='800'>ASRP Market /stock</text>
 <defs><marker id='ma5b4ce' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a5b4ce'/></marker></defs>
-<path d='M21.0,130.0 L11.0,130.0 L11.0,796.0 L20.0,796.0' fill='none' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<rect x='356' y='90' width='770' height='392' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#34d399'/>
-<text x='372' y='116' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#34d399' text-anchor='start' font-weight='800'>Video-class fan-out — 7 units</text>
-<rect x='368' y='130' width='240.7' height='134' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='382' y='194.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Pinterest Video</text>
-<text x='382' y='216.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@asrp.art · @asrp.fashion</text>
-<rect x='620.7' y='130' width='240.7' height='134' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='634.7' y='161.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>YouTube Shorts</text>
-<text x='634.7' y='183.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@ASRPtech · @ASRPart ·</text>
-<text x='634.7' y='205.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@ASRPmedia ·</text>
-<text x='634.7' y='227.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@ASRPfashion ·</text>
-<text x='634.7' y='249.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@Arcanum12th</text>
-<rect x='873.3' y='130' width='240.7' height='134' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='887.3' y='194.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Instagram Reels</text>
-<text x='887.3' y='216.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@asrp.media · per-project</text>
-<rect x='368' y='276' width='240.7' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='382' y='318.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Threads Video</text>
-<text x='382' y='340.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>per-project</text>
-<rect x='620.7' y='276' width='240.7' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='634.7' y='307.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>LinkedIn Video</text>
-<text x='634.7' y='329.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2 company pages + project</text>
-<text x='634.7' y='351.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>groups</text>
-<rect x='873.3' y='276' width='240.7' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='887.3' y='318.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Facebook Reels</text>
-<text x='887.3' y='340.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>per-project pages</text>
-<rect x='368' y='378' width='746.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='382' y='409.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>TikTok</text>
-<text x='382' y='431.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@asrp.tech · @asrp.media · @asrp.science</text>
-<text x='382' y='453.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@asrp.art · @arcanum12th · @ovseannikova</text>
-<rect x='356' y='516' width='770' height='166' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
-<text x='372' y='542' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>Text-class fan-out — 4 units (via Video-to-Text → ChatGPT)</text>
-<rect x='368' y='556' width='161.4' height='112' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='382' y='609.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Facebook</text>
-<text x='382' y='631.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>posts + groups</text>
-<rect x='541.4' y='556' width='225.9' height='112' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='555.4' y='587.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Telegram</text>
-<text x='555.4' y='609.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@ASRPtech ·</text>
-<text x='555.4' y='631.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>@electronics_MD ·</text>
-<text x='555.4' y='653.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>per-project channels</text>
-<rect x='779.3' y='556' width='161.4' height='112' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='793.3' y='609.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Threads</text>
-<text x='793.3' y='631.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>text posts</text>
-<rect x='952.6' y='556' width='161.4' height='112' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='966.6' y='609.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>WordPress</text>
-<text x='966.6' y='631.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>project blogs</text>
-<rect x='356' y='716' width='770' height='268' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#818cf8'/>
-<text x='372' y='742' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='800'>Discovery layer</text>
-<rect x='368' y='756' width='367.0' height='112' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='382' y='787.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Pinterest automation</text>
-<text x='382' y='809.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>hourly cron · SEO-keywords → AI image gen</text>
-<text x='382' y='831.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>→ 3 boards parallel</text>
-<text x='382' y='853.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>≈15-day US-traffic ramp-up</text>
-<rect x='747.0' y='756' width='367.0' height='112' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='761.0' y='809.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Platform discovery</text>
-<text x='761.0' y='831.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>TikTok FYP · YouTube recs</text>
-<rect x='368' y='880' width='367.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='382' y='911.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Classical SEO</text>
-<text x='382' y='933.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Google · Yandex</text>
-<text x='382' y='955.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>site-map + cross-links</text>
-<rect x='747.0' y='880' width='367.0' height='90' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='761.0' y='911.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>AI-SEO (LLMs)</text>
-<text x='761.0' y='933.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ChatGPT · Perplexity · Gemini · Claude cite</text>
-<text x='761.0' y='955.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP</text>
-<path d='M327.0,604.0 L340.0,604.0 L340.0,286.0 L352.0,286.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M327.0,604.0 L340.0,604.0 L340.0,599.0 L352.0,599.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<defs><marker id='m818cf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#818cf8'/></marker></defs>
-<path d='M741.0,685.0 L741.0,712.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<path d='M1129.0,286.0 L1150.0,286.0 L1150.0,850.0 L1130.0,850.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<path d='M327.0,850.0 L352.0,850.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<rect x='24' y='1164' width='1152' height='233' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
-<text x='40' y='1190' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#94a3b8' text-anchor='start' font-weight='800'>Monetisation funnel</text>
-<rect x='36' y='1204' width='1128.0' height='179' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='600.0' y='1235.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>asrp.tech + project subdomains</text>
-<text x='600.0' y='1257.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Arcanum12th paid courses + certification</text>
-<text x='600.0' y='1279.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>ASRP.media affiliate banners (Amazon etc.)</text>
-<text x='600.0' y='1301.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>ASRP.exchange / ASRP Market / stock.asrp.*</text>
-<text x='600.0' y='1323.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>B2B / B2G direct pipelines</text>
-<text x='600.0' y='1345.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(defense · pharma · corporate-wellness · agri)</text>
-<text x='600.0' y='1368.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='middle' font-weight='800'>○ PLANNED: ASRPshop (B2C storefront)</text>
-<defs><marker id='m94a3b8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#94a3b8'/></marker></defs>
-<path d='M174.0,1109.0 L174.0,1160.0' fill='none' stroke='#94a3b8' stroke-width='2' marker-end='url(#m94a3b8)'></path>
-<text x='186.0' y='1148.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='600'>B2B direct</text>
-<path d='M741.0,987.0 L741.0,1160.0' fill='none' stroke='#94a3b8' stroke-width='2' marker-end='url(#m94a3b8)'></path>
-<line x1='24' y1='1431' x2='64' y2='1431' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'/>
-<text x='74' y='1435' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>dashed: feeds the discovery layer</text>
-<line x1='360.8834' y1='1431' x2='400.8834' y2='1431' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'/>
-<text x='410.8834' y='1435' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>dashed: manual track, outside the fan-out</text>
-<line x1='760.77565' y1='1431' x2='800.77565' y2='1431' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
-<text x='810.77565' y='1435' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>solid: pipeline step</text>
+<path d='M153.0,286.0 L153.0,335.0' fill='none' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<path d='M285.0,429.5 L318.0,429.5' fill='none' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<path d='M1047.0,286.0 L1047.0,311.0 L739.0,311.0 L739.0,335.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M881.0,429.5 L914.0,429.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<line x1='24' y1='558' x2='64' y2='558' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
+<text x='74' y='562' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>pipeline step</text>
+<line x1='201.70235' y1='558' x2='241.70235' y2='558' stroke='#a5b4ce' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#ma5b4ce)'/>
+<text x='251.70235' y='562' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>manual track, outside the automation</text>
 </svg>

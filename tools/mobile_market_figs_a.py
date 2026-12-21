@@ -654,107 +654,17 @@ def fig_anchors(lang):
 # ===================================================================================================
 # 5. market-cultured-meat
 def fig_cultured(lang):
-    T = tt(lang)
-    ctx = Ctx()
-    g = ctx.g
-    d01 = g("D01")
-    inv = [bar_item(ctx, "R1-002", lang, label=period(g("R1-002")["period"], lang), kind="solid"),
-           bar_item(ctx, "R1-001", lang, label=period(g("R1-001")["period"], lang), kind="solid")]
-    inv[1]["note"] = T("Change 2025 vs 2024: %s (D01)", "Изменение 2025 к 2024: %s (D01)") % pct(d01["value"], lang, True)
-    r3 = g("R1-003")
-    cum = [dict(t="num", label=cap1(reg_text("R1-003", "metric", lang)), txt=fmt_row(r3, lang),
-                sub="R1-003 · %s · %s" % (period(r3["period"], lang), sword(r3["status"], lang)))]
-    comp = [bar_item(ctx, "R1-006", lang, label=period(g("R1-006")["period"], lang)),
-            bar_item(ctx, "R1-005", lang, label=period(g("R1-005")["period"], lang))]
-    clr = [bar_item(ctx, rid, lang, label=cap1(reg_text(rid, "metric", lang))) for rid in ("R1-007", "R1-008")]
-    r9 = g("R1-009")
-    ban = [dict(t="num", label=cap1(reg_text("R1-009", "metric", lang)), txt=fmt_row(r9, lang),
-                sub="R1-009 · %s · %s" % (period(r9["period"], lang), sword(r9["status"], lang)))]
-    P = lambda wt, title, unit, items: dict(wt=wt, title=title, unit=unit, items=items, vmax=vmax_of(items))
-    apv = [fact_item(ctx, rid, lang, 3, pw((2, 1), 0)) for rid in ("R10-037", "R10-038", "R10-039", "R10-040", "R10-041", "R10-035")]
-    r47, r48 = g("R10-047"), g("R10-048")
-    cost = [num_item(ctx, "R10-047", lang, label=T("CE Delft model, lowest scenario", "Модель CE Delft, самый низкий сценарий"), sub=sub_of(r47, lang, False)),
-            num_item(ctx, "R10-048", lang, label=T("Pasitka et al., 50,000 L perfusion plant", "Pasitka и др., перфузионный завод на 50\u00a0000\u00a0л"), sub=sub_of(r48, lang, False)),
-            fact_item(ctx, "R10-046", lang, 2, pw((2, 1), 1))]
-    rows = [[P(2, T("Private investment in cultivated meat and seafood, per year", "Частные инвестиции в клеточное мясо и морепродукты, за год"),
-               T("USD million; linear scale from 0", "млн $; линейная шкала от 0"), inv),
-             P(1, T("Cumulative investment", "Накопленные инвестиции"), T("USD billion; a total, not a yearly figure", "млрд $; сумма, а не годовая цифра"), cum)],
-            [P(1, T("Companies dedicated to cultivated meat", "Компании в сфере клеточного мяса"), T("number of companies; linear scale from 0", "число компаний; линейная шкала от 0"), comp),
-             P(1, T("Cleared to sell vs selling consistently", "Разрешение на продажу и устойчивые продажи"), T("number of companies; linear scale from 0", "число компаний; линейная шкала от 0"), clr),
-             P(1, T("US states with sales bans", "Штаты США с запретом продаж"), T("number of states", "число штатов"), ban)],
-            [P(2, T("Approvals and reviews, by jurisdiction", "Одобрения и экспертизы по юрисдикциям"), T("text as printed in the source; counts and dates, no common scale", "текст как в источнике; числа и даты, общей шкалы нет"), apv),
-             P(1, T("Modelled production cost", "Модельная себестоимость"), T("models, not observed prices; USD per kg and USD per lb are not converted", "модели, а не наблюдаемые цены; $/кг и $/фунт не пересчитаны"), cost)]]
-    take = T("Private investment %s %s, from %s in %s to %s in %s (D01), and the company count went from %s to %s; "
-             "%s companies are cleared to sell and %s sell consistently. Modelled production cost: %s (%s) and %s (%s).",
-             "Частные инвестиции %s на %s: с %s в %s до %s в %s (D01); число компаний изменилось с %s до %s; "
-             "разрешение на продажу есть у %s компаний, устойчиво продают %s. Модельная себестоимость: %s (%s) и %s (%s).") % (
-        (delta_word(d01["value"], lang, ("rose", "выросли"), ("fell", "снизились")),
-         pct(str(abs(float(d01["value"]))), lang)) + (
-            fmt_row(g("R1-002"), lang), g("R1-002")["period"], fmt_row(g("R1-001"), lang), g("R1-001")["period"],
-            fnum(g("R1-006")["value"], lang), fnum(g("R1-005")["value"], lang),
-            fnum(g("R1-007")["value"], lang), fnum(g("R1-008")["value"], lang),
-            fmt_row(r47, lang), r47["status"], fmt_row(r48, lang), r48["status"]))
-    status = stat_line("Status - by row status: ", "Статус - по статусу строк: ", [i for i in ctx.ids if FIG_ID.match(i)], lang, [der_note(["D01"], lang)])
-    cap, _ = captions(ctx, lang)
-    title = T("Cultivated meat: investment, approvals, cost", "Клеточное мясо: инвестиции, допуск, затраты")
-    desc = "%s. %s" % (title, take)
-    m = M()
-    m.header(T("SOURCED FIGURES", "ЦИФРЫ ИЗ ИСТОЧНИКОВ"), title, T("Each panel has its own unit and its own scale", "У каждой панели своя единица и своя шкала"), take)
-    kit_rows(m, rows)
-    return finish(m, "market-cultured-meat", lang, title, desc, cap, status)
+    """Round 2 (2026-12-21): the same three tables as the desktop figure, one column (tools/market_tables.py)."""
+    import market_tables as mt
+    return mt.phone(mt.cultured(lang), "market-cultured-meat")
 
 
 # ===================================================================================================
 # 6. market-company-outcomes
 def fig_outcomes(lang):
-    T = tt(lang)
-    ctx = Ctx()
-    g = ctx.g
-    P = lambda title, unit, items: dict(wt=1, title=title, unit=unit, items=items, vmax=vmax_of(items))
-    d63, d64, d69 = g("D63"), g("D64"), g("D69")
-    zoe = [bar_item(ctx, rid, lang, label=T("Revenue", "Выручка")) for rid in ("R12-025", "R12-024", "R12-023")]
-    zoe[2]["note"] = T("Change vs prior year: %s (D63)", "Изменение к прошлому году: %s (D63)") % pct(d63["value"], lang, True)
-    r26 = g("R12-026")
-    zoe.append(num_item(ctx, "R12-026", lang, label=T("Operating loss", "Операционный убыток"), txt=neg_money(r26, lang), col=BLOCKED))
-    zoe.append(fact_item(ctx, "R12-027", lang, 3, pw((1, 1, 1), 0), label=T("Reason stated by ZOE", "Причина по словам ZOE (цитата)")))
-    oura = [bar_item(ctx, "R12-015", lang, label=T("Revenue, fiscal 2024", "Выручка, фискальный 2024")),
-            bar_item(ctx, "R12-014", lang, label=T("Revenue, fiscal 2025", "Выручка, фискальный 2025")),
-            bar_item(ctx, "R12-016", lang, label=T("Revenue, nine months only", "Выручка, только девять месяцев"))]
-    oura[1]["note"] = T("Growth fiscal 2025 vs 2024: %s (D64)", "Рост фискального 2025 к 2024: %s (D64)") % pct(d64["value"], lang, True)
-    mar = [bar_item(ctx, "R10-053", lang, label=T("Revenue, 2024", "Выручка, 2024")), bar_item(ctx, "R10-052", lang, label=T("Revenue, 2025", "Выручка, 2025"))]
-    r54 = g("R10-054")
-    mar.append(num_item(ctx, "R10-054", lang, label=T("Operating loss, 2025", "Операционный убыток, 2025"), txt=neg_money(r54, lang), col=BLOCKED))
-    mar.append(dict(t="note", s=T("Operating margin 2025: %s (D69)", "Операционная маржа 2025: %s (D69)") % pct(d69["value"], lang), col=BLOCKED, w=700))
-    bolt = [num_item(ctx, "R15-020", lang, label=T("Accumulated deficit", "Накопленный дефицит")),
-            num_item(ctx, "R15-021", lang, label=T("Cash and equivalents", "Денежные средства")),
-            num_item(ctx, "R15-022", lang, label=T("Net loss, six months", "Чистый убыток, шесть месяцев"), col=BLOCKED),
-            fact_item(ctx, "R15-023", lang, 3, pw((1, 1, 1), 1), label=T("Mylo leather", "Кожа Mylo (цитата)"))]
-    lin = [num_item(ctx, "R12-028", lang, label=T("Group sales, 2025", "Продажи группы, 2025")),
-           num_item(ctx, "R12-029", lang, label=T("EBIT, 2025", "EBIT, 2025")),
-           num_item(ctx, "R12-030", lang, label=T("Price effect in organic growth", "Ценовой эффект в органическом росте"), txt=pct(g("R12-030")["value"], lang, True)),
-           num_item(ctx, "R12-031", lang, label=T("Volume / mix effect", "Эффект объёма и ассортимента"), txt=pct(g("R12-031")["value"], lang, True), col=BLOCKED)]
-    kal = [bar_item(ctx, "R15-043", lang, label=T("Revenue, 2025", "Выручка, 2025")), bar_item(ctx, "R15-044", lang, label=T("Net profit, 2025", "Чистая прибыль, 2025")),
-           num_item(ctx, "R15-045", lang, label=T("Caviar share of revenue", "Доля икры в выручке")),
-           num_item(ctx, "R15-046", lang, label=T("Caviar sales volume", "Объём продаж икры"))]
-    rows = [[P(T("ZOE (personalised nutrition)", "ZOE (персонализированное питание)"), T("GBP thousand, as filed; own scale", "тыс. £, как в отчётности; своя шкала"), zoe),
-             P(T("Oura (smart ring)", "Oura (умное кольцо)"), T("USD million; own scale", "млн $; своя шкала"), oura),
-             P(T("Marlow Foods (Quorn)", "Marlow Foods (Quorn)"), T("GBP million; own scale", "млн £; своя шкала"), mar)],
-            [P(T("Bolt Threads (BSLK)", "Bolt Threads (BSLK)"), T("USD million; a deficit, cash and a half-year loss: no common scale", "млн $; дефицит, деньги и убыток за полгода: общей шкалы нет"), bolt),
-             P(T("Lindt & Sprüngli", "Lindt & Sprüngli"), T("CHF billion, CHF million and per cent: no common scale", "млрд CHF, млн CHF и проценты: общей шкалы нет"), lin),
-             P(T("Kaluga Queen (caviar)", "Kaluga Queen (икра)"), T("RMB million, per cent and kg; own scale for the bars", "млн RMB, проценты и кг; своя шкала у столбцов"), kal)]]
-    take = T("Closest comparables, as filed: ZOE revenue %s in FY2025 vs %s in FY2024 (%s, D63), Oura %s in fiscal 2025 vs %s (%s, D64), Marlow Foods %s operating loss on %s revenue (D69). Each panel has its own currency; no comparison across companies.",
-             "Ближайшие аналоги по отчётности: выручка ZOE %s в 2025 ф. г. против %s в 2024 ф. г. (%s, D63), Oura %s в 2025 ф. г. против %s (%s, D64), у Marlow Foods операционный убыток %s при выручке %s (D69). У каждой панели своя валюта; компании между собой не сравниваются.") % (
-        fmt_row(g("R12-023"), lang), fmt_row(g("R12-024"), lang), pct(d63["value"], lang, True), fmt_row(g("R12-014"), lang), fmt_row(g("R12-015"), lang),
-        pct(d64["value"], lang, True), neg_money(r54, lang)[1:], fmt_row(g("R10-052"), lang))
-    status = stat_line("Status - results from company filings, by row status: ", "Статус - результаты из отчётности компаний, по статусу строк: ",
-                       [i for i in ctx.ids if FIG_ID.match(i)], lang, [der_note(["D63", "D64", "D69"], lang)])
-    cap, _ = captions(ctx, lang)
-    title = T("Closest comparables: what they reported", "Ближайшие аналоги: что они сообщили")
-    desc = "%s. %s" % (title, take)
-    m = M()
-    m.header(T("FROM FILINGS", "ИЗ ОТЧЁТНОСТИ"), title, T("One panel per company, in its own currency and scale", "Одна панель на компанию, своя валюта и шкала"), take)
-    kit_rows(m, rows)
-    return finish(m, "market-company-outcomes", lang, title, desc, cap, status)
+    """Round 2 (2026-12-21): the desktop table as one card per company (tools/market_tables.py)."""
+    import market_tables as mt
+    return mt.phone(mt.outcomes(lang), "market-company-outcomes")
 
 
 # ===================================================================================================

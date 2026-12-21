@@ -46,7 +46,7 @@ Five-step funnel. 1 Open reverse-engineering on GitHub. 2 Scientific publication
 
 <details><summary>Figure description</summary>
 
-Three steps in a row, then three parallel outcomes. 1 Blood plasma study (reproduced by V. Ovseannicova). 2 Open repo + analysis (ASRP.science, LinkedIn). 3 LinkedIn content in hype peaks. Step 3 leads to three outcomes: 4a Cortical Labs engaged (status: active negotiations), 4b Stanford-class medical centers (top-tier medical centers, pharma), 4c Biocomputing companies.
+Three steps in a row, then three possible outcomes. 1 Blood plasma study, reproduced by the ASRP team (public study). 2 Open repo + analysis (ASRP.science, LinkedIn). 3 LinkedIn posts timed to topic interest. Step 3 leads to three outcomes: 4a Cortical Labs, a contact, not a partnership (talks, no agreement); 4b medical centers and pharma (target); 4c biocomputing companies (target).
 
 </details>
 
@@ -109,7 +109,7 @@ Main chain: Arcanum12th\_BOT (dream ingest) feeds the geo-tagged biosensor datas
 
 - **Client:** governments (geophysical / military threat forecasts), private desks (markets, commodities, securities), and individual users placing bets on the Market.
 - **Offer:** High-signal forecasts based on distributed human bio-sensors (Arcanum12th_BOT data stream is **non-optional** — GFS cannot function without the bot's dream/biosensor input) + open environmental data.
-- **User funnel:** Arcanum12th_BOT + Arcanum12th courses collect dream and biosensor data (genetic, EEG, electrodermal, autonomic nervous-system) → GFS ingests → **Kapusta rating substrate** motivates, stimulates and filters: accurate forecasts raise contributor status + credit more Kapusta, inaccurate ones lower status → validated forecasts publish to **ASRP.exchange / ASRP Market** → users place stakes → on fulfilment, payouts split across taxes, team premiums, shareholders, and contributor rewards. Over large data the mechanism yields (a) accurate forecasts, (b) high-precision biological sensors, (c) system reliability — all documented in the GFS patent.
+- **User funnel:** Arcanum12th_BOT + Arcanum12th courses collect dream and biosensor data (genetic, EEG, electrodermal, autonomic nervous-system) → GFS ingests → **Kapusta rating substrate** motivates, stimulates and filters: accurate forecasts raise contributor status + credit more Kapusta, inaccurate ones lower status → validated forecasts publish to **ASRP.exchange / ASRP Market** → users place stakes → on fulfilment, payouts split across taxes, team premiums, shareholders, and contributor rewards. Over large data the mechanism yields (a) accurate forecasts, (b) high-precision biological sensors, (c) system reliability — all described in the GFS patent application (not granted).
 - **Proof:** Historical forecast track with early flags on geopolitical events — **two non-trivial forecasts are currently on trajectory: (a) tactical-nuclear weapon employment risk, (b) extraterrestrial-contact signal**. Both were dismissed as fantasy when originally logged; current geopolitical context shows gradual convergence toward both (see Case Studies).
 - **Channel:** B2G direct, B2B terminal-style API, and B2C via the ASRP.exchange/Market betting UI.
 
@@ -138,4 +138,4 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **STATED** · Hyperbolic-field treatment increases germination and yield (early Day-4 volume delta vs control; double-blind trials ongoing)<br>*Evidence:* public agricultural repository (200); data and blinding not re-checked; no yield result is stated
 - **NOT VERIFIED** · +10% soy yield on a 1 M-person food base gives extra supply for about 100 k people (projected)<br>*Evidence:* none on this page; a projection with no stated inputs
 - **NOT VERIFIED** · Two GFS forecasts are on trajectory: tactical-nuclear weapon employment and an extraterrestrial-contact signal; both were logged earlier and dismissed<br>*Evidence:* none on this page; no dated forecast log is linked, and the gfs-model repository returned 404 (not publicly reachable)
-- **NOT VERIFIED** · GFS mechanism yields accurate forecasts, high-precision biological sensors and system reliability ("documented in the GFS patent")<br>*Evidence:* none on this page; a patent filing describes a design and does not show forecast accuracy
+- **NOT VERIFIED** · GFS mechanism yields accurate forecasts, high-precision biological sensors and system reliability ("described in the GFS patent application")<br>*Evidence:* none on this page; a patent filing describes a design and does not show forecast accuracy

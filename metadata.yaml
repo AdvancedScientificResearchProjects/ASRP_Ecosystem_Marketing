@@ -15,30 +15,32 @@ last_updated: "2026-12-19"
 research_source_of_truth: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
 # --- ASRP ecosystem map ------------------------------------------------------------------------------------------
 # One source for "where what lives". tools/build_ecosystem.py renders it into README.md / README.ru.md (section
-# "ASRP ecosystem"), llms.txt and docs/data/ecosystem.jsonld; `--check` fails when a generated file is stale.
+# "Where things are"), llms.txt and docs/data/ecosystem.jsonld; `--check` fails when a generated file is stale.
 # public: false keeps a repository in the data with no link and no mention anywhere; set it to true when the repository
 # opens and rebuild. Private *_Sensitive modules are never listed here.
 ecosystem:
   as_of: "2026-12-21"
   org: https://github.com/AdvancedScientificResearchProjects
   site: https://asrp.tech
+  graph: https://asrp-graph.surge.sh/preview.html          # interactive graph, linked from the README block
   self:
     repo: ASRP_Ecosystem_Marketing
     role_en: "the entry point: what ASRP has built, what it rests on and how to partner, support, study or read"
     role_ru: "точка входа: что построено в ASRP, на чём это стоит и как стать партнёром, поддержать, учиться или читать"
+  # groups are rendered in this order (the order of the doors: Read, Study, Read, shared); the generator does not sort
   groups:
     - id: research
       title_en: "Research and evidence"
       title_ru: "Исследования и доказательная база"
-    - id: knowledge
-      title_en: "Shared knowledge"
-      title_ru: "Общие знания"
-    - id: publishing
-      title_en: "Press and media"
-      title_ru: "Пресса и медиа"
     - id: school
       title_en: "School"
       title_ru: "Школа"
+    - id: publishing
+      title_en: "Press and media"
+      title_ru: "Пресса и медиа"
+    - id: knowledge
+      title_en: "Shared knowledge"
+      title_ru: "Общие знания"
   hubs:
     - repo: ASRP_Research_Hub
       group: research
