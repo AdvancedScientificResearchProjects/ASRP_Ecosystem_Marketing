@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2014" width="480" height="2014" role="img" aria-labelledby="t d">
 <title id="t">Cultivated meat: money down, few companies selling</title>
-<desc id="d">Cultivated meat: money down, few companies selling. Private investment fell 46.8% in 2025 ($139 M → $73.9 M) and companies went from 155 to 142; 7 are cleared to sell, 3 sell consistently, and 7 US states ban sales. Source: Good Food Institute; Food Standards Australia New Zealand; European Food Safety Authority; UK Food Standards Agency; Good Food Institute (reporting SFA guidance); CE Delft (techno-economic assessment); Nature Food; CE Delft (techno-economic assessment, commissioned by GFI and others) (rows R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041, R10-046…R10-048); derived D01; retrieved 2026-12-07 and 2026-12-08. Status - by row status: VERIFIED: R1-005…R1-009, R10-035, R10-037…R10-040, R10-046…R10-048; SECONDARY: R10-041; THIRD-PARTY ESTIMATE: R1-001…R1-003; D01: THIRD-PARTY ESTIMATE inputs; modelled costs (R10-046..048) are models; the sources are VERIFIED.</desc>
+<desc id="d">Cultivated meat: money down, few companies selling. Private investment fell 46.8% in 2025 ($139 M → $73.9 M) and companies went from 155 to 142; 7 are cleared to sell, 3 sell consistently, and 7 US states ban sales. Source: Good Food Institute; Food Standards Australia New Zealand; European Food Safety Authority; UK Food Standards Agency; Good Food Institute (reporting SFA guidance); CE Delft (techno-economic assessment); Nature Food; CE Delft (techno-economic assessment, commissioned by GFI and others) (rows R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041, R10-046…R10-048); derived D01; retrieved 2026-12-07 and 2026-12-08. Status – by row status: VERIFIED: R1-005…R1-009, R10-035, R10-037…R10-040, R10-046…R10-048; SECONDARY: R10-041; THIRD-PARTY ESTIMATE: R1-001…R1-003; D01: THIRD-PARTY ESTIMATE inputs; modelled costs (R10-046..048) are models; the sources are VERIFIED.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='480' height='2014' rx='12' fill='url(#bg)'/>
 <text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='1.2'>SOURCED FIGURES</text>
@@ -18,7 +18,7 @@
 <rect x='16.0' y='299.0' width='448.0' height='212.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='321' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Private investment, per year</text>
 <path d='M31.0,329.0 L38.0,342.0 L24.0,342.0 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
-<text x='46.0' y='341.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#818cf8' font-weight='700'>THIRD-PARTY ESTIMATE</tspan><tspan fill='#a5b4ce' font-weight='400'> · R1-002, R1-001</tspan></text>
+<text x='46.0' y='341.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#818cf8' font-weight='700'>THIRD-PARTY ESTIMATE</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R1-002, R1-001</tspan></text>
 <text x='24' y='364' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>change</text>
 <text x='24' y='385' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#f87171' text-anchor='start' font-weight='700'>-46.8%</text>
 <text x='24' y='405' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>D01</text>
@@ -33,7 +33,7 @@
 
 <text x='24' y='533' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Companies dedicated to cultivated meat</text>
 <circle cx='31.0' cy='548.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='553.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400'> · R1-006, R1-005</tspan></text>
+<text x='46.0' y='553.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R1-006, R1-005</tspan></text>
 <text x='24' y='575' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2024</text>
 <rect x='72.5' y='563.0' width='339.7' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
 <text x='420.3' y='576' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>155</text>
@@ -43,7 +43,7 @@
 <rect x='16.0' y='615.0' width='448.0' height='104.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='637' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Cleared to sell, and selling consistently</text>
 <circle cx='31.0' cy='652.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='657.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400'> · R1-007, R1-008</tspan></text>
+<text x='46.0' y='657.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R1-007, R1-008</tspan></text>
 <text x='24' y='679' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>cleared</text>
 <rect x='90.3' y='667.0' width='344.4' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
 <text x='442.8' y='680' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>7</text>
@@ -54,46 +54,46 @@
 <rect x='16.0' y='761.0' width='448.0' height='101.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='783' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>FSANZ (Australia, New Zealand)</text>
 <circle cx='31.0' cy='798.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='803.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400'> · R10-037</tspan></text>
+<text x='46.0' y='803.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R10-037</tspan></text>
 <text x='24' y='828' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Approved cell-cultured quail (Vow)</text>
 <text x='24' y='848' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>18 Jun 2025</text>
 
 <text x='24' y='884' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>US FDA / USDA-FSIS</text>
 <circle cx='31.0' cy='899.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='904.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400'> · R10-038</tspan></text>
+<text x='46.0' y='904.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R10-038</tspan></text>
 <text x='24' y='929' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Three approvals: Wildtype, Mission Barns,</text>
 <text x='24' y='951' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Believer</text>
 <text x='24' y='971' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2025</text>
 <rect x='16.0' y='985.0' width='448.0' height='101.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='1007' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>US states</text>
 <circle cx='31.0' cy='1022.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='1027.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400'> · R1-009</tspan></text>
+<text x='46.0' y='1027.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R1-009</tspan></text>
 <text x='24' y='1052' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#f87171' text-anchor='start' font-weight='700'>7 states ban sales, for now or indefinitely</text>
 <text x='24' y='1072' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>end of 2025</text>
 
 <text x='24' y='1108' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>EFSA (EU)</text>
 <circle cx='31.0' cy='1123.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='1128.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400'> · R10-039</tspan></text>
+<text x='46.0' y='1128.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R10-039</tspan></text>
 <text x='24' y='1153' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>First application received, and so far the</text>
 <text x='24' y='1175' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>only one</text>
 <text x='24' y='1195' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>from September 2024; page read 2026-12-08</text>
 <rect x='16.0' y='1209.0' width='448.0' height='101.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='1231' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>UK FSA / FSS</text>
 <circle cx='31.0' cy='1246.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='1251.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400'> · R10-040</tspan></text>
+<text x='46.0' y='1251.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R10-040</tspan></text>
 <text x='24' y='1276' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Sandbox: two risk assessments</text>
 <text x='24' y='1296' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>target by programme end (early 2027)</text>
 
 <text x='24' y='1332' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Singapore Food Agency</text>
 <rect x='25.0' y='1341.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='46.0' y='1352.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#94a3b8' font-weight='700'>SECONDARY</tspan><tspan fill='#a5b4ce' font-weight='400'> · R10-041</tspan></text>
+<text x='46.0' y='1352.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#94a3b8' font-weight='700'>SECONDARY</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R10-041</tspan></text>
 <text x='24' y='1377' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>A novel-food review takes nine to 12</text>
 <text x='24' y='1399' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>months</text>
 <text x='24' y='1419' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>guidance March 2025</text>
 <rect x='16.0' y='1433.0' width='448.0' height='101.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='1455' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>GFI, whole sector</text>
 <circle cx='31.0' cy='1470.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='1475.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400'> · R10-035</tspan></text>
+<text x='46.0' y='1475.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>VERIFIED</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R10-035</tspan></text>
 <text x='24' y='1500' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>10 safety evaluations completed</text>
 <text x='24' y='1520' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>to date of report (published April 2026)</text>
 <text x='16' y='1565' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>PRODUCTION COST: MODELS, NOT PRICES</text>

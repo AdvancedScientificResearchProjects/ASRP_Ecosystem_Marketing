@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2285" width="480" height="2285" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3516" width="480" height="3516" role="img" aria-labelledby="t d">
 <title id="t">NIH research spending and other multi-year series</title>
 <desc id="d">Annual series, one panel each: NIH: Sleep Research: 2021 $493 M, 2022 $520 M, 2023 $580 M, 2024 $573 M, 2025 $614 M; NIH: Neurosciences: 2021 $10.7 B, 2022 $11.3 B, 2023 $11.9 B, 2024 $11.8 B, 2025 $11.9 B; NIH: Complementary and Integrative Health: 2021 $551 M, 2022 $577 M, 2023 $608 M, 2024 $672 M, 2025 $696 M; NIH: Microbiome: 2021 $864 M, 2022 $917 M, 2023 $957 M, 2024 $1.00 B, 2025 $1.09 B; NIH: Dietary Supplements: 2021 $284 M, 2022 $270 M, 2023 $286 M, 2024 $263 M, 2025 $250 M; NIH: Regenerative Medicine: 2021 $1.09 B, 2022 $1.06 B, 2023 $1.13 B, 2024 $1.09 B, 2025 $1.09 B; NIH research grants: success rate: 2021 19.1%, 2022 20.7%, 2023 21.3%, 2024 18.5%, 2025 13%; NIH BRAIN Initiative budget: 2023 $680 M, 2024 $402 M, 2025 $321 M, 2026 $429 M; Apple: Wearables, Home and Accessories: 2022 $41.2 B, 2023 $39.8 B, 2024 $37.0 B, 2025 $35.7 B, 2026 $35.6 B; Kazakhstan: online share of retail: 2021 3.6%, 2022 12.5%, 2023 12.7%, 2024 14.1%, 2025 14.3%; IONS (non-profit): total revenue: 2019 $5.71 M, 2020 $5.36 M, 2021 $4.2 M, 2022 $12.87 M, 2023 $5.36 M, 2024 $4.32 M; IASD (non-profit): total revenue: 2019 $375 K, 2020 $245 K, 2021 $324 K, 2022 $266 K, 2023 $324 K, 2024 $295 K. NIH spending in the fields closest to ASRP's work, FY2021 to FY2025: it rose in 4 of 6 fields, held flat in Regenerative Medicine and fell in Dietary Supplements ($284 M → $250 M). Source: US National Institutes of Health (RePORT); NIH Office of Extramural Research (RePORT); NIH BRAIN Initiative; Apple Inc. (SEC Form 10-K); Bureau of National Statistics, Agency for Strategic Planning and Reforms of Kazakhstan; Bureau of National Statistics (Kazakhstan); ProPublica Nonprofit Explorer (rows R19-012…R19-015, R19-022…R19-026, R21-035, R21-037, R21-039, R21-041, R21-043, R22-135, R22-139, R22-143, R22-147, R22-151, R23-001…R23-030, R29-051, R29-055, R29-059, R29-063, R29-067, R29-071, R29-099, R29-103, R29-107, R29-111, R29-115, R29-119, R34-038); retrieved 2026-12-08. Status - per point, the marker shape and the word: VERIFIED: R19-012…R19-015, R19-022…R19-026, R21-035, R21-037, R21-039, R21-041, R21-043, R22-135, R22-139, R22-143, R22-147, R22-151, R23-001…R23-030, R34-038; SECONDARY: R29-051, R29-055, R29-059, R29-063, R29-067, R29-071, R29-099, R29-103, R29-107, R29-111, R29-115, R29-119.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='2285' rx='12' fill='url(#bg)'/>
+<rect width='480' height='3516' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='32' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>SMALL MULTIPLES</text>
 <text x='24' y='68' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH research spending and other</text>
@@ -21,202 +21,179 @@
 <text x='165.9' y='220' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>SECONDARY</text>
 <text x='24' y='268' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>NIH spending by research field (RCDC</text>
 <text x='24' y='290' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>categories)</text>
-<rect x='24.0' y='306' width='210.0' height='215' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='336' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: Sleep Research</text>
+<rect x='24.0' y='306' width='432.0' height='223' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='336' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: Sleep Research</text>
 <text x='42.0' y='358' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years</text>
-<line x1='42.0' y1='459.0' x2='216.0' y2='459.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
-<polyline points='50.0,408.7 89.5,406.0 129.0,399.9 168.5,400.6 208.0,396.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='50.0' cy='408.7' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='89.5' cy='406.0' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='129.0' cy='399.9' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='168.5' cy='400.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='208.0' cy='396.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='479' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
-<text x='212.0' y='479' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
-<text x='42.0' y='505' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$493 M → $614 M</text>
-<rect x='246.0' y='306' width='210.0' height='215' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='264.0' y='336' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: Neurosciences</text>
-<text x='264.0' y='358' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years</text>
-<line x1='264.0' y1='459.0' x2='438.0' y2='459.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
-<polyline points='272.0,402.6 311.5,399.6 351.0,396.6 390.5,396.9 430.0,396.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='272.0' cy='402.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='311.5' cy='399.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='351.0' cy='396.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='390.5' cy='396.9' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='430.0' cy='396.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='268.0' y='479' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
-<text x='434.0' y='479' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
-<text x='264.0' y='505' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$10.7 B → $11.9 B</text>
-<rect x='24.0' y='533' width='210.0' height='259' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='563' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH:</text>
-<text x='42.0' y='585' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Complementary and</text>
-<text x='42.0' y='607' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Integrative Health</text>
-<text x='42.0' y='629' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years</text>
-<line x1='42.0' y1='730.0' x2='216.0' y2='730.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
-<polyline points='50.0,680.4 89.5,678.1 129.0,675.3 168.5,669.6 208.0,667.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='50.0' cy='680.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='89.5' cy='678.1' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='129.0' cy='675.3' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='168.5' cy='669.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='208.0' cy='667.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='750' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
-<text x='212.0' y='750' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
-<text x='42.0' y='776' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$551 M → $696 M</text>
-<rect x='246.0' y='533' width='210.0' height='259' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='264.0' y='563' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: Microbiome</text>
-<text x='264.0' y='585' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years</text>
-<line x1='264.0' y1='686.0' x2='438.0' y2='686.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
-<polyline points='272.0,636.6 311.5,633.6 351.0,631.3 390.5,628.6 430.0,623.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='272.0' cy='636.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='311.5' cy='633.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='351.0' cy='631.3' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='390.5' cy='628.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='430.0' cy='623.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='268.0' y='706' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
-<text x='434.0' y='706' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
-<text x='264.0' y='732' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$864 M → $1.09 B</text>
-<rect x='24.0' y='804' width='210.0' height='256' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='834' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: Dietary</text>
-<text x='42.0' y='856' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Supplements</text>
-<text x='42.0' y='878' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years</text>
-<line x1='42.0' y1='979.0' x2='216.0' y2='979.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
-<polyline points='50.0,916.8 89.5,919.9 129.0,916.4 168.5,921.4 208.0,924.3' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='50.0' cy='916.8' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='89.5' cy='919.9' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='129.0' cy='916.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='168.5' cy='921.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='208.0' cy='924.3' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='999' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
-<text x='212.0' y='999' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
-<text x='42.0' y='1025' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$284 M → $250 M</text>
-<text x='42.0' y='1045' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>peak 2023: $286 M</text>
-<rect x='246.0' y='804' width='210.0' height='256' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='264.0' y='834' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: Regenerative</text>
-<text x='264.0' y='856' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Medicine</text>
-<text x='264.0' y='878' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years</text>
-<line x1='264.0' y1='979.0' x2='438.0' y2='979.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
-<polyline points='272.0,918.4 311.5,920.4 351.0,916.4 390.5,918.7 430.0,918.8' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='272.0' cy='918.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='311.5' cy='920.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='351.0' cy='916.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='390.5' cy='918.7' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='430.0' cy='918.8' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='268.0' y='999' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
-<text x='434.0' y='999' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
-<text x='264.0' y='1025' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$1.09 B → $1.09 B</text>
-<text x='264.0' y='1045' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>peak 2023: $1.13 B</text>
-<text x='24' y='1096' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Other series: grant odds, a programme</text>
-<text x='24' y='1118' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>budget, sales, retail and two non-profits</text>
-<rect x='24.0' y='1134' width='210.0' height='313' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='1164' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH research</text>
-<text x='42.0' y='1186' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>grants: success rate</text>
-<text x='42.0' y='1208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>per cent; FY2025</text>
-<text x='42.0' y='1227' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>stored to a whole per</text>
-<text x='42.0' y='1246' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>cent</text>
-<line x1='42.0' y1='1347.0' x2='216.0' y2='1347.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
-<polyline points='50.0,1290.9 89.5,1286.2 129.0,1284.4 168.5,1292.6 208.0,1308.8' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='50.0' cy='1290.9' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='89.5' cy='1286.2' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='129.0' cy='1284.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='168.5' cy='1292.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='208.0' cy='1308.8' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='1367' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
-<text x='212.0' y='1367' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
-<text x='42.0' y='1393' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>19.1% → 13%</text>
-<text x='42.0' y='1413' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>peak 2023: 21.3%</text>
-<rect x='246.0' y='1134' width='210.0' height='313' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='264.0' y='1164' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH BRAIN Initiative</text>
-<text x='264.0' y='1186' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>budget</text>
-<text x='264.0' y='1208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years;</text>
-<text x='264.0' y='1227' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>FY2023-24 'allocation',</text>
-<text x='264.0' y='1246' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>FY2025-26</text>
-<text x='264.0' y='1265' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>'appropriated budget',</text>
-<text x='264.0' y='1284' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>as printed</text>
-<line x1='264.0' y1='1385.0' x2='438.0' y2='1385.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
-<polyline points='272.0,1322.4 324.7,1348.0 377.3,1355.4 430.0,1345.5' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='272.0' cy='1322.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='324.7' cy='1348.0' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='377.3' cy='1355.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='430.0' cy='1345.5' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='268.0' y='1405' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2023</text>
-<text x='434.0' y='1405' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2026</text>
-<text x='264.0' y='1431' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$680 M → $429 M</text>
-<rect x='24.0' y='1459' width='210.0' height='357' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='1489' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Apple: Wearables,</text>
-<text x='42.0' y='1511' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Home and</text>
-<text x='42.0' y='1533' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Accessories</text>
-<text x='42.0' y='1555' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years</text>
-<line x1='42.0' y1='1656.0' x2='216.0' y2='1656.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
-<polyline points='50.0,1593.4 89.5,1595.5 129.0,1599.8 168.5,1601.8 208.0,1602.0' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<circle cx='50.0' cy='1593.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='89.5' cy='1595.5' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='129.0' cy='1599.8' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='168.5' cy='1601.8' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='208.0' cy='1602.0' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='1676' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2022</text>
-<text x='212.0' y='1676' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2026</text>
-<text x='42.0' y='1702' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$41.2 B → $35.6 B</text>
-<rect x='246.0' y='1459' width='210.0' height='357' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='264.0' y='1489' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Kazakhstan: online</text>
-<text x='264.0' y='1511' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>share of retail</text>
-<text x='264.0' y='1533' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>per cent;</text>
-<text x='264.0' y='1552' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>marketplaces counted</text>
-<text x='264.0' y='1571' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>from 2022 (R34-038);</text>
-<text x='264.0' y='1590' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>earlier years not</text>
-<text x='264.0' y='1609' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>comparable</text>
-<line x1='264.0' y1='1710.0' x2='438.0' y2='1710.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
-<polyline points='311.5,1655.3 351.0,1654.4 390.5,1648.3 430.0,1647.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<line x1='291.8' y1='1634.0' x2='291.8' y2='1710.0' stroke='#94a3b8' stroke-width='1.4' stroke-opacity='0.9' stroke-dasharray='4 4'/>
-<text x='295.8' y='1702' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>method break</text>
-<circle cx='272.0' cy='1694.2' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='311.5' cy='1655.3' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='351.0' cy='1654.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='390.5' cy='1648.3' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<circle cx='430.0' cy='1647.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='268.0' y='1730' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
-<text x='434.0' y='1730' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
-<text x='264.0' y='1756' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>12.5% → 14.3%</text>
-<text x='264.0' y='1778' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>(2021: 3.6%, old</text>
-<text x='264.0' y='1800' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>method)</text>
-<rect x='24.0' y='1828' width='210.0' height='313' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='42.0' y='1858' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>IONS (non-profit):</text>
-<text x='42.0' y='1880' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>total revenue</text>
-<text x='42.0' y='1902' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, tax years; IRS</text>
-<text x='42.0' y='1921' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Form 990 via</text>
-<text x='42.0' y='1940' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ProPublica; tax years</text>
-<text x='42.0' y='1959' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>end in June</text>
-<line x1='42.0' y1='2060.0' x2='216.0' y2='2060.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
-<polyline points='50.0,2032.2 81.6,2034.0 113.2,2039.6 144.8,1997.4 176.4,2033.9 208.0,2039.0' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<rect x='46.0' y='2028.2' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<rect x='77.6' y='2030.0' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<rect x='109.2' y='2035.6' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<rect x='140.8' y='1993.4' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<rect x='172.4' y='2029.9' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<rect x='204.0' y='2035.0' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='46.0' y='2080' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2019</text>
-<text x='212.0' y='2080' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2024</text>
-<text x='42.0' y='2106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$5.71 M → $4.32 M</text>
-<text x='42.0' y='2126' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>peak 2022: $12.87 M</text>
-<rect x='246.0' y='1828' width='210.0' height='313' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
-<text x='264.0' y='1858' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>IASD (non-profit):</text>
-<text x='264.0' y='1880' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>total revenue</text>
-<text x='264.0' y='1902' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, tax years; IRS</text>
-<text x='264.0' y='1921' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Form 990 via</text>
-<text x='264.0' y='1940' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ProPublica; calendar</text>
-<text x='264.0' y='1959' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>tax years</text>
-<line x1='264.0' y1='2060.0' x2='438.0' y2='2060.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
-<polyline points='272.0,1997.4 303.6,2019.0 335.2,2005.9 366.8,2015.5 398.4,2005.9 430.0,2010.8' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
-<rect x='268.0' y='1993.4' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<rect x='299.6' y='2015.0' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<rect x='331.2' y='2001.9' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<rect x='362.8' y='2011.5' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<rect x='394.4' y='2001.9' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<rect x='426.0' y='2006.8' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='268.0' y='2080' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2019</text>
-<text x='434.0' y='2080' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2024</text>
-<text x='264.0' y='2106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$375 K → $295 K</text>
-<line x1='24.0' y1='2153.0' x2='456.0' y2='2153.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='2177' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: US National Institutes of Health (RePORT) and</text>
-<text x='24' y='2198' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>others; retrieved 2026-12-08.</text>
+<line x1='42.0' y1='467.0' x2='438.0' y2='467.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,411.1 145.0,408.1 240.0,401.3 335.0,402.1 430.0,397.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='411.1' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='145.0' cy='408.1' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='240.0' cy='401.3' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='335.0' cy='402.1' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='397.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='487' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='434.0' y='487' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='42.0' y='513' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$493 M → $614 M</text>
+<rect x='24.0' y='541' width='432.0' height='223' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='571' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: Neurosciences</text>
+<text x='42.0' y='593' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years</text>
+<line x1='42.0' y1='702.0' x2='438.0' y2='702.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,639.4 145.0,636.0 240.0,632.6 335.0,633.0 430.0,632.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='639.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='145.0' cy='636.0' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='240.0' cy='632.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='335.0' cy='633.0' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='632.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='722' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='434.0' y='722' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='42.0' y='748' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$10.7 B → $11.9 B</text>
+<rect x='24.0' y='776' width='432.0' height='245' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='806' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: Complementary and Integrative</text>
+<text x='42.0' y='828' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Health</text>
+<text x='42.0' y='850' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years</text>
+<line x1='42.0' y1='959.0' x2='438.0' y2='959.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,903.9 145.0,901.3 240.0,898.2 335.0,891.8 430.0,889.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='903.9' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='145.0' cy='901.3' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='240.0' cy='898.2' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='335.0' cy='891.8' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='889.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='979' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='434.0' y='979' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='42.0' y='1005' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$551 M → $696 M</text>
+<rect x='24.0' y='1033' width='432.0' height='223' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='1063' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: Microbiome</text>
+<text x='42.0' y='1085' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years</text>
+<line x1='42.0' y1='1194.0' x2='438.0' y2='1194.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,1139.1 145.0,1135.7 240.0,1133.2 335.0,1130.2 430.0,1124.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='1139.1' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='145.0' cy='1135.7' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='240.0' cy='1133.2' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='335.0' cy='1130.2' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='1124.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='1214' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='434.0' y='1214' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='42.0' y='1240' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$864 M → $1.09 B</text>
+<rect x='24.0' y='1268' width='432.0' height='242' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='1298' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: Dietary Supplements</text>
+<text x='42.0' y='1320' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years</text>
+<line x1='42.0' y1='1429.0' x2='438.0' y2='1429.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,1359.9 145.0,1363.3 240.0,1359.4 335.0,1365.0 430.0,1368.2' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='1359.9' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='145.0' cy='1363.3' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='240.0' cy='1359.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='335.0' cy='1365.0' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='1368.2' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='1449' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='434.0' y='1449' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='42.0' y='1475' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$284 M → $250 M</text>
+<text x='42.0' y='1495' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>peak 2023: $286 M</text>
+<rect x='24.0' y='1522' width='432.0' height='242' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='1552' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH: Regenerative Medicine</text>
+<text x='42.0' y='1574' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years</text>
+<line x1='42.0' y1='1683.0' x2='438.0' y2='1683.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,1615.6 145.0,1617.9 240.0,1613.4 335.0,1616.0 430.0,1616.1' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='1615.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='145.0' cy='1617.9' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='240.0' cy='1613.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='335.0' cy='1616.0' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='1616.1' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='1703' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='434.0' y='1703' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='42.0' y='1729' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$1.09 B → $1.09 B</text>
+<text x='42.0' y='1749' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>peak 2023: $1.13 B</text>
+<text x='24' y='1800' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Other series: grant odds, a programme</text>
+<text x='24' y='1822' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>budget, sales, retail and two non-profits</text>
+<rect x='24.0' y='1838' width='432.0' height='242' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='1868' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH research grants: success rate</text>
+<text x='42.0' y='1890' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>per cent; FY2025 stored to a whole per cent</text>
+<line x1='42.0' y1='1999.0' x2='438.0' y2='1999.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,1936.6 145.0,1931.4 240.0,1929.4 335.0,1938.6 430.0,1956.5' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='1936.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='145.0' cy='1931.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='240.0' cy='1929.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='335.0' cy='1938.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='1956.5' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='2019' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='434.0' y='2019' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='42.0' y='2045' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>19.1% → 13%</text>
+<text x='42.0' y='2065' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>peak 2023: 21.3%</text>
+<rect x='24.0' y='2092' width='432.0' height='242' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='2122' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>NIH BRAIN Initiative budget</text>
+<text x='42.0' y='2144' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years; FY2023-24 'allocation',</text>
+<text x='42.0' y='2163' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>FY2025-26 'appropriated budget', as printed</text>
+<line x1='42.0' y1='2272.0' x2='438.0' y2='2272.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,2202.4 176.7,2230.9 303.3,2239.2 430.0,2228.1' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='2202.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='176.7' cy='2230.9' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='303.3' cy='2239.2' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='2228.1' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='2292' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2023</text>
+<text x='434.0' y='2292' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2026</text>
+<text x='42.0' y='2318' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$680 M → $429 M</text>
+<rect x='24.0' y='2346' width='432.0' height='245' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='2376' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Apple: Wearables, Home and</text>
+<text x='42.0' y='2398' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Accessories</text>
+<text x='42.0' y='2420' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, fiscal years</text>
+<line x1='42.0' y1='2529.0' x2='438.0' y2='2529.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,2459.4 145.0,2461.8 240.0,2466.6 335.0,2468.8 430.0,2469.0' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<circle cx='50.0' cy='2459.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='145.0' cy='2461.8' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='240.0' cy='2466.6' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='335.0' cy='2468.8' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='2469.0' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='2549' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2022</text>
+<text x='434.0' y='2549' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2026</text>
+<text x='42.0' y='2575' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$41.2 B → $35.6 B</text>
+<rect x='24.0' y='2603' width='432.0' height='242' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='2633' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Kazakhstan: online share of retail</text>
+<text x='42.0' y='2655' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>per cent; marketplaces counted from 2022</text>
+<text x='42.0' y='2674' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(R34-038); earlier years not comparable</text>
+<line x1='42.0' y1='2783.0' x2='438.0' y2='2783.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='145.0,2722.2 240.0,2721.2 335.0,2714.4 430.0,2713.4' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<line x1='97.5' y1='2699.0' x2='97.5' y2='2783.0' stroke='#94a3b8' stroke-width='1.4' stroke-opacity='0.9' stroke-dasharray='4 4'/>
+<text x='101.5' y='2775' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>method break</text>
+<circle cx='50.0' cy='2765.5' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='145.0' cy='2722.2' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='240.0' cy='2721.2' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='335.0' cy='2714.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<circle cx='430.0' cy='2713.4' r='4' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='2803' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2021</text>
+<text x='434.0' y='2803' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2025</text>
+<text x='42.0' y='2829' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>12.5% → 14.3% (2021: 3.6%, old method)</text>
+<rect x='24.0' y='2857' width='432.0' height='261' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='2887' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>IONS (non-profit): total revenue</text>
+<text x='42.0' y='2909' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, tax years; IRS Form 990 via ProPublica; tax</text>
+<text x='42.0' y='2928' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>years end in June</text>
+<line x1='42.0' y1='3037.0' x2='438.0' y2='3037.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,3006.1 126.0,3008.1 202.0,3014.3 278.0,2967.4 354.0,3008.0 430.0,3013.7' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<rect x='46.0' y='3002.1' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='122.0' y='3004.1' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='198.0' y='3010.3' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='274.0' y='2963.4' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='350.0' y='3004.0' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='426.0' y='3009.7' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='46.0' y='3057' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2019</text>
+<text x='434.0' y='3057' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2024</text>
+<text x='42.0' y='3083' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$5.71 M → $4.32 M</text>
+<text x='42.0' y='3103' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>peak 2022: $12.87 M</text>
+<rect x='24.0' y='3130' width='432.0' height='242' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<text x='42.0' y='3160' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>IASD (non-profit): total revenue</text>
+<text x='42.0' y='3182' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD, tax years; IRS Form 990 via ProPublica;</text>
+<text x='42.0' y='3201' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>calendar tax years</text>
+<line x1='42.0' y1='3310.0' x2='438.0' y2='3310.0' stroke='#a5b4ce' stroke-width='1' stroke-opacity='0.9'/>
+<polyline points='50.0,3240.4 126.0,3264.5 202.0,3249.9 278.0,3260.5 354.0,3249.9 430.0,3255.3' fill='none' stroke='#38bdf8' stroke-width='2.4' stroke-linejoin='round'/>
+<rect x='46.0' y='3236.4' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='122.0' y='3260.5' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='198.0' y='3245.9' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='274.0' y='3256.5' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='350.0' y='3245.9' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<rect x='426.0' y='3251.3' width='8' height='8' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='46.0' y='3330' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2019</text>
+<text x='434.0' y='3330' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='end' font-weight='400'>2024</text>
+<text x='42.0' y='3356' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>$375 K → $295 K</text>
+<line x1='24.0' y1='3384.0' x2='456.0' y2='3384.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='3408' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: US National Institutes of Health (RePORT) and</text>
+<text x='24' y='3429' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>others; retrieved 2026-12-08.</text>
 </g>
 </svg>

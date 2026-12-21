@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1882" width="480" height="1882" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1866" width="480" height="1866" role="img" aria-labelledby="t d">
 <title id="t">SCENARIO — not a fact: ASRP revenue lines</title>
 <desc id="d">SCENARIO, not a fact. Low / base / high outputs: S01 €21,080 / €105,398 / €421,592; S02 $54,817 / $219,269 / $1,096,346; S03 $450 / $4,500 / $22,500; S08 $47,500 / $237,500. Repository model lines for comparison: C15 $20 K to $100 K, C14 $10 K to $50 K per year. Source: OpenAPC (institutional APC cost data); OpenAPC (Bielefeld University Library et al.); Gaia, Inc. (8-K Ex.99.1, SEC EDGAR); Amazon; Kickstarter, PBC (company blog) (rows R7-006, R7-036, R7-037, R7-069, R7-070, R9-052); repository claims C07, C14, C15; assumptions A01…A03; derived S01…S03, S08; retrieved 2026-12-07 and 2026-12-08. Status - SCENARIO: S01, S02, S03, S08 are computed from assumptions, not observed; C14, C15 are the repository's own model lines.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='1882' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1866' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='32' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>SCENARIO</text>
 <text x='24' y='68' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>SCENARIO — not a fact: ASRP</text>
@@ -13,7 +13,7 @@
 <text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Illustration only: outputs follow from the</text>
 <text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>assumptions A01–A03 and registered</text>
 <text x='24' y='150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>inputs; no revenue is evidenced yet.</text>
-<rect x='24' y='178' width='432' height='325' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
+<rect x='24' y='178' width='432' height='275' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
 <text x='40' y='206' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.science APC revenue at the OpenAPC</text>
 <text x='40' y='227' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>average, low / base / high article counts</text>
 <text x='40' y='248' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>EUR per year</text>
@@ -31,77 +31,77 @@
 <text x='68' y='393' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>base €105,398</text>
 <circle cx='52.0' cy='412.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
 <text x='68' y='417' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>high €421,592</text>
-<text x='40' y='445' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Formula S01: [A01.lo * R7-070 / R7-069, A01.base *</text>
-<text x='40' y='466' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R7-070 / R7-069, A01.hi * R7-070 / R7-069]</text>
-<rect x='24' y='515' width='432' height='449' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
-<text x='40' y='543' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Arcanum12th subscription revenue at Gaia's</text>
-<text x='40' y='564' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>revenue per member, low / base / high</text>
-<text x='40' y='585' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>member counts</text>
-<text x='40' y='606' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD per year</text>
-<text x='40' y='629' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Assumption A02: paying members, low / base / high</text>
-<text x='40' y='650' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>= 500 / 2,000 / 10,000.</text>
-<line x1='52.0' y1='693.0' x2='428.0' y2='693.0' stroke='#2a3b5e' stroke-width='1.5' stroke-opacity='0.9'/>
-<line x1='52.0' y1='687.0' x2='52.0' y2='699.0' stroke='#a5b4ce' stroke-width='1.5' stroke-opacity='0.9'/>
-<line x1='68.8' y1='693.0' x2='387.7' y2='693.0' stroke='#94a3b8' stroke-width='4' stroke-opacity='0.8'/>
-<circle cx='68.8' cy='693.0' r='7' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<path d='M119.1,684.0 L128.1,693.0 L119.1,702.0 L110.1,693.0 Z' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<circle cx='387.7' cy='693.0' r='7' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<circle cx='52.0' cy='722.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<text x='68' y='727' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>low $54,817</text>
-<path d='M52.0,738.0 L60.0,746.0 L52.0,754.0 L44.0,746.0 Z' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='68' y='751' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>base $219,269</text>
-<circle cx='52.0' cy='770.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<text x='68' y='775' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>high $1,096,346</text>
-<rect x='58.1' y='799.0' width='24.5' height='16.0' rx='8' fill='#818cf8' fill-opacity='0.25' stroke='#818cf8' stroke-width='1.6'/>
-<text x='40' y='835' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>repository model C15 (education):</text>
-<text x='40' y='856' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>$20 K – $100 K</text>
-<text x='40' y='885' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Formula S02: [A02.lo * R7-036 * 1e6 / R7-037,</text>
-<text x='40' y='906' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>A02.base * R7-036 * 1e6 / R7-037, A02.hi * R7-036 *</text>
-<text x='40' y='927' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>1e6 / R7-037]</text>
-<rect x='24' y='976' width='432' height='428' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
-<text x='40' y='1004' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Affiliate commission at the Amazon Associates</text>
-<text x='40' y='1025' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>books rate, low / base / high driven sales</text>
-<text x='40' y='1046' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD per year</text>
-<text x='40' y='1069' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Assumption A03: partner sales driven by ASRP links</text>
-<text x='40' y='1090' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>per year, low / base / high = 10,000 / 100,000 /</text>
-<text x='40' y='1111' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>500,000.</text>
-<line x1='52.0' y1='1154.0' x2='428.0' y2='1154.0' stroke='#2a3b5e' stroke-width='1.5' stroke-opacity='0.9'/>
-<line x1='52.0' y1='1148.0' x2='52.0' y2='1160.0' stroke='#a5b4ce' stroke-width='1.5' stroke-opacity='0.9'/>
-<line x1='55.0' y1='1154.0' x2='203.1' y2='1154.0' stroke='#94a3b8' stroke-width='4' stroke-opacity='0.8'/>
-<circle cx='55.0' cy='1154.0' r='7' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<path d='M82.2,1145.0 L91.2,1154.0 L82.2,1163.0 L73.2,1154.0 Z' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<circle cx='203.1' cy='1154.0' r='7' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<circle cx='52.0' cy='1183.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<text x='68' y='1188' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>low $450</text>
-<path d='M52.0,1199.0 L60.0,1207.0 L52.0,1215.0 L44.0,1207.0 Z' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='68' y='1212' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>base $4,500</text>
-<circle cx='52.0' cy='1231.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<text x='68' y='1236' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>high $22,500</text>
-<rect x='119.1' y='1260.0' width='268.6' height='16.0' rx='8' fill='#818cf8' fill-opacity='0.25' stroke='#818cf8' stroke-width='1.6'/>
-<text x='40' y='1296' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>repository model C14 (ads + affiliate):</text>
-<text x='40' y='1317' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>$10 K – $50 K</text>
-<text x='40' y='1346' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Formula S03: [A03.lo * R7-006 / 100, A03.base *</text>
-<text x='40' y='1367' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R7-006 / 100, A03.hi * R7-006 / 100]</text>
-<rect x='24' y='1416' width='432' height='322' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
-<text x='40' y='1444' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Net proceeds of the repository's base</text>
-<text x='40' y='1465' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>crowdfunding goal after the Kickstarter</text>
-<text x='40' y='1486' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>platform fee</text>
-<text x='40' y='1507' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD</text>
-<text x='40' y='1530' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Inputs: repository goal C07, low / high = 50,000 /</text>
-<text x='40' y='1551' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>250,000; platform fee R9-052 = 5%.</text>
-<line x1='52.0' y1='1594.0' x2='428.0' y2='1594.0' stroke='#2a3b5e' stroke-width='1.5' stroke-opacity='0.9'/>
-<line x1='52.0' y1='1588.0' x2='52.0' y2='1600.0' stroke='#a5b4ce' stroke-width='1.5' stroke-opacity='0.9'/>
-<line x1='119.1' y1='1594.0' x2='387.7' y2='1594.0' stroke='#94a3b8' stroke-width='4' stroke-opacity='0.8'/>
-<circle cx='119.1' cy='1594.0' r='7' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<circle cx='387.7' cy='1594.0' r='7' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<circle cx='52.0' cy='1623.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<text x='68' y='1628' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>low $47,500</text>
-<circle cx='52.0' cy='1647.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<text x='68' y='1652' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>high $237,500</text>
-<text x='40' y='1680' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Formula S08: [C07.lo * (1 - R9-052 / 100), C07.hi *</text>
-<text x='40' y='1701' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(1 - R9-052 / 100)]</text>
-<line x1='24.0' y1='1750.0' x2='456.0' y2='1750.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='1774' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: OpenAPC (institutional APC cost data) and</text>
-<text x='24' y='1795' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>others; retrieved 2026-12-07 and 2026-12-08.</text>
+<rect x='24' y='465' width='432' height='378' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
+<text x='40' y='493' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Arcanum12th subscription revenue at Gaia's</text>
+<text x='40' y='514' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>revenue per member, low / base / high</text>
+<text x='40' y='535' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>member counts</text>
+<text x='40' y='556' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD per year</text>
+<text x='40' y='579' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Assumption A02: paying members, low / base / high</text>
+<text x='40' y='600' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>= 500 / 2,000 / 10,000.</text>
+<line x1='52.0' y1='643.0' x2='428.0' y2='643.0' stroke='#2a3b5e' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='52.0' y1='637.0' x2='52.0' y2='649.0' stroke='#a5b4ce' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='68.8' y1='643.0' x2='387.7' y2='643.0' stroke='#94a3b8' stroke-width='4' stroke-opacity='0.8'/>
+<circle cx='68.8' cy='643.0' r='7' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<path d='M119.1,634.0 L128.1,643.0 L119.1,652.0 L110.1,643.0 Z' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='387.7' cy='643.0' r='7' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='52.0' cy='672.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='68' y='677' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>low $54,817</text>
+<path d='M52.0,688.0 L60.0,696.0 L52.0,704.0 L44.0,696.0 Z' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='68' y='701' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>base $219,269</text>
+<circle cx='52.0' cy='720.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='68' y='725' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>high $1,096,346</text>
+<rect x='58.1' y='749.0' width='24.5' height='16.0' rx='8' fill='#818cf8' fill-opacity='0.25' stroke='#818cf8' stroke-width='1.6'/>
+<text x='40' y='785' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>repository model C15 (education):</text>
+<text x='40' y='806' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>$20 K – $100 K</text>
+<rect x='24' y='855' width='432' height='378' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
+<text x='40' y='883' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Affiliate commission at the Amazon Associates</text>
+<text x='40' y='904' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>books rate, low / base / high driven sales</text>
+<text x='40' y='925' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD per year</text>
+<text x='40' y='948' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Assumption A03: partner sales driven by ASRP links</text>
+<text x='40' y='969' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>per year, low / base / high = 10,000 / 100,000 /</text>
+<text x='40' y='990' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>500,000.</text>
+<line x1='52.0' y1='1033.0' x2='428.0' y2='1033.0' stroke='#2a3b5e' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='52.0' y1='1027.0' x2='52.0' y2='1039.0' stroke='#a5b4ce' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='55.0' y1='1033.0' x2='203.1' y2='1033.0' stroke='#94a3b8' stroke-width='4' stroke-opacity='0.8'/>
+<circle cx='55.0' cy='1033.0' r='7' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<path d='M82.2,1024.0 L91.2,1033.0 L82.2,1042.0 L73.2,1033.0 Z' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='203.1' cy='1033.0' r='7' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='52.0' cy='1062.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='68' y='1067' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>low $450</text>
+<path d='M52.0,1078.0 L60.0,1086.0 L52.0,1094.0 L44.0,1086.0 Z' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='68' y='1091' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>base $4,500</text>
+<circle cx='52.0' cy='1110.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='68' y='1115' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>high $22,500</text>
+<rect x='119.1' y='1139.0' width='268.6' height='16.0' rx='8' fill='#818cf8' fill-opacity='0.25' stroke='#818cf8' stroke-width='1.6'/>
+<text x='40' y='1175' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>repository model C14 (ads + affiliate):</text>
+<text x='40' y='1196' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>$10 K – $50 K</text>
+<rect x='24' y='1245' width='432' height='272' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#94a3b8'/>
+<text x='40' y='1273' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Net proceeds of the repository's base</text>
+<text x='40' y='1294' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>crowdfunding goal after the Kickstarter</text>
+<text x='40' y='1315' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>platform fee</text>
+<text x='40' y='1336' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>USD</text>
+<text x='40' y='1359' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Inputs: repository goal C07, low / high = 50,000 /</text>
+<text x='40' y='1380' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>250,000; platform fee R9-052 = 5%.</text>
+<line x1='52.0' y1='1423.0' x2='428.0' y2='1423.0' stroke='#2a3b5e' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='52.0' y1='1417.0' x2='52.0' y2='1429.0' stroke='#a5b4ce' stroke-width='1.5' stroke-opacity='0.9'/>
+<line x1='119.1' y1='1423.0' x2='387.7' y2='1423.0' stroke='#94a3b8' stroke-width='4' stroke-opacity='0.8'/>
+<circle cx='119.1' cy='1423.0' r='7' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='387.7' cy='1423.0' r='7' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<circle cx='52.0' cy='1452.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='68' y='1457' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>low $47,500</text>
+<circle cx='52.0' cy='1476.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='68' y='1481' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='800'>high $237,500</text>
+<text x='24' y='1533' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Formula S01: [A01.lo * R7-070 / R7-069, A01.base *</text>
+<text x='24' y='1554' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R7-070 / R7-069, A01.hi * R7-070 / R7-069]</text>
+<text x='24' y='1577' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Formula S02: [A02.lo * R7-036 * 1e6 / R7-037, A02.base</text>
+<text x='24' y='1598' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>* R7-036 * 1e6 / R7-037, A02.hi * R7-036 * 1e6 /</text>
+<text x='24' y='1619' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R7-037]</text>
+<text x='24' y='1642' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Formula S03: [A03.lo * R7-006 / 100, A03.base * R7-006</text>
+<text x='24' y='1663' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>/ 100, A03.hi * R7-006 / 100]</text>
+<text x='24' y='1686' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Formula S08: [C07.lo * (1 - R9-052 / 100), C07.hi * (1 -</text>
+<text x='24' y='1707' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R9-052 / 100)]</text>
+<line x1='24.0' y1='1734.0' x2='456.0' y2='1734.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1758' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: OpenAPC (institutional APC cost data) and</text>
+<text x='24' y='1779' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>others; retrieved 2026-12-07 and 2026-12-08.</text>
 </g>
 </svg>

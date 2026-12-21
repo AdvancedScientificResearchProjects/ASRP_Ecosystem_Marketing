@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1837" width="480" height="1837" role="img" aria-labelledby="t d">
 <title id="t">Closest comparables: who makes money</title>
-<desc id="d">Closest comparables: who makes money. Of 6 closest comparables, 3 report a loss (ZOE, Marlow Foods, Bolt Threads) and 2 a profit (Lindt &amp; Sprüngli, Kaluga Queen); Oura's revenue grew +123%, but no profit figure is filed. Source: Companies House (ZOE Limited group accounts); Bolt Threads, Inc. (SEC filing); Oura Inc. (SEC Form S-1/A); Companies House (filed group accounts); Lindt &amp; Sprüngli; Chocoladefabriken Lindt &amp; Sprüngli AG; Hangzhou Qiandaohu Xunlong Sci-tech Co., Ltd. (rows R10-052…R10-054, R12-014…R12-016, R12-023, R12-024, R12-026…R12-031, R15-020…R15-023, R15-043…R15-046); derived D63, D64, D69; retrieved 2026-12-08. Status - results from company filings, by row status: VERIFIED: R10-052…R10-054, R12-014…R12-016, R12-023, R12-024, R12-026…R12-031, R15-020…R15-023, R15-043…R15-046; D63, D64, D69: VERIFIED inputs.</desc>
+<desc id="d">Closest comparables: who makes money. Of 6 closest comparables, 3 report a loss (ZOE, Marlow Foods, Bolt Threads) and 2 a profit (Lindt &amp; Sprüngli, Kaluga Queen); Oura's revenue grew +123%, but no profit figure is filed. Source: Companies House (ZOE Limited group accounts); Bolt Threads, Inc. (SEC filing); Oura Inc. (SEC Form S-1/A); Companies House (filed group accounts); Lindt &amp; Sprüngli; Chocoladefabriken Lindt &amp; Sprüngli AG; Hangzhou Qiandaohu Xunlong Sci-tech Co., Ltd. (rows R10-052…R10-054, R12-014…R12-016, R12-023, R12-024, R12-026…R12-031, R15-020…R15-023, R15-043…R15-046); derived D63, D64, D69; retrieved 2026-12-08. Status – results from company filings, by row status: VERIFIED: R10-052…R10-054, R12-014…R12-016, R12-023, R12-024, R12-026…R12-031, R15-020…R15-023, R15-043…R15-046; D63, D64, D69: VERIFIED inputs.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='480' height='1837' rx='12' fill='url(#bg)'/>
 <text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='1.2'>FROM FILINGS</text>
@@ -18,7 +18,7 @@
 <rect x='16.0' y='295.0' width='448.0' height='247.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='317' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ZOE</text>
 <path d='M25.5,326.5 L36.5,337.5 M25.5,337.5 L36.5,326.5' stroke='#f87171' stroke-width='2.6' stroke-linecap='round'/>
-<text x='46.0' y='337.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#f87171' font-weight='700'>loss</tspan><tspan fill='#a5b4ce' font-weight='400'> · personalised nutrition, UK</tspan></text>
+<text x='46.0' y='337.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#f87171' font-weight='700'>loss</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· personalised nutrition, UK</tspan></text>
 <text x='24.0' y='360' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Revenue, latest</text>
 <text x='24.0' y='381' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>£34,070 K</text>
 <text x='24.0' y='401' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>year to 31 Aug 2025 ·</text>
@@ -35,7 +35,7 @@
 
 <text x='24' y='564' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Marlow Foods (Quorn)</text>
 <path d='M25.5,573.5 L36.5,584.5 M25.5,584.5 L36.5,573.5' stroke='#f87171' stroke-width='2.6' stroke-linecap='round'/>
-<text x='46.0' y='584.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#f87171' font-weight='700'>loss</tspan><tspan fill='#a5b4ce' font-weight='400'> · mycoprotein foods, UK</tspan></text>
+<text x='46.0' y='584.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#f87171' font-weight='700'>loss</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· mycoprotein foods, UK</tspan></text>
 <text x='24.0' y='607' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Revenue, latest</text>
 <text x='24.0' y='628' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>£184.5 M</text>
 <text x='24.0' y='648' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>FY2025 (calendar 2025) ·</text>
@@ -50,7 +50,7 @@
 <rect x='16.0' y='766.0' width='448.0' height='287.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='788' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Bolt Threads (BSLK)</text>
 <path d='M25.5,797.5 L36.5,808.5 M25.5,808.5 L36.5,797.5' stroke='#f87171' stroke-width='2.6' stroke-linecap='round'/>
-<text x='46.0' y='808.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#f87171' font-weight='700'>loss</tspan><tspan fill='#a5b4ce' font-weight='400'> · bio-based materials, US</tspan></text>
+<text x='46.0' y='808.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#f87171' font-weight='700'>loss</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· bio-based materials, US</tspan></text>
 <text x='24.0' y='831' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Revenue, latest</text>
 <text x='24.0' y='852' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='700'>—</text>
 <text x='24.0' y='872' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>no revenue row in the</text>
@@ -67,7 +67,7 @@
 
 <text x='24' y='1075' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Oura</text>
 <circle cx='31.0' cy='1090.0' r='6' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<text x='46.0' y='1095.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#94a3b8' font-weight='700'>profit not filed</tspan><tspan fill='#a5b4ce' font-weight='400'> · smart ring</tspan></text>
+<text x='46.0' y='1095.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#94a3b8' font-weight='700'>profit not filed</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· smart ring</tspan></text>
 <text x='24.0' y='1118' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Revenue, latest</text>
 <text x='24.0' y='1139' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>$907.9 M</text>
 <text x='24.0' y='1159' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>FY2025 (to 30 Sep 2025) ·</text>
@@ -85,7 +85,7 @@
 <rect x='16.0' y='1319.0' width='448.0' height='224.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='1341' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Lindt &amp; Sprüngli</text>
 <path d='M25.0,1356.0 L29.5,1361.0 L37.5,1350.5' fill='none' stroke='#34d399' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
-<text x='46.0' y='1361.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>profit</tspan><tspan fill='#a5b4ce' font-weight='400'> · chocolate, Switzerland</tspan></text>
+<text x='46.0' y='1361.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>profit</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· chocolate, Switzerland</tspan></text>
 <text x='24.0' y='1384' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Revenue, latest</text>
 <text x='24.0' y='1405' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>CHF 5.92 B</text>
 <text x='24.0' y='1425' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>group sales, FY2025 ·</text>
@@ -101,7 +101,7 @@
 
 <text x='24' y='1565' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Kaluga Queen</text>
 <path d='M25.0,1580.0 L29.5,1585.0 L37.5,1574.5' fill='none' stroke='#34d399' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/>
-<text x='46.0' y='1585.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>profit</tspan><tspan fill='#a5b4ce' font-weight='400'> · caviar, China</tspan></text>
+<text x='46.0' y='1585.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>profit</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· caviar, China</tspan></text>
 <text x='24.0' y='1608' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Revenue, latest</text>
 <text x='24.0' y='1629' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>RMB 769 M</text>
 <text x='24.0' y='1649' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>calendar 2025 · R15-043</text>
