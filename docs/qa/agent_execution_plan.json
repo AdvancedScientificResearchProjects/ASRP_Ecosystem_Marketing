@@ -1,6 +1,6 @@
 {
   "schema": "asrp.agent_execution_plan.v1",
-  "generated_at": "2026-12-02T17:40:00.539828+00:00",
+  "generated_at": "deterministic build (tools/gate0_inventory.py); see git log for the date",
   "orchestrator": "GLOBAL_ORCHESTRATOR",
   "execution_mode": "orchestrator_receipts_required",
   "roles": [

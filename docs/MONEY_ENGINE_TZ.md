@@ -9,7 +9,7 @@
 </div>
 
 **Status:** Specification for an animated interactive diagram "how the ASRP money engine works".
-**Author:** Denis Banchenko (CEO) + visual agent team (art direction, UX/UI, infographics, QA).
+**Author:** Denis Banchenko (Founder & CEO) + visual agent team (art direction, UX/UI, infographics, QA).
 **Date:** 2026-12-01. **Version:** 1.0. **Target output:** a living diagram (animated SVG with SMIL)
 where every money flow is visually traced through the ecosystem.
 

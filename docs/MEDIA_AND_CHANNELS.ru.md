@@ -174,7 +174,7 @@ LinkedIn — **канал с самой высокой конверсией** в
 - 🎥 TikTok `@asrp.science` — [tiktok.com/@asrp.science](https://www.tiktok.com/@asrp.science)<br>*Охват:* 20 подписчиков · 353 лайка<br>*Назначение:* Тизеры журнала
 - 🎥 TikTok `@asrp.art` — [tiktok.com/@asrp.art](https://www.tiktok.com/@asrp.art)<br>*Охват:* 12 подписчиков · 34 лайка<br>*Назначение:* Искусство в ИСС
 - 🎥 TikTok `@arcanum12th` — [tiktok.com/@arcanum12th](https://www.tiktok.com/@arcanum12th)<br>*Охват:* Новый<br>*Назначение:* Контент школы
-- 🎥 TikTok `@ovseannikova` — [tiktok.com/@ovseannikova](https://www.tiktok.com/@ovseannikova)<br>*Охват:* Личный<br>*Назначение:* Валерия Овсянникова (CBE, со-основатель)
+- 🎥 TikTok `@ovseannikova` — [tiktok.com/@ovseannikova](https://www.tiktok.com/@ovseannikova)<br>*Охват:* Личный<br>*Назначение:* Валерия Овсянникова (основатель, CBE)
 - ▶️ YouTube `@ASRPtech` — [youtube.com/@ASRPtech](https://www.youtube.com/@ASRPtech)<br>*Охват:* 447 подписчиков · 22 видео · 27 тыс. просмотров<br>*Назначение:* Главный + коллабы (Enigma), с янв. 2018
 - ▶️ YouTube `@ASRPart` — [youtube.com/@ASRPart](https://www.youtube.com/@ASRPart)<br>*Охват:* Активный<br>*Назначение:* Видео об искусстве
 - ▶️ YouTube `@ASRPmedia` — [youtube.com/@ASRPmedia](https://www.youtube.com/@ASRPmedia)<br>*Охват:* 18 подписчиков<br>*Назначение:* Медиа-контент

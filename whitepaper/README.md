@@ -79,7 +79,7 @@ Every canonical ASRP publication on ResearchGate, deduplicated across preprint /
 
 | # | Name | Role | Location |
 |---|---|---|---|
-| 1 | Valeria A. Ovseannicova | Co-Founder & CBE (Chief Biomedical Engineer) | Kishenev, Moldova |
+| 1 | Valeria A. Ovseannicova | Founder & CBE (Chief Biomedical Engineer) | Kishenev, Moldova |
 | 2 | Mykhailo M. Kapustin | Co-Founder & CTO | Berlin, Germany |
 | 3 | Vlada Bilovodenko | Co-Founder & **CRO** (Chief Risk Officer) | Berlin, Germany |
 | 4 | Ivan V. Savelev | CSO (Chief Scientific Officer), Senior Researcher DNA Resonance Research Foundation | Russian Federation |

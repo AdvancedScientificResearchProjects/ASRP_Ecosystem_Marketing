@@ -2,10 +2,73 @@
   "schema": "asrp.visual_audit.v1",
   "structural_status": "PASS",
   "human_browser_review": "PASS_WITH_RENDERER_WARNING",
-  "svg_count": 87,
+  "svg_count": 283,
   "errors": [],
-  "warnings": [],
+  "warnings": [
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-adjacent-demand-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-adjacent-demand-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-anchor-figures-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-anchor-figures-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-claim-check-results-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-claim-check-results-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-claim-checks-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-claim-checks-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-cocoa-price-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-cocoa-price-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-company-outcomes-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-company-outcomes-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-cultured-meat-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-cultured-meat-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-deals-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-deals-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-defense-rd-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-defense-rd-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-direction-balance-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-direction-balance-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-estimate-spread-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-estimate-spread-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-evidence-coverage-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-evidence-coverage-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-funding-routes-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-funding-routes-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-gaps-and-verification-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-gaps-and-verification-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-horizon-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-horizon-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-lucid-dream-research-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-lucid-dream-research-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-nft-volume-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-nft-volume-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-opposing-views-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-opposing-views-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-opposing-views-positions-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-opposing-views-positions-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-outcome-coverage-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-outcome-coverage-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-platform-rules-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-platform-rules-mobile.ru.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-regulatory-gates-mobile.en.svg: font below 15px (13.0)",
+    "/Users/mykhailokapustin/Projects/asrp/ASRP_Ecosystem_Marketing/docs/assets/market/market-regulatory-gates-mobile.ru.svg: font below 15px (13.0)"
+  ],
   "files": [
+    {
+      "path": "docs/assets/banner/hero-banner-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 811",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/banner/hero-banner-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 811",
+      "min_font": 15.0
+    },
     {
       "path": "docs/assets/banner/hero-banner.en.svg",
       "xml_valid": true,
@@ -22,6 +85,24 @@
       "animations": 6,
       "human_review": "PENDING",
       "viewBox": "0 0 1200 330",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/01-taxonomy-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 887",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/01-taxonomy-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 887",
       "min_font": 16.0
     },
     {
@@ -43,6 +124,24 @@
       "min_font": 16.0
     },
     {
+      "path": "docs/assets/diagrams/02-money-flow-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1164",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/02-money-flow-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1164",
+      "min_font": 16.0
+    },
+    {
       "path": "docs/assets/diagrams/02-money-flow.en.svg",
       "xml_valid": true,
       "png": true,
@@ -61,6 +160,24 @@
       "min_font": 16.0
     },
     {
+      "path": "docs/assets/diagrams/03-accreditations-timeline-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2399",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/03-accreditations-timeline-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2399",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/diagrams/03-accreditations-timeline.en.svg",
       "xml_valid": true,
       "png": true,
@@ -76,6 +193,24 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 1200 1900",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/04-uap-funnel-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 629",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/04-uap-funnel-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 601",
       "min_font": 15.0
     },
     {
@@ -97,6 +232,24 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/diagrams/06-funding-stack-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1022",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/06-funding-stack-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1022",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/diagrams/06-funding-stack.en.svg",
       "xml_valid": true,
       "png": true,
@@ -113,6 +266,24 @@
       "human_review": "PENDING",
       "viewBox": "0 0 1200 960",
       "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/07-frequency-ladder-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1007",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/07-frequency-ladder-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1007",
+      "min_font": 15.0
     },
     {
       "path": "docs/assets/diagrams/07-frequency-ladder.en.svg",
@@ -133,6 +304,24 @@
       "min_font": 16.0
     },
     {
+      "path": "docs/assets/diagrams/08-cognitive-stack-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 872",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/08-cognitive-stack-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 891",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/diagrams/08-cognitive-stack.en.svg",
       "xml_valid": true,
       "png": true,
@@ -148,6 +337,24 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 1200 660",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/09-daat-loop-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 983",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/09-daat-loop-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 983",
       "min_font": 15.0
     },
     {
@@ -169,6 +376,24 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/diagrams/10-banchenko-market-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 898",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/10-banchenko-market-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 921",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/diagrams/10-banchenko-market.en.svg",
       "xml_valid": true,
       "png": true,
@@ -185,6 +410,24 @@
       "human_review": "PENDING",
       "viewBox": "0 0 1200 490",
       "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/11-cross-promo-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 660",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/11-cross-promo-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 706",
+      "min_font": 15.0
     },
     {
       "path": "docs/assets/diagrams/11-cross-promo.en.svg",
@@ -205,6 +448,24 @@
       "min_font": 16.0
     },
     {
+      "path": "docs/assets/diagrams/12-company-epochs-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1543",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/12-company-epochs-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1543",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/diagrams/12-company-epochs.en.svg",
       "xml_valid": true,
       "png": true,
@@ -220,6 +481,24 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 1200 1174",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/13-plasma-funnel-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 705",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/13-plasma-funnel-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 705",
       "min_font": 15.0
     },
     {
@@ -241,6 +520,24 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/diagrams/14-agri-funnel-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 699",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/14-agri-funnel-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 721",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/diagrams/14-agri-funnel.en.svg",
       "xml_valid": true,
       "png": true,
@@ -259,12 +556,30 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/diagrams/15-gfs-with-funding-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1086",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/15-gfs-with-funding-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 1,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1114",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/diagrams/15-gfs-with-funding.en.svg",
       "xml_valid": true,
       "png": true,
       "animations": 4,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 716",
+      "viewBox": "0 0 1200 746",
       "min_font": 15.0
     },
     {
@@ -273,7 +588,25 @@
       "png": true,
       "animations": 4,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 716",
+      "viewBox": "0 0 1200 746",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/16-engagement-funnel-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 2,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1224",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/16-engagement-funnel-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 2,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1247",
       "min_font": 15.0
     },
     {
@@ -295,6 +628,24 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/diagrams/17-media-strategy-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3270",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/17-media-strategy-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3370",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/diagrams/17-media-strategy.en.svg",
       "xml_valid": true,
       "png": true,
@@ -310,6 +661,24 @@
       "animations": 4,
       "human_review": "PENDING",
       "viewBox": "0 0 1200 1556",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/18-data-flow-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1701",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/18-data-flow-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1747",
       "min_font": 15.0
     },
     {
@@ -484,6 +853,24 @@
       "min_font": null
     },
     {
+      "path": "docs/assets/infographics/ecosystem-flow-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1209",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/ecosystem-flow-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1209",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/infographics/ecosystem-flow.en.svg",
       "xml_valid": true,
       "png": true,
@@ -499,6 +886,24 @@
       "animations": 2,
       "human_review": "PENDING",
       "viewBox": "0 0 1200 470",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/maturity-map-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1551",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/maturity-map-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1551",
       "min_font": 15.0
     },
     {
@@ -556,6 +961,24 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/infographics/money-engine-v2-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1017",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/money-engine-v2-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1059",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/infographics/money-engine-v2.en.svg",
       "xml_valid": true,
       "png": true,
@@ -592,6 +1015,24 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/infographics/valuation-banchenko-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 81,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1242",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-banchenko-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 80,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1222",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/infographics/valuation-banchenko.en.svg",
       "xml_valid": true,
       "png": true,
@@ -607,6 +1048,24 @@
       "animations": 114,
       "human_review": "PENDING",
       "viewBox": "0 0 1200 800",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-bridge-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 59,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 934",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-bridge-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 59,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 934",
       "min_font": 15.0
     },
     {
@@ -628,6 +1087,24 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/infographics/valuation-crowdfunding-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 42,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 655",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-crowdfunding-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 45,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 695",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/infographics/valuation-crowdfunding.en.svg",
       "xml_valid": true,
       "png": true,
@@ -646,12 +1123,30 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/infographics/valuation-dashboard-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 75,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1177",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-dashboard-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 76,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1197",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/infographics/valuation-dashboard.en.svg",
       "xml_valid": true,
       "png": true,
       "animations": 135,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 800",
+      "viewBox": "0 0 1200 836",
       "min_font": 15.0
     },
     {
@@ -660,7 +1155,25 @@
       "png": true,
       "animations": 135,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 800",
+      "viewBox": "0 0 1200 836",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-funding-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 82,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1227",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-funding-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 85,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1267",
       "min_font": 15.0
     },
     {
@@ -682,6 +1195,24 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/infographics/valuation-lenses-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 63,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1022",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-lenses-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 65,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1042",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/infographics/valuation-lenses.en.svg",
       "xml_valid": true,
       "png": true,
@@ -700,12 +1231,30 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/infographics/valuation-map-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 97,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1512",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-map-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 105,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1634",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/infographics/valuation-map.en.svg",
       "xml_valid": true,
       "png": true,
       "animations": 98,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 680",
+      "viewBox": "0 0 1200 684",
       "min_font": 15.0
     },
     {
@@ -714,7 +1263,25 @@
       "png": true,
       "animations": 98,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 680",
+      "viewBox": "0 0 1200 741",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-scenarios-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 101,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1613",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-scenarios-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 101,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1613",
       "min_font": 15.0
     },
     {
@@ -736,6 +1303,24 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/infographics/valuation-store-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 44,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 677",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-store-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 45,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 697",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/infographics/valuation-store.en.svg",
       "xml_valid": true,
       "png": true,
@@ -754,21 +1339,57 @@
       "min_font": 15.0
     },
     {
+      "path": "docs/assets/infographics/valuation-subsystems-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 100,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1580",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-subsystems-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 99,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1560",
+      "min_font": 15.0
+    },
+    {
       "path": "docs/assets/infographics/valuation-subsystems.en.svg",
       "xml_valid": true,
       "png": true,
       "animations": 117,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1010",
+      "viewBox": "0 0 1200 1125",
       "min_font": 15.0
     },
     {
       "path": "docs/assets/infographics/valuation-subsystems.ru.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 118,
+      "animations": 117,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1010",
+      "viewBox": "0 0 1200 1125",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-tenders-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 88,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1418",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/infographics/valuation-tenders-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 88,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1418",
       "min_font": 15.0
     },
     {
@@ -786,7 +1407,1195 @@
       "png": true,
       "animations": 93,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 664",
+      "viewBox": "0 0 1200 693",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-adjacent-demand-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1969",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-adjacent-demand-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2033",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-adjacent-demand.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1377",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-adjacent-demand.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1458",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-anchor-figures-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3765",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-anchor-figures-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3871",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-anchor-figures.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1454",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-anchor-figures.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1532",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-claim-check-results-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1829",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-claim-check-results-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1853",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-claim-check-results.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 673",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-claim-check-results.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 714",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-claim-checks-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2034",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-claim-checks-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2098",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-claim-checks.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1209",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-claim-checks.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1277",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-cocoa-price-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1025",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-cocoa-price-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1101",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-cocoa-price.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 856",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-cocoa-price.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 856",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-company-outcomes-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3022",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-company-outcomes-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3040",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-company-outcomes.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1613",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-company-outcomes.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1741",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-cultured-meat-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2608",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-cultured-meat-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2687",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-cultured-meat.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1650",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-cultured-meat.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1715",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-deals-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2043",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-deals-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2097",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-deals.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1319",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-deals.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1399",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-defense-rd-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2970",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-defense-rd-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3216",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-defense-rd.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 2073",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-defense-rd.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 2214",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-direction-balance-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2416",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-direction-balance-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2474",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-direction-balance.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1156",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-direction-balance.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1198",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-estimate-spread-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1477",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-estimate-spread-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1524",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-estimate-spread.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 865",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-estimate-spread.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 865",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-evidence-coverage-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2801",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-evidence-coverage-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2950",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-evidence-coverage.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1193",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-evidence-coverage.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1193",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-funding-routes-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3009",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-funding-routes-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3088",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-funding-routes.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1851",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-funding-routes.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1831",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-gaps-and-verification-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 4382",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-gaps-and-verification-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 4487",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-gaps-and-verification.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 2097",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-gaps-and-verification.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 2140",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-horizon-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2241",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-horizon-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2304",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-horizon.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1525",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-horizon.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1625",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-lucid-dream-research-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1137",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-lucid-dream-research-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1181",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-lucid-dream-research.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 789",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-lucid-dream-research.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 810",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-nft-volume-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1046",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-nft-volume-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1046",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-nft-volume.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 805",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-nft-volume.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 805",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-opposing-views-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3036",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-opposing-views-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3146",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-opposing-views-positions-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3262",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-opposing-views-positions-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3553",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-opposing-views-positions.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1900",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-opposing-views-positions.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 2040",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-opposing-views.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1306",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-opposing-views.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1306",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-outcome-coverage-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2452",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-outcome-coverage-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2518",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-outcome-coverage.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1318",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-outcome-coverage.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1318",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-platform-rules-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 5490",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-platform-rules-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 5841",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-platform-rules.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1933",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-platform-rules.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 2009",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-regulatory-gates-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 4063",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-regulatory-gates-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 4402",
+      "min_font": 13.0
+    },
+    {
+      "path": "docs/assets/market/market-regulatory-gates.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 2830",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-regulatory-gates.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 2910",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-russian-market-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3576",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-russian-market-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3856",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-russian-market.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1499",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-russian-market.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1576",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-scenarios-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2082",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-scenarios-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2210",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-scenarios.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1070",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-scenarios.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1138",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-scholarly-publishing-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2512",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-scholarly-publishing-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2748",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-scholarly-publishing.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1095",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-scholarly-publishing.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1167",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-segment-outcomes-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 2963",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-segment-outcomes-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3027",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-segment-outcomes.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1050",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-segment-outcomes.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1252",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-target-companies-1-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3421",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-target-companies-1-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3786",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-target-companies-1.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1725",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-target-companies-1.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1887",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-target-companies-2-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3533",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-target-companies-2-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3815",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-target-companies-2.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1794",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-target-companies-2.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1856",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-target-companies-3-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3493",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-target-companies-3-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3756",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-target-companies-3.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1796",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-target-companies-3.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1898",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-time-series-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 4263",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-time-series-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 4260",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-time-series.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1657",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-time-series.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1698",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-valuation-assumptions-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1876",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-valuation-assumptions-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 1964",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-valuation-assumptions.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 872",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-valuation-assumptions.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 896",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-wearable-prices-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 6986",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-wearable-prices-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 7409",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-wearable-prices.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 4053",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-wearable-prices.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 4286",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-wound-care-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3758",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-wound-care-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3931",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-wound-care.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1707",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/market/market-wound-care.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 0,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1773",
       "min_font": 15.0
     }
   ]

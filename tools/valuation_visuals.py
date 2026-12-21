@@ -913,7 +913,7 @@ VAL_MAP = {
                  "asset 425,308 dollars P50, live model, 837 agents, 810 tool-verified. AION Command "
                  "Center: as-is 739,287 dollars P50, eleven methods, Monte Carlo 20 thousand runs; cured "
                  "title 0.85 million. UAP course, Vault, knowledge base, brand: 64, 32, 20 and 2 thousand "
-                 "dollars. IP portfolio of 6 Kazpatent applications plus PCT plus US copyright: 30 to 100 "
+                 "dollars. IP portfolio of 6 Kazpatent applications plus US copyright (PCT withdrawn): 30 to 100 "
                  "thousand at cost, option value after grant. Research programs plasma, agri, yeast, DAAT: "
                  "lab stage, funding-ceiling analogy only. UAP and defense-adjacent R&D: 5 to 25 million "
                  "per program if contracted; revenue envelope, not equity value. Education and audience: "
@@ -931,7 +931,7 @@ VAL_MAP = {
                                       "Title cured: $0.85M P50"], "Method: 11 methods · Monte Carlo 20k", BLUE),
             ("UAP course · Vault · KB · brand", ["Course $64K · Vault curation $32K",
                                                   "UAP knowledge base $20K · brand $2K"], "Method: cost + income halves (AION §A2)", GREEN),
-            ("IP portfolio (6 KZ + PCT + US ©)", ["At cost: $30–100K (grants: none yet)",
+            ("IP portfolio (6 KZ + US ©)", ["At cost: $30–100K (grants: none yet)",
                                                    "Post-grant $100K–1M+ — speculative"], "Method: cost-based + real options", GOLD),
             ("Research programs (plasma, agri, yeast)", ["Lab stage; no private comparables",
                                                           "AAWSAP ~$10M/2yr is a program COST analogy"], "Method: funding-ceiling analogy", AMBER),
@@ -953,7 +953,7 @@ VAL_MAP = {
                  "инструментально проверены. AION Command Center: как есть 739 287 долларов P50, одиннадцать "
                  "методов, Монте-Карло 20 тыс. прогонов; с оформленными правами 0,85 млн. Курс UAP, Vault, "
                  "база знаний, бренд: 64, 32, 20 и 2 тыс. долларов. Портфель ИС из 6 заявок Казпатента плюс "
-                 "PCT плюс авторское право США: 30–100 тыс. по себестоимости, опционная стоимость после "
+                 "авторское право США (PCT отозвана): 30–100 тыс. по себестоимости, опционная стоимость после "
                  "выдачи. Исследовательские программы плазма, агро, дрожжи, DAAT: лабораторная стадия, "
                  "только аналогия потолка финансирования. UAP и смежные оборонные НИОКР: 5–25 млн на "
                  "программу при контракте; коридор выручки, не стоимость доли. Образование и аудитория: "
@@ -971,7 +971,7 @@ VAL_MAP = {
                                       "Права оформлены: $0,85 млн P50"], "Метод: 11 методик · Монте-Карло 20 тыс.", BLUE),
             ("Курс UAP · Vault · база · бренд", ["Курс $64 тыс. · курация Vault $32 тыс.",
                                                   "База знаний UAP $20 тыс. · бренд $2 тыс."], "Метод: затраты + доход, пополам (AION §A2)", GREEN),
-            ("Портфель ИС (6 KZ + PCT + US ©)", ["По себестоимости: $30–100 тыс. (выдач нет)",
+            ("Портфель ИС (6 KZ + US ©)", ["По себестоимости: $30–100 тыс. (выдач нет)",
                                                   "После выдачи $100 тыс.–1 млн+ — спекулятивно"], "Метод: затратный + реальные опционы", GOLD),
             ("Исследовательские программы (плазма, агро, дрожжи)", ["Лабораторная стадия; частных компараторов нет",
                                                                      "AAWSAP ~$10 млн/2 года — аналогия ЗАТРАТ программы"], "Метод: аналогия потолка финансирования", AMBER),

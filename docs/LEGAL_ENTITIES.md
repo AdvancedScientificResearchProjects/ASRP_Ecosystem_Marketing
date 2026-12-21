@@ -14,13 +14,13 @@
 
 ## Legal Entities & Registry Verification
 
-**ASRP operates as a multi-jurisdiction group.** The three legal entities currently in scope are: the U.S. operational **ASRP LLC** (Florida, active since 2017), the Kazakhstan research-and-patent **ТОО** (Baikonur, 2024), and a **United Kingdom entity** (currently on corporate-status reinstatement). The Florida and Kazakhstan entities are verifiable through public registries; the UK entity is in the reinstatement stage and is documented here as part of the group's ongoing legal consolidation (see UBO note below).
+**ASRP operates as a multi-jurisdiction group.** The three legal entities currently in scope are: the U.S. operational **ASRP LLC** (Florida, active since 2017), **ТОО ПНИР** in Kazakhstan (Baikonur, 2024), which serves as the address for patent correspondence, and a **United Kingdom entity** (currently on corporate-status reinstatement). The Florida and Kazakhstan entities are verifiable through public registries; the UK entity is in the reinstatement stage and is documented here as part of the group's ongoing legal consolidation (see UBO note below).
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/12-company-epochs-mobile.en.svg"><img src="assets/diagrams/12-company-epochs.en.svg" alt="Legal entities epochs"></picture>
 
 <details><summary>Figure description</summary>
 
-Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): ■ Filed, 27 Jan 2024 · Baikonur \| ★ Kazpatent filing, GFS · Nov 2024 \| ★ Kazpatent filing, Inspira-X · Sep 2025 \| ★ Kazpatent filings, Fractal + Biophotonic · Nov 2025 \| ★ Kazpatent, ASRP.art PCT 412362 · 2026 \| ★ Kazpatent filing, ASRP.drift KZ 413554 · Mar 2026. ASRP LLC (Florida): ■ Filed, 10 Oct 2017 \| ◆ Name change, 28 Feb 2018 \| ▲ Reinstatement, 10 Jun 2025 \| ● Annual report, 2024 · filed 10 Jun 2025 \| ● Annual report, 2025 · filed 10 Jun 2025 \| ● Annual report, 2026 · filed 28 Feb 2026 \| ◐ Address change, 28 Feb 2026 · St. Petersburg, FL.
+Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): ■ Filed, 27 Jan 2024 · Baikonur \| ★ Kazpatent filing, GFS · Nov 2024 \| ★ Kazpatent filing, Inspira-X · Sep 2025 \| ★ Kazpatent filings, Fractal + Biophotonic · Nov 2025 \| ★ Kazpatent, ASRP.art PCT withdrawn · 2026 \| ★ Kazpatent filing, ASRP.drift KZ 2026/0347.1 · Mar 2026. ASRP LLC (Florida): ■ Filed, 10 Oct 2017 \| ◆ Name change, 28 Feb 2018 \| ▲ Reinstatement, 10 Jun 2025 \| ● Annual report, 2024 · filed 10 Jun 2025 \| ● Annual report, 2025 · filed 10 Jun 2025 \| ● Annual report, 2026 · filed 28 Feb 2026 \| ◐ Address change, 28 Feb 2026 · St. Petersburg, FL.
 
 </details>
 
@@ -41,7 +41,7 @@ Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): ■ Filed, 27 Jan 
 | **Annual Reports** | 2024 (filed 10 Jun 2025) · 2025 (filed 10 Jun 2025) · 2026 (filed 28 Feb 2026) |
 | **Public registry** | [search.sunbiz.org — Florida Division of Corporations](https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=ADVANCEDSCIENTIFICRESEARCHPROJ%20L170002096650&aggregateId=flal-l17000209665-9ae2294a-abd3-46c7-944f-b49e0eb2f7f4&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC&listNameOrder=ADVANCEDSCIENTIFICRESEARCHPROJ%20L170002096650) |
 
-### ASRP LLP (Kazakhstan)
+### ТОО ПНИР (Kazakhstan LLP)
 
 | Field | Value |
 |---|---|
@@ -56,7 +56,7 @@ Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): ■ Filed, 27 Jan 
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
 
-> The Kazakhstan entity holds the **patent portfolio** (6 Kazpatent filings + 1 PCT); the Florida LLC is the **operational / commercial** entity (Tesla Business Program, DARPA BAA, USD contracting).
+> The patent applications (7 applications in 6 families: 6 national with Kazpatent and 1 PCT, deemed withdrawn; none granted) are filed by the individual inventors; no assignment to an ASRP company is documented, and «ТОО ПНИР» is only the **address for patent correspondence**. The Florida LLC, ASRP LLC, is the **legal and operational / commercial** entity (Tesla Business Program, DARPA BAA, USD contracting).
 
 #### Ownership, UBO and corporate-affiliation disclaimer
 
@@ -90,9 +90,9 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **STATED** · Authorized members are Ovseannicova, Kapustin and Banchenko; Registered Agent is Registered Agents Inc<br>*Evidence:* Same SunBiz link (403), not checked
 - **NOT VERIFIED** · FEI / EIN is provided to verified counterparties and is public via SunBiz<br>*Evidence:* none on this page; the number is not shown
 - **NOT VERIFIED** · Kazakhstan entity: BIN 240140033296, registered 27 Jan 2024, OKED 72199, KATO 431910000, Baikonur address, director Banchenko<br>*Evidence:* Registry links not reachable: infostats.co no response, kyc.kz 410
-- **NOT VERIFIED** · Name of the Kazakhstan entity: ASRP LLP in English, Перспективные Научно-Исследовательские Разработки (ТОО) in Russian<br>*Evidence:* The two language versions differ; see the report linked in the page note; no registry name confirmed
+- **NOT VERIFIED** · Name of the Kazakhstan entity: «ТОО ПНИР», in full ТОО «Перспективные Научно-Исследовательские Разработки»; no official English name is used<br>*Evidence:* The full name is not yet confirmed against the registration certificate
 - **NOT VERIFIED** · A United Kingdom entity exists and is under corporate-status reinstatement<br>*Evidence:* none on this page; no registry link
-- **NOT VERIFIED** · The Kazakhstan entity holds the patent portfolio (6 Kazpatent filings + 1 PCT)<br>*Evidence:* The patent repositories are public (200) but are not linked here and do not show the applicant of record; no Kazpatent record
+- **NOT VERIFIED** · The Kazakhstan entity is the address for patent correspondence; the 7 patent applications (6 national with Kazpatent, 1 PCT) are filed by the individual inventors<br>*Evidence:* Owner statement of 2026-12-19 and the ASRP Research Hub; no Kazpatent record or assignment document is linked
 - **NOT VERIFIED** · The Florida LLC is the operational entity (Tesla Business Program, DARPA BAA, USD contracting)<br>*Evidence:* none on this page
 - **NOT VERIFIED** · The KZ entity is formally registered on Banchenko because of founder-residency and corporate-law constraints<br>*Evidence:* none on this page; no legal opinion or registry extract
 - **NOT VERIFIED** · The actual beneficial owners (UBO) are Ovseannicova, Kapustin and Banchenko, acting as co-owners<br>*Evidence:* none on this page; no shareholder agreement, register entry or UBO declaration is linked

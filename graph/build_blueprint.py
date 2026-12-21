@@ -63,9 +63,9 @@ E("le-us", "ASRP LLC (Florida)", "legal-entity",
   isHub=True)
 E("le-kz", "ASRP ТОО ПНИР (Kazakhstan)", "legal-entity",
   description="📌 Why ТОО ПНИР matters. Kazakhstan ТОО (BIN 240140033296, Baikonur, "
-              "27 Jan 2024) holds the patent portfolio — 8 patents, 6 Kazpatent + PCT 412362 "
-              "+ biophotonic + ASRP.art. This makes IP licensing a distinct revenue route from "
-              "operational USD contracting via ASRP LLC (Florida). Kazakhstan jurisdiction is "
+              "27 Jan 2024) is the address for patent correspondence. The 6 Kazpatent applications "
+              "(none granted) are filed by the individual inventors; no assignment to an ASRP company "
+              "is documented. The legal and operational entity is ASRP LLC (Florida). Kazakhstan jurisdiction is "
               "driven by founder-residency requirements and KZ corporate-regulation specifics. "
               "Phased consolidation — holding companies, shareholder agreements, joint-activity "
               "agreements — is in progress. UBO triad: Ovseannicova · Kapustin · Banchenko.",
@@ -86,7 +86,7 @@ E("ubo-group", "ASRP Group (UBO control)", "legal-disclosure",
 # 2. Leadership team (7)
 # ────────────────────────────────────────────────────────────────────────────
 team = [
-    ("p-vo",  "Valeria A. Ovseannicova", "Co-Founder & CBE (Chief Biomedical Engineer)",
+    ("p-vo",  "Valeria A. Ovseannicova", "Founder & CBE (Chief Biomedical Engineer)",
      "Kishenev, Moldova",   "plasma/agri/yeast protocol authorship + reproduction"),
     ("p-mk",  "Mykhailo M. Kapustin",     "Co-Founder & CTO",
      "Berlin, Germany",     "AI Dream Match Search Model · platform engineering"),
@@ -109,9 +109,9 @@ for pid in ["p-vo", "p-mk", "p-db"]:
     C(pid, "ubo-group", "UBO of")
 
 # Founders / executives
-C("p-db", "le-us", "founder & CEO", direction="directed")
+C("p-db", "le-us", "CEO", direction="directed")
 C("p-db", "le-kz", "formal sole executive (legal-technical only)", direction="directed")
-C("p-vo", "le-us", "co-founder", direction="directed")
+C("p-vo", "le-us", "founder", direction="directed")
 C("p-mk", "le-us", "co-founder", direction="directed")
 C("p-vb", "le-us", "co-founder", direction="directed")
 C("p-is", "le-us", "officer", direction="directed")
@@ -163,10 +163,10 @@ projects_planned = [
     ("pj-crowd",   "Inspira-X crowdfunding",  "🟠 planned", "Kickstarter-class campaign"),
 ]
 research_repos = [
-    ("pj-uap",      "UAP_Reverse_Engineering_Study", "🔬 research", "Public reverse-engineering analysis (DoE first-reader)"),
-    ("pj-plasma",   "Hyperbolic_Field_BloodPlasma_Study", "🔬 research", "Reproduced by V. Ovseannicova · drove Cortical Labs engagement"),
-    ("pj-yeast",    "Hyperbolic_Field_Yeast_Study",  "🔬 research", "Stat. group-2 superiority · April 2026 cohort"),
-    ("pj-daat-rs",  "Hyperbolic_Field_DAAT_Crystal_Study", "🔬 research-recruiting", "EEG / HRV / GSR / autonomic measurement protocol"),
+    ("pj-uap",      "ASRP_UAP_Reverse_Engineering_Study", "🔬 planned, no results", "Public reverse-engineering analysis (DoE first-reader); one descriptive pilot session"),
+    ("pj-plasma",   "ASRP_Hyperbolic_Field_BloodPlasma_Study", "🔬 exploratory pilot", "Best result suggestive but inconclusive · drove Cortical Labs engagement"),
+    ("pj-yeast",    "ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study",  "🔬 research", "Cell density only; effect not yet reproducible · April 2026 cohort"),
+    ("pj-daat-rs",  "ASRP_Hyperbolic_Field_DAAT_Crystal_Study (private)", "🔬 not yet published", "EEG / HRV / GSR / autonomic measurement protocol"),
     ("pj-plants",   "Hyperbolic Field Plants Study", "🔬 OSF-pending", "Germination + growth kinetics · pre-registration planned 2026-04-22"),
     ("pj-caviar",   "Hyperbolic Field Fish Caviar Study", "🔬 OSF-pending", "Aquaculture embryonic kinetics · pre-registration planned 2026-04-22"),
 ]
@@ -254,15 +254,15 @@ C("pj-arc12", "pj-tech", "presented on the projects portfolio")
 C("pj-media", "pj-tech", "directs traffic to portfolio")
 
 # ────────────────────────────────────────────────────────────────────────────
-# 5. Patents (6 Kazpatent + 1 PCT + 1 US Copyright)
+# 5. Patents (6 Kazpatent applications, none granted, + GMS / Banchenko-Tech entries + 1 US Copyright)
 # ────────────────────────────────────────────────────────────────────────────
 patents = [
     ("pat-fbhfs",   "KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)",
      "Kazpatent · scientific base for DAAT Crystal + ASRP.fashion + plasma study"),
     ("pat-inspira", "KZ 2025/0914.1 (No. 399693) — Inspira-X Respiratory Analysis",
      "Kazpatent · formal exam done · substantive pending"),
-    ("pat-drift",   "KZ 413554 — ASRP.drift Neurointegration",
-     "Kazpatent · ASRP.drift AI peer-reviewed publication"),
+    ("pat-drift",   "KZ 2026/0347.1 — ASRP.drift Neurointegration",
+     "Kazpatent application (incoming no. 413554), not granted · ASRP.drift technical report"),
     ("pat-gfs",     "GFS — Global Forecasting System (Kazpatent)",
      "Kazpatent · documents Kapusta rating-substrate mechanism"),
     ("pat-gms",     "GMS — Global Mental System (Kazpatent)",
@@ -270,9 +270,9 @@ patents = [
     ("pat-banchenko-tech", "Banchenko-Technology Set (Kazpatent)",
      "Kazpatent · combined methods (dream-sync, mnemonic sync, GFS, market)"),
     ("pat-bfs-us",  "US Copyright TXu002116250 — Body Food System",
-     "US Copyright Office · Body Food System personalised-nutrition methodology"),
+     "US Copyright Office · Body Food System personalised-nutrition methodology · a copyright, not a patent"),
 ]
-# pat-pct removed — its content (PCT 412362) is now folded into pat-art
+# pat-pct removed — the ASRP.art PCT application (PCT/KZ2026/000010, deemed withdrawn 2026-05-12) is noted on pat-art
 for pid, label, desc in patents:
     E(pid, label, "patent", description=desc)
 
@@ -287,9 +287,9 @@ C("pat-gms",     "pj-gms",     "covers", direction="directed")
 C("pat-bfs-us",  "pj-bfs",     "covers", direction="directed")
 C("pat-banchenko-tech", "pj-bot", "covers")
 
-# Patents owned by KZ entity
+# KZ entity: address for patent correspondence only (applicants are the individual inventors)
 for pid in ["pat-fbhfs", "pat-inspira", "pat-drift", "pat-gfs", "pat-gms", "pat-banchenko-tech"]:
-    C("le-kz", pid, "owns", direction="directed")
+    C("le-kz", pid, "patent correspondence address", direction="directed")
 C("le-us", "pat-bfs-us", "owns", direction="directed")
 
 # ────────────────────────────────────────────────────────────────────────────
@@ -600,11 +600,11 @@ C("or-stanford", "th-channels", "communicated as plasma-fibrin T-notation")
 E("pat-biophoton", "KZ 2025/1097.1 — Biophotonic Neurodiagnostic System", "patent",
   description="Kazpatent · Formal exam done → Substantive · public repo at "
               "github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent")
-E("pat-art", "KZ 2025/0592.1 + PCT 412362 — Axionetic Sensing Reactions Platform in Art (ASRP.art)", "patent",
-  description="Kazpatent + PCT international · Substantive exam stage · scientific base for SPR (Sensing Platform of Reactions)")
+E("pat-art", "KZ 2025/0592.1 — Axionetic Sensing Reactions Platform in Art (ASRP.art)", "patent",
+  description="Kazpatent application · Substantive exam stage · PCT/KZ2026/000010 deemed withdrawn 12 May 2026 · scientific base for SPR (Sensing Platform of Reactions)")
 
-C("le-kz", "pat-biophoton", "owns", direction="directed")
-C("le-kz", "pat-art",       "owns", direction="directed")
+C("le-kz", "pat-biophoton", "patent correspondence address", direction="directed")
+C("le-kz", "pat-art",       "patent correspondence address", direction="directed")
 C("pat-biophoton", "pj-inspira", "covers (neurodiagnostic complement)", direction="directed")
 C("pat-art", "pj-art", "covers", direction="directed")
 
@@ -743,9 +743,9 @@ C("th-qrl", "pj-kapusta", "substrate for", direction="directed")
 C("th-qrl", "pj-exch",    "settlement substrate for", direction="directed")
 
 # Hyperbolic Field Agricultural — separate from the planned plants OSF study
-E("pj-agri", "Hyperbolic_Field_Agricultural_Study", "project",
-  status="🔬 active field trials (Day 4+)",
-  description="Live agricultural field trials, Day-4+ measurements; double-blind activation")
+E("pj-agri", "ASRP_Hyperbolic_Field_Agricultural_Study", "project",
+  status="🔬 planned, no results",
+  description="Planned randomized trial (13 groups, 6 crops); pilot material preliminary, no results yet")
 C("pat-fbhfs",   "pj-agri", "scientific base", direction="directed")
 C("th-channels", "pj-agri", "applied in",      direction="directed")
 C("fund-grants", "pj-agri", "potential funder",direction="directed", moneyEdge=True)
@@ -829,7 +829,7 @@ C("p-cardillo", "inst-nswc", "employed at", direction="directed")
 
 # UBO covers all three entities (currently only le-uk linked)
 C("ubo-group", "le-us", "Group includes (US operational entity)", direction="directed")
-C("ubo-group", "le-kz", "Group includes (KZ patent-holding entity)", direction="directed")
+C("ubo-group", "le-kz", "Group includes (KZ patent-correspondence address)", direction="directed")
 
 # NCI submission — wire properly (currently only or-nci -> p-renwick exists)
 C("or-nci", "fund-grants", "submitted to programme")
@@ -948,13 +948,13 @@ RU_LABELS = {
     # patents
     "pat-fbhfs":     "KZ 2025/1095.1 — Фрактальная биомедицинская система гиперболических полей (FBHFS)",
     "pat-inspira":   "KZ 2025/0914.1 — Inspira-X (анализ дыхания)",
-    "pat-drift":     "KZ 413554 — ASRP.drift (нейроинтеграция)",
+    "pat-drift":     "KZ 2026/0347.1 — ASRP.drift (нейроинтеграция)",
     "pat-gfs":       "Патент GFS (Казпатент)",
     "pat-gms":       "Патент GMS (Казпатент)",
     "pat-banchenko-tech": "Патент Banchenko-Technology Set",
     "pat-bfs-us":    "US Copyright TXu002116250 — система Body Food System",
     "pat-biophoton": "KZ 2025/1097.1 — Биофотонная нейродиагностическая система",
-    "pat-art":       "KZ 2025/0592.1 + PCT 412362 — Платформа Axionetic Sensing Reactions для искусства",
+    "pat-art":       "KZ 2025/0592.1 — Платформа Axionetic Sensing Reactions для искусства",
     # publications
     "pub-1":  "Inspira-X — клиническая валидация (статья)",
     "pub-2":  "Технический обзор BCI и нейроинтерфейсов (отчёт ASRP)",
@@ -984,10 +984,10 @@ RU_LABELS = {
     "pj-shop":       "ASRPshop — B2C-витрина",
     "pj-stock":      "stock.asrp.* — БД ментальных объектов",
     "pj-crowd":      "Inspira-X — краудфандинг",
-    "pj-uap":        "UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом",
-    "pj-plasma":     "Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)",
-    "pj-yeast":      "Hyperbolic_Field_Yeast_Study — дрожжи",
-    "pj-daat-rs":    "Hyperbolic_Field_DAAT_Crystal_Study — исследование кристалла",
+    "pj-uap":        "ASRP_UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом",
+    "pj-plasma":     "ASRP_Hyperbolic_Field_BloodPlasma_Study — исследование плазмы крови (гиперб. поле)",
+    "pj-yeast":      "ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study — дрожжи",
+    "pj-daat-rs":    "ASRP_Hyperbolic_Field_DAAT_Crystal_Study (закрыт) — исследование кристалла",
     "pj-plants":     "Hyperbolic Field Plants Study — растения (OSF)",
     "pj-caviar":     "Hyperbolic Field Fish Caviar Study — икра рыбы (OSF)",
     # channels — Russian explainer suffix
@@ -1055,7 +1055,7 @@ RU_LABELS = {
     "th-channels":   "Внутренняя таксономия Channel-19 / Channel-21",
     "th-hyperbolic": "Гиперболические дисперсные материалы для детекции рака",
     "th-qrl":        "Quantum Resistant Ledger (QRL) — квантово-устойчивый блокчейн",
-    "pj-agri":       "Hyperbolic_Field_Agricultural_Study — агро-полевые испытания (Day 4+)",
+    "pj-agri":       "ASRP_Hyperbolic_Field_Agricultural_Study — агроисследование (запланировано)",
     "or-cmeat":      "Аутрич по cultured-meat (приватный)",
     "or-mjff":       "Аутрич MJFF — нейродегенеративные заболевания (приватный)",
     "ev-tg-forbes":  "Telegram-broadcast 20.04.2026 — носители DAAT из Forbes",
@@ -1073,7 +1073,7 @@ RU_LABELS = {
 RU_DESCRIPTIONS = {
     # Legal entities
     "le-us":  "Advanced Scientific Research Projects LLC · Florida #L17000209665 · операционная/коммерческая компания (Tesla Business Program, DARPA BAA, USD-контрактация)",
-    "le-kz":  "📌 Почему ТОО ПНИР важно. Казахстанское ТОО (БИН 240140033296, Байконыр, 27 янв. 2024) держит патентный портфель — 8 патентов, 6 Казпатент + PCT 412362 + биофотонный + ASRP.art. Это делает IP-лицензирование отдельным каналом выручки, не пересекающимся с операционным USD-контрактингом через ASRP LLC (Флорида). KZ-юрисдикция обусловлена требованиями к резидентности учредителей и спецификой корпоративного регулирования РК. Поэтапная консолидация — холдинги, акционерные соглашения, договоры о совместной деятельности — идёт. UBO-треугольник: Овсянникова · Капустин · Банченко.",
+    "le-kz":  "📌 Почему ТОО ПНИР важно. Казахстанское ТОО (БИН 240140033296, Байконыр, 27 янв. 2024) — адрес для патентной переписки. 6 заявок в Казпатент (ни одна не выдана) поданы самими изобретателями; уступка прав компании ASRP не задокументирована. Юридическое и операционное лицо — ASRP LLC (Флорида). KZ-юрисдикция обусловлена требованиями к резидентности учредителей и спецификой корпоративного регулирования РК. Поэтапная консолидация — холдинги, акционерные соглашения, договоры о совместной деятельности — идёт. UBO-треугольник: Овсянникова · Капустин · Банченко.",
     "le-uk":  "На стадии восстановления корпоративного статуса (reinstatement)",
     "ubo-group": "Бенефициарное владение и совместный стратегический контроль — В. Овсянникова, М. Капустин, Д. Банченко, независимо от формальной регистрации в юрисдикциях",
     # Team
@@ -1102,13 +1102,13 @@ RU_DESCRIPTIONS = {
     # Patents
     "pat-fbhfs": "Казпатент · научная база DAAT Crystal + ASRP.fashion + плазменного исследования",
     "pat-inspira": "Казпатент · формальная экспертиза пройдена · ожидает substantive",
-    "pat-drift": "Казпатент · рецензируемая публикация ASRP.drift AI",
+    "pat-drift": "Заявка в Казпатент (входящий № 413554), не выдана · технический отчёт ASRP.drift",
     "pat-gfs": "Казпатент · документирует механизм Kapusta как rating-substrate",
     "pat-gms": "Казпатент · архитектура мета-кластера",
     "pat-banchenko-tech": "Казпатент · комбинированные методы (dream-sync, мнемоническая синхронизация, GFS, market)",
-    "pat-bfs-us": "Бюро авторских прав США · методология персонализированного питания Body Food System",
+    "pat-bfs-us": "Бюро авторских прав США · методология персонализированного питания Body Food System · авторское право, не патент",
     "pat-biophoton": "Казпатент · формальная экспертиза пройдена → substantive · публичный репо: github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent",
-    "pat-art": "Казпатент + PCT international · стадия substantive экспертизы · научная база для SPR (Sensing Platform of Reactions)",
+    "pat-art": "Заявка в Казпатент · стадия экспертизы по существу · PCT/KZ2026/000010 считается отозванной с 12.05.2026 · научная база для SPR (Sensing Platform of Reactions)",
     # Publications
     "pub-1": "ResearchGate: 404163473 · опубликована в журнале",
     "pub-2": "ResearchGate: 396126506 · технический отчёт (готовится статья)",
@@ -1138,13 +1138,13 @@ RU_DESCRIPTIONS = {
     "pj-shop":    "B2C-витрина для DAAT-кристаллов + изделий ASRP.fashion",
     "pj-stock":   "База данных Ментальных Объектов · ингест через нейроинтерфейс",
     "pj-crowd":   "Kickstarter-класс кампания",
-    "pj-uap":     "Публичное реверс-инжиниринг исследование (DoE — первый читатель)",
-    "pj-plasma":  "Воспроизведено В. Овсянниковой · вызвало вовлечение Cortical Labs",
-    "pj-yeast":   "Стат. превосходство 2-й группы · апрель 2026",
+    "pj-uap":     "Публичное реверс-инжиниринг исследование (DoE — первый читатель); одна описательная пилотная сессия",
+    "pj-plasma":  "Лучший результат наводящий, но неубедительный · вызвало вовлечение Cortical Labs",
+    "pj-yeast":   "Только плотность клеток; эффект пока не воспроизводим · апрель 2026",
     "pj-daat-rs": "Протокол измерений ЭЭГ / HRV / GSR / автономной нервной системы",
     "pj-plants":  "Прорастание + кинетика роста · предрегистрация запланирована 22.04.2026",
     "pj-caviar":  "Эмбриональная кинетика в аквакультуре · предрегистрация запланирована 22.04.2026",
-    "pj-agri":    "Активные полевые испытания, измерения Day-4+ · double-blind активация",
+    "pj-agri":    "Запланированное рандомизированное испытание (13 групп, 6 культур); пилотные материалы предварительны, результатов нет",
     # Channels (RU descriptions for the most-shown ones)
     "ch-tt-tech":    "TikTok · 6014 подписчиков · 51,4K лайков",
     "ch-tt-media":   "TikTok · 325 подписчиков · 2499 лайков",

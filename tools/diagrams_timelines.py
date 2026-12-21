@@ -234,7 +234,7 @@ def acc_lanes(lang):
             e((2024, 11, 27), "▲", "Kazpatent · GFS", "Патент · GFS"),
             e((2025, 9, 20), "▲", "Kazpatent · Inspira-X", "Патент · Inspira-X"),
             e((2025, 11, 8), "▲", "Kazpatent · Fractal + Biophotonic", "Патенты · Fractal + Биофотон."),
-            e((2026, None, None), "▲", "Kazpatent · ASRP.art PCT", "Патент · ASRP.art PCT"),
+            e((2026, None, None), "▲", "ASRP.art PCT withdrawn", "ASRP.art PCT отозвана"),
             e((2026, 3, 24), "▲", "Kazpatent · ASRP.drift", "Патент · ASRP.drift"),
         ]},
         {"name": "Paper / preprint" if L else "Статьи", "glyph": "●", "color": TEAL, "events": [
@@ -317,10 +317,10 @@ def company_lanes(lang):
          "lines": ["Fractal + Biophotonic · %s" % d(2025, 11)]},
         {"date": (2026, None, None), "glyph": "★", "color": VIOLET,
          "title": "★ " + ("Kazpatent" if L else "Казпатент"),
-         "lines": ["ASRP.art PCT 412362 · 2026"]},
+         "lines": [("ASRP.art PCT withdrawn" if L else "ASRP.art PCT отозвана") + " · 2026"]},
         {"date": (2026, 3, None), "glyph": "★", "color": VIOLET,
          "title": "★ " + ("Kazpatent filing" if L else "Заявка в Казпатент"),
-         "lines": ["ASRP.drift KZ 413554 · %s" % d(2026, 3)]},
+         "lines": ["ASRP.drift KZ 2026/0347.1 · %s" % d(2026, 3)]},
     ]
     fl = [
         {"date": (2017, 10, 10), "glyph": "■", "color": BLUE, "title": "■ " + ("Filed" if L else "Регистрация"),
