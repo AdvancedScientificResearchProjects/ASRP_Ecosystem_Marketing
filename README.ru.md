@@ -250,7 +250,7 @@
 **Ключевые кластеры:**
 
 - 🎓 **Образование** — Платформа Arcanum12th, Telegram-бот, курсы, сертификация.
-- 🔬 **Наука** — Рецензируемый журнал, исследовательские репозитории, патентные заявки исследователей ASRP (7 в 6 семействах, ни одна не выдана) и 3 регистрации авторского права в США.
+- 🔬 **Наука** — Самоиздаваемый журнал (рецензирование не задокументировано), исследовательские репозитории, патентные заявки исследователей ASRP (7 в 6 семействах, ни одна не выдана) и 3 регистрации авторского права в США.
 - 📰 **Медиа** — Официальное СМИ с рекламной монетизацией и партнёрскими интеграциями.
 - ⚙️ **R&D / Deep Tech** — Реверс UAP, исследования гиперболических полей, прогнозирование, нейроинтерфейсы, биомед, AI.
 - 🎨 **Технологии сознания** — ASRP.art, ASRP.drift (PlayOne), Global Mental System, ASRP.dance.
@@ -286,7 +286,7 @@ YouTube-канал и программы на исследовательской
 
 - 🤖 **Arcanum12th_BOT** — [@Arcanum12th_BOT](https://t.me/Arcanum12th_BOT)<br>*Назначение:* Дневник снов → лид + биодатчик для GFS<br>*Монетизация:* Лид-ген, трипваер
 - 📰 **ASRP.media** — [asrp.media](https://asrp.media)<br>*Назначение:* СМИ, популяризация науки<br>*Монетизация:* Реклама, нативка, Amazon
-- 🔬 **ASRP.science** — [asrp.science](https://asrp.science)<br>*Назначение:* Рецензируемый научный журнал<br>*Монетизация:* Платные публикации, подписка
+- 🔬 **ASRP.science** — [asrp.science](https://asrp.science)<br>*Назначение:* Самоиздаваемый научный журнал (рецензирование не задокументировано)<br>*Монетизация:* Платные публикации, подписка
 - ⚙️ **asrp.tech** — [asrp.tech](https://asrp.tech)<br>*Назначение:* Проекты и патентные заявки<br>*Монетизация:* B2B-лиды, лицензирование
 
 > ⚠️ Русская и английская версии этого места в исходнике расходятся.
@@ -432,7 +432,7 @@ YouTube-канал и программы на исследовательской
 |---|---|
 | 1. **ГСП** (GFS — Global Forecasting System) | KZ 2025/1096.1<br>Ответ на формальную экспертизу отправлен<br>[репозиторий патента](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
 | 2. **ПНИР.дрифт** (ASRP.drift — Advanced Synchro Resonance Platform) | KZ 2026/0347.1 (входящий № 413554)<br>🟡 Статус после срока ответа 18.08.2026 не подтверждён<br>[репозиторий патента](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
-| 3. **ПНИР.искусство** (ASRP.art — Axionetic Sensing Reactions Platform in Art) | KZ 2025/0592.1<br>✅ Экспертиза по существу<br>PCT/KZ2026/000010 считается отозванной с 12.05.2026 (пошлины не оплачены)<br>[репозиторий патента](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
+| 3. **ПНИР.искусство** (ASRP.art — Axionetic Sensing Reactions Platform in Art) | KZ 2025/0592.1<br>Формальная экспертиза пройдена 17.09.2025 (источник от 24.09.2025; последующая стадия не подтверждена)<br>PCT/KZ2026/000010 считается отозванной с 12.05.2026 (пошлины не оплачены)<br>[репозиторий патента](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
 | 4. **Биофотонная Нейродиагностика** (Biophotonic Neurodiagnostic System) | KZ 2025/1097.1<br>✅ Формальная → по существу<br>[репозиторий патента](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
 | 5. **ФБСГП** (Fractal Biomedical Hyperbolic Field System) | KZ 2025/1095.1<br>✅ Формальная → по существу<br>[репозиторий патента](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
 | 6. **Инспира-Х** (Inspira-X — Respiratory Analysis) | KZ 2025/0914.1 (399693)<br>Ожидает<br>[репозиторий патента](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
@@ -739,7 +739,7 @@ YouTube-канал и программы на исследовательской
 
 <details><summary>Описание рисунка</summary>
 
-Частотная лестница контента. ASRP.science: Рецензируемая статья, цель: \~1K читателей (работает (заявлено)); ASRP.media: Научпоп-статья, цель: \~100K читателей (работает (заявлено)); YouTube @ASRPtech: Видео-разбор, цель: \~1M зрителей (в разработке); TikTok / Shorts / Reels: 30-сек хук, цель: \~10M просмотров (каналы есть (заявлено)); Arcanum12th\_BOT: Вход в воронку (работает (заявлено)); Arcanum12th.education: Курс (в разработке). Партнёрская продажа (Баннеры партнёров Amazon; активно (заявлено)).
+Частотная лестница контента. ASRP.science: Самостоятельно изданная статья (рецензирование не задокументировано), цель: \~1K читателей (работает (заявлено)); ASRP.media: Научпоп-статья, цель: \~100K читателей (работает (заявлено)); YouTube @ASRPtech: Видео-разбор, цель: \~1M зрителей (в разработке); TikTok / Shorts / Reels: 30-сек хук, цель: \~10M просмотров (каналы есть (заявлено)); Arcanum12th\_BOT: Вход в воронку (работает (заявлено)); Arcanum12th.education: Курс (в разработке). Партнёрская продажа (Баннеры партнёров Amazon; активно (заявлено)).
 
 </details>
 

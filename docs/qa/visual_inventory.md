@@ -42,10 +42,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/06-funding-stack-mobile.ru.svg` | PASS | `0 0 480 1573` | 44 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/06-funding-stack.en.svg` | PASS | `0 0 1200 894` | 37 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/06-funding-stack.ru.svg` | PASS | `0 0 1200 1048` | 40 | 1 | 15.0 | yes | — |
-| `docs/assets/diagrams/07-frequency-ladder-mobile.en.svg` | PASS | `0 0 480 1200` | 35 | 1 | 15.0 | yes | — |
-| `docs/assets/diagrams/07-frequency-ladder-mobile.ru.svg` | PASS | `0 0 480 1200` | 35 | 1 | 15.0 | yes | — |
+| `docs/assets/diagrams/07-frequency-ladder-mobile.en.svg` | PASS | `0 0 480 1222` | 36 | 1 | 15.0 | yes | — |
+| `docs/assets/diagrams/07-frequency-ladder-mobile.ru.svg` | PASS | `0 0 480 1244` | 37 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/07-frequency-ladder.en.svg` | PASS | `0 0 1200 984` | 35 | 1 | 15.0 | yes | — |
-| `docs/assets/diagrams/07-frequency-ladder.ru.svg` | PASS | `0 0 1200 1010` | 35 | 1 | 15.0 | yes | — |
+| `docs/assets/diagrams/07-frequency-ladder.ru.svg` | PASS | `0 0 1200 1142` | 36 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/08-cognitive-stack-mobile.en.svg` | PASS | `0 0 480 1122` | 32 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/08-cognitive-stack-mobile.ru.svg` | PASS | `0 0 480 1122` | 32 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/08-cognitive-stack.en.svg` | PASS | `0 0 1200 580` | 31 | 0 | 15.0 | yes | no_svg_animation_tag |

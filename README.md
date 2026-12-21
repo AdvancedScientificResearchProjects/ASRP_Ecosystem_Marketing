@@ -247,7 +247,7 @@ ASRP's public surface is fragmented across sites, repos, papers and social chann
 **Core clusters:**
 
 - 🎓 **Education** — Arcanum12th platform, Telegram bot, courses, certification.
-- 🔬 **Science** — peer-reviewed journal, research repositories, patent applications by ASRP researchers (7 in 6 families, none granted) and 3 US copyright registrations.
+- 🔬 **Science** — self-published journal (peer review not documented), research repositories, patent applications by ASRP researchers (7 in 6 families, none granted) and 3 US copyright registrations.
 - 📰 **Media** — official media outlet with ad-based monetization and affiliate integrations.
 - ⚙️ **R&D / Deep Tech** — UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI.
 - 🎨 **Consciousness Technology** — ASRP.art, ASRP.drift (PlayOne), Global Mental System, ASRP.dance.
@@ -285,7 +285,7 @@ project's own, dated 2026-Q2.
 
 - 🤖 **Arcanum12th_BOT** — [@Arcanum12th_BOT](https://t.me/Arcanum12th_BOT)<br>*Purpose:* Dreams journal → lead & biosensor data for GFS<br>*Monetization:* Lead gen, tripwire
 - 📰 **ASRP.media** — [asrp.media](https://asrp.media)<br>*Purpose:* Official media, science-popularising content<br>*Monetization:* CPM/CPC ads, native, Amazon affiliate
-- 🔬 **ASRP.science** — [asrp.science](https://asrp.science)<br>*Purpose:* Peer-review scientific journal<br>*Monetization:* Paid publications, subscriptions
+- 🔬 **ASRP.science** — [asrp.science](https://asrp.science)<br>*Purpose:* Self-published scientific journal (peer review not documented)<br>*Monetization:* Paid publications, subscriptions
 - ⚙️ **asrp.tech** — [asrp.tech](https://asrp.tech)<br>*Purpose:* Projects and patent applications<br>*Monetization:* B2B leads, licensing inquiries
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
@@ -433,7 +433,7 @@ See [`whitepaper/README.md`](whitepaper/README.md) for the **complete publicatio
 |---|---|
 | 1. **GFS — Global Forecasting System** | KZ 2025/1096.1<br>✅ Formal exam done → Substantive exam<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
 | 2. **ASRP.drift — Advanced Synchro Resonance Platform** | KZ 2026/0347.1 (incoming no. 413554)<br>🟡 Status after the 18 Aug 2026 reply deadline unconfirmed<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
-| 3. **ASRP.art — Axionetic Sensing Reactions Platform in Art** | KZ 2025/0592.1<br>✅ Substantive exam<br>PCT/KZ2026/000010 deemed withdrawn 12 May 2026 (fees not paid)<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
+| 3. **ASRP.art — Axionetic Sensing Reactions Platform in Art** | KZ 2025/0592.1<br>Formal examination passed 2025-09-17 (source dated 2025-09-24; later status unconfirmed)<br>PCT/KZ2026/000010 deemed withdrawn 12 May 2026 (fees not paid)<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
 | 4. **Biophotonic Neurodiagnostic System** | KZ 2025/1097.1<br>✅ Formal exam done → Substantive<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
 | 5. **Fractal Biomedical Hyperbolic Field System** | KZ 2025/1095.1<br>✅ Formal exam done → Substantive<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
 | 6. **Inspira-X — Respiratory Analysis** | KZ 2025/0914.1 (399693)<br>✅ Formal exam done → Substantive pending<br>[patent repo](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
@@ -746,7 +746,7 @@ Content-factory pipeline, channel inventory with reach figures and press topics:
 
 <details><summary>Figure description</summary>
 
-Frequency ladder of content. ASRP.science: Peer-reviewed paper, target: \~1K readers (live (stated)); ASRP.media: Science-popularising article, target: \~100K readers (live (stated)); YouTube @ASRPtech: Explainer video, target: \~1M viewers (in development); TikTok / Shorts / Reels: 30-sec hook, target: \~10M views (channels exist (stated)); Arcanum12th\_BOT: Funnel entry (live (stated)); Arcanum12th.education: Course (in development). Affiliate sale (Amazon affiliate banners; active (stated)).
+Frequency ladder of content. ASRP.science: Self-published paper (peer review not documented), target: \~1K readers (live (stated)); ASRP.media: Science-popularising article, target: \~100K readers (live (stated)); YouTube @ASRPtech: Explainer video, target: \~1M viewers (in development); TikTok / Shorts / Reels: 30-sec hook, target: \~10M views (channels exist (stated)); Arcanum12th\_BOT: Funnel entry (live (stated)); Arcanum12th.education: Course (in development). Affiliate sale (Amazon affiliate banners; active (stated)).
 
 </details>
 
