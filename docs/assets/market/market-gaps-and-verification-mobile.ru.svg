@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3014" width="480" height="3014" role="img" aria-labelledby="t d">
 <title id="t">Что неизвестно и как проверялись цифры</title>
-<desc id="d">Что неизвестно и как проверялись цифры. 297 из 393 пробелов ещё открыты, 87 закрыты полностью или частично, 9 опровергнуты. Из 2 421 проверок цифр 1 740 подтверждено; 45 проверенных строк исключено. подтверждено: 1 824; подтверждено с поправкой: 428; источник недоступен: 299; не первоисточник: 33; значение не совпало: 9; другой охват: 4; цитата не найдена: 3; оставлено в реестре: 2 511; понижено до «вторичного источника»: 44; исключено из реестра: 45. Источник: MARKET_GAPS.csv, строки R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (все 393); MARKET_VERIFICATION_LOG.csv, все 2600 строк вердиктов (три раунда); получено 2026-12-07 и 2026-12-08. Статус - учёт по реестрам, а не рыночные цифры: пробелы сосчитаны по результату; вердикты и действия проверки - как записаны в журнале.</desc>
+<desc id="d">Что неизвестно и как проверялись цифры. 297 из 393 пробелов ещё открыты, 87 закрыты полностью или частично, 9 опровергнуты. Из 2 600 вердиктов в журнале (3 раунда) 1 824 подтверждено; 45 проверенных строк исключено. подтверждено: 1 824; подтверждено с поправкой: 428; источник недоступен: 299; не первоисточник: 33; значение не совпало: 9; другой охват: 4; цитата не найдена: 3; оставлено в реестре: 2 511; понижено до «вторичного источника»: 44; исключено из реестра: 45. Источник: MARKET_GAPS.csv, строки R1-G01…R1-G11, R10-G01…R10-G18, R11-G01…R11-G14, R12-G01…R12-G17, R13-G01…R13-G14, R14-G01…R14-G19, R15-G01…R15-G27, R16-G01, R17-G01…R17-G04, R18-G01…R18-G04, R19-G01…R19-G05, R2-G01…R2-G26, R20-G01…R20-G09, R21-G01…R21-G09, R22-G01…R22-G05, R23-G01…R23-G07, R25-G01…R25-G04, R26-G01…R26-G09, R27-G01…R27-G10, R28-G01…R28-G03, R29-G01…R29-G08, R3-G01…R3-G21, R30-G01…R30-G10, R31-G01…R31-G05, R33-G01…R33-G12, R34-G01…R34-G13, R4-G01…R4-G22, R5-G01…R5-G17, R6-G01…R6-G14, R7-G01…R7-G24, R8-G01…R8-G16, R9-G01…R9-G15 (все 393); MARKET_VERIFICATION_LOG.csv, все 2 600 строк вердиктов (три раунда); получено 2026-12-07 и 2026-12-08. Статус – учёт по реестрам, а не рыночные цифры: пробелы сосчитаны по результату; вердикты и действия проверки – как записаны в журнале.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='480' height='3014' rx='12' fill='url(#bg)'/>
 <text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='1.2'>ПРОБЕЛЫ И ПРОВЕРКИ</text>
@@ -10,13 +10,13 @@
 <line x1='16' y1='119.0' x2='464' y2='119.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
 <text x='16' y='145' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>297 из 393 пробелов ещё открыты, 87</text>
 <text x='16' y='166' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>закрыты полностью или частично, 9</text>
-<text x='16' y='187' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>опровергнуты. Из 2 421 проверок цифр 1 740</text>
-<text x='16' y='208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>подтверждено; 45 проверенных строк</text>
-<text x='16' y='229' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>исключено.</text>
+<text x='16' y='187' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>опровергнуты. Из 2 600 вердиктов в журнале</text>
+<text x='16' y='208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>(3 раунда) 1 824 подтверждено; 45</text>
+<text x='16' y='229' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>проверенных строк исключено.</text>
 <text x='16' y='265' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>ПРОБЕЛЫ ПО РЫНКАМ</text>
 <rect x='16.0' y='280.0' width='16.0' height='12.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
 <text x='38' y='291' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>закрыто 58</text>
-<rect x='146.3' y='280.0' width='16.0' height='12.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='146.3' y='280.0' width='16.0' height='12.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <text x='168.3' y='291' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>частично закрыто 29</text>
 <rect x='16.7' y='302.7' width='14.6' height='10.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='38' y='313' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>ещё открыто 297</text>
@@ -24,12 +24,12 @@
 <text x='216.4' y='313' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>опровергнуто 9</text>
 <rect x='16.0' y='326.0' width='448.0' height='48.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='344' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Онлайн-образование</text>
-<rect x='24.0' y='350.0' width='59.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='24.0' y='350.0' width='59.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='84.6' y='350.7' width='338.2' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='431.5' y='363' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>20</text>
 
 <text x='24' y='392' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>NFT, токенизированные активы и выпуск токенов</text>
-<rect x='24.0' y='398.0' width='79.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='24.0' y='398.0' width='79.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='104.6' y='398.7' width='278.3' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <rect x='383.6' y='398.0' width='20.0' height='16.0' rx='2' fill='#f87171' fill-opacity='0.95'/>
 <text x='411.5' y='411' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>19</text>
@@ -37,12 +37,12 @@
 <text x='24' y='440' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Нейротехнологии, нейроинтерфейсы и</text>
 <text x='24' y='459' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>биогибридные вычисления</text>
 <rect x='24.0' y='465.0' width='99.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='123.9' y='465.0' width='40.0' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='123.9' y='465.0' width='40.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='164.5' y='465.7' width='238.3' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='411.5' y='478' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>19</text>
 
 <text x='24' y='507' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Электронная коммерция и краудфандинг</text>
-<rect x='24.0' y='513.0' width='40.0' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='24.0' y='513.0' width='40.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='64.7' y='513.7' width='338.2' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='411.5' y='526' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>19</text>
 <rect x='16.0' y='537.0' width='448.0' height='48.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
@@ -53,7 +53,7 @@
 
 <text x='24' y='603' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Велнес-носимые устройства и кристаллы</text>
 <rect x='24.0' y='609.0' width='99.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='123.9' y='609.0' width='59.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='123.9' y='609.0' width='59.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='184.5' y='609.7' width='178.4' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='371.6' y='622' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>17</text>
 <rect x='16.0' y='633.0' width='448.0' height='48.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
@@ -65,20 +65,20 @@
 
 <text x='24' y='699' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>БАД и нутриентные ингредиенты</text>
 <rect x='24.0' y='705.0' width='99.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='123.9' y='705.0' width='40.0' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='123.9' y='705.0' width='40.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='164.5' y='705.7' width='178.4' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='351.6' y='718' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>16</text>
 <rect x='16.0' y='729.0' width='448.0' height='48.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='747' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Экономика сна и осознанные сновидения</text>
 <rect x='24.0' y='753.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='44.0' y='753.0' width='20.0' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='44.0' y='753.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='64.7' y='753.7' width='238.3' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <rect x='303.7' y='753.0' width='40.0' height='16.0' rx='2' fill='#f87171' fill-opacity='0.95'/>
 <text x='351.6' y='766' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>16</text>
 
 <text x='24' y='795' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Научное издательство</text>
 <rect x='24.0' y='801.0' width='59.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='83.9' y='801.0' width='20.0' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='83.9' y='801.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='104.6' y='801.7' width='198.4' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='311.7' y='814' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>14</text>
 <rect x='16.0' y='825.0' width='448.0' height='48.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
@@ -95,7 +95,7 @@
 <rect x='16.0' y='921.0' width='448.0' height='48.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='939' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Биореакторы: спирулина, хлорелла, микроводоросли</text>
 <rect x='24.0' y='945.0' width='40.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='64.0' y='945.0' width='59.9' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='64.0' y='945.0' width='59.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='124.6' y='945.7' width='138.4' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <rect x='263.7' y='945.0' width='20.0' height='16.0' rx='2' fill='#f87171' fill-opacity='0.95'/>
 <text x='291.7' y='958' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>13</text>
@@ -107,13 +107,13 @@
 <rect x='16.0' y='1017.0' width='448.0' height='48.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='1035' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Аквакультура и икра</text>
 <rect x='24.0' y='1041.0' width='79.9' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='103.9' y='1041.0' width='20.0' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='103.9' y='1041.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='124.6' y='1041.7' width='138.4' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='271.7' y='1054' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>12</text>
 
 <text x='24' y='1083' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Заживление ран (военное и гражданское)</text>
 <rect x='24.0' y='1089.0' width='40.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='64.0' y='1089.0' width='20.0' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='64.0' y='1089.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='84.6' y='1089.7' width='178.4' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='271.7' y='1102' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>12</text>
 <rect x='16.0' y='1113.0' width='448.0' height='48.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
@@ -129,7 +129,7 @@
 <rect x='16.0' y='1209.0' width='448.0' height='67.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='1227' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Экономика велнеса, корпоративный велнес,</text>
 <text x='24' y='1246' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>нейрообратная связь</text>
-<rect x='24.0' y='1252.0' width='20.0' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='24.0' y='1252.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='44.7' y='1252.7' width='218.3' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='271.7' y='1265' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>12</text>
 
@@ -155,12 +155,12 @@
 
 <text x='24' y='1505' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Премиальный шоколад и какао</text>
 <rect x='24.0' y='1511.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='44.0' y='1511.0' width='40.0' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='44.0' y='1511.0' width='40.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='84.6' y='1511.7' width='158.4' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='251.7' y='1524' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>11</text>
 <rect x='16.0' y='1535.0' width='448.0' height='48.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='1553' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Прогнозирование и рынки предсказаний</text>
-<rect x='24.0' y='1559.0' width='20.0' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='24.0' y='1559.0' width='20.0' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='44.7' y='1559.7' width='198.4' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='251.7' y='1572' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>11</text>
 
@@ -170,14 +170,14 @@
 <text x='196.3' y='1620' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>8</text>
 <rect x='16.0' y='1631.0' width='448.0' height='48.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='1649' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Грибы и микопротеин</text>
-<rect x='24.0' y='1655.0' width='20.5' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='24.0' y='1655.0' width='20.5' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='45.2' y='1655.7' width='121.8' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <rect x='167.8' y='1655.0' width='20.5' height='16.0' rx='2' fill='#f87171' fill-opacity='0.95'/>
 <text x='196.3' y='1668' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>8</text>
 
 <text x='24' y='1697' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Функциональные напитки для ЖКТ</text>
 <rect x='24.0' y='1703.0' width='20.5' height='16.0' rx='2' fill='#34d399' fill-opacity='0.95'/>
-<rect x='44.5' y='1703.0' width='20.5' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='44.5' y='1703.0' width='20.5' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <rect x='65.8' y='1703.7' width='121.8' height='14.6' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='4 2'/>
 <text x='196.3' y='1716' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>8</text>
 <rect x='16.0' y='1727.0' width='448.0' height='48.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
@@ -210,7 +210,7 @@
 <text x='24' y='2144' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>цифра сохранена; исправлено описательное поле,</text>
 <text x='24' y='2165' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>чаще всего охват (148), цитата (81), место в</text>
 <text x='24' y='2186' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>источнике (73)</text>
-<rect x='24.0' y='2196.0' width='66.2' height='16.0' rx='2' fill='#1d6956' fill-opacity='0.95'/>
+<rect x='24.0' y='2196.0' width='66.2' height='16.0' rx='2' fill='#34d399' fill-opacity='0.45'/>
 <text x='98.2' y='2209' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>428</text>
 <rect x='16.0' y='2224.0' width='448.0' height='122.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='2246' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>источник недоступен</text>
@@ -232,7 +232,7 @@
 
 <text x='24' y='2528' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>другой охват</text>
 <text x='24' y='2548' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>строка не соответствует тексту источника</text>
-<rect x='24.0' y='2558.0' width='2.0' height='16.0' rx='2' fill='#763d44' fill-opacity='0.95'/>
+<rect x='24.0' y='2558.0' width='2.0' height='16.0' rx='2' fill='#f87171' fill-opacity='0.45'/>
 <text x='32.7' y='2571' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>4</text>
 <rect x='16.0' y='2586.0' width='448.0' height='80.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='2608' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>цитата не найдена</text>
@@ -252,7 +252,7 @@
 <rect x='16.0' y='2847.0' width='448.0' height='101.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='2869' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>исключено из реестра</text>
 <text x='24' y='2889' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>дубликаты, посторонние совпадения и</text>
-<text x='24' y='2910' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>расхождения; id - в журнале</text>
+<text x='24' y='2910' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>расхождения; id – в журнале</text>
 <rect x='24.0' y='2920.0' width='7.2' height='16.0' rx='2' fill='#f87171' fill-opacity='0.95'/>
 <text x='39.2' y='2933' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>45</text>
 <line x1='16' y1='2958.0' x2='464' y2='2958.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>

@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1698" width="480" height="1698" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1898" width="480" height="1898" role="img" aria-labelledby="t d">
 <title id="t">Целевые компании: текущее состояние (1 из 3)</title>
-<desc id="d">Компании, названные в TARGET_MARKETS, часть 1 из 3, одна строка на компанию (строки разных раундов объединены): UPSIDE Foods (проверено; R1-P01, R10-P01) - не подтверждено · R1-G11; Mosa Meat (проверено; R1-P04, R10-P04) - не подтверждено · R10-G05; GOOD Meat (Eat Just) (проверено; R1-P02, R10-P02); BlueNalu (проверено; R1-P03, R10-P12); Aleph Farms (проверено; R1-P05, R10-P03); Meatly (проверено; R1-P06, R10-P05); MIRAI Foods AG (неизвестно; R1-P07, R10-P11); Corteva Agriscience (проверено; R1-P11, R10-P14, R20-P12) - состояние изменилось · R1-P11; Syngenta Group (проверено; R1-P09); Bayer Crop Science (проверено; R1-P10, R10-P13); Limagrain (проверено; R1-P12, R10-P15). 3 из 11 компаний здесь отмечены (не подтверждено: 2, смена состояния: 1); остальные - по последней строке реестра. Источник: страницы компаний, регуляторов и прессы, названные в строках MARKET_PLAYERS.csv R1-P01…R1-P07, R1-P09…R1-P12, R10-P01…R10-P05, R10-P11…R10-P15, R20-P12; строки MARKET_GAPS.csv R1-G11, R10-G05; получено 2026-12-07 и 2026-12-08. Статус - статус строки каждой компании в MARKET_PLAYERS.csv: проверено: R1-P01…R1-P06, R1-P09, R1-P12, R10-P01…R10-P05, R10-P13, R10-P15, R20-P12; вторичный источник: R1-P10, R1-P11, R10-P14; неизвестно: R1-P07, R10-P11, R10-P12; одна строка на компанию: последняя строка, кроме неизвестно; отметка = состояние изменилось либо результат пробела опровергнуто / не подтверждено.</desc>
+<desc id="d">Компании, названные в TARGET_MARKETS, часть 1 из 3, одна строка на компанию (строки разных раундов объединены): UPSIDE Foods (проверено; R1-P01, R10-P01) - не подтверждено · R1-G11; Mosa Meat (проверено; R1-P04, R10-P04) - не подтверждено · R10-G05; GOOD Meat (Eat Just) (проверено; R1-P02, R10-P02); BlueNalu (проверено; R1-P03, R10-P12); Aleph Farms (проверено; R1-P05, R10-P03); Meatly (проверено; R1-P06, R10-P05); MIRAI Foods AG (неизвестно; R1-P07, R10-P11); Corteva Agriscience (проверено; R1-P11, R10-P14, R20-P12) - состояние изменилось · исход теперь: прибыльна · R1-P11; Syngenta Group (проверено; R1-P09); Bayer Crop Science (проверено; R1-P10, R10-P13); Limagrain (проверено; R1-P12, R10-P15). 3 из 11 компаний здесь отмечены (не подтверждено: 2, смена состояния: 1); остальные - по последней строке реестра. Источник: страницы компаний, регуляторов и прессы, названные в строках MARKET_PLAYERS.csv R1-P01…R1-P07, R1-P09…R1-P12, R10-P01…R10-P05, R10-P11…R10-P15, R20-P12; строки MARKET_GAPS.csv R1-G11, R10-G05; получено 2026-12-07 и 2026-12-08. Статус - статус строки каждой компании в MARKET_PLAYERS.csv: проверено: R1-P01…R1-P06, R1-P09, R1-P12, R10-P01…R10-P05, R10-P13, R10-P15, R20-P12; вторичный источник: R1-P10, R1-P11, R10-P14; неизвестно: R1-P07, R10-P11, R10-P12; одна строка на компанию: последняя строка, кроме неизвестно; отметка = состояние изменилось либо результат пробела опровергнуто / не подтверждено.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='1698' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1898' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='32' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ЦЕЛЕВЫЕ КОМПАНИИ</text>
 <text x='24' y='68' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Целевые компании: текущее</text>
 <text x='24' y='96' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>состояние (1 из 3)</text>
-<text x='24' y='124' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Одна строка на компанию, раунды объединены;</text>
-<text x='24' y='144' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>всего компаний: 35 в 3 частях</text>
+<text x='24' y='124' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Одна строка на компанию в каждом рынке, раунды</text>
+<text x='24' y='144' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>объединены; 35 строк, 30 компаний, 3 части</text>
 <g transform='translate(0,66)'>
 <text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>3 из 11 компаний здесь отмечены</text>
 <text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>(не подтверждено: 2, смена состояния: 1);</text>
@@ -49,62 +49,72 @@
 <circle cx='42.0' cy='672.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='54' y='677' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
 <text x='159.6' y='677' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P03, R10-P12</text>
-<text x='36' y='698' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Привлекла 11 млн $ в 2025 г. …</text>
-<rect x='20.0' y='718.0' width='440.0' height='119.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='738' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Aleph Farms</text>
-<circle cx='42.0' cy='755.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='760' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='760' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P05, R10-P03</text>
-<text x='36' y='781' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Заявка на клеточную говядину по регламенту</text>
-<text x='36' y='801' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Таиланда о новых пищевых продуктах (подана в</text>
-<text x='36' y='821' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>декабре 2024 г.) рассматривалась в 2025 г.</text>
-<text x='36' y='861' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Meatly</text>
-<circle cx='42.0' cy='878.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='883' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='883' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P06, R10-P05</text>
-<text x='36' y='904' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Запустила клеточный корм для животных вместе</text>
-<text x='36' y='924' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>с компанией растительных кормов THE PACK</text>
-<text x='36' y='944' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>(Великобритания).</text>
-<rect x='20.0' y='964.0' width='440.0' height='99.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='984' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>MIRAI Foods AG</text>
-<path d='M42.0,994.0 L49.0,1001.0 L42.0,1008.0 L35.0,1001.0 Z' fill='#a5b4ce' stroke='#a5b4ce' stroke-width='2'/>
-<text x='54' y='1006' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>неизвестно</text>
-<text x='164.7' y='1006' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P07, R10-P11</text>
-<text x='36' y='1027' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Не найдена в тексте отчёта GFI 2026 о клеточном</text>
-<text x='36' y='1047' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>мясе при поиске по названиям компаний …</text>
-<text x='24' y='1095' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Агрохолдинги: семена, защита растений,</text>
-<text x='24' y='1117' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>биостимуляторы · компаний: 4</text>
-<rect x='20.0' y='1127.0' width='440.0' height='120.0' rx='6' fill='#38bdf8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
-<rect x='20.0' y='1127.0' width='4.0' height='120.0' rx='2' fill='#38bdf8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1147' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Corteva Agriscience</text>
-<circle cx='42.0' cy='1164.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='1169' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='1169' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P11, R10-P14, R20-P12</text>
-<path d='M42.0,1191.0 L48.0,1180.0 L36.0,1180.0 Z' fill='#38bdf8' stroke='#38bdf8' stroke-width='2' stroke-linejoin='round'/>
-<text x='54' y='1190' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>состояние изменилось · R1-P11</text>
-<text x='36' y='1211' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Публичная компания в сфере семян и защиты</text>
-<text x='36' y='1231' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>растений …</text>
-<text x='36' y='1271' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Syngenta Group</text>
-<circle cx='42.0' cy='1288.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='1293' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='1293' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P09</text>
-<text x='36' y='1314' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Чистые продажи группы 28,4 млрд $ в 2025 г. …</text>
-<rect x='20.0' y='1334.0' width='440.0' height='99.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1354' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Bayer Crop Science</text>
-<circle cx='42.0' cy='1371.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='1376' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='1376' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P10, R10-P13</text>
-<text x='36' y='1397' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Продажи подразделения Crop Science составили</text>
-<text x='36' y='1417' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>21,622 млрд € в 2025 г. …</text>
-<text x='36' y='1457' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Limagrain</text>
-<circle cx='42.0' cy='1474.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='1479' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='1479' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P12, R10-P15</text>
-<text x='36' y='1500' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Продажи Vilmorin &amp; Cie (публичное семенное</text>
-<text x='36' y='1520' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>подразделение) в 2024/25 ф. г. составили</text>
-<text x='36' y='1540' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>1 949 млн евро …</text>
-<line x1='24.0' y1='1566.0' x2='456.0' y2='1566.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='1590' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: строки реестров - в описании рисунка;</text>
-<text x='24' y='1611' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>получено 2026-12-07 и 2026-12-08.</text>
+<text x='36' y='698' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Привлекла 11 млн $ в 2025 г.; принята в</text>
+<text x='36' y='718' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>регуляторную «песочницу» FSA</text>
+<text x='36' y='738' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>(Великобритания); продукта в продаже нет.</text>
+<rect x='20.0' y='758.0' width='440.0' height='119.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='778' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Aleph Farms</text>
+<circle cx='42.0' cy='795.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='800' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='800' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P05, R10-P03</text>
+<text x='36' y='821' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Заявка на клеточную говядину по регламенту</text>
+<text x='36' y='841' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Таиланда о новых пищевых продуктах (подана в</text>
+<text x='36' y='861' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>декабре 2024 г.) рассматривалась в 2025 г.</text>
+<text x='36' y='901' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Meatly</text>
+<circle cx='42.0' cy='918.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='923' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='923' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P06, R10-P05</text>
+<text x='36' y='944' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Запустила клеточный корм для животных вместе</text>
+<text x='36' y='964' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>с компанией растительных кормов THE PACK</text>
+<text x='36' y='984' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>(Великобритания).</text>
+<rect x='20.0' y='1004.0' width='440.0' height='119.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1024' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>MIRAI Foods AG</text>
+<path d='M42.0,1034.0 L49.0,1041.0 L42.0,1048.0 L35.0,1041.0 Z' fill='#a5b4ce' stroke='#a5b4ce' stroke-width='2'/>
+<text x='54' y='1046' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>неизвестно</text>
+<text x='164.7' y='1046' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P07, R10-P11</text>
+<text x='36' y='1067' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Не найдена в тексте отчёта GFI 2026 о клеточном</text>
+<text x='36' y='1087' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>мясе при поиске по названиям компаний; статус</text>
+<text x='36' y='1107' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>неизвестен.</text>
+<text x='24' y='1155' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Агрохолдинги: семена, защита растений,</text>
+<text x='24' y='1177' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>биостимуляторы · компаний: 4</text>
+<rect x='20.0' y='1187.0' width='440.0' height='180.0' rx='6' fill='#38bdf8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
+<rect x='20.0' y='1187.0' width='4.0' height='180.0' rx='2' fill='#38bdf8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1207' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Corteva Agriscience</text>
+<circle cx='42.0' cy='1224.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='1229' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='1229' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P11, R10-P14, R20-P12</text>
+<path d='M42.0,1251.0 L48.0,1240.0 L36.0,1240.0 Z' fill='#38bdf8' stroke='#38bdf8' stroke-width='2' stroke-linejoin='round'/>
+<text x='54' y='1250' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>состояние изменилось · исход теперь:</text>
+<text x='54' y='1270' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>прибыльна · R1-P11</text>
+<text x='36' y='1291' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Публичная компания в сфере семян и защиты</text>
+<text x='36' y='1311' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>растений; купила Stoller и Symborg</text>
+<text x='36' y='1331' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>(биологические препараты). Последняя строка</text>
+<text x='36' y='1351' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>выручки в данных R20: R20-258.</text>
+<text x='36' y='1391' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Syngenta Group</text>
+<circle cx='42.0' cy='1408.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='1413' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='1413' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P09</text>
+<text x='36' y='1434' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Чистые продажи группы 28,4 млрд $ в 2025 г.;</text>
+<text x='36' y='1454' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>биопрепараты (включая биостимуляторы) растут</text>
+<text x='36' y='1474' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>на двузначные проценты.</text>
+<rect x='20.0' y='1494.0' width='440.0' height='119.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1514' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Bayer Crop Science</text>
+<circle cx='42.0' cy='1531.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='1536' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='1536' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P10, R10-P13</text>
+<text x='36' y='1557' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Продажи подразделения Crop Science составили</text>
+<text x='36' y='1577' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>21,622 млрд € в 2025 г.; чистая прибыль группы</text>
+<text x='36' y='1597' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>отрицательна из-за особых судебных расходов.</text>
+<text x='36' y='1637' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Limagrain</text>
+<circle cx='42.0' cy='1654.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='1659' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='1659' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R1-P12, R10-P15</text>
+<text x='36' y='1680' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Продажи Vilmorin &amp; Cie (публичное семенное</text>
+<text x='36' y='1700' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>подразделение) в 2024/25 ф. г. составили</text>
+<text x='36' y='1720' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>1 949 млн евро; Vegetable Seeds выросли, Field</text>
+<text x='36' y='1740' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Seeds снизились.</text>
+<line x1='24.0' y1='1766.0' x2='456.0' y2='1766.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1790' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: строки реестров – в описании рисунка;</text>
+<text x='24' y='1811' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>получено 2026-12-07 и 2026-12-08.</text>
 </g>
 </svg>

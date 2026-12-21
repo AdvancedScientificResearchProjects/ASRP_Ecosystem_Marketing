@@ -4,7 +4,7 @@
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='480' height='970' rx='12' fill='url(#bg)'/>
 
-<text x='16.0' y='26.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='1.2'>вторичный источник</text>
+<text x='16.0' y='26.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='1.2'>ВТОРИЧНЫЙ ИСТОЧНИК</text>
 <text x='16.0' y='58.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Рынок NFT по годам</text>
 <text x='16.0' y='79.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Годовой объём, млрд $; два трекера, два определения</text>
 <line x1='16.0' y1='91.0' x2='464.0' y2='91.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
@@ -50,7 +50,7 @@
 <rect x='20.0' y='458.0' width='339.7' height='20.0' rx='3' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
 <text x='367.7' y='474.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>23,7</text>
 <path d='M378.3,485.0 L387.3,494.0 L378.3,503.0 L369.3,494.0 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2'/>
-<text x='392.3' y='499.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='800'>25</text>
+<text x='392.3' y='499.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='800'>&gt;25</text>
 <text x='16.0' y='534.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>2023</text>
 <rect x='20.0' y='544.0' width='124.7' height='20.0' rx='3' fill='#38bdf8' fill-opacity='0.9' stroke='#38bdf8' stroke-width='1'/>
 <text x='152.7' y='560.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>8,7</text>

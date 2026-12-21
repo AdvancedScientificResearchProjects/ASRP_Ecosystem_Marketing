@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2120" width="480" height="2120" role="img" aria-labelledby="t d">
-<title id="t">Клеточное мясо: денег меньше, продают немногие</title>
-<desc id="d">Клеточное мясо: денег меньше, продают немногие. Частные инвестиции упали на 46,8 % в 2025 г. (139 млн $ → 73,9 млн $), компаний стало 142 вместо 155; разрешение на продажу есть у 7, устойчиво продают 3, а 7 штатов США запрещают продажу. Источник: Good Food Institute; Food Standards Australia New Zealand; European Food Safety Authority; UK Food Standards Agency; Good Food Institute (о руководстве SFA); CE Delft (технико-экономическая оценка); Nature Food; CE Delft (технико-экономическая оценка по заказу GFI и других) (строки R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041, R10-046…R10-048); расчёт D01; получено 2026-12-07 и 2026-12-08. Статус - по статусу строк: проверено: R1-005…R1-009, R10-035, R10-037…R10-040, R10-046…R10-048; вторичный источник: R10-041; оценка третьей стороны: R1-001…R1-003; D01: оценка третьей стороны исходные данные; модельная себестоимость (R10-046..048) - это модели; источники проверены.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2142" width="480" height="2142" role="img" aria-labelledby="t d">
+<title id="t">Культивируемое мясо: денег меньше, продаж мало</title>
+<desc id="d">Культивируемое мясо: денег меньше, продаж мало. Частные инвестиции упали на 46,8 % в 2025 г. (139 млн $ → 73,9 млн $), компаний стало 142 вместо 155; разрешение на продажу есть у 7, устойчиво продают 3, а 7 штатов США запрещают продажу. Источник: Good Food Institute; Food Standards Australia New Zealand; European Food Safety Authority; UK Food Standards Agency; Good Food Institute (о руководстве SFA); CE Delft (технико-экономическая оценка); Nature Food; CE Delft (технико-экономическая оценка по заказу GFI и других) (строки R1-001…R1-003, R1-005…R1-009, R10-035, R10-037…R10-041, R10-046…R10-048); расчёт D01; получено 2026-12-07 и 2026-12-08. Статус – по статусу строк: проверено: R1-005…R1-009, R10-035, R10-037…R10-040, R10-046…R10-048; вторичный источник: R10-041; оценка третьей стороны: R1-001…R1-003; D01: оценка третьей стороны исходные данные; модельная себестоимость (R10-046..048) – это модели; источники проверены.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='2120' rx='12' fill='url(#bg)'/>
+<rect width='480' height='2142' rx='12' fill='url(#bg)'/>
 <text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='1.2'>ЦИФРЫ ИЗ ИСТОЧНИКОВ</text>
-<text x='16' y='58' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Клеточное мясо: денег меньше,</text>
-<text x='16' y='85' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>продают немногие</text>
+<text x='16' y='58' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Культивируемое мясо: денег</text>
+<text x='16' y='85' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>меньше, продаж мало</text>
 <text x='16' y='107' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Инвестиции и компании, где можно продавать,</text>
 <text x='16' y='126' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>модельная себестоимость</text>
 <line x1='16' y1='138.0' x2='464' y2='138.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
@@ -19,7 +19,7 @@
 <rect x='16.0' y='320.0' width='448.0' height='212.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='342' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Частные инвестиции за год</text>
 <path d='M31.0,350.0 L38.0,363.0 L24.0,363.0 Z' fill='#818cf8' stroke='#818cf8' stroke-width='2' stroke-linejoin='round'/>
-<text x='46.0' y='362.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#818cf8' font-weight='700'>оценка третьей стороны</tspan><tspan fill='#a5b4ce' font-weight='400'> · R1-002, R1-001</tspan></text>
+<text x='46.0' y='362.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#818cf8' font-weight='700'>оценка третьей стороны</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R1-002, R1-001</tspan></text>
 <text x='24' y='385' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>изменение</text>
 <text x='24' y='406' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#f87171' text-anchor='start' font-weight='700'>-46,8 %</text>
 <text x='24' y='426' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>D01</text>
@@ -32,9 +32,9 @@
 <text x='24' y='499' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Нарастающим итогом за 2016–2025: 3,4 млрд $</text>
 <text x='24' y='520' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(R1-003, оценка третьей стороны).</text>
 
-<text x='24' y='554' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Компании, занятые клеточным мясом</text>
+<text x='24' y='554' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Компании, занятые культивируемым мясом</text>
 <circle cx='31.0' cy='569.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='574.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400'> · R1-006, R1-005</tspan></text>
+<text x='46.0' y='574.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R1-006, R1-005</tspan></text>
 <text x='24' y='596' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2024</text>
 <rect x='72.5' y='584.0' width='339.7' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
 <text x='420.3' y='597' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>155</text>
@@ -45,7 +45,7 @@
 <text x='24' y='658' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Разрешение на продажу и устойчивые</text>
 <text x='24' y='679' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>продажи</text>
 <circle cx='31.0' cy='694.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='699.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400'> · R1-007, R1-008</tspan></text>
+<text x='46.0' y='699.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R1-007, R1-008</tspan></text>
 <text x='24' y='721' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>разрешено</text>
 <rect x='122.3' y='709.0' width='312.5' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
 <text x='442.8' y='722' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>7</text>
@@ -53,77 +53,78 @@
 <rect x='122.3' y='733.0' width='133.9' height='16.0' rx='2' fill='#38bdf8' fill-opacity='0.95'/>
 <text x='264.2' y='746' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>3</text>
 <text x='16' y='792' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>ГДЕ МОЖНО ПРОДАВАТЬ И КАК БЫСТРО</text>
-<rect x='16.0' y='803.0' width='448.0' height='101.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<rect x='16.0' y='803.0' width='448.0' height='123.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
 <text x='24' y='825' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>FSANZ (Австралия, Новая Зеландия)</text>
 <circle cx='31.0' cy='840.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='845.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400'> · R10-037</tspan></text>
-<text x='24' y='870' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Одобрена клеточная перепёлка (Vow)</text>
-<text x='24' y='890' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>18 июн. 2025</text>
+<text x='46.0' y='845.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R10-037</tspan></text>
+<text x='24' y='870' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Одобрена культивируемая перепёлка</text>
+<text x='24' y='892' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>(Vow)</text>
+<text x='24' y='912' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>18 июн. 2025</text>
 
-<text x='24' y='926' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>US FDA / USDA-FSIS</text>
-<circle cx='31.0' cy='941.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='946.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400'> · R10-038</tspan></text>
-<text x='24' y='971' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Три одобрения: Wildtype, Mission Barns,</text>
-<text x='24' y='993' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Believer</text>
-<text x='24' y='1013' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2025</text>
-<rect x='16.0' y='1027.0' width='448.0' height='123.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
-<text x='24' y='1049' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Штаты США</text>
-<circle cx='31.0' cy='1064.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='1069.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400'> · R1-009</tspan></text>
-<text x='24' y='1094' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#f87171' text-anchor='start' font-weight='700'>7 штатов запрещают продажу, временно</text>
-<text x='24' y='1116' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#f87171' text-anchor='start' font-weight='700'>или бессрочно</text>
-<text x='24' y='1136' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>конец 2025</text>
+<text x='24' y='948' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>US FDA / USDA-FSIS</text>
+<circle cx='31.0' cy='963.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='968.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R10-038</tspan></text>
+<text x='24' y='993' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Три одобрения: Wildtype, Mission Barns,</text>
+<text x='24' y='1015' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Believer</text>
+<text x='24' y='1035' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2025</text>
+<rect x='16.0' y='1049.0' width='448.0' height='123.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='1071' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Штаты США</text>
+<circle cx='31.0' cy='1086.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='1091.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R1-009</tspan></text>
+<text x='24' y='1116' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#f87171' text-anchor='start' font-weight='700'>7 штатов запрещают продажу, временно</text>
+<text x='24' y='1138' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#f87171' text-anchor='start' font-weight='700'>или бессрочно</text>
+<text x='24' y='1158' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>конец 2025</text>
 
-<text x='24' y='1172' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>EFSA (ЕС)</text>
-<circle cx='31.0' cy='1187.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='1192.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400'> · R10-039</tspan></text>
-<text x='24' y='1217' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Получена первая и пока единственная</text>
-<text x='24' y='1239' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>заявка</text>
-<text x='24' y='1259' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>с сентября 2024; страница прочитана 2026-12-08</text>
-<rect x='16.0' y='1273.0' width='448.0' height='101.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
-<text x='24' y='1295' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>FSA / FSS (Великобритания)</text>
-<circle cx='31.0' cy='1310.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='1315.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400'> · R10-040</tspan></text>
-<text x='24' y='1340' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>«Песочница»: две оценки рисков</text>
-<text x='24' y='1360' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>цель к концу программы (начало 2027)</text>
+<text x='24' y='1194' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>EFSA (ЕС)</text>
+<circle cx='31.0' cy='1209.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='1214.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R10-039</tspan></text>
+<text x='24' y='1239' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Получена первая и пока единственная</text>
+<text x='24' y='1261' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>заявка</text>
+<text x='24' y='1281' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>с сентября 2024; страница прочитана 2026-12-08</text>
+<rect x='16.0' y='1295.0' width='448.0' height='101.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='1317' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>FSA / FSS (Великобритания)</text>
+<circle cx='31.0' cy='1332.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='1337.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R10-040</tspan></text>
+<text x='24' y='1362' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>«Песочница»: две оценки рисков</text>
+<text x='24' y='1382' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>цель к концу программы (начало 2027)</text>
 
-<text x='24' y='1396' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Агентство по пищевым продуктам Сингапура</text>
-<rect x='25.0' y='1405.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='46.0' y='1416.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#94a3b8' font-weight='700'>вторичный источник</tspan><tspan fill='#a5b4ce' font-weight='400'> · R10-041</tspan></text>
-<text x='24' y='1441' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Рассмотрение нового продукта занимает</text>
-<text x='24' y='1463' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>от девяти до 12 месяцев</text>
-<text x='24' y='1483' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>руководство, март 2025</text>
-<rect x='16.0' y='1497.0' width='448.0' height='101.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
-<text x='24' y='1519' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>GFI, вся отрасль</text>
-<circle cx='31.0' cy='1534.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='46.0' y='1539.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400'> · R10-035</tspan></text>
-<text x='24' y='1564' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Завершено оценок безопасности: 10</text>
-<text x='24' y='1584' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>на дату отчёта (опубликовано апрель 2026)</text>
-<text x='16' y='1629' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>СЕБЕСТОИМОСТЬ: МОДЕЛИ, А НЕ ЦЕНЫ</text>
-<rect x='16.0' y='1640.0' width='448.0' height='124.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
-<text x='24' y='1662' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>CE Delft, самый низкий сценарий</text>
-<rect x='24.5' y='1670.5' width='13' height='13' rx='2' fill='none' stroke='#818cf8' stroke-width='1.8' stroke-dasharray='3 2'/>
-<text x='46' y='1682' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>модель</text>
-<text x='24' y='1703' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2030-е, завод полного масштаба · R10-047 · источник</text>
-<text x='24' y='1724' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
-<text x='24' y='1749' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='700'>6,43 $/кг</text>
+<text x='24' y='1418' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Агентство по пищевым продуктам Сингапура</text>
+<rect x='25.0' y='1427.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='46.0' y='1438.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#94a3b8' font-weight='700'>вторичный источник</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R10-041</tspan></text>
+<text x='24' y='1463' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Рассмотрение нового продукта занимает</text>
+<text x='24' y='1485' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>от девяти до 12 месяцев</text>
+<text x='24' y='1505' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>руководство, март 2025</text>
+<rect x='16.0' y='1519.0' width='448.0' height='101.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='1541' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>GFI, вся отрасль</text>
+<circle cx='31.0' cy='1556.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='46.0' y='1561.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' text-anchor='start'><tspan fill='#34d399' font-weight='700'>проверено</tspan><tspan fill='#a5b4ce' font-weight='400' dx='4.8'>· R10-035</tspan></text>
+<text x='24' y='1586' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Завершено оценок безопасности: 10</text>
+<text x='24' y='1606' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>на дату отчёта (опубликовано апрель 2026)</text>
+<text x='16' y='1651' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700'>СЕБЕСТОИМОСТЬ: МОДЕЛИ, А НЕ ЦЕНЫ</text>
+<rect x='16.0' y='1662.0' width='448.0' height='124.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='1684' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>CE Delft, самый низкий сценарий</text>
+<rect x='24.5' y='1692.5' width='13' height='13' rx='2' fill='none' stroke='#818cf8' stroke-width='1.8' stroke-dasharray='3 2'/>
+<text x='46' y='1704' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>модель</text>
+<text x='24' y='1725' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2030-е, завод полного масштаба · R10-047 · источник</text>
+<text x='24' y='1746' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
+<text x='24' y='1771' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='700'>6,43 $/кг</text>
 
-<text x='24' y='1786' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Pasitka и др., перфузионный завод на</text>
-<text x='24' y='1807' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>50 000 л</text>
-<rect x='24.5' y='1815.5' width='13' height='13' rx='2' fill='none' stroke='#818cf8' stroke-width='1.8' stroke-dasharray='3 2'/>
-<text x='46' y='1827' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>модель</text>
-<text x='24' y='1848' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>теоретический завод · R10-048 · источник</text>
-<text x='24' y='1869' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено; за фунт, без пересчёта</text>
-<text x='24' y='1894' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='700'>6,2 $/фунт</text>
-<rect x='16.0' y='1909.0' width='448.0' height='145.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
-<text x='24' y='1931' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>CE Delft: доля среды для клеток в</text>
-<text x='24' y='1952' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>себестоимости</text>
-<rect x='24.5' y='1960.5' width='13' height='13' rx='2' fill='none' stroke='#818cf8' stroke-width='1.8' stroke-dasharray='3 2'/>
-<text x='46' y='1972' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>модель</text>
-<text x='24' y='1993' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>базовый сценарий, текущие технологии · R10-046 ·</text>
-<text x='24' y='2014' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>источник проверено</text>
-<text x='24' y='2039' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='700'>подавляющая часть</text>
-<line x1='16' y1='2064.0' x2='464' y2='2064.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='16' y='2089' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: Good Food Institute и другие; получено</text>
-<text x='16' y='2107' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2026-12-07 и 2026-12-08.</text>
+<text x='24' y='1808' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Pasitka и др., перфузионный завод на</text>
+<text x='24' y='1829' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>50 000 л</text>
+<rect x='24.5' y='1837.5' width='13' height='13' rx='2' fill='none' stroke='#818cf8' stroke-width='1.8' stroke-dasharray='3 2'/>
+<text x='46' y='1849' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>модель</text>
+<text x='24' y='1870' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>теоретический завод · R10-048 · источник</text>
+<text x='24' y='1891' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено; за фунт, без пересчёта</text>
+<text x='24' y='1916' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='700'>6,2 $/фунт</text>
+<rect x='16.0' y='1931.0' width='448.0' height='145.0' rx='4' fill='#e8eef8' fill-opacity='0.035'/>
+<text x='24' y='1953' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>CE Delft: доля среды для клеток в</text>
+<text x='24' y='1974' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>себестоимости</text>
+<rect x='24.5' y='1982.5' width='13' height='13' rx='2' fill='none' stroke='#818cf8' stroke-width='1.8' stroke-dasharray='3 2'/>
+<text x='46' y='1994' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>модель</text>
+<text x='24' y='2015' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>базовый сценарий, текущие технологии · R10-046 ·</text>
+<text x='24' y='2036' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>источник проверено</text>
+<text x='24' y='2061' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#818cf8' text-anchor='start' font-weight='700'>подавляющая часть</text>
+<line x1='16' y1='2086.0' x2='464' y2='2086.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16' y='2111' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: Good Food Institute и другие; получено</text>
+<text x='16' y='2129' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2026-12-07 и 2026-12-08.</text>
 </svg>

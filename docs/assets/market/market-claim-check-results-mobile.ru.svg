@@ -1,137 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1830" width="480" height="1830" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1386" width="480" height="1386" role="img" aria-labelledby="t d">
 <title id="t">Заявления репозитория: статус и проверка</title>
-<desc id="d">Заявления репозитория по статусу в репозитории и по результату проверки. оценочное суждение: not_checked C10+C11+C12+C13+C18; модель: unconfirmed C07, not_checked C14+C15+C16+C19; представлено как подтверждённое источником: contradicted C04, unconfirmed C02+C06, consistent C03+C05; NOT VERIFIED (по собственной таблице доказательств страницы): contradicted C01, unconfirmed C17; заявлено владельцем: unconfirmed C08+C09. 19 заявлений репозитория: опровергнуто 2, не подтверждено 6, согласуется 2, не проверялось 9. Из 5 заявлений, представленных как подтверждённые источником, согласуется - 2, не подтверждено - 2, опровергнуто - 1; суждения и модельные строки (9) имеют не проверялось. Результат проверки сравнивает заявление со строками реестров и не оценивает проект. Источник: 19 строк MARKET_REPO_CLAIMS.csv по repo_status и check_result; реестры MARKET_REPO_CLAIMS.csv (id C01…C19); получено 2026-12-07 и 2026-12-08. Статус - repo_status и check_result даны словами реестра; проверка сравнивает заявление со строками реестров, а не оценивает стоимость.</desc>
+<desc id="d">Заявления репозитория по статусу в репозитории и по результату проверки. оценочное суждение: не проверялось C10+C11+C12+C13+C18; модель: не подтверждено C07, не проверялось C14+C15+C16+C19; представлено как подтверждённое источником: опровергнуто C04, не подтверждено C02+C06, согласуется C03+C05; NOT VERIFIED (по собственной таблице доказательств страницы): опровергнуто C01, не подтверждено C17; заявлено владельцем: не подтверждено C08+C09. 19 заявлений репозитория: опровергнуто 2, не подтверждено 6, согласуется 2, не проверялось 9. Из 5 заявлений, представленных как подтверждённые источником, согласуются с реестрами 2, не подтверждены 2, опровергнуто 1; суждения и модели (9) не проверялись. Результат проверки сравнивает заявление со строками реестров и не оценивает проект. Источник: 19 строк MARKET_REPO_CLAIMS.csv по статусу в репозитории и результату проверки; реестры MARKET_REPO_CLAIMS.csv (id C01…C19); получено 2026-12-07 и 2026-12-08. Статус – статусы и результаты проверки даны словами реестра; результата «несопоставимо» нет ни у одного заявления; проверка сравнивает заявление со строками реестров, а не оценивает стоимость.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='1830' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1386' rx='12' fill='url(#bg)'/>
 <text x='16.0' y='33.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='1.2'>ПРОВЕРКА ЗАЯВЛЕНИЙ</text>
 <text x='16.0' y='66.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Заявления репозитория: статус и</text>
 <text x='16.0' y='94.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>проверка</text>
-<text x='16.0' y='119.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Id заявлений; карточка - repo_status, строки внутри -</text>
-<text x='16.0' y='139.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>check_result</text>
+<text x='16.0' y='119.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Id заявлений; карточка – статус в репозитории, строки</text>
+<text x='16.0' y='139.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>внутри – результаты проверки (нули не показаны)</text>
 <text x='16.0' y='168.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>19 заявлений репозитория: опровергнуто 2,</text>
 <text x='16.0' y='190.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не подтверждено 6, согласуется 2,</text>
 <text x='16.0' y='212.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не проверялось 9. Из 5 заявлений,</text>
 <text x='16.0' y='234.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>представленных как подтверждённые</text>
-<text x='16.0' y='256.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>источником, согласуется - 2, не подтверждено</text>
-<text x='16.0' y='278.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>- 2, опровергнуто - 1; суждения и модельные</text>
-<text x='16.0' y='300.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>строки (9) имеют не проверялось. Результат</text>
+<text x='16.0' y='256.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>источником, согласуются с реестрами 2, не</text>
+<text x='16.0' y='278.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>подтверждены 2, опровергнуто 1; суждения и</text>
+<text x='16.0' y='300.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>модели (9) не проверялись. Результат</text>
 <text x='16.0' y='322.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>проверки сравнивает заявление со строками</text>
 <text x='16.0' y='344.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>реестров и не оценивает проект.</text>
 <text x='16.0' y='377.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>статус в репозитории</text>
-<rect x='16' y='384.0' width='448' height='202.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e'/>
+<rect x='16' y='384.0' width='448' height='98.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e'/>
 <text x='28.0' y='414.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>оценочное суждение (5)</text>
-<rect x='30.0' y='430.0' width='12' height='12' fill='#f87171' stroke='#f87171' stroke-width='2'/>
-<text x='52.0' y='441.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>опровергнуто</text>
-<text x='452.0' y='441.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='30.0' y='456.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='52.0' y='467.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не подтверждено</text>
-<text x='452.0' y='467.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='30.0' y='482.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='52.0' y='493.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>согласуется</text>
-<text x='452.0' y='493.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='30.0' y='508.0' width='12' height='12' fill='#38bdf8' stroke='#38bdf8' stroke-width='2'/>
-<text x='52.0' y='519.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>несопоставимо</text>
-<text x='452.0' y='519.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='30.0' y='534.0' width='12' height='12' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<text x='52.0' y='545.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не проверялось</text>
-<text x='452.0' y='547.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>5</text>
-<text x='52.0' y='569.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C10, C11, C12, C13, C18</text>
-<rect x='16' y='598.0' width='448' height='226.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e'/>
-<text x='28.0' y='628.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>модель (5)</text>
-<rect x='30.0' y='644.0' width='12' height='12' fill='#f87171' stroke='#f87171' stroke-width='2'/>
-<text x='52.0' y='655.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>опровергнуто</text>
-<text x='452.0' y='655.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='30.0' y='670.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='52.0' y='681.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не подтверждено</text>
-<text x='452.0' y='683.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>1</text>
-<text x='52.0' y='705.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C07</text>
-<rect x='30.0' y='720.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='52.0' y='731.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>согласуется</text>
-<text x='452.0' y='731.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='30.0' y='746.0' width='12' height='12' fill='#38bdf8' stroke='#38bdf8' stroke-width='2'/>
-<text x='52.0' y='757.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>несопоставимо</text>
-<text x='452.0' y='757.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='30.0' y='772.0' width='12' height='12' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<text x='52.0' y='783.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не проверялось</text>
-<text x='452.0' y='785.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>4</text>
-<text x='52.0' y='807.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C14, C15, C16, C19</text>
-<rect x='16' y='836.0' width='448' height='272.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e'/>
-<text x='28.0' y='866.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>представлено как подтверждённое</text>
-<text x='28.0' y='888.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>источником (5)</text>
-<rect x='30.0' y='904.0' width='12' height='12' fill='#f87171' stroke='#f87171' stroke-width='2'/>
-<text x='52.0' y='915.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>опровергнуто</text>
-<text x='452.0' y='917.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#f87171' text-anchor='end' font-weight='800'>1</text>
-<text x='52.0' y='939.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C04</text>
-<rect x='30.0' y='954.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='52.0' y='965.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не подтверждено</text>
-<text x='452.0' y='967.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>2</text>
-<text x='52.0' y='989.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C02, C06</text>
-<rect x='30.0' y='1004.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='52.0' y='1015.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>согласуется</text>
-<text x='452.0' y='1017.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#34d399' text-anchor='end' font-weight='800'>2</text>
-<text x='52.0' y='1039.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C03, C05</text>
-<rect x='30.0' y='1054.0' width='12' height='12' fill='#38bdf8' stroke='#38bdf8' stroke-width='2'/>
-<text x='52.0' y='1065.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>несопоставимо</text>
-<text x='452.0' y='1065.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='30.0' y='1080.0' width='12' height='12' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<text x='52.0' y='1091.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не проверялось</text>
-<text x='452.0' y='1091.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='16' y='1120.0' width='448' height='248.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e'/>
-<text x='28.0' y='1150.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не проверено (по собственной таблице</text>
-<text x='28.0' y='1172.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>доказательств страницы) (2)</text>
-<rect x='30.0' y='1188.0' width='12' height='12' fill='#f87171' stroke='#f87171' stroke-width='2'/>
-<text x='52.0' y='1199.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>опровергнуто</text>
-<text x='452.0' y='1201.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#f87171' text-anchor='end' font-weight='800'>1</text>
-<text x='52.0' y='1223.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C01</text>
-<rect x='30.0' y='1238.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='52.0' y='1249.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не подтверждено</text>
-<text x='452.0' y='1251.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>1</text>
-<text x='52.0' y='1273.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C17</text>
-<rect x='30.0' y='1288.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='52.0' y='1299.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>согласуется</text>
-<text x='452.0' y='1299.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='30.0' y='1314.0' width='12' height='12' fill='#38bdf8' stroke='#38bdf8' stroke-width='2'/>
-<text x='52.0' y='1325.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>несопоставимо</text>
-<text x='452.0' y='1325.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='30.0' y='1340.0' width='12' height='12' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<text x='52.0' y='1351.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не проверялось</text>
-<text x='452.0' y='1351.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='16' y='1380.0' width='448' height='202.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e'/>
-<text x='28.0' y='1410.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>заявлено владельцем (2)</text>
-<rect x='30.0' y='1426.0' width='12' height='12' fill='#f87171' stroke='#f87171' stroke-width='2'/>
-<text x='52.0' y='1437.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>опровергнуто</text>
-<text x='452.0' y='1437.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='30.0' y='1452.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='52.0' y='1463.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не подтверждено</text>
-<text x='452.0' y='1465.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>2</text>
-<text x='52.0' y='1487.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C08, C09</text>
-<rect x='30.0' y='1502.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='52.0' y='1513.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>согласуется</text>
-<text x='452.0' y='1513.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='30.0' y='1528.0' width='12' height='12' fill='#38bdf8' stroke='#38bdf8' stroke-width='2'/>
-<text x='52.0' y='1539.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>несопоставимо</text>
-<text x='452.0' y='1539.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<rect x='30.0' y='1554.0' width='12' height='12' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<text x='52.0' y='1565.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не проверялось</text>
-<text x='452.0' y='1565.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='end' font-weight='400'>0</text>
-<line x1='16.0' y1='1594.0' x2='464.0' y2='1594.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='16.0' y='1620.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>все 19 заявлений</text>
-<rect x='18.0' y='1634.0' width='12' height='12' fill='#f87171' stroke='#f87171' stroke-width='2'/>
-<text x='40.0' y='1645.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>опровергнуто</text>
-<text x='464.0' y='1647.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#f87171' text-anchor='end' font-weight='800'>2</text>
-<rect x='18.0' y='1662.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='40.0' y='1673.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не подтверждено</text>
-<text x='464.0' y='1675.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>6</text>
-<rect x='18.0' y='1690.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='40.0' y='1701.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>согласуется</text>
-<text x='464.0' y='1703.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#34d399' text-anchor='end' font-weight='800'>2</text>
-<rect x='18.0' y='1718.0' width='12' height='12' fill='#38bdf8' stroke='#38bdf8' stroke-width='2'/>
-<text x='40.0' y='1729.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>несопоставимо</text>
-<text x='464.0' y='1731.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#38bdf8' text-anchor='end' font-weight='800'>0</text>
-<rect x='18.0' y='1746.0' width='12' height='12' fill='none' stroke='#94a3b8' stroke-width='2'/>
-<text x='40.0' y='1757.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не проверялось</text>
-<text x='464.0' y='1759.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>9</text>
-<line x1='16.0' y1='1770.0' x2='464.0' y2='1770.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='16.0' y='1795.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: реестры MARKET_REPO_CLAIMS.csv;</text>
-<text x='16.0' y='1813.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>получено 2026-12-07 и 2026-12-08.</text>
+<rect x='30.0' y='430.0' width='12' height='12' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='52.0' y='441.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не проверялось</text>
+<text x='452.0' y='443.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>5</text>
+<text x='52.0' y='465.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C10, C11, C12, C13, C18</text>
+<rect x='16' y='494.0' width='448' height='148.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e'/>
+<text x='28.0' y='524.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>модель (5)</text>
+<rect x='30.0' y='540.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='52.0' y='551.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не подтверждено</text>
+<text x='452.0' y='553.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>1</text>
+<text x='52.0' y='575.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C07</text>
+<rect x='30.0' y='590.0' width='12' height='12' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='52.0' y='601.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не проверялось</text>
+<text x='452.0' y='603.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>4</text>
+<text x='52.0' y='625.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C14, C15, C16, C19</text>
+<rect x='16' y='654.0' width='448' height='220.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e'/>
+<text x='28.0' y='684.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>представлено как подтверждённое</text>
+<text x='28.0' y='706.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>источником (5)</text>
+<rect x='30.0' y='722.0' width='12' height='12' fill='#f87171' stroke='#f87171' stroke-width='2'/>
+<text x='52.0' y='733.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>опровергнуто</text>
+<text x='452.0' y='735.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#f87171' text-anchor='end' font-weight='800'>1</text>
+<text x='52.0' y='757.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C04</text>
+<rect x='30.0' y='772.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='52.0' y='783.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не подтверждено</text>
+<text x='452.0' y='785.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>2</text>
+<text x='52.0' y='807.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C02, C06</text>
+<rect x='30.0' y='822.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='52.0' y='833.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>согласуется</text>
+<text x='452.0' y='835.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#34d399' text-anchor='end' font-weight='800'>2</text>
+<text x='52.0' y='857.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C03, C05</text>
+<rect x='16' y='886.0' width='448' height='170.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e'/>
+<text x='28.0' y='916.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не проверено (по собственной таблице</text>
+<text x='28.0' y='938.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>доказательств страницы) (2)</text>
+<rect x='30.0' y='954.0' width='12' height='12' fill='#f87171' stroke='#f87171' stroke-width='2'/>
+<text x='52.0' y='965.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>опровергнуто</text>
+<text x='452.0' y='967.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#f87171' text-anchor='end' font-weight='800'>1</text>
+<text x='52.0' y='989.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C01</text>
+<rect x='30.0' y='1004.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='52.0' y='1015.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не подтверждено</text>
+<text x='452.0' y='1017.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>1</text>
+<text x='52.0' y='1039.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C17</text>
+<rect x='16' y='1068.0' width='448' height='98.0' rx='14' fill='#121e34' fill-opacity='1' stroke='#2a3b5e'/>
+<text x='28.0' y='1098.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>заявлено владельцем (2)</text>
+<rect x='30.0' y='1114.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='52.0' y='1125.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не подтверждено</text>
+<text x='452.0' y='1127.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>2</text>
+<text x='52.0' y='1149.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>C08, C09</text>
+<line x1='16.0' y1='1178.0' x2='464.0' y2='1178.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16.0' y='1204.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>все 19 заявлений</text>
+<rect x='18.0' y='1218.0' width='12' height='12' fill='#f87171' stroke='#f87171' stroke-width='2'/>
+<text x='40.0' y='1229.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>опровергнуто</text>
+<text x='464.0' y='1231.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#f87171' text-anchor='end' font-weight='800'>2</text>
+<rect x='18.0' y='1246.0' width='12' height='12' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='40.0' y='1257.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не подтверждено</text>
+<text x='464.0' y='1259.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>6</text>
+<rect x='18.0' y='1274.0' width='12' height='12' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='40.0' y='1285.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>согласуется</text>
+<text x='464.0' y='1287.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#34d399' text-anchor='end' font-weight='800'>2</text>
+<rect x='18.0' y='1302.0' width='12' height='12' fill='none' stroke='#94a3b8' stroke-width='2'/>
+<text x='40.0' y='1313.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>не проверялось</text>
+<text x='464.0' y='1315.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#94a3b8' text-anchor='end' font-weight='800'>9</text>
+<line x1='16.0' y1='1326.0' x2='464.0' y2='1326.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='16.0' y='1351.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: реестры MARKET_REPO_CLAIMS.csv;</text>
+<text x='16.0' y='1369.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>получено 2026-12-07 и 2026-12-08.</text>
 </svg>
