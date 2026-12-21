@@ -28,9 +28,10 @@ def _shade(hexc, f):
     return '#%02x%02x%02x' % (r, g, b)
 
 CN = [
-    {"id": 1, "name_en": "DAAT Crystal", "name_ru": "Кристалл DAAT", "col": GREEN, "st_en": "● 10 SOLD", "st_ru": "● 10 ПРОДАНО",
-     "nodes_en": [("💎 Crystal grown", "Hyperbolic field"), ("✓ Censor certified", "Trained by ASRP"), ("✓ Verified", "Each unit"), ("💰 Sold $3,500", "Artwork + device"), ("🎓 Referral", "Buyer → course")],
-     "nodes_ru": [("💎 Кристалл выращен", "Гиперболич. поле"), ("✓ Цензор сертиф.", "Обучены ASRP"), ("✓ Проверен", "Каждый"), ("💰 Продажа $3,500", "Арт + устройство"), ("🎓 Рефералка", "Покупатель → курс")]},
+    # owner-reported orders are not verified sales: slate, "◌", and the words "owner-reported" (16-bilingual.md)
+    {"id": 1, "name_en": "DAAT Crystal", "name_ru": "Кристалл DAAT", "col": AMBER, "st_en": "◌ 10 ORDERS|owner-reported", "st_ru": "◌ 10 ЗАКАЗОВ|со слов владельца",
+     "nodes_en": [("💎 Crystal grown", "Hyperbolic field"), ("✓ Censor certified", "Trained by ASRP"), ("✓ Verified", "Each unit"), ("💰 $3,500 each", "Artwork + device"), ("🎓 Referral", "Buyer → course")],
+     "nodes_ru": [("💎 Кристалл выращен", "Гиперболич. поле"), ("✓ Цензор сертиф.", "Обучены ASRP"), ("✓ Проверен", "Каждый"), ("💰 $3 500 за штуку", "Арт + устройство"), ("🎓 Рефералка", "Покупатель → курс")]},
     {"id": 2, "name_en": "Journal → Product", "name_ru": "Журнал → Продукт", "col": TEAL, "st_en": "● LIVE", "st_ru": "● РАБОТАЕТ",
      "nodes_en": [("🔬 Research", "plasma/agri/yeast"), ("📄 Paper (APC)", "ASRP.science"), ("📰 News", "ASRP.media ads"), ("🎓 Course", "Arcanum12th paid"), ("📦 Product", "Crystal/chocolate/BFS")],
      "nodes_ru": [("🔬 Исследование", "плазма/агро/дрожжи"), ("📄 Статья (APC)", "ASRP.science"), ("📰 Новость", "ASRP.media реклама"), ("🎓 Курс", "Arcanum12th платный"), ("📦 Продукт", "Кристалл/шоколад/BFS")]},
@@ -38,7 +39,7 @@ CN = [
      "nodes_en": [("📺 Media", "ASRP.media · YouTube"), ("🖼 Banners", "Sleep/OS products"), ("💰 Affiliate %", "Amazon · CPM"), ("🛒 ASRP.shop", "DAAT · chocolate")],
      "nodes_ru": [("📺 Медиа", "ASRP.media · YouTube"), ("🖼 Баннеры", "Товары сна/ОС"), ("💰 Партнёрский %", "Amazon · CPM"), ("🛒 ASRP.shop", "DAAT · шоколад")]},
     {"id": 4, "name_en": "Dreams → GFS", "name_ru": "Сны → GFS", "col": VIOLET, "st_en": "◐ DEV", "st_ru": "◐ РАЗР.",
-     "nodes_en": [("🤖 BOT dreams", "Diaries + EEG"), ("🧠 GMS QRL", "States"), ("📡 GFS forecasts", "Geo · markets"), ("💰 Sold /stock", "B2G B2B B2C"), ("🪙 Kapusta", "Accurate → bonus")],
+     "nodes_en": [("🤖 BOT dreams", "Diaries + EEG"), ("🧠 GMS QRL", "States"), ("📡 GFS forecasts", "Geo · markets"), ("💰 Sales via /stock", "B2G B2B B2C"), ("🪙 Kapusta", "Accurate → bonus")],
      "nodes_ru": [("🤖 Бот сны", "Дневники + ЭЭГ"), ("🧠 GMS QRL", "Состояния"), ("📡 GFS прогнозы", "Гео · рынки"), ("💰 Продажа /stock", "B2G B2B B2C"), ("🪙 Капуста", "Точный → бонус")]},
     {"id": 5, "name_en": "UAP → Contract", "name_ru": "UAP → Контракт", "col": BLUE, "st_en": "🎯 TARGET", "st_ru": "🎯 ЦЕЛЬ",
      "nodes_en": [("📖 Open study", "Public NDA tier"), ("🎓 Training", "Paid course"), ("✓ Certified", "Reverse engineers"), ("🏛 Contract $5–25M", "DARPA DoD")],
@@ -46,7 +47,7 @@ CN = [
     {"id": 6, "name_en": "Banchenko Mkt", "name_ru": "Рынок Банченко", "col": AMBER, "st_en": "○ CONCEPT", "st_ru": "○ КОНЦЕПЦИЯ",
      "nodes_en": ["💡 Concept", "🎨 NFT tokens", "🪙 Kapusta emission", "🔄 Exchange fees", "📈 Liquidity"],
      "nodes_ru": ["💡 Концепция", "🎨 NFT токены", "🪙 Эмиссия Капусты", "🔄 Комиссии биржи", "📈 Ликвидность"]},
-    {"id": 7, "name_en": "Chocolate 19-ch", "name_ru": "Шоколад 19-кан", "col": GREEN, "st_en": "● 60 SOLD", "st_ru": "● 60 ПРОДАНО",
+    {"id": 7, "name_en": "Chocolate 19-ch", "name_ru": "Шоколад 19-кан", "col": AMBER, "st_en": "◌ 60 BARS|owner-reported", "st_ru": "◌ 60 ПЛИТОК|со слов владельца",
      "nodes_en": [("🍫 Irradiated", "19-channel field"), ("💰 €50/bar", "60 bars €3K"), ("🎯 LD practitioners", "Niche B2C")],
      "nodes_ru": [("🍫 Облучён", "19-канал поле"), ("💰 €50/плитка", "60 шт €3К"), ("🎯 Практики ОС", "Ниша B2C")]},
     {"id": 8, "name_en": "Grants", "name_ru": "Гранты", "col": GOLD, "st_en": "◐ PIPELINE", "st_ru": "◐ ПАЙП",
@@ -71,7 +72,9 @@ def render_contour(o, ct, cx, cy, col, scale=1.0):
     for ln in name_lines[:2]:
         o.append(text(cx, ny, ln, FS_MIN, INK, "middle", 700, 0, rx * 2 - 10))
         ny += 15
-    o.append(text(cx, ny + 1, status, FS_MIN, col, "middle", 800, 0, rx * 2 - 10))
+    for k, part in enumerate(status.split("|")):  # optional second line: the evidence word, muted
+        o.append(text(cx, ny + 1 + 17 * k, part, FS_MIN, col if k == 0 else MUTED, "middle", 800 if k == 0 else 400,
+                      0, rx * 2 - 10))
 
     for i, node in enumerate(nodes):
         if isinstance(node, (list, tuple)):
@@ -187,9 +190,11 @@ def money_engine(lang):
              "to='360 %d %d' dur='20s' repeatCount='indefinite'/></circle>" % (hub_cx, hub_cy, GOLD, hub_cx, hub_cy, hub_cx, hub_cy))
 
     if en:
-        foot = ("● live · ◐ dev · 🎯 target · ○ concept. Stated sales $38,240 · measured $1.81M · forecast EV $372K/cycle · envelope $5–25M.")
+        foot = ("● live · ◐ dev · ◌ owner-reported, not verified · 🎯 target · ○ concept. Sales ◌ $38,240 · "
+                "measured $1.81M · forecast EV $372K/cycle · envelope $5–25M.")
     else:
-        foot = ("● работает · ◐ разраб. · 🎯 цель · ○ концепция. Продажи $38 240 · портфель $1,81 млн · EV $372 т./цикл · программы $5–25 млн.")
+        foot = ("● работает · ◐ разраб. · ◌ со слов владельца, не проверено · 🎯 цель · ○ концепция. Продажи ◌ $38 240 · "
+                "портфель $1,81 млн · EV $372 тыс./цикл · $5–25 млн.")
     o.append(text(24, H - 24, foot, FS_MIN, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, H - 6, "design: art-direction · UX/UI · motion agents", FS_MIN, MUTED, "end", 400, 0, 360))
     o.append("</svg>\n")

@@ -147,30 +147,28 @@ def f09(lang):
 
     def draw(cv):
         y = head(cv, c["title"], note, c["tag"])
-        dc = cv.box(BX, y, BW, c["dc"][0], c["dc"][1], stroke=VIOLET, center=True, title_size=16)
+        dc = core.sbox(cv, BX, y, BW, *c["dc"], center=True, title_size=16)
         y += dc[3] + 30
-        worn = cv.box(BX, y, BW, c["worn"][0], c["worn"][1], stroke=INK, center=True, title_size=16)
+        worn = cv.box(BX, y, BW, c["worn"][0], c["worn"][1], stroke=MUTED, center=True, title_size=16)
         y += worn[3] + 24
         sens = []
-        for t, ln, col in c["sens"]:
-            b = cv.box(BX, y, BW, t, ln, stroke=col, title_size=16)
+        for t, ln, k, s in c["sens"]:
+            b = core.sbox(cv, BX, y, BW, t, ln, [(k, s)], title_size=16)
             sens.append(b)
             y += b[3] + 14
         y += 12
-        ai = cv.box(BX, y, BW, c["ai"][0], c["ai"][1], stroke=VIOLET, center=True, title_size=16)
+        ai = core.sbox(cv, BX, y, BW, *c["ai"], center=True, title_size=16)
         y += ai[3] + 30
-        met = cv.box(BX, y, BW, c["met"][0], c["met"][1], [(c["met_st"], AMBER)], stroke=AMBER, center=True,
-                     title_size=16)
+        met = core.sbox(cv, BX, y, BW, c["met"][0], c["met"][1], [c["met_st"]], center=True, title_size=16)
         y += met[3] + 30
-        prem = cv.box(BX, y, BW, c["prem"][0], c["prem"][1], [(c["prem_st"], AMBER)], stroke=VIOLET, center=True,
-                      title_size=16)
+        prem = core.sbox(cv, BX, y, BW, c["prem"][0], c["prem"][1], [c["prem_st"]], center=True, title_size=16)
         y += prem[3]
         down(cv, dc, worn)
         fan_out(cv, worn, sens)
         fan_in(cv, sens, ai)
         down(cv, ai, met)
         down(cv, met, prem)
-        return y
+        return core.legend_row(cv, 16, y + 34, c["leg"], 448) + 4
 
     return render("09-daat-loop", lang, c["title"], c["desc"], draw)
 
@@ -241,23 +239,24 @@ def f17(lang):
         y = head(cv, c["title"], c["sub"], c["tag"])
         boxes = []
         for t, l in c["boxes"]:
-            b = cv.box(BX, y, BW, t, l, stroke=TEAL, title_size=16)
+            b = core.sbox(cv, BX, y, BW, t, l, [c["st"]["chain"]], title_size=16)
             if boxes:
                 down(cv, boxes[-1], b)
             boxes.append(b)
             y = b[1] + b[3] + 30
-        d = cv.box(BX, y, BW, c["dis"][0], c["dis"][1], stroke=VIOLET, title_size=16)
+        d = core.sbox(cv, BX, y, BW, c["dis"][0], c["dis"][1], [c["st"]["dis"]], title_size=16)
         down(cv, boxes[-1], d)
         y = d[1] + d[3] + 30
-        l = cv.box(BX, y, BW, c["lead"][0], c["lead"][1], [(c["planned"], AMBER)], stroke=VIOLET, title_size=16)
+        l = core.sbox(cv, BX, y, BW, c["lead"][0], c["lead"][1], [("plan", c["planned"])], stroke=MUTED,
+                      dashed=False, title_size=16)
         down(cv, d, l)
         y = l[1] + l[3] + 30
-        m = cv.box(BX, y, BW, c["manual"][0], c["manual"][1], stroke=MUTED, title_size=16)
+        m = core.sbox(cv, BX, y, BW, c["manual"][0], c["manual"][1], [c["st"]["manual"]], title_size=16)
         # asset -> manual track (left rail, dashed); manual -> discovery (right rail, dashed, upwards)
         cv.arrow([left(boxes[0]), (LRAIL, mid_y(boxes[0])), (LRAIL, mid_y(m)), left(m)], color=MUTED, dashed=True)
         cv.arrow([right(m), (RRAIL, mid_y(m)), (RRAIL, mid_y(d)), into_right(d)], color=MUTED, dashed=True)
         y = m[1] + m[3] + 34
-        return vlegend(cv, y, c["leg"])
+        return core.legend_row(cv, 16, y + 6, c["leg"], 448) + 4
 
     return render("17-media-strategy", lang, c["title"], c["desc"], draw)
 
@@ -300,27 +299,26 @@ def f06(lang):
 def f07(lang):
     c = T.LAD[lang]
     r = c["rungs"]
-    desc = (c["title"] + ". " + "; ".join("%s: %s" % (n, ", ".join(b)) for n, b, _ in r) + ". "
-            + c["aff"][0] + " (" + " ".join(c["aff_lab"]) + ").")
+    desc = T.lad_desc(c)
 
     def draw(cv):
         y = head(cv, c["title"], c["sub"], c["tag"])
         bs = []
-        for i, (name, body, col) in enumerate(r):
-            b = cv.box(16 + i * 20, y, 300, name, body, stroke=col, title_size=16, center=True)
+        for i, (name, body, st) in enumerate(r):
+            b = core.sbox(cv, 16 + i * 20, y, 300, name, body, [st], title_size=16, center=True)
             bs.append(b)
             y += b[3] + 30
         for a, b in zip(bs, bs[1:]):
             ax = b[0] + 40
             cv.arrow([(ax, a[1] + a[3] + 3), (ax, b[1] - 4)], color=MUTED)
         y += 14 + 26   # clear gap: the affiliate sale is not a rung, only the dashed arrow links it
-        aff = cv.box(16, y, 260, c["aff"][0], c["aff"][1], stroke=AMBER, title_size=16, center=True)
+        aff = core.sbox(cv, 16, y, 260, c["aff"][0], c["aff"][1], [c["aff"][2]], title_size=16, center=True)
         m = bs[1]
         cv.arrow([right(m), (RRAIL + 4, mid_y(m)), (RRAIL + 4, mid_y(aff)), into_right(aff)], color=VIOLET, dashed=True)
         for i, ln in enumerate(c["aff_lab"]):
             cv.label(362, mid_y(aff) - 26 + i * 17, ln, FS_SMALL, INK, "middle", 600, 184)
         y += aff[3]
-        return vlegend(cv, y + 34, [("dashed", VIOLET, c["legend"])])
+        return core.legend_row(cv, 16, y + 40, T.lad_legend(c), 448) + 4
 
     return render("07-frequency-ladder", lang, c["title"], desc, draw)
 
@@ -343,7 +341,8 @@ def lane_panels(cv, y, lanes, lang, break_txt, with_sub=False):
                 specs.append([dict(lines=break_txt, stroke=LINE)])
                 meta.append(None)
                 crossed = True
-            title = e["title"] if e["title"][:1] in "■▲●◆★○◐×©" else ((e["glyph"] + " " + e["title"]).strip())
+            marked = e["title"][:1] in "■▲●◆★○◐×©↺" or (e["lines"] and e["lines"][0][:1] in "■▲●◆★○◐×©↺")
+            title = e["title"] if marked else ((e["glyph"] + " " + e["title"]).strip())
             specs.append([dict(title=title, lines=e["lines"], stroke=e.get("color", lane["color"]), title_size=16)])
             meta.append(e)
         title = (lane["glyph"] + " " + lane["name"]).strip()
@@ -391,10 +390,8 @@ def f12(lang):
 
     def draw(cv):
         y = head(cv, c["title"], c["sub"], c["tag"])
-        y, has_bar = lane_panels(cv, y, T.company_lanes(lang), lang, T.ACC[lang]["break"], with_sub=True)
-        if has_bar:
-            y = bar_note(cv, y + 4, c["bar"])
-        return y
+        y, _ = lane_panels(cv, y, T.company_lanes(lang), lang, T.ACC[lang]["break"], with_sub=True)
+        return T.glyph_legend(cv, 16, y + 4, c["legend"], 448) + 4
 
     return render("12-company-epochs", lang, c["title"], desc, draw)
 

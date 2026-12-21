@@ -49,7 +49,7 @@ Projected contracts, tender envelopes and potential grants are targets, not clie
 
 ### Funding stack
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/06-funding-stack-mobile.en.svg"><img src="assets/diagrams/06-funding-stack.en.svg" alt="Funding Stack"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/06-funding-stack-mobile.en.svg"><img src="assets/diagrams/06-funding-stack.en.svg" alt="Funding stack"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -99,7 +99,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **STATED** · Non-equity investor co-operation models are open<br>*Evidence:* asrp.tech/ru/investors returned 200 (page exists; terms not checked)
 - **VERIFIED** · Crowdfunding donate link is live at asrp.tech/ru/donate/asrp<br>*Evidence:* URL returned 200 on 2026-11-17
 - **NOT VERIFIED** · A Kickstarter-class campaign under Inspira-X is in preparation<br>*Evidence:* none on this page; RU version says only "Кампания готовится" (EN/RU divergence in the source)
-- **NOT VERIFIED** · Research grants are in the pipeline (potential grants, not awarded and not income) (agri grants UA / MD; foundation outbound)<br>*Evidence:* none on this page; no application or grantor named; RU version says only "аутбаунд в профильные фонды" (EN/RU divergence)
+- **NOT VERIFIED** · Research grants are in the pipeline (potential grants, not awarded and not income) (agri grants UA / MD; foundation outbound)<br>*Evidence:* none on this page; no application or grantor named
 - **NOT VERIFIED** · B2B licensing: talks with Cortical Labs, no agreement (blood plasma)<br>*Evidence:* none on this page; counterparty has not confirmed publicly
 - **NOT VERIFIED** · ASRP.media ads (CPM / CPC) and Amazon affiliate are active<br>*Evidence:* none on this page; no revenue or placement data in this repository
 - **NOT VERIFIED** · Funding was diversified so ASRP "survived 3+ years" and is independent<br>*Evidence:* none on this page

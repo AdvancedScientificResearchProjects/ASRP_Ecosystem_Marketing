@@ -109,10 +109,9 @@ def flow(lang):
          % (TEAL, AMBER)] + hdr
     bx, bw = 52, 288
     ax = bx + 40  # x of vertical arrows
-    strokes = [GREEN, TEAL, GREEN, AMBER]
     y += 14
 
-    def card(x, y, title, body, stat, stroke):
+    def card(x, y, title, body, stat, stroke=None):
         g = []
         ty = 32
         f, ty = block(16, ty, title, 17, INK, 700, bw - 28, 22)
@@ -120,16 +119,16 @@ def flow(lang):
         for ln in body:
             f, ty = block(16, ty + 4, ln, 16, MUTED, 400, bw - 28, 21)
             g += f
-        for ln, col in stat:
-            f, ty = block(16, ty + 4, ln, 15, col, 800, bw - 28, 21)
-            g += f
+        f, ty = bv.status_rows(16, ty + 4, stat, bw - 28, 15, 21)  # glyph + word, shared grammar
+        g += f
         h = ty + 8
+        col, dash = bv.status_stroke(stat)
         return ("<g transform='translate(%d %d)'><rect width='%d' height='%d' rx='%d' fill='%s' stroke='%s' "
-                "stroke-width='1.6'/>%s</g>" % (x, y, bw, h, RADIUS, PANEL, stroke, "".join(g))), h
+                "stroke-width='1.6'%s/>%s</g>" % (x, y, bw, h, RADIUS, PANEL, stroke or col, dash, "".join(g))), h
 
     mids, tops, bots = [], [], []
     for i, (title, body, stat) in enumerate(c["boxes"]):
-        frag, h = card(bx, y, title, body, stat, strokes[i])
+        frag, h = card(bx, y, title, body, stat)
         o.append(frag)
         tops.append(y)
         bots.append(y + h)
@@ -151,7 +150,7 @@ def flow(lang):
     # funding box under Commerce
     y += 70
     ftitle, fstat = c["fund"]
-    frag, fh = card(bx, y, ftitle, [], fstat, VIOLET)
+    frag, fh = card(bx, y, ftitle, [], fstat, MUTED)
     o.append(frag)
     ftop = y
     # funding lane: left of the column, into R&D
@@ -184,6 +183,7 @@ def flow(lang):
              "marker-end='url(#ad)'/>" % (PAD, y - 5, PAD + 44, y - 5, AMBER))
     f, y1 = block(PAD + 58, y, c["legend"][1], 16, MUTED, 400, W - PAD - 58 - PAD, 21)
     o += f
+    y1 = bv.core.legend_row(bv._Sink(o), PAD, y1 + 8, c["glegend"], W - 2 * PAD) + 22
     return finish((INFO_DIR, "ecosystem-flow"), lang, int(y1 + 14), c["title"], c["desc"], o)
 
 

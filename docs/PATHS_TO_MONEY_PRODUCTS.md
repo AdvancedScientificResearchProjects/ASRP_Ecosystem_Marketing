@@ -76,11 +76,11 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 **Every piece of content — article, interview, video, course — carries a targeted banner. Two kinds:**
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-mobile.en.svg"><img src="assets/diagrams/11-cross-promo.en.svg" alt="Cross-promotion money path"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-mobile.en.svg"><img src="assets/diagrams/11-cross-promo.en.svg" alt="Cross-Promotion money path"></picture>
 
 <details><summary>Figure description</summary>
 
-Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th; live, stated) carries a banner from the Banner layer, which has two kinds. Internal banner: our product (direct sale; Inspira-X, DAAT, courses; ASRPshop planned; some sales, stated), leading to Direct purchase and then to the whole sale price going to ASRP. External affiliate: partner product (% commission; Amazon, protein, equipment; active, stated), leading to Partner purchase and then to a % affiliate commission. Sums are not published. Examples from the page: an Arcanum12th course on lucid dreaming carries a banner for a DAAT Crystal; an ASRP.media article on sleep masks carries an Amazon affiliate link.
+Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th; live, stated) carries a banner from the Banner layer, which has two kinds. Internal banner: our product (direct sale; Inspira-X, DAAT, courses; ASRPshop planned; some sales, stated), leading to Direct purchase and then to the full sale price going to ASRP. External affiliate: partner product (% commission; Amazon, protein, equipment; active, stated), leading to Partner purchase and then to a % affiliate commission. Sums are not published. Examples from the page: an Arcanum12th course on lucid dreaming carries a banner for a DAAT Crystal; an ASRP.media article on sleep masks carries an Amazon affiliate link.
 
 </details>
 
@@ -147,7 +147,7 @@ The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + 
 
 <details><summary>Figure description</summary>
 
-DAAT Crystal (grown in hyperbolic field) is worn by user. The user is measured by four sensors: EEG (gamma / alpha ratio), HRV (heart-brain coherence), GSR (SNS / PNS balance) and Inspira-X (respiratory biosensor). All four go into the ASRP.drift AI (interpretation), which produces Metrics: plus working memory, minus mental noise, plus cognitive load. Metrics lead to Premium B2C + B2B (individuals, executives).
+DAAT Crystal (grown in hyperbolic field; in development) is worn by user. The user is measured by four sensors: EEG (gamma / alpha ratio), HRV (heart-brain coherence) and GSR (SNS / PNS balance), stated, not verified, and Inspira-X (respiratory biosensor; in development). All four go into the ASRP.drift AI (interpretation; in development), which is meant to produce Metrics: plus working memory, minus mental noise, plus cognitive load (target, not measured). Metrics lead to Premium B2C + B2B (individuals, executives; target market). Full study results are pending.
 
 </details>
 

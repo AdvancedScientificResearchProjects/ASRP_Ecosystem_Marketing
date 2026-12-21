@@ -156,62 +156,88 @@ LOOP = {
     "en": {
         "title": "DAAT Crystal measurement loop",
         "tag": "ASRP · PRODUCTS",
-        "desc": ("DAAT Crystal (grown in hyperbolic field) is worn by user. The user is measured by four "
-                 "sensors: EEG (gamma / alpha ratio), HRV (heart-brain coherence), GSR (SNS / PNS balance) "
-                 "and Inspira-X (respiratory biosensor). All four go into the ASRP.drift AI "
-                 "(interpretation), which produces Metrics: plus working memory, minus mental noise, plus "
-                 "cognitive load. Metrics lead to Premium B2C + B2B (individuals, executives)."),
-        "dc": ("DAAT Crystal", ["grown in hyperbolic field"]),
+        "desc": ("DAAT Crystal (grown in hyperbolic field; in development) is worn by user. The user is measured "
+                 "by four sensors: EEG (gamma / alpha ratio), HRV (heart-brain coherence) and GSR (SNS / PNS "
+                 "balance), stated, not verified, and Inspira-X (respiratory biosensor; in development). All four "
+                 "go into the ASRP.drift AI (interpretation; in development), which is meant to produce Metrics: "
+                 "plus working memory, minus mental noise, plus cognitive load (target, not measured). Metrics "
+                 "lead to Premium B2C + B2B (individuals, executives; target market). Full study results are "
+                 "pending."),
+        "dc": ("DAAT Crystal", ["grown in hyperbolic field"], [("dev", "in development")]),
         "worn": ("Worn by user", []),
-        "sens": [("EEG", ["gamma / alpha ratio"], BLUE), ("HRV", ["heart-brain coherence"], BLUE),
-                 ("GSR", ["SNS / PNS balance"], BLUE), ("Inspira-X", ["respiratory biosensor"], TEAL)],
-        "ai": ("ASRP.drift AI", ["data readout"]),
+        "sens": [("EEG", ["gamma / alpha ratio"], "stated", "stated, not verified"),
+                 ("HRV", ["heart-brain coherence"], "stated", "stated, not verified"),
+                 ("GSR", ["SNS / PNS balance"], "stated", "stated, not verified"),
+                 ("Inspira-X", ["respiratory biosensor"], "dev", "in development")],
+        "ai": ("ASRP.drift AI", ["data readout"], [("dev", "in development")]),
         "met": ("Metrics", ["+ working memory", "− mental noise", "+ cognitive load"]),
         "prem": ("Premium B2C + B2B", ["individuals · executives"]),
-        "met_st": "○ target, not measured", "prem_st": "○ target market",
+        "met_st": ("plan", "target, not measured"), "prem_st": ("plan", "target market"),
+        "leg": [("arrow", TEAL, False, "data path"), ("glyph", "dev", "in development"),
+                ("glyph", "stated", "stated, not verified"), ("glyph", "plan", "target (dashed card)")],
     },
     "ru": {
         "title": "Измерительная петля DAAT",
         "tag": "ASRP · ПРОДУКТЫ",
-        "desc": ("Кристалл DAAT (выращен в гиперболическом поле) носится пользователем. Пользователя измеряют "
-                 "четыре датчика: ЭЭГ (гамма / альфа), HRV (когерентность сердце-мозг), КГР (баланс СНС / ПНС) "
-                 "и Inspira-X (респираторный биосенсор). Все четыре идут в ASRP.drift AI (интерпретация), "
-                 "который выдаёт метрики: плюс рабочая память, минус ментальный шум, плюс когнитивная нагрузка. "
-                 "Метрики ведут к премиум B2C + B2B (физлица, топ-менеджмент)."),
-        "dc": ("DAAT Crystal", ["выращен в гиперболич. поле"]),
+        "desc": ("Кристалл DAAT (выращен в гиперболическом поле; в разработке) носится пользователем. "
+                 "Пользователя измеряют четыре датчика: ЭЭГ (гамма / альфа), HRV (когерентность сердце-мозг) и "
+                 "КГР (баланс СНС / ПНС) — заявлено, не проверено, — и Inspira-X (респираторный биосенсор; в "
+                 "разработке). Все четыре идут в ASRP.drift AI (интерпретация; в разработке), который должен "
+                 "выдавать метрики: плюс рабочая память, минус ментальный шум, плюс когнитивная нагрузка (цель, "
+                 "не измерено). Метрики ведут к премиум B2C + B2B (физлица, топ-менеджмент; целевой рынок). "
+                 "Полные итоги исследования ожидаются."),
+        "dc": ("DAAT Crystal", ["выращен в гиперболическом поле"], [("dev", "в разработке")]),
         "worn": ("Носится пользователем", []),
-        "sens": [("ЭЭГ", ["гамма / альфа"], BLUE), ("HRV", ["когерентность сердце-мозг"], BLUE),
-                 ("КГР", ["баланс СНС / ПНС"], BLUE), ("Inspira-X", ["респираторный биосенсор"], TEAL)],
-        "ai": ("ASRP.drift AI", ["разбор данных"]),
+        "sens": [("ЭЭГ", ["гамма / альфа"], "stated", "заявлено, не проверено"),
+                 ("HRV", ["когерентность сердце-мозг"], "stated", "заявлено, не проверено"),
+                 ("КГР", ["баланс СНС / ПНС"], "stated", "заявлено, не проверено"),
+                 ("Inspira-X", ["респираторный биосенсор"], "dev", "в разработке")],
+        "ai": ("ASRP.drift AI", ["разбор данных"], [("dev", "в разработке")]),
         "met": ("Метрики", ["+ рабочая память", "− ментальный шум", "+ когнитивная нагрузка"]),
         "prem": ("Премиум B2C + B2B", ["физлица · C-level"]),
-        "met_st": "○ цель, не измерено", "prem_st": "○ целевой рынок",
+        "met_st": ("plan", "цель, не измерено"), "prem_st": ("plan", "целевой рынок"),
+        "leg": [("arrow", TEAL, False, "путь данных"), ("glyph", "dev", "в разработке"),
+                ("glyph", "stated", "заявлено, не проверено"), ("glyph", "plan", "цель (пунктир)")],
     },
 }
 
 
 def loop(lang):
     c = LOOP[lang]
-    W, H = 1200, 613
-    cv = Canvas(W, H, c["title"], c["desc"], c["title"], {"en": "Metrics are target outcomes; full study results are pending", "ru": "Метрики — целевые результаты; полные итоги исследования ожидаются"}[lang], c["tag"])
-    sh, sg, y0 = 104, 16, 96
+    W = 1200
+    sub = {"en": "Metrics are target outcomes; full study results are pending",
+           "ru": "Метрики — целевые результаты; полные итоги исследования ожидаются"}[lang]
+    scratch = Canvas(10, 10, "t", "d")
+    # columns: crystal | worn | sensors | AI | metrics above premium (the last column stacks, so no card is narrow)
+    XD, WD, XW, WW, XS, WS, XA, WA, XM, WM = 24, 184, 228, 172, 430, 214, 682, 178, 900, 276
+    sh = max(core.sbox(scratch, 0, 0, WS, t, ln, [(k, s)], title_size=16)[3] for t, ln, k, s in c["sens"])
+    sg, y0 = 14, 104
     ys = [y0 + i * (sh + sg) for i in range(4)]
     mid = y0 + (4 * sh + 3 * sg) / 2
-    dc = cv.box(24, mid - 70, 142, c["dc"][0], c["dc"][1], stroke=VIOLET, h=140, center=True, title_size=16)
-    worn = cv.box(190, mid - 58, 172, c["worn"][0], c["worn"][1], stroke=INK, h=116, center=True, title_size=16)
-    sens = [cv.box(392, y, 196, t, ln, stroke=col, h=sh, title_size=16) for (t, ln, col), y in zip(c["sens"], ys)]
-    ai = cv.box(622, mid - 58, 140, c["ai"][0], c["ai"][1], stroke=VIOLET, h=116, center=True, title_size=15)
-    met = cv.box(790, mid - 100, 196, c["met"][0], c["met"][1], [(c["met_st"], AMBER)], stroke=AMBER, h=200,
-                 center=True, title_size=16)
-    prem = cv.box(1014, mid - 90, 162, c["prem"][0], c["prem"][1], [(c["prem_st"], AMBER)], stroke=VIOLET, h=180,
-                  center=True, title_size=16)
+    hd = core.sbox(scratch, 0, 0, WD, *c["dc"], center=True, title_size=16)[3]
+    ha = core.sbox(scratch, 0, 0, WA, *c["ai"], center=True, title_size=16)[3]
+    hm = core.sbox(scratch, 0, 0, WM, c["met"][0], c["met"][1], [c["met_st"]], center=True, title_size=16)[3]
+    hp = core.sbox(scratch, 0, 0, WM, c["prem"][0], c["prem"][1], [c["prem_st"]], center=True, title_size=16)[3]
+    bottom_y = y0 + 4 * sh + 3 * sg
+    H = int(bottom_y + 76)
+    cv = Canvas(W, H, c["title"], c["desc"], c["title"], sub, c["tag"])
+    dc = core.sbox(cv, XD, mid - hd / 2, WD, *c["dc"], center=True, title_size=16)
+    worn = cv.box(XW, mid - 50, WW, c["worn"][0], c["worn"][1], stroke=MUTED, h=100, center=True, title_size=16)
+    sens = [core.sbox(cv, XS, y, WS, t, ln, [(k, s)], h=sh, title_size=16) for (t, ln, k, s), y in zip(c["sens"], ys)]
+    ai = core.sbox(cv, XA, mid - ha / 2, WA, *c["ai"], center=True, title_size=16)
+    gap_mp = 44
+    my = mid - (hm + gap_mp + hp) / 2
+    met = core.sbox(cv, XM, my, WM, c["met"][0], c["met"][1], [c["met_st"]], center=True, title_size=16)
+    prem = core.sbox(cv, XM, my + hm + gap_mp, WM, c["prem"][0], c["prem"][1], [c["prem_st"]], center=True,
+                     title_size=16)
     cv.arrow([right(dc), left(worn)])
     for b in sens:
         yb = b[1] + b[3] / 2
-        cv.arrow([right(worn), (376, right(worn)[1]), (376, yb), left(b)])
-        cv.arrow([right(b), (606, yb), (606, mid), left(ai)])
-    cv.arrow([right(ai), left(met)])
-    cv.arrow([right(met), left(prem)])
+        cv.arrow([right(worn), (XS - 16, right(worn)[1]), (XS - 16, yb), left(b)])
+        cv.arrow([right(b), (XA - 16, yb), (XA - 16, mid), left(ai)])
+    cv.arrow([right(ai), (XM - 18, right(ai)[1]), (XM - 18, met[1] + met[3] / 2), left(met)])
+    cv.arrow([bottom(met), top(prem)])
+    core.legend_row(cv, 24, H - 26, c["leg"], W - 48)
     cv.save(OUT + "09-daat-loop.%s.svg" % lang)
 
 
@@ -307,7 +333,7 @@ PROMO = {
         "desc": ("Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, Arcanum12th; "
                  "live, stated) carries a banner from the Banner layer, which has two kinds. Internal banner: our "
                  "product (direct sale; Inspira-X, DAAT, courses; ASRPshop planned; some sales, stated), leading "
-                 "to Direct purchase and then to the whole sale price going to ASRP. External affiliate: partner "
+                 "to Direct purchase and then to the full sale price going to ASRP. External affiliate: partner "
                  "product (% commission; Amazon, protein, equipment; active, stated), leading to Partner purchase "
                  "and then to a % affiliate commission. Sums are not published. Examples from the page: an "
                  "Arcanum12th course on lucid dreaming carries a banner for a DAAT Crystal; an ASRP.media article "
@@ -320,7 +346,7 @@ PROMO = {
         "ext": ("External affiliate", ["partner product, % commission", "Amazon · protein · equipment"],
                 [("live", "active (stated)")]),
         "buy": ("Direct purchase", []), "pbuy": ("Partner purchase", []),
-        "rev": ("Whole sale price to ASRP", ["sums not published"]),
+        "rev": ("Full sale price to ASRP", ["sums not published"]),
         "fee": ("% affiliate commission", ["sums not published"]),
         "ex": ("EXAMPLES FROM THE PAGE",
                ["Arcanum12th course on lucid dreaming → banner → DAAT Crystal purchase",
@@ -423,7 +449,8 @@ MEDIA = {
                  "script, footage, voice, edit. 3 A DOHOO-class publisher turns the asset into about 11 platform "
                  "units, automatically. 4 Seven video units (TikTok, YouTube Shorts, Instagram Reels, Facebook "
                  "Reels, LinkedIn video, Threads video, Pinterest video) and four text units (Facebook, Telegram, "
-                 "Threads, WordPress). A manual long-form track outside the automation takes the same asset: "
+                 "Threads, WordPress). A manual long-form track outside the automation (channels exist, stated) takes the "
+                 "same asset: "
                  "YouTube, VK Video, Medium, ASRP.science, X, VK, LinkedIn articles. Both feed discovery: platform "
                  "feeds (TikTok FYP, YouTube recommendations), Pinterest automation, classic SEO (Google, Yandex) "
                  "and the aim of being cited in AI answers (ChatGPT, Perplexity, Gemini, Claude). Discovery leads "
@@ -444,8 +471,11 @@ MEDIA = {
                                   "aim: cited in AI answers (ChatGPT, Perplexity, Gemini, Claude)"]),
         "lead": ("6 · Where it leads", ["asrp.tech + project sites", "Arcanum12th courses", "affiliate banners",
                                         "B2B / B2G contacts"]),
-        "planned": "○ planned: ASRPshop, ASRP\u00a0Market\u00a0/stock",
-        "leg": [("solid", TEAL, "pipeline step"), ("dashed", MUTED, "manual track, outside the automation")],
+        "planned": "planned: ASRPshop, ASRP\u00a0Market\u00a0/stock",
+        "st": {"chain": ("plan", "target workflow"), "manual": ("stated", "channels exist (stated)"),
+               "dis": ("plan", "aim, reach not measured")},
+        "leg": [("arrow", TEAL, False, "pipeline step"), ("arrow", MUTED, True, "manual track, outside the automation"),
+                ("glyph", "stated", "stated, not verified"), ("glyph", "plan", "target / planned (dashed)")],
     },
     "ru": {
         "title": "Медиа-стратегия ASRP: один ассет, много каналов",
@@ -456,8 +486,8 @@ MEDIA = {
                  "сценарий, футаж, голос, монтаж. 3 Паблишер класса DOHOO автоматически превращает ассет примерно "
                  "в 11 платформенных единиц. 4 Семь видеоединиц (TikTok, YouTube Shorts, Instagram Reels, "
                  "Facebook Reels, видео LinkedIn, видео Threads, видео Pinterest) и четыре текстовые (Facebook, "
-                 "Telegram, Threads, WordPress). Ручной трек длинных форматов вне автоматизации берёт тот же "
-                 "ассет: YouTube, VK Video, Medium, ASRP.science, X, VK, статьи LinkedIn. Оба питают открытие: "
+                 "Telegram, Threads, WordPress). Ручной трек длинных форматов вне автоматизации (каналы есть, "
+                 "заявлено) берёт тот же ассет:YouTube, VK Video, Medium, ASRP.science, X, VK, статьи LinkedIn. Оба питают открытие: "
                  "ленты платформ (TikTok FYP, рекомендации YouTube), автоматизация Pinterest, классическое SEO "
                  "(Google, Yandex) и цель — цитирование в ответах ИИ (ChatGPT, Perplexity, Gemini, Claude). "
                  "Открытие ведёт на asrp.tech и сайты проектов, к курсам Arcanum12th, партнёрским баннерам и "
@@ -477,8 +507,11 @@ MEDIA = {
                                  "цель: цитирование в ответах ИИ (ChatGPT, Perplexity, Gemini, Claude)"]),
         "lead": ("6 · Куда это ведёт", ["asrp.tech + сайты проектов", "курсы Arcanum12th", "партнёрские баннеры",
                                         "B2B / B2G-контакты"]),
-        "planned": "○ планируется: ASRPshop, ASRP\u00a0Market\u00a0/stock",
-        "leg": [("solid", TEAL, "шаг конвейера"), ("dashed", MUTED, "ручной трек вне автоматизации")],
+        "planned": "планируется: ASRPshop, ASRP\u00a0Market\u00a0/stock",
+        "st": {"chain": ("plan", "целевой процесс"), "manual": ("stated", "каналы есть (заявлено)"),
+               "dis": ("plan", "цель, охват не измерен")},
+        "leg": [("arrow", TEAL, False, "шаг конвейера"), ("arrow", MUTED, True, "ручной трек вне автоматизации"),
+                ("glyph", "stated", "заявлено, не проверено"), ("glyph", "plan", "цель / план (пунктир)")],
     },
 }
 
@@ -487,21 +520,33 @@ def media_layout(cv, c, x0, y0, width, cols=4, gap=40, rowgap=56):
     """Two rows: the automated chain 1 → 4, then manual track · discovery · where it leads.
     Returns the bottom y. Shared by the desktop file (cols=4)."""
     bw = (width - (cols - 1) * gap) / cols
-    specs = [dict(title=t, lines=l, stroke=TEAL, title_size=16, valign="top") for t, l in c["boxes"]]
-    hA = max(mh(bw, sp) for sp in specs)
-    row = [cv.box(round(x0 + i * (bw + gap), 1), y0, round(bw, 1), h=hA, **sp) for i, sp in enumerate(specs)]
+    # row A widths follow the text (the 7 + 4 units card is widest), so no card is half empty
+    scratch = Canvas(10, 10, "t", "d")
+    stc = [c["st"]["chain"]]
+
+    def row_h(wts):
+        unit = (width - (cols - 1) * gap) / sum(wts)
+        ws = [unit * k for k in wts]
+        return max(core.sbox(scratch, 0, 0, w, t, l, stc, title_size=16)[3] for w, (t, l) in zip(ws, c["boxes"])), ws
+    hA, ws = min((row_h(wts) for wts in ([1, 1, 1, 1], [0.9, 1, 1, 1.2], [1, 1, 1, 1.2], [0.9, 1, 0.9, 1.3],
+                                         [1, 1, 0.9, 1.3], [0.8, 1, 1, 1.4], [1, 0.9, 0.9, 1.3])),
+                 key=lambda r: r[0])
+    xs = [x0 + sum(ws[:i]) + i * gap for i in range(cols)]
+    row = [core.sbox(cv, round(x, 1), y0, round(w, 1), t, l, stc, h=hA, title_size=16, valign="top")
+           for x, w, (t, l) in zip(xs, ws, c["boxes"])]
     for a, b in zip(row, row[1:]):
         cv.arrow([right(a), left(b)])
     yB = y0 + hA + rowgap
-    man = dict(title=c["manual"][0], lines=c["manual"][1], stroke=MUTED, title_size=16, valign="top")
-    dis = dict(title=c["dis"][0], lines=c["dis"][1], stroke=VIOLET, title_size=16, valign="top")
-    lead = dict(title=c["lead"][0], lines=c["lead"][1], status=[(c["planned"], AMBER)], stroke=VIOLET,
-                title_size=16, valign="top")
+    man = (c["manual"][0], c["manual"][1], [c["st"]["manual"]])
+    dis = (c["dis"][0], c["dis"][1], [c["st"]["dis"]])
+    lead = (c["lead"][0], c["lead"][1], [("plan", c["planned"])])
     wd = 2 * bw + gap
-    hB = max(mh(bw, man), mh(wd, dis), mh(bw, lead))
-    m = cv.box(round(x0, 1), yB, round(bw, 1), h=hB, **man)
-    d = cv.box(round(x0 + bw + gap, 1), yB, round(wd, 1), h=hB, **dis)
-    l = cv.box(round(x0 + 3 * (bw + gap), 1), yB, round(bw, 1), h=hB, **lead)
+    hB = max(core.sbox(scratch, 0, 0, w, *sp, title_size=16)[3] for w, sp in ((bw, man), (wd, dis), (bw, lead)))
+    m = core.sbox(cv, round(x0, 1), yB, round(bw, 1), *man, h=hB, title_size=16, valign="top")
+    d = core.sbox(cv, round(x0 + bw + gap, 1), yB, round(wd, 1), *dis, h=hB, title_size=16, valign="top")
+    # where it leads: mostly live destinations, one planned line, so a solid neutral card
+    l = core.sbox(cv, round(x0 + 3 * (bw + gap), 1), yB, round(bw, 1), *lead, h=hB, title_size=16, valign="top",
+                  stroke=MUTED, dashed=False)
     # asset -> manual track (dashed), manual -> discovery, fan-out -> discovery, discovery -> leads
     cv.arrow([bottom(row[0]), top(m)], color=MUTED, dashed=True)
     cv.arrow([right(m), left(d)], color=MUTED, dashed=True)
@@ -520,7 +565,7 @@ def media(lang):
     H = int(end + 64)
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], c["sub"], c["tag"])
     media_layout(cv, c, 24, 104, W - 48)
-    cv.legend(24, H - 22, c["leg"])
+    core.legend_row(cv, 24, H - 24, c["leg"], W - 48)
     cv.save(OUT + "17-media-strategy.%s.svg" % lang)
 
 

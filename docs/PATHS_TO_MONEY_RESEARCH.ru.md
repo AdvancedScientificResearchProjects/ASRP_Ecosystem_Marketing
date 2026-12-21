@@ -22,7 +22,7 @@
 
 > Цифры из источников по этому рынку: [Оборонные НИОКР](market/markets/defense_rd.ru.md)
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/04-uap-funnel-mobile.ru.svg"><img src="assets/diagrams/04-uap-funnel.ru.svg" alt="Воронка UAP → Оборонные подряды"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/04-uap-funnel-mobile.ru.svg"><img src="assets/diagrams/04-uap-funnel.ru.svg" alt="Реверс UAP → Оборонные подряды"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -30,7 +30,7 @@
 
 </details>
 
-- **Клиент (цели, договорённостей нет):** подрядчики Минобороны США — целевые организации: **Boeing** (патенты по реверс-инжинирингу под парламентским расследованием), **лаборатория Стэнфордского университета** (исследования Gulf War Syndrome; один контакт в LinkedIn, ответа нет), **DoE / Лос-Аламосская национальная лаборатория** (UAP-adjacent сторона, финансировавшая симуляции на суперкомпьютерах IBM), R&D-фонды уровня DARPA и VA (программы Gulf War Syndrome).
+- **Клиент (цели, договорённостей нет):** подрядчики Минобороны США — целевые организации: **Boeing** (патенты по реверс-инжинирингу и расходы Минобороны США на реверс-инжиниринг под вниманием Конгресса), **лаборатория Стэнфордского университета** (исследования Gulf War Syndrome; один контакт в LinkedIn, ответа нет), **DoE / Лос-Аламосская национальная лаборатория** (UAP-adjacent сторона, финансировавшая симуляции на суперкомпьютерах IBM), R&D-фонды уровня DARPA и VA (программы Gulf War Syndrome).
 
   > ⚠️ Русская и английская версии этого места в исходнике расходятся.
 - **Оффер:** Подтверждённая компетенция по реверс-инжинирингу — доказанная **через открытые публичные исследования** (UAP + плазма крови), а не заявленная на словах → субконтракты на исследование инженерных объектов.
@@ -42,11 +42,11 @@
 
 > Цифры из источников по этому рынку: [Препараты плазмы крови и гемостаз](market/markets/blood_plasma_biomed.ru.md)
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/13-plasma-funnel-mobile.ru.svg"><img src="assets/diagrams/13-plasma-funnel.ru.svg" alt="Воронка плазмы крови"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/13-plasma-funnel-mobile.ru.svg"><img src="assets/diagrams/13-plasma-funnel.ru.svg" alt="Плазма крови / Hyperbolic Biomed → Медцентры"></picture>
 
 <details><summary>Описание рисунка</summary>
 
-Три шага подряд, затем три возможных результата. 1 Исследование плазмы крови, воспроизведено командой ASRP (открытое исследование). 2 Открытый репо + анализ (ASRP.science, LinkedIn). 3 Посты в LinkedIn на пике интереса к теме. Шаг 3 ведёт к трём результатам: 4a Cortical Labs — контакт, не партнёрство (переговоры, соглашения нет); 4b медцентры и фарма (цель); 4c биокомпьютерные компании (цель).
+Три шага подряд, затем три возможных результата. 1 Исследование плазмы крови, воспроизведено командой ASRP (открытое исследование). 2 Открытый репо + анализ (ASRP.science, LinkedIn; репо открыт). 3 Посты в LinkedIn на пике интереса к теме (используется, заявлено). Шаг 3 ведёт к трём результатам: 4a Cortical Labs — контакт, не партнёрство (переговоры, соглашения нет); 4b медцентры и фарма (цель); 4c биокомпьютерные компании (цель).
 
 </details>
 
@@ -79,7 +79,7 @@
 
 > Цифры из источников по этому рынку: [Агрохолдинги: семена, защита растений, биостимуляторы](market/markets/agri_inputs.ru.md)
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/14-agri-funnel-mobile.ru.svg"><img src="assets/diagrams/14-agri-funnel.ru.svg" alt="Воронка агро-исследования"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/14-agri-funnel-mobile.ru.svg"><img src="assets/diagrams/14-agri-funnel.ru.svg" alt="Агро-исследование → гранты и продовольственная безопасность"></picture>
 
 <details><summary>Описание рисунка</summary>
 

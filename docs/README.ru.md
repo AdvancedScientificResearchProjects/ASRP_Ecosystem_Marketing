@@ -40,7 +40,7 @@
 | | ↳ [Реестры данных](market/data/README.ru.md) · файлы реестров: что такое строка, число строк, ключевые столбцы |
 | | ↳ [Карта папки](market/README.ru.md) · страницы папки по группам |
 | <picture><img src="assets/icons/roadmap.svg" width="30" alt=""></picture> | [Продуктовая и R&D дорожная карта](ROADMAP.ru.md)<br>Продуктовая и R&D дорожная карта |
-| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Интерактивный генератор денег](assets/interactive/money-engine/index.html) · [ТЗ](MONEY_ENGINE_TZ.ru.md)<br>Доказательный WebGL-граф: школа, согласия, нейроданные, публикации, медиа, продукты, выпускники, UAP, темпоральная инженерия, гранты, контракты и отдельные финансовые статусы |
+| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Интерактивный генератор денег](assets/interactive/money-engine/index.html) · [техническое задание (ТЗ)](MONEY_ENGINE_TZ.ru.md)<br>Доказательный WebGL-граф: школа, согласия, нейроданные, публикации, медиа, продукты, выпускники, UAP, темпоральная инженерия, гранты, контракты и отдельные финансовые статусы |
 | <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Рейд агентов — рекомендации по репозиториям](RECOMMENDATIONS.ru.md)<br>находки по каждому репо, правки и их влияние на оценку (17 репо, приоритеты) |
 | <picture><img src="assets/icons/terms.svg" width="30" alt=""></picture> | [Партнёрство, контакты и условия](PARTNERSHIPS_AND_TERMS.ru.md)<br>Партнёрство и контакты, важные примечания, лицензия |
 
@@ -50,9 +50,9 @@
 |---|---|
 | <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Экосистема ASRP (соседние репозитории)](../README.ru.md#где-что-лежит)<br>что лежит в каком открытом репозитории ASRP: Научный хаб, Патентный хаб, общая память, пресса, медиа, тексты школы, курсы, 5 репозиториев исследований |
 | <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | Для ИИ-читателей: [llms.txt](../llms.txt) · [metadata.yaml](../metadata.yaml) · [data/ecosystem.jsonld](data/ecosystem.jsonld)<br>краткая карта для языковых моделей, источник данных экосистемы (важнее текста), JSON-LD schema.org |
-| <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [whitepaper/README.ru.md](../whitepaper/README.ru.md)<br>полный список публикаций, аннотации, авторы, внешние научные ссылки |
-| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [graph/README.ru.md](../graph/README.ru.md) · [graph/MONEY_FLOW.ru.md](../graph/MONEY_FLOW.ru.md)<br>интерактивный граф, его данные и генератор; заметки о потоках денег |
-| <picture><img src="assets/icons/archive.svg" width="30" alt=""></picture> | [archive/](../archive/README_2026-11-17_pre-marketing-update.md)<br>прежняя версия README, сохранена для истории |
+| <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [Указатель публикаций](../whitepaper/README.ru.md)<br>полный список публикаций, аннотации, авторы, внешние научные ссылки |
+| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [Интерактивный граф](../graph/README.ru.md) · [Заметки о потоках денег](../graph/MONEY_FLOW.ru.md)<br>интерактивный граф, его данные и генератор; заметки о потоках денег |
+| <picture><img src="assets/icons/archive.svg" width="30" alt=""></picture> | [Архивный README, 2026-11-17](../archive/README_2026-11-17_pre-marketing-update.md)<br>прежняя версия README, сохранена для истории |
 
 ## Графика
 

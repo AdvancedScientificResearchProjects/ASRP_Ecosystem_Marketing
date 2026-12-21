@@ -431,7 +431,7 @@
       "id": "sleep",
       "group": "product",
       "label_en": "Sleep ecosystem products",
-      "label_ru": "Товары сна: cube, lamps, mattresses",
+      "label_ru": "Товары экосистемы сна",
       "status": "MODELLED_POTENTIAL",
       "evidence": [
         "S011",
@@ -712,8 +712,8 @@
     {
       "id": "product_rev",
       "group": "revenue",
-      "label_en": "Product/store revenue",
-      "label_ru": "Доход продуктов/магазина",
+      "label_en": "Product/store sales",
+      "label_ru": "Продажи продуктов/магазина",
       "status": "MODELLED_POTENTIAL",
       "evidence": [
         "S010",
@@ -1531,8 +1531,8 @@
     },
     {
       "id": 2,
-      "en": "DAAT crystal → censor → certification → sale → referral",
-      "ru": "Кристалл DAAT → цензор → сертификация → продажа → рефералка",
+      "en": "DAAT crystal → certified censor (expert reviewer) → certification → sale → referral",
+      "ru": "Кристалл DAAT → сертифицированный цензор (эксперт) → сертификация → продажа → рефералка",
       "status": "OWNER_STATED_NOT_VERIFIED",
       "edge_ids": [
         "e25",

@@ -22,7 +22,7 @@ Product and platform paths (ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross
 
 > Sourced figures for this market: [Defense R&D funding](market/markets/defense_rd.md)
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/04-uap-funnel-mobile.en.svg"><img src="assets/diagrams/04-uap-funnel.en.svg" alt="UAP → Defense Contracts funnel"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/04-uap-funnel-mobile.en.svg"><img src="assets/diagrams/04-uap-funnel.en.svg" alt="UAP Reverse Engineering → Defense Contracts"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -42,11 +42,11 @@ Five-step target funnel; no contract or grant so far (2026-Q2). 1 Open reverse-e
 
 > Sourced figures for this market: [Blood plasma products and haemostasis](market/markets/blood_plasma_biomed.md)
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/13-plasma-funnel-mobile.en.svg"><img src="assets/diagrams/13-plasma-funnel.en.svg" alt="Blood Plasma funnel"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/13-plasma-funnel-mobile.en.svg"><img src="assets/diagrams/13-plasma-funnel.en.svg" alt="Blood Plasma / Hyperbolic Biomed → Medical Centers"></picture>
 
 <details><summary>Figure description</summary>
 
-Three steps in a row, then three possible outcomes. 1 Blood plasma study, reproduced by the ASRP team (public study). 2 Open repo + analysis (ASRP.science, LinkedIn). 3 LinkedIn posts timed to topic interest. Step 3 leads to three outcomes: 4a Cortical Labs, a contact, not a partnership (talks, no agreement); 4b medical centers and pharma (target); 4c biocomputing companies (target).
+Three steps in a row, then three possible outcomes. 1 Blood plasma study, reproduced by the ASRP team (public study). 2 Open repo + analysis (ASRP.science, LinkedIn; repo public). 3 LinkedIn posts timed to topic interest (in use, stated). Step 3 leads to three outcomes: 4a Cortical Labs, a contact, not a partnership (talks, no agreement); 4b medical centers and pharma (target); 4c biocomputing companies (target).
 
 </details>
 
@@ -79,7 +79,7 @@ Three steps in a row, then three possible outcomes. 1 Blood plasma study, reprod
 
 > Sourced figures for this market: [Agri-holdings: seeds, crop protection, biostimulants](market/markets/agri_inputs.md)
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/14-agri-funnel-mobile.en.svg"><img src="assets/diagrams/14-agri-funnel.en.svg" alt="Agri funnel"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/14-agri-funnel-mobile.en.svg"><img src="assets/diagrams/14-agri-funnel.en.svg" alt="Agricultural study → agri grants &amp; food security"></picture>
 
 <details><summary>Figure description</summary>
 

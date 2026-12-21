@@ -16,11 +16,11 @@
 
 **Same research, different complexity, different audience.**
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-mobile.en.svg"><img src="assets/diagrams/07-frequency-ladder.en.svg" alt="Frequency Ladder"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-mobile.en.svg"><img src="assets/diagrams/07-frequency-ladder.en.svg" alt="Frequency ladder of content"></picture>
 
 <details><summary>Figure description</summary>
 
-Frequency ladder of content. ASRP.science: Peer-reviewed paper, target: \~1K readers; ASRP.media: Science-popularising article, target: \~100K readers; YouTube @ASRPtech: Explainer video, target: \~1M viewers; TikTok / Shorts / Reels: 30-sec hook, target: \~10M views; Arcanum12th\_BOT: Funnel entry; Arcanum12th.education: Course. Affiliate sale (Amazon affiliate banners).
+Frequency ladder of content. ASRP.science: Peer-reviewed paper, target: \~1K readers (live (stated)); ASRP.media: Science-popularising article, target: \~100K readers (live (stated)); YouTube @ASRPtech: Explainer video, target: \~1M viewers (in development); TikTok / Shorts / Reels: 30-sec hook, target: \~10M views (channels exist (stated)); Arcanum12th\_BOT: Funnel entry (live (stated)); Arcanum12th.education: Course (in development). Affiliate sale (Amazon affiliate banners; active (stated)).
 
 </details>
 
@@ -38,11 +38,11 @@ Frequency ladder of content. ASRP.science: Peer-reviewed paper, target: \~1K rea
 
 **Not one channel — one system.** ASRP's media surface is not a collection of independent accounts; it is a **cross-platform content factory** in which every project (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money, BFS) has its own presence on every available channel, and the channels are orchestrated to feed a single discovery-and-monetisation funnel.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/17-media-strategy-mobile.en.svg"><img src="assets/diagrams/17-media-strategy.en.svg" alt="ASRP Media Strategy — Unified Content Factory"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/17-media-strategy-mobile.en.svg"><img src="assets/diagrams/17-media-strategy.en.svg" alt="ASRP media strategy: one asset, many channels"></picture>
 
 <details><summary>Figure description</summary>
 
-Target workflow of the content factory; reach is not measured. 1 One source asset: a research event, product release, milestone or shoot. 2 AI production with a Vidrush-class tool: prompt, script, footage, voice, edit. 3 A DOHOO-class publisher turns the asset into about 11 platform units, automatically. 4 Seven video units (TikTok, YouTube Shorts, Instagram Reels, Facebook Reels, LinkedIn video, Threads video, Pinterest video) and four text units (Facebook, Telegram, Threads, WordPress). A manual long-form track outside the automation takes the same asset: YouTube, VK Video, Medium, ASRP.science, X, VK, LinkedIn articles. Both feed discovery: platform feeds (TikTok FYP, YouTube recommendations), Pinterest automation, classic SEO (Google, Yandex) and the aim of being cited in AI answers (ChatGPT, Perplexity, Gemini, Claude). Discovery leads to asrp.tech and project sites, Arcanum12th courses, affiliate banners and B2B / B2G contacts; ASRPshop and the ASRP Market /stock subdomain are planned.
+Target workflow of the content factory; reach is not measured. 1 One source asset: a research event, product release, milestone or shoot. 2 AI production with a Vidrush-class tool: prompt, script, footage, voice, edit. 3 A DOHOO-class publisher turns the asset into about 11 platform units, automatically. 4 Seven video units (TikTok, YouTube Shorts, Instagram Reels, Facebook Reels, LinkedIn video, Threads video, Pinterest video) and four text units (Facebook, Telegram, Threads, WordPress). A manual long-form track outside the automation (channels exist, stated) takes the same asset: YouTube, VK Video, Medium, ASRP.science, X, VK, LinkedIn articles. Both feed discovery: platform feeds (TikTok FYP, YouTube recommendations), Pinterest automation, classic SEO (Google, Yandex) and the aim of being cited in AI answers (ChatGPT, Perplexity, Gemini, Claude). Discovery leads to asrp.tech and project sites, Arcanum12th courses, affiliate banners and B2B / B2G contacts; ASRPshop and the ASRP Market /stock subdomain are planned.
 
 </details>
 

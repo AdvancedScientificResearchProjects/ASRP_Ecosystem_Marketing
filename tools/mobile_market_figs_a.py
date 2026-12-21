@@ -304,7 +304,7 @@ def fig_claims(lang):
                           (float(v("R6-006")), "R6-006", r6["period"], fnum(v("R6-006"), lang))],
                    lab=T("Source: documented, total", "Источник: документы, всего"), lab2="DIA / AAWSAP · D29", txt=money(v("D29"), DER["D29"]["unit"], lang))],
         note=T("Basis differs: the claim is per year; the source is two single-year amounts, summed: %s and %s.",
-               "Основа разная: заявление - в год; источник - сумма двух отдельных лет: %s и %s.") % tuple(
+               "Основа разная: заявление \u2013 в год; источник \u2013 сумма двух отдельных лет: %s и %s.") % tuple(
             ("%s: %s" % (period(r["period"], lang), money(r["value"], r["unit"], lang))).replace(" ", NB) for r in (r5, r6))))
     wins, wst = [], set()
     for d in ("D21", "D22", "D24"):
@@ -323,10 +323,10 @@ def fig_claims(lang):
         bars=[dict(kind="claim", val=float(v("C06")), lab=T("Repository claim", "Заявление репозитория"), lab2="C06", txt="~" + pct(v("C06"), lang))] + wins,
         note=None))
     take = T("Each panel has its own scale. The repository figure is shown hollow, the sourced figures solid.",
-             "У каждой панели своя шкала. Цифра репозитория - контуром, цифры из источников - заливкой.")
+             "У каждой панели своя шкала. Цифра репозитория \u2013 контуром, цифры из источников \u2013 заливкой.")
     cap, _ = captions(ctx, lang)
-    status = T("Status - repository claims C01, C02, C04, C06, C17 vs sourced figures; each panel states the source status.",
-               "Статус - заявления репозитория C01, C02, C04, C06, C17 против цифр из источников; статус указан в каждой панели.")
+    status = T("Status \u2013 repository claims C01, C02, C04, C06, C17 vs sourced figures; each panel states the source status.",
+               "Статус \u2013 заявления репозитория C01, C02, C04, C06, C17 против цифр из источников; статус указан в каждой панели.")
     desc = T("Repository claims against sourced figures. Art market: repository %s vs Art Basel/UBS %s, %s. "
              "NFT now: %s vs %s in 2025, %s. Sleep economy: lower end %s vs GWI segment %s, %s. "
              "UAP-type funding: %s per year vs %s documented in total, %s. "
@@ -410,17 +410,17 @@ def fig_cocoa(lang):
              "От %s в %s до %s в %s, затем снижение до %s в %s.") % (
         usd(iaug), mon(per[iaug], lang), usd(ipk), mon(per[ipk], lang), usd(itr), mon(per[itr], lang))
     cap, _ = captions(ctx, lang)
-    status = stat_line("Status - World Bank monthly averages and its stated causes, by row status: ",
-                       "Статус - месячные средние Всемирного банка и названные им причины, по статусу строк: ",
+    status = stat_line("Status \u2013 World Bank monthly averages and its stated causes, by row status: ",
+                       "Статус \u2013 месячные средние Всемирного банка и названные им причины, по статусу строк: ",
                        [i for i in ctx.ids if FIG_ID.match(i)], lang)
     desc = T("Monthly cocoa price, World Bank Pink Sheet, %s to %s: %s in %s, peak %s in %s, low after the peak %s in %s, latest %s in %s.",
-             "Месячная цена какао, Pink Sheet Всемирного банка, %s - %s: %s в %s, максимум %s в %s, минимум после пика %s в %s, последнее значение %s в %s.") % (
+             "Месячная цена какао, Pink Sheet Всемирного банка, %s \u2013 %s: %s в %s, максимум %s в %s, минимум после пика %s в %s, последнее значение %s в %s.") % (
         mon(per[0], lang), mon(per[-1], lang), usd(iaug), mon(per[iaug], lang), usd(ipk), mon(per[ipk], lang),
         usd(itr), mon(per[itr], lang), usd(ilast), mon(per[ilast], lang))
     title = T("Cocoa price, monthly average", "Цена какао, месячное среднее")
     m = M()
     m.header(sword("VERIFIED", lang), title,
-             T("USD per kg, %s to %s" % (mon(per[0], "en"), mon(per[-1], "en")), "Долл. США за кг, %s - %s" % (mon(per[0], "ru"), mon(per[-1], "ru"))), take)
+             T("USD per kg, %s to %s" % (mon(per[0], "en"), mon(per[-1], "en")), "Долл. США за кг, %s \u2013 %s" % (mon(per[0], "ru"), mon(per[-1], "ru"))), take)
     x0, x1 = 54, MW - 28
     ytop = m.y + 30
     ybot = ytop + 250
@@ -506,11 +506,11 @@ def fig_spread(lang):
     px0, px1 = MX + 14, MW - MX - 14
     X = lambda vv: px0 + (math.log10(vv) - lo_dec) / (hi_dec - lo_dec) * (px1 - px0)
     cap, _ = captions(ctx, lang)
-    status = stat_line("Status - research-agency estimates, by row status: ", "Статус - оценки исследовательских агентств, по статусу строк: ",
+    status = stat_line("Status \u2013 research-agency estimates, by row status: ", "Статус \u2013 оценки исследовательских агентств, по статусу строк: ",
                        [i for i in ctx.ids if FIG_ID.match(i)], lang, [T("definitions not harmonised", "определения не согласованы")])
     desc = T("Where research agencies disagree, 2025 market size estimates on a logarithmic axis. ",
              "Где расходятся исследовательские агентства: оценки рынка 2025 года на логарифмической шкале. ") + "; ".join(
-        "%s: %s %s - %s %s, %s" % (e["name"], e["lo"]["publisher"], money(e["lo"]["value"], e["lo"]["unit"], lang),
+        "%s: %s %s \u2013 %s %s, %s" % (e["name"], e["lo"]["publisher"], money(e["lo"]["value"], e["lo"]["unit"], lang),
                                    e["hi"]["publisher"], money(e["hi"]["value"], e["hi"]["unit"], lang), times(DER[e["d"]]["value"], lang)) for e in ents) + ". " + take
     title = T("Where research agencies disagree", "Где агентства расходятся в оценках")
     m = M()
@@ -519,7 +519,7 @@ def fig_spread(lang):
     # legend
     legend_rows(m, [(lambda cx, cy: glyph("circle", cx, cy, VIOLET, 6, True), T("lower estimate", "нижняя оценка")),
                     (lambda cx, cy: glyph("circle", cx, cy, VIOLET, 6), T("higher estimate", "верхняя оценка")),
-                    (lambda cx, cy: glyph("circle", cx, cy, BLOCKED, 6), T("red = spread above about %s× (rule of thumb)", "красный цвет - разброс больше примерно %s× (эмпирическое правило)") % fnum(SPREAD_RULE, lang, 0))])
+                    (lambda cx, cy: glyph("circle", cx, cy, BLOCKED, 6), T("red = spread above about %s× (rule of thumb)", "красный цвет \u2013 разброс больше примерно %s× (эмпирическое правило)") % fnum(SPREAD_RULE, lang, 0))])
     m.y += 6
 
     def axis(y):
@@ -614,8 +614,8 @@ def fig_anchors(lang):
              "У %d из %d рынков есть заголовочная цифра: %s%s. Цифры бывают %d разных видов, поэтому их не ранжируют и не складывают.") % (
         len(with_f), n_all, split, none_en if lang == "en" else none_ru, len(kinds))
     cap, _ = captions(ctx, lang)
-    status = stat_line("Status - headline figure of each market, by its own status: ",
-                       "Статус - заголовочная цифра каждого рынка по её собственному статусу: ", [x["f"]["id"] for x in with_f], lang,
+    status = stat_line("Status \u2013 headline figure of each market, by its own status: ",
+                       "Статус \u2013 заголовочная цифра каждого рынка по её собственному статусу: ", [x["f"]["id"] for x in with_f], lang,
                        [T("no figure: gap rows %s", "нет цифры: строки пробелов %s") % idspan(sum((x["gap"] for x in nomark), []))] if nomark else None)
     desc = T("Headline figure of each of %d markets as registered: ", "Заголовочная цифра каждого из %d рынков по реестру: ") % n_all + "; ".join(
         "%s %s (%s, %s)" % (nm(x["m"]), fmt_row(x["f"], lang), BASIS_WORDS[x["f"]["basis"]][0 if lang == "en" else 1],
@@ -624,7 +624,7 @@ def fig_anchors(lang):
     m = M()
     m.header(T("ANCHOR FIGURES", "ОПОРНЫЕ ЦИФРЫ"), title, T("As registered; kinds of number differ, no bars", "По реестру; виды цифр разные, столбцов нет"), take)
     m.para(T("market (bold = core tier) · headline figure · status · kind of number · period",
-             "рынок (жирным - уровень «ядро») · заголовочная цифра · статус · вид цифры · период"), S_MIN, MUTED, 400, adv=18, gap=4)
+             "рынок (жирным \u2013 уровень «ядро») · заголовочная цифра · статус · вид цифры · период"), S_MIN, MUTED, 400, adv=18, gap=4)
     for gname, lab in (("vertical", T("TARGET VERTICALS", "ЦЕЛЕВЫЕ ВЕРТИКАЛИ")), ("ecosystem", T("ECOSYSTEM DIRECTIONS", "НАПРАВЛЕНИЯ ЭКОСИСТЕМЫ"))):
         rs = [x for x in rows if x["m"]["group"] == gname]
         m.y += 8
@@ -699,8 +699,14 @@ def fig_defense(lang):
     pts = []
     for rid in ("R6-001", "R6-002", "R6-003", "R6-004", "R6-005", "R6-006", "R11-005", "R11-006", "R11-007", "R11-008", "R11-013"):
         r = g(rid)
+        sub = metric_period(rid, r, lang)
+        if " · " in sub:            # 'Запрос DARPA на 2027 ф. г. · запрос на 2027 ф. г.': the period already sits in the metric (r5)
+            mt_, pr_ = sub.rsplit(" · ", 1)
+            yr = re.search(r"\d{4}", pr_)
+            if yr and yr.group(0) in mt_ and pr_.split()[0].lower() in mt_.lower():
+                sub = mt_
         pts.append(dict(id=rid, kind="src", m=float(r["value"]) * to_m[r["unit"]], label=gm.ent_ru(r["entity"], lang), txt=fmt_row(r, lang),
-                        sub=metric_period(rid, r, lang), st=r["status"]))
+                        sub=sub, st=r["status"]))
     d29, c17 = g("D29"), g("C17")
     pts.append(dict(id="D29", kind="sum", m=float(d29["value"]) * to_m[d29["unit"]], label=T("AAWSAP, sum of two fiscal years", "AAWSAP, сумма двух финансовых лет"),
                     txt=money(d29["value"], d29["unit"], lang), sub=T("R6-005 + R6-006 · a total of two single-year amounts", "R6-005 + R6-006 · сумма двух разовых годовых сумм"), st="SECONDARY"))
@@ -718,12 +724,12 @@ def fig_defense(lang):
     import market_tables as mt              # round 2: per-award limits and euro lines in one table (same as desktop)
     caps = mt.defense_caps(ctx, lang)
     cap, _ = captions(ctx, lang)
-    status = stat_line("Status - per row, the marker shape and the word: ", "Статус - у каждой строки форма маркера и слово: ",
+    status = stat_line("Status \u2013 per row, the marker shape and the word: ", "Статус \u2013 у каждой строки форма маркера и слово: ",
                        [i for i in ctx.ids if FIG_ID.match(i)], lang,
                        [der_note(["D29"], lang), T("C17: REPOSITORY CLAIM, hollow dashed", "C17: REPOSITORY CLAIM, пунктирный контур")])
-    desc = T("Defence and related budget lines on a logarithmic axis: ", "Оборонные и смежные бюджетные строки на логарифмической оси: ") + "; ".join(
+    desc = T("Defense and related budget lines on a logarithmic axis: ", "Оборонные и смежные бюджетные строки на логарифмической оси: ") + "; ".join(
         "%s %s (%s, %s)" % (p["label"], p["txt"], p["id"], p["st"]) for p in pts) + ". " + take
-    title = T("Defence R&D: budget lines on a log axis", "Оборонные НИОКР: бюджеты, лог. шкала")
+    title = T("Defense R&D: budget lines on a log axis", "Оборонные НИОКР: бюджеты, лог. шкала")
     m = M()
     m.header(T("LOG AXIS", "ЛОГ. ШКАЛА"), title,
              T("USD, logarithmic axis: each gridline is 10 times the previous", "Логарифмическая ось: линия сетки = в 10 раз больше предыдущей"), take)
@@ -731,7 +737,7 @@ def fig_defense(lang):
     m.y += 2
     legend_rows(m, [(lambda cx, cy: glyph("circle", cx, cy, GREEN, 6), sword("VERIFIED", lang)),
                     (lambda cx, cy: glyph("square", cx, cy, AMBER, 6), sword("SECONDARY", lang)),
-                    (lambda cx, cy: glyph("diamond", cx, cy, AMBER, 6, True), T("sum of SECONDARY rows", "сумма строк SECONDARY")),
+                    (lambda cx, cy: glyph("diamond", cx, cy, AMBER, 6, True), T("sum of SECONDARY rows", "сумма вторичных строк")),
                     (lambda cx, cy: "<rect x='%.1f' y='%.1f' width='14' height='14' rx='3' fill='%s' fill-opacity='0.14' stroke='%s' stroke-width='2' stroke-dasharray='4 3'/>" % (cx - 7, cy - 7, AMBER, AMBER),
                      T("repository claim (hollow, dashed)", "заявление репозитория (контур, пунктир)"))])
     m.y += 8
@@ -771,12 +777,13 @@ def fig_defense(lang):
         m.y = cy + 8
         # value line under the marker, aligned to the marker when it fits, else to the right edge
         lw = tw(lab, S_SMALL, True)
-        if xv + lw / 2 <= MW - MX and xv - lw / 2 >= MX:
+        lo_x, hi_x = MX + 10, MW - MX - 10          # inside the row card's padding (r5: labels hung on the card edge)
+        if xv + lw / 2 <= hi_x and xv - lw / 2 >= lo_x:
             m.text(xv, m.y + S_SMALL + 2, lab, S_SMALL, col, "middle", 700)
-        elif xv + lw > MW - MX:
-            m.text(MW - MX, m.y + S_SMALL + 2, lab, S_SMALL, col, "end", 700)
+        elif xv + lw / 2 > hi_x:
+            m.text(hi_x, m.y + S_SMALL + 2, lab, S_SMALL, col, "end", 700)
         else:
-            m.text(MX, m.y + S_SMALL + 2, lab, S_SMALL, col, "start", 700)
+            m.text(lo_x, m.y + S_SMALL + 2, lab, S_SMALL, col, "start", 700)
         m.y += S_SMALL + 14
         if k % 2 == 0:
             m.rect(MX, y0, CW, m.y - y0, INK, 0.035, rx=4)
@@ -824,15 +831,15 @@ def fig_deals(lang):
     ax0, ax1 = MX + 14, MW - MX - 14
     X = lambda mm: ax0 + (math.log10(mm) - lo_d) / (hi_d - lo_d) * (ax1 - ax0)
     take = T("Comparable deals in the register run from %s (%s) to %s (%s), %s orders of magnitude apart on a log axis; %d of %d are VERIFIED from filings or company releases.",
-             "Сделки-аналоги в реестре - от %s (%s) до %s (%s), разница %s порядка на логарифмической оси; %d из %d - VERIFIED по отчётности или релизам компаний.") % (
+             "Сделки-аналоги в реестре \u2013 от %s (%s) до %s (%s), разница %s порядка на логарифмической оси; %d из %d \u2013 VERIFIED по отчётности или релизам компаний.") % (
         pts[-1]["txt"], pts[-1]["label"], pts[0]["txt"], pts[0]["label"], fnum(math.log10(pts[0]["m"] / pts[-1]["m"]), lang, 1),
         sum(1 for p in pts if p["st"] == "VERIFIED"), len(pts))
     cap, _ = captions(ctx, lang)
-    status = stat_line("Status - per deal, the marker shape and the word: ", "Статус - у каждой сделки форма маркера и слово: ", list(ctx.ids), lang)
+    status = stat_line("Status \u2013 per deal, the marker shape and the word: ", "Статус \u2013 у каждой сделки форма маркера и слово: ", list(ctx.ids), lang)
     desc = T("Acquisition prices on a log axis: ", "Цены приобретений на логарифмической оси: ") + "; ".join("%s %s (%s, %s)" % (p["label"], p["txt"], p["id"], p["st"]) for p in pts) + ". " + take + " " + note
     title = T("Deals and comparables: what buyers paid", "Сделки и аналоги: сколько заплатили")
     m = M()
-    m.header(T("LOG AXIS", "ЛОГ. ШКАЛА"), title, T("USD, logarithmic axis: each gridline step is a fixed multiple", "Доллары, лог. ось: шаг сетки - постоянный множитель"), take)
+    m.header(T("LOG AXIS", "ЛОГ. ШКАЛА"), title, T("USD, logarithmic axis: each gridline step is a fixed multiple", "Доллары, лог. ось: шаг сетки \u2013 постоянный множитель"), take)
     leg = []
     for s in STATUS_WORD:
         if any(p["st"] == s for p in pts):
@@ -898,7 +905,7 @@ def fig_demand(lang):
     lo = min(items, key=lambda i: float(i["r"]["value"]))
     hi = max(items, key=lambda i: float(i["r"]["value"]))
     take = T("Shares who already do, own or report an adjacent thing range from %s (%s, %s) to %s (%s, %s). Each bar is its own survey, country, year and question; the bars share only the 0-100%% axis and add up to no market.",
-             "Доли тех, кто уже делает, имеет или отмечает смежное, - от %s (%s, %s) до %s (%s, %s). Каждый столбец - свой опрос, страна, год и вопрос; общая у столбцов только ось 0-100 %%, рынка они не составляют.") % (
+             "Доли тех, кто уже делает, имеет или отмечает смежное: от %s (%s, %s) до %s (%s, %s). Каждый столбец \u2013 свой опрос, страна, год и вопрос; общая у столбцов только ось 0-100 %%, рынка они не составляют.") % (
         pct(lo["r"]["value"], lang), lo["cc"], lo["r"]["id"], pct(hi["r"]["value"], lang), hi["cc"], hi["r"]["id"])
     groups = []
     for it in items:
@@ -906,9 +913,9 @@ def fig_demand(lang):
             groups.append((it["grp"], []))
         groups[-1][1].append(it)
     note = T("Lucid-dreaming shares are a meta-analytic mean pooled over published studies (many student samples), not a population survey.",
-             "Доли осознанных сновидений - средняя метаанализа по опубликованным исследованиям (много выборок студентов), а не опрос населения.")
+             "Доли осознанных сновидений \u2013 средняя метаанализа по опубликованным исследованиям (много выборок студентов), а не опрос населения.")
     cap, _ = captions(ctx, lang)
-    status = stat_line("Status - by row status: ", "Статус - по статусу строк: ", list(ctx.ids), lang)
+    status = stat_line("Status \u2013 by row status: ", "Статус \u2013 по статусу строк: ", list(ctx.ids), lang)
     desc = T("Shares of adults who already do adjacent things: ", "Доли взрослых, которые уже делают смежное: ") + "; ".join(
         "%s %s (%s, %s)" % (i["lab"], pct(i["r"]["value"], lang), i["r"]["entity"], period(i["r"]["period"], lang)) for i in items) + ". " + take
     title = T("Who already does the adjacent thing", "Кто уже делает смежное")
@@ -984,7 +991,7 @@ def fig_balance(lang):
     more_a = sum(r["a"] > r["f"] for r in rows)
     even = len(rows) - more_f - more_a
     take = T("%d directions: %d register rows cited under For and %d under Against (per direction, summed). For has more rows in %d directions, Against in %d, equal in %d. A count of citations is not a measure of the strength of an argument.",
-             "%d направлений: под «За» процитировано %d строк реестров, под «Против» - %d (по направлениям, суммой). Больше строк у «За» в %d направлениях, у «Против» - в %d, поровну - в %d. Число ссылок не мера силы довода.") % (
+             "%d направлений: под «За» процитировано %d строк реестров, под «Против» \u2013 %d (по направлениям, суммой). Больше строк у «За» в %d направлениях, у «Против» \u2013 в %d, поровну \u2013 в %d. Число ссылок не мера силы довода.") % (
         len(rows), nf, na, more_f, more_a, even)
     mx = max(max(r["f"], r["a"], r["o"]) for r in rows)
     cap = cap4(ctx, lang, "register ids cited on DIRECTION_DEBATES.md under For, Against and in the rows-cannot-decide and next-steps lines of Reading, counted once per direction and side",
@@ -1055,22 +1062,26 @@ def fig_claim_matrix(lang):
     cell = {(s, k): [i for i, r in CLM.items() if r["repo_status"] == s and r["check_result"] == k] for s in stats for k in md.CHECK_RESULTS}
     colsum = {k: sum(len(cell[(s, k)]) for s in stats) for k in md.CHECK_RESULTS}
     n = len(CLM)
-    take = T("%d repository claims: %s. Of the %d claims the repository presents as sourced, %d are consistent, %d unconfirmed and %d contradicted; %d judgement and model claims are not_checked. A check result compares a claim with register rows; it does not rate the project.",
-             "%d заявлений репозитория: %s. Из %d заявлений, представленных как подтверждённые источником, consistent - %d, unconfirmed - %d, contradicted - %d; суждения и модельные строки (%d) имеют not_checked. Результат проверки сравнивает заявление со строками реестров и не оценивает проект.") % (
-        n, ", ".join("%s %d" % (term(k, lang), colsum[k]) for k in md.CHECK_RESULTS if colsum[k]),
+    cword = lambda k: k.replace("_", " ") if lang == "en" else term(k, lang)     # words, never register codes (r5)
+    take = T("%d repository claims: %s. Of the %d claims the repository presents as sourced, %d are consistent, %d unconfirmed and %d contradicted; %d judgement and model claims were not checked. A check result compares a claim with register rows; it does not rate the project.",
+             "%d заявлений репозитория: %s. Из %d заявлений, представленных как подтверждённые источником, согласуются с реестрами %d, не подтверждены %d, опровергнуто %d; суждения и модели (%d) не проверялись. Результат проверки сравнивает заявление со строками реестров и не оценивает проект.") % (
+        n, ", ".join("%s %d" % (cword(k), colsum[k]) for k in md.CHECK_RESULTS if colsum[k]),
         len([i for i, r in CLM.items() if r["repo_status"] == "presented as sourced"]),
         len(cell[("presented as sourced", "consistent")]), len(cell[("presented as sourced", "unconfirmed")]), len(cell[("presented as sourced", "contradicted")]),
         sum(len(cell[(s, "not_checked")]) for s in stats if s in ("judgement", "model")))
-    cols = list(md.CHECK_RESULTS)
-    cap = cap4(ctx, lang, "the %d rows of MARKET_REPO_CLAIMS.csv, by repo_status and check_result" % n,
-               "%d строк MARKET_REPO_CLAIMS.csv по repo_status и check_result" % n, lambda i: i in CLM)
-    status = ("Status - repo_status and check_result are the registers' own words; a check compares a claim with register rows, it is not a valuation."
-              if lang == "en" else "Статус - repo_status и check_result даны словами реестра; проверка сравнивает заявление со строками реестров, а не оценивает стоимость.")
+    cols = [k for k in md.CHECK_RESULTS if colsum[k]]        # as desktop: an all-zero result gets no line
+    cap = cap4(ctx, lang, "the %d rows of MARKET_REPO_CLAIMS.csv, by the repository's status and the check result" % n,
+               "%d строк MARKET_REPO_CLAIMS.csv по статусу в репозитории и результату проверки" % n, lambda i: i in CLM)
+    zero = [cword(k) for k in md.CHECK_RESULTS if not colsum[k]]
+    status = ("Status \u2013 statuses and check results are the registers' own words%s; a check compares a claim with register rows, it is not a valuation."
+              % ("; no claim is %s" % ", ".join(zero) if zero else "")
+              if lang == "en" else "Статус \u2013 статусы и результаты проверки даны словами реестра%s; проверка сравнивает заявление со строками реестров, а не оценивает стоимость."
+              % ("; результата «%s» нет ни у одного заявления" % "», «".join(zero) if zero else ""))
     desc = T("Repository claims by status in the repository and by check result. ", "Заявления репозитория по статусу в репозитории и по результату проверки. ") + "; ".join(
-        "%s: %s" % (s if lang == "en" else STATUS_RU[s], ", ".join("%s %s" % (k, "+".join(cell[(s, k)])) for k in cols if cell[(s, k)])) for s in stats) + ". " + take
+        "%s: %s" % (s if lang == "en" else STATUS_RU[s], ", ".join("%s %s" % (cword(k), "+".join(cell[(s, k)])) for k in cols if cell[(s, k)])) for s in stats) + ". " + take
     title = T("Repository claims: status stated against check result", "Заявления репозитория: статус и проверка")
     m = M()
-    m.header(T("CLAIM CHECKS", "ПРОВЕРКА ЗАЯВЛЕНИЙ"), title, T("Claim ids; one card per repo_status, the lines inside it are check_result", "Id заявлений; карточка - repo_status, строки внутри - check_result"), take)
+    m.header(T("CLAIM CHECKS", "ПРОВЕРКА ЗАЯВЛЕНИЙ"), title, T("Claim ids; one card per status in the repository, the lines inside it are check results (zeros left out)", "Id заявлений; карточка \u2013 статус в репозитории, строки внутри \u2013 результаты проверки (нули не показаны)"), take)
     m.para(T("repository's own status", "статус в репозитории"), S_MIN, MUTED, 400, adv=18, gap=4)
     for k_, s in enumerate(stats):
         tok = m.panel_open()
@@ -1078,12 +1089,10 @@ def fig_claim_matrix(lang):
         m.para("%s (%d)" % (STATUS_EN.get(s, s) if lang == "en" else STATUS_RU[s], total), 16, INK, 700, PX, PW, adv=22, gap=6)
         for k in cols:
             ids = cell[(s, k)]
-            m.add(glyph("square", PX + 8, m.y + 10, CHECK_COL[k], 6, k == "not_checked"))
-            m.text(PX + 24, m.y + 15, term(k, lang), S_BODY, INK, "start", 700)
             if not ids:
-                m.text(PX + PW, m.y + 15, "0", S_BODY, MUTED, "end", 400)
-                m.y += 26
                 continue
+            m.add(glyph("square", PX + 8, m.y + 10, CHECK_COL[k], 6, k == "not_checked"))
+            m.text(PX + 24, m.y + 15, cword(k), S_BODY, INK, "start", 700)
             m.text(PX + PW, m.y + 17, str(len(ids)), 20, CHECK_COL[k], "end", 800)
             m.y += 24
             m.para(", ".join(ids), S_SMALL, MUTED, 400, PX + 24, PW - 24, gap=6)
@@ -1093,7 +1102,7 @@ def fig_claim_matrix(lang):
     m.para(T("all %d claims" % n, "все %d заявлений" % n), S_BODY, INK, 700, gap=4)
     for k in cols:
         m.add(glyph("square", MX + 8, m.y + 10, CHECK_COL[k], 6, k == "not_checked"))
-        m.text(MX + 24, m.y + 15, term(k, lang), S_BODY, INK, "start", 700)
+        m.text(MX + 24, m.y + 15, cword(k), S_BODY, INK, "start", 700)
         m.text(MW - MX, m.y + 17, str(colsum[k]), 20, CHECK_COL[k], "end", 800)
         m.y += 28
     return finish(m, "market-claim-check-results", lang, title, desc, cap, status)

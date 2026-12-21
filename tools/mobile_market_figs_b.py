@@ -247,8 +247,8 @@ def fig_coverage(lang):
                len(G.FIG), G.fmt_dates(dates, "en")),
            "ru": "Источник: MARKET_SOURCE_CACHE.csv, все %d строк (издатель указан в каждой строке) и MARKET_REGISTRY.csv; получено %s." % (
                len(G.FIG), G.fmt_dates(dates, "ru"))}
-    status = T("Status - figures counted by their own status: VERIFIED %d, SECONDARY %d, THIRD-PARTY ESTIMATE %d, other %d.",
-               "Статус - цифры сгруппированы по собственному статусу: VERIFIED %d, SECONDARY %d, THIRD-PARTY ESTIMATE %d, прочее %d.") % (
+    status = T("Status \u2013 figures counted by their own status: VERIFIED %d, SECONDARY %d, THIRD-PARTY ESTIMATE %d, other %d.",
+               "Статус \u2013 цифры сгруппированы по собственному статусу: VERIFIED %d, SECONDARY %d, THIRD-PARTY ESTIMATE %d, прочее %d.") % (
         sum(c["VERIFIED"] for c in cnt.values()), sum(c["SECONDARY"] for c in cnt.values()),
         sum(c["THIRD-PARTY ESTIMATE"] for c in cnt.values()), sum(c["other"] for c in cnt.values()))
     ver_total = sum(c["VERIFIED"] for c in cnt.values())
@@ -264,7 +264,7 @@ def fig_coverage(lang):
                                                    sum(cc[key] for cc in cnt.values())))
                      for key, shp, col in G.CAT])
     y += 4
-    P.put(MX, y + 14, T("market · stacked bar · count per status, tier, total", "рынок · столбик · счёт по статусам, уровень, всего"),
+    P.put(MX, y + 14, T("market · total · stacked bar · count per status", "рынок · всего · столбик · счёт по статусам"),
           S_MIN, MUTED, box=CW)
     y += 26
     for lab, ms in groups:
@@ -378,7 +378,7 @@ def fig_horizon(lang):
         if kind == "span":
             ys = [int(y) for y in re.findall(r"\b(20\d\d)\b", rs[0][field])[:2]]
             e["d0"], e["d1"] = _dt.date(ys[0], 1, 1), _dt.date(ys[1], 12, 31)
-            e["dtxt"] = "%d-%d" % (ys[0], ys[1])
+            e["dtxt"] = "%d\u2013%d" % (ys[0], ys[1])
         elif kind == "cluster":
             ds = []
             for r in rs:
@@ -387,7 +387,7 @@ def fig_horizon(lang):
                     raise SystemExit("horizon: a closing date is missing in %s" % r["id"])
                 ds.append((d_[0], r["id"]))
             (e["d0"], e["id0"]), (e["d1"], e["id1"]) = min(ds), max(ds)
-            e["dtxt"] = "%s - %s" % (G.ddate(e["d0"], lang), G.ddate(e["d1"], lang))
+            e["dtxt"] = "%s \u2013 %s" % (G.ddate(e["d0"], lang), G.ddate(e["d1"], lang))
             opened = {d for r in rs for d in G.find_dates(r["period"])}
             if len(opened) != 1:
                 raise SystemExit("horizon: the competitions were not read on one date: %s" % ids)
@@ -419,15 +419,15 @@ def fig_horizon(lang):
     take = T("%d dated rule and programme events lie ahead in the registers, from %s (%s) to %s (%s). Forecasts are left out; proposals and year-only periods are marked.",
              "Впереди в реестрах %d датированных событий правил и программ: от %s (%s) до %s (%s). Прогнозы не показаны; предложения и периоды без точной даты помечены.") % (
         len(ahead), G.ddate(first["d0"], lang), first["id0"], G.ddate(last["d1"], lang), last["id1"])
-    status = G.stat_line("Status - by row status: ", "Статус - по статусу строк: ", list(ctx.ids), lang)
-    desc = T("Scheduled events: ", "Запланированные события: ") + "; ".join("%s - %s (%s)" % (e["label"], e["dtxt"], e["rs"][0]["id"]) for e in ev) + ". " + take
+    status = G.stat_line("Status \u2013 by row status: ", "Статус \u2013 по статусу строк: ", list(ctx.ids), lang)
+    desc = T("Scheduled events: ", "Запланированные события: ") + "; ".join("%s \u2013 %s (%s)" % (e["label"], e["dtxt"], e["rs"][0]["id"]) for e in ev) + ". " + take
     title = T("Horizon: dated rules and programme deadlines", "Горизонт: даты правил и сроки программ")
     P = Page()
     y = P.header(T("HORIZON TO %d" % (a1.year - 1), "ГОРИЗОНТ ДО %d" % (a1.year - 1)), title,
                  T("Dates as printed in the registers; no forecasts", "Даты как напечатаны в реестрах; без прогнозов"), take)
     items = [("diamond", TEAL, False, T("dated event", "событие с датой")), ("diamond", AMBER, True, T("proposal", "предложение")),
-             ("diamond", MUTED, True, T("already applies", "уже применяется")),
-             ("bar", VIOLET, False, T("period; arrow = runs past the axis", "период; стрелка - за осью"))]
+             ("circle", MUTED, False, T("already applies", "уже применяется")),
+             ("bar", VIOLET, False, T("period; arrow = runs past the axis", "период; стрелка \u2013 за осью"))]
     y = P.legend(y, items)
     P.line(MX, y + 4, MX + 24, y + 4, TEAL, 1.5, 0.9, "5 4")
     P.put(MX + 32, y + 9, T("registers read %s", "реестры прочитаны %s") % G.ddate(today, lang), S_SMALL, INK, box=CW - 32)
@@ -465,7 +465,10 @@ def fig_horizon(lang):
                     P.add("<path d='M%.1f,%.1f L%.1f,%.1f L%.1f,%.1f Z' fill='%s'/>" % (x1 + 1, ty + 4, x1 - 10, ty - 4, x1 - 10, ty + 12, VIOLET))
             else:
                 col, hol = (MUTED, True) if e["past"] else (AMBER, True) if e["kind"] == "proposal" else (TEAL, False)
-                P.glyph("diamond", X(e["d0"]), ty + 4, col, 7, hol)
+                if e["past"]:           # r5: 'already applies' has its own shape, not the proposal's diamond
+                    P.glyph("circle", X(e["d0"]), ty + 4, col, 6, False)
+                else:
+                    P.glyph("diamond", X(e["d0"]), ty + 4, col, 7, hol)
             y = ty + 22
         y += 8
     y, cap = capfoot(P, y, ctx, lang, None, status)
@@ -488,18 +491,18 @@ def fig_lucid(lang):
     refs52 = re.findall(G.RID, d52["formula"])
     y52a, y52b = ctx.g(refs52[0])["period"], ctx.g(refs52[-1])["period"]
     idx = {rows[i]["period"][:4]: i for i in range(n)}
-    note = T("Repository claim C05: %s per year. Probable origin, R8-049 (%s): %s per year for Scopus, %s - a different database and period, not comparable with the PubMed counts below.",
-             "Заявление репозитория C05: %s в год. Вероятный источник, R8-049 (%s): %s в год по Scopus, %s - другая база и период, несопоставимо со счётом PubMed ниже.") % (
+    note = T("Repository claim C05: %s per year. Probable origin, R8-049 (%s): %s per year for Scopus, %s \u2013 a different database and period, not comparable with the PubMed counts below.",
+             "Заявление репозитория C05: %s в год. Вероятный источник, R8-049 (%s): %s в год по Scopus, %s \u2013 другая база и период, несопоставимо со счётом PubMed ниже.") % (
         G.pct(c05["value"], lang), G.sword(r49["status"], lang), G.pct(r49["value"], lang), r49["period"])
     full = [i for i in range(n) if not partial[i]]
     ipk = max(full, key=lambda i: cnts[i])
     v_at = lambda yy: G.fnum(rows[idx[yy[:4]]]["value"], lang, 0)
     take = T("PubMed records went from %s in %s to %s in %s (D51: %s a year, compound), peaking at %s in %s; %s records in %s–%s.",
-             "Записей PubMed: %s в %s и %s в %s (D51: %s в год, сложный процент), максимум - %s в %s; %s записей за %s–%s.") % (
+             "Записей PubMed: %s в %s и %s в %s (D51: %s в год, сложный процент), максимум \u2013 %s в %s; %s записей за %s–%s.") % (
         v_at(y_start), y_start, v_at(y_end), y_end, G.pct(d51["value"], lang), G.fnum(rows[ipk]["value"], lang, 0), years[ipk],
         G.fnum(d52["value"], lang, 0), y52a, y52b)
-    status = G.stat_line("Status - live PubMed counts will drift; by row status: ", "Статус - живой счёт PubMed будет меняться; по статусу строк: ",
-                         [i for i in ctx.ids if G.FIG_ID.match(i)], lang, [T("C05 is a repository claim", "C05 - заявление репозитория")])
+    status = G.stat_line("Status \u2013 live PubMed counts will drift; by row status: ", "Статус \u2013 живой счёт PubMed будет меняться; по статусу строк: ",
+                         [i for i in ctx.ids if G.FIG_ID.match(i)], lang, [T("C05 is a repository claim", "C05 \u2013 заявление репозитория")])
     desc = T("PubMed records for lucid dream* per year. %s Last year %s is partial. Claim C05 %s per year is not comparable.",
              "Записи PubMed по lucid dream* по годам. %s Последний год %s неполный. Заявление C05 %s в год несопоставимо.") % (
         take, rows[-1]["period"][:4], G.pct(c05["value"], lang))
@@ -593,7 +596,7 @@ def fig_nft(lang):
         (G.money(c03["value"], c03["unit"], lang), G.money(c04["value"], c04["unit"], lang)))
     title = T("NFT market by year", "Рынок NFT по годам")
     P = Page()
-    y = P.header(G.sword("SECONDARY", lang), title,
+    y = P.header(G.sword("SECONDARY", lang).upper(), title,
                  T("Annual volume, USD billion; two trackers, two definitions", "Годовой объём, млрд $; два трекера, два определения"), take)
     P.rect(MX, y + 4, 22, 14, TEAL, 0.9, TEAL, 1, 2)
     P.put(MX + 32, y + 16, T("CryptoSlam: sales volume (bars)", "CryptoSlam: объём продаж (столбцы)"), S_SMALL, INK, box=CW - 32)
@@ -635,7 +638,8 @@ def fig_nft(lang):
             d = da_by[yr]
             dx = Xv(float(d["value"]))
             P.glyph("diamond", dx, yy + 10, VIOLET, 7)
-            P.put(dx + 14, yy + 15, G.fnum(d["value"], lang), S_SMALL, VIOLET, "start", 800, box=W - MX - dx - 14)
+            low = d["value_text"].lower().startswith(("over ", "more than "))      # a lower bound ("over $25 billion")
+            P.put(dx + 14, yy + 15, (">" if low else "") + G.fnum(d["value"], lang), S_SMALL, VIOLET, "start", 800, box=W - MX - dx - 14)
         else:
             P.put(X0, yy + 15, "%s %s" % (T("no DappRadar", "нет цифры"), T("figure for %s", "DappRadar за %s") % yr), S_SMALL, VIOLET, "start", 700, box=CW)
         yy += 30
@@ -732,48 +736,21 @@ def fig_view_pairs(lang):
 # ---------------------------------------------------------------------------------------------------
 # 8. outcome coverage
 def fig_outcome_cover(lang):
-    T = tt(lang)
-    ctx = G.Ctx()
-    per = {}
-    for i in G.PLY:
-        r = ctx.g(i)
-        per.setdefault(r["market_id"], Counter())[r["outcome"]] += 1
-    for m in per:
-        if m not in G.REG_BY:
-            raise SystemExit("player market %s is not in the registry" % m)
-    tot = {m: sum(c_.values()) for m, c_ in per.items()}
-    kn = {m: tot[m] - per[m]["unknown"] for m in per}
-    order = sorted(per, key=lambda m: (-kn[m] / tot[m], -tot[m], G.rname(m, "en")))
-    allk, alln = sum(kn.values()), sum(tot.values())
-    allc = Counter()
-    for c_ in per.values():
-        allc.update(c_)
-    lo, hi = min(100.0 * kn[m] / tot[m] for m in per), max(100.0 * kn[m] / tot[m] for m in per)
-    take = T("%d of %d player rows have a recorded outcome (%d markets). Rows, not companies: a company can occupy several rows. Per market, the known outcomes are %s to %s of its rows. Companies that publish accounts are easier to classify, so the known outcomes are not a sample of any market.",
-             "У %d из %d строк игроков записан исход (%d рынков). Строки, а не компании: компания может занимать несколько строк. По рынкам известные исходы составляют от %s до %s строк рынка. Компании, публикующие отчётность, классифицировать легче, поэтому известные исходы - не выборка рынка.") % (
-        allk, alln, len(per), G.pct(lo, lang), G.pct(hi, lang))
-    cap = G.cap4(ctx, lang, "the outcome column of every row of MARKET_PLAYERS.csv, per market", "столбец outcome каждой строки MARKET_PLAYERS.csv по рынкам",
-                 lambda i: True)
-    cap = {k: v.replace("(ids ", "(player rows ").replace("(id ", "(строки игроков ") for k, v in cap.items()}
-    status = G.status_counts(ctx, lang)
-    desc = T("Player rows per market by recorded outcome, known and unknown. ", "Строки игроков по рынкам: известные и неизвестные исходы. ") + "; ".join(
-        "%s: %d of %d known" % (G.rname(m, lang), kn[m], tot[m]) if lang == "en" else "%s: известно %d из %d" % (G.rname(m, lang), kn[m], tot[m]) for m in order) + ". " + take
-    title = T("Recorded outcomes: %d of %d player rows", "Записанные исходы: %d из %d строк игроков") % (allk, alln)
-    P = Page()
-    P.add(STRIPE_DEF)
-    y = P.header(T("OUTCOME COVERAGE", "ПОКРЫТИЕ ИСХОДАМИ"), title,
-                 T("Player rows per market, known outcome against unknown (rows)", "Строки игроков по рынкам: известный и неизвестный исход"), take)
-    y = P.legend(y, [("bar", G.OUT_COL[o], o in G.OUT_HOLLOW, "%s: %d" % (G.term(o, lang), allc[o]), o == "acquired") for o in G.OUTCOME_ORDER if allc[o]])
-    y = P.para(y + 2, T("Cues: acquired is striped, profitable is plain; unknown is hollow with a dashed edge; the number on a segment is its row count.",
-                        "Признаки: acquired - полосатый, profitable - сплошной; unknown - пустой, с пунктирной рамкой; число на отрезке - число строк."),
-               S_SMALL, MUTED, adv=19, gap=4)
-    y = P.para(y, T("market (sorted by share of known outcomes) · known / rows", "рынок (по доле известных исходов) · известно / строк"), S_MIN, MUTED, adv=19, gap=7)
-    mxr = max(tot.values())
-    rows = [dict(name=G.rname(m, lang), right="%d / %d" % (kn[m], tot[m]),
-                 segs=[(per[m][o], G.OUT_COL[o], o in G.OUT_HOLLOW, o == "acquired", True) for o in G.OUTCOME_ORDER], counts=None) for m in order]
-    y = stacked_rows(P, y, rows, mxr)
-    y, cap = capfoot(P, y + 8, ctx, lang, cap, status)
-    return P.save("market-outcome-coverage", lang, y, title, desc), ctx, cap
+    """The desktop function at the phone width (round 6): the phone frame of mobile_market_figs_c sets the width to
+    480 while it runs, so desktop and phone share the five outcome classes, fill styles and segment counts."""
+    import mobile_market_figs_c as mc
+    stem = "market-outcome-coverage"
+    mc._patch()
+    try:
+        mc.CUR.update(stem=stem, lang=lang, wear=False)
+        c, ctx, cap = G.fig_outcome_cover(lang)
+        rel = "%s/%s%s.%s.svg" % (G.OUT, stem, mc.SUFFIX, lang)
+        c.save(rel)
+    finally:
+        mc._unpatch()
+    if mc.VIOLATIONS:
+        raise SystemExit("SELF-CHECK FAILED: text outside x %d..%d:\n  %s" % (mc.X_MIN, mc.X_MAX, "\n  ".join(mc.VIOLATIONS)))
+    return rel, ctx, cap
 
 
 # ---------------------------------------------------------------------------------------------------
@@ -835,33 +812,27 @@ def fig_platforms(lang):
         P.line(MX, y + 4, W - MX, y + 4, LINE, 1, 0.8)
         P.put(MX, y + 28, T(name, name.replace("(US)", "(США)").replace("(content)", "(контент)")), S_BODY + 2, INK, "start", 700, box=CW)
         y += 40
-        for key, en, ru in G.PCATS:
-            if key not in cl:
+        # round 6: one box per verdict (not per cell), its categories listed inside, so a platform whose every rule
+        # is "with conditions" is one box instead of up to five
+        for v in ("A", "C", "B", "N"):
+            keys = [(key, en, ru) for key, en, ru in G.PCATS if key in cl and cl[key][0] == v]
+            if not keys:
                 continue
-            v, q, idl = cl[key]
             ven, vru, col, shp, hol = G.PVERD[v]
-            cat, vw = T(en, ru), T(ven, vru)
-            head_w = 18 + text_width(cat, S_SMALL, True) + text_width("  ·  ", S_SMALL) + text_width(vw, S_BODY, True)
-            one = head_w <= iw
-            h = 10 + (24 if one else 48) + P.height(q, S_BODY, 400, iw, 20) + P.height(idl, S_MIN, 400, iw, 18) + 6
+            vw = T(ven, vru)
+            mark = {"circle": "\u25cf", "diamond": "\u25c6", "tri_down": "\u25bc"}[shp] if not hol else "\u25cb"
+            h = 34 + sum(P.height(T(en, ru), S_SMALL, 700, iw, 20) + P.height(cl[key][1], S_BODY, 400, iw, 20) +
+                         P.height(cl[key][2], S_MIN, 400, iw, 18) + 8 for key, en, ru in keys)
             P.rect(MX, y, CW, h, col, 0.10, col, 1, 8)
-            if one:
-                mark = {"circle": "\u25cf", "diamond": "\u25c6", "tri_down": "\u25bc"}[shp] if not hol else "\u25cb"
-                line_ = "%s  \u00b7  %s %s" % (cat, mark, vw)
-                fit(line_, S_SMALL, iw, True)
-                P.o.append("<text xml:space='preserve' x='%d' y='%d' font-family=\"%s\" font-size='%d' font-weight='700' fill='%s'>%s"
-                           "<tspan fill='%s' font-weight='400'>  \u00b7  </tspan><tspan fill='%s' font-weight='800'>%s %s</tspan></text>"
-                           % (MX + 12, y + 22, FONT, S_SMALL, TEAL, esc(cat), MUTED, col, mark, esc(vw)))
-                top = y + 32
-            else:
-                P.put(MX + 12, y + 20, cat, S_SMALL, TEAL, "start", 700, box=iw)
-                mark = {"circle": "\u25cf", "diamond": "\u25c6", "tri_down": "\u25bc"}[shp] if not hol else "\u25cb"
-                fit("%s %s" % (mark, vw), S_BODY, iw, True)
-                P.o.append("<text xml:space='preserve' x='%d' y='%d' font-family=\"%s\" font-size='%d' font-weight='800' fill='%s'>%s %s</text>"
-                           % (MX + 12, y + 45, FONT, S_SMALL, col, mark, esc(vw)))
-                top = y + 54
-            yy = P.para(top, q, S_BODY, INK, x=MX + 12, width=iw, adv=20)
-            P.para(yy, idl, S_MIN, MUTED, x=MX + 12, width=iw, adv=18)
+            fit("%s %s" % (mark, vw), S_SMALL, iw, True)
+            P.o.append("<text xml:space='preserve' x='%d' y='%d' font-family=\"%s\" font-size='%d' font-weight='800' fill='%s'>%s %s</text>"
+                       % (MX + 12, y + 24, FONT, S_SMALL, col, mark, esc(vw)))
+            yy = y + 34
+            for key, en, ru in keys:
+                _, q, idl = cl[key]
+                yy = P.para(yy, T(en, ru), S_SMALL, TEAL, 700, x=MX + 12, width=iw, adv=20)
+                yy = P.para(yy, q, S_BODY, INK, x=MX + 12, width=iw, adv=20)
+                yy = P.para(yy, idl, S_MIN, MUTED, x=MX + 12, width=iw, adv=18) + 8
             y += h + 8
         miss = [T(en, ru) for key, en, ru in G.PCATS if key not in cl]
         if miss:

@@ -64,8 +64,14 @@ def txt_col(col):
     return G.TINT_TEXT.get(col, col)
 
 
+TINT_ALPHA = {T1: (GREEN, 0.45), T2: (BLOCKED, 0.45)}   # derived tints drawn as their theme key at alpha (no off-theme hex)
+
+
 def bar_svg(x, y, w, h, col, hollow):
     w = max(w, 2)
+    if not hollow and col in TINT_ALPHA:
+        base, op = TINT_ALPHA[col]
+        return "<rect x='%.1f' y='%.1f' width='%.1f' height='%.1f' rx='2' fill='%s' fill-opacity='%.2f'/>" % (x, y, w, h, base, op)
     if hollow:
         return ("<rect x='%.1f' y='%.1f' width='%.1f' height='%.1f' rx='2' fill='none' stroke='%s' stroke-width='1.4' "
                 "stroke-dasharray='4 2'/>" % (x + 0.7, y + 0.7, max(w - 1.4, 1), h - 1.4, col))
@@ -290,8 +296,10 @@ def p_mark_line(P, x, w, mk, tail):
         return
     rest = "\u00a0· " + G.loc(tail) if tail else ""     # no-break space: a leading plain space is dropped at the tspan seam
     if rest and text_width(rest, S_MIN) + ww + 22 <= w:
+        # the space before '·' is an explicit dx: renderers drop a space at a tspan seam (r5: "VERIFIED· R1-…")
         P.add("<text x='%.1f' y='%.1f' font-family=\"%s\" font-size='%d' text-anchor='start'><tspan fill='%s' font-weight='700'>%s</tspan>"
-              "<tspan fill='%s' font-weight='400'>%s</tspan></text>" % (x + 22, P.y + S_MIN, FONT, S_MIN, txt_col(mk["col"]), esc(word), MUTED, esc(rest)))
+              "<tspan fill='%s' font-weight='400' dx='%.1f'>%s</tspan></text>" % (x + 22, P.y + S_MIN, FONT, S_MIN, txt_col(mk["col"]), esc(word), MUTED,
+                                                                                text_width(" ", S_MIN), esc(rest.lstrip("\u00a0"))))
         P.y += ADV_P
         return
     P.put(x + 22, P.y + S_MIN, word, S_MIN, txt_col(mk["col"]), "start", 700, box=w - 22)
@@ -468,7 +476,7 @@ def outcomes(lang):
                     cell("R12-015", T("%s · change %s (D64)", "%s · изменение %s (D64)") % (per("R12-015"), G.pct(d64["value"], lang, True))),
                     empty(T("no profit row in the register", "строки прибыли в реестре нет"))],
              note=T("Nine months to 30 Jun 2026: %s (R12-016), already more than the whole of fiscal 2025.",
-                    "За девять месяцев по 30 июня 2026: %s (R12-016) - уже больше, чем за весь 2025 ф. г.") % G.fmt_row(g("R12-016"), lang)),
+                    "За девять месяцев по 30 июня 2026: %s (R12-016) \u2013 уже больше, чем за весь 2025 ф. г.") % G.fmt_row(g("R12-016"), lang)),
         dict(name="Lindt & Sprüngli", sub=T("chocolate, Switzerland", "шоколад, Швейцария"), mark=PROF,
              cells=[cell("R12-028", T("group sales, %s · R12-028", "продажи группы, %s · R12-028") % per("R12-028")),
                     cell("R12-030", T("price effect in organic growth; volume / mix %s (R12-030, R12-031)",
@@ -478,7 +486,7 @@ def outcomes(lang):
         dict(name="Kaluga Queen", sub=T("caviar, China", "икра, Китай"), mark=PROF,
              cells=[cell("R15-043", "%s · R15-043" % per("R15-043")), empty(T("no prior-year row", "строки за прошлый год нет")),
                     cell("R15-044", T("net profit · R15-044", "чистая прибыль · R15-044"), GREEN)],
-             note=T("Caviar is %s of revenue; %s sold in 2025 (R15-045, R15-046).", "Икра - %s выручки; продано %s в 2025 г. (R15-045, R15-046).") % (
+             note=T("Caviar is %s of revenue; %s sold in 2025 (R15-045, R15-046).", "Икра \u2013 %s выручки; продано %s в 2025 г. (R15-045, R15-046).") % (
                  G.pct(g("R15-045")["value"], lang), G.fmt_row(g("R15-046"), lang))),
     ]
     sts = {g(i)["status"] for i in ctx.ids if G.FIG_ID.match(i)}
@@ -487,12 +495,12 @@ def outcomes(lang):
     loss = [r["name"].split(" (")[0] for r in rows if r["mark"] is LOSS]
     prof = [r["name"].split(" (")[0] for r in rows if r["mark"] is PROF]
     take = T("Of %d closest comparables, %d report a loss (%s) and %d a profit (%s); Oura's revenue grew %s, but no profit figure is filed.",
-             "Из %d ближайших аналогов %d показывают убыток (%s), %d - прибыль (%s); выручка Oura выросла на %s, но цифры прибыли нет.") % (
+             "Из %d ближайших аналогов %d показывают убыток (%s), %d \u2013 прибыль (%s); выручка Oura выросла на %s, но цифры прибыли нет.") % (
         len(rows), len(loss), ", ".join(loss), len(prof), ", ".join(prof), G.pct(d64["value"], lang, True))
     sec = dict(head=T("RESULTS AS FILED, LATEST YEAR", "РЕЗУЛЬТАТЫ ПО ОТЧЁТНОСТИ, ПОСЛЕДНИЙ ГОД"), name_w=232,
                cols=[(T("Revenue, latest", "Выручка, последняя"), 196), (T("Earlier, or change", "Раньше или изменение"), 250),
                      (T("Profit or loss", "Прибыль или убыток"), 214)], rows=rows)
-    status = G.stat_line("Status - results from company filings, by row status: ", "Статус - результаты из отчётности компаний, по статусу строк: ",
+    status = G.stat_line("Status \u2013 results from company filings, by row status: ", "Статус \u2013 результаты из отчётности компаний, по статусу строк: ",
                          [i for i in ctx.ids if G.FIG_ID.match(i)], lang, [G.der_note(["D63", "D64", "D69"], lang)])
     cap, _ = G.captions(ctx, lang)
     return finish({}, lang, T("Closest comparables: who makes money", "Ближайшие аналоги: кто зарабатывает"),
@@ -518,7 +526,7 @@ def cultured(lang):
              cells=[dict(v=G.pct(d01["value"], lang, True), col=BLOCKED if float(d01["value"]) < 0 else GREEN, sub="D01")],
              note=T("Cumulative 2016–2025: %s (R1-003, %s).", "Нарастающим итогом за 2016–2025: %s (R1-003, %s).") % (
                  G.fmt_row(g("R1-003"), lang), G.sword(g("R1-003")["status"], lang))),
-        dict(name=T("Companies dedicated to cultivated meat", "Компании, занятые клеточным мясом"), sub="R1-006, R1-005", mark=st("R1-005"),
+        dict(name=T("Companies dedicated to cultivated meat", "Компании, занятые культивируемым мясом"), sub="R1-006, R1-005", mark=st("R1-005"),
              bars=[one("R1-006", per("R1-006")), one("R1-005", per("R1-005"))], cells=[dict(v="", sub="")]),
         dict(name=T("Cleared to sell, and selling consistently", "Разрешение на продажу и устойчивые продажи"), sub="R1-007, R1-008", mark=st("R1-007"),
              bars=[one("R1-007", T("cleared", "разрешено")), one("R1-008", T("selling", "продают"))], cells=[dict(v="", sub="")]),
@@ -530,7 +538,7 @@ def cultured(lang):
     fsanz_d = _dt.datetime.strptime(g("R10-037")["value_text"].strip(), "%d %B %Y").date()
     apv = [
         ("R10-037", T("FSANZ (Australia, New Zealand)", "FSANZ (Австралия, Новая Зеландия)"),
-         T("Approved cell-cultured quail (Vow)", "Одобрена клеточная перепёлка (Vow)"), INK, G.ddate(fsanz_d, lang)),
+         T("Approved cell-cultured quail (Vow)", "Одобрена культивируемая перепёлка (Vow)"), INK, G.ddate(fsanz_d, lang)),
         ("R10-038", "US FDA / USDA-FSIS", T("Three approvals: Wildtype, Mission Barns, Believer", "Три одобрения: Wildtype, Mission Barns, Believer"), INK, per("R10-038")),
         ("R1-009", T("US states", "Штаты США"), T("%s states ban sales, for now or indefinitely", "%s штатов запрещают продажу, временно или бессрочно") % G.fmt_row(g("R1-009"), lang),
          BLOCKED, per("R1-009")),
@@ -569,11 +577,11 @@ def cultured(lang):
         G.fnum(g("R1-007")["value"], lang), G.fnum(g("R1-008")["value"], lang), G.fnum(g("R1-009")["value"], lang)))
     if float(d01["value"]) >= 0:
         raise SystemExit("cultured-meat: the takeaway says investment fell")
-    status = G.stat_line("Status - by row status: ", "Статус - по статусу строк: ", [i for i in ctx.ids if G.FIG_ID.match(i)], lang,
+    status = G.stat_line("Status \u2013 by row status: ", "Статус \u2013 по статусу строк: ", [i for i in ctx.ids if G.FIG_ID.match(i)], lang,
                          [G.der_note(["D01"], lang), T("modelled costs (R10-046..048) are models; the sources are VERIFIED",
-                                                       "модельная себестоимость (R10-046..048) - это модели; источники проверены")])
+                                                       "модельная себестоимость (R10-046..048) \u2013 это модели; источники проверены")])
     cap, _ = G.captions(ctx, lang)
-    return finish({}, lang, T("Cultivated meat: money down, few companies selling", "Клеточное мясо: денег меньше, продают немногие"),
+    return finish({}, lang, T("Cultivated meat: money down, few companies selling", "Культивируемое мясо: денег меньше, продаж мало"),
                   T("Investment and companies, where it may be sold, and modelled cost", "Инвестиции и компании, где можно продавать, модельная себестоимость"),
                   T("SOURCED FIGURES", "ЦИФРЫ ИЗ ИСТОЧНИКОВ"), take, secs, ctx, cap, status)
 
@@ -633,7 +641,7 @@ def funding(lang):
                sub=T("R22-081, R22-082 · round announced %s", "R22-081, R22-082 · раунд объявлен %s") % G.ddate(_dt.date.fromisoformat(e81["source_date"]), lang),
                cells=[dict(v=G.money(e82["value"], e82["unit"], lang), col=INK, sub="")], mark=st("R22-082"),
                note=T("%s full applications came in for the %s cut-off (R22-078), a different round: no success rate is computed.",
-                      "На срок подачи %s пришло %s полных заявок (R22-078) - это другой раунд, поэтому доля успеха не считается.") % (
+                      "На срок подачи %s пришло %s полных заявок (R22-078) \u2013 это другой раунд, поэтому доля успеха не считается.") % (
                    (G.fnum(e78["value"], lang), G.period(re.sub(r"\s*cut-off$", "", e78["period"]), lang)) if lang == "en" else
                    (G.period(re.sub(r"\s*cut-off$", "", e78["period"]), lang), G.fnum(e78["value"], lang))))]
     kz = [money_row("R29-024", T("QazInnovations innovation grant, stage 2, up to", "QazInnovations, инновационный грант, этап 2, до")),
@@ -643,16 +651,16 @@ def funding(lang):
     secs = [dict(head=T("SHARE OF APPLICATIONS THAT GOT MONEY", "ДОЛЯ ЗАЯВОК, ПОЛУЧИВШИХ ДЕНЬГИ"), name_w=420, bar_w=520, scale=scale,
                  bar_head=T("one scale, 0 to %d%%", "одна шкала, от 0 до %d %%") % scale, rows=rates,
                  note=T("NIH: all competing applications, not SBIR only. QazInnovations shares are our division of the printed counts; stage-2 applicants have passed stage 1.",
-                        "NIH: все конкурсные заявки, не только SBIR. Доли QazInnovations - наше деление напечатанных чисел; на этап 2 подают прошедшие этап 1.")),
+                        "NIH: все конкурсные заявки, не только SBIR. Доли QazInnovations \u2013 наше деление напечатанных чисел; на этап 2 подают прошедшие этап 1.")),
             dict(head=T("LARGEST AMOUNTS, BY THE ENTITY THAT CAN APPLY", "НАИБОЛЬШИЕ СУММЫ ПО ЮРЛИЦУ, КОТОРОЕ МОЖЕТ ПОДАТЬ ЗАЯВКУ"), name_w=600, cols=cols,
                  rows=[dict(r, name=T("US · ", "США · ") + r["name"]) for r in us] + [dict(r, name=T("UK · ", "Великобритания · ") + r["name"]) for r in uk] +
                  [dict(r, name=T("KZ · ", "Казахстан · ") + r["name"]) for r in kz])]
     for sec in secs:
         one_status(sec, lang)
     take = T("Between %s and %s of applications get money; the largest awards are %s (SBIR Phase II), %s (EIC grant) and %s (Science Fund), not converted.",
-             "Деньги получают от %s до %s заявок; наибольшие суммы - %s (SBIR, фаза II), %s (грант EIC) и %s (Научный фонд), без пересчёта.") % (
+             "Деньги получают от %s до %s заявок; наибольшие суммы \u2013 %s (SBIR, фаза II), %s (грант EIC) и %s (Научный фонд), без пересчёта.") % (
         lo["bars"][0]["txt"], hi["bars"][0]["txt"], G.amount(g("R22-123"), lang), G.amount(g("R22-085"), lang), G.amount(g("R29-030"), lang))
-    status = G.stat_line("Status - by row status: ", "Статус - по статусу строк: ", [i for i in ctx.ids if G.FIG_ID.match(i)], lang)
+    status = G.stat_line("Status \u2013 by row status: ", "Статус \u2013 по статусу строк: ", [i for i in ctx.ids if G.FIG_ID.match(i)], lang)
     cap, _ = G.captions(ctx, lang)
     return finish({}, lang, T("Funding routes: odds and ceilings", "Финансирование: шансы и потолки"),
                   T("Success rates on one scale; ceilings in their own currency", "Доли успеха на одной шкале; потолки в своей валюте"),
@@ -734,7 +742,7 @@ def gaps(lang):
     arows = [dict(name=lab, sub=e, bars=[dict(segs=[(ac[k], col, False)], txt=G.fnum(ac[k], lang, 0))])
              for k, lab, e, col in (("kept", T("kept in the register", "оставлено в реестре"), T("status kept, or kept with a corrected field", "статус сохранён или исправлено поле"), GREEN),
                                     ("downgraded", T("downgraded to SECONDARY", "понижено до «вторичного источника»"), "", PLANNED),
-                                    ("removed", T("removed from the register", "исключено из реестра"), T("duplicates, unrelated keyword hits and mismatches; ids are in the log", "дубликаты, посторонние совпадения и расхождения; id - в журнале"), BLOCKED))
+                                    ("removed", T("removed from the register", "исключено из реестра"), T("duplicates, unrelated keyword hits and mismatches; ids are in the log", "дубликаты, посторонние совпадения и расхождения; id \u2013 в журнале"), BLOCKED))
              if ac[k]]
     vmax = max(max(vc.values()), max(ac.values()))
     grows = [dict(name=nm(m), sub="", bars=[dict(segs=[(per[m][k], col, hol) for k, col, hol in GAP4], txt=str(tot[m]))])
@@ -746,19 +754,18 @@ def gaps(lang):
             dict(head=T("VERIFICATION: %s VERDICTS IN %d ROUNDS", "ПРОВЕРКА: %s ВЕРДИКТОВ ЗА %d РАУНДА") % (G.fnum(len(VL), lang, 0), len(rounds)),
                  name_w=470, bar_w=610, scale=vmax, rows=vrows),
             dict(head=T("WHAT HAPPENED TO THE CHECKED ROWS", "ЧТО СТАЛО С ПРОВЕРЕННЫМИ СТРОКАМИ"), name_w=470, bar_w=610, scale=vmax, rows=arows)]
-    n_fig = sum(1 for r in VL if r["kind"] == "fig")
-    ok_fig = sum(1 for r in VL if r["kind"] == "fig" and r["verdict"] == "CONFIRMED")
-    take = T("%d of %d gap rows are still open, %d are closed or partly closed and %d contradicted. Of %s figure checks, %s were CONFIRMED; %d checked rows were removed.",
-             "%d из %d пробелов ещё открыты, %d закрыты полностью или частично, %d опровергнуты. Из %s проверок цифр %s CONFIRMED; %d проверенных строк исключено.") % (
-        allc["open"], len(G.GAP), allc["closed"] + allc["partly"], allc["contra"], G.fnum(n_fig, lang, 0), G.fnum(ok_fig, lang, 0), ac["removed"])
+    # the headline counts exactly what the verdict panel draws: every logged verdict (figure and view rows, all rounds)
+    take = T("%d of %d gap rows are still open, %d are closed or partly closed and %d contradicted. Of %s logged verdicts (%d rounds), %s were CONFIRMED; %d checked rows were removed.",
+             "%d из %d пробелов ещё открыты, %d закрыты полностью или частично, %d опровергнуты. Из %s вердиктов в журнале (%d раунда) %s CONFIRMED; %d проверенных строк исключено.") % (
+        allc["open"], len(G.GAP), allc["closed"] + allc["partly"], allc["contra"], G.fnum(len(VL), lang, 0), len(rounds), G.fnum(vc["CONFIRMED"], lang, 0), ac["removed"])
     used = sorted({G.FIG[r["base"]]["retrieved_date"] for r in VL if r["base"] in G.FIG} | {G.VIEW[r["base"]]["retrieved_date"] for r in VL if r["base"] in G.VIEW})
     nr = {"en": {2: "two", 3: "three", 4: "four"}, "ru": {2: "два", 3: "три", 4: "четыре"}}
-    cap = {"en": "Source: MARKET_GAPS.csv, rows %s (all %d); MARKET_VERIFICATION_LOG.csv, all %d verdict rows (%s rounds); retrieved %s." % (
-               G.idspan(list(G.GAP)), len(G.GAP), len(VL), nr["en"].get(len(rounds), len(rounds)), G.fmt_dates(used, "en")),
-           "ru": "Источник: MARKET_GAPS.csv, строки %s (все %d); MARKET_VERIFICATION_LOG.csv, все %d строк вердиктов (%s раунда); получено %s." % (
-               G.idspan(list(G.GAP)), len(G.GAP), len(VL), nr["ru"].get(len(rounds), len(rounds)), G.fmt_dates(used, "ru"))}
-    status = T("Status - register bookkeeping, not market figures: gap rows counted by result; verification verdicts and actions counted as logged.",
-               "Статус - учёт по реестрам, а не рыночные цифры: пробелы сосчитаны по результату; вердикты и действия проверки - как записаны в журнале.")
+    cap = {"en": "Source: MARKET_GAPS.csv, rows %s (all %d); MARKET_VERIFICATION_LOG.csv, all %s verdict rows (%s rounds); retrieved %s." % (
+               G.idspan(list(G.GAP)), len(G.GAP), G.fnum(len(VL), "en", 0), nr["en"].get(len(rounds), len(rounds)), G.fmt_dates(used, "en")),
+           "ru": "Источник: MARKET_GAPS.csv, строки %s (все %d); MARKET_VERIFICATION_LOG.csv, все %s строк вердиктов (%s раунда); получено %s." % (
+               G.idspan(list(G.GAP)), len(G.GAP), G.fnum(len(VL), "ru", 0), nr["ru"].get(len(rounds), len(rounds)), G.fmt_dates(used, "ru"))}
+    status = T("Status \u2013 register bookkeeping, not market figures: gap rows counted by result; verification verdicts and actions counted as logged.",
+               "Статус \u2013 учёт по реестрам, а не рыночные цифры: пробелы сосчитаны по результату; вердикты и действия проверки \u2013 как записаны в журнале.")
     return finish({}, lang, T("What is still unknown, and how figures were checked", "Что неизвестно и как проверялись цифры"),
                   T("Gap rows per market, then the verification verdicts", "Пробелы по рынкам, затем вердикты проверки"),
                   T("GAPS AND CHECKS", "ПРОБЕЛЫ И ПРОВЕРКИ"), take, secs, ctx, cap, status,
@@ -773,12 +780,47 @@ GATE_KIND = {"approval": ["R10-037", "R10-038", "R10-039", "R10-041", "R10-018",
              "scope": ["R10-017", "R10-019", "R13-012", "R15-006", "R15-007"]}
 
 
+# what each rule requires, in at most 8 words: a plain reading of the row's own quote (MARKET_SOURCE_CACHE.csv),
+# EN and RU; numbers are the row's (24 criteria, 5 and 10 articles, 9-12 months, >50 %)
+GATE_REQ = {
+    "R11-003": ("Over 50% owned by US citizens or residents", "Более 50 % - у граждан или резидентов США"),
+    "R11-004": ("A place of business in the US", "Место ведения бизнеса в США"),
+    "R11-012": ("May take part, but without EDF funding", "Участие возможно, но без денег EDF"),
+    "R13-013": ("No probiotic or prebiotic health claim authorised", "Ни одного разрешённого заявления о пробиотиках"),
+    "R13-014": ("\"Probiotic\" on food is a health claim", "«Пробиотик» на этикетке - уже заявление о здоровье"),
+    "R13-015": ("No approved health claims for probiotics", "Одобренных заявлений о пробиотиках нет"),
+    "R13-003": ("A disease claim makes a supplement a drug", "Заявление о болезни делает добавку лекарством"),
+    "R13-012": ("Live organisms against disease: a biological product", "Живые организмы против болезни - биопрепарат"),
+    "R13-005": ("Food claims only from nutritive value", "У обычной еды - только эффекты питательной ценности"),
+    "R10-017": ("Stimulates plant nutrition, not by its nutrients", "Стимулирует питание растений, не за счёт питательных веществ"),
+    "R10-018": ("Notified-body assessment required (no Module A)", "Нужна оценка нотифицированным органом (без модуля A)"),
+    "R10-019": ("Out of plant-protection rules since 15 July 2019", "Вне правил о защите растений с 15 июля 2019 г."),
+    "R10-037": ("Cultured quail permitted as food, 18 June 2025", "Культивированная перепёлка разрешена 18 июня 2025 г."),
+    "R10-038": ("FDA / USDA clearance; three cleared in 2025", "Допуск FDA / USDA; трое допущены в 2025 г."),
+    "R10-039": ("EFSA: one application so far, none approved", "EFSA: пока одна заявка, одобрений нет"),
+    "R10-041": ("Review takes 9 to 12 months", "Рассмотрение занимает от 9 до 12 месяцев"),
+    "R15-009": ("Authorised firms may not deal in NFTs", "Лицензированным фирмам NFT запрещены"),
+    "R15-006": ("Unique non-fungible crypto-assets are outside MiCA", "Уникальные невзаимозаменяемые криптоактивы - вне MiCA"),
+    "R15-007": ("NFTs in a series may fall under MiCA", "NFT в серии могут подпадать под MiCA"),
+    "R14-034": ("Meet 24 quality criteria", "Соответствовать 24 критериям качества"),
+    "R14-035": ("New journals judged on those criteria only", "Новые журналы оцениваются только по ним"),
+    "R14-036": ("At least 5 research articles a year", "Не менее 5 научных статей в год"),
+    "R14-037": ("10 open-access articles before applying", "10 статей в открытом доступе до заявки"),
+    "R11-029": ("Class I, no premarket notification", "Класс I, без предрыночного уведомления"),
+    "R11-030": ("Minimally manipulated, homologous use only", "Минимальная обработка, только гомологичное применение"),
+    "R11-031": ("Otherwise regulated as a drug, device or biologic", "Иначе - как лекарство, изделие или биопрепарат"),
+}
+
+
 def gates(lang):
     T = G.tt(lang)
     ctx = G.Ctx()
     kind_of = {rid: k for k, ids in GATE_KIND.items() for rid in ids}
     if sorted(kind_of) != sorted(G.GATES) or len(kind_of) != sum(len(v) for v in GATE_KIND.values()):
         raise SystemExit("regulatory-gates: every gate row needs exactly one kind")
+    if set(GATE_REQ) != set(G.GATES) or any(len(en.split()) > 8 for en, _ in GATE_REQ.values()):
+        raise SystemExit("regulatory-gates: every gate row needs a requirement of at most 8 words")
+    req = lambda rid: GATE_REQ[rid][0 if lang == "en" else 1]
     rows = [ctx.g(rid) for rid in G.GATES]
     order = [r["market_id"] for r in G.REG]
     heads = {"approval": T("HOW A PRODUCT GETS TO MARKET", "КАК ПРОДУКТ ПОПАДАЕТ НА РЫНОК"),
@@ -790,7 +832,8 @@ def gates(lang):
         rs = sorted([r for r in rows if kind_of[r["id"]] == k], key=lambda r: (order.index(r["market_id"]), r["id"]))
         secs.append(dict(head="%s (%d)" % (heads[k], len(rs)), name_w=450, phone_inline=True,
                          cols=[(T("market", "рынок"), 210), (T("authority or text · row", "орган или документ · строка"), 270)],
-                         rows=[dict(name=G.cap1(G.reg_text(r["id"], "metric", lang)), sub="", mark=status_mark(r["status"], lang),
+                         rows=[dict(name=req(r["id"]), sub=T("rule: ", "правило: ") + G.reg_text(r["id"], "metric", lang),
+                                    mark=status_mark(r["status"], lang),
                                     cells=[dict(v=G.rname(r["market_id"], lang), col=INK, sub="", small=True),
                                            dict(v="%s · %s" % (G.ent_ru(r["entity"], lang), r["id"]), col=MUTED, sub="", small=True)])
                                for r in rs]))
@@ -803,9 +846,9 @@ def gates(lang):
         ", ".join("%d %s" % (cnt[s], s) for s in ("VERIFIED", "SECONDARY", "THIRD-PARTY ESTIMATE") if cnt[s]))
     status = G.stat_line("Status - by row status: ", "Статус - по статусу строк: ", [r["id"] for r in rows], lang)
     cap, _ = G.captions(ctx, lang)
-    desc_extra = T("Rules: ", "Правила: ") + "; ".join("%s - %s (%s)" % (G.rname(r["market_id"], lang), G.cap1(G.reg_text(r["id"], "metric", lang)), r["id"]) for r in rows) + "."
+    desc_extra = T("Rules: ", "Правила: ") + "; ".join("%s - %s: %s (%s)" % (G.rname(r["market_id"], lang), G.cap1(G.reg_text(r["id"], "metric", lang)), req(r["id"]), r["id"]) for r in rows) + "."
     fig = finish({}, lang, T("Regulatory gates that decide entry", "Регуляторные условия, от которых зависит вход"),
-                 T("One row per rule, grouped by what it decides; wording as registered", "Одна строка на правило, по тому, что оно решает; формулировки из реестра"),
+                 T("What each rule requires, grouped by what it decides; rule names as registered", "Что требует каждое правило, по тому, что оно решает; названия правил из реестра"),
                  T("ENTRY GATES", "УСЛОВИЯ ДОПУСКА"), take, secs, ctx, cap, status, desc_extra)
     return fig
 

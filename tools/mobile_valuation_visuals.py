@@ -78,9 +78,10 @@ def unit_label(v, lang):
 class Page:
     """Sequential single-column layout; y is the top of the next free line."""
 
-    def __init__(self, c, glow_cols, seed):
+    def __init__(self, c, glow_cols, seed, flat=False):
+        """flat=True: the family style of the README figures (no starfield, glow, 3D edge or credit line)."""
         self.c, self.o, self.y = c, [], 0
-        self.glow_cols, self.seed = glow_cols, seed
+        self.glow_cols, self.seed, self.flat = glow_cols, seed, flat
         self.marker = False
         self.o.append(text(M, 32, c["tag"], 16, TEAL, "start", 700, 2, CW))
         self.y = 46
@@ -122,6 +123,12 @@ class Page:
         idx, y0, x, w = tok
         self.y += 6
         h = int(self.y - y0)
+        if self.flat:
+            tmp = []
+            V.vpanel(tmp, x, y0, w, h, dashed=dashed)
+            self.o[idx:idx] = tmp
+            self.y += 16
+            return
         tmp = []
         glass(tmp, x, int(y0), w, h, col, op, RADIUS, glow_col=col if glow else None)
         if edge:
@@ -178,6 +185,9 @@ class Page:
         c = self.c
         if foot and c.get("foot"):
             self.lines(c["foot"], 15, MUTED, 400, gap=6)
+        if self.flat:
+            H = int(self.y) + 12
+            return "\n".join([svg_open(W, H, c["title"], c["desc"])] + self.o + ["</svg>\n"]), H
         self.o.append(text(W - M, self.y + 15, CREDIT, 15, MUTED, "end", 400, 0, CW))
         self.y += 26
         H = int(self.y) + 6
@@ -204,41 +214,62 @@ def scen_row(P, label, sub, lo, hi, vmax, col, val, glow=False, vsize=17):
 # --- dashboard ----------------------------------------------------------------------------------
 def dashboard(lang):
     c = V.VAL_DASH[lang]
-    P = Page(c, (VIOLET, TEAL), 7)
-    P.lines(c["scen_lbl"], 17, TEAL, 800, spacing=1.2, gap=8)
-    for i, (label, sub, (lo, hi), col, val) in enumerate(c["scen"]):
-        scen_row(P, label, sub, lo, hi, 24e6, col, val, glow=(i == 2))
-    P.axis(M, W - M - 8, 24e6, 5e6, lang)
+    P = Page(c, (VIOLET, TEAL), 7, flat=True)
+    P.lines(c["scen_lbl"], 15, MUTED, 700, spacing=0.8, gap=10)
+    x0, x1, vmax = M, W - M - 8, 24e6
+    ppm = (x1 - x0) / vmax
+    for label, sub, (lo, hi), kind, val in c["scen"]:
+        V.vglyph(P.o, kind, M, P.y + 16)
+        P.lines(label, 16, INK, 700, M + V.VGW, CW - V.VGW)
+        P.lines(sub, 15, MUTED, 400, M + V.VGW, CW - V.VGW)
+        P.lines(val, 18, INK, 700, M + V.VGW, CW - V.VGW)
+        P.o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-width='1.2'/>"
+                   % (x0, P.y + 15, x1, P.y + 15, LINE))
+        V.vbar(P.o, x0 + lo * ppm, P.y + 5, max((hi - lo) * ppm, 6), 20, kind)
+        P.y += 48
+    P.axis(x0, x1, vmax, 5e6, lang)
+    P.y += 8
 
-    tok = P.open_card()
-    P.lines(c["core_lbl"], 17, TEAL, 800, P.ix, P.iw, spacing=0.6, gap=8)
+    tok = P.open_card(pad=16)
+    V.vglyph(P.o, "computed", P.ix, P.y + 15)
+    P.lines(c["core_lbl"], 15, TEAL, 700, P.ix + V.VGW, P.iw - V.VGW, spacing=0.8, gap=10)
     total = CORE[1]
-    segs = [AION[1], HIER[1], OTHER[1]]
-    bx, bw_all, x = P.ix, P.iw - 10, P.ix
-    for i, v in enumerate(segs):
-        w = bw_all * v / total
-        bar3d_h(P.o, x, P.y + 8, w - 3, 26, SEG_COLORS[i], depth=8, shimmer=(i == 0))
+    x = P.ix
+    for i, v in enumerate([AION[1], HIER[1], OTHER[1]]):
+        w = P.iw * v / total
+        P.o.append("<rect x='%.1f' y='%d' width='%.1f' height='24' rx='3' fill='%s'/>" % (x, P.y, w - 3, SEG_COLORS[i]))
         x += w
-    P.y += 8 + 26 + 12
+    P.y += 34
     for i, name in enumerate(c["seg_lbl"]):
-        P.o.append("<rect x='%d' y='%d' width='14' height='14' rx='3' fill='%s'/>" % (P.ix, P.y + 3, SEG_COLORS[i]))
-        P.lines(name, 15, INK, 600, P.ix + 22, P.iw - 22)
-    P.y += 4
-    P.num(fmt_usd(total), 28, GREEN, P.ix, width=P.iw)
-    P.lines(c["core_total"], 15, MUTED, 400, P.ix, P.iw, gap=12)
+        P.o.append("<rect x='%d' y='%d' width='13' height='13' rx='2' fill='%s'/>" % (P.ix, P.y + 4, SEG_COLORS[i]))
+        P.lines(name, 15, INK, 700, P.ix + V.VGW, P.iw - V.VGW)
+    P.lines(c["other_note"], 15, MUTED, 400, P.ix, P.iw, gap=10)
+    P.lines(V.usd(total, lang), 30, INK, 800, P.ix, P.iw)
+    P.lines(c["core_total"], 15, TEAL, 700, P.ix, P.iw, gap=14)
     P.lines(c["range_lbl"], 15, MUTED, 400, P.ix, P.iw, gap=4)
     wx0, wx1, wvmax = P.ix + 4, P.ix + P.iw - 4, 2.5e6
-    wy = P.y + 10
-    P.o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-opacity='0.5'/>" % (wx0, wy, wx1, wy, LINE))
-    for v, lbl, col in ((CORE[0], c["core_p10"], MUTED), (CORE[1], c["core_p50"], GREEN), (CORE[2], c["core_p90"], MUTED)):
-        xx = wx0 + v * (wx1 - wx0) / wvmax
-        P.o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='2.4'/>" % (xx, wy - 9, xx, wy + 9, col))
-        P.o.append(text("%.1f" % xx, wy + 28, lbl, 15, col, "middle", 700, 0, 60))
-        P.o.append(text("%.1f" % xx, wy + 47, fmt_usd(v), 15, col, "middle", 600, 0, 110))
-    P.y = wy + 56
-    P.close_card(tok, LINE, 0.6, glow=True, edge=False)
-    for s_txt, col in c["chips"]:
-        P.chip(s_txt, col)
+    wy = P.y + 12
+    pos = [wx0 + v * (wx1 - wx0) / wvmax for v in CORE]
+    P.o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='1.8'/>" % (pos[0], wy, pos[2], wy, TEAL))
+    for xx, v, lbl in zip(pos, CORE, (c["core_p10"], c["core_p50"], c["core_p90"])):
+        P.o.append("<line x1='%.1f' y1='%d' x2='%.1f' y2='%d' stroke='%s' stroke-width='1.8'/>" % (xx, wy - 8, xx, wy + 8, TEAL))
+        P.o.append(text("%.1f" % xx, wy + 28, lbl, 15, INK, "middle", 700, 0, 60))
+    P.y = wy + 40
+    for v, lbl in zip(CORE, (c["core_p10"], c["core_p50"], c["core_p90"])):
+        P.lines("%s %s" % (lbl, V.usd(v, lang)), 15, INK, 700 if lbl == "P50" else 400, P.ix, P.iw)
+    P.close_card(tok, LINE)
+
+    P.lines(c["ref_lbl"], 15, MUTED, 700, spacing=0.8, gap=10)
+    for head, sub, kind in c["chips"]:
+        tok = P.open_card(pad=14)
+        V.vglyph(P.o, kind, P.ix, P.y + 17)
+        P.lines(head, 17, INK, 700, P.ix + V.VGW, P.iw - V.VGW)
+        P.lines(sub, 15, MUTED, 400, P.ix, P.iw)
+        P.close_card(tok, LINE, dashed=(kind == "cond"))
+    for kind, word in c["legend"]:
+        V.vglyph(P.o, kind, M, P.y + 15)
+        P.lines(word, 15, MUTED, 400, M + V.VGW, CW - V.VGW, gap=4)
+    P.y += 10
     return P.finish("dashboard", lang)
 
 
@@ -337,31 +368,47 @@ def crowdfunding(lang):
 # --- component map ------------------------------------------------------------------------------
 def comp_map(lang):
     c = V.VAL_MAP[lang]
-    P = Page(c, (TEAL, VIOLET), 59)
-    for i, (title, lines, method, col) in enumerate(c["cards"]):
-        tok = P.open_card()
-        P.lines(title, 16, INK, 700, P.ix, P.iw, gap=4)
+    P = Page(c, (TEAL, VIOLET), 59, flat=True)
+    for title, lines, method, kind, word in c["cards"]:
+        tok = P.open_card(pad=14)
+        P.lines(title, 17, INK, 700, P.ix, P.iw, gap=4)
+        status_row(P, kind, word)
         for ln in lines:
-            P.lines(ln, 15, MUTED, 400, P.ix, P.iw)
-        P.y += 4
-        P.lines(method, 15, col, 800, P.ix, P.iw)
-        P.close_card(tok, col, 0.5, glow=(i < 3), dashed=(i < 3))
+            P.lines(ln, 15, INK, 400, P.ix, P.iw)
+        P.lines(method, 15, MUTED, 400, P.ix, P.iw)
+        P.close_card(tok, LINE, dashed=(kind == "cond"))
+    legend(P, c["legend"])
     return P.finish("map", lang)
+
+
+def status_row(P, kind, word):
+    """Glyph + bold status word (family grammar) inside a card."""
+    V.vglyph(P.o, kind, P.ix, P.y + 15)
+    col = V.VKIND[kind] if kind in ("computed", "model", "app") else MUTED
+    P.lines(word, 15, col, 700, P.ix + V.VGW, P.iw - V.VGW, gap=6)
+
+
+def legend(P, items):
+    for kind, word in items:
+        V.vglyph(P.o, kind, M, P.y + 15)
+        P.lines(word, 15, MUTED, 400, M + V.VGW, CW - V.VGW, gap=4)
+    P.y += 10
 
 
 # --- lenses -------------------------------------------------------------------------------------
 def lenses(lang):
     c = V.VAL_LENSES[lang]
-    P = Page(c, (TEAL, GOLD), 97)
-    for title, sub, lines, method, col in c["cards"]:
-        tok = P.open_card()
-        P.lines(title, 17, col, 800, P.ix, P.iw, spacing=1)
+    P = Page(c, (TEAL, GOLD), 97, flat=True)
+    for title, sub, lines, method, kind, word in c["cards"]:
+        tok = P.open_card(pad=14)
+        P.lines(title, 17, INK, 700, P.ix, P.iw, spacing=0.8)
         P.lines(sub, 15, MUTED, 400, P.ix, P.iw, gap=6)
+        status_row(P, kind, word)
         for ln in lines:
-            P.lines(ln, 15, INK, 500, P.ix, P.iw, gap=3)
-        P.y += 2
-        P.lines(method, 15, col, 700, P.ix, P.iw)
-        P.close_card(tok, col, 0.5, glow=True)
+            P.lines(ln, 16, INK, 400, P.ix, P.iw, gap=2)
+        P.lines(method, 15, MUTED, 400, P.ix, P.iw)
+        P.close_card(tok, LINE, dashed=(kind == "cond"))
+    legend(P, c["legend"])
     return P.finish("lenses", lang)
 
 
@@ -502,10 +549,22 @@ CHARTS = {
 }
 
 
+# Lowest gradient id of each VALUATION-only phone file as published (2026-12-21). The README figures (dashboard,
+# lenses, map) went flat and no longer draw gradients; pinning the counter keeps the owner's files byte-identical.
+_ID_START = {
+    ("banchenko", "en"): 1, ("bridge", "en"): 16, ("crowdfunding", "en"): 26, ("funding", "en"): 49,
+    ("scenarios", "en"): 84, ("store", "en"): 98, ("subsystems", "en"): 106, ("tenders", "en"): 131,
+    ("banchenko", "ru"): 146, ("bridge", "ru"): 161, ("crowdfunding", "ru"): 171, ("funding", "ru"): 194,
+    ("scenarios", "ru"): 229, ("store", "ru"): 243, ("subsystems", "ru"): 251, ("tenders", "ru"): 276,
+}
+
+
 def build():
     paths = []
     for lang in ("en", "ru"):
         for stem, fn in CHARTS.items():
+            if (stem, lang) in _ID_START:
+                V._DEFCOUNT[0] = _ID_START[(stem, lang)] - 1
             _svgkit.LEGACY_MEASURE[0] = stem in V.VALUATION_ONLY
             svg, H = fn(lang)
             _svgkit.LEGACY_MEASURE[0] = False

@@ -79,17 +79,21 @@ def sbox(cv, x, y, w, title=None, lines=(), status=(), stroke=None, dashed=None,
         stroke = stroke or s_col
         dashed = s_dash if dashed is None else dashed
     inner = w - 2 * pad - GW
-    for _, word in status:
-        fit(word, FS_SMALL, inner, True)
+    # a status word too long for the card wraps under itself (glyph on its first row only)
+    rows = []
+    for kind, word in status:
+        for j, ln in enumerate(wrap(word, FS_SMALL, inner, True)):
+            fit(ln, FS_SMALL, inner, True)
+            rows.append((kind if j == 0 else None, ln, kind))
     lines = [glue(ln) for ln in lines]
     title = glue(title) if title else title
     n = len(cv.o)
-    b = cv.box(x, y, w, title, lines, [(word, GLYPH[k][1] if GLYPH[k][0] != "dash" else MUTED) for k, word in status],
+    b = cv.box(x, y, w, title, lines, [(word, GLYPH[k][1] if GLYPH[k][0] != "dash" else MUTED) for _, word, k in rows],
                stroke=stroke or TEAL, h=h, title_size=title_size, pad=pad, fill=PANEL, center=center, valign=valign)
     if dashed:
         cv.o[n] = cv.o[n].replace("stroke-width='1.6'", "stroke-width='1.6' stroke-dasharray='7 5'")
-    k0 = len(cv.o) - len(status)
-    for i, (kind, word) in enumerate(status):
+    k0 = len(cv.o) - len(rows)
+    for i, (kind, word, _) in enumerate(rows):
         frag = cv.o[k0 + i]
         tx = float(re.search(r"x='([\d.]+)'", frag).group(1))
         ty = float(re.search(r"y='([\d.]+)'", frag).group(1))
@@ -102,7 +106,8 @@ def sbox(cv, x, y, w, title=None, lines=(), status=(), stroke=None, dashed=None,
         else:
             nx, gx = tx + GW, tx
         cv.o[k0 + i] = re.sub(r"x='[\d.]+'", "x='%.1f'" % nx, frag, count=1)
-        glyph(cv, kind, gx, ty)
+        if kind:
+            glyph(cv, kind, gx, ty)
     return b
 
 
@@ -292,7 +297,7 @@ def taxonomy(lang):
 MONEY = {
     "en": {
         "title": "Money flow: who pays for what",
-        "desc": ("Left: clusters that generate value. Right: who pays. R&D and Patents is paid by B2B "
+        "desc": ("Left: clusters that generate value. Right: who pays. R&D and patent applications are paid by B2B "
                  "(licensing, R&D contracts) and B2G / Defense (DoD, VA, government forecasts). GMS meta-cluster "
                  "is paid by B2G / Defense and by transaction fees (Kapusta.money). Content and Media is paid by "
                  "Ads and Affiliate (CPM, CPC, Amazon). Edu and Audience and Commerce and Lifestyle are paid by "
@@ -304,18 +309,19 @@ MONEY = {
         "cols": ["WHAT CREATES VALUE", "WHO PAYS"],
         "src": [("Arcanum12th_BOT", ["dream data"]), ("Content & Media", []), ("Edu & Audience", []),
                 ("Commerce & Lifestyle", [])],
-        "mid": [("R&D & Patents", []), ("GMS", ["meta-cluster"])],
+        "mid": [("R&D & patent applications", []), ("GMS", ["meta-cluster"])],
         "pay": [("B2B", ["licensing · R&D contracts"]), ("B2G / Defense", ["DoD · VA · gov forecasts"]),
                 ("TX fees", ["transaction fees (Kapusta.money)"]), ("Ads & Affiliate", ["CPM · CPC · Amazon"]),
                 ("B2C", ["courses · subs · products"])],
         "feed": "biosensor feed",
-        "pay_st": [("○ target", AMBER), ("○ target", AMBER), ("○ concept", AMBER), ("● active (stated)", GOLD),
-                   ("● some sales (stated)", GOLD)],
-        "legend": [("solid", TEAL, "intended payment flow"), ("dashed", VIOLET, "data feed, not a payment")],
+        "pay_st": [("plan", "target"), ("plan", "target"), ("plan", "concept"), ("live", "active (stated)"),
+                   ("live", "some sales (stated)")],
+        "legend": [("arrow", TEAL, False, "intended payment flow"), ("arrow", VIOLET, True, "data feed, not a payment"),
+                   ("glyph", "live", "runs today (stated)"), ("glyph", "plan", "target / concept (dashed card)")],
     },
     "ru": {
         "title": "Поток денег: кто за что платит",
-        "desc": ("Слева кластеры, создающие ценность, справа — кто платит. За R&D и патенты платят B2B "
+        "desc": ("Слева кластеры, создающие ценность, справа — кто платит. За R&D и патентные заявки платят B2B "
                  "(лицензии, R&D-контракты) и B2G / оборонка (DoD, VA, госпрогнозы). За мета-кластер GMS платят "
                  "B2G / оборонка и комиссии транзакций (Kapusta.money). За контент и медиа — реклама и "
                  "партнёрка (CPM, CPC, Amazon). За образование и аудиторию и за коммерцию и Lifestyle — B2C "
@@ -327,38 +333,40 @@ MONEY = {
         "cols": ["ЧТО СОЗДАЁТ ЦЕННОСТЬ", "КТО ПЛАТИТ"],
         "src": [("Arcanum12th_BOT", ["данные снов"]), ("Контент и медиа", []), ("Образование и аудитория", []),
                 ("Коммерция и Lifestyle", [])],
-        "mid": [("R&D и патенты", []), ("GMS", ["мета-кластер"])],
+        "mid": [("R&D и патентные заявки", []), ("GMS", ["мета-кластер"])],
         "pay": [("B2B", ["лицензии · R&D-контракты"]), ("B2G / оборонка", ["DoD · VA · госпрогнозы"]),
                 ("Комиссии транзакций", ["Kapusta.money"]), ("Реклама и партнёрка", ["CPM · CPC · Amazon"]),
                 ("B2C", ["курсы · подписки · товары"])],
         "feed": "биосенсор",
-        "pay_st": [("○ цель", AMBER), ("○ цель", AMBER), ("○ концепция", AMBER), ("● работает (заявлено)", GOLD),
-                   ("● есть продажи (заявлено)", GOLD)],
-        "legend": [("solid", TEAL, "задуманный поток оплаты"), ("dashed", VIOLET, "поток данных, не оплата")],
+        "pay_st": [("plan", "цель"), ("plan", "цель"), ("plan", "концепция"), ("live", "работает (заявлено)"),
+                   ("live", "есть продажи (заявлено)")],
+        "legend": [("arrow", TEAL, False, "задуманный поток оплаты"), ("arrow", VIOLET, True, "поток данных, не оплата"),
+                   ("glyph", "live", "работает (заявлено)"), ("glyph", "plan", "цель / концепция (пунктир)")],
     },
 }
 
 
 def money(lang):
     c = MONEY[lang]
-    W, H = 1200, 688
+    W, H = 1200, 720
     cv = Canvas(W, H, c["title"], c["desc"], c["title"], c["sub"], c["tag"])
     cv.label(40, 108, c["cols"][0], FS_SMALL, MUTED, "start", 800)
     cv.label(W - 40, 108, c["cols"][1], FS_SMALL, TEAL, "end", 800)
     bw, bh = 270, 104
     ys_pay = [124, 234, 344, 454, 564]
-    pay = [cv.box(W - 40 - 300, ys_pay[i], 300, t, ln, [c["pay_st"][i]], stroke=TEAL, h=bh, title_size=16)
+    # payers carry the status (glyph + word, dashed card = target / concept); value boxes share one neutral border
+    pay = [sbox(cv, W - 40 - 300, ys_pay[i], 300, t, ln, [c["pay_st"][i]], h=bh, title_size=16)
            for i, (t, ln) in enumerate(c["pay"])]
-    rd = cv.box(450, 150, bw, c["mid"][0][0], c["mid"][0][1], stroke=TEAL, h=bh, title_size=16)
-    gms = cv.box(450, 262, bw, c["mid"][1][0], c["mid"][1][1], stroke=VIOLET, h=bh, title_size=16)
-    bot = cv.box(40, 262, bw, c["src"][0][0], c["src"][0][1], stroke=GREEN, h=bh, title_size=16)
-    media = cv.box(40, 380, bw, c["src"][1][0], c["src"][1][1], stroke=TEAL, h=72, title_size=16)
-    edu = cv.box(40, 466, bw, c["src"][2][0], c["src"][2][1], stroke=GREEN, h=72, title_size=16)
-    com = cv.box(40, 552, bw, c["src"][3][0], c["src"][3][1], stroke=AMBER, h=72, title_size=16)
+    rd = cv.box(450, 150, bw, c["mid"][0][0], c["mid"][0][1], stroke=MUTED, h=bh, title_size=16)
+    gms = cv.box(450, 262, bw, c["mid"][1][0], c["mid"][1][1], stroke=MUTED, h=bh, title_size=16)
+    bot = cv.box(40, 262, bw, c["src"][0][0], c["src"][0][1], stroke=MUTED, h=bh, title_size=16)
+    media = cv.box(40, 380, bw, c["src"][1][0], c["src"][1][1], stroke=MUTED, h=72, title_size=16)
+    edu = cv.box(40, 466, bw, c["src"][2][0], c["src"][2][1], stroke=MUTED, h=72, title_size=16)
+    com = cv.box(40, 552, bw, c["src"][3][0], c["src"][3][1], stroke=MUTED, h=72, title_size=16)
     for a, b in ((rd, pay[0]), (rd, pay[1]), (gms, pay[1]), (gms, pay[2]), (media, pay[3]), (edu, pay[4]), (com, pay[4])):
         cv.arrow([right(a), left(b)], color=TEAL)
     cv.arrow([right(bot), left(gms)], color=VIOLET, dashed=True, label=c["feed"], label_color=VIOLET)
-    cv.legend(40, H - 22, c["legend"])
+    legend_row(cv, 40, H - 22, c["legend"], W - 80)
     cv.save(OUT + "02-money-flow.%s.svg" % lang)
 
 
@@ -387,21 +395,23 @@ DATA = {
         "cols": ["SOURCES", "ANALYSIS", "OUTPUTS", "RATING"],
         "courses": ("Arcanum12th courses", ["perception · TORO · bodybuilding",
                                             "on enrolment: genetics · EEG · GSR · ANS · medical workup"],
-                    [("○ data upload: stated", AMBER)]),
-        "bot": ("Arcanum12th_BOT", ["dream journal · biosensor stream · users worldwide"], [("● live (stated)", GOLD)]),
+                    [("stated", "data upload: stated")]),
+        "bot": ("Arcanum12th_BOT", ["dream journal · biosensor stream · users worldwide"], [("live", "live (stated)")]),
         "layer": ("Analytical layer", ["AI classification · pattern matching", "Kapustin Dream Match Search AI Model",
-                                       "Banchenko Algorithm Extended"], [("○ stated, not verified", AMBER)]),
+                                       "Banchenko Algorithm Extended"], [("stated", "stated, not verified")]),
         "pubs": ("Scientific publications", ["ResearchGate + journals"],
-                 [("● 8 on ResearchGate (Research Hub: 11 publications and reports)", GREEN)]),
+                 [("check", "8 on ResearchGate (Research Hub: 11 publications and reports)")]),
         "gfs": ("GFS forecasts", ["geopolitics · markets · geophysical events", "target buyers: B2G, B2B, B2C"],
-                [("○ concept, not deployed", AMBER)]),
+                [("plan", "concept, not deployed")]),
         "gms": ("GMS tokens", ["mental objects on QRL · stable EEG / MEG / fMRI patterns",
-                               "to trade on ASRP.exchange / ASRP Market"], [("○ concept", AMBER)]),
+                               "to trade on ASRP.exchange / ASRP Market"], [("plan", "concept")]),
         "kap": ("Kapusta rating", ["accurate forecast → status and Kapusta up", "inaccurate → status down",
-                                   "stated: described in the GFS patent application (not granted)"], [("○ concept", AMBER)]),
+                                   "stated: described in the GFS patent application (not granted)"], [("plan", "concept")]),
         "e_out": "forecast outcomes",
         "e_back": "feedback: promotes contributors · filters forecasts · motivates biosensor use",
-        "legend": [("solid", TEAL, "data and results"), ("dashed", VIOLET, "rating feedback (concept)")],
+        "legend": [("arrow", TEAL, False, "data and results"), ("arrow", VIOLET, True, "rating feedback (concept)"),
+                   ("glyph", "live", "live (stated)"), ("glyph", "check", "public record"),
+                   ("glyph", "stated", "stated, not verified"), ("glyph", "plan", "concept (dashed card)")],
     },
     "ru": {
         "title": "Поток данных ASRP: сырые биосигналы → аналитика → результаты",
@@ -423,34 +433,37 @@ DATA = {
         "cols": ["ИСТОЧНИКИ", "АНАЛИЗ", "РЕЗУЛЬТАТЫ", "РЕЙТИНГ"],
         "courses": ("Курсы Arcanum12th", ["восприятие · ТОРО · бодибилдинг",
                                           "при записи: генетика · ЭЭГ · КГР · ВНС · анализы"],
-                    [("○ загрузка данных: заявлено", AMBER)]),
+                    [("stated", "загрузка данных: заявлено")]),
         "bot": ("Arcanum12th_BOT", ["дневник снов · биосенсорный поток · пользователи по всему миру"],
-                [("● работает (заявлено)", GOLD)]),
+                [("live", "работает (заявлено)")]),
         "layer": ("Аналитический слой", ["AI-классификация · поиск паттернов", "Kapustin Dream Match Search AI Model",
-                                         "Banchenko Algorithm Extended"], [("○ заявлено, не проверено", AMBER)]),
+                                         "Banchenko Algorithm Extended"], [("stated", "заявлено, не проверено")]),
         "pubs": ("Научные публикации", ["ResearchGate + журналы"],
-                 [("● 8 на ResearchGate (Research Hub: 11 публикаций и отчётов)", GREEN)]),
+                 [("check", "8 на ResearchGate (Research Hub: 11 публикаций и отчётов)")]),
         "gfs": ("Прогнозы GFS", ["геополитика · рынки · геофизические события", "целевые покупатели: B2G, B2B, B2C"],
-                [("○ концепция, не развёрнута", AMBER)]),
+                [("plan", "концепция, не развёрнута")]),
         "gms": ("GMS-токены", ["ментальные объекты на QRL · устойчивые паттерны ЭЭГ / МЭГ / фМРТ",
-                               "торговля на ASRP.exchange / ASRP Market"], [("○ концепция", AMBER)]),
+                               "торговля на ASRP.exchange / ASRP Market"], [("plan", "концепция")]),
         "kap": ("Рейтинг Kapusta", ["точный прогноз → статус и Kapusta растут", "неточный → статус падает",
-                                    "заявлено: описан в патентной заявке GFS (патент не выдан)"], [("○ концепция", AMBER)]),
+                                    "заявлено: описан в патентной заявке GFS (патент не выдан)"], [("plan", "концепция")]),
         "e_out": "итоги прогнозов",
         "e_back": "обратная связь: продвигает контрибьюторов · фильтрует прогнозы · мотивирует биодатчики",
-        "legend": [("solid", TEAL, "данные и результаты"), ("dashed", VIOLET, "обратная связь рейтинга (концепция)")],
+        "legend": [("arrow", TEAL, False, "данные и результаты"),
+                   ("arrow", VIOLET, True, "обратная связь рейтинга (концепция)"),
+                   ("glyph", "live", "работает (заявлено)"), ("glyph", "check", "открытая запись"),
+                   ("glyph", "stated", "заявлено, не проверено"), ("glyph", "plan", "концепция (пунктир)")],
     },
 }
 
 
 def _bh(w, title, lines, status, ts=16):
-    return Canvas(10, 10, "t", "d").box(0, 0, w, title, lines, status, title_size=ts)[3]
+    return sbox(Canvas(10, 10, "t", "d"), 0, 0, w, title, lines, status, title_size=ts)[3]
 
 
 def data_flow(lang):
     c = DATA[lang]
     W = 1200
-    cols = [(24, 270), (338, 240), (646, 290), (982, 194)]  # (x, w): sources, analysis, outputs, rating
+    cols = [(24, 280), (348, 220), (612, 280), (936, 240)]  # (x, w): sources, analysis, outputs, rating
     top = 124
     # heights first, so every column is laid out before drawing
     hs = [_bh(cols[0][1], *c[k]) for k in ("courses", "bot")]
@@ -460,23 +473,23 @@ def data_flow(lang):
     src_h = sum(hs) + gap
     body_h = max(out_h, src_h)
     base = top + body_h + 56
-    H = base + 76
+    H = base + 104
     cv = Canvas(W, H, c["title"], c["desc"], c["head"], c["sub"], c["tag"])
     for (x, w), lab in zip(cols, c["cols"]):
         cv.label(x, top - 16, lab, FS_SMALL, MUTED, "start", 700, w)
     sy = top + (body_h - src_h) / 2
-    courses = cv.box(cols[0][0], sy, cols[0][1], *c["courses"], stroke=GREEN, title_size=16)
-    bot = cv.box(cols[0][0], sy + hs[0] + gap, cols[0][1], *c["bot"], stroke=GREEN, title_size=16)
+    courses = sbox(cv, cols[0][0], sy, cols[0][1], *c["courses"], title_size=16)
+    bot = sbox(cv, cols[0][0], sy + hs[0] + gap, cols[0][1], *c["bot"], title_size=16)
     lh = _bh(cols[1][1], *c["layer"])
-    layer = cv.box(cols[1][0], top + (body_h - lh) / 2, cols[1][1], *c["layer"], stroke=TEAL, title_size=16)
+    layer = sbox(cv, cols[1][0], top + (body_h - lh) / 2, cols[1][1], *c["layer"], title_size=16)
     oy = top + (body_h - out_h) / 2
     outs = []
     for k, h in zip(("pubs", "gfs", "gms"), ho):
-        outs.append(cv.box(cols[2][0], oy, cols[2][1], *c[k], stroke=VIOLET, title_size=16))
+        outs.append(sbox(cv, cols[2][0], oy, cols[2][1], *c[k], title_size=16))
         oy += h + gap
     kh = _bh(cols[3][1], *c["kap"])
     g = outs[1]
-    kap = cv.box(cols[3][0], g[1] + g[3] / 2 - kh / 2, cols[3][1], *c["kap"], stroke=VIOLET, title_size=16)
+    kap = sbox(cv, cols[3][0], g[1] + g[3] / 2 - kh / 2, cols[3][1], *c["kap"], title_size=16)
     # sources -> layer: two arrows into a short bus left of the layer
     bus1 = cols[1][0] - 26
     for b in (courses, bot):
@@ -494,7 +507,7 @@ def data_flow(lang):
     sx = cols[0][0] + 60
     cv.arrow([(kx, kap[1] + kap[3] + 3), (kx, base), (sx, base), (sx, bot[1] + bot[3] + 3)], color=VIOLET, dashed=True)
     cv.label(sx + 16, base - 10, c["e_back"], FS_SMALL, VIOLET, "start", 600, kx - sx - 32)
-    cv.legend(24, H - 22, c["legend"])
+    legend_row(cv, 24, base + 50, c["legend"], W - 48)
     cv.save(OUT + "18-data-flow.%s.svg" % lang)
 
 

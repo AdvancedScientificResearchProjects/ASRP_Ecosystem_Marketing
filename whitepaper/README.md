@@ -12,7 +12,7 @@
 
 ---
 
-The ASRP ecosystem and its monetisation model are grounded in a **family of published works on ResearchGate** authored by the core ASRP team. Each canonical paper went through 4–5 journal rejections before acceptance; all canonical works are published **except the BCI / Neural-Interfaces Technical Report**, which is currently issued as a report and will appear as a journal article shortly. This file contains three flagship summaries followed by the complete publication list and a map between the papers' sections and the marketing README.
+The ASRP ecosystem and its monetisation model are grounded in a **family of published works on ResearchGate** authored by the core ASRP team. Most canonical papers went through several journal rejections before acceptance (the project's account); all are published in journals except the Inspira-X article, **self-published under ASRP's own imprint (ASRP Science)**, and the **BCI / Neural-Interfaces Technical Report**, issued as a report (a journal article is in preparation). This file contains three flagship summaries followed by the complete publication list and a map between the papers' sections and the marketing README.
 
 > 💛 **Support the research:** **<https://asrp.tech/en/patrons>** · **<https://asrp.tech/ru/patrons>** · 7 patron tiers fund the next paper batch.
 
@@ -54,7 +54,7 @@ The PDFs are not committed to this repository (hosted on ResearchGate / OSF unde
 <a name="-complete-publication-list--полный-список-публикаций"></a>
 ## Complete publication list
 
-Every canonical ASRP publication on ResearchGate, deduplicated across preprint / extended / journal-published versions — the **ResearchGate subset** (8 works). The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md) lists **11 publications and reports** in total (10 with a DOI; 3 under ASRP's own 10.66082 imprint). Sorted by publication date (newest first). All published **except the BCI / Neural-Interfaces Technical Report**, which is currently issued as a report and will appear as a journal article shortly; the Inspira-X article is self-published by ASRP Science (DOI 10.66082/asrp-2026-001).
+Every canonical ASRP publication on ResearchGate, deduplicated across preprint / extended / journal-published versions — the **ResearchGate subset** (8 works). The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md) lists **11 publications and reports** in total (10 with a DOI; 3 under ASRP's own 10.66082 imprint). Sorted by publication date (newest first). All published **except the BCI / Neural-Interfaces Technical Report**, which is currently issued as a report (a journal article is in preparation); the Inspira-X article is self-published by ASRP Science (DOI 10.66082/asrp-2026-001).
 
 | # | Canonical topic | Authors | Versions (RG) | Status |
 |---|---|---|---|---|

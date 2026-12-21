@@ -18,7 +18,7 @@
 
 **One account = access to every service** — the moment a user registers in ASRP.media, they simultaneously gain access to the journal (ASRP.science), the school (Arcanum12th), the bot, and the marketplace layer.
 
-All sub-products reinforce each other: the bot feeds data to the forecasting system, the journal links to project repos, the media turns research into mass content, and B2B/B2G contracts convert the R&D into revenue.
+All sub-products reinforce each other: the bot feeds data to the forecasting system, the journal links to project repos, the media turns research into mass content, and B2B/B2G contracts are meant to convert the R&D into revenue (none signed yet).
 
 A meta-cluster — **Global Mental System (GMS)** — binds GFS, Arcanum12th, ASRP.Exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer.
 
@@ -53,7 +53,7 @@ Two separate views for clarity: **what we have** (taxonomy) and **how money move
 
 ### A. Taxonomy — main clusters
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/01-taxonomy-mobile.en.svg"><img src="assets/diagrams/01-taxonomy.en.svg" alt="ASRP Ecosystem Taxonomy"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/01-taxonomy-mobile.en.svg"><img src="assets/diagrams/01-taxonomy.en.svg" alt="ASRP ecosystem taxonomy"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -61,9 +61,9 @@ Single Sign-On (asrp.tech, arcanum12th; one login for every service, stated, not
 
 </details>
 
-> **Edu & Audience is also a raw-data source for the ecosystem.** Arcanum12th courses (extrasensory perception, expanded cognitive perception, TORO, bodybuilding, etc.) collect **raw biological data** from enrolled students: genetic analysis, EEG, electrodermal / skin-galvanic response, parasympathetic / autonomic nervous-system metrics, medical workup. Together with the Arcanum12th_BOT dream-and-biosensor stream, these flows feed the analytical layer that produces **scientific publications, GFS forecasts, and GMS consciousness-state tokens**. The clusters are not isolated silos — Edu → R&D → Content & Media → Commerce is a single data-and-revenue pipeline.
+> **Edu & Audience is also a raw-data source for the ecosystem.** Arcanum12th courses (extrasensory perception, expanded cognitive perception, TORO, bodybuilding, etc.) collect **raw biological data** from enrolled students (stated by the project, not verified): genetic analysis, EEG, electrodermal / skin-galvanic response, parasympathetic / autonomic nervous-system metrics, medical workup. Together with the Arcanum12th_BOT dream-and-biosensor stream, these flows feed the analytical layer that produces **scientific publications, GFS forecasts, and GMS consciousness-state tokens**. The clusters are not isolated silos — Edu → R&D → Content & Media → Commerce is designed as a single data-and-revenue pipeline (no recognised revenue published).
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/18-data-flow-mobile.en.svg"><img src="assets/diagrams/18-data-flow.en.svg" alt="ASRP Data Flow — Raw Biosignals → Analytics → Outputs"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/18-data-flow-mobile.en.svg"><img src="assets/diagrams/18-data-flow.en.svg" alt="ASRP data flow: raw biosignals → analytics → outputs"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -75,11 +75,11 @@ Data design; what runs and what is a concept is marked. Sources: Arcanum12th cou
 
 ### B. Money flow — who pays for what
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/02-money-flow-mobile.en.svg"><img src="assets/diagrams/02-money-flow.en.svg" alt="Money flow"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/02-money-flow-mobile.en.svg"><img src="assets/diagrams/02-money-flow.en.svg" alt="Money flow: who pays for what"></picture>
 
 <details><summary>Figure description</summary>
 
-Left: clusters that generate value. Right: who pays. R&amp;D and Patents is paid by B2B (licensing, R&amp;D contracts) and B2G / Defense (DoD, VA, government forecasts). GMS meta-cluster is paid by B2G / Defense and by transaction fees (Kapusta.money). Content and Media is paid by Ads and Affiliate (CPM, CPC, Amazon). Edu and Audience and Commerce and Lifestyle are paid by B2C (courses, subscriptions, products). One dashed data flow: Arcanum12th\_BOT (dream data) feeds biosensor data into GMS. Status: B2B and B2G are targets, transaction fees a concept, ads and affiliate active (stated), B2C has some sales (stated).
+Left: clusters that generate value. Right: who pays. R&amp;D and patent applications are paid by B2B (licensing, R&amp;D contracts) and B2G / Defense (DoD, VA, government forecasts). GMS meta-cluster is paid by B2G / Defense and by transaction fees (Kapusta.money). Content and Media is paid by Ads and Affiliate (CPM, CPC, Amazon). Edu and Audience and Commerce and Lifestyle are paid by B2C (courses, subscriptions, products). One dashed data flow: Arcanum12th\_BOT (dream data) feeds biosensor data into GMS. Status: B2B and B2G are targets, transaction fees a concept, ads and affiliate active (stated), B2C has some sales (stated).
 
 </details>
 
@@ -173,4 +173,4 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **STATED** · Yeast study is registered on OSF<br>*Evidence:* Registry link osf.io/Jgt3h (given on the Research and IP page) returned 200; registration content not checked
 - **NOT VERIFIED** · OSF preregistration of the Plants and Fish Caviar studies is planned for 2026-04-22<br>*Evidence:* Planned date is before the check date; no registration or link on this page
 - **NOT VERIFIED** · Domains for ASRPshop, the /stock subdomain and Inspira-X crowdfunding are acquired and product scope is defined<br>*Evidence:* none on this page
-- **NOT VERIFIED** · Three passages (lines 35, 81, 136) are marked as differing between the English and Russian source texts<br>*Evidence:* The two language versions differ; see the report linked in the page notes; the differing wording was not resolved
+- **NOT VERIFIED** · Three passages (each marked ⚠️ on this page) are marked as differing between the English and Russian source texts<br>*Evidence:* The two language versions differ; see the report linked in the page notes; the differing wording was not resolved

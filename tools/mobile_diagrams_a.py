@@ -127,51 +127,72 @@ def money(lang):
     gaps = [22, 22, 58, 22, 22, 22, 22]
 
     def need(t, ln, st=()):
-        return Canvas(10, 10, "t", "d").box(0, 0, BW, t, ln, st, title_size=16)[3]
+        cv0 = Canvas(10, 10, "t", "d")
+        if st:
+            return core.sbox(cv0, 0, 0, BW, t, ln, st, title_size=16)[3]
+        return cv0.box(0, 0, BW, t, ln, title_size=16)[3]
 
     def body(cv, y):
         cv.label(LX, y, c["cols"][0], FS_SMALL, MUTED, "start", 800, 250)
         cv.label(W - 12, y, c["cols"][1], FS_SMALL, TEAL, "end", 800, 150)
         y0 = y + 14
         pay, st = c["pay"], c["pay_st"]
-        # row heights: single-row cards set their row; spanning cards get at least 84 per row
-        hr = [84] * 8
-        for k, row in ((0, 0), (2, 4), (3, 5)):
-            hr[row] = max(hr[row], need(pay[k][0], pay[k][1], [st[k]]))
-        for t_, ln_, row in ((c["src"][0][0], c["src"][0][1], 2), (c["src"][1][0], c["src"][1][1], 5),
-                             (c["src"][2][0], c["src"][2][1], 6), (c["src"][3][0], c["src"][3][1], 7)):
-            hr[row] = max(hr[row], need(t_, ln_))
+        src, mid = c["src"], c["mid"]
+        # every card is sized to its own text (no stretched cards); a card that serves two rows sits centred on
+        # them and its arrows branch in the gutter (fan-out left, fan-in right)
+        spec_l = [(mid[0], 0, 1), (src[0], 2, 2), (mid[1], 3, 4), (src[1], 5, 5), (src[2], 6, 6), (src[3], 7, 7)]
+        spec_r = [(pay[0], 0, 0), (pay[1], 1, 3), (pay[2], 4, 4), (pay[3], 5, 5), (pay[4], 6, 7)]
+        hl = [need(t_, ln_) for (t_, ln_), _, _ in spec_l]
+        hrr = [need(t_, ln_, [st[k]]) for k, ((t_, ln_), _, _) in enumerate(spec_r)]
+        both = list(zip(hl, spec_l)) + list(zip(hrr, spec_r))
+        hr = [0] * 8
+        for hh, (_, a, b) in both:
+            if a == b:
+                hr[a] = max(hr[a], hh)
+        hr = [max(h, 46) for h in hr]
+        for hh, (_, a, b) in both:
+            if a != b:  # a spanning card must still fit its rows
+                short = hh - (sum(hr[a:b + 1]) + sum(gaps[a:b]))
+                for i in range(a, b + 1):
+                    hr[i] += max(short, 0) / (b - a + 1)
         tops = []
         t = y0
         for i in range(8):
             tops.append(t)
             t += hr[i] + (gaps[i] if i < 7 else 0)
 
-        def span(a, b):
-            return tops[a], tops[b] + hr[b] - tops[a]
-
         def cy(i):
             return tops[i] + hr[i] / 2
-        src, mid = c["src"], c["mid"]
-        spec_l = [(mid[0], 0, 1, TEAL), (src[0], 2, 2, GREEN), (mid[1], 3, 4, VIOLET), (src[1], 5, 5, BLUE),
-                  (src[2], 6, 6, GREEN), (src[3], 7, 7, AMBER)]
-        spec_r = [(pay[0], 0, 0), (pay[1], 1, 3), (pay[2], 4, 4), (pay[3], 5, 5), (pay[4], 6, 7)]
-        for (tl, ln), a, b, col in spec_l:
-            yy, hh = span(a, b)
-            cv.box(LX, yy, BW, tl, ln, stroke=col, h=hh, title_size=16)
-        for k, ((tl, ln), a, b) in enumerate(spec_r):
-            yy, hh = span(a, b)
-            cv.box(RX, yy, BW, tl, ln, [c["pay_st"][k]], stroke=TEAL, h=hh, title_size=16)
-        xa, xb = LX + BW + 3, RX - 4
-        for r in (0, 1, 3, 4, 5, 6, 7):
-            cv.arrow([(xa, cy(r)), (xb, cy(r))], color=TEAL)
-        # data feed: bot (row 2) -> GMS (row 3), dashed, in the left column
+
+        def place(hh, a, b):
+            return (tops[a] + tops[b] + hr[b]) / 2 - hh / 2
+        lb = [cv.box(LX, place(hh, a, b), BW, tl, ln, stroke=MUTED, h=hh, title_size=16)
+              for hh, ((tl, ln), a, b) in zip(hl, spec_l)]
+        rb = [core.sbox(cv, RX, place(hh, a, b), BW, tl, ln, [st[k]], h=hh, title_size=16)
+              for k, (hh, ((tl, ln), a, b)) in enumerate(zip(hrr, spec_r))]
+        gx_l, gx_r = LX + BW + 12, RX - 14
+        # (left card, right card, row of the link)
+        for li, ri, r in [(0, 0, 0), (0, 1, 1), (2, 1, 3), (2, 2, 4), (3, 3, 5), (4, 4, 6), (5, 4, 7)]:
+            a, b = lb[li], rb[ri]
+            ya, yb, yr = a[1] + a[3] / 2, b[1] + b[3] / 2, cy(r)
+            pts = [(LX + BW + 3, ya)]
+            if abs(ya - yr) > 1:
+                pts += [(gx_l, ya), (gx_l, yr)]
+            if abs(yb - yr) > 1:
+                pts += [(gx_r, yr), (gx_r, yb)]
+            pts.append((RX - 4, yb))
+            cv.arrow(pts, color=TEAL)
+        # data feed: bot -> GMS, dashed, in the left column
+        bot, gm = lb[1], lb[2]
         bx = 40
-        cv.arrow([(bx, tops[2] + hr[2] + 3), (bx, tops[3] - 4)], color=VIOLET, dashed=True)
-        for i, ln in enumerate(wrap(c["feed"], FS_SMALL, 140)):
-            cv.label(bx + 12, tops[2] + hr[2] + 33 + i * 17, ln, FS_SMALL, VIOLET, "start", 600)
-        return tops[7] + hr[7]
-    return make("02-money-flow", lang, c["title"], c["desc"], c["tag"], c["title"], c["sub"], body, c["legend"])
+        cv.arrow([(bx, bot[1] + bot[3] + 3), (bx, gm[1] - 4)], color=VIOLET, dashed=True)
+        fl = wrap(c["feed"], FS_SMALL, 140)
+        fy = (bot[1] + bot[3] + gm[1]) / 2 + 5 - (len(fl) - 1) * 8.5
+        for i, ln in enumerate(fl):
+            cv.label(bx + 12, "%.1f" % (fy + i * 17), ln, FS_SMALL, VIOLET, "start", 600)
+        y = max(b[1] + b[3] for b in lb + rb)
+        return core.legend_row(cv, M, y + 34, c["legend"], CW)
+    return make("02-money-flow", lang, c["title"], c["desc"], c["tag"], c["title"], c["sub"], body, [])
 
 
 # --- 18 data flow ---------------------------------------------------------------------------
@@ -184,17 +205,17 @@ def data_flow(lang):
             cv.label(X, y, s, FS_SMALL, MUTED, "start", 700, BWD)
             return y + 14
         y = col_label(y + 4, c["cols"][0])
-        courses = cv.box(X, y, BWD, *c["courses"], stroke=GREEN, title_size=16)
-        bot = cv.box(X, courses[1] + courses[3] + 16, BWD, *c["bot"], stroke=GREEN, title_size=16)
+        courses = core.sbox(cv, X, y, BWD, *c["courses"], title_size=16)
+        bot = core.sbox(cv, X, courses[1] + courses[3] + 16, BWD, *c["bot"], title_size=16)
         y = col_label(bot[1] + bot[3] + 40, c["cols"][1])
-        layer = cv.box(X, y, BWD, *c["layer"], stroke=TEAL, title_size=16)
+        layer = core.sbox(cv, X, y, BWD, *c["layer"], title_size=16)
         vstack_arrow(cv, bot, layer, x=X + BWD - 60)
         cy, ly = courses[1] + courses[3] / 2, layer[1] + layer[3] / 2
         cv.arrow([(X + BWD + 3, cy), (X + BWD + 14, cy), (X + BWD + 14, ly), (X + BWD + 4, ly)])
         y = col_label(layer[1] + layer[3] + 40, c["cols"][2])
         outs = []
         for k in ("pubs", "gms", "gfs"):  # GFS last: its arrow to the rating then crosses no card
-            b = cv.box(X, y, BWD, *c[k], stroke=VIOLET, title_size=16)
+            b = core.sbox(cv, X, y, BWD, *c[k], title_size=16)
             outs.append(b)
             y = b[1] + b[3] + 16
         rail = X + BWD + 8
@@ -202,7 +223,7 @@ def data_flow(lang):
             cv.arrow([(X + BWD - 60, layer[1] + layer[3] + 3), (X + BWD - 60, layer[1] + layer[3] + 22),
                       (rail, layer[1] + layer[3] + 22), (rail, b[1] + b[3] / 2), (X + BWD + 4, b[1] + b[3] / 2)])
         y = col_label(y + 24, c["cols"][3])
-        kap = cv.box(X, y + 28, BWD, *c["kap"], stroke=VIOLET, title_size=16)
+        kap = core.sbox(cv, X, y + 28, BWD, *c["kap"], title_size=16)
         g = outs[2]
         cv.arrow([(X + 120, g[1] + g[3] + 3), (X + 120, kap[1] - 4)], color=VIOLET, dashed=True)
         cv.label(X + 132, kap[1] - 10, c["e_out"], FS_SMALL, VIOLET, "start", 600, 280)
@@ -213,8 +234,8 @@ def data_flow(lang):
         for ln in wrap(c["e_back"], FS_SMALL, CW):
             cv.label(M, y, ln, FS_SMALL, VIOLET, "start", 600)
             y += 20
-        return y
-    return make("18-data-flow", lang, c["title"], c["desc"], c["tag"], c["head"], c["sub"], body, c["legend"])
+        return core.legend_row(cv, M, y + 14, c["legend"], CW)
+    return make("18-data-flow", lang, c["title"], c["desc"], c["tag"], c["head"], c["sub"], body, [])
 
 
 # --- funnels --------------------------------------------------------------------------------
@@ -249,8 +270,8 @@ def plasma(lang):
             cy = b[1] + b[3] / 2
             cv.arrow([(40, last[1] + last[3] + 3), (40, cy), (52, cy)])
             y = b[1] + b[3] + 16
-        return y - 16
-    return make("13-plasma-funnel", lang, c["title"], c["desc"], c["tag"], c["title"], c["sub"], body, fun_legend(lang))
+        return status_legend(cv, y - 10, c["leg"])
+    return make("13-plasma-funnel", lang, c["title"], c["desc"], c["tag"], c["title"], c["sub"], body, [])
 
 
 def agri(lang):
@@ -295,22 +316,22 @@ def engagement(lang):
         AX = 90
         for i, (t, l) in enumerate(c["st"]):
             last = i == len(c["st"]) - 1
-            b = fun.stage(cv, M, y, CW, None, str(i + 1), t, l, [(c["goal"], AMBER)] if last else (), final=last)
+            b = fun.stage(cv, M, y, CW, None, str(i + 1), t, l, [c["sst"][i]], final=last)
             boxes.append(b)
             if prev is not None:
                 cv.arrow([(AX, prev[1] + prev[3] + 3), (AX, b[1] - 4)])
             y = b[1] + b[3]
             if i in cases:
                 ct, cl, cs = c[cases[i]]
-                cb = cv.box(120, y + 46, 344, ct, cl, cs, stroke=VIOLET, title_size=15, center=True)
+                cb = core.sbox(cv, 120, y + 46, 344, ct, cl, cs, stroke=VIOLET, title_size=15, center=True)
                 cv.arrow([(170, y + 3), (170, cb[1] - 4)], color=VIOLET, dashed=True)
                 cv.label(182, y + 30, c["cur"], FS_SMALL, INK, "start", 600, 300)
                 y = cb[1] + cb[3]
             prev = b
             y += 30
-        return y - 30
-    return make("16-engagement-funnel", lang, c["title"], c["desc"], c["tag"], c["head"], c["sub"], body,
-                fun_legend(lang, [("dashed", VIOLET, c["leg"])]))
+        return status_legend(cv, y - 24, [("arrow", TEAL, False, fun.LEG_STEP[lang][0]),
+                                          ("arrow", VIOLET, True, c["leg"])] + c["sleg"])
+    return make("16-engagement-funnel", lang, c["title"], c["desc"], c["tag"], c["head"], c["sub"], body, [])
 
 
 def build():

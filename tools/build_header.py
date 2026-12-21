@@ -286,22 +286,6 @@ def even(x0, x1, n, w):
     return [x0 + step * i + (step - w) / 2 for i in range(n)]
 
 
-def slots(widths, x0, x1, min_gap):
-    """Centres for labels: equal slots when every label fits its slot, else equal gaps between labels."""
-    step = (x1 - x0) / len(widths)
-    if (widths[0] / 2 <= step / 2 and widths[-1] / 2 <= step / 2
-            and all((a + b) / 2 + min_gap <= step for a, b in zip(widths, widths[1:]))):
-        return [x0 + step * (i + 0.5) for i in range(len(widths))]
-    gap = (x1 - x0 - sum(widths)) / (len(widths) + 1)
-    if gap < min_gap:
-        sys.exit(f"build_header: labels need {sum(widths) + min_gap * (len(widths) + 1):.0f}, have {x1 - x0:.0f}")
-    xs, x = [], x0 + gap
-    for w in widths:
-        xs.append(x + w / 2)
-        x += w + gap
-    return xs
-
-
 def piles(svg, cx, top, depth, n, style, step):
     col, filled, sw = style
     x0 = cx - (n - 1) * step / 2
@@ -340,16 +324,22 @@ def max_lines(key, size, width, bold=False, ls=0.0):
     return max(len(wrap(T[l][key], size, width, bold, ls)) for l in T)
 
 
-def group_widths(total, gap, step):
-    """Column widths for the 4 pile groups: each at least its longest word / pile cluster; spare spread evenly."""
+def pile_need(step):
+    """Each pile group's label width: its longest word (EN or RU) or its pile cluster, whichever is wider."""
     need = []
     for i in range(4):
         words = [w for l in T for part in T[l]["piles"][i][1:] for w in part.split(" ")]
         need.append(max([tw(w, 15) for w in words] + [(PILE_COUNTS[i] - 1) * step(i) + 16]))
-    spare = total - sum(need) - gap * 3
-    if spare < 0:
-        sys.exit(f"build_header: pile labels need {sum(need) + gap * 3:.0f}, have {total}")
-    return [n + spare / 4 for n in need]
+    return need
+
+
+def check_row(widths, centres, x0, x1, min_gap, what):
+    """Abort if items of these widths, centred on fixed slot centres, overlap or leave [x0, x1]."""
+    if centres[0] - widths[0] / 2 < x0 or centres[-1] + widths[-1] / 2 > x1:
+        sys.exit(f"build_header: {what} leave the card")
+    for (a, ca), (b, cb) in zip(zip(widths, centres), zip(widths[1:], centres[1:])):
+        if ca + a / 2 + min_gap > cb - b / 2:
+            sys.exit(f"build_header: {what} overlap ({a:.0f}/{b:.0f} on step {cb - ca:.0f})")
 
 
 # ---------------------------------------------------------------- desktop 1200
@@ -364,7 +354,9 @@ def desktop(lang):
     SLAB = G + 34
     P_TOP, P_DEPTH = SLAB + 10, 52
     LBL = P_TOP + P_DEPTH + 40
-    gws = group_widths(BX1 - BX0 + 32, 8, D_STEP)
+    STEP = (BX1 - BX0) / 4               # one grid: live windows, doors, door labels, pile groups
+    SC = [BX0 + STEP * (i + 0.5) for i in range(4)]
+    gws = [max(n, STEP - 8) for n in pile_need(D_STEP)]
     lab_h = pile_label_height(gws, 20)
     pic_bottom = LBL + lab_h
 
@@ -392,14 +384,10 @@ def desktop(lang):
             f'<line x1="{BX1}" y1="{G}" x2="{BX1}" y2="{SLAB}" stroke="{C["muted"]}" stroke-width="1.2"/>')
     svg.add(f'<rect x="{BX0-8}" y="{SLAB}" width="{BX1-BX0+16}" height="10" rx="2" fill="{C["panel_hi"]}" '
             f'stroke="{C["muted"]}" stroke-width="1.2"/>')
-    gx0 = BX0 - 16
-    cxs, x = [], gx0
-    for w in gws:
-        cxs.append(x + w / 2)
-        x += w + 8
+    check_row(gws, SC, PAD, GX - 8, 6, "desktop pile labels")
     for i in range(4):
-        piles(svg, cxs[i], P_TOP, P_DEPTH, PILE_COUNTS[i], PILE_STYLE[i], D_STEP(i))
-    pile_labels(svg, lang, cxs, gws, LBL, 22, 20)
+        piles(svg, SC[i], P_TOP, P_DEPTH, PILE_COUNTS[i], PILE_STYLE[i], D_STEP(i))
+    pile_labels(svg, lang, SC, gws, LBL, 22, 20)
     svg.lines(GX, SLAB + 40, wrap(t["rests"], 15, GW, True, 1.5), 15, 21, C["muted"], True, ls=1.5, box=GW)
 
     # ---- building above ground
@@ -414,10 +402,13 @@ def desktop(lang):
     for row in range(2):
         for x in even(BX0 + 16, BX1 - 16, per, 52):
             window(svg, x, PL1 + 14 + row * 34, 52, 22, "dev")
-    for x in even(BX0 + 16, BX1 - 16, N_LIVE, 64):
-        window(svg, x, DV1 + 11, 64, 22, "live")
+    if N_LIVE > 4:
+        sys.exit("build_header[desktop]: more than 4 live windows do not fit the door grid")
+    for k in range(N_LIVE):
+        window(svg, SC[k] - 32, DV1 + 11, 64, 22, "live")
     dw = [max(tw(T[l]["doors"][i], 15, True) for l in T) for i in range(4)]
-    dcx = slots(dw, BX0 + 4, BX1 - 4, 8)
+    check_row(dw, SC, BX0 + 4, BX1 - 4, 8, "desktop door labels")
+    dcx = SC
     for cx in dcx:
         door(svg, r(cx), G, 40, 48)
     svg.add(f'<line x1="{PAD}" y1="{G}" x2="{GX+GW}" y2="{G}" stroke="{C["muted"]}" stroke-width="1.8"/>')
@@ -471,16 +462,21 @@ def phone(lang):
     y_sub = y
     y = y_sub + (sub_n - 1) * 22 + 36
     y_built = y
-    BX0, BX1 = PAD + 8, W - PAD - 8
+    # one grid of 4 equal slots across the building: window columns, doors, door labels and pile groups share it
+    BX0, BX1 = PAD, W - PAD
+    STEP = (BX1 - BX0) / 4
+    SC = [BX0 + STEP * (i + 0.5) for i in range(4)]
+    WW = 60                              # window width
+    FL = 26                              # floor sign: baseline of "N status" above the windows
     PL0 = y_built + 16
-    PL1 = PL0 + 46
-    DV1 = PL1 + 3 * 34 + 10
-    LV1 = DV1 + 46
+    PL1 = PL0 + FL + 10 + 22 + 12
+    DV1 = PL1 + FL + 12 + 2 * 32 + 20 + 14
+    LV1 = DV1 + FL + 12 + 20 + 14
     G = LV1 + 58
     SLAB = G + 34
     P_TOP, P_DEPTH = SLAB + 10, 40
     LBL = P_TOP + P_DEPTH + 40
-    gws = group_widths(CW, 6, P_STEP)
+    gws = pile_need(P_STEP)
     lab_h = pile_label_height(gws, 20)
     y_rests = LBL + lab_h + 30
     earth_bottom = y_rests + 16
@@ -501,47 +497,51 @@ def phone(lang):
     svg.lines(PAD, y_sub, wrap(t["subtitle"], 16, CW), 16, 22, C["muted"], box=CW)
     svg.text(PAD, y_built, t["built"], 15, C["muted"], True, ls=1.2, box=CW)
 
-    # earth + slab + piles
+    # earth + slab + piles: each pile group centred on its slot
     svg.add(f'<rect x="{PAD-8}" y="{SLAB}" width="{CW+16}" height="{earth_bottom - SLAB}" rx="12" fill="url(#earth)"/>')
-    svg.add(f'<line x1="{BX0}" y1="{G}" x2="{BX0}" y2="{SLAB}" stroke="{C["muted"]}" stroke-width="1.2"/>'
-            f'<line x1="{BX1}" y1="{G}" x2="{BX1}" y2="{SLAB}" stroke="{C["muted"]}" stroke-width="1.2"/>')
     svg.add(f'<rect x="{BX0-6}" y="{SLAB}" width="{BX1-BX0+12}" height="10" rx="2" fill="{C["panel_hi"]}" '
             f'stroke="{C["muted"]}" stroke-width="1.2"/>')
-    cxs, x = [], PAD
-    for w in gws:
-        cxs.append(x + w / 2)
-        x += w + 6
+    check_row(gws, SC, PAD - 6, W - PAD + 6, 4, "pile labels")
     for i in range(4):
-        piles(svg, cxs[i], P_TOP, P_DEPTH, PILE_COUNTS[i], PILE_STYLE[i], P_STEP(i))
-    pile_labels(svg, lang, cxs, gws, LBL, 20, 20)
+        piles(svg, SC[i], P_TOP, P_DEPTH, PILE_COUNTS[i], PILE_STYLE[i], P_STEP(i))
+    pile_labels(svg, lang, SC, gws, LBL, 20, 20)
 
-    # building: windows in rows of 4 on the left, status label on the right of each floor
-    LX1 = BX0 + 4 * 54 + 16      # windows area right edge
-    LBW = BX1 - LX1 - 12
-    svg.add(f'<rect x="{BX0+20}" y="{PL0}" width="{BX1-BX0-40}" height="{PL1-PL0}" fill="none" stroke="{C["planned"]}" '
+    def sign(y, num, word, col):
+        """Floor sign at the top-left of a floor: bold coloured count, then the status word."""
+        x = BX0 + 14
+        nw = max(tw(str(num), 20, True), 1)
+        svg.text(x, y, str(num), 20, col, True, box=nw + 1)
+        svg.text(x + nw + 6, y, word, 15, C["muted"], box=BX1 - BX0 - 40 - nw)
+
+    # building: a set-back dashed top floor over the first N_PLAN slots, then 3 rows of 4 dev windows, 4 live, doors
+    px0 = BX0 + STEP * 0 + 8
+    px1 = BX0 + STEP * N_PLAN - 8
+    if N_PLAN > 4:
+        sys.exit("build_header[phone]: more than 4 planned components do not fit the top floor")
+    svg.add(f'<rect x="{r(px0)}" y="{PL0}" width="{r(px1-px0)}" height="{PL1-PL0}" fill="none" stroke="{C["planned"]}" '
             f'stroke-width="1.2" stroke-dasharray="6 5"/>')
-    for x in even(BX0 + 20, LX1, N_PLAN, 44):
-        window(svg, x, PL0 + 12, 44, 22, "plan")
+    sign(PL0 + FL - 2, N_PLAN, t["plan"], C["planned"])
+    for i in range(N_PLAN):
+        window(svg, SC[i] - WW / 2, PL0 + FL + 10, WW, 22, "plan")
     svg.add(f'<rect x="{BX0}" y="{PL1}" width="{BX1-BX0}" height="{G-PL1}" fill="{C["panel"]}" stroke="{C["muted"]}" stroke-width="1.2"/>')
     for yy in (DV1, LV1):
         svg.add(f'<line x1="{BX0}" y1="{yy}" x2="{BX1}" y2="{yy}" stroke="{C["border"]}" stroke-width="1.2"/>')
-    for row in range(3):
-        for x in even(BX0 + 8, LX1, 4, 40):
-            window(svg, x, PL1 + 14 + row * 34, 40, 20, "dev")
-    for x in even(BX0 + 8, LX1, N_LIVE, 40):
-        window(svg, x, DV1 + 13, 40, 20, "live")
-    for num, word, col, mid in ((N_PLAN, t["plan"], C["planned"], (PL0 + PL1) / 2),
-                                (N_DEV, t["dev"], C["accent"], (PL1 + DV1) / 2),
-                                (N_LIVE, t["live"], C["implemented"], (DV1 + LV1) / 2)):
-        svg.text(LX1 + 12, r(mid - 2), str(num), 20, col, True, box=LBW)
-        svg.text(LX1 + 12, r(mid + 18), word, 15, C["muted"], box=LBW)
-    dw = [max(tw(T[l]["doors"][i], 15, True) for l in T) for i in range(4)]
-    dcx = slots(dw, PAD - 4, W - PAD + 4, 4)
-    for cx in dcx:
+    if N_DEV > 12 or N_LIVE > 4:
+        sys.exit("build_header[phone]: window grid is 3 x 4 dev and 1 x 4 live; counts no longer fit")
+    sign(PL1 + FL, N_DEV, t["dev"], C["accent"])
+    for k in range(N_DEV):
+        window(svg, SC[k % 4] - WW / 2, PL1 + FL + 12 + (k // 4) * 32, WW, 20, "dev")
+    sign(DV1 + FL, N_LIVE, t["live"], C["implemented"])
+    for k in range(N_LIVE):
+        window(svg, SC[k] - WW / 2, DV1 + FL + 12, WW, 20, "live")
+    # doors under the window columns; labels in regular weight so RU fits the 108 u slot at 15 u
+    dw = [max(tw(T[l]["doors"][i], 15) for l in T) for i in range(4)]
+    check_row(dw, SC, PAD - 4, W - PAD + 4, 4, "door labels")
+    for cx in SC:
         door(svg, r(cx), G, 36, 44)
     svg.add(f'<line x1="{PAD-8}" y1="{G}" x2="{W-PAD+8}" y2="{G}" stroke="{C["muted"]}" stroke-width="1.8"/>')
-    for i, cx in enumerate(dcx):
-        svg.text(r(cx), G + 22, t["doors"][i], 15, C["verified"], True, "middle", box=dw[i] + 0.5)
+    for i, cx in enumerate(SC):
+        svg.text(r(cx), G + 22, t["doors"][i], 15, C["verified"], False, "middle", box=dw[i] + 0.5)
     svg.text(PAD + 4, y_rests, t["rests"], 15, C["muted"], True, ls=1.2, box=CW - 8)
 
     # chips, one per row, full width

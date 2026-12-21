@@ -20,11 +20,11 @@
 
 **The same funnel drives every contact — reverse-engineering competence → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, a Stanford University laboratory) are instances of this pipeline at different stages. Each is a contact only: none is a partnership, agreement, endorsement or negotiation confirmed by the other side. Private individuals are not named on this page.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/16-engagement-funnel-mobile.en.svg"><img src="assets/diagrams/16-engagement-funnel.en.svg" alt="Engagement funnel"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/16-engagement-funnel-mobile.en.svg"><img src="assets/diagrams/16-engagement-funnel.en.svg" alt="ASRP engagement strategy — open research → LinkedIn → negotiation"></picture>
 
 <details><summary>Figure description</summary>
 
-Eight-step funnel in two rows. 1 Reverse engineering (internal competence). 2 Open scientific repo (GitHub + ResearchGate). 3 Peer-preprint publication (preprint / journal). 4 LinkedIn content wave (aligned with target hype). 5 Comment / direct outreach (on target's post). 6 Feedback / inbound (visible signal). 7 Bilateral messaging. 8 Negotiation / contract, the final stage; no contract signed. Two logged cases sit at their current stage, shown as dashed links; both are contacts, not partnerships. Case NSWC IHD, April 2026, LinkedIn comment, feedback pending, at step 6. Case Cortical Labs, 2025-2026, Blood Plasma study, talks, no agreement, at step 7.
+Eight-step funnel in two rows; status per step. 1 Reverse engineering (internal competence; stated). 2 Open scientific repo (GitHub + ResearchGate; public). 3 Preprint publication (preprint / journal; public on ResearchGate). 4 LinkedIn content wave (timed to topic interest; in use, stated). 5 Comment / direct outreach (on target's post; in use, stated). 6 Feedback / inbound (visible signal; pending). 7 Bilateral messaging (one case, stated). 8 Negotiation / contract, the final stage; not reached, no contract signed. Two logged cases sit at their current stage, shown as dashed links; both are contacts, not partnerships. Case NSWC IHD, April 2026, LinkedIn comment, feedback pending, at step 6. Case Cortical Labs, 2025-2026, Blood Plasma study, talks, no agreement, at step 7.
 
 </details>
 

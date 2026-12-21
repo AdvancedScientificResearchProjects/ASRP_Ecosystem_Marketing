@@ -8,7 +8,7 @@ source gives only a year are drawn as a bar over that year on the lane, never as
 invented month; events with a month only sit at mid-month.
 """
 from svgkit import (Canvas, text, wrap, text_width, TEAL, VIOLET, GOLD, GREEN, AMBER, BLUE, MUTED, INK,
-                    LINE, PANEL, BG1, FS_SMALL, RED)
+                    LINE, PANEL, BG0, BG1, FS_SMALL, RED)
 import diagrams_core as core
 
 OUT = "docs/assets/diagrams/"
@@ -75,7 +75,7 @@ def lay_label(ev, lw, pad=8):
 
 def label_h(ev, lw, pad=8):
     t, b = lay_label(ev, lw, pad)
-    return pad + 24 * len(t) + 24 * len(b) + pad - 4
+    return pad + 22 * len(t) + 22 * len(b) + pad - 4  # = svgkit box rows (FS_SMALL + 7 per line)
 
 
 def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lane_w=196):
@@ -98,7 +98,7 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
             ok = False
             for row in range(6):
                 for side in (1, -1):
-                    for off in (-lw / 2 + 14, -90, -45, 0, 45, 90, lw / 2 - 14):  # left first: room for later events
+                    for off in (-lw / 2 + 14, -lw / 2 + 7, -90, -45, 0, 45, 90, lw / 2 - 14):  # left first: room for later events
                         lx0 = mx - lw / 2 + off
                         lx0 = max(PLOT_L, min(PLOT_R - lw, lx0))
                         if not (lx0 + 6 <= mx <= lx0 + lw - 6):
@@ -126,8 +126,11 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
                 raise SystemExit("cannot place label %r" % ev["title"])
         nb = max([p[0] + 1 for p in placed if p[0] >= 0] + [0])
         na = max([-p[0] for p in placed if p[0] < 0] + [0])
-        rh = max(label_h(p[3], lw) for p in placed)
-        lane_h = 24 + (na + nb) * (rh + 10) + 14
+        # each label row is as tall as its own tallest label (one tall card no longer inflates every row)
+        hb = [max([label_h(p[3], lw) for p in placed if p[0] == k] + [0]) for k in range(nb)]
+        ha = [max([label_h(p[3], lw) for p in placed if p[0] == -k - 1] + [0]) for k in range(na)]
+        rh = (ha, hb)
+        lane_h = 24 + sum(ha) + sum(hb) + (na + nb) * 10 + 14
         inner = lane_w - 8 - 20  # the lane's own label box (title + sub lines) must fit too
         lab_rows = len(wrap((lane["glyph"] + "\u00a0" + lane["name"]).strip(), FS_SMALL, inner, True)) * 22
         lab_rows += sum(len(wrap(s, FS_SMALL, inner)) * 22 for s in lane.get("sub", []))
@@ -153,14 +156,21 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
         col = lane["color"]
         cv.box(24, y, lane_w - 8, (lane["glyph"] + "\u00a0" + lane["name"]).strip(), lane.get("sub", []), stroke=col,
                h=lane_h, title_size=FS_SMALL, pad=10, valign="middle")
-        track = y + 12 + na * (rh + 10) + 8 + (lane_h - (24 + (na + nb) * (rh + 10) + 14)) / 2
+        ha, hb = rh
+        natural = 24 + sum(ha) + sum(hb) + (na + nb) * 10 + 14
+        track = y + 12 + sum(ha) + na * 10 + 8 + (lane_h - natural) / 2
         cv.add("<line x1='%s' y1='%s' x2='%s' y2='%s' stroke='%s' stroke-width='2'/>" % (XA0, track, XA1, track, LINE))
         cv.add("<line x1='%s' y1='%s' x2='%s' y2='%s' stroke='%s' stroke-width='2'/>" % (XB0, track, XB1, track, LINE))
-        boxes = []
+        boxes, marks = [], []
         for (row, a0, a1, ev, mx) in placed:
-            ly = (track + 16 + row * (rh + 10)) if row >= 0 else (track - 16 - (-row - 1) * (rh + 10) - rh)
+            eh = label_h(ev, lw)
+            if row >= 0:
+                ly = track + 16 + sum(hb[:row]) + row * 10
+            else:
+                k = -row - 1
+                ly = track - 16 - sum(ha[:k]) - k * 10 - eh
             col_e = ev.get("color", col)
-            ly_end = (ly - 2) if row >= 0 else (ly + rh + 2)
+            ly_end = (ly - 2) if row >= 0 else (ly + eh + 2)
             cv.add("<line x1='%.1f' y1='%s' x2='%.1f' y2='%s' stroke='%s' stroke-width='1.6' stroke-dasharray='4 4'/>"
                    % (mx, track, mx, ly_end, col_e))
             if "_bar" in ev:
@@ -172,12 +182,19 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
             gx = mx + (k - (len(same) - 1) / 2.0) * 15
             if "marks" in ev:  # one label for several close dates: a glyph at each exact date
                 for (my, mm, md), mg, mc in ev["marks"]:
-                    cv.add(text("%.1f" % xpos(mi(my, mm, md)), track + 7, mg, 20, mc, "middle", 800))
+                    marks.append(("%.1f" % xpos(mi(my, mm, md)), mg, mc))
             elif "_bar" not in ev:
-                cv.add(text("%.1f" % gx, track + 7, ev["glyph"], 20, col_e, "middle", 800))
-            boxes.append((a0, ly, ev, col_e))
-        for a0, ly, ev, col_e in boxes:
-            cv.box(round(a0, 1), ly, lw, ev["title"], ev["lines"], stroke=col_e, h=rh, title_size=FS_SMALL, pad=8,
+                marks.append(("%.1f" % gx, ev["glyph"], col_e))
+            boxes.append((a0, ly, ev, col_e, eh))
+        # markers last, with a dark halo, so they stay >= 3:1 against a year bar or the track (WCAG 1.4.11)
+        for gx_, g_, c_ in marks:
+            if g_ == "○":  # the text ring renders too thin: draw it (r 7, stroke 2.4) with the same halo
+                cv.add("<circle cx='%s' cy='%s' r='7' fill='%s' stroke='%s' stroke-width='2.4'/>" % (gx_, track, BG0, c_))
+                continue
+            cv.add(text(gx_, track + 7, g_, 20, c_, "middle", 800).replace(
+                "<text ", "<text stroke='%s' stroke-width='4' stroke-linejoin='round' paint-order='stroke' " % BG0, 1))
+        for a0, ly, ev, col_e, eh in boxes:
+            cv.box(round(a0, 1), ly, lw, ev["title"], ev["lines"], stroke=col_e, h=eh, title_size=FS_SMALL, pad=8,
                    valign="top")
         y += lane_h + 8
     y -= 8
@@ -246,9 +263,13 @@ def acc_lanes(lang):
             e((2025, 9, 20), "▲", "Inspira-X|KZ 2025/0914.1", "Inspira-X|KZ 2025/0914.1"),
             e((2025, 11, 8), "▲", "FBHFS, GFS, Biophotonic|KZ 2025/1095.1–1097.1",
               "FBHFS, GFS, Биофотон.|KZ 2025/1095.1–1097.1"),
-            dict(e((2026, 3, None), "▲", "× 7 Mar · PCT ASRP.art, withdrawn 12\u00a0May|▲ 24 Mar · ASRP.drift",
-                   "× 7 мар. · PCT ASRP.art, отозвана 12\u00a0мая|▲ 24 мар. · ASRP.drift"),
-                 marks=[((2026, 3, 7), "×", RED), ((2026, 3, 24), "▲", VIOLET)]),
+            e((2026, 3, 24), "▲", "ASRP.drift|KZ 2026/0347.1", "ASRP.drift|KZ 2026/0347.1"),
+        ]},
+        # the 7th application took the international route: its own lane, so March 2026 is two cards, not one
+        {"name": "PCT application" if L else "Заявка PCT", "glyph": "▲", "color": VIOLET,
+         "sub": ["the 7th application" if L else "7-я заявка"], "events": [
+            e((2026, 3, 7), "×", "ASRP.art · PCT/KZ2026/000010|deemed withdrawn 12\u00a0May 2026",
+              "ASRP.art · PCT/KZ2026/000010|считается отозванной 12\u00a0мая 2026", color=RED),
         ]},
         {"name": "US copyright (works)" if L else "Авторское право США", "glyph": "©", "color": TEAL,
          "sub": ["works, not patents" if L else "произведения, не патенты"], "events": [
@@ -324,28 +345,21 @@ def company_lanes(lang):
     L = lang == "en"
     d = lambda *a: dt(lang, *a)
     kz = [
-        {"date": (2024, 1, 27), "glyph": "■", "color": BLUE, "title": "■ " + ("Filed" if L else "Регистрация"),
-         "lines": ["%s · %s" % (d(2024, 1, 27), "Baikonur" if L else "Байконур")]},
+        {"date": (2024, 1, 27), "glyph": "■", "color": BLUE, "title": d(2024, 1, 27),
+         "lines": ["■ " + ("filed · Baikonur" if L else "регистрация · Байконур")]},
     ]
     fl = [
-        {"date": (2017, 10, 10), "glyph": "■", "color": BLUE, "title": "■ " + ("Filed" if L else "Регистрация"),
-         "lines": [d(2017, 10, 10)]},
-        {"date": (2018, 2, 28), "glyph": "◆", "color": GOLD,
-         "title": "◆ " + ("Name change" if L else "Смена названия"), "lines": [d(2018, 2, 28)]},
-        {"date": (2025, 6, 10), "glyph": "▲", "color": AMBER,
-         "title": "▲ " + ("Reinstatement" if L else "Восстановление"), "lines": [d(2025, 6, 10)]},
-        {"date": (2025, 6, 10), "glyph": "●", "color": GREEN,
-         "title": "● " + ("Annual report" if L else "Годовой отчёт"),
-         "lines": ["2024 · %s %s" % ("filed" if L else "подан", d(2025, 6, 10))]},
-        {"date": (2025, 6, 10), "glyph": "●", "color": GREEN,
-         "title": "● " + ("Annual report" if L else "Годовой отчёт"),
-         "lines": ["2025 · %s %s" % ("filed" if L else "подан", d(2025, 6, 10))]},
-        {"date": (2026, 2, 28), "glyph": "●", "color": GREEN,
-         "title": "● " + ("Annual report" if L else "Годовой отчёт"),
-         "lines": ["2026 · %s %s" % ("filed" if L else "подан", d(2026, 2, 28))]},
-        {"date": (2026, 2, 28), "glyph": "◐", "color": TEAL,
-         "title": "◐ " + ("Address change" if L else "Смена адреса"),
-         "lines": ["%s · St. Petersburg, FL" % d(2026, 2, 28)]},
+        {"date": (2017, 10, 10), "glyph": "■", "color": BLUE, "title": d(2017, 10, 10),
+         "lines": ["■ " + ("filed" if L else "регистрация")]},
+        {"date": (2018, 2, 28), "glyph": "◆", "color": TEAL, "title": d(2018, 2, 28),
+         "lines": ["◆ " + ("name change" if L else "смена названия")]},
+        # one card per date: everything filed on 10 Jun 2025 (and on 28 Feb 2026) shares one label
+        {"date": (2025, 6, 10), "glyph": "↺", "color": MUTED, "title": d(2025, 6, 10),
+         "lines": ["↺ " + ("reinstatement" if L else "восстановление"),
+                   "● " + ("annual reports 2024 + 2025 filed" if L else "поданы годовые отчёты за 2024 и 2025")]},
+        {"date": (2026, 2, 28), "glyph": "●", "color": GREEN, "title": d(2026, 2, 28),
+         "lines": ["● " + ("annual report 2026 filed" if L else "подан годовой отчёт за 2026"),
+                   "◐ " + ("address change · St. Petersburg, FL" if L else "смена адреса · St. Petersburg, FL")]},
     ]
     return [
         {"name": 'TOO "PNIR" (%s)' % ("Kazakhstan" if L else "Казахстан"), "glyph": "", "color": VIOLET,
@@ -362,24 +376,39 @@ EPOCH12 = {
     "en": {"title": "Legal entities: registration epochs",
            "sub": "Two companies and their registry events by date (patent applications are not company events)",
            "tag": "ASRP · LEGAL", "break": ["axis break", "2019–2023"],
-           "bar": "bar over a year: only the year is given in the source"},
+           "legend": [("■", BLUE, "filed"), ("◆", TEAL, "name change"), ("↺", MUTED, "reinstatement"),
+                      ("●", GREEN, "annual report filed"), ("◐", GREEN, "address change")]},
     "ru": {"title": "Юр. лица: хронология регистраций",
            "sub": "Две компании и события их реестров по датам (патентные заявки — не события компаний)",
            "tag": "ASRP · ЮР. ЛИЦА", "break": ["разрыв оси", "2019–2023"],
-           "bar": "полоса над годом: в источнике указан только год"},
+           "legend": [("■", BLUE, "регистрация"), ("◆", TEAL, "смена названия"), ("↺", MUTED, "восстановление"),
+                      ("●", GREEN, "подан годовой отчёт"), ("◐", GREEN, "смена адреса")]},
 }
+
+
+def glyph_legend(cv, x, y, items, width, gap=28):
+    """One legend line of text glyphs: glyph in its colour, then the word in muted. Returns the last baseline."""
+    x0 = x
+    for g, col, word in items:
+        need = 22 + text_width(word, FS_SMALL)
+        if x > x0 and x + need > x0 + width:
+            x, y = x0, y + 26
+        cv.add(text("%.1f" % (x + 7), y, g, 17, col, "middle", 800))
+        cv.add(text("%.1f" % (x + 22), y, word, FS_SMALL, MUTED))
+        x += need + gap
+    return y
 
 
 def epochs12(lang):
     c = EPOCH12[lang]
     lanes = company_lanes(lang)
     desc = c["title"] + ". " + words(lang, lanes)
-    for lane in lanes:
-        lane["name"] = lane["name"]
     probe = Canvas(W, 2000, c["title"], desc, c["title"], c["sub"], c["tag"])
-    end = timeline(probe, 96, company_lanes(lang), 178, c["bar"], None, c["break"])
-    cv = Canvas(W, int(end + 20), c["title"], desc, c["title"], c["sub"], c["tag"])
-    timeline(cv, 96, company_lanes(lang), 178, c["bar"], None, c["break"])
+    end = timeline(probe, 96, company_lanes(lang), 178, None, None, c["break"])
+    end = glyph_legend(probe, 24, end + 8, c["legend"], W - 48)
+    cv = Canvas(W, int(end + 22), c["title"], desc, c["title"], c["sub"], c["tag"])
+    end = timeline(cv, 96, company_lanes(lang), 178, None, None, c["break"])
+    glyph_legend(cv, 24, end + 8, c["legend"], W - 48)
     cv.save(OUT + "12-company-epochs.%s.svg" % lang)
 
 
@@ -417,9 +446,9 @@ FUND = {
     },
     "ru": {
         "title": "Стек финансирования",
-        "sub": "Семь источников и их статус со слов проекта (2026-Q2); дары меценатов — поддержка, не выручка",
+        "sub": "Семь источников и их статус со слов проекта (2026-Q2); пожертвования меценатов — поддержка, не выручка",
         "tag": "ASRP · ФИН",
-        "src": [("Меценаты", ["≈$165k даров, со слов владельца, не проверено"], ("live", "активно (заявлено)")),
+        "src": [("Меценаты", ["≈$165 тыс. пожертвований, со слов владельца, не проверено"], ("live", "активно (заявлено)")),
                 ("Инвесторы", ["сотрудничество без долей"], ("dev", "открыто")),
                 ("Краудфандинг", ["кампания Inspira-X"], ("plan", "планируется")),
                 ("Госзаказы", ["гражданские и оборонные тендеры"], ("plan", "цель")),
@@ -428,20 +457,20 @@ FUND = {
                 ("Реклама и партнёрка", ["ASRP.media CPM / CPC · Amazon"], ("live", "активно (заявлено)"))],
         "ops": "Операции и R&D", "prod": "Продукты, исследования и патентные заявки",
         "loop": "результаты привлекают новых меценатов (замысел, не измерено)",
-        "note": ("КАК СЧИТАЮТСЯ ДЕНЬГИ", ["Дары меценатов — поддержка, не выручка и не оплата.",
+        "note": ("КАК СЧИТАЮТСЯ ДЕНЬГИ", ["Пожертвования меценатов — поддержка, не выручка и не оплата.",
                                          "Открытые, ожидаемые, планируемые и целевые источники — не доход.",
                                          "Статусы и суммы — со слов проекта, независимо не проверены."]),
         "legend": [("arrow", MUTED, False, "поток денег"), ("arrow", VIOLET, True, "задуманная петля"),
                    ("glyph", "live", "активно (заявлено)"), ("glyph", "dev", "открыто / в работе"),
                    ("glyph", "plan", "планируется / цель (пунктир)")],
-        "desc": ("Семь источников финансирования и их статус со слов проекта (2026-Q2): меценаты (около $165k "
-                 "даров, со слов владельца, не проверено; активно, заявлено), инвесторы (сотрудничество без "
+        "desc": ("Семь источников финансирования и их статус со слов проекта (2026-Q2): меценаты (около $165 тыс. "
+                 "пожертвований, со слов владельца, не проверено; активно, заявлено), инвесторы (сотрудничество без "
                  "долей; открыто), краудфандинг (кампания Inspira-X; планируется), госзаказы (гражданские и "
                  "оборонные тендеры; цель), научные гранты (агро UA / MD, фонды; в работе, не получены), "
                  "лицензирование B2B (переговоры, соглашения нет; в работе), реклама и партнёрка (ASRP.media "
                  "CPM / CPC, Amazon; активно, заявлено). Все семь питают операции и R&D, которые питают продукты, "
                  "исследования и патентные заявки. Пунктирная стрелка обратно к меценатам — задуманная петля: "
-                 "результаты привлекают новых меценатов (не измерено). Дары меценатов — поддержка, не выручка; "
+                 "результаты привлекают новых меценатов (не измерено). Пожертвования меценатов — поддержка, не выручка; "
                  "открытые, ожидаемые, планируемые и целевые источники — не доход."),
     },
 }
@@ -517,58 +546,75 @@ LAD = {
         "title": "Frequency ladder of content",
         "sub": "From a journal paper down to short video, bot and course; audience sizes are targets, not measured",
         "tag": "ASRP · LADDER",
-        "rungs": [("ASRP.science", ["Peer-reviewed paper", "target: ~1K readers"], BLUE),
-                  ("ASRP.media", ["Science-popularising article", "target: ~100K readers"], BLUE),
-                  ("YouTube @ASRPtech", ["Explainer video", "target: ~1M viewers"], GREEN),
-                  ("TikTok / Shorts / Reels", ["30-sec hook", "target: ~10M views"], GREEN),
-                  ("Arcanum12th_BOT", ["Funnel entry"], GREEN),
-                  ("Arcanum12th.education", ["Course"], AMBER)],
-        "aff": ("Affiliate sale", []), "aff_lab": ["Amazon affiliate", "banners"],
-        "legend": "dashed arrow: affiliate banners lead to an affiliate sale",
+        "rungs": [("ASRP.science", ["Peer-reviewed paper", "target: ~1K readers"], ("live", "live (stated)")),
+                  ("ASRP.media", ["Science-popularising article", "target: ~100K readers"], ("live", "live (stated)")),
+                  ("YouTube @ASRPtech", ["Explainer video", "target: ~1M viewers"], ("dev", "in development")),
+                  ("TikTok / Shorts / Reels", ["30-sec hook", "target: ~10M views"],
+                   ("stated", "channels exist (stated)")),
+                  ("Arcanum12th_BOT", ["Funnel entry"], ("live", "live (stated)")),
+                  ("Arcanum12th.education", ["Course"], ("dev", "in development"))],
+        "aff": ("Affiliate sale", [], ("live", "active (stated)")), "aff_lab": ["Amazon affiliate", "banners"],
+        "legend": "affiliate banners lead to an affiliate sale", "next": "next rung",
+        "sleg": [("glyph", "live", "live / active (stated)"), ("glyph", "dev", "in development"),
+                 ("glyph", "stated", "stated, not verified")],
     },
     "ru": {
         "title": "Частотная лестница контента",
         "sub": "От статьи в журнале до короткого видео, бота и курса; размеры аудитории — цели, не замеры",
         "tag": "ASRP · ЛЕСТНИЦА",
-        "rungs": [("ASRP.science", ["Рецензируемая статья", "цель: ~1K читателей"], BLUE),
-                  ("ASRP.media", ["Научпоп-статья", "цель: ~100K читателей"], BLUE),
-                  ("YouTube @ASRPtech", ["Видео-разбор", "цель: ~1M зрителей"], GREEN),
-                  ("TikTok / Shorts / Reels", ["30-сек хук", "цель: ~10M просмотров"], GREEN),
-                  ("Arcanum12th_BOT", ["Вход в воронку"], GREEN),
-                  ("Arcanum12th.education", ["Курс"], AMBER)],
-        "aff": ("Партнёрская продажа", []), "aff_lab": ["Баннеры партнёров", "Amazon"],
-        "legend": "пунктир: партнёрские баннеры ведут к партнёрской продаже",
+        "rungs": [("ASRP.science", ["Рецензируемая статья", "цель: ~1K читателей"], ("live", "работает (заявлено)")),
+                  ("ASRP.media", ["Научпоп-статья", "цель: ~100K читателей"], ("live", "работает (заявлено)")),
+                  ("YouTube @ASRPtech", ["Видео-разбор", "цель: ~1M зрителей"], ("dev", "в разработке")),
+                  ("TikTok / Shorts / Reels", ["30-сек хук", "цель: ~10M просмотров"],
+                   ("stated", "каналы есть (заявлено)")),
+                  ("Arcanum12th_BOT", ["Вход в воронку"], ("live", "работает (заявлено)")),
+                  ("Arcanum12th.education", ["Курс"], ("dev", "в разработке"))],
+        "aff": ("Партнёрская продажа", [], ("live", "активно (заявлено)")), "aff_lab": ["Баннеры партнёров", "Amazon"],
+        "legend": "партнёрские баннеры ведут к партнёрской продаже", "next": "следующая ступень",
+        "sleg": [("glyph", "live", "работает / активно (заявлено)"), ("glyph", "dev", "в разработке"),
+                 ("glyph", "stated", "заявлено, не проверено")],
     },
 }
+
+
+def lad_desc(c):
+    return (c["title"] + ". " + "; ".join("%s: %s (%s)" % (n, ", ".join(b), s[1]) for n, b, s in c["rungs"]) + ". "
+            + c["aff"][0] + " (" + " ".join(c["aff_lab"]) + "; " + c["aff"][2][1] + ").")
+
+
+def lad_legend(c):
+    return [("arrow", MUTED, False, c["next"]), ("arrow", VIOLET, True, c["legend"])] + c["sleg"]
 
 
 def ladder(lang):
     c = LAD[lang]
     r = c["rungs"]
-    desc = (c["title"] + ". " + "; ".join("%s: %s" % (n, ", ".join(b)) for n, b, _ in r) + ". "
-            + c["aff"][0] + " (" + " ".join(c["aff_lab"]) + ").")
-    bw, bh, step, gap, y0 = 420, 96, 120, 30, 110
-    H = y0 + len(r) * bh + (len(r) - 1) * gap + 70
+    desc = lad_desc(c)
+    # a shallower, wider staircase: less empty corner space; card borders follow the status glyph
+    bw, step, gap, y0 = 600, 104, 24, 110
+    bh = max(core.sbox(Canvas(10, 10, "t", "d"), 0, 0, bw, n, b, [s], title_size=16)[3] for n, b, s in r)
+    extra = core.legend_row(Canvas(10, 10, "t", "d"), 24, 0, lad_legend(c), W - 48)  # 26 per extra legend row
+    H = y0 + len(r) * bh + (len(r) - 1) * gap + 70 + extra
     cv = Canvas(W, H, c["title"], desc, c["title"], c["sub"], c["tag"])
     boxes = []
-    for i, (name, body, col) in enumerate(r):
+    for i, (name, body, st) in enumerate(r):
         x = 40 + i * step
         y = y0 + i * (bh + gap)
-        boxes.append(cv.box(x, y, bw, name, body, stroke=col, h=bh, title_size=16, center=True))
+        boxes.append(core.sbox(cv, x, y, bw, name, body, [st], h=bh, title_size=16, center=True))
     for i in range(len(r) - 1):
         a, b = boxes[i], boxes[i + 1]
-        ax = b[0] + 60
+        ax = b[0] + 50
         cv.arrow([(ax, a[1] + a[3] + 3), (ax, b[1] - 4)], color=MUTED)
     m = boxes[1]
-    ax_x = m[0] + m[2] + 160
-    aff = cv.box(ax_x, m[1], 300, c["aff"][0], c["aff"][1], stroke=AMBER, h=bh, title_size=16, center=True)
+    ax_x = W - 40 - 280
+    aff = core.sbox(cv, ax_x, m[1], 280, c["aff"][0], c["aff"][1], [c["aff"][2]], h=bh, title_size=16, center=True)
     cv.arrow([(m[0] + m[2] + 3, m[1] + m[3] / 2), (ax_x - 4, m[1] + m[3] / 2)], color=VIOLET, dashed=True)
     gapw = ax_x - (m[0] + m[2]) - 16
     lab = wrap(" ".join(c["aff_lab"]), FS_SMALL, gapw, True)
     for i, ln in enumerate(lab):  # stacked above the arrow, inside the gap between the two cards
         cv.label("%.1f" % ((m[0] + m[2] + ax_x) / 2), "%.1f" % (m[1] + m[3] / 2 - 12 - (len(lab) - 1 - i) * 18),
                  ln, FS_SMALL, INK, "middle", 600)
-    cv.legend(24, H - 22, [("dashed", VIOLET, c["legend"])])
+    core.legend_row(cv, 24, H - 24 - extra, lad_legend(c), W - 48)
     cv.save(OUT + "07-frequency-ladder.%s.svg" % lang)
 
 

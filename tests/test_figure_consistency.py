@@ -190,10 +190,6 @@ ALLOWED_VARIANT_DIFFS = {
         "both": {"desktop": {"10", "20", "30"}, "phone": set(),
                  "why": "desktop has a y-axis with gridlines 0/10/20/30; the phone prints every year's count "
                         "as a row instead and has no axis"}},
-    "market/market-outcome-coverage": {
-        "both": {"desktop": set(), "phone": {"3", "21", "27"},
-                 "why": "phone prints cell counts and totals as numbers; the desktop heat map encodes them by "
-                        "colour only (its text holds no standalone numeral)"}},
     "market/market-deals": {
         "en": {"desktop": {"2000000000"}, "phone": set(),
                "why": "desktop log axis labels a '$2 B' tick, the phone axis labels only 100M/1B/5B; the RU "

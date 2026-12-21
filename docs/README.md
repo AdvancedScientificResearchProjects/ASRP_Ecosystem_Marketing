@@ -40,7 +40,7 @@ Detail pages behind the [front-page README](../README.md). Statuses and figures 
 | | ↳ [Data registers](market/data/README.md) · register files: what a row is, row counts, key columns |
 | | ↳ [Folder map](market/README.md) · the pages of the folder in groups |
 | <picture><img src="assets/icons/roadmap.svg" width="30" alt=""></picture> | [Product and R&D rollout](ROADMAP.md)<br>Product and R&D rollout |
-| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Interactive money engine](assets/interactive/money-engine/index.html) · [TZ](MONEY_ENGINE_TZ.md)<br>Evidence-linked WebGL graph: school, consent, neurodata, publications, media, products, graduates, UAP, temporal engineering, grants, contracts and separate financial statuses |
+| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Interactive money engine](assets/interactive/money-engine/index.html) · [specification (TZ)](MONEY_ENGINE_TZ.md)<br>Evidence-linked WebGL graph: school, consent, neurodata, publications, media, products, graduates, UAP, temporal engineering, grants, contracts and separate financial statuses |
 | <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Agents sweep — repository recommendations](RECOMMENDATIONS.md)<br>per-repo findings, fixes and their valuation impact (17 repos, priorities) |
 | <picture><img src="assets/icons/terms.svg" width="30" alt=""></picture> | [Partnerships, contacts and terms](PARTNERSHIPS_AND_TERMS.md)<br>Partnerships and contacts, important notes, license |
 
@@ -50,9 +50,9 @@ Detail pages behind the [front-page README](../README.md). Statuses and figures 
 |---|---|
 | <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [ASRP ecosystem (sibling repositories)](../README.md#where-things-are)<br>what lives in which public ASRP repository: Research Hub, Patents Hub, shared memory, press, media, school texts, courses, 5 study repositories |
 | <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | For AI readers: [llms.txt](../llms.txt) · [metadata.yaml](../metadata.yaml) · [data/ecosystem.jsonld](data/ecosystem.jsonld)<br>short map for language models, the ecosystem source (wins over prose), schema.org JSON-LD |
-| <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [whitepaper/README.md](../whitepaper/README.md)<br>complete publication list, abstracts, authors, external scientific references |
-| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [graph/README.md](../graph/README.md) · [graph/MONEY_FLOW.md](../graph/MONEY_FLOW.md)<br>interactive graph, its data and generator; money-flow notes |
-| <picture><img src="assets/icons/archive.svg" width="30" alt=""></picture> | [archive/](../archive/README_2026-11-17_pre-marketing-update.md)<br>earlier README version, kept for the record |
+| <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [Whitepaper index](../whitepaper/README.md)<br>complete publication list, abstracts, authors, external scientific references |
+| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [Interactive graph](../graph/README.md) · [Money-flow notes](../graph/MONEY_FLOW.md)<br>interactive graph, its data and generator; money-flow notes |
+| <picture><img src="assets/icons/archive.svg" width="30" alt=""></picture> | [Archived README, 2026-11-17](../archive/README_2026-11-17_pre-marketing-update.md)<br>earlier README version, kept for the record |
 
 ## Visual assets
 

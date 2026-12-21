@@ -18,6 +18,8 @@
 
 **5 phases — from research proof-of-concept to pharma and defense-grade deployments.** Plans, not commitments: companies named in phases 2–5 are targets, and none has agreed to a pilot, partnership or joint research.
 
+Markers: ✅ done · 🔄 in progress · 🎯 🚀 🌍 planned or target (not started).
+
 ```text
 🧪 Phase 1  ·  0–3 months
    Prove the effect

@@ -76,7 +76,7 @@
 
 **Каждая единица контента — статья, интервью, видео, курс — несёт таргетированный баннер. Двух видов:**
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-mobile.ru.svg"><img src="assets/diagrams/11-cross-promo.ru.svg" alt="Путь денег кросс-промо"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-mobile.ru.svg"><img src="assets/diagrams/11-cross-promo.ru.svg" alt="Кросс-промо: путь денег"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -143,11 +143,11 @@
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-mobile.ru.svg"><img src="assets/diagrams/09-daat-loop.ru.svg" alt="Измерительная петля DAAT-кристалла"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-mobile.ru.svg"><img src="assets/diagrams/09-daat-loop.ru.svg" alt="Измерительная петля DAAT"></picture>
 
 <details><summary>Описание рисунка</summary>
 
-Кристалл DAAT (выращен в гиперболическом поле) носится пользователем. Пользователя измеряют четыре датчика: ЭЭГ (гамма / альфа), HRV (когерентность сердце-мозг), КГР (баланс СНС / ПНС) и Inspira-X (респираторный биосенсор). Все четыре идут в ASRP.drift AI (интерпретация), который выдаёт метрики: плюс рабочая память, минус ментальный шум, плюс когнитивная нагрузка. Метрики ведут к премиум B2C + B2B (физлица, топ-менеджмент).
+Кристалл DAAT (выращен в гиперболическом поле; в разработке) носится пользователем. Пользователя измеряют четыре датчика: ЭЭГ (гамма / альфа), HRV (когерентность сердце-мозг) и КГР (баланс СНС / ПНС) — заявлено, не проверено, — и Inspira-X (респираторный биосенсор; в разработке). Все четыре идут в ASRP.drift AI (интерпретация; в разработке), который должен выдавать метрики: плюс рабочая память, минус ментальный шум, плюс когнитивная нагрузка (цель, не измерено). Метрики ведут к премиум B2C + B2B (физлица, топ-менеджмент; целевой рынок). Полные итоги исследования ожидаются.
 
 </details>
 

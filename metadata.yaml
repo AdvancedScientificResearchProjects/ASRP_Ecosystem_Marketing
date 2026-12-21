@@ -17,7 +17,7 @@ research_source_of_truth: https://github.com/AdvancedScientificResearchProjects/
 # One source for "where what lives". tools/build_ecosystem.py renders it into README.md / README.ru.md (section
 # "Where things are"), llms.txt and docs/data/ecosystem.jsonld; `--check` fails when a generated file is stale.
 # public: false keeps a repository in the data with no link and no mention anywhere; set it to true when the repository
-# opens and rebuild. Private *_Sensitive modules are never listed here.
+# opens and rebuild. Private modules are never listed here.
 ecosystem:
   as_of: "2026-12-21"
   org: https://github.com/AdvancedScientificResearchProjects

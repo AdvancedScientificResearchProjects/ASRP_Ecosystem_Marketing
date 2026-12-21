@@ -16,11 +16,11 @@
 
 **ASRP operates as a multi-jurisdiction group.** The three legal entities currently in scope are: the U.S. operational **ASRP LLC** (Florida, active since 2017), **ТОО ПНИР** in Kazakhstan (Baikonur, 2024), which serves as the address for patent correspondence, and a **United Kingdom entity** (currently on corporate-status reinstatement). The Florida and Kazakhstan entities are verifiable through public registries; the UK entity is in the reinstatement stage and is documented here as part of the group's ongoing legal consolidation (see UBO note below).
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/12-company-epochs-mobile.en.svg"><img src="assets/diagrams/12-company-epochs.en.svg" alt="Legal entities epochs"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/12-company-epochs-mobile.en.svg"><img src="assets/diagrams/12-company-epochs.en.svg" alt="Legal entities: registration epochs"></picture>
 
 <details><summary>Figure description</summary>
 
-Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): ■ Filed, 27 Jan 2024 · Baikonur. ASRP LLC (Florida): ■ Filed, 10 Oct 2017 \| ◆ Name change, 28 Feb 2018 \| ▲ Reinstatement, 10 Jun 2025 \| ● Annual report, 2024 · filed 10 Jun 2025 \| ● Annual report, 2025 · filed 10 Jun 2025 \| ● Annual report, 2026 · filed 28 Feb 2026 \| ◐ Address change, 28 Feb 2026 · St. Petersburg, FL.
+Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): 27 Jan 2024, ■ filed · Baikonur. ASRP LLC (Florida): 10 Oct 2017, ■ filed \| 28 Feb 2018, ◆ name change \| 10 Jun 2025, ↺ reinstatement; ● annual reports 2024 + 2025 filed \| 28 Feb 2026, ● annual report 2026 filed; ◐ address change · St. Petersburg, FL.
 
 </details>
 

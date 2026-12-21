@@ -71,7 +71,7 @@ node('graduates','role','Graduate pathways','Траектории выпускн
 node('market','product','ASRP.market / ASRP.shop','ASRP.market / ASRP.shop','TARGET',['S011'], 6,-3,5,['store margin; direct sales'], 'Store and product pages require separate verification','Магазин и карточки товаров требуют отдельной проверки')
 node('daat','product','DAAT Crystal','Кристалл DAAT','OWNER_STATED_NOT_VERIFIED',['S010'], 5,7,4,['10 × $3,500 = $35,000 stated'], 'OWNER-STATED / NOT VERIFIED: shipment and receipts not independently verified','Отгрузка и receipts независимо не проверены')
 node('chocolate','product','19-channel chocolate','Шоколад 19-канальный','OWNER_STATED_NOT_VERIFIED',['S010','S007'], 4,-7,4,['60 × €50 ≈ $3,240 stated'], 'OWNER-STATED / NOT VERIFIED: research context requires source review','Продажи заявлены владельцем; исследовательский контекст требует проверки')
-node('sleep','product','Sleep ecosystem products','Товары сна: cube, lamps, mattresses','MODELLED_POTENTIAL',['S011','S013'], 3,-8,3,['affiliate/dealer rate UNKNOWN'], 'Product list is a potential market; rates/contracts unknown','Перечень потенциального рынка; ставки и договоры неизвестны')
+node('sleep','product','Sleep ecosystem products','Товары экосистемы сна','MODELLED_POTENTIAL',['S011','S013'], 3,-8,3,['affiliate/dealer rate UNKNOWN'], 'Product list is a potential market; rates/contracts unknown','Перечень потенциального рынка; ставки и договоры неизвестны')
 node('neuroproduct','product','Neurointerface purchase','Покупка нейроинтерфейса','MODELLED_POTENTIAL',['S004','S013'], 5,-9,4,['dealer commission UNKNOWN'], 'Banner-to-purchase path is not contract-verified','Путь баннер → покупка не подтверждён договором')
 node('inspira','product','Inspira / BFS instruments','Inspira / BFS-инструменты','VERIFIED_REPOSITORY_EVIDENCE',['S009','S011'], 7,-7,4,['product margin modelled'], 'Product/research direction exists; live sales status separate','Направление продукта/исследования существует; продажи проверяются отдельно')
 node('gms','technology','GMS state layer','Слой состояний GMS','CONCEPT',['S006','S011'], 5,-5,5,['forecast product potential'], 'Architecture/concept; no live exchange revenue evidence','Архитектура/концепция; доход работающей биржи не подтверждён')
@@ -86,7 +86,7 @@ node('course_rev','revenue','Course revenue','Выручка курсов','MODE
 node('media_rev','revenue','Media/video/advertising revenue','Доход медиа/видео/рекламы','MODELLED_POTENTIAL',['S008'], 8,-2,6,['CPM/CPC; YouTube; sponsorship'], 'No realized amount asserted here','Фактическая сумма здесь не утверждается')
 node('apc_rev','revenue','APC / subscription revenue','APC / подписки','MODELLED_POTENTIAL',['S009','S011'], 8,2,6,['APC UNKNOWN'], 'Journal economics require official price list','Экономика журнала требует официального прайс-листа')
 node('dealer_rev','revenue','Dealer / affiliate commission','Дилерская / партнёрская комиссия','UNKNOWN',['S003','S004','S013'], 8,-10,6,['rate UNKNOWN'], 'No commission percentage found in verified materials','Процент комиссии не найден в проверенных материалах')
-node('product_rev','revenue','Product/store revenue','Доход продуктов/магазина','MODELLED_POTENTIAL',['S010','S011'], 10,-3,6,['DAAT/chocolate/shop scenarios'], 'Stated and forecast amounts are separate','Заявленные и прогнозные суммы разделены')
+node('product_rev','revenue','Product/store sales','Продажи продуктов/магазина','MODELLED_POTENTIAL',['S010','S011'], 10,-3,6,['DAAT/chocolate/shop scenarios'], 'Stated and forecast amounts are separate','Заявленные и прогнозные суммы разделены')
 node('contract_rev','revenue','Contract/licensing revenue','Контракты / лицензирование','TARGET',['S005','S011'], 11,4,6,['target $5–25M/programme'], 'No awarded contract treated as received','Ни один присуждённый контракт не считается полученным')
 node('feedback','feedback','Reinvest → research → attention → demand','Реинвест → исследования → внимание → спрос','MODELLED_POTENTIAL',['S011'], 2,8,7,['reinvestment loop'], 'Closed-loop hypothesis/model, not a realized cash flow','Гипотеза/модель замкнутого цикла, не подтверждённый денежный поток')
 
@@ -176,7 +176,7 @@ CLAIMS = [
 
 DATASET = {"schema":"asrp.money_engine.v2","generated_at":"2026-12-02","status":"GATE_2_GRAPH_BASELINE","languages":["en","ru"],"nodes":N,"edges":E,"contours":[
  {"id":1,"en":"School → neurodata → publication → media → students","ru":"Школа → нейроданные → публикация → медиа → студенты","status":"MODELLED_POTENTIAL","edge_ids":["e03","e10","e13","e16","e18","e20","e21","e22"]},
- {"id":2,"en":"DAAT crystal → censor → certification → sale → referral","ru":"Кристалл DAAT → цензор → сертификация → продажа → рефералка","status":"OWNER_STATED_NOT_VERIFIED","edge_ids":["e25","e27","e28","e29"]},
+ {"id":2,"en":"DAAT crystal → certified censor (expert reviewer) → certification → sale → referral","ru":"Кристалл DAAT → сертифицированный цензор (эксперт) → сертификация → продажа → рефералка","status":"OWNER_STATED_NOT_VERIFIED","edge_ids":["e25","e27","e28","e29"]},
  {"id":3,"en":"Journal → APC → news → course → product","ru":"Журнал → APC → новость → курс → продукт","status":"MODELLED_POTENTIAL","edge_ids":["e18","e19","e20","e35","e36","e33"]},
  {"id":4,"en":"Media → affiliate → partner products → ASRP.market","ru":"Медиа → партнёрка → товары партнёров → ASRP.market","status":"MODELLED_POTENTIAL","edge_ids":["e02","e12","e31","e34"]},
  {"id":5,"en":"Dreams → GMS → GFS → forecast → rewards","ru":"Сны → GMS → GFS → прогноз → награды","status":"CONCEPT","edge_ids":["e14","e16","e41","e42","e43","e44"]},
@@ -218,12 +218,24 @@ document.querySelectorAll('[data-flow]').forEach(x=>x.onchange=()=>{const allCon
 APP_CSS=r'''*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#e8eef8;font:16px/1.4 Inter,system-ui,sans-serif;overflow:hidden}header{height:88px;display:flex;justify-content:space-between;align-items:center;padding:16px 24px;border-bottom:1px solid #121e34;background:#0b1220}h1{margin:0;font-size:26px}h2{font-size:18px;margin:0 0 10px}h3{font-size:15px;color:#a5b4ce;margin:18px 0 6px}.kicker{font-size:13px;letter-spacing:.16em;color:#fbbf24;font-weight:800}.actions button,.contour{background:#0f1a2e;border:1px solid #2a3b5e;color:#e8eef8;border-radius:8px;padding:8px 11px;margin-left:6px;cursor:pointer}.actions button:hover,.contour:hover{border-color:#38bdf8}.actions{white-space:nowrap}header p{margin:2px 0 0;color:#a5b4ce}main{height:calc(100vh - 88px);display:grid;grid-template-columns:230px 1fr 280px}.panel{background:#0b1220;padding:18px;border-right:1px solid #121e34;overflow:auto}.panel.right{border-right:0;border-left:1px solid #121e34}.contour{display:block;width:100%;text-align:left;margin:0 0 7px;font-size:14px}.contour i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:7px}.legend{margin-top:20px;color:#a5b4ce;font-size:13px;line-height:2}.legend span{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}.live{background:#34d399}.model{background:#fbbf24}.target{background:#38bdf8}.unknown{background:#f87171}#viewport{position:relative;overflow:hidden;background:radial-gradient(circle at 50% 45%,#18284a 0,#0b1220 52%,#0b1220 100%);touch-action:none}#viewport:before{content:'';position:absolute;inset:0;background-image:radial-gradient(#a5b4ce 1px,transparent 1px);background-size:43px 43px;opacity:.18}#scene{position:absolute;width:1000px;height:700px;left:50%;top:50%;margin-left:-500px;margin-top:-350px;transform-style:preserve-3d;transition:transform .12s ease-out}#edges{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform:translateZ(-10px)}.edge{stroke-width:2;stroke-dasharray:8 8;opacity:.55;animation:dash 2.4s linear infinite}.edge.data{stroke-dasharray:3 7}.edge.attention{stroke-width:1.5}.edge.selected{stroke:#e8eef8;stroke-width:4;opacity:1}.particle{opacity:.9}.node{position:absolute;width:156px;min-height:56px;padding:9px 10px;background:linear-gradient(145deg,rgba(35,52,88,.94),rgba(9,15,32,.96));border:1px solid var(--node-color);border-radius:12px;color:#e8eef8;text-align:left;cursor:pointer;transform-style:preserve-3d;box-shadow:0 8px 25px rgba(0,0,0,.32),0 0 16px color-mix(in srgb,var(--node-color) 20%,transparent);transition:box-shadow .2s,background .2s}.node:hover,.node:focus{z-index:20;background:#18284a;box-shadow:0 0 25px var(--node-color)}.node.hub{width:190px;min-height:80px;text-align:center;background:radial-gradient(circle,#2a3b5e,#0f1a2e);border-width:2px}.node-title{display:block;font-weight:800;font-size:15px;line-height:1.15}.node-status{display:block;margin-top:5px;color:var(--node-color);font-size:11px;font-weight:800;letter-spacing:.04em}.hint{position:absolute;bottom:15px;left:50%;transform:translateX(-50%);color:#a5b4ce;font-size:13px;background:#091124cc;padding:7px 12px;border-radius:20px}.status{font-size:12px;letter-spacing:.1em;font-weight:800}.right p,.right li{color:#a5b4ce;font-size:14px}.right ul{padding-left:18px}.warning{border-left:3px solid #fbbf24;padding-left:9px!important;color:#fbbf24!important}.paused *{animation-play-state:paused!important}@media(max-width:1000px){main{grid-template-columns:190px 1fr}.panel.right{position:absolute;right:0;top:88px;bottom:0;width:280px;z-index:30;transform:translateX(100%);transition:transform .2s}.panel.right:focus-within,.panel.right:hover{transform:translateX(0)}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;transition:none!important}}
 '''
 
-V2_STATUS = {  # glyph + word, colour (never colour alone)
-    "MODELLED_POTENTIAL": ("◇ modelled potential", "◇ модельный потенциал", "accent2"),
-    "OWNER_STATED_NOT_VERIFIED": ("◌ owner-stated, not verified", "◌ заявлено, не проверено", "planned"),
-    "CONCEPT": ("△ concept", "△ концепция", "accent2"),
-    "TARGET": ("○ target, not awarded", "○ цель, не присуждено", "accent"),
+V2_STATUS = {  # word, colour key, glyph kind (shared figure grammar: never colour alone)
+    # concept / target use the family's dashed glyph (diagrams_core "plan"); the triangle is reserved for patent
+    # applications. Modelled potential keeps an outline diamond, owner-stated the filled "stated" diamond.
+    "MODELLED_POTENTIAL": ("modelled potential", "модельный потенциал", "accent2", "modelled"),
+    "OWNER_STATED_NOT_VERIFIED": ("owner-stated, not verified", "заявлено, не проверено", "planned", "stated"),
+    "CONCEPT": ("concept", "концепция", "planned", "plan"),
+    "TARGET": ("target, not awarded", "цель, не присуждено", "planned", "plan"),
 }
+
+
+def v2_glyph(cv, kind, x, y, col):
+    """13-unit status glyph at text baseline y (left edge x)."""
+    import diagrams_core as core
+    if kind == "modelled":
+        cv.add("<path d='M%.1f,%.1f l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='none' stroke='%s' stroke-width='1.8'/>"
+               % (x + 6.5, y - 12, col))
+    else:
+        core.glyph(cv, kind, x, y)
 V2_TEXT = {
     "en": {"title": "ASRP money engine: eight money loops by evidence status",
            "sub": "How value is meant to circulate. No loop has produced verified cash yet; each carries its status.",
@@ -247,7 +259,7 @@ def svg_fallback(lang, phone=False):
     rows = DATASET["contours"]
     desc = "%s. %s %s" % (t["title"], t["sub"], " ".join(
         "%d. %s (%s)." % (r["id"], r["en" if lang == "en" else "ru"],
-                          V2_STATUS[r["status"]][0 if lang == "en" else 1][2:]) for r in rows))
+                          V2_STATUS[r["status"]][0 if lang == "en" else 1]) for r in rows))
 
     def draw(cv):
         y = 34
@@ -269,8 +281,10 @@ def svg_fallback(lang, phone=False):
             inner = W - 2 * pad - 64 - sw
             lines = K.wrap(route, 17, inner, True)
             h = 20 + 24 * len(lines) + (26 if phone else 0) + 8
-            cv.add("<rect x='%d' y='%.1f' width='%d' height='%.1f' rx='%d' fill='%s' stroke='%s'/>"
-                   % (pad, y, W - 2 * pad, h, K.RADIUS, K.PANEL, K.LINE))
+            dashed = V2_STATUS[r["status"]][3] == "plan"  # concept / target: dashed card, as in every figure
+            cv.add("<rect x='%d' y='%.1f' width='%d' height='%.1f' rx='%d' fill='%s' stroke='%s'%s/>"
+                   % (pad, y, W - 2 * pad, h, K.RADIUS, K.PANEL, col if dashed else K.LINE,
+                      " stroke-width='1.6' stroke-dasharray='7 5'" if dashed else ""))
             cv.add("<rect x='%d' y='%.1f' width='5' height='%.1f' rx='2' fill='%s'/>" % (pad, y, h, col))
             cv.add("<circle cx='%d' cy='%.1f' r='15' fill='%s' stroke='%s' stroke-width='1.6'/>" % (pad + 34, y + 28, K.BG0, col))
             cv.add(K.text(pad + 34, "%.1f" % (y + 33), str(r["id"]), 15, K.INK, "middle", 800))
@@ -278,10 +292,15 @@ def svg_fallback(lang, phone=False):
             for ln in lines:
                 yy += 24
                 cv.add(K.text(pad + 62, "%.1f" % (yy - 6), ln, 17, K.INK, "start", 600))
+            kind = V2_STATUS[r["status"]][3]
             if phone:
-                cv.add(K.text(pad + 62, "%.1f" % (yy + 18), word, 15, col, "start", 800, 0, inner))
+                v2_glyph(cv, kind, pad + 62, yy + 18, col)
+                cv.add(K.text(pad + 82, "%.1f" % (yy + 18), word, 15, col, "start", 800, 0, inner - 20))
             else:
-                cv.add(K.text(W - pad - 16, "%.1f" % (y + 34), word, 15, col, "end", 800, 0, sw - 20))
+                ww = K.text_width(word, 15, True)
+                x0 = W - pad - 16 - ww  # start-anchored so the glyph keeps its 7-unit gap in any font
+                v2_glyph(cv, kind, x0 - 20, y + 34, col)
+                cv.add(K.text("%.1f" % x0, "%.1f" % (y + 34), word, 15, col, "start", 800, 0, sw - 40))
             y += h + 10
         y += 10
         for ln in K.wrap(t["foot"], 15, W - 2 * pad):

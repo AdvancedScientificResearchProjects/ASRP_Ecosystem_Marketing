@@ -58,7 +58,7 @@ T = {
                    "Data: docs/valuation/data/money_engine_financial_edges.json"},
     "ru": {"title": "Денежный двигатель ASRP: финансовые линии по статусу доказательств",
            "sub": "Одна строка — одна линия. Суммы разных статусов не складываются. Получено денег: $0.",
-           "tiles": [("ПОЛУЧЕНО", "только проверенные", GREEN), ("ЗАЯВЛЕНО", "не проверено", PLANNED),
+           "tiles": [("ПОЛУЧЕНО", "только проверенные", GREEN), ("ЗАЯВЛЕНО ВЛАДЕЛЬЦЕМ", "не проверено", PLANNED),
                      ("МОДЕЛЬ", "потенциал, не деньги", VIOLET), ("ЦЕЛЬ", "не присуждено", TEAL)],
            "unknown": "неизвестно", "received": "получено: нет",
            "foot": "Заявлено ≠ проверено · модель ≠ получено · цель ≠ присуждено · неизвестно = ставка не выдумывается. "
@@ -80,7 +80,7 @@ def amount(f, lang):
     if f.get("gross_amount_low") is not None and f.get("gross_amount_high") is not None:
         lo, hi = f["gross_amount_low"], f["gross_amount_high"]
         if hi >= 1e6:
-            return "$%g–%gM" % (lo / 1e6, hi / 1e6)
+            return ("$%g–%gM" if lang == "en" else "$%g–%g млн") % (lo / 1e6, hi / 1e6)
         mid = (" · base " if lang == "en" else " · база ") + money(f["gross_amount_base"]) if f.get("gross_amount_base") else ""
         return "%s–%s%s" % (money(lo), money(hi), mid)
     if f.get("gross_amount") is not None:
@@ -88,14 +88,15 @@ def amount(f, lang):
     return T[lang]["unknown"]
 
 
-def tiles_values(fin):
+def tiles_values(fin, lang="en"):
     received = sum(f.get("gross_amount") or 0 for f in fin if f.get("received"))
     owner = sum(f.get("gross_amount") or 0 for f in fin if f["status"] == "OWNER_STATED_NOT_VERIFIED")
     model = sum((f.get("gross_amount_base") if f.get("gross_amount_base") is not None else f.get("gross_amount")) or 0
                 for f in fin if f["status"] == "MODELLED_POTENTIAL")
     tl = sum(f.get("gross_amount_low") or 0 for f in fin if f["status"] == "TARGET")
     th = sum(f.get("gross_amount_high") or 0 for f in fin if f["status"] == "TARGET")
-    return [money(received), money(owner), money(model), "$%g–%gM" % (tl / 1e6, th / 1e6)]
+    return [money(received), money(owner), money(model),
+            ("$%g–%gM" if lang == "en" else "$%g–%g млн") % (tl / 1e6, th / 1e6)]
 
 
 def rows_for(fin, nodes, lang):
@@ -106,9 +107,12 @@ def rows_for(fin, nodes, lang):
                 continue
             src, dst = nodes.get(f["from"], {}), nodes.get(f["to"], {})
             key = "label_en" if lang == "en" else "label_ru"
+            dlab = dst.get(key, f["to"])
+            if st == "OWNER_STATED_NOT_VERIFIED" and f["to"] == "product_rev":  # reported, not booked revenue
+                dlab += " (owner-reported)" if lang == "en" else " (со слов владельца)"
             out.append(dict(
                 line=f["line"] if lang == "en" else RU_LINES.get(f["line"], f["line"]),
-                route="%s → %s" % (src.get(key, f["from"]), dst.get(key, f["to"])),
+                route="%s → %s" % (src.get(key, f["from"]), dlab),
                 amount=amount(f, lang), status=st,
                 basis=f.get("basis", "") if lang == "en" else RU_BASIS.get(f.get("basis", ""), f.get("basis", ""))))
     return out
@@ -126,19 +130,23 @@ def draw(cv, lang, fin, nodes, W, phone):
         y += 22
     y += 12
     # tiles: one status each, never summed across
-    vals = tiles_values(fin)
+    vals = tiles_values(fin, lang)
     cols = 2 if phone else 4
     tw = (W - 2 * pad - (cols - 1) * 12) / cols
-    th = 92
+    # a long tile heading (RU "ЗАЯВЛЕНО ВЛАДЕЛЬЦЕМ" on the phone) wraps; every tile in the grid gets the same height
+    labs = [wrap(lab, FS_SMALL, tw - 28 - 2 * len(lab), True) for lab, _, _ in c["tiles"]]
+    extra = 20 * (max(len(ls) for ls in labs) - 1)
+    th = 92 + extra
     for i, ((lab, note, col), val) in enumerate(zip(c["tiles"], vals)):
         tx = pad + (i % cols) * (tw + 12)
         ty = y + (i // cols) * (th + 12)
         cv.add("<rect x='%.1f' y='%.1f' width='%.1f' height='%d' rx='%d' fill='%s' stroke='%s'/>"
                % (tx, ty, tw, th, RADIUS, PANEL, LINE))
         cv.add("<rect x='%.1f' y='%.1f' width='%.1f' height='4' rx='2' fill='%s'/>" % (tx + 12, ty + 8, tw - 24, col))
-        cv.add(text("%.1f" % (tx + 14), "%.1f" % (ty + 34), lab, FS_SMALL, MUTED, "start", 700, 1, tw - 28))
-        cv.add(text("%.1f" % (tx + 14), "%.1f" % (ty + 60), val, 20, col, "start", 800, 0, tw - 28))
-        cv.add(text("%.1f" % (tx + 14), "%.1f" % (ty + 82), note, FS_SMALL, MUTED, "start", 400, 0, tw - 28))
+        for k, ln in enumerate(labs[i]):
+            cv.add(text("%.1f" % (tx + 14), "%.1f" % (ty + 34 + 20 * k), ln, FS_SMALL, MUTED, "start", 700, 1, tw - 28))
+        cv.add(text("%.1f" % (tx + 14), "%.1f" % (ty + 60 + extra), val, 20, col, "start", 800, 0, tw - 28))
+        cv.add(text("%.1f" % (tx + 14), "%.1f" % (ty + 82 + extra), note, FS_SMALL, MUTED, "start", 400, 0, tw - 28))
     y += ((len(vals) + cols - 1) // cols) * (th + 12) + 16
     # rows grouped by status
     rows = rows_for(fin, nodes, lang)
@@ -203,7 +211,7 @@ def draw(cv, lang, fin, nodes, W, phone):
 
 def desc(lang, fin, nodes):
     c = T[lang]
-    vals = tiles_values(fin)
+    vals = tiles_values(fin, lang)
     parts = ["%s %s (%s)" % (lab, v, note) for (lab, note, _), v in zip(c["tiles"], vals)]
     rows = rows_for(fin, nodes, lang)
     items = ["%s: %s, %s; %s" % (r["line"], r["amount"], STATUS[r["status"]][0 if lang == "en" else 1][2:], r["basis"])

@@ -21,6 +21,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from svgkit import *  # noqa: E402,F401,F403  (tokens, text(), fit(), svg_open(), write())
+import diagrams_core as core  # noqa: E402  (shared status glyphs)
 
 # --- hero banner -----------------------------------------------------------------------------
 BANNER = {
@@ -176,18 +177,22 @@ FLOW = {
                  "applications: in development), which sends results to Science and media (papers, open repos, "
                  "ASRP.media: live). Dashed target arrows: trust and reach from Science and media to Commerce "
                  "(B2B / B2G, products, licensing: planned) and revenue from Commerce back to R&D. Funding "
-                 "(patrons: active; grants: in pipeline; investors: open) flows into R&D."),
+                 "(patrons: active, stated; grants: in pipeline; investors: open) flows into R&D."),
         "sub": "The project's own model. Every box states its status in words.",
         "tag": "ASRP · ECOSYSTEM",
+        # statuses use the shared figure grammar (diagrams_core.GLYPH): glyph + word, dashed card = planned
         "boxes": [
-            ("Education and audience", ["Telegram bot · school"], [("● LIVE · bot", GOLD), ("◐ PILOT · courses", TEAL)]),
-            ("R&D and deep tech", ["studies", "patent applications"], [("◐ IN DEVELOPMENT", TEAL)]),
-            ("Science and media", ["papers · open repositories", "ASRP.media"], [("● LIVE", GOLD)]),
-            ("Commerce", ["B2B / B2G · products", "licensing"], [("○ PLANNED", AMBER)]),
+            ("Education and audience", ["Telegram bot · school"], [("live", "live · bot"), ("dev", "pilot · courses")]),
+            ("R&D and deep tech", ["studies", "patent applications"], [("dev", "in development")]),
+            ("Science and media", ["papers · open repositories", "ASRP.media"], [("live", "live")]),
+            ("Commerce", ["B2B / B2G · products", "licensing"], [("plan", "planned")]),
         ],
-        "fund": ("Funding", [("● ACTIVE · patrons", GREEN), ("◐ IN PIPELINE · grants", TEAL), ("○ OPEN · investors", VIOLET)]),
+        "fund": ("Funding", [("live", "active (stated) · patrons"), ("dev", "in pipeline · grants"),
+                             ("dev", "open · investors")]),
         "edges": ["data + attention", "results", "trust + reach (target)", "revenue (target)", "funding"],
         "legend": ["solid: runs today", "dashed: target, not closed"],
+        "glegend": [("glyph", "live", "live / active (stated)"), ("glyph", "dev", "in development / pilot / open"),
+                    ("glyph", "plan", "planned (dashed card)")],
     },
     "ru": {
         "title": "Как связаны части",
@@ -196,26 +201,55 @@ FLOW = {
                  "(исследования, патентные заявки: в разработке), оттуда результаты идут в Науку и медиа "
                  "(статьи, открытые репозитории, ASRP.media: работает). Пунктирные целевые стрелки: доверие и "
                  "охват от Науки и медиа к Коммерции (B2B / B2G, продукты, лицензирование: планируется) и "
-                 "выручка от Коммерции обратно в R&D. Финансирование (меценаты: активно; гранты: в работе; "
+                 "выручка от Коммерции обратно в R&D. Финансирование (меценаты: активно, заявлено; гранты: в работе; "
                  "инвесторы: открыто) поступает в R&D."),
         "sub": "Модель самого проекта. В каждом блоке статус написан словами.",
         "tag": "ASRP · ЭКОСИСТЕМА",
         "boxes": [
-            ("Образование и аудитория", ["Telegram-бот · школа"], [("● РАБОТАЕТ · бот", GOLD), ("◐ ПИЛОТ · курсы", TEAL)]),
-            ("R&D и deep tech", ["исследования", "патентные заявки"], [("◐ В РАЗРАБОТКЕ", TEAL)]),
-            ("Наука и медиа", ["статьи · репозитории", "ASRP.media"], [("● РАБОТАЕТ", GOLD)]),
-            ("Коммерция", ["B2B / B2G · продукты", "лицензирование"], [("○ ПЛАНИРУЕТСЯ", AMBER)]),
+            ("Образование и аудитория", ["Telegram-бот · школа"], [("live", "работает · бот"), ("dev", "пилот · курсы")]),
+            ("R&D и deep tech", ["исследования", "патентные заявки"], [("dev", "в разработке")]),
+            ("Наука и медиа", ["статьи · репозитории", "ASRP.media"], [("live", "работает")]),
+            ("Коммерция", ["B2B / B2G · продукты", "лицензирование"], [("plan", "планируется")]),
         ],
-        "fund": ("Финансирование", [("● АКТИВНО · меценаты", GREEN), ("◐ В РАБОТЕ · гранты", TEAL), ("○ ОТКРЫТО · инвесторы", VIOLET)]),
+        "fund": ("Финансирование", [("live", "активно (заявлено) · меценаты"), ("dev", "в работе · гранты"),
+                                    ("dev", "открыто · инвесторы")]),
         "edges": ["данные+внимание", "результаты", "доверие+охват (цель)", "выручка (цель)", "финансы"],
         "legend": ["сплошная: работает сегодня", "пунктир: цель, не замкнуто"],
+        "glegend": [("glyph", "live", "работает / активно (заявлено)"),
+                    ("glyph", "dev", "в разработке / пилот / открыто"), ("glyph", "plan", "планируется (пунктир)")],
     },
 }
 
 
+class _Sink:
+    """Minimal canvas stand-in so diagrams_core.glyph / legend_row can draw into a fragment list."""
+    def __init__(self, o=None):
+        self.o = [] if o is None else o
+
+    def add(self, frag):
+        self.o.append(frag)
+
+
+def status_rows(x, y, rows, width, size=FS_MIN, lead=24):
+    """Shared status grammar: glyph + bold word (wrapped under itself). Returns (fragments, next baseline)."""
+    s = _Sink()
+    for kind, word in rows:
+        col = core.GLYPH[kind][1] if core.GLYPH[kind][0] != "dash" else MUTED
+        core.glyph(s, kind, x, y)
+        for ln in wrap(word, size, width - core.GW, True):
+            s.add(text(x + core.GW, y, ln, size, col, "start", 800))
+            y += lead
+    return s.o, y
+
+
+def status_stroke(rows):
+    col, dashed = core.stroke_of(rows[0][0])
+    return col, (" stroke-dasharray='7 5'" if dashed else "")
+
+
 def flow(lang):
     c = FLOW[lang]
-    W, H = 1200, 470
+    W, H = 1200, 490
     o = [svg_open(W, H, c["title"], c["desc"])]
     o.append("<defs><marker id='as' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='8' markerHeight='8' orient='auto'>"
              "<path d='M0,0 L10,5 L0,10z' fill='%s'/></marker><marker id='ad' viewBox='0 0 10 10' refX='9' refY='5' "
@@ -224,21 +258,21 @@ def flow(lang):
     o.append(text(24, 46, c["title"], 26, INK, "start", 700, 0, 700))
     o.append(text(24, 72, c["sub"], FS_KICKER, MUTED, "start", 400, 0, W - 48))
     o.append(text(W - 24, 46, c["tag"], FS_KICKER, TEAL, "end", 700, 2, 280))
-    bw, bh, gap, x0, y0 = 256, 136, 38, 31, 128
+    bw, gap, x0, y0 = 256, 38, 31, 128
     xs = [x0 + i * (bw + gap) for i in range(4)]
-    strokes = [GREEN, TEAL, GREEN, AMBER]
+    bh = max(136, max(status_rows(0, 60 + 24 * len(body), stat, bw - 32)[1] - 24 + 20 for _, body, stat in c["boxes"]))
     for i, (title, body, stat) in enumerate(c["boxes"]):
         x = xs[i]
-        o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s' stroke-width='1.6'/>"
-                 % (x, y0, bw, bh, RADIUS, PANEL, strokes[i]))
+        col, dash = status_stroke(stat)
+        o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s' stroke-width='1.6'%s/>"
+                 % (x, y0, bw, bh, RADIUS, PANEL, col, dash))
         o.append(text(x + 14, y0 + 34, title, 15, INK, "start", 700, 0, bw - 26))
         y = y0 + 60
         for line in body:
             o.append(text(x + 16, y, line, FS_SMALL, MUTED, "start", 400, 0, bw - 28))
             y += 24
-        for line, col in stat:
-            o.append(text(x + 16, y, line, FS_MIN, col, "start", 800, 0, bw - 28))
-            y += 24
+        f, y = status_rows(x + 16, y, stat, bw - 32)
+        o += f
     ym = y0 + bh / 2
     for i in range(3):
         xa, xb = xs[i] + bw + 4, xs[i + 1] - 5
@@ -256,15 +290,14 @@ def flow(lang):
         o.append("<line x1='%.0f' y1='%d' x2='%.0f' y2='%.0f' stroke='%s' stroke-opacity='0.6'/>"
                  % ((xa + xb) / 2, y0 - 8, (xa + xb) / 2, ym - 6, LINE))
     # funding box under the first column, elbow arrow into R&D
-    fx, fy, fh = xs[0], y0 + bh + 44, 122
     title, stat = c["fund"]
+    fx, fy = xs[0], y0 + bh + 44
+    fh = status_rows(0, 58, stat, bw - 32)[1] - 24 + 20
     o.append("<rect x='%d' y='%d' width='%d' height='%d' rx='%d' fill='%s' stroke='%s' stroke-width='1.6'/>"
-             % (fx, fy, bw, fh, RADIUS, PANEL, VIOLET))
+             % (fx, fy, bw, fh, RADIUS, PANEL, MUTED))
     o.append(text(fx + 16, fy + 32, title, 15, INK, "start", 700, 0, bw - 28))
-    y = fy + 58
-    for line, col in stat:
-        o.append(text(fx + 16, y, line, FS_MIN, col, "start", 800, 0, bw - 28))
-        y += 24
+    f, y = status_rows(fx + 16, fy + 58, stat, bw - 32)
+    o += f
     bx_in = xs[1] + 100
     yf = fy + 46
     o.append("<path d='M%d,%d H%d V%d' fill='none' stroke='%s' stroke-width='2.2' marker-end='url(#as)'/>"
@@ -276,8 +309,10 @@ def flow(lang):
              "marker-end='url(#ad)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' "
              "repeatCount='indefinite'/></path>" % (rx_out, y0 + bh + 4, yr, rx_in, y0 + bh + 6, AMBER))
     o.append(text("%.0f" % ((rx_out + rx_in) / 2), yr - 10, c["edges"][3], FS_SMALL, AMBER, "middle", 600, 0, 300))
-    # legend, in words
-    lx, ly = xs[1] + 40, H - 34
+    # legend, in words: status glyphs on the last line, arrows above it
+    gl = _Sink(o)
+    core.legend_row(gl, xs[1] + 40, H - 28, c["glegend"], W - xs[1] - 64)
+    lx, ly = xs[1] + 40, H - 60
     o.append("<line x1='%d' y1='%d' x2='%d' y2='%d' stroke='%s' stroke-width='2.2' marker-end='url(#as)'/>"
              % (lx, ly - 4, lx + 44, ly - 4, TEAL))
     o.append(text(lx + 54, ly, c["legend"][0], FS_SMALL, MUTED, "start", 400, 0, 300))
