@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 984" width="1200" height="984" role="img" aria-labelledby="t d">
 <title id="t">Frequency ladder of content</title>
-<desc id="d">Frequency ladder of content. ASRP.science: Peer-reviewed paper, target: ~1K readers (live (stated)); ASRP.media: Science-popularising article, target: ~100K readers (live (stated)); YouTube @ASRPtech: Explainer video, target: ~1M viewers (in development); TikTok / Shorts / Reels: 30-sec hook, target: ~10M views (channels exist (stated)); Arcanum12th_BOT: Funnel entry (live (stated)); Arcanum12th.education: Course (in development). Affiliate sale (Amazon affiliate banners; active (stated)).</desc>
+<desc id="d">Frequency ladder of content. ASRP.science: Self-published paper (peer review not documented), target: ~1K readers (live (stated)); ASRP.media: Science-popularising article, target: ~100K readers (live (stated)); YouTube @ASRPtech: Explainer video, target: ~1M viewers (in development); TikTok / Shorts / Reels: 30-sec hook, target: ~10M views (channels exist (stated)); Arcanum12th_BOT: Funnel entry (live (stated)); Arcanum12th.education: Course (in development). Affiliate sale (Amazon affiliate banners; active (stated)).</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='984' rx='12' fill='url(#bg)'/>
 
@@ -9,7 +9,7 @@
 <text x='1176' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='end' font-weight='700' letter-spacing='2'>ASRP · LADDER</text>
 <rect x='40' y='110' width='600' height='114' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
 <text x='340.0' y='142.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>ASRP.science</text>
-<text x='340.0' y='164.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Peer-reviewed paper</text>
+<text x='340.0' y='164.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Self-published paper (peer review not documented)</text>
 <text x='340.0' y='186.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>target: ~1K readers</text>
 <text x='297.7' y='209.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>live (stated)</text>
 <rect x='277.7' y='197.0' width='13' height='13' rx='2' fill='#fbbf24'/>

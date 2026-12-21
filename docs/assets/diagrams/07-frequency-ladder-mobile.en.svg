@@ -1,69 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1200" width="480" height="1200" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1222" width="480" height="1222" role="img" aria-labelledby="t d">
 <title id="t">Frequency ladder of content</title>
-<desc id="d">Frequency ladder of content. ASRP.science: Peer-reviewed paper, target: ~1K readers (live (stated)); ASRP.media: Science-popularising article, target: ~100K readers (live (stated)); YouTube @ASRPtech: Explainer video, target: ~1M viewers (in development); TikTok / Shorts / Reels: 30-sec hook, target: ~10M views (channels exist (stated)); Arcanum12th_BOT: Funnel entry (live (stated)); Arcanum12th.education: Course (in development). Affiliate sale (Amazon affiliate banners; active (stated)).</desc>
+<desc id="d">Frequency ladder of content. ASRP.science: Self-published paper (peer review not documented), target: ~1K readers (live (stated)); ASRP.media: Science-popularising article, target: ~100K readers (live (stated)); YouTube @ASRPtech: Explainer video, target: ~1M viewers (in development); TikTok / Shorts / Reels: 30-sec hook, target: ~10M views (channels exist (stated)); Arcanum12th_BOT: Funnel entry (live (stated)); Arcanum12th.education: Course (in development). Affiliate sale (Amazon affiliate banners; active (stated)).</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='1200' rx='12' fill='url(#bg)'/>
+<rect width='480' height='1222' rx='12' fill='url(#bg)'/>
 
 <text x='16' y='26' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · LADDER</text>
 <text x='16' y='56' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Frequency ladder of content</text>
 <text x='16' y='78' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>From a journal paper down to short video, bot and course;</text>
 <text x='16' y='97' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>audience sizes are targets, not measured</text>
-<rect x='16' y='132' width='300' height='114' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<rect x='16' y='132' width='300' height='136' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
 <text x='166.0' y='164.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>ASRP.science</text>
-<text x='166.0' y='186.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Peer-reviewed paper</text>
-<text x='166.0' y='208.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>target: ~1K readers</text>
-<text x='123.7' y='231.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>live (stated)</text>
-<rect x='103.7' y='219.0' width='13' height='13' rx='2' fill='#fbbf24'/>
-<rect x='36' y='276' width='300' height='114' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
-<text x='186.0' y='308.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>ASRP.media</text>
-<text x='186.0' y='330.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Science-popularising article</text>
-<text x='186.0' y='352.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>target: ~100K readers</text>
-<text x='143.7' y='375.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>live (stated)</text>
-<rect x='123.7' y='363.0' width='13' height='13' rx='2' fill='#fbbf24'/>
-<rect x='56' y='420' width='300' height='114' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='206.0' y='452.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>YouTube @ASRPtech</text>
-<text x='206.0' y='474.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Explainer video</text>
-<text x='206.0' y='496.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>target: ~1M viewers</text>
-<text x='149.5' y='519.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>in development</text>
-<rect x='130.0' y='507.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
-<rect x='76' y='564' width='300' height='114' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
-<text x='226.0' y='596.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>TikTok / Shorts / Reels</text>
-<text x='226.0' y='618.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>30-sec hook</text>
-<text x='226.0' y='640.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>target: ~10M views</text>
-<text x='137.6' y='663.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>channels exist (stated)</text>
-<path d='M124.1,651.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
-<rect x='96' y='708' width='300' height='92' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
-<text x='246.0' y='740.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Arcanum12th_BOT</text>
-<text x='246.0' y='762.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Funnel entry</text>
-<text x='203.7' y='785.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>live (stated)</text>
-<rect x='183.7' y='773.0' width='13' height='13' rx='2' fill='#fbbf24'/>
-<rect x='116' y='830' width='300' height='92' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='266.0' y='862.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Arcanum12th.education</text>
-<text x='266.0' y='884.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Course</text>
-<text x='209.5' y='907.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>in development</text>
-<rect x='190.0' y='895.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<text x='166.0' y='186.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Self-published paper (peer review</text>
+<text x='166.0' y='208.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>not documented)</text>
+<text x='166.0' y='230.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>target: ~1K readers</text>
+<text x='123.7' y='253.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>live (stated)</text>
+<rect x='103.7' y='241.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<rect x='36' y='298' width='300' height='114' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='186.0' y='330.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>ASRP.media</text>
+<text x='186.0' y='352.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Science-popularising article</text>
+<text x='186.0' y='374.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>target: ~100K readers</text>
+<text x='143.7' y='397.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>live (stated)</text>
+<rect x='123.7' y='385.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<rect x='56' y='442' width='300' height='114' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='206.0' y='474.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>YouTube @ASRPtech</text>
+<text x='206.0' y='496.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Explainer video</text>
+<text x='206.0' y='518.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>target: ~1M viewers</text>
+<text x='149.5' y='541.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>in development</text>
+<rect x='130.0' y='529.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<rect x='76' y='586' width='300' height='114' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<text x='226.0' y='618.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>TikTok / Shorts / Reels</text>
+<text x='226.0' y='640.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>30-sec hook</text>
+<text x='226.0' y='662.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>target: ~10M views</text>
+<text x='137.6' y='685.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>channels exist (stated)</text>
+<path d='M124.1,673.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
+<rect x='96' y='730' width='300' height='92' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='246.0' y='762.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Arcanum12th_BOT</text>
+<text x='246.0' y='784.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Funnel entry</text>
+<text x='203.7' y='807.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>live (stated)</text>
+<rect x='183.7' y='795.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<rect x='116' y='852' width='300' height='92' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='266.0' y='884.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Arcanum12th.education</text>
+<text x='266.0' y='906.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>Course</text>
+<text x='209.5' y='929.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>in development</text>
+<rect x='190.0' y='917.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
 <defs><marker id='ma5b4ce' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#a5b4ce'/></marker></defs>
-<path d='M76.0,249.0 L76.0,272.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
-<path d='M96.0,393.0 L96.0,416.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
-<path d='M116.0,537.0 L116.0,560.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
-<path d='M136.0,681.0 L136.0,704.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
-<path d='M156.0,803.0 L156.0,826.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
-<rect x='16' y='992' width='260' height='70' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
-<text x='146.0' y='1024.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Affiliate sale</text>
-<text x='93.1' y='1047.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>active (stated)</text>
-<rect x='73.1' y='1035.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<path d='M76.0,271.0 L76.0,294.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<path d='M96.0,415.0 L96.0,438.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<path d='M116.0,559.0 L116.0,582.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<path d='M136.0,703.0 L136.0,726.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<path d='M156.0,825.0 L156.0,848.0' fill='none' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'></path>
+<rect x='16' y='1014' width='260' height='70' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='146.0' y='1046.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>Affiliate sale</text>
+<text x='93.1' y='1069.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>active (stated)</text>
+<rect x='73.1' y='1057.0' width='13' height='13' rx='2' fill='#fbbf24'/>
 <defs><marker id='m818cf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#818cf8'/></marker></defs>
-<path d='M339.0,333.0 L466.0,333.0 L466.0,1027.0 L280.0,1027.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
-<text x='362' y='1001.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='600'>Amazon affiliate</text>
-<text x='362' y='1018.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='600'>banners</text>
-<line x1='16' y1='1097' x2='54' y2='1097' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'/>
-<text x='66' y='1102' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>next rung</text>
-<line x1='16' y1='1123' x2='54' y2='1123' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'/>
-<text x='66' y='1128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>affiliate banners lead to an affiliate sale</text>
-<rect x='16.0' y='1142.0' width='13' height='13' rx='2' fill='#fbbf24'/>
-<text x='36' y='1154' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>live / active (stated)</text>
-<rect x='216.6' y='1142.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
-<text x='236.1363' y='1154' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>in development</text>
-<path d='M22.5,1168.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
-<text x='36' y='1180' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>stated, not verified</text>
+<path d='M339.0,355.0 L466.0,355.0 L466.0,1049.0 L280.0,1049.0' fill='none' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
+<text x='362' y='1023.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='600'>Amazon affiliate</text>
+<text x='362' y='1040.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='600'>banners</text>
+<line x1='16' y1='1119' x2='54' y2='1119' stroke='#a5b4ce' stroke-width='2' marker-end='url(#ma5b4ce)'/>
+<text x='66' y='1124' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>next rung</text>
+<line x1='16' y1='1145' x2='54' y2='1145' stroke='#818cf8' stroke-width='2' stroke-dasharray='7 6' marker-end='url(#m818cf8)'/>
+<text x='66' y='1150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>affiliate banners lead to an affiliate sale</text>
+<rect x='16.0' y='1164.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<text x='36' y='1176' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>live / active (stated)</text>
+<rect x='216.6' y='1164.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<text x='236.1363' y='1176' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>in development</text>
+<path d='M22.5,1190.0 l6.5,6.5 l-6.5,6.5 l-6.5,-6.5z' fill='#a5b4ce'/>
+<text x='36' y='1202' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>stated, not verified</text>
 </svg>

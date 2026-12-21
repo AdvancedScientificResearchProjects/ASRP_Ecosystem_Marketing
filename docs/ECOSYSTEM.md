@@ -37,7 +37,7 @@ ASRP's public surface is fragmented across sites, repos, papers and social chann
 **Core clusters:**
 
 - 🎓 **Education** — Arcanum12th platform, Telegram bot, courses, certification.
-- 🔬 **Science** — peer-reviewed journal, research repositories, patent applications by ASRP researchers (7 in 6 families, none granted) and 3 US copyright registrations.
+- 🔬 **Science** — self-published journal (peer review not documented), research repositories, patent applications by ASRP researchers (7 in 6 families, none granted) and 3 US copyright registrations.
 - 📰 **Media** — official media outlet with ad-based monetization and affiliate integrations.
 - ⚙️ **R&D / Deep Tech** — UAP reverse engineering, hyperbolic field studies, forecasting, neurointerfaces, biomed, AI.
 - 🎨 **Consciousness Technology** — ASRP.art, ASRP.drift (PlayOne), Global Mental System, ASRP.dance.
@@ -93,7 +93,7 @@ Left: clusters that generate value. Right: who pays. R&amp;D and patent applicat
 
 - 🤖 **Arcanum12th_BOT** — [@Arcanum12th_BOT](https://t.me/Arcanum12th_BOT)<br>*Purpose:* Dreams journal → lead & biosensor data for GFS<br>*Monetization:* Lead gen, tripwire
 - 📰 **ASRP.media** — [asrp.media](https://asrp.media)<br>*Purpose:* Official media, science-popularising content<br>*Monetization:* CPM/CPC ads, native, Amazon affiliate
-- 🔬 **ASRP.science** — [asrp.science](https://asrp.science)<br>*Purpose:* Peer-review scientific journal<br>*Monetization:* Paid publications, subscriptions
+- 🔬 **ASRP.science** — [asrp.science](https://asrp.science)<br>*Purpose:* Self-published scientific journal (peer review not documented)<br>*Monetization:* Paid publications, subscriptions
 - ⚙️ **asrp.tech** — [asrp.tech](https://asrp.tech)<br>*Purpose:* Projects and patent applications<br>*Monetization:* B2B leads, licensing inquiries
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
@@ -157,7 +157,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 
 - **STATED** · asrp.media, asrp.science, asrp.tech, Arcanum12th_BOT, Arcanum12th.education and YouTube @ASRPtech are live<br>*Evidence:* The listed URLs returned HTTP 200 on 2026-11-17; this shows the pages exist, not what they contain or their usage
 - **NOT VERIFIED** · One account gives access to every service (media, journal, school, bot, marketplace layer)<br>*Evidence:* none on this page
-- **STATED** · ASRP.science is a peer-review scientific journal<br>*Evidence:* Link asrp.science returned 200; no review process, issues or editorial board shown on this page
+- **STATED** · ASRP.science is a self-published scientific journal (peer review not documented)<br>*Evidence:* Link asrp.science returned 200; no review process, issues or editorial board shown on this page
 - **NOT VERIFIED** · The organisation holds DARPA BAA proposal-portal access (not an award) and a Tesla Business Program registration<br>*Evidence:* Refers to the Research and IP page; there the DARPA login is described as provided under NDA and no public document is linked
 - **STATED** · 7 patent applications in 6 families (6 national with Kazpatent, none granted; the ASRP.art PCT application was deemed withdrawn on 12 May 2026), 3 US copyright registrations (works, not patents) and an ASRP.drift technical report<br>*Evidence:* Figures as in the ASRP Research Hub; patent repositories and the asrp.drift page (200) are linked from the Research and IP page; no registry record was checked
 - **VERIFIED** · Public repositories exist for the Inspira-X patent application and the Body Food System copyright<br>*Evidence:* Both GitHub URLs returned 200 on 2026-11-17
