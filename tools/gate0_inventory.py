@@ -8,7 +8,6 @@ human/browser inspection is recorded.
 from __future__ import annotations
 import json, re, subprocess, sys
 from pathlib import Path
-from datetime import datetime, timezone
 from xml.etree import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -77,9 +76,10 @@ def language_twin(path: str) -> str | None:
 
 
 def main() -> None:
-    generated = datetime.now(timezone.utc).isoformat()
+    # Deterministic: no wall-clock time, so CI can rebuild and compare byte for byte.
+    generated = "deterministic build (tools/gate0_inventory.py); see git log for the date"
     files = []
-    for p in sorted(ASSETS.rglob("*")):
+    for p in sorted(ASSETS.rglob("*"), key=lambda q: q.as_posix()):
         if p.is_file() and p.suffix.lower() == ".svg":
             item = inspect_svg(p)
             item["language_twin"] = language_twin(item["path"])
