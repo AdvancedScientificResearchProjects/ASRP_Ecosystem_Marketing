@@ -105,8 +105,8 @@
   {
    "id": "C06",
    "fact": "asrp-ecosystem-map.studies-seven-stated",
-   "claim_en": "Studies in the project's own 2026-Q2 list: 7 (4 open repositories)",
-   "claim_ru": "Исследования в собственном списке проекта (2026-Q2): 7 (4 открытых репозитория)",
+   "claim_en": "Public studies on the ecosystem page: 5 of 14",
+   "claim_ru": "Открытые исследования на странице экосистемы: 5 из 14",
    "pages": [],
    "no_pages_en": "not stated on these pages any more; the pages use the Research Hub figures (14 · 8 · 5)",
    "no_pages_ru": "на этих страницах больше не утверждается; страницы приводят цифры Научного хаба (14 · 8 · 5)"
@@ -274,8 +274,8 @@
   {
    "id": "C15",
    "fact": "asrp.team-cbe-cofounder",
-   "claim_en": "Valeria Ovseannicova: co-founder, CBE",
-   "claim_ru": "Валерия Овсянникова: сооснователь, CBE",
+   "claim_en": "Valeria Ovseannicova: Founder, CBE",
+   "claim_ru": "Валерия Овсянникова: основатель, CBE",
    "pages": [
     {
      "en": "README.md",
