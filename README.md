@@ -116,7 +116,7 @@ Full list: [documentation index](docs/README.md).
 
 <details><summary>Figure description</summary>
 
-Flow diagram with a text status in every box. Education and audience (Telegram bot: live; Arcanum12th courses: pilot) sends data and attention to R&amp;D and deep tech (studies, patent applications: in development), which sends results to Science and media (papers, open repos, ASRP.media: live). Dashed target arrows: trust and reach from Science and media to Commerce (B2B / B2G, products, licensing: planned) and revenue from Commerce back to R&amp;D. Funding (patrons: active, stated; grants: targets, none awarded; investors: open) flows into R&amp;D.
+Flow diagram with a text status in every box. Education and audience (Telegram bot: live; Arcanum12th courses: pilot) sends data and attention to R&amp;D and deep tech (studies, patent applications: in development), which sends results to Science and media (papers, open repos, ASRP.media: live). Dashed target arrows: trust and reach from Science and media to Commerce (B2B / B2G, products, licensing: planned) and revenue from Commerce back to R&amp;D. Funding (patrons: active, stated; grants: in pipeline; investors: open) flows into R&amp;D.
 
 </details>
 </div>
@@ -223,7 +223,7 @@ What ASRP is, how its parts reinforce each other, the strategic thesis and why t
 
 **One account = access to every service** — the moment a user registers in ASRP.media, they simultaneously gain access to the journal (ASRP.science), the school (Arcanum12th), the bot, and the marketplace layer.
 
-All sub-products reinforce each other: the bot feeds data to the forecasting system, the journal links to project repos, the media turns research into mass content, and B2B/B2G contracts convert the R&D into revenue.
+All sub-products reinforce each other: the bot feeds data to the forecasting system, the journal links to project repos, the media turns research into mass content, and B2B/B2G contracts are meant to convert the R&D into revenue (none signed yet).
 
 A meta-cluster — **Global Mental System (GMS)** — binds GFS, Arcanum12th, ASRP.Exchange, ASRP.art and Kapusta.money into a single consciousness-economy layer.
 
@@ -359,7 +359,7 @@ Single Sign-On (asrp.tech, arcanum12th; one login for every service, stated, not
 
 </details>
 
-> **Edu & Audience is also a raw-data source for the ecosystem.** Arcanum12th courses (extrasensory perception, expanded cognitive perception, TORO, bodybuilding, etc.) collect **raw biological data** from enrolled students: genetic analysis, EEG, electrodermal / skin-galvanic response, parasympathetic / autonomic nervous-system metrics, medical workup. Together with the Arcanum12th_BOT dream-and-biosensor stream, these flows feed the analytical layer that produces **scientific publications, GFS forecasts, and GMS consciousness-state tokens**. The clusters are not isolated silos — Edu → R&D → Content & Media → Commerce is a single data-and-revenue pipeline.
+> **Edu & Audience is also a raw-data source for the ecosystem.** Arcanum12th courses (extrasensory perception, expanded cognitive perception, TORO, bodybuilding, etc.) collect **raw biological data** from enrolled students (stated by the project, not verified): genetic analysis, EEG, electrodermal / skin-galvanic response, parasympathetic / autonomic nervous-system metrics, medical workup. Together with the Arcanum12th_BOT dream-and-biosensor stream, these flows feed the analytical layer that produces **scientific publications, GFS forecasts, and GMS consciousness-state tokens**. The clusters are not isolated silos — Edu → R&D → Content & Media → Commerce is designed as a single data-and-revenue pipeline (no recognised revenue published).
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/18-data-flow-mobile.en.svg"><img src="docs/assets/diagrams/18-data-flow.en.svg" alt="ASRP data flow: raw biosignals → analytics → outputs"></picture>
 
@@ -398,7 +398,7 @@ Full page: [Ecosystem map and component status](docs/ECOSYSTEM.md).
 <details><summary>Flagship papers</summary>
 
 <!-- excerpt RESEARCH_AND_IP 0 -->
-The ASRP business model and scientific foundation are documented across **a family of peer-reviewed publications on ResearchGate** — each carrying a complete history of rejections (typically 4–5) before acceptance. Every canonical work has been published in a journal **except the BCI / Neural-Interfaces Technical Report**, which is currently issued as a report and will be released as a journal article shortly. Three flagship works are summarised below; the ResearchGate list (8 canonical works, including multiple versions — the ResearchGate subset of the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md)'s 11 publications and reports, 10 with a DOI) lives in [`whitepaper/README.md → Complete publication list`](whitepaper/README.md#-complete-publication-list--полный-список-публикаций).
+The ASRP business model and scientific foundation are documented across **a family of publications on ResearchGate** — most went through several journal rejections (typically 4–5, the project's account) before acceptance. They are journal articles except the **Inspira-X article, self-published under ASRP's own imprint (ASRP Science)**, and the **BCI / Neural-Interfaces Technical Report**, issued as a report (a journal article is in preparation). Three flagship works are summarised below; the ResearchGate list (8 canonical works, including multiple versions — the ResearchGate subset of the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md)'s 11 publications and reports, 10 with a DOI) lives in [`whitepaper/README.md → Complete publication list`](whitepaper/README.md#-complete-publication-list--полный-список-публикаций).
 
 **GMS / GFS architectural whitepaper (October 2024 → January 2025):**
 > Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. *«Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — right-brain technologies based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)»* · Preprint: [RG 384668260](https://www.researchgate.net/publication/384668260) (October 2024) · Extended preprint: [RG 384706504](https://www.researchgate.net/publication/384706504) · **Published article: [RG 388438082](https://www.researchgate.net/publication/388438082)** in *Journal of Investment Banking and Finance*, January 2025 · [DOI: 10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) · License: CC BY-NC-ND 4.0.
@@ -980,13 +980,7 @@ Potential, not realized; owner-stated sales; caveats inside →
 
 <details><summary>Ecosystem valuation: methods, ranges and caveats</summary>
 
-<!-- excerpt VALUATION 0 -->
-**What this page is.** A transparent, methodology-based estimate of what the whole ASRP ecosystem could be
-worth — every subsystem, computed where a live valuation model exists and ranged where only methods apply —
-plus the tender pipeline and the crowdfunding forecast. **Most figures are potential, not realized.** No patent is granted yet, no signed customer exists, and this is
-not a public offer. The one realized money event is owner-stated, not yet audited: **$38,240 of product
-sales** (10 DAAT crystals at $3,500 as contracts/prepayments — three below full price, shipment pending —
-plus 60 bars of 19-channel irradiated chocolate at €50). See [Stated product sales](docs/VALUATION.md#stated-product-sales-owner-disclosure).
+**What this section is.** A methodology-based estimate of what the ASRP ecosystem could be worth. **It is potential, not realized.** No patent is granted (7 applications in 6 families), no signed customer is published, and this is not a public offer. Money is counted in three separate kinds, as on asrp.tech: community support (patrons, about $165k), commercial validation (owner-reported orders, **not verified**; not recognised revenue) and operating performance (none published yet). See [How money is counted](docs/FUNDING.md#how-money-is-counted-on-these-pages).
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/valuation-dashboard-mobile.en.svg"><img src="docs/assets/infographics/valuation-dashboard.en.svg" alt="Ecosystem valuation dashboard"></picture>
 
@@ -996,33 +990,10 @@ Valuation dashboard. Modelled scenarios, not a market price: conservative 1.5 to
 
 </details>
 
-*Two disclosed cost bases. The market basis (AI-calibrated) is what a market participant would pay
-today; the human-team nominal basis is what the same assets would have cost a human team without AI
-(the staffing equivalent of the Agents Hierarchy, $114.7M/year, is a third, even larger reference).
-Neither is a market price: there is no revenue, no granted patent and no signed customer yet.*
-
-*Measure · Figure · Basis*
-
-- **Computed asset core** (Agents Hierarchy + AION + 4 smaller assets)<br>**$1.28M at P50** ($0.49M–$2.22M at P10–P90)<br>live valuation models of the sibling repositories, 2026-12-01 — [Subsystems](docs/VALUATION.md#subsystem-valuation-map)
-- **Measured repository portfolio** (17 sibling repos + this one)<br>**$1.81M cost basis** ($1.03M newly measured this run)<br>`tools/ecosystem_valuation.py` across local clones — [Repo map](docs/VALUATION.md#measured-repository-by-repository-valuation)
-- **Web properties** (asrp.tech, asrp.science journal, asrp.media, arcanum12th.education)<br>**$140.7K** (content measured + platform analogies)<br>live crawl + named analogies — [Web](docs/VALUATION.md#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation)
-- **Stated product revenue (owner, 2026-12-01)**<br>**$38,240**<br>10 DAAT crystals × $3,500 (contracts/prepayments, shipping pending) + 60 chocolate bars × €50 — [Sales](docs/VALUATION.md#stated-product-sales-owner-disclosure)
-- Human-team nominal, repos (no AI discount)<br>**$2.62M**<br>COCOMO nominal, disclosed second basis — never summed into market value
-- **Ecosystem aggregate, base scenario**<br>**$4–6M**<br>scorecard mid + measured portfolio + patron validation — [Scenarios](docs/VALUATION.md#aggregate-scenarios)
-- **Ecosystem aggregate, upside**<br>**$10–22M**<br>only IF patents are granted AND B2G/B2B contracts land — conditional, not a forecast
-- Tender envelope, if a program is won<br>$5–25M per program<br>AAWSAP-class program-cost comparable — revenue over program years, **not** an asset value
-- Crowdfunding goal (Inspira-X, planned)<br>$50–250K base<br>comparable-campaign benchmark — [Crowdfunding](docs/VALUATION.md#crowdfunding-forecast-inspira-x)
-- Staffing equivalent of the Agents Hierarchy<br>$114.7M/year<br>reference metric (what the same human team would cost) — **never added** to any value
-
-### Stated product sales (owner disclosure)
-
-| Product | Units × price · Stated revenue · Status |
-|---|---|
-| **DAAT Crystal** | 10 × $3,500<br>**$35,000**<br>*Status:* contracts/prepayments booked; **shipment pending**; 3 of 10 below full price / on prepayment terms; owner-stated, **NOT VERIFIED** |
-| **19-channel irradiated chocolate** (80 g bar, lucid-dreaming practitioners) | 60 × €50<br>**≈$3,240** (€3,000)<br>*Status:* sold; owner-stated, **NOT VERIFIED** |
-| **Total stated** | *Stated revenue:* **$38,240**<br>*Status:* first product revenue; not audited, not in any financial statement |
-
-### Four lenses — cost ≠ research ≠ capitalization ≠ sales
+- **Cost basis** (what has been built): about $1.95M; human-team nominal $2.62M is a second basis and is never added.
+- **Computed asset core**: $1.28M at P50 (P10–P90 $0.49M–$2.22M), from the live valuation models of the sibling repositories.
+- **Modelled scenarios — not a market price**: conservative $1.5–2.2M, base $4–6M, upside $10–22M (only if patents are granted and contracts land).
+- **Owner-reported orders** (DAAT crystals and chocolate bars): stated by the owner, not verified, not in any financial statement.
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/valuation-lenses-mobile.en.svg"><img src="docs/assets/infographics/valuation-lenses.en.svg" alt="Four lenses"></picture>
 
@@ -1032,24 +1003,8 @@ The valuation answers four different questions and keeps them separate. Lens 1 p
 
 </details>
 
-**These are four different questions and four different numbers; the lenses are never summed with
-each other.** This page is organized so each section answers exactly one lens:
+The four lenses are never summed. Methods, ranges, sources and caveats: [docs/VALUATION.md](docs/VALUATION.md) · [Caveats](docs/VALUATION.md#mandatory-caveats).
 
-| Lens | Question · Where on this page |
-|---|---|
-| 1 · Project cost | What has been built?<br>[Subsystems](docs/VALUATION.md#subsystem-valuation-map) + [Repo map](docs/VALUATION.md#measured-repository-by-repository-valuation) + [Web](docs/VALUATION.md#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
-| 2 · Research programs | What does research cost / what would contracts pay?<br>[Research rows](docs/VALUATION.md#subsystem-valuation-map) + [Tenders](docs/VALUATION.md#tenders-and-contract-pipeline) + [Validation scenarios](docs/VALUATION.md#validation-uplift-scenarios-hyperbolic-medicine--medicine-of-time) |
-| 3 · Capitalization | What could it be worth?<br>[Aggregate scenarios](docs/VALUATION.md#aggregate-scenarios) + [Bridge](docs/VALUATION.md#capitalization-bridge--from-measured-floor-to-scenarios) |
-| 4 · Sales forecast | What can the products earn?<br>[Stated sales](docs/VALUATION.md#stated-product-sales-owner-disclosure) + [Store potential](docs/VALUATION.md#asrpshop-store-potential-year-1-scenarios) + [Revenue model](docs/VALUATION.md#potential-annual-revenue-model-not-statements) |
-
-Quick navigation inside this page: [Scope and reading](docs/VALUATION.md#scope-standard-of-value-and-how-to-read-the-ranges) ·
-[How it was produced](docs/VALUATION.md#how-this-valuation-was-produced) · [Methods](docs/VALUATION.md#methodologies-applied) ·
-[Subsystems](docs/VALUATION.md#subsystem-valuation-map) · [Repo map](docs/VALUATION.md#measured-repository-by-repository-valuation) · [Web](docs/VALUATION.md#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) · [Scenarios](docs/VALUATION.md#aggregate-scenarios) · [Revenue model](docs/VALUATION.md#potential-annual-revenue-model-not-statements) ·
-[Sales](docs/VALUATION.md#stated-product-sales-owner-disclosure) · [Journal](docs/VALUATION.md#asrpscience-journal-valuation-dedicated-view) · [Validation](docs/VALUATION.md#validation-uplift-scenarios-hyperbolic-medicine--medicine-of-time) ·
-[Tenders](docs/VALUATION.md#tenders-and-contract-pipeline) · [Funding forecast](docs/VALUATION.md#funding-participation-forecast--tenders-darpa-tesla-foundations) · [Consciousness Economy](docs/VALUATION.md#consciousness-economy--banchenko-market-kapusta--banner-affiliate-model) · [Crowdfunding](docs/VALUATION.md#crowdfunding-forecast-inspira-x) ·
-[Uplift ladder](docs/VALUATION.md#value-growth-path-modelled-uplift-ladder) · [Frontier options](docs/VALUATION.md#frontier-options-outside-the-range) ·
-[Evidence](docs/VALUATION.md#evidence-status) · [Caveats](docs/VALUATION.md#mandatory-caveats) · [Sources](docs/VALUATION.md#sources)
-<!-- /excerpt -->
 
 </details>
 

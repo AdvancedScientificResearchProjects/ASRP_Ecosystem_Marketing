@@ -12,7 +12,7 @@
 
 ---
 
-The ASRP ecosystem and its monetisation model are grounded in a **family of published works on ResearchGate** authored by the core ASRP team. Most canonical papers went through several journal rejections before acceptance (the project's account); all are published in journals except the Inspira-X article, **self-published under ASRP's own imprint (ASRP Science)**, and the **BCI / Neural-Interfaces Technical Report**, issued as a report (a journal article is in preparation). This file contains three flagship summaries followed by the complete publication list and a map between the papers' sections and the marketing README.
+The ASRP ecosystem and its monetisation model are grounded in a **family of published works on ResearchGate** authored by the core ASRP team. Most canonical papers went through several journal rejections (typically 4–5, the project's account) before acceptance; all are published in journals except the Inspira-X article, **self-published under ASRP's own imprint (ASRP Science)**, and the **BCI / Neural-Interfaces Technical Report**, issued as a report (a journal article is in preparation). This file contains three flagship summaries followed by the complete publication list and a map between the papers' sections and the marketing README.
 
 > 💛 **Support the research:** **<https://asrp.tech/en/patrons>** · **<https://asrp.tech/ru/patrons>** · 7 patron tiers fund the next paper batch.
 
