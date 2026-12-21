@@ -1,0 +1,31 @@
+# ASRP_Ecosystem_Marketing
+
+> ASRP Ecosystem Map: the entry point: what ASRP has built, what it rests on and how to partner, support, study or read. Advanced Scientific Research Projects (ASRP) is an early-stage private research group. Bilingual (English and Russian).
+
+## Start here
+- [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.md): what ASRP has built, what backs it, how to partner or support (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.ru.md))
+- [Ecosystem](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/ECOSYSTEM.md): clusters, component status, money flow
+- [Research and IP](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/RESEARCH_AND_IP.md): publications, patent applications, accreditations
+- [Funding](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/FUNDING.md): funding streams and patrons
+- [Ecosystem as JSON-LD](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/data/ecosystem.jsonld): machine-readable map of the repositories
+
+## ASRP ecosystem
+- [ASRP_Research_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of ASRP research: studies, publications, their status and links; the source of truth for every research figure here
+- [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): registry of patent applications filed by ASRP researchers as individuals, and of US copyright records, with dated stages; an application is not a patent
+- [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory): shared ASRP memory: curated entities, sourced facts with their status, and the links between them
+- [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): press archive: what other outlets wrote about ASRP, and what ASRP people published on other platforms
+- [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): media catalogue: interviews, articles and research pieces by ASRP media
+- [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents): free public texts of the Arcanum12th school: lectures, essays, memoirs and articles
+- [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog): catalogue of the Arcanum12th school courses: what each course covers and what it builds on; the courses are sold by the school
+
+## Public study repositories
+- [ASRP_Hyperbolic_Field_BloodPlasma_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study): Hyperbolic Field — Blood Plasma
+- [ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study): Hyperbolic Field — Saccharomyces cerevisiae
+- [ASRP_Hyperbolic_Field_Agricultural_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study): Hyperbolic Field — Agricultural
+- [ASRP_UAP_Reverse_Engineering_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study): UAP Reverse Engineering
+- [ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA): Quantum-Grade Time Deviation Sensor Array (QTDSA)
+
+## Caveats
+- Research figures and statuses defer to ASRP_Research_Hub; patent applications are applications, not granted patents (see ASRP_Patents_Hub).
+- Money figures (valuation, sales, patrons) are stated by the project or modelled; none is audited.
+- Website: https://asrp.tech
