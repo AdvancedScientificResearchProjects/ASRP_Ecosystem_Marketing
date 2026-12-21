@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1938" width="1200" height="1938" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1882" width="1200" height="1882" role="img" aria-labelledby="t d">
 <title id="t">Финансирование: шансы и потолки</title>
 <desc id="d">Финансирование: шансы и потолки. Деньги получают от 2 % до 27,7 % заявок; наибольшие суммы – 2,24 млн $ (SBIR, фаза II), 2,5 млн € (грант EIC) и 250 млн тенге (Научный фонд), без пересчёта. Источник: NIH Office of Extramural Research (RePORT); QazInnovations (маршрут КЗ); Committee of Science, Ministry of Science and Higher Education of Kazakhstan; Space Florida; SBIR.gov (SBA); European Innovation Council; HMRC / GOV.UK; UKRI; Science Fund JSC, Competition documentation 2026-2028 (строки R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037); получено 2026-12-08. Статус – по статусу строк: проверено: R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1938' rx='12' fill='url(#bg)'/>
+<rect width='1200' height='1882' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>Финансирование: шансы и потолки</text>
 <text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Доли успеха на одной шкале; потолки в своей валюте</text>
@@ -62,7 +62,7 @@
 <text x='901.5' y='786' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>27,7 %</text>
 <text x='38' y='869' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>NIH: все конкурсные заявки, не только SBIR. Доли QazInnovations – наше деление напечатанных чисел; на этап 2 подают прошедшие этап</text>
 <text x='38' y='890' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>1.</text>
-<rect x='24' y='925' width='1152' height='956' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<rect x='24' y='925' width='1152' height='900' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
 <text x='38' y='953' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700' letter-spacing='1.2'>НАИБОЛЬШИЕ СУММЫ ПО ЮРЛИЦУ, КОТОРОЕ МОЖЕТ ПОДАТЬ ЗАЯВКУ</text>
 <circle cx='46.0' cy='972.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='60' y='977' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>все строки: проверено</text>
@@ -77,8 +77,8 @@
 <text x='38' y='1154' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-123 · на 2026-10-16</text>
 <text x='656' y='1112' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>2,24 млн $</text>
 <rect x='30.0' y='1173.0' width='1140.0' height='75.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='38' y='1191' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>США · Совместный конкурс Space Florida + UK Space</text>
-<text x='38' y='1212' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Agency, всего</text>
+<text x='38' y='1191' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>США + Великобритания · Совместный конкурс Space</text>
+<text x='38' y='1212' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Florida + UK Space Agency, всего</text>
 <text x='38' y='1233' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>до двух проектов, каждый до 100 000 $ + 75 000 £ · R29-037</text>
 <text x='656' y='1191' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>200 000 $ + 150 000 £</text>
 <text x='38' y='1270' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Великобритания · SEIS: максимум, который компания</text>
@@ -111,11 +111,7 @@
 <text x='38' y='1746' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Казахстан · Научный фонд: наибольший грант на проект</text>
 <text x='38' y='1767' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-030 · конкурс 2026-2028</text>
 <text x='656' y='1746' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>250 млн тенге</text>
-<rect x='30.0' y='1786.0' width='1140.0' height='75.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='38' y='1804' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Казахстан · Научный фонд: софинансирование</text>
-<text x='38' y='1825' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>действующей компании, не менее</text>
-<text x='38' y='1846' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-032 · конкурс 2026-2028</text>
-<text x='656' y='1804' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>45 %</text>
-<line x1='24.0' y1='1893.0' x2='1176.0' y2='1893.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='1917' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: NIH Office of Extramural Research (RePORT); QazInnovations (маршрут КЗ) и другие; получено 2026-12-08.</text>
+<text x='38' y='1786' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Доля, а не сумма: действующая компания софинансирует не менее 45 % гранта, деньгами (R29-032).</text>
+<line x1='24.0' y1='1837.0' x2='1176.0' y2='1837.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1861' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: NIH Office of Extramural Research (RePORT); QazInnovations (маршрут КЗ) и другие; получено 2026-12-08.</text>
 </svg>

@@ -177,7 +177,7 @@ FLOW = {
                  "applications: in development), which sends results to Science and media (papers, open repos, "
                  "ASRP.media: live). Dashed target arrows: trust and reach from Science and media to Commerce "
                  "(B2B / B2G, products, licensing: planned) and revenue from Commerce back to R&D. Funding "
-                 "(patrons: active, stated; grants: in pipeline; investors: open) flows into R&D."),
+                 "(patrons: active, stated; grants: targets, none awarded; investors: open) flows into R&D."),
         "sub": "The project's own model. Every box states its status in words.",
         "tag": "ASRP · ECOSYSTEM",
         # statuses use the shared figure grammar (diagrams_core.GLYPH): glyph + word, dashed card = planned
@@ -187,12 +187,12 @@ FLOW = {
             ("Science and media", ["papers · open repositories", "ASRP.media"], [("live", "live")]),
             ("Commerce", ["B2B / B2G · products", "licensing"], [("plan", "planned")]),
         ],
-        "fund": ("Funding", [("live", "active (stated) · patrons"), ("dev", "in pipeline · grants"),
+        "fund": ("Funding", [("live", "active (stated) · patrons"), ("plan", "targets, none awarded · grants"),
                              ("dev", "open · investors")]),
         "edges": ["data + attention", "results", "trust + reach (target)", "revenue (target)", "funding"],
         "legend": ["solid: runs today", "dashed: target, not closed"],
         "glegend": [("glyph", "live", "live / active (stated)"), ("glyph", "dev", "in development / pilot / open"),
-                    ("glyph", "plan", "planned (dashed card)")],
+                    ("glyph", "plan", "planned / target (dashed card)")],
     },
     "ru": {
         "title": "Как связаны части",
@@ -201,7 +201,7 @@ FLOW = {
                  "(исследования, патентные заявки: в разработке), оттуда результаты идут в Науку и медиа "
                  "(статьи, открытые репозитории, ASRP.media: работает). Пунктирные целевые стрелки: доверие и "
                  "охват от Науки и медиа к Коммерции (B2B / B2G, продукты, лицензирование: планируется) и "
-                 "выручка от Коммерции обратно в R&D. Финансирование (меценаты: активно, заявлено; гранты: в работе; "
+                 "выручка от Коммерции обратно в R&D. Финансирование (меценаты: активно, заявлено; гранты: цели, не присуждены; "
                  "инвесторы: открыто) поступает в R&D."),
         "sub": "Модель самого проекта. В каждом блоке статус написан словами.",
         "tag": "ASRP · ЭКОСИСТЕМА",
@@ -211,12 +211,12 @@ FLOW = {
             ("Наука и медиа", ["статьи · репозитории", "ASRP.media"], [("live", "работает")]),
             ("Коммерция", ["B2B / B2G · продукты", "лицензирование"], [("plan", "планируется")]),
         ],
-        "fund": ("Финансирование", [("live", "активно (заявлено) · меценаты"), ("dev", "в работе · гранты"),
+        "fund": ("Финансирование", [("live", "активно (заявлено) · меценаты"), ("plan", "цели, не присуждены · гранты"),
                                     ("dev", "открыто · инвесторы")]),
         "edges": ["данные+внимание", "результаты", "доверие+охват (цель)", "выручка (цель)", "финансы"],
         "legend": ["сплошная: работает сегодня", "пунктир: цель, не замкнуто"],
         "glegend": [("glyph", "live", "работает / активно (заявлено)"),
-                    ("glyph", "dev", "в разработке / пилот / открыто"), ("glyph", "plan", "планируется (пунктир)")],
+                    ("glyph", "dev", "в разработке / пилот / открыто"), ("glyph", "plan", "план / цель (пунктир)")],
     },
 }
 

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" width="1200" height="490" role="img" aria-labelledby="t d">
 <title id="t">How the pieces fit</title>
-<desc id="d">Flow diagram with a text status in every box. Education and audience (Telegram bot: live; Arcanum12th courses: pilot) sends data and attention to R&amp;D and deep tech (studies, patent applications: in development), which sends results to Science and media (papers, open repos, ASRP.media: live). Dashed target arrows: trust and reach from Science and media to Commerce (B2B / B2G, products, licensing: planned) and revenue from Commerce back to R&amp;D. Funding (patrons: active, stated; grants: in pipeline; investors: open) flows into R&amp;D.</desc>
+<desc id="d">Flow diagram with a text status in every box. Education and audience (Telegram bot: live; Arcanum12th courses: pilot) sends data and attention to R&amp;D and deep tech (studies, patent applications: in development), which sends results to Science and media (papers, open repos, ASRP.media: live). Dashed target arrows: trust and reach from Science and media to Commerce (B2B / B2G, products, licensing: planned) and revenue from Commerce back to R&amp;D. Funding (patrons: active, stated; grants: targets, none awarded; investors: open) flows into R&amp;D.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='490' rx='12' fill='url(#bg)'/>
 
@@ -42,15 +42,16 @@
 <line x1='879' y1='196' x2='908' y2='196' stroke='#94a3b8' stroke-width='2.2' stroke-dasharray='7 6' marker-end='url(#ad)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></line>
 <text x='894' y='114' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='middle' font-weight='600'>trust + reach (target)</text>
 <line x1='894' y1='120' x2='894' y2='190' stroke='#2a3b5e' stroke-opacity='0.6'/>
-<rect x='31' y='308' width='256' height='150' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
+<rect x='31' y='308' width='256' height='174' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
 <text x='47' y='340' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Funding</text>
 <rect x='47.0' y='354.0' width='13' height='13' rx='2' fill='#fbbf24'/>
 <text x='67' y='366' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>active (stated) ·</text>
 <text x='67' y='390' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>patrons</text>
-<rect x='47.5' y='402.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
-<text x='67' y='414' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>in pipeline · grants</text>
-<rect x='47.5' y='426.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
-<text x='67' y='438' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>open · investors</text>
+<rect x='47.5' y='402.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<text x='67' y='414' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>targets, none awarded</text>
+<text x='67' y='438' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>· grants</text>
+<rect x='47.5' y='450.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<text x='67' y='462' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>open · investors</text>
 <path d='M291,354 H425 V270' fill='none' stroke='#38bdf8' stroke-width='2.2' marker-end='url(#as)'/>
 <text x='299' y='344' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='600'>funding</text>
 <path d='M1041,268 V342 H511 V270' fill='none' stroke='#94a3b8' stroke-width='2.2' stroke-dasharray='7 6' marker-end='url(#ad)'><animate attributeName='stroke-dashoffset' from='26' to='0' dur='1.6s' repeatCount='indefinite'/></path>
@@ -60,7 +61,7 @@
 <rect x='565.6' y='450.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
 <text x='585.1363' y='462' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>in development / pilot / open</text>
 <rect x='832.8' y='450.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
-<text x='852.2659' y='462' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>planned (dashed card)</text>
+<text x='852.2659' y='462' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>planned / target (dashed card)</text>
 <line x1='365' y1='426' x2='409' y2='426' stroke='#38bdf8' stroke-width='2.2' marker-end='url(#as)'/>
 <text x='419' y='430' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>solid: runs today</text>
 <line x1='581' y1='426' x2='625' y2='426' stroke='#94a3b8' stroke-width='2.2' stroke-dasharray='7 6' marker-end='url(#ad)'/>

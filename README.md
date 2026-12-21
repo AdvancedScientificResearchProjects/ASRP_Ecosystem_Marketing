@@ -116,7 +116,7 @@ Full list: [documentation index](docs/README.md).
 
 <details><summary>Figure description</summary>
 
-Flow diagram with a text status in every box. Education and audience (Telegram bot: live; Arcanum12th courses: pilot) sends data and attention to R&amp;D and deep tech (studies, patent applications: in development), which sends results to Science and media (papers, open repos, ASRP.media: live). Dashed target arrows: trust and reach from Science and media to Commerce (B2B / B2G, products, licensing: planned) and revenue from Commerce back to R&amp;D. Funding (patrons: active, stated; grants: in pipeline; investors: open) flows into R&amp;D.
+Flow diagram with a text status in every box. Education and audience (Telegram bot: live; Arcanum12th courses: pilot) sends data and attention to R&amp;D and deep tech (studies, patent applications: in development), which sends results to Science and media (papers, open repos, ASRP.media: live). Dashed target arrows: trust and reach from Science and media to Commerce (B2B / B2G, products, licensing: planned) and revenue from Commerce back to R&amp;D. Funding (patrons: active, stated; grants: targets, none awarded; investors: open) flows into R&amp;D.
 
 </details>
 </div>

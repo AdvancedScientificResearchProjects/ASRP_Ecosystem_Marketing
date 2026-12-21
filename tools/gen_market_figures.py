@@ -2560,9 +2560,35 @@ def tgt_cut(s, n):
     return None
 
 
+# round 8: plain words on the figure for tool jargon in the register facts (the register keeps its audit wording);
+# every pair must match, so a reworded register row fails the build instead of silently keeping the jargon
+TGT_PLAIN = {
+    "R3-P01": {"en": [(" per search excerpt)", ", per a search result)"),
+                      ("; chr-hansen.com sits behind a Cloudflare challenge (HTTP 403 to curl).",
+                       "; chr-hansen.com blocks automated reading, so it could not be checked directly.")],
+               "ru": [("по выдержке из поиска", "по результату поиска"),
+                      ("; chr-hansen.com закрыт проверкой Cloudflare (HTTP 403 для curl).",
+                       "; сайт chr-hansen.com не открывается для автоматического чтения, проверить напрямую нельзя.")]},
+    "R3-P04": {"en": [("NHS is being", "Nestl\u00e9 Health Science is being"), ("; NHS CEO leaving", "; its CEO is leaving the")],
+               "ru": [("NHS интегрируется", "Nestl\u00e9 Health Science интегрируется"), ("; CEO NHS покидает", "; её CEO покидает")]},
+    "R11-P01": {"en": [("darpa.mil unreachable here, FY2026 enacted/FY2027 request only via search summary [R11-007, R11-008].",
+                        "darpa.mil could not be opened; the FY2026 budget and the FY2027 request come only from search results.")],
+                "ru": [("darpa.mil здесь недоступен", "сайт darpa.mil не открылся"),
+                       ("только по сводке поиска [R11-007, R11-008].", "известны только из результатов поиска.")]},
+}
+
+
+def tgt_plain(rid, s, lg):
+    for a, b in TGT_PLAIN.get(rid, {}).get(lg, []):
+        if a not in s:
+            raise SystemExit("TGT_PLAIN: %r not in the %s fact of %s: update the pair" % (a, lg, rid))
+        s = s.replace(a, b)
+    return s
+
+
 def tgt_fact(rid):
     """(EN, RU) fact of a row, whole (round 6: a cut fact read as a broken sentence; every fact is at most 5 lines)."""
-    full = {lg: enum_text(reg_text(rid, "fact", lg), lg) for lg in LANGS}
+    full = {lg: tgt_plain(rid, enum_text(reg_text(rid, "fact", lg), lg), lg) for lg in LANGS}
     for lg, s in full.items():
         if len(_TGT_WRAP(s, FS_MIN, TGT_FACT_W)) > 6:
             raise SystemExit("target fact of %s is longer than 6 lines (%s): shorten it in the register" % (rid, lg))
@@ -2635,10 +2661,20 @@ def fig_targets(lang, part):
     fw = {"CONTRADICTED": ("contradicted", "опровергнуто:"), "UNCONFIRMED": ("unconfirmed", "не подтверждено:"),
           "changed": ("changed state", "смена состояния:")}
     what = ", ".join(("%d %s" % (fc[k], fw[k][0])) if lang == "en" else TGT_COUNT_FMT % (fw[k][1], fc[k]) for k in TGT_SEV if fc[k])
-    take = (T("%d of these %d companies carry a flag (%s); the rest are shown as last registered.",
-              "%d из %d компаний здесь отмечены (%s); остальные - по последней строке реестра.") % (len(flagged), len(mg), what)
-            if flagged else T("None of these %d companies carries a flag; each is shown as last registered.",
-                              "Ни одна из %d компаний здесь не отмечена; каждая - по последней строке реестра.") % len(mg))
+    # round 8: the headline counts distinct companies; a company listed under two markets fills two rows, named here
+    firsts = Counter(tgt_first(gp["name"]) for gp in mg)
+    twice = [next(gp["name"].split(" (")[0] for gp in mg if tgt_first(gp["name"]) == k) for k in firsts if firsts[k] > 1]
+    ncomp = len(firsts)
+    rows_w = (T("%d companies" if ncomp != 1 else "%d company", "компаний: %d") % ncomp if ncomp == len(mg) else
+              T("%d companies in %d rows (%s %s)", "компаний: %d, строк: %d (у %s %s)") % (
+                  ncomp, len(mg), T(" and ", " и ").join(twice),
+                  T("each fill two" if len(twice) > 1 else "fills two", "по две строки")
+                  if max(firsts.values()) == 2 else T("fill several", "по нескольку строк")))
+    take = (T("%s; %d rows carry a flag (%s); the rest are shown as last registered.",
+              "%s; отмечено строк: %d (%s); остальные \u2013 по последней строке реестра.") % (rows_w, len(flagged), what)
+            if flagged else T("%s; no row carries a flag; each is shown as last registered.",
+                              "%s; отмеченных строк нет; каждая \u2013 по последней строке реестра.") % rows_w)
+    take = take[0].upper() + take[1:]   # RU starts "компаний: N"
     narrow = W < 600
     X0, XR = 36, W - 36
     if narrow:

@@ -44,7 +44,7 @@ RU_BASIS = {'10 × $3,500': '10 × $3 500', '60 × €50; conversion used in exi
 STATUS = {
     'OWNER_STATED_NOT_VERIFIED': ("◌ owner-stated, not verified", "◌ заявлено владельцем, не проверено", PLANNED),
     'MODELLED_POTENTIAL': ("◇ modelled potential, not cash", "◇ модельный потенциал, не деньги", VIOLET),
-    'TARGET': ("○ target, not awarded", "○ цель, не присуждено", TEAL),
+    'TARGET': ("◎ target, not awarded", "◎ цель, не присуждено", TEAL),
     'UNKNOWN': ("? unknown, no rate invented", "? неизвестно, ставка не выдумывается", PLANNED),
 }
 ORDER = ['OWNER_STATED_NOT_VERIFIED', 'MODELLED_POTENTIAL', 'TARGET', 'UNKNOWN']

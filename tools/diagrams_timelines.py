@@ -44,6 +44,19 @@ XB0 = XA1 + GAP
 XB1 = PLOT_R
 
 
+def set_axis(b_end):
+    """Moves the end of the second axis segment (month index) and rescales; 03 runs to the end of 2026 so the
+    2026 era pill fits on one line, 12 keeps the default."""
+    global SEG_B, SCALE, XA1, XB0
+    SEG_B = (SEG_B[0], b_end)
+    SCALE = (PLOT_R - PLOT_L - GAP) / ((SEG_A[1] - SEG_A[0]) + (SEG_B[1] - SEG_B[0]))
+    XA1 = XA0 + (SEG_A[1] - SEG_A[0]) * SCALE
+    XB0 = XA1 + GAP
+
+
+SEG_B_DEFAULT = SEG_B[1]
+
+
 def mi(y, m, d=15):
     return (y - 2017) * 12 + (m - 1) + (d - 1) / 30.0
 
@@ -96,6 +109,7 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
             else:
                 mx = x
             ok = False
+            lw0, lw = lw, ev.get("lw", lw)  # a wide card may take fewer lines (round 8: 03 patent lane)
             for row in range(6):
                 for side in (1, -1):
                     for off in (-lw / 2 + 14, -lw / 2 + 7, -90, -45, 0, 45, 90, lw / 2 - 14):  # left first: room for later events
@@ -122,13 +136,14 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
                         break
                 if ok:
                     break
+            lw = lw0
             if not ok:
                 raise SystemExit("cannot place label %r" % ev["title"])
         nb = max([p[0] + 1 for p in placed if p[0] >= 0] + [0])
         na = max([-p[0] for p in placed if p[0] < 0] + [0])
         # each label row is as tall as its own tallest label (one tall card no longer inflates every row)
-        hb = [max([label_h(p[3], lw) for p in placed if p[0] == k] + [0]) for k in range(nb)]
-        ha = [max([label_h(p[3], lw) for p in placed if p[0] == -k - 1] + [0]) for k in range(na)]
+        hb = [max([label_h(p[3], p[2] - p[1]) for p in placed if p[0] == k] + [0]) for k in range(nb)]
+        ha = [max([label_h(p[3], p[2] - p[1]) for p in placed if p[0] == -k - 1] + [0]) for k in range(na)]
         rh = (ha, hb)
         lane_h = 24 + sum(ha) + sum(hb) + (na + nb) * 10 + 14
         inner = lane_w - 8 - 20  # the lane's own label box (title + sub lines) must fit too
@@ -163,7 +178,7 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
         cv.add("<line x1='%s' y1='%s' x2='%s' y2='%s' stroke='%s' stroke-width='2'/>" % (XB0, track, XB1, track, LINE))
         boxes, marks = [], []
         for (row, a0, a1, ev, mx) in placed:
-            eh = label_h(ev, lw)
+            eh = label_h(ev, a1 - a0)
             if row >= 0:
                 ly = track + 16 + sum(hb[:row]) + row * 10
             else:
@@ -185,7 +200,7 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
                     marks.append(("%.1f" % xpos(mi(my, mm, md)), mg, mc))
             elif "_bar" not in ev:
                 marks.append(("%.1f" % gx, ev["glyph"], col_e))
-            boxes.append((a0, ly, ev, col_e, eh))
+            boxes.append((a0, ly, ev, col_e, eh, ev.get("lw", lw)))
         # markers last, with a dark halo, so they stay >= 3:1 against a year bar or the track (WCAG 1.4.11)
         for gx_, g_, c_ in marks:
             if g_ == "○":  # the text ring renders too thin: draw it (r 7, stroke 2.4) with the same halo
@@ -193,8 +208,8 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
                 continue
             cv.add(text(gx_, track + 7, g_, 20, c_, "middle", 800).replace(
                 "<text ", "<text stroke='%s' stroke-width='4' stroke-linejoin='round' paint-order='stroke' " % BG0, 1))
-        for a0, ly, ev, col_e, eh in boxes:
-            cv.box(round(a0, 1), ly, lw, ev["title"], ev["lines"], stroke=col_e, h=eh, title_size=FS_SMALL, pad=8,
+        for a0, ly, ev, col_e, eh, bw in boxes:
+            cv.box(round(a0, 1), ly, bw, ev["title"], ev["lines"], stroke=col_e, h=eh, title_size=FS_SMALL, pad=8,
                    valign="top")
         y += lane_h + 8
     y -= 8
@@ -205,8 +220,8 @@ def timeline(cv, y0, lanes, lw, bar_note=None, epochs=None, break_note=None, lan
     ticks = [(mi(2018, 1, 1), "2018")] + [(mi(yy, 1, 1), str(yy)) for yy in (2024, 2025, 2026)]
     for yy, mm in ((2017, 10), (2018, 4), (2018, 7)):
         pass
-    for m_index in [12 + q * 3 for q in range(0, 1)] + [84 + q * 3 for q in range(0, 10)]:
-        if m_index > SEG_B[1] or m_index in (84, 96, 108, 12):
+    for m_index in [12 + q * 3 for q in range(0, 1)] + [84 + q * 3 for q in range(0, 13)]:
+        if m_index >= SEG_B[1] or m_index in (84, 96, 108, 12):  # quarter ticks; none on the axis end
             continue
         cv.add("<line x1='%.1f' y1='%s' x2='%.1f' y2='%s' stroke='%s' stroke-width='1.4'/>"
                % (xpos(m_index), ay, xpos(m_index), ay + 6, MUTED))
@@ -262,7 +277,7 @@ def acc_lanes(lang):
             e((2025, 6, 20), "▲", "ASRP.art|KZ 2025/0592.1", "ASRP.art|KZ 2025/0592.1"),
             e((2025, 9, 20), "▲", "Inspira-X|KZ 2025/0914.1", "Inspira-X|KZ 2025/0914.1"),
             e((2025, 11, 8), "▲", "FBHFS, GFS, Biophotonic|KZ 2025/1095.1–1097.1",
-              "FBHFS, GFS, Биофотон.|KZ 2025/1095.1–1097.1"),
+              "FBHFS, GFS, Биофотон.|KZ 2025/1095.1–1097.1", lw=240),
             e((2026, 3, 24), "▲", "ASRP.drift|KZ 2026/0347.1", "ASRP.drift|KZ 2026/0347.1"),
         ]},
         # the 7th application took the international route: its own lane, so March 2026 is two cards, not one
@@ -303,10 +318,11 @@ ACC = {
         "title": "ASRP credentials timeline",
         "sub": "Legal entities, patent applications (not patents), copyrights, papers, accreditations, events",
         "tag": "ASRP · CREDENTIALS",
-        "epochs": [(["2017–2018 · Foundation"], XA0, XA1),
-                   (["2024 · Science & KZ entity"], XB0, xpos(mi(2025, 1, 1))),
-                   (["2025 · Accreditations"], xpos(mi(2025, 1, 1)), xpos(mi(2026, 1, 1))),
-                   (["2026 · Applications + OSF"], xpos(mi(2026, 1, 1)), XB1)],
+        # (label, start, end) as month indices (None: the segment edge); positions come after set_axis
+        "epochs": [(["2017–2018 · Foundation"], "A0", "A1"),
+                   (["2024 · Science & KZ"], "B0", mi(2025, 1, 1)),
+                   (["2025 · Accreditations"], mi(2025, 1, 1), mi(2026, 1, 1)),
+                   (["2026 · Filings + OSF"], mi(2026, 1, 1), "B1")],
         "break": ["2019–2023", "(no events)"],
         "bar": "bar over a year: only the year is given in the source",
     },
@@ -314,10 +330,10 @@ ACC = {
         "title": "Хронология аккредитаций ASRP",
         "sub": "Юр. лица, патентные заявки (не патенты), авторские права, статьи, аккредитации, события",
         "tag": "ASRP · АККРЕДИТАЦИИ",
-        "epochs": [(["2017–2018 · Основание"], XA0, XA1),
-                   (["2024 · Наука и KZ"], XB0, xpos(mi(2025, 1, 1))),
-                   (["2025 · Аккредитации"], xpos(mi(2025, 1, 1)), xpos(mi(2026, 1, 1))),
-                   (["2026 · Заявки + OSF"], xpos(mi(2026, 1, 1)), XB1)],
+        "epochs": [(["2017–2018 · Основание"], "A0", "A1"),
+                   (["2024 · Наука и KZ"], "B0", mi(2025, 1, 1)),
+                   (["2025 · Аккредитации"], mi(2025, 1, 1), mi(2026, 1, 1)),
+                   (["2026 · Заявки + OSF"], mi(2026, 1, 1), "B1")],
         "break": ["2019–2023", "(событий нет)"],
         "bar": "полоса над годом: в источнике указан только год",
     },
@@ -329,14 +345,16 @@ def accreditations(lang):
     lanes = acc_lanes(lang)
     desc = (c["title"] + ". " + words(lang, lanes))
     probe = Canvas(W, 2000, c["title"], desc, c["title"], c["sub"], c["tag"])
-    # epochs: wrap the epoch label into box lines
-    ep = []
-    for (lab, a, b) in c["epochs"]:
-        ep.append((lab, a, b))
-    end = timeline(probe, 96, lanes, 190, c["bar"], ep, c["break"])
-    H = int(end + 20)
-    cv = Canvas(W, H, c["title"], desc, c["title"], c["sub"], c["tag"])
-    timeline(cv, 96, acc_lanes(lang), 190, c["bar"], ep, c["break"])
+    set_axis(mi(2027, 1, 1))  # the whole of 2026: the 2026 era pill fits on one line
+    try:
+        edge = lambda v: {"A0": XA0, "A1": XA1, "B0": XB0, "B1": XB1}[v] if isinstance(v, str) else xpos(v)
+        ep = [(lab, edge(a), edge(b)) for (lab, a, b) in c["epochs"]]
+        end = timeline(probe, 96, lanes, 190, c["bar"], ep, c["break"])
+        H = int(end + 20)
+        cv = Canvas(W, H, c["title"], desc, c["title"], c["sub"], c["tag"])
+        timeline(cv, 96, acc_lanes(lang), 190, c["bar"], ep, c["break"])
+    finally:
+        set_axis(SEG_B_DEFAULT)
     cv.save(OUT + "03-accreditations-timeline.%s.svg" % lang)
 
 

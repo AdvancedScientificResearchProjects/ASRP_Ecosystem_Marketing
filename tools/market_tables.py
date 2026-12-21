@@ -626,8 +626,8 @@ def funding(lang):
     if len(call_amts) != 2 or len(per_proj) != 2:
         raise SystemExit("R29-037: call or per-project amounts not found")
     us = [money_row("R22-122", T("SBIR/STTR Phase I, largest award without an SBA waiver", "SBIR/STTR, фаза I: наибольший грант без разрешения SBA")),
-          money_row("R22-123", T("SBIR/STTR Phase II, largest award without an SBA waiver", "SBIR/STTR, фаза II: наибольший грант без разрешения SBA")),
-          money_row("R29-037", T("Space Florida + UK Space Agency joint call, in total", "Совместный конкурс Space Florida + UK Space Agency, всего"),
+          money_row("R22-123", T("SBIR/STTR Phase II, largest award without an SBA waiver", "SBIR/STTR, фаза II: наибольший грант без разрешения SBA"))]
+    usuk = [money_row("R29-037", T("Space Florida + UK Space Agency joint call, in total", "Совместный конкурс Space Florida + UK Space Agency, всего"),
                     "%s + %s" % tuple(call_amts),
                     T("up to %s projects, each up to %s + %s · R29-037", "до %s проектов, каждый до %s + %s · R29-037") % (
                         T(n_proj, {"two": "двух"}.get(n_proj, n_proj)), per_proj[0], per_proj[1]))]
@@ -645,15 +645,18 @@ def funding(lang):
                    (G.fnum(e78["value"], lang), G.period(re.sub(r"\s*cut-off$", "", e78["period"]), lang)) if lang == "en" else
                    (G.period(re.sub(r"\s*cut-off$", "", e78["period"]), lang), G.fnum(e78["value"], lang))))]
     kz = [money_row("R29-024", T("QazInnovations innovation grant, stage 2, up to", "QazInnovations, инновационный грант, этап 2, до")),
-          money_row("R29-030", T("Science Fund: largest grant per project", "Научный фонд: наибольший грант на проект")),
-          money_row("R29-032", T("Science Fund: co-financing from an existing company, at least", "Научный фонд: софинансирование действующей компании, не менее"))]
+          dict(money_row("R29-030", T("Science Fund: largest grant per project", "Научный фонд: наибольший грант на проект")),
+               note=T("Share, not an amount: an existing company must co-finance at least %s of the grant, in money (R29-032).",
+                      "Доля, а не сумма: действующая компания софинансирует не менее %s гранта, деньгами (R29-032).") % G.pct(g("R29-032")["value"], lang))]
     cols = [(T("amount, own currency", "сумма, своя валюта"), 330)]
     secs = [dict(head=T("SHARE OF APPLICATIONS THAT GOT MONEY", "ДОЛЯ ЗАЯВОК, ПОЛУЧИВШИХ ДЕНЬГИ"), name_w=420, bar_w=520, scale=scale,
                  bar_head=T("one scale, 0 to %d%%", "одна шкала, от 0 до %d %%") % scale, rows=rates,
                  note=T("NIH: all competing applications, not SBIR only. QazInnovations shares are our division of the printed counts; stage-2 applicants have passed stage 1.",
                         "NIH: все конкурсные заявки, не только SBIR. Доли QazInnovations \u2013 наше деление напечатанных чисел; на этап 2 подают прошедшие этап 1.")),
             dict(head=T("LARGEST AMOUNTS, BY THE ENTITY THAT CAN APPLY", "НАИБОЛЬШИЕ СУММЫ ПО ЮРЛИЦУ, КОТОРОЕ МОЖЕТ ПОДАТЬ ЗАЯВКУ"), name_w=600, cols=cols,
-                 rows=[dict(r, name=T("US · ", "США · ") + r["name"]) for r in us] + [dict(r, name=T("UK · ", "Великобритания · ") + r["name"]) for r in uk] +
+                 rows=[dict(r, name=T("US · ", "США · ") + r["name"]) for r in us] +
+                 [dict(r, name=T("US + UK · ", "США + Великобритания · ") + r["name"]) for r in usuk] +
+                 [dict(r, name=T("UK · ", "Великобритания · ") + r["name"]) for r in uk] +
                  [dict(r, name=T("KZ · ", "Казахстан · ") + r["name"]) for r in kz])]
     for sec in secs:
         one_status(sec, lang)

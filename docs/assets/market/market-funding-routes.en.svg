@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1833" width="1200" height="1833" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1777" width="1200" height="1777" role="img" aria-labelledby="t d">
 <title id="t">Funding routes: odds and ceilings</title>
 <desc id="d">Funding routes: odds and ceilings. Between 2% and 27.7% of applications get money; the largest awards are $2.24 M (SBIR Phase II), €2.5 M (EIC grant) and KZT 250 M (Science Fund), not converted. Source: NIH Office of Extramural Research (RePORT); QazInnovations (KZ route); Committee of Science, Ministry of Science and Higher Education of Kazakhstan; Space Florida; SBIR.gov (SBA); European Innovation Council; HMRC / GOV.UK; UKRI; Science Fund JSC, Competition documentation 2026-2028 (rows R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037); retrieved 2026-12-08. Status – by row status: VERIFIED: R22-078, R22-081, R22-082, R22-085, R22-086, R22-117…R22-119, R22-122, R22-123, R22-135, R22-139, R22-143, R22-147, R22-151, R29-016, R29-018, R29-024, R29-026…R29-030, R29-032, R29-037.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1833' rx='12' fill='url(#bg)'/>
+<rect width='1200' height='1777' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>Funding routes: odds and ceilings</text>
 <text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Success rates on one scale; ceilings in their own currency</text>
@@ -61,7 +61,7 @@
 <text x='906.4' y='786' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>27.7%</text>
 <text x='38' y='848' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>NIH: all competing applications, not SBIR only. QazInnovations shares are our division of the printed counts; stage-2 applicants have passed stage</text>
 <text x='38' y='869' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>1.</text>
-<rect x='24' y='904' width='1152' height='872' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
+<rect x='24' y='904' width='1152' height='816' rx='14' fill='#121e34' fill-opacity='1.0' stroke='#2a3b5e'/>
 <text x='38' y='932' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='700' letter-spacing='1.2'>LARGEST AMOUNTS, BY THE ENTITY THAT CAN APPLY</text>
 <circle cx='46.0' cy='951.0' r='6' fill='#34d399' stroke='#34d399' stroke-width='2'/>
 <text x='60' y='956' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>all rows: VERIFIED</text>
@@ -75,7 +75,7 @@
 <text x='38' y='1112' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R22-123 · as of 2026-10-16</text>
 <text x='656' y='1070' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>$2.24 M</text>
 <rect x='30.0' y='1131.0' width='1140.0' height='54.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='38' y='1149' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>US · Space Florida + UK Space Agency joint call, in total</text>
+<text x='38' y='1149' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>US + UK · Space Florida + UK Space Agency joint call, in total</text>
 <text x='38' y='1170' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>up to two projects, each up to $100,000 + £75,000 · R29-037</text>
 <text x='656' y='1149' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>$200,000 + £150,000</text>
 <text x='38' y='1207' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>UK · SEIS: the most a company may raise</text>
@@ -106,11 +106,7 @@
 <text x='38' y='1641' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>KZ · Science Fund: largest grant per project</text>
 <text x='38' y='1662' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-030 · 2026-2028 competition</text>
 <text x='656' y='1641' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>KZT 250 M</text>
-<rect x='30.0' y='1681.0' width='1140.0' height='75.0' rx='4' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='38' y='1699' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>KZ · Science Fund: co-financing from an existing company, at</text>
-<text x='38' y='1720' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>least</text>
-<text x='38' y='1741' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R29-032 · 2026-2028 competition</text>
-<text x='656' y='1699' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>45%</text>
-<line x1='24.0' y1='1788.0' x2='1176.0' y2='1788.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='1812' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: NIH Office of Extramural Research (RePORT); QazInnovations (KZ route) and others; retrieved 2026-12-08.</text>
+<text x='38' y='1681' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Share, not an amount: an existing company must co-finance at least 45% of the grant, in money (R29-032).</text>
+<line x1='24.0' y1='1732.0' x2='1176.0' y2='1732.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='1756' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Source: NIH Office of Extramural Research (RePORT); QazInnovations (KZ route) and others; retrieved 2026-12-08.</text>
 </svg>

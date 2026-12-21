@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2707" width="480" height="2707" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2771" width="480" height="2771" role="img" aria-labelledby="t d">
 <title id="t">Целевые компании: текущее состояние (3 из 3)</title>
-<desc id="d">Компании, названные в TARGET_MARKETS, часть 3 из 3, одна строка на компанию (строки разных раундов объединены): Chr. Hansen (now Novonesis) (проверено; R3-P01) - опровергнуто · R3-G20; Danone (проверено; R3-P03); Nestlé Health Science (проверено; R3-P04); Abbott Laboratories (Similac Probiotic Tri-Blend) (проверено; R13-P07); Cortical Labs (проверено; R5-P01, R11-P13) - не подтверждено · R5-G01; Koniku (проверено; R5-P02, R11-P14) - не подтверждено · R5-G02; Neurable (вторичный источник; R5-P03, R11-P15); Paradromics (вторичный источник; R5-P04, R11-P16); Danone (Actimel/Activia) (проверено; R3-P20); DARPA (вторичный источник; R6-P01, R11-P01) - не подтверждено · R11-G03; Glanbia Performance Nutrition (проверено; R4-P01); dsm-firmenich (Health, Nutrition &amp; Care) (проверено; R4-P03); Abbott Laboratories (Nutrition) (вторичный источник; R4-P02). 4 из 13 компаний здесь отмечены (опровергнуто: 1, не подтверждено: 3); остальные - по последней строке реестра. Источник: страницы компаний, регуляторов и прессы, названные в строках MARKET_PLAYERS.csv R11-P01, R11-P13…R11-P16, R13-P07, R3-P01, R3-P03, R3-P04, R3-P20, R4-P01…R4-P03, R5-P01…R5-P04, R6-P01; строки MARKET_GAPS.csv R11-G03, R3-G20, R5-G01, R5-G02; получено 2026-12-07 и 2026-12-08. Статус - статус строки каждой компании в MARKET_PLAYERS.csv: проверено: R11-P13, R11-P14, R13-P07, R3-P01, R3-P03, R3-P04, R3-P20, R4-P01, R4-P03, R5-P01…R5-P03; вторичный источник: R11-P01, R11-P15, R4-P02, R5-P04, R6-P01; неизвестно: R11-P16; одна строка на компанию: последняя строка, кроме неизвестно; отметка = состояние изменилось либо результат пробела опровергнуто / не подтверждено.</desc>
+<desc id="d">Компании, названные в TARGET_MARKETS, часть 3 из 3, одна строка на компанию (строки разных раундов объединены): Chr. Hansen (now Novonesis) (проверено; R3-P01) - опровергнуто · R3-G20; Danone (проверено; R3-P03); Nestlé Health Science (проверено; R3-P04); Abbott Laboratories (Similac Probiotic Tri-Blend) (проверено; R13-P07); Cortical Labs (проверено; R5-P01, R11-P13) - не подтверждено · R5-G01; Koniku (проверено; R5-P02, R11-P14) - не подтверждено · R5-G02; Neurable (вторичный источник; R5-P03, R11-P15); Paradromics (вторичный источник; R5-P04, R11-P16); Danone (Actimel/Activia) (проверено; R3-P20); DARPA (вторичный источник; R6-P01, R11-P01) - не подтверждено · R11-G03; Glanbia Performance Nutrition (проверено; R4-P01); dsm-firmenich (Health, Nutrition &amp; Care) (проверено; R4-P03); Abbott Laboratories (Nutrition) (вторичный источник; R4-P02). Компаний: 11, строк: 13 (у Danone и Abbott Laboratories по две строки); отмечено строк: 4 (опровергнуто: 1, не подтверждено: 3); остальные – по последней строке реестра. Источник: страницы компаний, регуляторов и прессы, названные в строках MARKET_PLAYERS.csv R11-P01, R11-P13…R11-P16, R13-P07, R3-P01, R3-P03, R3-P04, R3-P20, R4-P01…R4-P03, R5-P01…R5-P04, R6-P01; строки MARKET_GAPS.csv R11-G03, R3-G20, R5-G01, R5-G02; получено 2026-12-07 и 2026-12-08. Статус - статус строки каждой компании в MARKET_PLAYERS.csv: проверено: R11-P13, R11-P14, R13-P07, R3-P01, R3-P03, R3-P04, R3-P20, R4-P01, R4-P03, R5-P01…R5-P03; вторичный источник: R11-P01, R11-P15, R4-P02, R5-P04, R6-P01; неизвестно: R11-P16; одна строка на компанию: последняя строка, кроме неизвестно; отметка = состояние изменилось либо результат пробела опровергнуто / не подтверждено.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='2707' rx='12' fill='url(#bg)'/>
+<rect width='480' height='2771' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='32' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ЦЕЛЕВЫЕ КОМПАНИИ</text>
 <text x='24' y='68' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Целевые компании: текущее</text>
@@ -10,154 +10,157 @@
 <text x='24' y='124' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Одна строка на компанию в каждом рынке, раунды</text>
 <text x='24' y='144' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>объединены; 35 строк, 30 компаний, 3 части</text>
 <g transform='translate(0,66)'>
-<text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>4 из 13 компаний здесь отмечены</text>
-<text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>(опровергнуто: 1, не подтверждено: 3);</text>
-<text x='24' y='150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>остальные - по последней строке реестра.</text>
-<text x='24' y='192' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Пробиотики · компаний: 4</text>
-<rect x='20.0' y='202.0' width='440.0' height='180.0' rx='6' fill='#f87171' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
-<rect x='20.0' y='202.0' width='4.0' height='180.0' rx='2' fill='#f87171' fill-opacity='1' stroke='none' stroke-width='1.6'/>
-<text x='36' y='222' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Chr. Hansen (now Novonesis)</text>
-<circle cx='42.0' cy='239.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='244' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='244' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P01</text>
-<path d='M37.0,255.0 L47.0,265.0 M37.0,265.0 L47.0,255.0' stroke='#f87171' stroke-width='2.4' stroke-linecap='round'/>
-<text x='54' y='265' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#f87171' text-anchor='start' font-weight='700'>опровергнуто · R3-G20</text>
-<text x='36' y='286' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Chr. Hansen как независимая компания больше не</text>
-<text x='36' y='306' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>существует: объединилась с Novozymes в</text>
-<text x='36' y='326' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Novonesis (слияние завершено 29 января 2024 г.</text>
-<text x='36' y='346' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>по выдержке из поиска); chr-hansen.com закрыт</text>
-<text x='36' y='366' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>проверкой Cloudflare (HTTP 403 для curl).</text>
-<text x='36' y='406' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Danone</text>
-<circle cx='42.0' cy='423.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='428' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='428' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P03</text>
-<text x='54' y='449' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>также в разделе: Функциональные напитки для</text>
-<text x='54' y='469' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>ЖКТ</text>
-<text x='36' y='490' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Выпускает Activia и Actimel (Essential Dairy &amp;</text>
-<text x='36' y='510' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Plant-Based); продажи за 2025 ф. г. 27 283 млн €.</text>
-<text x='36' y='530' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Activia (Bio) названа драйвером роста в Японии.</text>
-<rect x='20.0' y='550.0' width='440.0' height='160.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='570' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Nestlé Health Science</text>
-<circle cx='42.0' cy='587.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='592' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='592' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P04</text>
-<text x='54' y='613' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>также в разделе: БАД и нутриентные</text>
-<text x='54' y='633' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>ингредиенты</text>
-<text x='36' y='654' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>NHS интегрируется в единый бизнес Nutrition;</text>
-<text x='36' y='674' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>CEO NHS покидает правление 28 февраля 2026 г.</text>
-<text x='36' y='694' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>(по данным прессы).</text>
-<text x='36' y='734' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Abbott Laboratories (Similac Probiotic</text>
-<text x='36' y='756' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Tri-Blend)</text>
-<circle cx='42.0' cy='773.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='778' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='778' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R13-P07</text>
-<text x='54' y='799' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>также в разделе: БАД и нутриентные</text>
-<text x='54' y='819' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>ингредиенты; Спортивное питание</text>
-<text x='36' y='840' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Получила письмо-предупреждение FDA</text>
-<text x='36' y='860' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>2023-10-24 о том, что её детский пробиотик -</text>
-<text x='36' y='880' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>неутверждённое лекарство и</text>
-<text x='36' y='900' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>нелицензированный биологический продукт;</text>
-<text x='36' y='920' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>пресса сообщает, что продажи прекращены.</text>
-<text x='24' y='968' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Нейротехнологии, нейроинтерфейсы и</text>
-<text x='24' y='990' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>биогибридные вычисления · компаний: 4</text>
-<rect x='20.0' y='1000.0' width='440.0' height='160.0' rx='6' fill='#94a3b8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
-<rect x='20.0' y='1000.0' width='4.0' height='160.0' rx='2' fill='#94a3b8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1020' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Cortical Labs</text>
-<circle cx='42.0' cy='1037.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='1042' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='1042' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R5-P01, R11-P13</text>
-<circle cx='42.0' cy='1058.0' r='6' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='3 2'/>
-<text x='54' y='1063' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>не подтверждено · R5-G01</text>
-<text x='36' y='1084' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Раунд под руководством Horizon Ventures и 3C</text>
-<text x='36' y='1104' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>(март 2026 г.), сумма не раскрыта; публичных</text>
-<text x='36' y='1124' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>признаков заявленных в репозитории «активных</text>
-<text x='36' y='1144' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>переговоров» нет.</text>
-<rect x='20.0' y='1164.0' width='440.0' height='160.0' rx='6' fill='#94a3b8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
-<rect x='20.0' y='1164.0' width='4.0' height='160.0' rx='2' fill='#94a3b8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1184' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Koniku</text>
-<circle cx='42.0' cy='1201.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='1206' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='1206' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R5-P02, R11-P14</text>
-<circle cx='42.0' cy='1222.0' r='6' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='3 2'/>
-<text x='54' y='1227' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>не подтверждено · R5-G02</text>
-<text x='36' y='1248' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Сайт продаёт Biological Processing Units, первая -</text>
-<text x='36' y='1268' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>процессор запахов; заявляет, что не отправляет</text>
-<text x='36' y='1288' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>клетки человека; финансирование на странице</text>
-<text x='36' y='1308' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>не указано; баннер 'New Website Coming Soon'.</text>
-<rect x='20.0' y='1328.0' width='440.0' height='119.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1348' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Neurable</text>
-<rect x='37.0' y='1360.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='54' y='1370' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>вторичный источник</text>
-<text x='247.3' y='1370' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R5-P03, R11-P15</text>
-<text x='36' y='1391' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Series A на 35 млн $, всего 65 млн $ (дек 2025 г.,</text>
-<text x='36' y='1411' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Built In); потребительский продукт, статуса FDA</text>
-<text x='36' y='1431' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>нет.</text>
-<text x='36' y='1471' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Paradromics</text>
-<rect x='37.0' y='1483.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='54' y='1493' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>вторичный источник</text>
-<text x='247.3' y='1493' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R5-P04, R11-P16</text>
-<text x='36' y='1514' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>FDA выдало IDE в ноябре 2025 г. для</text>
-<text x='36' y='1534' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>исследования Connect-One полностью</text>
-<text x='36' y='1554' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>имплантируемого BCI Connexus; первая</text>
-<text x='36' y='1574' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>имплантация человеку отмечена в 2026 г.</text>
-<text x='24' y='1622' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Функциональные напитки для ЖКТ ·</text>
-<text x='24' y='1644' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>компаний: 1</text>
-<rect x='20.0' y='1654.0' width='440.0' height='120.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1674' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Danone (Actimel/Activia)</text>
-<circle cx='42.0' cy='1691.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='1696' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='1696' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P20</text>
-<text x='54' y='1717' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>также в разделе: Пробиотики</text>
-<text x='36' y='1738' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Указаны на danone.com как бренды Essential Dairy</text>
-<text x='36' y='1758' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>&amp; Plant-Based: Actimel, Activia.</text>
-<text x='24' y='1806' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Оборонные НИОКР · компаний: 1</text>
-<rect x='20.0' y='1816.0' width='440.0' height='160.0' rx='6' fill='#94a3b8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
-<rect x='20.0' y='1816.0' width='4.0' height='160.0' rx='2' fill='#94a3b8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
-<text x='36' y='1836' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>DARPA</text>
-<rect x='37.0' y='1848.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='54' y='1858' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>вторичный источник</text>
-<text x='247.3' y='1858' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R6-P01, R11-P01</text>
-<circle cx='42.0' cy='1874.0' r='6' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='3 2'/>
-<text x='54' y='1879' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>не подтверждено · R11-G03</text>
-<text x='36' y='1900' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Владелец программ для BAA; darpa.mil здесь</text>
-<text x='36' y='1920' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>недоступен, утверждённый бюджет 2026 ф. г. и</text>
-<text x='36' y='1940' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>запрос 2027 ф. г. только по сводке поиска</text>
-<text x='36' y='1960' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>[R11-007, R11-008].</text>
-<text x='24' y='2008' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Спортивное питание · компаний: 3</text>
-<rect x='20.0' y='2018.0' width='440.0' height='159.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='2038' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Glanbia Performance Nutrition</text>
-<circle cx='42.0' cy='2055.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='2060' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='2060' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R4-P01</text>
-<text x='36' y='2081' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Сегмент Performance Nutrition у Glanbia</text>
-<text x='36' y='2101' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>продолжает работать и отчитывается о выручке</text>
-<text x='36' y='2121' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>за 2025 ф. г. и марже, сниженной рекордной</text>
-<text x='36' y='2141' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>стоимостью сыворотки; продала непрофильные</text>
-<text x='36' y='2161' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>бренды SlimFast и Body &amp; Fit.</text>
-<text x='36' y='2201' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>dsm-firmenich (Health, Nutrition &amp; Care)</text>
-<circle cx='42.0' cy='2218.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
-<text x='54' y='2223' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
-<text x='159.6' y='2223' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R4-P03</text>
-<text x='54' y='2244' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>также в разделе: БАД и нутриентные</text>
-<text x='54' y='2264' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>ингредиенты</text>
-<text x='36' y='2285' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>dsm-firmenich остаётся поставщиком</text>
-<text x='36' y='2305' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>ингредиентов; HNC включает БАД и питание для</text>
-<text x='36' y='2325' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>раннего возраста; Animal Nutrition &amp; Health</text>
-<text x='36' y='2345' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>отчуждается (по сводке поиска).</text>
-<rect x='20.0' y='2365.0' width='440.0' height='200.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
-<text x='36' y='2385' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Abbott Laboratories (Nutrition)</text>
-<rect x='37.0' y='2397.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
-<text x='54' y='2407' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>вторичный источник</text>
-<text x='247.3' y='2407' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R4-P02</text>
-<text x='54' y='2428' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>также в разделе: БАД и нутриентные</text>
-<text x='54' y='2448' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>ингредиенты; Пробиотики</text>
-<text x='36' y='2469' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Abbott Nutrition - крупный бизнес медицинского и</text>
-<text x='36' y='2489' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>потребительского питания, преимущественно</text>
-<text x='36' y='2509' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>детского и взрослого, сокращающийся в</text>
-<text x='36' y='2529' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>IV кв. 2025; не является специалистом по</text>
-<text x='36' y='2549' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>спортивному питанию.</text>
-<line x1='24.0' y1='2575.0' x2='456.0' y2='2575.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
-<text x='24' y='2599' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: строки реестров – в описании рисунка;</text>
-<text x='24' y='2620' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>получено 2026-12-07 и 2026-12-08.</text>
+<text x='24' y='106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Компаний: 11, строк: 13 (у Danone и</text>
+<text x='24' y='128' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Abbott Laboratories по две строки);</text>
+<text x='24' y='150' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>отмечено строк: 4 (опровергнуто: 1,</text>
+<text x='24' y='172' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>не подтверждено: 3); остальные – по</text>
+<text x='24' y='194' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>последней строке реестра.</text>
+<text x='24' y='236' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Пробиотики · компаний: 4</text>
+<rect x='20.0' y='246.0' width='440.0' height='200.0' rx='6' fill='#f87171' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
+<rect x='20.0' y='246.0' width='4.0' height='200.0' rx='2' fill='#f87171' fill-opacity='1' stroke='none' stroke-width='1.6'/>
+<text x='36' y='266' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Chr. Hansen (now Novonesis)</text>
+<circle cx='42.0' cy='283.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='288' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='288' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P01</text>
+<path d='M37.0,299.0 L47.0,309.0 M37.0,309.0 L47.0,299.0' stroke='#f87171' stroke-width='2.4' stroke-linecap='round'/>
+<text x='54' y='309' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#f87171' text-anchor='start' font-weight='700'>опровергнуто · R3-G20</text>
+<text x='36' y='330' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Chr. Hansen как независимая компания больше не</text>
+<text x='36' y='350' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>существует: объединилась с Novozymes в</text>
+<text x='36' y='370' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Novonesis (слияние завершено 29 января 2024 г.</text>
+<text x='36' y='390' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>по результату поиска); сайт chr-hansen.com не</text>
+<text x='36' y='410' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>открывается для автоматического чтения,</text>
+<text x='36' y='430' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>проверить напрямую нельзя.</text>
+<text x='36' y='470' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Danone</text>
+<circle cx='42.0' cy='487.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='492' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='492' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P03</text>
+<text x='54' y='513' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>также в разделе: Функциональные напитки для</text>
+<text x='54' y='533' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>ЖКТ</text>
+<text x='36' y='554' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Выпускает Activia и Actimel (Essential Dairy &amp;</text>
+<text x='36' y='574' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Plant-Based); продажи за 2025 ф. г. 27 283 млн €.</text>
+<text x='36' y='594' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Activia (Bio) названа драйвером роста в Японии.</text>
+<rect x='20.0' y='614.0' width='440.0' height='160.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='634' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Nestlé Health Science</text>
+<circle cx='42.0' cy='651.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='656' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='656' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P04</text>
+<text x='54' y='677' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>также в разделе: БАД и нутриентные</text>
+<text x='54' y='697' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>ингредиенты</text>
+<text x='36' y='718' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Nestlé Health Science интегрируется в единый</text>
+<text x='36' y='738' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>бизнес Nutrition; её CEO покидает правление</text>
+<text x='36' y='758' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>28 февраля 2026 г. (по данным прессы).</text>
+<text x='36' y='798' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Abbott Laboratories (Similac Probiotic</text>
+<text x='36' y='820' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Tri-Blend)</text>
+<circle cx='42.0' cy='837.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='842' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='842' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R13-P07</text>
+<text x='54' y='863' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>также в разделе: БАД и нутриентные</text>
+<text x='54' y='883' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>ингредиенты; Спортивное питание</text>
+<text x='36' y='904' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Получила письмо-предупреждение FDA</text>
+<text x='36' y='924' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>2023-10-24 о том, что её детский пробиотик -</text>
+<text x='36' y='944' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>неутверждённое лекарство и</text>
+<text x='36' y='964' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>нелицензированный биологический продукт;</text>
+<text x='36' y='984' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>пресса сообщает, что продажи прекращены.</text>
+<text x='24' y='1032' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Нейротехнологии, нейроинтерфейсы и</text>
+<text x='24' y='1054' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>биогибридные вычисления · компаний: 4</text>
+<rect x='20.0' y='1064.0' width='440.0' height='160.0' rx='6' fill='#94a3b8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
+<rect x='20.0' y='1064.0' width='4.0' height='160.0' rx='2' fill='#94a3b8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1084' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Cortical Labs</text>
+<circle cx='42.0' cy='1101.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='1106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='1106' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R5-P01, R11-P13</text>
+<circle cx='42.0' cy='1122.0' r='6' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='3 2'/>
+<text x='54' y='1127' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>не подтверждено · R5-G01</text>
+<text x='36' y='1148' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Раунд под руководством Horizon Ventures и 3C</text>
+<text x='36' y='1168' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>(март 2026 г.), сумма не раскрыта; публичных</text>
+<text x='36' y='1188' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>признаков заявленных в репозитории «активных</text>
+<text x='36' y='1208' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>переговоров» нет.</text>
+<rect x='20.0' y='1228.0' width='440.0' height='160.0' rx='6' fill='#94a3b8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
+<rect x='20.0' y='1228.0' width='4.0' height='160.0' rx='2' fill='#94a3b8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1248' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Koniku</text>
+<circle cx='42.0' cy='1265.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='1270' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='1270' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R5-P02, R11-P14</text>
+<circle cx='42.0' cy='1286.0' r='6' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='3 2'/>
+<text x='54' y='1291' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>не подтверждено · R5-G02</text>
+<text x='36' y='1312' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Сайт продаёт Biological Processing Units, первая -</text>
+<text x='36' y='1332' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>процессор запахов; заявляет, что не отправляет</text>
+<text x='36' y='1352' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>клетки человека; финансирование на странице</text>
+<text x='36' y='1372' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>не указано; баннер 'New Website Coming Soon'.</text>
+<rect x='20.0' y='1392.0' width='440.0' height='119.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1412' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Neurable</text>
+<rect x='37.0' y='1424.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='54' y='1434' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>вторичный источник</text>
+<text x='247.3' y='1434' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R5-P03, R11-P15</text>
+<text x='36' y='1455' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Series A на 35 млн $, всего 65 млн $ (дек 2025 г.,</text>
+<text x='36' y='1475' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Built In); потребительский продукт, статуса FDA</text>
+<text x='36' y='1495' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>нет.</text>
+<text x='36' y='1535' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Paradromics</text>
+<rect x='37.0' y='1547.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='54' y='1557' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>вторичный источник</text>
+<text x='247.3' y='1557' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R5-P04, R11-P16</text>
+<text x='36' y='1578' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>FDA выдало IDE в ноябре 2025 г. для</text>
+<text x='36' y='1598' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>исследования Connect-One полностью</text>
+<text x='36' y='1618' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>имплантируемого BCI Connexus; первая</text>
+<text x='36' y='1638' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>имплантация человеку отмечена в 2026 г.</text>
+<text x='24' y='1686' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Функциональные напитки для ЖКТ ·</text>
+<text x='24' y='1708' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>компаний: 1</text>
+<rect x='20.0' y='1718.0' width='440.0' height='120.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1738' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Danone (Actimel/Activia)</text>
+<circle cx='42.0' cy='1755.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='1760' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='1760' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R3-P20</text>
+<text x='54' y='1781' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>также в разделе: Пробиотики</text>
+<text x='36' y='1802' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Указаны на danone.com как бренды Essential Dairy</text>
+<text x='36' y='1822' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>&amp; Plant-Based: Actimel, Activia.</text>
+<text x='24' y='1870' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Оборонные НИОКР · компаний: 1</text>
+<rect x='20.0' y='1880.0' width='440.0' height='160.0' rx='6' fill='#94a3b8' fill-opacity='0.08' stroke='none' stroke-width='1.6'/>
+<rect x='20.0' y='1880.0' width='4.0' height='160.0' rx='2' fill='#94a3b8' fill-opacity='1' stroke='none' stroke-width='1.6'/>
+<text x='36' y='1900' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>DARPA</text>
+<rect x='37.0' y='1912.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='54' y='1922' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>вторичный источник</text>
+<text x='247.3' y='1922' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R6-P01, R11-P01</text>
+<circle cx='42.0' cy='1938.0' r='6' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='3 2'/>
+<text x='54' y='1943' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>не подтверждено · R11-G03</text>
+<text x='36' y='1964' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Владелец программ для BAA; сайт darpa.mil не</text>
+<text x='36' y='1984' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>открылся, утверждённый бюджет 2026 ф. г. и</text>
+<text x='36' y='2004' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>запрос 2027 ф. г. известны только из результатов</text>
+<text x='36' y='2024' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>поиска.</text>
+<text x='24' y='2072' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='800'>Спортивное питание · компаний: 3</text>
+<rect x='20.0' y='2082.0' width='440.0' height='159.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='2102' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Glanbia Performance Nutrition</text>
+<circle cx='42.0' cy='2119.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='2124' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='2124' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R4-P01</text>
+<text x='36' y='2145' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Сегмент Performance Nutrition у Glanbia</text>
+<text x='36' y='2165' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>продолжает работать и отчитывается о выручке</text>
+<text x='36' y='2185' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>за 2025 ф. г. и марже, сниженной рекордной</text>
+<text x='36' y='2205' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>стоимостью сыворотки; продала непрофильные</text>
+<text x='36' y='2225' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>бренды SlimFast и Body &amp; Fit.</text>
+<text x='36' y='2265' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>dsm-firmenich (Health, Nutrition &amp; Care)</text>
+<circle cx='42.0' cy='2282.0' r='5' fill='#34d399' stroke='#34d399' stroke-width='2'/>
+<text x='54' y='2287' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>проверено</text>
+<text x='159.6' y='2287' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R4-P03</text>
+<text x='54' y='2308' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>также в разделе: БАД и нутриентные</text>
+<text x='54' y='2328' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>ингредиенты</text>
+<text x='36' y='2349' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>dsm-firmenich остаётся поставщиком</text>
+<text x='36' y='2369' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>ингредиентов; HNC включает БАД и питание для</text>
+<text x='36' y='2389' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>раннего возраста; Animal Nutrition &amp; Health</text>
+<text x='36' y='2409' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>отчуждается (по сводке поиска).</text>
+<rect x='20.0' y='2429.0' width='440.0' height='200.0' rx='6' fill='#e8eef8' fill-opacity='0.035' stroke='none' stroke-width='1.6'/>
+<text x='36' y='2449' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Abbott Laboratories (Nutrition)</text>
+<rect x='37.0' y='2461.0' width='10' height='10' fill='#94a3b8' stroke='#94a3b8' stroke-width='2'/>
+<text x='54' y='2471' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>вторичный источник</text>
+<text x='247.3' y='2471' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>R4-P02</text>
+<text x='54' y='2492' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>также в разделе: БАД и нутриентные</text>
+<text x='54' y='2512' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='400'>ингредиенты; Пробиотики</text>
+<text x='36' y='2533' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Abbott Nutrition - крупный бизнес медицинского и</text>
+<text x='36' y='2553' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>потребительского питания, преимущественно</text>
+<text x='36' y='2573' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>детского и взрослого, сокращающийся в</text>
+<text x='36' y='2593' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>IV кв. 2025; не является специалистом по</text>
+<text x='36' y='2613' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>спортивному питанию.</text>
+<line x1='24.0' y1='2639.0' x2='456.0' y2='2639.0' stroke='#2a3b5e' stroke-width='1' stroke-opacity='0.9'/>
+<text x='24' y='2663' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Источник: строки реестров – в описании рисунка;</text>
+<text x='24' y='2684' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>получено 2026-12-07 и 2026-12-08.</text>
 </g>
 </svg>
