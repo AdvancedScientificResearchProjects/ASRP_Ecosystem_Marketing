@@ -13,7 +13,7 @@
 **What this page is.** A transparent, methodology-based estimate of what the whole ASRP ecosystem could be
 worth — every subsystem, computed where a live valuation model exists and ranged where only methods apply —
 plus the tender pipeline and the crowdfunding forecast. **Most figures are potential, not realized.** No patent is granted yet, no signed customer exists, and this is
-not a public offer. The one realized money event is owner-stated, not yet audited: **$38,240 of product
+not a public offer. The one stated money event is owner-stated, not yet audited: **$38,240 of product
 sales** (10 DAAT crystals at $3,500 as contracts/prepayments — three below full price, shipment pending —
 plus 60 bars of 19-channel irradiated chocolate at €50). See [Stated product sales](#stated-product-sales-owner-disclosure).
 
@@ -379,7 +379,7 @@ The storefront (planned) sells the two products with stated sales history:
 Assumptions (all disclosed in [store_model.json](valuation/data/store_model.json)): linear monthly
 ramp, channel = patrons + community (~20K audience reach) + storefront; store build ≈$15K (analogy
 range $10–30K). Sanity check: base year-1 orders ≈6% of audience — plausible with active marketing.
-Model, not statements; beyond the stated $38,240 nothing is realized.
+Model, not statements; beyond the stated $38,240 nothing is stated as realized.
 
 ## Tenders and contract pipeline
 

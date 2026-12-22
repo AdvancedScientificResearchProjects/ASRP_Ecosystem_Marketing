@@ -438,7 +438,7 @@ FUND = {
         "tag": "ASRP · FUNDING",
         # (source, detail, (status kind, status word)); statuses from the Funding Sources list in docs/FUNDING.md
         "src": [("Patrons", ["≈$165k gifts, owner-reported, not verified"], ("live", "active (stated)")),
-                ("Investors", ["non-equity co-operation"], ("dev", "open")),
+                ("Investors", ["non-equity co-operation"], ("dev", "information only")),
                 ("Crowdfunding", ["Inspira-X campaign"], ("plan", "planned")),
                 ("Government contracts", ["civilian and defense tenders"], ("plan", "target")),
                 ("Research grants", ["agri UA / MD · foundations"], ("dev", "in pipeline, not awarded")),
@@ -454,7 +454,7 @@ FUND = {
                    ("glyph", "plan", "planned / target (dashed)")],
         "desc": ("Seven funding sources with their status as stated by the project (2026-Q2): Patrons (about $165k "
                  "in gifts, owner-reported, not verified; active, stated), Investors (non-equity co-operation; "
-                 "open), Crowdfunding (Inspira-X campaign; planned), Government contracts (civilian and defense "
+                 "information only), Crowdfunding (Inspira-X campaign; planned), Government contracts (civilian and defense "
                  "tenders; target), Research grants (agri UA / MD, foundations; in pipeline, not awarded), B2B "
                  "licensing (talks, no agreement; in pipeline), Ads and Affiliate (ASRP.media CPM / CPC, Amazon; "
                  "active, stated). All seven feed Operations and R&D, which feeds Products, studies and patent "
@@ -467,7 +467,7 @@ FUND = {
         "sub": "Семь источников и их статус со слов проекта (2026-Q2); пожертвования меценатов — поддержка, не выручка",
         "tag": "ASRP · ФИН",
         "src": [("Меценаты", ["≈$165 тыс. пожертвований, со слов владельца, не проверено"], ("live", "активно (заявлено)")),
-                ("Инвесторы", ["сотрудничество без долей"], ("dev", "открыто")),
+                ("Инвесторы", ["сотрудничество без долей"], ("dev", "только информация")),
                 ("Краудфандинг", ["кампания Inspira-X"], ("plan", "планируется")),
                 ("Госзаказы", ["гражданские и оборонные тендеры"], ("plan", "цель")),
                 ("Научные гранты", ["агро UA / MD · фонды"], ("dev", "в работе, не получены")),
@@ -483,7 +483,7 @@ FUND = {
                    ("glyph", "plan", "планируется / цель (пунктир)")],
         "desc": ("Семь источников финансирования и их статус со слов проекта (2026-Q2): меценаты (около $165 тыс. "
                  "пожертвований, со слов владельца, не проверено; активно, заявлено), инвесторы (сотрудничество без "
-                 "долей; открыто), краудфандинг (кампания Inspira-X; планируется), госзаказы (гражданские и "
+                 "долей; только информация), краудфандинг (кампания Inspira-X; планируется), госзаказы (гражданские и "
                  "оборонные тендеры; цель), научные гранты (агро UA / MD, фонды; в работе, не получены), "
                  "лицензирование B2B (переговоры, соглашения нет; в работе), реклама и партнёрка (ASRP.media "
                  "CPM / CPC, Amazon; активно, заявлено). Все семь питают операции и R&D, которые питают продукты, "

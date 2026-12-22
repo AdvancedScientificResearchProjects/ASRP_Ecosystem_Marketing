@@ -108,9 +108,9 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/icons/track.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/whitepaper.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/infographics/ecosystem-flow-mobile.en.svg` | PASS | `0 0 480 1300` | 36 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/infographics/ecosystem-flow-mobile.ru.svg` | PASS | `0 0 480 1343` | 38 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/infographics/ecosystem-flow.en.svg` | PASS | `0 0 1200 490` | 35 | 2 | 15.0 | yes | — |
-| `docs/assets/infographics/ecosystem-flow.ru.svg` | PASS | `0 0 1200 490` | 35 | 2 | 15.0 | yes | — |
+| `docs/assets/infographics/ecosystem-flow-mobile.ru.svg` | PASS | `0 0 480 1364` | 39 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/infographics/ecosystem-flow.en.svg` | PASS | `0 0 1200 490` | 36 | 2 | 15.0 | yes | — |
+| `docs/assets/infographics/ecosystem-flow.ru.svg` | PASS | `0 0 1200 490` | 36 | 2 | 15.0 | yes | — |
 | `docs/assets/infographics/maturity-map-mobile.en.svg` | PASS | `0 0 480 1504` | 46 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/infographics/maturity-map-mobile.ru.svg` | PASS | `0 0 480 1504` | 46 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/infographics/maturity-map.en.svg` | PASS | `0 0 1200 600` | 43 | 0 | 15.0 | yes | no_svg_animation_tag |

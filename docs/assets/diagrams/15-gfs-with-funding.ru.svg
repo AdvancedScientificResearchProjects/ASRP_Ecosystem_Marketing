@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 629" width="1200" height="629" role="img" aria-labelledby="t d">
 <title id="t">GFS — прогнозы и приток финансирования</title>
-<desc id="d">Основная цепочка (2026-Q2): Arcanum12th_BOT (ингест снов; работает, заявлено) поставляет геодатасет биодатчиков (заявлено, не проверено), который питает модель GFS (в разработке, код закрыт). Модель должна выдавать прогнозы (не запущены) для двух целевых групп покупателей: госзаказчиков и частных покупателей. Ниже — финансирование, которое оплачивает разработку и поступает в модель: меценаты (asrp.tech/ru/patrons, накоплено около $165k, со слов владельца, не проверено; активно, заявлено), инвесторы без долей (asrp.tech/ru/investors; открыто), гранты и фонды (научные гранты; в работе, не получены), разовые донаты (asrp.tech/ru/donate/asrp; ссылка работает).</desc>
+<desc id="d">Основная цепочка (2026-Q2): Arcanum12th_BOT (ингест снов; работает, заявлено) поставляет геодатасет биодатчиков (заявлено, не проверено), который питает модель GFS (в разработке, код закрыт). Модель должна выдавать прогнозы (не запущены) для двух целевых групп покупателей: госзаказчиков и частных покупателей. Ниже — финансирование, которое оплачивает разработку и поступает в модель: меценаты (asrp.tech/ru/patrons, накоплено около $165k, со слов владельца, не проверено; активно, заявлено), инвесторы без долей (asrp.tech/ru/investors; только информация), гранты и фонды (научные гранты; в работе, не получены), разовые донаты (asrp.tech/ru/donate/asrp; ссылка работает).</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='629' rx='12' fill='url(#bg)'/>
 
@@ -64,8 +64,8 @@
 <rect x='324.0' y='394' width='268.0' height='135' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='458.0' y='447.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Инвесторы (без долей)</text>
 <text x='458.0' y='469.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>asrp.tech/ru/investors</text>
-<text x='431.4' y='492.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>открыто</text>
-<rect x='411.9' y='480.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
+<text x='379.3' y='492.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='800'>только информация</text>
+<rect x='359.8' y='480.5' width='12' height='12' rx='2' fill='none' stroke='#38bdf8' stroke-width='1.8'/>
 <rect x='608.0' y='394' width='268.0' height='135' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='742.0' y='447.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Гранты и фонды</text>
 <text x='742.0' y='469.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>научные гранты</text>

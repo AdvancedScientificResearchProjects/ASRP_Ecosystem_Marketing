@@ -116,7 +116,7 @@ Full list: [documentation index](docs/README.md).
 
 <details><summary>Figure description</summary>
 
-Flow diagram with a text status in every box. Education and audience (Telegram bot: live; Arcanum12th courses: pilot) sends data and attention to R&amp;D and deep tech (studies, patent applications: in development), which sends results to Science and media (papers, open repos, ASRP.media: live). Dashed target arrows: trust and reach from Science and media to Commerce (B2B / B2G, products, licensing: planned) and revenue from Commerce back to R&amp;D. Funding (patrons: active, stated; grants: targets, none awarded; investors: open) flows into R&amp;D.
+Flow diagram with a text status in every box. Education and audience (Telegram bot: live; Arcanum12th courses: pilot) sends data and attention to R&amp;D and deep tech (studies, patent applications: in development), which sends results to Science and media (papers, open repos, ASRP.media: live). Dashed target arrows: trust and reach from Science and media to Commerce (B2B / B2G, products, licensing: planned) and revenue from Commerce back to R&amp;D. Funding (patrons: active, stated; grants: targets, none awarded; investors: information only) flows into R&amp;D.
 
 </details>
 </div>
@@ -489,7 +489,7 @@ ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) \| 28 
 |---|---|
 | 🎓 Course Authors | *We Offer:* Audience, platform, promotion<br>*We Seek:* Experts with unique knowledge |
 | 🔬 Researchers | *We Offer:* Journal, peer review, indexing<br>*We Seek:* Quality research, reviewers |
-| 💼 Business & Investors | *We Offer:* Pilot projects and research co-operation. 7 patent applications exist (not granted); they are filed by the individual inventors, and applicants and the authority to dispose of each application are established by that application's documents<br>*We Seek:* Implementation partners, scale |
+| 💼 Business & Investors | *We Offer:* Pilot projects. 7 patent applications exist (not granted); they are filed by the individual inventors, and applicants and the authority to dispose of each application are established by that application's documents<br>*We Seek:* Implementation partners, scale |
 | 📢 Media & Influencers | *We Offer:* Exclusive content, topics<br>*We Seek:* Reach, promotion, cross-collabs |
 | 🏛️ Government / Defense | *We Offer:* Reverse engineering, forecasting, biomed<br>*We Seek:* Contracts, grants, facility access |
 <!-- /excerpt -->
@@ -536,7 +536,7 @@ Six-step target funnel in two rows (2026-Q2). 1 Field trials (double-blind activ
 
 <details><summary>Figure description</summary>
 
-Main chain (2026-Q2): Arcanum12th\_BOT (dream ingest; live, stated) feeds the geo-tagged biosensor dataset (stated, not verified), which feeds the GFS model (in development, code private). The model is to produce forecasts (not deployed) for two target buyer groups: government buyers and private buyers. Below, the funding that pays for development flows into the model: patrons (asrp.tech/ru/patrons, about \$165k cumulative, owner-reported, not verified; active, stated), investors, non-equity (asrp.tech/ru/investors; open), grants and foundations (research grants; in pipeline, not awarded), occasional donations (asrp.tech/ru/donate/asrp; link live).
+Main chain (2026-Q2): Arcanum12th\_BOT (dream ingest; live, stated) feeds the geo-tagged biosensor dataset (stated, not verified), which feeds the GFS model (in development, code private). The model is to produce forecasts (not deployed) for two target buyer groups: government buyers and private buyers. Below, the funding that pays for development flows into the model: patrons (asrp.tech/ru/patrons, about \$165k cumulative, owner-reported, not verified; active, stated), investors, non-equity (asrp.tech/ru/investors; information only), grants and foundations (research grants; in pipeline, not awarded), occasional donations (asrp.tech/ru/donate/asrp; link live).
 
 </details>
 
@@ -659,7 +659,7 @@ Projected contracts, tender envelopes and potential grants are targets, not clie
 
 <details><summary>Figure description</summary>
 
-Seven funding sources with their status as stated by the project (2026-Q2): Patrons (about \$165k in gifts, owner-reported, not verified; active, stated), Investors (non-equity co-operation; open), Crowdfunding (Inspira-X campaign; planned), Government contracts (civilian and defense tenders; target), Research grants (agri UA / MD, foundations; in pipeline, not awarded), B2B licensing (talks, no agreement; in pipeline), Ads and Affiliate (ASRP.media CPM / CPC, Amazon; active, stated). All seven feed Operations and R&amp;D, which feeds Products, studies and patent applications. A dashed arrow back to Patrons is the intended loop: results attract new patrons (not measured). Patron gifts are support, not revenue; open, pipeline, planned and target sources are not income.
+Seven funding sources with their status as stated by the project (2026-Q2): Patrons (about \$165k in gifts, owner-reported, not verified; active, stated), Investors (non-equity co-operation; information only), Crowdfunding (Inspira-X campaign; planned), Government contracts (civilian and defense tenders; target), Research grants (agri UA / MD, foundations; in pipeline, not awarded), B2B licensing (talks, no agreement; in pipeline), Ads and Affiliate (ASRP.media CPM / CPC, Amazon; active, stated). All seven feed Operations and R&amp;D, which feeds Products, studies and patent applications. A dashed arrow back to Patrons is the intended loop: results attract new patrons (not measured). Patron gifts are support, not revenue; open, pipeline, planned and target sources are not income.
 
 </details>
 <!-- /excerpt -->

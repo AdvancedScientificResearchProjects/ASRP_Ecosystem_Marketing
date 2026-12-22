@@ -259,7 +259,7 @@ GFS = {
                  "model is to produce forecasts (not deployed) for two target buyer groups: government buyers and "
                  "private buyers. Below, the funding that pays for development flows into the model: patrons "
                  "(asrp.tech/ru/patrons, about $165k cumulative, owner-reported, not verified; active, stated), "
-                 "investors, non-equity (asrp.tech/ru/investors; open), grants and foundations (research grants; "
+                 "investors, non-equity (asrp.tech/ru/investors; information only), grants and foundations (research grants; "
                  "in pipeline, not awarded), occasional donations (asrp.tech/ru/donate/asrp; link live)."),
         "chain": [("1", "Arcanum12th_BOT", ["dream ingest"], [("live", "live (stated)")]),
                   ("2", "Geo-tagged biosensor dataset", [], [("stated", "stated")]),
@@ -270,7 +270,7 @@ GFS = {
         "panel": "FUNDING THAT PAYS FOR DEVELOPMENT",
         "fund": [("Patrons", ["asrp.tech/ru/patrons", "≈$165k, owner-reported, not verified"],
                   [("live", "active (stated)")]),
-                 ("Investors (non-equity)", ["asrp.tech/ru/investors"], [("dev", "open")]),
+                 ("Investors (non-equity)", ["asrp.tech/ru/investors"], [("dev", "information only")]),
                  ("Grants & foundations", ["research grants"], [("dev", "in pipeline, not awarded")]),
                  ("Occasional donations", ["asrp.tech/ru/donate/asrp"], [("live", "link live")])],
         "funds": "funds development",
@@ -287,7 +287,7 @@ GFS = {
                  "закрыт). Модель должна выдавать прогнозы (не запущены) для двух целевых групп покупателей: "
                  "госзаказчиков и частных покупателей. Ниже — финансирование, которое оплачивает разработку и "
                  "поступает в модель: меценаты (asrp.tech/ru/patrons, накоплено около $165k, со слов владельца, "
-                 "не проверено; активно, заявлено), инвесторы без долей (asrp.tech/ru/investors; открыто), гранты "
+                 "не проверено; активно, заявлено), инвесторы без долей (asrp.tech/ru/investors; только информация), гранты "
                  "и фонды (научные гранты; в работе, не получены), разовые донаты (asrp.tech/ru/donate/asrp; "
                  "ссылка работает)."),
         "chain": [("1", "Arcanum12th_BOT", ["ингест снов"], [("live", "работает")]),
@@ -299,7 +299,7 @@ GFS = {
         "panel": "ФИНАНСИРОВАНИЕ, КОТОРОЕ ОПЛАЧИВАЕТ РАЗРАБОТКУ",
         "fund": [("Меценаты", ["asrp.tech/ru/patrons", "≈$165k, со слов владельца, не проверено"],
                   [("live", "активно (заявлено)")]),
-                 ("Инвесторы (без долей)", ["asrp.tech/ru/investors"], [("dev", "открыто")]),
+                 ("Инвесторы (без долей)", ["asrp.tech/ru/investors"], [("dev", "только информация")]),
                  ("Гранты и фонды", ["научные гранты"], [("dev", "в работе, не получены")]),
                  ("Разовые донаты", ["asrp.tech/ru/donate/asrp"], [("live", "ссылка работает")])],
         "funds": "оплачивает разработку",

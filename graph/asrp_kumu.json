@@ -1383,7 +1383,7 @@
       "label": "Investors (non-equity)",
       "type": "funding-source",
       "icon": "💰",
-      "status": "✅ open",
+      "status": "ℹ️ information only",
       "description": "Non-equity co-operation models — joint-activity agreements, advance-against-deliverable, structured loans — published on asrp.tech/ru/investors; deliberately preserves UBO control across the multi-jurisdiction group",
       "labelRu": "Инвесторы (без долей)",
       "descriptionRu": "Модели сотрудничества без передачи долей — договоры о совместной деятельности, авансы под deliverable, структурные займы — опубликованы на asrp.tech/ru/investors; намеренно сохраняют UBO-контроль в группе из нескольких юрисдикций",

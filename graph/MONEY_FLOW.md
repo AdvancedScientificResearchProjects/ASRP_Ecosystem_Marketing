@@ -30,7 +30,7 @@ ASRP operates as a multi-jurisdiction group.
 | 1 | 💝 Patrons | ✅ active | 7 tiers · lead $100k (Alexander Ovsyannikov) · cumulative ≈$165k as listed on asrp.tech (self-reported by the project; the public list re-adds to $164.1k) |
 | 2 | 📰 Ads & affiliate | ✅ active (stated) | ASRP.media CPM/CPC + Amazon affiliate via banner placements; **one neurointerface affiliate sale** through an ASRP.media banner (owner-reported, amount not published) |
 | 3 | 💎 Direct sales | 🟡 orders, shipment pending | 10 DAAT crystals at $3,500 list under contracts/prepayments (≤$35k of the $38,240 stated product sales), not yet shipped — owner-reported, not verified; DAAT crystals (premium tier) to bank top-management cohort + Forbes-list individual wearers (founder-disclosed; institution and names not disclosed) |
-| 4 | 💼 Investors (non-equity) | ✅ open | Co-operation models without share transfer — `asrp.tech/ru/investors` |
+| 4 | 💼 Investors (non-equity) | ℹ️ information only | Co-operation models without share transfer — `asrp.tech/ru/investors` |
 | 5 | 🚀 Crowdfunding | 🟡 planned | Kickstarter-class campaign on Inspira-X; donate link live at `asrp.tech/ru/donate/asrp` |
 | 6 | 🏛️ Government contracts | 🎯 target | DoD primes (Boeing-class), VA (Gulf War Syndrome), DARPA-class R&D (BAA proposal-portal account; no award), NCI SBIR FY26 ready for re-submission |
 | 7 | 📜 Research grants | 🔄 pipeline (none awarded) | UA/MD post-conflict soil-restoration grants (targets); foundation outbound (MJFF for neurodegenerative, cultured-meat foundations) |
