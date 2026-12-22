@@ -35,7 +35,7 @@
 
 1. **Early stage.** Quality over scale.
 2. **Single entry point.** All campaigns route through `asrp.tech` or `arcanum12th.education`.
-3. **Compliance.** Double opt-in for email, GDPR/152-ФЗ for PII.
+3. **Personal data.** Double opt-in for email is stated but unverified. Applicability of and compliance with GDPR and 152-ФЗ have not been verified.
 4. **A/B before scale.** Any mass activity starts at 1–2% audience.
 5. **NDA tier.** Some defense-facing materials require NDA.
 6. **No public offer.** This repo describes the ecosystem; use of IP requires written permission.
