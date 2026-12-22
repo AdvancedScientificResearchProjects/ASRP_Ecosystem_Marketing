@@ -18,7 +18,7 @@
 |---|---|
 | 🎓 Course Authors | *We Offer:* Audience, platform, promotion<br>*We Seek:* Experts with unique knowledge |
 | 🔬 Researchers | *We Offer:* Journal, peer review, indexing<br>*We Seek:* Quality research, reviewers |
-| 💼 Business & Investors | *We Offer:* Tech, incl. 7 patent applications (not granted), pilot projects<br>*We Seek:* Funding, implementation, scale |
+| 💼 Business & Investors | *We Offer:* Pilot projects. 7 patent applications exist (not granted); they are filed by the individual inventors, and applicants and the authority to dispose of each application are established by that application's documents<br>*We Seek:* Implementation partners, scale |
 | 📢 Media & Influencers | *We Offer:* Exclusive content, topics<br>*We Seek:* Reach, promotion, cross-collabs |
 | 🏛️ Government / Defense | *We Offer:* Reverse engineering, forecasting, biomed<br>*We Seek:* Contracts, grants, facility access |
 

@@ -56,13 +56,15 @@ Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): 27 Jan 2024, ■ f
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
 
-> The patent applications (7 applications in 6 families: 6 national with Kazpatent and 1 PCT, deemed withdrawn; none granted) are filed by the individual inventors; no assignment to an ASRP company is documented, and «ТОО ПНИР» is only the **address for patent correspondence**. The Florida LLC, ASRP LLC, is the **legal and operational / commercial** entity (Tesla Business Program, DARPA BAA, USD contracting).
+> The patent applications (7 applications in 6 families: 6 national with Kazpatent and 1 PCT, deemed withdrawn; none granted) are filed by the individual inventors; no assignment to an ASRP company is documented, and «ТОО ПНИР» is only the **address for patent correspondence**. Applicants and the authority to dispose of each application are established by that application's documents; a confirmed chain of title is not presented in this overview. The Florida LLC, ASRP LLC, is the **legal and operational / commercial** entity (Tesla Business Program, DARPA BAA, USD contracting).
 
 #### Ownership, UBO and corporate-affiliation disclaimer
 
+> The statements in this section are the project's own. No shareholders' agreement, register entry or UBO declaration is linked here; the section does not establish a legal structure of ownership or control.
+
 > This note accompanies the Kazakhstan entity above and applies to the multi-jurisdiction group as a whole (US + KZ + UK).
 
-This confirms that the legal entity registered in the Republic of Kazakhstan is part of the international ASRP group of companies (the "Group"), which also includes legal entities and corporate structures in the **United States** and the **United Kingdom** (including an entity currently undergoing corporate-status reinstatement).
+The project states that the legal entity registered in the Republic of Kazakhstan is part of the international ASRP group of companies (the "Group"), which also includes legal entities and corporate structures in the **United States** and the **United Kingdom** (including an entity currently undergoing corporate-status reinstatement).
 
 Due to national-law constraints — including founder-residency requirements and specifics of Kazakhstan corporate regulation — the KZ entity is formally registered on **Denis Banchenko**, who currently acts as the nominal founder and/or sole executive body (director).
 

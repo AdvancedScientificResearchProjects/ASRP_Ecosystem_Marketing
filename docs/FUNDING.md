@@ -19,7 +19,7 @@
 **ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent.**
 
 - 💝 **Patrons**<br>*Status:* ✅ Active<br>*Notes:* 7 tiers on [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons); lead patron $100 k; community support ≈$165 k stated (self-reported; the list below sums to $164.1 k) — gifts, not revenue
-- 💼 **Investors (non-equity)**<br>*Status:* ✅ Open<br>*Notes:* Co-operation models without share transfer — [asrp.tech/ru/investors](https://asrp.tech/ru/investors)
+- 💼 **Investors (non-equity)**<br>*Status:* ℹ️ Information only<br>*Notes:* Co-operation models without share transfer are described at [asrp.tech/ru/investors](https://asrp.tech/ru/investors); this page is not an offer and makes no promise of return
 - 🚀 **Crowdfunding**<br>*Status:* 🟡 Planned under Inspira-X<br>*Notes:* Kickstarter-class campaign in preparation; donate link already live at `asrp.tech/ru/donate/asrp`
 - 🏛️ **Government contracts**<br>*Status:* 🎯 Target<br>*Notes:* Civilian and defense tenders (DoD primes, VA, DARPA-class)
 - 📜 **Research grants**<br>*Status:* 🔄 In pipeline<br>*Notes:* Agri grants UA / MD; foundation outbound (neurodegenerative, cultured meat)
@@ -53,7 +53,7 @@ Projected contracts, tender envelopes and potential grants are targets, not clie
 
 <details><summary>Figure description</summary>
 
-Seven funding sources with their status as stated by the project (2026-Q2): Patrons (about \$165k in gifts, owner-reported, not verified; active, stated), Investors (non-equity co-operation; open), Crowdfunding (Inspira-X campaign; planned), Government contracts (civilian and defense tenders; target), Research grants (agri UA / MD, foundations; in pipeline, not awarded), B2B licensing (talks, no agreement; in pipeline), Ads and Affiliate (ASRP.media CPM / CPC, Amazon; active, stated). All seven feed Operations and R&amp;D, which feeds Products, studies and patent applications. A dashed arrow back to Patrons is the intended loop: results attract new patrons (not measured). Patron gifts are support, not revenue; open, pipeline, planned and target sources are not income.
+Seven funding sources with their status as stated by the project (2026-Q2): Patrons (about \$165k in gifts, owner-reported, not verified; active, stated), Investors (non-equity co-operation; information only), Crowdfunding (Inspira-X campaign; planned), Government contracts (civilian and defense tenders; target), Research grants (agri UA / MD, foundations; in pipeline, not awarded), B2B licensing (talks, no agreement; in pipeline), Ads and Affiliate (ASRP.media CPM / CPC, Amazon; active, stated). All seven feed Operations and R&amp;D, which feeds Products, studies and patent applications. A dashed arrow back to Patrons is the intended loop: results attract new patrons (not measured). Patron gifts are support, not revenue; open, pipeline, planned and target sources are not income.
 
 </details>
 
@@ -96,7 +96,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **STATED** · The patrons actually paid these amounts ("cumulative confirmed")<br>*Evidence:* Public list at asrp.tech/ru/patrons (returned 200); no payment records in this repository; the Russian version says "накопленно" without "confirmed" (EN/RU divergence in the source)
 - **STATED** · Lead patron gave $100 k<br>*Evidence:* Same public list; no payment record in this repository
 - **NOT VERIFIED** · All listed patrons consented to public attribution<br>*Evidence:* none on this page; no consent record in this repository
-- **STATED** · Non-equity investor co-operation models are open<br>*Evidence:* asrp.tech/ru/investors returned 200 (page exists; terms not checked)
+- **STATED** · Non-equity investor co-operation models are described (information only)<br>*Evidence:* asrp.tech/ru/investors returned 200 (page exists; terms not checked)
 - **VERIFIED** · Crowdfunding donate link is live at asrp.tech/ru/donate/asrp<br>*Evidence:* URL returned 200 on 2026-11-17
 - **NOT VERIFIED** · A Kickstarter-class campaign under Inspira-X is in preparation<br>*Evidence:* none on this page; RU version says only "Кампания готовится" (EN/RU divergence in the source)
 - **NOT VERIFIED** · Research grants are in the pipeline (potential grants, not awarded and not income) (agri grants UA / MD; foundation outbound)<br>*Evidence:* none on this page; no application or grantor named

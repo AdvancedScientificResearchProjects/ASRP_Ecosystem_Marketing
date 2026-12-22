@@ -501,7 +501,7 @@ funding = [
      "(Principal Philanthropist → Individual Contributor); cumulative confirmed ≈$165k; "
      "lead patron Alexander Ovsyannikov $100k; tradition-anchored on Medici / Carnegie / "
      "Rockefeller patronage references"),
-    ("fund-investors","Investors (non-equity)",          "✅ open",
+    ("fund-investors","Investors (non-equity)",          "ℹ️ information only",
      "Non-equity co-operation models — joint-activity agreements, advance-against-deliverable, "
      "structured loans — published on asrp.tech/ru/investors; deliberately preserves UBO control "
      "across the multi-jurisdiction group"),

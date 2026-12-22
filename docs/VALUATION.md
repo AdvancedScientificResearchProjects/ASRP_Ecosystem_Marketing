@@ -13,7 +13,7 @@
 **What this page is.** A transparent, methodology-based estimate of what the whole ASRP ecosystem could be
 worth — every subsystem, computed where a live valuation model exists and ranged where only methods apply —
 plus the tender pipeline and the crowdfunding forecast. **Most figures are potential, not realized.** No patent is granted yet, no signed customer exists, and this is
-not a public offer. The one realized money event is owner-stated, not yet audited: **$38,240 of product
+not a public offer. The one stated money event is owner-stated, not yet audited: **$38,240 of product
 sales** (10 DAAT crystals at $3,500 as contracts/prepayments — three below full price, shipment pending —
 plus 60 bars of 19-channel irradiated chocolate at €50). See [Stated product sales](#stated-product-sales-owner-disclosure).
 
@@ -29,7 +29,7 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 | **Computed asset core** (Agents Hierarchy + AION + 4 smaller assets) | **$1.28M at P50** ($0.49M–$2.22M at P10–P90) | live valuation models of the sibling repositories, 2026-12-01 — [Subsystems](#subsystem-valuation-map) |
 | **Measured repository portfolio** (17 sibling repos + this one) | **$1.81M cost basis** ($1.03M newly measured this run) | `tools/ecosystem_valuation.py` across local clones — [Repo map](#measured-repository-by-repository-valuation) |
 | **Web properties** (asrp.tech, asrp.science journal, asrp.media, arcanum12th.education) | **$140.7K** (content measured + platform analogies) | live crawl + named analogies — [Web](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) |
-| **Stated product revenue (owner, 2026-12-01)** | **$38,240** | 10 DAAT crystals × $3,500 (contracts/prepayments, shipping pending) + 60 chocolate bars × €50 — [Sales](#stated-product-sales-owner-disclosure) |
+| **Stated product orders and sales (owner, 2026-12-01)** | **$38,240** | 10 DAAT crystals × $3,500 (contracts/prepayments, shipping pending) + 60 chocolate bars × €50 — [Sales](#stated-product-sales-owner-disclosure) |
 | Human-team nominal, repos (no AI discount) | **$2.62M** | COCOMO nominal, disclosed second basis — never summed into market value |
 | **Ecosystem aggregate, base scenario** | **$4–6M** | scorecard mid + measured portfolio + patron validation — [Scenarios](#aggregate-scenarios) |
 | **Ecosystem aggregate, upside** | **$10–22M** | only IF patents are granted AND B2G/B2B contracts land — conditional, not a forecast |
@@ -37,13 +37,15 @@ Neither is a market price: there is no revenue, no granted patent and no signed 
 | Crowdfunding goal (Inspira-X, planned) | $50–250K base | comparable-campaign benchmark — [Crowdfunding](#crowdfunding-forecast-inspira-x) |
 | Staffing equivalent of the Agents Hierarchy | $114.7M/year | reference metric (what the same human team would cost) — **never added** to any value |
 
+> The scenario figures are the project's own model judgement ranges. They are not a transaction price and not an independent valuation.
+
 ### Stated product sales (owner disclosure)
 
-| Product | Units × price | Stated revenue | Status |
+| Product | Units × price | Stated amount | Status |
 |---|---|---:|---|
 | **DAAT Crystal** | 10 × $3,500 | **$35,000** | contracts/prepayments booked; **shipment pending**; 3 of 10 below full price / on prepayment terms; owner-stated, **NOT VERIFIED** |
 | **19-channel irradiated chocolate** (80 g bar, lucid-dreaming practitioners) | 60 × €50 | **≈$3,240** (€3,000) | sold; owner-stated, **NOT VERIFIED** |
-| **Total stated** | | **$38,240** | first product revenue; not audited, not in any financial statement |
+| **Total stated** | | **$38,240** | orders and sales as stated by the owner; the amount of funds received and of recognised revenue is not confirmed here; not audited, not in any financial statement |
 
 ### Four lenses — cost ≠ research ≠ capitalization ≠ sales
 
@@ -377,7 +379,7 @@ The storefront (planned) sells the two products with stated sales history:
 Assumptions (all disclosed in [store_model.json](valuation/data/store_model.json)): linear monthly
 ramp, channel = patrons + community (~20K audience reach) + storefront; store build ≈$15K (analogy
 range $10–30K). Sanity check: base year-1 orders ≈6% of audience — plausible with active marketing.
-Model, not statements; beyond the stated $38,240 nothing is realized.
+Model, not statements; beyond the stated $38,240 nothing is stated as realized.
 
 ## Tenders and contract pipeline
 

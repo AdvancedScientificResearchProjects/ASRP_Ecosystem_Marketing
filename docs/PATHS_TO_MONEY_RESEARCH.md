@@ -101,7 +101,7 @@ Six-step target funnel in two rows (2026-Q2). 1 Field trials (double-blind activ
 
 <details><summary>Figure description</summary>
 
-Main chain (2026-Q2): Arcanum12th\_BOT (dream ingest; live, stated) feeds the geo-tagged biosensor dataset (stated, not verified), which feeds the GFS model (in development, code private). The model is to produce forecasts (not deployed) for two target buyer groups: government buyers and private buyers. Below, the funding that pays for development flows into the model: patrons (asrp.tech/ru/patrons, about \$165k cumulative, owner-reported, not verified; active, stated), investors, non-equity (asrp.tech/ru/investors; open), grants and foundations (research grants; in pipeline, not awarded), occasional donations (asrp.tech/ru/donate/asrp; link live).
+Main chain (2026-Q2): Arcanum12th\_BOT (dream ingest; live, stated) feeds the geo-tagged biosensor dataset (stated, not verified), which feeds the GFS model (in development, code private). The model is to produce forecasts (not deployed) for two target buyer groups: government buyers and private buyers. Below, the funding that pays for development flows into the model: patrons (asrp.tech/ru/patrons, about \$165k cumulative, owner-reported, not verified; active, stated), investors, non-equity (asrp.tech/ru/investors; information only), grants and foundations (research grants; in pipeline, not awarded), occasional donations (asrp.tech/ru/donate/asrp; link live).
 
 </details>
 
