@@ -489,7 +489,7 @@ ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) \| 28 
 |---|---|
 | 🎓 Course Authors | *We Offer:* Audience, platform, promotion<br>*We Seek:* Experts with unique knowledge |
 | 🔬 Researchers | *We Offer:* Journal, peer review, indexing<br>*We Seek:* Quality research, reviewers |
-| 💼 Business & Investors | *We Offer:* Tech, incl. 7 patent applications (not granted), pilot projects<br>*We Seek:* Funding, implementation, scale |
+| 💼 Business & Investors | *We Offer:* Pilot projects and research co-operation. 7 patent applications exist (not granted); they are filed by the individual inventors, and applicants and the authority to dispose of each application are established by that application's documents<br>*We Seek:* Implementation partners, scale |
 | 📢 Media & Influencers | *We Offer:* Exclusive content, topics<br>*We Seek:* Reach, promotion, cross-collabs |
 | 🏛️ Government / Defense | *We Offer:* Reverse engineering, forecasting, biomed<br>*We Seek:* Contracts, grants, facility access |
 <!-- /excerpt -->
@@ -615,7 +615,7 @@ A linear eight-step concept flow (2026-Q2); only the entry runs today. 1: User i
 
 > **If this work is useful to you — support us:** **<https://asrp.tech/en/patrons>** · 7 patron tiers from
 > Principal Philanthropist to Individual Contributor.
-> Investor relations (co-operation models without share transfer): <https://asrp.tech/en/investors>
+> Information for investors (co-operation models without share transfer; not an offer, no promise of return): <https://asrp.tech/en/investors>
 
 <details><summary>Funding streams, how money is counted, funding stack</summary>
 
@@ -625,7 +625,7 @@ A linear eight-step concept flow (2026-Q2); only the entry runs today. 1: User i
 **ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent.**
 
 - 💝 **Patrons**<br>*Status:* ✅ Active<br>*Notes:* 7 tiers on [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons); lead patron $100 k; community support ≈$165 k stated (self-reported; the list below sums to $164.1 k) — gifts, not revenue
-- 💼 **Investors (non-equity)**<br>*Status:* ✅ Open<br>*Notes:* Co-operation models without share transfer — [asrp.tech/ru/investors](https://asrp.tech/ru/investors)
+- 💼 **Investors (non-equity)**<br>*Status:* ℹ️ Information only<br>*Notes:* Co-operation models without share transfer are described at [asrp.tech/ru/investors](https://asrp.tech/ru/investors); this page is not an offer and makes no promise of return
 - 🚀 **Crowdfunding**<br>*Status:* 🟡 Planned under Inspira-X<br>*Notes:* Kickstarter-class campaign in preparation; donate link already live at `asrp.tech/ru/donate/asrp`
 - 🏛️ **Government contracts**<br>*Status:* 🎯 Target<br>*Notes:* Civilian and defense tenders (DoD primes, VA, DARPA-class)
 - 📜 **Research grants**<br>*Status:* 🔄 In pipeline<br>*Notes:* Agri grants UA / MD; foundation outbound (neurodegenerative, cultured meat)
@@ -974,7 +974,7 @@ Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): 27 Jan 2024, ■ f
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
 
-> The patent applications (7 applications in 6 families: 6 national with Kazpatent and 1 PCT, deemed withdrawn; none granted) are filed by the individual inventors; no assignment to an ASRP company is documented, and «ТОО ПНИР» is only the **address for patent correspondence**. The Florida LLC, ASRP LLC, is the **legal and operational / commercial** entity (Tesla Business Program, DARPA BAA, USD contracting).
+> The patent applications (7 applications in 6 families: 6 national with Kazpatent and 1 PCT, deemed withdrawn; none granted) are filed by the individual inventors; no assignment to an ASRP company is documented, and «ТОО ПНИР» is only the **address for patent correspondence**. Applicants and the authority to dispose of each application are established by that application's documents; a confirmed chain of title is not presented in this overview. The Florida LLC, ASRP LLC, is the **legal and operational / commercial** entity (Tesla Business Program, DARPA BAA, USD contracting).
 <!-- /excerpt -->
 
 </details>

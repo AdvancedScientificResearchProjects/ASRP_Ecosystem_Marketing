@@ -19,7 +19,7 @@
 **ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent.**
 
 - 💝 **Patrons**<br>*Status:* ✅ Active<br>*Notes:* 7 tiers on [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons); lead patron $100 k; community support ≈$165 k stated (self-reported; the list below sums to $164.1 k) — gifts, not revenue
-- 💼 **Investors (non-equity)**<br>*Status:* ✅ Open<br>*Notes:* Co-operation models without share transfer — [asrp.tech/ru/investors](https://asrp.tech/ru/investors)
+- 💼 **Investors (non-equity)**<br>*Status:* ℹ️ Information only<br>*Notes:* Co-operation models without share transfer are described at [asrp.tech/ru/investors](https://asrp.tech/ru/investors); this page is not an offer and makes no promise of return
 - 🚀 **Crowdfunding**<br>*Status:* 🟡 Planned under Inspira-X<br>*Notes:* Kickstarter-class campaign in preparation; donate link already live at `asrp.tech/ru/donate/asrp`
 - 🏛️ **Government contracts**<br>*Status:* 🎯 Target<br>*Notes:* Civilian and defense tenders (DoD primes, VA, DARPA-class)
 - 📜 **Research grants**<br>*Status:* 🔄 In pipeline<br>*Notes:* Agri grants UA / MD; foundation outbound (neurodegenerative, cultured meat)
