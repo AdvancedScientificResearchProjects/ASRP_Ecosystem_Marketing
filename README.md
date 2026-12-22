@@ -364,7 +364,7 @@ Single Sign-On (asrp.tech, arcanum12th; one login for every service, stated, not
 
 </details>
 
-> **Proposed data flow.** The diagram describes possible uses of students’ genetic, physiological and medical data. Actual collection and transfers are unverified. This proposal does not recommend new collection or secondary use, including commercial reuse pending a review of data flows, purposes, grounds for processing, participant ages and recipients. The clusters are not isolated silos — Edu → R&D → Content & Media → Commerce is designed as a single data-and-revenue pipeline (no recognised revenue published).
+> **Proposed data flow.** The diagram describes possible uses of students’ genetic, physiological and medical data. Actual collection and transfers are unverified. Until data flows, purposes, grounds for processing, participant ages and recipients have been reviewed, this proposal recommends neither new collection nor secondary use, including commercial reuse. The clusters are not isolated silos — Edu → R&D → Content & Media → Commerce is designed as a single data-and-revenue pipeline (no recognised revenue published).
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/18-data-flow-mobile.en.svg"><img src="docs/assets/diagrams/18-data-flow.en.svg" alt="ASRP data flow: raw biosignals → analytics → outputs"></picture>
 
