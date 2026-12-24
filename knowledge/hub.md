@@ -115,9 +115,10 @@ re-open them. 18 of the 20 independent sources are cited on these pages (`c-mark
 ## 4. Мосты к исследованиям и коду
 
 The document records hold 60 `links_research` (qualifies 30, disputed_by 19, same_topic 6, explains 4, supports 1;
-direct 48, thematic 12; research-hub 46, eight study corners 14) and 40 `links_code` (contradicted_by 16, undecided 18,
+direct 48, thematic 12; research-hub 46, eight study corners 14). The 40 former `links_code` are closed links
+in `knowledge/grounds.yaml` (contradicted_by 16, undecided 18,
 confirmed_by 6; media-science 17, gfs-gms-exchange 14, school 6, art-tech-core 3). The 20 passed claims carry 14 research members
-(undermines 9 · qualifies 5) and name code-report entries in their `code:` note line; the 8 open claims carry 3 more
+(undermines 9 · qualifies 5) and give the number of closed code records in their `code:` note line; the 8 open claims carry 3 more
 (1 supports, 2 undermines).
 
 > Links to closed ASRP records are written as `target: closed` with a key (ADR-0018): in `links_research` of the documents and
@@ -176,8 +177,8 @@ verification, as_of, origin, same_as`. Nothing in the standard was extended; ins
 2. **record_status and evidence level of a claim** — no field; kept in `verification` (free object) as `record_status:
    stated` (passed) or `open` (failed, with the narrower wording in `verification.notes`) and `evidence_level: E1` (of the
    claim about the repository). Verifier pass 2026-12-11: 20 `semantic: pass`, 8 `semantic: fail`.
-3. **code-report links** — code corners are not knowledge corners, so their ids are not members; they are named in the
-   `code:` note line and come from the verified code reports (code read 2026-12-09).
+3. **code-report links** — code corners are not knowledge corners, so their ids are not members; the
+   `code:` note line gives only their number, the links are closed ones in `knowledge/grounds.yaml`; they come from the verified code reports (code read 2026-12-09).
 4. **contradiction and tension** — no relation for "these two members contradict each other"; both sides are `supports`
    of the tension claim, and the page that limits or disputes a statement is `qualifies` or `undermines`.
 
