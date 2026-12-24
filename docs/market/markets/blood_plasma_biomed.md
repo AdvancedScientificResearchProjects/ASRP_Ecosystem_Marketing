@@ -148,7 +148,7 @@ Only company-side views were found, and they diverge. Octapharma reports that it
 *By status: NOT DISCLOSED 1 · UNKNOWN 7 · CLOSED 2 · SECONDARY only 1 · UNCONFIRMED 2. The rest is folded below: tap to open.*
 
 - **Octapharma sales and centre count** (CLOSED) — Round 2: closed by R15-027, R15-030, R15-029. Octapharma Annual Report 2025 and Financial review 2024 read on octapharma.com. \| Round-1 result: UNKNOWN.
-- **Sysmex, Stago and Werfen hemostasis segment revenue** (CLOSED) — Round 3: closed by R17-117, R17-118, R17-119, R17-120, R17-121. Sysmex hemostasis net sales FY2021-FY2025 read on the company IR page. Stago (private) and Werfen hemostasis still not disclosed. \| Earlier result: NOT DISCLOSED. Werfen release does not split hemostasis. Sysmex hemostasis ratio not…
+- **Sysmex, Stago and Werfen hemostasis segment revenue** (CLOSED) — Round 3: closed by R17-117, R17-118, R17-119, R17-120, R17-121. Sysmex hemostasis net sales FY2021-FY2025 read on the company IR page. Stago (private) and Werfen hemostasis still not disclosed. \| Earlier result: NOT DISCLOSED. Werfen release does not split hemostasis. Sysmex hemostasis ratio not read from a primary page.
 - **Topical haemostats (Baxter, Ethicon) segment revenue** (UNKNOWN) — Not searched beyond the brief list; no page opened
 - **Number of US plasma collection centres and US litres (PPTA / MRB)** (UNKNOWN) — Takeda total PDT revenue in yen was also not retrieved; only immunoglobulin revenue and the 23% share (R2-046, R2-047).
 - **Fortune Business Insights / MarketsandMarkets plasma fractionation page text** (SECONDARY only) — Two agencies read (Mordor, GMI).

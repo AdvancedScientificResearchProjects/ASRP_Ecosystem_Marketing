@@ -123,22 +123,22 @@
 
 *По статусам: VERIFIED 6 · SECONDARY 2 · UNKNOWN 4. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **Barry Callebaut** · CH · лидер рынка · **SECONDARY**<br>Крупнейший B2B-переработчик какао/шоколада; объём в FY2024/25 упал, а выручка выросла вслед за ценами на какао. ([источник: barry-callebaut.com](https://www.barry-callebaut.com/en/about-us/media/news-stories/barry-callebaut-group-full-year-results-fiscal-year-2024-25))
-- **Lindt & Sprüngli** · CH · лидер рынка · **SECONDARY**<br>Группа премиального шоколада; органический рост в 2025 г. 12.4%. ([источник: rttnews.com](https://www.rttnews.com/3609831/lindt-spr-ngli-2025-organic-sales-growth-at-12-4.aspx))
+- **Barry Callebaut** · CH · действующий игрок · **SECONDARY**<br>Крупнейший B2B-переработчик какао/шоколада; объём в FY2024/25 упал, а выручка выросла вслед за ценами на какао. ([источник: barry-callebaut.com](https://www.barry-callebaut.com/en/about-us/media/news-stories/barry-callebaut-group-full-year-results-fiscal-year-2024-25))
+- **Lindt & Sprüngli** · CH · действующий игрок · **SECONDARY**<br>Группа премиального шоколада; органический рост в 2025 г. 12.4%. ([источник: rttnews.com](https://www.rttnews.com/3609831/lindt-spr-ngli-2025-organic-sales-growth-at-12-4.aspx))
 - **To'ak Chocolate** · EC · претендент · **VERIFIED**<br>Ультрапремиальный производитель bean-to-bar, продающий напрямую онлайн. ([источник: toakchocolate.com](https://www.toakchocolate.com/products/amazonian-vanilla-aged-harvest-2022-73-5-signature))
 - **International Cocoa Organization (ICCO)** · intergovernmental · регулятор · **VERIFIED**<br>Публикует статистику по какао и ежедневную цену ICCO, используемую рядом данных Всемирного банка. ([источник: icco.org](https://www.icco.org/august-2024-quarterly-bulletin-of-cocoa-statistics/))
-- **Mondelez** · US · лидер рынка · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
+- **Mondelez** · US · действующий игрок · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
 
 <details>
 <summary><b>Ещё 7 игроков</b> — игрок, страна, роль, факт</summary>
 
-- **Hershey** · US · лидер рынка · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
-- **Ferrero** · IT · лидер рынка · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
-- **Lindt & Sprüngli** · Switzerland · лидер рынка · **VERIFIED**<br>Лидер премиального шоколада: продажи 2025 г. CHF 5.92 млрд, EBIT CHF 971.0 млн, цена +19.0% и объём/ассортимент -6.6% в рамках органического роста 12.4%. ([источник: lindt-spruengli.com](https://www.lindt-spruengli.com/investors))
+- **Hershey** · US · действующий игрок · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
+- **Ferrero** · IT · действующий игрок · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
+- **Lindt & Sprüngli** · Switzerland · действующий игрок · **VERIFIED**<br>Лидер премиального шоколада: продажи 2025 г. CHF 5.92 млрд, EBIT CHF 971.0 млн, цена +19.0% и объём/ассортимент -6.6% в рамках органического роста 12.4%. ([источник: lindt-spruengli.com](https://www.lindt-spruengli.com/investors))
 - **International Cocoa Organization (ICCO)** · UK/intergovernmental · регулятор · **VERIFIED**<br>Последний прочитанный баланс: профицит 2024/25 37,000 тонн (бюллетень авг 2026 г.); данные о производстве и помоле 2025/26 временно не публикуются. ([источник: icco.org](https://www.icco.org/august-2026-quarterly-bulletin-of-cocoa-statistics/))
-- **Barry Callebaut** · Switzerland · лидер рынка · **UNKNOWN**<br>Страницы официальных релизов снова вернули HTTP 403; остаётся SECONDARY с раунда 1 (R4-104/105). ([источник: barry-callebaut.com](https://www.barry-callebaut.com/en/group/investors/results-and-presentations))
-- **The Hershey Company** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная кондитерская компания; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-096. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
-- **Mondelez International** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания, выпускающая снеки и шоколад; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-926. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001103982.json))
+- **Barry Callebaut** · Switzerland · действующий игрок · **UNKNOWN**<br>Страницы официальных релизов снова вернули HTTP 403; остаётся SECONDARY с раунда 1 (R4-104/105). ([источник: barry-callebaut.com](https://www.barry-callebaut.com/en/group/investors/results-and-presentations))
+- **The Hershey Company** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная кондитерская компания; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-096. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001702744.json))
+- **Mondelez International** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная компания, выпускающая снеки и шоколад; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-926. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001103982.json))
 
 </details>
 
@@ -170,7 +170,7 @@
 
 *По статусам: NOT DISCLOSED 1 · UNKNOWN 3 · CLOSED 1 · PARTLY CLOSED 2 · SECONDARY only 2 · UNCONFIRMED 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **УТВЕРЖДЕНИЕ РЕПОЗИТОРИЯ docs/VALUATION.md строка 330: «Cocoa stock rose ~90% after the Banchenko-Market article (cocoa -> lucid-dreaming induction link)»** (UNCONFIRMED) — «Cocoa stock» не определён (цена? акция публичной компании?). Первичные источники объясняют рост цен 2023-24 гг. нехваткой производства (погода в Западной Африке, болезни, старые деревья) и спросом (переработка, сезонность); ни один не упоминает статью или осознанные сновидения. Изменения цен между…
+- **УТВЕРЖДЕНИЕ РЕПОЗИТОРИЯ docs/VALUATION.md строка 330: «Cocoa stock rose ~90% after the Banchenko-Market article (cocoa -> lucid-dreaming induction link)»** (UNCONFIRMED) — «Cocoa stock» не определён (цена? акция публичной компании?). Первичные источники объясняют рост цен 2023-24 гг. нехваткой производства (погода в Западной Африке, болезни, старые деревья) и спросом (переработка, сезонность); ни один не упоминает статью или осознанные сновидения. Изменения цен между любой парой месяцев нужно считать по месячным строкам; месяц публикации статьи неизвестен, причинно-следственная связь здесь не утверждается.
 - **Собственная ценовая статистика ICCO и история фьючерсов ICE** (SECONDARY only) — Вместо этого использован ряд Всемирного банка (на основе ежедневной цены ICCO); отчёт ICCO за December 2023 вернул страницу на 3.8 MB без ожидаемых показателей в извлечённом тексте.
 - **Официальные отчёты Barry Callebaut, Lindt** (PARTLY CLOSED) — Раунд 2: частично закрыт R12-028, R12-029, R12-030, R12-031. Частично закрыт: Lindt прочитан на странице для инвесторов и в тексте релиза; страницы Barry Callebaut по-прежнему вернули HTTP 403. \| Результат раунда 1: SECONDARY only.
 - **Выручка Mondelez, Hershey, Ferrero; производители функционального/грибного/ноотропного шоколада; цена Amedei** (UNKNOWN) — Не искалось.
@@ -179,7 +179,7 @@
 <details>
 <summary><b>Ещё 6 пробелов</b> — что искали, результат, примечание</summary>
 
-- **Цены плиток To'ak, Amedei, Dandelion и других топовых производителей со страниц производителей** (PARTLY CLOSED) — Раунд 3: частично закрыт R17-114, R17-115, R17-116. Цены To'ak прочитаны в собственном магазине производителя; Amedei и Dandelion не перепроверялись, поэтому закрыт лишь частично. \| Предыдущий результат: UNKNOWN. Строки раунда 1 R4-108/109 остаются единственными ценами плиток со страниц…
+- **Цены плиток To'ak, Amedei, Dandelion и других топовых производителей со страниц производителей** (PARTLY CLOSED) — Раунд 3: частично закрыт R17-114, R17-115, R17-116. Цены To'ak прочитаны в собственном магазине производителя; Amedei и Dandelion не перепроверялись, поэтому закрыт лишь частично. \| Предыдущий результат: UNKNOWN. Строки раунда 1 R4-108/109 остаются единственными ценами плиток со страниц производителей. Выдержки поиска (не записаны) перечисляли другие плитки примерно от $13 до $500.
 - **Баланс спроса и предложения ICCO 2025/26** (UNKNOWN) — Прочитаны только балансы 2023/24 и 2024/25 (R12-032..R12-038).
 - **Первичные показатели Barry Callebaut, Mondelez, Hershey, Ferrero** (SECONDARY only) — Для остальных не повторялось.
 - **УТВЕРЖДЕНИЕ РЕПОЗИТОРИЯ: шоколадная плитка за EUR 50 в сравнении с рынком** (UNCONFIRMED) — Уровень цены EUR 50 находится в топовом диапазоне для выдержанного bean-to-bar, но сопоставимого продукта с тем же заявлением нет.

@@ -107,11 +107,11 @@ The views divide on scale. A peer-reviewed back-of-envelope analysis argues that
 
 ## Data gaps
 
-- **Market size from a primary source; two agency estimates** (CLOSED) — Round 2: closed by R10-022, R10-023, R10-024, R10-025. Two agency estimates for 2025 (Mordor 6.27 bn USD, GMI 7.4 bn USD) now recorded; Grand View and MarketsandMarkets pages refused (403). No primary-source market size exists (round-1 note stands). \| Round-1 result: UNKNOWN. Only…
+- **Market size from a primary source; two agency estimates** (CLOSED) — Round 2: closed by R10-022, R10-023, R10-024, R10-025. Two agency estimates for 2025 (Mordor 6.27 bn USD, GMI 7.4 bn USD) now recorded; Grand View and MarketsandMarkets pages refused (403). No primary-source market size exists (round-1 note stands). \| Round-1 result: UNKNOWN. Only failure/consolidation facts recorded.
 - **AeroFarms status in 2026** (UNKNOWN) — search found 2023 emergence and a later refinancing report only
 - **Court filings for AeroFarms, Plenty, Bowery, Infarm, AppHarvest** (SECONDARY only) — Case numbers via press: AeroFarms 23-10737 (Packer, read). AppHarvest 23-90745 from search summary only.
 - **Grand View Research and MarketsandMarkets vertical farming market size** (UNKNOWN) — Mordor and GMI recorded; spread between them is itself a finding.
-- **AeroFarms status after May 2026** (CLOSED) — Round 3: closed by R17-123. AeroFarms avoided shutdown: WARN notice rescinded 29 Apr 2026 (Cardinal News, opened). Sale to Palm Ventures affiliate seen in search excerpts only (not recorded as a figure). \| Earlier result: UNKNOWN. Closure notice and sale talks March 2026; rescission reported in…
+- **AeroFarms status after May 2026** (CLOSED) — Round 3: closed by R17-123. AeroFarms avoided shutdown: WARN notice rescinded 29 Apr 2026 (Cardinal News, opened). Sale to Palm Ventures affiliate seen in search excerpts only (not recorded as a figure). \| Earlier result: UNKNOWN. Closure notice and sale talks March 2026; rescission reported in search excerpt only.
 
 ## Implications for ASRP — judgement, not data
 

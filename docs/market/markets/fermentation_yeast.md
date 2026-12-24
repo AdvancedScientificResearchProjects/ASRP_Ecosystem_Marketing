@@ -131,9 +131,9 @@ The views are mixed. GFI says fermentation-derived food production is scaling, b
 *By status: NOT DISCLOSED 1 · UNKNOWN 5 · CLOSED 2 · NOT DISCLOSED / UNKNOWN 1 · SECONDARY only 2. The rest is folded below: tap to open.*
 
 - **Lallemand revenue** (UNKNOWN) — lallemand.com returned Cloudflare challenge; no filings (private)
-- **Novonesis 2025 net sales in EUR and Food & Health segment revenue** (CLOSED) — Round 3: closed by R17-049, R17-047. Group net sales (4,157.6) and Food & Health net sales (1,867.3) read in the Novonesis Annual Report 2025 PDF (media.novonesis.com) via Chrome. \| Earlier result: UNKNOWN. Organic growth 7% recorded (R2-025). A search excerpt mentions sales of about EUR 4.16…
+- **Novonesis 2025 net sales in EUR and Food & Health segment revenue** (CLOSED) — Round 3: closed by R17-049, R17-047. Group net sales (4,157.6) and Food & Health net sales (1,867.3) read in the Novonesis Annual Report 2025 PDF (media.novonesis.com) via Chrome. \| Earlier result: UNKNOWN. Organic growth 7% recorded (R2-025). A search excerpt mentions sales of about EUR 4.16 billion but no page opened shows it.
 - **AB Mauri stand-alone revenue** (NOT DISCLOSED) — Segment includes specialty ingredients (ABFI) as well as AB Mauri.
-- **Lesaffre fiscal year of the 3 billion euros turnover; segment split** (CLOSED) — Round 3: closed by R17-100. Turnover now read on the Lesaffre group page (€ 3,2 billion); fiscal year and segment split still not disclosed there. \| Earlier result: NOT DISCLOSED. 2025 corporate brochure text shows "bn in turnover" without a legible number; a search excerpt of a French business…
+- **Lesaffre fiscal year of the 3 billion euros turnover; segment split** (CLOSED) — Round 3: closed by R17-100. Turnover now read on the Lesaffre group page (€ 3,2 billion); fiscal year and segment split still not disclosed there. \| Earlier result: NOT DISCLOSED. 2025 corporate brochure text shows "bn in turnover" without a legible number; a search excerpt of a French business paper reports a different figure and was not opened.
 - **Yeast market estimate from Grand View, MarketsandMarkets, Fortune** (SECONDARY only) — Two agency pages were read (Mordor, Persistence); search excerpts suggest MarketsandMarkets and Fortune near USD 6 billion for 2025, not recorded.
 
 <details>

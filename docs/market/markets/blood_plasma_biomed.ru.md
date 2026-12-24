@@ -109,21 +109,21 @@
 
 *По статусам: VERIFIED 9 · SECONDARY 1 · UNKNOWN 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **CSL Limited (CSL Behring, CSL Plasma)** · AU / US · лидер рынка · **VERIFIED**<br>Крупнейшая компания по продуктам плазмы по выручке среди проверенных; FY2026 был годом реструктуризации, компания ожидает рост CSL Behring в среднем однозначном диапазоне в FY2027. ([источник: asx.com.au](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vps0nphgdnj.pdf))
-- **Grifols S.A.** · ES · лидер рынка · **VERIFIED**<br>Вертикально интегрированная компания по сбору и фракционированию плазмы; приобрела центры плазмы у ImmunoTek в Feb 2025. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm))
-- **Takeda (plasma-derived therapies)** · JP · лидер рынка · **VERIFIED**<br>PDT - приоритетное направление Takeda; иммуноглобулин и альбумин - её основные продукты из плазмы. ([источник: takeda.com](https://assets-dam.takeda.com/image/upload/Global/Investor/AIR/2026/AIR_2026_EN.pdf))
-- **Kedrion** · IT · лидер рынка · **SECONDARY**<br>Итальянская компания лекарственных средств из плазмы; выручка за 2025 г. по выдержке из поиска. ([источник: kedrion.com](https://www.kedrion.com/?p=6105))
-- **Octapharma AG** · CH · лидер рынка · **UNKNOWN**<br>Частный производитель продуктов плазмы (Lachen, Швейцария); актуальных показателей не подтверждено. ([источник: octapharma.com](https://www.octapharma.com))
+- **CSL Limited (CSL Behring, CSL Plasma)** · AU / US · действующий игрок · **VERIFIED**<br>Крупнейшая компания по продуктам плазмы по выручке среди проверенных; FY2026 был годом реструктуризации, компания ожидает рост CSL Behring в среднем однозначном диапазоне в FY2027. ([источник: asx.com.au](https://announcements.asx.com.au/asxpdf/20260818/pdf/072vps0nphgdnj.pdf))
+- **Grifols S.A.** · ES · действующий игрок · **VERIFIED**<br>Вертикально интегрированная компания по сбору и фракционированию плазмы; приобрела центры плазмы у ImmunoTek в Feb 2025. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1438569/000110465926044901/grfs-20251231x20f.htm))
+- **Takeda (plasma-derived therapies)** · JP · действующий игрок · **VERIFIED**<br>PDT - приоритетное направление Takeda; иммуноглобулин и альбумин - её основные продукты из плазмы. ([источник: takeda.com](https://assets-dam.takeda.com/image/upload/Global/Investor/AIR/2026/AIR_2026_EN.pdf))
+- **Kedrion** · IT · действующий игрок · **SECONDARY**<br>Итальянская компания лекарственных средств из плазмы; выручка за 2025 г. по выдержке из поиска. ([источник: kedrion.com](https://www.kedrion.com/?p=6105))
+- **Octapharma AG** · CH · действующий игрок · **UNKNOWN**<br>Частный производитель продуктов плазмы (Lachen, Швейцария); актуальных показателей не подтверждено. ([источник: octapharma.com](https://www.octapharma.com))
 
 <details>
 <summary><b>Ещё 7 игроков</b> — игрок, страна, роль, факт</summary>
 
-- **Werfen (Instrumentation Laboratory hemostasis)** · ES · лидер рынка · **VERIFIED**<br>Группа in-vitro диагностики с экспертизой в области гемостаза; продажи группы за 2025 г. - в файле показателей; продала бизнес Medical Devices в July 2024 (только по выдержке из поиска). ([источник: werfen.com](https://www.werfen.com/en/werfen-reaches-eu21-billion-sales-and-bolsters-operational-resilience))
-- **Sysmex Corporation (haemostasis analyzers)** · JP · лидер рынка · **UNKNOWN**<br>Гемостаз - направление бизнеса Sysmex; подтверждённых показателей сегмента нет. ([источник: sysmex.com](https://www.sysmex.com))
+- **Werfen (Instrumentation Laboratory hemostasis)** · ES · действующий игрок · **VERIFIED**<br>Группа in-vitro диагностики с экспертизой в области гемостаза; продажи группы за 2025 г. - в файле показателей; продала бизнес Medical Devices в July 2024 (только по выдержке из поиска). ([источник: werfen.com](https://www.werfen.com/en/werfen-reaches-eu21-billion-sales-and-bolsters-operational-resilience))
+- **Sysmex Corporation (haemostasis analyzers)** · JP · действующий игрок · **UNKNOWN**<br>Гемостаз - направление бизнеса Sysmex; подтверждённых показателей сегмента нет. ([источник: sysmex.com](https://www.sysmex.com))
 - **Plasma Protein Therapeutics Association (PPTA)** · US · платформа · **VERIFIED**<br>Отраслевая ассоциация сборщиков и производителей плазмы; сертифицирует центры через IQPP. ([источник: pptaglobal.org](https://www.pptaglobal.org/about-ppta))
 - **US FDA CBER** · US · регулятор · **VERIFIED**<br>Регулирует фракционированные продукты плазмы как BLA, а устройства банков крови - как 510(k)/PMA. ([источник: fda.gov](https://www.fda.gov/vaccines-blood-biologics/blood-blood-products/approved-blood-products))
-- **Octapharma AG** · Switzerland · лидер рынка · **VERIFIED**<br>Частная группа с чистыми продажами EUR 3.64 млрд в 2025 г. и 200+ собственными центрами в США и Германии. ([источник: octapharma.com](https://www.octapharma.com/api/download/x/43b698dc9e/octapharma_ar2025_english.pdf))
-- **Biotest AG (Grifols group)** · Germany · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Производитель плазменных белков; выручка 2025 г. EUR 648.9 млн, EBIT отрицательный; управляет 47 собственными центрами плазмы в Европе. ([источник: biotest.com](https://www.biotest.com/de/files/pdf9/biotest-annual-report-2025.pdf))
+- **Octapharma AG** · Switzerland · действующий игрок · **VERIFIED**<br>Частная группа с чистыми продажами EUR 3.64 млрд в 2025 г. и 200+ собственными центрами в США и Германии. ([источник: octapharma.com](https://www.octapharma.com/api/download/x/43b698dc9e/octapharma_ar2025_english.pdf))
+- **Biotest AG (Grifols group)** · Germany · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Производитель плазменных белков; выручка 2025 г. EUR 648.9 млн, EBIT отрицательный; управляет 47 собственными центрами плазмы в Европе. ([источник: biotest.com](https://www.biotest.com/de/files/pdf9/biotest-annual-report-2025.pdf))
 - **ADMA Biologics** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичный производитель биопрепаратов из плазмы; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-427. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001368514.json))
 
 </details>
@@ -148,7 +148,7 @@
 *По статусам: NOT DISCLOSED 1 · UNKNOWN 7 · CLOSED 2 · SECONDARY only 1 · UNCONFIRMED 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Продажи и число центров Octapharma** (CLOSED) — Раунд 2: закрыт R15-027, R15-030, R15-029. Octapharma Annual Report 2025 и Financial review 2024 прочитаны на octapharma.com. \| Результат раунда 1: UNKNOWN.
-- **Выручка сегментов гемостаза у Sysmex, Stago и Werfen** (CLOSED) — Раунд 3: закрыт R17-117, R17-118, R17-119, R17-120, R17-121. Чистые продажи Sysmex по гемостазу за FY2021-FY2025 прочитаны на странице IR компании. Stago (частная компания) и Werfen по гемостазу по-прежнему не раскрыты. \| Предыдущий результат: NOT DISCLOSED. Релиз Werfen не выделяет гемостаз. Доля…
+- **Выручка сегментов гемостаза у Sysmex, Stago и Werfen** (CLOSED) — Раунд 3: закрыт R17-117, R17-118, R17-119, R17-120, R17-121. Чистые продажи Sysmex по гемостазу за FY2021-FY2025 прочитаны на странице IR компании. Stago (частная компания) и Werfen по гемостазу по-прежнему не раскрыты. \| Предыдущий результат: NOT DISCLOSED. Релиз Werfen не выделяет гемостаз. Доля гемостаза у Sysmex не считана с первичной страницы.
 - **Выручка сегментов топических гемостатиков (Baxter, Ethicon)** (UNKNOWN) — Не искалось дальше списка из брифа; ни одна страница не открывалась
 - **Число центров сбора плазмы в США и объём в США в литрах (PPTA / MRB)** (UNKNOWN) — Общая выручка Takeda по PDT в иенах также не получена; только выручка по иммуноглобулину и доля 23% (R2-046, R2-047).
 - **Текст страниц по фракционированию плазмы от Fortune Business Insights / MarketsandMarkets** (SECONDARY only) — Прочитаны два агентства (Mordor, GMI).
