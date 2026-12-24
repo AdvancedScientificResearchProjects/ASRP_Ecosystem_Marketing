@@ -1651,7 +1651,7 @@ statements:
 - id: s-val-journal-doi-prefix
   at: docs/VALUATION.md
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: memory:asrp-llc-florida.crossref-prefix
