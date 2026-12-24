@@ -152,7 +152,7 @@ The views are mixed. GFI says fermentation-derived food production is scaling, b
 
 - Industrial yeast producers buy on measured yield and consistency at plant scale; a laboratory kinetics result from one small study will not move them without independent replication.
 - Profit pressure at AB Mauri [R17-V05] argues for an offer framed as yield or consistency saving, and Angel Yeast's growth plan [R2-024] makes it the one named producer expanding; but the large groups are not a fit at this stage, and the fall in alternative-protein funding, as GFI estimates it [R2-026] narrows the precision-fermentation field. A research collaboration with a smaller fermentation group is the more plausible start.
-- Non-dilutive routes depend on the entity: Horizon Europe for a UK entity [R29-V04], SBIR only with the ownership condition [R11-003]. SAM and SOM cannot be computed: no price, no pilot, and the two yeast agencies differ in definition [R2-028] [R2-029].
+- Non-dilutive routes depend on the entity: Horizon Europe for a UK company, if one were registered [R29-V04], SBIR only with the ownership condition [R11-003]. SAM and SOM cannot be computed: no price, no pilot, and the two yeast agencies differ in definition [R2-028] [R2-029].
 
 <!-- nav-footer:start -->
 

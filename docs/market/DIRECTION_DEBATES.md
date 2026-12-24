@@ -147,7 +147,7 @@ Per direction, register rows cited under For, under Against and as open items. O
 
 **A2. The field's trust crisis punishes newcomers and volume.** Paper-mill output is doubling every 1.5 y [R14-040], and its authors argue this undermines trust in indexed journals [R14-V06]. Wiley's Hindawi unit retracted over 8,000 articles [R14-038, SECONDARY], and Wiley's research revenue decreased $37.6 million, or 3% [R18-078]. PLOS itself calls the article-centred incentive system flawed [R18-V07].
 
-**A3. Scale is with the incumbents.** MDPI alone published more than 260,000 articles in 2025 [R7-065], out of 4.18 million worldwide [R18-072]. What a new independent journal typically publishes per year, and how many journals the main indexes hold, were not found [R14-G09]. No route specific to journals was found for any of the three entities.
+**A3. Scale is with the incumbents.** MDPI alone published more than 260,000 articles in 2025 [R7-065], out of 4.18 million worldwide [R18-072]. What a new independent journal typically publishes per year, and how many journals the main indexes hold, were not found [R14-G09]. No route specific to journals was found for any of the group's entities.
 
 ### Rebuttals
 
@@ -159,7 +159,7 @@ Per direction, register rows cited under For, under Against and as open items. O
 
 - **Holds up on the for side:** the market exists and entry is cheap and rule-based [R14-031, R14-V07]; a non-profit open-access publisher covers its costs from fees [R18-064, R18-066].
 - **Holds up on the against side:** an unindexed journal's power to charge fees is not supported by any row [D39, R14-037]; integrity failures carry real revenue costs [R18-078].
-- **The rows cannot decide:** whether the journal can earn anything. The question here turns on whether "pursuing" means building a credibility layer or a revenue line, and the registers cannot choose between them. No row links fee levels to a journal's age or indexing status, and no route specific to journals was found for any of the three entities.
+- **The rows cannot decide:** whether the journal can earn anything. The question here turns on whether "pursuing" means building a credibility layer or a revenue line, and the registers cannot choose between them. No row links fee levels to a journal's age or indexing status, and no route specific to journals was found for any of the group's entities.
 - **Next steps:** (1) acceptance into DOAJ or the Web of Science emerging-sources index (the full criteria text is itself only partly read [R14-G08]); (2) a count of external authors willing to pay a fee, which the registers lack; (3) typical output and survival of new independent journals [R14-G09].
 
 
@@ -337,7 +337,7 @@ Per direction, register rows cited under For, under Against and as open items. O
 
 **A2. The market evidence comes from the market leader's own prospectus.** The growth forecast is the issuer's commissioned consultant [R15-V15, SECONDARY]; the same document warns that the fair value of its fish can swing and make results highly volatile [R15-V16]. Current trade data [R15-G25] and the market's value [R17-G02] are unknown.
 
-**A3. Supply is concentrated where the group has no presence.** China produced 84% of sturgeon in 2020 [R2-033]; the next four producers are anonymised [R15-P13]; no route specific to aquaculture was found for any of the three entities.
+**A3. Supply is concentrated where the group has no presence.** China produced 84% of sturgeon in 2020 [R2-033]; the next four producers are anonymised [R15-P13]; no route specific to aquaculture was found for any of the group's entities.
 
 ### Rebuttals
 
