@@ -288,8 +288,8 @@ no revenue is booked anywhere in this repository.
 
 ![Funding participation forecast](assets/infographics/valuation-funding.en.svg)
 
-**Calibration is honest:** the [Investment Due Diligence repo](https://github.com/AdvancedScientificResearchProjects/ASRP_Investment_Due_Diligence_and_Deal_Analysis)
-records **12 submitted, 0 awarded, $6,297,500 asked** (DARPA 3 × $1,999,000 rejected; NCI $300,500
+**Calibration is honest:** closed ASRP materials
+record **12 submitted, 0 awarded, $6,297,500 asked** (DARPA 3 × $1,999,000 rejected; NCI $300,500
 pending; IONS referral $11,600 pending). The forecast therefore uses playbook-adjusted judgement
 probabilities, anchored on that 0/12 history. **EV = probability(mid) × envelope(mid)**, per
 12–24-month cycle:

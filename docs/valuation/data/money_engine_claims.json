@@ -3,7 +3,7 @@
   "claims": [
     {
       "id": "C001",
-      "claim": "Course exact title exists in course.yaml",
+      "claim": "Course title follows the course materials",
       "status": "VERIFIED_REPOSITORY_EVIDENCE",
       "evidence": [
         "S001"
@@ -11,16 +11,16 @@
     },
     {
       "id": "C002",
-      "claim": "Course is draft and publication not authorized",
-      "status": "VERIFIED_REPOSITORY_EVIDENCE",
+      "claim": "Course release status (closed ASRP materials)",
+      "status": "REQUIRES_VERIFICATION",
       "evidence": [
         "S002"
       ]
     },
     {
       "id": "C003",
-      "claim": "Executed Neiry/dealer contract exists",
-      "status": "NOT_EVIDENCED",
+      "claim": "Dealer relationship for neurointerfaces",
+      "status": "REQUIRES_VERIFICATION",
       "evidence": [
         "S003",
         "S004"
@@ -53,7 +53,7 @@
     {
       "id": "C007",
       "claim": "DARPA requested amounts are received income",
-      "status": "FALSE_BY_LEDGER_STATUS",
+      "status": "FALSE",
       "evidence": [
         "S005"
       ]
