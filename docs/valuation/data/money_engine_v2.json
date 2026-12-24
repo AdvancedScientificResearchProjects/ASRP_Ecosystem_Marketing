@@ -54,8 +54,8 @@
       "revenue_lines": [
         "CPM/CPC; sponsorship; video contracts"
       ],
-      "detail_en": "Audience monetisation is modelled, not measured",
-      "detail_ru": "Монетизация аудитории моделируется, а не измерена"
+      "detail_en": "Newsroom drafts exist; audience monetisation remains modelled",
+      "detail_ru": "Черновики редакции существуют; монетизация аудитории моделируется"
     },
     {
       "id": "science",
@@ -109,8 +109,8 @@
       "revenue_lines": [
         "course fees; certification"
       ],
-      "detail_en": "No course release or enrolment is claimed",
-      "detail_ru": "О выпуске курса и наборе не заявляется"
+      "detail_en": "Course repository is draft; publication not authorized",
+      "detail_ru": "Репозиторий курса в draft; публикация не разрешена"
     },
     {
       "id": "course_extra",
@@ -128,8 +128,8 @@
       "revenue_lines": [
         "enrollment fee"
       ],
-      "detail_en": "Scientific claims remain bounded",
-      "detail_ru": "Научные утверждения ограничены"
+      "detail_en": "Exact repository title retained; scientific claims remain bounded",
+      "detail_ru": "Сохранено точное название; научные утверждения ограничены"
     },
     {
       "id": "course_dream",
@@ -200,8 +200,8 @@
       "revenue_lines": [
         "legal prerequisite"
       ],
-      "detail_en": "Must be checked before treating enrolment/data flows as operational",
-      "detail_ru": "Нужно проверить до признания потоков обучения/данных работающими"
+      "detail_en": "Must be located and checked before treating enrolment/data flows as operational",
+      "detail_ru": "Нужно найти и проверить до признания потоков обучения/данных работающими"
     },
     {
       "id": "consent",
@@ -237,8 +237,8 @@
       "revenue_lines": [
         "dealer commission UNKNOWN"
       ],
-      "detail_en": "Potential line; no dealer relationship is claimed",
-      "detail_ru": "Потенциальное направление; о дилерских отношениях не заявляется"
+      "detail_en": "Neiry is a proposed contact, not an evidenced dealer relationship",
+      "detail_ru": "Neiry — потенциальный контакт, а не подтверждённый дилерский договор"
     },
     {
       "id": "dreamdata",
@@ -519,8 +519,8 @@
       "revenue_lines": [
         "B2G/B2B/B2C forecast sales"
       ],
-      "detail_en": "Target commercial path, not realized revenue",
-      "detail_ru": "Целевой коммерческий поток, а не реализованная выручка"
+      "detail_en": "Target commercial path calibrated by DD history",
+      "detail_ru": "Целевой коммерческий поток откалиброван историей DD"
     },
     {
       "id": "kapusta",
@@ -592,8 +592,8 @@
       "revenue_lines": [
         "grant/contract target"
       ],
-      "detail_en": "Concept only; no result is claimed",
-      "detail_ru": "Только концепция; о результатах не заявляется"
+      "detail_en": "ASRP_Time_Machine local folder is empty in baseline audit",
+      "detail_ru": "Локальная папка ASRP_Time_Machine пуста в базовом аудите"
     },
     {
       "id": "grant",
@@ -630,8 +630,8 @@
       "revenue_lines": [
         "$5–25M/programme target"
       ],
-      "detail_en": "DARPA requests to date were rejected; target envelope is not income",
-      "detail_ru": "Заявки в DARPA на сегодня отклонены; целевой диапазон не является доходом"
+      "detail_en": "DARPA ledger cases are rejected; target envelope is not income",
+      "detail_ru": "Кейсы DARPA в ledger отклонены; целевой диапазон не является доходом"
     },
     {
       "id": "course_rev",
