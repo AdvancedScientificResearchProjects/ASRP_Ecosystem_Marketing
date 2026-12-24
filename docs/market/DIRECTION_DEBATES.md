@@ -274,7 +274,7 @@ Per direction, register rows cited under For, under Against and as open items. O
 - **Holds up on the for side:** a diagnostics route is defined and priced [R2-056, R21-001]; a private plasma leader reports record sales and profit [R15-V11]; research money from non-US sources is open for general science [R29-045, R29-046].
 - **Holds up on the against side:** entry into plasma medicines is closed to a small supplier [R2-057]; the claimed counterparty is unconfirmed [R2-G24].
 - **The rows cannot decide:** whether the coagulation effect is real; the registers hold no replication of it.
-- **Next steps:** (1) an independent replication of the coagulation result (no gap row; not sought by the registers); (2) public confirmation from the named partner [R2-G24]; (3) the size of the haemostasis diagnostics segment beyond Sysmex [R15-G17].
+- **Next steps:** (1) a direct clotting measurement, then an independent replication (no gap row; not sought by the registers); (2) public confirmation from the named partner [R2-G24]; (3) the size of the haemostasis diagnostics segment beyond Sysmex [R15-G17].
 
 
 [↑ Back to top](#)

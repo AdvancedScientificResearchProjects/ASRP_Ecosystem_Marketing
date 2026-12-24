@@ -590,7 +590,7 @@
    ],
    "implications": [
     "ASRP's study concerns coagulation, which points to diagnostics or research use, not to the fractionation business, where buyers are the integrated groups above and the route is a BLA [R2-057]. A diagnostics route faces its own device rules [R2-056] but a disclosed buyer segment exists in haemostasis analyzers [R17-121].",
-    "The company results recorded range from a loss at Biotest [R15-V12] to profit at Octapharma [R15-V11], Grifols [R33-202] and ADMA Biologics [R33-045]; these are producers of plasma medicines, and no row shows what they would pay for a method that has not been independently replicated, so a small supplier's leverage rests on a replication first. What would have to be true for the direction to work: independent replication of the coagulation result, then a pilot with an analyzer or reagent maker.",
+    "The company results recorded range from a loss at Biotest [R15-V12] to profit at Octapharma [R15-V11], Grifols [R33-202] and ADMA Biologics [R33-045]; these are producers of plasma medicines, and no row shows what they would pay for a method that has not been independently replicated, so a small supplier's leverage rests on a replication first. What would have to be true for the direction to work: a direct clotting measurement and its independent replication, then a pilot with an analyzer or reagent maker.",
     "The Cortical Labs negotiation statement should stay marked unverified or be removed from docs/TARGET_MARKETS.md [R2-G24]. SAM and SOM cannot be computed: Stago and Siemens haemostasis revenue is not disclosed [R15-G17], no segment price exists, and ASRP has no price or pilot."
    ]
   },
@@ -604,7 +604,7 @@
    ],
    "implications": [
     "Исследование ASRP касается коагуляции, что указывает на диагностику или применение в исследованиях, а не на бизнес фракционирования, где покупатели — интегрированные группы выше, а путь — BLA [R2-057]. У диагностического пути свои требования к устройствам [R2-056], но в анализаторах гемостаза существует раскрытый сегмент покупателей [R17-121].",
-    "Записанные результаты компаний варьируются от убытка у Biotest [R15-V12] до прибыли у Octapharma [R15-V11], Grifols [R33-202] и ADMA Biologics [R33-045]; это производители лекарств из плазмы, и ни одна строка не показывает, сколько они заплатили бы за метод, не прошедший независимую репликацию, поэтому рычаги малого поставщика сначала опираются на репликацию. Что должно оказаться верным, чтобы направление сработало: независимая репликация результата по коагуляции, затем пилот с производителем анализаторов или реагентов.",
+    "Записанные результаты компаний варьируются от убытка у Biotest [R15-V12] до прибыли у Octapharma [R15-V11], Grifols [R33-202] и ADMA Biologics [R33-045]; это производители лекарств из плазмы, и ни одна строка не показывает, сколько они заплатили бы за метод, не прошедший независимую репликацию, поэтому рычаги малого поставщика сначала опираются на репликацию. Что должно оказаться верным, чтобы направление сработало: прямое измерение свёртывания и его независимая репликация, затем пилот с производителем анализаторов или реагентов.",
     "Утверждение о переговорах с Cortical Labs должно оставаться помеченным как непроверенное или быть удалено из docs/TARGET_MARKETS.md [R2-G24]. SAM и SOM рассчитать нельзя: выручка Stago и Siemens по гемостазу не раскрывается [R15-G17], цены сегмента нет, а у ASRP нет цены или пилота."
    ]
   }

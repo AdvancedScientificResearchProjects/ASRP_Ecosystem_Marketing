@@ -20,7 +20,7 @@
 - The project states that within hours of publishing `UAP_Reverse_Engineering_Study` it observed access from a U.S. federal IP range<!-- /claim:s-tr-doe-first-reader -->, which it attributes to the **Department of Energy (DoE) / Los Alamos National Laboratory** segment (the same institutional track that historically commissioned IBM-supercomputer simulations on UAP-adjacent research). On that reading, DoE was **the first federal reader**. This is an inference, not a confirmed visit: GitHub does not show repository owners who reads a repository, and DoE has not confirmed it.
 
 ### 2. Blood-plasma study → Cortical Labs contact
-- V. Ovseannicova reproduced the hyperbolic-field protocol on blood plasma; raw data passed to analysis → unified public repo.<!-- /claim:s-tr-plasma-protocol-reproduced -->
+- V. Ovseannicova reproduced the hyperbolic-field protocol on blood plasma; raw data passed to analysis → unified public repo.<!-- /claim:s-tr-plasma-protocol-reproduced --> By the project's own account this is a repeat of the protocol by an ASRP team member; the study repository does not document a separate repeat run. It is not a confirmed effect: the study did not measure clotting directly, and there is no independent replication.
 - Repo initially sent to Cortical Labs (Australian biocomputing company) — no response at first.
 - When Cortical Labs announced their neuron-computing game and hype spiked, ASRP posted the plasma study as content on LinkedIn. Cortical Labs engaged; talks, no agreement (owner-reported; last update: Cortical Labs is reviewing the study). Contact, not a partnership.
 

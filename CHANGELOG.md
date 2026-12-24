@@ -13,6 +13,8 @@
 - Agricultural study: trial designed, no quantitative results; the claims of higher germination and yield are removed.
 - UK entity: dissolved in 2019; the reinstatement wording is removed from pages, graph and figures.
 - UAP study: called descriptive; no longer presented as a proven capability.
+- Blood-plasma study: the pages on track record, outreach and market analysis now say that the repeat of the protocol
+  is the project's own statement, that clotting was not measured directly and that no effect is confirmed.
 
 ## 2026-12-19 — aligned with the ASRP Research Hub
 
