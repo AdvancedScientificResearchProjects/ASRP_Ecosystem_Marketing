@@ -47,7 +47,7 @@
 © 2023–2026 ASRP LLC + ТОО «Перспективные Научно-Исследовательские Разработки». All rights reserved.
 
 > 💡 **Contributing:**
-> To suggest improvements, propose a course, or become a partner — contact us via [asrp.tech/contacts](https://asrp.tech/contacts) or the Telegram bot.
+> To suggest improvements, propose a course, or become a partner — contact us via [asrp.tech/contacts](https://asrp.tech/contacts) (link unavailable, checked 2026-12-24) or the Telegram bot.
 
 ---
 
