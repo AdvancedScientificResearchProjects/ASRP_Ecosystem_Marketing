@@ -411,7 +411,7 @@ statements:
 - id: s-rd-inspira-no-superiority
   at: docs/ECOSYSTEM.md
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: memory:pub-inspira-x-validation.c18-design
@@ -526,7 +526,7 @@ statements:
 - id: s-rd-seven-applications
   at: docs/RESEARCH_AND_IP.md
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: memory:kazpatent.hub-7-applications-6-families
@@ -646,7 +646,7 @@ statements:
 - id: s-eco-inspira-no-superiority
   at: docs/ECOSYSTEM.md
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: memory:pub-inspira-x-validation.c18-design
@@ -1261,7 +1261,7 @@ statements:
 - id: s-rip-seven-applications
   at: docs/RESEARCH_AND_IP.md
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: memory:kazpatent.hub-7-applications-6-families
@@ -1347,7 +1347,7 @@ statements:
 - id: s-mc-c08-research-and-ip
   at: docs/RESEARCH_AND_IP.md
   kind: number
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: memory:kazpatent.hub-7-applications-6-families
@@ -1356,7 +1356,7 @@ statements:
 - id: s-rip-copyright-registrations
   at: docs/RESEARCH_AND_IP.md
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: memory:copyright-txu002114560.registration
@@ -1493,7 +1493,7 @@ statements:
 - id: s-tr-gfs-theta-berlin
   at: docs/TRACK_RECORD.md
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: memory:theta-hackathon-berlin.gfs-presented-2025-09-11
