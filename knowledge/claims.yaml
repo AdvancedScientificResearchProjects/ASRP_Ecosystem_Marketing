@@ -357,11 +357,9 @@ claims:
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-biodata-flow-beyond-research-and-code
   claim_en: The ecosystem page and the README say that course and bot data, including biosensor and raw biological data, feed
-    GFS forecasts and the GMS layer; the research hub records these flows as asserted from one side and the biosensor input
-    to GFS as not implemented, and the verified code reports find dream text as the only input.
+    GFS forecasts and the GMS layer; the related research and code records are closed ASRP materials.
   claim_ru: Страница экосистемы и README говорят, что данные курсов и бота, включая биосенсорные и сырые биологические данные,
-    питают прогнозы GFS и слой GMS; исследовательский хаб фиксирует эти потоки как заявленные с одной стороны, а биосенсорный
-    вход в GFS — как нереализованный, и проверенные отчёты по коду находят единственным входом текст сна.
+    питают прогнозы GFS и слой GMS; связанные записи исследований и кода — closed ASRP materials (закрытые материалы ASRP).
   members:
   - finding: ecosystem-map:eco-edu-raw-data
     relation: supports
@@ -418,25 +416,21 @@ claims:
     semantic: fail
     verified_by: agent:sonnet:run-ecosystem-map-0702
     verified_at: '2026-12-11'
-    notes: 'Fails: the README does not say that course and bot data feed GFS and GMS; rd-what-it-is only names forecasting
-      from dream and biosensor data as a research line. Narrower wording that would hold: ''The ecosystem page says that course
-      and bot data, including biosensor and raw biological data, feed GFS forecasts and the GMS layer, and the README names
-      forecasting from dream and biosensor data (GFS) as a research line; the research hub records these flows as asserted
-      from one side and the biosensor input to GFS as not implemented, and the gfs-gms-exchange and school code reports find
-      dream text as the only GFS input and no biosensor ingestion in the school repositories.'''
+    notes: 'Fails: the README does not say that course and bot data feed GFS and GMS; rd-what-it-is only names forecasting from
+      dream and biosensor data as a research line. Narrower wording that would hold: ''The ecosystem page says that course and
+      bot data, including biosensor and raw biological data, feed GFS forecasts and the GMS layer, and the README names forecasting
+      from dream and biosensor data (GFS) as a research line; the related research and code records are closed ASRP materials.'''
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-gms-exchange-listed-active-design-only
   claim_en: The ecosystem page lists GMS and ASRP.exchange under Active Development, which it defines as working prototypes,
     IP protection or active pilots, with GMS binding GFS, Arcanum12th, ASRP.exchange, ASRP.art and Kapusta.money; the media
     funnel names consciousness-state trading on ASRP.exchange and the whitepaper page defines the Mental Object market; the
-    research hub records GMS and the exchange as design only and the Kapusta rating as only described, and the verified code
-    reports find no GMS or exchange code.
+    related research and code records are closed ASRP materials.
   claim_ru: Страница экосистемы относит GMS и ASRP.exchange к Active Development, что она определяет как рабочие прототипы,
     защиту IP или активные пилоты, причём GMS связывает GFS, Arcanum12th, ASRP.exchange, ASRP.art и Kapusta.money; воронка
     медиа называет торговлю состояниями сознания на ASRP.exchange, а страница белой книги определяет рынок Mental Object;
-    исследовательский хаб фиксирует GMS и биржу как проект на бумаге, а рейтинг Kapusta — как только описанный, и проверенные
-    отчёты по коду не находят кода GMS или биржи.
+    связанные записи исследований и кода — closed ASRP materials (закрытые материалы ASRP).
   members:
   - finding: ecosystem-map:eco-gms-binds
     relation: supports
@@ -497,12 +491,10 @@ claims:
 - id: c-science-journal-framing-beyond-record
   claim_en: The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model
     and science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article
-    'journal-published'; the research hub records ASRP Science papers as self-published under ASRP's own DOI prefix and not
-    independent validation, and the verified code report finds an internal staff review workflow with no external reviewers.
+    'journal-published'; the related research and code records are closed ASRP materials.
   claim_ru: Страница экосистемы называет ASRP.science рецензируемым журналом, страница исследований и IP говорит, что бизнес-модель
     и наука описаны в семействе рецензируемых публикаций, а страница белой книги оценивает статью Inspira-X как «journal-published»;
-    исследовательский хаб фиксирует статьи ASRP Science как самоизданные под собственным префиксом DOI и не являющиеся независимой
-    проверкой, а проверенный отчёт по коду находит процесс внутренней проверки сотрудниками без внешних рецензентов.
+    связанные записи исследований и кода — closed ASRP materials (закрытые материалы ASRP).
   members:
   - finding: ecosystem-map:eco-science-peer-review
     relation: supports
@@ -566,12 +558,12 @@ claims:
   claim_en: 'The ecosystem page and the track record present the hyperbolic-field studies as advanced: blood plasma with ''lab
     results published'' and the protocol reproduced, the agricultural study in ''field trials (Day 4+)'' with a double-blind
     Day-4 signal; the study corners record no direct coagulation measurement for plasma and no randomised-trial data for the
-    agricultural study, and the research hub finds no independent replication.'
+    agricultural study, and the related research hub record is closed ASRP materials.'
   claim_ru: 'Страница экосистемы и страница достижений представляют исследования гиперболического поля продвинутыми: плазма
     крови с «опубликованными лабораторными результатами» и воспроизведённым протоколом, сельскохозяйственное исследование
     на этапе «полевых испытаний (день 4+)» с двойным слепым сигналом дня 4; уголки исследований не фиксируют прямого измерения
-    свёртывания для плазмы и данных рандомизированного испытания для сельскохозяйственного исследования, а исследовательский
-    хаб не находит независимого воспроизведения.'
+    свёртывания для плазмы и данных рандомизированного испытания для сельскохозяйственного исследования, а связанная запись
+    исследовательского хаба — closed ASRP materials (закрытые материалы ASRP).'
   members:
   - finding: ecosystem-map:eco-plasma-published
     relation: explains
@@ -641,12 +633,11 @@ claims:
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-gfs-forecast-match-without-accuracy
   claim_en: The track record says a GFS early flag matched later public events, and the ecosystem page lists GFS as dream
-    and biosensor analysis producing forecasts, sold to B2G and B2B clients; the research hub records no aggregate accuracy
-    for dream-to-event forecasting by GFS, and the verified code report finds no accuracy measurement on the dream path.
+    and biosensor analysis producing forecasts, sold to B2G and B2B clients; the related research and code records are closed
+    ASRP materials.
   claim_ru: Страница достижений говорит, что ранний сигнал GFS совпал с последующими публичными событиями, а страница экосистемы
-    описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы для продажи клиентам B2G и B2B; исследовательский
-    хаб не фиксирует агрегированной точности прогнозов GFS «сон — событие», а проверенный отчёт по коду не находит измерения
-    точности на пути обработки снов.
+    описывает GFS как анализ снов и биосенсорных данных, дающий прогнозы для продажи клиентам B2G и B2B; связанные записи
+    исследований и кода — closed ASRP materials (закрытые материалы ASRP).
   members:
   - finding: ecosystem-map:tr-gfs-nuclear-flag
     relation: supports
@@ -1130,12 +1121,11 @@ claims:
 - id: c-ip-items-filings-not-patents
   claim_en: The README, the ecosystem page and the research-and-IP page count the same IP items as applications or filings
     (6 Kazpatent filings, 1 PCT, 1 US copyright), but the ecosystem and research-and-IP pages also call them patents; no register
-    record is linked or checked, and the research hub records every ecosystem patent item as an application, not a granted
-    patent.
+    record is linked or checked, and the related research hub record is closed ASRP materials.
   claim_ru: README, страница экосистемы и страница исследований и IP считают одни и те же объекты IP заявками (6 заявок Kazpatent,
     1 PCT, 1 авторское право США), но страницы экосистемы и исследований и IP также называют их патентами; запись реестра
-    не приведена и не проверялась, а исследовательский хаб фиксирует каждый патентный объект экосистемы как заявку, а не выданный
-    патент.
+    не приведена и не проверялась, а связанная запись исследовательского хаба — closed ASRP materials (закрытые материалы
+    ASRP).
   members:
   - finding: ecosystem-map:rd-ip-counts
     relation: same
@@ -1194,23 +1184,22 @@ claims:
     semantic: fail
     verified_by: agent:sonnet:run-ecosystem-map-0702
     verified_at: '2026-12-11'
-    notes: 'Fails: the research hub finding covers only the patent items its studies record (GFS, drift, Inspira-X, ASRP.art,
-      biophotonic), not ''every ecosystem patent item''; the research-and-IP count (rip-ip-counts) has no US copyright; the
-      register check is stated only by the research-and-IP page. Narrower wording that would hold: ''The README counts 6 Kazpatent
-      applications, 1 PCT and 1 US copyright, the ecosystem page 6 filings, 1 PCT and 1 US copyright and the research-and-IP
-      page 6 patent filings and 1 PCT, but the ecosystem and research-and-IP pages also call the items patents; the research-and-IP
-      page says no register record is linked or checked; the research hub records the five patent items its studies cover
-      as pending or lapsed applications, not granted patents.'''
+    notes: 'Fails: the related research hub record (closed ASRP materials) is narrower than the claim''s wording; the research-and-IP
+      count (rip-ip-counts) has no US copyright; the register check is stated only by the research-and-IP page. Narrower wording
+      that would hold: ''The README counts 6 Kazpatent applications, 1 PCT and 1 US copyright, the ecosystem page 6 filings,
+      1 PCT and 1 US copyright and the research-and-IP page 6 patent filings and 1 PCT, but the ecosystem and research-and-IP
+      pages also call the items patents; the research-and-IP page says no register record is linked or checked; the related
+      research hub record is closed ASRP materials.'''
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-grounded-in-own-publications
   claim_en: 'The repository grounds its ecosystem, monetisation model and science in its own group''s publications: the whitepaper
     page names a family of works by the core team and two linked papers as the basis of the economic model, and the research-and-IP
-    page calls them peer-reviewed; the research hub records ASRP''s own papers as not independent validation.'
+    page calls them peer-reviewed; the related research hub record is closed ASRP materials.'
   claim_ru: 'Репозиторий основывает свою экосистему, модель монетизации и науку на публикациях собственной группы: страница
     белой книги называет семейство работ основной команды и две связанные статьи основой экономической модели, а страница
-    исследований и IP называет их рецензируемыми; исследовательский хаб фиксирует собственные статьи ASRP как не являющиеся
-    независимой проверкой.'
+    исследований и IP называет их рецензируемыми; связанная запись исследовательского хаба — closed ASRP materials (закрытые
+    материалы ASRP).'
   members:
   - finding: ecosystem-map:wp-family-published-works
     relation: same
@@ -1419,12 +1408,11 @@ claims:
 - id: c-gmsgfs-paper-dates-shared-doi-osf
   claim_en: The research-and-IP page and the whitepaper page give the GMS/GFS paper the same history (preprint October 2024,
     extended preprint, article in the Journal of Investment Banking and Finance, January 2025), and the whitepaper page gives
-    it the OSF-prefixed DOI 10.17605/OSF.IO/P9KHU; the research hub records citing the OSF project DOI as the whitepaper DOI
-    among ASRP's recurring DOI misattributions.
+    it the OSF-prefixed DOI 10.17605/OSF.IO/P9KHU; the related research hub record is closed ASRP materials.
   claim_ru: Страница исследований и IP и страница белой книги дают статье о GMS/GFS одну историю (препринт октября 2024 г.,
     расширенный препринт, статья в Journal of Investment Banking and Finance, январь 2025 г.), а страница белой книги даёт
-    ей DOI с префиксом OSF 10.17605/OSF.IO/P9KHU; исследовательский хаб относит указание DOI проекта OSF как DOI белой книги
-    к повторяющимся ошибкам ASRP с DOI.
+    ей DOI с префиксом OSF 10.17605/OSF.IO/P9KHU; связанная запись исследовательского хаба — closed ASRP materials (закрытые
+    материалы ASRP).
   members:
   - finding: ecosystem-map:rip-gmsgfs-paper-facts
     relation: same

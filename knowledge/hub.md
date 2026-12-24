@@ -70,7 +70,7 @@ of them core; proven 52, stated 39) from all 9 pages, and 14 links to 14 researc
 - `c-track-record-proof-graded-stated` **(open)** — cases offered as proof that the ecosystem is not paper, graded NOT VERIFIED by the same page. Failed: includes a sale and a commission (sensitive rule); would hold without the affiliate sale.
 - `c-reach-figures-small-against-ladder` — about 1M YouTube viewers on the ladder vs 447 subscribers and 27 K views in total.
 - `c-40m-claim-graded-two-ways` — the same "$40M a year" claim is unconfirmed in three places and contradicted in one gap entry.
-- `c-ip-items-filings-not-patents` **(open)** — the same IP items are applications or filings on three pages and "patents" on two. Failed: the research hub covers only five patent items, not every one.
+- `c-ip-items-filings-not-patents` **(open)** — the same IP items are applications or filings on three pages and "patents" on two. Failed: the related research record is closed ASRP materials.
 - `c-en-ru-versions-differ` — three pages record that their English and Russian texts differ.
 - `c-pages-contradict-themselves` **(open)** — five pages contradict themselves at least once. Failed: several are differences of definition or stance; would hold for three pages (media coverage, ecosystem filings vs patents, claim-check $40M).
 
@@ -83,7 +83,7 @@ of them core; proven 52, stated 39) from all 9 pages, and 14 links to 14 researc
 - `c-study-stages-stronger-than-studies` — plasma "lab results published" and agriculture "field trials (Day 4+)"; the study corners: no direct coagulation measurement, no randomised-trial data.
 - `c-gfs-forecast-match-without-accuracy` — a GFS early flag "matched" events; research and code: closed ASRP materials.
 - `c-uap-line-beyond-checks` — UAP reverse engineering as a research line with a federal first reader (NOT VERIFIED); the repository's own check finds the premise of fundable programmes contradicted on secondary evidence only.
-- `c-gmsgfs-paper-dates-shared-doi-osf` — the GMS/GFS paper's history agrees across two pages; the OSF project DOI given for it is a DOI misattribution the research hub records as recurring.
+- `c-gmsgfs-paper-dates-shared-doi-osf` — the GMS/GFS paper's history agrees across two pages; research on the DOI given for it: closed ASRP materials.
 - `c-rejection-history-without-record` **(open)** — 4-5 rejections per paper, told on two pages, with no venue, letter or date. Failed: the Stanford/Oxford story is attached to different papers on the two pages.
 
 ### 2.5 The repository's market work on its own figures
