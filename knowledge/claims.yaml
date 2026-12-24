@@ -491,12 +491,12 @@ claims:
 - id: c-science-journal-framing-beyond-record
   claim_en: 'As recorded on 2026-12-11, the ecosystem page called ASRP.science a peer-review journal, the research-and-IP page
     said the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page graded
-    the Inspira-X article ''journal-published''; as of 2026-12-24 none of the three pages uses that wording, and the ecosystem page says
-    ''self-published (peer review not documented)''. The related research and code records are closed ASRP materials.'
+    the Inspira-X article ''journal-published''; as of 2026-12-24 the ecosystem page says ''self-published (peer review not documented)'',
+    the research-and-IP page says ''a family of publications'', and the whitepaper page grades the article ''self-published''. The related research and code records are closed ASRP materials.'
   claim_ru: 'По записи от 2026-12-11 страница экосистемы называла ASRP.science рецензируемым журналом, страница исследований и IP
     говорила, что бизнес-модель и наука описаны в семействе рецензируемых публикаций, а страница белой книги оценивала статью Inspira-X
-    как «journal-published»; на 2026-12-24 ни одна из трёх страниц так не пишет, а страница экосистемы говорит «самоиздаваемый
-    (рецензирование не задокументировано)». Связанные записи исследований и кода — closed ASRP materials (закрытые материалы ASRP).'
+    как «journal-published»; на 2026-12-24 страница экосистемы говорит «самоиздаваемый (рецензирование не
+    задокументировано)», страница исследований и IP — «семейство публикаций», а страница белой книги помечает статью как самоизданную. Связанные записи исследований и кода — closed ASRP materials (закрытые материалы ASRP).'
   members:
   - finding: ecosystem-map:eco-science-peer-review
     relation: qualifies
