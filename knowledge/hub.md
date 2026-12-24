@@ -3,7 +3,7 @@
 
 What this repository says about the ASRP ecosystem as a whole, how it grades its own evidence, where its pages disagree,
 where its statements go beyond the research record and the code, and what it rests on. The claims live in `claims.yaml`
-(28 claims, 167 members); every number below is computed from the files of this corner (`documents/`, `findings/`,
+(28 claims, 154 members); every number below is computed from the files of this corner (`documents/`, `findings/`,
 `sources.yaml`, `claims.yaml`) on 2026-12-11. Claims were written by one agent run (`agent:opus:run-ecosystem-map-0701`)
 and checked by a different agent (`agent:sonnet:run-ecosystem-map-0702`, 2026-12-11, default reject): **20 claims passed**
 (`record_status: stated`, `verification.semantic: pass`) and **8 failed** (`record_status: open`, `semantic: fail`; the
@@ -119,7 +119,14 @@ direct 48, thematic 12; research-hub 46, eight study corners 14) and 40 `links_c
 confirmed_by 6; media-science 17, gfs-gms-exchange 14, school 6, art-tech-core 3). The 20 passed claims carry 14 research members
 (undermines 9 · qualifies 5) and name code-report entries in their `code:` note line; the 8 open claims carry 3 more
 (1 supports, 2 undermines).
-All 17 research members of the file resolve with `--corners` (asrp.research-hub and its studies, branch feat/knowledge-graph).
+
+> Links to closed ASRP records are written as `target: closed` with a key (ADR-0018): in `links_research` of the documents and
+> in `knowledge/grounds.yaml`. The 13 member slots, strength and notes are kept in the closed module; member and strength
+> counts of earlier links are as recorded before 2026-12-24.
+> Связи с закрытыми записями ASRP записаны как `target: closed` с ключом (ADR-0018): в `links_research` документов и в
+> `knowledge/grounds.yaml`. 13 мест в `members`, сила и заметки хранятся в закрытом модуле; счётчики — на момент до 2026-12-24.
+
+The 4 public research members of the file resolve with `--corners` (asrp.research-hub and its studies, branch feat/knowledge-graph).
 
 | Claim | Research ids | Code report |
 |---|---|---|
