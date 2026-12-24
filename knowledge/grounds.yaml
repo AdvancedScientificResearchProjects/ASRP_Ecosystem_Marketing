@@ -1865,13 +1865,13 @@ statements:
 - id: s-wp-external-not-asrp
   at: whitepaper/README.md
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: memory:hyperbolic-field.zafar-doi-not-asrp
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:8eee1e7a67aaba923b934d2069d85d4fd4c5966786cb2c32c694e91e6247401a', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: the cancer-detection paper. Crossref read again 2026-12-24: both authors are at Adam Mickiewicz University; the section lists two works, and the two links cover both.'
+    note_en: 'Covers only: the cancer-detection paper. Crossref read again 2026-12-24: both authors are at Adam Mickiewicz University; the section lists two works, and the two links cover their authorship. Not covered: "relevant to the directions ASRP develops" is our own judgement.'
   - rel: relies_on
     target: memory:three-dimensional-time.definition
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:2809709e3e28427411734000e273e09596ae8da2a50be1eeb9b1637177b0ddfd', ru: null}}
