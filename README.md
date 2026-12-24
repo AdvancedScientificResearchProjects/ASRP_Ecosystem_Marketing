@@ -9,7 +9,7 @@
 
 <details><summary>Figure description</summary>
 
-ASRP Ecosystem header drawn as a building in section. Above the street line is what is built: 4 live components (lit gold windows), 12 in development (sky outlines) and 3 planned (dashed top floor), as stated by the project in docs/ECOSYSTEM.md, Component Status, 2026-Q2. Piles going into the ground show what it rests on: 5 public studies and 11 publications and reports (ASRP Research Hub registry, checked 2026-12-21), 7 patent applications in 6 families, none granted (6 Kazakhstan national applications and PCT/KZ2026/000010, deemed withdrawn), and 2 legal entities (ASRP LLC, Florida, USA; TOO PNIR, Kazakhstan; the UK entity being reinstated is not counted). Four doors at street level are the 4 ways to join: Partner, Support, Study, Read.
+ASRP Ecosystem header drawn as a building in section. Above the street line is what is built: 4 live components (lit gold windows), 12 in development (sky outlines) and 3 planned (dashed top floor), as stated by the project in docs/ECOSYSTEM.md, Component Status, 2026-Q2. Piles going into the ground show what it rests on: 5 public studies and 11 publications and reports (ASRP Research Hub registry, checked 2026-12-21), 7 patent applications in 6 families, none granted (6 Kazakhstan national applications and PCT/KZ2026/000010, deemed withdrawn), and 2 legal entities (ASRP LLC, Florida, USA; TOO PNIR, Kazakhstan; the UK entity, dissolved in 2019, is not counted). Four doors at street level are the 4 ways to join: Partner, Support, Study, Read.
 
 </details>
 
@@ -86,7 +86,7 @@ Full list: [documentation index](docs/README.md).
 ## At a glance
 
 - **What it is.** ASRP is an early-stage private research group (Advanced Scientific Research Projects LLC, Florida,
-  since 2017; «ТОО ПНИР» in Kazakhstan is the address for patent correspondence; a UK entity being reinstated). Its research lines are unconventional: hyperbolic-field effects
+  since 2017; «ТОО ПНИР» in Kazakhstan is the address for patent correspondence; the former UK entity was dissolved in 2019). Its research lines are unconventional: hyperbolic-field effects
   on blood plasma, seeds and yeast; forecasting from dream and biosensor data (GFS); UAP reverse engineering.
   Around them it runs education, a journal site, media and commerce as one cross-linked system. This
   repository is the single entry point for people outside it.
@@ -332,7 +332,7 @@ The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/AS
 - [UAP Reverse Engineering](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study)<br>*Focus:* Aerospace reverse engineering<br>*Stage:* 🟡 Planned, no results (one descriptive pilot session)<br>*Target Client:* Defense contractors, DoD
 - [Hyperbolic Field Blood Plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study)<br>*Focus:* Blood plasma under hyperbolic-field exposure (photographs; clotting parameters not measured)<br>*Stage:* 🧪 Exploratory pilot; best result suggestive but inconclusive<br>*Target Client:* Pharma, Stanford-class centers
 - [Hyperbolic Field Agricultural](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study)<br>*Focus:* Germination, plant yield<br>*Stage:* 🟡 Planned, no results (randomized trial designed; pilot material preliminary)<br>*Target Client:* Agri-holdings, UA/MD grants
-- [Hyperbolic Field Yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study)<br>*Focus:* Cell division and fermentation (cell density so far)<br>*Stage:* 🧪 OSF registered; effect not yet reproducible<br>*Target Client:* Food industry, biopharma
+- [Hyperbolic Field Yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study)<br>*Focus:* Cell division and fermentation (cell density so far)<br>*Stage:* 🧪 OSF project, registration not confirmed; effect not yet reproducible<br>*Target Client:* Food industry, biopharma
 - DAAT Crystal Study (private repository)<br>*Focus:* Crystal-human interaction, cognitive enhancement research<br>*Stage:* 🔒 Not yet published; no results claimed<br>*Target Client:* Premium B2C + B2B — see [DAAT Crystal Path to Money](docs/PATHS_TO_MONEY_PRODUCTS.md)
 - Hyperbolic Field Plants Study<br>*Focus:* Germination, growth kinetics, yield modulation on expanded species list<br>*Stage:* 🟡 OSF preregistration planned (2026-04-22); not counted as a study by the Research Hub<br>*Target Client:* Agri-holdings, food-security grants
 - Hyperbolic Field Fish Caviar Study<br>*Focus:* Aquaculture embryonic-development kinetics under hyperbolic-field exposure<br>*Stage:* 🟡 OSF preregistration planned (2026-04-22); not counted as a study by the Research Hub<br>*Target Client:* Aquaculture industry, biopharma
@@ -406,14 +406,14 @@ Full page: [Ecosystem map and component status](docs/ECOSYSTEM.md).
 The ASRP business model and scientific foundation are documented across **a family of publications on ResearchGate** — most went through several journal rejections (typically 4–5, the project's account) before acceptance. They are journal articles except the **Inspira-X article, self-published under ASRP's own imprint (ASRP Science)**, and the **BCI / Neural-Interfaces Technical Report**, issued as a report (a journal article is in preparation). Three flagship works are summarised below; the ResearchGate list (8 canonical works, including multiple versions — the ResearchGate subset of the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md)'s 11 publications and reports, 10 with a DOI) lives in [`whitepaper/README.md → Complete publication list`](whitepaper/README.md#-complete-publication-list--полный-список-публикаций).
 
 **GMS / GFS architectural whitepaper (October 2024 → January 2025):**
-> Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. *«Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — right-brain technologies based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)»* · Preprint: [RG 384668260](https://www.researchgate.net/publication/384668260) (October 2024) · Extended preprint: [RG 384706504](https://www.researchgate.net/publication/384706504) · **Published article: [RG 388438082](https://www.researchgate.net/publication/388438082)** in *Journal of Investment Banking and Finance*, January 2025 · [DOI: 10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) · License: CC BY-NC-ND 4.0.
+> Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. *«Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — right-brain technologies based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)»* · Preprint: [RG 384668260](https://www.researchgate.net/publication/384668260) (October 2024) · Extended preprint: [RG 384706504](https://www.researchgate.net/publication/384706504) · **Published article: [RG 388438082](https://www.researchgate.net/publication/388438082)** in *Journal of Investment Banking and Finance*, January 2025 · [DOI: 10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) · OSF registration: [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) · License: CC BY-NC-ND 4.0.
 
 **Banchenko-Market economic whitepaper (2024):**
 > Banchenko D., Ovseannicova V., Kapustin M., Bilovodenko V., Savelev I., Grivtsova I. *«Funding for Fundamental Science Research Based on Blockchain Technologies — Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness Market)»* · [RG 378492156](https://www.researchgate.net/publication/378492156) · License: CC BY-NC-ND 4.0.
 > *Publication note. This paper describes the blockchain-funding model for fundamental-science research and was refused by mainstream venues (KZ, UA, US Stanford-affiliated, UK Oxford-affiliated) before being accepted by the journal that agreed to publish the unconventional framing.*
 
 **Dream-synchronisation methodology (January 2024 preprint → published article):**
-> Banchenko D., Kapustin M., Burilova T., Shishkin L. *«Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including Lucid Dreams) within the Blokhin Dream Network Concept and Analysis of Results based on the Kapustin Dream Match Search AI Model»* · Preprint: [RG 377492383](https://www.researchgate.net/publication/377492383) (January 2024) · **Published article: [RG 378492219](https://www.researchgate.net/publication/378492219)** · License: CC BY-NC-ND 4.0.
+> Banchenko D., Kapustin M., Burilova T., Shishkin L. *«Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including Lucid Dreams) within the Blokhin Dream Network Concept and Analysis of Results based on the Kapustin Dream Match Search AI Model»* · Preprint: [RG 377492383](https://www.researchgate.net/publication/377492383) (January 2024) · **Published article: [RG 378492219](https://www.researchgate.net/publication/378492219)** · License: CC BY.
 
 See [`whitepaper/README.md`](whitepaper/README.md) for the **complete publication list**, full bilingual abstracts, author roles, README-section mapping and foundational methods list.
 
@@ -460,8 +460,8 @@ Complete publication list: [whitepaper/README.md](whitepaper/README.md).
 | 🇺🇸 **Tesla, Inc.**<br>**22 Aug 2025** | Tesla Business Program<br>Registered entity: ASRP LLC (FL) · Email: `info@asrp.tech` |
 | 🇰🇿 **Kazpatent** (Ministry of Justice of RK)<br>2025–2026 (first filing 20 Jun 2025) | 7 patent applications in 6 families, none granted (the PCT application deemed withdrawn)<br>See [Research and patent applications](docs/RESEARCH_AND_IP.md#research-and-patent-applications) |
 | 🇺🇸 **U.S. Copyright Office**<br>2018–2026 | 3 registrations (works, not patents): Global Foresight System TXu002114560 · Body Food System TXu002116250 · Bearer of Souls (ASRP.art painting) VAu001586295 — per the [ASRP Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub) |
-| 🌐 **OSF Registry**<br>2026 | Yeast study preregistration<br>[osf.io/Jgt3h](https://osf.io/Jgt3h) |
-| 📝 **International Internal Medicine Journal**<br>2024 | ASRP.drift peer-reviewed publication<br>Linked from [asrp.drift page on asrp.tech](https://asrp.tech/ru/projects/asrp.drift) |
+| 🌐 **OSF**<br>2026 | Yeast study: OSF project, not a registration<br>[osf.io/Jgt3h](https://osf.io/Jgt3h) |
+| 📝 **International Internal Medicine Journal**<br>2024 | Dream-synchronisation article, [DOI 10.33140/IIMJ.02.01.06](https://doi.org/10.33140/IIMJ.02.01.06)<br>Linked from [asrp.drift page on asrp.tech](https://asrp.tech/ru/projects/asrp.drift) |
 | 🧪 **ResearchGate**<br>Active | Institutional lab page<br>[researchgate.net](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) |
 
 ### Epochs — chronology of registrations, filings and events
@@ -472,7 +472,7 @@ Complete publication list: [whitepaper/README.md](whitepaper/README.md).
 
 <details><summary>Figure description</summary>
 
-ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) \| 28 Feb 2018, FL LLC name change \| 27 Jan 2024, KZ TOO filed (Baikonur) \| 10 Jun 2025, FL LLC reinstated \| 28 Feb 2026, FL LLC 2026 report + address change. Patent applications: 20 Jun 2025, ASRP.art; KZ 2025/0592.1 \| 20 Sep 2025, Inspira-X; KZ 2025/0914.1 \| 8 Nov 2025, FBHFS, GFS, Biophotonic; KZ 2025/1095.1–1097.1 \| 24 Mar 2026, ASRP.drift; KZ 2026/0347.1. PCT application: 7 Mar 2026, ASRP.art · PCT/KZ2026/000010; deemed withdrawn 12 May 2026. US copyright (works): Aug–Sep 2018, 27 Aug · Global Foresight System; 8 Sep · Body Food System \| 4 Jan 2026, Bearer of Souls (painting, ASRP.art). Paper / preprint: Jan 2024, Preprint · Dream Sync \| 2024, Peer-review · ASRP.drift \| Oct 2024, Whitepaper · GMS/GFS \| Jan 2025, Journal pub. · JIBF. Accreditation: 22 Aug 2025, Tesla Business Program \| 16 Sep 2025, DARPA BAA proposal-portal access. Event: 11 Sep 2025, Theta Hackathon · Berlin \| Nov 2025, AstanaHub · Industry 4.0 Pitch. OSF preregistration: Apr 2026, OSF · Yeast preregistration.
+ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) \| 28 Feb 2018, FL LLC name change \| 27 Jan 2024, KZ TOO filed (Baikonur) \| 10 Jun 2025, FL LLC reinstated \| 28 Feb 2026, FL LLC 2026 report + address change. Patent applications: 20 Jun 2025, ASRP.art; KZ 2025/0592.1 \| 20 Sep 2025, Inspira-X; KZ 2025/0914.1 \| 8 Nov 2025, FBHFS, GFS, Biophotonic; KZ 2025/1095.1–1097.1 \| 24 Mar 2026, ASRP.drift; KZ 2026/0347.1. PCT application: 7 Mar 2026, ASRP.art · PCT/KZ2026/000010; deemed withdrawn 12 May 2026. US copyright (works): Aug–Sep 2018, 27 Aug · Global Foresight System; 8 Sep · Body Food System \| 4 Jan 2026, Bearer of Souls (painting, ASRP.art). Paper / preprint: Jan 2024, Preprint · Dream Sync \| 2024, Article · Dream Sync \| Oct 2024, Whitepaper · GMS/GFS \| Jan 2025, Journal pub. · JIBF. Accreditation: 22 Aug 2025, Tesla Business Program \| 16 Sep 2025, DARPA BAA proposal-portal access. Event: 11 Sep 2025, Theta Hackathon · Berlin \| Nov 2025, AstanaHub · Industry 4.0 Pitch. OSF: Mar 2026, OSF project · Yeast.
 
 </details>
 <!-- /excerpt -->
@@ -528,7 +528,7 @@ Three steps in a row, then three possible outcomes. 1 Blood plasma study, reprod
 
 <details><summary>Figure description</summary>
 
-Six-step target funnel in two rows (2026-Q2). 1 Field trials (double-blind activation): public study repository; trial designed, no results yet. 2 Day-4+ volume delta vs control: early pilot data, stated, not verified. 3 Grant proposals (UA / MD post-conflict soil restoration): target. 4 Pilot with agri-holding: target. 5 Agri-holdings &amp; food-security funds as buyers: target. 6 Royalty model, the final stage: target.
+Six-step target funnel in two rows (2026-Q2). 1 Agricultural trial: public study repository; trial designed, no results yet. 2 Pilot photo reports: preliminary, not proof of an effect. 3 Grant proposals (UA / MD post-conflict soil restoration): target. 4 Pilot with agri-holding: target. 5 Agri-holdings &amp; food-security funds as buyers: target. 6 Royalty model, the final stage: target.
 
 </details>
 
@@ -686,7 +686,7 @@ them publicly; see [Proof points](#proof-points).
 - [1. UAP repo → U.S. Department of Energy first-reader](docs/TRACK_RECORD.md#1-uap-repo--us-department-of-energy-first-reader)
 - [2. Blood-plasma study → Cortical Labs contact](docs/TRACK_RECORD.md#2-blood-plasma-study--cortical-labs-contact)
 - [3. GFS — early flags on major events](docs/TRACK_RECORD.md#3-gfs--early-flags-on-major-events)
-- [4. Agricultural Day-4 signal](docs/TRACK_RECORD.md#4-agricultural-day-4-signal)
+- [4. Agricultural study: no results yet](docs/TRACK_RECORD.md#4-agricultural-study-no-results-yet)
 - [5. Kosmopoisk / Chernobrov archival cross-reference + Lazar lineage](docs/TRACK_RECORD.md#5-kosmopoisk--chernobrov-archival-cross-reference--lazar-lineage)
 - [6. Public events — GFS presentations](docs/TRACK_RECORD.md#6-public-events--gfs-presentations)
 - [7. DAAT Crystal pilots — bank executives + Forbes-list wearers](docs/TRACK_RECORD.md#7-daat-crystal-pilots--bank-executives--forbes-list-wearers)
@@ -789,9 +789,9 @@ Markers: ✅ done · 🔄 in progress · 🎯 🚀 🌍 planned or target (not s
    Prove the effect
 ├─ ✅ Hyperbolic Field Blood Plasma
 │     Study (published)
-├─ 🔄 Yeast study (OSF registered)
-├─ 🔄 Agricultural field trials
-│     Day-4+
+├─ 🔄 Yeast study (OSF project)
+├─ 🔄 Agricultural study: trial
+│     designed, no results
 ├─ 🔄 Cortical Labs — talks, no
 │     agreement
 └─ 🎯 Reproducibility dataset +
@@ -907,7 +907,7 @@ Denis Banchenko (Founder & CEO), Valeria Ovseannicova (Founder), Mykhailo Kapust
 <!-- excerpt TEAM 0 -->
 > Source: [asrp.tech/ru/team](https://asrp.tech/ru/team) · the live site is the source of truth.
 >
-> **Relocation-ready.** Core team members are open to relocation contingent on partnership/funding outcomes — possible routes include Australia (if the Cortical Labs contact develops), United States (DARPA BAA solicitations / Tesla / DoE; none is a contract), United Kingdom (via the reinstated UK entity), and Canada.
+> **Relocation-ready.** Core team members are open to relocation contingent on partnership/funding outcomes — possible routes include Australia (if the Cortical Labs contact develops), United States (DARPA BAA solicitations / Tesla / DoE; none is a contract), United Kingdom, and Canada.
 >
 > **Whitepaper authorship differs.** The flagship GMS/GFS and economic whitepapers credit seven co-authors — the four Leadership Team members listed here, plus Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). See [`whitepaper/README.md → Complete publication list`](whitepaper/README.md#-complete-publication-list--полный-список-публикаций) for every ASRP paper with authors and publication status.
 
@@ -932,7 +932,7 @@ Registry numbers are in [Proof points](#proof-points). The ownership, UBO and co
 <details><summary>Registry data of both entities</summary>
 
 <!-- excerpt LEGAL_ENTITIES 0 stop=^#### -->
-**ASRP operates as a multi-jurisdiction group.** The three legal entities currently in scope are: the U.S. operational **ASRP LLC** (Florida, active since 2017), **ТОО ПНИР** in Kazakhstan (Baikonur, 2024), which serves as the address for patent correspondence, and a **United Kingdom entity** (currently on corporate-status reinstatement). The Florida and Kazakhstan entities are verifiable through public registries; the UK entity is in the reinstatement stage and is documented here as part of the group's ongoing legal consolidation (see UBO note below).
+**ASRP operates as a multi-jurisdiction group.** The two legal entities currently in scope are: the U.S. operational **ASRP LLC** (Florida, active since 2017), and **ТОО ПНИР** in Kazakhstan (Baikonur, 2024), which serves as the address for patent correspondence. The Florida and Kazakhstan entities are verifiable through public registries. The former **United Kingdom entity** was dissolved in 2019; no reinstatement is documented.
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/12-company-epochs-mobile.en.svg"><img src="docs/assets/diagrams/12-company-epochs.en.svg" alt="Legal entities: registration epochs"></picture>
 

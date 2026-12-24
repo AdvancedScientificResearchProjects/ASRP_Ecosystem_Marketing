@@ -201,13 +201,13 @@ AGRI = {
         "head": "Agricultural study → agri grants & food security",
         "sub": "A target route: the field trial is designed, with no results yet; every later step is a target (2026-Q2)",
         "tag": "ASRP · FUNNEL",
-        "desc": ("Six-step target funnel in two rows (2026-Q2). 1 Field trials (double-blind activation): public "
-                 "study repository; trial designed, no results yet. 2 Day-4+ volume delta vs control: early pilot "
-                 "data, stated, not verified. 3 Grant proposals (UA / MD post-conflict soil restoration): target. "
+        "desc": ("Six-step target funnel in two rows (2026-Q2). 1 Agricultural trial: public "
+                 "study repository; trial designed, no results yet. 2 Pilot photo reports: preliminary, "
+                 "not proof of an effect. 3 Grant proposals (UA / MD post-conflict soil restoration): target. "
                  "4 Pilot with agri-holding: target. 5 Agri-holdings & food-security funds as buyers: target. "
                  "6 Royalty model, the final stage: target."),
-        "st": [("Field trials", ["double-blind activation"], [("plan", "designed, no results"), ("check", "public repo")]),
-               ("Day-4+ volume delta", ["vs control"], [("stated", "early pilot data, stated")]),
+        "st": [("Agricultural trial", ["germination and yield"], [("plan", "designed, no results"), ("check", "public repo")]),
+               ("Pilot photo reports", ["not proof of an effect"], [("stated", "preliminary")]),
                ("Grant proposals", ["UA / MD post-conflict soil restoration"], [("plan", "target")]),
                ("Pilot with agri-holding", [], [("plan", "target")]),
                ("Agri-holdings & food-security funds", ["as buyers"], [("plan", "target")]),
@@ -220,15 +220,15 @@ AGRI = {
         "head": "Агро-исследование → гранты и продбезопасность",
         "sub": "Целевой маршрут: полевое испытание спланировано, результатов пока нет; дальше — только цели (2026-Q2)",
         "tag": "ASRP · ВОРОНКА",
-        "desc": ("Целевая воронка из шести шагов в два ряда (2026-Q2). 1 Полевые испытания (двойная слепая "
-                 "активация): открытый репозиторий исследования; испытание спланировано, результатов пока нет. "
-                 "2 Дельта объёма 4-й день+ к контролю: ранние пилотные данные, заявлено, не проверено. "
+        "desc": ("Целевая воронка из шести шагов в два ряда (2026-Q2). 1 Агроиспытание: "
+                 "открытый репозиторий исследования; испытание спланировано, результатов пока нет. "
+                 "2 Пилотные фотоотчёты: предварительные, эффекта не доказывают. "
                  "3 Грантовые заявки (UA / MD, восстановление почв после конфликта): цель. 4 Пилот с "
                  "агрохолдингом: цель. 5 Агрохолдинги и фонды продовольственной безопасности как покупатели: "
                  "цель. 6 Роялти-модель — финальная стадия: цель."),
-        "st": [("Полевые испытания", ["двойная слепая активация"],
+        "st": [("Агроиспытание", ["всхожесть и урожайность"],
                 [("plan", "спланировано, без результатов"), ("check", "репо открыт")]),
-               ("Дельта объёма 4-й день+", ["к контролю"], [("stated", "ранние данные, заявлено")]),
+               ("Пилотные фотоотчёты", ["эффекта не доказывают"], [("stated", "предварительные")]),
                ("Грантовые заявки", ["UA / MD: восстановление почв после конфликта"], [("plan", "цель")]),
                ("Пилот с агрохолдингом", [], [("plan", "цель")]),
                ("Агрохолдинги · фонды продбезопасности", ["как покупатели"], [("plan", "цель")]),

@@ -4,6 +4,16 @@
 
 # Changelog
 
+## 2026-12-24 — statements corrected to match the shared memory
+
+- Yeast study: osf.io/Jgt3h is an OSF project, not a registration.
+- GMS / GFS paper: the article DOI is 10.33140/JIBF.03.01.03; 10.17605/OSF.IO/P9KHU is an OSF registration.
+- The 2024 article in the International Internal Medicine Journal is the dream-synchronisation article,
+  not an ASRP.drift publication; three articles are under CC BY, not CC BY-NC-ND.
+- Agricultural study: trial designed, no quantitative results; the claims of higher germination and yield are removed.
+- UK entity: dissolved in 2019; the reinstatement wording is removed from pages, graph and figures.
+- UAP study: described as descriptive, not as a proven capability.
+
 ## 2026-12-19 — aligned with the ASRP Research Hub
 
 - Research figures and statuses now follow the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub),

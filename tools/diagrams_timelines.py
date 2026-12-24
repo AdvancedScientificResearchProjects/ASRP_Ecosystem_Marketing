@@ -295,7 +295,7 @@ def acc_lanes(lang):
         ]},
         {"name": "Paper / preprint" if L else "Статьи", "glyph": "●", "color": TEAL, "events": [
             e((2024, 1, None), "●", "Preprint · Dream Sync", "Препринт · Мнемоника"),
-            e((2024, None, None), "●", "Peer-review · ASRP.drift", "Публикация · ASRP.drift"),
+            e((2024, None, None), "●", "Article · Dream Sync", "Статья · Мнемоника"),
             e((2024, 10, None), "●", "Whitepaper · GMS/GFS", "Whitepaper · GMS/GFS"),
             e((2025, 1, None), "●", "Journal pub. · JIBF", "Журнал · JIBF"),
         ]},
@@ -307,8 +307,8 @@ def acc_lanes(lang):
             e((2025, 9, 11), "★", "Theta Hackathon · Berlin", "Хакатон Theta · Берлин"),
             e((2025, 11, None), "★", "AstanaHub · Industry 4.0 Pitch", "AstanaHub · питч Industry 4.0"),
         ]},
-        {"name": "OSF preregistration" if L else "Предрег. OSF", "glyph": "○", "color": AMBER, "events": [
-            e((2026, 4, None), "○", "OSF · Yeast preregistration", "OSF · Предрегистрация: дрожжи"),
+        {"name": "OSF" if L else "OSF", "glyph": "○", "color": AMBER, "events": [
+            e((2026, 3, None), "○", "OSF project · Yeast", "OSF · Проект: дрожжи"),
         ]},
     ]
 

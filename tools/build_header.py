@@ -90,8 +90,8 @@ def wrap_balanced(s, size, width, bold=False, ls=0.0):
 # 12 "Active Development", 3 "Planned" (asserted by count_components() below).
 # 5 public studies, 11 publications and reports: ASRP_Research_Hub registry (checked 2026-12-21).
 # 7 patent applications in 6 families, none granted: README "Research and IP" (6 Kazpatent + PCT/KZ2026/000010,
-# deemed withdrawn 2026-05-12). 2 legal entities: ASRP LLC (Florida) and TOO PNIR (Kazakhstan); the UK entity being
-# reinstated is not counted. 4 ways to join: README "Start here".
+# deemed withdrawn 2026-05-12). 2 legal entities: ASRP LLC (Florida) and TOO PNIR (Kazakhstan); the UK entity,
+# dissolved in 2019, is not counted. 4 ways to join: README "Start here".
 N_LIVE, N_DEV, N_PLAN = 4, 12, 3
 
 T = {
@@ -116,7 +116,7 @@ T = {
                  "the ground show what it rests on: 5 public studies and 11 publications and reports (ASRP Research "
                  "Hub registry, checked 2026-12-21), 7 patent applications in 6 families, none granted (6 Kazakhstan "
                  "national applications and PCT/KZ2026/000010, deemed withdrawn), and 2 legal entities (ASRP LLC, "
-                 "Florida, USA; TOO PNIR, Kazakhstan; the UK entity being reinstated is not counted). Four doors at "
+                 "Florida, USA; TOO PNIR, Kazakhstan; the UK entity, dissolved in 2019, is not counted). Four doors at "
                  "street level are the 4 ways to join: Partner, Support, Study, Read."),
     },
     "ru": {
@@ -141,8 +141,8 @@ T = {
                  "2026-Q2. Сваи, уходящие в грунт, показывают, на чём это стоит: 5 открытых исследований и 11 "
                  "публикаций и отчётов (реестр ASRP Research Hub, проверено 2026-12-21), 7 патентных заявок в 6 "
                  "семействах, ни одна не выдана (6 национальных заявок в Казахстане и PCT/KZ2026/000010, считается "
-                 "отозванной), и 2 юрлица (ASRP LLC, Флорида, США; ТОО ПНИР, Казахстан; британское юрлицо в "
-                 "процессе восстановления не считается). Четыре двери на уровне улицы — 4 способа подключиться: "
+                 "отозванной), и 2 юрлица (ASRP LLC, Флорида, США; ТОО ПНИР, Казахстан; британское юрлицо, "
+                 "ликвидированное в 2019 году, не считается). Четыре двери на уровне улицы — 4 способа подключиться: "
                  "партнёрство, поддержка, учёба, чтение."),
     },
 }

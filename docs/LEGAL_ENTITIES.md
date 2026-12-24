@@ -14,7 +14,7 @@
 
 ## Legal Entities & Registry Verification
 
-**ASRP operates as a multi-jurisdiction group.** The three legal entities currently in scope are: the U.S. operational **ASRP LLC** (Florida, active since 2017), **ТОО ПНИР** in Kazakhstan (Baikonur, 2024), which serves as the address for patent correspondence, and a **United Kingdom entity** (currently on corporate-status reinstatement). The Florida and Kazakhstan entities are verifiable through public registries; the UK entity is in the reinstatement stage and is documented here as part of the group's ongoing legal consolidation (see UBO note below).
+**ASRP operates as a multi-jurisdiction group.** The two legal entities currently in scope are: the U.S. operational **ASRP LLC** (Florida, active since 2017), and **ТОО ПНИР** in Kazakhstan (Baikonur, 2024), which serves as the address for patent correspondence. The Florida and Kazakhstan entities are verifiable through public registries. The former **United Kingdom entity** was dissolved in 2019; no reinstatement is documented.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/12-company-epochs-mobile.en.svg"><img src="assets/diagrams/12-company-epochs.en.svg" alt="Legal entities: registration epochs"></picture>
 
@@ -62,9 +62,9 @@ Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): 27 Jan 2024, ■ f
 
 > The statements in this section are the project's own. No shareholders' agreement, register entry or UBO declaration is linked here; the section does not establish a legal structure of ownership or control.
 
-> This note accompanies the Kazakhstan entity above and applies to the multi-jurisdiction group as a whole (US + KZ + UK).
+> This note accompanies the Kazakhstan entity above and applies to the multi-jurisdiction group as a whole (US + KZ).
 
-The project states that the legal entity registered in the Republic of Kazakhstan is part of the international ASRP group of companies (the "Group"), which also includes legal entities and corporate structures in the **United States** and the **United Kingdom** (including an entity currently undergoing corporate-status reinstatement).
+The project states that the legal entity registered in the Republic of Kazakhstan is part of the international ASRP group of companies (the "Group"), which also includes legal entities and corporate structures in the **United States** and the **United Kingdom** (the UK entity was dissolved in 2019).
 
 Due to national-law constraints — including founder-residency requirements and specifics of Kazakhstan corporate regulation — the KZ entity is formally registered on **Denis Banchenko**, who currently acts as the nominal founder and/or sole executive body (director).
 
@@ -93,7 +93,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · FEI / EIN is provided to verified counterparties and is public via SunBiz<br>*Evidence:* none on this page; the number is not shown
 - **NOT VERIFIED** · Kazakhstan entity: BIN 240140033296, registered 27 Jan 2024, OKED 72199, KATO 431910000, Baikonur address, director Banchenko<br>*Evidence:* Registry links not reachable: infostats.co no response, kyc.kz 410
 - **NOT VERIFIED** · Name of the Kazakhstan entity: «ТОО ПНИР», in full ТОО «Перспективные Научно-Исследовательские Разработки»; no official English name is used<br>*Evidence:* The full name is not yet confirmed against the registration certificate
-- **NOT VERIFIED** · A United Kingdom entity exists and is under corporate-status reinstatement<br>*Evidence:* none on this page; no registry link
+- **NOT VERIFIED** · The former United Kingdom entity was dissolved in 2019; no reinstatement is documented<br>*Evidence:* none on this page; no registry link
 - **NOT VERIFIED** · The Kazakhstan entity is the address for patent correspondence; the 7 patent applications (6 national with Kazpatent, 1 PCT) are filed by the individual inventors<br>*Evidence:* Owner statement of 2026-12-19 and the ASRP Research Hub; no Kazpatent record or assignment document is linked
 - **NOT VERIFIED** · The Florida LLC is the operational entity (Tesla Business Program, DARPA BAA, USD contracting)<br>*Evidence:* none on this page
 - **NOT VERIFIED** · The KZ entity is formally registered on Banchenko because of founder-residency and corporate-law constraints<br>*Evidence:* none on this page; no legal opinion or registry extract

@@ -27,7 +27,7 @@
 - 📧 Email: `info@asrp.tech`
 - 💬 Telegram: [@Arcanum12th_BOT](https://t.me/Arcanum12th_BOT)
 - 💻 GitHub: [AdvancedScientificResearchProjects](https://github.com/AdvancedScientificResearchProjects)
-- 📍 Entities: **ASRP LLC** (US / Florida, operational) + ТОО «Перспективные Научно-Исследовательские Разработки», Komarova St. 37/56, Baikonur, 468320, Kazakhstan (address for patent correspondence) + **UK entity** (reinstatement stage). See [Legal Entities — UBO disclaimer](LEGAL_ENTITIES.md) for beneficial-ownership note.
+- 📍 Entities: **ASRP LLC** (US / Florida, operational) + ТОО «Перспективные Научно-Исследовательские Разработки», Komarova St. 37/56, Baikonur, 468320, Kazakhstan (address for patent correspondence). The former UK entity was dissolved in 2019. See [Legal Entities — UBO disclaimer](LEGAL_ENTITIES.md) for beneficial-ownership note.
 
 ---
 
@@ -63,6 +63,6 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · Contact route asrp.tech/contacts (in the Contributing note)<br>*Evidence:* URL returned 404 on 2026-11-17; the page's only other named routes are the email and the Telegram bot
 - **STATED** · ASRP LLC (US / Florida) is operational<br>*Evidence:* Registry link is on LEGAL_ENTITIES.md, not on this page; search.sunbiz.org returned 403 to the automated request (bot blocking), not checked
 - **NOT VERIFIED** · ТОО «Перспективные Научно-Исследовательские Разработки» (Baikonur, Kazakhstan) exists and is the address for patent correspondence<br>*Evidence:* Registry links on LEGAL_ENTITIES.md are not reachable: kyc.kz returned 410, infostats.co gave no response (000); no patent record on this page
-- **NOT VERIFIED** · A UK entity is in the reinstatement stage<br>*Evidence:* none on this page; no registry link in this repository
+- **NOT VERIFIED** · The former UK entity was dissolved in 2019<br>*Evidence:* none on this page; no registry link in this repository
 - **NOT VERIFIED** · Practices: double opt-in for email, GDPR / 152-ФЗ handling of personal data, NDA tier for defense-facing materials<br>*Evidence:* none on this page; no policy or process document linked
 - **STATED** · Campaigns route through asrp.tech or arcanum12th.education<br>*Evidence:* Both URLs returned 200 on 2026-11-17 (they exist); routing practice not checked

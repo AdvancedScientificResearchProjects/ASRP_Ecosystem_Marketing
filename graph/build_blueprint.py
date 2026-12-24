@@ -72,10 +72,10 @@ E("le-kz", "ASRP ТОО ПНИР (Kazakhstan)", "legal-entity",
   jurisdiction="Kazakhstan · Baikonur",
   registry="https://kyc.kz/search/bin/240140033296",
   isHub=True)
-E("le-uk", "ASRP UK entity (reinstatement)", "legal-entity",
-  description="Currently undergoing corporate-status reinstatement",
+E("le-uk", "ASRP UK entity (dissolved 2019)", "legal-entity",
+  description="Dissolved in 2019; no reinstatement is documented",
   jurisdiction="United Kingdom",
-  status="reinstating")
+  status="dissolved")
 
 # UBO
 E("ubo-group", "ASRP Group (UBO control)", "legal-disclosure",
@@ -301,7 +301,7 @@ publications = [
     ("pub-2", "BCI Systems and Neural Interfaces — ASRP Research Group Technical Review",
      "🟡 Technical Report (journal article in preparation)", "https://www.researchgate.net/publication/396126506"),
     ("pub-3", "Technological Transformations — GMS / GFS architectural whitepaper",
-     "✅ Article (Journal of Investment Banking and Finance, Jan 2025) · DOI 10.17605/OSF.IO/P9KHU",
+     "✅ Article (Journal of Investment Banking and Finance, Jan 2025) · DOI 10.33140/JIBF.03.01.03",
      "https://www.researchgate.net/publication/388438082"),
     ("pub-4", "Grivtsova stress diagnostics & management",
      "✅ Article (American Journal of Medical and Clinical Research & Reviews, Jul-Aug 2024)",
@@ -794,7 +794,7 @@ C("pj-media", "pj-daat", "cross-promo affiliate banners → product",   moneyEdg
 C("pj-media", "pj-shop", "cross-promo affiliate banners → storefront", moneyEdge=True)
 
 # UBO group → UK entity
-C("ubo-group", "le-uk", "Group includes (UK reinstatement entity)", direction="directed")
+C("ubo-group", "le-uk", "Group included (UK entity, dissolved 2019)", direction="directed")
 C("p-db",      "le-uk", "executive (group level)",                  direction="directed")
 
 # LinkedIn companies channel of all 3 outreach tracks
@@ -920,7 +920,7 @@ RU_LABELS = {
     # legal entities
     "le-us":         "ASRP LLC (Флорида)",
     "le-kz":         "ASRP ТОО ПНИР (Казахстан)",
-    "le-uk":         "ASRP — UK-юрлицо (на восстановлении)",
+    "le-uk":         "ASRP — UK-юрлицо (ликвидировано в 2019)",
     "ubo-group":     "Группа ASRP (UBO-контроль / конечный бенефициар)",
     # team
     "p-vo":          "Овсянникова Валерия Александровна",
@@ -1074,7 +1074,7 @@ RU_DESCRIPTIONS = {
     # Legal entities
     "le-us":  "Advanced Scientific Research Projects LLC · Florida #L17000209665 · операционная/коммерческая компания (Tesla Business Program, DARPA BAA, USD-контрактация)",
     "le-kz":  "📌 Почему ТОО ПНИР важно. Казахстанское ТОО (БИН 240140033296, Байконыр, 27 янв. 2024) — адрес для патентной переписки. 6 заявок в Казпатент (ни одна не выдана) поданы самими изобретателями; уступка прав компании ASRP не задокументирована. Юридическое и операционное лицо — ASRP LLC (Флорида). KZ-юрисдикция обусловлена требованиями к резидентности учредителей и спецификой корпоративного регулирования РК. Поэтапная консолидация — холдинги, акционерные соглашения, договоры о совместной деятельности — идёт. UBO-треугольник: Овсянникова · Капустин · Банченко.",
-    "le-uk":  "На стадии восстановления корпоративного статуса (reinstatement)",
+    "le-uk":  "Ликвидировано в 2019 году; восстановление не задокументировано",
     "ubo-group": "Бенефициарное владение и совместный стратегический контроль — В. Овсянникова, М. Капустин, Д. Банченко, независимо от формальной регистрации в юрисдикциях",
     # Team
     "p-vo":  "Главный биомедицинский инженер — авторство и воспроизведение протоколов плазмы крови / агро / дрожжей",

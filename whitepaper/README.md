@@ -25,7 +25,7 @@ The ASRP ecosystem and its monetisation model are grounded in a **family of publ
 - **Preprint (October 2024):** https://www.researchgate.net/publication/384668260
 - **Extended preprint:** https://www.researchgate.net/publication/384706504
 - **Published article:** https://www.researchgate.net/publication/388438082 · *Journal of Investment Banking and Finance*, January 2025
-- **DOI:** [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU)
+- **DOI:** [10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) (journal article) · OSF registration: [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU)
 - **Submission history:** submitted to Stanford- and Oxford-affiliated journals before being accepted by *Journal of Investment Banking and Finance*.
 - **License:** Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
@@ -44,10 +44,10 @@ The ASRP ecosystem and its monetisation model are grounded in a **family of publ
 
 - **Preprint (January 2024):** https://www.researchgate.net/publication/377492383
 - **Published article:** https://www.researchgate.net/publication/378492219
-- **License:** CC BY-NC-ND 4.0.
+- **License:** CC BY.
 - **Relation to Oct 2024 paper:** This paper introduces the foundational dream-synchronization methodology that the October 2024 whitepaper later formalises inside the GMS/GFS architecture.
 
-The PDFs are not committed to this repository (hosted on ResearchGate / OSF under CC BY-NC-ND 4.0). Follow the links above to download the full text of each paper.
+The PDFs are not committed to this repository (hosted on ResearchGate / OSF under the licences given for each paper). Follow the links above to download the full text of each paper.
 
 ---
 
@@ -60,14 +60,14 @@ Every canonical ASRP publication on ResearchGate, deduplicated across preprint /
 |---|---|---|---|---|
 | 1 | **Clinical Validation of the Inspira-X System** — Methodology for Correcting Breathing Patterns via Biofeedback | Banchenko D. et al. | [RG 404163473](https://www.researchgate.net/publication/404163473) | ✅ Article, self-published (ASRP Science, [10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001)) |
 | 2 | **A Technological Review of BCI Systems and Neural Interfaces** — ASRP Research Group report | Banchenko D. et al. | [RG 396126506](https://www.researchgate.net/publication/396126506) | 🟡 Technical Report (journal article in preparation) |
-| 3 | **Technological Transformations — GMS / GFS architectural whitepaper** | Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. | Preprint [384668260](https://www.researchgate.net/publication/384668260) · Extended preprint [384706504](https://www.researchgate.net/publication/384706504) · **Published article [388438082](https://www.researchgate.net/publication/388438082)** · *Journal of Investment Banking and Finance*, Jan 2025 · [DOI 10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) | ✅ Article |
-| 4 | **Grivtsova stress diagnostics & management** — as independent method and preparation for inducing lucid dreams within the Banchenko Extended Algorithm; application in the Global Forecasting System | Banchenko D., Grivtsova I., Kapustin M., Savelyev I. | Preprints [382592608](https://www.researchgate.net/publication/382592608) + [383412731](https://www.researchgate.net/publication/383412731) · **Published article [394039715](https://www.researchgate.net/publication/394039715)** · *American Journal of Medical and Clinical Research & Reviews*, Jul-Aug 2024 | ✅ Article |
+| 3 | **Technological Transformations — GMS / GFS architectural whitepaper** | Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. | Preprint [384668260](https://www.researchgate.net/publication/384668260) · Extended preprint [384706504](https://www.researchgate.net/publication/384706504) · **Published article [388438082](https://www.researchgate.net/publication/388438082)** · *Journal of Investment Banking and Finance*, Jan 2025 · [DOI 10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) · OSF registration [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) | ✅ Article |
+| 4 | **Grivtsova stress diagnostics & management** — as independent method and preparation for inducing lucid dreams within the Banchenko Extended Algorithm; application in the Global Forecasting System | Banchenko D., Grivtsova I., Kapustin M., Savelyev I. | Preprints [382592608](https://www.researchgate.net/publication/382592608) + [383412731](https://www.researchgate.net/publication/383412731) · **Published article [394039715](https://www.researchgate.net/publication/394039715)** · *American Journal of Medical and Clinical Research & Reviews*, 5 September 2024 | ✅ Article |
 | 5 | **Forecasting Social, Geopolitical and Economic Events Using the Banchenko-Technology** — Market of Predictions, Lucid Dreams and Other Transcendental States | Banchenko D., Grivtsova I., Kapustin M., Savelyev I., Bilovodenko V., Burilova T., Mutsalkhanova-Yushchenko O. et al. (14 authors) | Versions [381550885](https://www.researchgate.net/publication/381550885) · [381675683](https://www.researchgate.net/publication/381675683) · **[381995064](https://www.researchgate.net/publication/381995064)** · July 2024 · [DOI 10.33425/2690-8077.1119](https://doi.org/10.33425/2690-8077.1119) | ✅ Article |
 | 6 | **Dream-synchronisation methodology** — Banchenko's Mnemonic Dream Synchronization Method within Blokhin's Dreaming Cell Concept, analysis via Kapustin Dream Match Search AI Model | Banchenko D., Kapustin M., Burilova T., Shishkin L. | Preprint [377492383](https://www.researchgate.net/publication/377492383) · **Published article [378492219](https://www.researchgate.net/publication/378492219)** | ✅ Article |
 | 7 | **Banchenko-Market economic whitepaper** — Funding for Fundamental Science Research Based on Blockchain Technologies | Banchenko D., Ovseannicova V., Kapustin M., Bilovodenko V., Savelev I., Grivtsova I. | [RG 378492156](https://www.researchgate.net/publication/378492156) (the same RG record hosts both preprint and the accepted journal version) · journal that accepted the nonstandard framing after KZ / UA / US / UK rejections | ✅ Article |
 | 8 | **Research on methods of inducing lucid dreaming** within the Banchenko Algorithm framework | Banchenko D. et al. | [RG 370913525](https://www.researchgate.net/publication/370913525) | ✅ Article |
 
-> All licensed under **CC BY-NC-ND 4.0**. Full lab profile: [researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) · Founder profile: [Denis Banchenko on RG](https://www.researchgate.net/profile/Denis-Banchenko).
+> Licences: rows 5, 6 and 8 are published under **CC BY**; the others are stated by the project as **CC BY-NC-ND 4.0**. Full lab profile: [researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) · Founder profile: [Denis Banchenko on RG](https://www.researchgate.net/profile/Denis-Banchenko).
 
 ---
 
