@@ -70,69 +70,64 @@ document:
     note_ru: Находка 11 не нашла публичного источника «уже активного» доступа к порталу DARPA.
     evidence: docs/market/FINDINGS.md:65
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-853c4451564c
     relation: qualifies
+    strength: unknown
     finding: rip-all-filed-through-kazpatent
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-8615fff0d7c1
     relation: qualifies
+    strength: unknown
     finding: rip-inventors-individuals
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-dc4b03077776
     relation: qualifies
+    strength: unknown
     finding: rip-ip-counts
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-452f84ecdc22
     relation: qualifies
+    strength: unknown
     finding: rip-app-gfs
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-2ed4092e195f
     relation: same_topic
+    strength: unknown
     finding: rip-app-fractal
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-08cad5818b1e
     relation: disputed_by
+    strength: unknown
     finding: rip-gmsgfs-doi-osf
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-18e7e749fd0e
     relation: disputed_by
+    strength: unknown
     finding: rip-drift-iimj-publication
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-7639aa985c3b
     relation: qualifies
+    strength: unknown
     finding: rip-peer-reviewed-family
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-6fa6e89c0d98
     relation: explains
-    finding: rip-gmsgfs-paper-facts
     strength: unknown
+    finding: rip-gmsgfs-paper-facts
   - target: research-hub:c-preregistration-did-not-fix-analysis-before-data
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:418c9d9bee0e366421936300f68e130da38625987230b69134e1ffed738c2614', ru: 'h1:03dbbdd04946360ce255f9c4f8dab416d4d3d53534c46be3af989ca6a56e40c6'}}
     relation: qualifies
     strength: direct
     finding: rip-osf-yeast-prereg
     note_en: 'Hub: ASRP preregistrations do not show outcomes fixed before data.'
     note_ru: 'Хаб: предрегистрации ASRP не показывают фиксации исходов до данных.'
-  - target: banchenko-dream-research:(closed ASRP materials)
+  - target: closed
+    key: g-f5e6544f821c
     relation: explains
-    finding: rip-dream-sync-paper
     strength: unknown
-  links_code:
-  - target: media-science:st-science-peer-reviewed
-    relation: contradicted_by
-    note_en: 'Code read 2026-12-09: ASRP.science has only an internal staff review, no external reviewers; this bears on any
-      ASRP Science item the page counts as peer-reviewed.'
-    note_ru: 'Код на 2026-12-09: у ASRP.science только внутренний штатный просмотр, внешних рецензентов нет; это касается
-      любых материалов ASRP Science, названных рецензируемыми.'
-  - target: media-science:st-science-self-published-doi-own-prefix
-    relation: contradicted_by
-    note_en: Code confirms ASRP Science DOIs are under ASRP's own prefix and typed 'dataset', which contradicts calling such
-      an item journal-published.
-    note_ru: Код подтверждает, что DOI ASRP Science - под собственным префиксом и типа «dataset», что противоречит названию
-      такого материала журнальной публикацией.
-  - target: gfs-gms-exchange:st-gms-whitepaper-implemented
-    relation: undecided
-    note_en: The GMS/GFS whitepaper's feasibility claims are not carried by this page; code shows no GMS code.
-    note_ru: Утверждения о выполнимости из белой книги GMS/GFS страница не несёт; в коде GMS нет.
+    finding: rip-dream-sync-paper
+  links_code: []
   links_other_hubs: []
   open_questions_en:
   - Who are the applicants of each application, and what do the Kazpatent registers show for the six numbers and the PCT?

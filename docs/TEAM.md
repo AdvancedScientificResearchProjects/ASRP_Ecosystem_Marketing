@@ -22,13 +22,13 @@
 
 | Role · Name | Notes |
 |---|---|
-| **Founder, CBE**<br>Valeria Ovseannicova | Chief Biomedical Engineer — plasma/agri/yeast protocol authorship, reproduction |
+| <!-- claim:s-team-founder-cbe -->**Founder, CBE**<br>Valeria Ovseannicova<!-- /claim:s-team-founder-cbe --> | Chief Biomedical Engineer — plasma/agri/yeast protocol authorship, reproduction |
 | **CTO, Co-Founder**<br>Mykhailo Kapustin | Chief Technology Officer |
 | **CSO**<br>Ivan Savelev | Chief Scientific Officer |
 | **SAIE**<br>Kyryl Zmiienko | Senior AI Engineer — research analysis, repositories, AI pipelines |
 | **LFED**<br>Andrii Kryliuk | Lead Front-End Developer |
 | **LBED**<br>Aleksandr Gromyko | Lead Backend Developer |
-| **Founder & CEO**<br>Denis Banchenko | Founder, strategic direction |
+| <!-- claim:s-team-founder-ceo -->**Founder & CEO**<br>Denis Banchenko<!-- /claim:s-team-founder-ceo --> | Founder, strategic direction |
 
 ---
 

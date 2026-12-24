@@ -33,7 +33,7 @@ Target companies — FDA/EU-accredited or rapidly scaling cultured-meat producer
 - **MIRAI Foods AG** ([miraifoods.com](https://www.miraifoods.com)) — Swiss cultivated beef, potential EU entry
 - 🇨🇿 **Czech pizza-meat partner** — contacted (entry via existing relationship)
 
-**Entry pitch:** `biological response modulation → shorter doubling time → lower media cost per kg` (quantifiable KPIs for their pilot teams).
+**Entry pitch:** <!-- claim:s-tm-pitch-doubling -->`biological response modulation → shorter doubling time → lower media cost per kg`<!-- /claim:s-tm-pitch-doubling --> (quantifiable KPIs for their pilot teams).
 
 ### Agri-holdings, seeds & mushroom verticals
 
@@ -73,7 +73,7 @@ Potential directions (each requires case-by-case IRB/regulatory design): scar-re
 
 > Sourced figures for this market: [Neurotechnology, BCI and biohybrid compute](market/markets/neurotech_bci.md)
 
-Target tech companies for the cognitive-enhancement stack (DAAT Crystal + Inspira-X + neurointerface); none is a partner.
+Target tech companies for the <!-- claim:s-tm-cognitive-stack -->cognitive-enhancement stack (DAAT Crystal + Inspira-X + neurointerface)<!-- /claim:s-tm-cognitive-stack -->; none is a partner.
 
 - **Cortical Labs** ([corticallabs.com](https://corticallabs.com)) — contact, talks, no agreement (owner-reported; Blood Plasma Study → LinkedIn inbound)
 - **Koniku** ([koniku.com](https://www.koniku.com)) — biohybrid neural-silicon systems

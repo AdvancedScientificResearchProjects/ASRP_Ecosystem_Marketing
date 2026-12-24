@@ -15,13 +15,13 @@
 
 Dear Mr. Tuttle and the Tuttle Capital Management Team,
 
-My name is Denis Banchenko. I am the Founder and CEO of Advanced Scientific Research Projects LLC (ASRP), a U.S.-registered scientific research and technology development company established in 2017.
+My name is Denis Banchenko. I am the Founder and CEO of Advanced Scientific Research Projects LLC (ASRP), <!-- claim:s-letter-asrp-established-2017 -->a U.S.-registered scientific research and technology development company established in 2017<!-- /claim:s-letter-asrp-established-2017 -->.
 
 I am contacting you regarding the Tuttle Capital UFO Disclosure ETF (UFOD) and your investment strategy focused on the potential technological and economic implications of unidentified anomalous phenomena (UAP) disclosure.
 
 Our organization is actively developing several interdisciplinary scientific research programs that we believe may be strategically aligned with your investment thesis, including:
 
-- UAP-related materials characterization and reverse engineering;
+- UAP-related materials characterization and reverse engineering;<!-- /claim:s-letter-research-programs -->
 - Experimental field physics and unconventional physical phenomena;
 - Advanced materials and crystalline structures;
 - Anomalous electromagnetic phenomena and advanced sensing technologies;
@@ -31,7 +31,7 @@ Our organization is actively developing several interdisciplinary scientific res
 
 Our primary objective is to investigate potentially transformative physical phenomena through systematic experimentation, mathematical modeling, independent scientific validation, and subsequent technological commercialization.
 
-ASRP maintains an international research team, develops proprietary technologies, pursues intellectual property protection, and publishes scientific research through its own scientific journal.
+ASRP maintains an international research team, develops proprietary technologies, pursues intellectual property protection, and <!-- claim:s-letter-own-journal -->publishes scientific research through its own scientific journal<!-- /claim:s-letter-own-journal -->.
 
 We are currently exploring strategic funding opportunities in the range of USD 5–25 million to support a multidisciplinary research and development program, including laboratory infrastructure, specialized scientific instrumentation, independent experimental validation, engineering development, intellectual property protection, and commercialization.
 
@@ -69,5 +69,5 @@ United States of America
 ## Owner notes before sending
 
 - The dictated draft contained the honorific "Lord Denis Banchenko". I recommend sending without the honorific unless it is a legally verified title; US institutional counterparties read it as a red flag.
-- Public evidence the recipient may check immediately: the 5 public study repositories, seven documentation repositories for the patent applications and the copyright, and this ecosystem hub. Anything marked NOT VERIFIED in the README "Proof points" list should not be presented as fact in follow-up materials.
+- Public evidence the recipient may check immediately: <!-- claim:s-letter-five-public-repos -->the 5 public study repositories, seven documentation repositories for the patent applications and the copyright<!-- /claim:s-letter-five-public-repos -->, and this ecosystem hub. Anything marked NOT VERIFIED in the README "Proof points" list should not be presented as fact in follow-up materials.
 - UFOD is an ETF, not a venture fund: question 1 is the decisive one — the rest of the letter stays useful even if the answer is no.

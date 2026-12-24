@@ -58,31 +58,22 @@ document:
     note_ru: Находки 4, 5, 6, 7, 10 пересказывают C01, C04, C02, C06, C09.
     evidence: thematic
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-114aa65264f5
     relation: qualifies
+    strength: unknown
     finding: mrc-c06-unconfirmed
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-7ab76686c7de
     relation: qualifies
+    strength: unknown
     finding: mrc-c12-not-checked
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-79552705b040
     relation: same_topic
-    finding: mrc-c09-unconfirmed
     strength: unknown
-  links_code:
-  - target: art-tech-core:cap-art-catalog-and-purchase
-    relation: undecided
-    note_en: Code has a built catalogue, buy/offer flow and commission for ASRP.art; whether the art-market claim feeds any
-      figure there cannot be decided from code.
-    note_ru: В коде есть каталог, покупка/оффер и комиссия ASRP.art; питает ли ими утверждение об арт-рынке какая-либо цифра,
-      из кода не решить.
-  - target: art-tech-core:cap-tech-card-payments-live
-    relation: undecided
-    note_en: The sales behind the stated sales figure (used with C09, C08) are not visible in code; card payments exist but
-      live volume is not shown.
-    note_ru: Продажи, стоящие за заявленной суммой продаж (используется с C09, C08), в коде не видны; карточные платежи есть,
-      но живой объём не показан.
+    finding: mrc-c09-unconfirmed
+  links_code: []
   links_other_hubs: []
   open_questions_en:
   - Is the NFT 'peak $25B' to be read on DappRadar's definition only, as the CSV note says?

@@ -54,38 +54,21 @@ document:
     note_ru: Таблица патентов и аккредитации.
     evidence: README.md:65
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-af855532f0c4
     relation: qualifies
+    strength: unknown
     finding: rd-ip-counts
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-e745fbb400eb
     relation: qualifies
-    finding: rd-publications
     strength: unknown
-  - target: research-hub:(closed ASRP materials)
+    finding: rd-publications
+  - target: closed
+    key: g-e3247dfeda54
     relation: supports
     strength: unknown
-  links_code:
-  - target: gfs-gms-exchange:cap-gfs-biosensor-input
-    relation: contradicted_by
-    note_en: '''Forecasting from dream and biosensor data (GFS)'': code takes dream text only, no biosensor input.'
-    note_ru: '«Прогнозирование по данным снов и биосенсоров (GFS)»: код принимает только текст сна, биосенсоров нет.'
-  - target: gfs-gms-exchange:cap-gfs-accuracy-validation
-    relation: undecided
-    note_en: The README makes no accuracy claim; code has no accuracy measurement either.
-    note_ru: README не заявляет точность; в коде измерения точности тоже нет.
-  - target: school:st-school-bot-data-powers-studies
-    relation: undecided
-    note_en: '''The bot and pilot courses feed research'': legacy bot sends dream text to GFS one way; the current bot has
-      the forecast off; nothing else flows.'
-    note_ru: '«Бот и пилотные курсы питают исследования»: старый бот односторонне шлёт текст сна в GFS; текущий бот прогноз
-      отключил; иных потоков нет.'
-  - target: media-science:st-science-peer-reviewed
-    relation: undecided
-    note_en: The README counts '7 journal articles' without claiming peer review; code shows only internal staff review at
-      ASRP.science, and journals of the listed articles other than ASRP.science are outside the code reports.
-    note_ru: README считает «7 журнальных статей», не заявляя рецензирование; в коде ASRP.science только внутренняя проверка;
-      прочие журналы вне кодовых отчётов.
+  links_code: []
   links_other_hubs: []
   open_questions_en:
   - README last_updated in metadata.yaml is 2026-12-01 while market work is dated 2026-12-08; counts may be stale.

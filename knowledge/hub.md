@@ -70,20 +70,20 @@ of them core; proven 52, stated 39) from all 9 pages, and 14 links to 14 researc
 - `c-track-record-proof-graded-stated` **(open)** — cases offered as proof that the ecosystem is not paper, graded NOT VERIFIED by the same page. Failed: includes a sale and a commission (sensitive rule); would hold without the affiliate sale.
 - `c-reach-figures-small-against-ladder` — about 1M YouTube viewers on the ladder vs 447 subscribers and 27 K views in total.
 - `c-40m-claim-graded-two-ways` — the same "$40M a year" claim is unconfirmed in three places and contradicted in one gap entry.
-- `c-ip-items-filings-not-patents` **(open)** — the same IP items are applications or filings on three pages and "patents" on two. Failed: the research hub covers only five patent items, not every one.
+- `c-ip-items-filings-not-patents` **(open)** — the same IP items are applications or filings on three pages and "patents" on two. Failed: the related research record is closed ASRP materials.
 - `c-en-ru-versions-differ` — three pages record that their English and Russian texts differ.
 - `c-pages-contradict-themselves` **(open)** — five pages contradict themselves at least once. Failed: several are differences of definition or stance; would hold for three pages (media coverage, ecosystem filings vs patents, claim-check $40M).
 
 ### 2.4 Where the statements go beyond the research record and the code
 ### 2.4 Где утверждения выходят за рамки исследований и кода
 
-- `c-biodata-flow-beyond-research-and-code` **(open)** — biosensor and raw biological data said to feed GFS and GMS (the README does not say it; failed on that point); research: flows asserted from one side, biosensor input not implemented; code: dream text is the only input.
-- `c-gms-exchange-listed-active-design-only` — GMS, ASRP.exchange and the Kapusta rating listed under Active Development; research: design only; code: no GMS or exchange code.
-- `c-science-journal-framing-beyond-record` — "peer-review journal", "peer-reviewed publications", "journal-published"; research: self-published under ASRP's own DOI prefix, not independent validation; code: internal staff review, no external reviewers.
+- `c-biodata-flow-beyond-research-and-code` **(open)** — biosensor and raw biological data said to feed GFS and GMS (the README does not say it; failed on that point); research and code: closed ASRP materials.
+- `c-gms-exchange-listed-active-design-only` — GMS, ASRP.exchange and the Kapusta rating listed under Active Development; research and code: closed ASRP materials.
+- `c-science-journal-framing-beyond-record` — "peer-review journal", "peer-reviewed publications", "journal-published"; research and code: closed ASRP materials.
 - `c-study-stages-stronger-than-studies` — plasma "lab results published" and agriculture "field trials (Day 4+)"; the study corners: no direct coagulation measurement, no randomised-trial data.
-- `c-gfs-forecast-match-without-accuracy` — a GFS early flag "matched" events; research and code: no aggregate dream-to-event accuracy.
+- `c-gfs-forecast-match-without-accuracy` — a GFS early flag "matched" events; research and code: closed ASRP materials.
 - `c-uap-line-beyond-checks` — UAP reverse engineering as a research line with a federal first reader (NOT VERIFIED); the repository's own check finds the premise of fundable programmes contradicted on secondary evidence only.
-- `c-gmsgfs-paper-dates-shared-doi-osf` — the GMS/GFS paper's history agrees across two pages; the OSF project DOI given for it is a DOI misattribution the research hub records as recurring.
+- `c-gmsgfs-paper-dates-shared-doi-osf` — the GMS/GFS paper's history agrees across two pages; research on the DOI given for it: closed ASRP materials.
 - `c-rejection-history-without-record` **(open)** — 4-5 rejections per paper, told on two pages, with no venue, letter or date. Failed: the Stanford/Oxford story is attached to different papers on the two pages.
 
 ### 2.5 The repository's market work on its own figures
@@ -114,31 +114,33 @@ re-open them. 18 of the 20 independent sources are cited on these pages (`c-mark
 ## 4. Bridges to research and code
 ## 4. Мосты к исследованиям и коду
 
-> Links to closed research claims and findings are shown as `<corner>:(closed ASRP materials)` (owner, 2026-12-24). Their
-> 13 member slots, strength and notes are kept in the closed module; member and strength counts of earlier links are as
-> recorded before that date.
-> Связи с закрытыми утверждениями и находками показаны как `<уголок>:(closed ASRP materials)` (владелец, 2026-12-24).
-> Их места в `members` (13), сила и заметки хранятся в закрытом модуле; счётчики силы — на момент до этой даты.
-
 The document records hold 60 `links_research` (qualifies 30, disputed_by 19, same_topic 6, explains 4, supports 1;
-direct 48, thematic 12; research-hub 46, eight study corners 14) and 40 `links_code` (contradicted_by 16, undecided 18,
+direct 48, thematic 12; research-hub 46, eight study corners 14). The 40 former `links_code` are closed links
+in `knowledge/grounds.yaml` (contradicted_by 16, undecided 18,
 confirmed_by 6; media-science 17, gfs-gms-exchange 14, school 6, art-tech-core 3). The 20 passed claims carry 14 research members
-(undermines 9 · qualifies 5) and name code-report entries in their `code:` note line; the 8 open claims carry 3 more
+(undermines 9 · qualifies 5) and give the number of closed code records in their `code:` note line; the 8 open claims carry 3 more
 (1 supports, 2 undermines).
+
+> Links to closed ASRP records are written as `target: closed` with a key (ADR-0018): in `links_research` of the documents and
+> in `knowledge/grounds.yaml`. The 13 member slots, strength and notes are kept in the closed module; member and strength
+> counts of earlier links are as recorded before 2026-12-24.
+> Связи с закрытыми записями ASRP записаны как `target: closed` с ключом (ADR-0018): в `links_research` документов и в
+> `knowledge/grounds.yaml`. 13 мест в `members`, сила и заметки хранятся в закрытом модуле; счётчики — на момент до 2026-12-24.
+
 The 4 public research members of the file resolve with `--corners` (asrp.research-hub and its studies, branch feat/knowledge-graph).
 
 | Claim | Research ids | Code report |
 |---|---|---|
-| `c-biodata-flow-beyond-research-and-code` (open) | research-hub:(closed ASRP materials) · research-hub:(closed ASRP materials) | gfs-gms-exchange:cap-gfs-biosensor-input · school:cap-school-biosensor-data (absent) |
-| `c-gms-exchange-listed-active-design-only` | research-hub:(closed ASRP materials) · research-hub:(closed ASRP materials) · research-hub:(closed ASRP materials) | gfs-gms-exchange:st-gms-design-on-paper · cap-exchange-venue |
-| `c-science-journal-framing-beyond-record` | research-hub:(closed ASRP materials) | media-science:st-science-peer-reviewed · st-science-self-published-doi-own-prefix |
-| `c-study-stages-stronger-than-studies` | hyperbolic-blood-plasma:p-direct-measurement-absent · hyperbolic-agricultural:p-no-rct-data · research-hub:(closed ASRP materials) | — |
-| `c-gfs-forecast-match-without-accuracy` | research-hub:(closed ASRP materials) · global-forecasting-system:(closed ASRP materials) | gfs-gms-exchange:st-gfs-no-accuracy |
+| `c-biodata-flow-beyond-research-and-code` (open) | 2 closed (research-hub) | 1 closed (gfs-gms-exchange) · 1 closed (school) |
+| `c-gms-exchange-listed-active-design-only` | 3 closed (research-hub) | 2 closed (gfs-gms-exchange) |
+| `c-science-journal-framing-beyond-record` | 1 closed (research-hub) | 2 closed (media-science) |
+| `c-study-stages-stronger-than-studies` | hyperbolic-blood-plasma:p-direct-measurement-absent · hyperbolic-agricultural:p-no-rct-data · 1 closed (research-hub) | — |
+| `c-gfs-forecast-match-without-accuracy` | 1 closed (research-hub) · 1 closed (global-forecasting-system) | 1 closed (gfs-gms-exchange) |
 | `c-uap-line-beyond-checks` | uap-reverse-engineering:p-no-validation | — |
-| `c-ip-items-filings-not-patents` (open) | research-hub:(closed ASRP materials) | — |
-| `c-grounded-in-own-publications` | research-hub:(closed ASRP materials) · research-hub:t-hub-reports | — |
-| `c-gmsgfs-paper-dates-shared-doi-osf` | research-hub:(closed ASRP materials) | — |
-| `c-presented-as-sourced-does-not-hold` | research-hub:(closed ASRP materials) | — |
+| `c-ip-items-filings-not-patents` (open) | 1 closed (research-hub) | — |
+| `c-grounded-in-own-publications` | research-hub:t-hub-reports · 1 closed (research-hub) | — |
+| `c-gmsgfs-paper-dates-shared-doi-osf` | 1 closed (research-hub) | — |
+| `c-presented-as-sourced-does-not-hold` | 1 closed (research-hub) | — |
 
 Members that retell an ASRP study (plasma, agriculture) are linked as `explains`, never as support (K22).
 
@@ -175,8 +177,8 @@ verification, as_of, origin, same_as`. Nothing in the standard was extended; ins
 2. **record_status and evidence level of a claim** — no field; kept in `verification` (free object) as `record_status:
    stated` (passed) or `open` (failed, with the narrower wording in `verification.notes`) and `evidence_level: E1` (of the
    claim about the repository). Verifier pass 2026-12-11: 20 `semantic: pass`, 8 `semantic: fail`.
-3. **code-report links** — code corners are not knowledge corners, so their ids are not members; they are named in the
-   `code:` note line and come from the verified code reports (code read 2026-12-09).
+3. **code-report links** — code corners are not knowledge corners, so their ids are not members; the
+   `code:` note line gives only their number, the links are closed ones in `knowledge/grounds.yaml`; they come from the verified code reports (code read 2026-12-09).
 4. **contradiction and tension** — no relation for "these two members contradict each other"; both sides are `supports`
    of the tension claim, and the page that limits or disputes a statement is `qualifies` or `undermines`.
 

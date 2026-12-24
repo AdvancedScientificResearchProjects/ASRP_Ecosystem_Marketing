@@ -28,7 +28,7 @@ Frequency ladder of content. ASRP.science: Self-published paper (peer review not
 - Media translates for general audience.
 - YouTube gives depth + monetization.
 - Short-form brings scale.
-- Bot + school convert attention into revenue.
+- Bot + school convert attention into revenue.<!-- /claim:med-ladder-concept -->
 
 ---
 
@@ -36,7 +36,7 @@ Frequency ladder of content. ASRP.science: Self-published paper (peer review not
 
 > Sourced figures for this market: [Digital media and advertising](market/markets/digital_media_ads.md)
 
-**Not one channel — one system.** ASRP's media surface is not a collection of independent accounts; it is a **cross-platform content factory** in which every project (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money, BFS) has its own presence on every available channel, and the channels are orchestrated to feed a single discovery-and-monetisation funnel.
+**Not one channel — one system.** ASRP's media surface is not a collection of independent accounts; it is a **cross-platform content factory** in which <!-- claim:med-one-system -->every project (ASRP.art, ASRP.science, ASRP.fashion, ASRP.drift, ASRP.media, Arcanum12th, GMS, Inspira-X, Kapusta.money, BFS) has its own presence on every available channel<!-- /claim:med-one-system -->, and the channels are orchestrated to feed a single discovery-and-monetisation funnel.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/17-media-strategy-mobile.en.svg"><img src="assets/diagrams/17-media-strategy.en.svg" alt="ASRP media strategy: one asset, many channels"></picture>
 
@@ -48,7 +48,7 @@ Target workflow of the content factory; reach is not measured. 1 One source asse
 
 ### Content-factory pipeline
 
-**Fan-out target:** the architecture is designed to fan out every raw asset (1 research event or 1 shoot) into **≈11 automated content units across ≈10 platforms** — 7 video-class + 4 text-class — via tooling, not manual posting. Long-form video (YouTube, VK Video) and LinkedIn long-form posts are produced on separate, human-curated tracks alongside the automated fan-out.
+**Fan-out target:** <!-- claim:med-fanout-eleven -->the architecture is designed to fan out every raw asset (1 research event or 1 shoot) into **≈11 automated content units across ≈10 platforms**<!-- /claim:med-fanout-eleven --> — 7 video-class + 4 text-class — via tooling, not manual posting. Long-form video (YouTube, VK Video) and LinkedIn long-form posts are produced on separate, human-curated tracks alongside the automated fan-out.
 
 ```
 Raw asset (1 research event · 1 shoot
@@ -135,7 +135,7 @@ The pipeline is intentionally tool-agnostic — three tooling classes are requir
 
 - **AI production**<br>*Function:* Text prompt → full script + footage search + motion graphics + voice-over + SFX + edit-via-chat timeline<br>*Reference example:* **Vidrush** — single-prompt documentary-video generation
 - **Multi-platform publisher**<br>*Function:* 1 source asset → ≈11 platform-specific distribution points (Video-class + Text-class fan-out)<br>*Reference example:* **DOHOO** — cross-platform auto-posting with Video-to-Text branch → ChatGPT → per-platform text adaptation
-- **SEO discovery automation**<br>*Function:* Keyword table → hourly AI content generation → image + title + hashtags → auto-post to parallel boards → compounding traffic<br>*Reference example:* **Pinterest automation** (hourly cron, 3 boards in parallel, ≈15-day ramp-up to first measurable US traffic)
+- **SEO discovery automation**<br>*Function:* Keyword table → hourly AI content generation → image + title + hashtags → auto-post to parallel boards → compounding traffic<br>*Reference example:* **Pinterest automation** (<!-- claim:med-pinterest -->hourly cron, 3 boards in parallel, ≈15-day ramp-up to first measurable US traffic<!-- /claim:med-pinterest -->)
 
 ### Channel taxonomy
 
@@ -153,7 +153,7 @@ Platform restrictions force different handle forms for the same project — TikT
 
 ### Why LinkedIn gets special emphasis
 
-LinkedIn is the **highest-yield single channel** in the ASRP stack for three reasons: (1) the audience self-identifies by role and organisation, making prime-contractor/academic/investor targeting straightforward; (2) every published case lands in front of decision-makers by default — this is how the Cortical Labs, NSWC IHD and Stanford contacts all opened (contacts, not partnerships) (see [Outreach Dynamics](OUTREACH.md)); (3) the platform rewards expert long-form content, which matches ASRP's research-heavy material. ASRP maintains **two LinkedIn company pages** plus **per-project groups** (`ASRP.art`, `ASRP.science`, etc.) — each acts as an independent discovery surface for a different segment.
+LinkedIn is the **highest-yield single channel**<!-- /claim:med-linkedin-yield --> in the ASRP stack for three reasons: (1) the audience self-identifies by role and organisation, making prime-contractor/academic/investor targeting straightforward; (2) every published case lands in front of decision-makers by default — <!-- claim:med-linkedin-contacts -->this is how the Cortical Labs, NSWC IHD and Stanford contacts all opened (contacts, not partnerships)<!-- /claim:med-linkedin-contacts --> (see [Outreach Dynamics](OUTREACH.md)); (3) the platform rewards expert long-form content, which matches ASRP's research-heavy material. ASRP maintains **two LinkedIn company pages** plus **per-project groups** (`ASRP.art`, `ASRP.science`, etc.) — each acts as an independent discovery surface for a different segment.
 
 ---
 
@@ -165,15 +165,15 @@ LinkedIn is the **highest-yield single channel** in the ASRP stack for three rea
 
 > This list is the **inventory** — the strategy that orchestrates these channels is described above in [Media Strategy — Unified Content Factory](#media-strategy--unified-content-factory).
 
-- 🎥 TikTok `@asrp.tech` — [tiktok.com/@asrp.tech](https://www.tiktok.com/@asrp.tech)<br>*Reach:* 6 014 followers · 51.4 K likes<br>*Purpose:* Main — ecosystem highlights
+- 🎥 TikTok `@asrp.tech` — [tiktok.com/@asrp.tech](https://www.tiktok.com/@asrp.tech)<br>*Reach:* <!-- claim:med-tiktok-reach -->6 014 followers · 51.4 K likes<!-- /claim:med-tiktok-reach --><br>*Purpose:* Main — ecosystem highlights
 - 🎥 TikTok `@asrp.media` — [tiktok.com/@asrp.media](https://www.tiktok.com/@asrp.media)<br>*Reach:* 325 followers · 2 499 likes<br>*Purpose:* Science pop content
 - 🎥 TikTok `@asrp.science` — [tiktok.com/@asrp.science](https://www.tiktok.com/@asrp.science)<br>*Reach:* 20 followers · 353 likes<br>*Purpose:* Peer-review teasers
 - 🎥 TikTok `@asrp.art` — [tiktok.com/@asrp.art](https://www.tiktok.com/@asrp.art)<br>*Reach:* 12 followers · 34 likes<br>*Purpose:* Art in altered states
 - 🎥 TikTok `@arcanum12th` — [tiktok.com/@arcanum12th](https://www.tiktok.com/@arcanum12th)<br>*Reach:* New<br>*Purpose:* School content
 - 🎥 TikTok `@ovseannikova` — [tiktok.com/@ovseannikova](https://www.tiktok.com/@ovseannikova)<br>*Reach:* Personal<br>*Purpose:* Valeria Ovseannicova (CBE, co-founder)
-- ▶️ YouTube `@ASRPtech` — [youtube.com/@ASRPtech](https://www.youtube.com/@ASRPtech)<br>*Reach:* 447 subs · 22 videos · 27 K views<br>*Purpose:* Main + collabs (Enigma) · since Jan 2018
+- ▶️ YouTube `@ASRPtech` — [youtube.com/@ASRPtech](https://www.youtube.com/@ASRPtech)<br>*Reach:* <!-- claim:med-youtube-main -->447 subs · 22 videos · 27 K views<!-- /claim:med-youtube-main --><br>*Purpose:* Main + collabs (Enigma) · since Jan 2018
 - ▶️ YouTube `@ASRPart` — [youtube.com/@ASRPart](https://www.youtube.com/@ASRPart)<br>*Reach:* Active<br>*Purpose:* Art videos
-- ▶️ YouTube `@ASRPmedia` — [youtube.com/@ASRPmedia](https://www.youtube.com/@ASRPmedia)<br>*Reach:* 18 subs<br>*Purpose:* Media content
+- ▶️ YouTube `@ASRPmedia` — [youtube.com/@ASRPmedia](https://www.youtube.com/@ASRPmedia)<br><!-- claim:med-youtube-media -->*Reach:* 18 subs<!-- /claim:med-youtube-media --><br>*Purpose:* Media content
 - ▶️ YouTube `@ASRPfashion` — [youtube.com/@ASRPfashion](https://www.youtube.com/@ASRPfashion)<br>*Reach:* Active<br>*Purpose:* Fashion reels
 - ▶️ YouTube `@Arcanum12th` — [youtube.com/@Arcanum12th](https://www.youtube.com/@Arcanum12th)<br>*Reach:* Active<br>*Purpose:* Lectures
 - 📢 Telegram `@ASRPtech` — [t.me/ASRPtech](https://t.me/ASRPtech)<br>*Reach:* Main<br>*Purpose:* Announcements
@@ -184,20 +184,20 @@ LinkedIn is the **highest-yield single channel** in the ASRP stack for three rea
 - 🐦 X (Twitter) — [@ASRPtech](https://x.com/ASRPtech) — "Advanced Scientific Research Projects"<br>*Reach:* Active<br>*Purpose:* News & announcements
 - 📷 Instagram — [@asrp.media](https://www.instagram.com/asrp.media/) (login-gated preview)<br>*Reach:* Active<br>*Purpose:* Media content cross-post
 
-> **Gaps.** The inventory above is a **public-surface sample**, not a complete matrix. Per-project TikTok / YouTube channels for `asrp.drift`, `asrp.exchange`, `asrp.fashion` (TikTok only), `kapusta.money`, `body_food_system`, `inspira-x` are not yet launched. Platforms not yet represented in the public matrix but in scope for Media Strategy: **Pinterest** (visual discovery for `asrp.art`, `asrp.fashion`), **Medium** (long-form per-project publications), **Matador** (visual/story-driven), **VK** (RU-speaking audience for all projects), **LinkedIn project-level groups** (`ASRP.art`, `ASRP.science`, etc. under the 2 company pages). Planned alongside the GMS content push.
+> **Gaps.** The inventory above is a **public-surface sample**, not a complete matrix. <!-- claim:med-gaps-not-launched -->Per-project TikTok / YouTube channels for `asrp.drift`, `asrp.exchange`, `asrp.fashion` (TikTok only), `kapusta.money`, `body_food_system`, `inspira-x` are not yet launched.<!-- /claim:med-gaps-not-launched --> Platforms not yet represented in the public matrix but in scope for Media Strategy: **Pinterest** (visual discovery for `asrp.art`, `asrp.fashion`), **Medium** (long-form per-project publications), **Matador** (visual/story-driven), **VK** (RU-speaking audience for all projects), **LinkedIn project-level groups** (`ASRP.art`, `ASRP.science`, etc. under the 2 company pages). Planned alongside the GMS content push.
 
 ---
 
 ## Press Mentions
 
-**Selected topics featured in external media.** Full list on [asrp.tech/ru/about](https://asrp.tech/ru/about) under «О нас говорят».
+**Selected topics featured in external media.**<!-- /claim:s-med-press-external --> Full list on [asrp.tech/ru/about](https://asrp.tech/ru/about) under «О нас говорят».
 
 | # | Topic |
 |---|---|
-| 1 | «Dream economy — how dreams shape global markets» |
+| 1 | <!-- claim:s-med-press-dream-economy -->«Dream economy — how dreams shape global markets»<!-- /claim:s-med-press-dream-economy --> |
 | 2 | «Brain biorhythm synchronisation — entering a shared dream?» |
 | 3 | «Goods and services in the lucid-dream market» |
-| 4 | «From pet project to real research» |
+| 4 | <!-- claim:s-med-press-pet-project -->«From pet project to real research»<!-- /claim:s-med-press-pet-project --> |
 | 5 | «4 future technologies that will change the world» |
 | 6 | «Sleep and code — how vivid dreams inspire programmers» |
 | 7 | «The exchange — how it works and how you earn on it» (ASRP.exchange expert comment) |
@@ -210,7 +210,7 @@ LinkedIn is the **highest-yield single channel** in the ASRP stack for three rea
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
-- **VERIFIED** · The listed TikTok, YouTube, Telegram, Facebook, X and Instagram channels exist<br>*Evidence:* All 16 channel URLs (6 TikTok, 5 YouTube, 2 Telegram, Facebook, X, Instagram) returned 200 on 2026-11-17 (Instagram preview is login-gated; ResearchGate returned 403, bot blocking)
+- **VERIFIED** · The listed TikTok, YouTube, Telegram, Facebook, X and Instagram channels exist<br>*Evidence:* <!-- claim:med-channels-exist -->All 16 channel URLs (6 TikTok, 5 YouTube, 2 Telegram, Facebook, X, Instagram) returned 200 on 2026-11-17<!-- /claim:med-channels-exist --> (Instagram preview is login-gated; ResearchGate returned 403, bot blocking)
 - **STATED** · TikTok reach: 6 014 / 325 / 20 / 12 followers and 51.4 K / 2 499 / 353 / 34 likes<br>*Evidence:* Channel links in the list; figures are as of 2026-Q2 and were not re-measured
 - **STATED** · YouTube @ASRPtech: 447 subscribers, 22 videos, 27 K views, since Jan 2018<br>*Evidence:* youtube.com/@ASRPtech returned 200; figures as of 2026-Q2, not re-measured; start date not checked
 - **STATED** · YouTube @ASRPmedia: 18 subscribers<br>*Evidence:* youtube.com/@ASRPmedia returned 200; figure as of 2026-Q2, not re-measured

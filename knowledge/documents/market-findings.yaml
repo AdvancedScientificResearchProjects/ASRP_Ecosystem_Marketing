@@ -61,29 +61,17 @@ document:
     note_ru: Находка 11 не нашла публичного источника для «активного доступа DARPA» этой страницы.
     evidence: docs/market/FINDINGS.md:65
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-bbef7bbc6f18
     relation: qualifies
+    strength: unknown
     finding: mfd-journal-entry-routes
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-5cd6b1a76f23
     relation: qualifies
-    finding: mfd-cocoa-cause-not-article
     strength: unknown
-  links_code:
-  - target: media-science:st-science-self-published-doi-own-prefix
-    relation: confirmed_by
-    note_en: Code confirms ASRP Science sits under its own DOI prefix with no ISSN, which is the position finding 9's entry
-      routes address.
-    note_ru: Код подтверждает, что ASRP Science работает под собственным префиксом DOI без ISSN, на что и направлены пути
-      входа из находки 9.
-  - target: media-science:st-science-issn-absent
-    relation: confirmed_by
-    note_en: No ISSN field exists in the schema.
-    note_ru: В схеме нет поля ISSN.
-  - target: art-tech-core:cap-tech-card-payments-live
-    relation: undecided
-    note_en: Sales behind the store scenarios cannot be seen in code.
-    note_ru: Продажи, стоящие за сценариями магазина, в коде не видны.
+    finding: mfd-cocoa-cause-not-article
+  links_code: []
   links_other_hubs: []
   open_questions_en:
   - 'Which definition of ''NFT market'' should the repository adopt: DappRadar trading volume or CryptoSlam sales volume?'

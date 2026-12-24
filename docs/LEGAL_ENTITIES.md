@@ -14,7 +14,7 @@
 
 ## Legal Entities & Registry Verification
 
-**ASRP operates as a multi-jurisdiction group.** The two legal entities currently in scope are: the U.S. operational **ASRP LLC** (Florida, active since 2017), and **ТОО ПНИР** in Kazakhstan (Baikonur, 2024), which serves as the address for patent correspondence. The Florida and Kazakhstan entities are verifiable through public registries. The former **United Kingdom entity** was dissolved in 2019; no reinstatement is documented.
+**ASRP operates as a multi-jurisdiction group.** The two legal entities currently in scope are: the U.S. operational **ASRP LLC** (Florida, active since 2017), and <!-- claim:s-legal-pnir-2024 -->**ТОО ПНИР** in Kazakhstan (Baikonur, 2024)<!-- /claim:s-legal-pnir-2024 -->, which serves as the address for patent correspondence. The Florida and Kazakhstan entities are verifiable through public registries. <!-- claim:s-legal-uk-dissolved -->The former **United Kingdom entity** was dissolved in 2019; no reinstatement is documented.<!-- /claim:s-legal-uk-dissolved -->
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/12-company-epochs-mobile.en.svg"><img src="assets/diagrams/12-company-epochs.en.svg" alt="Legal entities: registration epochs"></picture>
 
@@ -56,7 +56,7 @@ Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): 27 Jan 2024, ■ f
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
 
-> The patent applications (7 applications in 6 families: 6 national with Kazpatent and 1 PCT, deemed withdrawn; none granted) are filed by the individual inventors; no assignment to an ASRP company is documented, and «ТОО ПНИР» is only the **address for patent correspondence**. Applicants and the authority to dispose of each application are established by that application's documents; a confirmed chain of title is not presented in this overview. The Florida LLC, ASRP LLC, is the **legal and operational / commercial** entity (Tesla Business Program, DARPA BAA, USD contracting).
+> The patent applications (<!-- claim:s-legal-patents-7-6-not-granted -->7 applications in 6 families: 6 national with Kazpatent and 1 PCT, deemed withdrawn; none granted<!-- /claim:s-legal-patents-7-6-not-granted -->) are filed by the individual inventors; <!-- claim:s-legal-no-assignment -->no assignment to an ASRP company is documented<!-- /claim:s-legal-no-assignment -->, and «ТОО ПНИР» is only the **address for patent correspondence**. Applicants and the authority to dispose of each application are established by that application's documents; a confirmed chain of title is not presented in this overview. The Florida LLC, ASRP LLC, is the **legal and operational / commercial** entity (Tesla Business Program, DARPA BAA, USD contracting).
 
 #### Ownership, UBO and corporate-affiliation disclaimer
 

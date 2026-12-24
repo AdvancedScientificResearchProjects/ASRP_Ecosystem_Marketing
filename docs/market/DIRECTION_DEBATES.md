@@ -131,7 +131,7 @@ Per direction, register rows cited under For, under Against and as open items. O
 
 ## 2. Scholarly publishing
 
-*Project component: the ASRP.science journal. The project values it on a cost basis and models revenue per year, and states it holds a Crossref DOI prefix and has 3 published articles (`docs/VALUATION.md`, model figures, not checked). Outcomes are recorded for four of the seventeen player rows, covering three incumbents, all profitable: Springer Nature, RELX / Elsevier and Wiley [R7-P11, R7-P12, R7-P13, R20-P21].*
+*Project component: the ASRP.science journal. The project values it on a cost basis and models revenue per year, and <!-- claim:s-mkt-journal-3-articles -->states it holds a Crossref DOI prefix and has 3 published articles<!-- /claim:s-mkt-journal-3-articles --> (`docs/VALUATION.md`, model figures, not checked). Outcomes are recorded for four of the seventeen player rows, covering three incumbents, all profitable: Springer Nature, RELX / Elsevier and Wiley [R7-P11, R7-P12, R7-P13, R20-P21].*
 
 ### For
 
@@ -321,7 +321,7 @@ Per direction, register rows cited under For, under Against and as open items. O
 
 ## 7. Aquaculture and caviar
 
-*Project component: the Hyperbolic Field Fish Caviar study, which is planned, not started; a context direction. Outcomes are recorded for four of the five player rows: the largest caviar producer profitable [R2-P11, SECONDARY; R15-P12], Benchmark Genetics acquired [R2-P12] and Mowi, the salmon farmer, profitable, with operational EBIT of 727 EUR million in FY2025 [R27-P08, R35-032].*
+*Project component: <!-- claim:s-mkt-caviar-planned -->the Hyperbolic Field Fish Caviar study, which is planned, not started<!-- /claim:s-mkt-caviar-planned -->; a context direction. Outcomes are recorded for four of the five player rows: the largest caviar producer profitable [R2-P11, SECONDARY; R15-P12], Benchmark Genetics acquired [R2-P12] and Mowi, the salmon farmer, profitable, with operational EBIT of 727 EUR million in FY2025 [R27-P08, R35-032].*
 
 ### For
 
@@ -549,7 +549,7 @@ Per direction, register rows cited under For, under Against and as open items. O
 
 ## 13. NFTs, tokenised assets and token issuance
 
-*Project components: ASRP.exchange and Kapusta.money. The project models NFT publication-token sales of $5–20K [C19] and a token sale as base-year lines, and states no token is issued and no exchange is live (`docs/VALUATION.md`). Outcomes are recorded for two of the player rows, both large platforms and both profitable: Coinbase [R20-P24] and the Apple App Store [R21-P08].*
+*Project components: ASRP.exchange and Kapusta.money. The project models NFT publication-token sales of $5–20K [C19] and a token sale as base-year lines, and <!-- claim:s-mkt-exchange-not-live -->states no token is issued and no exchange is live<!-- /claim:s-mkt-exchange-not-live --> (`docs/VALUATION.md`). Outcomes are recorded for two of the player rows, both large platforms and both profitable: Coinbase [R20-P24] and the Apple App Store [R21-P08].*
 
 ### For
 

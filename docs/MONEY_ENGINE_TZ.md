@@ -300,8 +300,8 @@ Publications and open research = trust
 ## 6. Sources
 
 - Banchenko et al. (2023), МЭЖ, DOI 10.55186/2413046X_2023_8_8_414<br>*Used for:* Banchenko Market concept, 4 NFT models, 5.6%/yr growth
-- Banchenko et al. (2025), RG 388438082<br>*Used for:* GMS/GFS architecture, consciousness-state tokens
-- AiF Samara (10 Jun 2024), "Dream Economy"<br>*Used for:* Public market description, cocoa +90%, stress correction, OS diet
+- Banchenko et al. (2025), RG 388438082<br>*Used for:* GMS/GFS architecture, consciousness-state tokens<!-- /claim:s-tz-paper-gmsgfs-rg -->
+- AiF Samara (10 Jun 2024), "Dream Economy"<br>*Used for:* Public market description, <!-- claim:s-tz-aif-cocoa -->cocoa +90%<!-- /claim:s-tz-aif-cocoa -->, stress correction, OS diet
 - FINANCIAL_LEDGER.csv (DD repo)<br>*Used for:* DARPA 3×$1,999,000, NCI $300,500 — calibration for contour 5
 - docs/VALUATION.md v2.6<br>*Used for:* All measured values, scenarios, revenue lines
 - Owner verbal description (2026-12-01)<br>*Used for:* Censor-sensitives, crystal→course referral, dreams→GMS→GFS→sales, UAP→training→contract

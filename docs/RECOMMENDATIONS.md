@@ -60,7 +60,7 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 
 **8.** **asrp.science** · Priority: 🟡 medium
 
-- *Finding:* No editorial-board page, no ISSN number published, indexing pending
+- *Finding:* <!-- claim:s-rec-science-no-board-issn -->No editorial-board page, no ISSN number published, indexing pending<!-- /claim:s-rec-science-no-board-issn -->
 - *Recommendation:* Add editorial board + ISSN + DOAJ/OpenAIRE applications; publish the Crossref DOI prefix 10.66082 on the site
 - *Valuation impact:* Each step re-rates the journal platform analogy ($50K → $80–100K per the valuation)
 

@@ -292,7 +292,7 @@ Best-evidenced segment and channel: authors paying open-access charges, whose pr
 
 ## 7. Tokens, NFT, GMS marketplace (ASRP.exchange, Kapusta.money) and GFS forecasts
 
-Project statement: NFT publication tokens and a Kapusta token sale are "launch-scenario only; no token is issued, no exchange is live" (`docs/VALUATION.md`). Year-one lines are the project's model, not prices: NFT publication tokens USD 5-20K base [C19 (project statement)]. Slice TAM inputs are the project's judgement [C12 (project statement), C13 (project statement)]. GFS "cannot be measured here" (analysis code private); the base-year forecast sales line is a model.
+Project statement: <!-- claim:s-mkt-token-launch-only -->NFT publication tokens and a Kapusta token sale are "launch-scenario only; no token is issued, no exchange is live"<!-- /claim:s-mkt-token-launch-only --> (`docs/VALUATION.md`). Year-one lines are the project's model, not prices: NFT publication tokens USD 5-20K base [C19 (project statement)]. Slice TAM inputs are the project's judgement [C12 (project statement), C13 (project statement)]. GFS "cannot be measured here" (analysis code private); the base-year forecast sales line is a model.
 
 <details><summary><b>Steps by geography — 4 steps × 3 geographies</b></summary>
 
@@ -412,7 +412,7 @@ Best-evidenced segment and channel: Kazakhstan grant programmes as a funding rou
 
 ## 10. Research services and B2B verticals from TARGET_MARKETS.md
 
-Project statement: outreach targets for the hyperbolic-field "biological response modulation" platform; the project's evidence table marks every pitch KPI, "contacted", "active negotiations", "initial partner overlap" and "DARPA portal active" NOT VERIFIED. No research-service price is stated anywhere. Adjacent price anchors are programme ceilings: SBIR Phase I "$335,937" and Phase II "$2,239,578" [R11-001, R11-002]; EIC grant "up to EUR 2.5M" [R30-107]; NATO DIANA "€100,000" per innovator in one challenge [R11-009]; QazInnovations and Science Fund ceilings in section 9.
+Project statement: outreach targets for the hyperbolic-field "biological response modulation" platform; <!-- claim:mcs-gap-cortical-labs -->the project's evidence table marks every pitch KPI, "contacted", "active negotiations", "initial partner overlap" and "DARPA portal active" NOT VERIFIED.<!-- /claim:mcs-gap-cortical-labs --> No research-service price is stated anywhere. Adjacent price anchors are programme ceilings: SBIR Phase I "$335,937" and Phase II "$2,239,578" [R11-001, R11-002]; EIC grant "up to EUR 2.5M" [R30-107]; NATO DIANA "€100,000" per innovator in one challenge [R11-009]; QazInnovations and Science Fund ceilings in section 9.
 
 ### 10a. Cultured meat and cell-based nutrition
 

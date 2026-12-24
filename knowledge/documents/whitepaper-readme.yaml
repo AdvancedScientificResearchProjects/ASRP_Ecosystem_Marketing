@@ -56,93 +56,83 @@ document:
     evidence: whitepaper/README.md:59
   links_research:
   - target: research-hub:t-hub-reports
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:66a6f43e2c9b7ddf49f6e6f4d2484bd21147b06264ad1a0950d4f7e0862223cd', ru: 'h1:e0bab7bca9d0330231287e1139b303bb19d590127a6be65bb6d15457d1ca1726'}}
     relation: qualifies
     strength: thematic
     finding: wp-family-published-works
     note_en: 'Hub thesis: the reports are ASRP''s own, mostly self-published and self-cited publications.'
     note_ru: 'Тезис хаба: отчёты - собственные, в основном самоизданные и самоцитируемые публикации ASRP.'
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-371b6d559378
     relation: disputed_by
-    finding: wp-row-1-inspira-x
     strength: unknown
-  - target: inspira-x:(closed ASRP materials)
-    relation: disputed_by
     finding: wp-row-1-inspira-x
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-34d88eef6929
     relation: disputed_by
+    strength: unknown
+    finding: wp-row-1-inspira-x
+  - target: closed
+    key: g-8dfcb8b43b0b
+    relation: disputed_by
+    strength: unknown
     finding: wp-gmsgfs-doi
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-13b457b0074e
     relation: same_topic
-    finding: wp-row-5-forecasting
     strength: unknown
-  - target: research-hub:(closed ASRP materials)
+    finding: wp-row-5-forecasting
+  - target: closed
+    key: g-9e76f1ea59b9
     relation: qualifies
-    finding: wp-row-5-forecasting
     strength: unknown
-  - target: research-hub:(closed ASRP materials)
+    finding: wp-row-5-forecasting
+  - target: closed
+    key: g-528b87d3d67a
     relation: explains
+    strength: unknown
     finding: wp-two-linked-papers
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-df6168e82336
     relation: qualifies
+    strength: unknown
     finding: wp-row-3-gmsgfs
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-05d46f7fdd91
     relation: disputed_by
+    strength: unknown
     finding: wp-mental-object
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-66e1e701f336
     relation: qualifies
+    strength: unknown
     finding: wp-abstract-transfer
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-e5ef6ce7bd6a
     relation: qualifies
+    strength: unknown
     finding: wp-row-2-bci
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-773cee3ee026
     relation: qualifies
+    strength: unknown
     finding: wp-row-4-grivtsova
-    strength: unknown
-  - target: banchenko-dream-research:(closed ASRP materials)
+  - target: closed
+    key: g-8fa55a707c55
     relation: explains
+    strength: unknown
     finding: wp-row-6-dream-sync
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-3bb144a86f5e
     relation: qualifies
+    strength: unknown
     finding: wp-row-7-econ
-    strength: unknown
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-8f4950a911ba
     relation: qualifies
-    finding: wp-external-3d-time
     strength: unknown
-  links_code:
-  - target: media-science:st-science-self-published-doi-own-prefix
-    relation: contradicted_by
-    note_en: Code confirms the Inspira-X article's DOI sits under ASRP's own prefix and is typed 'dataset' with no ISSN; this
-      contradicts 'journal-published' for row 1.
-    note_ru: Код подтверждает, что DOI статьи Inspira-X - под собственным префиксом ASRP, тип «dataset», без ISSN; это противоречит
-      «journal-published» для строки 1.
-  - target: media-science:st-science-peer-reviewed
-    relation: contradicted_by
-    note_en: ASRP.science code has only internal staff review; ASRP Science items cannot be called peer-reviewed.
-    note_ru: В коде ASRP.science только внутренний штатный просмотр; материалы ASRP Science нельзя называть рецензируемыми.
-  - target: media-science:cap-science-doi-registration
-    relation: undecided
-    note_en: The Crossref deposit service is built but not deployed; the three ASRP Science DOIs may have been deposited by
-      hand.
-    note_ru: Сервис депозита в Crossref построен, но не развёрнут; три DOI ASRP Science могли быть внесены вручную.
-  - target: gfs-gms-exchange:st-gms-whitepaper-implemented
-    relation: contradicted_by
-    note_en: The whitepaper says GMS modules are partly implemented; code has no GMS code, only the GFS text-analysis engine
-      is real.
-    note_ru: Белая книга говорит о частичной реализации модулей GMS; кода GMS нет, реален лишь движок анализа текста GFS.
-  - target: gfs-gms-exchange:st-gms-design-on-paper
-    relation: confirmed_by
-    note_en: Code confirms GMS is a design on paper, matching the hub and not the page's 'Mental Object' marketplace wording.
-    note_ru: Код подтверждает, что GMS - проект на бумаге; это совпадает с хабом, но не с формулировкой страницы о рынке Mental
-      Object.
+    finding: wp-external-3d-time
+  links_code: []
   links_other_hubs: []
   open_questions_en:
   - 'Which journal and which author list does the economic paper (row 7) really have: the 2024 page entry or the 2023 Crossref

@@ -12,7 +12,7 @@
 
 ---
 
-Экосистема ASRP и её модель монетизации базируются на **семье публикаций на ResearchGate**, подготовленных ядром команды ASRP. Большинство канонических работ до принятия прошли несколько отказов журналов (обычно 4–5, по словам проекта); все опубликованы в журналах, кроме статьи об Inspira-X, **опубликованной под собственным импринтом ASRP (ASRP Science)**, и **технического отчёта по BCI / нейроинтерфейсам**, выпущенного как отчёт (журнальная статья готовится). Ниже — три флагманских саммари, затем полный список публикаций и карта соответствия разделов статей разделам маркетингового README.
+Экосистема ASRP и её модель монетизации базируются на **семье публикаций на ResearchGate**, подготовленных ядром команды ASRP.<!-- /claim:wp-family-published-works --> <!-- claim:wp-rejections-4-5 -->Большинство канонических работ до принятия прошли несколько отказов журналов (обычно 4–5, по словам проекта)<!-- /claim:wp-rejections-4-5 -->; все опубликованы в журналах, <!-- claim:s-wp-inspira-self-published -->кроме статьи об Inspira-X, **опубликованной под собственным импринтом ASRP (ASRP Science)**<!-- /claim:s-wp-inspira-self-published -->, и **технического отчёта по BCI / нейроинтерфейсам**, выпущенного как отчёт (журнальная статья готовится). Ниже — три флагманских саммари, затем полный список публикаций и карта соответствия разделов статей разделам маркетингового README.
 
 > 💛 **Поддержать исследования:** **<https://asrp.tech/en/patrons>** · **<https://asrp.tech/ru/patrons>** · 7 уровней меценатства финансируют следующую серию публикаций.
 
@@ -20,54 +20,54 @@
 
 ## Архитектурная статья GMS / GFS — октябрь 2024 → январь 2025
 
-> Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. **Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — "right-brain technologies" based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: "Banchenko-Market" (Global Market of Lucid Dreams and Other Transcendental States of Consciousness).**
+> Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. <!-- claim:s-wp-gmsgfs-title -->**Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — "right-brain technologies" based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: "Banchenko-Market" (Global Market of Lucid Dreams and Other Transcendental States of Consciousness).**<!-- /claim:s-wp-gmsgfs-title -->
 
-- **Препринт (октябрь 2024):** https://www.researchgate.net/publication/384668260
+- **Препринт (октябрь 2024):** https://www.researchgate.net/publication/384668260<!-- /claim:wp-gmsgfs-preprint-dates -->
 - **Расширенный препринт:** https://www.researchgate.net/publication/384706504
-- **Опубликованная статья:** https://www.researchgate.net/publication/388438082 · *Journal of Investment Banking and Finance*, январь 2025
+- **Опубликованная статья:** https://www.researchgate.net/publication/388438082 · *Journal of Investment Banking and Finance*, январь 2025<!-- /claim:s-wp-gmsgfs-published -->
 - **DOI:** [10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) (журнальная статья) · Регистрация OSF: [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU)
-- **История подачи:** Подавалась в журналы, аффилированные со Stanford и Oxford, до публикации в *Journal of Investment Banking and Finance*.
+- **История подачи:** Подавалась в журналы, аффилированные со Stanford и Oxford, до публикации в *Journal of Investment Banking and Finance*.<!-- /claim:wp-stanford-oxford-gmsgfs -->
 - **Лицензия:** Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
 ## Экономическая статья Banchenko-Market
 
-> Banchenko D., Ovseannicova V., Kapustin M., Bilovodenko V., Savelev I., Grivtsova I. **Funding for Fundamental Science Research Based on Blockchain Technologies — Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness Market).**
+> Banchenko D., Ovseannicova V., Kapustin M., Bilovodenko V., Savelev I., Grivtsova I. <!-- claim:s-wp-econ-paper -->**Funding for Fundamental Science Research Based on Blockchain Technologies — Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness Market).**<!-- /claim:s-wp-econ-paper -->
 
 - **ResearchGate:** https://www.researchgate.net/publication/378492156
 - **Лицензия:** CC BY-NC-ND 4.0.
-- **Охват:** Определяет блокчейн-архитектуру финансирования фундаментальной науки и позиционирует *Banchenko-Market* как экономический слой — половину модели, связанную с монетизацией и распределением капитала, которую октябрьская статья 2024 развивает далее.
-- **Примечание к публикации:** Ряд крупных журналов отказались публиковать статью. **История подач и отказов (по CEO):** подавалась в журналы **Казахстана, Украины, США (издания, аффилированные со Stanford) и Великобритании (издания, аффилированные с Oxford)** — все отказали. Единственный журнал с высоким квартилем согласился принять нестандартную рамку. Полный нарратив подач — у Михаила Капустина (CTO). Поэтому экономическая модель ASRP опирается на две связанные статьи — ранняя описывает механику финансирования, октябрьская — технологическую архитектуру.
+- **Охват:** <!-- claim:wp-econ-scope -->Определяет блокчейн-архитектуру финансирования фундаментальной науки и позиционирует *Banchenko-Market* как экономический слой — половину модели, связанную с монетизацией и распределением капитала, которую октябрьская статья 2024 развивает далее.<!-- /claim:wp-econ-scope -->
+- **Примечание к публикации:** Ряд крупных журналов отказались публиковать статью. <!-- claim:wp-econ-refused-per-founder -->**История подач и отказов (по CEO):** подавалась в журналы **Казахстана, Украины, США (издания, аффилированные со Stanford) и Великобритании (издания, аффилированные с Oxford)** — все отказали.<!-- /claim:wp-econ-refused-per-founder --> <!-- claim:s-wp-econ-high-quartile -->Единственный журнал с высоким квартилем согласился принять нестандартную рамку.<!-- /claim:s-wp-econ-high-quartile --> Полный нарратив подач — у Михаила Капустина (CTO). <!-- claim:wp-two-linked-papers -->Поэтому экономическая модель ASRP опирается на две связанные статьи — ранняя описывает механику финансирования, октябрьская — технологическую архитектуру.<!-- /claim:wp-two-linked-papers -->
 
 ## Методология синхронизации сновидений — январь 2024 → опубликована
 
-> Banchenko D., Kapustin M., Burilova T., Shishkin L. **Application of the "Banchenko Dream Synchronization Mnemonics Method" for Joint Synchronization of Dream Elements (including Lucid Dreams) within the "Blokhin Dream Network Concept" and Analysis of Results based on the "Kapustin Dream Match Search AI Model".**
+> Banchenko D., Kapustin M., Burilova T., Shishkin L. <!-- claim:s-wp-dreamsync-paper -->**Application of the "Banchenko Dream Synchronization Mnemonics Method" for Joint Synchronization of Dream Elements (including Lucid Dreams) within the "Blokhin Dream Network Concept" and Analysis of Results based on the "Kapustin Dream Match Search AI Model".**<!-- /claim:s-wp-dreamsync-paper -->
 
-- **Препринт (январь 2024):** https://www.researchgate.net/publication/377492383
+- **Препринт (январь 2024):** https://www.researchgate.net/publication/377492383<!-- /claim:wp-dream-sync-facts -->
 - **Опубликованная статья:** https://www.researchgate.net/publication/378492219
 - **Лицензия:** CC BY.
 - **Связь с октябрьской статьёй:** Эта статья вводит фундаментальную методологию синхронизации сновидений, которую октябрьская статья позже формализует внутри архитектуры GMS/GFS.
 
-PDF не хранятся в этом репозитории (опубликованы на ResearchGate / OSF под лицензиями, указанными у каждой статьи). Полный текст каждой статьи — по ссылкам выше.
+PDF не хранятся в этом репозитории<!-- /claim:wp-pdfs-not-committed --> (опубликованы на ResearchGate / OSF под лицензиями, указанными у каждой статьи). Полный текст каждой статьи — по ссылкам выше.
 
 ---
 
 <a name="-complete-publication-list--полный-список-публикаций"></a>
 ## Полный список публикаций
 
-Все канонические публикации ASRP на ResearchGate, дедуплицированные по версиям (препринт / расширенная / журнальная), — это **подмножество ResearchGate** (8 работ). Всего [Научный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.ru.md) перечисляет **11 публикаций и отчётов** (10 с DOI; 3 под собственным префиксом ASRP 10.66082). Отсортированы по дате (новые первые). Все опубликованы, **кроме технического отчёта по BCI / нейроинтерфейсам** — сейчас выпущен как отчёт (журнальная статья готовится); статья по Inspira-X издана самим ASRP Science (DOI 10.66082/asrp-2026-001).
+Все канонические публикации ASRP на ResearchGate, дедуплицированные по версиям (препринт / расширенная / журнальная), — это **подмножество ResearchGate** (8 работ). <!-- claim:s-wp-publications-11-3-imprint -->Всего [Научный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.ru.md) перечисляет **11 публикаций и отчётов** (10 с DOI; 3 под собственным префиксом ASRP 10.66082).<!-- /claim:s-wp-publications-11-3-imprint --> Отсортированы по дате (новые первые). Все опубликованы, **кроме технического отчёта по BCI / нейроинтерфейсам** — сейчас выпущен как отчёт (журнальная статья готовится); <!-- claim:s-wp-inspira-doi -->статья по Inspira-X издана самим ASRP Science (DOI 10.66082/asrp-2026-001)<!-- /claim:s-wp-inspira-doi -->.
 
 | # | Канонический topic | Авторы | Версии | Статус |
 |---|---|---|---|---|
-| 1 | **Clinical Validation of the Inspira-X System** — Methodology for Correcting Breathing Patterns via Biofeedback | Banchenko D. и др. | [RG 404163473](https://www.researchgate.net/publication/404163473) | ✅ Статья, издана самим ASRP Science ([10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001)) |
-| 2 | **A Technological Review of BCI Systems and Neural Interfaces** — ASRP Research Group report. Технологический обзор систем BCI и нейроинтерфейсов | Banchenko D. и др. | [RG 396126506](https://www.researchgate.net/publication/396126506) | 🟡 Технический отчёт (готовится статья) |
+| 1 | <!-- claim:s-wp-row-inspira-title -->**Clinical Validation of the Inspira-X System** — Methodology for Correcting Breathing Patterns via Biofeedback<!-- /claim:s-wp-row-inspira-title --> | Banchenko D. и др. | [RG 404163473](https://www.researchgate.net/publication/404163473) | ✅ Статья, издана самим ASRP Science ([10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001)) |
+| 2 | <!-- claim:s-wp-row-bci -->**A Technological Review of BCI Systems and Neural Interfaces** — ASRP Research Group report. Технологический обзор систем BCI и нейроинтерфейсов<!-- /claim:s-wp-row-bci --> | Banchenko D. и др. | [RG 396126506](https://www.researchgate.net/publication/396126506) | 🟡 Технический отчёт (готовится статья) |
 | 3 | **Technological Transformations — GMS / GFS architectural whitepaper** | Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. | Препринт [384668260](https://www.researchgate.net/publication/384668260) · Расширенный препринт [384706504](https://www.researchgate.net/publication/384706504) · **Опубликованная статья [388438082](https://www.researchgate.net/publication/388438082)** · *Journal of Investment Banking and Finance*, янв. 2025 · [DOI 10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) · Регистрация OSF [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) | ✅ Статья |
-| 4 | **Grivtsova stress diagnostics & management** — as independent method and preparation for inducing lucid dreams within the Banchenko Extended Algorithm; application in the Global Forecasting System | Banchenko D., Grivtsova I., Kapustin M., Savelyev I. | Препринты [382592608](https://www.researchgate.net/publication/382592608) + [383412731](https://www.researchgate.net/publication/383412731) · **Опубликованная статья [394039715](https://www.researchgate.net/publication/394039715)** · *American Journal of Medical and Clinical Research & Reviews*, 5 сентября 2024 | ✅ Статья |
-| 5 | **Forecasting Social, Geopolitical and Economic Events Using the Banchenko-Technology** — Market of Predictions, Lucid Dreams and Other Transcendental States | Banchenko D., Grivtsova I., Kapustin M., Savelyev I., Bilovodenko V., Burilova T., Mutsalkhanova-Yushchenko O. и др. (14 авторов) | Версии [381550885](https://www.researchgate.net/publication/381550885) · [381675683](https://www.researchgate.net/publication/381675683) · **[381995064](https://www.researchgate.net/publication/381995064)** · июль 2024 · [DOI 10.33425/2690-8077.1119](https://doi.org/10.33425/2690-8077.1119) | ✅ Статья |
+| 4 | <!-- claim:s-wp-row-grivtsova-title -->**Grivtsova stress diagnostics & management** — as independent method and preparation for inducing lucid dreams within the Banchenko Extended Algorithm; application in the Global Forecasting System<!-- /claim:s-wp-row-grivtsova-title --> | Banchenko D., Grivtsova I., Kapustin M., Savelyev I. | Препринты [382592608](https://www.researchgate.net/publication/382592608) + [383412731](https://www.researchgate.net/publication/383412731) · <!-- claim:s-wp-row-grivtsova -->**Опубликованная статья [394039715](https://www.researchgate.net/publication/394039715)** · *American Journal of Medical and Clinical Research & Reviews*, 5 сентября 2024<!-- /claim:s-wp-row-grivtsova --> | ✅ Статья |
+| 5 | <!-- claim:s-wp-row-forecasting -->**Forecasting Social, Geopolitical and Economic Events Using the Banchenko-Technology** — Market of Predictions, Lucid Dreams and Other Transcendental States<!-- /claim:s-wp-row-forecasting --> | <!-- claim:s-wp-row-forecasting-authors -->Banchenko D., Grivtsova I., Kapustin M., Savelyev I., Bilovodenko V., Burilova T., Mutsalkhanova-Yushchenko O. и др. (14 авторов)<!-- /claim:s-wp-row-forecasting-authors --> | Версии [381550885](https://www.researchgate.net/publication/381550885) · [381675683](https://www.researchgate.net/publication/381675683) · **[381995064](https://www.researchgate.net/publication/381995064)** · <!-- claim:s-wp-row-forecasting-doi -->июль 2024 · [DOI 10.33425/2690-8077.1119](https://doi.org/10.33425/2690-8077.1119)<!-- /claim:s-wp-row-forecasting-doi --> | ✅ Статья |
 | 6 | **Dream-synchronisation methodology** — Banchenko's Mnemonic Dream Synchronization Method within Blokhin's Dreaming Cell Concept, analysis via Kapustin Dream Match Search AI Model | Banchenko D., Kapustin M., Burilova T., Shishkin L. | Препринт [377492383](https://www.researchgate.net/publication/377492383) · **Опубликованная статья [378492219](https://www.researchgate.net/publication/378492219)** | ✅ Статья |
-| 7 | **Banchenko-Market economic whitepaper** — Funding for Fundamental Science Research Based on Blockchain Technologies | Banchenko D., Ovseannicova V., Kapustin M., Bilovodenko V., Savelev I., Grivtsova I. | [RG 378492156](https://www.researchgate.net/publication/378492156) (одна и та же запись RG содержит и препринт, и принятую журнальную версию) · журнал, принявший нестандартную рамку после отказов из KZ / UA / US / UK | ✅ Статья |
-| 8 | **Research on methods of inducing lucid dreaming** within the Banchenko Algorithm framework | Banchenko D. и др. | [RG 370913525](https://www.researchgate.net/publication/370913525) | ✅ Статья |
+| 7 | **Banchenko-Market economic whitepaper** — Funding for Fundamental Science Research Based on Blockchain Technologies | Banchenko D., Ovseannicova V., Kapustin M., Bilovodenko V., Savelev I., Grivtsova I. | [RG 378492156](https://www.researchgate.net/publication/378492156) <!-- claim:wp-row-7-econ -->(одна и та же запись RG содержит и препринт, и принятую журнальную версию)<!-- /claim:wp-row-7-econ --> · журнал, принявший нестандартную рамку после отказов из KZ / UA / US / UK | ✅ Статья |
+| 8 | <!-- claim:s-wp-row-lucid -->**Research on methods of inducing lucid dreaming** within the Banchenko Algorithm framework<!-- /claim:s-wp-row-lucid --> | Banchenko D. и др. | [RG 370913525](https://www.researchgate.net/publication/370913525) | ✅ Статья |
 
-> Лицензии: строки 5, 6 и 8 опубликованы под CC BY; остальные, по словам проекта, — под CC BY-NC-ND 4.0. Профиль лаборатории: [researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) · Профиль основателя: [Denis Banchenko on RG](https://www.researchgate.net/profile/Denis-Banchenko).
+> Лицензии: <!-- claim:s-wp-licences-by-row -->строки 5, 6 и 8 опубликованы под CC BY; остальные, по словам проекта, — под CC BY-NC-ND 4.0<!-- /claim:s-wp-licences-by-row -->. Профиль лаборатории: [researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) · Профиль основателя: [Denis Banchenko on RG](https://www.researchgate.net/profile/Denis-Banchenko).
 
 ---
 
@@ -91,11 +91,11 @@ PDF не хранятся в этом репозитории (опубликов
 
 ## Абстракт
 
-Современные исследования в области передачи и фиксации состояний сознания открывают новые возможности для изучения когнитивных процессов и их объективизации. Статья рассматривает методологические подходы к передаче состояний сознания между субъектами с использованием передовых технологий **нейроинтерфейсов** и квантово-устойчивых блокчейн-систем. Отдельное внимание уделяется объективизации состояний сознания через устойчивые паттерны нейронной активности, фиксируемые методами **электроэнцефалографии (ЭЭГ)**, **магнитоэнцефалографии (МЭГ)** и **функциональной магнитно-резонансной томографии (фМРТ)**. Для обработки и передачи данных применяются алгоритмы **искусственного интеллекта (AI)** — классификация и анализ нейро-сигналов.
+Современные исследования в области передачи и фиксации состояний сознания открывают новые возможности для изучения когнитивных процессов и их объективизации. <!-- claim:wp-abstract-transfer -->Статья рассматривает методологические подходы к передаче состояний сознания между субъектами с использованием передовых технологий **нейроинтерфейсов** и квантово-устойчивых блокчейн-систем.<!-- /claim:wp-abstract-transfer --> Отдельное внимание уделяется объективизации состояний сознания через устойчивые паттерны нейронной активности, фиксируемые методами **электроэнцефалографии (ЭЭГ)**, **магнитоэнцефалографии (МЭГ)** и **функциональной магнитно-резонансной томографии (фМРТ)**. Для обработки и передачи данных применяются алгоритмы **искусственного интеллекта (AI)** — классификация и анализ нейро-сигналов.
 
-Также обсуждается квантовая природа сознания: использование квантовых процессов в мозге для объяснения когнитивных состояний. Связь этих процессов с принципами **суперпозиции** и **запутанности** даёт возможность применять квантовые технологии для передачи данных о состоянии сознания. В рамках исследования предлагаются квантово-устойчивые криптосистемы — например, **Quantum Resistant Ledger (QRL)**, обеспечивающий безопасность передачи данных и защиту от квантовых атак.
+Также обсуждается квантовая природа сознания: использование квантовых процессов в мозге для объяснения когнитивных состояний. Связь этих процессов с принципами **суперпозиции** и **запутанности** даёт возможность применять квантовые технологии для передачи данных о состоянии сознания. <!-- claim:s-wp-abstract-qrl -->В рамках исследования предлагаются квантово-устойчивые криптосистемы — например, **Quantum Resistant Ledger (QRL)**, обеспечивающий безопасность передачи данных и защиту от квантовых атак.<!-- /claim:s-wp-abstract-qrl -->
 
-Авторы намеренно используют термин **нейроинтерфейс**, а не *интерфейс мозг-компьютер (BCI)*, поскольку исследование фокусируется на переносе между биологически обусловленными субъектами, а не на взаимодействии мозга с компьютером.
+Авторы намеренно используют термин **нейроинтерфейс**, а не *интерфейс мозг-компьютер (BCI)*, поскольку исследование фокусируется на переносе между биологически обусловленными субъектами, а не на взаимодействии мозга с компьютером.<!-- /claim:wp-neurointerface-not-bci -->
 
 В заключении обсуждаются этические и философские аспекты передачи состояний сознания, а также перспективы дальнейших исследований интеграции технологий и когнитивных процессов.
 
@@ -103,7 +103,7 @@ PDF не хранятся в этом репозитории (опубликов
 
 ## Ключевые концепции
 
-- **Banchenko-Market** — глобальный рынок осознанных сновидений и трансцендентальных состояний сознания. Биржа, где состояния сознания объективизируются, токенизируются и торгуются как новый класс активов.
+- **Banchenko-Market** — глобальный рынок осознанных сновидений и трансцендентальных состояний сознания. <!-- claim:wp-mental-object -->Биржа, где состояния сознания объективизируются, токенизируются и торгуются как новый класс активов.<!-- /claim:wp-mental-object -->
 
 - **Ментальный Объект** — устойчивый нейронный паттерн, извлечённый из состояния сознания, классифицированный AI и токенизированный на квантово-устойчивом ledger-е.
 
@@ -145,7 +145,7 @@ PDF не хранятся в этом репозитории (опубликов
 
 ### Art-as-currency для межвидового обмена
 
-Авторы ASRP предлагают долгосрочное переосмысление **SPR-сертифицированных произведений искусства** как прото-единицы обмена для гипотетической межвидовой / межцивилизационной торговой системы:
+Авторы ASRP предлагают долгосрочное переосмысление **SPR-сертифицированных произведений искусства** как прото-единицы обмена для гипотетической межвидовой / межцивилизационной торговой системы:<!-- /claim:wp-civilizational-vision -->
 
 - Земля не производит материальных товаров, которые были бы нужны развитым цивилизациям, и привычная валюта им вряд ли будет интересна.
 - Их технологии скорее всего опережают наши — прямой обмен технологий на технологии маловероятен.
@@ -165,18 +165,18 @@ PDF не хранятся в этом репозитории (опубликов
 
 ### Правило коммерческого перевода
 
-В разговорах с галереями, аукционами, коллекционерами и инвесторами **эта цивилизационная рамка заменяется практическим языком**: «измеримый актив», «дополнительный слой оценки», «provenance-плюс-состояние». Цель — сначала занять земной арт-рынок, а затем — если и когда события по контакту материализуются — иметь готовую инфраструктуру.
+В разговорах с галереями, аукционами, коллекционерами и инвесторами **эта цивилизационная рамка заменяется практическим языком**: «измеримый актив», «дополнительный слой оценки», «provenance-плюс-состояние».<!-- /claim:wp-commercial-translation-rule --> Цель — сначала занять земной арт-рынок, а затем — если и когда события по контакту материализуются — иметь готовую инфраструктуру.
 
 ---
 
 <a name="-external-scientific-references--внешние-научные-ссылки"></a>
 ## Внешние научные ссылки
 
-Смежные рецензируемые работы, укрепляющие гиперболический контур онкологических исследований ASRP и рамку темпоральной десинхронизации. **Не авторства ASRP** — внешняя литература, релевантная направлениям, которые ASRP развивает.
+Смежные рецензируемые работы, укрепляющие гиперболический контур онкологических исследований ASRP и рамку темпоральной десинхронизации. <!-- claim:s-wp-external-not-asrp -->**Не авторства ASRP** — внешняя литература, релевантная направлениям, которые ASRP развивает.<!-- /claim:s-wp-external-not-asrp -->
 
 - *Evaluating Hyperbolic Dispersion Materials for Cancer Detection.* Внешняя работа по материалам с гиперболической дисперсией для сенсоров детекции рака. Приводится как литературная поддержка для связки «гиперболические поля + онкология», которую ASRP развивает с терапевтической стороны.
 
-- *Three-Dimensional Time: A Mathematical Framework for Fundamental Physics* · [World Scientific, DOI 10.1142/S2424942425500045](https://www.worldscientific.com/doi/epdf/10.1142/S2424942425500045). Математическая рамка, расширяющая физическое время с одной размерности до трёх. **Релевантность для ASRP:** формализм 3D-времени даёт строгий физический каркас для **гипотезы темпоральной десинхронизации** ASRP в UAP-adjacent онкологии — именно в такого рода теоретическом аппарате понятия «локализованная кривизна пространства-времени на биологических масштабах» и нотация кинетик T₊ / T₋ / Δt (каналы ускорения / замедления; см. [раздел гипотезы в основном README](../docs/PATHS_TO_MONEY_RESEARCH.ru.md#гипотеза-первичного-патогенного-фактора--темпоральная-десинхронизация)) становятся формально разрешимыми, а не метафорическими. Приводится как внешняя теоретическая поддержка, не как работа авторства ASRP.
+- *Three-Dimensional Time: A Mathematical Framework for Fundamental Physics* · [World Scientific, DOI 10.1142/S2424942425500045](https://www.worldscientific.com/doi/epdf/10.1142/S2424942425500045). <!-- claim:s-wp-external-3dt -->Математическая рамка, расширяющая физическое время с одной размерности до трёх.<!-- /claim:s-wp-external-3dt --> **Релевантность для ASRP:** формализм 3D-времени даёт строгий физический каркас для **гипотезы темпоральной десинхронизации** ASRP в UAP-adjacent онкологии — именно в такого рода теоретическом аппарате понятия «локализованная кривизна пространства-времени на биологических масштабах» и нотация кинетик T₊ / T₋ / Δt (каналы ускорения / замедления; см. [раздел гипотезы в основном README](../docs/PATHS_TO_MONEY_RESEARCH.ru.md#гипотеза-первичного-патогенного-фактора--темпоральная-десинхронизация)) становятся формально разрешимыми, а не метафорическими. Приводится как внешняя теоретическая поддержка, не как работа авторства ASRP.
 
 ## Лицензия
 

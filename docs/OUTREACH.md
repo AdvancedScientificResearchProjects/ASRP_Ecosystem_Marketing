@@ -18,7 +18,7 @@
 
 ### Engagement strategy
 
-**The same funnel drives every contact — reverse-engineering competence → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, a Stanford University laboratory) are instances of this pipeline at different stages. Each is a contact only: none is a partnership, agreement, endorsement or negotiation confirmed by the other side. Private individuals are not named on this page.
+**The same funnel drives every contact — reverse-engineering competence → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, a Stanford University laboratory) are instances of this pipeline at different stages. <!-- claim:rd-contacts-not-confirmed -->Each is a contact only: none is a partnership, agreement, endorsement or negotiation confirmed by the other side.<!-- /claim:rd-contacts-not-confirmed --> Private individuals are not named on this page.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/16-engagement-funnel-mobile.en.svg"><img src="assets/diagrams/16-engagement-funnel.en.svg" alt="ASRP engagement strategy — open research → LinkedIn → negotiation"></picture>
 
@@ -36,7 +36,7 @@ Eight-step funnel in two rows; status per step. 1 Reverse engineering (internal 
 - *Scale / rating:* Tier-1 DoD RDT&E facility · largest energetics R&D laboratory in the U.S. Department of Defense · approx. 1,900 federal employees + extensive contractor base; historic annual operating budget in the **~$1 B range** across RDT&E and working-capital fund lines (public DoD budget disclosures).
 - *Channel:* a public LinkedIn post (personal opinion of its author, not of NSWC IHD) on an 11-case cluster of deaths/disappearances among scientists (2022–2026)
 - *Reaction type:* public LinkedIn engagement in the post's thread — **comment-level interaction** (provisional, based on an internal note of the founder).
-- *ASRP response:* References to `UAP_Reverse_Engineering_Study` and `Hyperbolic_Field_BloodPlasma_Study` repositories were provided.
+- *ASRP response:* <!-- claim:s-out-nswc-repos-sent -->References to `UAP_Reverse_Engineering_Study` and `Hyperbolic_Field_BloodPlasma_Study` repositories were provided.<!-- /claim:s-out-nswc-repos-sent -->
 - *Feedback:* feedback received (owner-reported); further engagement pending.
 - *Relationship:* contact with one individual, not with NSWC IHD as an organisation; no partnership, agreement or endorsement. NSWC IHD has made no statement about ASRP.
 
@@ -45,7 +45,7 @@ Eight-step funnel in two rows; status per step. 1 Reverse engineering (internal 
 - *Actor:* Cortical Labs — established biocomputing company (well-known in the biological-AI sector; not a no-name actor — details publicly discoverable)
 - *Organisation:* Melbourne, Australia · biocomputing pioneer (organoid-on-silicon) · DishBrain platform (neuron-silicon hybrid compute)
 - *Channel:* GitHub publication of `Hyperbolic_Field_BloodPlasma_Study` → LinkedIn content distribution aligned with Cortical Labs' own sector hype window
-- *Engagement strategy:* (1) open scientific publication (`Hyperbolic_Field_BloodPlasma_Study`, reproduced by V. Ovseannicova, raw data + analysis public) → (2) LinkedIn content wave during Cortical Labs' own hype window → (3) comment / direct outreach → (4) inbound response → (5) talks (no agreement).
+- *Engagement strategy:* (1) <!-- claim:tr-plasma-reproduced -->open scientific publication (`Hyperbolic_Field_BloodPlasma_Study`, reproduced by V. Ovseannicova, raw data + analysis public)<!-- /claim:tr-plasma-reproduced --> → (2) LinkedIn content wave during Cortical Labs' own hype window → (3) comment / direct outreach → (4) inbound response → (5) talks (no agreement).
 - *Trigger:* ASRP plasma-coagulation dataset (reproduced by V. Ovseannicova) surfaced during the hype cycle; alignment with Cortical Labs' biological-substrate work
 - *ASRP entry:* LinkedIn content wave + direct outreach
 - *Signal:* Two-way engagement initiated — bilateral messaging active
@@ -59,8 +59,8 @@ Eight-step funnel in two rows; status per step. 1 Reverse engineering (internal 
 - *Trigger:* ASRP positioning around rare cancers with atypical field-mediated pathology (including UAP-associated cases) + documented NCI SBIR FY26 track (see [Track Record #9](TRACK_RECORD.md)).
 - *Messages:* private correspondence, not quoted here.
 - *Follow-up:* same-day scientific-position letter sent to the lab office outlining ASRP's hypothesis (temporal desynchronization as primary pathogenic factor in UAP-adjacent oncology), NCI submission backstory, and current experimental status (prototypes, documented data, publication deliberately delayed for IP reasons).
-- *Artefact sent:* Photo of three plasma-fibrin test tubes illustrating temporal regimes: `T₀` (control) · `T₊` (accelerated kinetics, Δt > 0) · `T₋` (decelerated kinetics, Δt < 0); relation `T₊ ≫ T₀ ≫ T₋`. Effects reproducible without thermal, chemical or ionizing exposure. This notation maps 1:1 onto ASRP's internal Channel-19 (acceleration) and Channel-21 (deceleration) taxonomy.
-- *Status:* no response recorded as of 2026-Q2. Contact only: no collaboration, review or endorsement by Stanford University or the lab.
+- *Artefact sent:* Photo of three plasma-fibrin test tubes illustrating temporal regimes: `T₀` (control) · `T₊` (accelerated kinetics, Δt > 0) · `T₋` (decelerated kinetics, Δt < 0); relation `T₊ ≫ T₀ ≫ T₋`. <!-- claim:s-out-effects-reproducible -->Effects reproducible without thermal, chemical or ionizing exposure.<!-- /claim:s-out-effects-reproducible --> This notation maps 1:1 onto ASRP's internal Channel-19 (acceleration) and Channel-21 (deceleration) taxonomy.
+- *Status:* <!-- claim:s-out-stanford-no-response -->no response recorded as of 2026-Q2<!-- /claim:s-out-stanford-no-response -->. Contact only: no collaboration, review or endorsement by Stanford University or the lab.
 
 ### 4. Investor outreach log — pending source list
 
@@ -80,7 +80,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · The NSWC IHD actor interacted with ASRP at comment level in the post thread (page marks this provisional)<br>*Evidence:* the post URL returned 200, which does not show who commented; the basis is the founder telling a colleague to "look at the comments"
 - **NOT VERIFIED** · ASRP supplied the UAP and Blood Plasma repository references; feedback was received<br>*Evidence:* none on this page; no comment text, screenshot or reply
 - **NOT VERIFIED** · Cortical Labs is an established biocomputing company in Melbourne with the DishBrain platform<br>*Evidence:* none on this page ("publicly discoverable"); no link
-- **VERIFIED** · Hyperbolic_Field_BloodPlasma_Study repository is public<br>*Evidence:* GitHub URL returned 200 on 2026-11-17
+- **VERIFIED** · <!-- claim:s-out-plasma-repo-public -->Hyperbolic_Field_BloodPlasma_Study repository is public<!-- /claim:s-out-plasma-repo-public --><br>*Evidence:* GitHub URL returned 200 on 2026-11-17
 - **NOT VERIFIED** · Cortical Labs engaged after the LinkedIn wave: two-way messaging, talks with no agreement (2026-Q2)<br>*Evidence:* none on this page; private correspondence, no statement by Cortical Labs
 - **NOT VERIFIED** · A Stanford principal investigator replied briefly to the CEO's LinkedIn message on 4 Feb 2026 and referred ASRP to the lab office<br>*Evidence:* none on this page; private LinkedIn messages, not published
 - **NOT VERIFIED** · A same-day letter to the lab office and a photo of three plasma-fibrin tubes (T0, T+, T-) were sent; effects reproducible without thermal, chemical or ionizing exposure<br>*Evidence:* none on this page; letter and photo are not in this repository

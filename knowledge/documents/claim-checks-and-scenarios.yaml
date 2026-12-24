@@ -62,28 +62,12 @@ document:
       с Cortical Labs остаются неподтверждёнными.
     evidence: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:143
   links_research:
-  - target: research-hub:(closed ASRP materials)
+  - target: closed
+    key: g-d410123a2f32
     relation: same_topic
-    finding: mcs-gap-cortical-labs
     strength: unknown
-  links_code:
-  - target: media-science:cap-science-paid-access-tech
-    relation: undecided
-    note_en: Paid access through Tech exists in code but is off or unevidenced; whether any paid article exists cannot be
-      decided from code (assumption A01).
-    note_ru: Платный доступ через Tech в коде есть, но выключен или не подтверждён; существует ли платная статья, из кода
-      не решить (допущение A01).
-  - target: school:cap-school-payments-one-time
-    relation: undecided
-    note_en: One-time payments are implemented on the school side; the count of paid enrolments is a data question (assumption
-      A02).
-    note_ru: Разовые платежи реализованы на стороне школы; число оплаченных записей - вопрос данных (допущение A02).
-  - target: media-science:st-science-issn-absent
-    relation: confirmed_by
-    note_en: Code confirms no ISSN, which bears on the page's note that a non-indexed journal has no evidenced pricing power
-      (S01).
-    note_ru: Код подтверждает отсутствие ISSN, что относится к замечанию страницы о неиндексируемом журнале без подтверждённой
-      ценовой силы (S01).
+    finding: mcs-gap-cortical-labs
+  links_code: []
   links_other_hubs: []
   open_questions_en:
   - Is the affiliate sale of docs/TRACK_RECORD.md recorded anywhere that the market work could use as a record for assumption
