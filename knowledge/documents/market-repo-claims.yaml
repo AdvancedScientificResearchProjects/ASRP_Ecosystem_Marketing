@@ -58,27 +58,18 @@ document:
     note_ru: Находки 4, 5, 6, 7, 10 пересказывают C01, C04, C02, C06, C09.
     evidence: thematic
   links_research:
-  - target: research-hub:c-asrp-names-reused-for-different-things
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: thematic
     finding: mrc-c06-unconfirmed
-    note_en: 'Hub: ''Banchenko-Market'' names an NFT research-funding model in one text and a consciousness-state marketplace
-      in another; the cocoa claim leans on the article of that name.'
-    note_ru: 'Хаб: «Banchenko-Market» называет в одном тексте модель финансирования исследований через NFT, в другом - рынок
-      состояний сознания; утверждение о какао опирается на статью с этим названием.'
-  - target: research-hub:c-dream-market-not-deployed
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: thematic
     finding: mrc-c12-not-checked
-    note_en: 'Hub: the consciousness-state exchange is a conceptual proposal, not an operating market; the NFT TAM it feeds
-      is unchecked.'
-    note_ru: 'Хаб: биржа состояний сознания - концепция, а не работающий рынок; питаемый ею TAM NFT не проверен.'
-  - target: research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: mrc-c09-unconfirmed
-    note_en: Hub concerns the crystal's effect; this row concerns only its price.
-    note_ru: Хаб касается эффекта кристалла; эта строка - только его цены.
+    strength: unknown
   links_code:
   - target: art-tech-core:cap-art-catalog-and-purchase
     relation: undecided

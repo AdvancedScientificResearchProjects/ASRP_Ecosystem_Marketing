@@ -3,7 +3,7 @@
 
 What this repository says about the ASRP ecosystem as a whole, how it grades its own evidence, where its pages disagree,
 where its statements go beyond the research record and the code, and what it rests on. The claims live in `claims.yaml`
-(28 claims, 167 members); every number below is computed from the files of this corner (`documents/`, `findings/`,
+(28 claims, 154 members); every number below is computed from the files of this corner (`documents/`, `findings/`,
 `sources.yaml`, `claims.yaml`) on 2026-12-11. Claims were written by one agent run (`agent:opus:run-ecosystem-map-0701`)
 and checked by a different agent (`agent:sonnet:run-ecosystem-map-0702`, 2026-12-11, default reject): **20 claims passed**
 (`record_status: stated`, `verification.semantic: pass`) and **8 failed** (`record_status: open`, `semantic: fail`; the
@@ -114,25 +114,31 @@ re-open them. 18 of the 20 independent sources are cited on these pages (`c-mark
 ## 4. Bridges to research and code
 ## 4. Мосты к исследованиям и коду
 
+> Links to closed research claims and findings are shown as `<corner>:(closed ASRP materials)` (owner, 2026-12-24). Their
+> 13 member slots, strength and notes are kept in the closed module; member and strength counts of earlier links are as
+> recorded before that date.
+> Связи с закрытыми утверждениями и находками показаны как `<уголок>:(closed ASRP materials)` (владелец, 2026-12-24).
+> Их места в `members` (13), сила и заметки хранятся в закрытом модуле; счётчики силы — на момент до этой даты.
+
 The document records hold 60 `links_research` (qualifies 30, disputed_by 19, same_topic 6, explains 4, supports 1;
 direct 48, thematic 12; research-hub 46, eight study corners 14) and 40 `links_code` (contradicted_by 16, undecided 18,
 confirmed_by 6; media-science 17, gfs-gms-exchange 14, school 6, art-tech-core 3). The 20 passed claims carry 14 research members
 (undermines 9 · qualifies 5) and name code-report entries in their `code:` note line; the 8 open claims carry 3 more
 (1 supports, 2 undermines).
-All 17 research members of the file resolve with `--corners` (asrp.research-hub and its studies, branch feat/knowledge-graph).
+The 4 public research members of the file resolve with `--corners` (asrp.research-hub and its studies, branch feat/knowledge-graph).
 
 | Claim | Research ids | Code report |
 |---|---|---|
-| `c-biodata-flow-beyond-research-and-code` (open) | research-hub:c-ecosystem-dataflows-asserted-not-documented · research-hub:c-biosensor-input-to-gfs-not-implemented | gfs-gms-exchange:cap-gfs-biosensor-input · school:cap-school-biosensor-data (absent) |
-| `c-gms-exchange-listed-active-design-only` | research-hub:c-gms-design-only-no-code · research-hub:c-dream-market-not-deployed · research-hub:c-kapusta-rating-substrate-not-implemented | gfs-gms-exchange:st-gms-design-on-paper · cap-exchange-venue |
-| `c-science-journal-framing-beyond-record` | research-hub:c-asrp-science-self-published-not-independent-validation | media-science:st-science-peer-reviewed · st-science-self-published-doi-own-prefix |
-| `c-study-stages-stronger-than-studies` | hyperbolic-blood-plasma:p-direct-measurement-absent · hyperbolic-agricultural:p-no-rct-data · research-hub:c-no-independent-replication-all-in-house | — |
-| `c-gfs-forecast-match-without-accuracy` | research-hub:c-gfs-no-forecast-accuracy-shown · global-forecasting-system:p-no-accuracy | gfs-gms-exchange:st-gfs-no-accuracy |
+| `c-biodata-flow-beyond-research-and-code` (open) | research-hub:(closed ASRP materials) · research-hub:(closed ASRP materials) | gfs-gms-exchange:cap-gfs-biosensor-input · school:cap-school-biosensor-data (absent) |
+| `c-gms-exchange-listed-active-design-only` | research-hub:(closed ASRP materials) · research-hub:(closed ASRP materials) · research-hub:(closed ASRP materials) | gfs-gms-exchange:st-gms-design-on-paper · cap-exchange-venue |
+| `c-science-journal-framing-beyond-record` | research-hub:(closed ASRP materials) | media-science:st-science-peer-reviewed · st-science-self-published-doi-own-prefix |
+| `c-study-stages-stronger-than-studies` | hyperbolic-blood-plasma:p-direct-measurement-absent · hyperbolic-agricultural:p-no-rct-data · research-hub:(closed ASRP materials) | — |
+| `c-gfs-forecast-match-without-accuracy` | research-hub:(closed ASRP materials) · global-forecasting-system:(closed ASRP materials) | gfs-gms-exchange:st-gfs-no-accuracy |
 | `c-uap-line-beyond-checks` | uap-reverse-engineering:p-no-validation | — |
-| `c-ip-items-filings-not-patents` (open) | research-hub:c-ecosystem-patents-applications-not-granted | — |
-| `c-grounded-in-own-publications` | research-hub:c-asrp-self-published-work-is-not-independent-validation · research-hub:t-hub-reports | — |
-| `c-gmsgfs-paper-dates-shared-doi-osf` | research-hub:c-asrp-doi-misattribution-recurring | — |
-| `c-presented-as-sourced-does-not-hold` | research-hub:c-asrp-names-reused-for-different-things | — |
+| `c-ip-items-filings-not-patents` (open) | research-hub:(closed ASRP materials) | — |
+| `c-grounded-in-own-publications` | research-hub:(closed ASRP materials) · research-hub:t-hub-reports | — |
+| `c-gmsgfs-paper-dates-shared-doi-osf` | research-hub:(closed ASRP materials) | — |
+| `c-presented-as-sourced-does-not-hold` | research-hub:(closed ASRP materials) | — |
 
 Members that retell an ASRP study (plasma, agriculture) are linked as `explains`, never as support (K22).
 

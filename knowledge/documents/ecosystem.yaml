@@ -54,53 +54,34 @@ document:
     note_ru: Диаграмма Frequency Ladder и медиаканалы.
     evidence: docs/ECOSYSTEM.md:86
   links_research:
-  - target: research-hub:c-ecosystem-dataflows-asserted-not-documented
+  - target: research-hub:(closed ASRP materials)
     relation: disputed_by
-    strength: direct
     finding: eco-data-pipeline
-    note_en: The hub finds data flows between ASRP parts asserted from one side only; the page presents them as a single pipeline.
-    note_ru: Хаб находит, что потоки данных между частями ASRP заявлены лишь с одной стороны; страница подаёт их как единый
-      конвейер.
-  - target: research-hub:c-biosensor-input-to-gfs-not-implemented
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: disputed_by
-    strength: direct
     finding: eco-bot-lead-biosensor
-    note_en: The hub states that biosensor input to GFS has no implementation; the page says the bot yields biosensor data
-      for GFS.
-    note_ru: Хаб утверждает, что ввод биосенсорных данных в GFS не реализован; страница говорит, что бот даёт биосенсорные
-      данные для GFS.
-  - target: research-hub:c-kapusta-rating-substrate-not-implemented
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: disputed_by
-    strength: direct
     finding: eco-kapusta-rating
-    note_en: 'Hub: Kapusta as a rating substrate is only described.'
-    note_ru: 'Хаб: Капуста как рейтинговая подложка лишь описана.'
-  - target: research-hub:c-gms-design-only-no-code
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: disputed_by
-    strength: direct
     finding: eco-gms-binds
-    note_en: 'Hub: GMS exists only as a design; the page speaks of a layer that binds five components.'
-    note_ru: 'Хаб: GMS существует только как проект; страница говорит о слое, связывающем пять компонентов.'
-  - target: research-hub:c-dream-market-not-deployed
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: disputed_by
-    strength: direct
     finding: eco-exchange-marketplace
-    note_en: 'Hub: the consciousness-state exchange is a concept, not an operating market; the page lists it as Active Development.'
-    note_ru: 'Хаб: биржа состояний сознания - концепция, не работающий рынок; страница относит её к Active Development.'
-  - target: research-hub:c-asrp-science-self-published-not-independent-validation
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: disputed_by
-    strength: direct
     finding: eco-science-peer-review
-    note_en: 'Hub: ASRP Science papers are self-published, neither peer-reviewed nor independent validation.'
-    note_ru: 'Хаб: статьи ASRP Science опубликованы самой ASRP, не рецензируются независимо.'
-  - target: research-hub:c-ecosystem-patents-applications-not-granted
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: direct
     finding: eco-patents-vs-filings
-    note_en: 'Hub: every ecosystem patent item is a pending or lapsed application, not a granted patent; the page itself mixes
-      ''filings'' and ''patents''.'
-    note_ru: 'Хаб: все патентные позиции - заявки (в процессе или прекращённые), не выданные патенты; страница сама смешивает
-      «заявки» и «патенты».'
+    strength: unknown
   - target: hyperbolic-agricultural:p-no-rct-data
     relation: disputed_by
     strength: direct
@@ -128,24 +109,18 @@ document:
     finding: eco-uap-nda
     note_en: 'Hub corner: the UAP study results are descriptive, not validation.'
     note_ru: 'Уголок хаба: результаты UAP-исследования описательны, не валидация.'
-  - target: hyperbolic-daat-crystal:t-main
+  - target: hyperbolic-daat-crystal:(closed ASRP materials)
     relation: same_topic
-    strength: direct
     finding: eco-daat-study-recruitment
-    note_en: The study named in the page; the hub corner describes the same study design.
-    note_ru: Исследование названо на странице; уголок хаба описывает тот же дизайн.
-  - target: inspira-x:p-1
+    strength: unknown
+  - target: inspira-x:(closed ASRP materials)
     relation: qualifies
-    strength: direct
     finding: eco-inspira-spec
-    note_en: 'Hub corner: no primary device material (code, raw data, protocol) is held for Inspira-X.'
-    note_ru: 'Уголок хаба: первичных материалов устройства Inspira-X (код, сырые данные, протокол) нет.'
-  - target: asrp-drift:p-central-role
+    strength: unknown
+  - target: asrp-drift:(closed ASRP materials)
     relation: same_topic
-    strength: direct
     finding: eco-drift-neurointegration
-    note_en: Hub corner treats the central-platform role of drift as asserted by ASRP itself.
-    note_ru: Уголок хаба считает роль drift как центральной платформы утверждением самой ASRP.
+    strength: unknown
   links_code:
   - target: gfs-gms-exchange:st-gms-design-on-paper
     relation: contradicted_by

@@ -67,48 +67,36 @@ document:
     finding: tr-plasma-reproduced
     note_en: 'Hub: the study''s own reports do not show a clotting effect; primary outcomes were never measured.'
     note_ru: 'Хаб: собственные отчёты исследования не показывают эффекта на свёртывание; первичные исходы не измерялись.'
-  - target: research-hub:c-no-independent-replication-all-in-house
+  - target: research-hub:(closed ASRP materials)
     relation: disputed_by
-    strength: direct
     finding: tr-plasma-reproduced
-    note_en: 'Hub: all evidence for the emitter effects comes from one ASRP group chain; no independent lab replicated any.'
-    note_ru: 'Хаб: все свидетельства эффектов эмиттера из одной цепочки группы ASRP; ни одна независимая лаборатория не воспроизвела.'
+    strength: unknown
   - target: hyperbolic-agricultural:t-main
     relation: disputed_by
     strength: direct
     finding: tr-agri-day4
     note_en: 'Hub: the study is the design of an unexecuted randomized trial plus a small pilot; no effect is established.'
     note_ru: 'Хаб: исследование - проект невыполненного рандомизированного испытания и малый пилот; эффект не установлен.'
-  - target: research-hub:c-gfs-no-forecast-accuracy-shown
+  - target: research-hub:(closed ASRP materials)
     relation: disputed_by
-    strength: direct
     finding: tr-gfs-nuclear-flag
-    note_en: 'Hub: no aggregate forecast accuracy exists for dream-based forecasting by GFS.'
-    note_ru: 'Хаб: агрегированной точности прогнозов GFS по снам не существует.'
-  - target: research-hub:c-dreams-forecast-events-unproven
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: disputed_by
-    strength: direct
     finding: tr-gfs-nuclear-flag
-    note_en: 'Hub: forecasting events from dreams is claimed, not shown.'
-    note_ru: 'Хаб: прогноз событий по снам заявлен, но не показан.'
-  - target: hyperbolic-daat-crystal:t-main
+    strength: unknown
+  - target: hyperbolic-daat-crystal:(closed ASRP materials)
     relation: qualifies
-    strength: direct
     finding: tr-daat-bank-pilot
-    note_en: 'Hub: no human data exist yet; the test is planned (randomised Stage A, double-blind Stage B).'
-    note_ru: 'Хаб: данных на людях пока нет; проверка запланирована (рандомизированная стадия A, двойная слепая стадия B).'
-  - target: research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: thematic
     finding: tr-daat-not-revenue
-    note_en: 'Hub: reported crystal and biofield effects on subjective outcomes follow belief and expectation.'
-    note_ru: 'Хаб: сообщаемые эффекты кристаллов и биополя на субъективные исходы следуют вере и ожиданию.'
-  - target: research-hub:c-hfield-shifts-kinetics-across-substrates
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: thematic
     finding: tr-nci-contact
-    note_en: 'Hub: the cross-substrate H-field claim is a programme claim; no cancer or clinical data exist.'
-    note_ru: 'Хаб: межсубстратное утверждение о H-поле - утверждение программы; данных по раку и клинических данных нет.'
+    strength: unknown
   links_code:
   - target: gfs-gms-exchange:st-gfs-no-prediction-record
     relation: undecided
