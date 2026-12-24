@@ -8,7 +8,7 @@ Machine-readable knowledge of this repository under the ASRP knowledge standard 
 |---|---|
 | Document records (`documents/`) | 9 |
 | Findings (`findings/`) | 235 — core 66, raw 169 |
-| Record status | proven 120 · stated 100 · open 15 |
+| Record status | documented 120 · stated 100 · open 15 |
 | Basis | own-text 135 · study-text 100 |
 | Sources (`sources.yaml`) | 50 (from 52 before merging duplicates) — resolved 15 · probable 34 · unresolved 1 |
 | Runs (`runs/`) | extract 2 · semantic 2 |
@@ -23,9 +23,9 @@ Check: `python3 tools/check_knowledge.py <this repo>` from asrp.memory (0 errors
 3. **Identification** runs matched cited works to public records (DOI, PMID, catalogues); unresolved sources carry no guessed identifier.
 4. **Assembly** (deterministic script): merged parts, merged duplicate sources, applied mechanical fixes (closed lists, evidence-level caps, `proven`→`stated` for retellings), wrote runs and the manifest, then a privacy sweep.
 
-## What `proven` means here
+## What *documented* (stored as `proven`) means here
 
-Two axes. `record_status` says whether the **record** is right; `evidence_level` (E0–E4) says how strong the **claim** is. For `basis: own-text` (the document speaking in its own voice) `proven` means only: the document really says this, as confirmed by a verifier who is not the writer. It does not mean the claim is true: such findings stay at E0–E1, and teachings, opinions and hypotheses stay at E0. A retelling (`study-text`) is never `proven`.
+Two axes. `record_status` says whether the **record** is right; `evidence_level` (E0–E4) says how strong the **claim** is. For `basis: own-text` (the document speaking in its own voice) *documented* means only: the document really says this, as confirmed by a verifier who is not the writer. It does not mean the claim is true: such findings stay at E0–E1, and teachings, opinions and hypotheses stay at E0. A retelling (`study-text`) is never *documented*. The data keeps the value `proven`.
 
 ## Known limits
 
