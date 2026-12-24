@@ -1873,22 +1873,22 @@ statements:
     target: memory:hyperbolic-field.zafar-doi-not-asrp
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:8eee1e7a67aaba923b934d2069d85d4fd4c5966786cb2c32c694e91e6247401a', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: the cancer-detection paper.'
+    note_en: 'Covers only: the cancer-detection paper. Crossref read again 2026-12-24: both authors are at Adam Mickiewicz University; the section lists two works, and the two links cover their authorship. Not covered: "relevant to the directions ASRP develops" is our own judgement.'
   - rel: relies_on
     target: memory:three-dimensional-time.definition
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:2809709e3e28427411734000e273e09596ae8da2a50be1eeb9b1637177b0ddfd', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: the three-dimensional time paper.'
+    note_en: 'Covers only: the three-dimensional time paper. Crossref read again 2026-12-24: one author, University of Alaska Fairbanks and Charles University.'
 - id: s-wp-external-3dt
   at: whitepaper/README.md
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: memory:three-dimensional-time.kletetschka-doi
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:f7fea8b420a2253ea4a6d8a31871bf35c5529f651f2087f33df867637b8c6568', ru: null}}
-    checked: {by: 'agent:evidence_reviewer', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: a three-dimensional time framework exists; not ''from one dimension''.'
+    checked: {by: 'agent:missing', at: 2026-12-24, verdict: proposed}
+    note_en: 'Abstract of the article read 2026-12-24 (Crossref deposit): "a theoretical framework based on three-dimensional time", "a metric structure with three temporal and three spatial dimensions", "extending standard quantum mechanics and field theory". The words "from one dimension" are ours: standard theory has one time dimension.'
 - id: s-rd-kz-since-2017
   at: README.md
   kind: claim
@@ -2094,8 +2094,13 @@ statements:
 - id: s-legal-uk-dissolved
   at: docs/LEGAL_ENTITIES.md
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
+  - rel: relies_on
+    target: 'ecosystem-map:reg-companies-house-11022831'
+    pin: {commit: dd086e181052abd45eebac5e40eb0018ba129a64, sha: {en: 'h1:3c04a65810dcde78c9993e1a6535dd5676fda80651be83c1832881728cea822d', ru: null}}
+    checked: {by: 'agent:missing', at: 2026-12-24, verdict: holds}
+    note_en: 'Register read 2026-12-24: dissolved on 26 March 2019 via compulsory strike-off; the filing history has no later entry and no restoration.'
   - rel: cites
     target: memory:asrp-ecosystem-map.uk-reinstatement-claim
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:efa24c71fe71381c0bb55b45941f38787b6c66c7969c698532bb017b0ffd4764', ru: null}}
@@ -2112,8 +2117,13 @@ statements:
 - id: s-part-uk-dissolved
   at: docs/PARTNERSHIPS_AND_TERMS.md
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
+  - rel: relies_on
+    target: 'ecosystem-map:reg-companies-house-11022831'
+    pin: {commit: dd086e181052abd45eebac5e40eb0018ba129a64, sha: {en: 'h1:3c04a65810dcde78c9993e1a6535dd5676fda80651be83c1832881728cea822d', ru: null}}
+    checked: {by: 'agent:missing', at: 2026-12-24, verdict: holds}
+    note_en: 'Register read 2026-12-24: dissolved on 26 March 2019 via compulsory strike-off.'
   - rel: cites
     target: memory:asrp-ecosystem-map.uk-reinstatement-claim
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:efa24c71fe71381c0bb55b45941f38787b6c66c7969c698532bb017b0ffd4764', ru: null}}
