@@ -31,7 +31,7 @@ RU_LINES = {'DAAT Crystal stated sales': 'Заявленные продажи к
             'ASRP.shop year-one scenarios': 'Сценарии ASRP.shop на первый год'}
 RU_BASIS = {'10 × $3,500': '10 × $3 500', '60 × €50; conversion used in existing valuation': '60 × €50; курс из текущей оценки',
             'price and paid enrolment count not located': 'цена и число оплативших не найдены',
-            'percentage and terms unknown': 'процент и условия неизвестны',
+            'percentage and executed agreement unknown': 'процент и подписанный договор неизвестны',
             'affiliate terms not located': 'партнёрские условия не найдены',
             'model requires traffic, rate cards and platform eligibility': 'модели нужны трафик, тарифы и допуск платформ',
             'official price list and payment records not located': 'официальный прайс-лист и платежи не найдены',
