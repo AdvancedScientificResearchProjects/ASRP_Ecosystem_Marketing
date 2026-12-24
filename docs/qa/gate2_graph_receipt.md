@@ -23,9 +23,9 @@ No target, modelled, or owner-stated amount is classified as received cash.
 
 ## Explicit unresolved items
 
-- Course public offer and participant agreement: to be checked (closed ASRP materials).
+- Course public offer and participant agreement were not located in the audited legal registry.
 - Neurodata consent/data-governance instrument was not verified.
-- Neurointerface dealer/affiliate terms: to be checked (closed ASRP materials).
+- Neiry dealer/affiliate agreement was not evidenced.
 - Affiliate/referral commission percentage remains `UNKNOWN`.
 - Course prices and paid enrollment counts remain `UNKNOWN`.
 - APC price list and paid publication records remain `UNKNOWN`.

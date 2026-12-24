@@ -2394,7 +2394,7 @@
     {
       "path": "docs/assets/infographics/money-engine-financial-mobile.en.svg",
       "format": "SVG",
-      "bytes": 19379,
+      "bytes": 19405,
       "xml_valid": true,
       "width": "480",
       "height": "1910",
@@ -2420,7 +2420,7 @@
     {
       "path": "docs/assets/infographics/money-engine-financial-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 22892,
+      "bytes": 22938,
       "xml_valid": true,
       "width": "480",
       "height": "2045",
@@ -2446,7 +2446,7 @@
     {
       "path": "docs/assets/infographics/money-engine-financial.en.svg",
       "format": "SVG",
-      "bytes": 20453,
+      "bytes": 20479,
       "xml_valid": true,
       "width": "1200",
       "height": "1219",
@@ -2472,7 +2472,7 @@
     {
       "path": "docs/assets/infographics/money-engine-financial.ru.svg",
       "format": "SVG",
-      "bytes": 24275,
+      "bytes": 24321,
       "xml_valid": true,
       "width": "1200",
       "height": "1321",
