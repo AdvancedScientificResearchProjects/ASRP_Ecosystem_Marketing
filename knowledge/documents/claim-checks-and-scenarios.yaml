@@ -62,12 +62,10 @@ document:
       с Cortical Labs остаются неподтверждёнными.
     evidence: docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:143
   links_research:
-  - target: research-hub:c-no-independent-replication-all-in-house
+  - target: research-hub:(closed ASRP materials)
     relation: same_topic
-    strength: thematic
     finding: mcs-gap-cortical-labs
-    note_en: 'Hub: all emitter evidence is in-house; the Cortical Labs link is a separate, unconfirmed claim.'
-    note_ru: 'Хаб: все свидетельства об эмиттере внутренние; связь с Cortical Labs - отдельное неподтверждённое утверждение.'
+    strength: unknown
   links_code:
   - target: media-science:cap-science-paid-access-tech
     relation: undecided

@@ -42,20 +42,13 @@ document:
     внутренних противоречия (лестница и цифры каналов; все каналы и ещё не запущенные).'
   links_internal: []
   links_research:
-  - target: research-hub:c-asrp-self-published-work-is-not-independent-validation
+  - target: research-hub:(closed ASRP materials)
     relation: qualifies
-    strength: thematic
-    note_en: The ladder puts a 'peer-reviewed paper' at the credibility rung; the hub finds ASRP's own papers are self-published,
-      not independent validation.
-    note_ru: Лестница ставит «рецензируемую статью» на ступень доверия; хаб находит, что статьи ASRP опубликованы самой ASRP
-      и не являются независимой валидацией.
-  - target: research-hub:c-dream-market-not-deployed
+    strength: unknown
+  - target: research-hub:(closed ASRP materials)
     relation: disputed_by
-    strength: direct
     finding: med-funnel
-    note_en: 'Hub: the consciousness-state exchange is a concept, not an operating market; the funnel lists it as a trading
-      end-point.'
-    note_ru: 'Хаб: биржа состояний сознания - концепция, не работающий рынок; воронка называет её торговой конечной точкой.'
+    strength: unknown
   links_code:
   - target: gfs-gms-exchange:cap-exchange-venue
     relation: contradicted_by

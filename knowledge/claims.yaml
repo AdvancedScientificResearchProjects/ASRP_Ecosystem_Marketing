@@ -373,14 +373,6 @@ claims:
     relation: supports
   - finding: ecosystem-map:rd-what-it-is
     relation: supports
-  - finding: research-hub:c-ecosystem-dataflows-asserted-not-documented
-    relation: undermines
-    note_en: Data flows between ecosystem parts are asserted from one side only.
-    note_ru: Потоки данных между частями экосистемы заявлены только с одной стороны.
-  - finding: research-hub:c-biosensor-input-to-gfs-not-implemented
-    relation: undermines
-    note_en: Biosensor input to GFS has no implementation; GFS accepts free text only.
-    note_ru: Биосенсорный вход в GFS не реализован; GFS принимает только свободный текст.
   notes_en: 'kind: stronger-than-study
 
 
@@ -393,9 +385,7 @@ claims:
     counter: eco-edu-raw-data and eco-data-pipeline are graded NOT VERIFIED by the page itself.
 
 
-    research: research-hub:c-ecosystem-dataflows-asserted-not-documented — undermines — Data flows between ecosystem parts
-    are asserted from one side only. | research-hub:c-biosensor-input-to-gfs-not-implemented — undermines — Biosensor input
-    to GFS has no implementation; GFS accepts free text only.
+    research: research-hub:(closed ASRP materials) — undermines | research-hub:(closed ASRP materials) — undermines
 
 
     code: gfs-gms-exchange:cap-gfs-biosensor-input — absent: the engine request takes text only | school:cap-school-biosensor-data
@@ -415,9 +405,7 @@ claims:
     против: eco-edu-raw-data и eco-data-pipeline сама страница оценивает как NOT VERIFIED.
 
 
-    исследования: research-hub:c-ecosystem-dataflows-asserted-not-documented — подрывает — Потоки данных между частями экосистемы
-    заявлены только с одной стороны. | research-hub:c-biosensor-input-to-gfs-not-implemented — подрывает — Биосенсорный вход
-    в GFS не реализован; GFS принимает только свободный текст.
+    исследования: research-hub:(closed ASRP materials) — подрывает | research-hub:(closed ASRP materials) — подрывает
 
 
     код: gfs-gms-exchange:cap-gfs-biosensor-input — отсутствует: запрос движка принимает только текст | school:cap-school-biosensor-data
@@ -466,18 +454,6 @@ claims:
     relation: supports
   - finding: ecosystem-map:wp-mental-object
     relation: supports
-  - finding: research-hub:c-gms-design-only-no-code
-    relation: undermines
-    note_en: 'GMS exists only as a design: no code, API, dataset or live marketplace.'
-    note_ru: 'GMS существует только как проект: нет кода, API, данных или действующего рынка.'
-  - finding: research-hub:c-dream-market-not-deployed
-    relation: undermines
-    note_en: The consciousness-state exchange is a proposal, not an operating market.
-    note_ru: Биржа состояний сознания — предложение, а не действующий рынок.
-  - finding: research-hub:c-kapusta-rating-substrate-not-implemented
-    relation: undermines
-    note_en: Kapusta as a rating substrate is only described.
-    note_ru: Kapusta как субстрат рейтинга только описан.
   notes_en: 'kind: stronger-than-study
 
 
@@ -490,10 +466,7 @@ claims:
     counter: eco-active-dev-meaning is graded NOT VERIFIED by the page itself.
 
 
-    research: research-hub:c-gms-design-only-no-code — undermines — GMS exists only as a design: no code, API, dataset or
-    live marketplace. | research-hub:c-dream-market-not-deployed — undermines — The consciousness-state exchange is a proposal,
-    not an operating market. | research-hub:c-kapusta-rating-substrate-not-implemented — undermines — Kapusta as a rating
-    substrate is only described.
+    research: research-hub:(closed ASRP materials) — undermines | research-hub:(closed ASRP materials) — undermines | research-hub:(closed ASRP materials) — undermines
 
 
     code: gfs-gms-exchange:st-gms-design-on-paper — asrp.gms-core holds eight module specs and no code | gfs-gms-exchange:cap-exchange-venue
@@ -510,10 +483,7 @@ claims:
     против: eco-active-dev-meaning сама страница оценивает как NOT VERIFIED.
 
 
-    исследования: research-hub:c-gms-design-only-no-code — подрывает — GMS существует только как проект: нет кода, API, данных
-    или действующего рынка. | research-hub:c-dream-market-not-deployed — подрывает — Биржа состояний сознания — предложение,
-    а не действующий рынок. | research-hub:c-kapusta-rating-substrate-not-implemented — подрывает — Kapusta как субстрат рейтинга
-    только описан.
+    исследования: research-hub:(closed ASRP materials) — подрывает | research-hub:(closed ASRP materials) — подрывает | research-hub:(closed ASRP materials) — подрывает
 
 
     код: gfs-gms-exchange:st-gms-design-on-paper — в asrp.gms-core восемь спецификаций модулей и нет кода | gfs-gms-exchange:cap-exchange-venue
@@ -544,10 +514,6 @@ claims:
     relation: supports
   - finding: ecosystem-map:wp-row-1-inspira-x
     relation: explains
-  - finding: research-hub:c-asrp-science-self-published-not-independent-validation
-    relation: undermines
-    note_en: ASRP Science papers are published by ASRP itself under its own Crossref prefix.
-    note_ru: Статьи ASRP Science публикует сама ASRP под собственным префиксом Crossref.
   notes_en: 'kind: stronger-than-study
 
 
@@ -561,8 +527,7 @@ claims:
     status was not checked.
 
 
-    research: research-hub:c-asrp-science-self-published-not-independent-validation — undermines — ASRP Science papers are
-    published by ASRP itself under its own Crossref prefix.
+    research: research-hub:(closed ASRP materials) — undermines
 
 
     code: media-science:st-science-peer-reviewed — contradicted: only an internal reviewer and chief editor | media-science:st-science-self-published-doi-own-prefix
@@ -584,8 +549,7 @@ claims:
     403 и статус рецензирования не проверялся.
 
 
-    исследования: research-hub:c-asrp-science-self-published-not-independent-validation — подрывает — Статьи ASRP Science
-    публикует сама ASRP под собственным префиксом Crossref.
+    исследования: research-hub:(closed ASRP materials) — подрывает
 
 
     код: media-science:st-science-peer-reviewed — опровергнуто: только внутренний рецензент и главный редактор | media-science:st-science-self-published-doi-own-prefix
@@ -631,10 +595,6 @@ claims:
     relation: undermines
     note_en: No randomised-trial data exist; no claim is confirmatory.
     note_ru: Данных рандомизированного испытания нет; ни одно утверждение не подтверждающее.
-  - finding: research-hub:c-no-independent-replication-all-in-house
-    relation: undermines
-    note_en: All evidence for the emitter effects comes from one ASRP group chain.
-    note_ru: Все данные об эффектах излучателя получены одной цепочкой группы ASRP.
   notes_en: 'kind: stronger-than-study
 
 
@@ -649,8 +609,7 @@ claims:
 
     research: hyperbolic-blood-plasma:p-direct-measurement-absent — undermines — No direct coagulation measurement exists;
     the effect is judged from photographs. | hyperbolic-agricultural:p-no-rct-data — undermines — No randomised-trial data
-    exist; no claim is confirmatory. | research-hub:c-no-independent-replication-all-in-house — undermines — All evidence
-    for the emitter effects comes from one ASRP group chain.
+    exist; no claim is confirmatory. | research-hub:(closed ASRP materials) — undermines
 
 
     code: no code report link
@@ -671,8 +630,7 @@ claims:
 
     исследования: hyperbolic-blood-plasma:p-direct-measurement-absent — подрывает — Прямого измерения свёртывания нет; эффект
     оценивается по фотографиям. | hyperbolic-agricultural:p-no-rct-data — подрывает — Данных рандомизированного испытания
-    нет; ни одно утверждение не подтверждающее. | research-hub:c-no-independent-replication-all-in-house — подрывает — Все
-    данные об эффектах излучателя получены одной цепочкой группы ASRP.
+    нет; ни одно утверждение не подтверждающее. | research-hub:(closed ASRP materials) — подрывает
 
 
     код: связи с отчётами по коду нет
@@ -702,14 +660,6 @@ claims:
     relation: supports
   - finding: ecosystem-map:eco-gfs-public-narrative
     relation: supports
-  - finding: research-hub:c-gfs-no-forecast-accuracy-shown
-    relation: undermines
-    note_en: No aggregate forecast accuracy exists for dream-based forecasting by GFS.
-    note_ru: Агрегированной точности прогнозов по снам для GFS нет.
-  - finding: global-forecasting-system:p-no-accuracy
-    relation: undermines
-    note_en: No hit rate, Brier score or calibration table is stated for GFS.
-    note_ru: Для GFS не указаны доля попаданий, оценка Брайера или таблица калибровки.
   notes_en: 'kind: stronger-than-study
 
 
@@ -722,9 +672,7 @@ claims:
     counter: tr-gfs-nuclear-flag is graded NOT VERIFIED by the page itself.
 
 
-    research: research-hub:c-gfs-no-forecast-accuracy-shown — undermines — No aggregate forecast accuracy exists for dream-based
-    forecasting by GFS. | global-forecasting-system:p-no-accuracy — undermines — No hit rate, Brier score or calibration table
-    is stated for GFS.
+    research: research-hub:(closed ASRP materials) — undermines | global-forecasting-system:(closed ASRP materials) — undermines
 
 
     code: gfs-gms-exchange:st-gfs-no-accuracy — confirmed: no measurement in code or docs
@@ -744,9 +692,7 @@ claims:
     против: tr-gfs-nuclear-flag сама страница оценивает как NOT VERIFIED.
 
 
-    исследования: research-hub:c-gfs-no-forecast-accuracy-shown — подрывает — Агрегированной точности прогнозов по снам для
-    GFS нет. | global-forecasting-system:p-no-accuracy — подрывает — Для GFS не указаны доля попаданий, оценка Брайера или
-    таблица калибровки.
+    исследования: research-hub:(closed ASRP materials) — подрывает | global-forecasting-system:(closed ASRP materials) — подрывает
 
 
     код: gfs-gms-exchange:st-gfs-no-accuracy — подтверждено: измерения нет ни в коде, ни в документах
@@ -1210,10 +1156,6 @@ claims:
     relation: supports
   - finding: ecosystem-map:rip-no-register-checked
     relation: supports
-  - finding: research-hub:c-ecosystem-patents-applications-not-granted
-    relation: supports
-    note_en: Every ecosystem patent item is a pending or lapsed application.
-    note_ru: Каждый патентный объект экосистемы — рассматриваемая или прекращённая заявка.
   notes_en: 'kind: drift
 
 
@@ -1226,8 +1168,7 @@ claims:
     counter: none found
 
 
-    research: research-hub:c-ecosystem-patents-applications-not-granted — supports — Every ecosystem patent item is a pending
-    or lapsed application.
+    research: research-hub:(closed ASRP materials) — supports
 
 
     code: no code report link
@@ -1246,8 +1187,7 @@ claims:
     против: не найдено
 
 
-    исследования: research-hub:c-ecosystem-patents-applications-not-granted — поддерживает — Каждый патентный объект экосистемы
-    — рассматриваемая или прекращённая заявка.
+    исследования: research-hub:(closed ASRP materials) — поддерживает
 
 
     код: связи с отчётами по коду нет
@@ -1287,10 +1227,6 @@ claims:
     relation: same
   - finding: ecosystem-map:rip-peer-reviewed-family
     relation: same
-  - finding: research-hub:c-asrp-self-published-work-is-not-independent-validation
-    relation: qualifies
-    note_en: ASRP's own papers do not count as independent validation.
-    note_ru: Собственные статьи ASRP не считаются независимой проверкой.
   - finding: research-hub:t-hub-reports
     relation: qualifies
     note_en: The hub's reports are mostly self-published and self-cited; no data lift a claim above E1.
@@ -1307,8 +1243,7 @@ claims:
     counter: none found
 
 
-    research: research-hub:c-asrp-self-published-work-is-not-independent-validation — qualifies — ASRP''s own papers do not
-    count as independent validation. | research-hub:t-hub-reports — qualifies — The hub''s reports are mostly self-published
+    research: research-hub:(closed ASRP materials) — qualifies | research-hub:t-hub-reports — qualifies — The hub''s reports are mostly self-published
     and self-cited; no data lift a claim above E1.
 
 
@@ -1325,8 +1260,7 @@ claims:
     против: не найдено
 
 
-    исследования: research-hub:c-asrp-self-published-work-is-not-independent-validation — уточняет — Собственные статьи ASRP
-    не считаются независимой проверкой. | research-hub:t-hub-reports — уточняет — Отчёты хаба в основном самоизданы и самоцитируются;
+    исследования: research-hub:(closed ASRP materials) — уточняет | research-hub:t-hub-reports — уточняет — Отчёты хаба в основном самоизданы и самоцитируются;
     данные не поднимают утверждения выше E1.
 
 
@@ -1508,10 +1442,6 @@ claims:
     relation: same
   - finding: ecosystem-map:wp-gmsgfs-doi
     relation: same
-  - finding: research-hub:c-asrp-doi-misattribution-recurring
-    relation: qualifies
-    note_en: An OSF project DOI is cited as the whitepaper DOI.
-    note_ru: DOI проекта OSF указан как DOI белой книги.
   notes_en: 'kind: claim-check
 
 
@@ -1524,8 +1454,7 @@ claims:
     counter: none found
 
 
-    research: research-hub:c-asrp-doi-misattribution-recurring — qualifies — An OSF project DOI is cited as the whitepaper
-    DOI.
+    research: research-hub:(closed ASRP materials) — qualifies
 
 
     code: no code report link
@@ -1544,7 +1473,7 @@ claims:
     против: не найдено
 
 
-    исследования: research-hub:c-asrp-doi-misattribution-recurring — уточняет — DOI проекта OSF указан как DOI белой книги.
+    исследования: research-hub:(closed ASRP materials) — уточняет
 
 
     код: связи с отчётами по коду нет
@@ -1661,10 +1590,6 @@ claims:
     relation: same
   - finding: ecosystem-map:mcs-d50-sleep-economy
     relation: same
-  - finding: research-hub:c-asrp-names-reused-for-different-things
-    relation: qualifies
-    note_en: Banchenko-Market names both an NFT research-funding model and a consciousness-state marketplace.
-    note_ru: Banchenko-Market называет и модель финансирования исследований через NFT, и рынок состояний сознания.
   notes_en: 'kind: claim-check
 
 
@@ -1677,8 +1602,7 @@ claims:
     counter: mfd-cocoa-price-rose: cocoa prices did rise after August 2023 (consistent); only the cause is unconfirmed.
 
 
-    research: research-hub:c-asrp-names-reused-for-different-things — qualifies — Banchenko-Market names both an NFT research-funding
-    model and a consciousness-state marketplace.
+    research: research-hub:(closed ASRP materials) — qualifies
 
 
     code: no code report link'
@@ -1695,8 +1619,7 @@ claims:
     только причина.
 
 
-    исследования: research-hub:c-asrp-names-reused-for-different-things — уточняет — Banchenko-Market называет и модель финансирования
-    исследований через NFT, и рынок состояний сознания.
+    исследования: research-hub:(closed ASRP materials) — уточняет
 
 
     код: связи с отчётами по коду нет'
