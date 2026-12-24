@@ -109,8 +109,8 @@
       "revenue_lines": [
         "course fees; certification"
       ],
-      "detail_en": "Course materials are closed; no release is claimed here",
-      "detail_ru": "Материалы курса закрыты; о выпуске здесь не заявляется"
+      "detail_en": "No course release or enrolment is claimed",
+      "detail_ru": "О выпуске курса и наборе не заявляется"
     },
     {
       "id": "course_extra",

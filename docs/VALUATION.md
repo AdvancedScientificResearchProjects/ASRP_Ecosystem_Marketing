@@ -198,8 +198,8 @@ per-repository maturity discount. Generated table (reproduce with
   The earlier v2.1 draft wrongly counted a 72 MB `corpus/` of extracted THIRD-PARTY PDF texts as
   authored content; v2.2 corrects this (the corpus is a curated research library, valuable as
   evidence, not an owned asset — and is now excluded and disclosed).
-- **The media outlet in-repo presence is small ($2,314)** — the newsroom drafts workspace is a
-  single-commit draft layer; the live ASRP.media platform is measured separately under
+- **The media outlet in-repo presence is small ($2,314)** — the figure rests on
+  closed ASRP materials; the live ASRP.media platform is measured separately under
   [Web properties](#web-properties-asrptech-asrpscience-asrpmedia-arcanum12theducation) below
   ($40,000 platform analogy + $11,410 measured content), not double-counted.
 - **ASRP.art is measured, not just narrated: $27,885** — docs, automation, publications pipeline.
@@ -301,7 +301,7 @@ probabilities, anchored on that 0/12 history. **EV = probability(mid) × envelop
 | Agri grants UA / MD | in pipeline, NOT VERIFIED | 20–40% | ≤$300K | **$52,500** |
 | NCI SBIR — pending | $300,500 pending | 10–20% | $300.5K | **$45,075** |
 | FQxI Zenith | cycle closed; submission possible | 10–20% | ≤$500K | **$43,125** |
-| NSF — temporal track | decision memo exists (DD repo) | 3–6% | ≤$1M | **$27,000** |
+| NSF — temporal track | memo in closed ASRP materials | 3–6% | ≤$1M | **$27,000** |
 | Tesla Business Program | <!-- claim:rip-tesla-accreditation -->registered 2025-08-22 (STATED)<!-- /claim:rip-tesla-accreditation --> | 10–20% | ≤$100K | **$8,250** |
 | Time Travel + Temporal Sciences Foundations | contact; funding unverified | 5–15% | ≤$75K | **$4,250** |
 | IONS partner referral | $11,600 pending (~2026-10-30) | 8–20% | $11.6K | **$1,624** |
