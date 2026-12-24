@@ -22,7 +22,7 @@ says what the repository says and what that rests on.
 | | |
 |---|---|
 | Pages (document records) | 9 — reference 8, review 1: README.md, docs/ECOSYSTEM.md, docs/MEDIA_AND_CHANNELS.md, docs/RESEARCH_AND_IP.md, docs/TRACK_RECORD.md, whitepaper/README.md, docs/market/FINDINGS.md, docs/market/CLAIM_CHECKS_AND_SCENARIOS.md, docs/market/data/MARKET_REPO_CLAIMS.csv |
-| Findings | 244 (core 66) — proven 120, stated 109, open 15; basis own-text 135, study-text 109 (core: own-text 39, study-text 27) |
+| Findings | 244 (core 66) — documented 120, stated 109, open 15; basis own-text 135, study-text 109 (core: own-text 39, study-text 27) |
 | Finding types | observation 139, claim-check 39, epistemic-stance 15, internal-inconsistency 12, definition 7, mechanism 7, opinion 6, prediction 5, hypothesis 4, method 1 |
 | Evidence level | E1 128, E0 107 (core: E1 36, E0 30); nothing above E1 |
 | The repository's own grade (`repo_check.status`, 102 findings) | NOT VERIFIED 43, STATED 41, VERIFIED 8, presented as sourced 5, judgement 3, owner-stated 2 |
@@ -40,7 +40,7 @@ partial; seven checks of revenue, funding or valuation figures are left out of t
 
 28 claims written, 20 passed the verifier, 8 are open. The 20 passed claims by kind: tension 5 · stronger-than-study 5 ·
 basis 3 · claim-check 3 · recurring-idea 2 · drift 1 · self-limit 1. They name 100 links to 90 distinct passed findings (44
-of them core; proven 52, stated 38) from all 9 pages, and 14 links to 14 research ids in 8 claims. The open claims are
+of them core; documented 52, stated 38) from all 9 pages, and 14 links to 14 research ids in 8 claims. The open claims are
 `c-verified-means-reachable`, `c-integration-graded-not-verified`, `c-biodata-flow-beyond-research-and-code`,
 `c-track-record-proof-graded-stated`, `c-pages-contradict-themselves`, `c-ip-items-filings-not-patents`,
 `c-rejection-history-without-record`, `c-target-company-entries-outdated`.
@@ -96,7 +96,7 @@ of them core; proven 52, stated 38) from all 9 pages, and 14 links to 14 researc
 ## 3. What it rests on
 ## 3. На чём это держится
 
-**Its own voice.** 135 of 244 findings are `own-text`: the page says it, and `proven` means only that the page really
+**Its own voice.** 135 of 244 findings are `own-text`: the page says it, and *documented* (stored as `proven`) means only that the page really
 says it. The six self-describing pages cite no independent source except two outside references on the whitepaper
 page; their grades are their own: of the
 passed findings with a `repo_check`, NOT VERIFIED 41, STATED 39, VERIFIED 7 (the claims `c-integration-graded-not-verified` and
