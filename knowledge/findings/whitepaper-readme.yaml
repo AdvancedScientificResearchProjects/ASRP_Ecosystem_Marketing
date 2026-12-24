@@ -340,8 +340,8 @@ findings:
   claim_ru: "По тексту, препринты лицензированы CC BY-NC-ND 4.0, если выше не указана другая лицензия: делиться можно с указанием авторства, для коммерческого использования и производных работ нужно письменное разрешение; строки 5, 6 и 8 — CC BY."
   type: observation
   polarity: positive
-  scope_en: The line says 'preprints'; the table line 70 says 'All licensed under CC BY-NC-ND 4.0'.
-  scope_ru: Строка говорит о «препринтах»; в строке 70 таблицы - «All licensed under CC BY-NC-ND 4.0».
+  scope_en: "The line says 'preprints'; the table note, line 70, gives rows 5, 6 and 8 as CC BY and the others as CC BY-NC-ND 4.0."
+  scope_ru: "В строке сказано «препринты»; примечание к таблице, строка 70, даёт строки 5, 6 и 8 как CC BY, остальные как CC BY-NC-ND 4.0."
   tier: raw
   basis: own-text
   record_status: proven
