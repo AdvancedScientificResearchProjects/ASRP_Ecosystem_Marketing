@@ -46,7 +46,7 @@ Eight-step funnel in two rows; status per step. 1 Reverse engineering (internal 
 - *Organisation:* Melbourne, Australia · biocomputing pioneer (organoid-on-silicon) · DishBrain platform (neuron-silicon hybrid compute)
 - *Channel:* GitHub publication of `Hyperbolic_Field_BloodPlasma_Study` → LinkedIn content distribution aligned with Cortical Labs' own sector hype window
 - *Engagement strategy:* (1) <!-- claim:tr-plasma-reproduced -->open scientific publication (`Hyperbolic_Field_BloodPlasma_Study`, reproduced by V. Ovseannicova, raw data + analysis public)<!-- /claim:tr-plasma-reproduced --> → (2) LinkedIn content wave during Cortical Labs' own hype window → (3) comment / direct outreach → (4) inbound response → (5) talks (no agreement).
-- *Trigger:* ASRP plasma-coagulation dataset (reproduced by V. Ovseannicova) surfaced during the hype cycle; alignment with Cortical Labs' biological-substrate work
+- *Trigger:* ASRP blood-plasma photograph dataset (protocol repeated by V. Ovseannicova inside the team; effect not confirmed) surfaced during the hype cycle; alignment with Cortical Labs' biological-substrate work
 - *ASRP entry:* LinkedIn content wave + direct outreach
 - *Signal:* Two-way engagement initiated — bilateral messaging active
 - *Status:* talks, no agreement and no term sheet (owner-reported, as of 2026-Q2); Cortical Labs has made no public statement about ASRP. Contact, not a partnership.
