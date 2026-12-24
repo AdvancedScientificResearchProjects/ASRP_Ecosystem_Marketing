@@ -489,19 +489,21 @@ claims:
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-science-journal-framing-beyond-record
-  claim_en: The ecosystem page calls ASRP.science a peer-review journal, the research-and-IP page says the business model
-    and science are documented in a family of peer-reviewed publications, and the whitepaper page grades the Inspira-X article
-    'journal-published'; the related research and code records are closed ASRP materials.
-  claim_ru: Страница экосистемы называет ASRP.science рецензируемым журналом, страница исследований и IP говорит, что бизнес-модель
-    и наука описаны в семействе рецензируемых публикаций, а страница белой книги оценивает статью Inspira-X как «journal-published»;
-    связанные записи исследований и кода — closed ASRP materials (закрытые материалы ASRP).
+  claim_en: 'As recorded on 2026-12-11, the ecosystem page called ASRP.science a peer-review journal, the research-and-IP page
+    said the business model and science are documented in a family of peer-reviewed publications, and the whitepaper page graded
+    the Inspira-X article ''journal-published''; as of 2026-12-24 the ecosystem page says ''self-published journal (peer review not documented)'',
+    the research-and-IP page says ''a family of publications'', and the whitepaper page grades the article ''self-published''. The related research and code records are closed ASRP materials.'
+  claim_ru: 'По записи от 2026-12-11 страница экосистемы называла ASRP.science рецензируемым журналом, страница исследований и IP
+    говорила, что бизнес-модель и наука описаны в семействе рецензируемых публикаций, а страница белой книги оценивала статью Inspira-X
+    как «journal-published»; на 2026-12-24 страница экосистемы говорит «самоиздаваемый журнал (рецензирование не
+    задокументировано)», страница исследований и IP — «семейство публикаций», а страница белой книги помечает статью как самоизданную. Связанные записи исследований и кода — closed ASRP materials (закрытые материалы ASRP).'
   members:
   - finding: ecosystem-map:eco-science-peer-review
-    relation: supports
+    relation: qualifies
   - finding: ecosystem-map:rip-peer-reviewed-family
-    relation: supports
+    relation: qualifies
   - finding: ecosystem-map:wp-row-1-inspira-x
-    relation: explains
+    relation: qualifies
   notes_en: 'kind: stronger-than-study
 
 
@@ -555,19 +557,23 @@ claims:
   as_of: '2026-12-11'
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-study-stages-stronger-than-studies
-  claim_en: 'The ecosystem page and the track record present the hyperbolic-field studies as advanced: blood plasma with ''lab
-    results published'' and the protocol reproduced, the agricultural study in ''field trials (Day 4+)''; the study corners record no direct coagulation measurement for plasma and no randomised-trial data for the
+  claim_en: 'As recorded on 2026-12-11, the ecosystem page and the track record presented the hyperbolic-field studies as advanced: blood
+    plasma with ''lab results published'' and the protocol reproduced, the agricultural study in ''field trials (Day 4+)''. As of 2026-12-24
+    the ecosystem page lists plasma as an exploratory pilot, suggestive but inconclusive, and the agricultural study as planned with no
+    results; the track record still says the plasma protocol was reproduced. The study corners record no direct coagulation measurement for plasma and no randomised-trial data for the
     agricultural study, and the related research hub record is closed ASRP materials.'
-  claim_ru: 'Страница экосистемы и страница достижений представляют исследования гиперболического поля продвинутыми: плазма
-    крови с «опубликованными лабораторными результатами» и воспроизведённым протоколом, сельскохозяйственное исследование
-    на этапе «полевых испытаний (день 4+)»; уголки исследований не фиксируют прямого измерения
+  claim_ru: 'По записи от 2026-12-11 страница экосистемы и страница достижений представляли исследования гиперболического поля
+    продвинутыми: плазма крови с «опубликованными лабораторными результатами» и воспроизведённым протоколом, сельскохозяйственное
+    исследование на этапе «полевых испытаний (день 4+)». На 2026-12-24 страница экосистемы указывает плазму как поисковый пилот с наводящим,
+    но неубедительным результатом, а агро-исследование как запланированное, без результатов; страница достижений по-прежнему говорит,
+    что протокол по плазме воспроизведён. Уголки исследований не фиксируют прямого измерения
     свёртывания для плазмы и данных рандомизированного испытания для сельскохозяйственного исследования, а связанная запись
     исследовательского хаба — closed ASRP materials (закрытые материалы ASRP).'
   members:
   - finding: ecosystem-map:eco-plasma-published
-    relation: explains
+    relation: qualifies
   - finding: ecosystem-map:eco-agri-field-trials
-    relation: explains
+    relation: qualifies
   - finding: ecosystem-map:tr-plasma-reproduced
     relation: explains
   - finding: hyperbolic-blood-plasma:p-direct-measurement-absent
@@ -1192,10 +1198,10 @@ claims:
 - id: c-grounded-in-own-publications
   claim_en: 'The repository grounds its ecosystem, monetisation model and science in its own group''s publications: the whitepaper
     page names a family of works by the core team and two linked papers as the basis of the economic model, and the research-and-IP
-    page calls them peer-reviewed; the related research hub record is closed ASRP materials.'
+    page calls them a family of publications on ResearchGate, one of them self-published; the related research hub record is closed ASRP materials.'
   claim_ru: 'Репозиторий основывает свою экосистему, модель монетизации и науку на публикациях собственной группы: страница
     белой книги называет семейство работ основной команды и две связанные статьи основой экономической модели, а страница
-    исследований и IP называет их рецензируемыми; связанная запись исследовательского хаба — closed ASRP materials (закрытые
+    исследований и IP называет их семейством публикаций на ResearchGate, одну из них самоизданной; связанная запись исследовательского хаба — closed ASRP materials (закрытые
     материалы ASRP).'
   members:
   - finding: ecosystem-map:wp-family-published-works

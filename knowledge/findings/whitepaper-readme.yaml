@@ -716,8 +716,8 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: wp-row-1-inspira-x
-  claim_en: Row 1, Clinical Validation of the Inspira-X System (RG 404163473), is graded 'Article (journal-published)'.
-  claim_ru: Строка 1, Clinical Validation of the Inspira-X System (RG 404163473), помечена «Article (journal-published)».
+  claim_en: Row 1, Clinical Validation of the Inspira-X System (RG 404163473), is graded 'Article, self-published (ASRP Science)'.
+  claim_ru: Строка 1, Clinical Validation of the Inspira-X System (RG 404163473), помечена как статья, изданная самим ASRP Science.
   type: observation
   polarity: negative
   scope_en: 'Scholarly check 2026-12-09: Crossref: the same title is DOI 10.66082/asrp-2026-001 under ASRP''s own prefix,
@@ -735,7 +735,7 @@ findings:
   evidence:
   - source: paper-inspira-x-clinical-validation
     locator: whitepaper/README.md:61
-    quote: ✅ Article (journal-published)
+    quote: ✅ Article, self-published (ASRP Science
     relation: supports
   independence:
     independent_sources: 0
@@ -751,14 +751,14 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-ecosystem-map-0601
-    verified_at: '2026-12-09'
+    verified_by: agent:recheck
+    verified_at: '2026-12-24'
     signed_by: []
     spot_checked: 'no'
     notes: null
   external: 'no'
-  as_of: 2026-Q2
-  checked: '2026-12-09'
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: wp-row-2-bci
   claim_en: Row 2, A Technological Review of BCI Systems and Neural Interfaces (RG 396126506), is graded 'Technical Report

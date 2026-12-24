@@ -797,15 +797,11 @@ statements:
   kind: claim
   basis: missing
   grounds:
-  - rel: contradicts
+  - rel: relies_on
     target: memory:hyperbolic-field-theory.definition
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:45c389f6b882032535d7f7362d6de7460f4ff03a319255f04e2be25fdf87676b', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-  - rel: relies_on
-    target: memory:hyperbolic-blood-plasma.c19-claim
-    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
-    checked: {by: 'agent:evidence_reviewer', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: effect called reproduced; not the exposure conditions.'
+    checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: effect not proven nor independently reproduced.'
   - rel: qualifies
     target: memory:hyperbolic-blood-plasma.k-direct-measurement-absent
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: null}}
@@ -818,6 +814,11 @@ statements:
     target: memory:hyperbolic-field.no-independent-replication
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:3399e29039d2bfa614bb21503bac3a348841de7cdd8e8d834497a4ef34834c8b', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:hyperbolic-blood-plasma.s-blp-3
+    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:7c73e10b8241bc788035acbf1d77677f89c4b720e433cfc834253fb0d1dce4c6', ru: null}}
+    checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: computer-vision verdict suggestive but inconclusive.'
 - id: s-out-stanford-no-response
   at: docs/OUTREACH.md
   kind: number
@@ -840,17 +841,18 @@ statements:
 - id: s-part-journal-peer-review
   at: docs/PARTNERSHIPS_AND_TERMS.md
   kind: claim
-  basis: missing
+  basis: own
   grounds:
-  - rel: qualifies
+  - rel: relies_on
     target: memory:asrp-science.self-published-journal
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: self-published, peer review not documented.'
   - rel: relies_on
-    target: memory:public-claims.journal-peer-reviewed
-    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:c2a47a3c1d08a3605f129fd11fe72b782eee41e5796c3f76d40dfe75eb0e3611', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
-    note_en: 'Covers only: journal with peer review.'
+    target: memory:asrp-science.crossref-records-typed-dataset
+    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:36294d1db864e1ae524b20114c11fe6bbc35b39e5136b2e133c69eb588405e22', ru: null}}
+    checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: own Crossref prefix; registration is not indexing.'
 - id: s-part-7-patent-apps
   at: docs/PARTNERSHIPS_AND_TERMS.md
   kind: claim
@@ -1871,22 +1873,22 @@ statements:
     target: memory:hyperbolic-field.zafar-doi-not-asrp
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:8eee1e7a67aaba923b934d2069d85d4fd4c5966786cb2c32c694e91e6247401a', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: the cancer-detection paper.'
+    note_en: 'Covers only: the cancer-detection paper. Crossref read again 2026-12-24: both authors are at Adam Mickiewicz University; the section lists two works, and the two links cover their authorship. Not covered: "relevant to the directions ASRP develops" is our own judgement.'
   - rel: relies_on
     target: memory:three-dimensional-time.definition
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:2809709e3e28427411734000e273e09596ae8da2a50be1eeb9b1637177b0ddfd', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: the three-dimensional time paper.'
+    note_en: 'Covers only: the three-dimensional time paper. Crossref read again 2026-12-24: one author, University of Alaska Fairbanks and Charles University.'
 - id: s-wp-external-3dt
   at: whitepaper/README.md
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: memory:three-dimensional-time.kletetschka-doi
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:f7fea8b420a2253ea4a6d8a31871bf35c5529f651f2087f33df867637b8c6568', ru: null}}
-    checked: {by: 'agent:evidence_reviewer', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: a three-dimensional time framework exists; not ''from one dimension''.'
+    checked: {by: 'agent:missing', at: 2026-12-24, verdict: proposed}
+    note_en: 'Abstract of the article read 2026-12-24 (Crossref deposit): "a theoretical framework based on three-dimensional time", "a metric structure with three temporal and three spatial dimensions", "extending standard quantum mechanics and field theory". The words "from one dimension" are ours: standard theory has one time dimension.'
 - id: s-rd-kz-since-2017
   at: README.md
   kind: claim
@@ -2092,8 +2094,13 @@ statements:
 - id: s-legal-uk-dissolved
   at: docs/LEGAL_ENTITIES.md
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
+  - rel: relies_on
+    target: 'ecosystem-map:reg-companies-house-11022831'
+    pin: {commit: dd086e181052abd45eebac5e40eb0018ba129a64, sha: {en: 'h1:3c04a65810dcde78c9993e1a6535dd5676fda80651be83c1832881728cea822d', ru: null}}
+    checked: {by: 'agent:missing', at: 2026-12-24, verdict: holds}
+    note_en: 'Register read 2026-12-24: dissolved on 26 March 2019 via compulsory strike-off; the filing history has no later entry and no restoration.'
   - rel: cites
     target: memory:asrp-ecosystem-map.uk-reinstatement-claim
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:efa24c71fe71381c0bb55b45941f38787b6c66c7969c698532bb017b0ffd4764', ru: null}}
@@ -2110,8 +2117,13 @@ statements:
 - id: s-part-uk-dissolved
   at: docs/PARTNERSHIPS_AND_TERMS.md
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
+  - rel: relies_on
+    target: 'ecosystem-map:reg-companies-house-11022831'
+    pin: {commit: dd086e181052abd45eebac5e40eb0018ba129a64, sha: {en: 'h1:3c04a65810dcde78c9993e1a6535dd5676fda80651be83c1832881728cea822d', ru: null}}
+    checked: {by: 'agent:missing', at: 2026-12-24, verdict: holds}
+    note_en: 'Register read 2026-12-24: dissolved on 26 March 2019 via compulsory strike-off.'
   - rel: cites
     target: memory:asrp-ecosystem-map.uk-reinstatement-claim
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:efa24c71fe71381c0bb55b45941f38787b6c66c7969c698532bb017b0ffd4764', ru: null}}
@@ -2472,15 +2484,11 @@ edges:
     note_en: 'Covers only: applications are not granted patents.'
 - id: eco-science-peer-review
   grounds:
-  - rel: contradicts
+  - rel: relies_on
     target: memory:asrp-science.self-published-journal
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
-  - rel: relies_on
-    target: memory:public-claims.journal-peer-reviewed
-    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:c2a47a3c1d08a3605f129fd11fe72b782eee41e5796c3f76d40dfe75eb0e3611', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: peer-reviewed journal; not monetisation.'
+    checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: self-published, peer review not documented; not monetisation.'
 - id: eco-gfs-public-narrative
   grounds:
   - rel: relies_on
@@ -2528,19 +2536,15 @@ edges:
     note_en: 'Covers only: UAP repository public, not NDA tiers.'
 - id: eco-agri-field-trials
   grounds:
-  - rel: contradicts
+  - rel: relies_on
     target: memory:hyperbolic-agricultural.c21-no-results
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:60b29df9deb9c9808d7efc345263e1b61198d5c1be3e02ae0ae1660dd9eaa916', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: no quantitative results.'
   - rel: cites
     target: memory:hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:417865664e70870f5d9e21f339f63eb470df1fb8454c2cb02b61801c0a92ca96', ru: null}}
     checked: {by: 'agent:evidence_reviewer', at: 2026-12-24, verdict: holds}
-  - rel: relies_on
-    target: memory:hyperbolic-agricultural.c21-claim
-    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: field trials Day 4+; not double-blind.'
 - id: eco-yeast-osf
   grounds:
   - rel: qualifies

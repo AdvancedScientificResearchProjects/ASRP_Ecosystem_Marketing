@@ -64,7 +64,7 @@ document:
     note_ru: 'Тезис хаба: отчёты - собственные, в основном самоизданные и самоцитируемые публикации ASRP.'
   - target: closed
     key: g-371b6d559378
-    relation: disputed_by
+    relation: same_topic
     strength: unknown
     finding: wp-row-1-inspira-x
   - target: closed

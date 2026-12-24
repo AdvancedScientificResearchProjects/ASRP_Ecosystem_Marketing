@@ -3,48 +3,48 @@
   "sources": [
     {
       "id": "S001",
-      "type": "closed",
-      "title": "Course materials",
-      "path": null,
-      "url": null,
+      "type": "repository",
+      "title": "Arcanum12th course.yaml",
+      "path": "../ASRP_Arcanum12th_Extrasensory_Course/course.yaml",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Extrasensory_Course/blob/main/course.yaml",
       "status": "VERIFIED_REPOSITORY_EVIDENCE",
-      "note": "Closed ASRP materials."
+      "note": "Exact course title and status=draft."
     },
     {
       "id": "S002",
-      "type": "closed",
-      "title": "Course materials",
-      "path": null,
-      "url": null,
+      "type": "repository",
+      "title": "Course release readiness",
+      "path": "../ASRP_Arcanum12th_Extrasensory_Course/reports/session67_course/RELEASE_READINESS.md",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Extrasensory_Course/blob/main/reports/session67_course/RELEASE_READINESS.md",
       "status": "VERIFIED_REPOSITORY_EVIDENCE",
-      "note": "Closed ASRP materials."
+      "note": "Scientific review, human safety review and publication are pending/not authorized."
     },
     {
       "id": "S003",
-      "type": "closed",
-      "title": "Closed ASRP materials",
-      "path": null,
-      "url": null,
+      "type": "legal_registry",
+      "title": "Entity and contract audit",
+      "path": "../ASRP_Legal_Entities_and_Contracts_Registry/ENTITY_AND_CONTRACT_AUDIT.md",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Legal_Entities_and_Contracts_Registry/blob/main/ENTITY_AND_CONTRACT_AUDIT.md",
       "status": "VERIFIED_REPOSITORY_EVIDENCE",
-      "note": "Closed ASRP materials."
+      "note": "Repository audit states no executed supplier/customer contracts are held."
     },
     {
       "id": "S004",
-      "type": "closed",
-      "title": "Closed ASRP materials",
-      "path": null,
-      "url": null,
+      "type": "legal_draft",
+      "title": "Neiry outreach draft",
+      "path": "../ASRP_Legal_Entities_and_Contracts_Registry/drafts/NEIRY_OUTREACH_DRAFT.ru.md",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Legal_Entities_and_Contracts_Registry/blob/main/drafts/NEIRY_OUTREACH_DRAFT.ru.md",
       "status": "VERIFIED_REPOSITORY_EVIDENCE",
-      "note": "Closed ASRP materials."
+      "note": "Draft only; CL-002 and CL-003 block sending; no Neiry authorization is evidenced."
     },
     {
       "id": "S005",
-      "type": "closed",
-      "title": "Closed ASRP materials",
-      "path": null,
-      "url": null,
+      "type": "due_diligence",
+      "title": "Financial ledger",
+      "path": "../ASRP_Investment_Due_Diligence_and_Deal_Analysis/registry/FINANCIAL_LEDGER.csv",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Investment_Due_Diligence_and_Deal_Analysis/blob/main/registry/FINANCIAL_LEDGER.csv",
       "status": "VERIFIED_REPOSITORY_EVIDENCE",
-      "note": "Closed ASRP materials. Requested is not received."
+      "note": "DARPA requests are recorded as rejected; requested is not received."
     },
     {
       "id": "S006",
@@ -66,12 +66,12 @@
     },
     {
       "id": "S008",
-      "type": "closed",
-      "title": "Closed ASRP materials",
-      "path": null,
-      "url": null,
+      "type": "repository",
+      "title": "ASRP.media drafts",
+      "path": "../ASRP_ASRP.media_Newsroom_Drafts",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Newsroom_Drafts",
       "status": "VERIFIED_REPOSITORY_EVIDENCE",
-      "note": "Closed ASRP materials."
+      "note": "Draft newsroom artifacts, fact-check and legal workflow files exist."
     },
     {
       "id": "S009",
@@ -116,7 +116,7 @@
       "path": null,
       "url": null,
       "status": "UNKNOWN",
-      "note": "Commission rate and terms are not known; never infer a percentage."
+      "note": "Official commission rate and executed agreement not located; never infer a percentage."
     },
     {
       "id": "S014",

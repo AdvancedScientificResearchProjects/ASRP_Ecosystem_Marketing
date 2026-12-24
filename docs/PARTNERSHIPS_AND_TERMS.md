@@ -17,7 +17,7 @@
 | Partnership Type | We Offer · We Seek |
 |---|---|
 | 🎓 Course Authors | *We Offer:* Audience, platform, promotion<br>*We Seek:* Experts with unique knowledge |
-| 🔬 Researchers | <!-- claim:s-part-journal-peer-review -->*We Offer:* Journal, peer review, indexing<!-- /claim:s-part-journal-peer-review --><br>*We Seek:* Quality research, reviewers |
+| 🔬 Researchers | <!-- claim:s-part-journal-peer-review -->*We Offer:* Self-published journal (peer review not documented), DOI registration under our own Crossref prefix (not indexing)<!-- /claim:s-part-journal-peer-review --><br>*We Seek:* Quality research, reviewers |
 | 💼 Business & Investors | *We Offer:* Pilot projects. <!-- claim:s-part-7-patent-apps -->7 patent applications exist (not granted); they are filed by the individual inventors<!-- /claim:s-part-7-patent-apps -->, and applicants and the authority to dispose of each application are established by that application's documents<br>*We Seek:* Implementation partners, scale |
 | 📢 Media & Influencers | *We Offer:* Exclusive content, topics<br>*We Seek:* Reach, promotion, cross-collabs |
 | 🏛️ Government / Defense | *We Offer:* Reverse engineering, forecasting, biomed<br>*We Seek:* Contracts, grants, facility access |
@@ -55,7 +55,7 @@
 
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
-- **NOT VERIFIED** · ASRP can offer a journal with peer review and indexing, technology from patent applications (not granted), pilot projects, reverse engineering, forecasting and biomedical work<br>*Evidence:* none on this page (an offer table without links)
+- **NOT VERIFIED** · ASRP can offer a self-published journal (peer review not documented) with DOI registration under our own Crossref prefix (not indexing), technology from patent applications (not granted), pilot projects, reverse engineering, forecasting and biomedical work<br>*Evidence:* none on this page (an offer table without links)
 - **VERIFIED** · Website asrp.tech exists<br>*Evidence:* URL returned 200 on 2026-11-17
 - **VERIFIED** · GitHub organisation AdvancedScientificResearchProjects is public<br>*Evidence:* URL returned 200 on 2026-11-17
 - **VERIFIED** · Telegram bot @Arcanum12th_BOT exists<br>*Evidence:* t.me/Arcanum12th_BOT returned 200 (page exists; the bot's replies were not tested)

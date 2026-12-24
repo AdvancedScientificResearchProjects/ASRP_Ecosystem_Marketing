@@ -1988,3 +1988,36 @@ sources:
   asrp_ref: null
   notes_en: A copyright registration, not a patent.
   notes_ru: Регистрация авторского права, не патент.
+- id: reg-companies-house-11022831
+  kind: web
+  title: 'Companies House register: ADVANCED SCIENTIFIC RESEARCH PROJECTS LTD, company number 11022831'
+  year: 2019
+  venue: Companies House (registrar of companies, United Kingdom)
+  ids:
+    url: https://find-and-update.company-information.service.gov.uk/company/11022831
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - docs/LEGAL_ENTITIES.md:17
+  - docs/PARTNERSHIPS_AND_TERMS.md
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
+  origin: agent:2026-12-24:missing-1
+  attribution: none
+  resolution: resolved
+  resolution_note_en: 'the pages name no register record; found by company name in the Companies House search and opened 2026-12-24:
+    overview and filing history'
+  resolution_note_ru: 'страницы не дают записи реестра; найдена по названию в поиске Companies House и открыта 2026-12-24:
+    обзор и история документов'
+  asrp_ref: null
+  notes_en: 'Official register record, read 2026-12-24. Status: Dissolved on 26 March 2019; incorporated on 19 October 2017.
+    Filing history: first Gazette notice for compulsory strike-off 8 January 2019, final Gazette (dissolved via compulsory
+    strike-off) 26 March 2019; no later filing, no restoration.'
+  notes_ru: 'Запись официального реестра, прочитана 2026-12-24. Статус: распущена 26 марта 2019; зарегистрирована 19 октября
+    2017. История: первое уведомление о принудительном исключении 8 января 2019, окончательное (распущена принудительным
+    исключением) 26 марта 2019; более поздних документов и восстановления нет.'
