@@ -1,0 +1,18 @@
+{
+  "money-engine-v2.en": {
+    "svg": "3606e5b621abdd342702d8b086e754b14ef8d6e3ec3080f74e4f00cdb1ee4062",
+    "png": "65dc2de425fb204c56775797b5b5e827b3152e284d25f66a0c8de6c418f32529"
+  },
+  "money-engine-v2-mobile.en": {
+    "svg": "f28a1e3e8bb55f4f2ae97bcc58eacdeb07dea16e130ba735335e337bf14a4a19",
+    "png": "f61587cda7c1fbed6189bbfb751e594f36335fb70ae8315d7d81aac63eba6dce"
+  },
+  "money-engine-v2.ru": {
+    "svg": "e3deb0e2185e56521f2197d86b31bbd7c2b9e22c94498acdac18a46a16028bff",
+    "png": "811347a6aaab945b282b99b728608a6965b7c8b111ec056beb5de887044a4ba6"
+  },
+  "money-engine-v2-mobile.ru": {
+    "svg": "698b5c3627794653d8791cd379a4e8abc67bd48aa29ea186d3a88c9cd3be6529",
+    "png": "be24ac4d3a6b98fe17db3aa58749a3eb4aa0493c12a9300a0b9c4299225034b0"
+  }
+}

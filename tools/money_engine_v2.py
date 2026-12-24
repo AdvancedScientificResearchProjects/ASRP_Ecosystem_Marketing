@@ -318,27 +318,37 @@ def svg_fallback(lang, phone=False):
 def write_static_svgs():
     """Desktop + phone static figures (EN/RU) and PNG twins; the interactive app is not touched.
 
-    Without rsvg-convert (the Pages runner) a committed PNG is kept, but only while its SVG comes out unchanged:
-    a changed figure with no renderer stops the build instead of publishing an old picture."""
+    money-engine-v2.sha256.json records which PNG was rendered from which SVG. Without rsvg-convert (the Pages runner)
+    the committed PNG is kept only while both files match that record; otherwise the build stops and writes nothing."""
+    import hashlib
     import shutil
     import subprocess
+
+    def sha(data):
+        return hashlib.sha256(data).hexdigest()
+
     rsvg = shutil.which("rsvg-convert")
-    out = []
-    for lang in ("en", "ru"):
-        for phone in (False, True):
-            p = INFO / ("money-engine-v2%s.%s.svg" % ("-mobile" if phone else "", lang))
+    record = INFO / "money-engine-v2.sha256.json"
+    figures = [(INFO / ("money-engine-v2%s.%s.svg" % ("-mobile" if phone else "", lang)), phone,
+                svg_fallback(lang, phone).encode("utf-8")) for lang in ("en", "ru") for phone in (False, True)]
+    if not rsvg:
+        known = json.loads(record.read_text(encoding="utf-8")) if record.exists() else {}
+        for p, _, new in figures:
             png = p.with_suffix(".png")
-            new = svg_fallback(lang, phone)
-            current = p.exists() and png.exists() and p.read_text(encoding="utf-8") == new
-            if not rsvg and not current:
-                raise SystemExit("rsvg-convert not found and %s has no up-to-date PNG" % p.name)
-            p.write_text(new, encoding="utf-8")
-            if rsvg:
-                subprocess.run([rsvg, "-w", "960" if phone else "1200", str(p), "-o", str(png)], check=True)
-            else:
-                print("rsvg-convert not found: %s is unchanged, committed PNG kept" % p.name)
-            out += [p]
-    return out
+            if not png.exists() or known.get(p.stem) != {"svg": sha(new), "png": sha(png.read_bytes())}:
+                raise SystemExit("rsvg-convert not found and %s has no PNG rendered from the present figure" % p.name)
+        for p, _, new in figures:
+            p.write_bytes(new)
+        print("rsvg-convert not found: figures unchanged, committed PNG files kept")
+        return [p for p, _, _ in figures]
+    done = {}
+    for p, phone, new in figures:
+        png = p.with_suffix(".png")
+        p.write_bytes(new)
+        subprocess.run([rsvg, "-w", "960" if phone else "1200", str(p), "-o", str(png)], check=True)
+        done[p.stem] = {"svg": sha(new), "png": sha(png.read_bytes())}
+    record.write_text(json.dumps(done, indent=2) + "\n", encoding="utf-8")
+    return [p for p, _, _ in figures]
 
 
 if __name__=='__main__':
