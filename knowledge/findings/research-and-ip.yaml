@@ -331,10 +331,8 @@ findings:
     how_ru: Ссылка DOI вернула 200 (запись OSF); RG 384668260, 384706504, 388438082 вернули 403; выпуск журнала не приведён
     checked_on: '2026-11-17'
 - id: rip-gmsgfs-doi-osf
-  claim_en: The page gives DOI 10.17605/OSF.IO/P9KHU for the GMS / GFS paper; its own evidence says the link resolves to an
-    OSF record, and the journal article carries a different DOI in Crossref.
-  claim_ru: Страница указывает для статьи GMS / GFS DOI 10.17605/OSF.IO/P9KHU; её же доказательство говорит, что ссылка ведёт
-    на запись OSF, а у журнальной статьи в Crossref другой DOI.
+  claim_en: "The page labels 10.17605/OSF.IO/P9KHU as the OSF registration of the GMS / GFS work, not as the article DOI; the link resolves to an OSF record, and the journal article carries a different DOI in Crossref."
+  claim_ru: "Страница называет 10.17605/OSF.IO/P9KHU регистрацией OSF работы GMS / GFS, а не DOI статьи; ссылка ведёт на запись OSF, а у журнальной статьи в Crossref другой DOI."
   type: observation
   polarity: negative
   scope_en: Crossref DOI of the journal article is 10.33140/JIBF.03.01.03 (b4-scholarly, 2026-12-09); the related research
@@ -349,7 +347,7 @@ findings:
   evidence:
   - source: paper-gmsgfs-whitepaper
     locator: docs/RESEARCH_AND_IP.md:20
-    quote: 'DOI: 10.17605/OSF.IO/P9KHU'
+    quote: "OSF registration: [10.17605/OSF.IO/P9KHU]"
     relation: supports
   independence:
     independent_sources: 0
@@ -534,10 +532,8 @@ findings:
     how_ru: "RG 377492383 и 378492219 вернули 403; журнал на этой странице не назван"
     checked_on: '2026-11-17'
 - id: rip-drift-iimj-publication
-  claim_en: The accreditation table lists a peer-reviewed ASRP.drift publication in the International Internal Medicine Journal
-    (2024), linked only through the asrp.tech project page; the article itself is not linked.
-  claim_ru: Таблица аккредитаций называет рецензируемую публикацию ASRP.drift в International Internal Medicine Journal (2024),
-    связанную только через страницу проекта на asrp.tech; сама статья не приведена.
+  claim_en: "The accreditation table lists a dream-synchronisation article in the International Internal Medicine Journal (2024), DOI 10.33140/IIMJ.02.01.06, linked from the asrp.drift project page on asrp.tech."
+  claim_ru: "Таблица аккредитаций называет статью о синхронизации снов в International Internal Medicine Journal (2024), DOI 10.33140/IIMJ.02.01.06, со ссылкой со страницы проекта asrp.drift на asrp.tech."
   type: observation
   polarity: negative
   scope_en: The only International Internal Medicine Journal item found in Crossref/OpenAlex (2026-12-09) is the dream-synchronisation
@@ -552,8 +548,8 @@ findings:
   design: n/a
   evidence:
   - source: claim-drift-iimj-publication
-    locator: docs/RESEARCH_AND_IP.md:64
-    quote: ASRP.drift peer-reviewed publication
+    locator: docs/RESEARCH_AND_IP.md:65
+    quote: "Dream-synchronisation article, [DOI 10.33140/IIMJ.02.01.06](https://doi.org/10.33140/IIMJ.02.01.06)"
     relation: supports
   independence:
     independent_sources: 0
@@ -1615,9 +1611,8 @@ findings:
     how_ru: "на этой странице нет, кроме названия организации и контактной почты"
     checked_on: '2026-11-17'
 - id: rip-osf-yeast-prereg
-  claim_en: An OSF preregistration of the Yeast study is listed for 2026; the OSF page returned 200 and its content was not
-    checked.
-  claim_ru: Предрегистрация исследования дрожжей в OSF указана на 2026; страница OSF вернула 200, содержание не проверялось.
+  claim_en: "The Research and IP page describes the Yeast study's OSF entry as a project, not a registration; the OSF page returned 200 and its content was not checked."
+  claim_ru: "Страница Research and IP указывает запись OSF исследования дрожжей как проект, а не регистрацию; страница OSF вернула 200, содержание не проверялось."
   type: observation
   polarity: positive
   scope_en: The research hub notes that where ASRP studies cite preregistration the registration does not show outcomes fixed
@@ -1631,8 +1626,8 @@ findings:
   design: n/a
   evidence:
   - source: study-hyperbolic-saccharomyces-research-and
-    locator: docs/RESEARCH_AND_IP.md:63
-    quote: Yeast study preregistration
+    locator: docs/RESEARCH_AND_IP.md:64
+    quote: "Yeast study: OSF project, not a registration"
     relation: supports
   independence:
     independent_sources: 0
