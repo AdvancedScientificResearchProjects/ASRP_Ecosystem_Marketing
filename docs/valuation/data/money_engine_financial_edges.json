@@ -68,7 +68,7 @@
       "recipient": "ASRP_entity",
       "gross_amount": null,
       "currency": "USD",
-      "basis": "percentage and executed agreement unknown",
+      "basis": "percentage and terms unknown",
       "status": "UNKNOWN",
       "evidence": [
         "S003",
@@ -76,7 +76,7 @@
         "S013"
       ],
       "confidence": "NONE",
-      "legal_status": "NO_EXECUTED_CONTRACT_EVIDENCED",
+      "legal_status": "REQUIRES_VERIFICATION",
       "time_horizon": "future",
       "received": false
     },
