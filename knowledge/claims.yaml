@@ -556,12 +556,11 @@ claims:
   origin: agent:opus:run-ecosystem-map-0701
 - id: c-study-stages-stronger-than-studies
   claim_en: 'The ecosystem page and the track record present the hyperbolic-field studies as advanced: blood plasma with ''lab
-    results published'' and the protocol reproduced, the agricultural study in ''field trials (Day 4+)'' with a double-blind
-    Day-4 signal; the study corners record no direct coagulation measurement for plasma and no randomised-trial data for the
+    results published'' and the protocol reproduced, the agricultural study in ''field trials (Day 4+)''; the study corners record no direct coagulation measurement for plasma and no randomised-trial data for the
     agricultural study, and the related research hub record is closed ASRP materials.'
   claim_ru: 'Страница экосистемы и страница достижений представляют исследования гиперболического поля продвинутыми: плазма
     крови с «опубликованными лабораторными результатами» и воспроизведённым протоколом, сельскохозяйственное исследование
-    на этапе «полевых испытаний (день 4+)» с двойным слепым сигналом дня 4; уголки исследований не фиксируют прямого измерения
+    на этапе «полевых испытаний (день 4+)»; уголки исследований не фиксируют прямого измерения
     свёртывания для плазмы и данных рандомизированного испытания для сельскохозяйственного исследования, а связанная запись
     исследовательского хаба — closed ASRP materials (закрытые материалы ASRP).'
   members:
@@ -570,8 +569,6 @@ claims:
   - finding: ecosystem-map:eco-agri-field-trials
     relation: explains
   - finding: ecosystem-map:tr-plasma-reproduced
-    relation: explains
-  - finding: ecosystem-map:tr-agri-day4
     relation: explains
   - finding: hyperbolic-blood-plasma:p-direct-measurement-absent
     pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: 'h1:c4bca1395b5b648f5b913dfc274906f1cfe046beaaee7bef46891ed8d3fd3811'}}
@@ -589,10 +586,10 @@ claims:
     documents (2): d-ecosystem-map-component-status, d-track-record
 
 
-    strength: 2 pages, 4 findings (4 stated study-text).
+    strength: 2 pages, 3 findings (3 stated study-text).
 
 
-    counter: eco-plasma-published, eco-agri-field-trials and tr-agri-day4 are graded STATED by the pages.
+    counter: eco-plasma-published and eco-agri-field-trials are graded STATED by the pages.
 
 
     research: hyperbolic-blood-plasma:p-direct-measurement-absent — undermines — No direct coagulation measurement exists; the effect is judged from photographs. | hyperbolic-agricultural:p-no-rct-data — undermines — No randomised-trial data exist; no claim is confirmatory. | 1 closed record
@@ -608,10 +605,10 @@ claims:
     документы (2): d-ecosystem-map-component-status, d-track-record
 
 
-    сила: страниц 2, находок 4 (4 stated study-text).
+    сила: страниц 2, находок 3 (3 stated study-text).
 
 
-    против: eco-plasma-published, eco-agri-field-trials и tr-agri-day4 страницы оценивают как STATED.
+    против: eco-plasma-published и eco-agri-field-trials страницы оценивают как STATED.
 
 
     исследования: hyperbolic-blood-plasma:p-direct-measurement-absent — подрывает — Прямого измерения свёртывания нет; эффект оценивается по фотографиям. | hyperbolic-agricultural:p-no-rct-data — подрывает — Данных рандомизированного испытания нет; ни одно утверждение не подтверждающее. | закрытых записей: 1

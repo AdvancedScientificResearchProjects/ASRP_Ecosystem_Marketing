@@ -114,8 +114,8 @@ re-open them. 18 of the 20 independent sources are cited on these pages (`c-mark
 ## 4. Bridges to research and code
 ## 4. Мосты к исследованиям и коду
 
-The document records hold 60 `links_research` (qualifies 30, disputed_by 19, same_topic 6, explains 4, supports 1;
-direct 48, thematic 12; research-hub 46, eight study corners 14). The 40 former `links_code` are closed links
+The document records hold 59 `links_research` (qualifies 30, disputed_by 18, same_topic 6, explains 4, supports 1;
+direct 47, thematic 12; research-hub 46, eight study corners 13). The 40 former `links_code` are closed links
 in `knowledge/grounds.yaml` (contradicted_by 16, undecided 18,
 confirmed_by 6; media-science 17, gfs-gms-exchange 14, school 6, art-tech-core 3). The 20 passed claims carry 14 research members
 (undermines 9 · qualifies 5) and give the number of closed code records in their `code:` note line; the 8 open claims carry 3 more

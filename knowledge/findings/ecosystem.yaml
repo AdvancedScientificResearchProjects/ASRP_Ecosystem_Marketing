@@ -1564,8 +1564,8 @@ findings:
     how_ru: "репозиторий существует (200); его содержимое не читалось"
     checked_on: '2026-11-17'
 - id: eco-yeast-osf
-  claim_en: "The Yeast study (fermentation kinetics) is listed with an OSF project; registration is not confirmed."
-  claim_ru: "Исследование дрожжей (кинетика ферментации) указано с проектом OSF; регистрация не подтверждена."
+  claim_en: "The Yeast study (cell division and fermentation) is listed with an OSF project; registration is not confirmed."
+  claim_ru: "Исследование дрожжей (деление клеток и ферментация) указано с проектом OSF; регистрация не подтверждена."
   type: observation
   polarity: positive
   scope_en: null

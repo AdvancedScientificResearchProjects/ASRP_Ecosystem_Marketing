@@ -535,7 +535,7 @@ findings:
   claim_en: "The accreditation table lists a dream-synchronisation article in the International Internal Medicine Journal (2024), DOI 10.33140/IIMJ.02.01.06, linked from the asrp.drift project page on asrp.tech."
   claim_ru: "Таблица аккредитаций называет статью о синхронизации снов в International Internal Medicine Journal (2024), DOI 10.33140/IIMJ.02.01.06, со ссылкой со страницы проекта asrp.drift на asrp.tech."
   type: observation
-  polarity: negative
+  polarity: positive
   scope_en: The only International Internal Medicine Journal item found in Crossref/OpenAlex (2026-12-09) is the dream-synchronisation
     paper, not a drift paper; the related research hub record is closed ASRP materials.
   scope_ru: Единственная работа International Internal Medicine Journal, найденная в Crossref/OpenAlex (2026-12-09), - статья
@@ -576,8 +576,8 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   repo_check:
     status: STATED
-    how_en: Linked asrp.tech project page returned 200; the journal article itself is not linked
-    how_ru: "Страница проекта asrp.tech вернула 200; сама журнальная статья не приведена"
+    how_en: Linked asrp.tech project page returned 200; the DOI link was not part of that check
+    how_ru: "Страница проекта asrp.tech вернула 200; ссылка DOI в ту проверку не входила"
     checked_on: '2026-11-17'
   quantity:
   - value: 2024
