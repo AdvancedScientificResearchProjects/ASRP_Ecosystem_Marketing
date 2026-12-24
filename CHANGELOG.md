@@ -12,7 +12,7 @@
   not an ASRP.drift publication; three articles are under CC BY, not CC BY-NC-ND.
 - Agricultural study: trial designed, no quantitative results; the claims of higher germination and yield are removed.
 - UK entity: dissolved in 2019; the reinstatement wording is removed from pages, graph and figures.
-- UAP study: described as descriptive, not as a proven capability.
+- UAP study: called descriptive; no longer presented as a proven capability.
 
 ## 2026-12-19 — aligned with the ASRP Research Hub
 

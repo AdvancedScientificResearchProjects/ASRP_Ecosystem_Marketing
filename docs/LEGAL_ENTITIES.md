@@ -64,7 +64,7 @@ Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): 27 Jan 2024, ■ f
 
 > This note accompanies the Kazakhstan entity above and applies to the multi-jurisdiction group as a whole (US + KZ).
 
-The project states that the legal entity registered in the Republic of Kazakhstan is part of the international ASRP group of companies (the "Group"), which also includes legal entities and corporate structures in the **United States** and the **United Kingdom** (the UK entity was dissolved in 2019).
+The project states that the legal entity registered in the Republic of Kazakhstan is part of the international ASRP group of companies (the "Group"), which also includes legal entities and corporate structures in the **United States** (the former United Kingdom entity was dissolved in 2019).
 
 Due to national-law constraints — including founder-residency requirements and specifics of Kazakhstan corporate regulation — the KZ entity is formally registered on **Denis Banchenko**, who currently acts as the nominal founder and/or sole executive body (director).
 

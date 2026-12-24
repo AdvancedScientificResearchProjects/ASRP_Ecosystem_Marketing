@@ -116,7 +116,7 @@
 
 ### D. Капитал: гранты, венчурные деньги, цены сделок и юнит-экономика
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-funding-routes-mobile.ru.svg"><img src="../assets/market/market-funding-routes.ru.svg" alt="Маршруты финансирования трёх юрлиц"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-funding-routes-mobile.ru.svg"><img src="../assets/market/market-funding-routes.ru.svg" alt="Маршруты финансирования по юрисдикциям"></picture>
 
 <details><summary>Описание рисунка</summary>
 

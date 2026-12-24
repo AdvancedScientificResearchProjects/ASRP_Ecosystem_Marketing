@@ -296,7 +296,7 @@ def acc_lanes(lang):
         {"name": "Paper / preprint" if L else "Статьи", "glyph": "●", "color": TEAL, "events": [
             e((2024, 1, None), "●", "Preprint · Dream Sync", "Препринт · Мнемоника"),
             e((2024, None, None), "●", "Article · Dream Sync", "Статья · Мнемоника"),
-            e((2024, 10, None), "●", "Whitepaper · GMS/GFS", "Whitepaper · GMS/GFS"),
+            e((2024, 10, None), "●", "Preprint · GMS/GFS", "Препринт · GMS/GFS"),
             e((2025, 1, None), "●", "Journal pub. · JIBF", "Журнал · JIBF"),
         ]},
         {"name": "Accreditation" if L else "Аккредитации", "glyph": "◆", "color": GOLD, "events": [

@@ -38,7 +38,7 @@ This page takes the sixteen directions of the ecosystem listed in [Ecosystem dir
 
 For every direction the page asks the same question:
 
-> **Question:** does the evidence collected support pursuing this direction over the next two years through at least one of the group's three entities?
+> **Question:** does the evidence collected support pursuing this direction over the next two years through at least one of the group's existing entities?
 
 Each direction has the same parts, in this order:
 
@@ -56,9 +56,9 @@ Each direction has the same parts, in this order:
 - **Gap rows** (ids with a G) record something that was looked for. "Not found" means it was not found in what was opened, not that it does not exist.
 - **The project's claims.** What the group says about its own products and entities comes from `docs/TARGET_MARKETS.md`, `docs/PATHS_TO_MONEY_PRODUCTS.md`, `docs/VALUATION.md` and `docs/LEGAL_ENTITIES.md`. These are cited by file name as the project's claims, with the status those pages give themselves. Where a claim was checked against sources, the check has a register id starting with C.
 
-### The three entities
+### The entities
 
-According to `docs/LEGAL_ENTITIES.md` (the project's own account), the group consists of a Florida limited liability company (status STATED: a public registry link is given but was not checked), a Kazakhstan limited liability partnership registered in Baikonur in January 2024 (NOT VERIFIED there) and a United Kingdom entity, dissolved in 2019 (the debates below were written while the page still called it under reinstatement; UK routes would need a new company). The question is answered in the affirmative for a direction if any one of them could carry it.
+According to `docs/LEGAL_ENTITIES.md` (the project's own account), the group consists of a Florida limited liability company (status STATED: a public registry link is given but was not checked), a Kazakhstan limited liability partnership registered in Baikonur in January 2024 (NOT VERIFIED there) and a United Kingdom entity, dissolved in 2019 (the debates below were written while that page still described it as being reinstated; UK routes would need a new company). The question is answered in the affirmative for a direction if any one of the existing entities could carry it.
 
 ### A caution that applies to every debate
 

@@ -67,7 +67,7 @@ PDF не хранятся в этом репозитории (опубликов
 | 7 | **Banchenko-Market economic whitepaper** — Funding for Fundamental Science Research Based on Blockchain Technologies | Banchenko D., Ovseannicova V., Kapustin M., Bilovodenko V., Savelev I., Grivtsova I. | [RG 378492156](https://www.researchgate.net/publication/378492156) (одна и та же запись RG содержит и препринт, и принятую журнальную версию) · журнал, принявший нестандартную рамку после отказов из KZ / UA / US / UK | ✅ Статья |
 | 8 | **Research on methods of inducing lucid dreaming** within the Banchenko Algorithm framework | Banchenko D. и др. | [RG 370913525](https://www.researchgate.net/publication/370913525) | ✅ Статья |
 
-> Лицензии: строки 5, 6 и 8 опубликованы под CC BY; остальные, по словам проекта, под CC BY-NC-ND 4.0. Профиль лаборатории: [researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) · Профиль основателя: [Denis Banchenko on RG](https://www.researchgate.net/profile/Denis-Banchenko).
+> Лицензии: строки 5, 6 и 8 опубликованы под CC BY; остальные, по словам проекта, — под CC BY-NC-ND 4.0. Профиль лаборатории: [researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) · Профиль основателя: [Denis Banchenko on RG](https://www.researchgate.net/profile/Denis-Banchenko).
 
 ---
 
@@ -180,7 +180,7 @@ PDF не хранятся в этом репозитории (опубликов
 
 ## Лицензия
 
-Препринты распространяются под лицензией **CC BY-NC-ND 4.0** (Attribution-NonCommercial-NoDerivatives). Вы можете распространять статьи **с указанием авторства**, но **коммерческое использование** и **производные работы** требуют письменного разрешения авторов.
+Если выше не указана другая лицензия, препринты распространяются под лицензией **CC BY-NC-ND 4.0** (Attribution-NonCommercial-NoDerivatives). Вы можете распространять статьи **с указанием авторства**, но **коммерческое использование** и **производные работы** требуют письменного разрешения авторов.
 
 ---
 

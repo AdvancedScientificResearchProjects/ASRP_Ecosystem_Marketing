@@ -466,13 +466,13 @@ Complete publication list: [whitepaper/README.md](whitepaper/README.md).
 
 ### Epochs — chronology of registrations, filings and events
 
-> The timeline below tracks **five event classes** — company registrations and re-instatements (SunBiz/KZ registries), patent filings and copyright registrations, scientific publications and preregistrations, accreditations (DARPA · Tesla · OSF), and public events (hackathons, pitch battles).
+> The timeline below tracks **five event classes** — company registrations and re-instatements (SunBiz/KZ registries), patent filings and copyright registrations, scientific publications and OSF records, accreditations (DARPA · Tesla · OSF), and public events (hackathons, pitch battles).
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/03-accreditations-timeline-mobile.en.svg"><img src="docs/assets/diagrams/03-accreditations-timeline.en.svg" alt="ASRP credentials timeline"></picture>
 
 <details><summary>Figure description</summary>
 
-ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) \| 28 Feb 2018, FL LLC name change \| 27 Jan 2024, KZ TOO filed (Baikonur) \| 10 Jun 2025, FL LLC reinstated \| 28 Feb 2026, FL LLC 2026 report + address change. Patent applications: 20 Jun 2025, ASRP.art; KZ 2025/0592.1 \| 20 Sep 2025, Inspira-X; KZ 2025/0914.1 \| 8 Nov 2025, FBHFS, GFS, Biophotonic; KZ 2025/1095.1–1097.1 \| 24 Mar 2026, ASRP.drift; KZ 2026/0347.1. PCT application: 7 Mar 2026, ASRP.art · PCT/KZ2026/000010; deemed withdrawn 12 May 2026. US copyright (works): Aug–Sep 2018, 27 Aug · Global Foresight System; 8 Sep · Body Food System \| 4 Jan 2026, Bearer of Souls (painting, ASRP.art). Paper / preprint: Jan 2024, Preprint · Dream Sync \| 2024, Article · Dream Sync \| Oct 2024, Whitepaper · GMS/GFS \| Jan 2025, Journal pub. · JIBF. Accreditation: 22 Aug 2025, Tesla Business Program \| 16 Sep 2025, DARPA BAA proposal-portal access. Event: 11 Sep 2025, Theta Hackathon · Berlin \| Nov 2025, AstanaHub · Industry 4.0 Pitch. OSF: Mar 2026, OSF project · Yeast.
+ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) \| 28 Feb 2018, FL LLC name change \| 27 Jan 2024, KZ TOO filed (Baikonur) \| 10 Jun 2025, FL LLC reinstated \| 28 Feb 2026, FL LLC 2026 report + address change. Patent applications: 20 Jun 2025, ASRP.art; KZ 2025/0592.1 \| 20 Sep 2025, Inspira-X; KZ 2025/0914.1 \| 8 Nov 2025, FBHFS, GFS, Biophotonic; KZ 2025/1095.1–1097.1 \| 24 Mar 2026, ASRP.drift; KZ 2026/0347.1. PCT application: 7 Mar 2026, ASRP.art · PCT/KZ2026/000010; deemed withdrawn 12 May 2026. US copyright (works): Aug–Sep 2018, 27 Aug · Global Foresight System; 8 Sep · Body Food System \| 4 Jan 2026, Bearer of Souls (painting, ASRP.art). Paper / preprint: Jan 2024, Preprint · Dream Sync \| 2024, Article · Dream Sync \| Oct 2024, Preprint · GMS/GFS \| Jan 2025, Journal pub. · JIBF. Accreditation: 22 Aug 2025, Tesla Business Program \| 16 Sep 2025, DARPA BAA proposal-portal access. Event: 11 Sep 2025, Theta Hackathon · Berlin \| Nov 2025, AstanaHub · Industry 4.0 Pitch. OSF: Mar 2026, OSF project · Yeast.
 
 </details>
 <!-- /excerpt -->

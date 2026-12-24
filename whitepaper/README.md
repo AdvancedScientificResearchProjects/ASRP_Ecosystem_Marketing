@@ -180,7 +180,7 @@ Adjacent peer-reviewed work that reinforces the hyperbolic-field angle of ASRP's
 
 ## License
 
-The preprints are distributed under **CC BY-NC-ND 4.0** (Attribution-NonCommercial-NoDerivatives). You may share the papers **with attribution**, but **commercial use** and **derivative works** require written permission from the authors.
+Unless another licence is given above, the preprints are distributed under **CC BY-NC-ND 4.0** (Attribution-NonCommercial-NoDerivatives). You may share the papers **with attribution**, but **commercial use** and **derivative works** require written permission from the authors.
 
 ---
 

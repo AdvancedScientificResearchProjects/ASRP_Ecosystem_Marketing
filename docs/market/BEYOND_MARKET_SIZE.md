@@ -116,7 +116,7 @@ Not found: member counts of Reddit communities (not shown to visitors) and sever
 
 ### D. Capital: grants, venture money, deal prices and unit economics
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-funding-routes-mobile.en.svg"><img src="../assets/market/market-funding-routes.en.svg" alt="Funding routes for the three entities"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-funding-routes-mobile.en.svg"><img src="../assets/market/market-funding-routes.en.svg" alt="Funding routes by jurisdiction"></picture>
 
 <details><summary>Figure description</summary>
 
