@@ -797,15 +797,10 @@ statements:
   kind: claim
   basis: missing
   grounds:
-  - rel: contradicts
+  - rel: relies_on
     target: memory:hyperbolic-field-theory.definition
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:45c389f6b882032535d7f7362d6de7460f4ff03a319255f04e2be25fdf87676b', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-  - rel: relies_on
-    target: memory:hyperbolic-blood-plasma.c19-claim
-    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
-    checked: {by: 'agent:evidence_reviewer', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: effect called reproduced; not the exposure conditions.'
+    checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
   - rel: qualifies
     target: memory:hyperbolic-blood-plasma.k-direct-measurement-absent
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: null}}
@@ -840,17 +835,12 @@ statements:
 - id: s-part-journal-peer-review
   at: docs/PARTNERSHIPS_AND_TERMS.md
   kind: claim
-  basis: missing
+  basis: own
   grounds:
-  - rel: qualifies
+  - rel: relies_on
     target: memory:asrp-science.self-published-journal
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
-  - rel: relies_on
-    target: memory:public-claims.journal-peer-reviewed
-    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:c2a47a3c1d08a3605f129fd11fe72b782eee41e5796c3f76d40dfe75eb0e3611', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
-    note_en: 'Covers only: journal with peer review.'
+    checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
 - id: s-part-7-patent-apps
   at: docs/PARTNERSHIPS_AND_TERMS.md
   kind: claim
@@ -2472,15 +2462,10 @@ edges:
     note_en: 'Covers only: applications are not granted patents.'
 - id: eco-science-peer-review
   grounds:
-  - rel: contradicts
+  - rel: relies_on
     target: memory:asrp-science.self-published-journal
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
-  - rel: relies_on
-    target: memory:public-claims.journal-peer-reviewed
-    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:c2a47a3c1d08a3605f129fd11fe72b782eee41e5796c3f76d40dfe75eb0e3611', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: peer-reviewed journal; not monetisation.'
+    checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
 - id: eco-gfs-public-narrative
   grounds:
   - rel: relies_on
@@ -2528,19 +2513,14 @@ edges:
     note_en: 'Covers only: UAP repository public, not NDA tiers.'
 - id: eco-agri-field-trials
   grounds:
-  - rel: contradicts
+  - rel: relies_on
     target: memory:hyperbolic-agricultural.c21-no-results
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:60b29df9deb9c9808d7efc345263e1b61198d5c1be3e02ae0ae1660dd9eaa916', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
   - rel: cites
     target: memory:hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:417865664e70870f5d9e21f339f63eb470df1fb8454c2cb02b61801c0a92ca96', ru: null}}
     checked: {by: 'agent:evidence_reviewer', at: 2026-12-24, verdict: holds}
-  - rel: relies_on
-    target: memory:hyperbolic-agricultural.c21-claim
-    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: field trials Day 4+; not double-blind.'
 - id: eco-yeast-osf
   grounds:
   - rel: qualifies

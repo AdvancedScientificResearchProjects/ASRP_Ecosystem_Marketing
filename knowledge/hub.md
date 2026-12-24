@@ -79,8 +79,8 @@ of them core; proven 52, stated 38) from all 9 pages, and 14 links to 14 researc
 
 - `c-biodata-flow-beyond-research-and-code` **(open)** — biosensor and raw biological data said to feed GFS and GMS (the README does not say it; failed on that point); research and code: closed ASRP materials.
 - `c-gms-exchange-listed-active-design-only` — GMS, ASRP.exchange and the Kapusta rating listed under Active Development; research and code: closed ASRP materials.
-- `c-science-journal-framing-beyond-record` — "peer-review journal", "peer-reviewed publications", "journal-published"; research and code: closed ASRP materials.
-- `c-study-stages-stronger-than-studies` — plasma "lab results published" and agriculture "field trials (Day 4+)"; the study corners: no direct coagulation measurement, no randomised-trial data.
+- `c-science-journal-framing-beyond-record` — until December 2026 the pages said "peer-review journal", "peer-reviewed publications", "journal-published"; since corrected; research and code: closed ASRP materials.
+- `c-study-stages-stronger-than-studies` — until December 2026 the pages said plasma "lab results published" and agriculture "field trials (Day 4+)"; the ecosystem page is corrected, the track record still says "reproduced"; the study corners: no direct coagulation measurement, no randomised-trial data.
 - `c-gfs-forecast-match-without-accuracy` — a GFS early flag "matched" events; research and code: closed ASRP materials.
 - `c-uap-line-beyond-checks` — UAP reverse engineering as a research line with a federal first reader (NOT VERIFIED); the repository's own check finds the premise of fundable programmes contradicted on secondary evidence only.
 - `c-gmsgfs-paper-dates-shared-doi-osf` — the GMS/GFS paper's history agrees across two pages; research on the DOI given for it: closed ASRP materials.
@@ -114,7 +114,7 @@ re-open them. 18 of the 20 independent sources are cited on these pages (`c-mark
 ## 4. Bridges to research and code
 ## 4. Мосты к исследованиям и коду
 
-The document records hold 59 `links_research` (qualifies 30, disputed_by 18, same_topic 6, explains 4, supports 1;
+The document records hold 59 `links_research` (qualifies 30, disputed_by 16, same_topic 8, explains 4, supports 1;
 direct 47, thematic 12; research-hub 46, eight study corners 13). The 40 former `links_code` are closed links
 in `knowledge/grounds.yaml` (contradicted_by 16, undecided 18,
 confirmed_by 6; media-science 17, gfs-gms-exchange 14, school 6, art-tech-core 3). The 20 passed claims carry 14 research members

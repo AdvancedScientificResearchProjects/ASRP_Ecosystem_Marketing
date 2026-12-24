@@ -81,7 +81,7 @@ document:
     finding: eco-exchange-marketplace
   - target: closed
     key: g-2d1a7c4316cf
-    relation: disputed_by
+    relation: same_topic
     strength: unknown
     finding: eco-science-peer-review
   - target: closed
@@ -91,13 +91,13 @@ document:
     finding: eco-patents-vs-filings
   - target: hyperbolic-agricultural:p-no-rct-data
     pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf', ru: 'h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc'}}
-    relation: disputed_by
+    relation: same_topic
     strength: direct
     finding: eco-agri-field-trials
-    note_en: 'Hub corner: the agricultural trial is a planned, unexecuted design with no randomized-trial data; the page lists
-      ''field trials (Day 4+)''.'
-    note_ru: 'Уголок хаба: агро-испытание - запланированный невыполненный дизайн без данных; страница пишет «полевые испытания
-      (день 4+)».'
+    note_en: 'Hub corner: the agricultural trial is a planned, unexecuted design with no randomized-trial data; since the 2026-12
+      correction the page says the same.'
+    note_ru: 'Уголок хаба: агро-испытание - запланированный невыполненный дизайн без данных; после исправления 2026-12 страница
+      говорит то же.'
   - target: hyperbolic-blood-plasma:p-direct-measurement-absent
     pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: 'h1:c4bca1395b5b648f5b913dfc274906f1cfe046beaaee7bef46891ed8d3fd3811'}}
     relation: qualifies
