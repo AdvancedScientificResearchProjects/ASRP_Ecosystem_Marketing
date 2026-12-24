@@ -16,7 +16,7 @@
     {
       "path": "docs/assets/banner/hero-banner-mobile.en.svg",
       "format": "SVG",
-      "bytes": 10880,
+      "bytes": 10883,
       "xml_valid": true,
       "width": "480",
       "height": "1086",
@@ -40,7 +40,7 @@
     {
       "path": "docs/assets/banner/hero-banner-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 11931,
+      "bytes": 11932,
       "xml_valid": true,
       "width": "480",
       "height": "1086",
@@ -64,7 +64,7 @@
     {
       "path": "docs/assets/banner/hero-banner.en.svg",
       "format": "SVG",
-      "bytes": 11140,
+      "bytes": 11143,
       "xml_valid": true,
       "width": "1200",
       "height": "580",
@@ -88,7 +88,7 @@
     {
       "path": "docs/assets/banner/hero-banner.ru.svg",
       "format": "SVG",
-      "bytes": 12272,
+      "bytes": 12273,
       "xml_valid": true,
       "width": "1200",
       "height": "580",
@@ -296,7 +296,7 @@
     {
       "path": "docs/assets/diagrams/03-accreditations-timeline-mobile.en.svg",
       "format": "SVG",
-      "bytes": 21430,
+      "bytes": 21370,
       "xml_valid": true,
       "width": "480",
       "height": "2986",
@@ -320,7 +320,7 @@
     {
       "path": "docs/assets/diagrams/03-accreditations-timeline-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 22895,
+      "bytes": 22831,
       "xml_valid": true,
       "width": "480",
       "height": "3006",
@@ -344,12 +344,12 @@
     {
       "path": "docs/assets/diagrams/03-accreditations-timeline.en.svg",
       "format": "SVG",
-      "bytes": 35260,
+      "bytes": 34630,
       "xml_valid": true,
       "width": "1200",
-      "height": "1798",
-      "viewBox": "0 0 1200 1798",
-      "text_count": 111,
+      "height": "1754",
+      "viewBox": "0 0 1200 1754",
+      "text_count": 108,
       "path_count": 53,
       "rect_count": 38,
       "animation_count": 0,
@@ -368,12 +368,12 @@
     {
       "path": "docs/assets/diagrams/03-accreditations-timeline.ru.svg",
       "format": "SVG",
-      "bytes": 37481,
+      "bytes": 37034,
       "xml_valid": true,
       "width": "1200",
-      "height": "1886",
-      "viewBox": "0 0 1200 1886",
-      "text_count": 116,
+      "height": "1842",
+      "viewBox": "0 0 1200 1842",
+      "text_count": 114,
       "path_count": 53,
       "rect_count": 38,
       "animation_count": 0,
@@ -1240,7 +1240,7 @@
     {
       "path": "docs/assets/diagrams/14-agri-funnel-mobile.en.svg",
       "format": "SVG",
-      "bytes": 10998,
+      "bytes": 10967,
       "xml_valid": true,
       "width": "480",
       "height": "931",
@@ -1264,7 +1264,7 @@
     {
       "path": "docs/assets/diagrams/14-agri-funnel-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 12171,
+      "bytes": 12075,
       "xml_valid": true,
       "width": "480",
       "height": "979",
@@ -1288,7 +1288,7 @@
     {
       "path": "docs/assets/diagrams/14-agri-funnel.en.svg",
       "format": "SVG",
-      "bytes": 10742,
+      "bytes": 10711,
       "xml_valid": true,
       "width": "1200",
       "height": "484",
@@ -1312,7 +1312,7 @@
     {
       "path": "docs/assets/diagrams/14-agri-funnel.ru.svg",
       "format": "SVG",
-      "bytes": 12113,
+      "bytes": 12017,
       "xml_valid": true,
       "width": "1200",
       "height": "484",

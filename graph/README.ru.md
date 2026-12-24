@@ -81,7 +81,7 @@ python3 -m http.server 8765
 | `theory-anchor` | 5 | Гипотеза временной десинхронизации, фреймворк 3D-Time, таксономия Channel-19/21, статья о гиперболической дисперсии |
 | `cluster` | 5 | Группы целевых компаний: клеточное мясо, big-pharma / функциональное питание, биореакторы / производители водорослей, семена и агро-инпуты, спортивное питание |
 | `event` | 4 | Theta Hackathon Berlin, AstanaHub Pitch Battle, ECP-2026-04-04 |
-| `legal-entity` | 3 | US LLC (Флорида) + KZ ТОО ПНИР + восстановление UK |
+| `legal-entity` | 3 | US LLC (Флорида) + KZ ТОО ПНИР + UK-юрлицо (ликвидировано в 2019) |
 | `tooling-class` | 3 | Классы инструментов контент-фабрики: AI-производство видео, мультиплатформенная публикация, почасовая автоматизация Pinterest |
 | `accreditation` | 2 | Доступ к порталу DARPA BAA + Tesla Business Program |
 | `legal-disclosure` | 1 | Пункт об UBO |

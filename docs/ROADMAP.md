@@ -25,9 +25,9 @@ Markers: ✅ done · 🔄 in progress · 🎯 🚀 🌍 planned or target (not s
    Prove the effect
 ├─ ✅ Hyperbolic Field Blood Plasma
 │     Study (published)
-├─ 🔄 Yeast study (OSF registered)
-├─ 🔄 Agricultural field trials
-│     Day-4+
+├─ 🔄 Yeast study (OSF project)
+├─ 🔄 Agricultural study: trial
+│     designed, no results
 ├─ 🔄 Cortical Labs — talks, no
 │     agreement
 └─ 🎯 Reproducibility dataset +
@@ -91,7 +91,7 @@ Markers: ✅ done · 🔄 in progress · 🎯 🚀 🌍 planned or target (not s
 Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
 - **STATED** · Hyperbolic Field Blood Plasma Study: ✅ "published"<br>*Evidence:* The public GitHub repository Hyperbolic_Field_BloodPlasma_Study returned 200 (redirects to ASRP_Hyperbolic_Field_BloodPlasma_Study); the repository is not linked on this page; whitepaper/README.md lists no plasma-study journal article or preprint
-- **STATED** · Yeast study: 🔄 "OSF registered"<br>*Evidence:* osf.io/Jgt3h (cited in README.md) returned 200, which shows the page exists, not what it registers; the repository Hyperbolic_Field_SaccharomycesCerevisiae_Study returned 200; neither is linked on this page
-- **NOT VERIFIED** · Agricultural field trials Day-4+: 🔄 ongoing<br>*Evidence:* none on this page; the repository Hyperbolic_Field_Agricultural_Study returned 200 but is not linked here and its trial status was not checked
+- **STATED** · Yeast study: 🔄 "OSF project"<br>*Evidence:* osf.io/Jgt3h (cited in README.md) returned 200, it is an OSF project, not a registration; the repository Hyperbolic_Field_SaccharomycesCerevisiae_Study returned 200; neither is linked on this page
+- **NOT VERIFIED** · Agricultural study: trial designed, no results<br>*Evidence:* none on this page; the repository Hyperbolic_Field_Agricultural_Study returned 200 but is not linked here and its trial status was not checked
 - **NOT VERIFIED** · Cortical Labs: 🔄 "talks, no agreement"<br>*Evidence:* none on this page; counterparty has not confirmed publicly
 - **NOT VERIFIED** · Marketing operations (email campaigns, CRM rollout, YouTube AdSense, landing pages, annual reports) run in parallel<br>*Evidence:* none on this page; the page says they are tracked internally

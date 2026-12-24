@@ -28,9 +28,9 @@
 - Tactical nuclear weapon use — the project states an early flag matched subsequent public events (no dated forecast published).
 - Additional disclosure-class signals under observation.
 
-### 4. Agricultural Day-4 signal
-- Double-blind activation: irradiated seeds show increased volume and moisture vs control.<!-- /claim:s-tr-agri-day4-signal -->
-- Projected scale (estimate): +10% soybean yield → food for an additional ~100 k people per 1 M-person baseline.<!-- /claim:s-tr-agri-soy-yield-projection -->
+### 4. Agricultural study: no results yet
+- No quantitative results yet: the trial is designed, and the pilot photo reports are preliminary and do not prove a treatment effect.<!-- /claim:s-tr-agri-no-results-yet -->
+- Projected scale (an estimate, not based on study data): +10% soybean yield → food for an additional ~100 k people per 1 M-person baseline.<!-- /claim:s-tr-agri-soy-yield-projection -->
 
 ### 5. Kosmopoisk / Chernobrov archival cross-reference + Lazar lineage
 - `chernobrov-archive` inside UAP study cross-references Vadim Chernobrov's field data<!-- /claim:s-tr-chernobrov-archive-crossref --> (post-landing measurements, **quartz-resonator frequency-deviation instrument** deployed at landing sites, time-dilation measurements with controls) with modern reverse-engineering work.
@@ -67,7 +67,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · Cortical Labs did not respond at first, then engaged after the LinkedIn post; talks, no agreement (reviewing the study)<br>*Evidence:* none on this page; no post URL, message or statement from Cortical Labs
 - **NOT VERIFIED** · GFS early flag on tactical nuclear weapon use "matched subsequent public events"<br>*Evidence:* none on this page; no dated forecast, no event named, gfs-model repository returned 404
 - **NOT VERIFIED** · Additional disclosure-class signals are under observation<br>*Evidence:* none on this page; no signal named
-- **STATED** · Agricultural Day-4 signal: double-blind activation, irradiated seeds show more volume and moisture than control<br>*Evidence:* Hyperbolic_Field_Agricultural_Study returned 200; data and blinding not re-checked
+- **STATED** · Agricultural study: trial designed, no quantitative results; pilot photo reports are preliminary<br>*Evidence:* Hyperbolic_Field_Agricultural_Study returned 200; data and blinding not re-checked
 - **NOT VERIFIED** · +10% soybean yield gives food for about 100 k more people per 1 M baseline (estimate)<br>*Evidence:* none on this page; an estimate with no stated inputs
 - **STATED** · `chernobrov-archive` inside the UAP study cross-references Chernobrov's field data and instrument measurements<br>*Evidence:* UAP study repository public (200); archive contents not re-checked
 - **NOT VERIFIED** · Lazar worked on intact UAP craft; Chernobrov documented time-dilation apparatus with measured deviations; the founder moved to Baikonur to continue the trail<br>*Evidence:* none on this page; no source for Lazar's work or Chernobrov's measurements

@@ -20,7 +20,7 @@
 ASRP operates as a multi-jurisdiction group.
 - **ASRP LLC (Florida)** — <!-- claim:s-flow-llc-florida -->`#L17000209665`, active since 2017 (reinstated 10 Jun 2025)<!-- /claim:s-flow-llc-florida --> — the operational and commercial entity. <!-- claim:s-flow-llc-tesla-darpa -->Carries the Tesla Business Program enrolment, the DARPA BAA proposal-portal access (an account, not an award)<!-- /claim:s-flow-llc-tesla-darpa -->, and all USD contracting (target counterparties: DARPA, DoD primes, VA, Tesla).
 - **ТОО ПНИР** (Baikonur, BIN 240140033296, 27 Jan 2024) — the address for patent correspondence. <!-- claim:s-flow-7-apps-6-families -->The 7 patent applications in 6 families (6 national with Kazpatent + PCT/KZ2026/000010, deemed withdrawn 2026-05-12; none granted)<!-- /claim:s-flow-7-apps-6-families --> <!-- claim:s-flow-filed-by-individuals -->are filed by the individual inventors; no assignment to an ASRP company is documented<!-- /claim:s-flow-filed-by-individuals -->. KZ jurisdiction is driven by founder-residency requirements + KZ corporate-regulation specifics; phased consolidation (holding companies, shareholder agreements, joint-activity agreements) is in progress.
-- **ASRP UK entity** — undergoing corporate-status reinstatement.<!-- /claim:s-flow-uk-reinstatement -->
+- **ASRP UK entity** — dissolved in 2019; not being reinstated.<!-- /claim:s-flow-uk-dissolved -->
 - Formal registration on Denis Banchenko in Kazakhstan is **legal-technical only**; the actual UBO triad is **V. Ovseannicova · M. Kapustin · D. Banchenko**, regardless of jurisdiction.
 
 ## 2. Income streams

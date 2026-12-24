@@ -38,7 +38,7 @@ This page takes the sixteen directions of the ecosystem listed in [Ecosystem dir
 
 For every direction the page asks the same question:
 
-> **Question:** does the evidence collected support pursuing this direction over the next two years through at least one of the group's three entities?
+> **Question:** does the evidence collected support pursuing this direction over the next two years through at least one of the group's existing entities?
 
 Each direction has the same parts, in this order:
 
@@ -56,9 +56,9 @@ Each direction has the same parts, in this order:
 - **Gap rows** (ids with a G) record something that was looked for. "Not found" means it was not found in what was opened, not that it does not exist.
 - **The project's claims.** What the group says about its own products and entities comes from `docs/TARGET_MARKETS.md`, `docs/PATHS_TO_MONEY_PRODUCTS.md`, `docs/VALUATION.md` and `docs/LEGAL_ENTITIES.md`. These are cited by file name as the project's claims, with the status those pages give themselves. Where a claim was checked against sources, the check has a register id starting with C.
 
-### The three entities
+### The entities
 
-According to `docs/LEGAL_ENTITIES.md` (the project's own account), the group consists of a Florida limited liability company (status STATED: a public registry link is given but was not checked), a Kazakhstan limited liability partnership registered in Baikonur in January 2024 (NOT VERIFIED there) and a United Kingdom entity undergoing reinstatement (NOT VERIFIED there). The question is answered in the affirmative for a direction if any one of them could carry it.
+According to `docs/LEGAL_ENTITIES.md` (the project's own account), the group consists of a Florida limited liability company (status STATED: a public registry link is given but was not checked), a Kazakhstan limited liability partnership registered in Baikonur in January 2024 (NOT VERIFIED there) and a United Kingdom entity, dissolved in 2019 (the debates below were written while that page still described it as being reinstated; UK routes would need a new company). The question is answered in the affirmative for a direction if any one of the existing entities could carry it.
 
 ### A caution that applies to every debate
 
@@ -71,7 +71,7 @@ Several debates draw on the same funding and market-entry rules. They are listed
 <details><summary><b>Routes by jurisdiction — 4 entries</b></summary>
 
 - **United States.** Small-business research grants (the SBIR and STTR programmes) pay up to $335,937 in Phase I [R11-001] and $2,239,578 in Phase II [R11-002], but the company must be owned and controlled by US citizens or permanent residents [R22-125] and the work must be done in the United States [R29-012]. Whether the Florida company meets the ownership test was not established. Two routes do not depend on US ownership: DARPA's Defense Sciences Office accepts proposals from non-US sources [R29-046, R29-V01], and the NIH treats foreign organisations like domestic ones for its general grants [R29-045]. In FY2025, 0.13 of competing NIH research project grant applications were funded [R22-151].
-- **United Kingdom.** Innovate UK funding requires a Companies House registration number [R29-017], so it depends on the UK entity's reinstatement; its usual "Smart" grants are closed to new applications [R29-019]. UK entities can take part in Horizon Europe, the EU research programme [R29-021]. Research and development tax relief is 20% for a trading company [R29-040]. The Seed Enterprise Investment Scheme allows up to £250,000 of investor-relieved equity [R29-016]. The EU's flagship start-up grant, the EIC Accelerator, received 923 full applications at its 1 October 2025 cut-off [R22-078] and, in an evaluation round announced on 17 February 2026 whose cut-off the page does not print, selected 61 companies [R22-081]; the EIC prints no funding rate. A company established in an associated country is eligible on the same terms as one from a Member State [R30-110], and the UK has been associated to Horizon Europe since 1 January 2024 [R29-021]; the EIC page sentence about the UK itself could not be opened [R29-G04].
+- **United Kingdom.** Innovate UK funding requires a Companies House registration number [R29-017], so it would need a new UK company (the group's UK entity was dissolved in 2019); its usual "Smart" grants are closed to new applications [R29-019]. UK entities can take part in Horizon Europe, the EU research programme [R29-021]. Research and development tax relief is 20% for a trading company [R29-040]. The Seed Enterprise Investment Scheme allows up to £250,000 of investor-relieved equity [R29-016]. The EU's flagship start-up grant, the EIC Accelerator, received 923 full applications at its 1 October 2025 cut-off [R22-078] and, in an evaluation round announced on 17 February 2026 whose cut-off the page does not print, selected 61 companies [R22-081]; the EIC prints no funding rate. A company established in an associated country is eligible on the same terms as one from a Member State [R30-110], and the UK has been associated to Horizon Europe since 1 January 2024 [R29-021]; the EIC page sentence about the UK itself could not be opened [R29-G04].
 - **Kazakhstan.** Science Committee grants require a resident project lead and work done in Kazakhstan [R22-113, R22-115]; it selected 27.7% of applications over 2022-2025 [R22-119]. The Science Fund offers up to 250 000 000 tenge per project [R29-030] but requires an accredited scientific applicant [R29-033], a technology readiness level of 6 or higher [R29-035] and co-financing of not less than 45% of grant amount for an existing company [R29-032]; its 2026-2028 window closed on January 10, 2026 [R29-031]. QazInnovations grants for commercialisation run up to 80 million tenge at stage 2 [R29-024]; stage 1 requires a completed incubation or acceleration programme and either completed research results, an experimental prototype or an initial design (MVP), together with a team, small-business status and at least 10% co-financing [R29-024, R29-025]; it signed 20 of 990 stage-1 applications in 2024 [R29-026]. Astana Hub participant status, which brings tax benefits, needs at least 90% of income from priority activities [R29-009] set by an order on information and communication technologies [R29-010].
 - **The group's own record** (project's claim, `docs/VALUATION.md`): 12 grant applications submitted, 0 awarded.
 
@@ -147,7 +147,7 @@ Per direction, register rows cited under For, under Against and as open items. O
 
 **A2. The field's trust crisis punishes newcomers and volume.** Paper-mill output is doubling every 1.5 y [R14-040], and its authors argue this undermines trust in indexed journals [R14-V06]. Wiley's Hindawi unit retracted over 8,000 articles [R14-038, SECONDARY], and Wiley's research revenue decreased $37.6 million, or 3% [R18-078]. PLOS itself calls the article-centred incentive system flawed [R18-V07].
 
-**A3. Scale is with the incumbents.** MDPI alone published more than 260,000 articles in 2025 [R7-065], out of 4.18 million worldwide [R18-072]. What a new independent journal typically publishes per year, and how many journals the main indexes hold, were not found [R14-G09]. No route specific to journals was found for any of the three entities.
+**A3. Scale is with the incumbents.** MDPI alone published more than 260,000 articles in 2025 [R7-065], out of 4.18 million worldwide [R18-072]. What a new independent journal typically publishes per year, and how many journals the main indexes hold, were not found [R14-G09]. No route specific to journals was found for any of the group's entities.
 
 ### Rebuttals
 
@@ -159,7 +159,7 @@ Per direction, register rows cited under For, under Against and as open items. O
 
 - **Holds up on the for side:** the market exists and entry is cheap and rule-based [R14-031, R14-V07]; a non-profit open-access publisher covers its costs from fees [R18-064, R18-066].
 - **Holds up on the against side:** an unindexed journal's power to charge fees is not supported by any row [D39, R14-037]; integrity failures carry real revenue costs [R18-078].
-- **The rows cannot decide:** whether the journal can earn anything. The question here turns on whether "pursuing" means building a credibility layer or a revenue line, and the registers cannot choose between them. No row links fee levels to a journal's age or indexing status, and no route specific to journals was found for any of the three entities.
+- **The rows cannot decide:** whether the journal can earn anything. The question here turns on whether "pursuing" means building a credibility layer or a revenue line, and the registers cannot choose between them. No row links fee levels to a journal's age or indexing status, and no route specific to journals was found for any of the group's entities.
 - **Next steps:** (1) acceptance into DOAJ or the Web of Science emerging-sources index (the full criteria text is itself only partly read [R14-G08]); (2) a count of external authors willing to pay a fee, which the registers lack; (3) typical output and survival of new independent journals [R14-G09].
 
 
@@ -337,7 +337,7 @@ Per direction, register rows cited under For, under Against and as open items. O
 
 **A2. The market evidence comes from the market leader's own prospectus.** The growth forecast is the issuer's commissioned consultant [R15-V15, SECONDARY]; the same document warns that the fair value of its fish can swing and make results highly volatile [R15-V16]. Current trade data [R15-G25] and the market's value [R17-G02] are unknown.
 
-**A3. Supply is concentrated where the group has no presence.** China produced 84% of sturgeon in 2020 [R2-033]; the next four producers are anonymised [R15-P13]; no route specific to aquaculture was found for any of the three entities.
+**A3. Supply is concentrated where the group has no presence.** China produced 84% of sturgeon in 2020 [R2-033]; the next four producers are anonymised [R15-P13]; no route specific to aquaculture was found for any of the group's entities.
 
 ### Rebuttals
 
@@ -569,7 +569,7 @@ Per direction, register rows cited under For, under Against and as open items. O
 
 ### Rebuttals
 
-**For, answering A1.** The question needs only one entity; the US or UK entity can use the EU exemptions [R29-006, R29-007] or the US collectibles treatment [R15-011].
+**For, answering A1.** The question needs only one entity; the US entity can use the EU exemptions [R29-006, R29-007] or the US collectibles treatment [R15-011].
 
 **Against, answering F1.** The exemptions cover unique items; NFTs in a series may fall inside the EU rules [R15-007], and fungible rating tokens would be inside. No row shows any buyer for consciousness-state or rating tokens, and the recorded outcomes are for two large platforms [R20-P24, R21-P08], not for an issuer of such tokens.
 

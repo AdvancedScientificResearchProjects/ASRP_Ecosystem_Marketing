@@ -25,7 +25,7 @@
 - **Препринт (октябрь 2024):** https://www.researchgate.net/publication/384668260<!-- /claim:wp-gmsgfs-preprint-dates -->
 - **Расширенный препринт:** https://www.researchgate.net/publication/384706504
 - **Опубликованная статья:** https://www.researchgate.net/publication/388438082 · *Journal of Investment Banking and Finance*, январь 2025<!-- /claim:s-wp-gmsgfs-published -->
-- **DOI:** [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU)<!-- /claim:wp-gmsgfs-doi -->
+- **DOI:** [10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) (журнальная статья) · Регистрация OSF: [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU)
 - **История подачи:** Подавалась в журналы, аффилированные со Stanford и Oxford, до публикации в *Journal of Investment Banking and Finance*.<!-- /claim:wp-stanford-oxford-gmsgfs -->
 - **Лицензия:** Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
@@ -44,10 +44,10 @@
 
 - **Препринт (январь 2024):** https://www.researchgate.net/publication/377492383<!-- /claim:wp-dream-sync-facts -->
 - **Опубликованная статья:** https://www.researchgate.net/publication/378492219
-- **Лицензия:** CC BY-NC-ND 4.0.
+- **Лицензия:** CC BY.
 - **Связь с октябрьской статьёй:** Эта статья вводит фундаментальную методологию синхронизации сновидений, которую октябрьская статья позже формализует внутри архитектуры GMS/GFS.
 
-PDF не хранятся в этом репозитории<!-- /claim:wp-pdfs-not-committed --> (опубликованы на ResearchGate / OSF под CC BY-NC-ND 4.0). Полный текст каждой статьи — по ссылкам выше.
+PDF не хранятся в этом репозитории<!-- /claim:wp-pdfs-not-committed --> (опубликованы на ResearchGate / OSF под лицензиями, указанными у каждой статьи). Полный текст каждой статьи — по ссылкам выше.
 
 ---
 
@@ -60,14 +60,14 @@ PDF не хранятся в этом репозитории<!-- /claim:wp-pdfs-
 |---|---|---|---|---|
 | 1 | <!-- claim:s-wp-row-inspira-title -->**Clinical Validation of the Inspira-X System** — Methodology for Correcting Breathing Patterns via Biofeedback<!-- /claim:s-wp-row-inspira-title --> | Banchenko D. и др. | [RG 404163473](https://www.researchgate.net/publication/404163473) | ✅ Статья, издана самим ASRP Science ([10.66082/asrp-2026-001](https://doi.org/10.66082/asrp-2026-001)) |
 | 2 | <!-- claim:s-wp-row-bci -->**A Technological Review of BCI Systems and Neural Interfaces** — ASRP Research Group report. Технологический обзор систем BCI и нейроинтерфейсов<!-- /claim:s-wp-row-bci --> | Banchenko D. и др. | [RG 396126506](https://www.researchgate.net/publication/396126506) | 🟡 Технический отчёт (готовится статья) |
-| 3 | **Technological Transformations — GMS / GFS architectural whitepaper** | Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. | Препринт [384668260](https://www.researchgate.net/publication/384668260) · Расширенный препринт [384706504](https://www.researchgate.net/publication/384706504) · **Опубликованная статья [388438082](https://www.researchgate.net/publication/388438082)** · *Journal of Investment Banking and Finance*, янв. 2025 · [DOI 10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) | ✅ Статья |
-| 4 | <!-- claim:s-wp-row-grivtsova-title -->**Grivtsova stress diagnostics & management** — as independent method and preparation for inducing lucid dreams within the Banchenko Extended Algorithm; application in the Global Forecasting System<!-- /claim:s-wp-row-grivtsova-title --> | Banchenko D., Grivtsova I., Kapustin M., Savelyev I. | Препринты [382592608](https://www.researchgate.net/publication/382592608) + [383412731](https://www.researchgate.net/publication/383412731) · <!-- claim:s-wp-row-grivtsova -->**Опубликованная статья [394039715](https://www.researchgate.net/publication/394039715)** · *American Journal of Medical and Clinical Research & Reviews*, июль-авг. 2024<!-- /claim:s-wp-row-grivtsova --> | ✅ Статья |
+| 3 | **Technological Transformations — GMS / GFS architectural whitepaper** | Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. | Препринт [384668260](https://www.researchgate.net/publication/384668260) · Расширенный препринт [384706504](https://www.researchgate.net/publication/384706504) · **Опубликованная статья [388438082](https://www.researchgate.net/publication/388438082)** · *Journal of Investment Banking and Finance*, янв. 2025 · [DOI 10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) · Регистрация OSF [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) | ✅ Статья |
+| 4 | <!-- claim:s-wp-row-grivtsova-title -->**Grivtsova stress diagnostics & management** — as independent method and preparation for inducing lucid dreams within the Banchenko Extended Algorithm; application in the Global Forecasting System<!-- /claim:s-wp-row-grivtsova-title --> | Banchenko D., Grivtsova I., Kapustin M., Savelyev I. | Препринты [382592608](https://www.researchgate.net/publication/382592608) + [383412731](https://www.researchgate.net/publication/383412731) · <!-- claim:s-wp-row-grivtsova -->**Опубликованная статья [394039715](https://www.researchgate.net/publication/394039715)** · *American Journal of Medical and Clinical Research & Reviews*, 5 сентября 2024<!-- /claim:s-wp-row-grivtsova --> | ✅ Статья |
 | 5 | <!-- claim:s-wp-row-forecasting -->**Forecasting Social, Geopolitical and Economic Events Using the Banchenko-Technology** — Market of Predictions, Lucid Dreams and Other Transcendental States<!-- /claim:s-wp-row-forecasting --> | <!-- claim:s-wp-row-forecasting-authors -->Banchenko D., Grivtsova I., Kapustin M., Savelyev I., Bilovodenko V., Burilova T., Mutsalkhanova-Yushchenko O. и др. (14 авторов)<!-- /claim:s-wp-row-forecasting-authors --> | Версии [381550885](https://www.researchgate.net/publication/381550885) · [381675683](https://www.researchgate.net/publication/381675683) · **[381995064](https://www.researchgate.net/publication/381995064)** · <!-- claim:s-wp-row-forecasting-doi -->июль 2024 · [DOI 10.33425/2690-8077.1119](https://doi.org/10.33425/2690-8077.1119)<!-- /claim:s-wp-row-forecasting-doi --> | ✅ Статья |
 | 6 | **Dream-synchronisation methodology** — Banchenko's Mnemonic Dream Synchronization Method within Blokhin's Dreaming Cell Concept, analysis via Kapustin Dream Match Search AI Model | Banchenko D., Kapustin M., Burilova T., Shishkin L. | Препринт [377492383](https://www.researchgate.net/publication/377492383) · **Опубликованная статья [378492219](https://www.researchgate.net/publication/378492219)** | ✅ Статья |
 | 7 | **Banchenko-Market economic whitepaper** — Funding for Fundamental Science Research Based on Blockchain Technologies | Banchenko D., Ovseannicova V., Kapustin M., Bilovodenko V., Savelev I., Grivtsova I. | [RG 378492156](https://www.researchgate.net/publication/378492156) <!-- claim:wp-row-7-econ -->(одна и та же запись RG содержит и препринт, и принятую журнальную версию)<!-- /claim:wp-row-7-econ --> · журнал, принявший нестандартную рамку после отказов из KZ / UA / US / UK | ✅ Статья |
 | 8 | <!-- claim:s-wp-row-lucid -->**Research on methods of inducing lucid dreaming** within the Banchenko Algorithm framework<!-- /claim:s-wp-row-lucid --> | Banchenko D. и др. | [RG 370913525](https://www.researchgate.net/publication/370913525) | ✅ Статья |
 
-> Все под лицензией CC BY-NC-ND 4.0.<!-- /claim:s-wp-licence --> Профиль лаборатории: [researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) · Профиль основателя: [Denis Banchenko on RG](https://www.researchgate.net/profile/Denis-Banchenko).
+> Лицензии: <!-- claim:s-wp-licences-by-row -->строки 5, 6 и 8 опубликованы под CC BY; остальные, по словам проекта, — под CC BY-NC-ND 4.0<!-- /claim:s-wp-licences-by-row -->. Профиль лаборатории: [researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) · Профиль основателя: [Denis Banchenko on RG](https://www.researchgate.net/profile/Denis-Banchenko).
 
 ---
 
@@ -180,7 +180,7 @@ PDF не хранятся в этом репозитории<!-- /claim:wp-pdfs-
 
 ## Лицензия
 
-Препринты распространяются под лицензией **CC BY-NC-ND 4.0** (Attribution-NonCommercial-NoDerivatives). Вы можете распространять статьи **с указанием авторства**, но **коммерческое использование** и **производные работы** требуют письменного разрешения авторов.
+Если выше не указана другая лицензия, препринты распространяются под лицензией **CC BY-NC-ND 4.0** (Attribution-NonCommercial-NoDerivatives). Вы можете распространять статьи **с указанием авторства**, но **коммерческое использование** и **производные работы** требуют письменного разрешения авторов.
 
 ---
 

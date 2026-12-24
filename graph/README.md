@@ -81,7 +81,7 @@ Step-by-step:
 | `theory-anchor` | 5 | Temporal-desync hypothesis, 3D-Time framework, Channel-19/21 taxonomy, hyperbolic-dispersion paper |
 | `cluster` | 5 | Target-company groups: cultured-meat, big-pharma / functional foods, bioreactor / algae producers, seeds & agri-inputs, sports nutrition |
 | `event` | 4 | Theta Hackathon Berlin, AstanaHub Pitch Battle, ECP-2026-04-04 |
-| `legal-entity` | 3 | US LLC (Florida) + KZ ТОО ПНИР + UK reinstatement |
+| `legal-entity` | 3 | US LLC (Florida) + KZ ТОО ПНИР + UK entity (dissolved in 2019) |
 | `tooling-class` | 3 | Classes of content-factory tooling: AI video production, multi-platform publishing, Pinterest hourly automation |
 | `accreditation` | 2 | DARPA BAA portal access + Tesla Business Program |
 | `legal-disclosure` | 1 | UBO clause |

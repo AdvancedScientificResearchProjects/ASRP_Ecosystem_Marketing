@@ -33,7 +33,7 @@ Five-step target funnel; no contract or grant so far (2026-Q2). 1 Open reverse-e
 - **Client (targets, no engagement agreed):** DoD primes — target organisations: **Boeing** (reverse-engineering patents and DoD reverse-engineering spend under congressional scrutiny), **a Stanford University laboratory** (Gulf War Syndrome research; one LinkedIn contact, no response recorded), **DoE / Los Alamos National Laboratory** (UAP-adjacent reverse-engineering side that funded IBM-supercomputer simulations), plus DARPA-class R&D funds and VA (Gulf War Syndrome programs).
 
   > ⚠️ The English and Russian versions of this passage differ in the source.
-- **Offer:** <!-- claim:s-pmr-uap-proven-capability -->Proven reverse-engineering capability — demonstrated through **open public research** (UAP study + Hyperbolic Field Blood Plasma) rather than claimed competence<!-- /claim:s-pmr-uap-proven-capability --> → subcontracts on engineered-object research.
+- **Offer:** Reverse-engineering research in **open public repositories** (UAP study + Hyperbolic Field Blood Plasma); <!-- claim:s-pmr-uap-descriptive -->the UAP study is descriptive and generates hypotheses, it does not validate a capability<!-- /claim:s-pmr-uap-descriptive --> → subcontracts on engineered-object research.
 - **Proof:** `UAP_Reverse_Engineering_Study` repo, <!-- claim:s-pmr-uap-ecp-session -->Hyperbolic Field Blood Plasma study, ECP-2026-04-04 session results<!-- /claim:s-pmr-uap-ecp-session -->; <!-- claim:s-pmr-doe-read-repo -->**U.S. Department of Energy read the UAP repository within hours of publication**<!-- /claim:s-pmr-doe-read-repo --> (first tracked federal reader) — independently confirms the work is read at target level.
 - **Channel:** LinkedIn + direct intros + scientific publications + public repositories timed to industry hype windows.
 - **Scale context (illustrative, per founder):** Boeing-class DoD reverse-engineering spend is tracked to **~$40 M / year** on single technology lines (per congressional disclosure patterns); a first-tier subcontractor in the same flow can realistically target **~$2 M / year** on entry-level R&D subcontracts. Figures are order-of-magnitude indicators, not committed amounts.
@@ -83,15 +83,15 @@ Three steps in a row, then three possible outcomes. 1 Blood plasma study, reprod
 
 <details><summary>Figure description</summary>
 
-Six-step target funnel in two rows (2026-Q2). 1 Field trials (double-blind activation): public study repository; trial designed, no results yet. 2 Day-4+ volume delta vs control: early pilot data, stated, not verified. 3 Grant proposals (UA / MD post-conflict soil restoration): target. 4 Pilot with agri-holding: target. 5 Agri-holdings &amp; food-security funds as buyers: target. 6 Royalty model, the final stage: target.
+Six-step target funnel in two rows (2026-Q2). 1 Agricultural trial: public study repository; trial designed, no results yet. 2 Pilot photo reports: preliminary, not proof of an effect. 3 Grant proposals (UA / MD post-conflict soil restoration): target. 4 Pilot with agri-holding: target. 5 Agri-holdings &amp; food-security funds as buyers: target. 6 Royalty model, the final stage: target.
 
 </details>
 
 - **Client:** UA/MD post-conflict soil-restoration grants, agri-holdings, food-security funds.
-- **Offer:** <!-- claim:s-pmr-agri-increases-yield -->Hyperbolic-field treatment increases germination and yield (early data: Day-4 volume delta vs control).<!-- /claim:s-pmr-agri-increases-yield -->
-- **Proof:** `Hyperbolic_Field_Agricultural_Study` <!-- claim:s-pmr-agri-trials-ongoing-double-blind -->field trials (ongoing, double-blind activation)<!-- /claim:s-pmr-agri-trials-ongoing-double-blind -->.
+- **Offer:** <!-- claim:s-pmr-agri-trial-no-results-yet -->A trial of whether hyperbolic-field treatment affects germination and yield (no quantitative results yet).<!-- /claim:s-pmr-agri-trial-no-results-yet -->
+- **Proof:** `Hyperbolic_Field_Agricultural_Study` (<!-- claim:s-pmr-agri-trial-designed -->trial designed; pilot photo reports are preliminary and do not prove an effect<!-- /claim:s-pmr-agri-trial-designed -->).
 - **Channel:** Grant proposals → pilot with agri-holding → royalty model.
-- **Scale example (projected):** +10% soy yield on a 1 M-person food base = projected extra supply for ~100 k people (city-district scale).
+- **Scale example (projected, not based on study data):** +10% soy yield on a 1 M-person food base = projected extra supply for ~100 k people (city-district scale).
 
 ### GFS — Global Forecasting System → Forecast Sales
 
@@ -135,7 +135,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · Kazakhstan hosts documented radiation and geophysical anomalies that overlap with hyperbolic-field research (radon ionization, geofault plasma, pre-seismic anomalies)<br>*Evidence:* none on this page; no geophysics source is cited
 - **STATED** · Ufology catalogues list the region as a high-density UAP-observation zone<br>*Evidence:* two secondary links (nexusmagazine.com and a Reddit thread) returned 200; they prove the pages exist, not the claim
 - **VERIFIED** · Hyperbolic_Field_Agricultural_Study repository is public<br>*Evidence:* GitHub URL returned 200 on 2026-11-17 (repository now at ASRP_Hyperbolic_Field_Agricultural_Study)
-- **STATED** · Hyperbolic-field treatment increases germination and yield (early Day-4 volume delta vs control; double-blind trials ongoing)<br>*Evidence:* public agricultural repository (200); data and blinding not re-checked; no yield result is stated
+- **STATED** · A trial of hyperbolic-field treatment on germination and yield is designed; no quantitative results yet<br>*Evidence:* public agricultural repository (200); data and blinding not re-checked; no yield result is stated
 - **NOT VERIFIED** · +10% soy yield on a 1 M-person food base gives extra supply for about 100 k people (projected)<br>*Evidence:* none on this page; a projection with no stated inputs
 - **NOT VERIFIED** · Two GFS forecasts are on trajectory: tactical-nuclear weapon employment and an extraterrestrial-contact signal; both were logged earlier and dismissed<br>*Evidence:* none on this page; no dated forecast log is linked, and the gfs-model repository returned 404 (not publicly reachable)
 - **NOT VERIFIED** · GFS mechanism yields accurate forecasts, high-precision biological sensors and system reliability ("described in the GFS patent application")<br>*Evidence:* none on this page; a patent filing describes a design and does not show forecast accuracy
