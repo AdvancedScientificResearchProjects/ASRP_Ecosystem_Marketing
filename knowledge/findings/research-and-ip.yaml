@@ -2,9 +2,9 @@ standard: asrp-knowledge/1.2
 corner: ecosystem-map
 findings:
 - id: rip-peer-reviewed-family
-  claim_en: The page says the ASRP business model and science are documented in a family of peer-reviewed publications on
+  claim_en: The page says the ASRP business model and science are documented in a family of publications on
     ResearchGate; its own evidence table says the six ResearchGate links returned 403 and the review status was not checked.
-  claim_ru: Страница говорит, что бизнес-модель и наука ASRP описаны в семействе рецензируемых публикаций на ResearchGate;
+  claim_ru: Страница говорит, что бизнес-модель и наука ASRP описаны в семействе публикаций на ResearchGate;
     её же таблица доказательств сообщает, что шесть ссылок ResearchGate вернули 403 и статус рецензирования не проверялся.
   type: observation
   polarity: positive
@@ -20,7 +20,7 @@ findings:
   evidence:
   - source: self
     locator: docs/RESEARCH_AND_IP.md:17
-    quote: peer-reviewed publications on ResearchGate
+    quote: a family of publications on ResearchGate
     relation: supports
   independence:
     independent_sources: 0
@@ -36,14 +36,14 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-ecosystem-map-0601
-    verified_at: '2026-12-09'
+    verified_by: agent:recheck
+    verified_at: '2026-12-24'
     signed_by: []
     spot_checked: 'no'
     notes: null
   external: 'no'
-  as_of: 2026-Q2
-  checked: '2026-12-09'
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   origin: agent:2026-12-09:run-ecosystem-map-0102
   repo_check:
     status: STATED
