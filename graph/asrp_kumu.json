@@ -33,14 +33,14 @@
     },
     {
       "id": "le-uk",
-      "label": "ASRP UK entity (reinstatement)",
+      "label": "ASRP UK entity (dissolved 2019)",
       "type": "legal-entity",
       "icon": "🏢",
-      "description": "Currently undergoing corporate-status reinstatement",
+      "description": "Dissolved in 2019; no reinstatement is documented",
       "jurisdiction": "United Kingdom",
-      "status": "reinstating",
-      "labelRu": "ASRP — UK-юрлицо (на восстановлении)",
-      "descriptionRu": "На стадии восстановления корпоративного статуса (reinstatement)",
+      "status": "dissolved",
+      "labelRu": "ASRP — UK-юрлицо (ликвидировано в 2019)",
+      "descriptionRu": "Ликвидировано в 2019 году; восстановление не задокументировано",
       "tags": [
         "legal-entity"
       ]
@@ -697,9 +697,9 @@
       "label": "Technological Transformations — GMS / GFS architectural whitepaper",
       "type": "publication",
       "icon": "📄",
-      "status": "✅ Article (Journal of Investment Banking and Finance, Jan 2025) · DOI 10.17605/OSF.IO/P9KHU",
+      "status": "✅ Article (Journal of Investment Banking and Finance, Jan 2025) · DOI 10.33140/JIBF.03.01.03",
       "url": "https://www.researchgate.net/publication/388438082",
-      "description": "ResearchGate: https://www.researchgate.net/publication/388438082 · status: ✅ Article (Journal of Investment Banking and Finance, Jan 2025) · DOI 10.17605/OSF.IO/P9KHU",
+      "description": "ResearchGate: https://www.researchgate.net/publication/388438082 · status: ✅ Article (Journal of Investment Banking and Finance, Jan 2025) · DOI 10.33140/JIBF.03.01.03",
       "labelRu": "Архитектурная статья GMS / GFS",
       "descriptionRu": "ResearchGate: 388438082 · Journal of Investment Banking and Finance, январь 2025",
       "tags": [
@@ -711,11 +711,11 @@
       "label": "Grivtsova stress diagnostics & management",
       "type": "publication",
       "icon": "📄",
-      "status": "✅ Article (American Journal of Medical and Clinical Research & Reviews, Jul-Aug 2024)",
+      "status": "✅ Article (American Journal of Medical and Clinical Research & Reviews, 5 September 2024)",
       "url": "https://www.researchgate.net/publication/394039715",
-      "description": "ResearchGate: https://www.researchgate.net/publication/394039715 · status: ✅ Article (American Journal of Medical and Clinical Research & Reviews, Jul-Aug 2024)",
+      "description": "ResearchGate: https://www.researchgate.net/publication/394039715 · status: ✅ Article (American Journal of Medical and Clinical Research & Reviews, 5 September 2024)",
       "labelRu": "Гривцова — диагностика и управление стрессом",
-      "descriptionRu": "ResearchGate: 394039715 · American Journal of Medical and Clinical Research & Reviews, июль-август 2024",
+      "descriptionRu": "ResearchGate: 394039715 · American Journal of Medical and Clinical Research & Reviews, 5 сентября 2024",
       "tags": [
         "publication"
       ]
@@ -3217,7 +3217,7 @@
     {
       "from": "ubo-group",
       "to": "le-uk",
-      "type": "Group includes (UK reinstatement entity)",
+      "type": "Group included (UK entity, dissolved 2019)",
       "direction": "directed"
     },
     {

@@ -1,6 +1,11 @@
 {
  "waivers": [
   {
+   "check": "H4_identifiers_missing_whitepaper",
+   "match": "Aug 2024",
+   "reason": "Wrong date of the stress-diagnostics article, corrected: it was published on 5 September 2024 (vol. 3, issue 9), memory fact pub-grivtsova-stress.dates-and-pages. The old date remains in the archived original."
+  },
+  {
    "check": "H2_urls_missing",
    "match": "https://img.shields.io/badge/updated-2026--Q2-green",
    "reason": "Badge 'updated 2026-Q2' replaced by two badges ('content as of 2026-Q2' and 'structure updated 2026-11'): after a November 2026 restructuring a single 'updated Q2' badge would misdate the page, while dropping the Q2 date would hide that the content is that old. The old badge is preserved in the archive."

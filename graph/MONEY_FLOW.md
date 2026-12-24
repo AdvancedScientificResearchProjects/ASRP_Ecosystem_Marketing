@@ -20,7 +20,7 @@
 ASRP operates as a multi-jurisdiction group.
 - **ASRP LLC (Florida)** — `#L17000209665`, active since 2017 (reinstated 10 Jun 2025) — the operational and commercial entity. Carries the Tesla Business Program enrolment, the DARPA BAA proposal-portal access (an account, not an award), and all USD contracting (target counterparties: DARPA, DoD primes, VA, Tesla).
 - **ТОО ПНИР** (Baikonur, BIN 240140033296, 27 Jan 2024) — the address for patent correspondence. The 7 patent applications in 6 families (6 national with Kazpatent + PCT/KZ2026/000010, deemed withdrawn 2026-05-12; none granted) are filed by the individual inventors; no assignment to an ASRP company is documented. KZ jurisdiction is driven by founder-residency requirements + KZ corporate-regulation specifics; phased consolidation (holding companies, shareholder agreements, joint-activity agreements) is in progress.
-- **ASRP UK entity** — undergoing corporate-status reinstatement.
+- **ASRP UK entity** — dissolved in 2019; not being reinstated.
 - Formal registration on Denis Banchenko in Kazakhstan is **legal-technical only**; the actual UBO triad is **V. Ovseannicova · M. Kapustin · D. Banchenko**, regardless of jurisdiction.
 
 ## 2. Income streams

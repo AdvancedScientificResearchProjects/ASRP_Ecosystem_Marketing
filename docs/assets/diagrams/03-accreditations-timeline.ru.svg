@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1886" width="1200" height="1886" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1842" width="1200" height="1842" role="img" aria-labelledby="t d">
 <title id="t">Хронология аккредитаций ASRP</title>
-<desc id="d">Хронология аккредитаций ASRP. Юр. лицо: 10 октября 2017, ASRP LLC зарегистрирована | 28 февраля 2018, Смена названия FL | 27 января 2024, ТОО зарегистрирована (Байконур) | 10 июня 2025, FL LLC восстановлена | 28 февраля 2026, Отчёт FL LLC 2026 + смена адреса. Патентные заявки: 20 июня 2025, ASRP.art; KZ 2025/0592.1 | 20 сентября 2025, Inspira-X; KZ 2025/0914.1 | 8 ноября 2025, FBHFS, GFS, Биофотон.; KZ 2025/1095.1–1097.1 | 24 марта 2026, ASRP.drift; KZ 2026/0347.1. Заявка PCT: 7 марта 2026, ASRP.art · PCT/KZ2026/000010; считается отозванной 12 мая 2026. Авторское право США: Авг.–сент. 2018, 27 авг. · Global Foresight System; 8 сент. · Body Food System | 4 января 2026, «Bearer of Souls» (картина, ASRP.art). Статьи: Январь 2024, Препринт · Мнемоника | 2024, Публикация · ASRP.drift | Октябрь 2024, Whitepaper · GMS/GFS | Январь 2025, Журнал · JIBF. Аккредитации: 22 августа 2025, Бизнес-программа Tesla | 16 сентября 2025, Доступ к порталу заявок DARPA BAA. Событие: 11 сентября 2025, Хакатон Theta · Берлин | Ноябрь 2025, AstanaHub · питч Industry 4.0. Предрег. OSF: Апрель 2026, OSF · Предрегистрация: дрожжи.</desc>
+<desc id="d">Хронология аккредитаций ASRP. Юр. лицо: 10 октября 2017, ASRP LLC зарегистрирована | 28 февраля 2018, Смена названия FL | 27 января 2024, ТОО зарегистрирована (Байконур) | 10 июня 2025, FL LLC восстановлена | 28 февраля 2026, Отчёт FL LLC 2026 + смена адреса. Патентные заявки: 20 июня 2025, ASRP.art; KZ 2025/0592.1 | 20 сентября 2025, Inspira-X; KZ 2025/0914.1 | 8 ноября 2025, FBHFS, GFS, Биофотон.; KZ 2025/1095.1–1097.1 | 24 марта 2026, ASRP.drift; KZ 2026/0347.1. Заявка PCT: 7 марта 2026, ASRP.art · PCT/KZ2026/000010; считается отозванной 12 мая 2026. Авторское право США: Авг.–сент. 2018, 27 авг. · Global Foresight System; 8 сент. · Body Food System | 4 января 2026, «Bearer of Souls» (картина, ASRP.art). Статьи: Январь 2024, Препринт · Мнемоника | 2024, Статья · Мнемоника | Октябрь 2024, Препринт · GMS/GFS | Январь 2025, Журнал · JIBF. Аккредитации: 22 августа 2025, Бизнес-программа Tesla | 16 сентября 2025, Доступ к порталу заявок DARPA BAA. Событие: 11 сентября 2025, Хакатон Theta · Берлин | Ноябрь 2025, AstanaHub · питч Industry 4.0. OSF: Март 2026, OSF · Проект: дрожжи.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1886' rx='12' fill='url(#bg)'/>
+<rect width='1200' height='1842' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>Хронология аккредитаций ASRP</text>
 <text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Юр. лица, патентные заявки (не патенты), авторские права, статьи, аккредитации, события</text>
@@ -15,8 +15,8 @@
 <text x='847.9' y='146.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2025 · Аккредитации</text>
 <rect x='958.6' y='96' width='213.4' height='84' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
 <text x='1065.3' y='146.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2026 · Заявки + OSF</text>
-<rect x='212' y='194' width='271.8' height='1548' fill='#0f1a2e' fill-opacity='0.55'/>
-<rect x='741.2' y='194' width='217.4' height='1548' fill='#0f1a2e' fill-opacity='0.55'/>
+<rect x='212' y='194' width='271.8' height='1504' fill='#0f1a2e' fill-opacity='0.55'/>
+<rect x='741.2' y='194' width='217.4' height='1504' fill='#0f1a2e' fill-opacity='0.55'/>
 <rect x='24' y='194' width='188' height='214' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='34' y='309.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>■ Юр. лицо</text>
 <line x1='212' y1='280.0' x2='483.7647058823529' y2='280.0' stroke='#2a3b5e' stroke-width='2'/>
@@ -118,8 +118,8 @@
 <text x='792.4' y='899.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>4 января 2026</text>
 <text x='792.4' y='921.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>«Bearer of Souls»</text>
 <text x='792.4' y='943.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(картина, ASRP.art)</text>
-<rect x='24' y='1016' width='188' height='214' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='34' y='1131.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>● Статьи</text>
+<rect x='24' y='1016' width='188' height='192' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='34' y='1120.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>● Статьи</text>
 <line x1='212' y1='1124.0' x2='483.7647058823529' y2='1124.0' stroke='#2a3b5e' stroke-width='2'/>
 <line x1='523.7647058823529' y1='1124.0' x2='1176' y2='1124.0' stroke='#2a3b5e' stroke-width='2'/>
 <line x1='632.5' y1='1124.0' x2='632.5' y2='1138.0' stroke='#38bdf8' stroke-width='1.6' stroke-dasharray='4 4'/>
@@ -130,85 +130,83 @@
 <text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='532.2' y='1131.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#38bdf8' text-anchor='middle' font-weight='800'>●</text>
 <text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='695.3' y='1131.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#38bdf8' text-anchor='middle' font-weight='800'>●</text>
 <text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='749.6' y='1131.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#38bdf8' text-anchor='middle' font-weight='800'>●</text>
-<rect x='456.5' y='1140.0' width='190' height='78' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<rect x='456.5' y='1140.0' width='190' height='56' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='464.5' y='1165.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>2024</text>
-<text x='464.5' y='1187.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Публикация ·</text>
-<text x='464.5' y='1209.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.drift</text>
+<text x='464.5' y='1187.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Статья · Мнемоника</text>
 <rect x='356.2' y='1030.0' width='190' height='78' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='364.2' y='1055.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Январь 2024</text>
 <text x='364.2' y='1077.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Препринт ·</text>
 <text x='364.2' y='1099.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Мнемоника</text>
 <rect x='681.3' y='1140.0' width='190' height='56' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='689.3' y='1165.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Октябрь 2024</text>
-<text x='689.3' y='1187.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Whitepaper · GMS/GFS</text>
+<text x='689.3' y='1187.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Препринт · GMS/GFS</text>
 <rect x='573.6' y='1052.0' width='190' height='56' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='581.6' y='1077.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Январь 2025</text>
 <text x='581.6' y='1099.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Журнал · JIBF</text>
-<rect x='24' y='1238' width='188' height='214' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
-<text x='34' y='1353.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>◆ Аккредитации</text>
-<line x1='212' y1='1346.0' x2='483.7647058823529' y2='1346.0' stroke='#2a3b5e' stroke-width='2'/>
-<line x1='523.7647058823529' y1='1346.0' x2='1176' y2='1346.0' stroke='#2a3b5e' stroke-width='2'/>
-<line x1='880.7' y1='1346.0' x2='880.7' y2='1360.0' stroke='#fbbf24' stroke-width='1.6' stroke-dasharray='4 4'/>
-<line x1='895.2' y1='1346.0' x2='895.2' y2='1332.0' stroke='#fbbf24' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='880.7' y='1353.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#fbbf24' text-anchor='middle' font-weight='800'>◆</text>
-<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='895.2' y='1353.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#fbbf24' text-anchor='middle' font-weight='800'>◆</text>
-<rect x='704.7' y='1362.0' width='190' height='78' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
-<text x='712.7' y='1387.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>22 августа 2025</text>
-<text x='712.7' y='1409.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Бизнес-программа</text>
-<text x='712.7' y='1431.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Tesla</text>
-<rect x='719.2' y='1252.0' width='190' height='78' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
-<text x='727.2' y='1277.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>16 сентября 2025</text>
-<text x='727.2' y='1299.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Доступ к порталу</text>
-<text x='727.2' y='1321.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>заявок DARPA BAA</text>
-<rect x='24' y='1460' width='188' height='126' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='34' y='1531.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>★ Событие</text>
-<line x1='212' y1='1480.0' x2='483.7647058823529' y2='1480.0' stroke='#2a3b5e' stroke-width='2'/>
-<line x1='523.7647058823529' y1='1480.0' x2='1176' y2='1480.0' stroke='#2a3b5e' stroke-width='2'/>
-<line x1='892.2' y1='1480.0' x2='892.2' y2='1494.0' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
-<line x1='930.8' y1='1480.0' x2='930.8' y2='1494.0' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='892.2' y='1487.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>★</text>
-<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='930.8' y='1487.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>★</text>
-<rect x='716.2' y='1496.0' width='190' height='78' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='724.2' y='1521.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>11 сентября 2025</text>
-<text x='724.2' y='1543.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Хакатон Theta ·</text>
-<text x='724.2' y='1565.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Берлин</text>
-<rect x='916.8' y='1496.0' width='190' height='78' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='924.8' y='1521.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Ноябрь 2025</text>
-<text x='924.8' y='1543.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>AstanaHub · питч</text>
-<text x='924.8' y='1565.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Industry 4.0</text>
-<rect x='24' y='1594' width='188' height='148' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
-<text x='34' y='1676.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>○ Предрег. OSF</text>
-<line x1='212' y1='1614.0' x2='483.7647058823529' y2='1614.0' stroke='#2a3b5e' stroke-width='2'/>
-<line x1='523.7647058823529' y1='1614.0' x2='1176' y2='1614.0' stroke='#2a3b5e' stroke-width='2'/>
-<line x1='1021.4' y1='1614.0' x2='1021.4' y2='1628.0' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='4 4'/>
-<circle cx='1021.4' cy='1614.0' r='7' fill='#0b1220' stroke='#94a3b8' stroke-width='2.4'/>
-<rect x='845.4' y='1630.0' width='190' height='100' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
-<text x='853.4' y='1655.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Апрель 2026</text>
-<text x='853.4' y='1677.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>OSF ·</text>
-<text x='853.4' y='1699.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Предрегистрация:</text>
-<text x='853.4' y='1721.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>дрожжи</text>
-<line x1='212' y1='1752' x2='483.7647058823529' y2='1752' stroke='#a5b4ce' stroke-width='2'/>
-<line x1='523.7647058823529' y1='1752' x2='1176' y2='1752' stroke='#a5b4ce' stroke-width='2'/>
-<line x1='578.1' y1='1752' x2='578.1' y2='1758' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='632.5' y1='1752' x2='632.5' y2='1758' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='686.8' y1='1752' x2='686.8' y2='1758' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='795.5' y1='1752' x2='795.5' y2='1758' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='849.9' y1='1752' x2='849.9' y2='1758' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='904.2' y1='1752' x2='904.2' y2='1758' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='1012.9' y1='1752' x2='1012.9' y2='1758' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='1067.3' y1='1752' x2='1067.3' y2='1758' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='1121.6' y1='1752' x2='1121.6' y2='1758' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='320.7' y1='1749' x2='320.7' y2='1762' stroke='#e8eef8' stroke-width='2.4'/>
-<text x='320.7' y='1780' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2018</text>
-<line x1='523.8' y1='1749' x2='523.8' y2='1762' stroke='#e8eef8' stroke-width='2.4'/>
-<text x='523.8' y='1780' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2024</text>
-<line x1='741.2' y1='1749' x2='741.2' y2='1762' stroke='#e8eef8' stroke-width='2.4'/>
-<text x='741.2' y='1780' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2025</text>
-<line x1='958.6' y1='1749' x2='958.6' y2='1762' stroke='#e8eef8' stroke-width='2.4'/>
-<text x='958.6' y='1780' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2026</text>
-<path d='M507.8,1746 l-6,12 M515.8,1746 l-6,12' stroke='#a5b4ce' stroke-width='2' fill='none'/>
-<text x='503.7647058823529' y='1804' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2019–2023</text>
-<text x='503.7647058823529' y='1821' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(событий нет)</text>
-<rect x='24' y='1842' width='40' height='8' rx='4' fill='#a5b4ce' fill-opacity='0.7'/>
-<text x='74' y='1850' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>полоса над годом: в источнике указан только год</text>
+<rect x='24' y='1216' width='188' height='214' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='34' y='1331.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>◆ Аккредитации</text>
+<line x1='212' y1='1324.0' x2='483.7647058823529' y2='1324.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='523.7647058823529' y1='1324.0' x2='1176' y2='1324.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='880.7' y1='1324.0' x2='880.7' y2='1338.0' stroke='#fbbf24' stroke-width='1.6' stroke-dasharray='4 4'/>
+<line x1='895.2' y1='1324.0' x2='895.2' y2='1310.0' stroke='#fbbf24' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='880.7' y='1331.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#fbbf24' text-anchor='middle' font-weight='800'>◆</text>
+<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='895.2' y='1331.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#fbbf24' text-anchor='middle' font-weight='800'>◆</text>
+<rect x='704.7' y='1340.0' width='190' height='78' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='712.7' y='1365.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>22 августа 2025</text>
+<text x='712.7' y='1387.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Бизнес-программа</text>
+<text x='712.7' y='1409.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Tesla</text>
+<rect x='719.2' y='1230.0' width='190' height='78' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='727.2' y='1255.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>16 сентября 2025</text>
+<text x='727.2' y='1277.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Доступ к порталу</text>
+<text x='727.2' y='1299.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>заявок DARPA BAA</text>
+<rect x='24' y='1438' width='188' height='126' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='34' y='1509.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>★ Событие</text>
+<line x1='212' y1='1458.0' x2='483.7647058823529' y2='1458.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='523.7647058823529' y1='1458.0' x2='1176' y2='1458.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='892.2' y1='1458.0' x2='892.2' y2='1472.0' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
+<line x1='930.8' y1='1458.0' x2='930.8' y2='1472.0' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='892.2' y='1465.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>★</text>
+<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='930.8' y='1465.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>★</text>
+<rect x='716.2' y='1474.0' width='190' height='78' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='724.2' y='1499.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>11 сентября 2025</text>
+<text x='724.2' y='1521.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Хакатон Theta ·</text>
+<text x='724.2' y='1543.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Берлин</text>
+<rect x='916.8' y='1474.0' width='190' height='78' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='924.8' y='1499.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Ноябрь 2025</text>
+<text x='924.8' y='1521.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>AstanaHub · питч</text>
+<text x='924.8' y='1543.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Industry 4.0</text>
+<rect x='24' y='1572' width='188' height='126' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='34' y='1643.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>○ OSF</text>
+<line x1='212' y1='1592.0' x2='483.7647058823529' y2='1592.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='523.7647058823529' y1='1592.0' x2='1176' y2='1592.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='1003.3' y1='1592.0' x2='1003.3' y2='1606.0' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='4 4'/>
+<circle cx='1003.3' cy='1592.0' r='7' fill='#0b1220' stroke='#94a3b8' stroke-width='2.4'/>
+<rect x='827.3' y='1608.0' width='190' height='78' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='835.3' y='1633.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Март 2026</text>
+<text x='835.3' y='1655.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>OSF · Проект:</text>
+<text x='835.3' y='1677.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>дрожжи</text>
+<line x1='212' y1='1708' x2='483.7647058823529' y2='1708' stroke='#a5b4ce' stroke-width='2'/>
+<line x1='523.7647058823529' y1='1708' x2='1176' y2='1708' stroke='#a5b4ce' stroke-width='2'/>
+<line x1='578.1' y1='1708' x2='578.1' y2='1714' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='632.5' y1='1708' x2='632.5' y2='1714' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='686.8' y1='1708' x2='686.8' y2='1714' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='795.5' y1='1708' x2='795.5' y2='1714' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='849.9' y1='1708' x2='849.9' y2='1714' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='904.2' y1='1708' x2='904.2' y2='1714' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='1012.9' y1='1708' x2='1012.9' y2='1714' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='1067.3' y1='1708' x2='1067.3' y2='1714' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='1121.6' y1='1708' x2='1121.6' y2='1714' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='320.7' y1='1705' x2='320.7' y2='1718' stroke='#e8eef8' stroke-width='2.4'/>
+<text x='320.7' y='1736' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2018</text>
+<line x1='523.8' y1='1705' x2='523.8' y2='1718' stroke='#e8eef8' stroke-width='2.4'/>
+<text x='523.8' y='1736' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2024</text>
+<line x1='741.2' y1='1705' x2='741.2' y2='1718' stroke='#e8eef8' stroke-width='2.4'/>
+<text x='741.2' y='1736' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2025</text>
+<line x1='958.6' y1='1705' x2='958.6' y2='1718' stroke='#e8eef8' stroke-width='2.4'/>
+<text x='958.6' y='1736' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2026</text>
+<path d='M507.8,1702 l-6,12 M515.8,1702 l-6,12' stroke='#a5b4ce' stroke-width='2' fill='none'/>
+<text x='503.7647058823529' y='1760' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2019–2023</text>
+<text x='503.7647058823529' y='1777' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(событий нет)</text>
+<rect x='24' y='1798' width='40' height='8' rx='4' fill='#a5b4ce' fill-opacity='0.7'/>
+<text x='74' y='1806' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>полоса над годом: в источнике указан только год</text>
 </svg>

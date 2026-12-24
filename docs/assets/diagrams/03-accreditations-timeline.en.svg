@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1798" width="1200" height="1798" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1754" width="1200" height="1754" role="img" aria-labelledby="t d">
 <title id="t">ASRP credentials timeline</title>
-<desc id="d">ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) | 28 Feb 2018, FL LLC name change | 27 Jan 2024, KZ TOO filed (Baikonur) | 10 Jun 2025, FL LLC reinstated | 28 Feb 2026, FL LLC 2026 report + address change. Patent applications: 20 Jun 2025, ASRP.art; KZ 2025/0592.1 | 20 Sep 2025, Inspira-X; KZ 2025/0914.1 | 8 Nov 2025, FBHFS, GFS, Biophotonic; KZ 2025/1095.1–1097.1 | 24 Mar 2026, ASRP.drift; KZ 2026/0347.1. PCT application: 7 Mar 2026, ASRP.art · PCT/KZ2026/000010; deemed withdrawn 12 May 2026. US copyright (works): Aug–Sep 2018, 27 Aug · Global Foresight System; 8 Sep · Body Food System | 4 Jan 2026, Bearer of Souls (painting, ASRP.art). Paper / preprint: Jan 2024, Preprint · Dream Sync | 2024, Peer-review · ASRP.drift | Oct 2024, Whitepaper · GMS/GFS | Jan 2025, Journal pub. · JIBF. Accreditation: 22 Aug 2025, Tesla Business Program | 16 Sep 2025, DARPA BAA proposal-portal access. Event: 11 Sep 2025, Theta Hackathon · Berlin | Nov 2025, AstanaHub · Industry 4.0 Pitch. OSF preregistration: Apr 2026, OSF · Yeast preregistration.</desc>
+<desc id="d">ASRP credentials timeline. Legal entity: 10 Oct 2017, ASRP LLC filed (FL) | 28 Feb 2018, FL LLC name change | 27 Jan 2024, KZ TOO filed (Baikonur) | 10 Jun 2025, FL LLC reinstated | 28 Feb 2026, FL LLC 2026 report + address change. Patent applications: 20 Jun 2025, ASRP.art; KZ 2025/0592.1 | 20 Sep 2025, Inspira-X; KZ 2025/0914.1 | 8 Nov 2025, FBHFS, GFS, Biophotonic; KZ 2025/1095.1–1097.1 | 24 Mar 2026, ASRP.drift; KZ 2026/0347.1. PCT application: 7 Mar 2026, ASRP.art · PCT/KZ2026/000010; deemed withdrawn 12 May 2026. US copyright (works): Aug–Sep 2018, 27 Aug · Global Foresight System; 8 Sep · Body Food System | 4 Jan 2026, Bearer of Souls (painting, ASRP.art). Paper / preprint: Jan 2024, Preprint · Dream Sync | 2024, Article · Dream Sync | Oct 2024, Preprint · GMS/GFS | Jan 2025, Journal pub. · JIBF. Accreditation: 22 Aug 2025, Tesla Business Program | 16 Sep 2025, DARPA BAA proposal-portal access. Event: 11 Sep 2025, Theta Hackathon · Berlin | Nov 2025, AstanaHub · Industry 4.0 Pitch. OSF: Mar 2026, OSF project · Yeast.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='1200' height='1798' rx='12' fill='url(#bg)'/>
+<rect width='1200' height='1754' rx='12' fill='url(#bg)'/>
 
 <text x='24' y='46' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='26' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP credentials timeline</text>
 <text x='24' y='72' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#a5b4ce' text-anchor='start' font-weight='400'>Legal entities, patent applications (not patents), copyrights, papers, accreditations, events</text>
@@ -15,8 +15,8 @@
 <text x='847.9' y='146.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2025 · Accreditations</text>
 <rect x='958.6' y='96' width='213.4' height='84' rx='12' fill='#121e34' stroke='#a5b4ce' stroke-width='1.6'/>
 <text x='1065.3' y='146.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2026 · Filings + OSF</text>
-<rect x='212' y='194' width='271.8' height='1460' fill='#0f1a2e' fill-opacity='0.55'/>
-<rect x='741.2' y='194' width='217.4' height='1460' fill='#0f1a2e' fill-opacity='0.55'/>
+<rect x='212' y='194' width='271.8' height='1416' fill='#0f1a2e' fill-opacity='0.55'/>
+<rect x='741.2' y='194' width='217.4' height='1416' fill='#0f1a2e' fill-opacity='0.55'/>
 <rect x='24' y='194' width='188' height='192' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='34' y='298.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>■ Legal entity</text>
 <line x1='212' y1='280.0' x2='483.7647058823529' y2='280.0' stroke='#2a3b5e' stroke-width='2'/>
@@ -114,8 +114,8 @@
 <text x='792.4' y='855.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>4 Jan 2026</text>
 <text x='792.4' y='877.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Bearer of Souls</text>
 <text x='792.4' y='899.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>(painting, ASRP.art)</text>
-<rect x='24' y='972' width='188' height='192' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='34' y='1076.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>● Paper / preprint</text>
+<rect x='24' y='972' width='188' height='170' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='34' y='1065.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>● Paper / preprint</text>
 <line x1='212' y1='1058.0' x2='483.7647058823529' y2='1058.0' stroke='#2a3b5e' stroke-width='2'/>
 <line x1='523.7647058823529' y1='1058.0' x2='1176' y2='1058.0' stroke='#2a3b5e' stroke-width='2'/>
 <line x1='632.5' y1='1058.0' x2='632.5' y2='1072.0' stroke='#38bdf8' stroke-width='1.6' stroke-dasharray='4 4'/>
@@ -126,84 +126,81 @@
 <text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='532.2' y='1065.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#38bdf8' text-anchor='middle' font-weight='800'>●</text>
 <text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='695.3' y='1065.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#38bdf8' text-anchor='middle' font-weight='800'>●</text>
 <text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='749.6' y='1065.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#38bdf8' text-anchor='middle' font-weight='800'>●</text>
-<rect x='456.5' y='1074.0' width='190' height='78' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<rect x='456.5' y='1074.0' width='190' height='56' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='464.5' y='1099.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>2024</text>
-<text x='464.5' y='1121.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Peer-review ·</text>
-<text x='464.5' y='1143.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP.drift</text>
+<text x='464.5' y='1121.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Article · Dream Sync</text>
 <rect x='356.2' y='986.0' width='190' height='56' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='364.2' y='1011.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Jan 2024</text>
 <text x='364.2' y='1033.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Preprint · Dream Sync</text>
 <rect x='681.3' y='1074.0' width='190' height='56' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='689.3' y='1099.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Oct 2024</text>
-<text x='689.3' y='1121.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Whitepaper · GMS/GFS</text>
+<text x='689.3' y='1121.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Preprint · GMS/GFS</text>
 <rect x='573.6' y='986.0' width='190' height='56' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='581.6' y='1011.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Jan 2025</text>
 <text x='581.6' y='1033.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Journal pub. · JIBF</text>
-<rect x='24' y='1172' width='188' height='214' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
-<text x='34' y='1287.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>◆ Accreditation</text>
-<line x1='212' y1='1280.0' x2='483.7647058823529' y2='1280.0' stroke='#2a3b5e' stroke-width='2'/>
-<line x1='523.7647058823529' y1='1280.0' x2='1176' y2='1280.0' stroke='#2a3b5e' stroke-width='2'/>
-<line x1='880.7' y1='1280.0' x2='880.7' y2='1294.0' stroke='#fbbf24' stroke-width='1.6' stroke-dasharray='4 4'/>
-<line x1='895.2' y1='1280.0' x2='895.2' y2='1266.0' stroke='#fbbf24' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='880.7' y='1287.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#fbbf24' text-anchor='middle' font-weight='800'>◆</text>
-<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='895.2' y='1287.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#fbbf24' text-anchor='middle' font-weight='800'>◆</text>
-<rect x='704.7' y='1296.0' width='190' height='78' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
-<text x='712.7' y='1321.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>22 Aug 2025</text>
-<text x='712.7' y='1343.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Tesla Business</text>
-<text x='712.7' y='1365.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Program</text>
-<rect x='719.2' y='1186.0' width='190' height='78' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
-<text x='727.2' y='1211.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>16 Sep 2025</text>
-<text x='727.2' y='1233.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>DARPA BAA</text>
-<text x='727.2' y='1255.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>proposal-portal access</text>
-<rect x='24' y='1394' width='188' height='126' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='34' y='1465.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>★ Event</text>
-<line x1='212' y1='1414.0' x2='483.7647058823529' y2='1414.0' stroke='#2a3b5e' stroke-width='2'/>
-<line x1='523.7647058823529' y1='1414.0' x2='1176' y2='1414.0' stroke='#2a3b5e' stroke-width='2'/>
-<line x1='892.2' y1='1414.0' x2='892.2' y2='1428.0' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
-<line x1='930.8' y1='1414.0' x2='930.8' y2='1428.0' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
-<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='892.2' y='1421.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>★</text>
-<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='930.8' y='1421.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>★</text>
-<rect x='716.2' y='1430.0' width='190' height='78' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='724.2' y='1455.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>11 Sep 2025</text>
-<text x='724.2' y='1477.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Theta Hackathon ·</text>
-<text x='724.2' y='1499.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Berlin</text>
-<rect x='916.8' y='1430.0' width='190' height='78' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='924.8' y='1455.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Nov 2025</text>
-<text x='924.8' y='1477.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>AstanaHub · Industry</text>
-<text x='924.8' y='1499.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>4.0 Pitch</text>
-<rect x='24' y='1528' width='188' height='126' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
-<text x='34' y='1588.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>○ OSF</text>
-<text x='34' y='1610.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>preregistration</text>
-<line x1='212' y1='1548.0' x2='483.7647058823529' y2='1548.0' stroke='#2a3b5e' stroke-width='2'/>
-<line x1='523.7647058823529' y1='1548.0' x2='1176' y2='1548.0' stroke='#2a3b5e' stroke-width='2'/>
-<line x1='1021.4' y1='1548.0' x2='1021.4' y2='1562.0' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='4 4'/>
-<circle cx='1021.4' cy='1548.0' r='7' fill='#0b1220' stroke='#94a3b8' stroke-width='2.4'/>
-<rect x='845.4' y='1564.0' width='190' height='78' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
-<text x='853.4' y='1589.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Apr 2026</text>
-<text x='853.4' y='1611.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>OSF · Yeast</text>
-<text x='853.4' y='1633.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>preregistration</text>
-<line x1='212' y1='1664' x2='483.7647058823529' y2='1664' stroke='#a5b4ce' stroke-width='2'/>
-<line x1='523.7647058823529' y1='1664' x2='1176' y2='1664' stroke='#a5b4ce' stroke-width='2'/>
-<line x1='578.1' y1='1664' x2='578.1' y2='1670' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='632.5' y1='1664' x2='632.5' y2='1670' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='686.8' y1='1664' x2='686.8' y2='1670' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='795.5' y1='1664' x2='795.5' y2='1670' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='849.9' y1='1664' x2='849.9' y2='1670' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='904.2' y1='1664' x2='904.2' y2='1670' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='1012.9' y1='1664' x2='1012.9' y2='1670' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='1067.3' y1='1664' x2='1067.3' y2='1670' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='1121.6' y1='1664' x2='1121.6' y2='1670' stroke='#a5b4ce' stroke-width='1.4'/>
-<line x1='320.7' y1='1661' x2='320.7' y2='1674' stroke='#e8eef8' stroke-width='2.4'/>
-<text x='320.7' y='1692' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2018</text>
-<line x1='523.8' y1='1661' x2='523.8' y2='1674' stroke='#e8eef8' stroke-width='2.4'/>
-<text x='523.8' y='1692' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2024</text>
-<line x1='741.2' y1='1661' x2='741.2' y2='1674' stroke='#e8eef8' stroke-width='2.4'/>
-<text x='741.2' y='1692' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2025</text>
-<line x1='958.6' y1='1661' x2='958.6' y2='1674' stroke='#e8eef8' stroke-width='2.4'/>
-<text x='958.6' y='1692' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2026</text>
-<path d='M507.8,1658 l-6,12 M515.8,1658 l-6,12' stroke='#a5b4ce' stroke-width='2' fill='none'/>
-<text x='503.7647058823529' y='1716' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2019–2023</text>
-<text x='503.7647058823529' y='1733' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(no events)</text>
-<rect x='24' y='1754' width='40' height='8' rx='4' fill='#a5b4ce' fill-opacity='0.7'/>
-<text x='74' y='1762' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>bar over a year: only the year is given in the source</text>
+<rect x='24' y='1150' width='188' height='214' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='34' y='1265.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>◆ Accreditation</text>
+<line x1='212' y1='1258.0' x2='483.7647058823529' y2='1258.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='523.7647058823529' y1='1258.0' x2='1176' y2='1258.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='880.7' y1='1258.0' x2='880.7' y2='1272.0' stroke='#fbbf24' stroke-width='1.6' stroke-dasharray='4 4'/>
+<line x1='895.2' y1='1258.0' x2='895.2' y2='1244.0' stroke='#fbbf24' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='880.7' y='1265.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#fbbf24' text-anchor='middle' font-weight='800'>◆</text>
+<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='895.2' y='1265.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#fbbf24' text-anchor='middle' font-weight='800'>◆</text>
+<rect x='704.7' y='1274.0' width='190' height='78' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='712.7' y='1299.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>22 Aug 2025</text>
+<text x='712.7' y='1321.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Tesla Business</text>
+<text x='712.7' y='1343.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Program</text>
+<rect x='719.2' y='1164.0' width='190' height='78' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='727.2' y='1189.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>16 Sep 2025</text>
+<text x='727.2' y='1211.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>DARPA BAA</text>
+<text x='727.2' y='1233.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>proposal-portal access</text>
+<rect x='24' y='1372' width='188' height='126' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='34' y='1443.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>★ Event</text>
+<line x1='212' y1='1392.0' x2='483.7647058823529' y2='1392.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='523.7647058823529' y1='1392.0' x2='1176' y2='1392.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='892.2' y1='1392.0' x2='892.2' y2='1406.0' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
+<line x1='930.8' y1='1392.0' x2='930.8' y2='1406.0' stroke='#34d399' stroke-width='1.6' stroke-dasharray='4 4'/>
+<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='892.2' y='1399.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>★</text>
+<text stroke='#0b1220' stroke-width='4' stroke-linejoin='round' paint-order='stroke' x='930.8' y='1399.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='20' fill='#34d399' text-anchor='middle' font-weight='800'>★</text>
+<rect x='716.2' y='1408.0' width='190' height='78' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='724.2' y='1433.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>11 Sep 2025</text>
+<text x='724.2' y='1455.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Theta Hackathon ·</text>
+<text x='724.2' y='1477.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Berlin</text>
+<rect x='916.8' y='1408.0' width='190' height='78' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='924.8' y='1433.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Nov 2025</text>
+<text x='924.8' y='1455.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>AstanaHub · Industry</text>
+<text x='924.8' y='1477.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>4.0 Pitch</text>
+<rect x='24' y='1506' width='188' height='104' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='34' y='1566.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>○ OSF</text>
+<line x1='212' y1='1526.0' x2='483.7647058823529' y2='1526.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='523.7647058823529' y1='1526.0' x2='1176' y2='1526.0' stroke='#2a3b5e' stroke-width='2'/>
+<line x1='1003.3' y1='1526.0' x2='1003.3' y2='1540.0' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='4 4'/>
+<circle cx='1003.3' cy='1526.0' r='7' fill='#0b1220' stroke='#94a3b8' stroke-width='2.4'/>
+<rect x='827.3' y='1542.0' width='190' height='56' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='835.3' y='1567.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Mar 2026</text>
+<text x='835.3' y='1589.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>OSF project · Yeast</text>
+<line x1='212' y1='1620' x2='483.7647058823529' y2='1620' stroke='#a5b4ce' stroke-width='2'/>
+<line x1='523.7647058823529' y1='1620' x2='1176' y2='1620' stroke='#a5b4ce' stroke-width='2'/>
+<line x1='578.1' y1='1620' x2='578.1' y2='1626' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='632.5' y1='1620' x2='632.5' y2='1626' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='686.8' y1='1620' x2='686.8' y2='1626' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='795.5' y1='1620' x2='795.5' y2='1626' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='849.9' y1='1620' x2='849.9' y2='1626' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='904.2' y1='1620' x2='904.2' y2='1626' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='1012.9' y1='1620' x2='1012.9' y2='1626' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='1067.3' y1='1620' x2='1067.3' y2='1626' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='1121.6' y1='1620' x2='1121.6' y2='1626' stroke='#a5b4ce' stroke-width='1.4'/>
+<line x1='320.7' y1='1617' x2='320.7' y2='1630' stroke='#e8eef8' stroke-width='2.4'/>
+<text x='320.7' y='1648' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2018</text>
+<line x1='523.8' y1='1617' x2='523.8' y2='1630' stroke='#e8eef8' stroke-width='2.4'/>
+<text x='523.8' y='1648' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2024</text>
+<line x1='741.2' y1='1617' x2='741.2' y2='1630' stroke='#e8eef8' stroke-width='2.4'/>
+<text x='741.2' y='1648' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2025</text>
+<line x1='958.6' y1='1617' x2='958.6' y2='1630' stroke='#e8eef8' stroke-width='2.4'/>
+<text x='958.6' y='1648' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>2026</text>
+<path d='M507.8,1614 l-6,12 M515.8,1614 l-6,12' stroke='#a5b4ce' stroke-width='2' fill='none'/>
+<text x='503.7647058823529' y='1672' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>2019–2023</text>
+<text x='503.7647058823529' y='1689' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(no events)</text>
+<rect x='24' y='1710' width='40' height='8' rx='4' fill='#a5b4ce' fill-opacity='0.7'/>
+<text x='74' y='1718' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>bar over a year: only the year is given in the source</text>
 </svg>

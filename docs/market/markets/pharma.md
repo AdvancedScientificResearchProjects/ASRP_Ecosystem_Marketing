@@ -130,7 +130,7 @@ Danaher's own filing assumes 2026 bioprocessing sales growth like 2025, with con
 
 - A pharma buyer would need independent controlled evidence of effect before any licensing talk; the repository has none, so pharma is a long-horizon option and not a revenue line. A drug-claim route would be weighed against an average expected capitalised cost of $879.3 million [R13-021].
 - The lowest-regulation test is process optimisation with a contract manufacturer or bioprocess supplier, which involves no drug claim. The demand view [R13-V15] and Sartorius's growth [R13-041] show those buyers expanding, but the registers hold no price for a process technology, and Sartorius's own series shows demand can fall back after a peak [R17-080] [R17-081].
-- Non-dilutive routes are research-side and conditional: Horizon Europe for a UK entity [R29-V04], and SBIR only for an awardee more than 50% owned and controlled by US citizens or permanent residents [R11-003]. SAM and SOM are not computable.
+- Non-dilutive routes are research-side and conditional: Horizon Europe for a UK company, if one were registered [R29-V04], and SBIR only for an awardee more than 50% owned and controlled by US citizens or permanent residents [R11-003]. SAM and SOM are not computable.
 
 <!-- nav-footer:start -->
 

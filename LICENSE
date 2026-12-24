@@ -8,8 +8,8 @@ written permission from the rights holders.
 
 Exceptions stated by the rights holders:
 
-- The scientific papers listed in whitepaper/README.md are published by their authors under the Creative
-  Commons Attribution-NonCommercial-NoDerivatives 4.0 International licence (CC BY-NC-ND 4.0). They are
+- The scientific papers listed in whitepaper/README.md are published by their authors under the
+  licence given there for each paper (CC BY or CC BY-NC-ND 4.0). They are
   hosted on ResearchGate and OSF and are not stored in this repository.
 - The JavaScript libraries in graph/libs/ (cytoscape.js and its layout extensions) are third-party
   software distributed under their own licences.
@@ -30,8 +30,8 @@ Contact: info@asrp.tech · https://asrp.tech
 
 Исключения, заявленные правообладателями:
 
-- Научные статьи из списка в whitepaper/README.ru.md опубликованы авторами по лицензии Creative Commons
-  Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0). Они размещены на
+- Научные статьи из списка в whitepaper/README.ru.md опубликованы авторами по лицензии,
+  указанной там для каждой статьи (CC BY или CC BY-NC-ND 4.0). Они размещены на
   ResearchGate и OSF и в этом репозитории не хранятся.
 - Библиотеки JavaScript в graph/libs/ (cytoscape.js и расширения раскладки) являются сторонним программным
   обеспечением и распространяются по собственным лицензиям.

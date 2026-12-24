@@ -193,10 +193,10 @@ The views differ on whether the category works. Mordor Intelligence argues that 
 
 ## Implications for ASRP — judgement, not data
 
-- Buyers here judge inputs on replicated multi-site trials, and the sceptical meta-analysis found no significant yield effect under field conditions alone [R10-V07]. ASRP's agricultural studies are described in docs/ECOSYSTEM.md as field trials and a planned preregistration, with registration not confirmed, so they would not yet meet that bar.
+- Buyers here judge inputs on replicated multi-site trials, and the sceptical meta-analysis found no significant yield effect under field conditions alone [R10-V07]. ASRP's agricultural study is described in docs/ECOSYSTEM.md as planned, with no results, so they would not yet meet that bar.
 - The biostimulant category is the natural frame, and buyers have paid for it, as the Stoller purchase shows [R20-1310], but they buy a product with sales behind it. The large groups are poor first counterparts: Corteva is separating its businesses [R1-P11], Bayer carries litigation charges [R10-003], and the Limagrain seed-fund label should be removed [R1-P12]. A smaller biostimulant firm is a better first approach.
 - What would have to be true: independent replicated trials showing an effect on yield or growth, and a clear statement of what ASRP sells. In the EU a biostimulant product needs a notified-body route [R10-018]; in the US there is no final EPA guidance [R17-096]. A paid trial service would likely not need a product route, whereas a product claim would.
-- Open routes for such a trial: a reinstated UK entity could take part in Horizon Europe calls [R29-V04]; SBIR needs an awardee more than 50% owned and controlled by US citizens or permanent residents [R11-003]; Kazakhstan science grants need a resident project lead and work done in Kazakhstan [R22-113] [R22-115], which a Kazakhstan field trial would fit.
+- Open routes for such a trial: a UK company, if one were registered, could take part in Horizon Europe calls [R29-V04]; SBIR needs an awardee more than 50% owned and controlled by US citizens or permanent residents [R11-003]; Kazakhstan science grants need a resident project lead and work done in Kazakhstan [R22-113] [R22-115], which a Kazakhstan field trial would fit.
 - SAM and SOM cannot be computed: the agency totals differ by 1.15-fold [D62] and none is primary, and there is no price or pilot.
 
 <!-- nav-footer:start -->

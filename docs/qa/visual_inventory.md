@@ -32,8 +32,8 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/02-money-flow.ru.svg` | PASS | `0 0 1200 720` | 34 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/03-accreditations-timeline-mobile.en.svg` | PASS | `0 0 480 2986` | 74 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/03-accreditations-timeline-mobile.ru.svg` | PASS | `0 0 480 3006` | 75 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/03-accreditations-timeline.en.svg` | PASS | `0 0 1200 1798` | 111 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/03-accreditations-timeline.ru.svg` | PASS | `0 0 1200 1886` | 116 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/03-accreditations-timeline.en.svg` | PASS | `0 0 1200 1754` | 108 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/03-accreditations-timeline.ru.svg` | PASS | `0 0 1200 1842` | 114 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/04-uap-funnel-mobile.en.svg` | PASS | `0 0 480 833` | 29 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/04-uap-funnel-mobile.ru.svg` | PASS | `0 0 480 859` | 29 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/04-uap-funnel.en.svg` | PASS | `0 0 1200 354` | 32 | 0 | 15.0 | yes | no_svg_animation_tag |
