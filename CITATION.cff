@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "ASRP Ecosystem Map"
+type: dataset
+authors:
+  - name: "Advanced Scientific Research Projects (ASRP)"
+    website: "https://asrp.tech"
+repository-code: "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"
+url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing"
+abstract: >-
+  What ASRP has built, what it rests on and how to partner, support, study or read. Research figures and statuses defer to ASRP_Research_Hub.
