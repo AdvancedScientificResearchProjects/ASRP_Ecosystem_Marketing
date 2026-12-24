@@ -739,14 +739,14 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-ecosystem-map-0601
-    verified_at: '2026-12-09'
+    verified_by: agent:recheck
+    verified_at: '2026-12-24'
     signed_by: []
     spot_checked: 'no'
     notes: null
   external: 'no'
-  as_of: 2026-Q2
-  checked: '2026-12-09'
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   origin: agent:2026-12-09:run-ecosystem-map-0101
   repo_check:
     status: STATED
@@ -1468,10 +1468,10 @@ findings:
     how_ru: "репозиторий существует (200); материалы уровня NDA нельзя проверить по публичным источникам"
     checked_on: '2026-11-17'
 - id: eco-plasma-published
-  claim_en: The Blood Plasma study (coagulation) is listed with the stage 'lab results published'; target clients pharma and
-    Stanford-class centers.
-  claim_ru: Исследование плазмы крови (свёртывание) указано со стадией «результаты лаборатории опубликованы»; клиенты - фарма
-    и центры уровня Стэнфорда.
+  claim_en: 'The Blood Plasma study is listed as an exploratory pilot whose best result is suggestive but inconclusive; target clients pharma and
+    Stanford-class centers.'
+  claim_ru: 'Исследование плазмы крови указано как поисковый пилот, лучший результат которого наводящий, но неубедительный; клиенты - фарма
+    и центры уровня Стэнфорда.'
   type: observation
   polarity: positive
   scope_en: null
@@ -1483,12 +1483,12 @@ findings:
   design: n/a
   evidence:
   - source: study-hyperbolic-blood-plasma
-    locator: docs/ECOSYSTEM.md:139
-    quote: Lab results published
+    locator: docs/ECOSYSTEM.md:141
+    quote: Exploratory pilot; best result suggestive but inconclusive
     relation: supports
   - source: study-hyperbolic-blood-plasma
-    locator: docs/ECOSYSTEM.md:169
-    quote: 'Blood plasma study: lab results published'
+    locator: docs/ECOSYSTEM.md:171
+    quote: 'Blood plasma study: exploratory pilot, best result suggestive but inconclusive'
     relation: supports
   independence:
     independent_sources: 0
@@ -1504,14 +1504,14 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-ecosystem-map-0601
-    verified_at: '2026-12-09'
+    verified_by: agent:recheck
+    verified_at: '2026-12-24'
     signed_by: []
     spot_checked: 'no'
     notes: null
   external: 'no'
-  as_of: 2026-Q2
-  checked: '2026-12-09'
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   origin: agent:2026-12-09:run-ecosystem-map-0101
   repo_check:
     status: STATED
@@ -1523,8 +1523,8 @@ findings:
   claim_ru: 'Агро-исследование указано как запланированное, без результатов (рандомизированное испытание спроектировано; пилотные материалы предварительны), для агрохолдингов и грантов UA/MD.'
   type: observation
   polarity: negative
-  scope_en: as printed 2026-Q2
-  scope_ru: как напечатано, 2026-Q2
+  scope_en: as printed on 2026-12-24
+  scope_ru: как напечатано на 2026-12-24
   tier: raw
   basis: study-text
   record_status: stated
@@ -1549,14 +1549,14 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-ecosystem-map-0601
-    verified_at: '2026-12-09'
+    verified_by: agent:recheck
+    verified_at: '2026-12-24'
     signed_by: []
     spot_checked: 'no'
     notes: null
   external: 'no'
-  as_of: 2026-Q2
-  checked: '2026-12-09'
+  as_of: '2026-12-24'
+  checked: '2026-12-24'
   origin: agent:2026-12-09:run-ecosystem-map-0101
   repo_check:
     status: STATED

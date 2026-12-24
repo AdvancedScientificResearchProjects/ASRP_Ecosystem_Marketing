@@ -801,6 +801,7 @@ statements:
     target: memory:hyperbolic-field-theory.definition
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:45c389f6b882032535d7f7362d6de7460f4ff03a319255f04e2be25fdf87676b', ru: null}}
     checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: effect not proven nor independently reproduced.'
   - rel: qualifies
     target: memory:hyperbolic-blood-plasma.k-direct-measurement-absent
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: null}}
@@ -813,6 +814,11 @@ statements:
     target: memory:hyperbolic-field.no-independent-replication
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:3399e29039d2bfa614bb21503bac3a348841de7cdd8e8d834497a4ef34834c8b', ru: null}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:hyperbolic-blood-plasma.s-blp-3
+    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:7c73e10b8241bc788035acbf1d77677f89c4b720e433cfc834253fb0d1dce4c6', ru: null}}
+    checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: computer-vision verdict suggestive but inconclusive.'
 - id: s-out-stanford-no-response
   at: docs/OUTREACH.md
   kind: number
@@ -841,6 +847,12 @@ statements:
     target: memory:asrp-science.self-published-journal
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
     checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: self-published, peer review not documented.'
+  - rel: relies_on
+    target: memory:asrp-science.crossref-records-typed-dataset
+    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:36294d1db864e1ae524b20114c11fe6bbc35b39e5136b2e133c69eb588405e22', ru: null}}
+    checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: own Crossref prefix; registration is not indexing.'
 - id: s-part-7-patent-apps
   at: docs/PARTNERSHIPS_AND_TERMS.md
   kind: claim
@@ -2466,6 +2478,7 @@ edges:
     target: memory:asrp-science.self-published-journal
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
     checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: self-published, peer review not documented; not monetisation.'
 - id: eco-gfs-public-narrative
   grounds:
   - rel: relies_on
@@ -2517,6 +2530,7 @@ edges:
     target: memory:hyperbolic-agricultural.c21-no-results
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:60b29df9deb9c9808d7efc345263e1b61198d5c1be3e02ae0ae1660dd9eaa916', ru: null}}
     checked: {by: 'agent:recheck', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: no quantitative results.'
   - rel: cites
     target: memory:hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:417865664e70870f5d9e21f339f63eb470df1fb8454c2cb02b61801c0a92ca96', ru: null}}

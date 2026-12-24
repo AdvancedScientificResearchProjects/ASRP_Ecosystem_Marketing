@@ -103,9 +103,9 @@ document:
     relation: qualifies
     strength: direct
     finding: eco-plasma-published
-    note_en: 'Hub corner: no direct coagulation measurement exists in the plasma study; ''lab results published'' needs that
-      caveat.'
-    note_ru: 'Уголок хаба: прямых измерений свёртывания в исследовании нет; «результаты опубликованы» требует этой оговорки.'
+    note_en: 'Hub corner: no direct coagulation measurement exists in the plasma study; the page now says
+      ''suggestive but inconclusive''.'
+    note_ru: 'Уголок хаба: прямых измерений свёртывания в исследовании нет; страница теперь пишет «наводящий, но неубедительный».'
   - target: hyperbolic-saccharomyces:p-status-preliminary
     pin: {commit: 10d22dda71232189de264dcbea95cd10fd34852f, sha: {en: 'h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da', ru: 'h1:f0851032dfcd90edf669093553417d439b3c3f2533a2335cb18afdb4c7e0378a'}}
     relation: qualifies
