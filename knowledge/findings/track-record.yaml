@@ -189,10 +189,12 @@ findings:
     сырые данные переданы в анализ и объединены в публичный репозиторий.
   type: observation
   polarity: positive
-  scope_en: 'The hub: a 7-donor pilot, 101 smartphone photographs; no clotting-time, fibrinogen or other direct measurement;
-    the best blinded LLM run is confounded by letter position; no independent replication.'
-  scope_ru: 'Хаб: пилот на 7 донорах, 101 фото смартфоном; нет измерений времени свёртывания, фибриногена и др.; лучший слепой
-    прогон LLM смешан с позицией буквы; независимого воспроизведения нет.'
+  scope_en: 'The public study record: a 7-donor pilot, 101 smartphone photographs; no clotting-time, fibrinogen or other direct
+    measurement; the best blinded LLM run is confounded by letter position; the related research hub record is closed ASRP
+    materials.'
+  scope_ru: 'Публичная запись исследования: пилот на 7 донорах, 101 фото смартфоном; нет измерений времени свёртывания, фибриногена
+    и др.; лучший слепой прогон LLM смешан с позицией буквы; связанная запись исследовательского хаба — closed ASRP materials
+    (закрытые материалы ASRP).'
   tier: raw
   basis: study-text
   record_status: stated
@@ -487,8 +489,8 @@ findings:
     более раннего исследователя с современной работой по обратной разработке.
   type: observation
   polarity: positive
-  scope_en: The hub says the archive tracks record claims without validating them.
-  scope_ru: Хаб говорит, что треки архива фиксируют утверждения, не проверяя их.
+  scope_en: The related research hub record is closed ASRP materials.
+  scope_ru: Связанная запись исследовательского хаба — closed ASRP materials (закрытые материалы ASRP).
   tier: raw
   basis: study-text
   record_status: stated
@@ -664,8 +666,9 @@ findings:
   claim_ru: Кристаллы, по тексту, приобретены руководящим составом нераскрытого финансового учреждения в тестовой фазе.
   type: observation
   polarity: positive
-  scope_en: 'Acquisition is not data: the hub says no human data on the crystal exist yet.'
-  scope_ru: 'Приобретение - не данные: по хабу данных о кристалле на людях пока нет.'
+  scope_en: 'Acquisition is not data: the related research hub record is closed ASRP materials.'
+  scope_ru: 'Приобретение - не данные: связанная запись исследовательского хаба — closed ASRP materials (закрытые материалы
+    ASRP).'
   tier: raw
   basis: study-text
   record_status: stated
@@ -761,9 +764,8 @@ findings:
   claim_ru: 'Страница сама ограничивает два пункта про DAAT: оба - сигналы раннего пилотного уровня, а не воронки стадии выручки.'
   type: epistemic-stance
   polarity: positive
-  scope_en: The hub reads effects of crystals on subjective outcomes as explained by expectancy and placebo; no controlled
-    human data exist.
-  scope_ru: Хаб объясняет эффекты кристаллов на субъективные исходы ожиданием и плацебо; контролируемых данных на людях нет.
+  scope_en: The related research hub record is closed ASRP materials.
+  scope_ru: Связанная запись исследовательского хаба — closed ASRP materials (закрытые материалы ASRP).
   tier: raw
   basis: own-text
   record_status: proven
@@ -849,10 +851,8 @@ findings:
     подтверждало опытный прототип и предварительные испытания.
   type: observation
   polarity: positive
-  scope_en: The hub records the hyperbolic emitter results as preliminary tier C with no independent replication; no clinical
-    or cancer-related data exist in the research corners.
-  scope_ru: Хаб фиксирует результаты гиперболического эмиттера как предварительные (уровень C) без независимого воспроизведения;
-    клинических данных и данных по раку в уголках исследований нет.
+  scope_en: The related research hub record is closed ASRP materials.
+  scope_ru: Связанная запись исследовательского хаба — closed ASRP materials (закрытые материалы ASRP).
   tier: core
   basis: own-text
   record_status: proven

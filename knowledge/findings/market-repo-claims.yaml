@@ -567,9 +567,9 @@ findings:
     ratio: 8.77
 - id: mrc-c10-not-checked
   claim_en: 'C10: The repository''s TAM range of $30-100 billion for sleep-comfort retail is its own judgement and was not
-    checked against any sourced row; the hub sets scenario S04 against C14 as internally inconsistent.'
+    checked against any sourced row; the related research hub record is closed ASRP materials.'
   claim_ru: 'C10: Диапазон TAM $30-100 млрд для розницы товаров для сна - собственное суждение репозитория, не сверенное ни
-    с одной строкой с источником; хаб противопоставляет сценарий S04 и C14 как внутренне несогласованные.'
+    с одной строкой с источником; связанная запись исследовательского хаба — closed ASRP materials (закрытые материалы ASRP).'
   type: claim-check
   polarity: positive
   scope_en: null
