@@ -56,7 +56,7 @@ document:
     evidence: docs/market/FINDINGS.md:65
   links_research:
   - target: uap-reverse-engineering:t-main
-    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:31fb81b9b97474185b5d77bbff0899d3c6991e1ed0acec4953fcf24d042aa943', ru: 'h1:abf6f08d9267e1195e8161d6d7efadf62a3b433080fe53e9e144c1336c9c0989'}}
+    pin: {commit: bf271b6600b7005ef95388654e1e7f97787829ec, sha: {en: 'h1:31fb81b9b97474185b5d77bbff0899d3c6991e1ed0acec4953fcf24d042aa943', ru: 'h1:abf6f08d9267e1195e8161d6d7efadf62a3b433080fe53e9e144c1336c9c0989'}}
     relation: qualifies
     strength: direct
     finding: tr-doe-first-reader
@@ -75,7 +75,7 @@ document:
     strength: unknown
     finding: tr-plasma-reproduced
   - target: hyperbolic-agricultural:t-main
-    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: 'h1:7ef357517ae9464c6120ee07fb26afb779b76b88ce9bc6653538f19d8a04d605'}}
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: 'h1:7ef357517ae9464c6120ee07fb26afb779b76b88ce9bc6653538f19d8a04d605'}}
     relation: disputed_by
     strength: direct
     finding: tr-agri-day4

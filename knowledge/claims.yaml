@@ -579,7 +579,7 @@ claims:
     note_en: No direct coagulation measurement exists; the effect is judged from photographs.
     note_ru: Прямого измерения свёртывания нет; эффект оценивается по фотографиям.
   - finding: hyperbolic-agricultural:p-no-rct-data
-    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf', ru: 'h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc'}}
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf', ru: 'h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc'}}
     relation: undermines
     note_en: No randomised-trial data exist; no claim is confirmatory.
     note_ru: Данных рандомизированного испытания нет; ни одно утверждение не подтверждающее.
@@ -714,7 +714,7 @@ claims:
   - finding: ecosystem-map:mcs-gap-uap-programs
     relation: undermines
   - finding: uap-reverse-engineering:p-no-validation
-    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:799e9711ff9ca6f5afff237325f02ecb2ad3c8b38993f33265a465391cf0435a', ru: 'h1:f895430e4acb48efff36cf793a48fe00b5b7247fc0eb2b32b77d69d6b543cf82'}}
+    pin: {commit: bf271b6600b7005ef95388654e1e7f97787829ec, sha: {en: 'h1:799e9711ff9ca6f5afff237325f02ecb2ad3c8b38993f33265a465391cf0435a', ru: 'h1:f895430e4acb48efff36cf793a48fe00b5b7247fc0eb2b32b77d69d6b543cf82'}}
     relation: qualifies
     note_en: The study results are descriptive, not validation.
     note_ru: Результаты исследования описательные, а не проверка.

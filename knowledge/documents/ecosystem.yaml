@@ -90,7 +90,7 @@ document:
     strength: unknown
     finding: eco-patents-vs-filings
   - target: hyperbolic-agricultural:p-no-rct-data
-    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf', ru: 'h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc'}}
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf', ru: 'h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc'}}
     relation: disputed_by
     strength: direct
     finding: eco-agri-field-trials
@@ -107,14 +107,14 @@ document:
       caveat.'
     note_ru: 'Уголок хаба: прямых измерений свёртывания в исследовании нет; «результаты опубликованы» требует этой оговорки.'
   - target: hyperbolic-saccharomyces:p-status-preliminary
-    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da', ru: 'h1:f0851032dfcd90edf669093553417d439b3c3f2533a2335cb18afdb4c7e0378a'}}
+    pin: {commit: 10d22dda71232189de264dcbea95cd10fd34852f, sha: {en: 'h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da', ru: 'h1:f0851032dfcd90edf669093553417d439b3c3f2533a2335cb18afdb4c7e0378a'}}
     relation: qualifies
     strength: direct
     finding: eco-yeast-osf
     note_en: 'Hub corner: the yeast result is a preliminary directional signal.'
     note_ru: 'Уголок хаба: результат по дрожжам - предварительный направленный сигнал.'
   - target: uap-reverse-engineering:p-no-validation
-    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:799e9711ff9ca6f5afff237325f02ecb2ad3c8b38993f33265a465391cf0435a', ru: 'h1:f895430e4acb48efff36cf793a48fe00b5b7247fc0eb2b32b77d69d6b543cf82'}}
+    pin: {commit: bf271b6600b7005ef95388654e1e7f97787829ec, sha: {en: 'h1:799e9711ff9ca6f5afff237325f02ecb2ad3c8b38993f33265a465391cf0435a', ru: 'h1:f895430e4acb48efff36cf793a48fe00b5b7247fc0eb2b32b77d69d6b543cf82'}}
     relation: qualifies
     strength: direct
     finding: eco-uap-nda
