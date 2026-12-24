@@ -385,13 +385,10 @@ claims:
     counter: eco-edu-raw-data and eco-data-pipeline are graded NOT VERIFIED by the page itself.
 
 
-    research: a closed record of research-hub — undermines — Data flows between ecosystem parts
-    are asserted from one side only. | a closed record of research-hub — undermines — Biosensor input
-    to GFS has no implementation; GFS accepts free text only.
+    research: 2 closed records
 
 
-    code: a closed record of gfs-gms-exchange — absent: the engine request takes text only | a closed record of school
-    — absent: no EEG, GSR, ANS or genetic ingestion in any school repository
+    code: 2 closed records
 
 
     note: Memory hold A respected: the claim is about inputs and data flows, not about whether GFS produces forecasts.'
@@ -407,13 +404,10 @@ claims:
     против: eco-edu-raw-data и eco-data-pipeline сама страница оценивает как NOT VERIFIED.
 
 
-    исследования: закрытая запись research-hub — подрывает — Потоки данных между частями экосистемы
-    заявлены только с одной стороны. | закрытая запись research-hub — подрывает — Биосенсорный вход
-    в GFS не реализован; GFS принимает только свободный текст.
+    исследования: закрытых записей: 2
 
 
-    код: закрытая запись gfs-gms-exchange — отсутствует: запрос движка принимает только текст | закрытая запись school
-    — отсутствует: ни в одном репозитории школы нет приёма EEG, GSR, ANS или генетических данных
+    код: закрытых записей: 2
 
 
     примечание: Запрет памяти A соблюдён: утверждение о входах и потоках данных, а не о том, выдаёт ли GFS прогнозы.'
@@ -470,14 +464,10 @@ claims:
     counter: eco-active-dev-meaning is graded NOT VERIFIED by the page itself.
 
 
-    research: a closed record of research-hub — undermines — GMS exists only as a design: no code, API, dataset or
-    live marketplace. | a closed record of research-hub — undermines — The consciousness-state exchange is a proposal,
-    not an operating market. | a closed record of research-hub — undermines — Kapusta as a rating
-    substrate is only described.
+    research: 3 closed records
 
 
-    code: a closed record of gfs-gms-exchange — asrp.gms-core holds eight module specs and no code | a closed record of gfs-gms-exchange
-    — asrp.exchange-core is a README and an empty manifest'
+    code: 2 closed records'
   notes_ru: 'вид: сильнее исследования
 
 
@@ -490,14 +480,10 @@ claims:
     против: eco-active-dev-meaning сама страница оценивает как NOT VERIFIED.
 
 
-    исследования: закрытая запись research-hub — подрывает — GMS существует только как проект: нет кода, API, данных
-    или действующего рынка. | закрытая запись research-hub — подрывает — Биржа состояний сознания — предложение,
-    а не действующий рынок. | закрытая запись research-hub — подрывает — Kapusta как субстрат рейтинга
-    только описан.
+    исследования: закрытых записей: 3
 
 
-    код: закрытая запись gfs-gms-exchange — в asrp.gms-core восемь спецификаций модулей и нет кода | закрытая запись gfs-gms-exchange
-    — asrp.exchange-core — README и пустой manifest'
+    код: закрытых записей: 2'
   verification:
     record_status: stated
     evidence_level: E1
@@ -537,12 +523,10 @@ claims:
     status was not checked.
 
 
-    research: a closed record of research-hub — undermines — ASRP Science papers are
-    published by ASRP itself under its own Crossref prefix.
+    research: 1 closed record
 
 
-    code: a closed record of media-science — contradicted: only an internal reviewer and chief editor | a closed record of media-science
-    — confirmed: own DOI prefix, records typed dataset, no ISSN
+    code: 2 closed records
 
 
     note: Memory hold C respected: the claim says nothing about whether any particular paper was or was not reviewed; it sets
@@ -560,12 +544,10 @@ claims:
     403 и статус рецензирования не проверялся.
 
 
-    исследования: закрытая запись research-hub — подрывает — Статьи ASRP Science
-    публикует сама ASRP под собственным префиксом Crossref.
+    исследования: закрытых записей: 1
 
 
-    код: закрытая запись media-science — опровергнуто: только внутренний рецензент и главный редактор | закрытая запись media-science
-    — подтверждено: собственный префикс DOI, записи типа dataset, без ISSN
+    код: закрытых записей: 2
 
 
     примечание: Запрет памяти C соблюдён: утверждение не говорит, проходила ли проверку какая-либо статья; оно сопоставляет
@@ -621,10 +603,7 @@ claims:
     counter: eco-plasma-published, eco-agri-field-trials and tr-agri-day4 are graded STATED by the pages.
 
 
-    research: hyperbolic-blood-plasma:p-direct-measurement-absent — undermines — No direct coagulation measurement exists;
-    the effect is judged from photographs. | hyperbolic-agricultural:p-no-rct-data — undermines — No randomised-trial data
-    exist; no claim is confirmatory. | a closed record of research-hub — undermines — All evidence
-    for the emitter effects comes from one ASRP group chain.
+    research: hyperbolic-blood-plasma:p-direct-measurement-absent — undermines — No direct coagulation measurement exists; the effect is judged from photographs. | hyperbolic-agricultural:p-no-rct-data — undermines — No randomised-trial data exist; no claim is confirmatory. | 1 closed record
 
 
     code: no code report link
@@ -643,10 +622,7 @@ claims:
     против: eco-plasma-published, eco-agri-field-trials и tr-agri-day4 страницы оценивают как STATED.
 
 
-    исследования: hyperbolic-blood-plasma:p-direct-measurement-absent — подрывает — Прямого измерения свёртывания нет; эффект
-    оценивается по фотографиям. | hyperbolic-agricultural:p-no-rct-data — подрывает — Данных рандомизированного испытания
-    нет; ни одно утверждение не подтверждающее. | закрытая запись research-hub — подрывает — Все
-    данные об эффектах излучателя получены одной цепочкой группы ASRP.
+    исследования: hyperbolic-blood-plasma:p-direct-measurement-absent — подрывает — Прямого измерения свёртывания нет; эффект оценивается по фотографиям. | hyperbolic-agricultural:p-no-rct-data — подрывает — Данных рандомизированного испытания нет; ни одно утверждение не подтверждающее. | закрытых записей: 1
 
 
     код: связи с отчётами по коду нет
@@ -688,12 +664,10 @@ claims:
     counter: tr-gfs-nuclear-flag is graded NOT VERIFIED by the page itself.
 
 
-    research: a closed record of research-hub — undermines — No aggregate forecast accuracy exists for dream-based
-    forecasting by GFS. | a closed record of global-forecasting-system — undermines — No hit rate, Brier score or calibration table
-    is stated for GFS.
+    research: 2 closed records
 
 
-    code: a closed record of gfs-gms-exchange — confirmed: no measurement in code or docs
+    code: 1 closed record
 
 
     note: Memory hold A respected: scoped to dream-to-event accuracy; the claim does not say GFS produces no forecasts or
@@ -710,12 +684,10 @@ claims:
     против: tr-gfs-nuclear-flag сама страница оценивает как NOT VERIFIED.
 
 
-    исследования: закрытая запись research-hub — подрывает — Агрегированной точности прогнозов по снам для
-    GFS нет. | закрытая запись global-forecasting-system — подрывает — Для GFS не указаны доля попаданий, оценка Брайера или
-    таблица калибровки.
+    исследования: закрытых записей: 2
 
 
-    код: закрытая запись gfs-gms-exchange — подтверждено: измерения нет ни в коде, ни в документах
+    код: закрытых записей: 1
 
 
     примечание: Запрет памяти A соблюдён: только точность «сон — событие»; утверждение не говорит, что GFS не выдаёт прогнозов
@@ -1189,8 +1161,7 @@ claims:
     counter: none found
 
 
-    research: a closed record of research-hub — supports — Every ecosystem patent item is a pending
-    or lapsed application.
+    research: 1 closed record
 
 
     code: no code report link
@@ -1209,8 +1180,7 @@ claims:
     против: не найдено
 
 
-    исследования: закрытая запись research-hub — поддерживает — Каждый патентный объект экосистемы
-    — рассматриваемая или прекращённая заявка.
+    исследования: закрытых записей: 1
 
 
     код: связи с отчётами по коду нет
@@ -1267,9 +1237,7 @@ claims:
     counter: none found
 
 
-    research: a closed record of research-hub — qualifies — ASRP''s own papers do not
-    count as independent validation. | research-hub:t-hub-reports — qualifies — The hub''s reports are mostly self-published
-    and self-cited; no data lift a claim above E1.
+    research: research-hub:t-hub-reports — qualifies — The hub''s reports are mostly self-published and self-cited; no data lift a claim above E1. | 1 closed record
 
 
     code: no code report link'
@@ -1285,9 +1253,7 @@ claims:
     против: не найдено
 
 
-    исследования: закрытая запись research-hub — уточняет — Собственные статьи ASRP
-    не считаются независимой проверкой. | research-hub:t-hub-reports — уточняет — Отчёты хаба в основном самоизданы и самоцитируются;
-    данные не поднимают утверждения выше E1.
+    исследования: research-hub:t-hub-reports — уточняет — Отчёты хаба в основном самоизданы и самоцитируются; данные не поднимают утверждения выше E1. | закрытых записей: 1
 
 
     код: связи с отчётами по коду нет'
@@ -1480,8 +1446,7 @@ claims:
     counter: none found
 
 
-    research: a closed record of research-hub — qualifies — An OSF project DOI is cited as the whitepaper
-    DOI.
+    research: 1 closed record
 
 
     code: no code report link
@@ -1500,7 +1465,7 @@ claims:
     против: не найдено
 
 
-    исследования: закрытая запись research-hub — уточняет — DOI проекта OSF указан как DOI белой книги.
+    исследования: закрытых записей: 1
 
 
     код: связи с отчётами по коду нет
@@ -1629,8 +1594,7 @@ claims:
     counter: mfd-cocoa-price-rose: cocoa prices did rise after August 2023 (consistent); only the cause is unconfirmed.
 
 
-    research: a closed record of research-hub — qualifies — Banchenko-Market names both an NFT research-funding
-    model and a consciousness-state marketplace.
+    research: 1 closed record
 
 
     code: no code report link'
@@ -1647,8 +1611,7 @@ claims:
     только причина.
 
 
-    исследования: закрытая запись research-hub — уточняет — Banchenko-Market называет и модель финансирования
-    исследований через NFT, и рынок состояний сознания.
+    исследования: закрытых записей: 1
 
 
     код: связи с отчётами по коду нет'
