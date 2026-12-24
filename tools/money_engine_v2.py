@@ -316,15 +316,27 @@ def svg_fallback(lang, phone=False):
 
 
 def write_static_svgs():
-    """Desktop + phone static figures (EN/RU) and PNG twins; the interactive app is not touched."""
+    """Desktop + phone static figures (EN/RU) and PNG twins; the interactive app is not touched.
+
+    Without rsvg-convert (the Pages runner) a committed PNG is kept, but only while its SVG comes out unchanged:
+    a changed figure with no renderer stops the build instead of publishing an old picture."""
+    import shutil
     import subprocess
+    rsvg = shutil.which("rsvg-convert")
     out = []
     for lang in ("en", "ru"):
         for phone in (False, True):
             p = INFO / ("money-engine-v2%s.%s.svg" % ("-mobile" if phone else "", lang))
-            p.write_text(svg_fallback(lang, phone), encoding="utf-8")
-            subprocess.run(["rsvg-convert", "-w", "960" if phone else "1200", str(p), "-o", str(p.with_suffix(".png"))],
-                           check=True)
+            png = p.with_suffix(".png")
+            new = svg_fallback(lang, phone)
+            current = p.exists() and png.exists() and p.read_text(encoding="utf-8") == new
+            if not rsvg and not current:
+                raise SystemExit("rsvg-convert not found and %s has no up-to-date PNG" % p.name)
+            p.write_text(new, encoding="utf-8")
+            if rsvg:
+                subprocess.run([rsvg, "-w", "960" if phone else "1200", str(p), "-o", str(png)], check=True)
+            else:
+                print("rsvg-convert not found: %s is unchanged, committed PNG kept" % p.name)
             out += [p]
     return out
 
