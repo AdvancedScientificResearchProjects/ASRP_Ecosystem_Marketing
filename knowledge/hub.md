@@ -39,8 +39,8 @@ partial; seven checks of revenue, funding or valuation figures are left out of t
 ## 2. Темы и утверждения
 
 28 claims written, 20 passed the verifier, 8 are open. The 20 passed claims by kind: tension 5 · stronger-than-study 5 ·
-basis 3 · claim-check 3 · recurring-idea 2 · drift 1 · self-limit 1. They name 101 links to 91 distinct passed findings (45
-of them core; proven 52, stated 39) from all 9 pages, and 14 links to 14 research ids in 8 claims. The open claims are
+basis 3 · claim-check 3 · recurring-idea 2 · drift 1 · self-limit 1. They name 100 links to 90 distinct passed findings (44
+of them core; proven 52, stated 38) from all 9 pages, and 14 links to 14 research ids in 8 claims. The open claims are
 `c-verified-means-reachable`, `c-integration-graded-not-verified`, `c-biodata-flow-beyond-research-and-code`,
 `c-track-record-proof-graded-stated`, `c-pages-contradict-themselves`, `c-ip-items-filings-not-patents`,
 `c-rejection-history-without-record`, `c-target-company-entries-outdated`.
@@ -114,8 +114,8 @@ re-open them. 18 of the 20 independent sources are cited on these pages (`c-mark
 ## 4. Bridges to research and code
 ## 4. Мосты к исследованиям и коду
 
-The document records hold 60 `links_research` (qualifies 30, disputed_by 19, same_topic 6, explains 4, supports 1;
-direct 48, thematic 12; research-hub 46, eight study corners 14). The 40 former `links_code` are closed links
+The document records hold 59 `links_research` (qualifies 30, disputed_by 18, same_topic 6, explains 4, supports 1;
+direct 47, thematic 12; research-hub 46, eight study corners 13). The 40 former `links_code` are closed links
 in `knowledge/grounds.yaml` (contradicted_by 16, undecided 18,
 confirmed_by 6; media-science 17, gfs-gms-exchange 14, school 6, art-tech-core 3). The 20 passed claims carry 14 research members
 (undermines 9 · qualifies 5) and give the number of closed code records in their `code:` note line; the 8 open claims carry 3 more

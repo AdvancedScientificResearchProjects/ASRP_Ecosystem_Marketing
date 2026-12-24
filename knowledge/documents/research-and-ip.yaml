@@ -131,11 +131,9 @@ document:
   links_other_hubs: []
   open_questions_en:
   - Who are the applicants of each application, and what do the Kazpatent registers show for the six numbers and the PCT?
-  - Which paper is the IIMJ publication of ASRP.drift, if any?
   - Does the GFS date of 27 Nov 2024 in the timeline refer to the application of number 2025/1096.1?
   open_questions_ru:
   - Кто заявители каждой заявки и что показывают реестры Казпатент по шести номерам и PCT?
-  - Какая статья является публикацией ASRP.drift в IIMJ, если она есть?
   - Относится ли дата GFS 27.11.2024 в хронологии к заявке номер 2025/1096.1?
   as_of: '2026-12-09'
   origin: agent:2026-12-09:run-ecosystem-map-0102

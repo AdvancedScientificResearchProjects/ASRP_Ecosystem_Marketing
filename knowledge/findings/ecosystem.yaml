@@ -1564,8 +1564,8 @@ findings:
     how_ru: "репозиторий существует (200); его содержимое не читалось"
     checked_on: '2026-11-17'
 - id: eco-yeast-osf
-  claim_en: The Yeast study (fermentation kinetics) is listed as registered on OSF.
-  claim_ru: Исследование дрожжей (кинетика ферментации) указано как зарегистрированное на OSF.
+  claim_en: "The Yeast study (cell division and fermentation) is listed with an OSF project; registration is not confirmed."
+  claim_ru: "Исследование дрожжей (деление клеток и ферментация) указано с проектом OSF; регистрация не подтверждена."
   type: observation
   polarity: positive
   scope_en: null
@@ -1577,8 +1577,8 @@ findings:
   design: n/a
   evidence:
   - source: study-hyperbolic-saccharomyces
-    locator: docs/ECOSYSTEM.md:141
-    quote: OSF registered
+    locator: docs/ECOSYSTEM.md:143
+    quote: "OSF project, registration not confirmed"
     relation: supports
   independence:
     independent_sources: 0

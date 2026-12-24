@@ -25,7 +25,7 @@ document:
   - finding: tr-gfs-nuclear-flag
     relation: supports
   - finding: tr-agri-day4
-    relation: supports
+    relation: qualifies
   - finding: tr-nci-contact
     relation: supports
   - finding: tr-affiliate-sale
@@ -74,13 +74,6 @@ document:
     relation: disputed_by
     strength: unknown
     finding: tr-plasma-reproduced
-  - target: hyperbolic-agricultural:t-main
-    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: 'h1:7ef357517ae9464c6120ee07fb26afb779b76b88ce9bc6653538f19d8a04d605'}}
-    relation: disputed_by
-    strength: direct
-    finding: tr-agri-day4
-    note_en: 'Hub: the study is the design of an unexecuted randomized trial plus a small pilot; no effect is established.'
-    note_ru: 'Хаб: исследование - проект невыполненного рандомизированного испытания и малый пилот; эффект не установлен.'
   - target: closed
     key: g-83ca1306cffa
     relation: disputed_by

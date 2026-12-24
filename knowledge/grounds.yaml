@@ -2225,15 +2225,14 @@ edges:
     target: memory:hyperbolic-field.osf-jgt3h-live-2026-11-20
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:9da9a00098cdea7dc6117bdbd59a698e585bde543b64fe9a86f5c0c5711b58e6', ru: null}}
     checked: {by: 'agent:evidence_reviewer', at: 2026-12-24, verdict: holds}
-  - rel: announces
+  - rel: qualifies
     target: memory:hyperbolic-saccharomyces.osf-registration-2026-04-04
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:09de58fe90e0cc69809fbdfdf66e808a618519442efea61bc4393a66732466c9', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
-  - rel: relies_on
+    checked: {by: 'agent:leakfix', at: 2026-12-24, verdict: proposed}
+  - rel: cites
     target: memory:hyperbolic-saccharomyces.osf-vxkum
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:9106b688b03208a04e6f6ff3d9307c8c5b4a0db6e8821e97b062f02ac23d6d22', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
-    note_en: 'Covers only: registration exists, content not public.'
+    checked: {by: 'agent:leakfix', at: 2026-12-24, verdict: proposed}
 - id: rip-timeline-events
   grounds:
   - rel: relies_on
@@ -2544,10 +2543,10 @@ edges:
     note_en: 'Covers only: field trials Day 4+; not double-blind.'
 - id: eco-yeast-osf
   grounds:
-  - rel: announces
+  - rel: qualifies
     target: memory:hyperbolic-saccharomyces.osf-registration-2026-04-04
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:09de58fe90e0cc69809fbdfdf66e808a618519442efea61bc4393a66732466c9', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    checked: {by: 'agent:leakfix', at: 2026-12-24, verdict: proposed}
 - id: eco-plants-fish-prereg
   grounds:
   - rel: relies_on
@@ -2746,15 +2745,10 @@ edges:
     checked: {by: 'agent:evidence_reviewer', at: 2026-12-24, verdict: holds}
 - id: tr-agri-day4
   grounds:
-  - rel: contradicts
+  - rel: relies_on
     target: memory:hyperbolic-agricultural.c21-no-results
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:60b29df9deb9c9808d7efc345263e1b61198d5c1be3e02ae0ae1660dd9eaa916', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-  - rel: relies_on
-    target: memory:hyperbolic-agricultural.c21-claim
-    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
-    checked: {by: 'agent:evidence_reviewer', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: double-blind Day-4 data; not increased volume or moisture.'
+    checked: {by: 'agent:leakfix', at: 2026-12-24, verdict: proposed}
   - rel: qualifies
     target: memory:hyperbolic-agricultural.c21-pilot
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:065a79f95a23ee7558f52d75686eb58c6285b84eb86a5a43deaa367e0a39a8e7', ru: null}}
@@ -2825,18 +2819,18 @@ edges:
     checked: {by: 'agent:evidence_reviewer', at: 2026-12-24, verdict: holds}
 - id: wp-licence-cc-by-nc-nd
   grounds:
-  - rel: contradicts
+  - rel: relies_on
     target: memory:pub-dream-synchronisation.licence-cc-by
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:25d1352a9c203a8ac101ed698b2ff61bf1635a48ac24df41ab5577a47a8be28d', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-  - rel: contradicts
+    checked: {by: 'agent:leakfix', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
     target: memory:pub-forecasting-banchenko-technology.licence-cc-by-4
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:558a36a21d9818558f53965adfe19f93f0217c625202960b846045d3818a2fab', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-  - rel: contradicts
+    checked: {by: 'agent:leakfix', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
     target: memory:pub-lucid-dreaming-induction.licence-cc-by
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:3ade92f9ea88be2d4fc9d3df0567714e273685e071bfdb502cdc71c0edd57830', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    checked: {by: 'agent:leakfix', at: 2026-12-24, verdict: proposed}
 - id: wp-econ-refused-per-founder
   grounds:
   - rel: cites

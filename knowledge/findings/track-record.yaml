@@ -378,12 +378,10 @@ findings:
     how_ru: "на этой странице нет; ни датированного прогноза, ни названного события, репозиторий gfs-model вернул 404"
     checked_on: '2026-11-17'
 - id: tr-agri-day4
-  claim_en: The agricultural Day-4 signal is described as a double-blind activation in which irradiated seeds show increased
-    volume and moisture against control.
-  claim_ru: Сигнал «Day-4» в аграрном исследовании описан как двойное слепое облучение, при котором облучённые семена показывают
-    больший объём и влажность, чем контроль.
+  claim_en: "The agricultural study has no quantitative results yet; the pilot photo reports are preliminary and do not prove a treatment effect."
+  claim_ru: "В аграрном исследовании пока нет количественных результатов; фотоотчёты пилота предварительны и не доказывают эффекта обработки."
   type: observation
-  polarity: positive
+  polarity: negative
   scope_en: The hub reads the agricultural study as the design of a planned, unexecuted 13-group randomized trial with a small
     pilot whose signals do not establish an effect, and records no RCT data.
   scope_ru: Хаб читает аграрное исследование как проект планируемого невыполненного рандомизированного испытания с 13 группами
@@ -396,7 +394,7 @@ findings:
   evidence:
   - source: study-hyperbolic-agricultural-track-record
     locator: docs/TRACK_RECORD.md:32
-    quote: 'Double-blind activation: irradiated seeds show increased volume and moisture vs control.'
+    quote: "No quantitative results yet: the trial is designed, and the pilot photo reports are preliminary and do not prove a treatment effect."
     relation: supports
   independence:
     independent_sources: 0
@@ -420,13 +418,12 @@ findings:
   origin: agent:2026-12-09:run-ecosystem-map-0102
   repo_check:
     status: STATED
-    how_en: Hyperbolic_Field_Agricultural_Study returned 200; data and blinding not re-checked
-    how_ru: "Hyperbolic_Field_Agricultural_Study вернул 200; данные и ослепление заново не проверялись"
+    how_en: Hyperbolic_Field_Agricultural_Study returned 200; data not re-checked
+    how_ru: "Hyperbolic_Field_Agricultural_Study вернул 200; данные заново не проверялись"
     checked_on: '2026-11-17'
 - id: tr-soybean-estimate
-  claim_en: 'A projected scale is given as an estimate: +10% soybean yield would feed about 100 k additional people per 1
-    M-person baseline.'
-  claim_ru: 'Масштаб дан как оценка: +10% урожая сои накормит около 100 тыс. дополнительных человек на 1 млн базовой численности.'
+  claim_en: "A projected scale is given as an estimate, not based on study data: +10% soybean yield would feed about 100 k additional people per 1 M-person baseline."
+  claim_ru: "Масштаб дан как оценка, не основанная на данных исследования: +10% урожая сои накормит около 100 тыс. дополнительных человек на 1 млн базовой численности."
   type: prediction
   polarity: positive
   scope_en: null
@@ -439,7 +436,7 @@ findings:
   evidence:
   - source: self
     locator: docs/TRACK_RECORD.md:33
-    quote: 'Projected scale (estimate): +10% soybean yield'
+    quote: "Projected scale (an estimate, not based on study data): +10% soybean yield"
     relation: supports
   independence:
     independent_sources: 0

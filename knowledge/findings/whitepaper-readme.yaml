@@ -336,14 +336,12 @@ findings:
   checked: '2026-12-09'
   origin: agent:2026-12-09:run-ecosystem-map-0102
 - id: wp-licence-cc-by-nc-nd
-  claim_en: The papers are stated to be licensed CC BY-NC-ND 4.0, which permits sharing with attribution but needs written
-    permission for commercial use and derivative works.
-  claim_ru: 'Статьи, по тексту, лицензированы CC BY-NC-ND 4.0: делиться можно с указанием авторства, для коммерческого использования
-    и производных работ нужно письменное разрешение.'
+  claim_en: "Unless another licence is given above, the preprints are stated to be under CC BY-NC-ND 4.0, which permits sharing with attribution but needs written permission for commercial use and derivative works; rows 5, 6 and 8 are CC BY."
+  claim_ru: "По тексту, препринты лицензированы CC BY-NC-ND 4.0, если выше не указана другая лицензия: делиться можно с указанием авторства, для коммерческого использования и производных работ нужно письменное разрешение; строки 5, 6 и 8 — CC BY."
   type: observation
   polarity: positive
-  scope_en: The line says 'preprints'; the table line 70 says 'All licensed under CC BY-NC-ND 4.0'.
-  scope_ru: Строка говорит о «препринтах»; в строке 70 таблицы - «All licensed under CC BY-NC-ND 4.0».
+  scope_en: "The line says 'preprints'; the table note, line 70, gives rows 5, 6 and 8 as CC BY and the others as CC BY-NC-ND 4.0."
+  scope_ru: "В строке сказано «препринты»; примечание к таблице, строка 70, даёт строки 5, 6 и 8 как CC BY, остальные как CC BY-NC-ND 4.0."
   tier: raw
   basis: own-text
   record_status: proven
@@ -352,7 +350,7 @@ findings:
   evidence:
   - source: self
     locator: whitepaper/README.md:183
-    quote: The preprints are distributed under **CC BY-NC-ND 4.0**
+    quote: "Unless another licence is given above, the preprints are distributed under **CC BY-NC-ND 4.0**"
     relation: supports
   independence:
     independent_sources: 0
