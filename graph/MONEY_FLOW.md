@@ -18,9 +18,9 @@
 ## 1. Legal structure
 
 ASRP operates as a multi-jurisdiction group.
-- **ASRP LLC (Florida)** — `#L17000209665`, active since 2017 (reinstated 10 Jun 2025) — the operational and commercial entity. Carries the Tesla Business Program enrolment, the DARPA BAA proposal-portal access (an account, not an award), and all USD contracting (target counterparties: DARPA, DoD primes, VA, Tesla).
-- **ТОО ПНИР** (Baikonur, BIN 240140033296, 27 Jan 2024) — the address for patent correspondence. The 7 patent applications in 6 families (6 national with Kazpatent + PCT/KZ2026/000010, deemed withdrawn 2026-05-12; none granted) are filed by the individual inventors; no assignment to an ASRP company is documented. KZ jurisdiction is driven by founder-residency requirements + KZ corporate-regulation specifics; phased consolidation (holding companies, shareholder agreements, joint-activity agreements) is in progress.
-- **ASRP UK entity** — undergoing corporate-status reinstatement.
+- **ASRP LLC (Florida)** — <!-- claim:s-flow-llc-florida -->`#L17000209665`, active since 2017 (reinstated 10 Jun 2025)<!-- /claim:s-flow-llc-florida --> — the operational and commercial entity. <!-- claim:s-flow-llc-tesla-darpa -->Carries the Tesla Business Program enrolment, the DARPA BAA proposal-portal access (an account, not an award)<!-- /claim:s-flow-llc-tesla-darpa -->, and all USD contracting (target counterparties: DARPA, DoD primes, VA, Tesla).
+- **ТОО ПНИР** (Baikonur, BIN 240140033296, 27 Jan 2024) — the address for patent correspondence. <!-- claim:s-flow-7-apps-6-families -->The 7 patent applications in 6 families (6 national with Kazpatent + PCT/KZ2026/000010, deemed withdrawn 2026-05-12; none granted)<!-- /claim:s-flow-7-apps-6-families --> <!-- claim:s-flow-filed-by-individuals -->are filed by the individual inventors; no assignment to an ASRP company is documented<!-- /claim:s-flow-filed-by-individuals -->. KZ jurisdiction is driven by founder-residency requirements + KZ corporate-regulation specifics; phased consolidation (holding companies, shareholder agreements, joint-activity agreements) is in progress.
+- **ASRP UK entity** — undergoing corporate-status reinstatement.<!-- /claim:s-flow-uk-reinstatement -->
 - Formal registration on Denis Banchenko in Kazakhstan is **legal-technical only**; the actual UBO triad is **V. Ovseannicova · M. Kapustin · D. Banchenko**, regardless of jurisdiction.
 
 ## 2. Income streams
@@ -28,11 +28,11 @@ ASRP operates as a multi-jurisdiction group.
 | # | Stream | Status | Mechanism / scale |
 |---|---|---|---|
 | 1 | 💝 Patrons | ✅ active | 7 tiers · lead $100k (Alexander Ovsyannikov) · cumulative ≈$165k as listed on asrp.tech (self-reported by the project; the public list re-adds to $164.1k) |
-| 2 | 📰 Ads & affiliate | ✅ active (stated) | ASRP.media CPM/CPC + Amazon affiliate via banner placements; **one neurointerface affiliate sale** through an ASRP.media banner (owner-reported, amount not published) |
-| 3 | 💎 Direct sales | 🟡 orders, shipment pending | 10 DAAT crystals at $3,500 list under contracts/prepayments (≤$35k of the $38,240 stated product sales), not yet shipped — owner-reported, not verified; DAAT crystals (premium tier) to bank top-management cohort + Forbes-list individual wearers (founder-disclosed; institution and names not disclosed) |
+| 2 | 📰 Ads & affiliate | ✅ active (stated) | ASRP.media CPM/CPC + Amazon affiliate via banner placements; <!-- claim:tr-affiliate-sale -->**one neurointerface affiliate sale** through an ASRP.media banner<!-- /claim:tr-affiliate-sale --> (owner-reported, amount not published) |
+| 3 | 💎 Direct sales | 🟡 orders, shipment pending | 10 DAAT crystals at $3,500 list under contracts/prepayments (≤$35k of the $38,240 stated product sales), not yet shipped — owner-reported, not verified; <!-- claim:tr-daat-bank-pilot -->DAAT crystals (premium tier) to bank top-management cohort + Forbes-list individual wearers<!-- /claim:tr-daat-bank-pilot --> (founder-disclosed; institution and names not disclosed) |
 | 4 | 💼 Investors (non-equity) | ℹ️ information only | Co-operation models without share transfer — `asrp.tech/ru/investors` |
 | 5 | 🚀 Crowdfunding | 🟡 planned | Kickstarter-class campaign on Inspira-X; donate link live at `asrp.tech/ru/donate/asrp` |
-| 6 | 🏛️ Government contracts | 🎯 target | DoD primes (Boeing-class), VA (Gulf War Syndrome), DARPA-class R&D (BAA proposal-portal account; no award), NCI SBIR FY26 ready for re-submission |
+| 6 | 🏛️ Government contracts | 🎯 target | DoD primes (Boeing-class), VA (Gulf War Syndrome), DARPA-class R&D (BAA proposal-portal account; no award), <!-- claim:tr-nci-relevance -->NCI SBIR FY26 ready for re-submission<!-- /claim:tr-nci-relevance --> |
 | 7 | 📜 Research grants | 🔄 pipeline (none awarded) | UA/MD post-conflict soil-restoration grants (targets); foundation outbound (MJFF for neurodegenerative, cultured-meat foundations) |
 | 8 | 💼 B2B licensing *(emerging)* | 🔄 pipeline | Talks, no agreement: Cortical Labs (blood plasma) Q2 2026, owner-reported; long-tail to neurointerface vendors, premium fashion brands, agri-holdings |
 
@@ -41,7 +41,7 @@ ASRP operates as a multi-jurisdiction group.
 - 🛸 **UAP Reverse Engineering** — DoD primes + DARPA + DoE + VA pay for reverse-engineering subcontracts via LinkedIn + open-repo timing · target ~$2M/yr entry R&D · 🎯 target
 - 🩸 **Blood Plasma / Hyperbolic Biomed** — biocomputing (Cortical Labs Q2 2026) + medcentres + pharma license hyperbolic-field plasma protocols via the LinkedIn engagement playbook · 🔄 talks with one company, no agreement
 - 🌱 **Agricultural Study** — UA/MD post-conflict soil-restoration grants + agri-holdings pay for hyperbolic-field germination/yield protocols via grant proposals → pilots → royalty · 🔄 pipeline
-- 🌐 **GFS — Global Forecasting System** — governments + private desks + B2C bettors pay for forecasts via B2G direct + B2B API + ASRP.exchange UI · 🟡 active-dev
+- 🌐 **GFS — Global Forecasting System**<!-- /claim:s-flow-gfs-name --> — governments + private desks + B2C bettors pay for forecasts via B2G direct + B2B API + ASRP.exchange UI · 🟡 active-dev
 - 🎨 **ASRP.art** — artists → galleries → collectors → auction houses pay for SPR scoring; bottom-up to top-tier auction houses (Phase-4 targets, names withheld pre-contact) · 🟡 active-dev
 - 🧠 **ASRP.drift (PlayOne)** — clinical research + sports science + defense augmentation pay for resonant neurointegration via institutional partnerships post-validation · 🟡 active-dev
 - 📰 **ASRP.media** — advertisers + Amazon affiliates pay via CPM/CPC banners + deep-links; one neurointerface affiliate sale (owner-reported) · ✅ active (stated)
@@ -57,19 +57,19 @@ ASRP operates as a multi-jurisdiction group.
 
 ## 4. Patent application → product → revenue chain
 
-> Reads top-to-bottom: each IP asset ladders to a product line and a revenue stream. The Kazakhstan applications are filed by the individual inventors; ТОО ПНИР is only the address for patent correspondence, and no assignment to an ASRP company is documented. None of the applications is granted.
+> Reads top-to-bottom: each IP asset ladders to a product line and a revenue stream. The Kazakhstan applications are filed by the individual inventors; ТОО ПНИР is only the address for patent correspondence, and no assignment to an ASRP company is documented. <!-- claim:s-flow-none-granted -->None of the applications is granted.<!-- /claim:s-flow-none-granted -->
 
 | Patent application (le-kz: correspondence address) | Product / channel | Revenue stream |
 |---|---|---|
-| **pat-fbhfs** — KZ 2025/1095.1 Fractal Biomedical Hyperbolic Field System | DAAT Crystal · ASRP.fashion · plasma study · agri study | Direct sales · Licensing (Cortical Labs) · Grants · B2B corp-wellness |
-| **pat-inspira** — KZ 2025/0914.1 Inspira-X | Inspira-X biofeedback device · DAAT-stack component | Crowdfunding · Direct sales · B2B licensing |
-| **pat-drift** — KZ 2026/0347.1 (incoming no. 413554) ASRP.drift Neurointegration | ASRP.drift PlayOne · DAAT-stack AI layer | Defense / clinical / sports R&D contracts · DAAT bundle |
+| <!-- claim:s-flow-pat-fbhfs -->**pat-fbhfs** — KZ 2025/1095.1 Fractal Biomedical Hyperbolic Field System<!-- /claim:s-flow-pat-fbhfs --> | DAAT Crystal · ASRP.fashion · plasma study · agri study | Direct sales · Licensing (Cortical Labs) · Grants · B2B corp-wellness |
+| <!-- claim:s-flow-pat-inspira -->**pat-inspira** — KZ 2025/0914.1 Inspira-X<!-- /claim:s-flow-pat-inspira --> | Inspira-X biofeedback device · DAAT-stack component | Crowdfunding · Direct sales · B2B licensing |
+| <!-- claim:s-flow-pat-drift -->**pat-drift** — KZ 2026/0347.1 (incoming no. 413554) ASRP.drift Neurointegration<!-- /claim:s-flow-pat-drift --> | ASRP.drift PlayOne · DAAT-stack AI layer | Defense / clinical / sports R&D contracts · DAAT bundle |
 | **pat-gfs** — Global Forecasting System | GFS product + Kapusta rating substrate | B2G forecasts · B2B terminal API · B2C ASRP.exchange |
 | **pat-gms** — Global Mental System | ASRP.exchange / Banchenko-Market umbrella | Tx fees on Kapusta + exchange commissions + cert fees |
 | **pat-banchenko-tech** — combined methods | Arcanum12th_BOT (dream sync, mnemonic sync, GFS, market) | Arcanum12th courses + GFS + ASRP.exchange |
-| **pat-biophoton** — KZ 2025/1097.1 Biophotonic Neurodiagnostic | Inspira-X neurodiagnostic complement | Future B2B licensing (clinical) |
-| **pat-art** — KZ 2025/0592.1 ASRP.art (PCT withdrawn) | SPR — auction-house / gallery integration | Paid SPR certification + gallery / auction-house partnerships |
-| *(le-us holds)* **pat-bfs-us** — US Copyright TXu002116250 Body Food System (a copyright, not a patent) | Personalised-nutrition methodology | Future B2C / clinical licensing |
+| <!-- claim:s-flow-pat-biophoton -->**pat-biophoton** — KZ 2025/1097.1 Biophotonic Neurodiagnostic<!-- /claim:s-flow-pat-biophoton --> | Inspira-X neurodiagnostic complement | Future B2B licensing (clinical) |
+| <!-- claim:s-flow-pat-art -->**pat-art** — KZ 2025/0592.1 ASRP.art (PCT withdrawn)<!-- /claim:s-flow-pat-art --> | SPR — auction-house / gallery integration | Paid SPR certification + gallery / auction-house partnerships |
+| <!-- claim:s-flow-bfs-copyright -->*(le-us holds)* **pat-bfs-us** — US Copyright TXu002116250 Body Food System (a copyright, not a patent)<!-- /claim:s-flow-bfs-copyright --> | Personalised-nutrition methodology | Future B2C / clinical licensing |
 
 ## 5. Worked example
 

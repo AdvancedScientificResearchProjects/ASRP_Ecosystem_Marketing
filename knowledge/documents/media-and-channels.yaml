@@ -42,42 +42,16 @@ document:
     внутренних противоречия (лестница и цифры каналов; все каналы и ещё не запущенные).'
   links_internal: []
   links_research:
-  - target: research-hub:c-asrp-self-published-work-is-not-independent-validation
+  - target: closed
+    key: g-d95b5218f389
     relation: qualifies
-    strength: thematic
-    note_en: The ladder puts a 'peer-reviewed paper' at the credibility rung; the hub finds ASRP's own papers are self-published,
-      not independent validation.
-    note_ru: Лестница ставит «рецензируемую статью» на ступень доверия; хаб находит, что статьи ASRP опубликованы самой ASRP
-      и не являются независимой валидацией.
-  - target: research-hub:c-dream-market-not-deployed
+    strength: unknown
+  - target: closed
+    key: g-c1164dd08b93
     relation: disputed_by
-    strength: direct
+    strength: unknown
     finding: med-funnel
-    note_en: 'Hub: the consciousness-state exchange is a concept, not an operating market; the funnel lists it as a trading
-      end-point.'
-    note_ru: 'Хаб: биржа состояний сознания - концепция, не работающий рынок; воронка называет её торговой конечной точкой.'
-  links_code:
-  - target: gfs-gms-exchange:cap-exchange-venue
-    relation: contradicted_by
-    note_en: ASRP.exchange venue is absent in code; the funnel lists consciousness-state trading on ASRP.exchange / ASRP Market.
-    note_ru: Площадка ASRP.exchange в коде отсутствует; воронка перечисляет торговлю состояниями сознания на ASRP.exchange
-      / ASRP Market.
-  - target: media-science:st-science-peer-reviewed
-    relation: contradicted_by
-    note_en: The ladder's top rung is a 'peer-reviewed paper' at ASRP.science; code has only internal staff review.
-    note_ru: Верхняя ступень лестницы - «рецензируемая статья» в ASRP.science; в коде только внутренняя проверка сотрудниками.
-  - target: media-science:cap-media-paid-access
-    relation: undecided
-    note_en: Affiliate banners and ads are not located in code; the media API keeps unused legacy banner/purchase tables and
-      paid access is built but off by default, so monetisation is not decidable from code.
-    note_ru: Партнёрские баннеры и реклама в коде не найдены; в API медиа лежат неиспользуемые старые таблицы баннеров и покупок,
-      платный доступ построен, но выключен; монетизацию по коду не решить.
-  - target: school:cap-school-telegram-bot
-    relation: undecided
-    note_en: '''Bot + school convert attention into revenue'': the bot exists (partial, some features off) and payment links
-      exist; conversion is data, not code.'
-    note_ru: '«Бот + школа превращают внимание в выручку»: бот существует (частично), ссылки на оплату есть; конверсия - данные,
-      не код.'
+  links_code: []
   links_other_hubs:
   - target: 'page: docs/market/markets/digital_media_ads.md'
     relation: cites

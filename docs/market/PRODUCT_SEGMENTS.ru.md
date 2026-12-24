@@ -292,7 +292,7 @@
 
 ## 7. Токены, NFT, маркетплейс GMS (ASRP.exchange, Kapusta.money) и прогнозы GFS
 
-Утверждение проекта: токены публикаций NFT и продажа токена Kapusta — «launch-scenario only; no token is issued, no exchange is live» (`docs/VALUATION.md`). Строки первого года — модель проекта, а не цены: базовая строка для токенов публикаций NFT — USD 5-20K [C19 (утверждение проекта)]. Входные данные TAM для срезов — суждения проекта [C12 (утверждение проекта), C13 (утверждение проекта)]. GFS «cannot be measured here» (аналитический код закрыт); базовые продажи прогнозов — модель.
+Утверждение проекта: <!-- claim:s-mkt-token-launch-only -->токены публикаций NFT и продажа токена Kapusta — «launch-scenario only; no token is issued, no exchange is live»<!-- /claim:s-mkt-token-launch-only --> (`docs/VALUATION.md`). Строки первого года — модель проекта, а не цены: базовая строка для токенов публикаций NFT — USD 5-20K [C19 (утверждение проекта)]. Входные данные TAM для срезов — суждения проекта [C12 (утверждение проекта), C13 (утверждение проекта)]. GFS «cannot be measured here» (аналитический код закрыт); базовые продажи прогнозов — модель.
 
 <details><summary><b>Шаги по географиям — 4 шага × 3 географии</b></summary>
 
@@ -412,7 +412,7 @@
 
 ## 10. Исследовательские услуги и B2B-вертикали из TARGET_MARKETS.md
 
-Утверждение проекта: целевые компании для платформы «biological response modulation» на гиперболическом поле; в таблице доказательств проекта каждый KPI предложения, «contacted», «active negotiations», «initial partner overlap» и «DARPA portal active» помечены NOT VERIFIED. Цена исследовательской услуги нигде не указана. Смежные ценовые ориентиры — потолки программ: SBIR фаза I "$335,937" и фаза II "$2,239,578" [R11-001, R11-002]; грант EIC «до 2.5 млн EUR» (в источнике — «up to EUR 2.5M») [R30-107]; NATO DIANA "€100,000" на новатора в одном конкурсном задании (challenge) [R11-009]; потолки QazInnovations и Фонда науки — в разделе 9.
+Утверждение проекта: целевые компании для платформы «biological response modulation» на гиперболическом поле; <!-- claim:mcs-gap-cortical-labs -->в таблице доказательств проекта каждый KPI предложения, «contacted», «active negotiations», «initial partner overlap» и «DARPA portal active» помечены NOT VERIFIED.<!-- /claim:mcs-gap-cortical-labs --> Цена исследовательской услуги нигде не указана. Смежные ценовые ориентиры — потолки программ: SBIR фаза I "$335,937" и фаза II "$2,239,578" [R11-001, R11-002]; грант EIC «до 2.5 млн EUR» (в источнике — «up to EUR 2.5M») [R30-107]; NATO DIANA "€100,000" на новатора в одном конкурсном задании (challenge) [R11-009]; потолки QazInnovations и Фонда науки — в разделе 9.
 
 ### 10a. Культивируемое мясо и клеточное питание
 

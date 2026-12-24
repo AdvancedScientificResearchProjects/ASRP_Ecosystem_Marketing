@@ -12,7 +12,7 @@
 
 **What this page is.** A transparent, methodology-based estimate of what the whole ASRP ecosystem could be
 worth — every subsystem, computed where a live valuation model exists and ranged where only methods apply —
-plus the tender pipeline and the crowdfunding forecast. **Most figures are potential, not realized.** No patent is granted yet, no signed customer exists, and this is
+plus the tender pipeline and the crowdfunding forecast. **Most figures are potential, not realized.** <!-- claim:s-val-no-patent-no-customer -->No patent is granted yet, no signed customer exists<!-- /claim:s-val-no-patent-no-customer -->, and this is
 not a public offer. The one stated money event is owner-stated, not yet audited: **$38,240 of product
 sales** (10 DAAT crystals at $3,500 as contracts/prepayments — three below full price, shipment pending —
 plus 60 bars of 19-channel irradiated chocolate at €50). See [Stated product sales](#stated-product-sales-owner-disclosure).
@@ -22,7 +22,7 @@ plus 60 bars of 19-channel irradiated chocolate at €50). See [Stated product s
 *Two disclosed cost bases. The market basis (AI-calibrated) is what a market participant would pay
 today; the human-team nominal basis is what the same assets would have cost a human team without AI
 (the staffing equivalent of the Agents Hierarchy, $114.7M/year, is a third, even larger reference).
-Neither is a market price: there is no revenue, no granted patent and no signed customer yet.*
+Neither is a market price: <!-- claim:s-val-no-revenue -->there is no revenue, no granted patent and no signed customer yet<!-- /claim:s-val-no-revenue -->.*
 
 | Measure | Figure | Basis |
 |---|---|---|
@@ -141,7 +141,7 @@ recompute on every run, and every ranged figure names its method and source belo
 | 4 | Open AI Models Vault | $32,000 (curation only; the models are open source and valued at $0) | replacement-cost proxy per catalog file | computed point value |
 | 5 | UAP Study knowledge base | $20,000 | ~250 analysis pages × hours | computed point value |
 | 6 | AION brand | $2,000 | relief-from-royalty, crowded mark classes | computed point value |
-| 7 | IP portfolio (6 KZ filings + 1 PCT + 1 US ©) | **$30–100K at cost**; $100K–1M+ post-grant (speculative) | cost-based + real options | ranged, pending — no grant yet |
+| 7 | <!-- claim:eco-ip-counts -->IP portfolio (6 KZ filings + 1 PCT + 1 US ©)<!-- /claim:eco-ip-counts --> | **$30–100K at cost**; $100K–1M+ post-grant (speculative) | cost-based + real options | ranged, pending — no grant yet |
 | 8 | Education & audience (Arcanum12th, bot, channels) | **$0–250K** (mid $125K); school platform repo measured **$109,455** | scorecard audience factor; platform repo measured by `tools/ecosystem_valuation.py` | ranged + measured; media revenue NOT VERIFIED |
 | 9 | Patron traction | ≈$164.1K cumulative counted at 0.5–1× | traction multiplier — validation, not enterprise value | STATED, repo-summed |
 | 10 | Research programs (plasma, agri, yeast, DAAT) | measured cost basis: **DAAT $44,496**, agri **$7,216**, emitter archives **$2,262**; AAWSAP ~$10M/2yr remains a program **cost** analogy for contracts; **plus stated DAAT sales $35,000** (see [Sales](#stated-product-sales-owner-disclosure)) | measured cost (analysis code + authored docs, maturity-discounted); funding-ceiling analogy for contracts | lab-stage; media/dataset evidence not valued |
@@ -223,8 +223,8 @@ Cross-repository sums remain indicative (no correlated Monte Carlo across reposi
 ## Web properties (asrp.tech, asrp.science, asrp.media, arcanum12th.education)
 
 **What was measured.** On 2026-12-01 the official properties were crawled live (sitemaps + sample
-pages): **asrp.tech** (29 authored pages × 2 languages, incl. 11 project pages and 5 research pages),
-**asrp.science** (the journal: 26 authored pages × 14 languages = 373 URLs — sections, 3 published
+pages): **asrp.tech** (29 authored pages × 2 languages, incl. 11 project pages and 5 research pages),<!-- claim:s-val-crawl-journal-3-articles -->
+**asrp.science** (the journal: 26 authored pages × 14 languages = 373 URLs — sections, 3 published<!-- /claim:s-val-crawl-journal-3-articles -->
 articles, 9 author pages, issues/podcasts/subscription infrastructure), **asrp.media** (47 authored
 pages × 14 languages = 658 URLs — 9 articles, 21 interviews, membership + payment stack),
 **arcanum12th.education** (the live school: 32 pages × 14 languages = 448 URLs — 20 LMS sections,
@@ -302,7 +302,7 @@ probabilities, anchored on that 0/12 history. **EV = probability(mid) × envelop
 | NCI SBIR — pending | $300,500 pending | 10–20% | $300.5K | **$45,075** |
 | FQxI Zenith | cycle closed; submission possible | 10–20% | ≤$500K | **$43,125** |
 | NSF — temporal track | decision memo exists (DD repo) | 3–6% | ≤$1M | **$27,000** |
-| Tesla Business Program | registered 2025-08-22 (STATED) | 10–20% | ≤$100K | **$8,250** |
+| Tesla Business Program | <!-- claim:rip-tesla-accreditation -->registered 2025-08-22 (STATED)<!-- /claim:rip-tesla-accreditation --> | 10–20% | ≤$100K | **$8,250** |
 | Time Travel + Temporal Sciences Foundations | contact; funding unverified | 5–15% | ≤$75K | **$4,250** |
 | IONS partner referral | $11,600 pending (~2026-10-30) | 8–20% | $11.6K | **$1,624** |
 | UFOD / Tuttle Capital | letter drafted, not sent | 10–25% | intro only | $0 (introductions) |
@@ -317,11 +317,11 @@ Machine-readable: [funding_programs.json](valuation/data/funding_programs.json).
 
 ![Consciousness economy](assets/infographics/valuation-banchenko.en.svg)
 
-**What this lens covers.** The Banchenko Market concept (2023, Московский экономический журнал,
-DOI 10.55186/2413046X_2023_8_8_414) defines a new economic direction: the market for lucid dreams
-and other transcendental states of consciousness. The peer-reviewed GMS/GFS paper (Jan 2025,
-Journal of Investment Banking and Finance, RG 388438082) formalised the infrastructure layer.
-The AiF interview (Jun 2024) publicly announced the market's formation.
+**What this lens covers.** The Banchenko Market concept (2023, Московский экономический журнал,<!-- claim:s-val-banchenko-market-paper -->
+DOI 10.55186/2413046X_2023_8_8_414) defines a new economic direction: the market for lucid dreams<!-- /claim:s-val-banchenko-market-paper -->
+and other transcendental states of consciousness. <!-- claim:s-val-gmsgfs-paper-peer-reviewed -->The peer-reviewed GMS/GFS paper (Jan 2025,<!-- /claim:s-val-gmsgfs-paper-peer-reviewed -->
+Journal of Investment Banking and Finance, RG 388438082) formalised the infrastructure layer.<!-- claim:s-val-aif-interview -->
+The AiF interview (Jun 2024) publicly announced the market's formation.<!-- /claim:s-val-aif-interview -->
 
 **External market signals (sourced):**
 
@@ -329,7 +329,7 @@ The AiF interview (Jun 2024) publicly announced the market's formation.
 - Global sleep economy: **$400–600B** (pillows, bedding, devices, pharma, food, services)
 - NFT market: peaked at **$25B** (2021), now ~$10B — the funding model uses author-token sales
 - MIT/Harvard/Montreal essay: marketers targeting dreams; TDI test 5/18 subjects dreamed the product
-- Cocoa stock rose ~90% after the Banchenko-Market article (cocoa → lucid-dreaming induction link)
+- Cocoa stock rose ~90% after the Banchenko-Market article (cocoa → lucid-dreaming induction link)<!-- /claim:s-val-cocoa-90 -->
 
 **ASRP-reachable slices** (from [banchenko_market.json](valuation/data/banchenko_market.json)):
 
@@ -360,8 +360,8 @@ Market's digital layer. Launch potential is modelled as:
 | Token sale (Kapusta, if issued) | $0 | $50–250K | $250K–1M |
 | NFT publication-token sales | $0 | $5–20K | $20–100K |
 
-**Caveat:** the token/NFT lines are launch-scenario only; no token is issued, no exchange is live.
-The Banchenko Market itself is a concept from peer-reviewed papers — the market exists, but ASRP's
+**Caveat:** the token/NFT lines are launch-scenario only; <!-- claim:s-val-no-token-no-exchange -->no token is issued, no exchange is live<!-- /claim:s-val-no-token-no-exchange -->.<!-- claim:s-val-market-exists -->
+The Banchenko Market itself is a concept from peer-reviewed papers — the market exists, but ASRP's<!-- /claim:s-val-market-exists -->
 dominant position in it is not yet validated by external users or revenue.
 
 ## ASRP.shop store potential (year-1 scenarios)
@@ -390,10 +390,10 @@ Model, not statements; beyond the stated $38,240 nothing is stated as realized.
 | 1 · Targets | DoD primes — via the UAP study | target, not a contact | $5–25M/program class |
 | 1 · Targets | Foundations, FQxI / Templeton class (temporal-research direction) | target from owner research — NOT VERIFIED | foundation-grant class |
 | 1 · Targets | Tuttle Capital / UFOD ETF | letter drafted ([TUTTLE_LETTER_DRAFT.md](TUTTLE_LETTER_DRAFT.md)), not sent | n/a — investor introduction channel |
-| 2 · Access | DARPA BAA proposal-portal access (Sep 2025) | **STATED** — portal access, not an award | enables applications |
+| 2 · Access | <!-- claim:rip-darpa-not-award -->DARPA BAA proposal-portal access (Sep 2025) | **STATED** — portal access, not an award<!-- /claim:rip-darpa-not-award --> | enables applications |
 | 2 · Access | Agri grants UA / MD | in pipeline — NOT VERIFIED | grant class |
 | 2 · Access | Cortical Labs — sponsored research talks | ongoing — STATED | sponsored-research class |
-| 3 · Proposal | NCI SBIR FY26 pediatric & rare cancers | applied Aug 2025 → **systemically cancelled Oct 2025** (documented loss) | none — lost |
+| 3 · Proposal | NCI SBIR FY26 pediatric & rare cancers | <!-- claim:tr-nci-cancelled-systemic -->applied Aug 2025 → **systemically cancelled Oct 2025**<!-- /claim:tr-nci-cancelled-systemic --> (documented loss) | none — lost |
 | 4 · Contract | — | **none signed yet** | — |
 
 ## Crowdfunding forecast (Inspira-X)
@@ -420,12 +420,12 @@ The journal you are building is carried in three layers, all disclosed:
 |---|---:|---|
 | Platform (issues, authors, commentary, podcasts, subscription, payment stack) | **$50,000** | measured-analogy: Arcanum12th LMS repo ($109,455), journal stack simpler — ANALOGY ESTIMATE |
 | Authored content (26 pages × 14 languages = 373 URLs, 3 published articles, 9 author pages) | **$5,022** | measured crawl, cost approach — COMPUTED |
-| Editorial/peer-review infrastructure (reviewer workflows, canonical publication record of 8 works on ResearchGate incl. 7 journal articles) | **$15,000** | cost analogy: ~120 authored/review hours — MODEL |
+| <!-- claim:s-val-journal-peer-review-infra -->Editorial/peer-review infrastructure (reviewer workflows<!-- /claim:s-val-journal-peer-review-infra -->, <!-- claim:rd-publications -->canonical publication record of 8 works on ResearchGate incl. 7 journal articles<!-- /claim:rd-publications -->) | **$15,000** | cost analogy: ~120 authored/review hours — MODEL |
 | **Journal carrying value (cost basis)** | **≈$70,000** | sum of layers |
 
 **Revenue potential (model, not statements):** subscriptions + publication fees + institutional access.
 Base **$10–40K/yr** (first paying tier on the existing membership/payment stack), upside **$40–150K/yr**
-(after indexing: ISSN running, DOI via Crossref prefix 10.66082 already held; next levers: editorial
+(after indexing: ISSN running, <!-- claim:s-val-journal-doi-prefix -->DOI via Crossref prefix 10.66082 already held<!-- /claim:s-val-journal-doi-prefix -->; next levers: editorial
 board page, indexing in DOAJ/OpenAIRE, first APC cohort). Value inflection: first 25 paying
 subscriptions ≈ +$15–30K/yr; first indexing acceptance ≈ platform analogy re-rating toward $80–100K.
 
@@ -437,7 +437,7 @@ replicated. Until replication, they stay **outside every base range**; each is a
 
 | Trigger event | Value envelope unlocked | Why |
 |---|---|---|
-| Independent replication of the plasma/DAAT protocols by a Stanford-class centre (talks exist, unconfirmed) | **$5–50M** licensing/sponsored-research envelope | pharma and wellness licensing of protocols + device stack (Inspira-X, DAAT) |
+| <!-- claim:s-val-replication-talks -->Independent replication of the plasma/DAAT protocols by a Stanford-class centre (talks exist, unconfirmed)<!-- /claim:s-val-replication-talks --> | **$5–50M** licensing/sponsored-research envelope | pharma and wellness licensing of protocols + device stack (Inspira-X, DAAT) |
 | Time-perception/temporal effect confirmed with instrumentation | **$10–100M** program-class envelope; foundation money (FQxI/Templeton class) becomes reachable | temporal-engineering program budget analogies; scarce-asset premium |
 | Agri yield effect confirmed at scale | **$1–10M** grants + licensing (UA/MD programs, agri holdings) | food-security program comparables |
 | DAAT Crystal demand at validated efficacy | **$0.5–5M/yr** B2C/B2B at the $3,500 price point | 10 units already sold stated; waitlist unknown — model |
@@ -507,7 +507,7 @@ every range above (the same discipline as AION v2):
   not modelled across repositories.
 - The DARPA item is BAA proposal-portal access, **not a merit-based award**.
 - Comparables cited (AAWSAP ~$10M/2yr) are government program **costs**, not private valuations.
-- All patents are pending applications, not granted patents; the $100K–1M+ post-grant range is speculative.
+- All patents are pending applications, not granted patents<!-- /claim:s-val-patents-pending -->; the $100K–1M+ post-grant range is speculative.
 - Round numbers only — uncertainty at this stage is measured in multiples, not percentages.
 - Frontier breakthrough options are excluded from every headline range on purpose.
 

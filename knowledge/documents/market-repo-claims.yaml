@@ -58,40 +58,22 @@ document:
     note_ru: Находки 4, 5, 6, 7, 10 пересказывают C01, C04, C02, C06, C09.
     evidence: thematic
   links_research:
-  - target: research-hub:c-asrp-names-reused-for-different-things
+  - target: closed
+    key: g-114aa65264f5
     relation: qualifies
-    strength: thematic
+    strength: unknown
     finding: mrc-c06-unconfirmed
-    note_en: 'Hub: ''Banchenko-Market'' names an NFT research-funding model in one text and a consciousness-state marketplace
-      in another; the cocoa claim leans on the article of that name.'
-    note_ru: 'Хаб: «Banchenko-Market» называет в одном тексте модель финансирования исследований через NFT, в другом - рынок
-      состояний сознания; утверждение о какао опирается на статью с этим названием.'
-  - target: research-hub:c-dream-market-not-deployed
+  - target: closed
+    key: g-7ab76686c7de
     relation: qualifies
-    strength: thematic
+    strength: unknown
     finding: mrc-c12-not-checked
-    note_en: 'Hub: the consciousness-state exchange is a conceptual proposal, not an operating market; the NFT TAM it feeds
-      is unchecked.'
-    note_ru: 'Хаб: биржа состояний сознания - концепция, а не работающий рынок; питаемый ею TAM NFT не проверен.'
-  - target: research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+  - target: closed
+    key: g-79552705b040
     relation: same_topic
-    strength: thematic
+    strength: unknown
     finding: mrc-c09-unconfirmed
-    note_en: Hub concerns the crystal's effect; this row concerns only its price.
-    note_ru: Хаб касается эффекта кристалла; эта строка - только его цены.
-  links_code:
-  - target: art-tech-core:cap-art-catalog-and-purchase
-    relation: undecided
-    note_en: Code has a built catalogue, buy/offer flow and commission for ASRP.art; whether the art-market claim feeds any
-      figure there cannot be decided from code.
-    note_ru: В коде есть каталог, покупка/оффер и комиссия ASRP.art; питает ли ими утверждение об арт-рынке какая-либо цифра,
-      из кода не решить.
-  - target: art-tech-core:cap-tech-card-payments-live
-    relation: undecided
-    note_en: The sales behind the stated sales figure (used with C09, C08) are not visible in code; card payments exist but
-      live volume is not shown.
-    note_ru: Продажи, стоящие за заявленной суммой продаж (используется с C09, C08), в коде не видны; карточные платежи есть,
-      но живой объём не показан.
+  links_code: []
   links_other_hubs: []
   open_questions_en:
   - Is the NFT 'peak $25B' to be read on DappRadar's definition only, as the CSV note says?

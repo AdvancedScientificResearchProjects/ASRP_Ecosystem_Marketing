@@ -212,7 +212,7 @@ A *valuation* comparable needs a price (deal value or round valuation) and, to f
 - *Price row:* $1.2 billion acquisition [R20-1310]
 - *Revenue row:* more than $400 million forecast 2022 revenues [R20-1311] (buyer forecast, a lower bound)
 - *Multiple:* at most 3.00 x [D105]
-- *Caveat:* An established global biostimulants company; strategic buyer; ASRP's agri study is lab-stage.
+- *Caveat:* An established global biostimulants company; strategic buyer; <!-- claim:s-mkt-agri-lab-stage -->ASRP's agri study is lab-stage<!-- /claim:s-mkt-agri-lab-stage -->.
 
 **Simply Good Foods / OWYN (none; sports nutrition)**
 

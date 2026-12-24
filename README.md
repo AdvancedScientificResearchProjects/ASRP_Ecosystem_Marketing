@@ -18,7 +18,7 @@ ASRP Ecosystem header drawn as a building in section. Above the street line is w
 <!-- legacy-anchors --><a name="asrp-ecosystem--marketing--monetization-hub--экосистема-asrp--маркетинг-и-монетизация-"></a><a name="-table-of-contents--содержание"></a><a name="asrp-ecosystem--marketing--monetization-hub"></a>
 # ASRP Ecosystem Map
 
-**Advanced Scientific Research Projects (ASRP)** is an early-stage private research group that runs research, education, media and commerce as one cross-linked ecosystem. This page is the entry point: what is built, what it rests on, and how to partner, support, study or read. Results are preliminary, there is no clinical validation, and the patent entries are applications, not patents.
+**Advanced Scientific Research Projects (ASRP)** is an early-stage private research group that runs research, education, media and commerce as one cross-linked ecosystem.<!-- /claim:rd-what-it-is --> This page is the entry point: what is built, what it rests on, and how to partner, support, study or read. <!-- claim:s-rd-preliminary-no-clinical -->Results are preliminary, there is no clinical validation, and the patent entries are applications, not patents.<!-- /claim:s-rd-preliminary-no-clinical -->
 
 <div align="center">
 
@@ -85,30 +85,30 @@ Full list: [documentation index](docs/README.md).
 
 ## At a glance
 
-- **What it is.** ASRP is an early-stage private research group (Advanced Scientific Research Projects LLC, Florida,
-  since 2017; «ТОО ПНИР» in Kazakhstan is the address for patent correspondence; a UK entity being reinstated). Its research lines are unconventional: hyperbolic-field effects
+- **What it is.** ASRP is an early-stage private research group (Advanced Scientific Research Projects LLC, Florida,<!-- claim:s-rd-kz-since-2017 -->
+  since 2017; «ТОО ПНИР» in Kazakhstan is the address for patent correspondence; a UK entity being reinstated<!-- /claim:s-rd-kz-since-2017 -->). Its research lines are unconventional: hyperbolic-field effects
   on blood plasma, seeds and yeast; forecasting from dream and biosensor data (GFS); UAP reverse engineering.
   Around them it runs education, a journal site, media and commerce as one cross-linked system. This
   repository is the single entry point for people outside it.
 - **What exists today.** 4 public services online, 12 components listed as in active development, 3
-  planned. The research itself is registered in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the source of truth for
-  studies, publications and patent applications: 14 studies in 8 families, 5 of them with a public repository.
+  planned. The research itself is registered in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the source of truth for<!-- claim:s-rd-registry-14-studies -->
+  studies, publications and patent applications: 14 studies in 8 families, 5 of them with a public repository.<!-- /claim:s-rd-registry-14-studies -->
   All results are preliminary, and no clinical validation exists.
 - **What backs it.** Checked on 21 December 2026: 5 public study repositories and 7 public
-  patent-documentation repositories. Stated by the project and linked, not re-checked: 11 publications
-  and reports in the Research Hub (3 under ASRP's own 10.66082 imprint), 7 patent applications in 6 families
-  (6 national in Kazakhstan, none granted; the ASRP.art PCT application was deemed withdrawn in May 2026), 3 US copyright registrations (works, not patents), two legal entities with registry numbers, community support of ≈$165 k from 22 named patrons (owner-reported, not verified; the itemised list sums to $164.1 k; gifts, not revenue). Evidence and check
+  patent-documentation repositories. <!-- claim:s-rd-publications-11 -->Stated by the project and linked, not re-checked: 11 publications<!-- /claim:s-rd-publications-11 --><!-- claim:s-rd-patents-7 -->
+  and reports in the Research Hub (3 under ASRP's own 10.66082 imprint), 7 patent applications in 6 families<!-- /claim:s-rd-patents-7 -->
+  (6 national in Kazakhstan, none granted; the ASRP.art PCT application was deemed withdrawn in May 2026), <!-- claim:s-rd-copyrights-3 -->3 US copyright registrations (works, not patents), two legal entities with registry numbers<!-- /claim:s-rd-copyrights-3 -->, community support of ≈$165 k from 22 named patrons (owner-reported, not verified; the itemised list sums to $164.1 k; gifts, not revenue). Evidence and check
   status per item: [Proof points](#proof-points).
 - **What this page does not claim.** No recognised revenue is published (costs, margin and cash flow are
-  not published either), no B2B/B2G contract is signed, no clinical or regulatory claims. Commercial
+  not published either), <!-- claim:rd-not-claimed -->no B2B/B2G contract is signed, no clinical or regulatory claims<!-- /claim:rd-not-claimed -->. Commercial
   validation is owner-reported, not verified: 10 DAAT crystals ordered at the $3,500 list price (3 of 10 below full price) under contracts/prepayments,
   shipment pending, and 60 bars of 19-channel irradiated chocolate × €50 reported sold —
   see [Valuation → Stated product sales](docs/VALUATION.md#stated-product-sales-owner-disclosure) and
   [how money is counted](docs/FUNDING.md#how-money-is-counted-on-these-pages). Cost figures are cost basis
   (repositories $1.81M; computed asset core $1.28M); $4–6M / $10–22M are modelled valuation scenarios, not an independent valuation or a market price.
-  Outreach targets are targets, contacts are contacts, and the DARPA
-  item is portal access, not an award. The detail pages carry the project's own wording, dated 2026-Q2.
-- **Who is behind it.** Founders: Denis Banchenko (Founder & CEO) and Valeria Ovseannicova (Founder). CTO: Mykhailo Kapustin.
+  Outreach targets are targets, contacts are contacts, and the DARPA<!-- claim:rd-darpa-portal -->
+  item is portal access, not an award.<!-- /claim:rd-darpa-portal --> The detail pages carry the project's own wording, dated 2026-Q2.
+- **Who is behind it.** <!-- claim:mc-c13-readme -->Founders: Denis Banchenko (Founder & CEO) and Valeria Ovseannicova (Founder).<!-- /claim:mc-c13-readme --> CTO: Mykhailo Kapustin.
   [Team](docs/TEAM.md).
 
 <div align="center">
@@ -123,7 +123,7 @@ Flow diagram with a text status in every box. Education and audience (Telegram b
 
 *How the pieces fit, as the project describes its own model.* Each box carries its status in words. Solid
 arrows are flows that already run: the bot and pilot courses feed research, research is published, patrons
-fund the work. Dashed arrows are the commercial loop the ecosystem is built for; the project reports first
+fund the work. <!-- claim:rd-model-flow -->Dashed arrows are the commercial loop the ecosystem is built for; the project reports first<!-- /claim:rd-model-flow -->
 isolated orders and sales (owner-reported, not verified) but publishes no recognised revenue. Details:
 [Ecosystem map and component status](docs/ECOSYSTEM.md).
 
@@ -197,13 +197,13 @@ Check status legend: **VERIFIED** = checked by an automated request on 17 Novemb
 **NOT VERIFIED** = no public evidence in this repository.
 
 - Open study repositories: [UAP Reverse Engineering](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study), [Blood Plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study), [Agricultural](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study), [Yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study), [QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA) (public; checked on GitHub 2026-12-21)<br>*Evidence:* public GitHub repositories<br>*Check status:* **VERIFIED** public. Scientific results inside them were not reviewed here
-- 7 patent applications in 6 families (6 national with Kazpatent, none granted; the ASRP.art PCT application was deemed withdrawn on 12 May 2026), 3 US copyright registrations, works, not patents (TXu002114560, TXu002116250, VAu001586295; see [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub))<br>*Evidence:* application numbers, matching the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md), and 7 public documentation repositories in [Research and IP](docs/RESEARCH_AND_IP.md#research--patents-portfolio)<br>*Check status:* Repositories **VERIFIED** public. Registry status of each application: **STATED**
-- 8 canonical publications on ResearchGate; the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) lists 11 publications and reports in all<br>*Evidence:* ResearchGate records and DOIs in [whitepaper/README.md](whitepaper/README.md)<br>*Check status:* **STATED**. 8 rows in the list: 6 journal articles, 1 article self-published by ASRP Science, 1 technical report. The OSF DOI opens and the second DOI redirects to the publisher; ResearchGate refuses automated checks
+- 7 patent applications in 6 families (6 national with Kazpatent, none granted; the ASRP.art PCT application was deemed withdrawn on 12 May 2026)<!-- /claim:s-rd-pct-withdrawn -->, <!-- claim:mc-c12-readme -->3 US copyright registrations, works, not patents (TXu002114560, TXu002116250, VAu001586295; see [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub))<!-- /claim:mc-c12-readme --><br>*Evidence:* application numbers, matching the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md), and 7 public documentation repositories in [Research and IP](docs/RESEARCH_AND_IP.md#research--patents-portfolio)<br>*Check status:* Repositories **VERIFIED** public. Registry status of each application: **STATED**
+- 8 canonical publications on ResearchGate; <!-- claim:mc-c07-readme -->the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) lists 11 publications and reports in all<!-- /claim:mc-c07-readme --><br>*Evidence:* ResearchGate records and DOIs in [whitepaper/README.md](whitepaper/README.md)<br>*Check status:* **STATED**. 8 rows in the list: 6 journal articles, 1 article self-published by ASRP Science, 1 technical report. The OSF DOI opens and the second DOI redirects to the publisher; ResearchGate refuses automated checks
 - Legal entities: Florida LLC `L17000209665`; «ТОО ПНИР» BIN `240140033296` (address for patent correspondence)<br>*Evidence:* registry links in [Legal entities](docs/LEGAL_ENTITIES.md)<br>*Check status:* **STATED**. No registry link could be opened automatically (SunBiz refuses automated requests, one Kazakhstan link is gone, the other did not respond); a manual look-up is required
 - Interactive graph, 147 entities<br>*Evidence:* [`graph/asrp_kumu.json`](graph/asrp_kumu.json), [live viewer](https://asrp-graph.surge.sh/preview.html)<br>*Check status:* **VERIFIED** by counting the data file (147 entities, 246 connections)
 - Community support (patron gifts, not revenue): ≈$165 k from 22 named patrons, owner-reported, not verified<br>*Evidence:* [asrp.tech/en/patrons](https://asrp.tech/en/patrons), list in [Funding](docs/FUNDING.md)<br>*Check status:* **STATED**. The listed amounts add up to $164.1 k. The source speaks of 7 tiers; its table lists 6
-- DARPA BAA proposal-portal access (16 Sep 2025), Tesla Business Program registration (22 Aug 2025)<br>*Evidence:* [Accreditations](docs/RESEARCH_AND_IP.md#accreditations--credentials)<br>*Check status:* **NOT VERIFIED**. The DARPA item is access to submit proposals, not a merit-based award
-- External contacts: talks with Cortical Labs (last stated update: the company is reviewing the study), LinkedIn-level exchanges with individuals at NSWC IHD and a Stanford University laboratory (no response recorded), an inferred first read of the UAP repository from a U.S. Department of Energy network<br>*Evidence:* [Outreach](docs/OUTREACH.md), [Track record](docs/TRACK_RECORD.md)<br>*Check status:* **NOT VERIFIED**. No counterparty has confirmed these publicly; none is a partnership or a contract
+- DARPA BAA proposal-portal access (16 Sep 2025), Tesla Business Program registration (22 Aug 2025)<!-- /claim:s-rd-accreditation-dates --><br>*Evidence:* [Accreditations](docs/RESEARCH_AND_IP.md#accreditations--credentials)<br>*Check status:* **NOT VERIFIED**. The DARPA item is access to submit proposals, not a merit-based award
+- External contacts: talks with Cortical Labs (last stated update: the company is reviewing the study)<!-- /claim:tr-cortical-labs-negotiations -->, LinkedIn-level exchanges with individuals at NSWC IHD and a Stanford University laboratory (no response recorded), <!-- claim:s-rd-doe-inferred-read -->an inferred first read of the UAP repository from a U.S. Department of Energy network<!-- /claim:s-rd-doe-inferred-read --><br>*Evidence:* [Outreach](docs/OUTREACH.md), [Track record](docs/TRACK_RECORD.md)<br>*Check status:* **NOT VERIFIED**. No counterparty has confirmed these publicly; none is a partnership or a contract
 - Channel reach, e.g. TikTok `@asrp.tech` 6 014 followers<br>*Evidence:* [Media and channels](docs/MEDIA_AND_CHANNELS.md)<br>*Check status:* **STATED** as of 2026-Q2, not re-measured
 
 <!-- memory-facts:start -->
@@ -275,7 +275,7 @@ Four columns with text status labels. Live (4): Arcanum12th\_BOT, ASRP.media, AS
 with a working prototype, a patent application (not granted) or an active pilot; it includes a YouTube channel and research-stage
 programmes, and it is not the same as a shipped product. Five of the 14 studies in the
 [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) are shown, with the
-hub's status for each; two more lines are planned preregistrations, not studies yet. The lists below are the
+hub's status for each; <!-- claim:s-rd-two-planned-preregs -->two more lines are planned preregistrations, not studies yet<!-- /claim:s-rd-two-planned-preregs -->. The lists below are the
 project's own, dated 2026-Q2.
 
 <details><summary>Component lists (project's own, 2026-Q2): live, in development, planned, GMS, research repositories</summary>
@@ -985,7 +985,7 @@ Potential, not realized; owner-stated sales; caveats inside →
 
 <details><summary>Ecosystem valuation: methods, ranges and caveats</summary>
 
-**What this section is.** A methodology-based estimate of what the ASRP ecosystem could be worth. **It is potential, not realized.** No patent is granted (7 applications in 6 families), no signed customer is published, and this is not a public offer. Money is counted in three separate kinds, as on asrp.tech: community support (patrons, about $165k), commercial validation (owner-reported orders, **not verified**; not recognised revenue) and operating performance (none published yet). See [How money is counted](docs/FUNDING.md#how-money-is-counted-on-these-pages).
+**What this section is.** A methodology-based estimate of what the ASRP ecosystem could be worth. **It is potential, not realized.** <!-- claim:s-rd-valuation-no-customer -->No patent is granted (7 applications in 6 families), no signed customer is published<!-- /claim:s-rd-valuation-no-customer -->, and this is not a public offer. Money is counted in three separate kinds, as on asrp.tech: community support (patrons, about $165k), commercial validation (owner-reported orders, **not verified**; not recognised revenue) and operating performance (none published yet). See [How money is counted](docs/FUNDING.md#how-money-is-counted-on-these-pages).
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/infographics/valuation-dashboard-mobile.en.svg"><img src="docs/assets/infographics/valuation-dashboard.en.svg" alt="Ecosystem valuation dashboard"></picture>
 

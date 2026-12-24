@@ -1,0 +1,3139 @@
+# Grounds that the corner records cannot hold (ADR-0018 of ASRP_All_Memory, knowledge standard 1.4 section 15).
+# README.md copies sections of docs/*.md; the marks stand in docs/ only.
+# A link to a refuted fact is kept on purpose: it shows that the page asserts what memory has refuted.
+standard: asrp-knowledge/1.4
+corner: ecosystem-map
+enforce: warn
+marks:
+- id: rd-what-it-is
+  at: README.md
+  sha: {en: 'h1:77513ddd4659bb95b10ecdcce10e9eb76a38ab51cd5ed8627544e5fe613f41d1', ru: 'h1:a81ffc50464b13e1a4851b4fb1ec7da11297399f6e6eb13ce17629524c768f32'}
+- id: rd-not-claimed
+  at: README.md
+  sha: {en: 'h1:2d86375ff5416fb8182aa1f688a9c9c3cec6b38cd503f12f2804a24f79b934ff', ru: 'h1:6e8de5ab028b7bd3a040c91afd75545078526a93abb6f90f4268c4cfce51686a'}
+- id: rd-darpa-portal
+  at: README.md
+  sha: {en: 'h1:38050b7dc57da6e00441c3617f23c1f40381b8eead8f2e9130c868c329fe7804', ru: 'h1:e4096da3a80f44faa91fefe467fd5e9cc9bdcec8a4487bfb16d1677fa8080eb5'}
+- id: rd-model-flow
+  at: README.md
+  sha: {en: 'h1:29bfd670cebdb38fc7a94d69c424a269be38a37129abc552f863314cda492714', ru: 'h1:1a99c1d1e889f80018b72d1870a0e3efe0b7853577feb64aa5f1cb9a61d920e2'}
+- id: tr-cortical-labs-negotiations
+  at: README.md
+  sha: {en: 'h1:7cd9698476d90b528b82757501520d184009c53a10821b8b9ea3b44f4eab1ed5', ru: 'h1:70fae998eca847825b4442d8622b9e0723b3f5bea53cf21ed0ec869a48421ba0'}
+- id: eco-strategic-thesis
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:8a222e2e5713e09056da4802c7cd0554e7f1b194e26f77b5d0f57442d6ce5297', ru: 'h1:b014af6e6637bf9834c94eaf6c8e47d3788c0d8f98b6c40025c8e28f9b414deb'}
+- id: eco-inspira-spec
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:77f23d6d3837b6e82e812e71e56d3bd2f715ad69a9dfa18e58f0a331849de80f', ru: 'h1:54c7cd16a950b1fe547c20c387f7c4a03f096ed8e732f50fb62064fff99e7762'}
+- id: rip-econ-paper-refused
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:69ff51dfb250df1458d4e0edd1f0a66e164557fbe851c88c9895178fc352e69c', ru: 'h1:83a8e20b74b5b701bf33536b0524c14de52f640afe0bab310cdd2291c5dea43e'}
+- id: rip-drift-iimj-publication
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:f57f5e7381a2fe266f5b199647bce1e539331c7b5e92b04606f08548126328ec', ru: 'h1:1ecfcbbc431419573353680c9f548b0087417eb089ae6ab8dabe95d0d895ddb7'}
+- id: eco-stance-stated-not-verified
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:6a723996fc2d02a4849772d06d6946ccced5521d1d368962543f91afdc18383a', ru: 'h1:5ac322bf855a5c6c95fabd20f643ee5fc1c3b5cad6aa680b9657c423987c1247'}
+- id: eco-modular-ecosystem
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:ed5ed94c4bee43b4bde419407d769ef298af13e6b5c779ad95f61042787b3f9e', ru: 'h1:41654867919882f98c24f8b9c502ab852d7e160ee7824d4a108bf6771cdb7a6b'}
+- id: eco-one-account
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:d8700f4c3945d0f87e156b062f3ecf015d1690f36d470e5b942d73dfa4b559b7', ru: 'h1:9722238fcee1b12bb1b621bb1040d5fb34acb91204f5e637ca8473fc000e5e91'}
+- id: eco-subproducts-reinforce
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:00e6f435c0795db76900a52e21e5427a581a646f71d921abdd33dd6271f89115', ru: 'h1:993d494a5897dfcc222ac814f0e8746ce3221716cb87c832be75fa054c21f4aa'}
+- id: eco-gms-binds
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:ec22bac3a5213e83d2c94e42f4403fc6109323e17abcc07144bd1ffafaea0450', ru: 'h1:8b881acb6f573f23b3567b1e6eb1b91f1f2568336461c193852e2646cbdf91b0'}
+- id: eco-darpa-tesla
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:b1d6ca888d17b15bc98e62e0522381e7cf0c22d4b5abf2e3decea99cabafa02d', ru: 'h1:4cb7029cf6ab478407f92134a174e7c4758c42f48843f93e3f3ddb5e3928e1b7'}
+- id: eco-hub-purpose
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:94b9f9be21cce25b1fe16f64e22c20f4c44a8e520fba38fd8a5c7c80a4f1b5f1', ru: 'h1:a6dc190eb32a2394a237f41c19e5d6e3cd8856c7a16bc728ee8da7d86cd12c97'}
+- id: eco-kapusta-rating
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:5bd768fd9b09e230dce4ad03b2c5986dfde74838e1dd33129cebdddc82e53694', ru: 'h1:78987644c43815f15d4cc641abb259de9e8ebbd4433ca301c741f4749600bb04'}
+- id: eco-bot-lead-biosensor
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:cf6b84e465fac6a3c097e16e8a37a543d655ccb95aab5086f811d64aa9e5c569', ru: 'h1:5595bc8abe16b383cf553f05d0dbaee0df25b34bf757558181eca27aee7c8bf1'}
+- id: eco-media-monetisation
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:44bf609cd968e2154f794a6068dd837733a9e490ed874fdd84c36a8a79888795', ru: 'h1:e7a487c4a7b54c10150a892f8a11e2c007b2a54237f4f5361fb2f6094d3f52d4'}
+- id: eco-art-valuation
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:3e6523aa516da730a4b389ef679a5cf492ddf4b4948729b6f492c26763c41d8a', ru: 'h1:eeef909fbb94586c0aca515ee0f975f507a64878771619ffd119aab25783b80a'}
+- id: eco-drift-neurointegration
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:d656b912b3b13325bd41fdc42436f3d915ef96b380d234bab5735983960a69c3', ru: 'h1:b4eb017238a5ade85c311dbd9c06756be0ef658ec5cf1cfd1bd40d866d784a58'}
+- id: eco-gfs-public-narrative
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:3ec4c74ca6502c81a78d791f1773b9b82bb20a739bdb1c469c366ec60ab28ca4', ru: 'h1:9254829abc5f1c11ead1efc290525ef30e426f1e6e9d552848dee7de3f093eee'}
+- id: eco-gms-active
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:5a9878cc8bb88fd80aca9a69bd45d1e12fe8846d4d956b38be5d33ea687aed45', ru: 'h1:81564183beab9aa8c5de58d5e18a83e3141c22477134b76e22300c84b93191ae'}
+- id: eco-dance-fashion
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:f153108937511d7b81cdc6fcc99cbd2bcb9d0e2a0efa4292978d21cf4f1e6edb', ru: 'h1:dea24198ba84a1009c0f843df5bb72ba4227b63347dbb748e0c1dc5b2ef22874'}
+- id: eco-exchange-marketplace
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:5f2f0f789dd4f58cf31aa2ab8d7293d8306fee93cd6ab4a5b788723efcedbc48', ru: 'h1:c0d535525a67de8f5524539c1b0e036716efd29ebacecfca951a3b9eea69144a'}
+- id: eco-planned-items
+  at: docs/ECOSYSTEM.md
+  sha: {en: 'h1:68028687d3669f970d8d2308cc623307f025324273af3f673581f6c48a209a02', ru: 'h1:ac28d8fc8c0b7bc89a87693f4a4fda7da7215d6c88fee6df17dc71cdd92e61c9'}
+- id: med-ladder-concept
+  at: docs/MEDIA_AND_CHANNELS.md
+  sha: {en: 'h1:97a5edc6eb96f5787e573192926190b16ab8b3bc653593561a2852be8e3b5c71', ru: 'h1:c30cf39e534af3d5bb469b10d1083442163545e82dfeaeee98d2984261e3333f'}
+- id: med-one-system
+  at: docs/MEDIA_AND_CHANNELS.md
+  sha: {en: 'h1:d79965f5e1a38cdff1bab309e1e134113ae0d3b0f19f58d1fe58754194cf2c21', ru: 'h1:ed2e437a0a0d9a5bdd5d2ad2b06afb1ed5365ebb263364455e3aeaa29a9dd00c'}
+- id: med-fanout-eleven
+  at: docs/MEDIA_AND_CHANNELS.md
+  sha: {en: 'h1:bb1f36fc7bb0a34c71a228b536d34f929e86070a5e7d5b9aac1a106d363fe514', ru: 'h1:652b3c8ac507aab044b89a723f3ba1bac0352fcbaa345aed8a76f7e4cbd4cf99'}
+- id: med-pinterest
+  at: docs/MEDIA_AND_CHANNELS.md
+  sha: {en: 'h1:b61f6319ab5c45afb9ed9cf744e4edf6502f8f83a9e5388da634cfe03beffe12', ru: 'h1:6407a9877c666dd07ef28d832bad195fa2a0efbbc900d8fd150790047d5d3e49'}
+- id: med-linkedin-yield
+  at: docs/MEDIA_AND_CHANNELS.md
+  sha: {en: 'h1:4a3b727f50370167387cb1f26bd218c0deeb21d28549096fbd47b262ce0b306b', ru: 'h1:236a13df95ea9a0992b0370fe40a166117b2ac8d378f25fbbb9b5080ca181430'}
+- id: med-linkedin-contacts
+  at: docs/MEDIA_AND_CHANNELS.md
+  sha: {en: 'h1:84bbd27e5fc09446d4b43d39c4979233c67794a974407187543a1ac76e68a090', ru: 'h1:198cc1579dc451f4b7b2c78ae8ce480ad018c939a922ffddf46e4aff67bda023'}
+- id: med-tiktok-reach
+  at: docs/MEDIA_AND_CHANNELS.md
+  sha: {en: 'h1:985441a9d112aa1a8c9bcabf463e696702c4e73b852a548d6c460661a86d19b3', ru: 'h1:c04787905ab3f72e34219e04b1e6a0e5bdb57d77df5683074e788fd57628eef9'}
+- id: med-youtube-main
+  at: docs/MEDIA_AND_CHANNELS.md
+  sha: {en: 'h1:60ea629f3e330520b516a3feec4581edac43dbcfac6b1e1ee83cceb7c966e47d', ru: 'h1:2aa2e477207764d0b7ad00a41c992bf621f9346be5afbc979ab3aed106ca5796'}
+- id: med-youtube-media
+  at: docs/MEDIA_AND_CHANNELS.md
+  sha: {en: 'h1:272da58972becaa5271f5d062034d29e4f3533d9e492159f29159380f3d56a17', ru: 'h1:909e29999f5153c7eb5d21ee6245a4e441c736ae4d06a41248ddf2e674536cc6'}
+- id: med-gaps-not-launched
+  at: docs/MEDIA_AND_CHANNELS.md
+  sha: {en: 'h1:d06ff98916788c4633963bbed476fc1b695c12f1e2b24a19b2aeeee800146c02', ru: 'h1:fb2d6dfbd27c5fb1bd173548a171447c8abb10449665d37b9df56c0df65c8de1'}
+- id: med-channels-exist
+  at: docs/MEDIA_AND_CHANNELS.md
+  sha: {en: 'h1:0b749bc46f133fb878bc71258678a3e34db575cfef38cc2131a0e0a494c3e6b8', ru: 'h1:8f4773d939411f105416547cd56f6be984b336a11bd3e11a8c4ce270e1cc673a'}
+- id: rd-contacts-not-confirmed
+  at: docs/OUTREACH.md
+  sha: {en: 'h1:be80a1c3ff1fae9223d94c2ed20324d209b14ceba4ddc2d786e119b094aa9a29', ru: 'h1:900cfacaadbbe63d1d28352795194b25ed54100091becd10b57e9c2f1f5aca7f'}
+- id: tr-plasma-reproduced
+  at: docs/OUTREACH.md
+  sha: {en: 'h1:7e9164a93b6dc189124f8f3289a618d4519525fcee72254726495beb0979827f', ru: 'h1:9c197bd21867abc4af3c2791b88c9dcdc1357925d674cf53d37337d0a3db757d'}
+- id: eco-nda-materials
+  at: docs/PARTNERSHIPS_AND_TERMS.md
+  sha: {en: 'h1:3085c044b8160452b1ed11e44d6fed8b3acd077f701c94af71ee64e8756fe1c9', ru: 'h1:a7cb548e3ad4ec5837f35e3e64ece7123994465d91b58036341abeeee2badb40'}
+- id: rip-bci-report-future-article
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:3fe467838dd536d6574e7e175b4a0a8aaf53b07ce29c3cd70729c0ca1b101b6f', ru: 'h1:708c74125edf9de80cb5a33f955583e35e9aaef45b79939faa39b8fcb9cd853c'}
+- id: rip-gmsgfs-paper-facts
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:a769cf9681b5229784ff8b770caf495361716caad805ca32059f95dc26577522', ru: 'h1:7a90eb29c5762989bd4a256b47c6a487fbc025dc8234c3cba94896a52e364349'}
+- id: rip-dream-sync-paper
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:55d615967ad970eefc536d4c4db7132a5b09f615dff887a2ed671d5cc9f702b5', ru: 'h1:1d8311b09511f5293cb6440f436af3c2b184da53384959415d24b346d4bc35e4'}
+- id: rip-app-gfs
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:43502ba95ed2d0ff68d88433d80e504f8fa99ba028c3b4e8c6714b94496feb99', ru: 'h1:881055b61b7bd8d988985737c72d66ebb286790d7fb1d66c94048287c5ba4899'}
+- id: rip-app-biophotonic
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:02a4a9c344ceecb37d81afe6eba1197084f7e6a8541d5b142a5f8faeb5e05e0e', ru: 'h1:6d5fa837fa1eb05c945f52a617a681a1865ff53122bf58f461d85c8bca6a53c1'}
+- id: rip-app-fractal
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:43c491399b7a64537b52a9ce30bdc69dbc3229407ab3adce05668d63ab2ed876', ru: 'h1:f1f56c68f375d13681d86c1ab0ae7569ea36cb9b24217cc46af02ea4f449bb01'}
+- id: rip-app-inspira
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:0957eb21de7cb5365b4c4710a1bbbd633e21134fda87cb8ceb410144263444c9', ru: 'h1:7bfeb4101253f9d54c43ea6e70142fb1a9034c7b84f48571ea29d59f82aa3431'}
+- id: rip-inventors-individuals
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:266c45698db5601146895fe0f03505b482118fc43c8546dba46ddc3d5198b67a', ru: 'h1:507bc1953e2a4bdb8dc82d1e05d52d35dc86f4594784fa0e49c99c084bf59f4d'}
+- id: rip-darpa-access
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:7d4443fd37b873da2f5d9f9c4f507ff623a7542730ac62b9973832c509d56c22', ru: 'h1:56cbbbde74b8af40d74c6e86a725efb1d7ae2eadda735a8d54114c44a249eb10'}
+- id: rip-osf-yeast-prereg
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:396fba5553bed0c7425d572bb0f3e573de6b0ea08297a00f16e49d83f6420a0e', ru: 'h1:648440714911366d670001eae9dff5769c16245dab899ab22b0b7948f1841ed8'}
+- id: rip-peer-reviewed-family
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:39a858f193409317056ec26da82d859bd2c1dd5f2b5b9509b29b4ce7c38f9c55', ru: 'h1:a1189010559ffac2b2e8570e3f55e618f0835f3a1f0e6a86a0e3d3bcc4f96ca8'}
+- id: c-rejection-history-without-record
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:bb1a57582bf30a46ac6a0987b575e76a9968fbb0a4c10a6d0c44ebf99864b9b4', ru: 'h1:e5adaeedd593e29a3aa595864dcf8de21abd09417443822a62710eb2891427cd'}
+- id: rip-seven-doc-repos
+  at: docs/RESEARCH_AND_IP.md
+  sha: {en: 'h1:99cbdde697dd11834f7e350fdf578a1014031593e777b1724c2ce9042f8e6597', ru: 'h1:59cabba0adcfdec7b98a90842290ef95d3ccd276132b63cf494acbf2e58e37ef'}
+- id: eco-ip-counts
+  at: docs/VALUATION.md
+  sha: {en: 'h1:8e10e3a33292c90388093975dec269e31b0360ed0dfb30ce4ffd40a6edcfd708', ru: 'h1:19c8822882830073006727052915f6f9879560b2b995ace0c216d2dd71edc587'}
+- id: rip-tesla-accreditation
+  at: docs/VALUATION.md
+  sha: {en: 'h1:9bff6ddfa8dfb2d7ea621fa6de3c902ba5f2ff01f7c5101d9f96cd3864948c40', ru: 'h1:1c67bccfe64c5204188f37a9f91f5a1926aa8d852071285c7277988e3ef02eeb'}
+- id: rip-darpa-not-award
+  at: docs/VALUATION.md
+  sha: {en: 'h1:cda8657eaf4bcdaf8bef170cfec99945362dfee971b5b8a43e3493697aa431e9', ru: 'h1:98e6adaae084d56c650c0043a8f87e75f4f366321de3608d7248132a820685a6'}
+- id: tr-nci-cancelled-systemic
+  at: docs/VALUATION.md
+  sha: {en: 'h1:67d76c666af3c85f6b0b570fdb85ccd5b55d7faa06e861f389cbe5cbbac724da', ru: 'h1:7d99629e37273df0da5227144e837bd66003027e5b368273e3ceb3f7841d9314'}
+- id: rd-publications
+  at: docs/VALUATION.md
+  sha: {en: 'h1:8b38c730898fc7fcc0d70ab162408f5075f246160bf06d0c39368ac950fccf9f', ru: 'h1:22a5dfd313a9831cd5187e2a52efd45f22b1014a7aa1babfbe62a811501717e9'}
+- id: mfd-prices-not-like-for-like
+  at: docs/market/FINDINGS.md
+  sha: {en: 'h1:8bb7269308a5cb39012557e7a121434b9297400ba5c8642cdceca799a9a091a8', ru: 'h1:0d8932e46337c59f25251c9ea02bcbb3748c60843372895a7c42671669ca16f6'}
+- id: mcs-gap-cortical-labs
+  at: docs/market/PRODUCT_SEGMENTS.md
+  sha: {en: 'h1:9b6e78616768004d268214010fda113b92ec48b1f0928cf6baaa6a52985ea6aa', ru: 'h1:be9af0c6993c03d2f70514eb1f1807766b2d1c4a28d5f17549244086ed2e559e'}
+- id: tr-affiliate-sale
+  at: graph/MONEY_FLOW.md
+  sha: {en: 'h1:d544a69d2b8b6746e7b5639247fcdd7d4410178c5c97158d39508b76cbd7daf1', ru: 'h1:5d8e867b849099623717d86a338922022d51c6a073bf4fb15fb38683202cefdf'}
+- id: tr-daat-bank-pilot
+  at: graph/MONEY_FLOW.md
+  sha: {en: 'h1:0eae5ef38d86526db73d59eb0645a8e3f9992ccfa11d74472717a5f3114deb2d', ru: 'h1:c5b50a803dd90f8a3e13a58e88f9a3649f090008dc4fa0bde61ca4e33177d053'}
+- id: tr-nci-relevance
+  at: graph/MONEY_FLOW.md
+  sha: {en: 'h1:a8d10b6425879144bc596a5a790e07d643f444b827152dade8363355b49bd01a', ru: 'h1:87e0deb6f639fd77e7da9ce52f08fce82f717557371791f9a21125dda06acb67'}
+- id: wp-family-published-works
+  at: whitepaper/README.md
+  sha: {en: 'h1:2017530634b67b2ec5a15508b8be7c9f139403c8aec4823e2c7f1cf26b785a22', ru: 'h1:b81d0a6d3f1ad61da31aec2edaa4ab4269edb9d92241f85d37a915d0f46a15af'}
+- id: wp-rejections-4-5
+  at: whitepaper/README.md
+  sha: {en: 'h1:40bb29730bd18a41edcf22c39941a7d47a26ce705b02c3e85972bd53a28dc3aa', ru: 'h1:f8e2912afae9a29c883d4b9e2e94ff11aa143356e42bb1d56417dd18a782076b'}
+- id: wp-gmsgfs-preprint-dates
+  at: whitepaper/README.md
+  sha: {en: 'h1:ffb0ea259d9338822387ad1b26d02b177c8fe03436063aa37962f95a73c021ba', ru: 'h1:fd90dad8930b7fbed398e87a35ad1570f0aac985d8c8a2d6d204d561a0b9f299'}
+- id: wp-gmsgfs-doi
+  at: whitepaper/README.md
+  sha: {en: 'h1:dd049e6a1ce1bb1afed61b678bb16b3611ac5bb885279cd36abdcce02b38e87b', ru: 'h1:dd049e6a1ce1bb1afed61b678bb16b3611ac5bb885279cd36abdcce02b38e87b'}
+- id: wp-stanford-oxford-gmsgfs
+  at: whitepaper/README.md
+  sha: {en: 'h1:ea017ac92b82edb695cfcb818793419fc8608f4bf5599e3b43a7483ad5095393', ru: 'h1:c2499ee217ffe3857accc6af67dc6d5465775a240bb59d237b35f52d49b96aa7'}
+- id: wp-econ-scope
+  at: whitepaper/README.md
+  sha: {en: 'h1:fca7ba98afbe332af70ba070cc72513c3043370ff0ff61a821a2f26be318b121', ru: 'h1:9fe340a0add5c174a9101c917545bcb5722ab904ec1fe9e16e5895e50a88b0d2'}
+- id: wp-econ-refused-per-founder
+  at: whitepaper/README.md
+  sha: {en: 'h1:21133453b01ba5ffe5f9c2763ef1c320e354714955fc4b132c4ace3a1aac46a3', ru: 'h1:2917215fc61bfe8099dd2fbc017d0deabd5d3705f8845c91bba36316b1bad13a'}
+- id: wp-two-linked-papers
+  at: whitepaper/README.md
+  sha: {en: 'h1:82e956097998b46c08d04a2747d7b592711c12a6d74cce06fc72ef92bc101026', ru: 'h1:11341aab1e3db8fd887506ca88e9d501e28c4b86240c266a6df23df7db1542f1'}
+- id: wp-dream-sync-facts
+  at: whitepaper/README.md
+  sha: {en: 'h1:5fa6e322565468c8393f532386bce3e9f96b9d904a0a89c9c1448fc510d5aa39', ru: 'h1:b31e63a21bf070948d1e6582b489076b5d820de38d8ebaea06008ff240aae9e9'}
+- id: wp-pdfs-not-committed
+  at: whitepaper/README.md
+  sha: {en: 'h1:8b171f0fca8f41798def1819385cfe913f7c14b4c34dc2d76574349a993b3ded', ru: 'h1:d1cff87468c8673d58777249ea9160b5cd0ab199dcfc1d320e05113a1c9f8cd0'}
+- id: wp-row-7-econ
+  at: whitepaper/README.md
+  sha: {en: 'h1:3442f246c4fa12b49d8dd5439ea176061d5efc07765543d5e404e13e7203a7cf', ru: 'h1:bd66b8a9dd1815df7fd3433305f102487345f405aa179897b7a55c023e7abcb7'}
+- id: wp-abstract-transfer
+  at: whitepaper/README.md
+  sha: {en: 'h1:6534e6dfd9578d4ad500110b4b4102ab8f908d2c5c6fab6c65f52297d7090689', ru: 'h1:6be856b17a9d1a13e01c9ee3df5db8e6367a9cb62cbf32babbe07bc4288afb1b'}
+- id: wp-neurointerface-not-bci
+  at: whitepaper/README.md
+  sha: {en: 'h1:eb40f112e2930f3d4f9ed104f8450c8f99c489602499f211e386df56fc7cb615', ru: 'h1:582a03897dd5bd776431e863b2d4c929a7f137c218bbe065006dbed0593c4b09'}
+- id: wp-mental-object
+  at: whitepaper/README.md
+  sha: {en: 'h1:8dede496c0ce00a4e0d1a6047447087d8762ceea3106477415b74f549239c9c2', ru: 'h1:5c1695deae74c5ddcef9f174942c5c77ead2079a06caad6ca4adc37a1fb4465e'}
+- id: wp-civilizational-vision
+  at: whitepaper/README.md
+  sha: {en: 'h1:a967dacbc557812e31f4aee18b23de55ce9b373f77017ea135ed998ed17b8734', ru: 'h1:42265a75756c223a17037f18e882a77d8d5390aa59ecac87d3923d1919ff2d08'}
+- id: wp-commercial-translation-rule
+  at: whitepaper/README.md
+  sha: {en: 'h1:0f3832233e3b2e52b4ee8a89c6f827f9d7b7703162b74fcf33f3ef796e85bcc2', ru: 'h1:b5284ef0982aa0cb51245bea8b5eb6919148b9c79bf41a4bec37b768db13000f'}
+statements:
+- id: s-rd-preliminary-no-clinical
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: patent entries are applications, not patents.'
+- id: s-rd-kz-since-2017
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:era-2017-founding.founded-2017-owner-statement
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:15be2ec0ff166d1d6dbc7b75c73a3d40b610513083e1ccac473c27a5b7cd7eb8', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: since 2017.'
+  - rel: relies_on
+    target: memory:asrp-ecosystem-map.uk-reinstatement-claim
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:efa24c71fe71381c0bb55b45941f38787b6c66c7969c698532bb017b0ffd4764', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: UK entity reinstatement only.'
+- id: s-rd-registry-14-studies
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:research-hub.registry-14-studies
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ced1977041407b35e53301c580b9e94d6b83e7c3388d37d0ce2c1fed9b476066', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:research-hub.registry-8-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e24d653f4a0e7c04bca88f9894292c803f7a731decef880f5886bd9b42ecbf74', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: 8 families.'
+  - rel: relies_on
+    target: memory:research-hub.registry-5-public-studies
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ac429aa6c2c1f6046900c5e79e74e8be178d1704e7e45b7041f784626abcdd10', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: 5 with a public repository.'
+- id: s-rd-publications-11
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:research-hub.registry-10-dois
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4fd4a1e316f46e738e668dcd2b400ed21a631e2c56b78a7f4ea156bde143ea96', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rd-patents-7
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rd-copyrights-3
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:us-copyrights.hub-three-related
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:aeb789f2faf1278f5af317516237b315c4553bf456bc81f83de896d861dedd0a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: 3 US copyright registrations, works not patents.'
+- id: mc-c13-readme
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:denis-banchenko.role-founder-ceo
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:35ced5a50e041f9f6beb76f109538f0c565161d54b9c9b4058abe13927072bb3', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rd-pct-withdrawn
+  at: README.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:kazpatent.pct-deemed-withdrawn-2026-05-12
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f01d25ce27c2fbef86d1e49754a237e6f761d369e9ffa0b68d0282c8658f393e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: mc-c12-readme
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:us-copyrights.hub-three-related
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:aeb789f2faf1278f5af317516237b315c4553bf456bc81f83de896d861dedd0a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: mc-c07-readme
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:research-hub.registry-10-dois
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4fd4a1e316f46e738e668dcd2b400ed21a631e2c56b78a7f4ea156bde143ea96', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rd-accreditation-dates
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:tesla-business-program.accredited-2025-08-22
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c32b3371e1f243535fa5f84f2d4144599c032ba536a3defcd34be8b4fd169967', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: Tesla Business Program date 22 Aug 2025.'
+- id: s-rd-doe-inferred-read
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: memory:doe-los-alamos.c22-first-reader
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cd601b5920e4db834cef78a765542d69f3204bc088610527e7ca4a80e022d28a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rd-gms-binds
+  at: docs/ECOSYSTEM.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:gms.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:73a295eb4f77bb4ad6b76e47dafc61e036b324cf17aaaafd17919331a1dfe548', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rd-two-planned-preregs
+  at: README.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:hyperbolic-fish-caviar.hub-readme-declared
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5b01ba2fa4d6f423a68f20883e024e92527fe1ead814627f53b58e4a61aff687', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rd-gfs-desc
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:gfs.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:304ea7f1304a5285e6cc6786ba7214bb87edbf044e389d8487314bfc4473a631', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rd-bfs-desc
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:copyright-txu002116250.public-record
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1d57a4d1e7778434694e1ab78134b29c29895a631531f7b87624e81c3c842c22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: US Copyright TXu002116250, not a patent.'
+- id: s-rd-inspira-no-superiority
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: memory:pub-inspira-x-validation.c18-design
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:474f0c18658caed069562897752ac336d4f55b70e82ae6bbadb98e8a5dec742a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:inspira-x.k-3
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:29ceb9a033f5bf0d3b94a834efa9e69b7952c137bc2ec73c16b66df0c9975425', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: efficacy not established; superiority follows from no comparison.'
+- id: s-rd-uap-status
+  at: docs/ECOSYSTEM.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:uap-reverse-engineering.s-uap-1
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:94565cbcc89152802e8c519f51bbc761e1825b07b25b95fb1771f5a1a755ffeb', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rd-plasma-status
+  at: docs/ECOSYSTEM.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:hyperbolic-blood-plasma.s-blp-3
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7c73e10b8241bc788035acbf1d77677f89c4b720e433cfc834253fb0d1dce4c6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rd-plasma-not-measured
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:hyperbolic-blood-plasma.k-direct-measurement-absent
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: hyperbolic-blood-plasma:p-direct-measurement-absent
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: 'h1:c4bca1395b5b648f5b913dfc274906f1cfe046beaaee7bef46891ed8d3fd3811'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rd-agri-status
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:hyperbolic-agricultural.k-thesis
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: hyperbolic-agricultural:t-main
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: 'h1:7ef357517ae9464c6120ee07fb26afb779b76b88ce9bc6653538f19d8a04d605'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rd-yeast-status
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:hyperbolic-saccharomyces.k-status-preliminary
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: effect not yet reproducible.'
+  - rel: relies_on
+    target: hyperbolic-saccharomyces:p-status-preliminary
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da', ru: 'h1:f0851032dfcd90edf669093553417d439b3c3f2533a2335cb18afdb4c7e0378a'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: effect not yet reproducible.'
+  - rel: relies_on
+    target: memory:hyperbolic-saccharomyces.osf-registration-2026-04-04
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:09de58fe90e0cc69809fbdfdf66e808a618519442efea61bc4393a66732466c9', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: OSF registered.'
+- id: s-rd-inspira-self-published
+  at: docs/RESEARCH_AND_IP.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:pub-inspira-x-validation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:56452d56a40a34e3086029a48a75665ff298993c3a9639a4934e4b81a9a1f58a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rd-gmsgfs-published
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: journal and January 2025, not RG id.'
+- id: s-rd-gmsgfs-doi-osf
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: memory:pub-gms-gfs-whitepaper.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:63de3863b5915d1d410961fd5351c7af2539d48635f528992c8dd4e7a6cd110a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rd-dreamsync-published
+  at: docs/RESEARCH_AND_IP.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rd-seven-applications
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rd-filed-by-individuals
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.filed-by-individuals-no-assignment
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ca691fcf137f0c12cf24d82733a39f09b90f27dee7de971a53c27075a73de33e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rd-app-gfs
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: application number, not its GFS assignment.'
+- id: s-rd-app-inspira
+  at: docs/RESEARCH_AND_IP.md
+  kind: number
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:inspira-x.kz-2025-0914-1-filing-open
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:44b47ae7d974156cc9489b62d950bfb9155c72c2266836792a84a26496e4b6f6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: number KZ 2025/0914.1, not 399693.'
+- id: s-rd-yeast-osf-jgt3h
+  at: docs/RESEARCH_AND_IP.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: memory:hyperbolic-field.osf-jgt3h-live-2026-11-20
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9da9a00098cdea7dc6117bdbd59a698e585bde543b64fe9a86f5c0c5711b58e6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:hyperbolic-saccharomyces.k-thesis
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:48f0bc360d68da0055b3b39108499aec5110db6c6ae47d84530e05b676909afa', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rd-valuation-no-customer
+  at: README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: no patent granted, 7 applications.'
+- id: s-eco-patents-7
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: 7 applications in 6 families.'
+  - rel: relies_on
+    target: memory:kazpatent.filed-by-individuals-no-assignment
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ca691fcf137f0c12cf24d82733a39f09b90f27dee7de971a53c27075a73de33e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: filed by ASRP researchers as individuals.'
+- id: s-eco-copyrights-drift-report
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:us-copyrights.hub-three-related
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:aeb789f2faf1278f5af317516237b315c4553bf456bc81f83de896d861dedd0a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: 3 copyright registrations, not the drift report.'
+- id: s-eco-journal-not-peer-documented
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-science.self-published-journal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-eco-journal-desc
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-science.self-published-journal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-eco-gfs-desc
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:gfs.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:304ea7f1304a5285e6cc6786ba7214bb87edbf044e389d8487314bfc4473a631', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-eco-bfs-desc
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:copyright-txu002116250.public-record
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1d57a4d1e7778434694e1ab78134b29c29895a631531f7b87624e81c3c842c22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: US Copyright TXu002116250, not a patent.'
+- id: s-eco-inspira-no-superiority
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: memory:pub-inspira-x-validation.c18-design
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:474f0c18658caed069562897752ac336d4f55b70e82ae6bbadb98e8a5dec742a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:inspira-x.k-3
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:29ceb9a033f5bf0d3b94a834efa9e69b7952c137bc2ec73c16b66df0c9975425', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: efficacy not established; superiority follows from no comparison.'
+- id: s-eco-daat-product
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:daat-crystal.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:874cc874aa51bacbed6e36deff956775df77b711255dee2e037f3f3e493f9e3d', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: crystal + Inspira-X + neurointerface stack.'
+- id: s-eco-registry-counts
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:research-hub.registry-14-studies
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ced1977041407b35e53301c580b9e94d6b83e7c3388d37d0ce2c1fed9b476066', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:research-hub.registry-8-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e24d653f4a0e7c04bca88f9894292c803f7a731decef880f5886bd9b42ecbf74', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: 8 families.'
+  - rel: relies_on
+    target: memory:research-hub.registry-5-public-studies
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ac429aa6c2c1f6046900c5e79e74e8be178d1704e7e45b7041f784626abcdd10', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: 5 public of the studies.'
+- id: s-eco-uap-status
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:uap-reverse-engineering.k-no-validation
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:799e9711ff9ca6f5afff237325f02ecb2ad3c8b38993f33265a465391cf0435a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:uap-reverse-engineering.s-uap-1
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:94565cbcc89152802e8c519f51bbc761e1825b07b25b95fb1771f5a1a755ffeb', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: one descriptive pilot session.'
+- id: s-eco-plasma-status
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:hyperbolic-blood-plasma.s-blp-3
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7c73e10b8241bc788035acbf1d77677f89c4b720e433cfc834253fb0d1dce4c6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: best result suggestive but inconclusive.'
+  - rel: announces
+    target: memory:hyperbolic-blood-plasma.k-thesis
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6b8b78638debbfd7270b8de69ca424fe40163d7e7b9c5b8b29b1c85c4df89e13', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-eco-plasma-not-measured
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:hyperbolic-blood-plasma.k-direct-measurement-absent
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: hyperbolic-blood-plasma:p-direct-measurement-absent
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: 'h1:c4bca1395b5b648f5b913dfc274906f1cfe046beaaee7bef46891ed8d3fd3811'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-eco-agri-status
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:hyperbolic-agricultural.k-thesis
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: hyperbolic-agricultural:t-main
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: 'h1:7ef357517ae9464c6120ee07fb26afb779b76b88ce9bc6653538f19d8a04d605'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-eco-yeast-status
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:hyperbolic-saccharomyces.k-status-preliminary
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: effect not yet reproducible.'
+  - rel: relies_on
+    target: hyperbolic-saccharomyces:p-status-preliminary
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da', ru: 'h1:f0851032dfcd90edf669093553417d439b3c3f2533a2335cb18afdb4c7e0378a'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: effect not yet reproducible.'
+- id: s-eco-caviar-prereg
+  at: docs/ECOSYSTEM.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:hyperbolic-fish-caviar.hub-readme-declared
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5b01ba2fa4d6f423a68f20883e024e92527fe1ead814627f53b58e4a61aff687', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-eco-four-repos-public
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:research-hub.registry-5-public-studies
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ac429aa6c2c1f6046900c5e79e74e8be178d1704e7e45b7041f784626abcdd10', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-eco-yeast-osf-link
+  at: docs/ECOSYSTEM.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: memory:hyperbolic-field.osf-jgt3h-live-2026-11-20
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9da9a00098cdea7dc6117bdbd59a698e585bde543b64fe9a86f5c0c5711b58e6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-legal-pnir-2024
+  at: docs/LEGAL_ENTITIES.md
+  kind: number
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:asrp.ror-id
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3fcdc886c451ac0b5bbce8cb91ebd655f29667f7bf38584d65362fd6a57c75ca', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: Baikonur, Kazakhstan, established 2024.'
+- id: s-legal-patents-7-6-not-granted
+  at: docs/LEGAL_ENTITIES.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: 7 applications, 6 families, PCT withdrawn.'
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: none granted.'
+- id: s-legal-no-assignment
+  at: docs/LEGAL_ENTITIES.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.filed-by-individuals-no-assignment
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ca691fcf137f0c12cf24d82733a39f09b90f27dee7de971a53c27075a73de33e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-med-press-external
+  at: docs/MEDIA_AND_CHANNELS.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media.press-archive-61-entries-2026-12-14
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25ec2b26badb88bc6b39ccc833770ceb85f383c2b03c14269d4b5d3f65c2da1d', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: external outlets have published on ASRP topics.'
+- id: s-med-press-dream-economy
+  at: docs/MEDIA_AND_CHANNELS.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:gfs.media-precursor-2024-06-10
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cb8866e6cd1825b087c2352fbce6a11b5efa91b4b5c1287108aebd76e319a97f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: external press piece on dream economy, global markets.'
+- id: s-med-press-pet-project
+  at: docs/MEDIA_AND_CHANNELS.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: memory:astanahub-asrp-blog-posts.what
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8fa90534bdddd9b17d6fea7d8198097a4f7df20a5e49200db18fe01cc1888375', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-tz-paper-gmsgfs-rg
+  at: docs/MONEY_ENGINE_TZ.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:63de3863b5915d1d410961fd5351c7af2539d48635f528992c8dd4e7a6cd110a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-tz-aif-cocoa
+  at: docs/MONEY_ENGINE_TZ.md
+  kind: number
+  basis: missing
+  grounds:
+  - rel: cites
+    target: memory:public-claims.cocoa-shares-90-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7cf212c52038f2fdc446b60aa618472ea703983174ec1e4213b8c162ad65684d', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-out-nswc-repos-sent
+  at: docs/OUTREACH.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: memory:uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9d1bd9513a3f1f2f88ccda101e10bfd0905b36109fc343ff973af192f1d2b664', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: memory:hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a61d5c19fb424ec281e532c35170217d060ea706ef7cdcc6d65eb0aa3e8776b6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-out-effects-reproducible
+  at: docs/OUTREACH.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: memory:hyperbolic-field-theory.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:45c389f6b882032535d7f7362d6de7460f4ff03a319255f04e2be25fdf87676b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: memory:hyperbolic-blood-plasma.c19-claim
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: qualifies
+    target: memory:hyperbolic-blood-plasma.k-direct-measurement-absent
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: contradicts
+    target: memory:hyperbolic-blood-plasma.k-best-llm-run-confounded
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9fb53dcbef067316e5281b9f5175de0ed5f1caf7f0ebc946054130b0a70aa2a2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: memory:hyperbolic-field.no-independent-replication
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3399e29039d2bfa614bb21503bac3a348841de7cdd8e8d834497a4ef34834c8b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-out-stanford-no-response
+  at: docs/OUTREACH.md
+  kind: number
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:stanford-nolan.c22-admin-handoff
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c030eab096fdae06903a2bbe8029f76cae038c8d73a2be9e6cf905d28ab7e504', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: no response documented.'
+- id: s-out-plasma-repo-public
+  at: docs/OUTREACH.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a61d5c19fb424ec281e532c35170217d060ea706ef7cdcc6d65eb0aa3e8776b6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-part-journal-peer-review
+  at: docs/PARTNERSHIPS_AND_TERMS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: memory:asrp-science.self-published-journal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:public-claims.journal-peer-reviewed
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c2a47a3c1d08a3605f129fd11fe72b782eee41e5796c3f76d40dfe75eb0e3611', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: journal with peer review.'
+- id: s-part-7-patent-apps
+  at: docs/PARTNERSHIPS_AND_TERMS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: 7 patent applications exist.'
+  - rel: relies_on
+    target: memory:kazpatent.filed-by-individuals-no-assignment
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ca691fcf137f0c12cf24d82733a39f09b90f27dee7de971a53c27075a73de33e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: filed by individual inventors.'
+- id: s-pmp-art-patent-pct-withdrawn
+  at: docs/PATHS_TO_MONEY_PRODUCTS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.pct-deemed-withdrawn-2026-05-12
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f01d25ce27c2fbef86d1e49754a237e6f761d369e9ffa0b68d0282c8658f393e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: PCT deemed withdrawn May 2026.'
+- id: s-pmp-drift-patent
+  at: docs/PATHS_TO_MONEY_PRODUCTS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:drift-patent.application-number
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:51e2c0f59f828016c65f7ada9f5ca57bc0ead8d61654dd30e71f24b04cd83356', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: application number KZ 2026/0347.1.'
+  - rel: announces
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-pmp-fashion-patent-1095
+  at: docs/PATHS_TO_MONEY_PRODUCTS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: application KZ 2025/1095.1.'
+- id: s-pmp-daat-patents
+  at: docs/PATHS_TO_MONEY_PRODUCTS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: both application numbers.'
+- id: s-pmp-gms-banchenko-market-def
+  at: docs/PATHS_TO_MONEY_PRODUCTS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:banchenko-market.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e4ff79b52a2bea9e6387f30023c95701daba2309750be36f670375890f9bd106', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: name and subject of the market concept.'
+- id: s-pmp-gms-five-components-live
+  at: docs/PATHS_TO_MONEY_PRODUCTS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: memory:gfs.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:304ea7f1304a5285e6cc6786ba7214bb87edbf044e389d8487314bfc4473a631', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-pmr-uap-proven-capability
+  at: docs/PATHS_TO_MONEY_RESEARCH.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: memory:uap-reverse-engineering.k-no-validation
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:799e9711ff9ca6f5afff237325f02ecb2ad3c8b38993f33265a465391cf0435a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:uap-reverse-engineering.k-thesis
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:31fb81b9b97474185b5d77bbff0899d3c6991e1ed0acec4953fcf24d042aa943', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-pmr-uap-ecp-session
+  at: docs/PATHS_TO_MONEY_RESEARCH.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:ecp-2026-04-04-session.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0fa476f77a7344a812367c0a5a60fd585666d1db310a62d861475e45b3516c0c', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: existence of the ECP-2026-04-04 session.'
+  - rel: qualifies
+    target: memory:uap-reverse-engineering.s-uap-1
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:94565cbcc89152802e8c519f51bbc761e1825b07b25b95fb1771f5a1a755ffeb', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-pmr-doe-read-repo
+  at: docs/PATHS_TO_MONEY_RESEARCH.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: memory:doe-los-alamos.c22-first-reader
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cd601b5920e4db834cef78a765542d69f3204bc088610527e7ca4a80e022d28a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-pmr-plasma-coagulation-protocols
+  at: docs/PATHS_TO_MONEY_RESEARCH.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: memory:hyperbolic-blood-plasma.k-direct-measurement-absent
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-pmr-plasma-repo-published
+  at: docs/PATHS_TO_MONEY_RESEARCH.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a61d5c19fb424ec281e532c35170217d060ea706ef7cdcc6d65eb0aa3e8776b6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: public repository; not unification.'
+- id: s-pmr-clot-phenotypes-reproducible
+  at: docs/PATHS_TO_MONEY_RESEARCH.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: memory:hyperbolic-blood-plasma.k-image-metrics-not-a-test
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e0e466521cb70b6a4f0ef86fb25698f0d8eaeab3ecccaac3082c88d54b8a7705', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-chrono-regulatory.self-verdict-not-proof
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9c10b9d1862d080e99f0e3768d1503a9c2945a2727c74a12ded24d0257b38bce', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:hyperbolic-blood-plasma.c19-claim
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: reproducible coagulation change; no figures.'
+  - rel: contradicts
+    target: memory:hyperbolic-blood-plasma.k-best-llm-run-confounded
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9fb53dcbef067316e5281b9f5175de0ed5f1caf7f0ebc946054130b0a70aa2a2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: memory:hyperbolic-field.no-independent-replication
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3399e29039d2bfa614bb21503bac3a348841de7cdd8e8d834497a4ef34834c8b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-pmr-3d-time-framework
+  at: docs/PATHS_TO_MONEY_RESEARCH.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:three-dimensional-time.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2809709e3e28427411734000e273e09596ae8da2a50be1eeb9b1637177b0ddfd', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: external three-dimensional time framework; not peer review.'
+  - rel: relies_on
+    target: memory:three-dimensional-time.kletetschka-doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f7fea8b420a2253ea4a6d8a31871bf35c5529f651f2087f33df867637b8c6568', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: external three-dimensional time framework; not peer review.'
+- id: s-pmr-agri-increases-yield
+  at: docs/PATHS_TO_MONEY_RESEARCH.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: memory:hyperbolic-agricultural.c21-no-results
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:60b29df9deb9c9808d7efc345263e1b61198d5c1be3e02ae0ae1660dd9eaa916', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: memory:hyperbolic-agricultural.k-no-rct-data
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:hyperbolic-agricultural.c21-claim
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: early Day-4 data only; not yield effect.'
+  - rel: contradicts
+    target: memory:hyperbolic-agricultural.s-agr-1
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e8288555dcf33633c4afb5ef9dd53e5f916e7172238ce00d1addc474681135f7', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-pmr-agri-trials-ongoing-double-blind
+  at: docs/PATHS_TO_MONEY_RESEARCH.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: memory:hyperbolic-agricultural.c21-no-results
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:60b29df9deb9c9808d7efc345263e1b61198d5c1be3e02ae0ae1660dd9eaa916', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: memory:hyperbolic-agricultural.k-thesis
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:hyperbolic-agricultural.c21-claim
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: live double-blind field trials.'
+- id: s-pmr-gfs-bot-required
+  at: docs/PATHS_TO_MONEY_RESEARCH.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:gfs.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:304ea7f1304a5285e6cc6786ba7214bb87edbf044e389d8487314bfc4473a631', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: GFS uses dream and biosensor input.'
+- id: s-pmr-gfs-patent-not-granted
+  at: docs/PATHS_TO_MONEY_RESEARCH.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: application not granted.'
+- id: s-rec-science-no-board-issn
+  at: docs/RECOMMENDATIONS.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-science.site-no-editorial-pages
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3c0a995f1cede868e2a99f40a04ab013737463cf79f5e1ec1f2f0ee57b8f0d21', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: no editorial-board page.'
+  - rel: relies_on
+    target: memory:asrp-science.self-published-journal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: no ISSN (as of 2026-07).'
+- id: s-rip-publications-family
+  at: docs/RESEARCH_AND_IP.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:research-hub.registry-10-dois
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4fd4a1e316f46e738e668dcd2b400ed21a631e2c56b78a7f4ea156bde143ea96', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rip-inspira-self-published
+  at: docs/RESEARCH_AND_IP.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:pub-inspira-x-validation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:56452d56a40a34e3086029a48a75665ff298993c3a9639a4934e4b81a9a1f58a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rip-publications-11-10-doi
+  at: docs/RESEARCH_AND_IP.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:research-hub.registry-10-dois
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4fd4a1e316f46e738e668dcd2b400ed21a631e2c56b78a7f4ea156bde143ea96', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rip-gmsgfs-title
+  at: docs/RESEARCH_AND_IP.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rip-gmsgfs-doi-osf
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: memory:pub-gms-gfs-whitepaper.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:63de3863b5915d1d410961fd5351c7af2539d48635f528992c8dd4e7a6cd110a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rip-econ-paper
+  at: docs/RESEARCH_AND_IP.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8bcca664eced6111066ad79fcaec6e47ad10fbecf5284d2b41a06bb2abae059e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rip-econ-blockchain-model
+  at: docs/RESEARCH_AND_IP.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rip-dreamsync-paper
+  at: docs/RESEARCH_AND_IP.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rip-seven-applications
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rip-pct-withdrawn
+  at: docs/RESEARCH_AND_IP.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:kazpatent.pct-deemed-withdrawn-2026-05-12
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f01d25ce27c2fbef86d1e49754a237e6f761d369e9ffa0b68d0282c8658f393e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rip-none-granted
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rip-filed-by-individuals
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.filed-by-individuals-no-assignment
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ca691fcf137f0c12cf24d82733a39f09b90f27dee7de971a53c27075a73de33e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rip-app-drift
+  at: docs/RESEARCH_AND_IP.md
+  kind: number
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:drift-patent.application-number
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:51e2c0f59f828016c65f7ada9f5ca57bc0ead8d61654dd30e71f24b04cd83356', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: application number, not incoming number.'
+  - rel: announces
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-rip-app-art-fees
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.pct-deemed-withdrawn-2026-05-12
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f01d25ce27c2fbef86d1e49754a237e6f761d369e9ffa0b68d0282c8658f393e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: deemed withdrawal and date; not unpaid fees.'
+- id: s-rip-bfs-copyright
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: memory:copyright-txu002116250.public-record
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1d57a4d1e7778434694e1ab78134b29c29895a631531f7b87624e81c3c842c22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:us-copyrights.not-a-patent
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:64b53a0b2c88c1cccf62fd65a09850c42d33b8f4418af47a06a6f3679419ae5f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rip-tesla-registration
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:tesla-business-program.accredited-2025-08-22
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c32b3371e1f243535fa5f84f2d4144599c032ba536a3defcd34be8b4fd169967', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: programme membership; not the registered entity.'
+- id: mc-c08-research-and-ip
+  at: docs/RESEARCH_AND_IP.md
+  kind: number
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rip-copyright-registrations
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:copyright-txu002114560.registration
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5f8abb0e58ecec1dbadced2bd01580ce0e6ef5526d64d9c77b12516e85ba64dd', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: Global Foresight System registration, not count.'
+  - rel: relies_on
+    target: memory:us-copyrights.hub-three-related
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:aeb789f2faf1278f5af317516237b315c4553bf456bc81f83de896d861dedd0a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-rip-inspira-exam-date
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:inspira-x.kz-2025-0914-1-filing-open
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:44b47ae7d974156cc9489b62d950bfb9155c72c2266836792a84a26496e4b6f6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: formal examination passed.'
+- id: s-rip-bfs-date
+  at: docs/RESEARCH_AND_IP.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:body-food-system.first-appearance
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c854b1fae21a353d396d3e5d2ceced728c710a3aa57600d8b104a6219decd0a2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: registration date.'
+  - rel: relies_on
+    target: memory:us-copyrights.four-registrations
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7fe2baa6396cab61ca1e3704a07c3000196b2cffbe447f950699cfbeec252fbf', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: registration date.'
+- id: s-tm-pitch-doubling
+  at: docs/TARGET_MARKETS.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: memory:hyperbolic-field-theory.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:45c389f6b882032535d7f7362d6de7460f4ff03a319255f04e2be25fdf87676b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-tm-cognitive-stack
+  at: docs/TARGET_MARKETS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:daat-crystal.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:874cc874aa51bacbed6e36deff956775df77b711255dee2e037f3f3e493f9e3d', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: composition of the stack.'
+- id: s-team-founder-cbe
+  at: docs/TEAM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:valeria-ovseannicova.role-founder-cbe
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5af39c26794d835f7792083073ba1924fa82edb74d97bbf6160c06d4219a4a18', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-team-founder-ceo
+  at: docs/TEAM.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:denis-banchenko.role-founder-ceo
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:35ced5a50e041f9f6beb76f109538f0c565161d54b9c9b4058abe13927072bb3', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-tr-doe-first-reader
+  at: docs/TRACK_RECORD.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: memory:doe-los-alamos.c22-first-reader
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cd601b5920e4db834cef78a765542d69f3204bc088610527e7ca4a80e022d28a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-tr-plasma-protocol-reproduced
+  at: docs/TRACK_RECORD.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a61d5c19fb424ec281e532c35170217d060ea706ef7cdcc6d65eb0aa3e8776b6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:hyperbolic-blood-plasma.s-blp-1
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ef11fd1ca5ddf19d760a8e678f51bf9a8bc8ecb606abb3d690ce70edacd67d08', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: raw data exist; not who reproduced the protocol.'
+- id: s-tr-agri-day4-signal
+  at: docs/TRACK_RECORD.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: memory:hyperbolic-agricultural.c21-no-results
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:60b29df9deb9c9808d7efc345263e1b61198d5c1be3e02ae0ae1660dd9eaa916', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:hyperbolic-agricultural.c21-claim
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: double-blind Day-4 data; not field trials.'
+  - rel: qualifies
+    target: memory:hyperbolic-agricultural.c21-pilot
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:065a79f95a23ee7558f52d75686eb58c6285b84eb86a5a43deaa367e0a39a8e7', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-tr-agri-soy-yield-projection
+  at: docs/TRACK_RECORD.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: hyperbolic-agricultural:p-motivation
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:a6ffff922c87da805a6963ddf4f0dafbee41b7a302fe5aa7f83850db1f31347f', ru: 'h1:293cf9c3c54c55dfc603cc029060a8f631b454968cde574d5b8cf7fc25aac10c'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: yield +10-25% as target; not soybean or people.'
+- id: s-tr-chernobrov-archive-crossref
+  at: docs/TRACK_RECORD.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:uap-reverse-engineering.tracks-eleven
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e003b282cb276173e629174e0d6dcab6b31c35accadbc6c91520c6b9c0238530', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: archive exists; not instruments or cross-referencing.'
+- id: s-tr-gfs-theta-berlin
+  at: docs/TRACK_RECORD.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:theta-hackathon-berlin.gfs-presented-2025-09-11
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c1fe2a60ff38ead8af8c7c3f5db18429449d7da2b28418185b30149d59b689dc', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:asrp-tech.events-page-gfs-hackathon-demonstration
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a7a130cbf2021f61dcd7b029df1d58cc21cb816269d14ed7f47f5c876a3fd791', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-letter-asrp-established-2017
+  at: docs/TUTTLE_LETTER_DRAFT.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:era-2017-founding.founded-2017-owner-statement
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:15be2ec0ff166d1d6dbc7b75c73a3d40b610513083e1ccac473c27a5b7cd7eb8', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: 2017 founding only; not US registration.'
+- id: s-letter-research-programs
+  at: docs/TUTTLE_LETTER_DRAFT.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:uap-reverse-engineering.k-thesis
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:31fb81b9b97474185b5d77bbff0899d3c6991e1ed0acec4953fcf24d042aa943', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: qualifies
+    target: memory:uap-reverse-engineering.k-no-validation
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:799e9711ff9ca6f5afff237325f02ecb2ad3c8b38993f33265a465391cf0435a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-letter-own-journal
+  at: docs/TUTTLE_LETTER_DRAFT.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-science.self-published-journal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-letter-five-public-repos
+  at: docs/TUTTLE_LETTER_DRAFT.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: announces
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-val-no-patent-no-customer
+  at: docs/VALUATION.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: patent part only; not customers.'
+- id: s-val-no-revenue
+  at: docs/VALUATION.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: patent part only.'
+- id: s-val-crawl-journal-3-articles
+  at: docs/VALUATION.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-science.three-doi-articles
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:717226493986ba2ca35fa846ee57586f3b7ab30c13ce307cf6539f6e4c73b2a5', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: count of 3 articles only.'
+- id: s-val-banchenko-market-paper
+  at: docs/VALUATION.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8bcca664eced6111066ad79fcaec6e47ad10fbecf5284d2b41a06bb2abae059e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:pub-banchenko-market.published-2023-08
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0b00a9130978840423f80c40929c9d350c9414b1897bccbdae58013698951726', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: paper and DOI; not what it defines.'
+  - rel: qualifies
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-val-gmsgfs-paper-peer-reviewed
+  at: docs/VALUATION.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-val-aif-interview
+  at: docs/VALUATION.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:gfs.media-precursor-2024-06-10
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cb8866e6cd1825b087c2352fbce6a11b5efa91b4b5c1287108aebd76e319a97f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-val-cocoa-90
+  at: docs/VALUATION.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: memory:public-claims.cocoa-shares-90-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7cf212c52038f2fdc446b60aa618472ea703983174ec1e4213b8c162ad65684d', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-val-no-token-no-exchange
+  at: docs/VALUATION.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-nft-proposal-not-deployed
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:7a66645e7e192251a406baa0319e1feb8cfc5bfaee835e4b5c07d516ad2d0221', ru: 'h1:437c546ce12fe59a1062c52557f036f74728a0a74d7c4300bcd945ce2fd8dd1e'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: no deployed marketplace; not token issuance.'
+- id: s-val-market-exists
+  at: docs/VALUATION.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: research-hub:f-p1-dream-sync-nft-nft-proposal-not-deployed
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:7a66645e7e192251a406baa0319e1feb8cfc5bfaee835e4b5c07d516ad2d0221', ru: 'h1:437c546ce12fe59a1062c52557f036f74728a0a74d7c4300bcd945ce2fd8dd1e'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-val-journal-peer-review-infra
+  at: docs/VALUATION.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: memory:asrp-science.self-published-journal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-val-journal-doi-prefix
+  at: docs/VALUATION.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-llc-florida.crossref-prefix
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7a780b2d90b0af6870b12534201fd66fe0fe20575abd01bdb2aef9474aa833aa', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:asrp-science.crossref-records-typed-dataset
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:36294d1db864e1ae524b20114c11fe6bbc35b39e5136b2e133c69eb588405e22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-val-replication-talks
+  at: docs/VALUATION.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: memory:stanford-nolan.c22-admin-handoff
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c030eab096fdae06903a2bbe8029f76cae038c8d73a2be9e6cf905d28ab7e504', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-val-patents-pending
+  at: docs/VALUATION.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: memory:kazpatent.pct-deemed-withdrawn-2026-05-12
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f01d25ce27c2fbef86d1e49754a237e6f761d369e9ffa0b68d0282c8658f393e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-mkt-journal-3-articles
+  at: docs/market/DIRECTION_DEBATES.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-science.three-doi-articles
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:717226493986ba2ca35fa846ee57586f3b7ab30c13ce307cf6539f6e4c73b2a5', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-mkt-caviar-planned
+  at: docs/market/DIRECTION_DEBATES.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:hyperbolic-fish-caviar.hub-readme-declared
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5b01ba2fa4d6f423a68f20883e024e92527fe1ead814627f53b58e4a61aff687', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: planned; "not started" not stated.'
+- id: s-mkt-exchange-not-live
+  at: docs/market/DIRECTION_DEBATES.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-nft-proposal-not-deployed
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:7a66645e7e192251a406baa0319e1feb8cfc5bfaee835e4b5c07d516ad2d0221', ru: 'h1:437c546ce12fe59a1062c52557f036f74728a0a74d7c4300bcd945ce2fd8dd1e'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: no deployed marketplace; not token issuance.'
+- id: s-mkt-token-launch-only
+  at: docs/market/PRODUCT_SEGMENTS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: research-hub:f-p1-dream-sync-nft-nft-proposal-not-deployed
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:7a66645e7e192251a406baa0319e1feb8cfc5bfaee835e4b5c07d516ad2d0221', ru: 'h1:437c546ce12fe59a1062c52557f036f74728a0a74d7c4300bcd945ce2fd8dd1e'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: no deployed marketplace; not token sales.'
+- id: s-mkt-agri-lab-stage
+  at: docs/market/VALUATION_RECONCILIATION.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:hyperbolic-agricultural.c21-no-results
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:60b29df9deb9c9808d7efc345263e1b61198d5c1be3e02ae0ae1660dd9eaa916', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: not field-tested.'
+  - rel: relies_on
+    target: memory:hyperbolic-agricultural.k-thesis
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: not field-tested.'
+- id: s-flow-llc-florida
+  at: graph/MONEY_FLOW.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:era-2017-founding.founded-2017-owner-statement
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:15be2ec0ff166d1d6dbc7b75c73a3d40b610513083e1ccac473c27a5b7cd7eb8', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: since 2017; not LLC number or reinstatement.'
+- id: s-flow-llc-tesla-darpa
+  at: graph/MONEY_FLOW.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:tesla-business-program.accreditation
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:53dbe9ef7c0a249753388a43cdacfa86782932831c65535f14850a636d45b865', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: Tesla part only.'
+- id: s-flow-7-apps-6-families
+  at: graph/MONEY_FLOW.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: all but "none granted".'
+- id: s-flow-filed-by-individuals
+  at: graph/MONEY_FLOW.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.filed-by-individuals-no-assignment
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ca691fcf137f0c12cf24d82733a39f09b90f27dee7de971a53c27075a73de33e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-flow-gfs-name
+  at: graph/MONEY_FLOW.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: memory:gfs.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:304ea7f1304a5285e6cc6786ba7214bb87edbf044e389d8487314bfc4473a631', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-flow-none-granted
+  at: graph/MONEY_FLOW.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-flow-pat-fbhfs
+  at: graph/MONEY_FLOW.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: application number filed with Kazpatent, not title.'
+- id: s-flow-pat-inspira
+  at: graph/MONEY_FLOW.md
+  kind: number
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:inspira-x.kz-2025-0914-1-filing-open
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:44b47ae7d974156cc9489b62d950bfb9155c72c2266836792a84a26496e4b6f6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-flow-pat-drift
+  at: graph/MONEY_FLOW.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:drift-patent.application-number
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:51e2c0f59f828016c65f7ada9f5ca57bc0ead8d61654dd30e71f24b04cd83356', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: application number, not incoming number.'
+  - rel: announces
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-flow-pat-biophoton
+  at: graph/MONEY_FLOW.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-flow-pat-art
+  at: graph/MONEY_FLOW.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.pct-deemed-withdrawn-2026-05-12
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f01d25ce27c2fbef86d1e49754a237e6f761d369e9ffa0b68d0282c8658f393e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: PCT withdrawn, not national number.'
+- id: s-flow-bfs-copyright
+  at: graph/MONEY_FLOW.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: memory:us-copyrights.not-a-patent
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:64b53a0b2c88c1cccf62fd65a09850c42d33b8f4418af47a06a6f3679419ae5f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:copyright-txu002116250.public-record
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1d57a4d1e7778434694e1ab78134b29c29895a631531f7b87624e81c3c842c22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-inspira-self-published
+  at: whitepaper/README.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-inspira-x-validation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:56452d56a40a34e3086029a48a75665ff298993c3a9639a4934e4b81a9a1f58a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-gmsgfs-title
+  at: whitepaper/README.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-gmsgfs-published
+  at: whitepaper/README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-econ-paper
+  at: whitepaper/README.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8bcca664eced6111066ad79fcaec6e47ad10fbecf5284d2b41a06bb2abae059e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-econ-high-quartile
+  at: whitepaper/README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: memory:pub-banchenko-market.venue-status-2026-11-20
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a8fc75a8648ee3f8590ab2e11f6a44dbba928677a767c769fcd1bed68950c1ec', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-wp-dreamsync-paper
+  at: whitepaper/README.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-publications-11-3-imprint
+  at: whitepaper/README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:research-hub.registry-10-dois
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4fd4a1e316f46e738e668dcd2b400ed21a631e2c56b78a7f4ea156bde143ea96', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-inspira-doi
+  at: whitepaper/README.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-inspira-x-validation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:56452d56a40a34e3086029a48a75665ff298993c3a9639a4934e4b81a9a1f58a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-row-inspira-title
+  at: whitepaper/README.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-inspira-x-validation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:56452d56a40a34e3086029a48a75665ff298993c3a9639a4934e4b81a9a1f58a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: memory:pub-inspira-x-validation.c18-design
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:474f0c18658caed069562897752ac336d4f55b70e82ae6bbadb98e8a5dec742a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: memory:public-claims.inspira-x-clinical-validation-2026
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8e304a4f6ba6d6e7ad6f481019359c42ab28b4c70a96eb2e234fb26742acc3e7', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: qualifies
+    target: memory:inspira-x.k-3
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:29ceb9a033f5bf0d3b94a834efa9e69b7952c137bc2ec73c16b66df0c9975425', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-row-bci
+  at: whitepaper/README.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-bci-neural-review.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:73053af6b18f19217a1886d49105a170c1adc1c895008e2fb566b2441dde72a2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-row-grivtsova
+  at: whitepaper/README.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-grivtsova-stress.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:484d28ee4d1c1e789250dac5348908092219f11e7099526b11d166734e98a9f1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: memory:pub-grivtsova-stress.dates-and-pages
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a1e7820720f29e0a73fe83c749285248429da7508f48c42336aaf14af0b75c5e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-row-grivtsova-title
+  at: whitepaper/README.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-grivtsova-stress.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:484d28ee4d1c1e789250dac5348908092219f11e7099526b11d166734e98a9f1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-row-forecasting
+  at: whitepaper/README.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-forecasting-banchenko-technology.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc73b5c89975a6242423ee63fa08321660077812520b1a725d51b4ab3ec9da3f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-row-forecasting-doi
+  at: whitepaper/README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-forecasting-banchenko-technology.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc73b5c89975a6242423ee63fa08321660077812520b1a725d51b4ab3ec9da3f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:pub-forecasting-banchenko-technology.submit-accept-publish-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:43032b657271753b7af6b385c56a1b4fd55aaafa72f905a660be724789f78870', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: July 2024 publication date.'
+- id: s-wp-row-forecasting-authors
+  at: whitepaper/README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:pub-forecasting-banchenko-technology.licence-cc-by-4
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:558a36a21d9818558f53965adfe19f93f0217c625202960b846045d3818a2fab', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: author count.'
+- id: s-wp-row-lucid
+  at: whitepaper/README.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: cites
+    target: memory:pub-lucid-dreaming-induction.published-2023
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2e7ddbb4b60844da5b6e776cbf5defcfcd9e635095a1d2df2d8db4de6e19dd8c', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-wp-licence
+  at: whitepaper/README.md
+  kind: number
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: memory:pub-forecasting-banchenko-technology.licence-cc-by-4
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:558a36a21d9818558f53965adfe19f93f0217c625202960b846045d3818a2fab', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: memory:pub-dream-synchronisation.licence-cc-by
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25d1352a9c203a8ac101ed698b2ff61bf1635a48ac24df41ab5577a47a8be28d', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: memory:pub-lucid-dreaming-induction.licence-cc-by
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3ade92f9ea88be2d4fc9d3df0567714e273685e071bfdb502cdc71c0edd57830', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-abstract-qrl
+  at: whitepaper/README.md
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: research-hub:f-p4-gms-gfs-qrl-xmss
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:5851a22afa82b7688221a2acd8fbb5f510aee0bdf433a5c8bb0ad4e16e950746', ru: 'h1:509cac7feb51cbf127ef19d61476b37960789ab6c8c8b496ecb75361eddfbd0e'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: research-hub:f-p4-gms-gfs-quantum-consciousness-needs-qrl
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:c8e1a8d371b0c097b7a9b574cdfda844f30e022c548da68f85e319a8fc7458a1', ru: 'h1:aeb73b36aa07441e3b287ceb9035cb21f55ffa38dd05b192d4760bfef764deab'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-wp-external-not-asrp
+  at: whitepaper/README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:hyperbolic-field.zafar-doi-not-asrp
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8eee1e7a67aaba923b934d2069d85d4fd4c5966786cb2c32c694e91e6247401a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: the cancer-detection paper.'
+  - rel: relies_on
+    target: memory:three-dimensional-time.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2809709e3e28427411734000e273e09596ae8da2a50be1eeb9b1637177b0ddfd', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: the three-dimensional time paper.'
+- id: s-wp-external-3dt
+  at: whitepaper/README.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:three-dimensional-time.kletetschka-doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f7fea8b420a2253ea4a6d8a31871bf35c5529f651f2087f33df867637b8c6568', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: s-legal-three-entities-uk
+  at: docs/LEGAL_ENTITIES.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-ecosystem-map.uk-reinstatement-claim
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:efa24c71fe71381c0bb55b45941f38787b6c66c7969c698532bb017b0ffd4764', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-flow-uk-reinstatement
+  at: graph/MONEY_FLOW.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-ecosystem-map.uk-reinstatement-claim
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:efa24c71fe71381c0bb55b45941f38787b6c66c7969c698532bb017b0ffd4764', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-part-entities-uk
+  at: docs/PARTNERSHIPS_AND_TERMS.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-ecosystem-map.uk-reinstatement-claim
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:efa24c71fe71381c0bb55b45941f38787b6c66c7969c698532bb017b0ffd4764', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+edges:
+- id: rip-econ-paper-refused
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.published-2023-08
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0b00a9130978840423f80c40929c9d350c9414b1897bccbdae58013698951726', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-banchenko-market.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8bcca664eced6111066ad79fcaec6e47ad10fbecf5284d2b41a06bb2abae059e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: eco-gms-binds
+  grounds:
+  - rel: announces
+    target: memory:gms.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:73a295eb4f77bb4ad6b76e47dafc61e036b324cf17aaaafd17919331a1dfe548', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: eco-darpa-tesla
+  grounds:
+  - rel: relies_on
+    target: memory:tesla-business-program.accreditation
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:53dbe9ef7c0a249753388a43cdacfa86782932831c65535f14850a636d45b865', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: Tesla Business Program registration.'
+  - rel: cites
+    target: memory:public-claims.darpa-tesla-accreditations
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:de7db6fa83073e50aa4f89b02b7d51887411dc07c0c5a62e2c594a3423de1a2f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: eco-gms-active
+  grounds:
+  - rel: relies_on
+    target: memory:gms.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:73a295eb4f77bb4ad6b76e47dafc61e036b324cf17aaaafd17919331a1dfe548', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: tr-plasma-reproduced
+  grounds:
+  - rel: announces
+    target: memory:hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a61d5c19fb424ec281e532c35170217d060ea706ef7cdcc6d65eb0aa3e8776b6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: qualifies
+    target: memory:hyperbolic-field.no-independent-replication
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3399e29039d2bfa614bb21503bac3a348841de7cdd8e8d834497a4ef34834c8b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:hyperbolic-blood-plasma.c19-claim
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: ''reproduced'' only; no p-value or percentages.'
+- id: rip-bci-report-future-article
+  grounds:
+  - rel: announces
+    target: memory:pub-bci-neural-review.no-doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d9e42a37493d742e18f6e91eb8a374cc674f14994d30d84890eb7c14efd4d2a0', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-bci-neural-review.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:73053af6b18f19217a1886d49105a170c1adc1c895008e2fb566b2441dde72a2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rip-gmsgfs-paper-facts
+  grounds:
+  - rel: relies_on
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: memory:pub-gms-gfs-whitepaper.marketing-date-oct-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fa808e3cd4f623ad0e8ea1ef786e9d31976f82c9b9dca9ee98373065ce3a2866', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rip-dream-sync-paper
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:pub-dream-synchronisation.submit-accept-publish-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:946ba89db7c32aa914a854e1337d391dcc2bdb164954d05e2210ebeca190254b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: published journal article exists, 2024.'
+  - rel: contradicts
+    target: memory:pub-dream-synchronisation.licence-cc-by
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25d1352a9c203a8ac101ed698b2ff61bf1635a48ac24df41ab5577a47a8be28d', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rip-app-biophotonic
+  grounds:
+  - rel: announces
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rip-app-fractal
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: application number, not exam stage.'
+- id: rip-app-inspira
+  grounds:
+  - rel: relies_on
+    target: memory:inspira-x.kz-2025-0914-1-filing-open
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:44b47ae7d974156cc9489b62d950bfb9155c72c2266836792a84a26496e4b6f6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: number and stage, not incoming number.'
+- id: rip-osf-yeast-prereg
+  grounds:
+  - rel: contradicts
+    target: memory:hyperbolic-field.osf-jgt3h-live-2026-11-20
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9da9a00098cdea7dc6117bdbd59a698e585bde543b64fe9a86f5c0c5711b58e6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: memory:hyperbolic-saccharomyces.osf-registration-2026-04-04
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:09de58fe90e0cc69809fbdfdf66e808a618519442efea61bc4393a66732466c9', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:hyperbolic-saccharomyces.osf-vxkum
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9106b688b03208a04e6f6ff3d9307c8c5b4a0db6e8821e97b062f02ac23d6d22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: registration exists, content not public.'
+- id: rip-timeline-events
+  grounds:
+  - rel: relies_on
+    target: memory:theta-hackathon-berlin.gfs-presented-2025-09-11
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c1fe2a60ff38ead8af8c7c3f5db18429449d7da2b28418185b30149d59b689dc', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: Theta hackathon date and place.'
+  - rel: relies_on
+    target: memory:asrp-tech.events-page-gfs-hackathon-demonstration
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a7a130cbf2021f61dcd7b029df1d58cc21cb816269d14ed7f47f5c876a3fd791', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: Theta hackathon, Berlin, 11 September 2025.'
+- id: eco-ip-counts
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: 6 KZ and 1 PCT; not US copyright.'
+- id: rip-tesla-accreditation
+  grounds:
+  - rel: relies_on
+    target: memory:tesla-business-program.accredited-2025-08-22
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c32b3371e1f243535fa5f84f2d4144599c032ba536a3defcd34be8b4fd169967', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: eco-kapusta-rating
+  grounds:
+  - rel: contradicts
+    target: memory:kapusta-money.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9e83d10bd88462868dbdcad4b24dfbfd8bb829be919fab9aef3d014c68495ae6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-gmsgfs-preprint-dates
+  grounds:
+  - rel: cites
+    target: memory:pub-gms-gfs-whitepaper.marketing-date-oct-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:fa808e3cd4f623ad0e8ea1ef786e9d31976f82c9b9dca9ee98373065ce3a2866', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-gmsgfs-doi
+  grounds:
+  - rel: contradicts
+    target: memory:pub-gms-gfs-whitepaper.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:63de3863b5915d1d410961fd5351c7af2539d48635f528992c8dd4e7a6cd110a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: wp-econ-scope
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-dream-sync-facts
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:pub-dream-synchronisation.submit-accept-publish-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:946ba89db7c32aa914a854e1337d391dcc2bdb164954d05e2210ebeca190254b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: published article exists, 2024.'
+- id: wp-abstract-transfer
+  grounds:
+  - rel: announces
+    target: research-hub:f-p4-gms-gfs-transfer-scheme
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:1de9e1742ad31b6c0c28e59b0afad48ec4f5a526e32d597de0cc9768d0a053af', ru: 'h1:0b55a2e633d87ec2fa8e7404e110e0a446d639c496def811dfea18005d8cbd3f'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: wp-neurointerface-not-bci
+  grounds:
+  - rel: relies_on
+    target: memory:neurointerface.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:36c6b548adc6eb39619f085a7ef66a48958cbdc9816d32f4682b5131baa05a9f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: wp-mental-object
+  grounds:
+  - rel: relies_on
+    target: memory:banchenko-market.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e4ff79b52a2bea9e6387f30023c95701daba2309750be36f670375890f9bd106', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: market concept for consciousness states, not tokenisation.'
+  - rel: qualifies
+    target: research-hub:f-p1-dream-sync-nft-nft-proposal-not-deployed
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:7a66645e7e192251a406baa0319e1feb8cfc5bfaee835e4b5c07d516ad2d0221', ru: 'h1:437c546ce12fe59a1062c52557f036f74728a0a74d7c4300bcd945ce2fd8dd1e'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:mental-object.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7ad050f74203518478cb1d36e3ee426acd0a3857abc736555bbad8ed5927d917', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: wp-civilizational-vision
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-media-banchenko-uap-interview-2025.asrp-art-interstellar
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5a90a061271ad950c39666ed895a4266c356844d3a4aee88bfd78ca75124ff5', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: artworks with certified value as currency analogue.'
+- id: c-gms-exchange-listed-active-design-only
+  grounds:
+  - rel: relies_on
+    target: memory:mental-object.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7ad050f74203518478cb1d36e3ee426acd0a3857abc736555bbad8ed5927d917', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: Mental Object definition and design-only status.'
+  - rel: contradicts
+    target: closed
+    key: g-7a8708190c9e
+  - rel: contradicts
+    target: closed
+    key: g-bb49ab94f47b
+  - rel: contradicts
+    target: closed
+    key: g-4f15b7a2e4b2
+- id: c-science-journal-framing-beyond-record
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-science.self-published-journal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: ASRP Science self-published, no external review.'
+  - rel: cites
+    target: memory:public-claims.journal-peer-reviewed
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c2a47a3c1d08a3605f129fd11fe72b782eee41e5796c3f76d40dfe75eb0e3611', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: closed
+    key: g-80d0175a7f66
+- id: c-study-stages-stronger-than-studies
+  grounds:
+  - rel: cites
+    target: memory:hyperbolic-agricultural.c21-claim
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: closed
+    key: g-56e46830ef35
+- id: c-uap-line-beyond-checks
+  grounds:
+  - rel: cites
+    target: memory:doe-los-alamos.c22-first-reader
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cd601b5920e4db834cef78a765542d69f3204bc088610527e7ca4a80e022d28a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: c-darpa-tesla-stated-and-graded
+  grounds:
+  - rel: cites
+    target: memory:public-claims.darpa-tesla-accreditations
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:de7db6fa83073e50aa4f89b02b7d51887411dc07c0c5a62e2c594a3423de1a2f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: c-ip-items-filings-not-patents
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: patent items are applications, not grants.'
+  - rel: relies_on
+    target: closed
+    key: g-d24443db21a7
+- id: c-grounded-in-own-publications
+  grounds:
+  - rel: relies_on
+    target: research-hub:pr-self-published
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:f84e97b44db292ef5bcbabbe37b8b0966a181e86852202a39765b476d334f5ed', ru: 'h1:3a5686855af1d9e586670b539b68636d10655057145be1d50fe104b64cbae4a7'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: own papers not independent validation.'
+  - rel: relies_on
+    target: memory:research-hub.k-pr-self-published
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f84e97b44db292ef5bcbabbe37b8b0966a181e86852202a39765b476d334f5ed', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: own papers not independent validation.'
+  - rel: qualifies
+    target: closed
+    key: g-d87f723db4f4
+- id: c-publication-list-stated-not-opened
+  grounds:
+  - rel: cites
+    target: memory:pub-bci-neural-review.no-doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d9e42a37493d742e18f6e91eb8a374cc674f14994d30d84890eb7c14efd4d2a0', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: c-gmsgfs-paper-dates-shared-doi-osf
+  grounds:
+  - rel: relies_on
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: journal and January 2025.'
+  - rel: qualifies
+    target: closed
+    key: g-1bbc5ebf2c37
+- id: c-presented-as-sourced-does-not-hold
+  grounds:
+  - rel: cites
+    target: memory:public-claims.cocoa-shares-90-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7cf212c52038f2fdc446b60aa618472ea703983174ec1e4213b8c162ad65684d', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: qualifies
+    target: closed
+    key: g-ed9943b71791
+- id: d-research-and-ip
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: six Kazpatent applications plus PCT.'
+  - rel: contradicts
+    target: closed
+    key: g-9bba6ac23c18
+  - rel: contradicts
+    target: closed
+    key: g-3d12e0a991a7
+  - rel: cites
+    target: closed
+    key: g-da619f0bb350
+- id: mcs-gap-uap-programs
+  grounds:
+  - rel: contradicts
+    target: memory:public-claims.named-companies-uap-2025
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:44605c66d70826f399aa3442d2b27563b453f66f1945f09bb3ff226146ac1442', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: eco-patents-vs-filings
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: applications are not granted patents.'
+- id: eco-science-peer-review
+  grounds:
+  - rel: contradicts
+    target: memory:asrp-science.self-published-journal
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:public-claims.journal-peer-reviewed
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c2a47a3c1d08a3605f129fd11fe72b782eee41e5796c3f76d40dfe75eb0e3611', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: peer-reviewed journal; not monetisation.'
+- id: eco-gfs-public-narrative
+  grounds:
+  - rel: relies_on
+    target: memory:gfs.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:304ea7f1304a5285e6cc6786ba7214bb87edbf044e389d8487314bfc4473a631', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: GFS function and client types.'
+- id: eco-bfs
+  grounds:
+  - rel: relies_on
+    target: memory:copyright-txu002116250.public-record
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1d57a4d1e7778434694e1ab78134b29c29895a631531f7b87624e81c3c842c22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: US Copyright TXu002116250.'
+- id: eco-daat-product
+  grounds:
+  - rel: relies_on
+    target: memory:daat-crystal.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:874cc874aa51bacbed6e36deff956775df77b711255dee2e037f3f3e493f9e3d', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: product stack composition.'
+- id: eco-four-repos-public
+  grounds:
+  - rel: relies_on
+    target: memory:uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9d1bd9513a3f1f2f88ccda101e10bfd0905b36109fc343ff973af192f1d2b664', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: UAP repository public.'
+  - rel: relies_on
+    target: memory:hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a61d5c19fb424ec281e532c35170217d060ea706ef7cdcc6d65eb0aa3e8776b6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: plasma repository public.'
+  - rel: relies_on
+    target: memory:hyperbolic-saccharomyces.repo-asrp-hyperbolic-field-saccharomycescerevisiae-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:28a972c62371e8e71423475d4b67d0f7293c713e5c589b6b75e5d077b4b98df4', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: yeast repository public.'
+- id: eco-uap-nda
+  grounds:
+  - rel: relies_on
+    target: memory:uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9d1bd9513a3f1f2f88ccda101e10bfd0905b36109fc343ff973af192f1d2b664', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: UAP repository public, not NDA tiers.'
+- id: eco-agri-field-trials
+  grounds:
+  - rel: contradicts
+    target: memory:hyperbolic-agricultural.c21-no-results
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:60b29df9deb9c9808d7efc345263e1b61198d5c1be3e02ae0ae1660dd9eaa916', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:hyperbolic-agricultural.repo-asrp-hyperbolic-field-agricultural-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:417865664e70870f5d9e21f339f63eb470df1fb8454c2cb02b61801c0a92ca96', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:hyperbolic-agricultural.c21-claim
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: field trials Day 4+; not double-blind.'
+- id: eco-yeast-osf
+  grounds:
+  - rel: announces
+    target: memory:hyperbolic-saccharomyces.osf-registration-2026-04-04
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:09de58fe90e0cc69809fbdfdf66e808a618519442efea61bc4393a66732466c9', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: eco-plants-fish-prereg
+  grounds:
+  - rel: relies_on
+    target: memory:hyperbolic-fish-caviar.hub-readme-declared
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:5b01ba2fa4d6f423a68f20883e024e92527fe1ead814627f53b58e4a61aff687', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: fish-caviar study only.'
+- id: mfd-cocoa-cause-not-article
+  grounds:
+  - rel: cites
+    target: memory:public-claims.cocoa-shares-90-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7cf212c52038f2fdc446b60aa618472ea703983174ec1e4213b8c162ad65684d', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: research-hub:f-p3-forecasting-cocoa-anecdote
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:e9946ee95323939be700f1decbb80ac01cb400f4882d3a4b208c91445cd92ebe', ru: 'h1:41e250f1f36b322fe81d488e70919d03280be60e8d7df3950ef560616b9c8858'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: mrc-c05-consistent
+  grounds:
+  - rel: cites
+    target: research-hub:f-p1-dream-sync-nft-nft-context-pepe-growth
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:fa86a98599edb0426eaee66b9719b4074365e4721c99800b738d9c9a995ac55b', ru: 'h1:2e5b722fe392fc092c8bfb4f1846be368da5ca7f7da598e0667734a30f7fafc0'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: mrc-c06-unconfirmed
+  grounds:
+  - rel: cites
+    target: memory:public-claims.cocoa-shares-90-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:7cf212c52038f2fdc446b60aa618472ea703983174ec1e4213b8c162ad65684d', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: research-hub:f-p3-forecasting-cocoa-anecdote
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:e9946ee95323939be700f1decbb80ac01cb400f4882d3a4b208c91445cd92ebe', ru: 'h1:41e250f1f36b322fe81d488e70919d03280be60e8d7df3950ef560616b9c8858'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rd-ip-counts
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: six national applications and one PCT filed.'
+  - rel: relies_on
+    target: memory:copyright-txu002116250.public-record
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1d57a4d1e7778434694e1ab78134b29c29895a631531f7b87624e81c3c842c22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: US copyright TXu002116250.'
+  - rel: qualifies
+    target: memory:kazpatent.pct-deemed-withdrawn-2026-05-12
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f01d25ce27c2fbef86d1e49754a237e6f761d369e9ffa0b68d0282c8658f393e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rd-darpa-portal
+  grounds:
+  - rel: cites
+    target: memory:tesla-business-program.accredited-2025-08-22
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c32b3371e1f243535fa5f84f2d4144599c032ba536a3defcd34be8b4fd169967', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rd-contacts-not-confirmed
+  grounds:
+  - rel: relies_on
+    target: memory:stanford-nolan.c22-admin-handoff
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c030eab096fdae06903a2bbe8029f76cae038c8d73a2be9e6cf905d28ab7e504', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: Stanford/Nolan contact not confirmed.'
+- id: rip-peer-reviewed-family
+  grounds:
+  - rel: qualifies
+    target: research-hub:pr-self-published
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:f84e97b44db292ef5bcbabbe37b8b0966a181e86852202a39765b476d334f5ed', ru: 'h1:3a5686855af1d9e586670b539b68636d10655057145be1d50fe104b64cbae4a7'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rip-all-journal-except-bci
+  grounds:
+  - rel: relies_on
+    target: memory:pub-bci-neural-review.no-doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d9e42a37493d742e18f6e91eb8a374cc674f14994d30d84890eb7c14efd4d2a0', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: BCI review is a technical report.'
+  - rel: announces
+    target: memory:pub-bci-neural-review.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:73053af6b18f19217a1886d49105a170c1adc1c895008e2fb566b2441dde72a2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rip-publication-list-8plus
+  grounds:
+  - rel: qualifies
+    target: memory:research-hub.registry-10-dois
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4fd4a1e316f46e738e668dcd2b400ed21a631e2c56b78a7f4ea156bde143ea96', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rip-gmsgfs-doi-osf
+  grounds:
+  - rel: relies_on
+    target: memory:pub-gms-gfs-whitepaper.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:63de3863b5915d1d410961fd5351c7af2539d48635f528992c8dd4e7a6cd110a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: journal article has a different DOI.'
+- id: rip-econ-paper-facts
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8bcca664eced6111066ad79fcaec6e47ad10fbecf5284d2b41a06bb2abae059e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: contradicts
+    target: memory:pub-banchenko-market.published-2023-08
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0b00a9130978840423f80c40929c9d350c9414b1897bccbdae58013698951726', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rip-drift-iimj-publication
+  grounds:
+  - rel: cites
+    target: memory:pub-dream-synchronisation.submit-accept-publish-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:946ba89db7c32aa914a854e1337d391dcc2bdb164954d05e2210ebeca190254b', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rip-all-filed-through-kazpatent
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: filings are made with Kazpatent.'
+- id: rip-kazpatent-vs-us-copyright
+  grounds:
+  - rel: relies_on
+    target: memory:us-copyrights.not-a-patent
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:64b53a0b2c88c1cccf62fd65a09850c42d33b8f4418af47a06a6f3679419ae5f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: US copyright is not a patent.'
+- id: rip-app-gfs
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.no-grant-documented
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: application, not a granted patent.'
+- id: rip-app-drift
+  grounds:
+  - rel: announces
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:drift-patent.application-number
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:51e2c0f59f828016c65f7ada9f5ca57bc0ead8d61654dd30e71f24b04cd83356', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rip-app-art
+  grounds:
+  - rel: qualifies
+    target: memory:kazpatent.pct-deemed-withdrawn-2026-05-12
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f01d25ce27c2fbef86d1e49754a237e6f761d369e9ffa0b68d0282c8658f393e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rip-app-body-food-copyright
+  grounds:
+  - rel: relies_on
+    target: memory:copyright-txu002116250.public-record
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:1d57a4d1e7778434694e1ab78134b29c29895a631531f7b87624e81c3c842c22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: US copyright TXu002116250 registered.'
+  - rel: qualifies
+    target: memory:us-copyrights.not-a-patent
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:64b53a0b2c88c1cccf62fd65a09850c42d33b8f4418af47a06a6f3679419ae5f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: rip-ip-counts
+  grounds:
+  - rel: relies_on
+    target: memory:kazpatent.hub-7-applications-6-families
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: rip-inventors-individuals
+  grounds:
+  - rel: qualifies
+    target: memory:kazpatent.filed-by-individuals-no-assignment
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ca691fcf137f0c12cf24d82733a39f09b90f27dee7de971a53c27075a73de33e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: rip-timeline-gfs-2024-vs-number-2025
+  grounds:
+  - rel: relies_on
+    target: memory:gfs.idea-first-text-2024-10-06
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:620e3bcf486bd40c74f3f4112a63f5c1b475e401c933e4ec54845063da8b935c', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: KZ 2025/1096.1 filed 8 November 2025.'
+- id: tr-doe-first-reader
+  grounds:
+  - rel: qualifies
+    target: memory:doe-los-alamos.c22-first-reader
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cd601b5920e4db834cef78a765542d69f3204bc088610527e7ca4a80e022d28a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: tr-uap-repo-published
+  grounds:
+  - rel: announces
+    target: memory:uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9d1bd9513a3f1f2f88ccda101e10bfd0905b36109fc343ff973af192f1d2b664', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: tr-cortical-labs-negotiations
+  grounds:
+  - rel: announces
+    target: memory:hyperbolic-blood-plasma.repo-asrp-hyperbolic-field-bloodplasma-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a61d5c19fb424ec281e532c35170217d060ea706ef7cdcc6d65eb0aa3e8776b6', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: tr-gfs-nuclear-flag
+  grounds:
+  - rel: announces
+    target: memory:gfs.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:304ea7f1304a5285e6cc6786ba7214bb87edbf044e389d8487314bfc4473a631', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: tr-agri-day4
+  grounds:
+  - rel: contradicts
+    target: memory:hyperbolic-agricultural.c21-no-results
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:60b29df9deb9c9808d7efc345263e1b61198d5c1be3e02ae0ae1660dd9eaa916', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:hyperbolic-agricultural.c21-claim
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: qualifies
+    target: memory:hyperbolic-agricultural.c21-pilot
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:065a79f95a23ee7558f52d75686eb58c6285b84eb86a5a43deaa367e0a39a8e7', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: tr-chernobrov-archive
+  grounds:
+  - rel: relies_on
+    target: memory:uap-reverse-engineering.tracks-eleven
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:e003b282cb276173e629174e0d6dcab6b31c35accadbc6c91520c6b9c0238530', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: study holds a Chernobrov archive.'
+  - rel: announces
+    target: memory:uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9d1bd9513a3f1f2f88ccda101e10bfd0905b36109fc343ff973af192f1d2b664', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: tr-lazar-lineage
+  grounds:
+  - rel: qualifies
+    target: uap-reverse-engineering:p-hypothesis-sources
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:808c17e741d6fedd6f1bd04c200f414d0bd055918df94bc93417199c0bfb14c6', ru: 'h1:a92f19d80429230844be46d81247ecd823b628143991254a326adc99f0bf6b97'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:uap-reverse-engineering.repo-asrp-uap-reverse-engineering-study
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9d1bd9513a3f1f2f88ccda101e10bfd0905b36109fc343ff973af192f1d2b664', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: tr-theta-hackathon
+  grounds:
+  - rel: relies_on
+    target: memory:theta-hackathon-berlin.gfs-presented-2025-09-11
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c1fe2a60ff38ead8af8c7c3f5db18429449d7da2b28418185b30149d59b689dc', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: memory:asrp-tech.events-page-gfs-hackathon-demonstration
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a7a130cbf2021f61dcd7b029df1d58cc21cb816269d14ed7f47f5c876a3fd791', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: announces
+    target: memory:gfs.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:304ea7f1304a5285e6cc6786ba7214bb87edbf044e389d8487314bfc4473a631', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-family-published-works
+  grounds:
+  - rel: qualifies
+    target: research-hub:pr-self-published
+    pin: {commit: 174f337b6d0cfb4dafca005b93bde502bccb320c, sha: {en: 'h1:f84e97b44db292ef5bcbabbe37b8b0966a181e86852202a39765b476d334f5ed', ru: 'h1:3a5686855af1d9e586670b539b68636d10655057145be1d50fe104b64cbae4a7'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-all-published-except-bci
+  grounds:
+  - rel: announces
+    target: memory:pub-bci-neural-review.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:73053af6b18f19217a1886d49105a170c1adc1c895008e2fb566b2441dde72a2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:pub-bci-neural-review.no-doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d9e42a37493d742e18f6e91eb8a374cc674f14994d30d84890eb7c14efd4d2a0', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: BCI review is a technical report.'
+- id: wp-stanford-oxford-gmsgfs
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-stanford-oxford-two-papers
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-banchenko-market.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8bcca664eced6111066ad79fcaec6e47ad10fbecf5284d2b41a06bb2abae059e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-licence-cc-by-nc-nd
+  grounds:
+  - rel: contradicts
+    target: memory:pub-dream-synchronisation.licence-cc-by
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:25d1352a9c203a8ac101ed698b2ff61bf1635a48ac24df41ab5577a47a8be28d', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: memory:pub-forecasting-banchenko-technology.licence-cc-by-4
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:558a36a21d9818558f53965adfe19f93f0217c625202960b846045d3818a2fab', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: memory:pub-lucid-dreaming-induction.licence-cc-by
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:3ade92f9ea88be2d4fc9d3df0567714e273685e071bfdb502cdc71c0edd57830', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: wp-econ-refused-per-founder
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8bcca664eced6111066ad79fcaec6e47ad10fbecf5284d2b41a06bb2abae059e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-two-linked-papers
+  grounds:
+  - rel: relies_on
+    target: memory:gfs.publication-chain-cites
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0b2299963039f0b289971fc1656a4394a240c867d914c97b236cfccea90bb515', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: GMS/GFS paper continues the Banchenko-Market paper.'
+  - rel: announces
+    target: memory:pub-banchenko-market.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8bcca664eced6111066ad79fcaec6e47ad10fbecf5284d2b41a06bb2abae059e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-list-complete-claim
+  grounds:
+  - rel: qualifies
+    target: memory:research-hub.registry-10-dois
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4fd4a1e316f46e738e668dcd2b400ed21a631e2c56b78a7f4ea156bde143ea96', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-list-completeness
+  grounds:
+  - rel: relies_on
+    target: memory:asrp-science.three-doi-articles
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:717226493986ba2ca35fa846ee57586f3b7ab30c13ce307cf6539f6e4c73b2a5', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: three 10.66082 articles.'
+  - rel: relies_on
+    target: memory:pub-banchenko-business-model.osf-preprint-registered-2024-06-27
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:53d20c9cb5e325d7932eed1cc5c556104ea700d8a52bb7c7f17cfa364303a0d4', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: OSF preprint on NFT funding.'
+  - rel: relies_on
+    target: memory:research-hub.registry-10-dois
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:4fd4a1e316f46e738e668dcd2b400ed21a631e2c56b78a7f4ea156bde143ea96', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: three ASRP-prefix works and one OSF preprint.'
+- id: wp-row-1-inspira-x
+  grounds:
+  - rel: announces
+    target: memory:pub-inspira-x-validation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:56452d56a40a34e3086029a48a75665ff298993c3a9639a4934e4b81a9a1f58a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:pub-inspira-x-validation.rg-id
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:30875c80782260fadb02f0a54d1919328421792546728e83075aa3596ad466e8', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: ResearchGate id 404163473.'
+- id: wp-row-2-bci
+  grounds:
+  - rel: announces
+    target: memory:pub-bci-neural-review.what-it-is
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:73053af6b18f19217a1886d49105a170c1adc1c895008e2fb566b2441dde72a2', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:pub-bci-neural-review.no-doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d9e42a37493d742e18f6e91eb8a374cc674f14994d30d84890eb7c14efd4d2a0', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: technical report, RG 396126506.'
+- id: wp-row-3-gmsgfs
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-row-4-grivtsova
+  grounds:
+  - rel: announces
+    target: memory:pub-grivtsova-stress.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:484d28ee4d1c1e789250dac5348908092219f11e7099526b11d166734e98a9f1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: contradicts
+    target: memory:pub-grivtsova-stress.dates-and-pages
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a1e7820720f29e0a73fe83c749285248429da7508f48c42336aaf14af0b75c5e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: wp-row-5-forecasting
+  grounds:
+  - rel: announces
+    target: memory:pub-forecasting-banchenko-technology.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cc73b5c89975a6242423ee63fa08321660077812520b1a725d51b4ab3ec9da3f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:pub-forecasting-banchenko-technology.submit-accept-publish-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:43032b657271753b7af6b385c56a1b4fd55aaafa72f905a660be724789f78870', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: published July 2024.'
+- id: wp-row-6-dream-sync
+  grounds:
+  - rel: announces
+    target: memory:pub-dream-synchronisation.published-2024
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:0d0b8692798ac2e581183107b2569f533026bb8a6c2eb523318d5f73d5624420', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: relies_on
+    target: memory:pub-dream-synchronisation.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: journal article and preprint exist.'
+- id: wp-row-7-econ
+  grounds:
+  - rel: announces
+    target: memory:pub-banchenko-market.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8bcca664eced6111066ad79fcaec6e47ad10fbecf5284d2b41a06bb2abae059e', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-row-8-lucid
+  grounds:
+  - rel: announces
+    target: memory:pub-lucid-dreaming-induction.doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-no-independent-citations
+  grounds:
+  - rel: relies_on
+    target: memory:pub-banchenko-market.venue-status-2026-11-20
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:a8fc75a8648ee3f8590ab2e11f6a44dbba928677a767c769fcd1bed68950c1ec', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: Crossref cited-by 0 for Banchenko-Market.'
+  - rel: relies_on
+    target: memory:asrp-science.crossref-records-typed-dataset
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:36294d1db864e1ae524b20114c11fe6bbc35b39e5136b2e133c69eb588405e22', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: Crossref cited-by 0 for three 10.66082 works.'
+- id: wp-foundational-methods
+  grounds:
+  - rel: announces
+    target: memory:pub-gms-gfs-whitepaper.published-2025-01
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+  - rel: cites
+    target: memory:blokhin-dreaming-cell.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:cdbb8326d66e02e78f410f195eae32dda05420e6ae65b607a55819ea11fe8739', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+- id: wp-external-3d-time
+  grounds:
+  - rel: relies_on
+    target: memory:three-dimensional-time.definition
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:2809709e3e28427411734000e273e09596ae8da2a50be1eeb9b1637177b0ddfd', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: external 3D-time paper, temporal backbone.'
+  - rel: relies_on
+    target: memory:three-dimensional-time.kletetschka-doi
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f7fea8b420a2253ea4a6d8a31871bf35c5529f651f2087f33df867637b8c6568', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    note_en: 'Covers only: DOI, World Scientific, not ASRP-authored.'
+- id: wp-external-adjacent
+  grounds:
+  - rel: relies_on
+    target: memory:hyperbolic-field.zafar-doi-not-asrp
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:8eee1e7a67aaba923b934d2069d85d4fd4c5966786cb2c32c694e91e6247401a', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: 'Covers only: that external reference is not ASRP-authored.'
+- id: d-claim-checks-scenarios
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-49a5332de263
+  - rel: cites
+    target: closed
+    key: g-63850fe220c9
+  - rel: relies_on
+    target: closed
+    key: g-5d2915c8383f
+- id: d-ecosystem-map-component-status
+  grounds:
+  - rel: contradicts
+    target: closed
+    key: g-21b5b16c7637
+  - rel: contradicts
+    target: closed
+    key: g-c6c6f91ca8fd
+  - rel: contradicts
+    target: closed
+    key: g-90143eabec5d
+  - rel: contradicts
+    target: closed
+    key: g-95256d9facb3
+  - rel: contradicts
+    target: closed
+    key: g-714f9873f924
+  - rel: contradicts
+    target: closed
+    key: g-3b8979a194dc
+  - rel: cites
+    target: closed
+    key: g-a2f3dc12d348
+  - rel: relies_on
+    target: closed
+    key: g-5e181f7b714f
+  - rel: contradicts
+    target: closed
+    key: g-61f064178204
+  - rel: cites
+    target: closed
+    key: g-9510c2c089e6
+  - rel: relies_on
+    target: closed
+    key: g-a508d7315062
+  - rel: cites
+    target: closed
+    key: g-384c31467b8f
+- id: d-market-sixteen-findings
+  grounds:
+  - rel: relies_on
+    target: closed
+    key: g-71a3abe148e9
+  - rel: relies_on
+    target: closed
+    key: g-ae65e780f043
+  - rel: cites
+    target: closed
+    key: g-ef9471340333
+- id: d-market-repo-claims
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-b69ac957f4b3
+  - rel: cites
+    target: closed
+    key: g-d031afa87827
+- id: d-media-and-channels
+  grounds:
+  - rel: contradicts
+    target: closed
+    key: g-5e3229fde8b7
+  - rel: contradicts
+    target: closed
+    key: g-a38e23f67a3c
+  - rel: cites
+    target: closed
+    key: g-0b3920b0651f
+  - rel: cites
+    target: closed
+    key: g-96fb09ddb256
+- id: d-readme-at-a-glance-and-proof-points
+  grounds:
+  - rel: contradicts
+    target: closed
+    key: g-50a7252bafc4
+  - rel: cites
+    target: closed
+    key: g-2360375dd3fb
+  - rel: cites
+    target: closed
+    key: g-8d675f0a5b5c
+  - rel: cites
+    target: closed
+    key: g-57c0cea9a102
+- id: d-track-record
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-1677e6cd5b1b
+  - rel: contradicts
+    target: closed
+    key: g-07b57ce19d19
+  - rel: cites
+    target: closed
+    key: g-3c1c4de2a64a
+  - rel: cites
+    target: closed
+    key: g-285685cba8fa
+- id: d-whitepaper-publications
+  grounds:
+  - rel: contradicts
+    target: closed
+    key: g-148a3c55a43a
+  - rel: contradicts
+    target: closed
+    key: g-6dbf00cd4021
+  - rel: cites
+    target: closed
+    key: g-742f9ad49f34
+  - rel: contradicts
+    target: closed
+    key: g-10030207812d
+  - rel: relies_on
+    target: closed
+    key: g-e7e87a2d24bd
+- id: c-biodata-flow-beyond-research-and-code
+  grounds:
+  - rel: contradicts
+    target: closed
+    key: g-461f7385a5af
+  - rel: contradicts
+    target: closed
+    key: g-17de076e4571
+- id: c-gfs-forecast-match-without-accuracy
+  grounds:
+  - rel: contradicts
+    target: closed
+    key: g-d72ca3f0fff5
+  - rel: contradicts
+    target: closed
+    key: g-1b69771006a1
+retired: []

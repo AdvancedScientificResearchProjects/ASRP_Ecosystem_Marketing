@@ -70,6 +70,10 @@ def rebase(line, page_file):
     return re.sub(r"(srcset|src|href)=\"([^\"]+)\"", lambda m: '%s="%s"' % (m.group(1), fix(m.group(2))), line)
 
 
+# invisible marks of knowledge/grounds.yaml: they stay in the source page and are not copied
+CLAIM_MARK = re.compile(r"<!-- /?claim:[^\s>]+ -->")
+
+
 def render(page, index, opts, ru):
     page_file = page + (".ru.md" if ru else ".md")
     lines, a, b, anchors = section(os.path.join("docs", page_file), index)
@@ -100,7 +104,7 @@ def render(page, index, opts, ru):
     else:
         in_code = False
         for i in body:
-            ln = lines[i]
+            ln = CLAIM_MARK.sub("", lines[i])
             if ln.startswith("```"):
                 in_code = not in_code
             out.append(ln if in_code else mobile_pictures.to_picture(rebase(ln, page_file), os.path.join(ROOT_DIR, "README.md")))

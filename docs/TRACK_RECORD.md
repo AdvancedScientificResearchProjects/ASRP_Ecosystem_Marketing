@@ -17,10 +17,10 @@
 > Events reported by the project. Most are owner-reported and not independently verified; see the evidence status below.
 
 ### 1. UAP repo → U.S. Department of Energy first-reader
-- The project states that within hours of publishing `UAP_Reverse_Engineering_Study` it observed access from a U.S. federal IP range, which it attributes to the **Department of Energy (DoE) / Los Alamos National Laboratory** segment (the same institutional track that historically commissioned IBM-supercomputer simulations on UAP-adjacent research). On that reading, DoE was **the first federal reader**. This is an inference, not a confirmed visit: GitHub does not show repository owners who reads a repository, and DoE has not confirmed it.
+- The project states that within hours of publishing `UAP_Reverse_Engineering_Study` it observed access from a U.S. federal IP range<!-- /claim:s-tr-doe-first-reader -->, which it attributes to the **Department of Energy (DoE) / Los Alamos National Laboratory** segment (the same institutional track that historically commissioned IBM-supercomputer simulations on UAP-adjacent research). On that reading, DoE was **the first federal reader**. This is an inference, not a confirmed visit: GitHub does not show repository owners who reads a repository, and DoE has not confirmed it.
 
 ### 2. Blood-plasma study → Cortical Labs contact
-- V. Ovseannicova reproduced the hyperbolic-field protocol on blood plasma; raw data passed to analysis → unified public repo.
+- V. Ovseannicova reproduced the hyperbolic-field protocol on blood plasma; raw data passed to analysis → unified public repo.<!-- /claim:s-tr-plasma-protocol-reproduced -->
 - Repo initially sent to Cortical Labs (Australian biocomputing company) — no response at first.
 - When Cortical Labs announced their neuron-computing game and hype spiked, ASRP posted the plasma study as content on LinkedIn. Cortical Labs engaged; talks, no agreement (owner-reported; last update: Cortical Labs is reviewing the study). Contact, not a partnership.
 
@@ -29,15 +29,15 @@
 - Additional disclosure-class signals under observation.
 
 ### 4. Agricultural Day-4 signal
-- Double-blind activation: irradiated seeds show increased volume and moisture vs control.
-- Projected scale (estimate): +10% soybean yield → food for an additional ~100 k people per 1 M-person baseline.
+- Double-blind activation: irradiated seeds show increased volume and moisture vs control.<!-- /claim:s-tr-agri-day4-signal -->
+- Projected scale (estimate): +10% soybean yield → food for an additional ~100 k people per 1 M-person baseline.<!-- /claim:s-tr-agri-soy-yield-projection -->
 
 ### 5. Kosmopoisk / Chernobrov archival cross-reference + Lazar lineage
-- `chernobrov-archive` inside UAP study cross-references Vadim Chernobrov's field data (post-landing measurements, **quartz-resonator frequency-deviation instrument** deployed at landing sites, time-dilation measurements with controls) with modern reverse-engineering work.
+- `chernobrov-archive` inside UAP study cross-references Vadim Chernobrov's field data<!-- /claim:s-tr-chernobrov-archive-crossref --> (post-landing measurements, **quartz-resonator frequency-deviation instrument** deployed at landing sites, time-dilation measurements with controls) with modern reverse-engineering work.
 - **Research lineage note.** Lazar has claimed he worked on intact UAP craft in U.S. government programmes (his claims are disputed and unverified); Kosmopoisk (with Chernobrov) worked only on fragments and landing-site residue, documenting post-landing physical-field anomalies. Both paths converge on the same hyperbolic-field phenomena now investigated by ASRP — Lazar via the craft's power systems, Kosmopoisk via the environmental imprint. Chernobrov's later work documented prototype time-dilation apparatus (with measured deviations), continuing the Lazar-style reverse-engineering path on a materials-limited scale. Denis's relocation within Kazakhstan — to Baikonur (Kyzylorda region) — was an explicit move to continue that research trail.
 
 ### 6. Public events — GFS presentations
-- **Theta Network Hackathon**, Berlin, 11 Sep 2025 — GFS presented at European conference and hackathon.
+- **Theta Network Hackathon**, Berlin, 11 Sep 2025 — GFS presented at European conference and hackathon.<!-- /claim:s-tr-gfs-theta-berlin -->
 - **Industry 4.0 Pitch Battle** at AstanaHub (Digital Bridge 2025) — GFS submitted for industrial pitching; did not pass the selection stage. Application documented on project page.
 
 ### 7. DAAT Crystal pilots — bank executives + Forbes-list wearers

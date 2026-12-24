@@ -123,16 +123,16 @@ All 17 research members of the file resolve with `--corners` (asrp.research-hub 
 
 | Claim | Research ids | Code report |
 |---|---|---|
-| `c-biodata-flow-beyond-research-and-code` (open) | research-hub:c-ecosystem-dataflows-asserted-not-documented · research-hub:c-biosensor-input-to-gfs-not-implemented | gfs-gms-exchange:cap-gfs-biosensor-input · school:cap-school-biosensor-data (absent) |
-| `c-gms-exchange-listed-active-design-only` | research-hub:c-gms-design-only-no-code · research-hub:c-dream-market-not-deployed · research-hub:c-kapusta-rating-substrate-not-implemented | gfs-gms-exchange:st-gms-design-on-paper · cap-exchange-venue |
-| `c-science-journal-framing-beyond-record` | research-hub:c-asrp-science-self-published-not-independent-validation | media-science:st-science-peer-reviewed · st-science-self-published-doi-own-prefix |
-| `c-study-stages-stronger-than-studies` | hyperbolic-blood-plasma:p-direct-measurement-absent · hyperbolic-agricultural:p-no-rct-data · research-hub:c-no-independent-replication-all-in-house | — |
-| `c-gfs-forecast-match-without-accuracy` | research-hub:c-gfs-no-forecast-accuracy-shown · global-forecasting-system:p-no-accuracy | gfs-gms-exchange:st-gfs-no-accuracy |
+| `c-biodata-flow-beyond-research-and-code` (open) | 2 closed (research-hub) | 1 closed (gfs-gms-exchange) · 1 closed (school) |
+| `c-gms-exchange-listed-active-design-only` | 3 closed (research-hub) | 2 closed (gfs-gms-exchange) |
+| `c-science-journal-framing-beyond-record` | 1 closed (research-hub) | 2 closed (media-science) |
+| `c-study-stages-stronger-than-studies` | hyperbolic-blood-plasma:p-direct-measurement-absent · hyperbolic-agricultural:p-no-rct-data · 1 closed (research-hub) | — |
+| `c-gfs-forecast-match-without-accuracy` | 1 closed (research-hub) · 1 closed (global-forecasting-system) | 1 closed (gfs-gms-exchange) |
 | `c-uap-line-beyond-checks` | uap-reverse-engineering:p-no-validation | — |
-| `c-ip-items-filings-not-patents` (open) | research-hub:c-ecosystem-patents-applications-not-granted | — |
-| `c-grounded-in-own-publications` | research-hub:c-asrp-self-published-work-is-not-independent-validation · research-hub:t-hub-reports | — |
-| `c-gmsgfs-paper-dates-shared-doi-osf` | research-hub:c-asrp-doi-misattribution-recurring | — |
-| `c-presented-as-sourced-does-not-hold` | research-hub:c-asrp-names-reused-for-different-things | — |
+| `c-ip-items-filings-not-patents` (open) | 1 closed (research-hub) | — |
+| `c-grounded-in-own-publications` | research-hub:t-hub-reports · 1 closed (research-hub) | — |
+| `c-gmsgfs-paper-dates-shared-doi-osf` | 1 closed (research-hub) | — |
+| `c-presented-as-sourced-does-not-hold` | 1 closed (research-hub) | — |
 
 Members that retell an ASRP study (plasma, agriculture) are linked as `explains`, never as support (K22).
 

@@ -22,7 +22,7 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 - **Client:** mid-tier artists (fastest entry), galleries (key multiplier), collectors (risk reduction), top-tier international auction houses (later stage; names withheld pre-contact).
 - **Offer:** Objective scoring via consciousness-state imprinting measurement; positioned as **an additional valuation layer** (not a market-disruption narrative) — "like provenance, but for state".
-- **Proof:** Patent application KZ 2025/0592.1 (not granted; the PCT application was deemed withdrawn in May 2026), prototype platform, research base, bilingual podcast on [asrp.tech/projects/asrp.art](https://asrp.tech/ru/projects/asrp.art).
+- **Proof:** <!-- claim:s-pmp-art-patent-pct-withdrawn -->Patent application KZ 2025/0592.1 (not granted; the PCT application was deemed withdrawn in May 2026)<!-- /claim:s-pmp-art-patent-pct-withdrawn -->, prototype platform, research base, bilingual podcast on [asrp.tech/projects/asrp.art](https://asrp.tech/ru/projects/asrp.art).
 - **Channel:** Bottom-up pressure (artists → galleries → public cases) → private introductions via curators / advisory boards → pilot integration with 5-10 works in auction flow.
 
 **Go-to-Market rollout:**
@@ -53,7 +53,7 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 - **Client:** Clinical research, sports science, defense (augmentation programs).
 - **Offer:** Deep resonant integration of fielded thought — for high-performance teams.
-- **Proof:** Patent application KZ 2026/0347.1 (not granted), R&D prototypes.
+- **Proof:** <!-- claim:s-pmp-drift-patent -->Patent application KZ 2026/0347.1 (not granted), R&D prototypes.<!-- /claim:s-pmp-drift-patent -->
 - **Channel:** Institutional partnerships after clinical validation.
 
 ## ASRP.media → Ads + Affiliate
@@ -117,7 +117,7 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 - **Client:** Premium fashion brands, wellness retail, medical textiles (anti-thrombosis apparel is a hypothesis only, not a medical claim), space/defense textile R&D.
 - **Offer:** Fabrics grown from plants, bacteria and fungi under hyperbolic + quantum field exposure — bioenergetic, biocompatible, **charge-preserving**.
 - **Founder's hypothesis (untested; not a medical claim):** Synthetic garments accumulate triboelectric positive charge during wear; this charge draws negative charge from skin cells and, by extension, from the surface of erythrocytes in blood. Erythrocytes rely on their native negative surface charge to repel one another and pass single-file through narrow capillaries. Loss of that charge reduces mutual electrostatic repulsion, increases aggregation risk and contributes to thrombotic events (the "anti-thrombosis apparel" positioning follows from this mechanism). Plant/bacterium/mycelium living textiles preserve erythrocyte charge stability by design — "living cloth on living body". Supporting literature citation pending. No study has tested this, and ASRP does not claim that any garment prevents or treats thrombosis.
-- **Proof:** Project page [asrp.tech/ru/projects/asrp.fashion](https://asrp.tech/ru/projects/asrp.fashion) · YouTube [@ASRPfashion](https://www.youtube.com/@ASRPfashion) · scientific base via the Fractal Biomedical Hyperbolic Field System patent application (KZ 2025/1095.1, not granted).
+- **Proof:** Project page [asrp.tech/ru/projects/asrp.fashion](https://asrp.tech/ru/projects/asrp.fashion) · YouTube [@ASRPfashion](https://www.youtube.com/@ASRPfashion) · scientific base via the <!-- claim:s-pmp-fashion-patent-1095 -->Fractal Biomedical Hyperbolic Field System patent application (KZ 2025/1095.1, not granted)<!-- /claim:s-pmp-fashion-patent-1095 -->.
 - **Channel:** Pilot collections with independent designers → bio-fabric technology licensing.
 
 ## DAAT Crystals → Premium Cognitive Enhancement
@@ -131,7 +131,7 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 - **Pricing tier:** Premium tier — the crystal is **not a low-cost product**. Individual B2C purchase for high-load professionals; emerging corporate-buyer pattern where companies acquire crystals for their top-manager cohort (owner-reported; buyers' stated aim is sustaining cognitive load, no effect is demonstrated). Specific dollar range pending founder confirmation.
 - **B2B pilots (public signal):** Bank-executive testing programme — crystals already acquired by top-management at a financial institution (owner-reported, not verified; institution name undisclosed; testing phase). Individual wearers include persons **on the Forbes list** (publicly announced by the founder in a broadcast Telegram post on 2026-04-20, views:288 · forwards:2 — names not disclosed). These are early pilot signals, not revenue-stage pipelines.
 - **Hypothesised mechanisms (not tested for this product; no effect shown):** neuroplasticity (LTP, gamma oscillations, synaptic reinforcement), adult neurogenesis (BDNF, NGF, IGF-1, VEGF surrogate markers), heart-brain coherence (HRV), neuroendocrine axes (pineal, pituitary, thalamus, vagus nerve).
-- **Evidence so far:** no results published; ASRP_Hyperbolic_Field_DAAT_Crystal_Study (private repository; recruitment phase per the project), patent applications KZ 2025/1095.1 (FBHFS) + KZ 2026/0347.1 (ASRP.drift), not granted.
+- **Evidence so far:** no results published; ASRP_Hyperbolic_Field_DAAT_Crystal_Study (private repository; recruitment phase per the project), <!-- claim:s-pmp-daat-patents -->patent applications KZ 2025/1095.1 (FBHFS) + KZ 2026/0347.1 (ASRP.drift), not granted<!-- /claim:s-pmp-daat-patents -->.
 - **Channel:** Premium direct sales via `asrp.tech` + **ASRPshop** (🟡 domain reportedly acquired, final URL pending · B2C storefront for crystals and ASRP.fashion items) + Arcanum12th community + ASRP.media / ASRP.art content marketing.
 - **Strategic positioning:** As AI advances displace cognitive-routine labour, DAAT Crystal + Inspira-X + neurointerface could become a **mass-market candidate for biological-intelligence amplification** if the study shows an effect — in the project's view one of the highest-potential monetisable technologies inside ASRP.
 
@@ -157,7 +157,7 @@ DAAT Crystal (grown in hyperbolic field; in development) is worn by user. The us
 
 **Driver.** As AI and robotics progressively displace mid-skill labour, cognitive and consciousness states become the new scarcity-anchored value class. GMS is ASRP's infrastructure bet on that shift.
 
-**Concept.** *Banchenko-Market* — the internal name for the Global Market of Lucid Dreams and Other Transcendental States of Consciousness. Consciousness states are recorded via neurointerface, objectified as stable neural patterns (EEG / MEG / fMRI), classified by AI, tokenized on a quantum-resistant ledger and traded on the marketplace layer. **Naming.** `ASRP.exchange`, `ASRP Market` and `stock.asrp.*` are three public aliases used interchangeably for the **same product** (the CEO uses all three in conversation; unified branding to be fixed later). A Mental Object is framed as a **proposed new asset class** — conceptually analogous to tokenized real estate or securities, but with consciousness state as the underlying asset (priced similarly to how tokenized music or tokenized real estate is traded).
+**Concept.** <!-- claim:s-pmp-gms-banchenko-market-def -->*Banchenko-Market* — the internal name for the Global Market of Lucid Dreams and Other Transcendental States of Consciousness.<!-- /claim:s-pmp-gms-banchenko-market-def --> Consciousness states are recorded via neurointerface, objectified as stable neural patterns (EEG / MEG / fMRI), classified by AI, tokenized on a quantum-resistant ledger and traded on the marketplace layer. **Naming.** `ASRP.exchange`, `ASRP Market` and `stock.asrp.*` are three public aliases used interchangeably for the **same product** (the CEO uses all three in conversation; unified branding to be fixed later). A Mental Object is framed as a **proposed new asset class** — conceptually analogous to tokenized real estate or securities, but with consciousness state as the underlying asset (priced similarly to how tokenized music or tokenized real estate is traded).
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/10-banchenko-market-mobile.en.svg"><img src="assets/diagrams/10-banchenko-market.en.svg" alt="Banchenko-Market flow"></picture>
 
@@ -169,7 +169,7 @@ A linear eight-step concept flow (2026-Q2); only the entry runs today. 1: User i
 
 - **Client:** End-users (dreamers, artists, forecasters), platforms buying mental-state content, enterprises running GMS-based internal programs.
 - **Offer:** Unified marketplace (ASRP.exchange / ASRP Market) + crypto settlement layer (Kapusta.money, quantum-resistant) + education & certification (Arcanum12th) + forecast layer (GFS) + art certification (ASRP.art).
-- **Proof:** All 5 components live or in active development; scientific foundation in the [whitepapers](RESEARCH_AND_IP.md); GMS umbrella page at [asrp.tech](https://asrp.tech/ru/projects/gms).
+- **Proof:** <!-- claim:s-pmp-gms-five-components-live -->All 5 components live or in active development<!-- /claim:s-pmp-gms-five-components-live -->; scientific foundation in the [whitepapers](RESEARCH_AND_IP.md); GMS umbrella page at [asrp.tech](https://asrp.tech/ru/projects/gms).
 - **Channel:** Transaction fees on Kapusta.money + exchange commissions + Arcanum12th certification fees + premium content subscriptions.
 
 ---

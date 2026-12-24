@@ -17,8 +17,8 @@
 | Partnership Type | We Offer · We Seek |
 |---|---|
 | 🎓 Course Authors | *We Offer:* Audience, platform, promotion<br>*We Seek:* Experts with unique knowledge |
-| 🔬 Researchers | *We Offer:* Journal, peer review, indexing<br>*We Seek:* Quality research, reviewers |
-| 💼 Business & Investors | *We Offer:* Pilot projects. 7 patent applications exist (not granted); they are filed by the individual inventors, and applicants and the authority to dispose of each application are established by that application's documents<br>*We Seek:* Implementation partners, scale |
+| 🔬 Researchers | <!-- claim:s-part-journal-peer-review -->*We Offer:* Journal, peer review, indexing<!-- /claim:s-part-journal-peer-review --><br>*We Seek:* Quality research, reviewers |
+| 💼 Business & Investors | *We Offer:* Pilot projects. <!-- claim:s-part-7-patent-apps -->7 patent applications exist (not granted); they are filed by the individual inventors<!-- /claim:s-part-7-patent-apps -->, and applicants and the authority to dispose of each application are established by that application's documents<br>*We Seek:* Implementation partners, scale |
 | 📢 Media & Influencers | *We Offer:* Exclusive content, topics<br>*We Seek:* Reach, promotion, cross-collabs |
 | 🏛️ Government / Defense | *We Offer:* Reverse engineering, forecasting, biomed<br>*We Seek:* Contracts, grants, facility access |
 
@@ -27,7 +27,7 @@
 - 📧 Email: `info@asrp.tech`
 - 💬 Telegram: [@Arcanum12th_BOT](https://t.me/Arcanum12th_BOT)
 - 💻 GitHub: [AdvancedScientificResearchProjects](https://github.com/AdvancedScientificResearchProjects)
-- 📍 Entities: **ASRP LLC** (US / Florida, operational) + ТОО «Перспективные Научно-Исследовательские Разработки», Komarova St. 37/56, Baikonur, 468320, Kazakhstan (address for patent correspondence) + **UK entity** (reinstatement stage). See [Legal Entities — UBO disclaimer](LEGAL_ENTITIES.md) for beneficial-ownership note.
+- 📍 Entities: **ASRP LLC** (US / Florida, operational) + ТОО «Перспективные Научно-Исследовательские Разработки», Komarova St. 37/56, Baikonur, 468320, Kazakhstan (address for patent correspondence) + <!-- claim:s-part-entities-uk -->**UK entity** (reinstatement stage)<!-- /claim:s-part-entities-uk -->. See [Legal Entities — UBO disclaimer](LEGAL_ENTITIES.md) for beneficial-ownership note.
 
 ---
 
@@ -37,7 +37,7 @@
 2. **Single entry point.** All campaigns route through `asrp.tech` or `arcanum12th.education`.
 3. **Personal data.** Double opt-in for email is stated but unverified. Applicability of and compliance with GDPR and 152-ФЗ have not been verified.
 4. **A/B before scale.** Any mass activity starts at 1–2% audience.
-5. **NDA tier.** Some defense-facing materials require NDA.
+5. **NDA tier.** <!-- claim:eco-nda-materials -->Some defense-facing materials require NDA.<!-- /claim:eco-nda-materials -->
 6. **No public offer.** This repo describes the ecosystem; use of IP requires written permission.
 
 ---

@@ -61,36 +61,17 @@ document:
     note_ru: Находка 11 не нашла публичного источника для «активного доступа DARPA» этой страницы.
     evidence: docs/market/FINDINGS.md:65
   links_research:
-  - target: research-hub:c-asrp-science-self-published-not-independent-validation
+  - target: closed
+    key: g-bbef7bbc6f18
     relation: qualifies
-    strength: thematic
+    strength: unknown
     finding: mfd-journal-entry-routes
-    note_en: 'Hub: ASRP Science (own prefix) is self-published; finding 9 lists the routes into indexed journals that it has
-      not taken.'
-    note_ru: 'Хаб: ASRP Science (собственный префикс) самоиздан; находка 9 перечисляет пути в индексируемые журналы, которыми
-      он не воспользовался.'
-  - target: research-hub:c-asrp-names-reused-for-different-things
+  - target: closed
+    key: g-5cd6b1a76f23
     relation: qualifies
-    strength: thematic
+    strength: unknown
     finding: mfd-cocoa-cause-not-article
-    note_en: The cocoa claim leans on the Banchenko-Market article, a name the hub shows is used for different things.
-    note_ru: Утверждение о какао опирается на статью Banchenko-Market - название, которое по хабу используется для разных
-      вещей.
-  links_code:
-  - target: media-science:st-science-self-published-doi-own-prefix
-    relation: confirmed_by
-    note_en: Code confirms ASRP Science sits under its own DOI prefix with no ISSN, which is the position finding 9's entry
-      routes address.
-    note_ru: Код подтверждает, что ASRP Science работает под собственным префиксом DOI без ISSN, на что и направлены пути
-      входа из находки 9.
-  - target: media-science:st-science-issn-absent
-    relation: confirmed_by
-    note_en: No ISSN field exists in the schema.
-    note_ru: В схеме нет поля ISSN.
-  - target: art-tech-core:cap-tech-card-payments-live
-    relation: undecided
-    note_en: Sales behind the store scenarios cannot be seen in code.
-    note_ru: Продажи, стоящие за сценариями магазина, в коде не видны.
+  links_code: []
   links_other_hubs: []
   open_questions_en:
   - 'Which definition of ''NFT market'' should the repository adopt: DappRadar trading volume or CryptoSlam sales volume?'

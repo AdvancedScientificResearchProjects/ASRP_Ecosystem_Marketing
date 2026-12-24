@@ -56,81 +56,57 @@ document:
     evidence: docs/market/FINDINGS.md:65
   links_research:
   - target: uap-reverse-engineering:t-main
+    pin: {commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6, sha: {en: 'h1:31fb81b9b97474185b5d77bbff0899d3c6991e1ed0acec4953fcf24d042aa943', ru: 'h1:abf6f08d9267e1195e8161d6d7efadf62a3b433080fe53e9e144c1336c9c0989'}}
     relation: qualifies
     strength: direct
     finding: tr-doe-first-reader
     note_en: 'Hub: exploratory multi-track hub, descriptive results, no validation; it says nothing about DoE readers.'
     note_ru: 'Хаб: поисковой многотрековый хаб, описательные результаты, без валидации; о читателях из DoE не говорит.'
   - target: hyperbolic-blood-plasma:t-main
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:6b8b78638debbfd7270b8de69ca424fe40163d7e7b9c5b8b29b1c85c4df89e13', ru: 'h1:440c782b4f1aaf2d72fa4b9b383896a6d1e9f56cc848ab38a52c0cf4620f3f32'}}
     relation: disputed_by
     strength: direct
     finding: tr-plasma-reproduced
     note_en: 'Hub: the study''s own reports do not show a clotting effect; primary outcomes were never measured.'
     note_ru: 'Хаб: собственные отчёты исследования не показывают эффекта на свёртывание; первичные исходы не измерялись.'
-  - target: research-hub:c-no-independent-replication-all-in-house
+  - target: closed
+    key: g-bc28cc1ddddb
     relation: disputed_by
-    strength: direct
+    strength: unknown
     finding: tr-plasma-reproduced
-    note_en: 'Hub: all evidence for the emitter effects comes from one ASRP group chain; no independent lab replicated any.'
-    note_ru: 'Хаб: все свидетельства эффектов эмиттера из одной цепочки группы ASRP; ни одна независимая лаборатория не воспроизвела.'
   - target: hyperbolic-agricultural:t-main
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697', ru: 'h1:7ef357517ae9464c6120ee07fb26afb779b76b88ce9bc6653538f19d8a04d605'}}
     relation: disputed_by
     strength: direct
     finding: tr-agri-day4
     note_en: 'Hub: the study is the design of an unexecuted randomized trial plus a small pilot; no effect is established.'
     note_ru: 'Хаб: исследование - проект невыполненного рандомизированного испытания и малый пилот; эффект не установлен.'
-  - target: research-hub:c-gfs-no-forecast-accuracy-shown
+  - target: closed
+    key: g-83ca1306cffa
     relation: disputed_by
-    strength: direct
+    strength: unknown
     finding: tr-gfs-nuclear-flag
-    note_en: 'Hub: no aggregate forecast accuracy exists for dream-based forecasting by GFS.'
-    note_ru: 'Хаб: агрегированной точности прогнозов GFS по снам не существует.'
-  - target: research-hub:c-dreams-forecast-events-unproven
+  - target: closed
+    key: g-3b28380fb2ce
     relation: disputed_by
-    strength: direct
+    strength: unknown
     finding: tr-gfs-nuclear-flag
-    note_en: 'Hub: forecasting events from dreams is claimed, not shown.'
-    note_ru: 'Хаб: прогноз событий по снам заявлен, но не показан.'
-  - target: hyperbolic-daat-crystal:t-main
+  - target: closed
+    key: g-4dc065e3173d
     relation: qualifies
-    strength: direct
+    strength: unknown
     finding: tr-daat-bank-pilot
-    note_en: 'Hub: no human data exist yet; the test is planned (randomised Stage A, double-blind Stage B).'
-    note_ru: 'Хаб: данных на людях пока нет; проверка запланирована (рандомизированная стадия A, двойная слепая стадия B).'
-  - target: research-hub:c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+  - target: closed
+    key: g-146942af458c
     relation: qualifies
-    strength: thematic
+    strength: unknown
     finding: tr-daat-not-revenue
-    note_en: 'Hub: reported crystal and biofield effects on subjective outcomes follow belief and expectation.'
-    note_ru: 'Хаб: сообщаемые эффекты кристаллов и биополя на субъективные исходы следуют вере и ожиданию.'
-  - target: research-hub:c-hfield-shifts-kinetics-across-substrates
+  - target: closed
+    key: g-ce01bc3f3904
     relation: qualifies
-    strength: thematic
+    strength: unknown
     finding: tr-nci-contact
-    note_en: 'Hub: the cross-substrate H-field claim is a programme claim; no cancer or clinical data exist.'
-    note_ru: 'Хаб: межсубстратное утверждение о H-поле - утверждение программы; данных по раку и клинических данных нет.'
-  links_code:
-  - target: gfs-gms-exchange:st-gfs-no-prediction-record
-    relation: undecided
-    note_en: The analysis route stores no prediction record; a separate predictions CRUD can store one, but nothing is sealed
-      before an outcome, so an early flag cannot be settled from code.
-    note_ru: Маршрут анализа не сохраняет прогноз; отдельный CRUD прогнозов может его сохранить, но до исхода ничего не запечатывается,
-      поэтому «ранний флаг» из кода не решить.
-  - target: gfs-gms-exchange:st-gfs-no-accuracy
-    relation: contradicted_by
-    note_en: No aggregate forecast accuracy exists in code or docs; the 'matched subsequent events' statement has no measurement
-      behind it.
-    note_ru: Агрегированной точности нет ни в коде, ни в документах; у утверждения о «совпадении с событиями» нет измерения.
-  - target: gfs-gms-exchange:cap-gfs-prediction-store
-    relation: undecided
-    note_en: A prediction store exists but is not wired to the analyze route.
-    note_ru: Хранилище прогнозов есть, но не подключено к маршруту анализа.
-  - target: media-science:cap-media-nfts-sales
-    relation: undecided
-    note_en: No affiliate-commission code is found in the media platform (only a marginal NFT sales module); a manually placed
-      banner cannot be judged from code.
-    note_ru: Кода партнёрских комиссий в платформе медиа не найдено (лишь второстепенный модуль продаж NFT); баннер, поставленный
-      вручную, по коду не оценить.
+  links_code: []
   links_other_hubs: []
   open_questions_en:
   - Can any DoE / Los Alamos access, Cortical Labs correspondence or NCI submission be shown in a public or documentary form?
