@@ -133,7 +133,7 @@ Positions on record come from industry reports and company filings. Arts Economi
 
 ## Data gaps
 
-- **REPO CLAIM "Global art market turnover ~ $600 B / year" (docs/PATHS_TO_MONEY_PRODUCTS.md)** (CONTRADICTED) — Art Basel & UBS Art Market Report 2026: "Total sales rose 4% year-on-year to an estimated $59.6 billion" in 2025 - one tenth of the repository value. No Arts Economics edition gives ~$600B; likely a decimal error. $600B-scale figures are the whole luxury/collectables or other scopes, not found in…
+- **REPO CLAIM "Global art market turnover ~ $600 B / year" (docs/PATHS_TO_MONEY_PRODUCTS.md)** (CONTRADICTED) — Art Basel & UBS Art Market Report 2026: "Total sales rose 4% year-on-year to an estimated $59.6 billion" in 2025 - one tenth of the repository value. No Arts Economics edition gives ~$600B; likely a decimal error. $600B-scale figures are the whole luxury/collectables or other scopes, not found in source.
 - **Christie's / Sotheby's own 2025 press releases; Artprice annual report; art-authentication comparators (Art Loss Register, Verisart, Artory, Chubb/AXA)** (SECONDARY only) — Christie's $6.2B and Sotheby's $7.1B are as reported in the Arts Economics PDF.
 - **Art Basel report publication date, official page** (SECONDARY only) — Date 12 March 2026 from search result descriptions (artbasel.com news page, theartnewspaper 2026/03/12).
 - **Artprice annual report; Christie's and Sotheby's own releases on NFT / digital art sales; Hiscox report newer than 2023** (SECONDARY only) — Round-1 gap R8-G15 remains open.
