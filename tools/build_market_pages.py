@@ -66,7 +66,7 @@ T = {
                target="назван в TARGET_MARKETS", verticals="Целевые вертикали", eco="Направления экосистемы",
                v_intro="Одна страница на рынок. Здесь перечислены рынки-вертикали из [Целевых рынков](../TARGET_MARKETS.ru.md); широкие вертикали разделены, чтобы у каждого рынка были свои источники.",
                e_intro="Одна страница на рынок. Здесь перечислены рынки-направления экосистемы из [README](../../README.ru.md) и [карты экосистемы](../ECOSYSTEM.ru.md).",
-               roles={"asrp_target": "цель аутрича", "incumbent": "лидер рынка", "challenger": "претендент", "regulator": "регулятор", "funder": "источник финансирования", "platform": "платформа"},
+               roles={"asrp_target": "цель аутрича", "incumbent": "действующий игрок", "challenger": "претендент", "regulator": "регулятор", "funder": "источник финансирования", "platform": "платформа"},
                none="не зафиксировано", title_v="Экосистема ASRP — анализ рынков: целевые вертикали", title_e="Экосистема ASRP — анализ рынков: направления экосистемы",
                title_c="Экосистема ASRP — анализ рынков: проверка утверждений и сценарии",
                title_d="Экосистема ASRP — анализ рынков: реестры данных", title_m="Экосистема ASRP — анализ рынков: %s",
@@ -390,7 +390,7 @@ def market_body(m, lang, path, figs, players, gaps, derived, narr, tm):
     gp = [g for g in gaps if g["market_id"] == m["market_id"]]
     if gp:
         o += ["## " + t["gaps"], ""]
-        items = ["- **%s** (%s) — %s" % (cell(tr(tm, lang, g, "sought"), 220), g["result"], cell(tr(tm, lang, g, "notes") or tr(tm, lang, g, "tried"), 300)) for g in gp]
+        items = ["- **%s** (%s) — %s" % (cell(tr(tm, lang, g, "sought"), 220), g["result"], cell(tr(tm, lang, g, "notes") or tr(tm, lang, g, "tried"), 850)) for g in gp]
         o += folded(items, lang, ("data gaps", "пробел", "пробела", "пробелов"),
                     ("what was sought, result, notes", "что искали, результат, примечание"), [g["result"] for g in gp])
         o.append("")
@@ -505,7 +505,7 @@ def summary_cells(m, lang, fb, cnt, gc):
     c = cnt[m["market_id"]]
     other = sum(c.values()) - c["VERIFIED"] - c["SECONDARY"] - c["THIRD-PARTY ESTIMATE"]
     if h:
-        anchor_txt = "%s (%s) `%s`" % (cell(ru_val(h["value_text"], lang) + market_units.unit_suffix(h, lang), 44), cell(ru_period(h["period"], lang, h), 40 if ru else 22), h["id"])
+        anchor_txt = "%s (%s) `%s`" % (cell(ru_val(h["value_text"], lang) + market_units.unit_suffix(h, lang), 44), cell(ru_period(h["period"], lang, h), 40), h["id"])
         what = "%s: %s" % (BASIS[h["basis"]][ru], cell(ru_entity(h["entity"], lang), 64 if ru else 52))
         stat = "**%s**" % h["status"]
     else:

@@ -212,13 +212,13 @@ Global Wellness Institute излагает оптимистичный случа
 <details>
 <summary><b>Ещё 7 игроков</b> — игрок, страна, роль, факт</summary>
 
-- **Catapult Sports** · AU · лидер рынка · **VERIFIED**<br>Публичный SaaS для спортивных технологий; выручка FY26 US$140.7M; приобрела Perch и IMPECT. ([источник: google.com](https://drive.google.com/open?id=1kboR2qvjAh_cTVxBjnDCl6i0ky9d_Svx))
-- **WHOOP** · US · лидер рынка · **UNKNOWN**<br>Носимое устройство: whoop.com вернул HTTP 403; данных нет. ([источник: whoop.com](https://www.whoop.com/))
+- **Catapult Sports** · AU · действующий игрок · **VERIFIED**<br>Публичный SaaS для спортивных технологий; выручка FY26 US$140.7M; приобрела Perch и IMPECT. ([источник: google.com](https://drive.google.com/open?id=1kboR2qvjAh_cTVxBjnDCl6i0ky9d_Svx))
+- **WHOOP** · US · действующий игрок · **UNKNOWN**<br>Носимое устройство: whoop.com вернул HTTP 403; данных нет. ([источник: whoop.com](https://www.whoop.com/))
 - **KFF** · US · источник финансирования · **VERIFIED**<br>Публикует ежегодное Employer Health Benefits Survey (выпуск 2025 г. - 22 Oct 2025). ([источник: kff.org](https://www.kff.org/health-costs/2025-employer-health-benefits-survey/))
 - **ZOE Limited** · UK · претендент · **VERIFIED**<br>Британская компания персонализированного питания; выручка группы упала с 66,108 до 34,070 (тыс. GBP) за год по 31 авг 2025 г. из-за снижения цен на членство. ([источник: service.gov.uk](https://find-and-update.company-information.service.gov.uk/company/10902884/filing-history/MzUxMjc3NzQ2OGFkaXF6a2N4/document?format=pdf&download=0))
-- **Hims & Hers Health** · US · лидер рынка · **VERIFIED**<br>Публичная онлайн-платформа здоровья, выручка FY2025 $2,347.6m. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm))
+- **Hims & Hers Health** · US · действующий игрок · **VERIFIED**<br>Публичная онлайн-платформа здоровья, выручка FY2025 $2,347.6m. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1773751/000177375126000022/hims-20251231.htm))
 - **Global Wellness Institute** · US · industry_association · **VERIFIED**<br>Оценивает индустрию благополучия: прогноз на 2030 г. $10.9 трлн. ([источник: globalwellnessinstitute.org](https://globalwellnessinstitute.org/press-room/statistics-and-facts/))
-- **Headspace** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Headspace называет себя «now part of Sword» и продаёт работодателям и медицинским страховщикам (health plans), а также потребителям. ([источник: headspace.com](https://www.headspace.com/about-us))
+- **Headspace** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Headspace называет себя «now part of Sword» и продаёт работодателям и медицинским страховщикам (health plans), а также потребителям. ([источник: headspace.com](https://www.headspace.com/about-us))
 
 </details>
 

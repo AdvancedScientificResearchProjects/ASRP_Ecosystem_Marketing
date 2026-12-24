@@ -170,7 +170,7 @@ Series kept in the register and shown on a figure, not listed here: 47 rows (R4-
 
 *By status: NOT DISCLOSED 1 · UNKNOWN 3 · CLOSED 1 · PARTLY CLOSED 2 · SECONDARY only 2 · UNCONFIRMED 2. The rest is folded below: tap to open.*
 
-- **REPO CLAIM docs/VALUATION.md line 330: 'Cocoa stock rose ~90% after the Banchenko-Market article (cocoa -> lucid-dreaming induction link)'** (UNCONFIRMED) — 'Cocoa stock' is undefined (price? a listed stock?). Primary sources attribute the 2023-24 price rise to production shortfalls (weather in West Africa, disease, aged trees) and demand (grindings, seasonal); none mentions the article or lucid dreaming. The price changes between any pair of months…
+- **REPO CLAIM docs/VALUATION.md line 330: 'Cocoa stock rose ~90% after the Banchenko-Market article (cocoa -> lucid-dreaming induction link)'** (UNCONFIRMED) — 'Cocoa stock' is undefined (price? a listed stock?). Primary sources attribute the 2023-24 price rise to production shortfalls (weather in West Africa, disease, aged trees) and demand (grindings, seasonal); none mentions the article or lucid dreaming. The price changes between any pair of months must be computed from the monthly rows; no article publication month is known, and no causal claim is made here.
 - **ICCO own price statistics and ICE futures history** (SECONDARY only) — World Bank series (derived from ICCO daily price) used instead; ICCO December 2023 report returned a 3.8 MB page without the expected figures in extracted text.
 - **Barry Callebaut, Lindt official reports** (PARTLY CLOSED) — Round 2: partly closed by R12-028, R12-029, R12-030, R12-031. Partly closed: Lindt read from its investors page and release text; Barry Callebaut pages still returned HTTP 403. \| Round-1 result: SECONDARY only.
 - **Mondelez, Hershey, Ferrero revenues; functional/mushroom/nootropic chocolate makers; Amedei price** (UNKNOWN) — Not searched.
@@ -179,7 +179,7 @@ Series kept in the register and shown on a figure, not listed here: 47 rows (R4-
 <details>
 <summary><b>Remaining 6 data gaps</b> — what was sought, result, notes</summary>
 
-- **To'ak, Amedei, Dandelion and other top-end bar prices from maker pages** (PARTLY CLOSED) — Round 3: partly closed by R17-114, R17-115, R17-116. To'ak prices read on the maker's own shop; Amedei and Dandelion not retried, so only partly closed. \| Earlier result: UNKNOWN. Round-1 rows R4-108/109 remain the only maker-page bar prices. Search excerpts (not recorded) listed other bars…
+- **To'ak, Amedei, Dandelion and other top-end bar prices from maker pages** (PARTLY CLOSED) — Round 3: partly closed by R17-114, R17-115, R17-116. To'ak prices read on the maker's own shop; Amedei and Dandelion not retried, so only partly closed. \| Earlier result: UNKNOWN. Round-1 rows R4-108/109 remain the only maker-page bar prices. Search excerpts (not recorded) listed other bars between about $13 and $500.
 - **ICCO 2025/26 supply-demand balance** (UNKNOWN) — Only 2023/24 and 2024/25 balances read (R12-032..R12-038).
 - **Barry Callebaut, Mondelez, Hershey, Ferrero primary figures** (SECONDARY only) — Not repeated for the others.
 - **REPO CLAIM: chocolate bar at EUR 50 compared with market** (UNCONFIRMED) — Price level EUR 50 is within the top-end range for aged bean-to-bar, but no comparable product with the same claim.

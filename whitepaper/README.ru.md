@@ -29,7 +29,7 @@
 - **История подачи:** Подавалась в журналы, аффилированные со Stanford и Oxford, до публикации в *Journal of Investment Banking and Finance*.<!-- /claim:wp-stanford-oxford-gmsgfs -->
 - **Лицензия:** Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
 
-## Экономическая статья Banchenko-Market
+## Экономическая статья Banchenko-Market — 2024
 
 > Banchenko D., Ovseannicova V., Kapustin M., Bilovodenko V., Savelev I., Grivtsova I. <!-- claim:s-wp-econ-paper -->**Funding for Fundamental Science Research Based on Blockchain Technologies — Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness Market).**<!-- /claim:s-wp-econ-paper -->
 

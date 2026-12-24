@@ -96,11 +96,11 @@
 
 *По статусам: VERIFIED 7 · SECONDARY 1 · UNKNOWN 1. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **Lallemand Inc.** · CA · лидер рынка · **UNKNOWN**<br>Частная группа по дрожжам и бактериям; официальный сайт вернул проверку Cloudflare, поэтому актуальных фактов не подтверждено. ([источник: lallemand.com](https://www.lallemand.com/about-us/))
-- **Lesaffre** · FR · лидер рынка · **VERIFIED**<br>Семейная группа по ферментации; применения охватывают хлебопечение, питание, здоровье и промышленные биотехнологии; заявляет о поставках в более чем 180 стран. ([источник: lesaffre.com](https://www.lesaffre.com/wp-content/uploads/2024/10/DPLesaffre_EN_VF.pdf))
-- **AB Mauri (Associated British Foods)** · GB · лидер рынка · **VERIFIED**<br>AB Mauri - бизнес ABF по дрожжам и ингредиентам для хлебопечения; прибыль за FY2026 снизилась главным образом из-за спроса в США и слабого спроса на специальные дрожжи для алкогольных напитков. ([источник: investegate.co.uk](https://www.investegate.co.uk/announcement/rns/associated-british-foods--abf/annual-results-announcement-/9854568))
-- **Angel Yeast Co., Ltd** · CN · лидер рынка · **VERIFIED**<br>Листингованный китайский производитель дрожжей (SSE 600298); выручка за 2025 г. и план - в файле показателей. ([источник: xueqiu.com](https://stockmc.xueqiu.com/202603/600298_20260331_81HA.pdf))
-- **Novonesis** · DK · лидер рынка · **VERIFIED**<br>Чистая компания биорешений (ферменты, микроорганизмы), созданная из Novozymes и Chr. Hansen; органический рост за 2025 г. - в файле показателей. ([источник: inderes.fi](https://www.inderes.fi/en/releases/novonesis-annual-report-2025))
+- **Lallemand Inc.** · CA · действующий игрок · **UNKNOWN**<br>Частная группа по дрожжам и бактериям; официальный сайт вернул проверку Cloudflare, поэтому актуальных фактов не подтверждено. ([источник: lallemand.com](https://www.lallemand.com/about-us/))
+- **Lesaffre** · FR · действующий игрок · **VERIFIED**<br>Семейная группа по ферментации; применения охватывают хлебопечение, питание, здоровье и промышленные биотехнологии; заявляет о поставках в более чем 180 стран. ([источник: lesaffre.com](https://www.lesaffre.com/wp-content/uploads/2024/10/DPLesaffre_EN_VF.pdf))
+- **AB Mauri (Associated British Foods)** · GB · действующий игрок · **VERIFIED**<br>AB Mauri - бизнес ABF по дрожжам и ингредиентам для хлебопечения; прибыль за FY2026 снизилась главным образом из-за спроса в США и слабого спроса на специальные дрожжи для алкогольных напитков. ([источник: investegate.co.uk](https://www.investegate.co.uk/announcement/rns/associated-british-foods--abf/annual-results-announcement-/9854568))
+- **Angel Yeast Co., Ltd** · CN · действующий игрок · **VERIFIED**<br>Листингованный китайский производитель дрожжей (SSE 600298); выручка за 2025 г. и план - в файле показателей. ([источник: xueqiu.com](https://stockmc.xueqiu.com/202603/600298_20260331_81HA.pdf))
+- **Novonesis** · DK · действующий игрок · **VERIFIED**<br>Чистая компания биорешений (ферменты, микроорганизмы), созданная из Novozymes и Chr. Hansen; органический рост за 2025 г. - в файле показателей. ([источник: inderes.fi](https://www.inderes.fi/en/releases/novonesis-annual-report-2025))
 
 <details>
 <summary><b>Ещё 4 игрока</b> — игрок, страна, роль, факт</summary>
@@ -108,7 +108,7 @@
 - **Good Food Institute (fermentation state-of-the-industry)** · US · источник финансирования · **VERIFIED**<br>Некоммерческая организация, отслеживающая капитал, вложенный в ферментацию альтернативных белков; публикует ежегодный отчёт о состоянии отрасли. ([источник: gfi.org](https://gfi.org/wp-content/uploads/2026/04/2026-State-of-the-Industry-report-Fermentation-for-meat-seafood-eggs-dairy-and-ingredients.pdf))
 - **Hualong Securities Research** · China · источник финансирования · **SECONDARY**<br>Брокер, чья заметка даёт выручку сегментов Angel Yeast за 2025 г. (не отчётность). ([источник: dfcfw.com](https://pdf.dfcfw.com/pdf/H3_AP202604291821755991_1.pdf))
 - **Ginkgo Bioworks Holdings** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная платформа синтетической биологии; годовая отчётность в SEC XBRL. Последняя строка выручки в данных R20: R20-415. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001830214.json))
-- **Novonesis** · DK · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Купила долю dsm-firmenich в Feed Enzymes Alliance (завершено 2025-06-02). См. R20-1403. ([источник: dsm-firmenich.com](https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2025/dsm-firmenich-completes-sale-of-its-stake-in-feed-enzymes-alliance-to-novonesis-for-1-5-billion.html))
+- **Novonesis** · DK · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Купила долю dsm-firmenich в Feed Enzymes Alliance (завершено 2025-06-02). См. R20-1403. ([источник: dsm-firmenich.com](https://our-company.dsm-firmenich.com/en/our-company/news/press-releases/2025/dsm-firmenich-completes-sale-of-its-stake-in-feed-enzymes-alliance-to-novonesis-for-1-5-billion.html))
 
 </details>
 
@@ -131,9 +131,9 @@
 *По статусам: NOT DISCLOSED 1 · UNKNOWN 5 · CLOSED 2 · NOT DISCLOSED / UNKNOWN 1 · SECONDARY only 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
 - **Выручка Lallemand** (UNKNOWN) — lallemand.com вернул проверку Cloudflare; отчётности нет (частная компания)
-- **Чистые продажи Novonesis за 2025 г. в EUR и выручка сегмента Food & Health** (CLOSED) — Раунд 3: закрыт R17-049, R17-047. Чистые продажи группы (4,157.6) и Food & Health (1,867.3) прочитаны в PDF Annual Report 2025 Novonesis (media.novonesis.com) через Chrome. \| Предыдущий результат: UNKNOWN. Зафиксирован органический рост 7% (R2-025). В выдержке из поиска упомянуты продажи около EUR…
+- **Чистые продажи Novonesis за 2025 г. в EUR и выручка сегмента Food & Health** (CLOSED) — Раунд 3: закрыт R17-049, R17-047. Чистые продажи группы (4,157.6) и Food & Health (1,867.3) прочитаны в PDF Annual Report 2025 Novonesis (media.novonesis.com) через Chrome. \| Предыдущий результат: UNKNOWN. Зафиксирован органический рост 7% (R2-025). В выдержке из поиска упомянуты продажи около EUR 4.16 billion, но ни на одной открытой странице их нет.
 - **Самостоятельная выручка AB Mauri** (NOT DISCLOSED) — Сегмент включает специальные ингредиенты (ABFI) наряду с AB Mauri.
-- **Финансовый год оборота в 3 billion euros у Lesaffre; разбивка по сегментам** (CLOSED) — Раунд 3: закрыт R17-100. Оборот теперь прочитан на странице группы Lesaffre (€ 3,2 billion); финансовый год и разбивка по сегментам там по-прежнему не раскрыты. \| Предыдущий результат: NOT DISCLOSED. В тексте корпоративной брошюры 2025 г. значится «bn in turnover» без читаемого числа; выдержка из…
+- **Финансовый год оборота в 3 billion euros у Lesaffre; разбивка по сегментам** (CLOSED) — Раунд 3: закрыт R17-100. Оборот теперь прочитан на странице группы Lesaffre (€ 3,2 billion); финансовый год и разбивка по сегментам там по-прежнему не раскрыты. \| Предыдущий результат: NOT DISCLOSED. В тексте корпоративной брошюры 2025 г. значится «bn in turnover» без читаемого числа; выдержка из поиска во французской деловой газете сообщает другое значение и не открывалась.
 - **Оценка рынка дрожжей от Grand View, MarketsandMarkets, Fortune** (SECONDARY only) — Прочитаны две страницы агентств (Mordor, Persistence); выдержки из поиска указывают, что MarketsandMarkets и Fortune дают около USD 6 billion на 2025 г., не зафиксировано.
 
 <details>

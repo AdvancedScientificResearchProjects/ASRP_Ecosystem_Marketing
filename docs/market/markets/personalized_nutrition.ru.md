@@ -120,16 +120,16 @@
 
 *По статусам: VERIFIED 5 · SECONDARY 8 · UNKNOWN 5. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **23andMe (assets bought by TTAM Research Institute)** · US · лидер рынка · **SECONDARY**<br>23andMe прошла через Chapter 11; её активы проданы некоммерческой организации Anne Wojcicki TTAM Research Institute после одобренной судом продажи. ([источник: npr.org](https://www.npr.org/2025/06/30/nx-s1-5451398/23andme-sale-approved-dna-data))
-- **ZOE** · GB · лидер рынка · **SECONDARY**<br>Британская компания персонализированного питания по микробиому/глюкозе; сократила около 20% расходов в 2024 г. после чрезмерной экспансии; перезапущена как членство в приложении «ZOE 2.0» (по сводке поиска). ([источник: nutraingredients.com](https://www.nutraingredients.com/Article/2024/04/16/zoe-staff-cuts-reflect-industry-wide-customer-churn-challenge))
-- **Viome Life Sciences** · US · лидер рынка · **SECONDARY**<br>Компания персонализированного тестирования микробиома/РНК; последний раскрытый общий объём финансирования $175 million (Aug 2023). ([источник: healthcareittoday.com](https://www.healthcareittoday.com/2023/08/31/preventative-health-and-longevity-company-viome-life-sciences-closes-86-5m-oversubscribed-series-c-funding-round/))
+- **23andMe (assets bought by TTAM Research Institute)** · US · действующий игрок · **SECONDARY**<br>23andMe прошла через Chapter 11; её активы проданы некоммерческой организации Anne Wojcicki TTAM Research Institute после одобренной судом продажи. ([источник: npr.org](https://www.npr.org/2025/06/30/nx-s1-5451398/23andme-sale-approved-dna-data))
+- **ZOE** · GB · действующий игрок · **SECONDARY**<br>Британская компания персонализированного питания по микробиому/глюкозе; сократила около 20% расходов в 2024 г. после чрезмерной экспансии; перезапущена как членство в приложении «ZOE 2.0» (по сводке поиска). ([источник: nutraingredients.com](https://www.nutraingredients.com/Article/2024/04/16/zoe-staff-cuts-reflect-industry-wide-customer-churn-challenge))
+- **Viome Life Sciences** · US · действующий игрок · **SECONDARY**<br>Компания персонализированного тестирования микробиома/РНК; последний раскрытый общий объём финансирования $175 million (Aug 2023). ([источник: healthcareittoday.com](https://www.healthcareittoday.com/2023/08/31/preventative-health-and-longevity-company-viome-life-sciences-closes-86-5m-oversubscribed-series-c-funding-round/))
 - **Bioniq (acquired by Herbalife)** · GB · претендент · **SECONDARY**<br>Персонализированные добавки на основе биомаркеров крови; приобретена Herbalife по сделке стоимостью до $150 million (March 2026). ([источник: thenextweb.com](https://thenextweb.com/news/herbalife-acquires-bioniq-150m))
-- **Care/of (Bayer)** · US · лидер рынка · **SECONDARY**<br>Бренд персонализированных витаминов, купленный Bayer в 2020 г. и закрытый Bayer в 2024 г. ([источник: nutraingredients.com](https://www.nutraingredients.com/Article/2024/08/30/Can-advances-in-personalized-nutrition-democratize-health-wellness/))
+- **Care/of (Bayer)** · US · действующий игрок · **SECONDARY**<br>Бренд персонализированных витаминов, купленный Bayer в 2020 г. и закрытый Bayer в 2024 г. ([источник: nutraingredients.com](https://www.nutraingredients.com/Article/2024/08/30/Can-advances-in-personalized-nutrition-democratize-health-wellness/))
 
 <details>
 <summary><b>Ещё 13 игроков</b> — игрок, страна, роль, факт</summary>
 
-- **Persona Nutrition (Nestlé Health Science)** · US · лидер рынка · **SECONDARY**<br>Nestlé купила Persona в 2019 г. (по данным прессы); была ли она позже закрыта, не установлено. ([источник: nutraingredients.com](https://www.nutraingredients.com/Article/2024/08/30/Can-advances-in-personalized-nutrition-democratize-health-wellness/))
+- **Persona Nutrition (Nestlé Health Science)** · US · действующий игрок · **SECONDARY**<br>Nestlé купила Persona в 2019 г. (по данным прессы); была ли она позже закрыта, не установлено. ([источник: nutraingredients.com](https://www.nutraingredients.com/Article/2024/08/30/Can-advances-in-personalized-nutrition-democratize-health-wellness/))
 - **US FDA** · US · регулятор · **VERIFIED**<br>Правило FDA о LDT отменено в March 2025 г. и исключено из CFR в Sept 2025 г.; в настоящее время режима предрыночного одобрения FDA для лабораторно разработанных тестов нет. ([источник: federalregister.gov](https://public-inspection.federalregister.gov/2025-18239.pdf))
 - **DayTwo** · IL · претендент · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
 - **Nutrigenomix** · CA · претендент · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
@@ -138,10 +138,10 @@
 - **Nutrisense** · US · претендент · **UNKNOWN**<br>Не изучалось по первичному источнику в этой сессии.
 - **ZOE Limited** · GB · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Выручка группы упала до £34,070K за год по 2025-08-31 с £66,108K при убытке после налогов £20,041K. ([источник: service.gov.uk](https://find-and-update.company-information.service.gov.uk/company/10902884/filing-history))
 - **DayTwo** · IL · претендент (назван в TARGET_MARKETS) · **SECONDARY**<br>Израильская компания персонализированного питания на основе микробиома, привлекла $85 млн и закрылась в августе 2024 г. (пресса). ([источник: calcalistech.com](https://calcalistech.com/ctechnews/article/rk4fbrd9c))
-- **Care/of (Bayer)** · US · лидер рынка · **SECONDARY**<br>Bayer объявила о закрытии сделки по приобретению мажоритарной доли в Care/of 2020-11-17 (в релизе компании цена не указана); позднее, в июне 2024 г., Care/of прекратила работу (пресса: TechCrunch/NutraIngredients, в браузере не читалось). ([источник: bayer.com](https://www.bayer.com/media/en-us/bayer-acquires-majority-stake-in-careof/))
+- **Care/of (Bayer)** · US · действующий игрок · **SECONDARY**<br>Bayer объявила о закрытии сделки по приобретению мажоритарной доли в Care/of 2020-11-17 (в релизе компании цена не указана); позднее, в июне 2024 г., Care/of прекратила работу (пресса: TechCrunch/NutraIngredients, в браузере не читалось). ([источник: bayer.com](https://www.bayer.com/media/en-us/bayer-acquires-majority-stake-in-careof/))
 - **Viome Life Sciences** · US · претендент · **VERIFIED**<br>Закрыла Series C $86.5M в 2023 г.; всего тогда привлечено $175M. ([источник: prnewswire.com](https://www.prnewswire.com/news-releases/preventative-health-and-longevity-company-viome-life-sciences-closes-86-5m-oversubscribed-series-c-funding-round-301904081.html))
 - **Hims & Hers Health** · US · претендент (назван в TARGET_MARKETS) · **VERIFIED**<br>Публичная платформа телемедицины и благополучия; в 2025 г. купила Zava. Последняя строка выручки в данных R20: R20-534. ([источник: sec.gov](https://data.sec.gov/api/xbrl/companyfacts/CIK0001773751.json))
-- **23andMe Holding Co.** · US · лидер рынка (назван в TARGET_MARKETS) · **VERIFIED**<br>Подала заявление о банкротстве по Chapter 11 2025-03-23; активы проданы TTAM Research Institute. См. R20-1397. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1804591/000119312525158551/d11473d8k.htm))
+- **23andMe Holding Co.** · US · действующий игрок (назван в TARGET_MARKETS) · **VERIFIED**<br>Подала заявление о банкротстве по Chapter 11 2025-03-23; активы проданы TTAM Research Institute. См. R20-1397. ([источник: sec.gov](https://www.sec.gov/Archives/edgar/data/1804591/000119312525158551/d11473d8k.htm))
 
 </details>
 
@@ -166,7 +166,7 @@
 
 *По статусам: UNKNOWN 7 · CLOSED 1 · SECONDARY only 2 · UNCONFIRMED 2. Остальные записи свёрнуты ниже: нажмите, чтобы открыть.*
 
-- **Текущая выручка ZOE, убытки, участники, сокращения 2025-26 гг.** (CLOSED) — Раунд 2: закрыт R13-049, R13-050, R13-051. Выручка, убыток и денежные средства ZOE за год по 2025-08-31 прочитаны в обязательной отчётности (участники/сокращения всё ещё открыты). \| Результат раунда 1: UNKNOWN. Источники есть только по сокращению расходов в апреле 2024 г. и финансированию в июле…
+- **Текущая выручка ZOE, убытки, участники, сокращения 2025-26 гг.** (CLOSED) — Раунд 2: закрыт R13-049, R13-050, R13-051. Выручка, убыток и денежные средства ZOE за год по 2025-08-31 прочитаны в обязательной отчётности (участники/сокращения всё ещё открыты). \| Результат раунда 1: UNKNOWN. Источники есть только по сокращению расходов в апреле 2024 г. и финансированию в июле 2024 г.
 - **Финансирование Viome после Aug 2023; операционный статус в 2026 г.** (UNKNOWN) — Не найдено.
 - **Статус и финансирование DayTwo, Nutrigenomix, InsideTracker, Levels, Nutrisense** (UNKNOWN) — Один комбинированный поиск ничего о них не вернул.
 - **ЗАЦЕПКА ИЗ РЕПОЗИТОРИЯ/БРИФА: закрытие Persona у Nestlé** (UNCONFIRMED) — Найдены приобретение Nestlé в 2019 г. и статья 2024 г. о закрытии Care/of компанией Bayer; о закрытии Persona ничего нет.
