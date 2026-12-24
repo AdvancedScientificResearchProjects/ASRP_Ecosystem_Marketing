@@ -39,8 +39,8 @@ partial; seven checks of revenue, funding or valuation figures are left out of t
 ## 2. Темы и утверждения
 
 28 claims written, 20 passed the verifier, 8 are open. The 20 passed claims by kind: tension 5 · stronger-than-study 5 ·
-basis 3 · claim-check 3 · recurring-idea 2 · drift 1 · self-limit 1. They name 101 links to 91 distinct passed findings (45
-of them core; proven 52, stated 39) from all 9 pages, and 14 links to 14 research ids in 8 claims. The open claims are
+basis 3 · claim-check 3 · recurring-idea 2 · drift 1 · self-limit 1. They name 100 links to 90 distinct passed findings (44
+of them core; proven 52, stated 38) from all 9 pages, and 14 links to 14 research ids in 8 claims. The open claims are
 `c-verified-means-reachable`, `c-integration-graded-not-verified`, `c-biodata-flow-beyond-research-and-code`,
 `c-track-record-proof-graded-stated`, `c-pages-contradict-themselves`, `c-ip-items-filings-not-patents`,
 `c-rejection-history-without-record`, `c-target-company-entries-outdated`.
