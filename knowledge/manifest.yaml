@@ -4,7 +4,7 @@ type: content-hub
 counts:
   documents: 9
   findings: 244
-  sources: 50
+  sources: 51
   sources_before_dedup: 52
   sources_identified: 19
   core: 66
