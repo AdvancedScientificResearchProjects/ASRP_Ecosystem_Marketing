@@ -77,11 +77,11 @@ of them core; proven 52, stated 39) from all 9 pages, and 14 links to 14 researc
 ### 2.4 Where the statements go beyond the research record and the code
 ### 2.4 Где утверждения выходят за рамки исследований и кода
 
-- `c-biodata-flow-beyond-research-and-code` **(open)** — biosensor and raw biological data said to feed GFS and GMS (the README does not say it; failed on that point); research: flows asserted from one side, biosensor input not implemented; code: dream text is the only input.
-- `c-gms-exchange-listed-active-design-only` — GMS, ASRP.exchange and the Kapusta rating listed under Active Development; research: design only; code: no GMS or exchange code.
-- `c-science-journal-framing-beyond-record` — "peer-review journal", "peer-reviewed publications", "journal-published"; research: self-published under ASRP's own DOI prefix, not independent validation; code: internal staff review, no external reviewers.
+- `c-biodata-flow-beyond-research-and-code` **(open)** — biosensor and raw biological data said to feed GFS and GMS (the README does not say it; failed on that point); research and code: closed ASRP materials.
+- `c-gms-exchange-listed-active-design-only` — GMS, ASRP.exchange and the Kapusta rating listed under Active Development; research and code: closed ASRP materials.
+- `c-science-journal-framing-beyond-record` — "peer-review journal", "peer-reviewed publications", "journal-published"; research and code: closed ASRP materials.
 - `c-study-stages-stronger-than-studies` — plasma "lab results published" and agriculture "field trials (Day 4+)"; the study corners: no direct coagulation measurement, no randomised-trial data.
-- `c-gfs-forecast-match-without-accuracy` — a GFS early flag "matched" events; research and code: no aggregate dream-to-event accuracy.
+- `c-gfs-forecast-match-without-accuracy` — a GFS early flag "matched" events; research and code: closed ASRP materials.
 - `c-uap-line-beyond-checks` — UAP reverse engineering as a research line with a federal first reader (NOT VERIFIED); the repository's own check finds the premise of fundable programmes contradicted on secondary evidence only.
 - `c-gmsgfs-paper-dates-shared-doi-osf` — the GMS/GFS paper's history agrees across two pages; the OSF project DOI given for it is a DOI misattribution the research hub records as recurring.
 - `c-rejection-history-without-record` **(open)** — 4-5 rejections per paper, told on two pages, with no venue, letter or date. Failed: the Stanford/Oxford story is attached to different papers on the two pages.
