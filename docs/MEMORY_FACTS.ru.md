@@ -8,7 +8,7 @@
 
 </div>
 
-> Создано `python3 tools/check_memory_sync.py --write` из `docs/data/memory_claims.json` и `docs/data/memory.json` (ASRP_All_Memory, коммит `5316bb7`, на 2026-12-22). Не править вручную.
+> Создано `python3 tools/check_memory_sync.py --write` из `docs/data/memory_claims.json` и `docs/data/memory.json` (ASRP_All_Memory, коммит `a21cd43`, на 2026-12-24). Не править вручную.
 
 ---
 

@@ -337,10 +337,10 @@ findings:
     на запись OSF, а у журнальной статьи в Crossref другой DOI.
   type: observation
   polarity: negative
-  scope_en: Crossref DOI of the journal article is 10.33140/JIBF.03.01.03 (b4-scholarly, 2026-12-09); the research hub records
-    this as a recurring misattribution of an OSF project DOI as the whitepaper DOI.
-  scope_ru: DOI журнальной статьи в Crossref - 10.33140/JIBF.03.01.03 (b4-scholarly, 2026-12-09); хаб фиксирует это как повторяющуюся
-    подмену DOI проекта OSF на DOI белой книги.
+  scope_en: Crossref DOI of the journal article is 10.33140/JIBF.03.01.03 (b4-scholarly, 2026-12-09); the related research
+    hub record is closed ASRP materials.
+  scope_ru: DOI журнальной статьи в Crossref - 10.33140/JIBF.03.01.03 (b4-scholarly, 2026-12-09); связанная запись исследовательского
+    хаба — closed ASRP materials (закрытые материалы ASRP).
   tier: raw
   basis: study-text
   record_status: open
@@ -541,9 +541,10 @@ findings:
   type: observation
   polarity: negative
   scope_en: The only International Internal Medicine Journal item found in Crossref/OpenAlex (2026-12-09) is the dream-synchronisation
-    paper, not a drift paper; the research hub records the IIMJ DOI as belonging to the dream paper.
+    paper, not a drift paper; the related research hub record is closed ASRP materials.
   scope_ru: Единственная работа International Internal Medicine Journal, найденная в Crossref/OpenAlex (2026-12-09), - статья
-    о синхронизации снов, а не о drift; хаб фиксирует DOI IIMJ как принадлежащий статье о снах.
+    о синхронизации снов, а не о drift; связанная запись исследовательского хаба — closed ASRP materials (закрытые материалы
+    ASRP).
   tier: raw
   basis: study-text
   record_status: stated

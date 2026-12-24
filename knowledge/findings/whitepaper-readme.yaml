@@ -204,10 +204,10 @@ findings:
   claim_ru: Страница указывает для статьи GMS / GFS DOI с префиксом OSF 10.17605/OSF.IO/P9KHU.
   type: observation
   polarity: negative
-  scope_en: Crossref gives the journal article DOI 10.33140/JIBF.03.01.03; the hub records an OSF project DOI cited as the
-    whitepaper DOI.
-  scope_ru: В Crossref DOI журнальной статьи - 10.33140/JIBF.03.01.03; хаб фиксирует DOI проекта OSF, поданный как DOI белой
-    книги.
+  scope_en: Crossref gives the journal article DOI 10.33140/JIBF.03.01.03; the related research hub record is closed ASRP
+    materials.
+  scope_ru: В Crossref DOI журнальной статьи - 10.33140/JIBF.03.01.03; связанная запись исследовательского хаба — closed ASRP
+    materials (закрытые материалы ASRP).
   tier: core
   basis: study-text
   record_status: stated
@@ -494,8 +494,9 @@ findings:
     октябрьская 2024 - технологическую архитектуру.'
   type: observation
   polarity: positive
-  scope_en: Both papers are ASRP's own; the hub notes GMS rests on this single shared whitepaper.
-  scope_ru: Обе статьи собственные для ASRP; хаб отмечает, что GMS опирается на эту единственную общую белую книгу.
+  scope_en: Both papers are ASRP's own; the related research hub record is closed ASRP materials.
+  scope_ru: Обе статьи собственные для ASRP; связанная запись исследовательского хаба — closed ASRP materials (закрытые материалы
+    ASRP).
   tier: raw
   basis: study-text
   record_status: stated
@@ -723,12 +724,11 @@ findings:
   polarity: negative
   scope_en: 'Scholarly check 2026-12-09: Crossref: the same title is DOI 10.66082/asrp-2026-001 under ASRP''s own prefix,
     container ''ASRP Science'', typed ''dataset'' (not journal-article), registered 2026-04-11, no peer review or indexing
-    found; the site shows ''2025, Issue 1'', Crossref created 2026. The hub reads the article as a 77-person before/after
-    pilot without control that does not validate the device.'
+    found; the site shows ''2025, Issue 1'', Crossref created 2026. The related research hub record is closed ASRP materials.'
   scope_ru: 'Научная проверка 2026-12-09: Crossref: то же название - DOI 10.66082/asrp-2026-001 под собственным префиксом
     ASRP, контейнер «ASRP Science», тип «dataset» (не journal-article), зарегистрирован 2026-04-11, рецензирования и индексации
-    не найдено; сайт показывает «2025, Issue 1», Crossref - 2026. Хаб читает статью как пилот на 77 человек без контроля,
-    который не валидирует устройство.'
+    не найдено; сайт показывает «2025, Issue 1», Crossref - 2026. Связанная запись исследовательского хаба — closed ASRP materials
+    (закрытые материалы ASRP).'
   tier: core
   basis: study-text
   record_status: stated
@@ -770,11 +770,10 @@ findings:
   type: observation
   polarity: positive
   scope_en: 'Scholarly check 2026-12-09: Not among the four DOIs of ASRP''s Crossref prefix and not found in the scholarly
-    check; consistent with ''report'', unconfirmed otherwise. The hub notes the review compiles vendor-stated specifications,
-    not author measurements.'
+    check; consistent with ''report'', unconfirmed otherwise. The related research hub record is closed ASRP materials.'
   scope_ru: 'Научная проверка 2026-12-09: Нет среди четырёх DOI префикса ASRP в Crossref и не найдена научной проверкой; согласуется
-    с «report», иначе не подтверждено. Хаб отмечает, что обзор собирает заявленные производителями характеристики, а не измерения
-    авторов.'
+    с «report», иначе не подтверждено. Связанная запись исследовательского хаба — closed ASRP materials (закрытые материалы
+    ASRP).'
   tier: raw
   basis: study-text
   record_status: stated
@@ -909,10 +908,10 @@ findings:
   type: observation
   polarity: positive
   scope_en: 'Scholarly check 2026-12-09: Crossref: Japan Journal of Research, issued 2024-06-30 (page: July 2024); the journal
-    is not named on the page; OpenAlex 1 self-citation. The hub says this DOI identifies this paper and no other ASRP paper.'
+    is not named on the page; OpenAlex 1 self-citation. The related research hub record is closed ASRP materials.'
   scope_ru: 'Научная проверка 2026-12-09: Crossref: Japan Journal of Research, 2024-06-30 (на странице июль 2024); журнал
-    на странице не назван; в OpenAlex 1 самоцитата. Хаб говорит, что этот DOI идентифицирует именно эту статью и никакую другую
-    статью ASRP.'
+    на странице не назван; в OpenAlex 1 самоцитата. Связанная запись исследовательского хаба — closed ASRP materials (закрытые
+    материалы ASRP).'
   tier: raw
   basis: study-text
   record_status: stated
@@ -1140,10 +1139,9 @@ findings:
     субъектами с помощью нейроинтерфейсов и квантово-устойчивого блокчейна, с объективацией по паттернам EEG, MEG и fMRI.
   type: observation
   polarity: positive
-  scope_en: The abstract is retold; the paper was not opened. The hub holds that EEG-measurable states of consciousness are
-    a programme claim, not shown.
-  scope_ru: Аннотация пересказана; статья не открывалась. Хаб считает измеримость состояний сознания по EEG утверждением программы,
-    не показанным.
+  scope_en: The abstract is retold; the paper was not opened. The related research hub record is closed ASRP materials.
+  scope_ru: Аннотация пересказана; статья не открывалась. Связанная запись исследовательского хаба — closed ASRP materials
+    (закрытые материалы ASRP).
   tier: raw
   basis: study-text
   record_status: stated
@@ -1422,8 +1420,8 @@ findings:
     на строгую физическую основу гипотезы временной десинхронизации ASRP и говорит, что внешние ссылки написаны не ASRP.
   type: observation
   polarity: positive
-  scope_en: The hub reads this framework as adjacent literature, not a test of ASRP mechanisms.
-  scope_ru: Хаб читает эту работу как смежную литературу, а не проверку механизмов ASRP.
+  scope_en: The related research hub record is closed ASRP materials.
+  scope_ru: Связанная запись исследовательского хаба — closed ASRP materials (закрытые материалы ASRP).
   tier: raw
   basis: study-text
   record_status: stated
