@@ -3,8 +3,8 @@
 
 What this repository says about the ASRP ecosystem as a whole, how it grades its own evidence, where its pages disagree,
 where its statements go beyond the research record and the code, and what it rests on. The claims live in `claims.yaml`
-(28 claims, 154 members); every number below is computed from the files of this corner (`documents/`, `findings/`,
-`sources.yaml`, `claims.yaml`) on 2026-12-11. Claims were written by one agent run (`agent:opus:run-ecosystem-map-0701`)
+(28 claims, 153 members); every number below is computed from the files of this corner (`documents/`, `findings/`,
+`sources.yaml`, `claims.yaml`) on 2026-12-26. Claims were written by one agent run (`agent:opus:run-ecosystem-map-0701`)
 and checked by a different agent (`agent:sonnet:run-ecosystem-map-0702`, 2026-12-11, default reject): **20 claims passed**
 (`record_status: stated`, `verification.semantic: pass`) and **8 failed** (`record_status: open`, `semantic: fail`; the
 narrower wording that would hold is in `verification.notes`). Open claims are marked **(open)** below and are leads, not
@@ -23,11 +23,11 @@ says what the repository says and what that rests on.
 |---|---|
 | Pages (document records) | 9 — reference 8, review 1: README.md, docs/ECOSYSTEM.md, docs/MEDIA_AND_CHANNELS.md, docs/RESEARCH_AND_IP.md, docs/TRACK_RECORD.md, whitepaper/README.md, docs/market/FINDINGS.md, docs/market/CLAIM_CHECKS_AND_SCENARIOS.md, docs/market/data/MARKET_REPO_CLAIMS.csv |
 | Findings | 244 (core 66) — documented 120, stated 109, open 15; basis own-text 135, study-text 109 (core: own-text 39, study-text 27) |
-| Finding types | observation 139, claim-check 39, epistemic-stance 15, internal-inconsistency 12, definition 7, mechanism 7, opinion 6, prediction 5, hypothesis 4, method 1 |
-| Evidence level | E1 128, E0 107 (core: E1 36, E0 30); nothing above E1 |
+| Finding types | observation 139, claim-check 48, epistemic-stance 15, internal-inconsistency 12, definition 7, mechanism 7, opinion 6, prediction 5, hypothesis 4, method 1 |
+| Evidence level | E1 137, E0 107 (core: E1 36, E0 30); nothing above E1 |
 | The repository's own grade (`repo_check.status`, 102 findings) | NOT VERIFIED 43, STATED 41, VERIFIED 8, presented as sourced 5, judgement 3, owner-stated 2 |
-| Outside checks (`check.result`, 39 claim-checks) | unconfirmed 16, contradicted 13, not_comparable 4, consistent 3, not_checked 3 |
-| Sources | 50 — article 11, asrp-study 10, report 9, dataset 7, patent-application 7, web 5, other 1; resolved 15, probable 34, unresolved 1; asrp-affiliated 22, independent 20, author-affiliated 8 |
+| Outside checks (`check.result`, 48 claim-checks) | unconfirmed 15, contradicted 13, partly 10, not_comparable 4, consistent 3, not_checked 3 |
+| Sources | 51 — article 11, asrp-study 10, report 9, dataset 7, patent-application 7, web 6, other 1; resolved 16, probable 35; asrp-affiliated 22, independent 21, author-affiliated 8 |
 
 **Two kinds of page.** Six pages (README, ecosystem, media, research-and-IP, track record, whitepaper) speak in the
 project's own voice and grade themselves on a VERIFIED / STATED / NOT VERIFIED scale. Three market pages (findings,
@@ -102,7 +102,7 @@ page; their grades are their own: of the
 passed findings with a `repo_check`, NOT VERIFIED 41, STATED 39, VERIFIED 7 (the claims `c-integration-graded-not-verified` and
 `c-verified-means-reachable` are open; see `verification.notes`).
 
-**Its own publications.** 22 of 50 sources are asrp-affiliated and 13 carry `asrp_ref` (they are ASRP studies, appraised
+**Its own publications.** 22 of 51 sources are asrp-affiliated and 13 carry `asrp_ref` (they are ASRP studies, appraised
 in the research corners, not here). The scholarly base the pages name is the group's own eight-work list, graded STATED;
 ResearchGate refused the automated check and no PDF is kept in the repository (`c-grounded-in-own-publications`,
 `c-publication-list-stated-not-opened`).
@@ -162,8 +162,8 @@ two papers (`wp-stanford-oxford-two-papers`, open).
 Statements made without a record behind them: the rejection history (`c-rejection-history-without-record`, open), the
 GFS early flag (`c-gfs-forecast-match-without-accuracy`), the integration statements (`c-integration-graded-not-verified`,
 open).
-In numbers: 43 findings carry a NOT VERIFIED grade of the repository itself; 16 outside checks are unconfirmed and 13
-contradicted; 34 of 50 sources are only probable and 1 unresolved; 19 sources were opened and their attributions checked on 2026-12-11 (section 8).
+In numbers: 43 findings carry a NOT VERIFIED grade of the repository itself; 15 outside checks are unconfirmed and 13
+contradicted; 35 of 51 sources are only probable; 19 sources were opened and their attributions checked on 2026-12-11 (section 8).
 
 ## 7. Not expressible
 ## 7. Не выражается в формате
@@ -216,7 +216,7 @@ misreported 0, not checked 1.
 **Most material 'partly':**
 - `eco-kapusta-rating` — the ecosystem page says the Kapusta rating mechanism is documented in the GFS patent; the application text (not a granted patent) documents only a reward token, no rising or falling status.
 - `wp-foundational-methods` — the whitepaper page says the paper rests on five named group methods; the paper's body names four, under other names, and the five occur only as cited titles.
-- `rip-gmsgfs-paper-facts` — the licence is given as CC BY-NC-ND 4.0; the journal paper states the Creative Commons Attribution License with no NC-ND (same for wp-gmsgfs-preprint-dates).
+- `rip-gmsgfs-paper-facts` — until 2026-12-26 the licence was given as CC BY-NC-ND 4.0; the page now says CC BY; the journal paper states the Creative Commons Attribution License with no NC-ND (same for wp-gmsgfs-preprint-dates).
 - `mcs-d50-sleep-economy` — the GWI $120.3B is a 'senses, spaces, and sleep' segment, not a sleep economy.
 - `mfd-cocoa-cause-not-article` — the World Bank names two drivers of the cocoa surge; the page gives one.
 - `rip-app-gfs` — the applicants' own README is inconsistent on the examination stage and shows a withdrawn first application the page leaves out.

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 530" width="1200" height="530" role="img" aria-labelledby="t d">
 <title id="t">Плазма крови / Hyperbolic Biomed → Медцентры</title>
-<desc id="d">Три шага подряд, затем три возможных результата. 1 Исследование плазмы крови, воспроизведено командой ASRP (открытое исследование). 2 Открытый репо + анализ (ASRP.science, LinkedIn; репо открыт). 3 Посты в LinkedIn на пике интереса к теме (используется, заявлено). Шаг 3 ведёт к трём результатам: 4a Cortical Labs — контакт, не партнёрство (переговоры, соглашения нет); 4b медцентры и фарма (цель); 4c биокомпьютерные компании (цель).</desc>
+<desc id="d">Три шага подряд, затем три возможных результата. 1 Исследование плазмы крови, поисковый пилот, эффект не подтверждён (открытое исследование). 2 Открытый репо + анализ (ASRP.science, LinkedIn; репо открыт). 3 Посты в LinkedIn на пике интереса к теме (используется, заявлено). Шаг 3 ведёт к трём результатам: 4a Cortical Labs — контакт, не партнёрство (переговоры, соглашения нет); 4b медцентры и фарма (цель); 4c биокомпьютерные компании (цель).</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='530' rx='12' fill='url(#bg)'/>
 
@@ -10,8 +10,8 @@
 <rect x='24' y='210.0' width='236' height='160' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
 <text x='142.0' y='242.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Исследование плазмы</text>
 <text x='142.0' y='264.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>крови</text>
-<text x='142.0' y='286.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(воспроизведено</text>
-<text x='142.0' y='308.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>командой ASRP)</text>
+<text x='142.0' y='286.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(поисковый пилот,</text>
+<text x='142.0' y='308.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>эффект не подтверждён)</text>
 <text x='110.3' y='331.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>открытое</text>
 <text x='90.1' y='354.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>исследование</text>
 <path d='M91.3,326.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>

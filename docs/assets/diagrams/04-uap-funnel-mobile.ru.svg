@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 859" width="480" height="859" role="img" aria-labelledby="t d">
 <title id="t">Реверс UAP → Оборонные подряды</title>
-<desc id="d">Целевая воронка из пяти шагов; контрактов и грантов пока нет (2026-Q2). 1 Открытое исследование по реверс-инжинирингу: открытый репозиторий на GitHub, результатов пока нет. 2 Научная публикация (ASRP.science): цель. 3 Видимость в LinkedIn: используется (заявлено). 4 Входящие от крупных подрядчиков: цель. 5 Субконтракт / R&amp;D-грант — финальная стадия: цель, контракта нет; целевые заказчики DoD, VA, уровня DARPA.</desc>
+<desc id="d">Целевая воронка из пяти шагов; контрактов и грантов пока нет (2026-Q2). 1 Открытое исследование по реверс-инжинирингу: открытый репозиторий на GitHub, только описательные результаты. 2 Научная публикация (ASRP.science): цель. 3 Видимость в LinkedIn: используется (заявлено). 4 Входящие от крупных подрядчиков: цель. 5 Субконтракт / R&amp;D-грант — финальная стадия: цель, контракта нет; целевые заказчики DoD, VA, уровня DARPA.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='480' height='859' rx='12' fill='url(#bg)'/>
 
@@ -13,9 +13,9 @@
 <text x='240.0' y='211.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Открытый реверс-инжиниринг</text>
 <text x='240.0' y='233.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>на GitHub</text>
 <text x='195.0' y='256.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>репо открыт</text>
-<text x='178.5' y='279.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>результатов нет</text>
+<text x='134.0' y='279.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>описательные результаты</text>
 <path d='M176.0,251.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
-<rect x='159.0' y='267.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<path d='M115.0,274.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
 <circle cx='38' cy='180' r='13' fill='#0b1220' stroke='#34d399' stroke-width='1.6'/>
 <text x='38' y='185' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>1</text>
 <rect x='16' y='324' width='448' height='91' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>

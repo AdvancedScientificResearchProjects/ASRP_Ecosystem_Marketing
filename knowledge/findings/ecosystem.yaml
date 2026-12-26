@@ -1654,8 +1654,8 @@ findings:
     how_ru: "оба репозитория (ASRP.art, DAAT Crystal Study) публично недоступны (404); набор участников не подтверждён"
     checked_on: '2026-11-17'
 - id: eco-plants-fish-prereg
-  claim_en: Hyperbolic Field Plants and Fish Caviar studies are listed as 'OSF preregistration planned (2026-04-22)'.
-  claim_ru: Исследования растений и икры рыбы в гиперболическом поле указаны как «предрегистрация OSF планируется (2026-04-22)».
+  claim_en: Hyperbolic Field Plants and Fish Caviar studies are listed with an OSF preregistration that was planned for 2026-04-22; no registration is linked.
+  claim_ru: Исследования растений и икры рыбы в гиперболическом поле указаны с предрегистрацией OSF, планировавшейся на 2026-04-22; ссылки на регистрацию нет.
   type: observation
   polarity: positive
   scope_en: null
@@ -1667,12 +1667,12 @@ findings:
   design: n/a
   evidence:
   - source: self
-    locator: docs/ECOSYSTEM.md:143
-    quote: OSF preregistration planned (2026-04-22)
+    locator: docs/ECOSYSTEM.md:145
+    quote: OSF preregistration was planned for 2026-04-22, no registration is linked
     relation: supports
   - source: self
-    locator: docs/ECOSYSTEM.md:144
-    quote: OSF preregistration planned (2026-04-22)
+    locator: docs/ECOSYSTEM.md:146
+    quote: OSF preregistration was planned for 2026-04-22, no registration is linked
     relation: supports
   independence:
     independent_sources: 0

@@ -169,7 +169,7 @@ Only company-side views were found, and they diverge. Octapharma reports that it
 
 ## Implications for ASRP — judgement, not data
 
-- ASRP's study concerns coagulation, which points to diagnostics or research use, not to the fractionation business, where buyers are the integrated groups above and the route is a BLA [R2-057]. A diagnostics route faces its own device rules [R2-056] but a disclosed buyer segment exists in haemostasis analyzers [R17-121].
+- ASRP's study photographs exposed blood plasma and did not measure coagulation; if it leads anywhere commercially, it points to diagnostics or research use, not to the fractionation business, where buyers are the integrated groups above and the route is a BLA [R2-057]. A diagnostics route faces its own device rules [R2-056] but a disclosed buyer segment exists in haemostasis analyzers [R17-121].
 - The company results recorded range from a loss at Biotest [R15-V12] to profit at Octapharma [R15-V11], Grifols [R33-202] and ADMA Biologics [R33-045]; these are producers of plasma medicines, and no row shows what they would pay for a method that has not been independently replicated, so a small supplier's leverage rests on a replication first. What would have to be true for the direction to work: a direct clotting measurement and its independent replication, then a pilot with an analyzer or reagent maker.
 - The Cortical Labs negotiation statement should stay marked unverified or be removed from docs/TARGET_MARKETS.md [R2-G24]. SAM and SOM cannot be computed: Stago and Siemens haemostasis revenue is not disclosed [R15-G17], no segment price exists, and ASRP has no price or pilot.
 

@@ -7,10 +7,10 @@ Machine-readable knowledge of this repository under the ASRP knowledge standard 
 | | |
 |---|---|
 | Document records (`documents/`) | 9 |
-| Findings (`findings/`) | 235 — core 66, raw 169 |
-| Record status | documented 120 · stated 100 · open 15 |
-| Basis | own-text 135 · study-text 100 |
-| Sources (`sources.yaml`) | 50 (from 52 before merging duplicates) — resolved 15 · probable 34 · unresolved 1 |
+| Findings (`findings/`) | 244 — core 66, raw 178 |
+| Record status | documented 120 · stated 109 · open 15 |
+| Basis | own-text 135 · study-text 109 |
+| Sources (`sources.yaml`) | 51 (52 before merging duplicates, one added later) — resolved 16 · probable 35 |
 | Runs (`runs/`) | extract 2 · semantic 2 |
 
 `manifest.yaml` holds the counts, the map of merged source ids (`source_aliases`) and documents not extracted.

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t d">
 <title id="t">ASRP ecosystem: what exists and at what stage</title>
-<desc id="d">Four columns with text status labels. Live (4): Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech. Active development (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Planned (3): ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding. Public studies (5 of the 14 in the ASRP Research Hub, status as the Research Hub gives it, checked 2026-12-21): UAP reverse engineering (planned, no results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA sensor array (available); the other 9 studies are private and not named.</desc>
+<desc id="d">Four columns with text status labels. Live (4): Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech. Active development (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Planned (3): ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding. Public studies (5 of the 14 in the ASRP Research Hub, status as the Research Hub gives it, checked 2026-12-26): UAP reverse engineering (descriptive results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA sensor array (available); the other 9 studies are private and not named.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='600' rx='12' fill='url(#bg)'/>
 
@@ -67,7 +67,7 @@
 <line x1='917.0' y1='178' x2='1162.0' y2='178' stroke='#2a3b5e'/>
 <circle cx='919.0' cy='199.0' r='3' fill='#818cf8'/>
 <text x='927.0' y='204' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>UAP reverse engineering</text>
-<text x='927.0' y='222' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>planned · no results</text>
+<text x='927.0' y='222' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>descriptive results</text>
 <circle cx='919.0' cy='248.0' r='3' fill='#818cf8'/>
 <text x='927.0' y='253' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Blood plasma</text>
 <text x='927.0' y='271' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>available</text>
@@ -83,5 +83,5 @@
 <circle cx='919.0' cy='444.0' r='3' fill='#818cf8'/>
 <text x='927.0' y='449' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>+ 9 private studies</text>
 <text x='927.0' y='467' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>not named</text>
-<text x='24' y='580' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Active development is not a shipped product. Studies as in the ASRP Research Hub, checked 2026-12-21.</text>
+<text x='24' y='580' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Active development is not a shipped product. Studies as in the ASRP Research Hub, checked 2026-12-26.</text>
 </svg>

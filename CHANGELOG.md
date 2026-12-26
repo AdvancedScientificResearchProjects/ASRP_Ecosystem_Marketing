@@ -4,6 +4,18 @@
 
 # Changelog
 
+## 2026-12-26 — wording aligned with the sources
+
+- Licences: the published articles in rows 3, 4, 5, 6 and 8 of the whitepaper list are under CC BY (five, not three).
+- Banchenko-Market economic paper: published in August 2023 in the Moscow Economic Journal, DOI 10.55186/2413046X_2023_8_8_414.
+- Three papers: the authors printed on the published version are now shown next to the list used here.
+- UAP study: status "descriptive results", as in the ASRP Research Hub; the reading of the repository by the U.S. Department
+  of Energy is given as the project's inference.
+- Blood-plasma study: the money path, funnel and market pages no longer speak of a reproduced or established effect.
+- Three-Dimensional Time and other outside papers: their link to ASRP hypotheses is marked as ASRP's own, unverified reading.
+- ASRP.science is called a self-published journal in the graph and market pages; "peer-reviewed" is removed from the valuation page.
+- UK entity: link to the Companies House record. Knowledge corner: counts recomputed.
+
 ## 2026-12-24 — statements corrected to match the shared memory
 
 - Yeast study: osf.io/Jgt3h is an OSF project, not a registration.

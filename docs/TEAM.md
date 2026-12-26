@@ -18,7 +18,7 @@
 >
 > **Relocation-ready.** Core team members are open to relocation contingent on partnership/funding outcomes — possible routes include Australia (if the Cortical Labs contact develops), United States (DARPA BAA solicitations / Tesla / DoE; none is a contract), United Kingdom, and Canada.
 >
-> **Whitepaper authorship differs.** The flagship GMS/GFS and economic whitepapers credit seven co-authors — the four Leadership Team members listed here, plus Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). See [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций) for every ASRP paper with authors and publication status.
+> **Whitepaper authorship differs.** The GMS/GFS whitepaper credits seven co-authors — the four Leadership Team members listed here, plus Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). The economic whitepaper has six authors and a different list. See [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций) for every ASRP paper with authors and publication status.
 
 | Role · Name | Notes |
 |---|---|
@@ -42,7 +42,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 | Seven named leaders hold the listed roles (CBE, CTO, CSO, SAIE, LFED, LBED, CEO)<br>**STATED** | Cited team page exists (200); its content was not compared with this table |
 | Valeria Ovseannicova is the Founder of ASRP; Kapustin is listed as co-founder<br>**STATED** | Owner ruling of 2026-12-19 (Founder); the team page and the Florida registry were not re-read |
 | Core team members are open to relocation; active tracks: Australia via Cortical Labs, United States via DARPA BAA / Tesla / DoE, United Kingdom, Canada<br>**NOT VERIFIED** | none on this page |
-| The flagship GMS/GFS and economic whitepapers credit seven co-authors, including Bilovodenko, Sepehri and Grivtsova<br>**VERIFIED** | whitepaper/README.md lists the same seven authors for the GMS / GFS paper (row 3) and six for the economic paper (row 7, without Sepehri); this page says both credit seven |
+| The GMS/GFS whitepaper credits seven co-authors, including Bilovodenko, Sepehri and Grivtsova<br>**VERIFIED** | whitepaper/README.md lists the same seven authors for the GMS / GFS paper (row 3) and six for the economic paper (row 7, a different list) |
 | Roles of Bilovodenko (CRO), Sepehri (CPO) and Grivtsova (Stress Relief Center Strategy, Tomsk)<br>**NOT VERIFIED** | Given per preprint credit; whitepaper/README.md repeats them; no external record |
 | Ovseannicova authored and reproduced the plasma, agri and yeast protocols<br>**NOT VERIFIED** | none on this page |
 

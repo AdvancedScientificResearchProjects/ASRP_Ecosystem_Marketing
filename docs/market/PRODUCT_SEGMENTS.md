@@ -252,7 +252,7 @@ Best-evidenced segment and channel: US sleep and wellness viewers on YouTube, wh
 
 ## 6. ASRP.science journal
 
-Project statement: a peer-review journal with ISSN running and a Crossref DOI prefix held; revenue potential is subscriptions, publication fees and institutional access, as a modelled yearly line (`docs/VALUATION.md`, model, not statements). The project's own table says no review process, issues or editorial board is shown on the page. No paid article is evidenced (project assumption A01).
+Project statement: a self-published journal (peer review not documented, no ISSN published) and a Crossref DOI prefix held; revenue potential is subscriptions, publication fees and institutional access, as a modelled yearly line (`docs/VALUATION.md`, model, not statements). The project's own table says no review process, issues or editorial board is shown on the page. No paid article is evidenced (project assumption A01).
 
 <details><summary><b>Steps by geography — 4 steps × 3 geographies</b></summary>
 

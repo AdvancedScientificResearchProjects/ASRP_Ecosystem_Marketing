@@ -268,7 +268,7 @@
 
 <details><summary>Описание рисунка</summary>
 
-Четыре колонки с текстовыми статусами. Работает (4): Arcanum12th\_BOT, ASRP.media, ASRP.science, asrp.tech. В активной разработке (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Планируется (3): ASRPshop, субдомен /stock ASRP Market, краудфандинг Inspira-X. Открытые исследования (5 из 14 в Научном хабе ASRP, статус по хабу на 2026-12-21): реверс-инжиниринг UAP (запланировано, результатов нет), плазма крови (доступно), агроисследование (запланировано, результатов нет), дрожжи (доступно), сенсорная матрица QTDSA (доступно); остальные 9 исследований закрыты и не называются.
+Четыре колонки с текстовыми статусами. Работает (4): Arcanum12th\_BOT, ASRP.media, ASRP.science, asrp.tech. В активной разработке (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Планируется (3): ASRPshop, субдомен /stock ASRP Market, краудфандинг Inspira-X. Открытые исследования (5 из 14 в Научном хабе ASRP, статус по хабу на 2026-12-26): реверс-инжиниринг UAP (описательные результаты), плазма крови (доступно), агроисследование (запланировано, результатов нет), дрожжи (доступно), сенсорная матрица QTDSA (доступно); остальные 9 исследований закрыты и не называются.
 
 </details>
 </div>
@@ -330,13 +330,13 @@ YouTube-канал и программы на исследовательской
 
 Источник истины по исследованиям и их статусам — [Научный хаб ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md): в нём 14 исследований в 8 семействах, у 5 из них публичный репозиторий. Ниже — пять исследований, которые продвигает эта страница; статусы взяты из хаба. Результаты предварительные, клинической валидации нет.
 
-- [Реверс-инжиниринг UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study)<br>*Направление:* Реверс аэрокосмических технологий<br>*Стадия:* 🟡 Запланировано, результатов нет (одна описательная пилотная сессия)<br>*Клиент:* Оборонка, Минобороны США
+- [Реверс-инжиниринг UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study)<br>*Направление:* Реверс аэрокосмических технологий<br>*Стадия:* 🟡 Описательные результаты (одна пилотная сессия и одна контрольная проверка ИИ; не валидация)<br>*Клиент:* Оборонка, Минобороны США
 - [Плазма крови в гиперболическом поле](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study)<br>*Направление:* Плазма крови под воздействием гиперболического поля (фотографии; параметры свёртываемости не измерялись)<br>*Стадия:* 🧪 Поисковый пилот; лучший результат наводящий, но неубедительный<br>*Клиент:* Фарма, центры уровня Стэнфорда
 - [Агро-исследование в гиперболическом поле](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study)<br>*Направление:* Прорастание, урожайность<br>*Стадия:* 🟡 Запланировано, результатов нет (рандомизированное испытание спроектировано; пилотные материалы предварительны)<br>*Клиент:* Агрохолдинги, гранты UA/MD
 - [Дрожжи в гиперболическом поле](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study)<br>*Направление:* Деление и брожение клеток (пока только плотность клеток)<br>*Стадия:* 🧪 проект на OSF, регистрация не подтверждена; эффект пока не воспроизводим<br>*Клиент:* Пищевая промышленность, биофарма
 - Исследование DAAT-кристалла (закрытый репозиторий)<br>*Направление:* Взаимодействие кристалл-человек, исследование когнитивного усиления<br>*Стадия:* 🔒 Пока не опубликовано; результаты не заявляются<br>*Клиент:* Премиум B2C + B2B — см. [Пути к деньгам](docs/PATHS_TO_MONEY_PRODUCTS.ru.md)
-- Исследование растений в гиперболическом поле<br>*Направление:* Прорастание, кинетика роста, модуляция урожайности на расширенном списке видов<br>*Стадия:* 🟡 Предрегистрация OSF планируется (22.04.2026); Научный хаб не считает это исследованием<br>*Клиент:* Агрохолдинги, гранты по продовольственной безопасности
-- Исследование икры рыбы в гиперболическом поле<br>*Направление:* Кинетика эмбрионального развития в аквакультуре под воздействием гиперболического поля<br>*Стадия:* 🟡 Предрегистрация OSF планируется (22.04.2026); Научный хаб не считает это исследованием<br>*Клиент:* Аквакультура, биофарма
+- Исследование растений в гиперболическом поле<br>*Направление:* Прорастание, кинетика роста, модуляция урожайности на расширенном списке видов<br>*Стадия:* 🟡 Предрегистрация OSF планировалась на 22.04.2026, ссылки на регистрацию нет; Научный хаб не считает это исследованием<br>*Клиент:* Агрохолдинги, гранты по продовольственной безопасности
+- Исследование икры рыбы в гиперболическом поле<br>*Направление:* Кинетика эмбрионального развития в аквакультуре под воздействием гиперболического поля<br>*Стадия:* 🟡 Предрегистрация OSF планировалась на 22.04.2026, ссылки на регистрацию нет; Научный хаб не считает это исследованием<br>*Клиент:* Аквакультура, биофарма
 
 > ⚠️ Русская и английская версии этого места в исходнике расходятся.
 
@@ -405,14 +405,14 @@ YouTube-канал и программы на исследовательской
 Бизнес-модель и научная основа ASRP задокументированы **семьёй публикаций на ResearchGate** — большинство до принятия прошли несколько отказов журналов (обычно 4–5, по словам проекта). Это журнальные статьи, кроме **статьи об Inspira-X, опубликованной под собственным импринтом ASRP (ASRP Science)**, и **технического отчёта по BCI / нейроинтерфейсам**, выпущенного как отчёт (журнальная статья готовится). Три флагманских работы — ниже; список ResearchGate (8 канонических работ с учётом разных версий — подмножество ResearchGate из 11 публикаций и отчётов [Научного хаба ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.ru.md), 10 с DOI) — в [`whitepaper/README.ru.md → Полный список публикаций`](whitepaper/README.ru.md#-complete-publication-list--полный-список-публикаций).
 
 **Архитектурная статья GMS / GFS (октябрь 2024 → январь 2025):**
-> Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. *«Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — right-brain technologies based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)»* · Препринт: [RG 384668260](https://www.researchgate.net/publication/384668260) (October 2024) · Расширенный препринт: [RG 384706504](https://www.researchgate.net/publication/384706504) · **Опубликованная статья: [RG 388438082](https://www.researchgate.net/publication/388438082)** в *Journal of Investment Banking and Finance*, January 2025 · [DOI: 10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) · Регистрация OSF: [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) · Лицензия: CC BY-NC-ND 4.0.
+> Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. *«Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — right-brain technologies based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)»* · Препринт: [RG 384668260](https://www.researchgate.net/publication/384668260) (October 2024) · Расширенный препринт: [RG 384706504](https://www.researchgate.net/publication/384706504) · **Опубликованная статья: [RG 388438082](https://www.researchgate.net/publication/388438082)** в *Journal of Investment Banking and Finance*, January 2025 · [DOI: 10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) · Регистрация OSF: [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) · Лицензия (опубликованная статья): CC BY.
 
-**Экономическая статья Banchenko-Market (2024):**
-> Banchenko D., Ovseannicova V., Kapustin M., Bilovodenko V., Savelev I., Grivtsova I. *«Funding for Fundamental Science Research Based on Blockchain Technologies — Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness Market)»* · [RG 378492156](https://www.researchgate.net/publication/378492156) · Лицензия: CC BY-NC-ND 4.0.
+**Экономическая статья Banchenko-Market (август 2023, «Московский экономический журнал», [DOI 10.55186/2413046X_2023_8_8_414](https://doi.org/10.55186/2413046X_2023_8_8_414)):**
+> Banchenko D., Ovseannicova V., Kapustin M., Bilovodenko V., Savelev I., Grivtsova I. *«Funding for Fundamental Science Research Based on Blockchain Technologies — Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness Market)»* · [RG 378492156](https://www.researchgate.net/publication/378492156) · В журнальной версии напечатаны авторы: Banchenko D., Nekhaev I., Mutsalkhanova-Yushchenko O., Burilova T., Shishkin L., Prokofieva O. · Лицензия: CC BY-NC-ND 4.0.
 > *Примечание к публикации. Статья описывает блокчейн-модель финансирования фундаментальных исследований; ряд крупных журналов (КЗ, UA, US Stanford-affiliated, UK Oxford-affiliated) отказались её публиковать — вышла в журнале, согласившемся с нестандартной рамкой.*
 
 **Методология синхронизации сновидений (препринт, январь 2024 → опубликованная статья):**
-> Banchenko D., Kapustin M., Burilova T., Shishkin L. *«Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including Lucid Dreams) within the Blokhin Dream Network Concept and Analysis of Results based on the Kapustin Dream Match Search AI Model»* · Препринт: [RG 377492383](https://www.researchgate.net/publication/377492383) (January 2024) · **Опубликованная статья: [RG 378492219](https://www.researchgate.net/publication/378492219)** · Лицензия: CC BY.
+> Banchenko D., Kapustin M., Burilova T., Shishkin L. *«Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including Lucid Dreams) within the Blokhin Dream Network Concept and Analysis of Results based on the Kapustin Dream Match Search AI Model»* · Препринт: [RG 377492383](https://www.researchgate.net/publication/377492383) (January 2024) · **Опубликованная статья: [RG 378492219](https://www.researchgate.net/publication/378492219)** · В опубликованной статье напечатаны авторы: Banchenko D., Kapustin M., Bukach I., Budanova A., Burilova T., Mutsalkhanova-Yushchenko O., Blohin I., Shishkin L. · Лицензия: CC BY.
 
 Полный список публикаций, полные двуязычные абстракты, роли авторов, карта соответствия с README и список фундаментальных методов — в [`whitepaper/README.ru.md`](whitepaper/README.ru.md).
 
@@ -464,7 +464,7 @@ YouTube-канал и программы на исследовательской
 
 ### Эпохи — хронология регистраций, подач и событий
 
-> Ниже показаны **пять классов событий** — регистрации и восстановления компаний (реестры SunBiz и КЗ), подачи патентных заявок и регистрации авторских прав, научные публикации и записи OSF, аккредитации (DARPA · Tesla · OSF), публичные события (хакатоны, pitch-battle).
+> Ниже показаны **пять классов событий** — регистрации и восстановления компаний (реестры SunBiz и КЗ), подачи патентных заявок и регистрации авторских прав, научные публикации и записи OSF, учётные записи и регистрации (портал DARPA · Tesla Business · OSF), публичные события (хакатоны, pitch-battle).
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/03-accreditations-timeline-mobile.ru.svg"><img src="docs/assets/diagrams/03-accreditations-timeline.ru.svg" alt="Хронология аккредитаций ASRP"></picture>
 
@@ -508,7 +508,7 @@ YouTube-канал и программы на исследовательской
 
 <details><summary>Описание рисунка</summary>
 
-Целевая воронка из пяти шагов; контрактов и грантов пока нет (2026-Q2). 1 Открытое исследование по реверс-инжинирингу: открытый репозиторий на GitHub, результатов пока нет. 2 Научная публикация (ASRP.science): цель. 3 Видимость в LinkedIn: используется (заявлено). 4 Входящие от крупных подрядчиков: цель. 5 Субконтракт / R&amp;D-грант — финальная стадия: цель, контракта нет; целевые заказчики DoD, VA, уровня DARPA.
+Целевая воронка из пяти шагов; контрактов и грантов пока нет (2026-Q2). 1 Открытое исследование по реверс-инжинирингу: открытый репозиторий на GitHub, только описательные результаты. 2 Научная публикация (ASRP.science): цель. 3 Видимость в LinkedIn: используется (заявлено). 4 Входящие от крупных подрядчиков: цель. 5 Субконтракт / R&amp;D-грант — финальная стадия: цель, контракта нет; целевые заказчики DoD, VA, уровня DARPA.
 
 </details>
 
@@ -516,7 +516,7 @@ YouTube-канал и программы на исследовательской
 
 <details><summary>Описание рисунка</summary>
 
-Три шага подряд, затем три возможных результата. 1 Исследование плазмы крови, воспроизведено командой ASRP (открытое исследование). 2 Открытый репо + анализ (ASRP.science, LinkedIn; репо открыт). 3 Посты в LinkedIn на пике интереса к теме (используется, заявлено). Шаг 3 ведёт к трём результатам: 4a Cortical Labs — контакт, не партнёрство (переговоры, соглашения нет); 4b медцентры и фарма (цель); 4c биокомпьютерные компании (цель).
+Три шага подряд, затем три возможных результата. 1 Исследование плазмы крови, поисковый пилот, эффект не подтверждён (открытое исследование). 2 Открытый репо + анализ (ASRP.science, LinkedIn; репо открыт). 3 Посты в LinkedIn на пике интереса к теме (используется, заявлено). Шаг 3 ведёт к трём результатам: 4a Cortical Labs — контакт, не партнёрство (переговоры, соглашения нет); 4b медцентры и фарма (цель); 4c биокомпьютерные компании (цель).
 
 </details>
 
@@ -702,13 +702,13 @@ YouTube-канал и программы на исследовательской
 
 ### Стратегия аутрича
 
-**Одна и та же воронка работает на каждый контакт:** компетенция реверс-инжиниринга → открытый научный репозиторий → препринт/журнальная публикация → волна LinkedIn-контента в момент профильного хайпа цели → комментарий или прямой аутрич → входящий отклик → двусторонняя переписка → переговоры. Три кейса ниже (NSWC IHD, Cortical Labs, лаборатория Стэнфордского университета) — воплощения этой воронки на разных стадиях. Каждый — только контакт: ни один не является партнёрством, соглашением, одобрением или переговорами, подтверждёнными другой стороной. Частные лица на этой странице не называются.
+**Одна и та же воронка работает на каждый контакт:** исследования по реверс-инжинирингу (заявлено, не подтверждено) → открытый научный репозиторий → препринт/журнальная публикация → волна LinkedIn-контента в момент профильного хайпа цели → комментарий или прямой аутрич → входящий отклик → двусторонняя переписка → переговоры. Три кейса ниже (NSWC IHD, Cortical Labs, лаборатория Стэнфордского университета) — воплощения этой воронки на разных стадиях. Каждый — только контакт: ни один не является партнёрством, соглашением, одобрением или переговорами, подтверждёнными другой стороной. Частные лица на этой странице не называются.
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/16-engagement-funnel-mobile.ru.svg"><img src="docs/assets/diagrams/16-engagement-funnel.ru.svg" alt="Стратегия аутрича ASRP — открытое исследование → LinkedIn → переговоры"></picture>
 
 <details><summary>Описание рисунка</summary>
 
-Воронка из восьми шагов в два ряда; статус у каждого шага. 1 Реверс-инжиниринг (внутренняя компетенция; заявлено). 2 Открытый научный репозиторий (GitHub + ResearchGate; открыт). 3 Научная публикация (препринт / журнал; открыта на ResearchGate). 4 Волна контента в LinkedIn (на пике интереса к теме; используется, заявлено). 5 Комментарий / прямой аутрич (под постом цели; используется, заявлено). 6 Отклик / входящее (видимый сигнал; ожидается). 7 Двусторонняя переписка (один кейс, заявлено). 8 Переговоры / контракт — финальная стадия; не достигнута, контракт не подписан. Два зафиксированных кейса показаны на текущей стадии пунктирными связями; оба — контакты, не партнёрства. Кейс NSWC IHD, апрель 2026, комментарий в LinkedIn, отклик ожидается, на шаге 6. Кейс Cortical Labs, 2025–2026, исследование плазмы крови, переговоры, соглашения нет, на шаге 7.
+Воронка из восьми шагов в два ряда; статус у каждого шага. 1 Реверс-инжиниринг (направление исследований; заявлено, не подтверждено). 2 Открытый научный репозиторий (GitHub + ResearchGate; открыт). 3 Научная публикация (препринт / журнал; открыта на ResearchGate). 4 Волна контента в LinkedIn (на пике интереса к теме; используется, заявлено). 5 Комментарий / прямой аутрич (под постом цели; используется, заявлено). 6 Отклик / входящее (видимый сигнал; ожидается). 7 Двусторонняя переписка (один кейс, заявлено). 8 Переговоры / контракт — финальная стадия; не достигнута, контракт не подписан. Два зафиксированных кейса показаны на текущей стадии пунктирными связями; оба — контакты, не партнёрства. Кейс NSWC IHD, апрель 2026, комментарий в LinkedIn, отклик ожидается, на шаге 6. Кейс Cortical Labs, 2025–2026, исследование плазмы крови, переговоры, соглашения нет, на шаге 7.
 
 </details>
 <!-- /excerpt -->
@@ -778,7 +778,7 @@ YouTube-канал и программы на исследовательской
 
 ```text
 🧪 Этап 1  ·  0–3 месяца
-   Фиксация эффекта
+   Проверка эффекта
 ├─ ✅ Hyperbolic Field Blood Plasma
 │     Study (опубликовано)
 ├─ 🔄 Дрожжевое исследование (OSF,
@@ -904,7 +904,7 @@ YouTube-канал и программы на исследовательской
 >
 > **Готовы к релокации.** Основной состав открыт к релокации при соответствующих партнёрствах и финансировании — возможные направления: Австралия (если контакт с Cortical Labs разовьётся), США (конкурсы DARPA BAA / Tesla / DoE; ни одно не контракт), Великобритания, Канада.
 >
-> **Состав авторов статьи отличается.** В составе авторов флагманских статей (GMS/GFS и экономической) семь соавторов — четверо из Leadership Team выше плюс Влада Биловоденко (CRO по препринту), Алиреза Сепехри (CPO, Иран — по препринту) и Ирина Гривцова (центр «Стратегия», Томск). Полный список всех статей ASRP с авторами и статусом публикации — в [`whitepaper/README.ru.md → Полный список публикаций`](whitepaper/README.ru.md#-complete-publication-list--полный-список-публикаций).
+> **Состав авторов статьи отличается.** У статьи GMS/GFS семь соавторов — четверо из Leadership Team выше плюс Влада Биловоденко (CRO по препринту), Алиреза Сепехри (CPO, Иран — по препринту) и Ирина Гривцова (центр «Стратегия», Томск). У экономической статьи шесть авторов, и список другой. Полный список всех статей ASRP с авторами и статусом публикации — в [`whitepaper/README.ru.md → Полный список публикаций`](whitepaper/README.ru.md#-complete-publication-list--полный-список-публикаций).
 
 | Должность · Имя | Примечания |
 |---|---|

@@ -1,65 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 914" width="480" height="914" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 936" width="480" height="936" role="img" aria-labelledby="t d">
 <title id="t">Плазма крови / Hyperbolic Biomed → Медцентры</title>
-<desc id="d">Три шага подряд, затем три возможных результата. 1 Исследование плазмы крови, воспроизведено командой ASRP (открытое исследование). 2 Открытый репо + анализ (ASRP.science, LinkedIn; репо открыт). 3 Посты в LinkedIn на пике интереса к теме (используется, заявлено). Шаг 3 ведёт к трём результатам: 4a Cortical Labs — контакт, не партнёрство (переговоры, соглашения нет); 4b медцентры и фарма (цель); 4c биокомпьютерные компании (цель).</desc>
+<desc id="d">Три шага подряд, затем три возможных результата. 1 Исследование плазмы крови, поисковый пилот, эффект не подтверждён (открытое исследование). 2 Открытый репо + анализ (ASRP.science, LinkedIn; репо открыт). 3 Посты в LinkedIn на пике интереса к теме (используется, заявлено). Шаг 3 ведёт к трём результатам: 4a Cortical Labs — контакт, не партнёрство (переговоры, соглашения нет); 4b медцентры и фарма (цель); 4c биокомпьютерные компании (цель).</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='914' rx='12' fill='url(#bg)'/>
+<rect width='480' height='936' rx='12' fill='url(#bg)'/>
 
 <text x='16' y='34' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · ВОРОНКА</text>
 <text x='16' y='66' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Плазма крови / Hyperbolic Biomed</text>
 <text x='16' y='94' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>→ Медцентры</text>
 <text x='16' y='116' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Три шага, затем три возможных результата: цели,</text>
 <text x='16' y='138' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>соглашений нет</text>
-<rect x='16' y='180' width='448' height='91' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<rect x='16' y='180' width='448' height='113' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
 <text x='240.0' y='211.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Исследование плазмы крови</text>
-<text x='240.0' y='233.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(воспроизведено командой ASRP)</text>
-<text x='143.7' y='256.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>открытое исследование</text>
-<path d='M124.7,251.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='240.0' y='233.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(поисковый пилот,</text>
+<text x='240.0' y='255.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>эффект не подтверждён)</text>
+<text x='143.7' y='278.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>открытое исследование</text>
+<path d='M124.7,273.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
 <circle cx='38' cy='180' r='13' fill='#0b1220' stroke='#34d399' stroke-width='1.6'/>
 <text x='38' y='185' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>1</text>
-<rect x='16' y='301' width='448' height='91' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
-<text x='240.0' y='332.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Открытый репо + анализ</text>
-<text x='240.0' y='354.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(ASRP.science · LinkedIn)</text>
-<text x='195.0' y='377.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>репо открыт</text>
-<path d='M176.0,372.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
-<circle cx='38' cy='301' r='13' fill='#0b1220' stroke='#34d399' stroke-width='1.6'/>
-<text x='38' y='306' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>2</text>
-<rect x='16' y='422' width='448' height='69' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
-<text x='240.0' y='453.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Посты в LinkedIn на пике интереса к теме</text>
-<text x='141.4' y='476.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>используется (заявлено)</text>
-<rect x='121.4' y='464.0' width='13' height='13' rx='2' fill='#fbbf24'/>
-<circle cx='38' cy='422' r='13' fill='#0b1220' stroke='#fbbf24' stroke-width='1.6'/>
-<text x='38' y='427' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>3</text>
+<rect x='16' y='323' width='448' height='91' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.6'/>
+<text x='240.0' y='354.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Открытый репо + анализ</text>
+<text x='240.0' y='376.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>(ASRP.science · LinkedIn)</text>
+<text x='195.0' y='399.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='800'>репо открыт</text>
+<path d='M176.0,394.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<circle cx='38' cy='323' r='13' fill='#0b1220' stroke='#34d399' stroke-width='1.6'/>
+<text x='38' y='328' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>2</text>
+<rect x='16' y='444' width='448' height='69' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='240.0' y='475.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Посты в LinkedIn на пике интереса к теме</text>
+<text x='141.4' y='498.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='800'>используется (заявлено)</text>
+<rect x='121.4' y='486.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<circle cx='38' cy='444' r='13' fill='#0b1220' stroke='#fbbf24' stroke-width='1.6'/>
+<text x='38' y='449' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>3</text>
 <defs><marker id='m38bdf8' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#38bdf8'/></marker></defs>
-<path d='M240.0,274.0 L240.0,297.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<path d='M240.0,395.0 L240.0,418.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<rect x='56' y='525' width='408' height='91' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
-<text x='260.0' y='556.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Cortical Labs</text>
-<text x='260.0' y='578.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>контакт, не партнёрство</text>
-<text x='141.8' y='601.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>переговоры, соглашения нет</text>
-<rect x='122.3' y='589.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
-<circle cx='78' cy='525' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
-<text x='78' y='530' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>4a</text>
-<path d='M40.0,494.0 L40.0,570.5 L52.0,570.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<rect x='56' y='632' width='408' height='69' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
-<text x='260.0' y='663.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Медцентры · фарма</text>
-<text x='248.9' y='686.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>цель</text>
-<rect x='229.4' y='674.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
-<circle cx='78' cy='632' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
-<text x='78' y='637' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>4b</text>
-<path d='M40.0,494.0 L40.0,666.5 L52.0,666.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<rect x='56' y='717' width='408' height='69' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
-<text x='260.0' y='748.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Биокомпьютерные компании</text>
-<text x='248.9' y='771.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>цель</text>
-<rect x='229.4' y='759.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
-<circle cx='78' cy='717' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
-<text x='78' y='722' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>4c</text>
-<path d='M40.0,494.0 L40.0,751.5 L52.0,751.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
-<line x1='16' y1='809' x2='54' y2='809' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
-<text x='66' y='814' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>следующий шаг</text>
-<path d='M17.0,835.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
-<text x='36' y='840' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>открытое исследование / репо</text>
-<rect x='16.0' y='854.0' width='13' height='13' rx='2' fill='#fbbf24'/>
-<text x='36' y='866' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>используется (заявлено)</text>
-<rect x='16.5' y='880.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
-<text x='36' y='892' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>не достигнуто: цель или переговоры (пунктир)</text>
+<path d='M240.0,296.0 L240.0,319.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<path d='M240.0,417.0 L240.0,440.0' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<rect x='56' y='547' width='408' height='91' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='260.0' y='578.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Cortical Labs</text>
+<text x='260.0' y='600.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>контакт, не партнёрство</text>
+<text x='141.8' y='623.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>переговоры, соглашения нет</text>
+<rect x='122.3' y='611.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<circle cx='78' cy='547' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='78' y='552' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>4a</text>
+<path d='M40.0,516.0 L40.0,592.5 L52.0,592.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<rect x='56' y='654' width='408' height='69' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='260.0' y='685.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Медцентры · фарма</text>
+<text x='248.9' y='708.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>цель</text>
+<rect x='229.4' y='696.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<circle cx='78' cy='654' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='78' y='659' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>4b</text>
+<path d='M40.0,516.0 L40.0,688.5 L52.0,688.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<rect x='56' y='739' width='408' height='69' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='7 5'/>
+<text x='260.0' y='770.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Биокомпьютерные компании</text>
+<text x='248.9' y='793.0' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='800'>цель</text>
+<rect x='229.4' y='781.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<circle cx='78' cy='739' r='13' fill='#0b1220' stroke='#94a3b8' stroke-width='1.6'/>
+<text x='78' y='744' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='800'>4c</text>
+<path d='M40.0,516.0 L40.0,773.5 L52.0,773.5' fill='none' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'></path>
+<line x1='16' y1='831' x2='54' y2='831' stroke='#38bdf8' stroke-width='2' marker-end='url(#m38bdf8)'/>
+<text x='66' y='836' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>следующий шаг</text>
+<path d='M17.0,857.4 l4.2,4.4 l7.6,-9.4' fill='none' stroke='#34d399' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/>
+<text x='36' y='862' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>открытое исследование / репо</text>
+<rect x='16.0' y='876.0' width='13' height='13' rx='2' fill='#fbbf24'/>
+<text x='36' y='888' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>используется (заявлено)</text>
+<rect x='16.5' y='902.5' width='12' height='12' rx='2' fill='none' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='3 2.4'/>
+<text x='36' y='914' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>не достигнуто: цель или переговоры (пунктир)</text>
 </svg>

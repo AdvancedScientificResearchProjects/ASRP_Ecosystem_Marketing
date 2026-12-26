@@ -36,8 +36,8 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/03-accreditations-timeline.ru.svg` | PASS | `0 0 1200 1842` | 114 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/04-uap-funnel-mobile.en.svg` | PASS | `0 0 480 833` | 29 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/04-uap-funnel-mobile.ru.svg` | PASS | `0 0 480 859` | 29 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/04-uap-funnel.en.svg` | PASS | `0 0 1200 354` | 32 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/04-uap-funnel.ru.svg` | PASS | `0 0 1200 354` | 34 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/04-uap-funnel.en.svg` | PASS | `0 0 1200 354` | 33 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/04-uap-funnel.ru.svg` | PASS | `0 0 1200 354` | 35 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/06-funding-stack-mobile.en.svg` | PASS | `0 0 480 1379` | 41 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/06-funding-stack-mobile.ru.svg` | PASS | `0 0 480 1573` | 44 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/06-funding-stack.en.svg` | PASS | `0 0 1200 894` | 37 | 1 | 15.0 | yes | — |
@@ -66,8 +66,8 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/12-company-epochs-mobile.ru.svg` | PASS | `0 0 480 1071` | 36 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/12-company-epochs.en.svg` | PASS | `0 0 1200 692` | 50 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/12-company-epochs.ru.svg` | PASS | `0 0 1200 714` | 54 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/13-plasma-funnel-mobile.en.svg` | PASS | `0 0 480 888` | 30 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/13-plasma-funnel-mobile.ru.svg` | PASS | `0 0 480 914` | 30 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/13-plasma-funnel-mobile.en.svg` | PASS | `0 0 480 910` | 31 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/13-plasma-funnel-mobile.ru.svg` | PASS | `0 0 480 936` | 31 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/13-plasma-funnel.en.svg` | PASS | `0 0 1200 530` | 30 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/13-plasma-funnel.ru.svg` | PASS | `0 0 1200 530` | 34 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/14-agri-funnel-mobile.en.svg` | PASS | `0 0 480 931` | 32 | 0 | 15.0 | yes | no_svg_animation_tag |
@@ -81,7 +81,7 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/16-engagement-funnel-mobile.en.svg` | PASS | `0 0 480 1444` | 49 | 2 | 15.0 | yes | — |
 | `docs/assets/diagrams/16-engagement-funnel-mobile.ru.svg` | PASS | `0 0 480 1518` | 50 | 2 | 15.0 | yes | — |
 | `docs/assets/diagrams/16-engagement-funnel.en.svg` | PASS | `0 0 1200 764` | 51 | 2 | 15.0 | yes | — |
-| `docs/assets/diagrams/16-engagement-funnel.ru.svg` | PASS | `0 0 1200 764` | 57 | 2 | 15.0 | yes | — |
+| `docs/assets/diagrams/16-engagement-funnel.ru.svg` | PASS | `0 0 1200 764` | 58 | 2 | 15.0 | yes | — |
 | `docs/assets/diagrams/17-media-strategy-mobile.en.svg` | PASS | `0 0 480 1427` | 45 | 2 | 15.0 | yes | — |
 | `docs/assets/diagrams/17-media-strategy-mobile.ru.svg` | PASS | `0 0 480 1516` | 49 | 2 | 15.0 | yes | — |
 | `docs/assets/diagrams/17-media-strategy.en.svg` | PASS | `0 0 1200 585` | 46 | 2 | 15.0 | yes | — |

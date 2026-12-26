@@ -118,7 +118,7 @@ marks:
   sha: {en: 'h1:be80a1c3ff1fae9223d94c2ed20324d209b14ceba4ddc2d786e119b094aa9a29', ru: 'h1:900cfacaadbbe63d1d28352795194b25ed54100091becd10b57e9c2f1f5aca7f'}
 - id: tr-plasma-reproduced
   at: docs/OUTREACH.md
-  sha: {en: 'h1:7e9164a93b6dc189124f8f3289a618d4519525fcee72254726495beb0979827f', ru: 'h1:9c197bd21867abc4af3c2791b88c9dcdc1357925d674cf53d37337d0a3db757d'}
+  sha: {en: 'h1:770f94f16b83a8032bcbb05d35de317f0f18e760362d832ebd3ff5b22ea95baa', ru: 'h1:51d5aefa399192daeae646ba700f3a4212b6a729316fb62c191fd0f741fcd5b2'}
 - id: eco-nda-materials
   at: docs/PARTNERSHIPS_AND_TERMS.md
   sha: {en: 'h1:3085c044b8160452b1ed11e44d6fed8b3acd077f701c94af71ee64e8756fe1c9', ru: 'h1:a7cb548e3ad4ec5837f35e3e64ece7123994465d91b58036341abeeee2badb40'}
@@ -987,11 +987,6 @@ statements:
     target: memory:pub-chrono-regulatory.self-verdict-not-proof
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:9c10b9d1862d080e99f0e3768d1503a9c2945a2727c74a12ded24d0257b38bce', ru: null}}
     checked: {by: 'agent:evidence_reviewer', at: 2026-12-24, verdict: holds}
-  - rel: relies_on
-    target: memory:hyperbolic-blood-plasma.c19-claim
-    pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a', ru: null}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-    note_en: 'Covers only: reproducible coagulation change; no figures.'
   - rel: qualifies
     target: memory:hyperbolic-blood-plasma.k-best-llm-run-confounded
     pin: {commit: 2712f32369a2e9871f354df208ceba87665ee4b3, sha: {en: 'h1:9fb53dcbef067316e5281b9f5175de0ed5f1caf7f0ebc946054130b0a70aa2a2', ru: null}}

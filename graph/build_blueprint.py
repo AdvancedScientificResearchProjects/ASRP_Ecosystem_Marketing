@@ -140,7 +140,7 @@ for pid, label, role, loc, desc in ext_persons:
 projects_live = [
     ("pj-bot",     "Arcanum12th_BOT",         "🟢 live", "Dreams journal + biosensor data → GFS"),
     ("pj-media",   "ASRP.media",              "🟢 live", "Official media + science-popularising content"),
-    ("pj-science", "ASRP.science",            "🟢 live", "Peer-review scientific journal"),
+    ("pj-science", "ASRP.science",            "🟢 live", "Self-published scientific journal (peer review not documented)"),
     ("pj-tech",    "asrp.tech",               "🟢 live", "Projects & patents portfolio site"),
 ]
 projects_active = [
@@ -163,7 +163,7 @@ projects_planned = [
     ("pj-crowd",   "Inspira-X crowdfunding",  "🟠 planned", "Kickstarter-class campaign"),
 ]
 research_repos = [
-    ("pj-uap",      "ASRP_UAP_Reverse_Engineering_Study", "🔬 planned, no results", "Public reverse-engineering analysis (DoE first-reader); one descriptive pilot session"),
+    ("pj-uap",      "ASRP_UAP_Reverse_Engineering_Study", "🔬 descriptive results", "Descriptive reverse-engineering analysis; one pilot session and one AI control test, not a validation"),
     ("pj-plasma",   "ASRP_Hyperbolic_Field_BloodPlasma_Study", "🔬 exploratory pilot", "Best result suggestive but inconclusive · drove Cortical Labs engagement"),
     ("pj-yeast",    "ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study",  "🔬 research", "Cell density only; effect not yet reproducible · April 2026 cohort"),
     ("pj-daat-rs",  "ASRP_Hyperbolic_Field_DAAT_Crystal_Study (private)", "🔬 not yet published", "EEG / HRV / GSR / autonomic measurement protocol"),
@@ -419,9 +419,9 @@ outreach = [
     ("or-nci",       "NCI SBIR FY26 — submission then systemic cancellation", "🟡 cancelled (not merit-based)",
      "Submitted 22 Aug 2025 (Notice 75N91025R00005) · NCI cancelled October 2025 due to "
      "SBIR/STTR statutory-authorization expiry · materials retained for re-submission"),
-    ("or-doe",       "DoE / Los Alamos — first-reader event", "✅ tracked",
-     "U.S. Department of Energy / Los Alamos National Laboratory segment was the first federal "
-     "reader of the UAP_Reverse_Engineering_Study repo within hours of publication"),
+    ("or-doe",       "DoE / Los Alamos — first-reader event", "🟡 inferred",
+     "The project states it saw access to the UAP_Reverse_Engineering_Study repo from a U.S. federal IP range within "
+     "hours of publication and attributes it to DoE / Los Alamos; an inference, not confirmed by DoE"),
     ("or-investors", "Investor outreach log — pending material", "🟠 pending",
      "About ten investors / family offices reported as interested (owner-reported; none named, nothing signed). "
      "Source list to be shared by founder."),
@@ -567,13 +567,13 @@ theory = [
      "of process kinetics, not cytotoxic intervention"),
     ("th-3dt",       "Three-Dimensional Time framework", "external",
      "World Scientific · DOI 10.1142/S2424942425500045 · mathematical formalism extending "
-     "physical time from one to three dimensions; provides theoretical backbone for ASRP's "
-     "T₊/T₀/T₋ kinetics notation"),
+     "physical time from one to three dimensions; ASRP reads its T₊/T₀/T₋ kinetics notation "
+     "through it (own interpretation, not verified)"),
     ("th-channels",  "Channel-19 / Channel-21 taxonomy", "ASRP-internal",
      "Channel-19 = acceleration kinetics (T₊, Δt > 0) · Channel-21 = deceleration kinetics "
      "(T₋, Δt < 0) · used internally; T-notation used in external correspondence (e.g. the Stanford letter)"),
     ("th-hyperbolic","Hyperbolic Dispersion Materials for Cancer Detection", "external",
-     "External peer-reviewed paper supporting the hyperbolic-fields × oncology framing"),
+     "External paper ASRP cites next to its hyperbolic-fields × oncology hypothesis (link not verified)"),
 ]
 for tid, label, scope, desc in theory:
     E(tid, label, "theory-anchor", scope=scope, description=desc)
@@ -967,7 +967,7 @@ RU_LABELS = {
     # projects
     "pj-bot":        "Arcanum12th_BOT — дневник снов",
     "pj-media":      "ASRP.media — официальное СМИ",
-    "pj-science":    "ASRP.science — рецензируемый журнал",
+    "pj-science":    "ASRP.science — самоиздаваемый журнал",
     "pj-tech":       "asrp.tech — портфолио проектов и патентов",
     "pj-arc12":      "Arcanum12th.education — образовательная платформа",
     "pj-art":        "ASRP.art — нейрофизиологическая оценка искусства",
@@ -1121,7 +1121,7 @@ RU_DESCRIPTIONS = {
     # Projects
     "pj-bot":     "Дневник снов + биосенсорные данные → GFS",
     "pj-media":   "Официальное СМИ + научпоп-контент",
-    "pj-science": "Рецензируемый научный журнал",
+    "pj-science": "Самоиздаваемый научный журнал (рецензирование не задокументировано)",
     "pj-tech":    "Сайт-портфолио проектов и патентов",
     "pj-arc12":   "Образовательная платформа · источник сырых биологических данных (генетика, ЭЭГ, GSR, ANS)",
     "pj-art":     "Нейрофизиологическая оценка искусства (SPR)",
@@ -1138,7 +1138,7 @@ RU_DESCRIPTIONS = {
     "pj-shop":    "B2C-витрина для DAAT-кристаллов + изделий ASRP.fashion",
     "pj-stock":   "База данных Ментальных Объектов · ингест через нейроинтерфейс",
     "pj-crowd":   "Kickstarter-класс кампания",
-    "pj-uap":     "Публичное реверс-инжиниринг исследование (DoE — первый читатель); одна описательная пилотная сессия",
+    "pj-uap":     "Описательное исследование по реверс-инжинирингу; одна пилотная сессия и одна контрольная проверка ИИ, не валидация",
     "pj-plasma":  "Лучший результат наводящий, но неубедительный · вызвало вовлечение Cortical Labs",
     "pj-yeast":   "Только плотность клеток; эффект пока не воспроизводим · апрель 2026",
     "pj-daat-rs": "Протокол измерений ЭЭГ / HRV / GSR / автономной нервной системы",
@@ -1175,7 +1175,7 @@ RU_DESCRIPTIONS = {
     "or-nswc":      "Апрель 2026 · сотрудник опубликовал анализ кластера 11 учёных · ASRP ответили UAP + плазма репозиториями · обратная связь получена",
     "or-stanford":  "4 февраля 2026 · сообщение в LinkedIn · короткий ответ направил ASRP в офис лаборатории · отправлено развёрнутое письмо + фото фибрина с легендой T₊/T₀/T₋",
     "or-nci":       "Подача 22 августа 2025 (Notice 75N91025R00005) · NCI отменил конкурс в октябре 2025 из-за истечения авторизации SBIR/STTR · материалы сохранены для повторной подачи",
-    "or-doe":       "Сегмент Минэнерго США / Лос-Аламосской национальной лаборатории стал первым федеральным читателем UAP_Reverse_Engineering_Study репозитория в течение нескольких часов после публикации",
+    "or-doe":       "По словам проекта, в первые часы после публикации замечен заход в репозиторий UAP_Reverse_Engineering_Study с федерального IP-диапазона США; проект относит его к Минэнерго / Лос-Аламосу; это вывод, министерство его не подтверждало",
     "or-investors": "≈десяток инвесторов / семейных офисов, по словам владельца, заинтересованы (никто не назван, ничего не подписано) · список будет передан CEO",
     "or-cmeat":     "Аутрич к FDA/EU-аккредитованным и масштабирующим производителям cultured meat · pitch: модуляция биологического отклика → меньшее время удвоения → ниже стоимость среды на кг",
     "or-mjff":      "Корреспонденция 28 фев / 2 мар 2026 · публичного сигнала пока нет",
@@ -1219,9 +1219,9 @@ RU_DESCRIPTIONS = {
     "ev-tg-forbes": "Broadcast-пост основателя (просмотры:288 · форварды:2) · названы индивидуальные носители DAAT Crystal из списка Forbes (имена не раскрыты)",
     # Theory anchors
     "th-temporal": "Первичный патогенный фактор в UAP-смежной онкологии = темпоральная десинхронизация биологических процессов (НЕ классическое мутагенное повреждение); терапия = коррекция кинетики процессов, не цитотоксическое воздействие",
-    "th-3dt":      "World Scientific · DOI 10.1142/S2424942425500045 · математический формализм, расширяющий физическое время с одной размерности до трёх; даёт теоретическую основу для нотации T₊/T₀/T₋ кинетики",
+    "th-3dt":      "World Scientific · DOI 10.1142/S2424942425500045 · математический формализм, расширяющий физическое время с одной размерности до трёх; ASRP читает через него свою нотацию кинетики T₊/T₀/T₋ (собственная интерпретация, не проверено)",
     "th-channels": "Channel-19 = ускоренная кинетика (T₊, Δt > 0) · Channel-21 = замедленная кинетика (T₋, Δt < 0) · внутреннее обозначение; T-нотация — для внешней переписки (например, в письме в Стэнфорд)",
-    "th-hyperbolic":"Внешняя рецензируемая статья, поддерживающая связку «гиперболические поля × онкология»",
+    "th-hyperbolic":"Внешняя статья, которую ASRP цитирует рядом с гипотезой «гиперболические поля × онкология» (связь не проверена)",
     "th-qrl":       "Квантово-устойчивый блокчейн для безопасной передачи и хранения Ментальных Объектов · субстрат для расчётного слоя Kapusta.money",
     # Tooling classes
     "tool-vidrush":  "Текстовый prompt → полное документальное видео; референсный пример для слоя AI-производства контент-завода ASRP",

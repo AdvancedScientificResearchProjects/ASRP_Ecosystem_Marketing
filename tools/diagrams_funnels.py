@@ -87,11 +87,11 @@ UAP = {
         "sub": "A target route to defense R&D money; no contract or grant so far (2026-Q2)",
         "tag": "ASRP · FUNNEL",
         "desc": ("Five-step target funnel; no contract or grant so far (2026-Q2). 1 Open reverse-engineering "
-                 "study: public repository on GitHub, no results yet. 2 Scientific publication (ASRP.science): "
+                 "study: public repository on GitHub, descriptive results only. 2 Scientific publication (ASRP.science): "
                  "target. 3 LinkedIn visibility: in use (stated). 4 Prime-contractor inbound: target. "
                  "5 Sub-contract / R&D grant, the final stage: target, no contract; target buyers DoD, VA, "
                  "DARPA-class."),
-        "st": [("Open reverse-engineering study", ["on GitHub"], [("check", "repo public"), ("plan", "no results yet")]),
+        "st": [("Open reverse-engineering study", ["on GitHub"], [("check", "repo public"), ("check", "descriptive results only")]),
                ("Scientific publication", ["(ASRP.science)"], [("plan", "target")]),
                ("LinkedIn visibility", [], [("live", "in use (stated)")]),
                ("Prime-contractor inbound", [], [("plan", "target")]),
@@ -104,11 +104,11 @@ UAP = {
         "sub": "Целевой маршрут к оборонным R&D-деньгам; контрактов и грантов пока нет (2026-Q2)",
         "tag": "ASRP · ВОРОНКА",
         "desc": ("Целевая воронка из пяти шагов; контрактов и грантов пока нет (2026-Q2). 1 Открытое "
-                 "исследование по реверс-инжинирингу: открытый репозиторий на GitHub, результатов пока нет. "
+                 "исследование по реверс-инжинирингу: открытый репозиторий на GitHub, только описательные результаты. "
                  "2 Научная публикация (ASRP.science): цель. 3 Видимость в LinkedIn: используется (заявлено). "
                  "4 Входящие от крупных подрядчиков: цель. 5 Субконтракт / R&D-грант — финальная стадия: цель, "
                  "контракта нет; целевые заказчики DoD, VA, уровня DARPA."),
-        "st": [("Открытый реверс-инжиниринг", ["на GitHub"], [("check", "репо открыт"), ("plan", "результатов нет")]),
+        "st": [("Открытый реверс-инжиниринг", ["на GitHub"], [("check", "репо открыт"), ("check", "описательные результаты")]),
                ("Научная публикация", ["(ASRP.science)"], [("plan", "цель")]),
                ("Видимость в LinkedIn", [], [("live", "используется")]),
                ("Входящие от крупных подрядчиков", [], [("plan", "цель")]),
@@ -135,11 +135,11 @@ PLASMA = {
         "title": "Blood Plasma / Hyperbolic Biomed → Medical Centers",
         "sub": "Three steps, then three possible outcomes: targets, no agreement signed",
         "tag": "ASRP · FUNNEL",
-        "desc": ("Three steps in a row, then three possible outcomes. 1 Blood plasma study, reproduced by the ASRP "
-                 "team (public study). 2 Open repo + analysis (ASRP.science, LinkedIn; repo public). 3 LinkedIn posts "
+        "desc": ("Three steps in a row, then three possible outcomes. 1 Blood plasma study, exploratory pilot, "
+                 "effect not confirmed (public study). 2 Open repo + analysis (ASRP.science, LinkedIn; repo public). 3 LinkedIn posts "
                  "timed to topic interest (in use, stated). Step 3 leads to three outcomes: 4a Cortical Labs, a contact, not a partnership "
                  "(talks, no agreement); 4b medical centers and pharma (target); 4c biocomputing companies (target)."),
-        "st": [("Blood plasma study", ["(reproduced by the ASRP team)"], [("check", "public study")]),
+        "st": [("Blood plasma study", ["(exploratory pilot,", "effect not confirmed)"], [("check", "public study")]),
                ("Open repo + analysis", ["(ASRP.science · LinkedIn)"], [("check", "repo public")]),
                ("LinkedIn posts timed to topic interest", [], [("live", "in use (stated)")])],
         "out": [("4a", "Cortical Labs", ["contact, not a partnership"], [("plan", "talks, no agreement")]),
@@ -152,12 +152,12 @@ PLASMA = {
         "title": "Плазма крови / Hyperbolic Biomed → Медцентры",
         "sub": "Три шага, затем три возможных результата: цели, соглашений нет",
         "tag": "ASRP · ВОРОНКА",
-        "desc": ("Три шага подряд, затем три возможных результата. 1 Исследование плазмы крови, воспроизведено "
-                 "командой ASRP (открытое исследование). 2 Открытый репо + анализ (ASRP.science, LinkedIn; репо "
+        "desc": ("Три шага подряд, затем три возможных результата. 1 Исследование плазмы крови, поисковый пилот, "
+                 "эффект не подтверждён (открытое исследование). 2 Открытый репо + анализ (ASRP.science, LinkedIn; репо "
                  "открыт). 3 Посты в LinkedIn на пике интереса к теме (используется, заявлено). Шаг 3 ведёт к трём результатам: 4a Cortical Labs — "
                  "контакт, не партнёрство (переговоры, соглашения нет); 4b медцентры и фарма (цель); "
                  "4c биокомпьютерные компании (цель)."),
-        "st": [("Исследование плазмы крови", ["(воспроизведено командой ASRP)"], [("check", "открытое исследование")]),
+        "st": [("Исследование плазмы крови", ["(поисковый пилот,", "эффект не подтверждён)"], [("check", "открытое исследование")]),
                ("Открытый репо + анализ", ["(ASRP.science · LinkedIn)"], [("check", "репо открыт")]),
                ("Посты в LinkedIn на пике интереса к теме", [], [("live", "используется (заявлено)")])],
         "out": [("4a", "Cortical Labs", ["контакт, не партнёрство"], [("plan", "переговоры, соглашения нет")]),
@@ -372,8 +372,8 @@ ENG = {
         "title": "ASRP engagement strategy — open research → LinkedIn → negotiation",
         "head": "ASRP engagement strategy", "sub": "Open research → LinkedIn → negotiation",
         "tag": "ASRP · FUNNEL",
-        "desc": ("Eight-step funnel in two rows; status per step. 1 Reverse engineering (internal competence; "
-                 "stated). 2 Open scientific repo (GitHub + ResearchGate; public). 3 Preprint publication (preprint "
+        "desc": ("Eight-step funnel in two rows; status per step. 1 Reverse engineering (research direction; "
+                 "stated, not validated). 2 Open scientific repo (GitHub + ResearchGate; public). 3 Preprint publication (preprint "
                  "/ journal; public on ResearchGate). 4 LinkedIn content wave (timed to topic interest; in use, "
                  "stated). 5 Comment / direct outreach (on target's post; in use, stated). 6 Feedback / inbound "
                  "(visible signal; pending). 7 Bilateral messaging (one case, stated). 8 Negotiation / contract, "
@@ -381,7 +381,7 @@ ENG = {
                  "links; both are contacts, not partnerships. Case NSWC IHD, April 2026, LinkedIn comment, "
                  "feedback pending, at step 6. Case Cortical Labs, 2025-2026, Blood Plasma study, talks, no "
                  "agreement, at step 7."),
-        "st": [("Reverse engineering", ["(internal competence)"]), ("Open scientific repo", ["(GitHub + ResearchGate)"]),
+        "st": [("Reverse engineering", ["(research direction)"]), ("Open scientific repo", ["(GitHub + ResearchGate)"]),
                ("Preprint publication", ["(preprint / journal)"]),
                ("LinkedIn content wave", ["(timed to topic interest)"]),
                ("Comment / direct outreach", ["(on target's post)"]), ("Feedback / inbound", ["(visible signal)"]),
@@ -402,8 +402,8 @@ ENG = {
         "title": "Стратегия аутрича ASRP — открытое исследование → LinkedIn → переговоры",
         "head": "Стратегия аутрича ASRP", "sub": "Открытое исследование → LinkedIn → переговоры",
         "tag": "ASRP · ВОРОНКА",
-        "desc": ("Воронка из восьми шагов в два ряда; статус у каждого шага. 1 Реверс-инжиниринг (внутренняя "
-                 "компетенция; заявлено). 2 Открытый научный репозиторий (GitHub + ResearchGate; открыт). "
+        "desc": ("Воронка из восьми шагов в два ряда; статус у каждого шага. 1 Реверс-инжиниринг (направление "
+                 "исследований; заявлено, не подтверждено). 2 Открытый научный репозиторий (GitHub + ResearchGate; открыт). "
                  "3 Научная публикация (препринт / журнал; открыта на ResearchGate). 4 Волна контента в LinkedIn "
                  "(на пике интереса к теме; используется, заявлено). 5 Комментарий / прямой аутрич (под постом "
                  "цели; используется, заявлено). 6 Отклик / входящее (видимый сигнал; ожидается). "
@@ -412,7 +412,7 @@ ENG = {
                  "текущей стадии пунктирными связями; оба — контакты, не партнёрства. Кейс NSWC IHD, апрель 2026, "
                  "комментарий в LinkedIn, отклик ожидается, на шаге 6. Кейс Cortical Labs, 2025–2026, "
                  "исследование плазмы крови, переговоры, соглашения нет, на шаге 7."),
-        "st": [("Реверс-инжиниринг", ["(внутренняя компетенция)"]),
+        "st": [("Реверс-инжиниринг", ["(направление исследований)"]),
                ("Открытый научный репозиторий", ["(GitHub + ResearchGate)"]),
                ("Научная публикация", ["(препринт / журнал)"]),
                ("Волна контента в LinkedIn", ["(на пике интереса к теме)"]),
