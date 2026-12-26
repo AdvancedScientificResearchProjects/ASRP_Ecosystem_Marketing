@@ -259,9 +259,9 @@
       "type": "project",
       "icon": "🚀",
       "status": "🟢 live",
-      "description": "Peer-review scientific journal",
-      "labelRu": "ASRP.science — рецензируемый журнал",
-      "descriptionRu": "Рецензируемый научный журнал",
+      "description": "Self-published scientific journal (peer review not documented)",
+      "labelRu": "ASRP.science — самоиздаваемый журнал",
+      "descriptionRu": "Самоиздаваемый научный журнал (рецензирование не задокументировано)",
       "tags": [
         "project"
       ]
@@ -503,12 +503,12 @@
       "label": "ASRP_UAP_Reverse_Engineering_Study",
       "type": "project",
       "icon": "🚀",
-      "status": "🔬 planned, no results",
-      "description": "Public reverse-engineering analysis (DoE first-reader); one descriptive pilot session",
+      "status": "🔬 descriptive results",
+      "description": "Descriptive reverse-engineering analysis; one pilot session and one AI control test, not a validation",
       "revenueSummary": "DoD primes + DARPA + DoE + VA pay for reverse-engineering subcontracts via LinkedIn + open-repo timing · target ~$2M/yr entry R&D · 🎯 target",
       "revenueSummaryRu": "Подрядчики DoD + DARPA + DoE + VA платят за субконтракты по реверс-инжинирингу через LinkedIn и публикации репозиториев · цель ~$2 млн/год входной R&D · 🎯 цель",
       "labelRu": "ASRP_UAP_Reverse_Engineering_Study — публичное исследование с реверс-инжинирингом",
-      "descriptionRu": "Публичное реверс-инжиниринг исследование (DoE — первый читатель); одна описательная пилотная сессия",
+      "descriptionRu": "Описательное исследование по реверс-инжинирингу; одна пилотная сессия и одна контрольная проверка ИИ, не валидация",
       "tags": [
         "project"
       ]
@@ -1148,10 +1148,10 @@
       "label": "DoE / Los Alamos — first-reader event",
       "type": "outreach",
       "icon": "🤝",
-      "status": "✅ tracked",
-      "description": "U.S. Department of Energy / Los Alamos National Laboratory segment was the first federal reader of the UAP_Reverse_Engineering_Study repo within hours of publication",
+      "status": "🟡 inferred",
+      "description": "The project states it saw access to the UAP_Reverse_Engineering_Study repo from a U.S. federal IP range within hours of publication and attributes it to DoE / Los Alamos; an inference, not confirmed by DoE",
       "labelRu": "DoE / Лос-Аламос — событие первого читателя",
-      "descriptionRu": "Сегмент Минэнерго США / Лос-Аламосской национальной лаборатории стал первым федеральным читателем UAP_Reverse_Engineering_Study репозитория в течение нескольких часов после публикации",
+      "descriptionRu": "По словам проекта, в первые часы после публикации замечен заход в репозиторий UAP_Reverse_Engineering_Study с федерального IP-диапазона США; проект относит его к Минэнерго / Лос-Аламосу; это вывод, министерство его не подтверждало",
       "tags": [
         "outreach"
       ]
@@ -1514,9 +1514,9 @@
       "type": "theory-anchor",
       "icon": "💡",
       "scope": "external",
-      "description": "World Scientific · DOI 10.1142/S2424942425500045 · mathematical formalism extending physical time from one to three dimensions; provides theoretical backbone for ASRP's T₊/T₀/T₋ kinetics notation",
+      "description": "World Scientific · DOI 10.1142/S2424942425500045 · mathematical formalism extending physical time from one to three dimensions; ASRP reads its T₊/T₀/T₋ kinetics notation through it (own interpretation, not verified)",
       "labelRu": "Three-Dimensional Time — математический формализм",
-      "descriptionRu": "World Scientific · DOI 10.1142/S2424942425500045 · математический формализм, расширяющий физическое время с одной размерности до трёх; даёт теоретическую основу для нотации T₊/T₀/T₋ кинетики",
+      "descriptionRu": "World Scientific · DOI 10.1142/S2424942425500045 · математический формализм, расширяющий физическое время с одной размерности до трёх; ASRP читает через него свою нотацию кинетики T₊/T₀/T₋ (собственная интерпретация, не проверено)",
       "tags": [
         "theory-anchor"
       ]
@@ -1540,9 +1540,9 @@
       "type": "theory-anchor",
       "icon": "💡",
       "scope": "external",
-      "description": "External peer-reviewed paper supporting the hyperbolic-fields × oncology framing",
+      "description": "External paper ASRP cites next to its hyperbolic-fields × oncology hypothesis (link not verified)",
       "labelRu": "Гиперболические дисперсные материалы для детекции рака",
-      "descriptionRu": "Внешняя рецензируемая статья, поддерживающая связку «гиперболические поля × онкология»",
+      "descriptionRu": "Внешняя статья, которую ASRP цитирует рядом с гипотезой «гиперболические поля × онкология» (связь не проверена)",
       "tags": [
         "theory-anchor"
       ]

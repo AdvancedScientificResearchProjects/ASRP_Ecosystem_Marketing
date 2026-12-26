@@ -90,8 +90,8 @@
 <text x='16' y='32' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700' letter-spacing='2'>ASRP · ECONOMY</text>
 <text x='16' y='68' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Consciousness economy — Banchenko</text>
 <text x='16' y='98' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='22' fill='#e8eef8' text-anchor='start' font-weight='700'>Market model</text>
-<text x='16' y='127' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Market defined in the 2023 peer-reviewed paper (МЭЖ,</text>
-<text x='16' y='147' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>DOI 10.55186/2413046X_2023_8_8_414)</text>
+<text x='16' y='127' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Market defined in the 2023 paper (Moscow Economic</text>
+<text x='16' y='147' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Journal, DOI 10.55186/2413046X_2023_8_8_414)</text>
 <text x='16' y='183' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='600'>Sleep comfort retail ($30–100B)</text>
 <defs><linearGradient id='g1' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#99e9cc'/><stop offset='1' stop-color='#34d399'/></linearGradient></defs>
 <rect x='16' y='196' width='300.0' height='18' fill='url(#g1)' stroke='#1c7454' stroke-width='1'/>

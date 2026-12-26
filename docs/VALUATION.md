@@ -319,7 +319,7 @@ Machine-readable: [funding_programs.json](valuation/data/funding_programs.json).
 
 **What this lens covers.** The Banchenko Market concept (2023, Московский экономический журнал,<!-- claim:s-val-banchenko-market-paper -->
 DOI 10.55186/2413046X_2023_8_8_414) defines a new economic direction: the market for lucid dreams<!-- /claim:s-val-banchenko-market-paper -->
-and other transcendental states of consciousness. <!-- claim:s-val-gmsgfs-paper-peer-reviewed -->The peer-reviewed GMS/GFS paper (Jan 2025,<!-- /claim:s-val-gmsgfs-paper-peer-reviewed -->
+and other transcendental states of consciousness. <!-- claim:s-val-gmsgfs-paper-peer-reviewed -->The GMS/GFS paper (Jan 2025, peer review not checked,<!-- /claim:s-val-gmsgfs-paper-peer-reviewed -->
 Journal of Investment Banking and Finance, RG 388438082) formalised the infrastructure layer.<!-- claim:s-val-aif-interview -->
 The AiF interview (Jun 2024) publicly announced the market's formation.<!-- /claim:s-val-aif-interview -->
 
@@ -361,7 +361,7 @@ Market's digital layer. Launch potential is modelled as:
 | NFT publication-token sales | $0 | $5–20K | $20–100K |
 
 **Caveat:** the token/NFT lines are launch-scenario only; <!-- claim:s-val-no-token-no-exchange -->no token is issued, no exchange is live<!-- /claim:s-val-no-token-no-exchange -->.<!-- claim:s-val-market-exists -->
-The Banchenko Market itself is a concept from peer-reviewed papers — the market exists, but ASRP's<!-- /claim:s-val-market-exists -->
+The Banchenko Market itself is a concept from papers published in journals (peer review not checked) — the market exists, but ASRP's<!-- /claim:s-val-market-exists -->
 dominant position in it is not yet validated by external users or revenue.
 
 ## ASRP.shop store potential (year-1 scenarios)
@@ -431,7 +431,7 @@ subscriptions ≈ +$15–30K/yr; first indexing acceptance ≈ platform analogy 
 
 ## Validation uplift scenarios (hyperbolic medicine / medicine of time)
 
-These are the scenarios you asked to be priced explicitly — what happens to the ecosystem **if** the
+This section prices explicitly what happens to the ecosystem **if** the
 hyperbolic-field biomedical effects (blood plasma, DAAT, agri) or temporal effects are independently
 replicated. Until replication, they stay **outside every base range**; each is a conditional envelope:
 

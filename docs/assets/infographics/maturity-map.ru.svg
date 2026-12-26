@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t d">
 <title id="t">Экосистема ASRP: что есть и на какой стадии</title>
-<desc id="d">Четыре колонки с текстовыми статусами. Работает (4): Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech. В активной разработке (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Планируется (3): ASRPshop, субдомен /stock ASRP Market, краудфандинг Inspira-X. Открытые исследования (5 из 14 в Научном хабе ASRP, статус по хабу на 2026-12-21): реверс-инжиниринг UAP (запланировано, результатов нет), плазма крови (доступно), агроисследование (запланировано, результатов нет), дрожжи (доступно), сенсорная матрица QTDSA (доступно); остальные 9 исследований закрыты и не называются.</desc>
+<desc id="d">Четыре колонки с текстовыми статусами. Работает (4): Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech. В активной разработке (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Планируется (3): ASRPshop, субдомен /stock ASRP Market, краудфандинг Inspira-X. Открытые исследования (5 из 14 в Научном хабе ASRP, статус по хабу на 2026-12-26): реверс-инжиниринг UAP (описательные результаты), плазма крови (доступно), агроисследование (запланировано, результатов нет), дрожжи (доступно), сенсорная матрица QTDSA (доступно); остальные 9 исследований закрыты и не называются.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
 <rect width='1200' height='600' rx='12' fill='url(#bg)'/>
 
@@ -68,7 +68,7 @@
 <line x1='917.0' y1='178' x2='1162.0' y2='178' stroke='#2a3b5e'/>
 <circle cx='919.0' cy='199.0' r='3' fill='#818cf8'/>
 <text x='927.0' y='204' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Реверс UAP</text>
-<text x='927.0' y='222' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>план · без результатов</text>
+<text x='927.0' y='222' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>описат. результаты</text>
 <circle cx='919.0' cy='248.0' r='3' fill='#818cf8'/>
 <text x='927.0' y='253' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>Плазма крови</text>
 <text x='927.0' y='271' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доступно</text>
@@ -86,5 +86,5 @@
 <text x='927.0' y='471' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>+ 9 закрытых</text>
 <text x='927.0' y='493' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='600'>исследований</text>
 <text x='927.0' y='511' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>не называются</text>
-<text x='24' y='580' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Разработка — не готовый продукт. Исследования — по Научному хабу ASRP, проверено 2026-12-21.</text>
+<text x='24' y='580' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Разработка — не готовый продукт. Исследования — по Научному хабу ASRP, проверено 2026-12-26.</text>
 </svg>

@@ -266,19 +266,19 @@ findings:
     text: 8+ canonical works including multiple versions
 - id: rip-gmsgfs-paper-facts
   claim_en: The GMS / GFS architectural whitepaper is given as a preprint of October 2024, an extended preprint, and a published
-    article in the Journal of Investment Banking and Finance in January 2025, licensed CC BY-NC-ND 4.0.
+    article in the Journal of Investment Banking and Finance in January 2025, licensed CC BY.
   claim_ru: Архитектурная белая книга GMS / GFS указана как препринт октября 2024, расширенный препринт и опубликованная статья
-    в Journal of Investment Banking and Finance в январе 2025, лицензия CC BY-NC-ND 4.0.
+    в Journal of Investment Banking and Finance в январе 2025, лицензия CC BY.
   type: observation
   polarity: positive
   scope_en: 'Crossref (opened 2026-12-09) has a JIBF record of 2025-01-23 with the same title: the venue and month agree.
     OpenAlex shows 0 citations. Source check 2026-12-11 (run-ecosystem-map-1101): partly. Journal and January 2025 hold, and
-    Crossref lists an OSF preprint of 2024-10-07; the extended preprint was not checked; the licence differs: the journal
-    paper states the Creative Commons Attribution License with no NC-ND clause.'
+    Crossref lists an OSF preprint of 2024-10-07; the extended preprint was not checked; the licence: the journal
+    paper states the Creative Commons Attribution License with no NC-ND clause; the page said CC BY-NC-ND 4.0 until 2026-12-26.'
   scope_ru: 'Crossref (открыт 2026-12-09) содержит запись JIBF от 2025-01-23 с тем же названием: журнал и месяц совпадают.
     В OpenAlex 0 цитирований. Проверка источника 2026-12-11 (run-ecosystem-map-1101): частично. Журнал и январь 2025 верны,
-    Crossref показывает препринт OSF от 2024-10-07; расширенный препринт не проверен; лицензия расходится: журнальная статья
-    указывает Creative Commons Attribution License без условий NC-ND.'
+    Crossref показывает препринт OSF от 2024-10-07; расширенный препринт не проверен; лицензия: журнальная статья
+    указывает Creative Commons Attribution License без условий NC-ND; до 2026-12-26 на странице стояла CC BY-NC-ND 4.0.'
   tier: core
   basis: study-text
   record_status: stated
@@ -291,7 +291,7 @@ findings:
     relation: supports
   - source: paper-gmsgfs-whitepaper
     locator: docs/RESEARCH_AND_IP.md:20
-    quote: 'License: CC BY-NC-ND 4.0'
+    quote: 'License (published article): CC BY.'
     relation: supports
   - source: paper-gmsgfs-whitepaper
     locator: https://doi.org/10.33140/JIBF.03.01.03 (journal PDF, first page) [run-ecosystem-map-1101]
@@ -382,16 +382,16 @@ findings:
     how_ru: Ссылка DOI вернула 200 (запись OSF)
     checked_on: '2026-11-17'
 - id: rip-econ-paper-facts
-  claim_en: The Banchenko-Market economic whitepaper (2024) on blockchain funding of fundamental science is listed with one
+  claim_en: The Banchenko-Market economic whitepaper (August 2023) on blockchain funding of fundamental science is listed with one
     ResearchGate record and licence CC BY-NC-ND 4.0.
-  claim_ru: Экономическая белая книга Banchenko-Market (2024) о блокчейн-финансировании фундаментальной науки указана с одной
+  claim_ru: Экономическая белая книга Banchenko-Market (август 2023) о блокчейн-финансировании фундаментальной науки указана с одной
     записью ResearchGate и лицензией CC BY-NC-ND 4.0.
   type: observation
   polarity: positive
   scope_en: Crossref has a record with the same title in the Moscow Economic Journal dated 2023-08-21 with a different author
-    list from the one printed here; the year also differs (2024 on the page).
+    list from the one printed here; until 2026-12-26 the page gave the year 2024.
   scope_ru: В Crossref есть запись с тем же названием в Moscow Economic Journal от 2023-08-21 с иным списком авторов, чем
-    напечатан здесь; год тоже отличается (на странице 2024).
+    напечатан здесь; до 2026-12-26 на странице стоял 2024 год.
   tier: raw
   basis: study-text
   record_status: stated
@@ -400,7 +400,7 @@ findings:
   evidence:
   - source: paper-econ-banchenko-market
     locator: docs/RESEARCH_AND_IP.md:22
-    quote: 'Banchenko-Market economic whitepaper (2024):'
+    quote: 'Banchenko-Market economic whitepaper (August 2023, Moscow Economic Journal'
     relation: supports
   - source: paper-econ-banchenko-market
     locator: docs/RESEARCH_AND_IP.md:23
@@ -484,8 +484,8 @@ findings:
     checked_on: '2026-11-17'
 - id: rip-dream-sync-paper
   claim_en: The dream-synchronisation methodology is given as a preprint of January 2024 and a published article, licensed
-    CC BY-NC-ND 4.0; the journal is not named on the page.
-  claim_ru: Методика синхронизации снов указана как препринт января 2024 и опубликованная статья, лицензия CC BY-NC-ND 4.0;
+    CC BY; the journal is not named on the page.
+  claim_ru: Методика синхронизации снов указана как препринт января 2024 и опубликованная статья, лицензия CC BY;
     журнал на странице не назван.
   type: observation
   polarity: positive

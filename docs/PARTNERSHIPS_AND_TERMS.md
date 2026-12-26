@@ -63,6 +63,6 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · Contact route asrp.tech/contacts (in the Contributing note)<br>*Evidence:* URL returned 404 on 2026-11-17; the page's only other named routes are the email and the Telegram bot
 - **STATED** · ASRP LLC (US / Florida) is operational<br>*Evidence:* Registry link is on LEGAL_ENTITIES.md, not on this page; search.sunbiz.org returned 403 to the automated request (bot blocking), not checked
 - **NOT VERIFIED** · ТОО «Перспективные Научно-Исследовательские Разработки» (Baikonur, Kazakhstan) exists and is the address for patent correspondence<br>*Evidence:* Registry links on LEGAL_ENTITIES.md are not reachable: kyc.kz returned 410, infostats.co gave no response (000); no patent record on this page
-- **NOT VERIFIED** · The former UK entity was dissolved in 2019<br>*Evidence:* none on this page; no registry link in this repository
+- **STATED** · The former UK entity was dissolved in 2019<br>*Evidence:* [Companies House, company no. 11022831](https://find-and-update.company-information.service.gov.uk/company/11022831): dissolved on 26 March 2019
 - **NOT VERIFIED** · Practices: double opt-in for email, GDPR / 152-ФЗ handling of personal data, NDA tier for defense-facing materials<br>*Evidence:* none on this page; no policy or process document linked
 - **STATED** · Campaigns route through asrp.tech or arcanum12th.education<br>*Evidence:* Both URLs returned 200 on 2026-11-17 (they exist); routing practice not checked

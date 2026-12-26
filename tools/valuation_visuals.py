@@ -1658,7 +1658,7 @@ VAL_BANCHENKO = {
                  "recommend sleep/OS products → affiliate % + store traffic → revenue → funds research → "
                  "publications → more content. Kapusta token + ASRP.exchange launch scenarios: fees $10-250K, "
                  "token sale $50K-1M, NFT publications $5-100K. Nothing launched yet; model, not statements."),
-        "sub": "Market defined in the 2023 peer-reviewed paper (МЭЖ, DOI 10.55186/2413046X_2023_8_8_414)",
+        "sub": "Market defined in the 2023 paper (Moscow Economic Journal, DOI 10.55186/2413046X_2023_8_8_414)",
         "tag": "ASRP · ECONOMY",
         "bars": [
             ("Sleep comfort retail ($30–100B)", [30e9, 100e9], GREEN, "0.01–0.1% ASRP"),
@@ -1690,7 +1690,7 @@ VAL_BANCHENKO = {
                  "продукты сна/ОС → партнёрский % + трафик в магазин → выручка → исследования → публикации "
                  "→ больше контента. Сценарии запуска Капусты + биржи: комиссии $10–250 тыс., продажа "
                  "токена $50 тыс.–1 млн, NFT публикаций $5–100 тыс. Ничего не запущено; модель, а не утверждения."),
-        "sub": "Рынок определён в рецензируемой статье 2023 (МЭЖ, DOI 10.55186/2413046X_2023_8_8_414)",
+        "sub": "Рынок определён в статье 2023 (МЭЖ, DOI 10.55186/2413046X_2023_8_8_414)",
         "tag": "ASRP · ЭКОНОМИКА",
         "bars": [
             ("Комфорт сна ($30–100 млрд)", [30e9, 100e9], GREEN, "0,01–0,1% ASRP"),

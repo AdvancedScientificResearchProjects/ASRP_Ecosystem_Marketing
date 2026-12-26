@@ -22,7 +22,7 @@ Markers: ✅ done · 🔄 in progress · 🎯 🚀 🌍 planned or target (not s
 
 ```text
 🧪 Phase 1  ·  0–3 months
-   Prove the effect
+   Test the effect
 ├─ ✅ Hyperbolic Field Blood Plasma
 │     Study (published)
 ├─ 🔄 Yeast study (OSF project)

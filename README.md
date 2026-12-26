@@ -266,7 +266,7 @@ ASRP's public surface is fragmented across sites, repos, papers and social chann
 
 <details><summary>Figure description</summary>
 
-Four columns with text status labels. Live (4): Arcanum12th\_BOT, ASRP.media, ASRP.science, asrp.tech. Active development (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Planned (3): ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding. Public studies (5 of the 14 in the ASRP Research Hub, status as the Research Hub gives it, checked 2026-12-21): UAP reverse engineering (planned, no results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA sensor array (available); the other 9 studies are private and not named.
+Four columns with text status labels. Live (4): Arcanum12th\_BOT, ASRP.media, ASRP.science, asrp.tech. Active development (12): Arcanum12th.education, YouTube @ASRPtech, ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Planned (3): ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding. Public studies (5 of the 14 in the ASRP Research Hub, status as the Research Hub gives it, checked 2026-12-26): UAP reverse engineering (descriptive results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA sensor array (available); the other 9 studies are private and not named.
 
 </details>
 </div>
@@ -329,13 +329,13 @@ project's own, dated 2026-Q2.
 
 The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) is the source of truth for studies and their status: it lists 14 studies in 8 families, 5 of them with a public repository. The five below are the ones this page markets; statuses are the hub's. Results are preliminary and no clinical validation exists.
 
-- [UAP Reverse Engineering](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study)<br>*Focus:* Aerospace reverse engineering<br>*Stage:* 🟡 Planned, no results (one descriptive pilot session)<br>*Target Client:* Defense contractors, DoD
+- [UAP Reverse Engineering](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study)<br>*Focus:* Aerospace reverse engineering<br>*Stage:* 🟡 Descriptive results (one pilot session and one AI control test; not a validation)<br>*Target Client:* Defense contractors, DoD
 - [Hyperbolic Field Blood Plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study)<br>*Focus:* Blood plasma under hyperbolic-field exposure (photographs; clotting parameters not measured)<br>*Stage:* 🧪 Exploratory pilot; best result suggestive but inconclusive<br>*Target Client:* Pharma, Stanford-class centers
 - [Hyperbolic Field Agricultural](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study)<br>*Focus:* Germination, plant yield<br>*Stage:* 🟡 Planned, no results (randomized trial designed; pilot material preliminary)<br>*Target Client:* Agri-holdings, UA/MD grants
 - [Hyperbolic Field Yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study)<br>*Focus:* Cell division and fermentation (cell density so far)<br>*Stage:* 🧪 OSF project, registration not confirmed; effect not yet reproducible<br>*Target Client:* Food industry, biopharma
 - DAAT Crystal Study (private repository)<br>*Focus:* Crystal-human interaction, cognitive enhancement research<br>*Stage:* 🔒 Not yet published; no results claimed<br>*Target Client:* Premium B2C + B2B — see [DAAT Crystal Path to Money](docs/PATHS_TO_MONEY_PRODUCTS.md)
-- Hyperbolic Field Plants Study<br>*Focus:* Germination, growth kinetics, yield modulation on expanded species list<br>*Stage:* 🟡 OSF preregistration planned (2026-04-22); not counted as a study by the Research Hub<br>*Target Client:* Agri-holdings, food-security grants
-- Hyperbolic Field Fish Caviar Study<br>*Focus:* Aquaculture embryonic-development kinetics under hyperbolic-field exposure<br>*Stage:* 🟡 OSF preregistration planned (2026-04-22); not counted as a study by the Research Hub<br>*Target Client:* Aquaculture industry, biopharma
+- Hyperbolic Field Plants Study<br>*Focus:* Germination, growth kinetics, yield modulation on expanded species list<br>*Stage:* 🟡 OSF preregistration was planned for 2026-04-22, no registration is linked; not counted as a study by the Research Hub<br>*Target Client:* Agri-holdings, food-security grants
+- Hyperbolic Field Fish Caviar Study<br>*Focus:* Aquaculture embryonic-development kinetics under hyperbolic-field exposure<br>*Stage:* 🟡 OSF preregistration was planned for 2026-04-22, no registration is linked; not counted as a study by the Research Hub<br>*Target Client:* Aquaculture industry, biopharma
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
 
@@ -406,14 +406,14 @@ Full page: [Ecosystem map and component status](docs/ECOSYSTEM.md).
 The ASRP business model and scientific foundation are documented across **a family of publications on ResearchGate** — most went through several journal rejections (typically 4–5, the project's account) before acceptance. They are journal articles except the **Inspira-X article, self-published under ASRP's own imprint (ASRP Science)**, and the **BCI / Neural-Interfaces Technical Report**, issued as a report (a journal article is in preparation). Three flagship works are summarised below; the ResearchGate list (8 canonical works, including multiple versions — the ResearchGate subset of the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md)'s 11 publications and reports, 10 with a DOI) lives in [`whitepaper/README.md → Complete publication list`](whitepaper/README.md#-complete-publication-list--полный-список-публикаций).
 
 **GMS / GFS architectural whitepaper (October 2024 → January 2025):**
-> Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. *«Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — right-brain technologies based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)»* · Preprint: [RG 384668260](https://www.researchgate.net/publication/384668260) (October 2024) · Extended preprint: [RG 384706504](https://www.researchgate.net/publication/384706504) · **Published article: [RG 388438082](https://www.researchgate.net/publication/388438082)** in *Journal of Investment Banking and Finance*, January 2025 · [DOI: 10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) · OSF registration: [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) · License: CC BY-NC-ND 4.0.
+> Banchenko D., Kapustin M., Bilovodenko V., Ovseannicova V., Savelev I., Sepehri A., Grivtsova I. *«Technological transformations, formation of GMS (Global Mental System) and GFS (Global Forecasting System) — right-brain technologies based on biological entities with consciousness, artificial intelligence, quantum computing, and blockchain: Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness)»* · Preprint: [RG 384668260](https://www.researchgate.net/publication/384668260) (October 2024) · Extended preprint: [RG 384706504](https://www.researchgate.net/publication/384706504) · **Published article: [RG 388438082](https://www.researchgate.net/publication/388438082)** in *Journal of Investment Banking and Finance*, January 2025 · [DOI: 10.33140/JIBF.03.01.03](https://doi.org/10.33140/JIBF.03.01.03) · OSF registration: [10.17605/OSF.IO/P9KHU](https://doi.org/10.17605/OSF.IO/P9KHU) · License (published article): CC BY.
 
-**Banchenko-Market economic whitepaper (2024):**
-> Banchenko D., Ovseannicova V., Kapustin M., Bilovodenko V., Savelev I., Grivtsova I. *«Funding for Fundamental Science Research Based on Blockchain Technologies — Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness Market)»* · [RG 378492156](https://www.researchgate.net/publication/378492156) · License: CC BY-NC-ND 4.0.
+**Banchenko-Market economic whitepaper (August 2023, Moscow Economic Journal, [DOI 10.55186/2413046X_2023_8_8_414](https://doi.org/10.55186/2413046X_2023_8_8_414)):**
+> Banchenko D., Ovseannicova V., Kapustin M., Bilovodenko V., Savelev I., Grivtsova I. *«Funding for Fundamental Science Research Based on Blockchain Technologies — Banchenko-Market (Global Market of Lucid Dreams and Other Transcendental States of Consciousness Market)»* · [RG 378492156](https://www.researchgate.net/publication/378492156) · The journal version prints these authors: Banchenko D., Burilova T., Nekhaev (Siberia) I., Mutsalkhanova-Yushchenko O., Shishkin L., Prokofyeva O. · License: CC BY-NC-ND 4.0.
 > *Publication note. This paper describes the blockchain-funding model for fundamental-science research and was refused by mainstream venues (KZ, UA, US Stanford-affiliated, UK Oxford-affiliated) before being accepted by the journal that agreed to publish the unconventional framing.*
 
 **Dream-synchronisation methodology (January 2024 preprint → published article):**
-> Banchenko D., Kapustin M., Burilova T., Shishkin L. *«Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including Lucid Dreams) within the Blokhin Dream Network Concept and Analysis of Results based on the Kapustin Dream Match Search AI Model»* · Preprint: [RG 377492383](https://www.researchgate.net/publication/377492383) (January 2024) · **Published article: [RG 378492219](https://www.researchgate.net/publication/378492219)** · License: CC BY.
+> Banchenko D., Kapustin M., Burilova T., Shishkin L. *«Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements (including Lucid Dreams) within the Blokhin Dream Network Concept and Analysis of Results based on the Kapustin Dream Match Search AI Model»* · Preprint: [RG 377492383](https://www.researchgate.net/publication/377492383) (January 2024) · **Published article: [RG 378492219](https://www.researchgate.net/publication/378492219)** · The published article prints these authors: Banchenko D., Kapustin M., Bukach I., Budanova A., Burilova T., Mutsalkhanova-Yushchenko O., Blohin I., Shishkin L. · License: CC BY.
 
 See [`whitepaper/README.md`](whitepaper/README.md) for the **complete publication list**, full bilingual abstracts, author roles, README-section mapping and foundational methods list.
 
@@ -466,7 +466,7 @@ Complete publication list: [whitepaper/README.md](whitepaper/README.md).
 
 ### Epochs — chronology of registrations, filings and events
 
-> The timeline below tracks **five event classes** — company registrations and re-instatements (SunBiz/KZ registries), patent filings and copyright registrations, scientific publications and OSF records, accreditations (DARPA · Tesla · OSF), and public events (hackathons, pitch battles).
+> The timeline below tracks **five event classes** — company registrations and re-instatements (SunBiz/KZ registries), patent filings and copyright registrations, scientific publications and OSF records, accounts and registrations (DARPA portal · Tesla Business · OSF), and public events (hackathons, pitch battles).
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/03-accreditations-timeline-mobile.en.svg"><img src="docs/assets/diagrams/03-accreditations-timeline.en.svg" alt="ASRP credentials timeline"></picture>
 
@@ -512,7 +512,7 @@ one to open the section with client, offer, proof and channel. Research tracks:
 
 <details><summary>Figure description</summary>
 
-Five-step target funnel; no contract or grant so far (2026-Q2). 1 Open reverse-engineering study: public repository on GitHub, no results yet. 2 Scientific publication (ASRP.science): target. 3 LinkedIn visibility: in use (stated). 4 Prime-contractor inbound: target. 5 Sub-contract / R&amp;D grant, the final stage: target, no contract; target buyers DoD, VA, DARPA-class.
+Five-step target funnel; no contract or grant so far (2026-Q2). 1 Open reverse-engineering study: public repository on GitHub, descriptive results only. 2 Scientific publication (ASRP.science): target. 3 LinkedIn visibility: in use (stated). 4 Prime-contractor inbound: target. 5 Sub-contract / R&amp;D grant, the final stage: target, no contract; target buyers DoD, VA, DARPA-class.
 
 </details>
 
@@ -520,7 +520,7 @@ Five-step target funnel; no contract or grant so far (2026-Q2). 1 Open reverse-e
 
 <details><summary>Figure description</summary>
 
-Three steps in a row, then three possible outcomes. 1 Blood plasma study, reproduced by the ASRP team (public study). 2 Open repo + analysis (ASRP.science, LinkedIn; repo public). 3 LinkedIn posts timed to topic interest (in use, stated). Step 3 leads to three outcomes: 4a Cortical Labs, a contact, not a partnership (talks, no agreement); 4b medical centers and pharma (target); 4c biocomputing companies (target).
+Three steps in a row, then three possible outcomes. 1 Blood plasma study, exploratory pilot, effect not confirmed (public study). 2 Open repo + analysis (ASRP.science, LinkedIn; repo public). 3 LinkedIn posts timed to topic interest (in use, stated). Step 3 leads to three outcomes: 4a Cortical Labs, a contact, not a partnership (talks, no agreement); 4b medical centers and pharma (target); 4c biocomputing companies (target).
 
 </details>
 
@@ -708,13 +708,13 @@ External reactions to ASRP publications and the engagement funnel behind them (n
 
 ### Engagement strategy
 
-**The same funnel drives every contact — reverse-engineering competence → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, a Stanford University laboratory) are instances of this pipeline at different stages. Each is a contact only: none is a partnership, agreement, endorsement or negotiation confirmed by the other side. Private individuals are not named on this page.
+**The same funnel drives every contact — reverse-engineering research (stated, not validated) → open scientific repository → preprint / journal publication → LinkedIn content wave timed to the target's own hype window → comment or direct outreach → inbound response → bilateral messaging → negotiation.** The three cases logged below (NSWC IHD, Cortical Labs, a Stanford University laboratory) are instances of this pipeline at different stages. Each is a contact only: none is a partnership, agreement, endorsement or negotiation confirmed by the other side. Private individuals are not named on this page.
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/16-engagement-funnel-mobile.en.svg"><img src="docs/assets/diagrams/16-engagement-funnel.en.svg" alt="ASRP engagement strategy — open research → LinkedIn → negotiation"></picture>
 
 <details><summary>Figure description</summary>
 
-Eight-step funnel in two rows; status per step. 1 Reverse engineering (internal competence; stated). 2 Open scientific repo (GitHub + ResearchGate; public). 3 Preprint publication (preprint / journal; public on ResearchGate). 4 LinkedIn content wave (timed to topic interest; in use, stated). 5 Comment / direct outreach (on target's post; in use, stated). 6 Feedback / inbound (visible signal; pending). 7 Bilateral messaging (one case, stated). 8 Negotiation / contract, the final stage; not reached, no contract signed. Two logged cases sit at their current stage, shown as dashed links; both are contacts, not partnerships. Case NSWC IHD, April 2026, LinkedIn comment, feedback pending, at step 6. Case Cortical Labs, 2025-2026, Blood Plasma study, talks, no agreement, at step 7.
+Eight-step funnel in two rows; status per step. 1 Reverse engineering (research direction; stated, not validated). 2 Open scientific repo (GitHub + ResearchGate; public). 3 Preprint publication (preprint / journal; public on ResearchGate). 4 LinkedIn content wave (timed to topic interest; in use, stated). 5 Comment / direct outreach (on target's post; in use, stated). 6 Feedback / inbound (visible signal; pending). 7 Bilateral messaging (one case, stated). 8 Negotiation / contract, the final stage; not reached, no contract signed. Two logged cases sit at their current stage, shown as dashed links; both are contacts, not partnerships. Case NSWC IHD, April 2026, LinkedIn comment, feedback pending, at step 6. Case Cortical Labs, 2025-2026, Blood Plasma study, talks, no agreement, at step 7.
 
 </details>
 <!-- /excerpt -->
@@ -786,7 +786,7 @@ Markers: ✅ done · 🔄 in progress · 🎯 🚀 🌍 planned or target (not s
 
 ```text
 🧪 Phase 1  ·  0–3 months
-   Prove the effect
+   Test the effect
 ├─ ✅ Hyperbolic Field Blood Plasma
 │     Study (published)
 ├─ 🔄 Yeast study (OSF project)
@@ -909,7 +909,7 @@ Denis Banchenko (Founder & CEO), Valeria Ovseannicova (Founder), Mykhailo Kapust
 >
 > **Relocation-ready.** Core team members are open to relocation contingent on partnership/funding outcomes — possible routes include Australia (if the Cortical Labs contact develops), United States (DARPA BAA solicitations / Tesla / DoE; none is a contract), United Kingdom, and Canada.
 >
-> **Whitepaper authorship differs.** The flagship GMS/GFS and economic whitepapers credit seven co-authors — the four Leadership Team members listed here, plus Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). See [`whitepaper/README.md → Complete publication list`](whitepaper/README.md#-complete-publication-list--полный-список-публикаций) for every ASRP paper with authors and publication status.
+> **Whitepaper authorship differs.** The GMS/GFS whitepaper credits seven co-authors — the four Leadership Team members listed here, plus Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). The economic whitepaper has six authors and a different list. See [`whitepaper/README.md → Complete publication list`](whitepaper/README.md#-complete-publication-list--полный-список-публикаций) for every ASRP paper with authors and publication status.
 
 | Role · Name | Notes |
 |---|---|

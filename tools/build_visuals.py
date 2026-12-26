@@ -67,7 +67,7 @@ MATURITY = {
                  "ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, ASRP.dance, "
                  "ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Planned (3): ASRPshop, ASRP Market "
                  "/stock subdomain, Inspira-X crowdfunding. Public studies (5 of the 14 in the ASRP Research Hub, "
-                 "status as the Research Hub gives it, checked 2026-12-21): UAP reverse engineering (planned, no "
+                 "status as the Research Hub gives it, checked 2026-12-26): UAP reverse engineering (descriptive "
                  "results), Blood plasma (available), Agricultural (planned, no results), Yeast (available), QTDSA "
                  "sensor array (available); the other 9 studies are private and not named."),
         "sub": "ASRP's own status labels (docs/ECOSYSTEM.md, 2026-Q2), not re-verified",
@@ -79,7 +79,7 @@ MATURITY = {
             ("PUBLIC STUDIES", "5", "◆", VIOLET, "of 14 in the Research Hub"),
         ],
         "research": [
-            ("UAP reverse engineering", "planned · no results"),
+            ("UAP reverse engineering", "descriptive results"),
             ("Blood plasma", "available"),
             ("Agricultural", "planned · no results"),
             ("Yeast (S. cerevisiae)", "available"),
@@ -87,7 +87,7 @@ MATURITY = {
             ("+ 9 private studies", "not named"),
         ],
         "planned": ["ASRPshop", "ASRP Market /stock", "Inspira-X crowdfunding"],
-        "foot": "Active development is not a shipped product. Studies as in the ASRP Research Hub, checked 2026-12-21.",
+        "foot": "Active development is not a shipped product. Studies as in the ASRP Research Hub, checked 2026-12-26.",
     },
     "ru": {
         "title": "Экосистема ASRP: что есть и на какой стадии",
@@ -96,7 +96,7 @@ MATURITY = {
                  "ASRP.art, ASRP.drift (PlayOne), GFS, Global Mental System, Body Food System, Inspira-X, "
                  "ASRP.dance, ASRP.fashion, DAAT Crystal, ASRP.exchange / ASRP Market. Планируется (3): ASRPshop, "
                  "субдомен /stock ASRP Market, краудфандинг Inspira-X. Открытые исследования (5 из 14 в Научном "
-                 "хабе ASRP, статус по хабу на 2026-12-21): реверс-инжиниринг UAP (запланировано, результатов нет), "
+                 "хабе ASRP, статус по хабу на 2026-12-26): реверс-инжиниринг UAP (описательные результаты), "
                  "плазма крови (доступно), агроисследование (запланировано, результатов нет), дрожжи (доступно), "
                  "сенсорная матрица QTDSA (доступно); остальные 9 исследований закрыты и не называются."),
         "sub": "Статусы как в docs/ECOSYSTEM.ru.md (2 кв. 2026), не перепроверялись",
@@ -108,7 +108,7 @@ MATURITY = {
             ("ОТКРЫТЫЕ ИССЛЕД.", "5", "◆", VIOLET, "из 14 в Научном хабе"),
         ],
         "research": [
-            ("Реверс UAP", "план · без результатов"),
+            ("Реверс UAP", "описат. результаты"),
             ("Плазма крови", "доступно"),
             ("Агроисследование", "план · без результатов"),
             ("Дрожжи (S. cerevisiae)", "доступно"),
@@ -116,7 +116,7 @@ MATURITY = {
             ("+ 9 закрытых исследований", "не называются"),
         ],
         "planned": ["ASRPshop", "ASRP Market /stock", "Краудфандинг Inspira-X"],
-        "foot": "Разработка — не готовый продукт. Исследования — по Научному хабу ASRP, проверено 2026-12-21.",
+        "foot": "Разработка — не готовый продукт. Исследования — по Научному хабу ASRP, проверено 2026-12-26.",
     },
 }
 LIVE = ["Arcanum12th_BOT", "ASRP.media", "ASRP.science", "asrp.tech"]
