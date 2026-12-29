@@ -1,0 +1,313 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3344" width="480" height="3344" role="img" aria-labelledby="t d">
+<title id="t">Колесо денег ASRP</title>
+<desc id="d">Колесо из пяти станций, читается по часовой стрелке: Внимание → Один аккаунт (ASRP ID) (работает); Один аккаунт (ASRP ID) → Точки продажи (построено); Точки продажи → Общая оплата экосистемы (построено); Общая оплата экосистемы → Исследования (план); Исследования → Внимание (работает). Каждая дуга показывает среднюю (медианную) стадию звеньев, которые она объединяет. Внимание приходит из источников: ASRP.media (интервью и статьи; работает), Журнал ASRP.science (3 статьи с DOI, собственное издание; работает), Соцсети и видео (работает), Пресса (61 публикация с 29 сайтов; работает), Ответы ИИ (GEO) (открытые хабы, которые читают ИИ-ассистенты; работает), Бот школы (работает). Точки продажи: Магазин и товары (кристалл DAAT 3 500 долларов; шоколад, учебные карты Таро, Inspira-X; запуски в течение 2027; в разработке), Школа Arcanum12th (14 курсов в продаже, от 1 480 до 9 990 долларов; работает), Платное чтение (премиум в СМИ, документы журнала; построено), ASRP.art (работы с паспортом и оценкой трёх экспертов; построено), Поддержка авторов (страницы поддержки со статистикой источников; работает). Каждая продажа делится: 80 % автору или продавцу, 20 % платформе (построено); доля платформы предназначена для исследований (план), поэтому круг ещё не замкнут. У станции оплаты отмечено: Здесь зарабатывает ASRP: 20 % с каждой продажи. Внешние притоки предназначены для исследований: Контрактная разработка: 41 666,67 доллара и 21 000 евро, по подписанным документам (работает); Меценаты: около 165 тыс. долларов от 22 названных меценатов, со слов владельца, не проверено (работает); Гранты: заявки поданы, грантов пока нет (план); Договоры с компаниями и государством: прогнозы GFS, лицензии (план). Ещё один приток идёт в магазин: Краудфандинг: первая кампания намечена на 12 января 2027 (план), кампании запускают товары. Две боковые петли: баннер ведёт к товару; доля от продажи идёт СМИ (в разработке); выпускник становится сертифицированным оператором, оператор сертифицирует кристалл и получает долю (план). Путь читателя: Журнал ASRP.science → ASRP.media (план); ASRP.media → Бот школы (работает); Бот школы → Школа Arcanum12th (работает). Под колесом — мостик и знания: AION: корабельная система управления продуктами ASRP; внутренний прототип; оценка P50: 0,74 млн долларов, модельная оценка (в разработке); Иерархия агентов: 915 агентов в 53 областях; оценка P50: 439 448 долларов, модельная оценка (работает); Слой знаний: память: 1 274 факта; хабы исследований, патентных заявок, прессы, СМИ и школы (работает). Стили линий: сплошная — работает, двойная — построено, длинный штрих — в разработке, точечная — план; движущиеся точки есть только на линиях «работает» и «построено», а монета, которая обходит круг, на остальных дугах превращается в пустой контур. Ни одна сумма не подтверждена банком; дары меценатов — не выручка. Данные на 29.12.2026.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='3344' rx='12' fill='url(#bg)'/>
+<style>.dv,.pl{animation:m 4s linear infinite}.dv{animation-duration:8s}.pl{animation-duration:12s}@keyframes m{to{stroke-dashoffset:-88}}@media (prefers-reduced-motion: reduce){.mv{display:none}.dv,.pl{animation:none}}</style>
+<circle cx='240' cy='573.8' r='158' fill='none' stroke='#18284a' stroke-width='21.6'/>
+<rect x='10' y='2607.8' width='460' height='443' rx='14' fill='#18284a' stroke='#2a3b5e'/>
+<path d='M210.2,418.6 A158,158 0 0 1 260.1,417.1' fill='none' stroke='#34d399' stroke-width='6'/>
+<path d='M268.4,418.1 L246.6,427.8 L249.6,403.5 z' fill='#34d399'/>
+<path d='M378.3,497.5 A158,158 0 0 1 395.3,544.5' fill='none' stroke='#38bdf8' stroke-width='12.6'/><path d='M378.3,497.5 A158,158 0 0 1 395.3,544.5' fill='none' stroke='#0b1220' stroke-width='5.7'/>
+<path d='M396.9,552.6 L380.9,535 L405,530.3 z' fill='#38bdf8'/>
+<path d='M355.3,681.8 A158,158 0 0 1 315.8,712.4' fill='none' stroke='#38bdf8' stroke-width='12.6'/><path d='M355.3,681.8 A158,158 0 0 1 315.8,712.4' fill='none' stroke='#0b1220' stroke-width='5.7'/>
+<path d='M308.6,716.4 L320.4,695.8 L332.4,717.2 z' fill='#38bdf8'/>
+<path d='M172.9,716.9 A158,158 0 0 1 131.6,688.8' fill='none' stroke='#94a3b8' stroke-width='5.1' stroke-dasharray='0.1 10.900' stroke-linecap='round' class='pl'/>
+<path d='M125.5,683.1 L148.8,688 L132.1,706 z' fill='#94a3b8'/>
+<path d='M83.2,554.2 A158,158 0 0 1 97.2,506.2' fill='none' stroke='#34d399' stroke-width='6'/>
+<path d='M100.7,498.7 L103.2,522.4 L80.9,512.1 z' fill='#34d399'/>
+<path d='M125,315 C125,352 115.6,349 124.6,376.5' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M126,381.1 L115.7,371.9 L129.3,367.7 z' fill='#34d399'/>
+<path d='M325,289 C325,352 195,355.9 181.4,381.5' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M178.4,385.3 L180.1,371.6 L191.3,380.4 z' fill='#34d399'/>
+<path d='M214,794.5 L195.8,823.8' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M214,794.5 L195.8,823.8' fill='none' stroke='#0b1220' stroke-width='2.5'/>
+<path d='M193.3,827.9 L193.5,814.1 L205.6,821.6 z' fill='#38bdf8'/>
+<path d='M266,794.5 L284.2,823.8' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M266,794.5 L284.2,823.8' fill='none' stroke='#0b1220' stroke-width='2.5'/>
+<path d='M286.7,827.9 L274.4,821.6 L286.5,814.1 z' fill='#38bdf8'/>
+<path d='M23,1090.8 L18,1090.8 L18,728.6 C18,698.6 47.5,715.1 55.5,687.1' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M57.4,682.7 L59.2,696.3 L46.2,690.7 z' fill='#34d399'/>
+<path d='M23,1431.8 L9,1431.8 L9,728.6 C9,698.6 24.2,695.6 32.2,667.6' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M34.1,663.2 L36,676.8 L22.9,671.2 z' fill='#94a3b8'/>
+<path d='M415.7,685.7 C421.7,705.7 459,698.6 459,728.6 L459,1090.8 L358.1,1090.8' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M353.3,1090.8 L365.2,1083.7 L365.2,1097.9 z' fill='#34d399'/>
+<path d='M435.8,673.2 C441.8,693.2 466,698.6 466,728.6 L466,1351.8 L369.1,1351.8' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M435.8,673.2 C441.8,693.2 466,698.6 466,728.6 L466,1351.8 L369.1,1351.8' fill='none' stroke='#0b1220' stroke-width='2.5'/>
+<path d='M364.3,1351.8 L376.1,1344.7 L376.1,1358.9 z' fill='#38bdf8'/>
+<path d='M450.3,654.5 C456.3,674.5 473,698.6 473,728.6 L473,1572.8 L394.1,1572.8' fill='none' stroke='#818cf8' stroke-width='2.6' stroke-dasharray='14 8' class='dv'/>
+<path d='M389.3,1572.8 L401.2,1565.7 L401.2,1579.9 z' fill='#818cf8'/>
+<path d='M350,1790.8 L350,1769.8' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M350,1765 L357.1,1776.8 L342.9,1776.8 z' fill='#94a3b8'/>
+<path d='M224,1961.3 L256,1961.3' fill='none' stroke='#818cf8' stroke-width='2.6' stroke-dasharray='14 8' class='dv'/>
+<path d='M260.8,1961.3 L249,1968.4 L249,1954.2 z' fill='#818cf8'/>
+<path d='M219.2,1961.3 L231,1954.2 L231,1968.4 z' fill='#818cf8'/>
+<path d='M240,2079.8 L240,2098.8' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M240,2103.6 L232.9,2091.8 L247.1,2091.8 z' fill='#94a3b8'/>
+<path d='M240,2142.8 L240,2161.8' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M240,2166.6 L232.9,2154.8 L247.1,2154.8 z' fill='#94a3b8'/>
+<path d='M40,2370.8 L40,2398.8' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M40,2403.6 L32.9,2391.8 L47.1,2391.8 z' fill='#94a3b8'/>
+<path d='M40,2443.8 L40,2471.8' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M40,2476.6 L32.9,2464.8 L47.1,2464.8 z' fill='#34d399'/>
+<path d='M40,2516.8 L40,2544.8' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M40,2549.6 L32.9,2537.8 L47.1,2537.8 z' fill='#34d399'/>
+<path d='M16,3103.8 L60,3103.8' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M64.8,3103.8 L53,3110.9 L53,3096.7 z' fill='#34d399'/>
+<path d='M240,3103.8 L284,3103.8' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M240,3103.8 L284,3103.8' fill='none' stroke='#0b1220' stroke-width='2.5'/>
+<path d='M288.8,3103.8 L277,3110.9 L277,3096.7 z' fill='#38bdf8'/>
+<path d='M16,3129.8 L60,3129.8' fill='none' stroke='#818cf8' stroke-width='2.6' stroke-dasharray='14 8' class='dv'/>
+<path d='M64.8,3129.8 L53,3136.9 L53,3122.7 z' fill='#818cf8'/>
+<path d='M240,3129.8 L284,3129.8' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M288.8,3129.8 L277,3136.9 L277,3122.7 z' fill='#94a3b8'/>
+<g class='mv' opacity='0'><set attributeName='opacity' to='1' begin='0s'/>
+<circle r='5.7' fill='#e8eef8'><animateMotion dur='1.6s' begin='-0.00s' repeatCount='indefinite' path='M210.2,418.6 A158,158 0 0 1 260.1,417.1'/></circle>
+<circle r='5.7' fill='#e8eef8'><animateMotion dur='2.1s' begin='-0.00s' repeatCount='indefinite' path='M378.3,497.5 A158,158 0 0 1 395.3,544.5'/></circle>
+<circle r='6.7' fill='#fbbf24'><animateMotion dur='2.1s' begin='-0.00s' repeatCount='indefinite' path='M355.3,681.8 A158,158 0 0 1 315.8,712.4'/></circle>
+<circle r='5.7' fill='#e8eef8'><animateMotion dur='1.6s' begin='-0.00s' repeatCount='indefinite' path='M83.2,554.2 A158,158 0 0 1 97.2,506.2'/></circle>
+<g><animateMotion dur='14s' repeatCount='indefinite' path='M147.1,446 A158,158 0 0 1 332.9,701.6 A158,158 0 0 1 147.1,446'/><g><animate attributeName='opacity' calcMode='discrete' dur='14s' repeatCount='indefinite' keyTimes='0;.2;.4;.6;.8' values='1;1;1;0;1'/><circle r='16.8' fill='#fbbf24' fill-opacity='.3'/><circle r='9.9' fill='#fbbf24' stroke='#e8eef8' stroke-width='2'/></g><circle r='9.9' fill='#0b1220' stroke='#94a3b8' stroke-width='2' stroke-dasharray='4 3' opacity='0'><animate attributeName='opacity' calcMode='discrete' dur='14s' repeatCount='indefinite' keyTimes='0;.2;.4;.6;.8' values='0;0;0;1;0'/></circle></g>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='1.6s' begin='-0.00s' repeatCount='indefinite' path='M125,315 C125,352 115.6,349 124.6,376.5'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='3.5s' begin='-0.00s' repeatCount='indefinite' path='M325,289 C325,352 195,355.9 181.4,381.5'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='3.5s' begin='-1.16s' repeatCount='indefinite' path='M325,289 C325,352 195,355.9 181.4,381.5'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='3.5s' begin='-2.31s' repeatCount='indefinite' path='M325,289 C325,352 195,355.9 181.4,381.5'/></circle>
+<circle r='4.2' fill='#fbbf24'><animateMotion dur='1.6s' begin='-0.00s' repeatCount='indefinite' path='M214,794.5 L195.8,823.8'/></circle>
+<circle r='4.2' fill='#fbbf24'><animateMotion dur='1.6s' begin='-0.00s' repeatCount='indefinite' path='M266,794.5 L284.2,823.8'/></circle>
+<circle r='4.2' fill='#fbbf24'><animateMotion dur='8.2s' begin='-0.00s' repeatCount='indefinite' path='M23,1090.8 L18,1090.8 L18,728.6 C18,698.6 47.5,715.1 55.5,687.1'/></circle>
+<circle r='4.2' fill='#fbbf24'><animateMotion dur='8.2s' begin='-1.17s' repeatCount='indefinite' path='M23,1090.8 L18,1090.8 L18,728.6 C18,698.6 47.5,715.1 55.5,687.1'/></circle>
+<circle r='4.2' fill='#fbbf24'><animateMotion dur='8.2s' begin='-2.33s' repeatCount='indefinite' path='M23,1090.8 L18,1090.8 L18,728.6 C18,698.6 47.5,715.1 55.5,687.1'/></circle>
+<circle r='4.2' fill='#fbbf24'><animateMotion dur='8.2s' begin='-3.50s' repeatCount='indefinite' path='M23,1090.8 L18,1090.8 L18,728.6 C18,698.6 47.5,715.1 55.5,687.1'/></circle>
+<circle r='4.2' fill='#fbbf24'><animateMotion dur='8.2s' begin='-4.66s' repeatCount='indefinite' path='M23,1090.8 L18,1090.8 L18,728.6 C18,698.6 47.5,715.1 55.5,687.1'/></circle>
+<circle r='4.2' fill='#fbbf24'><animateMotion dur='8.2s' begin='-5.83s' repeatCount='indefinite' path='M23,1090.8 L18,1090.8 L18,728.6 C18,698.6 47.5,715.1 55.5,687.1'/></circle>
+<circle r='4.2' fill='#fbbf24'><animateMotion dur='8.2s' begin='-6.99s' repeatCount='indefinite' path='M23,1090.8 L18,1090.8 L18,728.6 C18,698.6 47.5,715.1 55.5,687.1'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='10.1s' begin='-0.00s' repeatCount='indefinite' path='M415.7,685.7 C421.7,705.7 459,698.6 459,728.6 L459,1090.8 L358.1,1090.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='10.1s' begin='-1.26s' repeatCount='indefinite' path='M415.7,685.7 C421.7,705.7 459,698.6 459,728.6 L459,1090.8 L358.1,1090.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='10.1s' begin='-2.52s' repeatCount='indefinite' path='M415.7,685.7 C421.7,705.7 459,698.6 459,728.6 L459,1090.8 L358.1,1090.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='10.1s' begin='-3.78s' repeatCount='indefinite' path='M415.7,685.7 C421.7,705.7 459,698.6 459,728.6 L459,1090.8 L358.1,1090.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='10.1s' begin='-5.04s' repeatCount='indefinite' path='M415.7,685.7 C421.7,705.7 459,698.6 459,728.6 L459,1090.8 L358.1,1090.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='10.1s' begin='-6.30s' repeatCount='indefinite' path='M415.7,685.7 C421.7,705.7 459,698.6 459,728.6 L459,1090.8 L358.1,1090.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='10.1s' begin='-7.56s' repeatCount='indefinite' path='M415.7,685.7 C421.7,705.7 459,698.6 459,728.6 L459,1090.8 L358.1,1090.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='10.1s' begin='-8.82s' repeatCount='indefinite' path='M415.7,685.7 C421.7,705.7 459,698.6 459,728.6 L459,1090.8 L358.1,1090.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='32.6s' begin='-0.00s' repeatCount='indefinite' path='M435.8,673.2 C441.8,693.2 466,698.6 466,728.6 L466,1351.8 L369.1,1351.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='32.6s' begin='-4.66s' repeatCount='indefinite' path='M435.8,673.2 C441.8,693.2 466,698.6 466,728.6 L466,1351.8 L369.1,1351.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='32.6s' begin='-9.32s' repeatCount='indefinite' path='M435.8,673.2 C441.8,693.2 466,698.6 466,728.6 L466,1351.8 L369.1,1351.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='32.6s' begin='-13.99s' repeatCount='indefinite' path='M435.8,673.2 C441.8,693.2 466,698.6 466,728.6 L466,1351.8 L369.1,1351.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='32.6s' begin='-18.65s' repeatCount='indefinite' path='M435.8,673.2 C441.8,693.2 466,698.6 466,728.6 L466,1351.8 L369.1,1351.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='32.6s' begin='-23.31s' repeatCount='indefinite' path='M435.8,673.2 C441.8,693.2 466,698.6 466,728.6 L466,1351.8 L369.1,1351.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='32.6s' begin='-27.97s' repeatCount='indefinite' path='M435.8,673.2 C441.8,693.2 466,698.6 466,728.6 L466,1351.8 L369.1,1351.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='1.6s' begin='-0.00s' repeatCount='indefinite' path='M40,2443.8 L40,2471.8'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='1.6s' begin='-0.00s' repeatCount='indefinite' path='M40,2516.8 L40,2544.8'/></circle>
+</g>
+<text x='16' y='40' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='24' fill='#e8eef8' text-anchor='start' font-weight='700'>Колесо денег ASRP</text>
+<text x='16' y='66' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Как устроен общий заработок проектов ASRP.</text>
+<text x='16' y='86' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>На 29.12.2026.</text>
+<text x='16' y='118' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>Источники внимания</text>
+<rect x='16' y='130' width='218' height='55' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='28' y='153' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.media</text>
+<text x='28' y='173' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>интервью и статьи</text>
+<rect x='246' y='130' width='218' height='75' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='258' y='153' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Журнал ASRP.science</text>
+<text x='258' y='173' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>3 статьи с DOI,</text>
+<text x='258' y='193' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>собственное издание</text>
+<rect x='16' y='193' width='218' height='35' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='28' y='216' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Соцсети и видео</text>
+<rect x='246' y='213' width='218' height='75' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='258' y='236' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Пресса</text>
+<text x='258' y='256' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>61 публикация с 29</text>
+<text x='258' y='276' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>сайтов</text>
+<rect x='16' y='236' width='218' height='35' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='28' y='259' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Ответы ИИ (GEO)</text>
+<rect x='16' y='279' width='218' height='35' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='28' y='302' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Бот школы</text>
+<circle cx='147.1' cy='446' r='66' fill='#18284a' stroke='#e8eef8' stroke-width='3'/>
+<text x='147.1' y='438' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#fbbf24' text-anchor='middle' font-weight='700'>1</text>
+<text x='147.1' y='460' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Внимание</text>
+<circle cx='332.9' cy='446' r='66' fill='#18284a' stroke='#e8eef8' stroke-width='3'/>
+<text x='332.9' y='428' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#fbbf24' text-anchor='middle' font-weight='700'>2</text>
+<text x='332.9' y='450' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Один аккаунт</text>
+<text x='332.9' y='470' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>ASRP ID</text>
+<circle cx='390.3' cy='622.6' r='66' fill='#18284a' stroke='#e8eef8' stroke-width='3'/>
+<text x='390.3' y='604.6' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#fbbf24' text-anchor='middle' font-weight='700'>3</text>
+<text x='390.3' y='626.6' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Точки</text>
+<text x='390.3' y='646.6' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>продажи</text>
+<circle cx='240' cy='731.8' r='66' fill='#18284a' stroke='#e8eef8' stroke-width='3'/>
+<text x='240' y='713.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#fbbf24' text-anchor='middle' font-weight='700'>4</text>
+<text x='240' y='735.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Общая</text>
+<text x='240' y='755.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>оплата</text>
+<circle cx='89.7' cy='622.6' r='66' fill='#18284a' stroke='#e8eef8' stroke-width='3'/>
+<text x='89.7' y='614.6' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#fbbf24' text-anchor='middle' font-weight='700'>5</text>
+<text x='89.7' y='636.6' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Исследования</text>
+<text x='240' y='535.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>Внимание</text>
+<text x='240' y='556.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>становится деньгами,</text>
+<text x='240' y='577.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='middle' font-weight='400'>деньги —</text>
+<text x='240' y='598.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='middle' font-weight='700'>исследованиями</text>
+<text x='34' y='745.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>14 исследований,</text>
+<text x='34' y='765.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>5 открытых</text>
+<rect x='32' y='831.8' width='230' height='195' rx='12' fill='#121e34' stroke='#fbbf24' stroke-width='1.4'/>
+<text x='44' y='854.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='700'>Здесь зарабатывает</text>
+<text x='44' y='874.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='700'>ASRP:</text>
+<text x='44' y='894.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='700'>20 % с каждой</text>
+<text x='44' y='914.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='700'>продажи</text>
+<circle cx='50' cy='929.8' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='50' cy='929.8' r='2.3' fill='#38bdf8'/>
+<text x='62' y='934.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>построено</text>
+<text x='44' y='954.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>доля платформы</text>
+<text x='44' y='974.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>предназначена для</text>
+<text x='44' y='994.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>исследований</text>
+<circle cx='50' cy='1009.8' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='62' y='1014.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>план</text>
+<rect x='270' y='831.8' width='178' height='75' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.4'/>
+<text x='282' y='854.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>80 % автору или</text>
+<text x='282' y='874.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>продавцу</text>
+<circle cx='288' cy='889.8' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='288' cy='889.8' r='2.3' fill='#38bdf8'/>
+<text x='300' y='894.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>построено</text>
+<text x='26' y='1066.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>Внешние притоки</text>
+<circle cx='32' cy='1090.8' r='6' fill='#34d399'/>
+<text x='44' y='1095.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>работает</text>
+<rect x='26' y='1105.8' width='208' height='135' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='38' y='1128.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Контрактная</text>
+<text x='38' y='1148.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>разработка</text>
+<text x='38' y='1168.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='700'>41 666,67 доллара</text>
+<text x='38' y='1188.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='700'>21 000 евро</text>
+<text x='38' y='1208.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>по подписанным</text>
+<text x='38' y='1228.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>документам</text>
+<rect x='26' y='1248.8' width='208' height='155' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='38' y='1271.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Меценаты</text>
+<text x='38' y='1291.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='700'>около</text>
+<text x='38' y='1311.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='700'>165 тыс. долларов</text>
+<text x='38' y='1331.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>от 22 названных</text>
+<text x='38' y='1351.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>меценатов</text>
+<text x='38' y='1371.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>со слов владельца, не</text>
+<text x='38' y='1391.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>проверено</text>
+<circle cx='32' cy='1431.8' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='44' y='1436.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>план</text>
+<rect x='26' y='1446.8' width='208' height='75' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='2 4'/>
+<text x='38' y='1469.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Гранты</text>
+<text x='38' y='1489.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>заявки поданы,</text>
+<text x='38' y='1509.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>грантов пока нет</text>
+<rect x='26' y='1529.8' width='208' height='115' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='2 4'/>
+<text x='38' y='1552.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Договоры с</text>
+<text x='38' y='1572.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>компаниями и</text>
+<text x='38' y='1592.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>государством</text>
+<text x='38' y='1612.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>прогнозы GFS,</text>
+<text x='38' y='1632.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>лицензии</text>
+<text x='246' y='1066.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>Точки продажи</text>
+<circle cx='252' cy='1090.8' r='6' fill='#34d399'/>
+<text x='264' y='1095.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>работает</text>
+<rect x='246' y='1105.8' width='208' height='115' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='258' y='1128.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Школа Arcanum12th</text>
+<text x='258' y='1148.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>14 курсов в продаже,</text>
+<text x='258' y='1168.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>от 1 480 до</text>
+<text x='258' y='1188.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>9 990 долларов</text>
+<text x='258' y='1208.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>опубликованная цена</text>
+<rect x='246' y='1228.8' width='208' height='95' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='258' y='1251.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Поддержка авторов</text>
+<text x='258' y='1271.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>страницы поддержки</text>
+<text x='258' y='1291.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>со статистикой</text>
+<text x='258' y='1311.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>источников</text>
+<circle cx='252' cy='1351.8' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='252' cy='1351.8' r='2.3' fill='#38bdf8'/>
+<text x='264' y='1356.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>построено</text>
+<rect x='246' y='1366.8' width='208' height='75' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.4'/>
+<text x='258' y='1389.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Платное чтение</text>
+<text x='258' y='1409.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>премиум в СМИ,</text>
+<text x='258' y='1429.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>документы журнала</text>
+<rect x='246' y='1449.8' width='208' height='95' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.4'/>
+<text x='258' y='1472.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.art</text>
+<text x='258' y='1492.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>работы с паспортом и</text>
+<text x='258' y='1512.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>оценкой трёх</text>
+<text x='258' y='1532.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>экспертов</text>
+<circle cx='252' cy='1572.8' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M252,1567.3 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='264' y='1577.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>в разработке</text>
+<rect x='246' y='1587.8' width='208' height='175' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.4' stroke-dasharray='10 6'/>
+<text x='258' y='1610.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Магазин и товары</text>
+<text x='258' y='1630.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>кристалл DAAT</text>
+<text x='258' y='1650.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>3 500 долларов</text>
+<text x='258' y='1670.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>опубликованная цена</text>
+<text x='258' y='1690.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>шоколад, учебные</text>
+<text x='258' y='1710.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>карты Таро, Inspira-X;</text>
+<text x='258' y='1730.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>запуски в течение</text>
+<text x='258' y='1750.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>2027</text>
+<rect x='246' y='1792.8' width='208' height='115' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.4' stroke-dasharray='2 4'/>
+<text x='258' y='1815.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Краудфандинг</text>
+<text x='258' y='1835.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>первая кампания</text>
+<text x='258' y='1855.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>намечена на 12</text>
+<text x='258' y='1875.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>января 2027</text>
+<circle cx='264' cy='1890.8' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='276' y='1895.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>план</text>
+<text x='16' y='1931.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>Боковые петли</text>
+<rect x='16' y='1943.8' width='200' height='35' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='28' y='1966.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.media</text>
+<rect x='264' y='1943.8' width='200' height='35' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='276' y='1966.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Магазин и товары</text>
+<text x='16' y='2002.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>баннер ведёт к товару; доля от продажи идёт СМИ</text>
+<circle cx='22' cy='2017.8' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M22,2012.3 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='34' y='2022.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>в разработке</text>
+<rect x='90' y='2042.8' width='300' height='35' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='102' y='2065.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Школа Arcanum12th</text>
+<rect x='90' y='2105.8' width='300' height='35' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='102' y='2128.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Сертифицированный оператор</text>
+<rect x='90' y='2168.8' width='300' height='35' rx='12' fill='#121e34' stroke='#2a3b5e' stroke-width='1.4'/>
+<text x='102' y='2191.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Магазин и товары</text>
+<text x='16' y='2227.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>выпускник становится сертифицированным</text>
+<text x='16' y='2247.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>оператором; оператор сертифицирует кристалл и</text>
+<text x='16' y='2267.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>получает долю</text>
+<circle cx='22' cy='2282.8' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='34' y='2287.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>план</text>
+<text x='16' y='2321.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>Путь читателя</text>
+<rect x='16' y='2333.8' width='448' height='35' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='28' y='2356.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Журнал ASRP.science</text>
+<text x='62' y='2392.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>СМИ пересказывает статью журнала</text>
+<circle cx='374.1' cy='2387.8' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='386.1' y='2392.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>план</text>
+<rect x='16' y='2406.8' width='448' height='35' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='28' y='2429.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP.media</text>
+<text x='62' y='2465.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>призыв перейти в бот в статьях</text>
+<circle cx='332.7' cy='2460.8' r='6' fill='#34d399'/>
+<text x='344.7' y='2465.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>работает</text>
+<rect x='16' y='2479.8' width='448' height='35' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='28' y='2502.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Бот школы</text>
+<text x='62' y='2538.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>бот ведёт на курс</text>
+<circle cx='220' cy='2533.8' r='6' fill='#34d399'/>
+<text x='232' y='2538.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>работает</text>
+<rect x='16' y='2552.8' width='448' height='35' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='28' y='2575.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Школа Arcanum12th</text>
+<text x='24' y='2635.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='17' fill='#e8eef8' text-anchor='start' font-weight='700'>Мостик и знания</text>
+<text x='24' y='2657.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>не продаются, но помогают на каждом шаге колеса</text>
+<rect x='20' y='2677.8' width='440' height='135' rx='12' fill='#121e34' stroke='#818cf8' stroke-width='1.4' stroke-dasharray='10 6'/>
+<text x='32' y='2700.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>AION</text>
+<text x='32' y='2720.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='700'>оценка P50: 0,74 млн долларов</text>
+<text x='32' y='2740.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>модельная оценка</text>
+<text x='32' y='2760.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>корабельная система управления продуктами</text>
+<text x='32' y='2780.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>ASRP; внутренний прототип</text>
+<circle cx='38' cy='2795.8' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M38,2790.3 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='50' y='2800.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>в разработке</text>
+<rect x='20' y='2820.8' width='440' height='115' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='32' y='2843.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Иерархия агентов</text>
+<text x='32' y='2863.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#fbbf24' text-anchor='start' font-weight='700'>оценка P50: 439 448 долларов</text>
+<text x='32' y='2883.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>модельная оценка</text>
+<text x='32' y='2903.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>915 агентов в 53 областях</text>
+<circle cx='38' cy='2918.8' r='6' fill='#34d399'/>
+<text x='50' y='2923.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>работает</text>
+<rect x='20' y='2943.8' width='440' height='95' rx='12' fill='#121e34' stroke='#34d399' stroke-width='1.4'/>
+<text x='32' y='2966.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Слой знаний</text>
+<text x='32' y='2986.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>память: 1 274 факта; хабы исследований,</text>
+<text x='32' y='3006.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>патентных заявок, прессы, СМИ и школы</text>
+<circle cx='38' cy='3021.8' r='6' fill='#34d399'/>
+<text x='50' y='3026.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>работает</text>
+<text x='16' y='3082.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Линия показывает, насколько звено построено</text>
+<circle cx='80' cy='3103.8' r='6' fill='#34d399'/>
+<text x='92' y='3108.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#34d399' text-anchor='start' font-weight='700'>работает</text>
+<circle cx='304' cy='3103.8' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='304' cy='3103.8' r='2.3' fill='#38bdf8'/>
+<text x='316' y='3108.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#38bdf8' text-anchor='start' font-weight='700'>построено</text>
+<circle cx='80' cy='3129.8' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M80,3124.3 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='92' y='3134.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#818cf8' text-anchor='start' font-weight='700'>в разработке</text>
+<circle cx='304' cy='3129.8' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='316' y='3134.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#94a3b8' text-anchor='start' font-weight='700'>план</text>
+<text x='16' y='3168.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Что движется</text>
+<circle cx='160' cy='3163.8' r='3.5' fill='#e8eef8'/>
+<text x='172' y='3168.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>внимание</text>
+<circle cx='274.5' cy='3163.8' r='4.8' fill='#fbbf24'/>
+<text x='286.5' y='3168.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>деньги</text>
+<text x='16' y='3190.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>Точки идут только по линиям «работает» и</text>
+<text x='16' y='3210.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>«построено». Монета пустая там, где круг ещё не</text>
+<text x='16' y='3230.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>замкнут.</text>
+<text x='16' y='3258.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='700'>Откуда известна сумма</text>
+<text x='16' y='3279.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>по подписанным документам · опубликованная цена ·</text>
+<text x='16' y='3299.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#a5b4ce' text-anchor='start' font-weight='400'>со слов владельца, не проверено · модельная оценка.</text>
+<text x='16' y='3319.8' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='15' fill='#e8eef8' text-anchor='start' font-weight='400'>Ни одна сумма не подтверждена банком.</text>
+</svg>

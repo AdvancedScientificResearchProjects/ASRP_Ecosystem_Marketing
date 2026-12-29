@@ -19,7 +19,7 @@ research_source_of_truth: https://github.com/AdvancedScientificResearchProjects/
 # public: false keeps a repository in the data with no link and no mention anywhere; set it to true when the repository
 # opens and rebuild. Private modules are never listed here.
 ecosystem:
-  as_of: "2026-12-21"
+  as_of: "2026-12-29"
   org: https://github.com/AdvancedScientificResearchProjects
   site: https://asrp.tech
   graph: https://asrp-graph.surge.sh/preview.html          # interactive graph, linked from the README block
@@ -41,6 +41,9 @@ ecosystem:
     - id: knowledge
       title_en: "Shared knowledge"
       title_ru: "Общие знания"
+    - id: engineering
+      title_en: "Engineering work"
+      title_ru: "Инженерная работа"
   hubs:
     - repo: ASRP_Research_Hub
       group: research
@@ -81,6 +84,15 @@ ecosystem:
       role_ru: "архив прессы: что о ASRP писали другие издания и что люди ASRP публиковали на чужих площадках"
       go_en: "read outside coverage, kept for the record"
       go_ru: "прочитать внешние публикации, собранные для истории"
+    - repo: ASRP_ASRP.science_Documents
+      group: publishing
+      public: true
+      name_en: "Journal hub"
+      name_ru: "Хаб журнала"
+      role_en: "hub of the ASRP.science journal: its articles, their metadata and editorial notes"
+      role_ru: "хаб журнала ASRP.science: статьи, их метаданные и редакционные примечания"
+      go_en: "read a journal article and its record"
+      go_ru: "прочитать статью журнала и её карточку"
     - repo: ASRP_ASRP.media_Documents
       group: publishing
       public: true
@@ -109,6 +121,15 @@ ecosystem:
       role_ru: "каталог курсов школы Arcanum12th: чему учит каждый курс и на чём он построен; сами курсы продаёт школа"
       go_en: "choose a course"
       go_ru: "выбрать курс"
+    - repo: asrp-portfolio-public
+      group: engineering
+      public: true
+      name_en: "Engineering portfolio"
+      name_ru: "Инженерное портфолио"
+      role_en: "public portfolio of software the ASRP team delivered for outside clients; some cases are anonymised"
+      role_ru: "открытое портфолио программных проектов, которые команда ASRP сделала для внешних заказчиков; часть кейсов обезличена"
+      go_en: "see what the team has built for clients"
+      go_ru: "посмотреть, что команда делала для заказчиков"
   # Public study repositories, as listed by ASRP_Research_Hub metadata.yaml (checked on GitHub 2026-12-21).
   studies:
     - repo: ASRP_Hyperbolic_Field_BloodPlasma_Study

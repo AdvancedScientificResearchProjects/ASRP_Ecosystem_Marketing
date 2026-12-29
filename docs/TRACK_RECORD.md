@@ -8,7 +8,7 @@
 
 </div>
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 ---
 
@@ -22,11 +22,12 @@
 ### 2. Blood-plasma study → Cortical Labs contact
 - V. Ovseannicova reproduced the hyperbolic-field protocol on blood plasma; raw data passed to analysis → unified public repo.<!-- /claim:s-tr-plasma-protocol-reproduced --> By the project's own account this is a repeat of the protocol by an ASRP team member; the study repository does not document a separate repeat run. It is not a confirmed effect: the study did not measure clotting directly, and there is no independent replication.
 - Repo initially sent to Cortical Labs (Australian biocomputing company) — no response at first.
-- When Cortical Labs announced their neuron-computing game and hype spiked, ASRP posted the plasma study as content on LinkedIn. Cortical Labs engaged; talks, no agreement (owner-reported; last update: Cortical Labs is reviewing the study). Contact, not a partnership.
+- When Cortical Labs announced their neuron-computing game and hype spiked, ASRP posted the plasma study as content on LinkedIn. Cortical Labs engaged; talks, no agreement (owner-reported; as of Q2 2026, not updated since: Cortical Labs is reviewing the study). Contact, not a partnership.
 
 ### 3. GFS — early flags on major events
-- Tactical nuclear weapon use — the project states an early flag matched subsequent public events (no dated forecast published).
-- Additional disclosure-class signals under observation.
+- Tactical nuclear weapon use — the project states an early flag matched subsequent public events. This is the project's own unverified statement: no dated forecast is published, so it says nothing about accuracy.
+- Additional disclosure-class signals are, by the project's own unverified statement, under observation.
+- GFS forecasts are at the concept stage and no accuracy is claimed (29 December 2026); see [GFS](PRODUCT_GFS.md).
 
 ### 4. Agricultural study: no results yet
 - No quantitative results yet: the trial is designed, and the pilot photo reports are preliminary and do not prove a treatment effect.<!-- /claim:s-tr-agri-no-results-yet -->
@@ -41,7 +42,7 @@
 - **Industry 4.0 Pitch Battle** at AstanaHub (Digital Bridge 2025) — GFS submitted for industrial pitching; did not pass the selection stage. Application documented on project page.
 
 ### 7. DAAT Crystal pilots — bank executives + Forbes-list wearers
-- **Bank top-management pilot — testing phase.** Crystals acquired by the executive cohort of a financial institution (owner-reported, not verified) (institution name undisclosed; under high-load concentration-support rationale).
+- **Bank top-management pilot — testing phase.** Crystals acquired by the executive cohort of a financial institution (owner-reported, not verified) (institution name undisclosed; no effect on concentration or cognition is shown or claimed).
 - **Forbes-list wearers.** Individual wearers include persons from the Forbes list — publicly announced by the founder in a broadcast Telegram channel post on 2026-04-20 (views: 288, forwards: 2). Names not disclosed.
 - Both are early pilot-tier signals, not revenue-stage pipelines.
 
@@ -51,7 +52,7 @@
 ### 9. NCI SBIR FY26 — Pediatric & Rare Cancers application (Aug 2025 → Oct 2025 systemic cancellation)
 - **Application.** On 22 Aug 2025, ASRP CEO Denis Banchenko formally contacted the NIH/NCI Contracting Specialist (via the official NIH SBIR portal) for the NCI SBIR Innovative Concept Award Program under **Notice ID `75N91025R00005`**, proposing a research concept for a novel therapeutic approach for pediatric and rare cancers (no clinical testing; no efficacy claim) based on controlled interactions of hyperbolic fields and space-time curvature. The letter confirmed an existing experimental device prototype, preliminary tests, and opened IP/NDA discussion.
 - **Progress.** Registration in the eCPS submission system was completed (screenshot on file, 2 Oct 2025); proposal preparation tracked against the official solicitation checklist (46-page solicitation + Attachment_1 Technical Proposal Form).
-- **Outcome.** In October 2025, NCI cancelled solicitation `75N91025R00005` system-wide following **expiration of the federal SBIR/STTR statutory authorization, effective 1 October 2025**. The cancellation was **systemic** — it affected every interested party and was **not based on merit, peer review or technical evaluation** of any submitted proposal. ASRP retains the fully prepared materials for re-submission once SBIR/STTR authorization is restored.
+- **Outcome.** In October 2025, NCI cancelled solicitation `75N91025R00005` system-wide following **expiration of the federal SBIR/STTR statutory authorization, effective 1 October 2025**. The cancellation was **systemic** — it affected every interested party and was **not based on merit, peer review or technical evaluation** of any submitted proposal. ASRP retains the fully prepared materials for re-submission once SBIR/STTR authorization is restored (as of Q2 2026; not updated since).
 - **Relevance.** An owner-reported example of ASRP working inside formal U.S. federal research-procurement processes; no award was made and no proposal was evaluated. The same scientific position (temporal-desynchronization framing — see [Blood Plasma path](PATHS_TO_MONEY_RESEARCH.md)) was later sent in a letter to a Stanford University laboratory (see [Outreach Dynamics](OUTREACH.md) below); no response is recorded.
 
 ---

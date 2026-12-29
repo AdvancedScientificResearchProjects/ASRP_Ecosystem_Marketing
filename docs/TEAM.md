@@ -16,7 +16,7 @@
 
 > Source: [asrp.tech/ru/team](https://asrp.tech/ru/team) · the live site is the source of truth.
 >
-> **Relocation-ready.** Core team members are open to relocation contingent on partnership/funding outcomes — possible routes include Australia (if the Cortical Labs contact develops), United States (DARPA BAA solicitations / Tesla / DoE; none is a contract), United Kingdom, and Canada.
+> **Relocation-ready.** Core team members are open to relocation contingent on partnership/funding outcomes (as of Q2 2026; not updated since) — possible routes include Australia (if the Cortical Labs contact develops), United States (DARPA BAA solicitations / Tesla / DoE; none is a contract), United Kingdom, and Canada.
 >
 > **Whitepaper authorship differs.** The GMS/GFS whitepaper credits seven co-authors — the four Leadership Team members listed here, plus Vlada Bilovodenko (CRO, per preprint credit), Alireza Sepehri (CPO, Iran, per preprint credit) and Irina Grivtsova (Stress Relief Center "Strategy", Tomsk). The economic whitepaper has six authors and a different list. See [`whitepaper/README.md → Complete publication list`](../whitepaper/README.md#-complete-publication-list--полный-список-публикаций) for every ASRP paper with authors and publication status.
 

@@ -73,7 +73,7 @@ Potential directions (each requires case-by-case IRB/regulatory design): scar-re
 
 > Sourced figures for this market: [Neurotechnology, BCI and biohybrid compute](market/markets/neurotech_bci.md)
 
-Target tech companies for the <!-- claim:s-tm-cognitive-stack -->cognitive-enhancement stack (DAAT Crystal + Inspira-X + neurointerface)<!-- /claim:s-tm-cognitive-stack -->; none is a partner.
+Target tech companies for the <!-- claim:s-tm-cognitive-stack -->cognitive-enhancement stack (DAAT Crystal + Inspira-X + neurointerface)<!-- /claim:s-tm-cognitive-stack -->, a research concept with no cognitive effect shown; none is a partner.
 
 - **Cortical Labs** ([corticallabs.com](https://corticallabs.com)) — contact, talks, no agreement (owner-reported; Blood Plasma Study → LinkedIn inbound)
 - **Koniku** ([koniku.com](https://www.koniku.com)) — biohybrid neural-silicon systems

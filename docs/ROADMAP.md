@@ -8,7 +8,7 @@
 
 </div>
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 ---
 
@@ -19,6 +19,8 @@
 **5 phases — from research proof-of-concept to pharma and defense-grade deployments.** Plans, not commitments: companies named in phases 2–5 are targets, and none has agreed to a pilot, partnership or joint research.
 
 Markers: ✅ done · 🔄 in progress · 🎯 🚀 🌍 planned or target (not started).
+
+> **Where dates are newer (29 December 2026).** The phases below are the Q2 2026 plan and have not been re-dated. Since then the Arcanum12th school has 14 courses on sale ([School](SCHOOL.md)), and the goods have their own launch calendar: DAAT crystal on 12 January 2027, Inspira-X on 13 April 2027 ([Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)).
 
 ```text
 🧪 Phase 1  ·  0–3 months

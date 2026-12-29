@@ -12,7 +12,7 @@
         "en",
         "ru"
       ],
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-29",
       "creator": {
         "@id": "https://ror.org/03v7hjb52"
       },
@@ -101,6 +101,21 @@
     },
     {
       "@type": "CreativeWork",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents",
+      "name": "Journal hub",
+      "alternateName": "Хаб журнала",
+      "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents",
+      "description": "hub of the ASRP.science journal: its articles, their metadata and editorial notes",
+      "additionalType": "publishing",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
+      }
+    },
+    {
+      "@type": "CreativeWork",
       "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents",
       "name": "Media catalogue",
       "alternateName": "Медиакаталог",
@@ -145,6 +160,21 @@
       },
       "subjectOf": {
         "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/data/catalog.jsonld"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public",
+      "name": "Engineering portfolio",
+      "alternateName": "Инженерное портфолио",
+      "url": "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public",
+      "description": "public portfolio of software the ASRP team delivered for outside clients; some cases are anonymised",
+      "additionalType": "engineering",
+      "isPartOf": {
+        "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing#map"
+      },
+      "publisher": {
+        "@id": "https://ror.org/03v7hjb52"
       }
     },
     {

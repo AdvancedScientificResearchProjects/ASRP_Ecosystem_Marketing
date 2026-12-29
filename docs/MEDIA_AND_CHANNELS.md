@@ -8,7 +8,7 @@
 
 </div>
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 ---
 
@@ -23,6 +23,8 @@
 Frequency ladder of content. ASRP.science: Self-published paper (peer review not documented), target: \~1K readers (live (stated)); ASRP.media: Science-popularising article, target: \~100K readers (live (stated)); YouTube @ASRPtech: Explainer video, target: \~1M viewers (in development); TikTok / Shorts / Reels: 30-sec hook, target: \~10M views (channels exist (stated)); Arcanum12th\_BOT: Funnel entry (live (stated)); Arcanum12th.education: Course (in development). Affiliate sale (Amazon affiliate banners; active (stated)).
 
 </details>
+
+> **Since the figure was drawn (29 December 2026).** The Arcanum12th school has 14 courses on sale and 1 in development ([School](SCHOOL.md)). No advertiser, affiliate or banner revenue is on record for ASRP.media ([ASRP.media](PRODUCT_MEDIA.md)).
 
 - Journal builds credibility.
 - Media translates for general audience.
@@ -142,7 +144,7 @@ The pipeline is intentionally tool-agnostic — three tooling classes are requir
 - **Short-form video**<br>*Platforms:* TikTok, YouTube Shorts, Instagram Reels, VK Clips<br>*Purpose:* Mass discovery + algorithmic virality<br>*Per-project split:* `@asrp.tech`, `@asrp.media`, `@asrp.science`, `@asrp.art`, `@arcanum12th`, `@ovseannikova` + per-project planned rollouts (`asrp.drift`, `asrp.fashion`, `kapusta.money`, `inspira-x`, `body_food_system`)
 - **Long-form video**<br>*Platforms:* YouTube, VK Video<br>*Purpose:* Depth content + interviews + lectures<br>*Per-project split:* `@ASRPtech`, `@ASRPart`, `@ASRPmedia`, `@ASRPfashion`, `@Arcanum12th`
 - **Image / visual**<br>*Platforms:* Instagram, Pinterest, Matador, Facebook<br>*Purpose:* Brand identity + visual-search anchors · Pinterest also operates as a dedicated SEO discovery engine — see [Automation tooling classes](#automation-tooling-classes)<br>*Per-project split:* per-project Instagram + Pinterest boards for `asrp.art`, `asrp.fashion`; Matador for project previews
-- **Long-form text**<br>*Platforms:* Medium, ASRP.science, Facebook Notes<br>*Purpose:* Positioning + SEO + thought leadership<br>*Per-project split:* Medium publications per project; ASRP.science for peer-style articles
+- **Long-form text**<br>*Platforms:* Medium, ASRP.science, Facebook Notes<br>*Purpose:* Positioning + SEO + thought leadership<br>*Per-project split:* Medium publications per project; ASRP.science for journal articles
 - **Announcements / community**<br>*Platforms:* Telegram, X (Twitter), VK<br>*Purpose:* Broadcast + community feedback<br>*Per-project split:* `@ASRPtech` Telegram main + project-specific channels + `@electronics_MD` technical
 - **B2B / BD**<br>*Platforms:* LinkedIn<br>*Purpose:* Prime contractors, academia, investors<br>*Per-project split:* **Two LinkedIn companies** + per-project groups (`ASRP.art`, `ASRP.science`, …) — statistically one of the highest-yield promotion sources for ASRP
 - **AI-SEO (emerging)**<br>*Platforms:* ChatGPT, Perplexity, Gemini, Claude<br>*Purpose:* LLM answers cite ASRP when relevant<br>*Per-project split:* Per-project content indexed across the web; LLM discovery is downstream of classical SEO + academic preprints
@@ -167,7 +169,7 @@ LinkedIn is the **highest-yield single channel**<!-- /claim:med-linkedin-yield -
 
 - 🎥 TikTok `@asrp.tech` — [tiktok.com/@asrp.tech](https://www.tiktok.com/@asrp.tech)<br>*Reach:* <!-- claim:med-tiktok-reach -->6 014 followers · 51.4 K likes<!-- /claim:med-tiktok-reach --><br>*Purpose:* Main — ecosystem highlights
 - 🎥 TikTok `@asrp.media` — [tiktok.com/@asrp.media](https://www.tiktok.com/@asrp.media)<br>*Reach:* 325 followers · 2 499 likes<br>*Purpose:* Science pop content
-- 🎥 TikTok `@asrp.science` — [tiktok.com/@asrp.science](https://www.tiktok.com/@asrp.science)<br>*Reach:* 20 followers · 353 likes<br>*Purpose:* Peer-review teasers
+- 🎥 TikTok `@asrp.science` — [tiktok.com/@asrp.science](https://www.tiktok.com/@asrp.science)<br>*Reach:* 20 followers · 353 likes<br>*Purpose:* Journal teasers
 - 🎥 TikTok `@asrp.art` — [tiktok.com/@asrp.art](https://www.tiktok.com/@asrp.art)<br>*Reach:* 12 followers · 34 likes<br>*Purpose:* Art in altered states
 - 🎥 TikTok `@arcanum12th` — [tiktok.com/@arcanum12th](https://www.tiktok.com/@arcanum12th)<br>*Reach:* New<br>*Purpose:* School content
 - 🎥 TikTok `@ovseannikova` — [tiktok.com/@ovseannikova](https://www.tiktok.com/@ovseannikova)<br>*Reach:* Personal<br>*Purpose:* Valeria Ovseannicova (CBE, co-founder)

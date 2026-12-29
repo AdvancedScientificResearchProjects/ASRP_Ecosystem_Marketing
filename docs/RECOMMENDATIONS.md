@@ -33,12 +33,14 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 - *Finding:* The flagship forecasting system is invisible to this valuation because its code is private
 - *Recommendation:* Publish a sanitized public docs page (architecture, method, sample outputs) — code can stay private
 - *Valuation impact:* A public GFS page converts the "not measurable" line into a measured asset
+- *Update, 29 December 2026:* Partly addressed: the public page [GFS](PRODUCT_GFS.md) describes the product and its stage; architecture, method and sample outputs are still to be published
 
 **4.** **ASRP.shop / ASRP.market** · Priority: 🔴 high
 
 - *Finding:* Store is planned but has no repository or product pages
 - *Recommendation:* Create the storefront repo: product pages for DAAT Crystal ($3,500) and chocolate (€50), units-sold counter, order flow
 - *Valuation impact:* Store is the year-1 sales channel of the model ($61K–$595K modelled scenarios, not revenue); without a repo it does not exist for investors
+- *Update, 29 December 2026:* Partly addressed: [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md) describes the goods, prices and launch dates, and [Money wheel](MONEY_WHEEL.md) shows how a sale is paid; the storefront is still in development
 
 **5.** **Hypercomplexs repo** · Priority: 🟡 medium
 
@@ -69,6 +71,7 @@ to build, and how each fix affects the valuation. Priorities: 🔴 high (blocks 
 - *Finding:* Campaign plans exist but Inspira-X is not launched
 - *Recommendation:* Ship the campaign: the research is done ($85K measured), the storefront is recommendation #4
 - *Valuation impact:* Launch converts research into the modelled base line ($50–250K goal — a target, not income)
+- *Update, 29 December 2026:* Launch dates are set: the DAAT crystal on 12 January 2027, Inspira-X on 13 April 2027; see [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)
 
 **10.** **ASRP_The_Hypercomplexs_Numbers_and_Hyperbolic_Fields** · Priority: 🟢 low
 

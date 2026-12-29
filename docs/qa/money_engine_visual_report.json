@@ -2,7 +2,7 @@
   "schema": "asrp.visual_audit.v1",
   "structural_status": "PASS",
   "human_browser_review": "PASS_WITH_RENDERER_WARNING",
-  "svg_count": 285,
+  "svg_count": 289,
   "errors": [],
   "warnings": [],
   "files": [
@@ -652,6 +652,42 @@
       "animations": 2,
       "human_review": "PENDING",
       "viewBox": "0 0 1200 800",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/19-money-wheel-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 36,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3141",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/19-money-wheel-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 37,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 3344",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/19-money-wheel.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 48,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1516",
+      "min_font": 15.0
+    },
+    {
+      "path": "docs/assets/diagrams/19-money-wheel.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 53,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 1516",
       "min_font": 15.0
     },
     {

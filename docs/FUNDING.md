@@ -8,7 +8,7 @@
 
 </div>
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 ---
 
@@ -20,13 +20,15 @@
 
 - 💝 **Patrons**<br>*Status:* ✅ Active<br>*Notes:* 7 tiers on [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons); lead patron $100 k; community support ≈$165 k stated (self-reported; the list below sums to $164.1 k) — gifts, not revenue
 - 💼 **Investors (non-equity)**<br>*Status:* ℹ️ Information only<br>*Notes:* Co-operation models without share transfer are described at [asrp.tech/ru/investors](https://asrp.tech/ru/investors); this page is not an offer and makes no promise of return
-- 🚀 **Crowdfunding**<br>*Status:* 🟡 Planned under Inspira-X<br>*Notes:* Kickstarter-class campaign in preparation; donate link already live at `asrp.tech/ru/donate/asrp`
+- 🚀 **Crowdfunding**<br>*Status:* 🟡 Planned: DAAT crystal 12 January 2027, Inspira-X 13 April 2027<br>*Notes:* Kickstarter-class campaigns in preparation, none submitted as of mid-November 2026 ([Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)); donate link already live at `asrp.tech/ru/donate/asrp`
 - 🏛️ **Government contracts**<br>*Status:* 🎯 Target<br>*Notes:* Civilian and defense tenders (DoD primes, VA, DARPA-class)
 - 📜 **Research grants**<br>*Status:* 🔄 In pipeline<br>*Notes:* Agri grants UA / MD; foundation outbound (neurodegenerative, cultured meat)
-- 💼 **B2B licensing**<br>*Status:* 🔄 In pipeline<br>*Notes:* Talks, no agreement — Cortical Labs (blood plasma; owner-reported)
-- 📰 **Ads & Affiliate**<br>*Status:* ✅ Active<br>*Notes:* ASRP.media CPM / CPC + Amazon affiliate via banner placements
+- 💼 **B2B licensing**<br>*Status:* 🔄 In pipeline<br>*Notes:* Talks, no agreement — Cortical Labs (blood plasma; owner-reported as of Q2 2026, not updated since)
+- 📰 **Ads & Affiliate**<br>*Status:* 🔄 In development<br>*Notes:* Banners on ASRP.media articles run, but no advertiser, ad rate or banner revenue is on record; a share of the sales that came through a banner is in development ([ASRP.media](PRODUCT_MEDIA.md)). CPM / CPC + Amazon affiliate via banner placements is the Q2 2026 plan
 
 > ⚠️ The English and Russian versions of this passage differ in the source.
+
+> **Contract engineering (29 December 2026).** One more inflow stands outside these 7 streams: software built for outside clients, USD 41,666.67 (client A) and EUR 21,000 (client B) by signed documents, not bank-confirmed. See [Contract engineering](CONTRACT_ENGINEERING.md). How all the income lines fit together is on the [Money wheel](MONEY_WHEEL.md) page.
 
 ### How money is counted on these pages
 
@@ -56,6 +58,8 @@ Projected contracts, tender envelopes and potential grants are targets, not clie
 Seven funding sources with their status as stated by the project (2026-Q2): Patrons (about \$165k in gifts, owner-reported, not verified; active, stated), Investors (non-equity co-operation; information only), Crowdfunding (Inspira-X campaign; planned), Government contracts (civilian and defense tenders; target), Research grants (agri UA / MD, foundations; in pipeline, not awarded), B2B licensing (talks, no agreement; in pipeline), Ads and Affiliate (ASRP.media CPM / CPC, Amazon; active, stated). All seven feed Operations and R&amp;D, which feeds Products, studies and patent applications. A dashed arrow back to Patrons is the intended loop: results attract new patrons (not measured). Patron gifts are support, not revenue; open, pipeline, planned and target sources are not income.
 
 </details>
+
+> **Since the figure was drawn (29 December 2026).** Ads and Affiliate is in development, not an active income stream, and the first planned campaign is the DAAT crystal. Contract engineering is not in the figure.
 
 ### Current patrons
 
@@ -101,7 +105,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · A Kickstarter-class campaign under Inspira-X is in preparation<br>*Evidence:* none on this page; RU version says only "Кампания готовится" (EN/RU divergence in the source)
 - **NOT VERIFIED** · Research grants are in the pipeline (potential grants, not awarded and not income) (agri grants UA / MD; foundation outbound)<br>*Evidence:* none on this page; no application or grantor named
 - **NOT VERIFIED** · B2B licensing: talks with Cortical Labs, no agreement (blood plasma)<br>*Evidence:* none on this page; counterparty has not confirmed publicly
-- **NOT VERIFIED** · ASRP.media ads (CPM / CPC) and Amazon affiliate are active<br>*Evidence:* none on this page; no revenue or placement data in this repository
+- **NOT VERIFIED** · ASRP.media ads (CPM / CPC) and Amazon affiliate bring income<br>*Evidence:* none; no advertiser, ad rate or banner revenue is on record, so the stream was moved from "Active" to "In development" on 29 December 2026
 - **NOT VERIFIED** · Funding was diversified so ASRP "survived 3+ years" and is independent<br>*Evidence:* none on this page
 
 <!-- memory-facts:start -->

@@ -6,13 +6,13 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 
 ## Summary
 
-- **svg:** 285
-- **png:** 285
+- **svg:** 289
+- **png:** 289
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 0
 - **animation_missing:** 223
-- **review_required:** 285
+- **review_required:** 289
 
 ## Files
 
@@ -90,6 +90,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/18-data-flow-mobile.ru.svg` | PASS | `0 0 480 1505` | 51 | 2 | 15.0 | yes | — |
 | `docs/assets/diagrams/18-data-flow.en.svg` | PASS | `0 0 1200 756` | 57 | 2 | 15.0 | yes | — |
 | `docs/assets/diagrams/18-data-flow.ru.svg` | PASS | `0 0 1200 800` | 64 | 2 | 15.0 | yes | — |
+| `docs/assets/diagrams/19-money-wheel-mobile.en.svg` | PASS | `0 0 480 3141` | 141 | 36 | 15.0 | yes | — |
+| `docs/assets/diagrams/19-money-wheel-mobile.ru.svg` | PASS | `0 0 480 3344` | 158 | 37 | 15.0 | yes | — |
+| `docs/assets/diagrams/19-money-wheel.en.svg` | PASS | `0 0 1200 1516` | 153 | 48 | 15.0 | yes | — |
+| `docs/assets/diagrams/19-money-wheel.ru.svg` | PASS | `0 0 1200 1516` | 171 | 53 | 15.0 | yes | — |
 | `docs/assets/icons/archive.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/ecosystem.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/funding.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |

@@ -4,6 +4,19 @@
 
 # Changelog
 
+## 2026-12-29 — the money wheel: how the ecosystem earns as one circle
+
+- New page "The money wheel" with an animated figure (desktop and phone, EN and RU) drawn from one data file,
+  `docs/data/money_wheel.json`: five steps, outside inflows, the stage of every link and where each amount comes from.
+- Twelve more new pages: roles, documented chains, the asrp.tech backbone, the school, goods and crowdfunding, ASRP.media,
+  the ASRP.science journal, ASRP.art, GFS, contract engineering, AION and the agents hierarchy, the knowledge layer and GEO.
+- README: a section "How the ecosystem earns" at the top; nothing removed.
+- Older pages brought up to date: course prices and the 80/20 split, the school's 14 courses on sale, the DAAT crystal
+  without cognitive wording, ads and affiliate income no longer called active, GFS forecasts no longer offered as proof,
+  Q2 2026 statements dated as such.
+- Shared memory copy refreshed to commit 5aa8b3b (1,274 facts). Ecosystem map: journal hub and engineering portfolio added.
+- `tools/money_wheel.py --check` tells whether the figure is in step with its data.
+
 ## 2026-12-26 — wording aligned with the sources
 
 - Licences: the published articles in rows 3, 4, 5, 6 and 8 of the whitepaper list are under CC BY (five, not three).

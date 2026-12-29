@@ -73,7 +73,7 @@
 
 > Цифры из источников по этому рынку: [Нейротехнологии, нейроинтерфейсы и биогибридные вычисления](market/markets/neurotech_bci.ru.md)
 
-Целевые tech-компании для <!-- claim:s-tm-cognitive-stack -->стека когнитивного усиления (DAAT + Inspira-X + нейроинтерфейс)<!-- /claim:s-tm-cognitive-stack -->; ни одна не партнёр.
+Целевые tech-компании для <!-- claim:s-tm-cognitive-stack -->стека когнитивного усиления (DAAT + Inspira-X + нейроинтерфейс)<!-- /claim:s-tm-cognitive-stack -->, исследовательской концепции без показанного когнитивного эффекта; ни одна не партнёр.
 
 - **Cortical Labs** ([corticallabs.com](https://corticallabs.com)) — контакт, переговоры, соглашения нет (со слов владельца; Blood Plasma Study → входящий запрос в LinkedIn)
 - **Koniku** ([koniku.com](https://www.koniku.com)) — биогибридные нейронно-кремниевые системы

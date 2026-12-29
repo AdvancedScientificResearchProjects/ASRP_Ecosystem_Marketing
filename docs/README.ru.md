@@ -16,6 +16,19 @@
 
 | | Страница |
 |---|---|
+| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Колесо денег](MONEY_WHEEL.ru.md)<br>как все проекты зарабатывают одним кругом: пять шагов, внешние притоки, что осталось, чтобы круг замкнулся |
+| <picture><img src="assets/icons/team.svg" width="30" alt=""></picture> | [Ваша роль в экосистеме](ROLES.ru.md)<br>инвестор, партнёр, автор, сотрудник, сертифицированный оператор, ученик, покупатель, меценат, журналист: что здесь для каждого |
+| <picture><img src="assets/icons/track.svg" width="30" alt=""></picture> | [Колесо в действии: задокументированные цепочки](CHAINS.ru.md)<br>шесть цепочек по шагам: что задокументировано и чего не хватает каждой; у каждого шага — факт в общей памяти |
+| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [Хребет: asrp.tech](TECH_BACKBONE.ru.md)<br>один аккаунт, аккредитация авторов, общая оплата экосистемы с делением 80/20, баннеры, UTM |
+| <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [Школа Arcanum12th](SCHOOL.ru.md)<br>три направления, 15 курсов с ценами и стадией, связь каждого курса с исследованиями и товарами |
+| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Товары и краудфандинг](GOODS_AND_CROWDFUNDING.ru.md)<br>каталог товаров со стадией и ценой, календарь запусков 2027 года, краудфандинг как путь запуска |
+| <picture><img src="assets/icons/media.svg" width="30" alt=""></picture> | [ASRP.media](PRODUCT_MEDIA.ru.md)<br>СМИ: место в колесе, как зарабатывает, что построено |
+| <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [Журнал ASRP.science](PRODUCT_JOURNAL.ru.md)<br>журнал: собственное издание, DOI, платное чтение, что в планах |
+| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [ASRP.art](PRODUCT_ART.ru.md)<br>искусство с паспортом и тремя экспертными заключениями; деление 80/20 |
+| <picture><img src="assets/icons/markets.svg" width="30" alt=""></picture> | [Global Forecasting System (GFS)](PRODUCT_GFS.ru.md)<br>система прогнозирования: замысел и состояние сборки, без заявлений о точности |
+| <picture><img src="assets/icons/terms.svg" width="30" alt=""></picture> | [Контрактная разработка](CONTRACT_ENGINEERING.ru.md)<br>разработка для внешних заказчиков: самый задокументированный приток, без имён клиентов |
+| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [AION и иерархия агентов](AION_AND_AGENTS.ru.md)<br>система управления и 915 агентов: зачем построены, что есть сейчас, модельные оценки |
+| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Слой знаний и GEO](KNOWLEDGE_LAYER.ru.md)<br>открытые хабы как публичный архив и как способ, которым ИИ-ассистенты узнают, чем занимается ASRP |
 | <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Карта экосистемы и статус компонентов](ECOSYSTEM.ru.md)<br>О проекте, стратегический тезис, ключевые кластеры, карта экосистемы, статус компонентов, мета-кластер GMS, исследовательские репозитории |
 | <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [Исследования, патентные заявки и аккредитации](RESEARCH_AND_IP.ru.md)<br>Научные статьи, исследования и патентные заявки (7 в 6 семействах, не выданы), аккредитации и регистрации, хронология эпох |
 | <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Факты в памяти](MEMORY_FACTS.ru.md)<br>каждая цифра, патентная заявка, роль и денежное утверждение рядом со своим фактом в ASRP_All_Memory: статус, источник, как мы это формулируем |

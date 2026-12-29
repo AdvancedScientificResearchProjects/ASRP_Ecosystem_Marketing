@@ -8,7 +8,7 @@
 
 </div>
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. The graph data describe Q2 2026; the current picture of how ASRP earns is the [Money wheel](../docs/MONEY_WHEEL.md).
 
 ---
 

@@ -8,7 +8,7 @@
 
 </div>
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 ---
 
@@ -50,7 +50,7 @@ Three steps in a row, then three possible outcomes. 1 Blood plasma study, explor
 
 </details>
 
-- **Client:** Biocomputing companies (**Cortical Labs — talks, no agreement; owner-reported, 2026-Q2: the company is reviewing the study** · contact, not a partnership), top-tier medical centers, pharma.
+- **Client:** Biocomputing companies (**Cortical Labs — talks, no agreement; owner-reported as of 2026-Q2, not updated since: the company is reviewing the study** · contact, not a partnership), top-tier medical centers, pharma.
 - **Offer:** <!-- claim:s-pmr-plasma-coagulation-protocols -->Hyperbolic-field modulation protocols for coagulation and regeneration research (acceleration / deceleration kinetics tracks)<!-- /claim:s-pmr-plasma-coagulation-protocols -->, plus bio-signal layer for neural compute platforms.
 - **Public material:** `Hyperbolic_Field_BloodPlasma_Study` — exploratory pilot; by the project's account V. Ovseannicova repeated the protocol after extended training and failed first attempts (no separate repeat run is documented, no effect is confirmed); raw data → analysed by K. Zmiienko; <!-- claim:s-pmr-plasma-repo-published -->unified public repository published on GitHub<!-- /claim:s-pmr-plasma-repo-published -->.
 - **Channel — canonical ASRP engagement playbook (Cortical Labs template):** (1) internal capability built (Valeria trained on the protocol) → (2) reproduction attempts (initial failures; by the project's account the protocol was later repeated after extended training; the study repository documents no separate repeat run, and no effect is confirmed) → (3) raw data → analysis by team → (4) public GitHub repository published → (5) direct outreach to target (Cortical Labs) — **no response** initially → (6) wait for target's own hype-window (Cortical Labs' DishBrain neuron-silicon game announcement) → (7) **post repository as LinkedIn content during the hype peak** → (8) target engages → talks (no agreement, Q2 2026). This same algorithm is used for every defense / biotech engagement track — see [Engagement funnel diagram](OUTREACH.md).
@@ -108,9 +108,9 @@ Main chain (2026-Q2): Arcanum12th\_BOT (dream ingest; live, stated) feeds the ge
 > Extended funnel: GFS forecasts flow right to buyers; patrons, investors, grants and occasional donations flow into the model itself (below, solid arrow).
 
 - **Client:** governments (geophysical / military threat forecasts), private desks (markets, commodities, securities), and individual users placing bets on the Market.
-- **Offer:** High-signal forecasts based on distributed human bio-sensors (Arcanum12th_BOT data stream is **non-optional** — <!-- claim:s-pmr-gfs-bot-required -->GFS cannot function without the bot's dream/biosensor input<!-- /claim:s-pmr-gfs-bot-required -->) + open environmental data.
-- **User funnel:** Arcanum12th_BOT + Arcanum12th courses collect dream and biosensor data (genetic, EEG, electrodermal, autonomic nervous-system) → GFS ingests → **Kapusta rating substrate** motivates, stimulates and filters: accurate forecasts raise contributor status + credit more Kapusta, inaccurate ones lower status → validated forecasts publish to **ASRP.exchange / ASRP Market** → users place stakes → on fulfilment, payouts split across taxes, team premiums, shareholders, and contributor rewards. Over large data the mechanism yields (a) accurate forecasts, (b) high-precision biological sensors, (c) system reliability — <!-- claim:s-pmr-gfs-patent-not-granted -->all described in the GFS patent application (not granted)<!-- /claim:s-pmr-gfs-patent-not-granted -->.
-- **Proof:** Historical forecast track with early flags on geopolitical events — **two non-trivial forecasts are currently on trajectory: (a) tactical-nuclear weapon employment risk, (b) extraterrestrial-contact signal**. Both were dismissed as fantasy when originally logged; current geopolitical context shows gradual convergence toward both (see Case Studies).
+- **Offer (planned):** Forecasts based on distributed human bio-sensors (Arcanum12th_BOT data stream is **non-optional** — <!-- claim:s-pmr-gfs-bot-required -->GFS cannot function without the bot's dream/biosensor input<!-- /claim:s-pmr-gfs-bot-required -->) + open environmental data.
+- **User funnel:** Arcanum12th_BOT + Arcanum12th courses collect dream and biosensor data (genetic, EEG, electrodermal, autonomic nervous-system) → GFS ingests → **Kapusta rating substrate** motivates, stimulates and filters: accurate forecasts raise contributor status + credit more Kapusta, inaccurate ones lower status → validated forecasts publish to **ASRP.exchange / ASRP Market** → users place stakes → on fulfilment, payouts split across taxes, team premiums, shareholders, and contributor rewards. Over large data the mechanism is meant to yield (a) accurate forecasts, (b) high-precision biological sensors, (c) system reliability — <!-- claim:s-pmr-gfs-patent-not-granted -->all described in the GFS patent application (not granted)<!-- /claim:s-pmr-gfs-patent-not-granted -->.
+- **Status (29 December 2026):** Forecasts are at the concept stage; **no accuracy is claimed**, and no dated public log of forecasts exists. In Q2 2026 the project stated that two forecasts it had logged earlier, (a) tactical-nuclear weapon employment risk and (b) extraterrestrial-contact signal, were "on trajectory". These are the project's own unverified statements, not proof that GFS works. Details: [GFS](PRODUCT_GFS.md).
 - **Channel:** B2G direct, B2B terminal-style API, and B2C via the ASRP.exchange/Market betting UI.
 
 ---

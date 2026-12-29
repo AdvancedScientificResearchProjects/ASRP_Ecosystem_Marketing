@@ -16,6 +16,19 @@ Detail pages behind the [front-page README](../README.md). Statuses and figures 
 
 | | Page |
 |---|---|
+| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [The money wheel](MONEY_WHEEL.md)<br>how all projects earn through one circle: five steps, outside inflows, what is left to close it |
+| <picture><img src="assets/icons/team.svg" width="30" alt=""></picture> | [Your role in the ecosystem](ROLES.md)<br>investor, partner, author, employee, certified operator, student, buyer, patron, journalist: what is here for each |
+| <picture><img src="assets/icons/track.svg" width="30" alt=""></picture> | [The wheel in action: documented chains](CHAINS.md)<br>six chains step by step: what is documented and what each still needs; each step is tied to a fact in the shared memory |
+| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [The backbone: asrp.tech](TECH_BACKBONE.md)<br>one account, author accreditation, ecosystem payment with the 80/20 split, banners, UTM |
+| <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [Arcanum12th school](SCHOOL.md)<br>three streams, 15 courses with prices and stage, how each course links to research and goods |
+| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)<br>the goods catalogue with stage and price, the 2027 launch calendar, crowdfunding as the launch route |
+| <picture><img src="assets/icons/media.svg" width="30" alt=""></picture> | [ASRP.media](PRODUCT_MEDIA.md)<br>the media outlet: where it sits in the wheel, how it earns, what is built |
+| <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [ASRP.science journal](PRODUCT_JOURNAL.md)<br>the journal: own imprint, DOI, paid reading, what is planned |
+| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [ASRP.art](PRODUCT_ART.md)<br>art with a passport and three expert reports; the 80/20 split |
+| <picture><img src="assets/icons/markets.svg" width="30" alt=""></picture> | [Global Forecasting System (GFS)](PRODUCT_GFS.md)<br>the forecasting system: concept and build state, no accuracy claims |
+| <picture><img src="assets/icons/terms.svg" width="30" alt=""></picture> | [Contract engineering](CONTRACT_ENGINEERING.md)<br>software built for outside clients: the best-documented inflow, anonymised |
+| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [AION and the agents hierarchy](AION_AND_AGENTS.md)<br>the control system and 915 agents: why they were built, what exists, model estimates |
+| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [The knowledge layer and GEO](KNOWLEDGE_LAYER.md)<br>the open hubs as a public archive and as the way AI assistants learn what ASRP does |
 | <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Ecosystem map and component status](ECOSYSTEM.md)<br>About, strategic thesis, core clusters, ecosystem map, component status, GMS meta-cluster, research repositories |
 | <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [Research, patent applications and accreditations](RESEARCH_AND_IP.md)<br>Scientific whitepapers, research and patent applications (7 in 6 families, not granted), accreditations and credentials, epochs timeline |
 | <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Memory facts](MEMORY_FACTS.md)<br>each figure, patent, role and money claim beside its fact in ASRP_All_Memory: status, source, how we word it |

@@ -160,7 +160,7 @@ The framing closes on four ecosystem components already present in the README:
 |---|---|
 | **ASRP.art + GMS** | SPR-certified works tokenised as Mental Objects in the Global Mental System. |
 | **GFS (Global Forecasting System)** | Carries the forecast of humanity's contact with higher / extraterrestrial civilisations — the trigger event for any practical use of the framing. |
-| **Kapusta.money** | Quantum-resistant settlement layer; pegs SPR-valued works to a tradeable crypto unit. |
+| **Kapusta.money** | Concept only: a quantum-resistant settlement layer that would peg SPR-valued works to a tradeable crypto unit. Kapusta today is an internal user balance; no token has been issued. |
 | **Hyperbolic fields (ASRP.drift / FBHFS)** | Hypothesised substrate of an inter-stellar data-exchange network through which such value transfer could take place. |
 
 ### Commercial-translation rule
