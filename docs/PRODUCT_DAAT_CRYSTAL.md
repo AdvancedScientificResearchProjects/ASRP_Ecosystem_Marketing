@@ -40,10 +40,10 @@ Today's design continues these thoughts. In the April 2026 concept of ASRP we de
 The April 2026 concept of ASRP describes the crystal as part of a set of instruments: "crystal + Inspira-X neurobreathing + neurointerface + ASRP.drift AI". There is no published protocol yet. The proposed experiment is this:
 
 - a person does a task on memory and attention with the DAAT crystal and with its double, without knowing which of the two is in front of them. The April concept names only tests before and after, but in a repeated test the result may rise simply from knowing the task;
-- [Inspira-X](PRODUCT_INSPIRA_X.md) records the breathing and the heart, the neurointerface records brain signals, and a sensor records the electrical response of the skin;
-- the [ASRP.drift](PRODUCT_DRIFT.md) program is to bring the records together.
+- in the joint set-up [Inspira-X](PRODUCT_INSPIRA_X.md) will record breathing and heart rhythm, a BCI (neural interface) will record EEG, and a separate sensor the electrical activity of the skin;
+- in [ASRP.drift](PRODUCT_DRIFT.md) we want to match these signals with the performance of the task and give the participant feedback.
 
-All the records are needed at once. Otherwise it is impossible to tell what happened: a person could have done better simply because they calmed their breathing.
+Among the measures we consider heart rate variability and the ratio of gamma to alpha rhythms in the EEG; working memory will be assessed by the performance of the task. All the records are needed at once: the contribution of the crystal cannot be established from physiological records alone. A person could have done better simply because they calmed their breathing.
 
 Other people's experiments teach caution. In a [2025 study](https://doi.org/10.1017/S1092852925100515) 138 people wore rose quartz or a glass copy of it for two weeks. Anxiety fell only in those who believed in the power of stones, and equally with the real stone and with the glass. Quartz and copper sulphate are different substances, but the lesson applies to both: the double has to be grown with the emitter switched off, and the person must not know which of the two is in their hands.
 
