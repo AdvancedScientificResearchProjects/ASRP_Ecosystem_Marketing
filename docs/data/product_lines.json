@@ -311,8 +311,8 @@
      "stage": "dev",
      "en": "Sale of the crystal",
      "ru": "Продажа кристалла",
-     "to_en": "80% to the author or seller, 20% to the platform",
-     "to_ru": "80 % автору или продавцу, 20 % платформе",
+     "to_en": "the seller is ASRP; the revenue is not shared with an outside author",
+     "to_ru": "продавец — ASRP; с внешним автором выручка не делится",
      "amount": {
       "value": 3500,
       "currency": "USD",
@@ -563,8 +563,8 @@
      "stage": "dev",
      "en": "Product",
      "ru": "Товар",
-     "to_en": "80% to the author or seller, 20% to the platform",
-     "to_ru": "80 % автору или продавцу, 20 % платформе"
+     "to_en": "a product of an outside author or seller: 80% to them, 20% to the platform; ASRP’s own goods are not split",
+     "to_ru": "товар внешнего автора или продавца: 80 % ему, 20 % платформе; собственные товары ASRP не делятся"
     }
    ],
    "returns_en": "Every product brings new readers to the journal, and with them new authors and studies.",
@@ -719,8 +719,8 @@
      "stage": "dev",
      "en": "Goods in the shop",
      "ru": "Товары в магазине",
-     "to_en": "80% to the author or seller, 20% to the platform",
-     "to_ru": "80 % автору или продавцу, 20 % платформе"
+     "to_en": "a product of an outside author or seller: 80% to them, 20% to the platform; ASRP’s own goods are not split",
+     "to_ru": "товар внешнего автора или продавца: 80 % ему, 20 % платформе; собственные товары ASRP не делятся"
     },
     {
      "stage": "dev",
@@ -1577,8 +1577,8 @@
      "stage": "dev",
      "en": "Chocolate",
      "ru": "Шоколад",
-     "to_en": "80% to the author or seller, 20% to the platform",
-     "to_ru": "80 % автору или продавцу, 20 % платформе",
+     "to_en": "the seller is ASRP; the revenue is not shared with an outside author",
+     "to_ru": "продавец — ASRP; с внешним автором выручка не делится",
      "amount": {
       "value": 50,
       "currency": "EUR",
@@ -1589,8 +1589,8 @@
      "stage": "dev",
      "en": "Inspira-X and other goods",
      "ru": "Inspira-X и другие товары",
-     "to_en": "80% to the author or seller, 20% to the platform",
-     "to_ru": "80 % автору или продавцу, 20 % платформе",
+     "to_en": "the seller is ASRP; the revenue is not shared with an outside author",
+     "to_ru": "продавец — ASRP; с внешним автором выручка не делится",
      "amount": {
       "unset": true
      }
@@ -2037,12 +2037,16 @@
      },
      "to": [
       {
-       "en": "80% to the course author",
-       "ru": "80 % автору курса"
+       "en": "outside course author: 80%",
+       "ru": "внешнему автору курса: 80 %"
       },
       {
        "en": "20% to the platform",
        "ru": "20 % платформе"
+      },
+      {
+       "ru": "свой курс ASRP не делится",
+       "en": "ASRP’s own course is not split"
       }
      ]
     },
@@ -2329,12 +2333,16 @@
      },
      "to": [
       {
-       "en": "80% to the course author",
-       "ru": "80 % автору курса"
+       "en": "outside course author: 80%",
+       "ru": "внешнему автору курса: 80 %"
       },
       {
        "en": "20% to the platform",
        "ru": "20 % платформе"
+      },
+      {
+       "ru": "свой курс ASRP не делится",
+       "en": "ASRP’s own course is not split"
       }
      ]
     },
@@ -2597,12 +2605,16 @@
      },
      "to": [
       {
-       "en": "80% to the course author",
-       "ru": "80 % автору курса"
+       "en": "outside course author: 80%",
+       "ru": "внешнему автору курса: 80 %"
       },
       {
        "en": "20% to the platform",
        "ru": "20 % платформе"
+      },
+      {
+       "ru": "свой курс ASRP не делится",
+       "en": "ASRP’s own course is not split"
       }
      ]
     },
@@ -2893,12 +2905,16 @@
      },
      "to": [
       {
-       "en": "80% to the author: USD 2,992",
-       "ru": "80 % автору: 2 992 доллара"
+       "en": "outside author: USD 2,992",
+       "ru": "внешнему автору: 2 992 доллара"
       },
       {
        "en": "20% to the platform: USD 748",
        "ru": "20 % платформе: 748 долларов"
+      },
+      {
+       "ru": "свой курс ASRP не делится",
+       "en": "ASRP’s own course is not split"
       }
      ]
     },
@@ -3368,12 +3384,16 @@
      },
      "to": [
       {
-       "en": "80% to the author: USD 2,400",
-       "ru": "80 % автору: 2 400 долларов"
+       "en": "outside author: USD 2,400",
+       "ru": "внешнему автору: 2 400 долларов"
       },
       {
        "en": "20% to the platform: USD 600",
        "ru": "20 % платформе: 600 долларов"
+      },
+      {
+       "ru": "свой курс ASRP не делится",
+       "en": "ASRP’s own course is not split"
       }
      ]
     },

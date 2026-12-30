@@ -19,7 +19,7 @@ We want to stay independent: we sell no shares and count on seven different sour
 ## What we offer and whom we seek
 
 - **To a course author.** The school's platform, readers and promotion. Of every sale 80% is set for the author; sales by authors are built but not yet open. We look for experts with rare knowledge.
-- **To a scientist.** A journal with DOIs and open repositories with data and code that let our calculations be checked again. Another laboratory cannot yet repeat the field experiment itself: we have not disclosed the design of the emitter. We look for strong papers, reviewers and laboratories ready to test our results. "Not confirmed" is an answer we need too.
+- **To a scientist.** [A journal with DOIs](../PRODUCT_JOURNAL.md) and [open repositories](RESEARCH.md#projects-and-their-stages) with data and code that let our calculations be checked again. Another laboratory cannot yet repeat the field experiment itself: we have not disclosed the design of the emitter. We look for strong papers, reviewers and laboratories ready to test our results. "Not confirmed" is an answer we need too.
 - **To a company.** A pilot, that is one small joint test. We have made first observations on plants and yeast; no effect of the field is established. With those who grow seeds, yeast or microalgae we want to discuss a joint test on their material. We also [write software to order](../CONTRACT_ENGINEERING.md).
 - **To a newsroom or a blogger.** Topics, interviews and material no one else has. We look for readers and joint issues.
 - **To a public body or a foundation.** Research to order and [GFS](../PRODUCT_GFS.md) forecasts once the system runs. We look for grants, orders and access to laboratories.
@@ -44,7 +44,7 @@ Nine cases from practice, both good and bad. One is a public grant application t
 
 ## A patron: support the research
 
-Patrons' contributions go to laboratories, open tools, journal submissions and these pages. This is a donation: a patron receives no share in the company and no product for it. The tradition is old: our site recalls the Medici, Carnegie and Rockefeller, whose money supported artists and opened libraries.
+Patrons' contributions go to laboratories, open tools, journal submissions and these pages. This is a donation: a patron receives no share in the company and no product for it. What we work on and what is already published can be seen in the [journal](../PRODUCT_JOURNAL.md), the [studies with open data](RESEARCH.md#projects-and-their-stages) and the [track record](../TRACK_RECORD.md). The tradition is old: our site recalls the Medici, Carnegie and Rockefeller, whose money supported artists and opened libraries.
 
 Patron tiers run from 100 dollars to 100 thousand. A patron is promised a name on the site and in publications, invitations to closed meetings with the team, personal reports on what the contribution paid for, and contact with other patrons. You can [choose a tier](https://asrp.tech/en/patrons) or [give once](https://asrp.tech/en/donate/asrp).
 

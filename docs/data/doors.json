@@ -1940,16 +1940,16 @@
     "facts": [
      {
       "icon": "pencil",
-      "stage": "works",
+      "stage": "built",
       "ru": [
        "Автор",
        "80 % с продажи",
-       "С продажи 80 % ваши"
+       "с каждой продажи 80 % получает автор"
       ],
       "en": [
        "Author",
        "80% of each sale",
-       "From a sale, 80% is yours"
+       "the author receives 80% of each sale"
       ]
      },
      {

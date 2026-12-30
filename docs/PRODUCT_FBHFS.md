@@ -63,6 +63,8 @@ ASRP has run early pilots with a laboratory emitter.
 
 An emitter also produces ordinary effects: a magnetic field, warmth, sound and vibration. Any of them could change a living sample. The pilots did not separate these from the proposed field, so they neither prove nor rule out the hypothesis.
 
+In the [DAAT project](PRODUCT_DAAT_CRYSTAL.md) we put the same question about the mode of the emitter to the growth of crystals. The results on biological samples do not carry over to crystals.
+
 ## What would settle it
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/strip-product-fbhfs-mobile.en.svg"><img src="assets/sections/strip-product-fbhfs.en.svg" width="100%" alt="Four steps of the test: 1. Measure, the emitter itself; 2. Compare, with a dummy; 3. Code, the samples; 4. Repeat, in another laboratory"></picture>

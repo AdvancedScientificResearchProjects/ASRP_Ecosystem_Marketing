@@ -25,7 +25,7 @@ ASRP turns its research, courses and art into things a person can buy: a crystal
 
 ## Where goods sit among the ways of earning
 
-In the [money wheel](MONEY_WHEEL.md), goods are one of the points of sale, next to school courses, paid reading, ASRP.art and support for authors. Research gives the idea for a product, courses and articles bring the reader to it, and the sale goes through the ecosystem payment: 80% to the seller, 20% to the platform. The plan is for the platform share to fund new research.
+In the [money wheel](MONEY_WHEEL.md), goods are one of the points of sale, next to school courses, paid reading, ASRP.art and support for authors. Research gives the idea for a product, courses and articles bring the reader to it, and the sale goes through the ecosystem payment: 80% to the seller, 20% to the platform. The rule is for the goods of outside authors and sellers: when ASRP itself is the seller, there is no one to share the revenue with. The plan is for the platform share to fund new research.
 
 Three of the founder's eight contours run through goods: the [crystal](PRODUCT_LINES.md#contour-1-the-daat-crystal), the [journal and its products](PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back), and [chocolate and goods for sleep](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep).
 

@@ -6,13 +6,13 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 
 ## Summary
 
-- **svg:** 2333
-- **png:** 2336
+- **svg:** 2325
+- **png:** 2328
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 5
-- **animation_missing:** 2175
-- **review_required:** 2333
+- **animation_missing:** 2167
+- **review_required:** 2325
 
 ## Files
 
@@ -178,30 +178,30 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/20-line-contour-8-grants-mobile.ru.svg` | PASS | `0 0 480 2073` | 76 | 1 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-contour-8-grants.en.svg` | PASS | `0 0 1200 881` | 78 | 3 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-contour-8-grants.ru.svg` | PASS | `0 0 1200 930` | 81 | 3 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-dreams-mobile.en.svg` | PASS | `0 0 480 3605` | 123 | 9 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-dreams-mobile.ru.svg` | PASS | `0 0 480 3668` | 126 | 9 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-dreams.en.svg` | PASS | `0 0 1200 1678` | 133 | 17 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-dreams.ru.svg` | PASS | `0 0 1200 1695` | 140 | 17 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-engineering-mobile.en.svg` | PASS | `0 0 480 2950` | 101 | 4 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-engineering-mobile.ru.svg` | PASS | `0 0 480 3013` | 104 | 4 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-engineering.en.svg` | PASS | `0 0 1200 1349` | 102 | 6 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-engineering.ru.svg` | PASS | `0 0 1200 1419` | 110 | 6 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-expert-mobile.en.svg` | PASS | `0 0 480 3253` | 114 | 13 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-expert-mobile.ru.svg` | PASS | `0 0 480 3274` | 115 | 13 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-expert.en.svg` | PASS | `0 0 1200 1417` | 128 | 17 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-expert.ru.svg` | PASS | `0 0 1200 1427` | 129 | 17 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-dreams-mobile.en.svg` | PASS | `0 0 480 3684` | 125 | 11 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-dreams-mobile.ru.svg` | PASS | `0 0 480 3747` | 128 | 11 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-dreams.en.svg` | PASS | `0 0 1200 1702` | 135 | 18 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-dreams.ru.svg` | PASS | `0 0 1200 1740` | 142 | 18 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-engineering-mobile.en.svg` | PASS | `0 0 480 3029` | 103 | 6 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-engineering-mobile.ru.svg` | PASS | `0 0 480 3092` | 106 | 6 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-engineering.en.svg` | PASS | `0 0 1200 1394` | 104 | 7 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-engineering.ru.svg` | PASS | `0 0 1200 1464` | 112 | 7 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-expert-mobile.en.svg` | PASS | `0 0 480 3332` | 116 | 15 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-expert-mobile.ru.svg` | PASS | `0 0 480 3353` | 117 | 15 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-expert.en.svg` | PASS | `0 0 1200 1462` | 130 | 18 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-expert.ru.svg` | PASS | `0 0 1200 1472` | 131 | 18 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-frontier-mobile.en.svg` | PASS | `0 0 480 5021` | 160 | 3 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-frontier-mobile.ru.svg` | PASS | `0 0 480 5210` | 169 | 3 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-frontier.en.svg` | PASS | `0 0 1200 2283` | 182 | 17 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-frontier.ru.svg` | PASS | `0 0 1200 2353` | 194 | 17 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-operator-mobile.en.svg` | PASS | `0 0 480 3516` | 124 | 8 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-operator-mobile.ru.svg` | PASS | `0 0 480 3588` | 127 | 8 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-operator.en.svg` | PASS | `0 0 1200 1773` | 140 | 16 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-operator.ru.svg` | PASS | `0 0 1200 1791` | 147 | 16 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-tarot-mobile.en.svg` | PASS | `0 0 480 3526` | 122 | 7 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-tarot-mobile.ru.svg` | PASS | `0 0 480 3550` | 123 | 7 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-tarot.en.svg` | PASS | `0 0 1200 1753` | 134 | 11 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-tarot.ru.svg` | PASS | `0 0 1200 1739` | 137 | 11 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-operator-mobile.en.svg` | PASS | `0 0 480 3595` | 126 | 10 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-operator-mobile.ru.svg` | PASS | `0 0 480 3667` | 129 | 10 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-operator.en.svg` | PASS | `0 0 1200 1797` | 142 | 17 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-operator.ru.svg` | PASS | `0 0 1200 1836` | 149 | 17 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-tarot-mobile.en.svg` | PASS | `0 0 480 3605` | 124 | 9 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-tarot-mobile.ru.svg` | PASS | `0 0 480 3629` | 125 | 9 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-tarot.en.svg` | PASS | `0 0 1200 1777` | 136 | 12 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-tarot.ru.svg` | PASS | `0 0 1200 1784` | 139 | 12 | 16.0 | yes | — |
 | `docs/assets/diagrams/21-eight-contours-mobile.en.svg` | PASS | `0 0 470 3642` | 180 | 8 | 16.0 | yes | — |
 | `docs/assets/diagrams/21-eight-contours-mobile.ru.svg` | PASS | `0 0 470 3726` | 183 | 8 | 16.0 | yes | — |
 | `docs/assets/diagrams/21-eight-contours.en.svg` | PASS | `0 0 1200 1860` | 195 | 40 | 16.0 | yes | — |
@@ -2218,14 +2218,6 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/story-repos-mobile.ru.svg` | PASS | `0 0 358 280` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/story-repos.en.svg` | PASS | `0 0 766 142` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/story-repos.ru.svg` | PASS | `0 0 766 142` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/story-research-method-mobile.en.svg` | PASS | `0 0 358 346` | 10 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/story-research-method-mobile.ru.svg` | PASS | `0 0 358 346` | 10 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/story-research-method.en.svg` | PASS | `0 0 766 142` | 10 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/story-research-method.ru.svg` | PASS | `0 0 766 142` | 10 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/story-research-mobile.en.svg` | PASS | `0 0 358 390` | 12 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
-| `docs/assets/sections/story-research-mobile.ru.svg` | PASS | `0 0 358 390` | 12 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
-| `docs/assets/sections/story-research.en.svg` | PASS | `0 0 766 248` | 12 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/story-research.ru.svg` | PASS | `0 0 766 248` | 12 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/story-school-mobile.en.svg` | PASS | `0 0 358 650` | 21 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/story-school-mobile.ru.svg` | PASS | `0 0 358 650` | 21 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/story-school.en.svg` | PASS | `0 0 766 310` | 22 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |

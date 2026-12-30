@@ -58,10 +58,10 @@ Here five papers in two years take one idea from a dream diary to the design of 
 
 ## C. The hyperbolic field: from an interview to a journal article
 
-1. **12 March 2025, media.** In an ASRP.media interview, Dmitry Pavlov speaks about hyperbolic fields and says that the theory he and his colleagues are developing is not yet fully created. (fact: `asrp-media.hyperbolic-fields-2025-03-12`)
+1. **12 March 2025, media.** In an ASRP.media interview, a researcher of hyperbolic fields says that the theory he and his colleagues are developing is not yet fully created. (fact: `asrp-media.hyperbolic-fields-2025-03-12`)
 2. **January–February 2026, blood plasma pilot.** Data are collected from 7 participants: 101 photographs. (fact: `hyperbolic-blood-plasma.data-collection-2026-01-24`)
 3. **April–June 2026, yeast pilot.** The experiment is carried out in April in ASRP's own laboratory in Moldova by founder Valeria Ovseannicova (owner-stated, not verified). In June cell density is analysed. The study calls its results preliminary and the effect not yet reproducible. (fact: `hyperbolic-saccharomyces.current-status`)
-4. **Plants.** The separate plants study is documented only as a plan. (fact: `hyperbolic-plants.current-status`)
+4. **Plants.** The open [agricultural study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) holds pilot materials: photographs, microscopy and image analysis. They are preliminary; the randomised trial is planned and has no results. (fact: `hyperbolic-agricultural.current-status`) The separate Plants Study is documented only as a plan. (fact: `hyperbolic-plants.current-status`)
 5. **19 July 2026, article.** ASRP.science, ASRP's own imprint, publishes a combined report, DOI 10.66082/asrp-2026-003. (fact: `pub-chrono-regulatory.published-2026-07-19`) Its authors write: "This is not proof but a signal requiring an expanded sample". (fact: `pub-chrono-regulatory.self-verdict-not-proof`)
 6. **The product.** The [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) is in development. The website announces it as a concept, and it is not a verified product. A price is published and a first campaign is being prepared (see [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)). (fact: `daat-crystal.definition`)
 
@@ -97,7 +97,7 @@ UAP stands for unidentified anomalous phenomena. The subject is older in ASRP th
 The crystal in the 2020 lecture and the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) of 2026 are the same project, developed over six years (owner-stated, 29 December 2026).
 
 1. **October 2020, school.** A school lecture describes a grown crystal called DAAT Ver. 2.0. (fact: `artifacts.daat-ver-2-origin-story`)
-2. **2020, first buyers.** The same [lecture](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) refers to two auctions, "DAAT or Artificial Sephira" and "Crystal DAAT Ver. 2.0", held among students and graduates of the courses. No amounts are recorded. From the start the student and the buyer were the same person.
+2. **2020, first buyers.** The same [lecture](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) refers to two auctions, "DAAT or Artificial Sephira" and "Crystal DAAT Ver. 2.0", held among students and graduates of the courses. No amounts are recorded. So the first buyers were sought among the school's students.
 3. **September 2025 and January 2026, texts.** An article on crystals and chakras and a two-part hypothesis text appear; the DAAT crystal study lists both. The catalogue describes them as hypothesis essays without data. (fact: `hyperbolic-daat-crystal.first-appearance-crystal-chakras`)
 4. **December 2026, study.** The Research Hub lists the DAAT crystal study as not yet published, with no results claimed. (fact: `hyperbolic-daat-crystal.current-status`)
 

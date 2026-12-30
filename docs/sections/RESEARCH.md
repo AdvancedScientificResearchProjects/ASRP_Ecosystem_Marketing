@@ -14,7 +14,7 @@ Research stands at the centre of ASRP. We conduct interdisciplinary research and
 
 <details><summary>Contents of the section</summary>
 
-[Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [Projects and their stages](#projects-and-their-stages) · [Related projects](#related-projects) · [How we test hypotheses and publish results](#how-we-test-hypotheses-and-publish-results) · [Four methods of working with dreams](#four-methods-of-working-with-dreams) · [BCI (neural interface)](#bci-neural-interface) · [Who might use the results](#who-might-use-the-results) · [What we have published and what we are working on](#what-we-have-published-and-what-we-are-working-on) · [Where to read about it](#where-to-read-about-it) · [What research gives other projects and what it takes](#what-research-gives-other-projects-and-what-it-takes) · [Patent applications](#patent-applications) · [Where next](#where-next)
+[Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [Projects and their stages](#projects-and-their-stages) · [Related projects](#related-projects) · [Four methods of working with dreams](#four-methods-of-working-with-dreams) · [BCI (neural interface)](#bci-neural-interface) · [Where to read about it](#where-to-read-about-it) · [What research gives other projects and what it takes](#what-research-gives-other-projects-and-what-it-takes) · [Patent applications](#patent-applications) · [Where next](#where-next)
 
 </details>
 
@@ -37,7 +37,7 @@ This is a programme: the range of questions we want to work on. It is not a list
 
 ## Projects and their stages
 
-In the [Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.md) we have 14 studies in eight families and 11 publications. Five repositories are open, nine are still closed. The title of each tile leads to the study's passport in the hub: what the work is, what stage it is at and what results it has.
+In the [Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.md) we have 14 studies in eight families and [11 publications](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md). Five repositories are open, nine are still closed. The title of each tile leads to the study's passport in the hub: what the work is, what stage it is at and what results it has.
 
 "Closed" and "planned" are two different marks. Closed is the access to a repository: its materials are not published yet. Planned is a particular piece of work: the experiment has not been run yet. Neither says anything about a result.
 
@@ -45,15 +45,15 @@ In the [Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md"><img align="left" width="84" src="../assets/sections/tile-st-plasma.svg" alt="The field and blood plasma"></a>
 **[The field and blood plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md)**<br>
-Does the mode of the emitter change the clotting of plasma? We compared photographs of the samples, and the scores were given blind. An action of the field is not confirmed. The data are available: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study).<br clear="left">
+Does the mode of the emitter change the clotting of plasma? The photographs of the samples were scored twice: with labels and blind. We compare the modes by the blind scores only. An action of the field is not confirmed. The data are available: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study).<br clear="left">
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md"><img align="left" width="84" src="../assets/sections/tile-st-yeast.svg" alt="The field and yeast"></a>
 **[The field and yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md)**<br>
-Does the field change the growth of yeast? The pilot series ran in April 2026, and the report on cell density came in June. There is no reproducible effect. The data are available: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study).<br clear="left">
+Does the field change the growth of yeast? In the pilot of April 2026 we compared cell density on the micrographs of three cycles. The difference between the modes did not repeat in all three: in the first cycle the order is reversed. The data are available: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study).<br clear="left">
 
-<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md"><img align="left" width="84" src="../assets/sections/tile-st-plants.svg" alt="The field and plants"></a>
-**[The field and plants](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md)**<br>
-Does the field change germination and the growth of plants? Photographs and first weighings are published; the full planned comparison did not take place. Materials: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study).<br clear="left">
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md"><img align="left" width="84" src="../assets/sections/tile-st-plants.svg" alt="The field and crops"></a>
+**[The field and crops](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md)**<br>
+Does the field change germination and the growth of plants? The repository holds pilot materials: photographs of trays, microscopy and image analysis. They are preliminary; the randomised trial is designed and has no results. Materials: [open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study).<br clear="left">
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md"><img align="left" width="84" src="../assets/sections/tile-st-daat.svg" alt="The field and the DAAT crystal"></a>
 **[The field and the DAAT crystal](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md)**<br>
@@ -131,23 +131,7 @@ Smoke over a forest, an instrument reading, a satellite image and a resident's r
 
 <a name="how-we-run-a-study"></a>
 
-## How we test hypotheses and publish results
-
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-research-method-mobile.en.svg"><img src="../assets/sections/story-research-method.en.svg" width="100%" alt="The road of one study by the records of its repository, yeast, 2026: the first record on 28 March, the OSF registration filed on 4 April, the images of 19–22 April, the register of photographs on 6 May, the report on cell density on 9 June"></picture>
-
-We have no single order for every piece of work: a laboratory series, an analysis of open data and a theoretical paper take different roads. Below are three studies, and the road of each is shown by its own documents. The UAP study mostly analyses archives and testimony, and its road is a fourth one.
-
-**From a hypothesis to a laboratory series: yeast.** We took the predictions from the work on plasma: which mode of the emitter should speed the process up and which should slow it down was written down before the analysis ([source, in Russian](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/guide/ECOSYSTEM.ru.md)). By the records of the repository the road was this: the first record was made on 28 March 2026, the OSF registration was filed on 4 April, the dated images were taken on 19–22 April (198 of 990 carry a date), the register of photographs was added on 6 May, and the report on cell density was ready on 9 June ([timeline, in Russian](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/main/guide/STUDY.ru.md)). The series in April was run by Valeria Ovseannicova in ASRP's laboratory in Moldova (owner-stated, not verified). The most visible difference came not from the mode the prediction was made for but from another one, in the exploratory part of the analysis. We have not established a reproducible effect.
-
-**What can be checked from open data: blood plasma.** The OSF registration is dated 25 January 2026. By it we were going to measure the time of clot formation and the rate of its breakdown. In fact we compared photographs, and at least one donor's log is dated earlier than the registration ([analysis, in Russian](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/guide/PUBLICATIONS.ru.md)). So from the open data one can repeat the count of blind scores but cannot restore the two time measures. The first attempts of the biomedical engineer Valeria Ovseannicova failed, and the experiment could be run only after long preparation. The field experiment itself cannot yet be repeated by an outside group: we have not disclosed the design of the emitter, and the [combined report](https://doi.org/10.66082/asrp-2026-003) calls this the main limitation.
-
-**A theoretical work: GMS and GFS.** On 7 October 2024 we posted a [preprint](https://doi.org/10.31219/osf.io/yq5wt), and on 23 January 2025 the [journal article](https://doi.org/10.33140/JIBF.03.01.03) came out. Both describe the design of two systems and contain no experiments. To judge the accuracy of GFS a separate study will be needed, with forecasts written down before the events.
-
-Open data does not mean a proven hypothesis. The field's action on plasma is not confirmed, yeast shows no reproducible effect so far. For plants there are only first weighings, and the full planned comparison did not take place. Larger samples and repetitions in other laboratories are needed; that is why we have published everything.
-
-We check the analysis itself too. When AI models scored the images and could see the labels, their answers changed: one model, when blind, named the plasma from channel 19 the most clotted in 8 comparisons out of 15 and never when it saw the labels. Now we count only blind scores. We also recalculate our published numbers with separate open code and record which ones match, which do not and for which data are missing. This checks the calculation; it does not repeat the experiment.
-
-A second trap turned up: the place in the picture. In the plasma experiment the sample of one channel always stood second of three. One model picked it 11 times out of 19, but this cannot be told apart from a habit of picking the second place ([analysis](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/main/guide/RESULTS.md)). In the plant experiment we showed a model one photograph of trays of radish ten times: five as it is and five mirrored. In all ten showings it named the treated trays as the better grown, and its choice moved to the other side together with them ([report](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/main/reports/2026-06-16_llm-blind-photo/report_en.md)). So the model was not choosing a side of the screen. But the light and everything else in the picture were mirrored together with the trays, and a count on the pixels did not confirm what the model gave as the reasons for its choice. There is one photograph and one model. The report calls this a preliminary observation: ten answers tell how a program looks at a picture, not that the plants grew better.
+<a name="how-we-test-hypotheses-and-publish-results"></a>
 
 ## Four methods of working with dreams
 
@@ -170,30 +154,9 @@ In October 2025 we released [a technological review of BCI systems and neural in
 
 The second task for a BCI is feedback during an exercise. In [ASRP.dance](../PRODUCT_DANCE.md) we want to establish which changes in brain activity are reproducibly linked to a specific finger movement: such exercises for both hands were part of our lucid dreaming programme. If a reliable sign is found, a BCI will be able to show it to the participant at the moment of the exercise. There is no such sign yet.
 
-## Who might use the results
+<a name="who-might-use-the-results"></a>
 
-Each direction has people who would need the answer. Everything below holds only if the hypothesis is confirmed.
-
-- **The field and plants.** Seed growers and foundations concerned with food: the question is whether the field changes germination.
-- **The field and yeast.** The food industry: the question is the speed of fermentation.
-- **The field and blood plasma.** Laboratories that study clotting.
-- **Dreams and forecasts.** Companies and public bodies that need an early signal about events.
-- **Unidentified phenomena.** Engineers and research organisations; a course is growing out of this work.
-- **Breathing.** People who train their own breathing; Inspira-X grew from here.
-
-What exactly we want to offer each industry is set out in [Paths to money: research](../PATHS_TO_MONEY_RESEARCH.md) and [Target markets](../TARGET_MARKETS.md).
-
-## What we have published and what we are working on
-
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-research-mobile.en.svg"><img src="../assets/sections/story-research.en.svg" width="100%" alt="The idea of the 2024 paper falls apart into separate questions, each with its own test: the field experiments exist, no effect is established; there is no series of forecasts for GFS yet; the FBHFS device is described in an application, there is no device; we have not tested the brain as an antenna"></picture>
-
-In the [2024 paper on forecasting](https://doi.org/10.33425/2690-8077.1119) we suggested that the brain may act as an antenna of a hyperbolic field. This idea holds several questions at once, and each is tested in its own way. We set them out in order ourselves, for this page; the publications contain no such breakdown.
-
-- **The report on the field experiments.** We have published [one joint report on three series of experiments](https://doi.org/10.66082/asrp-2026-003): on blood plasma, yeast and plants. Its question is narrow: does the speed of biological processes change under different modes of the emitter. We have not established a stable effect. The data and code are open, and the calculations can be checked again. Another laboratory cannot yet repeat the experiment itself: we have not disclosed the design of the emitter. The brain as an antenna was not tested in these experiments.
-- **The patent application.** We described the [FBHFS](../PRODUCT_FBHFS.md) device in a patent application. It is an application, not a patent and not a finished device. We ran the pilots with a laboratory emitter; the system of seven parts described in the application does not exist yet.
-- **GFS.** Whether dreams can tell anything about future events is a separate question, and the field experiments do not answer it. For [GFS](../PRODUCT_GFS.md) we want to write down in advance a forecast, a time limit and the condition for a hit, then check the record against an independent source and count both hits and misses. We have no such series of forecasts yet; the system is in development.
-- **A course.** We teach the lucid-dream method from a [2023 paper](https://doi.org/10.15761/JBN.1000134) at the [school](../SCHOOL.md). A course is only one possible result of a study.
-- **What did not hold up.** When a hypothesis fails, [we write about that too](../RESEARCH_AND_IP.md#asrp-publishes-what-did-not-work), and the search goes on.
+<a name="what-we-have-published-and-what-we-are-working-on"></a>
 
 ## Where to read about it
 

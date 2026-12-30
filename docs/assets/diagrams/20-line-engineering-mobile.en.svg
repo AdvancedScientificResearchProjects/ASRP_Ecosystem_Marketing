@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 2950" width="480" height="2950" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 3029" width="480" height="3029" role="img" aria-labelledby="t d">
 <title id="t">The engineering ladder and the embedded kit</title>
-<desc id="d">A road of 5 steps: 1. Microelectronics (on sale, the programme is being written; USD 3,000, published price; running) → the next step (in development); 2. Embedded Systems (ready: 15 modules, 52 lessons; USD 3,000, published price; running) → the next step (in development); 3. RTOS and Embedded OS (on sale, the programme is being written; USD 3,000, published price; running) → the next step (in development); 4. Communication Protocols and Telemetry (on sale, the programme is being written; USD 3,000, published price; running) → chooses one of two (in development); 5. Robotics, or Security, SSH and Debugging (one of two courses; both programmes are being written; USD 3,000, published price; running). What joins the road and where else it leads: Free engineering texts (in the school's open archive; running) → step 2: reads, then enrols (running); Embedded kit with a book and a course (launch planned for September 2027; price not set; planned) ← step 2: a kit for the course (planned); “Bench cards” (one lab card per chip or protocol; the page exists; price not set; in development) ← step 2: cards for the course (in development). Where the money goes: step 2, the student pays for a course, USD 3,000, published price (running) → 80% to the author: USD 2,400 (built), 20% to the platform: USD 600 (built); step 2, the buyer pays for the kit, price not set (planned) → 80% to the seller (planned), 20% to the platform (planned). No amount here is bank-confirmed. As of 2026-12-29.</desc>
+<desc id="d">A road of 5 steps: 1. Microelectronics (on sale, the programme is being written; USD 3,000, published price; running) → the next step (in development); 2. Embedded Systems (ready: 15 modules, 52 lessons; USD 3,000, published price; running) → the next step (in development); 3. RTOS and Embedded OS (on sale, the programme is being written; USD 3,000, published price; running) → the next step (in development); 4. Communication Protocols and Telemetry (on sale, the programme is being written; USD 3,000, published price; running) → chooses one of two (in development); 5. Robotics, or Security, SSH and Debugging (one of two courses; both programmes are being written; USD 3,000, published price; running). What joins the road and where else it leads: Free engineering texts (in the school's open archive; running) → step 2: reads, then enrols (running); Embedded kit with a book and a course (launch planned for September 2027; price not set; planned) ← step 2: a kit for the course (planned); “Bench cards” (one lab card per chip or protocol; the page exists; price not set; in development) ← step 2: cards for the course (in development). Where the money goes: step 2, the student pays for a course, USD 3,000, published price (running) → outside author: USD 2,400 (built), 20% to the platform: USD 600 (built), aSRP’s own course is not split (built); step 2, the buyer pays for the kit, price not set (planned) → 80% to the seller (planned), 20% to the platform (planned). No amount here is bank-confirmed. As of 2026-12-29.</desc>
 <defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#0b1220'/><stop offset='1' stop-color='#0f1a2e'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
-<rect width='480' height='2950' rx='12' fill='url(#bg)'/>
+<rect width='480' height='3029' rx='12' fill='url(#bg)'/>
 <style>.dv,.pl{animation:m 4s linear infinite}.dv{animation-duration:8s}.pl{animation-duration:12s}@keyframes m{to{stroke-dashoffset:-88}}@media (prefers-reduced-motion: reduce){.mv{display:none}.dv,.pl{animation:none}}</style>
 <path d='M44,303 L44,360' fill='none' stroke='#818cf8' stroke-width='2.6' stroke-dasharray='14 8' class='dv'/>
 <path d='M44,364.8 L36.9,353 L51.1,353 z' fill='#818cf8'/>
@@ -20,29 +20,33 @@
 <path d='M44,1758.8 L36.9,1747 L51.1,1747 z' fill='#818cf8'/>
 <path d='M240,2058 L240,2088' fill='none' stroke='#34d399' stroke-width='2.6'/>
 <path d='M240,2092.8 L232.9,2081 L247.1,2081 z' fill='#34d399'/>
-<path d='M47,2142 L47,2186.5 L66,2186.5' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M47,2142 L47,2186.5 L66,2186.5' fill='none' stroke='#0b1220' stroke-width='2.5'/>
+<path d='M56,2142 L56,2186.5 L66,2186.5' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M56,2142 L56,2186.5 L66,2186.5' fill='none' stroke='#0b1220' stroke-width='2.5'/>
 <path d='M70.8,2186.5 L59,2193.6 L59,2179.4 z' fill='#38bdf8'/>
-<path d='M38,2142 L38,2265.5 L66,2265.5' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M38,2142 L38,2265.5 L66,2265.5' fill='none' stroke='#0b1220' stroke-width='2.5'/>
+<path d='M47,2142 L47,2265.5 L66,2265.5' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M47,2142 L47,2265.5 L66,2265.5' fill='none' stroke='#0b1220' stroke-width='2.5'/>
 <path d='M70.8,2265.5 L59,2272.6 L59,2258.4 z' fill='#38bdf8'/>
-<path d='M240,2418 L240,2448' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
-<path d='M240,2452.8 L232.9,2441 L247.1,2441 z' fill='#94a3b8'/>
-<path d='M47,2502 L47,2546.5 L66,2546.5' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
-<path d='M70.8,2546.5 L59,2553.6 L59,2539.4 z' fill='#94a3b8'/>
-<path d='M38,2502 L38,2625.5 L66,2625.5' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M38,2142 L38,2344.5 L66,2344.5' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M38,2142 L38,2344.5 L66,2344.5' fill='none' stroke='#0b1220' stroke-width='2.5'/>
+<path d='M70.8,2344.5 L59,2351.6 L59,2337.4 z' fill='#38bdf8'/>
+<path d='M240,2497 L240,2527' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M240,2531.8 L232.9,2520 L247.1,2520 z' fill='#94a3b8'/>
+<path d='M47,2581 L47,2625.5 L66,2625.5' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
 <path d='M70.8,2625.5 L59,2632.6 L59,2618.4 z' fill='#94a3b8'/>
-<path d='M18,2737 L62,2737' fill='none' stroke='#34d399' stroke-width='2.6'/>
-<path d='M66.8,2737 L55,2744.1 L55,2729.9 z' fill='#34d399'/>
-<path d='M240,2737 L284,2737' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M240,2737 L284,2737' fill='none' stroke='#0b1220' stroke-width='2.5'/>
-<path d='M288.8,2737 L277,2744.1 L277,2729.9 z' fill='#38bdf8'/>
-<path d='M18,2765 L62,2765' fill='none' stroke='#818cf8' stroke-width='2.6' stroke-dasharray='14 8' class='dv'/>
-<path d='M66.8,2765 L55,2772.1 L55,2757.9 z' fill='#818cf8'/>
-<path d='M240,2765 L284,2765' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
-<path d='M288.8,2765 L277,2772.1 L277,2757.9 z' fill='#94a3b8'/>
+<path d='M38,2581 L38,2704.5 L66,2704.5' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M70.8,2704.5 L59,2711.6 L59,2697.4 z' fill='#94a3b8'/>
+<path d='M18,2816 L62,2816' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M66.8,2816 L55,2823.1 L55,2808.9 z' fill='#34d399'/>
+<path d='M240,2816 L284,2816' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M240,2816 L284,2816' fill='none' stroke='#0b1220' stroke-width='2.5'/>
+<path d='M288.8,2816 L277,2823.1 L277,2808.9 z' fill='#38bdf8'/>
+<path d='M18,2844 L62,2844' fill='none' stroke='#818cf8' stroke-width='2.6' stroke-dasharray='14 8' class='dv'/>
+<path d='M66.8,2844 L55,2851.1 L55,2836.9 z' fill='#818cf8'/>
+<path d='M240,2844 L284,2844' fill='none' stroke='#94a3b8' stroke-width='3.2' stroke-dasharray='0.1 6.669' stroke-linecap='round' class='pl'/>
+<path d='M288.8,2844 L277,2851.1 L277,2836.9 z' fill='#94a3b8'/>
 <g class='mv' opacity='0'><set attributeName='opacity' to='1' begin='0s'/>
 <g><circle r='5.2' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/><animateMotion dur='2.0s' begin='-0.00s' repeatCount='indefinite' path='M44,1278 L44,1335'/></g>
 <g><circle r='6.3' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/><animateMotion dur='2.0s' begin='-0.00s' repeatCount='indefinite' path='M240,2058 L240,2088'/></g>
-<g><circle r='6.3' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/><animateMotion dur='2.4s' begin='-0.00s' repeatCount='indefinite' path='M47,2142 L47,2186.5 L66,2186.5'/></g>
-<g><circle r='6.3' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/><animateMotion dur='5.8s' begin='-0.00s' repeatCount='indefinite' path='M38,2142 L38,2265.5 L66,2265.5'/></g>
+<g><circle r='6.3' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/><animateMotion dur='2.1s' begin='-0.00s' repeatCount='indefinite' path='M56,2142 L56,2186.5 L66,2186.5'/></g>
+<g><circle r='6.3' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/><animateMotion dur='5.5s' begin='-0.00s' repeatCount='indefinite' path='M47,2142 L47,2265.5 L66,2265.5'/></g>
+<g><circle r='6.3' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/><animateMotion dur='8.9s' begin='-0.00s' repeatCount='indefinite' path='M38,2142 L38,2344.5 L66,2344.5'/></g>
+<g><circle r='6.3' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/><animateMotion dur='8.9s' begin='-4.43s' repeatCount='indefinite' path='M38,2142 L38,2344.5 L66,2344.5'/></g>
 </g>
 <text x='18' y='40' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='24' fill='#e8eef8' text-anchor='start' font-weight='700'>The engineering ladder and the</text>
 <text x='18' y='70' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='24' fill='#e8eef8' text-anchor='start' font-weight='700'>embedded kit</text>
@@ -165,50 +169,54 @@
 <rect x='18' y='2096' width='444' height='44' rx='12' fill='#18284a' stroke='#fbbf24' stroke-width='2.6'/>
 <text x='31' y='2123.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Ecosystem payment</text>
 <rect x='74' y='2154' width='388' height='65' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
-<text x='87' y='2179' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>80% to the author: USD 2,400</text>
+<text x='87' y='2179' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>outside author: USD 2,400</text>
 <circle cx='93' cy='2199.5' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='93' cy='2199.5' r='2.3' fill='#38bdf8'/>
 <text x='106' y='2205' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>built</text>
 <rect x='74' y='2233' width='388' height='65' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
 <text x='87' y='2258' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>20% to the platform: USD 600</text>
 <circle cx='93' cy='2278.5' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='93' cy='2278.5' r='2.3' fill='#38bdf8'/>
 <text x='106' y='2284' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>built</text>
-<rect x='18' y='2330' width='444' height='86' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='2 4'/>
-<text x='31' y='2355' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>The buyer pays for the kit</text>
-<text x='31' y='2376' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='700'>price not set</text>
-<circle cx='37' cy='2396.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
-<text x='50' y='2402' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
-<circle cx='22' cy='2324' r='15' fill='#0b1220' stroke='#e8eef8' stroke-width='2'/>
-<text x='22' y='2329.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>2</text>
-<rect x='18' y='2456' width='444' height='44' rx='12' fill='#18284a' stroke='#fbbf24' stroke-width='2.6'/>
-<text x='31' y='2483.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Ecosystem payment</text>
-<rect x='74' y='2514' width='388' height='65' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='2 4'/>
-<text x='87' y='2539' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>80% to the seller</text>
-<circle cx='93' cy='2559.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
-<text x='106' y='2565' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<rect x='74' y='2312' width='388' height='65' rx='12' fill='#121e34' stroke='#38bdf8' stroke-width='1.6'/>
+<text x='87' y='2337' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>ASRP’s own course is not split</text>
+<circle cx='93' cy='2357.5' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='93' cy='2357.5' r='2.3' fill='#38bdf8'/>
+<text x='106' y='2363' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>built</text>
+<rect x='18' y='2409' width='444' height='86' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='2 4'/>
+<text x='31' y='2434' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>The buyer pays for the kit</text>
+<text x='31' y='2455' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='700'>price not set</text>
+<circle cx='37' cy='2475.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='50' y='2481' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<circle cx='22' cy='2403' r='15' fill='#0b1220' stroke='#e8eef8' stroke-width='2'/>
+<text x='22' y='2408.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='middle' font-weight='700'>2</text>
+<rect x='18' y='2535' width='444' height='44' rx='12' fill='#18284a' stroke='#fbbf24' stroke-width='2.6'/>
+<text x='31' y='2562.5' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>Ecosystem payment</text>
 <rect x='74' y='2593' width='388' height='65' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='2 4'/>
-<text x='87' y='2618' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>20% to the platform</text>
+<text x='87' y='2618' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>80% to the seller</text>
 <circle cx='93' cy='2638.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
 <text x='106' y='2644' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
-<path d='M18,2690 h444' stroke='#2a3b5e' stroke-width='1'/>
-<text x='18' y='2714' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>The line shows how far a link is built</text>
-<circle cx='82' cy='2736.5' r='6' fill='#34d399'/>
-<text x='95' y='2742' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>running</text>
-<circle cx='304' cy='2736.5' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='304' cy='2736.5' r='2.3' fill='#38bdf8'/>
-<text x='317' y='2742' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>built</text>
-<circle cx='82' cy='2764.5' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M82,2759 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
-<text x='95' y='2770' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#818cf8' text-anchor='start' font-weight='700'>in development</text>
-<circle cx='304' cy='2764.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
-<text x='317' y='2770' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
-<text x='18' y='2804' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>What travels</text>
-<g transform='translate(26,2824.5)'><circle r='4.8' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
-<text x='39' y='2830' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>person</text>
-<g transform='translate(248,2824.5)'><circle r='5.8' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/></g>
-<text x='261' y='2830' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>money</text>
-<g transform='translate(26,2850.5)'><path d='M-4.6,-4.6 h9.2 v9.2 h-9.2 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
-<text x='39' y='2856' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>item or material</text>
-<rect x='18' y='2867.5' width='34' height='22' rx='6' fill='#18284a' stroke='#fbbf24' stroke-width='2.4'/>
-<g transform='translate(35,2878.5)'><circle r='5.8' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/></g>
-<text x='64' y='2884' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>money is taken here</text>
-<text x='18' y='2910' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>Shapes move only along running and built lines. No</text>
-<text x='18' y='2931' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>amount here is bank-confirmed.</text>
+<rect x='74' y='2672' width='388' height='65' rx='12' fill='#121e34' stroke='#94a3b8' stroke-width='1.6' stroke-dasharray='2 4'/>
+<text x='87' y='2697' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>20% to the platform</text>
+<circle cx='93' cy='2717.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='106' y='2723' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<path d='M18,2769 h444' stroke='#2a3b5e' stroke-width='1'/>
+<text x='18' y='2793' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>The line shows how far a link is built</text>
+<circle cx='82' cy='2815.5' r='6' fill='#34d399'/>
+<text x='95' y='2821' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#34d399' text-anchor='start' font-weight='700'>running</text>
+<circle cx='304' cy='2815.5' r='5.5' fill='none' stroke='#38bdf8' stroke-width='1.8'/><circle cx='304' cy='2815.5' r='2.3' fill='#38bdf8'/>
+<text x='317' y='2821' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#38bdf8' text-anchor='start' font-weight='700'>built</text>
+<circle cx='82' cy='2843.5' r='5.5' fill='none' stroke='#818cf8' stroke-width='1.8'/><path d='M82,2838 a5.5,5.5 0 0 0 0,11z' fill='#818cf8'/>
+<text x='95' y='2849' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#818cf8' text-anchor='start' font-weight='700'>in development</text>
+<circle cx='304' cy='2843.5' r='5.5' fill='none' stroke='#94a3b8' stroke-width='1.8' stroke-dasharray='2 2.3'/>
+<text x='317' y='2849' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#94a3b8' text-anchor='start' font-weight='700'>planned</text>
+<text x='18' y='2883' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#e8eef8' text-anchor='start' font-weight='700'>What travels</text>
+<g transform='translate(26,2903.5)'><circle r='4.8' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='39' y='2909' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>person</text>
+<g transform='translate(248,2903.5)'><circle r='5.8' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='261' y='2909' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>money</text>
+<g transform='translate(26,2929.5)'><path d='M-4.6,-4.6 h9.2 v9.2 h-9.2 z' fill='#e8eef8' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='39' y='2935' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>item or material</text>
+<rect x='18' y='2946.5' width='34' height='22' rx='6' fill='#18284a' stroke='#fbbf24' stroke-width='2.4'/>
+<g transform='translate(35,2957.5)'><circle r='5.8' fill='#fbbf24' stroke='#0b1220' stroke-width='1.4'/></g>
+<text x='64' y='2963' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>money is taken here</text>
+<text x='18' y='2989' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>Shapes move only along running and built lines. No</text>
+<text x='18' y='3010' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='16' fill='#a5b4ce' text-anchor='start' font-weight='400'>amount here is bank-confirmed.</text>
 </svg>

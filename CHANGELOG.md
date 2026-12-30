@@ -7,8 +7,14 @@
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
 - “Research and patents”: all 14 studies are shown as tiles in eight families (an icon, the question, the state, a link to the
-  passport, the open repository and our page). The block “How results change what we build” is removed: the one change that
-  has taken place (blind scores only) is described in the block on testing hypotheses. The anchor is kept.
+  passport, the open repository and our page). The blocks “How results change what we build”, “Who might use the
+  results”, “What we have published and what we are working on” and “How we test hypotheses and publish results” are removed;
+  their anchors are kept, and a direct link to the register of publications stands above the tiles.
+- The 80/20 split is shown as the rule for an outside author or seller: the revenue of ASRP’s own courses and goods is not
+  shared with an author (“Roles”, “Contours and roads” with the figures of the six roads, “Goods and crowdfunding”, “How ASRP
+  earns”). On the cover of “Roles” the author’s share carries the stage “built”: sales by outside authors are not open yet.
+- Plants: the separate Plants Study plan is told apart from the agricultural study with its pilot materials (“Ecosystem”,
+  “Chains”, “Research and IP”). The FBHFS page links to the DAAT project.
 - The English “Roadmap” and “At a glance” gained the blocks that stood only in the Russian version; three links are evened out.
 - The sales page is called “ASRP products and services”. Its cover shows all 38 items by stage (running, built, in
   development, planned) instead of four chosen ones; the count line is written by the builder from the data.

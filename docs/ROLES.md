@@ -11,7 +11,7 @@
 
 *A coat rack and a mirror. On the hooks are a beret, a helmet, a graduate's cap and a journalist's hat, and the last hook is waiting for you.*
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-roles-mobile.en.svg"><img src="assets/sections/facts-roles.en.svg" width="100%" alt="In short. Author: 80% of each sale (running); Student: a course, a diploma (running); Dreamer: a diary in the bot (running); Journalist: 1,274 facts (running)"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-roles-mobile.en.svg"><img src="assets/sections/facts-roles.en.svg" width="100%" alt="In short. Author: 80% of each sale (built); Student: a course, a diploma (running); Dreamer: a diary in the bot (running); Journalist: 1,274 facts (running)"></picture>
 
 **On this page:** [Investor](#investor) · [Partner or advertiser](#partner-or-advertiser) · [Author](#author) · [Employee](#employee) · [Student](#student) · [After the diploma: roles that grow from the school](#after-the-diploma-roles-that-grow-from-the-school) · [Buyer](#buyer) · [Patron](#patron) · [Journalist or outside researcher](#journalist-or-outside-researcher) · [What is not offered here](#what-is-not-offered-here) · [Where next](#where-next)
 
@@ -89,7 +89,7 @@ For researchers, journalists, course authors and artists.
 
 - **Place in the ecosystem.** Your work brings attention, and it is also what the points of sale offer.
 - **Stage today.** Publishing in the journal and the media, and support pages for authors, are running. Paid reading and art sales are built. You apply for accreditation once for all products; intake of new applications is in development.
-- **Money.** From a sale, 80% is yours and 20% goes to the platform: for a USD 3,000 course, USD 2,400 and USD 600. Staff record payouts; automatic payouts are planned. A fee for publishing in the journal is planned; its amount is not set.
+- **Money.** Under our model the author receives 80% of each sale and the platform 20%: for a USD 3,000 course, USD 2,400 and USD 600. Sales by outside authors are built but not yet open. Staff record payouts; automatic payouts are planned. A fee for publishing in the journal is planned; its amount is not set.
 - **Read next.** [ASRP.science journal](PRODUCT_JOURNAL.md), [ASRP.media](PRODUCT_MEDIA.md), [ASRP.art](PRODUCT_ART.md); for courses, [the school](SCHOOL.md).
 
 There are three forms of access to the products:
@@ -117,7 +117,7 @@ The three forms of access above are the same for staff, and AION is the one made
 
 - **Place in the ecosystem.** The school is a point of sale; your fee goes through ecosystem payment.
 - **Stage today.** The school is running: 14 courses are on sale, and complete courses have already been sold (owner-stated, not verified). Four have a ready programme; for the other ten the programme is being written and published in versions. The research tariff, a discount for optional consent to anonymised data use, is in development. After a course the school accredits you and issues a diploma; its serial number is planned.
-- **Money.** Published prices run from USD 1,480 to 9,990 per course: 80% to the author, 20% to the platform.
+- **Money.** Published prices run from USD 1,480 to 9,990 per course. The split of 80% to the author and 20% to the platform applies to courses by outside authors; ASRP's own courses are not split this way.
 - **Read next.** [Arcanum12th school](SCHOOL.md), including 68 free texts; the next section, on the roles after the diploma; [What already works together](CHAINS.md).
 
 ## After the diploma: roles that grow from the school
@@ -152,9 +152,9 @@ Three more things must come first: a serial number on the diploma, a crystal cer
 ### Teacher or mentor
 
 - **What you do.** Come back to the school: help with homework, give lectures, lead a group or write a course of your own.
-- **What you get.** For your own course, 80% of each sale, as any author. Pay for mentors is not set.
+- **What you get.** For your own course, under our model, 80% of each sale, as for any author; sales by outside authors are not open yet. Pay for mentors is not set.
 - **Stage today.** Curators already support the groups. A programme that turns graduates into mentors is planned.
-- **Where to start.** The course you would like to help with, then an author's application on [asrp.tech](TECH_BACKBONE.md).
+- **Where to start.** The course you would like to help with, then an author's application on [asrp.tech](TECH_BACKBONE.md). The intake of new applications is still in development; until it opens, write to us at `info@asrp.tech`.
 
 ### Researcher or study participant
 
@@ -190,7 +190,7 @@ UAP stands for unidentified anomalous phenomena.
 
 - **Place in the ecosystem.** Points of sale: goods, art and paid reading.
 - **Stage today.** Art sales and paid reading are built. The shop is in development. Delivery is handled with DHL (owner-stated, not verified); delivery, stock and returns inside ecosystem payment are in development. Crowdfunding is planned, starting with the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) on 12 January 2027. A discount on a school course for the buyer of a crystal is planned too: it is how a buyer can become an operator.
-- **Money.** The DAAT crystal has a published price of USD 3,500; prices of the other goods are not set. When you sell your own goods or works, 80% goes to you and 20% to the platform. The commission is not added to your price.
+- **Money.** The DAAT crystal has a published price of USD 3,500; prices of the other goods are not set. Under our model, from a sale of your own goods or works 80% goes to you and 20% to the platform; sales by outside authors and sellers are not open yet. The commission is not added to your price.
 - **Read next.** [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md), [ASRP.art](PRODUCT_ART.md).
 
 ## Patron
