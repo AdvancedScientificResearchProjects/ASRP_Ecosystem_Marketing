@@ -117,16 +117,21 @@ def sc_research(c):
     g += f"<path d='M246 68V54' stroke='{c}' stroke-width='3' stroke-dasharray='1 6' stroke-linecap='round'/>" + sign(246, 30, "globe", c, 20, 0)
     return g + "<circle cx='372' cy='204' r='23' fill='#e11d48' stroke='#0b1220' stroke-width='3'/><path d='M363 195l18 18M381 195l-18 18' stroke='#fff' stroke-width='5' stroke-linecap='round'/>"
 def sc_school(c):
-    """The same dream twice: a researcher's record with a question, then a student's task that a mentor has checked."""
-    ln = lambda d, col, w=5: f"<path d='{d}' fill='none' stroke='{col}' stroke-width='{w}' stroke-linecap='round' stroke-linejoin='round'/>"
-    g = "<rect x='-400' y='226' width='1000' height='30' fill='#121e34'/><rect x='14' y='14' width='122' height='112' rx='9' fill='#18284a' stroke='#34d399' stroke-width='3'/>" + whale(24, 26, .33) + li("question", 118, 42, 30, "#fff", 3.4) + ln("M28 86h92M28 104h62", "#818cf8")
-    g += "<circle cx='22' cy='122' r='19' fill='#121e34' stroke='#34d399' stroke-width='2.500'/>" + li("flask", 22, 122, 24, "#fff", 2.4) + ln("M150 66h34m-10-10l10 10-10 10", c, 4)
-    g += "<rect x='200' y='14' width='136' height='112' rx='5' fill='#e8eef8'/>" + whale(212, 22, .3) + "<path d='M292 32h32M292 44h22' stroke='#94a3b8' stroke-width='4' stroke-linecap='round'/>"
-    for y, w in ((72, 78), (90, 60), (108, 70)): g += f"<rect x='213' y='{y-6}' width='12' height='12' rx='2' fill='none' stroke='#5b4bd0' stroke-width='2.400'/>" + ln(f"M236 {y}h{w}", "#64748b", 4)
-    g += ln("M215 72l4 4 8-10M215 90l4 4 8-10M215 108l4 4 8-10", "#16a34a", 3.4) + "<circle cx='336' cy='112' r='21' fill='#16a34a' stroke='#0b1220' stroke-width='3'/>" + ln("M326 112l7 8 13-15", "#fff", 4.4)
-    g += person(76, 227, "#34d399", 1.12) + ln("M88 176L108 138", "#fcd9bd", 7)
-    g += person(232, 227, "#38bdf8", 1.12, "#7a4a24") + ln("M244 178L268 160", "#fcd9bd", 7) + "<path d='M258 176l26-34 8 6-26 34z' fill='#fbbf24'/><path d='M284 142l8 6 4-14z' fill='#fcd9bd'/><path d='M293 139l3-5-2.500 1z' fill='#18284a'/><path d='M258 176l8 6-5 7-8-6z' fill='#f472b6'/>"
-    return g + person(362, 227, c, 1.12) + ln("M350 176L340 142", "#fcd9bd", 7)
+    """What the courses rest on: a dream diary with a table of observations (the 2023 paper) and an engineering bench (drivers, tracing, injected faults); both lead to a course."""
+    ln = lambda d, col, w=4: f"<path d='{d}' fill='none' stroke='{col}' stroke-width='{w}' stroke-linecap='round' stroke-linejoin='round'/>"
+    g = "<rect x='-400' y='226' width='1000' height='30' fill='#121e34'/>"
+    g += "<rect x='8' y='30' width='140' height='118' rx='9' fill='#18284a' stroke='#34d399' stroke-width='3'/>" + "<path transform='translate(17 41) scale(.54)' d='M31 8a17 17 0 1 0 9 24A14 14 0 0 1 31 8z' fill='none' stroke='#fde68a' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round'/>" + ln("M52 48h80M52 62h56", "#a5b4ce")
+    g += "<rect x='22' y='80' width='112' height='56' rx='4' fill='#0b1220' stroke='#64748b' stroke-width='2'/>" + ln("M22 98h112M22 117h112M60 80v56M97 80v56", "#64748b", 2)
+    g += ln("M34 108l5 5 9-11M72 127l5 5 9-11M109 108l5 5 9-11", "#34d399", 3)
+    g += "<rect x='252' y='30' width='140' height='118' rx='9' fill='#18284a' stroke='#38bdf8' stroke-width='3'/><rect x='274' y='46' width='44' height='36' rx='4' fill='#0b1220' stroke='#e8eef8' stroke-width='2.400'/>"
+    g += ln("M266 54h8M266 64h8M266 74h8M318 54h8M318 64h8M318 74h8", "#e8eef8", 2.4) + ln("M326 64h22v-14h28", "#38bdf8", 3) + "<circle cx='376' cy='50' r='4' fill='#38bdf8'/>"
+    g += ln("M264 122h22v-18h20v18h18", "#34d399", 3) + ln("M324 122l8-26 8 26", "#f87171", 3) + ln("M340 122h20v-18h18", "#34d399", 3)
+    g += f"<circle cx='200' cy='88' r='30' fill='#121e34' stroke='{c}' stroke-width='3'/>" + li("cap", 200, 88, 36, "#fff", 2.6)
+    g += ln("M154 88h10m-6-6l6 6-6 6", c, 3.4) + ln("M246 88h-10m6-6l-6 6 6 6", c, 3.4)
+    for x, a, b in ((78, L("Дневник и таблица", "Diary and table"), L("статья 2023 года", "the 2023 paper")), (200, L("Курс", "A course"), ""), (322, L("Драйверы, отказы", "Drivers, faults"), L("инженерная практика", "engineering practice"))):
+        g += T(x, 174, a, 16, "#fff", 700, "middle") + (T(x, 194, b, 14.5, SUB, a="middle") if b else "")
+    return g
+
 def sc_art(c):
     """One wave three times: measured on a person (solid); whether a painting or a crystal keeps it and a viewer feels it is an open question (dotted)."""
     wv = lambda x, y, k, col, w, d="": f"<path transform='translate({x} {y}) scale({k})' d='M0 0h10l7-13 11 26 11-32 11 32 8-13h12' fill='none' stroke='{col}' stroke-width='{w/k:.1f}' stroke-dasharray='{d}' stroke-linecap='round' stroke-linejoin='round'/>"

@@ -2057,10 +2057,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/open-roles-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-roles.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-roles.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-school-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-school-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-school.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-school.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-school-mobile.en.svg` | PASS | `0 0 358 318` | 8 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/open-school-mobile.ru.svg` | PASS | `0 0 358 318` | 8 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/open-school.en.svg` | PASS | `0 0 766 262` | 8 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/open-school.ru.svg` | PASS | `0 0 766 262` | 8 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/open-status-today-mobile.en.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-status-today-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-status-today.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |

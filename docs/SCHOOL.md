@@ -15,7 +15,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-page-school-mobile.en.svg"><img src="assets/sections/facts-page-school.en.svg" width="100%" alt="In short. 14 courses: on sale (running); A diploma: and accreditation (running); 80%: to the author; 68 texts: free to read (running)"></picture>
 
-**On this page:** [Three streams](#three-streams) · [All courses](#all-courses) · [Each course is a small wheel](#each-course-is-a-small-wheel) · [How a course runs](#how-a-course-runs) · [What a graduate becomes](#what-a-graduate-becomes) · [How authors make courses](#how-authors-make-courses) · [What the school does not promise](#what-the-school-does-not-promise) · [Free school texts](#free-school-texts) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
+**On this page:** [Three streams](#three-streams) · [All courses](#all-courses) · [Each course is a small wheel](#each-course-is-a-small-wheel) · [How a course runs](#how-a-course-runs) · [A graduate's professional development](#a-graduates-professional-development) · [How authors make courses](#how-authors-make-courses) · [What the school does not promise](#what-the-school-does-not-promise) · [Free school texts](#free-school-texts) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -109,7 +109,8 @@ Lucid dreams have come furthest: [a paper](https://doi.org/10.15761/JBN.1000134)
 
 **The research tariff** is in development and cannot be chosen yet. It will be the same course at a discount, in exchange for consent to the use of anonymised data in research. It is optional, meant only for people aged 18 or over, and consent can be withdrawn.
 
-## What a graduate becomes
+<a name="what-a-graduate-becomes"></a>
+## A graduate's professional development
 
 The school's rule is the same for every course. **A person passes a course, ASRP accredits them and issues a diploma, and the accreditation opens the way to a role**. The diploma has no serial number yet; the number is planned. This is how a reader becomes part of the ecosystem: first an account, then a course, then a diploma, then work with a share or a reward of its own.
 

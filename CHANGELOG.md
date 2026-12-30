@@ -6,6 +6,11 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- “School”: the cover shows what the courses rest on, a diary and a table of observations from the 2023 paper and engineering
+  practice; a student's road starts with a lecture, an article or a meeting, with an example from an article on TRON to the
+  embedded systems course; the author's 80% share is named as the model for future sales. The block “What you can become” is now
+  “Professional development and taking part in ASRP projects”: further study, taking part today, and roles with a separate
+  selection whose intake is not open yet.
 - The opening of the research section and its questions are written for a colleague from a neighbouring discipline: no everyday
   illustrations, testable wordings. The headings of the blocks with limits name their subject: “The limits of the model”,
   “How we describe the goods”, “GFS today: what is built and where the limits are”.

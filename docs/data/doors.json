@@ -1921,7 +1921,7 @@
     "next": "door:gms",
     "ru": {
      "head": [
-      "Кем вы можете стать",
+      "Ваша роль",
       "в проектах ASRP."
      ],
      "sub": "16 ролей и что для них нужно",
@@ -1930,7 +1930,7 @@
     },
     "en": {
      "head": [
-      "Who you can become",
+      "Your role",
       "in ASRP projects."
      ],
      "sub": "16 roles and what they take",

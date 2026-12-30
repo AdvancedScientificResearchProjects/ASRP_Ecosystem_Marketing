@@ -6,17 +6,17 @@
 
 Arcanum12th is ASRP's online school. Fourteen courses are on sale: microelectronics, robotics, lucid dreaming, Tarot, breathing. The programme is finished for four; for the other ten it is being written and comes out in versions. People come here from the videos, articles and studies of ASRP when they want to try things themselves. A graduate gets a diploma and can take part in other ASRP projects.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-school-mobile.en.svg"><img src="../assets/sections/open-school.en.svg" width="100%" alt="On the left a researcher shows a record of a whale dream with a question. On the right the same whale is on a task sheet: a student works on it with a pencil, and a mentor gives it a green mark."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-school-mobile.en.svg"><img src="../assets/sections/open-school.en.svg" width="100%" alt="On the left a page of a dream diary and a table of observations: the method of our 2023 paper is taught on the course on lucid dreaming. On the right a chip and a signal with a marked fault: the engineering courses rest on practice, from drivers to fault injection. Both lines lead to a course."></picture>
 
-*On the left a researcher shows a record of a whale dream with a question. On the right the same whale is on a task sheet: a student works on it with a pencil, and a mentor gives it a green mark.*
+*On the left a page of a dream diary and a table of observations: the method of our 2023 paper is taught on the course on lucid dreaming. On the right a chip and a signal with a marked fault: the engineering courses rest on practice, from drivers to fault injection. Both lines lead to a course.*
 
-**On this page:** [A student's road](#a-students-road) · [Why we have a school](#why-we-have-a-school) · [Six roads: where a course leads](#six-roads-where-a-course-leads) · [What is taught here](#what-is-taught-here) · [What you can become](#what-you-can-become) · [What the school takes and what it gives](#what-the-school-takes-and-what-it-gives) · [Try it for free](#try-it-for-free) · [Where next](#where-next)
+**On this page:** [A student's road](#a-students-road) · [Why we have a school](#why-we-have-a-school) · [Six roads: where a course leads](#six-roads-where-a-course-leads) · [What is taught here](#what-is-taught-here) · [Professional development and taking part in ASRP projects](#professional-development-and-taking-part-in-asrp-projects) · [What the school takes and what it gives](#what-the-school-takes-and-what-it-gives) · [Try it for free](#try-it-for-free) · [Where next](#where-next)
 
 ## A student's road
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-school-mobile.en.svg"><img src="../assets/sections/story-school.en.svg" width="100%" alt="A person comes from a video, an article, a study, the dream diary or a free lesson, decides to try, picks a course, studies, gets a diploma and goes on"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-school-mobile.en.svg"><img src="../assets/sections/story-school.en.svg" width="100%" alt="A person comes from a lecture, an article, a study, a meeting or the school site, decides to try, picks a course, studies, gets a diploma and goes on"></picture>
 
-**First, something catches a person's interest.** They saw [a short video](../MEDIA_AND_CHANNELS.md), read an interview on [ASRP.media](../PRODUCT_MEDIA.md) or found a study on [ASRP.science](../PRODUCT_JOURNAL.md). Some open the school's site straight away.
+**First a lecture, an article or a meeting.** A person heard [a lecture of the school](https://www.youtube.com/@Arcanum12th), read an article in [the school's open archive](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents) or an interview on [ASRP.media](../PRODUCT_MEDIA.md), found a study on [ASRP.science](../PRODUCT_JOURNAL.md). Webinars and meetings, when they are held, are announced in [our channels](../MEDIA_AND_CHANNELS.md); they have no standing timetable. An example of such a road: [an article on the Japanese TRON system](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/main/documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya) (in Russian) in the school's archive, and in the course [Embedded Systems Programming](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md) TRON/T-Kernel is compared with other real-time operating systems.
 
 **Then they try for free.** Course pages carry short teaching videos, the open archive holds the school's texts, and the bot keeps a dream diary. It shows whether this is for you before you pay.
 
@@ -34,7 +34,7 @@ The school does five jobs at once:
 - **It teaches methods that go through research.** The school already ran a course on dreams in 2020. In 2023 the method was described in a paper, and today's course relies on it.
 - **It gives material back to research.** A student keeps a dream diary and practises; by plan, with consent, anonymised records will go into studies. Students' records have not been passed to research yet. The [paper](https://doi.org/10.66082/asrp-2026-003) attributes the 2026 yeast experiment to the school, but it was carried out by ASRP founder Valeria Ovseannicova.
 - **It prepares people for the other projects.** Experts for ASRP.art, operators for the crystal, engineers for the devices.
-- **It earns.** Of an outside author's course 80% goes to the author and 20% to ASRP.
+- **It earns.** Today the school sells its own courses. For future courses by outside authors, under our model 80% will be due to the author and 20% to ASRP; sales by authors are built but not yet open.
 
 ## Six roads: where a course leads
 
@@ -62,7 +62,7 @@ Five courses at 3,000 dollars each, every one resting on the one before: microel
 
 <a href="../PRODUCT_LINES.md#the-authors-road"><img align="left" width="84" src="../assets/sections/tile-ex-author.svg" alt="The author&#x27;s road"></a>
 **[The author's road](../PRODUCT_LINES.md#the-authors-road)** · built<br>
-Someone who wants to teach or write submits one application, and the school, the journal and the media outlet all accept it. One can write in a web panel or with one's own AI assistant; a person always publishes. The author receives 80% of every sale.<br clear="left">
+Someone who wants to teach or write submits one application, and the school, the journal and the media outlet all accept it. One can write in a web panel or with one's own AI assistant; a person always publishes. When sales by authors open, under our model 80% of every sale will be due to the author.<br clear="left">
 
 Along each road links to fitting objects are planned: the dream course leads to the diary and the crystal, the breathing course to Inspira-X, the bodybuilding course to nutrition. All the roads, with prices and missing steps, are on the page [From a course to a product and a role](../PRODUCT_LINES.md).
 
@@ -76,23 +76,22 @@ Along each road links to fitting objects are planned: the dream course leads to 
 **[All courses and prices](../SCHOOL.md)** · running<br>
 Courses cost from 1,480 to 9,990 dollars. The [open catalogue](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog) says what each course teaches, and you can enrol on the [school's site](https://arcanum12th.education).<br clear="left">
 
-## What you can become
+<a name="what-you-can-become"></a>
 
-After a course you can stay and take part in ASRP projects. Some doors are open today, others are still being built. Every role has its own rules, and a diploma alone is not enough.
+## Professional development and taking part in ASRP projects
 
-**Today**
+After a course there are three ways on. They are not equally open, and a diploma alone is not enough for a role in a project: every role has its own selection.
 
-- **Dream contributor.** Keeps a dream diary in the bot. Later, as planned, a dream confirmed by an event will earn a reward. This is how the school meets the [consciousness economy](GMS_AND_GFS.md).
+**Continue studying.** Take the next course. The engineering courses form a ladder, and the Tarot course is followed by Extrasensory Perception.
+
+**Take part today.** Keep a dream diary in the school's bot. A reward for a dream confirmed by an event is still planned. This is how the school meets the [consciousness economy](GMS_AND_GFS.md).
+
+**Roles with a separate selection.** Intake for them is not open yet.
+
 - **Author.** Publishes papers, paintings or a course of their own. Publications already come out; intake of new authors is in development. When sales by authors open, under our model 80% of every sale will be due to the author.
-
-**Soon**
-
 - **ASRP.art expert.** Three experts, independently of one another, check a work's documents before it goes on sale. The role is built; intake of applications is in development.
-
-**Planned**
-
-- **Certified operator.** Checks DAAT crystals before sale and receives a share of it.
-- **UAP engineer.** Works in research projects.
+- **Certified operator.** Planned. Checks DAAT crystals before sale and receives a share of it.
+- **UAP engineer.** Planned. Works in research projects.
 
 <a href="../ROLES.md"><img align="left" width="84" src="../assets/sections/tile-roles.svg" alt="Find your role"></a>
 **[Find your role](../ROLES.md)**<br>

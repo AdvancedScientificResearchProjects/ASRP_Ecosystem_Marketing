@@ -442,17 +442,17 @@ The four projects below have a page of their own in this repository. Two of them
  e("rip", "~seal", "RESEARCH_AND_IP#исследования-и-патентные-заявки~research-and-patent-applications", "Номера и стадии заявок", "Numbers and stages", None, f"Каждая заявка с номером, стадией и датой, авторские права в США и связь заявок с исследованиями и товарами. Отдельный реестр ведёт [Патентный хаб]({GH}ASRP_Patents_Hub).", f"Every application with its number, stage and date, the US copyrights, and how the applications relate to studies and products. The [Patents Hub]({GH}ASRP_Patents_Hub) keeps the registry."),
 ])
 
-P["school"] = dict(file="SCHOOL", col="#fbbf24", t=("Школа", "School"), head=(('Учим тому, что сами', 'исследуем и строим.'), ('We teach what we', 'study and build.')), sub=('14 курсов и диплом', '14 courses and a diploma'),
- desc=("Слева исследователь показывает запись сна с китом и вопрос к ней. Справа тот же кит стоит на листе с заданием: ученик выполняет его карандашом, а наставник ставит зелёную отметку.", "On the left a researcher shows a record of a whale dream with a question. On the right the same whale is on a task sheet: a student works on it with a pencil, and a mentor gives it a green mark."),
+P["school"] = dict(file="SCHOOL", col="#fbbf24", t=("Школа", "School"), head=(('В основе курсов —', 'исследования и практика'), ('Courses built on', 'research and practice')), sub=('14 курсов Arcanum12th', '14 Arcanum12th courses'),
+ desc=("Слева страница дневника сновидений и таблица наблюдений: метод из нашей статьи 2023 года преподаётся на курсе об осознанных сновидениях. Справа микросхема и сигнал с отмеченным сбоем: инженерные курсы построены на практике, от драйверов до проверки отказов. Обе линии ведут к курсу.", "On the left a page of a dream diary and a table of observations: the method of our 2023 paper is taught on the course on lucid dreaming. On the right a chip and a signal with a marked fault: the engineering courses rest on practice, from drivers to fault injection. Both lines lead to a course."),
  lead=("Arcanum12th — онлайн-школа ASRP. В продаже 14 курсов: микроэлектроника, робототехника, осознанные сновидения, Таро, дыхание. Программа готова у четырёх, у остальных десяти она пишется и выходит версиями. Сюда приходят из видео, статей и исследований ASRP, когда хочется не только прочитать, но и попробовать самому. Выпускник получает диплом и может участвовать в других проектах ASRP.",
        "Arcanum12th is ASRP's online school. Fourteen courses are on sale: microelectronics, robotics, lucid dreaming, Tarot, breathing. The programme is finished for four; for the other ten it is being written and comes out in versions. People come here from the videos, articles and studies of ASRP when they want to try things themselves. A graduate gets a diploma and can take part in other ASRP projects."),
  body=[
  h("Как проходит путь ученика", "A student's road"),
- road("school", "Человек приходит из видео, статьи, исследования, дневника снов или бесплатного урока, решает попробовать, выбирает курс, учится, получает диплом и идёт дальше", "A person comes from a video, an article, a study, the dream diary or a free lesson, decides to try, picks a course, studies, gets a diploma and goes on",
-   (("play", ("Посмотрел видео", "YouTube, TikTok"), ("Watched a video", "YouTube, TikTok")), ("page", ("Прочитал статью", "в ASRP.media"), ("Read an article", "on ASRP.media")), ("flask", ("Нашёл исследование", "в ASRP.science"), ("Found a study", "on ASRP.science")), ("moon", ("Записал сон", "в боте школы"), ("Wrote down a dream", "in the school's bot")), ("cap", ("Открыл сайт школы", "видео и тексты"), ("Opened the school site", "videos and texts"))),
+ road("school", "Человек приходит с лекции, из статьи, исследования, со встречи или с сайта школы, решает попробовать, выбирает курс, учится, получает диплом и идёт дальше", "A person comes from a lecture, an article, a study, a meeting or the school site, decides to try, picks a course, studies, gets a diploma and goes on",
+   (("play", ("Послушал лекцию", "канал школы"), ("Heard a lecture", "the school's channel")), ("page", ("Прочитал статью", "архив школы, СМИ"), ("Read an article", "school archive, media")), ("flask", ("Нашёл исследование", "в ASRP.science"), ("Found a study", "on ASRP.science")), ("chat", ("Пришёл на встречу", "вебинар, по анонсу"), ("Came to a meeting", "a webinar, when announced")), ("cap", ("Открыл сайт школы", "видео и тексты"), ("Opened the school site", "videos and texts"))),
    ("bulb", ("Хочу", "попробовать"), ("I want", "to try")),
    (("door", ("Выбирает курс", "и поток, то есть группу"), ("Picks a course", "and a group to join")), ("play", ("Смотрит уроки", "в своём темпе"), ("Watches lessons", "at their own pace")), ("pencil", ("Делает задания", "наставник проверяет"), ("Does homework", "a mentor checks it")), ("medal", ("Получает диплом", "и аккредитацию ASRP"), ("Gets a diploma", "and ASRP accreditation")), ("key", ("Идёт дальше", "новый курс или проект"), ("Goes on", "a new course or a project")))),
- p("""**Сначала человеку что-то показалось интересным.** Он увидел {MEDIA_AND_CHANNELS|короткое видео}, прочитал интервью в {PRODUCT_MEDIA|ASRP.media} или нашёл исследование в {PRODUCT_JOURNAL|ASRP.science}. Кто-то сразу открыл сайт школы.
+ p("""**Сначала лекция, статья или встреча.** Человек послушал {https://www.youtube.com/@Arcanum12th|лекцию школы}, прочитал статью в {https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents|открытом архиве школы} или интервью в {PRODUCT_MEDIA|ASRP.media}, нашёл исследование в {PRODUCT_JOURNAL|ASRP.science}. О вебинарах и встречах, когда они проводятся, мы объявляем в {MEDIA_AND_CHANNELS|своих каналах}; постоянного расписания у них нет. Пример такого пути: {https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/main/documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya|статья о японской системе TRON} в архиве школы, а в курсе {https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.ru.md~https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md|«Программирование встроенных систем»~Embedded Systems Programming} TRON/T-Kernel сравнивают с другими операционными системами реального времени.
 
 **Потом он пробует бесплатно.** На страницах курсов есть короткие учебные видео, в открытом архиве лежат тексты школы, а в боте можно вести дневник снов. Так видно, твоё это или нет, ещё до оплаты.
 
@@ -461,7 +461,7 @@ P["school"] = dict(file="SCHOOL", col="#fbbf24", t=("Школа", "School"), hea
 **Учёба идёт в своём темпе.** Это видеоуроки, практика и домашние задания. Наставник проверяет работу и пишет, что исправить, и сдать её можно ещё раз. Заниматься можно и в Telegram.
 
 **В конце мы аккредитуем ученика и выдаём диплом.** Это наш собственный документ. Дальше можно взять следующий курс или найти себе дело в проектах ASRP.""",
-   """**First, something catches a person's interest.** They saw {MEDIA_AND_CHANNELS|a short video}, read an interview on {PRODUCT_MEDIA|ASRP.media} or found a study on {PRODUCT_JOURNAL|ASRP.science}. Some open the school's site straight away.
+   """**First a lecture, an article or a meeting.** A person heard {https://www.youtube.com/@Arcanum12th|a lecture of the school}, read an article in {https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents|the school's open archive} or an interview on {PRODUCT_MEDIA|ASRP.media}, found a study on {PRODUCT_JOURNAL|ASRP.science}. Webinars and meetings, when they are held, are announced in {MEDIA_AND_CHANNELS|our channels}; they have no standing timetable. An example of such a road: {https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/tree/main/documents/tron-yaponiya-1980-e-rozhdenie-os-operedivshey-svoe-vremya|an article on the Japanese TRON system} (in Russian) in the school's archive, and in the course {https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.ru.md~https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog/blob/main/docs/courses/embedded-systems.md|«Программирование встроенных систем»~Embedded Systems Programming} TRON/T-Kernel is compared with other real-time operating systems.
 
 **Then they try for free.** Course pages carry short teaching videos, the open archive holds the school's texts, and the bot keeps a dream diary. It shows whether this is for you before you pay.
 
@@ -477,14 +477,14 @@ P["school"] = dict(file="SCHOOL", col="#fbbf24", t=("Школа", "School"), hea
 - **Учит методам, которые проходят через исследования.** Курс о снах школа вела уже в 2020 году. В 2023 году метод описали в статье, и сегодняшний курс опирается на неё.
 - **Возвращает исследованиям материал.** Ученик ведёт дневник снов и делает практику; по плану с его согласия обезличенные записи пойдут в исследования. Записи учеников в исследования пока не передавали. Опыт с дрожжами 2026 года в {https://doi.org/10.66082/asrp-2026-003|статье} отнесён к школе, но провела его основатель ASRP Валерия Овсянникова.
 - **Готовит людей для других проектов.** Экспертов для ASRP.art, операторов для кристалла, инженеров для приборов.
-- **Зарабатывает.** С авторского курса 80 % получает автор, 20 % ASRP.""",
+- **Зарабатывает.** Сегодня школа продаёт собственные курсы. Для будущих авторских курсов по нашей модели 80 % будет причитаться автору, 20 % ASRP; продажи авторов построены, но ещё не открыты.""",
    """The school does five jobs at once:
 
 - **It gives research its questions.** The school is older than the published research: its first courses ran in 2020, and the first paper came out in 2023. Its texts of that year already speak of an object meant to act measurably on a person, a specially grown crystal and numbered channels. The school set these out as teaching. Similar ideas also appear in ASRP's later research. There is no confirmation yet.
 - **It teaches methods that go through research.** The school already ran a course on dreams in 2020. In 2023 the method was described in a paper, and today's course relies on it.
 - **It gives material back to research.** A student keeps a dream diary and practises; by plan, with consent, anonymised records will go into studies. Students' records have not been passed to research yet. The {https://doi.org/10.66082/asrp-2026-003|paper} attributes the 2026 yeast experiment to the school, but it was carried out by ASRP founder Valeria Ovseannicova.
 - **It prepares people for the other projects.** Experts for ASRP.art, operators for the crystal, engineers for the devices.
-- **It earns.** Of an outside author's course 80% goes to the author and 20% to ASRP."""),
+- **It earns.** Today the school sells its own courses. For future courses by outside authors, under our model 80% will be due to the author and 20% to ASRP; sales by authors are built but not yet open."""),
  h("Шесть дорог: куда ведёт курс", "Six roads: where a course leads"),
  p("Курс здесь не конец пути. За каждым стоит дорога из нескольких шагов: что человек читает до курса, что получает после и где на этой дороге появляются деньги. Часть шагов уже работает, часть в планах; стадия каждого шага есть на странице дороги.",
    "A course is not the end of the road here. Behind each one lies a road of several steps: what a person reads before the course, what they get after it and where money appears along the way. Some steps already work and some are planned; the page of each road gives the stage of every step."),
@@ -493,7 +493,7 @@ P["school"] = dict(file="SCHOOL", col="#fbbf24", t=("Школа", "School"), hea
  e("ex-operator", "~gem", "PRODUCT_LINES#от-ученика-до-сертифицированного-оператора~from-student-to-certified-operator", "От ученика до оператора кристаллов", "From student to crystal operator", "plan", "Курс «Экстрасенсорика» учит держать внимание, вести дневник и отличать сигнал от шума; его восьмой модуль называется «Высшая школа оператора». По замыслу основателя, выпускник пройдёт отдельную программу, будет проверять кристаллы DAAT перед продажей и получать долю с каждого. Курс уже продаётся, программа проверки и доля ещё не записаны.", "The course Extrasensory Perception teaches holding attention, keeping a diary and telling signal from noise; its eighth module is called The Operator's Higher School. In the founder's design a graduate takes a separate programme, checks DAAT crystals before sale and receives a share of each. The course is already on sale; the checking programme and the share are not yet written down."),
  e("ex-expert", "art", "PRODUCT_LINES#от-ученика-до-эксперта-asrpart~from-student-to-expert-on-asrpart", "От ученика до эксперта ASRP.art", "From student to ASRP.art expert", "built", "Выпускник сможет подать заявку и стать одним из трёх экспертов, которые независимо друг от друга смотрят работу перед продажей. Работа получает сертификат с QR-кодом. Роль на площадке построена, приём заявок в разработке, оплата экспертам в планах.", "A graduate will be able to apply and become one of three experts who look at a work independently before it is sold. The work receives a certificate with a QR code. The role is built on the platform, intake of applications is in development, and payment to experts is planned."),
  e("ex-eng", "~wrench", "PRODUCT_LINES#инженерная-лестница-и-набор-электроники~the-engineering-ladder-and-the-embedded-kit", "Инженерная лестница", "The engineering ladder", "works", "Пять курсов по 3 000 долларов, каждый опирается на предыдущий: микроэлектроника, встроенные системы, операционные системы реального времени, протоколы связи, а в конце робототехника или безопасность. К ним готовится набор электроники (сентябрь 2027 года). По плану выпускники смогут работать над приборами ASRP, а следующей ступенью станет курс по инженерии UAP.", "Five courses at 3,000 dollars each, every one resting on the one before: microelectronics, embedded systems, real-time operating systems, communication protocols and, at the end, robotics or security. An electronics kit is being prepared for them (September 2027). The plan is for graduates to work on ASRP devices, with the UAP engineering course as the next step."),
- e("ex-author", "~pencil", "PRODUCT_LINES#дорога-автора~the-authors-road", "Дорога автора", "The author's road", "built", "Тот, кто сам хочет учить или писать, подаёт одну заявку, и её признают школа, журнал и СМИ. Писать можно в веб-панели или со своим ИИ-ассистентом; публикует всегда человек. С каждой продажи автор получает 80 %.", "Someone who wants to teach or write submits one application, and the school, the journal and the media outlet all accept it. One can write in a web panel or with one's own AI assistant; a person always publishes. The author receives 80% of every sale."),
+ e("ex-author", "~pencil", "PRODUCT_LINES#дорога-автора~the-authors-road", "Дорога автора", "The author's road", "built", "Тот, кто сам хочет учить или писать, подаёт одну заявку, и её признают школа, журнал и СМИ. Писать можно в веб-панели или со своим ИИ-ассистентом; публикует всегда человек. Когда продажи авторов откроются, по нашей модели автору будет причитаться 80 % с каждой продажи.", "Someone who wants to teach or write submits one application, and the school, the journal and the media outlet all accept it. One can write in a web panel or with one's own AI assistant; a person always publishes. When sales by authors open, under our model 80% of every sale will be due to the author."),
  p("Вдоль каждой дороги задуманы ссылки на подходящие вещи: курс о снах ведёт к дневнику и кристаллу, курс о дыхании к Inspira-X, курс бодибилдинга к питанию. Все дороги с ценами и недостающими шагами собраны на странице {PRODUCT_LINES|«От курса до товара и роли»}.",
    "Along each road links to fitting objects are planned: the dream course leads to the diary and the crystal, the breathing course to Inspira-X, the bodybuilding course to nutrition. All the roads, with prices and missing steps, are on the page {PRODUCT_LINES|From a course to a product and a role}."),
  h("Что здесь изучают", "What is taught here"),
@@ -504,37 +504,32 @@ P["school"] = dict(file="SCHOOL", col="#fbbf24", t=("Школа", "School"), hea
 - **Mind and traditions:** lucid dreaming, Tarot, extrasensory perception, artefacts. The school teaches them as practice and tradition.
 - **Body:** breathing practices, and bodybuilding for women."""),
  e("school", "education", "SCHOOL", "Все курсы и цены", "All courses and prices", "works", f"Курсы стоят от 1 480 до 9 990 долларов. Чему учит каждый курс, рассказывает [открытый каталог]({GH}ASRP_Courses_Catalog), а записаться можно на {{https://arcanum12th.education|сайте школы}}.", f"Courses cost from 1,480 to 9,990 dollars. The [open catalogue]({GH}ASRP_Courses_Catalog) says what each course teaches, and you can enrol on the {{https://arcanum12th.education|school's site}}."),
- h("Кем можно стать", "What you can become"),
- p("""После курса можно остаться и участвовать в проектах ASRP. Что-то открыто уже сегодня, что-то ещё строится. У каждой роли свои правила: одного диплома для неё мало.
+ p('<a name="кем-можно-стать"></a>', '<a name="what-you-can-become"></a>'),
+ h("Профессиональное развитие и участие в проектах ASRP", "Professional development and taking part in ASRP projects"),
+ p("""После курса есть три продолжения. Доступны они по-разному, и одного диплома для роли в проекте мало: у каждой роли свой отбор.
 
-**Уже сегодня**
+**Продолжить обучение.** Взять следующий курс. Инженерные курсы выстроены лестницей, а после курса Таро идёт «Экстрасенсорика».
 
-- **Сновидец.** Записывает сны в дневник в боте. Позже, по плану, за сон, который подтвердило событие, появится награда. Так школа связана с {@GMS_AND_GFS|экономикой сознания}.
+**Участвовать уже сегодня.** Вести дневник снов в боте школы. Награда за сон, который подтвердило событие, пока в планах. Так школа связана с {@GMS_AND_GFS|экономикой сознания}.
+
+**Роли с отдельным отбором.** Приём на них пока закрыт.
+
 - **Автор.** Публикует статьи, картины или собственный курс. Публикации уже выходят, приём новых авторов в разработке. Когда продажи авторов откроются, по нашей модели автору будет причитаться 80 % с каждой продажи.
-
-**Скоро**
-
 - **Эксперт ASRP.art.** Трое экспертов независимо друг от друга проверяют документы работы до того, как она выйдет на продажу. Роль построена, приём заявок в разработке.
+- **Сертифицированный оператор.** В планах. Проверяет кристаллы DAAT перед продажей и получает долю от неё.
+- **Инженер UAP.** В планах. Работает в исследовательских проектах.""",
+   """After a course there are three ways on. They are not equally open, and a diploma alone is not enough for a role in a project: every role has its own selection.
 
-**В планах**
+**Continue studying.** Take the next course. The engineering courses form a ladder, and the Tarot course is followed by Extrasensory Perception.
 
-- **Сертифицированный оператор.** Проверяет кристаллы DAAT перед продажей и получает долю от неё.
-- **Инженер UAP.** Работает в исследовательских проектах.""",
-   """After a course you can stay and take part in ASRP projects. Some doors are open today, others are still being built. Every role has its own rules, and a diploma alone is not enough.
+**Take part today.** Keep a dream diary in the school's bot. A reward for a dream confirmed by an event is still planned. This is how the school meets the {@GMS_AND_GFS|consciousness economy}.
 
-**Today**
+**Roles with a separate selection.** Intake for them is not open yet.
 
-- **Dream contributor.** Keeps a dream diary in the bot. Later, as planned, a dream confirmed by an event will earn a reward. This is how the school meets the {@GMS_AND_GFS|consciousness economy}.
 - **Author.** Publishes papers, paintings or a course of their own. Publications already come out; intake of new authors is in development. When sales by authors open, under our model 80% of every sale will be due to the author.
-
-**Soon**
-
 - **ASRP.art expert.** Three experts, independently of one another, check a work's documents before it goes on sale. The role is built; intake of applications is in development.
-
-**Planned**
-
-- **Certified operator.** Checks DAAT crystals before sale and receives a share of it.
-- **UAP engineer.** Works in research projects."""),
+- **Certified operator.** Planned. Checks DAAT crystals before sale and receives a share of it.
+- **UAP engineer.** Planned. Works in research projects."""),
  e("roles", "~person", "ROLES", "Найти свою роль", "Find your role", None, "Ученик, автор, преподаватель, покупатель, меценат, партнёр, журналист. Для каждого сказано, что он получает, что даёт взамен и с чего начать.", "Student, author, teacher, buyer, patron, partner, journalist. For each one the page says what they get, what they give and where to start."),
  h("Что школа получает и что отдаёт", "What the school takes and what it gives"),
  links("links-school", "Школа уже получает методы от исследований, читателей от ASRP.media и людей из бота с дневником снов, а компаниям даёт обучение команд. В планах выпускники идут в эксперты ASRP.art, в операторы кристалла и в инженеры приборов, а записи учеников в исследования", "The school already takes methods from research, readers from ASRP.media and people from the dream-diary bot, and gives companies team training. By plan graduates become ASRP.art experts, crystal operators and device engineers, and students' records go to research",
