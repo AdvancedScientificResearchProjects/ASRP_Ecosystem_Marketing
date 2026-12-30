@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/open-asrp-in-five-minutes.en.svg" width="100%" alt="A person dreams of a whale, and an idea comes. The sensor on the head and the screen with a signal are dotted: this is how a dream is to be measured, and it is a plan. Next to it a computer has finished everything on its list, but the cloud above it is empty."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/open-asrp-in-five-minutes.en.svg" width="100%" alt="An image, a forecast and an idea come to a person: the cloud above holds a brush, a chart and a light bulb. The sensor on the head and the screen with a signal are dotted: this is how the state is meant to be measured, and it is a plan. Beside them a computer has finished every task on its list, but the cloud above it is empty."></picture>
 
-*A person dreams of a whale, and an idea comes. The sensor on the head and the screen with a signal are dotted: this is how a dream is to be measured, and it is a plan. Next to it a computer has finished everything on its list, but the cloud above it is empty.*
+*An image, a forecast and an idea come to a person: the cloud above holds a brush, a chart and a light bulb. The sensor on the head and the screen with a signal are dotted: this is how the state is meant to be measured, and it is a plan. Beside them a computer has finished every task on its list, but the cloud above it is empty.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/facts-asrp-in-five-minutes.en.svg" width="100%" alt="In short. Research: 11 papers and reports (running); School: 14 courses, a diploma (running); Art and things: paintings, devices (in development); Economy of mind: an author and a price (planned)"></picture>
 

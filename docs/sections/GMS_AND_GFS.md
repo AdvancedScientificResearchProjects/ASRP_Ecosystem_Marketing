@@ -4,25 +4,34 @@
 
 # Consciousness economy
 
-A person paints, invents a movement, remembers a dream, foresees an event. All of it is made by their mind, yet such work rarely has a record, an author's name and a price. ASRP is building a system where it will. This is what we call the consciousness economy. Two first steps are done: the dream diary is running and the art platform is built.
+When a machine takes over routine thinking, what stays valuable is what a person experiences and what comes of it: a painting, a movement, a forecast, an idea, a dream. We ask two questions. What of this can be recorded so that the record has an author and a date? And how can such a record be checked? There are two ways to check: measure the person's state with a device, or compare the result with what actually happened. What people will want to pay for and what the author will allow is a third question, and exchange is still in our plans. Together we call this the consciousness economy. Today the dream diary is running and the art platform is built.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-gms-mobile.en.svg"><img src="../assets/sections/open-gms.en.svg" width="100%" alt="Night. A whale from a dream floats over a city, a person sits up in bed. Signs glow around them: a brush, a wave, a chart, a light bulb and a star. They stand for paintings, movements, forecasts, ideas and Tarot spreads."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-gms-mobile.en.svg"><img src="../assets/sections/open-gms.en.svg" width="100%" alt="In the centre is a record with a number and its author&#x27;s name. Two checks lead from it. On the left a device measures a person&#x27;s state: this is in development, there are no data yet. On the right the result is compared with what happened: the rule is written, there is no series of checks yet. At the top right exchange is shown dotted; it is planned."></picture>
 
-*Night. A whale from a dream floats over a city, a person sits up in bed. Signs glow around them: a brush, a wave, a chart, a light bulb and a star. They stand for paintings, movements, forecasts, ideas and Tarot spreads.*
+*In the centre is a record with a number and its author's name. Two checks lead from it. On the left a device measures a person's state: this is in development, there are no data yet. On the right the result is compared with what happened: the rule is written, there is no series of checks yet. At the top right exchange is shown dotted; it is planned.*
 
-**On this page:** [Why it was invented](#why-it-was-invented) · [How a dream or an idea becomes a thing](#how-a-dream-or-an-idea-becomes-a-thing) · [What it includes](#what-it-includes) · [How it will work](#how-it-will-work) · [An example: the road of one dream](#an-example-the-road-of-one-dream) · [What helps a person](#what-helps-a-person) · [What comes into the network and what goes out](#what-comes-into-the-network-and-what-goes-out) · [Where next](#where-next)
+**On this page:** [Why we came up with it](#why-we-came-up-with-it) · [What we can record](#what-we-can-record) · [How to check it: two ways](#how-to-check-it-two-ways) · [What it includes](#what-it-includes) · [How it will work](#how-it-will-work) · [An example: the road of one image](#an-example-the-road-of-one-image) · [What helps a person](#what-helps-a-person) · [What comes into the network and what goes out](#what-comes-into-the-network-and-what-goes-out) · [Where next](#where-next)
 
-## Why it was invented
+## Why we came up with it
 
-Fundamental science struggles to find money: its results often show only years later. In [a 2023 paper](https://doi.org/10.55186/2413046X_2023_8_8_414) ASRP's authors proposed paying for research by selling their own digital works and described a market around lucid dreams. An exchange with a fee appeared in the plans later. The paper calls it Banchenko-Market. A person is paid for what they made, and science gets its next experiment. The market is still planned.
+Fundamental science struggles to find money: its results often show only years later. In [a 2023 paper](https://doi.org/10.55186/2413046X_2023_8_8_414) we proposed paying for research by selling their own digital works and described a market around lucid dreams. An exchange with a fee appeared in the plans later. The paper calls it Banchenko-Market. A person is paid for what they made, and science gets its next experiment. The market is still planned.
 
-Why now. Programs already keep the books, translate texts and write code. What they find hardest is what a person does in a dream, in a flash of insight and in art. ASRP's founders believe this is the work that will grow in value, and they want to build in advance what it lacks: a record, an author's name and a price.
+Why now. Programs already keep the books, translate texts and write code. What they find hardest is what a person does in a dream, in a flash of insight and in art. We believe this is the work that will grow in value, and we want to build in advance what it lacks: a record, an author's name and a price.
 
-## How a dream or an idea becomes a thing
+## What we can record
 
-A dream itself cannot be sold, but a record of it can: a text, a drawing, a video of a movement and, in the future, brain signals. It is like a song: you cannot touch a melody, yet it has an author, a recording and rights. ASRP calls such a record a **mental object**. Each will have an author, a description, a category and a number.
+An experience cannot be put on a shelf, but a record of it can: a text, a drawing, a video of a movement and, in the future, brain signals taken by a BCI (neural interface). It is like a song: you cannot touch a melody, yet it has an author, a recording and rights. We call such a record a **mental object**. Each will have an author, a description, a category and a number.
 
-In ASRP's papers these words also have a second, harder meaning. In a [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) a mental object is something that is made by the mind, keeps a stable form and content, like a painting, and, in the authors' view, can be perceived by other people, even in a dream. The last point has not been shown. In spring 2026 the founders went further and described it as a stable pattern of brain activity that can be found in a recording of signals and one day passed to another person. Writing down the story of a dream, measuring a signal and passing on an experience are three different tasks. Between them lies one more question: can the same state be recognised in a new recording. The first can be done today. ASRP plans to study the second; the third remains a distant goal, and the group cannot show it yet.
+In our papers these words also have a second, harder meaning. In a [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) a mental object is something that is made by the mind, keeps a stable form and content, like a painting, and, in the authors' view, can be perceived by other people, even in a dream. The last point has not been shown. In spring 2026 we also described it as a stable pattern of brain activity that can be found in a recording of signals and one day passed to another person. Writing down the story of a dream, measuring a signal and passing on an experience are three different tasks. Between them lies one more question: can the same state be recognised in a new recording. The first can be done today. We plan to study the second; the third remains a distant goal, and we cannot show it yet.
+
+## How to check it: two ways
+
+A record proves nothing by itself. We see two ways to check it, and they are not equally ready.
+
+- **Compare the result with what happened.** This way needs no sensors. A forecast is written down before the event together with a time limit and the condition for a hit, then checked against an independent source, counting both hits and misses; this is how [GFS](../PRODUCT_GFS.md) is meant to work. For a painting the experts of [ASRP.art](../PRODUCT_ART.md) check the documents. Dancers will be able to repeat a movement with sensors on; this is the plan of [ASRP.dance](../PRODUCT_DANCE.md). The rules are clear today, but we have no series of checked forecasts yet.
+- **Measure the state itself.** This way needs devices: [Inspira-X](../PRODUCT_INSPIRA_X.md) records breathing, a BCI (neural interface) takes brain signals. Here we are at the very beginning. We have no data on how viewers react to a painting. And even when we do, a viewer's response will say nothing about the author's state and will not tell a person's work from a program's. So for us measurement is a hypothesis so far, not a method of valuation.
+
+A check gives grounds for valuation, but it sets no price. A device's signal does not say what a work is worth: the author and the buyer decide that.
 
 ## What it includes
 
@@ -53,11 +62,13 @@ A spread, a solution to a problem or a sudden insight will also become a record 
 Every step has a project behind it:
 
 - **Record.** [Global Mental System (GMS)](../PRODUCT_GMS.md) is the shared network that keeps the works and shows who the author is.
-- **Check.** Experts of [ASRP.art](../PRODUCT_ART.md) look at a painting's documents, and sensors in [ASRP.dance](../PRODUCT_DANCE.md) will check a movement. Dreams and forecasts are the job of [GFS](../PRODUCT_GFS.md). One dream proves nothing. And a match found after the news is not yet a forecast. A forecast has to be written down before the event, with a date, then checked against an independent record, counting both hits and misses. No such log of forecasts exists yet; it has to be set up. The idea is that those who are accurate more often will gain a higher rating.
+- **Check.** Experts of [ASRP.art](../PRODUCT_ART.md) look at a painting's documents, and sensors in [ASRP.dance](../PRODUCT_DANCE.md) will check a movement. Dreams and forecasts are the job of [GFS](../PRODUCT_GFS.md). One dream proves nothing, and a match found after the news is not yet a forecast; the rule of the check is described above. No log of forecasts exists yet; it has to be set up. The idea is that those who are accurate more often will gain a higher rating.
 - **Decide.** The author chooses: keep the work, sell it, or let others use it for a fee. The [ASRP.exchange](../PRODUCT_EXCHANGE.md) is meant for this.
 - **Be rewarded.** Besides payment the author will get [Kapusta](../PRODUCT_KAPUSTA.md). Today it is an internal balance in the bot; later a reward and a rating.
 
-## An example: the road of one dream
+## An example: the road of one image
+
+Suppose that for several nights you dream of a whale over a city. You write these dreams into the diary, and then you paint the whale. The image is one, the records are two: the lines in the diary and the painting. Below is the road of the first, step by step; for the painting it starts at [ASRP.art](../PRODUCT_ART.md).
 
 <a href="../SCHOOL.md"><picture><source media="(max-width: 600px)" srcset="../assets/sections/step-1-bot-mobile.en.svg"><img src="../assets/sections/step-1-bot.en.svg" width="100%" alt="Tell the bot your dream. Write it into the dream diary in the school&#x27;s bot."></picture></a>
 

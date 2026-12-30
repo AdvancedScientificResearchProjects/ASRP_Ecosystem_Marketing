@@ -13,7 +13,7 @@
       "чего не умеют машины."
      ],
      "sub": "Измерить, записать автора, оценить",
-     "desc": "Человеку снится кит, и приходит идея. Датчик на голове и экран с сигналом нарисованы пунктиром: так сон собираются измерять, это план. Рядом компьютер закончил все дела по списку, но облако над ним пустое.",
+     "desc": "Человеку приходят образ, прогноз и идея: в облаке над ним кисть, график и лампочка. Датчик на голове и экран с сигналом нарисованы пунктиром: так состояние собираются измерять, это план. Рядом компьютер закончил все дела по списку, но облако над ним пустое.",
      "reason": "Вы узнали, чем занимается ASRP. Дальше: чем подтверждены эти слова."
     },
     "en": {
@@ -22,7 +22,7 @@
       "what machines cannot do."
      ],
      "sub": "Measure, record the author, price",
-     "desc": "A person dreams of a whale, and an idea comes. The sensor on the head and the screen with a signal are dotted: this is how a dream is to be measured, and it is a plan. Next to it a computer has finished everything on its list, but the cloud above it is empty.",
+     "desc": "An image, a forecast and an idea come to a person: the cloud above holds a brush, a chart and a light bulb. The sensor on the head and the screen with a signal are dotted: this is how the state is meant to be measured, and it is a plan. Beside them a computer has finished every task on its list, but the cloud above it is empty.",
      "reason": "You know what ASRP does. Next: what backs these words."
     },
     "facts": [
@@ -2009,7 +2009,7 @@
       "есть автор и номер."
      ],
      "sub": "Так задумана Global Mental System",
-     "desc": "Запись сна о ките, к ней привязаны три бирки: автор, номер и ключ, то есть разрешение на использование. Сама запись сплошная, потому что дневник снов уже работает. Бирки пунктирные: сеть, которая будет их выдавать, пока в планах.",
+     "desc": "Запись работы, здесь это рисунок. К ней привязаны три бирки: автор, номер и ключ, то есть разрешение на использование. Сама запись сплошная, потому что записывать уже можно: дневник в боте работает. Бирки пунктирные: сеть, которая будет их выдавать, пока в планах.",
      "reason": "Вы узнали, как задумана сеть. Дальше: как её часть, GFS, должна сравнивать сны с событиями."
     },
     "en": {
@@ -2018,7 +2018,7 @@
       "has an author and a number."
      ],
      "sub": "The Global Mental System as planned",
-     "desc": "A record of a whale dream with three tags tied to it: the author, a number and a key, meaning permission to use it. The record itself is solid because the dream diary already works. The tags are dotted: the network that would issue them is still planned.",
+     "desc": "A record of a work, here a drawing. Three tags are tied to it: the author, a number and a key, that is, permission to use it. The record itself is solid, because recording is possible already: the diary in the bot works. The tags are dotted: the network that will issue them is still planned.",
      "reason": "You have seen how the network is designed. Next: how its part, GFS, is meant to compare dreams with events."
     },
     "facts": [

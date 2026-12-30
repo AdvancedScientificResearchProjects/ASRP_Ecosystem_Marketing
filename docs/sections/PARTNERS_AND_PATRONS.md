@@ -17,7 +17,7 @@ ASRP wants to stay independent: it sells no shares and counts on seven different
 ## What ASRP offers and whom it seeks
 
 - **To a course author.** The school's platform, readers and promotion; the author receives 80% of every sale. We look for experts with rare knowledge.
-- **To a scientist.** A journal with DOIs and open repositories with data that let an experiment be repeated. We look for strong papers, reviewers and laboratories ready to test our results. "Not confirmed" is an answer we need too.
+- **To a scientist.** A journal with DOIs and open repositories with data and code that let our calculations be checked again. Another laboratory cannot yet repeat the field experiment itself: we have not disclosed the design of the emitter. We look for strong papers, reviewers and laboratories ready to test our results. "Not confirmed" is an answer we need too.
 - **To a company.** A pilot, that is one small joint test. For example, ASRP studies whether the hyperbolic field changes the growth of seeds, yeast and algae; those who grow them can test it on their own material. ASRP also [writes software to order](../CONTRACT_ENGINEERING.md).
 - **To a newsroom or a blogger.** Topics, interviews and material no one else has. We look for readers and joint issues.
 - **To a public body or a foundation.** Research to order and [GFS](../PRODUCT_GFS.md) forecasts once the system runs. We look for grants, orders and access to laboratories.

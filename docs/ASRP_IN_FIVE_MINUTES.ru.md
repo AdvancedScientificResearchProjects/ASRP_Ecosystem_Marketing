@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.ru.svg"><img src="assets/sections/open-asrp-in-five-minutes.ru.svg" width="100%" alt="Человеку снится кит, и приходит идея. Датчик на голове и экран с сигналом нарисованы пунктиром: так сон собираются измерять, это план. Рядом компьютер закончил все дела по списку, но облако над ним пустое."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.ru.svg"><img src="assets/sections/open-asrp-in-five-minutes.ru.svg" width="100%" alt="Человеку приходят образ, прогноз и идея: в облаке над ним кисть, график и лампочка. Датчик на голове и экран с сигналом нарисованы пунктиром: так состояние собираются измерять, это план. Рядом компьютер закончил все дела по списку, но облако над ним пустое."></picture>
 
-*Человеку снится кит, и приходит идея. Датчик на голове и экран с сигналом нарисованы пунктиром: так сон собираются измерять, это план. Рядом компьютер закончил все дела по списку, но облако над ним пустое.*
+*Человеку приходят образ, прогноз и идея: в облаке над ним кисть, график и лампочка. Датчик на голове и экран с сигналом нарисованы пунктиром: так состояние собираются измерять, это план. Рядом компьютер закончил все дела по списку, но облако над ним пустое.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-asrp-in-five-minutes-mobile.ru.svg"><img src="assets/sections/facts-asrp-in-five-minutes.ru.svg" width="100%" alt="Главное. Исследования: 11 статей и отчётов (работает); Школа: 14 курсов и диплом (работает); Искусство и вещи: картины, приборы (в разработке); Экономика сознания: автор и цена для идеи (план)"></picture>
 

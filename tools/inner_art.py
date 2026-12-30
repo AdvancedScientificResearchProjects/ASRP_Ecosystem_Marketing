@@ -10,7 +10,7 @@ def line(d, col, w=3, f="none", o=1): return f"<path d='{d}' fill='{f}' stroke='
 
 def sc_catalogue(c):
     """A record of a dream with three tags tied to it: author, number, permission. The network is planned, so the tags are dotted."""
-    g = GROUND + "<rect x='12' y='30' width='214' height='176' rx='10' fill='#18284a' stroke='#818cf8' stroke-width='3'/>" + whale(26, 52, .78) + line("M32 156h150M32 178h104", "#818cf8", 6)
+    g = GROUND + "<rect x='12' y='30' width='214' height='176' rx='10' fill='#18284a' stroke='#818cf8' stroke-width='3'/><rect x='32' y='48' width='174' height='92' rx='5' fill='#0b1220' stroke='#2a3b5e' stroke-width='2'/>" + li("brush", 119, 94, 62, "#f0abfc", 3) + line("M32 160h150M32 182h104", "#818cf8", 6)
     for y, col in ((46, "#f0abfc"), (120, "#fbbf24"), (194, "#34d399")):
         g += dots(f"M226 {118+(y-120)*.55:.0f}Q256 {118+(y-120)*.6:.0f} 280 {y}", col, 3) + f"<path d='M264 {y}L286 {y-30}H378q8 0 8 8v44q0 8-8 8H286z' fill='#121e34' stroke='{col}' stroke-width='3' stroke-dasharray='1 6.500' stroke-linecap='round' stroke-linejoin='round'/><circle cx='283' cy='{y}' r='5' fill='{col}'/>" + f"<circle cx='226' cy='{118+(y-120)*.55:.0f}' r='5' fill='{col}'/>"
     return g + li("person", 336, 46, 44, "#fff", 3.4) + T(337, 129, L("№ 1", "No. 1"), 26, "#fff", 700, "middle") + li("key", 338, 188, 46, "#fff", 3.4)
@@ -65,7 +65,7 @@ def sc_quarters(c):
 def sc_markers(c):
     """One time line: the note comes first, then the event, then the news; hits and misses are both counted. No such log exists yet, so it is dotted."""
     g = line("M4 176H388M378 166l11 10-11 10", "#a5b4ce", 3.6) + "".join(f"<circle cx='{x}' cy='176' r='7' fill='{k}' stroke='#0b1220' stroke-width='2'/>" for x, k in ((62, "#818cf8"), (200, "#fbbf24"), (334, "#38bdf8")))
-    g += "<rect x='10' y='18' width='106' height='136' rx='9' fill='#18284a' stroke='#818cf8' stroke-width='2.600' stroke-dasharray='1 7' stroke-linecap='round'/>" + whale(20, 28, .37) + line("M24 88h76M24 104h58M56 120h22", "#818cf8", 5) + line("M62 158v10", "#818cf8", 2.6)
+    g += "<rect x='10' y='18' width='106' height='136' rx='9' fill='#18284a' stroke='#818cf8' stroke-width='2.600' stroke-dasharray='1 7' stroke-linecap='round'/>" + li("moon", 62, 52, 44, "#fde68a", 3) + line("M24 88h76M24 104h58M56 120h22", "#818cf8", 5) + line("M62 158v10", "#818cf8", 2.6)
     g += "<path d='M128 74l12 9-36 50-16 7 3-17z' fill='#fbbf24'/><path d='M91 123l-3 17 16-7z' fill='#fff7d6'/><path d='M128 74l12 9 6-8-12-9z' fill='#f472b6'/>" + med(30, 138, "clock", "#818cf8", 19)
     g += dots("M200 130V164", "#fbbf24", 3) + "<circle cx='200' cy='82' r='44' fill='#fbbf24' opacity='.13'/><path d='M200 42l9 23 22-11-11 22 24 8-24 8 11 22-22-11-9 23-9-23-22 11 11-22-24-8 24-8-11-22 22 11z' fill='#fbbf24'/><circle cx='200' cy='84' r='11' fill='#fff7d6'/>"
     g += "<rect x='284' y='18' width='100' height='136' rx='4' fill='#e8eef8'/>" + T(334, 44, L("Новости", "News"), 20, "#0b1220", 700, "middle") + "<path d='M294 54h80' stroke='#0b1220' stroke-width='2'/><rect x='294' y='64' width='36' height='34' fill='#a5b4ce'/><path d='M338 68h36M338 81h36M338 94h26M296 112h78M296 126h78M296 140h46' stroke='#94a3b8' stroke-width='5' stroke-linecap='round'/>" + line("M334 156v12", "#38bdf8", 2.6)
@@ -289,7 +289,7 @@ def sc_sprout(c):
 
 def sc_journey(c):
     """A person dreams and the dream is recorded; the computer has finished its papers, and its own bubble is empty."""
-    g = GROUND + "<circle cx='92' cy='132' r='5' fill='#4c3fa8'/><circle cx='88' cy='117' r='8' fill='#4c3fa8'/><ellipse cx='100' cy='60' rx='92' ry='50' fill='#18284a' stroke='#818cf8' stroke-width='2.600'/>" + whale(26, 24, .62) + li("bulb", 136, 90, 25, "#fde68a", 2.6)
+    g = GROUND + "<circle cx='92' cy='132' r='5' fill='#4c3fa8'/><circle cx='88' cy='117' r='8' fill='#4c3fa8'/><ellipse cx='100' cy='60' rx='92' ry='50' fill='#18284a' stroke='#818cf8' stroke-width='2.600'/>" + li("brush", 56, 58, 40, "#f0abfc", 2.8) + li("chart", 102, 58, 40, "#34d399", 2.8) + li("bulb", 148, 58, 40, "#fde68a", 2.8)
     g += f"<g transform='translate(6 149) scale(1.04)'>{sleeper(0, 0)}</g>"
     g += dots("M92 150Q128 124 152 152T206 160", "#34d399", 2.6) + "<circle cx='92' cy='150' r='4.500' fill='none' stroke='#34d399' stroke-width='2' stroke-dasharray='1 4' stroke-linecap='round'/><rect x='198' y='138' width='58' height='48' rx='7' fill='#0b1220' stroke='#34d399' stroke-width='3' stroke-dasharray='1 7' stroke-linecap='round'/>" + dots("M206 163h8l5-11 8 22 7-15 4 4h10", "#34d399", 2.8) + line("M227 187v38M212 225h30", "#94a3b8", 4)
     g += "<rect x='282' y='138' width='98' height='66' rx='6' fill='#0b1220' stroke='#a5b4ce' stroke-width='3.400'/><path d='M272 208h118l8 16H264z' fill='#94a3b8'/>"

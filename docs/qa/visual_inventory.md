@@ -1877,10 +1877,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/open-funding-mobile.ru.svg` | PASS | `0 0 358 318` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-funding.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/open-funding.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-gms-mobile.en.svg` | PASS | `0 0 358 300` | 3 | 0 | 17.6 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-gms-mobile.ru.svg` | PASS | `0 0 358 300` | 3 | 0 | 18.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-gms.en.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/open-gms.ru.svg` | PASS | `0 0 766 262` | 3 | 0 | 20.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/open-gms-mobile.en.svg` | PASS | `0 0 358 318` | 11 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/open-gms-mobile.ru.svg` | PASS | `0 0 358 318` | 11 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/open-gms.en.svg` | PASS | `0 0 766 262` | 11 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/open-gms.ru.svg` | PASS | `0 0 766 262` | 11 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/open-goods-and-crowdfunding-mobile.en.svg` | PASS | `0 0 358 318` | 15 | 0 | 13.0 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/open-goods-and-crowdfunding-mobile.ru.svg` | PASS | `0 0 358 318` | 15 | 0 | 13.0 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/open-goods-and-crowdfunding.en.svg` | PASS | `0 0 766 262` | 15 | 0 | 13.0 | yes | font_below_15px; no_svg_animation_tag |

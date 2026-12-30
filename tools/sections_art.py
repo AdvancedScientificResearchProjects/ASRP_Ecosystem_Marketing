@@ -225,6 +225,20 @@ def sc_catalogue(c):
             g += f"<rect x='{x}' y='{y}' width='50' height='33' rx='3' fill='#2a3b5e'/><rect x='{x+12}' y='{y+7}' width='26' height='9' rx='1.5' fill='#e9e5ff' opacity='{.35 + .12 * ((a * 3 + b * 5) % 5):.2f}'/><circle cx='{x+25}' cy='{y+24}' r='2.6' fill='#fbbf24'/>"
     g += "<path d='M124 106h50l64-46H168z' fill='#fde68a' opacity='.2'/><rect x='124' y='106' width='50' height='33' rx='3' fill='#0b1220'/><path d='M118 122h62l6 24h-74z' fill='#4c3fa8' stroke='#fde68a' stroke-width='2'/>" + "".join(f"<path d='M{x} 122v-9h11v9' fill='#fff7d6' stroke='#b98563' stroke-width='1'/>" for x in range(122, 172, 9))
     return g + whale(158, 6, .98) + f"<path d='M378 40q14 34-8 62' fill='none' stroke='#fde68a' stroke-width='2'/><g transform='translate(276 102) rotate(4)'><rect width='116' height='56' rx='6' fill='#fff7d6'/><circle cx='100' cy='11' r='4' fill='#18284a'/>" + T(12, 24, L("Сон № 1", "Dream No. 1"), 16, "#18284a", 700) + T(12, 44, L("Автор: вы", "Author: you"), 15, "#4c3fa8") + "</g>"
+def sc_gms(c):
+    """A record in the centre with its author; two checks lead from it, both still dashed: measure the state, compare the result with what happened. Exchange is dotted: planned."""
+    dev = f"fill='none' stroke='{c}' stroke-width='2.600' stroke-dasharray='6 4' stroke-linecap='round'"
+    plan = "fill='none' stroke='#94a3b8' stroke-width='2.400' stroke-dasharray='1.5 5' stroke-linecap='round'"
+    g = "<rect x='-400' y='226' width='1000' height='30' fill='#121e34'/>"
+    g += f"<path d='M160 92Q120 98 96 116' {dev}/><path d='M240 92Q280 98 304 116' {dev}/><path d='M270 44H322M314 37l8 7-8 7' {plan}/>"
+    g += "<g transform='rotate(-2 200 50)'><rect x='132' y='10' width='136' height='82' rx='8' fill='#fff7d6'/><circle cx='252' cy='24' r='4' fill='#18284a'/>" + T(146, 38, L("Запись № 1", "Record No. 1"), 16, "#18284a", 700) + T(146, 59, L("Автор: вы", "Author: you"), 15, "#4c3fa8") + "<path d='M146 74h84' stroke='#b98563' stroke-width='4' stroke-linecap='round' opacity='.6'/></g>"
+    for x, ic in ((72, None), (328, "check")):
+        g += f"<circle cx='{x}' cy='146' r='31' fill='#121e34' stroke='{c}' stroke-width='2.400' stroke-dasharray='6 4'/>"
+        g += li(ic, x, 146, 38, "#fff", 2.4) if ic else f"<path d='M{x-20} 146q5-18 10 0t10 0 10 0 10 0' fill='none' stroke='#fff' stroke-width='2.600' stroke-linecap='round'/>"
+    g += T(72, 199, L("Измерить", "Measure"), 16, "#fff", 700, "middle") + T(72, 218, L("состояние", "the state"), 15, SUB, a="middle")
+    g += T(328, 199, L("Сверить", "Compare"), 16, "#fff", 700, "middle") + T(328, 218, L("с событием", "with the event"), 15, SUB, a="middle")
+    g += "<circle cx='352' cy='44' r='23' fill='#121e34' stroke='#94a3b8' stroke-width='2.200' stroke-dasharray='1.5 5' stroke-linecap='round'/>" + li("coin", 352, 44, 28, "#a5b4ce", 2.2) + T(352, 88, L("Обмен: план", "Exchange: plan"), 15, SUB, a="middle")
+    return g + pill(140, 132, "dev")[0]
 def sc_desks(c):
     g = "<rect x='-400' y='228' width='1000' height='30' fill='#121e34'/>"
     for x, col in ((66, "#fde68a"), (200, "#34d399"), (334, "#38bdf8")):

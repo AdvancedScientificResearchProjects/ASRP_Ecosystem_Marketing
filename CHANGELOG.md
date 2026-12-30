@@ -6,6 +6,10 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- “Consciousness economy” opens with two questions: what we can record and how to check it. Checking is described as two ways
+  (compare the result with what happened; measure the state with a device), and price is a separate question. A new cover of the
+  section: a record in the centre, two checks, exchange dotted. The whale left the covers of GMS, GFS and “ASRP in five minutes”
+  for the example inside the section.
 - The research section has a block “BCI (neural interface)” with the 2025 review and its link to ASRP.drift, and a list of all
   14 studies of the Research Hub in eight families, each with a link to its passport and its stage.
 - The pages speak in the team's voice: “our own data”, “we state” in place of “stated by the project”, “the project states”.

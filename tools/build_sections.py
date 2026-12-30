@@ -11,15 +11,8 @@ SEC = ROOT / "docs/sections"; DATE = "2026-12-30"
 
 def openings(k, d, lang):
     A.LANG[0] = lang; i = lang == "en"; a, b = d["head"][i]; sub = d["sub"][i]; col = d["col"]; ti = f"{a} {b} {sub}"
-    if k == "gms":
-        bub = lambda B: "".join(f"<circle cx='{x}' cy='{y}' r='{r}' fill='#121e34' fill-opacity='.92' stroke='{c}' stroke-width='2'/>" + (li(ic, x, y, r * 1.1, "#fff", 2.2) if ic in A.G else glyph(ic, x, y, r * 1.1, "#fff")[0]) for x, y, r, ic, c in B)
-        big_b = ((716, 104, 21, "brush", "#f472b6"), (738, 160, 17, "star", "#fbbf24"), (676, 138, 19, "wave", "#38bdf8"), (404, 208, 21, "chart", "#34d399"), (466, 194, 19, "bulb", "#818cf8"))
-        small_b = ((300, 138, 19, "brush", "#f472b6"), (334, 184, 16, "star", "#fbbf24"), (290, 186, 17, "wave", "#38bdf8"), (40, 246, 19, "chart", "#34d399"), (96, 240, 17, "bulb", "#818cf8"))
-        big = stars(766, 190, 60, 3) + moon(700, 48, 17) + city(0, 766, 262, 30, 74, 5) + whale(392, 26, 1.3) + "<rect x='0' y='246' width='766' height='18' fill='#121e34'/>" + sleeper(548, 174) + bub(big_b)
-        small = stars(358, 210, 40, 3) + city(0, 358, 300, 24, 62, 5) + whale(28, 116, 1.02) + "<rect x='0' y='284' width='358' height='16' fill='#121e34'/>" + sleeper(168, 212) + bub(small_b); hm = 300
-    else:
-        s = getattr(A, "sc_" + k)(col); big = stars(766, 150, 46, k) + f"<g transform='translate(356 14)'>{s}</g>"; hm = 318
-        small = stars(358, 200, 36, k) + f"<g transform='translate(14 114) scale(.85)'>{s}</g>"
+    s = getattr(A, "sc_" + k)(col); big = stars(766, 150, 46, k) + f"<g transform='translate(356 14)'>{s}</g>"; hm = 318
+    small = stars(358, 200, 36, k) + f"<g transform='translate(14 114) scale(.85)'>{s}</g>"
     fs = min(34, 34 * 322 / (max(HV.getlength(a), HV.getlength(b)) / 140 * 34 * 1.09)); fm = min(27, 27 * 316 / (max(HV.getlength(a), HV.getlength(b)) / 140 * 27 * 1.09))
     save(f"open-{k}.{lang}", 766, 262, ti, big + T(32, 74, a, round(fs, 1), w=700) + T(32, 114, b, round(fs, 1), w=700) + T(32, 158, sub, 20, "#e8eef8"), col=col)
     save(f"open-{k}-mobile.{lang}", 358, hm, ti, small + T(20, 42, a, round(fm, 1), w=700) + T(20, 74, b, round(fm, 1), w=700) + T(20, 104, sub, round(min(18, 18 * 318 / (HV.getlength(sub) / 140 * 18)), 1), "#e8eef8"), col=col)
