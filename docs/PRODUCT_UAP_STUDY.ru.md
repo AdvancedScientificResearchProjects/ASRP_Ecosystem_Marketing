@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-0.ru.svg" height="24" align="absmiddle" alt="работает">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-uap-study-mobile.ru.svg"><img src="assets/sections/open-product-uap-study.ru.svg" width="100%" alt="Верстак, на нём спиральная окаменелость под лупой, рядом штангенциркуль и ярлык с вопросом: происхождение изучаемого объекта не установлено."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-uap-study-mobile.ru.svg"><img src="assets/sections/open-product-uap-study.ru.svg" width="100%" alt="На верстаке предмет, похожий на окаменелого морского ежа, рядом линейка и ярлык с вопросом: происхождение предмета не установлено. Сверху три вида сведений, которые о нём собирают: рассказы людей, сравнение снимков и архивы."></picture>
 
-*Верстак, на нём спиральная окаменелость под лупой, рядом штангенциркуль и ярлык с вопросом: происхождение изучаемого объекта не установлено.*
+*На верстаке предмет, похожий на окаменелого морского ежа, рядом линейка и ярлык с вопросом: происхождение предмета не установлено. Сверху три вида сведений, которые о нём собирают: рассказы людей, сравнение снимков и архивы.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-uap-study-mobile.ru.svg"><img src="assets/sections/facts-product-uap-study.ru.svg" width="100%" alt="Главное. 11 направлений: в одном хабе (работает); Открыто всем: публичный хаб (работает); Эксперимент: групповая сессия; Курс: для инженеров (в разработке)"></picture>
 

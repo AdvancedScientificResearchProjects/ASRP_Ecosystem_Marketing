@@ -22,7 +22,7 @@ def openings(k, d, lang):
         small = stars(358, 200, 36, k) + f"<g transform='translate(14 114) scale(.85)'>{s}</g>"
     fs = min(34, 34 * 322 / (max(HV.getlength(a), HV.getlength(b)) / 140 * 34 * 1.09)); fm = min(27, 27 * 316 / (max(HV.getlength(a), HV.getlength(b)) / 140 * 27 * 1.09))
     save(f"open-{k}.{lang}", 766, 262, ti, big + T(32, 74, a, round(fs, 1), w=700) + T(32, 114, b, round(fs, 1), w=700) + T(32, 158, sub, 20, "#dbe4f7"), col=col)
-    save(f"open-{k}-mobile.{lang}", 358, hm, ti, small + T(20, 42, a, round(fm, 1), w=700) + T(20, 74, b, round(fm, 1), w=700) + T(20, 104, sub, 18, "#dbe4f7"), col=col)
+    save(f"open-{k}-mobile.{lang}", 358, hm, ti, small + T(20, 42, a, round(fm, 1), w=700) + T(20, 74, b, round(fm, 1), w=700) + T(20, 104, sub, round(min(18, 18 * 318 / (HV.getlength(sub) / 140 * 18)), 1), "#dbe4f7"), col=col)
 
 def fan(it, col, lang):
     """One study, several possible results: a question and a study on the left, the results fan out on the right."""

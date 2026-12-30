@@ -6,9 +6,9 @@
 
 ASRP earns in four ways. It sells its own: courses and objects. It takes 20% when the author of a course or a painting sells through it. It writes software to order. And later it will charge for access, for example to forecasts. A course can be bought and software ordered today. Part of the income is meant for new research; that is the plan.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-earn-mobile.en.svg"><img src="../assets/sections/open-earn.en.svg" width="100%" alt="A water mill at night. Water carries coins along a flume, they turn the wheel, and some of the coins flow on down the river."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-earn-mobile.en.svg"><img src="../assets/sections/open-earn.en.svg" width="100%" alt="On the left is a flask, today&#x27;s study. An arrow leads from it to a house with four windows. Two are lit: courses and software made to order. Two are still closed: sales of other people&#x27;s work and paid access. From the house dotted coins lead to the next flask, because paying for a new study out of income is still a plan."></picture>
 
-*A water mill at night. Water carries coins along a flume, they turn the wheel, and some of the coins flow on down the river.*
+*On the left is a flask, today's study. An arrow leads from it to a house with four windows. Two are lit: courses and software made to order. Two are still closed: sales of other people's work and paid access. From the house dotted coins lead to the next flask, because paying for a new study out of income is still a plan.*
 
 **On this page:** [One turn of the wheel](#one-turn-of-the-wheel) · [More than money goes round](#more-than-money-goes-round) · [Eight circles and one person's road](#eight-circles-and-one-persons-road) · [The five phases of the plan](#the-five-phases-of-the-plan) · [What may come next](#what-may-come-next) · [Where next](#where-next)
 

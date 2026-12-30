@@ -6,9 +6,9 @@
 
 Arcanum12th is ASRP's online school. Fourteen courses are on sale: microelectronics, robotics, lucid dreaming, Tarot, breathing. People come here from the videos, articles and studies of ASRP when they want to try things themselves. A graduate gets a diploma and can take part in other ASRP projects.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-school-mobile.en.svg"><img src="../assets/sections/open-school.en.svg" width="100%" alt="A staircase of four steps. A person stands on the first one. Doors glow on the next ones: author, expert, engineer."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-school-mobile.en.svg"><img src="../assets/sections/open-school.en.svg" width="100%" alt="On the left a researcher shows a record of a whale dream with a question. On the right the same whale is on a task sheet: a student works on it with a pencil, and a mentor gives it a green mark."></picture>
 
-*A staircase of four steps. A person stands on the first one. Doors glow on the next ones: author, expert, engineer.*
+*On the left a researcher shows a record of a whale dream with a question. On the right the same whale is on a task sheet: a student works on it with a pencil, and a mentor gives it a green mark.*
 
 **On this page:** [A student's road](#a-students-road) · [Why ASRP has a school](#why-asrp-has-a-school) · [Six roads: where a course leads](#six-roads-where-a-course-leads) · [What is taught here](#what-is-taught-here) · [What you can become](#what-you-can-become) · [What the school takes and what it gives](#what-the-school-takes-and-what-it-gives) · [Try it for free](#try-it-for-free) · [Where next](#where-next)
 

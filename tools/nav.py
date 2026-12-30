@@ -45,7 +45,7 @@ def gate(k, lang):
     fs = min(30, 30 * 330 / wid(t, 30))
     save(f"gate-{k}.{lang}", 766, 150, t, stars(490, 150, 24, k) + g.format(a=506, b=470, w=766, h=150, x=500, y=9, k=.62) + icon(ICONS[k], 66, 75, 58, c, 70) + T(118, 71, t, round(fs, 1), w=700) + T(118, 100, SUBS[k][i], 18, SUB), col=c, glow=(.1, .5))
     ls = wrap(t, 20, 172); y = 62 - 12 * (len(ls) - 1)
-    save(f"gate-{k}-mobile.{lang}", 358, 116, t, stars(200, 116, 14, k) + g.format(a=218, b=198, w=358, h=116, x=200, y=16, k=.42) + "".join(T(18, y + 5 + 25 * j, x, 20, w=700) for j, x in enumerate(ls)), col=c, glow=(.1, .5))
+    save(f"gate-{k}-mobile.{lang}", 358, 116, t, stars(200, 116, 14, k) + g.format(a=212, b=192, w=358, h=116, x=205, y=22, k=.375) + "".join(T(18, y + 5 + 25 * j, x, 20, w=700) for j, x in enumerate(ls)), col=c, glow=(.1, .5))
 def mini(name, ic, t, col, here, lang):
     """Small tile 148 x 96; the present one is filled and says so."""
     ls = wrap(t, 13.5, 136); n = len(ls); assert n < 4, (t, ls)

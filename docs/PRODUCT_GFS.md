@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gfs-mobile.en.svg"><img src="assets/sections/open-product-gfs.en.svg" width="100%" alt="A dream record and a newspaper. Matching markers are joined by dots, one has no pair, a question mark hangs between the sheets."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gfs-mobile.en.svg"><img src="assets/sections/open-product-gfs.en.svg" width="100%" alt="A time line. First the forecast is written down and the time is noted, then the event happens, then the news reports it. Below are two signs of equal size: both hits and misses must be counted. The dotted lines mean that such a log of forecasts does not exist yet."></picture>
 
-*A dream record and a newspaper. Matching markers are joined by dots, one has no pair, a question mark hangs between the sheets.*
+*A time line. First the forecast is written down and the time is noted, then the event happens, then the news reports it. Below are two signs of equal size: both hits and misses must be counted. The dotted lines mean that such a log of forecasts does not exist yet.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-gfs-mobile.en.svg"><img src="assets/sections/facts-product-gfs.en.svg" width="100%" alt="In short. Dream diary: in the school&#x27;s bot (running); API keys: plans, subscriptions (built); Forecasts: for firms and people (in development); Marker model: places, people, objects (in development)"></picture>
 

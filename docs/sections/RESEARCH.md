@@ -6,9 +6,9 @@
 
 Research stands at the centre of ASRP. Papers, devices, new projects and sometimes courses grow out of it. Part of the income is meant to fund the next studies (planned). The subjects differ: dreams, the hyperbolic field, unidentified phenomena, the light of living tissue, the state of nature.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-research-mobile.en.svg"><img src="../assets/sections/open-research.en.svg" width="100%" alt="A laboratory at night: a microscope lights a sample, a culture dish stands beside it. Above the table stars form a question mark."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-research-mobile.en.svg"><img src="../assets/sections/open-research.en.svg" width="100%" alt="An open scientific journal. On the left is a question, on the right a chart: the dotted line shows what was expected, the dots show what was measured. There is no growth, the page carries a red cross, and it is open to everyone all the same. The chart is only an illustration."></picture>
 
-*A laboratory at night: a microscope lights a sample, a culture dish stands beside it. Above the table stars form a question mark.*
+*An open scientific journal. On the left is a question, on the right a chart: the dotted line shows what was expected, the dots show what was measured. There is no growth, the page carries a red cross, and it is open to everyone all the same. The chart is only an illustration.*
 
 **On this page:** [The questions ASRP asks](#the-questions-asrp-asks) · [How ASRP runs a study](#how-asrp-runs-a-study) · [Four methods of working with dreams](#four-methods-of-working-with-dreams) · [Who might use the results](#who-might-use-the-results) · [What research leads to](#what-research-leads-to) · [What is being studied now](#what-is-being-studied-now) · [Where to read about it](#where-to-read-about-it) · [What research gives other projects and what it takes](#what-research-gives-other-projects-and-what-it-takes) · [Patent applications](#patent-applications) · [Where next](#where-next)
 

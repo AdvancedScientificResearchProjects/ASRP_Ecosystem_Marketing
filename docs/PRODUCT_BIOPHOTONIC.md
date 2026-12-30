@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.en.svg"><img src="assets/sections/open-product-biophotonic.en.svg" width="100%" alt="A dark room. Sparks of light leave the area of the eye one by one, pass a filter, and an instrument counts them. A first test could look like this."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.en.svg"><img src="assets/sections/open-product-biophotonic.en.svg" width="100%" alt="Three records on one time line: how much light the device counted, what the electrodes on the head showed, and when the person blinked. The burst of light falls on a blink, so it cannot be taken for a brain rhythm. This is only an illustration: no such experiment has been done yet."></picture>
 
-*A dark room. Sparks of light leave the area of the eye one by one, pass a filter, and an instrument counts them. A first test could look like this.*
+*Three records on one time line: how much light the device counted, what the electrodes on the head showed, and when the person blinked. The burst of light falls on a blink, so it cannot be taken for a brain rhythm. This is only an illustration: no such experiment has been done yet.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-biophotonic-mobile.en.svg"><img src="assets/sections/facts-product-biophotonic.en.svg" width="100%" alt="In short. No contact: it shines nothing (planned); 3 forms: glasses, headset, unit (planned); Up to 8 channels: in the laboratory (planned); Application filed: 8 November 2025"></picture>
 

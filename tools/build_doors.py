@@ -40,7 +40,7 @@ def low(pg):
 def opening(n, d, t, col, X):
     a, b = t["head"]; s = getattr(inner_art, "sc_" + d["scene"])(col); ti = html.escape(f"{a} {b} {t['sub']}"); m = max(wid(a, 34), wid(b, 34)); fs, fm = min(34, 34 * 322 / m), min(27, 27 * 316 / wid(max(a, b, key=len), 27)); su = min(20, 20 * 322 / wid(t["sub"], 20))
     save(f"{n}.{X}", 766, 262, ti, stars(766, 150, 46, n) + f"<g transform='translate(356 14)'>{s}</g>" + T(32, 74, a, round(fs, 1), w=700) + T(32, 114, b, round(fs, 1), w=700) + T(32, 158, t["sub"], round(su, 1), "#dbe4f7"), col=col)
-    save(f"{n}-mobile.{X}", 358, 318, ti, stars(358, 200, 36, n) + f"<g transform='translate(14 114) scale(.85)'>{s}</g>" + T(20, 42, a, round(fm, 1), w=700) + T(20, 74, b, round(fm, 1), w=700) + T(20, 104, t["sub"], 18, "#dbe4f7"), col=col)
+    save(f"{n}-mobile.{X}", 358, 318, ti, stars(358, 200, 36, n) + f"<g transform='translate(14 114) scale(.85)'>{s}</g>" + T(20, 42, a, round(fm, 1), w=700) + T(20, 74, b, round(fm, 1), w=700) + T(20, 104, t["sub"], round(min(18, 18 * 318 / (HV.getlength(t["sub"]) / 140 * 18)), 1), "#dbe4f7"), col=col)
 def strip(n, st, col, X, label="", arrows=False, cols=None):
     """Row of signs with two lines each; st: (icon, stage or None, word, line)."""
     wi = 766; w = wi / len(st); t = 26 if label else 0; H = t + (166 if any(x[1] for x in st) else 138); g = stars(wi, H, 26, n) + (T(24, 28, label, 17, col, 700) if label else ""); al = html.escape("; ".join(f"{x[2]}: {x[3]}" for x in st))

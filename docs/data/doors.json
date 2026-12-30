@@ -13,7 +13,7 @@
       "чего не умеют машины."
      ],
      "sub": "Измерить, записать автора, оценить",
-     "desc": "Вопрос попадает в колбу исследований. Из неё выходят статья, курс, картина и прибор, а пунктир ведёт обратно, к следующему вопросу.",
+     "desc": "Человеку снится кит, и приходит идея. Датчик на голове передаёт сигнал на экран: так сон пробуют измерить. Рядом компьютер закончил все дела по списку, но облако над ним пустое.",
      "reason": "Вы узнали, чем занимается ASRP. Дальше: чем подтверждены эти слова."
     },
     "en": {
@@ -22,7 +22,7 @@
       "what machines cannot do."
      ],
      "sub": "Measure, record the author, price",
-     "desc": "A question goes into the flask of research. An article, a course, a painting, a device and a map come out, and a dotted line leads back to the next question.",
+     "desc": "A person dreams of a whale, and an idea comes. A sensor on the head sends a signal to a screen: this is how one can try to measure a dream. Next to it a computer has finished everything on its list, but the cloud above it is empty.",
      "reason": "You know what ASRP does. Next: what backs these words."
     },
     "facts": [
@@ -1091,7 +1091,7 @@
       "в свете глаза?"
      ],
      "sub": "Вопрос, на который нужен опыт",
-     "desc": "Тёмная комната. Из области глаза по одной летят искры света, проходят через фильтр, и прибор их считает. Таким мог бы быть первый опыт.",
+     "desc": "Три записи на одной линии времени: сколько света насчитал прибор, что показали электроды на голове и когда человек моргнул. Всплеск света совпал с морганием, поэтому принять его за ритм мозга нельзя. Рисунок условный: такого опыта ещё не было.",
      "reason": "Вы увидели, как можно проверить идею о свете. Дальше: как изучают предмет, о котором спорят."
     },
     "en": {
@@ -1100,7 +1100,7 @@
       "the brain's rhythm?"
      ],
      "sub": "A question that needs a test",
-     "desc": "A dark room. Sparks of light leave the area of the eye one by one, pass a filter, and an instrument counts them. A first test could look like this.",
+     "desc": "Three records on one time line: how much light the device counted, what the electrodes on the head showed, and when the person blinked. The burst of light falls on a blink, so it cannot be taken for a brain rhythm. This is only an illustration: no such experiment has been done yet.",
      "reason": "You have seen how an idea about light can be tested. Next: how a disputed object is studied."
     },
     "facts": [
@@ -1227,7 +1227,7 @@
       "потом объяснять."
      ],
      "sub": "Открытое исследование UAP",
-     "desc": "Верстак, на нём спиральная окаменелость под лупой, рядом штангенциркуль и ярлык с вопросом: происхождение изучаемого объекта не установлено.",
+     "desc": "На верстаке предмет, похожий на окаменелого морского ежа, рядом линейка и ярлык с вопросом: происхождение предмета не установлено. Сверху три вида сведений, которые о нём собирают: рассказы людей, сравнение снимков и архивы.",
      "reason": "Вы увидели, как проверяют необычное. Дальше: карта, на которую соберут обычные наблюдения."
     },
     "en": {
@@ -1236,7 +1236,7 @@
       "explain later."
      ],
      "sub": "The open UAP study",
-     "desc": "A workbench with a spiral fossil under a magnifier, a caliper and a label with a question mark: the origin of the object under study is not established.",
+     "desc": "On a workbench lies an object that looks like a fossil sea urchin, with a ruler and a label with a question mark: its origin is not established. Above it are the three kinds of evidence being collected: people's reports, compared photographs and archives.",
      "reason": "You have seen how the unusual is checked. Next: a map meant to collect ordinary observations."
     },
     "facts": [
@@ -2089,7 +2089,7 @@
       "до события."
      ],
      "sub": "GFS: сны многих людей и проверка по фактам",
-     "desc": "Запись сна и газета. Одинаковые маркеры соединены пунктиром, один остался без пары, между листами — знак вопроса.",
+     "desc": "Линия времени. Сначала прогноз записывают и отмечают время, потом происходит событие, потом о нём пишут в новостях. Внизу два одинаковых знака: считать нужно и попадания, и промахи. Пунктир означает, что такого журнала прогнозов пока нет.",
      "reason": "Вы узнали, как сон сравнивают с новостями. Дальше: где автор сможет предложить свою запись."
     },
     "en": {
@@ -2098,7 +2098,7 @@
       "before the event."
      ],
      "sub": "GFS: many people's dreams, checked against facts",
-     "desc": "A dream record and a newspaper. Matching markers are joined by dots, one has no pair, a question mark hangs between the sheets.",
+     "desc": "A time line. First the forecast is written down and the time is noted, then the event happens, then the news reports it. Below are two signs of equal size: both hits and misses must be counted. The dotted lines mean that such a log of forecasts does not exist yet.",
      "reason": "You have seen how a dream is set beside the news. Next: where an author could offer a record."
     },
     "facts": [

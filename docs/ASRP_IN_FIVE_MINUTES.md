@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/open-asrp-in-five-minutes.en.svg" width="100%" alt="A question goes into the flask of research. An article, a course, a painting, a device and a map come out, and a dotted line leads back to the next question."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/open-asrp-in-five-minutes.en.svg" width="100%" alt="A person dreams of a whale, and an idea comes. A sensor on the head sends a signal to a screen: this is how one can try to measure a dream. Next to it a computer has finished everything on its list, but the cloud above it is empty."></picture>
 
-*A question goes into the flask of research. An article, a course, a painting, a device and a map come out, and a dotted line leads back to the next question.*
+*A person dreams of a whale, and an idea comes. A sensor on the head sends a signal to a screen: this is how one can try to measure a dream. Next to it a computer has finished everything on its list, but the cloud above it is empty.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/facts-asrp-in-five-minutes.en.svg" width="100%" alt="In short. Research: 11 papers and reports (running); School: 14 courses, a diploma (running); Art and things: paintings, devices (in development); Economy of mind: an author and a price (planned)"></picture>
 

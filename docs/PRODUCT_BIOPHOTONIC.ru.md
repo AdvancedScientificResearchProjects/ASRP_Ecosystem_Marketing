@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-6.ru.svg" height="24" align="absmiddle" alt="план">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.ru.svg"><img src="assets/sections/open-product-biophotonic.ru.svg" width="100%" alt="Тёмная комната. Из области глаза по одной летят искры света, проходят через фильтр, и прибор их считает. Таким мог бы быть первый опыт."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-biophotonic-mobile.ru.svg"><img src="assets/sections/open-product-biophotonic.ru.svg" width="100%" alt="Три записи на одной линии времени: сколько света насчитал прибор, что показали электроды на голове и когда человек моргнул. Всплеск света совпал с морганием, поэтому принять его за ритм мозга нельзя. Рисунок условный: такого опыта ещё не было."></picture>
 
-*Тёмная комната. Из области глаза по одной летят искры света, проходят через фильтр, и прибор их считает. Таким мог бы быть первый опыт.*
+*Три записи на одной линии времени: сколько света насчитал прибор, что показали электроды на голове и когда человек моргнул. Всплеск света совпал с морганием, поэтому принять его за ритм мозга нельзя. Рисунок условный: такого опыта ещё не было.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-biophotonic-mobile.ru.svg"><img src="assets/sections/facts-product-biophotonic.ru.svg" width="100%" alt="Главное. Без касания: система не светит сама (план); 3 варианта: очки, шлем, установка (план); До 8 каналов: в лаборатории (план); Заявка подана: 8 ноября 2025"></picture>
 

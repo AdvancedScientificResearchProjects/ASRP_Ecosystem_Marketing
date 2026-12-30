@@ -9,9 +9,9 @@
 
 **Стадия:** <img src="assets/sections/stage-5.ru.svg" height="24" align="absmiddle" alt="в разработке">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gfs-mobile.ru.svg"><img src="assets/sections/open-product-gfs.ru.svg" width="100%" alt="Запись сна и газета. Одинаковые маркеры соединены пунктиром, один остался без пары, между листами — знак вопроса."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-gfs-mobile.ru.svg"><img src="assets/sections/open-product-gfs.ru.svg" width="100%" alt="Линия времени. Сначала прогноз записывают и отмечают время, потом происходит событие, потом о нём пишут в новостях. Внизу два одинаковых знака: считать нужно и попадания, и промахи. Пунктир означает, что такого журнала прогнозов пока нет."></picture>
 
-*Запись сна и газета. Одинаковые маркеры соединены пунктиром, один остался без пары, между листами — знак вопроса.*
+*Линия времени. Сначала прогноз записывают и отмечают время, потом происходит событие, потом о нём пишут в новостях. Внизу два одинаковых знака: считать нужно и попадания, и промахи. Пунктир означает, что такого журнала прогнозов пока нет.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-gfs-mobile.ru.svg"><img src="assets/sections/facts-product-gfs.ru.svg" width="100%" alt="Главное. Дневник снов: в боте школы (работает); API-ключи: тарифы и подписки (построено); Прогнозы: для компаний и людей (в разработке); Модель маркеров: места, люди, предметы (в разработке)"></picture>
 
