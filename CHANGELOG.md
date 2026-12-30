@@ -6,6 +6,8 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- “Consciousness economy”: instead of everyday comparisons, the definition of a mental object from the 2025 paper and the
+  founder's hypothesis with a link to the thesis in full.
 - “School”: the cover shows what the courses rest on, a diary and a table of observations from the 2023 paper and engineering
   practice; a student's road starts with a lecture, an article or a meeting, with an example from an article on TRON to the
   embedded systems course; the author's 80% share is named as the model for future sales. The block “What you can become” is now
