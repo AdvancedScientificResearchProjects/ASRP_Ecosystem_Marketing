@@ -61,7 +61,7 @@ Collectors, and students and graduates of the school who know the story behind i
 
 ## One line since 2020
 
-On 21 October 2020 the school published [in its text](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/content.en.md) a photograph of the crystal "DAAT Ver. 2.0" and referred to two auctions among students and graduates: "DAAT, or the Artificial Sefira" and "DAAT Crystal Ver. 2.0". The number of buyers cannot be established from these references, nor can the composition and the growth conditions of that piece. The crystal of 2026 continues that line (owner-stated, not verified).
+On 21 October 2020 the school published a [text](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/main/documents/market-of-magical-forms-objects-and-technologies/content.en.md) with a photograph of the crystal "DAAT Ver. 2.0" and referred in it to two auctions among students and graduates: "DAAT, or the Artificial Sefira" and "DAAT Crystal Ver. 2.0". In the school's open archive only the caption of the picture has survived. The number of buyers cannot be established from these references, nor can the composition and the growth conditions of that piece. The crystal of 2026 continues that line (owner-stated, not verified).
 
 ## Where it stands
 
