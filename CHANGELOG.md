@@ -6,7 +6,7 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
-- New icons on the doors of the main page: gold ingots on “How ASRP earns”; the journal, a video channel and short video on “Media”.
+- New icons on the doors of the main page: gold ingots on “How ASRP earns”; the journal beside the media outlet on “Media”.
 - The research page tells how AI scores of photographs are checked: the place of a sample in the picture and the experiment with a
   mirrored photograph of radish trays. The fourth contour says how a likeness between a dream and the news differs from a forecast.
 - The GMS page has a new section, “One paper, two questions: a team and a painting”: how in 2024 the GMS and GFS preprint was referred
