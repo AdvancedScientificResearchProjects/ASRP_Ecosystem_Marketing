@@ -52,7 +52,7 @@ A breathing trainer, not a medical device. Two belts record the breathing of the
 
 ## Movement: what dance does to the brain
 
-Each part of the body has its own area in the brain. When we walk or type, the familiar ones work. What if the movement is complex and new? ASRP.dance wants to record signals of the brain and muscles during such movements. The plan is to begin with ready-made traditions: dervish dances, Gurdjieff's movements, Toltec passes.
+Each part of the body has its own area in the brain. When we walk or type, the familiar ones work. The starting point is the exercises for the fingers of both hands from our lucid dreaming programme. In ASRP.dance we want to establish which changes in brain activity are reproducibly linked to each movement; if such a sign is found, a BCI (neural interface) will be able to give feedback during the exercise itself. For complex movements the plan is to begin with ready-made traditions: dervish dances, Gurdjieff's movements, Toltec passes. There has been no experiment yet.
 
 <a href="../PRODUCT_DANCE.md"><img align="left" width="84" src="../assets/sections/tile-move.svg" alt="ASRP.dance"></a>
 **[ASRP.dance](../PRODUCT_DANCE.md)** · planned<br>

@@ -53,7 +53,7 @@ A picture shows who is linked with whom. The table under it explains each link i
 | 4. dream studies → [ASRP.drift](PRODUCT_DRIFT.md) | We set the content of the dream diaries of the 2024 study beside the question of ASRP.drift about how a team works together; the theme they share is synchrony in a group.<br>*Stage:* planned or being built |
 | 5. dream studies → [GFS](PRODUCT_GFS.md) | The dream studies are the ground for GFS: dreams are to be compared with later events.<br>*Stage:* planned or being built |
 | 6. dream studies → [ASRP.art](PRODUCT_ART.md) | The method of ASRP.art begins with a record of the artist’s sleep.<br>*Stage:* planned or being built |
-| 7. dream studies → [ASRP.dance](PRODUCT_DANCE.md) | A movement seen in a lucid dream may be brought to ASRP.dance as a record.<br>*Stage:* planned or being built |
+| 7. dream studies → [ASRP.dance](PRODUCT_DANCE.md) | The lucid dreaming programme had exercises for the fingers of both hands; in ASRP.dance we want to find out how such a movement is linked to brain activity.<br>*Stage:* planned or being built |
 | 8. dream studies → [ASRP.media](PRODUCT_MEDIA.md) | Twenty media pieces of 2023 explain the subject of dreams to readers.<br>*Stage:* **exists today** |
 | 9. [stress method](RESEARCH_AND_IP.md) → Lucid Dreams | The stress method is meant as preparation for lucid dreaming and its course.<br>*Stage:* planned or being built |
 | 10. stress method → ASRP.drift | The stress method is the first level of ASRP.drift: a team learns to calm down before the work.<br>*Stage:* planned or being built |

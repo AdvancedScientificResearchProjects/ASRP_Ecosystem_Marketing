@@ -7426,7 +7426,7 @@
     {
       "path": "docs/assets/links/region-1-research-mobile.en.svg",
       "format": "SVG",
-      "bytes": 109828,
+      "bytes": 109820,
       "xml_valid": true,
       "width": "480",
       "height": "1994",
@@ -7450,7 +7450,7 @@
     {
       "path": "docs/assets/links/region-1-research-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 112277,
+      "bytes": 112289,
       "xml_valid": true,
       "width": "480",
       "height": "1994",
@@ -7474,7 +7474,7 @@
     {
       "path": "docs/assets/links/region-1-research.en.svg",
       "format": "SVG",
-      "bytes": 111102,
+      "bytes": 111094,
       "xml_valid": true,
       "width": "1200",
       "height": "890",
@@ -7498,7 +7498,7 @@
     {
       "path": "docs/assets/links/region-1-research.ru.svg",
       "format": "SVG",
-      "bytes": 114020,
+      "bytes": 114032,
       "xml_valid": true,
       "width": "1200",
       "height": "890",
@@ -7810,7 +7810,7 @@
     {
       "path": "docs/assets/links/region-5-art-mobile.en.svg",
       "format": "SVG",
-      "bytes": 104382,
+      "bytes": 104374,
       "xml_valid": true,
       "width": "480",
       "height": "1260",
@@ -7834,7 +7834,7 @@
     {
       "path": "docs/assets/links/region-5-art-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 105557,
+      "bytes": 105569,
       "xml_valid": true,
       "width": "480",
       "height": "1260",
@@ -7858,7 +7858,7 @@
     {
       "path": "docs/assets/links/region-5-art.en.svg",
       "format": "SVG",
-      "bytes": 106730,
+      "bytes": 106722,
       "xml_valid": true,
       "width": "1200",
       "height": "674",
@@ -7882,7 +7882,7 @@
     {
       "path": "docs/assets/links/region-5-art.ru.svg",
       "format": "SVG",
-      "bytes": 107894,
+      "bytes": 107906,
       "xml_valid": true,
       "width": "1200",
       "height": "674",

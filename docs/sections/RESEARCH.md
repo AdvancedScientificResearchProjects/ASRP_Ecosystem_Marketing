@@ -71,6 +71,8 @@ In October 2025 we released [a technological review of BCI systems and neural in
 
 [ASRP.drift](../PRODUCT_DRIFT.md) stands closest to it. Its question: can one measure how well a team is tuned to one another, and is this linked to how it does a shared task. The review includes another maker's application for group feedback; for us it is a reference point, not a result. To answer the question a separate experiment is needed: record the breathing and brain signals of a team and compare them with the result of a shared task. We have not run such an experiment yet, and ASRP.drift has no device of its own. The hypothesis that a state can be passed from one person to another is a separate and more distant question; the review does not test it.
 
+The second task for a BCI is feedback during an exercise. In [ASRP.dance](../PRODUCT_DANCE.md) we want to establish which changes in brain activity are reproducibly linked to a specific finger movement: such exercises for both hands were part of our lucid dreaming programme. If a reliable sign is found, a BCI will be able to show it to the participant at the moment of the exercise. There is no such sign yet.
+
 ## Who might use the results
 
 Each direction has people who would need the answer. Everything below holds only if the hypothesis is confirmed.

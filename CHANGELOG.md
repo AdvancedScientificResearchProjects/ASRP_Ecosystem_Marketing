@@ -6,6 +6,9 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- ASRP.dance: the starting point is named, the exercises for the fingers of both hands from the lucid dreaming programme
+  (Hypothesis IV of the 2023 paper), and the task: to find a reproducible link between a movement and brain activity, so that
+  a BCI can give feedback during the exercise. The same is said in the BCI block of the research section and in “Art, devices, objects”.
 - “Consciousness economy”: instead of everyday comparisons, the definition of a mental object from the 2025 paper and the
   founder's hypothesis with a link to the thesis in full.
 - “School”: the cover shows what the courses rest on, a diary and a table of observations from the 2023 paper and engineering
