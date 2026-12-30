@@ -43,6 +43,8 @@ Even if viewers react alike, this does not yet mean that they lived through the 
 
 Today's check by three experts has nothing to do with this: they look at documents and rules, not at viewers' reactions.
 
+In the same year, 2024, a similar question was asked about a working team. The two stories stand side by side on the [GMS page](PRODUCT_GMS.md#one-paper-two-questions-a-team-and-a-painting).
+
 **What this would give a painting.** Provenance tells who a painting has belonged to. ASRP wants to add another record to it: what the work evokes in viewers. The April description of the project puts it this way: "like provenance, but for a state". For now this is a plan.
 
 <a name="where-it-sits-in-the-money-wheel"></a>

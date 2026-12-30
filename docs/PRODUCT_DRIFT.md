@@ -75,6 +75,8 @@ All these links are planned. The [GMS map](PRODUCT_LINES.md#the-map-of-the-globa
 
 These works describe methods. They do not show that a team performs better.
 
+In 2024 the same question was discussed for hiring: can records of brain signals tell whether a newcomer will work well with a team. The conversation and the cautious answer to it are set out on the [GMS page](PRODUCT_GMS.md#one-paper-two-questions-a-team-and-a-painting).
+
 ## What is left to do
 
 - describe the first version: which signals, which team, which result;

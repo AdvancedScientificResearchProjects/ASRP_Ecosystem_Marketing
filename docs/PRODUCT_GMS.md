@@ -15,7 +15,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-gms-mobile.en.svg"><img src="assets/sections/facts-product-gms.en.svg" width="100%" alt="In short. Dream diary: the way in (running); The network: database and rights (planned); The author decides: to keep or pass on (planned); Five papers: from 2023 to 2025"></picture>
 
-**On this page:** [What question it asks](#what-question-it-asks) · [How it works: four parts and a reward](#how-it-works-four-parts-and-a-reward) · [Who belongs to the network](#who-belongs-to-the-network) · [How it is meant to earn](#how-it-is-meant-to-earn) · [What stands behind it](#what-stands-behind-it) · [Where it may lead](#where-it-may-lead) · [What is left to build](#what-is-left-to-build) · [Where next](#where-next)
+**On this page:** [What question it asks](#what-question-it-asks) · [How it works: four parts and a reward](#how-it-works-four-parts-and-a-reward) · [Who belongs to the network](#who-belongs-to-the-network) · [How it is meant to earn](#how-it-is-meant-to-earn) · [What stands behind it](#what-stands-behind-it) · [One paper, two questions: a team and a painting](#one-paper-two-questions-a-team-and-a-painting) · [Where it may lead](#where-it-may-lead) · [What is left to build](#what-is-left-to-build) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -120,6 +120,30 @@ Five papers take the idea from a dream diary to a network:
 5. **January 2025:** [the design of GMS and GFS](https://doi.org/10.33140/JIBF.03.01.03).
 
 A **patent application** for GFS (KZ 2025/1096.1) was filed in November 2025 by the researchers as individuals. It is an application, not a patent. The [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) lists GMS and GFS as proposed and conceptual, not deployed.
+
+## One paper, two questions: a team and a painting
+
+On 7 October 2024 the authors posted a [preprint on GMS and GFS](https://www.researchgate.net/publication/384706504_Technological_transformations_formation_of_GMS_Global_Mental_System_and_GFS_Global_Forecasting_System_-_right-brain_technologies_based_on_biological_entities_with_consciousness_artificial_intelligence); the journal paper came out in January 2025 and is the fifth in the list above. In December 2024 this work was referred to twice, on two different occasions. Both times the question was the same: if a person's state is recorded, what can other people learn from the record?
+
+**A team: will a newcomer work well with colleagues.** On 6 October 2024 ASRP.media published a [conversation](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/you-have-match/content.en.md) between Denis Banchenko and the founder of neurotechnology companies. She described a game for hiring. A new employee and future colleagues play together wearing devices that read brain signals, and a program compares whether they respond in the same way to the same jokes and pictures. Denis asked about the next step: could such records be stored, so that a person is matched with a team later without a new game?
+
+The answer was cautious. It is possible, on two conditions:
+
+- the records must be labelled in great detail, down to the outside conditions of the game;
+- a test that is known in advance can be learned, and a person can show the "right" reaction.
+
+Denis linked the question to the [study of shared dreams](PRODUCT_DRIFT.md#what-question-it-asks): there the participants were brought closer by shared activities, films and games. In the same conversation he said that ASRP does not make such devices itself and works with those who do. On 5 December 2024 an [article on tproger.ru](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents/blob/main/press-mentions/tproger-neurointerfaces-hr-2024-12-05/article.ru.md) followed (in Russian), written by ASRP's CTO with a co-author. It names the GMS and GFS preprint as the description of where such records could be kept. The article did not measure how accurate the matching is: it is an example of where the idea could be applied.
+
+**A painting: what a viewer will feel.** On 18 December 2024 an [interview about ASRP.art](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/asrpart-the-awakening-of-art-or-how-dreams-become-the-soul-of-the-canvas/content.en.md) came out. Here the same thought is turned towards the viewer. An artist sees a dream, writes it down and paints a picture, and viewers look at the finished work. The plan is to record the artist's dream, the artist's brain signals while painting, and the viewers' brain signals in front of the canvas. In this interview the GMS and GFS preprint is named as a result of the founders' joint work. The interview gives no data about viewers. The idea is explained in detail on the [ASRP.art page](PRODUCT_ART.md#the-idea-behind-the-marketplace).
+
+The editors themselves linked the two topics. Explaining how a painting acts on a viewer, they referred to an [outside study](https://www.sciencedirect.com/science/article/pii/S0028393222001750): in pairs of players who played a racing game together while sitting in separate rooms, brain rhythms became alike. That study says nothing about paintings.
+
+**What is shared and how the checks differ.** In both cases a record about one person is expected to say something about that person's meeting with others: a team or viewers. This is the authors' assumption, not a result. It would have to be checked in different ways:
+
+- **For a team** the answer comes from shared work: the records are compared with how the group handled a task. No such experiment has been run; there is an observation of the dreams of eight people.
+- **For a painting** the answer comes from viewers: a person first says what they felt and only then reads the artist's account of the dream. There are three paintings with the author's recorded states; there are no viewers' accounts yet.
+
+**Why GMS is here.** A dream, the record of it and the painting are linked, and each part has an author. The author may show the painting and keep the diary private. GMS is designed as a place where a record is kept together with the rights to it: what to show, what to sell, what to license. Today this is a design. GMS does not match teams or value paintings.
 
 ## Where it may lead
 

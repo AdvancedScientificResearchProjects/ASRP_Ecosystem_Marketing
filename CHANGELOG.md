@@ -6,6 +6,9 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- The GMS page has a new section, “One paper, two questions: a team and a painting”: how in 2024 the GMS and GFS preprint was referred
+  to in a conversation about matching a team and in an interview about paintings, what the two share and how the checks differ.
+  Sources: the open hubs of ASRP.media and of the press.
 - Every drawn picture (the ten doors of the main page, the covers and tiles of the sections and of the pages behind them, the three
   link maps) stands on the same canvas as the diagrams: background, panels, borders, secondary text and stage colours come from the
   shared theme `tools/theme/asrp-dark.json`, the one of the visual standard of the agent hierarchy. The stage “in development” has one
