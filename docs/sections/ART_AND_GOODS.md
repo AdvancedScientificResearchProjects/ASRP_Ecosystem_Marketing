@@ -18,6 +18,8 @@ A painting, a crystal, a breathing device, a dance and clothes seem to have noth
 
 </details>
 
+Why a research group has an art platform: "It is precisely by the surviving works of art that we assess how far a civilization has actually progressed," Denis Banchenko says in [a 2025 interview](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md).
+
 ## One question, five roads
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-art-ways-mobile.en.svg"><img src="../assets/sections/story-art-ways.en.svg" width="100%" alt="A person&#x27;s state is measured by signals of the body, and the answer is sought along five roads: painting, crystal, breath, movement, clothes"></picture>
@@ -82,7 +84,7 @@ The idea of food chosen for one person. Today it is a text under registered copy
 
 <a href="../HOW_PROJECTS_CONNECT.md#devices-teams-and-nature"><img align="left" width="84" src="../assets/sections/tile-neuro.svg" alt="BCI (neural interface)"></a>
 **[BCI (neural interface)](../HOW_PROJECTS_CONNECT.md#devices-teams-and-nature)** · planned<br>
-This is the name for a device that links a brain with a computer. What such devices from other makers can do, we went through in [a technical review of 184 pages](RESEARCH.md#bci-neural-interface); we have no device of our own. In a [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) ASRP's authors set another aim: to pass a state from person to person. The first step is simpler: to record brain signals reliably.<br clear="left">
+This is the name for a device that links a brain with a computer. What such devices from other makers can do, we went through in [a technical review of 184 pages](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/bci-systems-and-neural-interfaces-review.md); we have no device of our own. In a [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) ASRP's authors set another aim: to pass a state from person to person. The first step is simpler: to record brain signals reliably.<br clear="left">
 
 <a href="../PRODUCT_BIOPHOTONIC.md"><img align="left" width="84" src="../assets/sections/tile-bio.svg" alt="Biophotonic system"></a>
 **[Biophotonic system](../PRODUCT_BIOPHOTONIC.md)** · planned<br>

@@ -6,6 +6,10 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- The section About ASRP: the block "How the founders describe ASRP" is replaced with a short first-person account, "What we do" (the old anchor is kept); the interview quotes moved to the media and art sections, the second name from the site to "Where from and where to"; a paragraph on registrations and publications links to "Accreditations & Credentials".
+- The section Research and patents: the blocks "Four methods of working with dreams", "BCI (neural interface)" and "What research gives other projects and what it takes" are removed (anchors kept). Their content moved to the tiles of the dream study, GFS and ASRP.drift and to the publications page; the link to the map of links stands beside the projects.
+- The sections Memory and hubs and Technology and AI: the memory intro names the reason given in the April 2026 concept; a hub is called a repository; "verified" is said to mean "unchanged"; the AION rules are named with their terms (local models, gateway, pseudonymisation, action log).
+
 - The yeast experiment is retold from the study's own table: 990 images; cells counted on 398 fields of the second and third cycles, the share of area assessed on 972 fields, the blind model assessment on 920; the first cycle has no count. Corrected on ASRP in five minutes, the hyperbolic field page, the research section tile and the cover fact.
 - The UAP study: one experiment of our own, five archives, four analytical tracks and a literature catalogue (was "ten archives").
 - The map of links: ASRP.art, ASRP.science and ASRP.media carry "shared account" instead of "account and payment"; media → school reads "links to the school", the readers who followed were not counted. Four regional diagrams redrawn.

@@ -4,13 +4,25 @@
 
 # About ASRP
 
-ASRP is an early-stage private research group. The team today is Denis Banchenko, Valeria Ovseannicova and Mykhailo Kapustin. Behind this door is ASRP as a whole: a short account, every project on one map, the people, the papers of the two legal entities and the plan of work.
+ASRP (Advanced Scientific Research Projects) is an independent early-stage research group: Denis Banchenko, Valeria Ovseannicova and Mykhailo Kapustin. We do research at the intersection of disciplines and develop technologies, models and systems that are meant to expand the limits of human perception. Behind this door is ASRP as a whole: every project on one map, the people, the papers of the two legal entities, the registrations and the plan of work.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-company-mobile.en.svg"><img src="../assets/sections/open-company.en.svg" width="100%" alt="Denis Banchenko, Valeria Ovseannicova and Mykhailo Kapustin hold up the signs of their work: a light bulb, a flask and a line of code."></picture>
 
 *Denis Banchenko, Valeria Ovseannicova and Mykhailo Kapustin hold up the signs of their work: a light bulb, a flask and a line of code.*
 
-**On this page:** [Start with five minutes](#start-with-five-minutes) · [How the founders describe ASRP](#how-the-founders-describe-asrp) · [The whole picture](#the-whole-picture) · [People and papers](#people-and-papers) · [Where from and where to](#where-from-and-where-to) · [Where next](#where-next)
+**On this page:** [What we do](#what-we-do) · [Start with five minutes](#start-with-five-minutes) · [The whole picture](#the-whole-picture) · [People and papers](#people-and-papers) · [Where from and where to](#where-from-and-where-to) · [Where next](#where-next)
+
+<a name="how-the-founders-describe-asrp"></a>
+
+## What we do
+
+We bring together fundamental research, engineering and education. We publish results in our own journal, [ASRP.science](../PRODUCT_JOURNAL.md), and the data of open studies in research repositories. For example, [report 003](https://doi.org/10.66082/asrp-2026-003) describes three experiments with the emitter, on blood plasma, yeast and plants, together with what was not confirmed. In [ASRP.media](../PRODUCT_MEDIA.md) we discuss ideas with researchers and engineers, and in the school [Arcanum12th](../SCHOOL.md) we teach; some of its programmes are based on our research.
+
+We take some of our questions from old traditions: [our site](https://asrp.tech/en/about) names "Chinese medical treatises, esoteric and occult knowledge", which we consider "through the prism of modern academic views". We test such questions with instruments and counting. Thus the channel numbers of the emitter in [the hyperbolic field experiments](../PRODUCT_FBHFS.md) are taken from the Tarot arcana: they are names of modes, not frequencies.
+
+In [the consciousness economy](GMS_AND_GFS.md) we study whether a record of a person's state can be linked with the result of their work, and on what terms the author will be able to transfer the rights to that result. The market was conceived as a way to fund research: "We needed funds for scientific research, and the concept of financing through NFTs was born," Denis Banchenko said in [an interview with the newspaper AiF-Samara](https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki) (June 2024, in Russian). The strategic thesis of the April 2026 concept stands in full on [the main page](../../README.md#strategic-thesis). This is a plan: we have no device of our own for recording a state yet, the exchange is not running, and no token has been issued.
+
+There are several directions, and they stand side by side: [research](RESEARCH.md), [the journal and the media outlet](MEDIA_AND_JOURNAL.md), [the school](SCHOOL.md), [the consciousness economy](GMS_AND_GFS.md), [art, devices and objects](ART_AND_GOODS.md), [its own AI agents](TECHNOLOGY_AND_AI.md). They share one centre: research.
 
 ## Start with five minutes
 
@@ -21,26 +33,6 @@ For those hearing about ASRP for the first time: what the group studies, which p
 <a href="../AT_A_GLANCE.md"><img align="left" width="84" src="../assets/sections/tile-glance.svg" alt="At a glance, with proof"></a>
 **[At a glance, with proof](../AT_A_GLANCE.md)**<br>
 For those who like to check: what exists today and what backs each statement.<br clear="left">
-
-## How the founders describe ASRP
-
-ASRP has no single ready definition: the founders described it at different times and for different people. Below are those descriptions in their own words. Next to each we say what it means and how much of it exists today.
-
-**The name.** ASRP stands for Advanced Scientific Research Projects. [The company's site](https://asrp.tech/en/about) puts a second name beside it: the "Association of Research Projects in Consciousness and Sleep". It names the subject of the group's first papers: sleep and consciousness.
-
-**On the site: a research group.** There ASRP is "an international research group dedicated to advanced scientific studies and the promotion of cutting-edge scientific and technical solutions at the intersection of various disciplines". The mission reads: "We unite alternative media, research institutes and educational institutions to form a worldview based on the achievements of modern science and the heritage of ancient civilizations." Put simply: the group wants not only to do research but also to publish it and teach it itself. That is why it has a journal, a media outlet and a school of its own.
-
-**Where the group takes its questions from.** The same page says what sets ASRP apart from an ordinary laboratory. The group also turns to "Chinese medical treatises, esoteric and occult knowledge, considering them through the prism of modern academic views". In practice this means: a question may come from an old tradition, while the test is done with instruments and counting. An example: in the experiments with the emitter the channel numbers are taken from the Tarot arcana. They are names, not frequencies. In the yeast experiment the cells were counted on microscope images, and the largest difference was found at a channel about which nothing had been assumed in advance. Details are on the page [about the hyperbolic field](../PRODUCT_FBHFS.md).
-
-**In the description for partners: a linked system.** In spring 2026 Denis Banchenko and a colleague wrote the first description of the company for partners, investors and new team members. In it ASRP is "a modular ecosystem that combines education, science, media, R&D / deep tech, consciousness technology and commerce into one cross-linked system". And further: "All sub-products reinforce each other: the bot feeds data to the forecasting system, the journal links to project repos, the media turns research into mass content, and B2B/B2G contracts convert the R&D into revenue." Step by step it reads like this. Dream records from the school's bot are needed by the forecasting project. A journal paper leads to the open data of the study. The media outlet covers the same subjects in everyday language. And contracts with companies and governments are meant to bring money for research. There is one entrance everywhere: one account opens the journal, the media outlet, the school and the art platform. This describes the intention. Which links already exist and which are only planned is shown on the page ["How the projects connect"](../HOW_PROJECTS_CONNECT.md).
-
-**The main bet.** The same description holds the strategic thesis. Its idea: AI and robots take over middle-level work, and value moves to what machines do not yet reproduce. That is research into consciousness, forecasting, the valuation of art. ASRP wants "to measure states of consciousness, tokenise them and trade them". To tokenise means to give a record a number and an owner, so that it can be sold or passed on, like a painting with a passport. An example of the intention: an artist paints a picture after a lucid dream, and a record of the state in which it was made comes with it. This is a plan. We have no device of our own for recording a state yet, the exchange is not running, and no token has been issued. The thesis stands in full on [the main page](../../README.md#strategic-thesis).
-
-**In interviews: why a market and why a media outlet of its own.** In [an interview with the newspaper AiF-Samara](https://samara.aif.ru/society/ekonomika-snovideniy-kak-nashi-sny-vliyayut-na-mirovye-rynki) (June 2024, in Russian) Denis Banchenko told where the idea of a market came from: "We needed funds for scientific research, and the concept of financing through NFTs was born." An NFT is a record of who owns a digital work. So the market was conceived as a way to pay for research, not research as a pretext for a market. And in [a 2025 interview](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md) he explained why the group needs its own outlets: "our independent research group, our alliance, created its own media system to give a voice to everyone who has something to say". There he also speaks about art: "It is precisely by the surviving works of art that we assess how far a civilization has actually progressed." That is why a research group also has an art platform.
-
-**What these descriptions share.** The words differ, the order is the same. First comes a study. Then the group's own channels to tell about it and to teach it: the journal, the media outlet, the school. Then income that is meant to pay for the next study. That is why this repository calls ASRP more simply: an early-stage private research group with a journal, a media outlet and a school of its own.
-
-There are several directions, and they stand side by side: [research](RESEARCH.md), [the journal and the media outlet](MEDIA_AND_JOURNAL.md), [the school](SCHOOL.md), [the consciousness economy](GMS_AND_GFS.md), [art, devices and objects](ART_AND_GOODS.md), [its own AI agents](TECHNOLOGY_AND_AI.md). They share one centre: research.
 
 ## The whole picture
 
@@ -66,11 +58,13 @@ Denis Banchenko, founder and CEO. Valeria Ovseannicova, founder and chief biomed
 **[Legal entities](../LEGAL_ENTITIES.md)**<br>
 ASRP LLC in Florida handles sales and payments; a limited partnership in Kazakhstan handles research and patent correspondence. The page gives numbers, dates and links to the state registers where this can be checked.<br clear="left">
 
+**Registrations and publications.** What is registered and where to check it is gathered in the section [Accreditations & Credentials](../RESEARCH_AND_IP.md#accreditations--credentials): an account on the DARPA BAA proposal portal (since 16 September 2025; this is access to submit proposals, not an award and not a contract), the registration of ASRP LLC in the Tesla Business Program (22 August 2025; a programme for business customers, not a partnership), three copyright registrations in the United States, seven patent applications at Kazpatent, none of them granted so far, and a laboratory page on ResearchGate. Our papers and reports, with authors and DOIs, are listed in [the register of publications](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md).
+
 ## Where from and where to
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-company-mobile.en.svg"><img src="../assets/sections/story-company.en.svg" width="100%" alt="2017 the company, 2020 the school, 2023 a paper, 2026 the journal"></picture>
 
-The company was registered in Florida in 2017. In 2020 came the lectures that grew into the school, in 2023 [the paper on lucid dreams](https://doi.org/10.15761/JBN.1000134), and by 2026 ASRP had a journal of its own and seven patent applications by its researchers.
+The company was registered in Florida in 2017; [our site](https://asrp.tech/en/about) puts a second name beside it, the "Association of Research Projects in Consciousness and Sleep", after the subject of our first papers. In 2020 came the lectures that grew into the school, in 2023 [the paper on lucid dreams](https://doi.org/10.15761/JBN.1000134), and by 2026 we had a journal of our own and seven patent applications filed by our researchers in their own names.
 
 <a href="../ROADMAP.md"><img align="left" width="84" src="../assets/sections/tile-roadmap.svg" alt="Roadmap"></a>
 **[Roadmap](../ROADMAP.md)** · planned<br>

@@ -18,6 +18,8 @@ Doing the research is not enough; it has to be told, to each reader in their own
 
 </details>
 
+Why a research group needs outlets of its own, Denis Banchenko explained in [a 2025 interview](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md): "our independent research group, our alliance, created its own media system to give a voice to everyone who has something to say".
+
 ## How one topic finds its reader
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-media-mobile.en.svg"><img src="../assets/sections/story-media.en.svg" width="100%" alt="A scientific paper, media stories, the school&#x27;s bot, a course"></picture>

@@ -30,7 +30,7 @@ Another example, from the laboratory. The program in which several AI models sco
 
 ## Our own agents: 915 roles
 
-The roles form a hierarchy, like departments in an institute: medicine, neuroscience, physics, electronics, biology, statistics, law, design, journalism. Each role has a written description: what the agent can do, which tools it uses and to whom it hands the work. If the right specialist is missing, the system says so, and a new role is described. 866 of the 915 roles have passed self-checking.
+The roles form a hierarchy, like departments in an institute: medicine, neuroscience, physics, electronics, biology, statistics, law, design, journalism. Each role has a written description: what the agent can do, which tools it uses and to whom it hands the work. If the right specialist is missing, the system says so, and we describe a new role. 866 of the 915 roles have passed an internal check in use; there has been no outside review.
 
 ## How we teach agents to work by our standards
 
@@ -42,12 +42,12 @@ Two more checks help us [compare the numbers in the pictures](../../tests/test_f
 
 ## Our own engineering environment: AION
 
-We need strong help from AI. But we do not want to hand our work to someone else's service unprotected, and we do not want to take a model at its word. So we write our own program, AION. It gives one window for different models and for all the agents, and a few rules:
+We work with closed material: drawings, calculations, unpublished data. It cannot be sent unprotected to an outside cloud service, and a model's report that the work is done cannot be accepted without a check. So we write our own program, AION. It gives one window for different model providers, local models and all the agents, and four rules:
 
-- **Your own computer first.** Some models run right on it, with no internet.
-- **To the cloud only through a filter.** Before sending, names, e-mail addresses and numbers are replaced with stand-in words and put back in the answer.
-- **A person confirms an action.** An agent may write a file or run a command only after consent.
-- **The checker is not the maker.** Work counts as unfinished until someone else accepts it.
+- **Local models first.** Some models run on the user's computer, without going to the network.
+- **To the cloud through one controlled gateway.** Before a request is sent, names, e-mail addresses and numbers are replaced with labels (pseudonymisation) and restored in the answer.
+- **A person confirms an action.** An agent may write a file or run a command only after approval; the decision stays in the action log.
+- **The checker is not the maker.** Work counts as unfinished until another agent or a person accepts it, and that check can be repeated.
 
 <a href="../AION_AND_AGENTS.md"><img align="left" width="84" src="../assets/sections/tile-aion.svg" alt="AION and the agents hierarchy"></a>
 **[AION and the agents hierarchy](../AION_AND_AGENTS.md)** · in development<br>
@@ -67,7 +67,7 @@ An agent must not invent facts about the company. So we keep an open memory: mor
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-tech-mobile.en.svg"><img src="../assets/sections/story-tech.en.svg" width="100%" alt="One account, choosing a paper, a course or a painting, a shared payment, access"></picture>
 
-A reader signs up once and enters the school, the journal, the media outlet and the art marketplace under one name. A shared service, asrp.tech, stands behind this. Projects need no accounts or tills of their own, so a new one can start selling sooner.
+A reader signs up once and enters the school, the journal, the media outlet and the art marketplace under one name. A shared service, asrp.tech, stands behind this. Projects need no account system or payment intake of their own, so a new one can start selling sooner.
 
 <a href="../TECH_BACKBONE.md"><img align="left" width="84" src="../assets/sections/tile-backbone.svg" alt="asrp.tech: shared account and payment"></a>
 **[asrp.tech: shared account and payment](../TECH_BACKBONE.md)** · running<br>

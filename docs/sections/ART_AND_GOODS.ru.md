@@ -18,6 +18,8 @@
 
 </details>
 
+Почему у исследовательской группы есть арт-площадка: «Именно по уцелевшим произведениям искусства мы и оцениваем до какого уровня реально дошла цивилизация», — говорит Денис Банченко в [интервью 2025 года](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.ru.md).
+
 ## Один вопрос, пять путей
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-art-ways-mobile.ru.svg"><img src="../assets/sections/story-art-ways.ru.svg" width="100%" alt="Состояние человека измеряют по сигналам тела, а дальше ответ ищут пятью путями: картина, кристалл, дыхание, движение, одежда"></picture>
@@ -82,7 +84,7 @@
 
 <a href="../HOW_PROJECTS_CONNECT.ru.md#приборы-команды-и-природа"><img align="left" width="84" src="../assets/sections/tile-neuro.svg" alt="BCI (нейроинтерфейс)"></a>
 **[BCI (нейроинтерфейс)](../HOW_PROJECTS_CONNECT.ru.md#приборы-команды-и-природа)** · в планах<br>
-Так называют прибор, который связывает мозг с компьютером. Что умеют такие приборы у других производителей, мы разобрали в [техническом обзоре на 184 страницы](RESEARCH.ru.md#bci-нейроинтерфейс); своего прибора у нас нет. Авторы ASRP в [статье 2025 года](https://doi.org/10.33140/JIBF.03.01.03) ставят другую цель: передать состояние от человека к человеку. Первый шаг проще: надёжно записать сигналы мозга.<br clear="left">
+Так называют прибор, который связывает мозг с компьютером. Что умеют такие приборы у других производителей, мы разобрали в [техническом обзоре на 184 страницы](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/bci-systems-and-neural-interfaces-review.ru.md); своего прибора у нас нет. Авторы ASRP в [статье 2025 года](https://doi.org/10.33140/JIBF.03.01.03) ставят другую цель: передать состояние от человека к человеку. Первый шаг проще: надёжно записать сигналы мозга.<br clear="left">
 
 <a href="../PRODUCT_BIOPHOTONIC.ru.md"><img align="left" width="84" src="../assets/sections/tile-bio.svg" alt="Биофотонная система"></a>
 **[Биофотонная система](../PRODUCT_BIOPHOTONIC.ru.md)** · в планах<br>

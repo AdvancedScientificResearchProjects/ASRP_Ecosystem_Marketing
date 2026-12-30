@@ -18,6 +18,8 @@
 
 </details>
 
+Зачем исследовательской группе свои издания, Денис Банченко объяснил в [интервью 2025 года](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.ru.md): «наша независимая научно-исследовательская группа, наш альянс и создал свою систему СМИ, чтобы дать высказаться всем, кому есть что сказать».
+
 ## Как одна тема находит читателя
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-media-mobile.ru.svg"><img src="../assets/sections/story-media.ru.svg" width="100%" alt="Научная статья, материалы СМИ, бот школы, курс"></picture>

@@ -4,7 +4,7 @@
 
 # Memory and hubs
 
-ASRP's knowledge used to be scattered over about 165 repositories, sites and journals. Now the essentials are gathered in nine open hubs, and every statement names its source. A person who wants to check needs this. So do AI assistants, which are asked about ASRP more and more often instead of a search engine.
+Our knowledge used to be scattered over about 165 repositories, sites and journals; the April 2026 concept says this stood in the way of serious conversations with investors and partners. Now the essentials are gathered in nine open hubs, and every statement names its source. A partner can check a statement without a long correspondence, and an AI assistant can answer a question about ASRP correctly.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-repos-mobile.en.svg"><img src="../assets/sections/open-repos.en.svg" width="100%" alt="A shelf with nine glowing books, one for each open hub. On the left a person reads a book; on the right an AI assistant answers the question &#x27;What is ASRP?&#x27;"></picture>
 
@@ -18,12 +18,12 @@ ASRP's knowledge used to be scattered over about 165 repositories, sites and jou
 
 Take the sentence "ASRP's researchers have filed seven patent applications". The memory holds it once. Beside it stand the document it comes from, a date and a status. There are four statuses:
 
-- **Documented:** a document says so. There are 462 such records.
+- **Documented:** a document says so; this alone does not make the statement true. There are 462 such records.
 - **Stated:** someone said so, and we record who. The statement alone does not confirm that it was so. 698 of them.
 - **Open:** the question is not settled. 88 of them.
 - **Refuted:** a document says the opposite, and a correction stands beside it. 26 of them.
 
-When a number changes, it is corrected in one place, and the pages are rebuilt from the records.
+When a number changes, it is corrected in one place, and the pages are rebuilt from the records. Every release of the memory has a list of changes and a list of file hashes, which shows that a file has not changed since the release. "Verified" here means "unchanged", not "true".
 
 <a href="../MEMORY_FACTS.md"><img align="left" width="84" src="../assets/sections/tile-facts.svg" alt="Memory facts"></a>
 **[Memory facts](../MEMORY_FACTS.md)**<br>
@@ -43,7 +43,7 @@ In detail: how a fact is kept, which files machines read and how the memory help
 
 ## The nine hubs
 
-A hub is an open folder on GitHub that gathers everything on one subject. Anyone can open it.
+A hub is an open repository on GitHub that gathers the material on one subject: the records, their sources and the history of changes.
 
 **To check**
 

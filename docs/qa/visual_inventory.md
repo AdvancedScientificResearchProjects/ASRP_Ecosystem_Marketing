@@ -6,13 +6,13 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 
 ## Summary
 
-- **svg:** 2325
-- **png:** 2328
+- **svg:** 2321
+- **png:** 2324
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 5
-- **animation_missing:** 2167
-- **review_required:** 2325
+- **animation_missing:** 2163
+- **review_required:** 2321
 
 ## Files
 
@@ -2182,10 +2182,6 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/story-links-media-mobile.ru.svg` | PASS | `0 0 358 538` | 17 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/story-links-media.en.svg` | PASS | `0 0 766 328` | 18 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/story-links-media.ru.svg` | PASS | `0 0 766 328` | 18 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
-| `docs/assets/sections/story-links-research-mobile.en.svg` | PASS | `0 0 358 650` | 21 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
-| `docs/assets/sections/story-links-research-mobile.ru.svg` | PASS | `0 0 358 650` | 21 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
-| `docs/assets/sections/story-links-research.en.svg` | PASS | `0 0 766 386` | 21 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
-| `docs/assets/sections/story-links-research.ru.svg` | PASS | `0 0 766 386` | 21 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/story-links-school-mobile.en.svg` | PASS | `0 0 358 650` | 21 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/story-links-school-mobile.ru.svg` | PASS | `0 0 358 650` | 21 | 0 | 14.0 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/story-links-school.en.svg` | PASS | `0 0 766 386` | 21 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |

@@ -129,6 +129,8 @@ PDF не хранятся в этом репозитории<!-- /claim:wp-pdfs-
 - **Grivtsova stress diagnostics & management method** — методика диагностики и управления стрессом Гривцовой.
 - **Banchenko-Technology Set** — технологический набор Банченко (объединяет все методы выше).
 
+Что делает каждый метод. Метод Банченко — приёмы, которыми несколько человек готовятся увидеть во сне одни и те же заранее выбранные детали. Сеть сновидений Блохина — идея группы людей, которые видят сны согласованно. Модель Капустина — ИИ-программа, которая ищет совпадения в записях снов разных людей. Методика Гривцовой — способ измерить и снизить стресс перед практикой. Первые три описаны в [статье 2024 года](https://www.researchgate.net/publication/378492219), четвёртая — в [отдельной статье](https://www.researchgate.net/publication/394039715). Это первые наблюдения: в работе о совпадении снов не было группы сравнения.
+
 Связанные публикации:
 - Banchenko D., Kapustin M., Burilova T., Shishkin L. *Application of the Banchenko Dream Synchronization Mnemonics Method for Joint Synchronization of Dream Elements within the Blokhin Dream Network Concept and Analysis of Results based on the Kapustin Dream Match Search AI Model.* Preprint, Jan 2024.
 - Banchenko D., Grivtsova I., Kapustin M., Savelyev I. *The methodology for diagnosing and managing stress developed by Grivtsova, as an independent method and as part of the preparation for inducing lucid dreams within the framework of the "Banchenko Extended Algorithm", and its application in the "Global Forecasting System".* Препринт (июль–август 2024) + *American Journal of Medical and Clinical Research & Reviews*, 5 сентября 2024, [DOI 10.58372/2835-6276.1206](https://doi.org/10.58372/2835-6276.1206).

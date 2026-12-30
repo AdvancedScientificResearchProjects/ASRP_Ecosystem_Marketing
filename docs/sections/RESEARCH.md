@@ -10,13 +10,7 @@ Research stands at the centre of ASRP. We conduct interdisciplinary research and
 
 *An open scientific journal. On the left is a question, on the right a chart: the dotted line shows what was expected, the dots show what was measured. There is no growth, the page carries a red cross, and it is open to everyone all the same. The chart is only an illustration.*
 
-**Straight to:** [all 14 studies](#projects-and-their-stages) · [open data](#where-to-read-about-it) · [publications](../../whitepaper/README.md) · [patent applications](#patent-applications)
-
-<details><summary>Contents of the section</summary>
-
-[Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [Projects and their stages](#projects-and-their-stages) · [Related projects](#related-projects) · [Four methods of working with dreams](#four-methods-of-working-with-dreams) · [BCI (neural interface)](#bci-neural-interface) · [Where to read about it](#where-to-read-about-it) · [What research gives other projects and what it takes](#what-research-gives-other-projects-and-what-it-takes) · [Patent applications](#patent-applications) · [Where next](#where-next)
-
-</details>
+**On this page:** [Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [Projects and their stages](#projects-and-their-stages) · [Related projects](#related-projects) · [Where to read about it](#where-to-read-about-it) · [Patent applications](#patent-applications) · [Where next](#where-next)
 
 ## Six areas of our scientific programme
 
@@ -89,7 +83,7 @@ Can a viewer's response to a painting be registered, and what does such a respon
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.md"><img align="left" width="84" src="../assets/sections/tile-st-gfs.svg" alt="The forecasting system GFS"></a>
 **[The forecasting system GFS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.md)**<br>
-Do the dream records of many people hold information about future events beyond chance coincidence? The repository is closed and the study is planned; there is no series of forecasts written down before the events yet. Our page: [GFS](../PRODUCT_GFS.md).<br clear="left">
+Do the dream records of many people hold information about future events beyond chance coincidence? [The paper on forecasts](https://doi.org/10.33425/2690-8077.1119) gave no statistically significant result. The repository is closed and the study is planned; there is no series of forecasts written down before the events yet. Our page: [GFS](../PRODUCT_GFS.md).<br clear="left">
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.md"><img align="left" width="84" src="../assets/sections/tile-st-gms.svg" alt="The mental system GMS"></a>
 **[The mental system GMS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.md)**<br>
@@ -105,13 +99,13 @@ Does training with feedback change the way a person breathes? In the [first pilo
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.md"><img align="left" width="84" src="../assets/sections/tile-st-dreams.svg" alt="The dream study"></a>
 **[The dream study](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.md)**<br>
-Can lucid dreaming be taught, and does the content of dreams agree among the people of one group? Journal papers of 2023 and 2024 are linked to the subject. The repository is closed and new work is planned.<br clear="left">
+Can lucid dreaming be taught, and does the content of dreams agree among the people of one group? Journal papers of [2023](https://doi.org/10.15761/JBN.1000134) and [2024](https://www.researchgate.net/publication/378492219) are linked to the subject; the second is an observation without a comparison group. The methods of these papers are named after their authors and listed on [the publications page](../../whitepaper/README.md#foundational-methods-cited-in-the-paper). The repository is closed and new work is planned.<br clear="left">
 
 **Neurointegration**
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.md"><img align="left" width="84" src="../assets/sections/tile-st-drift.svg" alt="ASRP.drift"></a>
 **[ASRP.drift](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.md)**<br>
-Is the agreement of breathing and brain signals in a team linked to how it copes with a shared task? The review of BCI systems is released, the experiment is planned, and the repository is closed. Our page: [ASRP.drift](../PRODUCT_DRIFT.md).<br clear="left">
+Is the agreement of breathing and brain signals in a team linked to how it copes with a shared task? [The review of BCI systems](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/bci-systems-and-neural-interfaces-review.md), 184 pages in Russian, describes devices of other makers; it contains no experiments of ours. A BCI here is a device that records signals of the brain; passing a state from one person to another, which the [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) speaks of, is a separate hypothesis that the review does not test. The experiment is planned and the repository is closed. Our page: [ASRP.drift](../PRODUCT_DRIFT.md).<br clear="left">
 
 ## Related projects
 
@@ -129,30 +123,15 @@ Living tissue glows, very faintly. Does light from the eye carry a trace of brai
 **[ASRP EcoMonitor](../PRODUCT_ECOMONITOR.md)** · in development<br>
 Smoke over a forest, an instrument reading, a satellite image and a resident's report will share one map, each with its source shown. A demo already runs in the browser.<br clear="left">
 
+How the studies are linked with the other projects is shown [on the map of links](../HOW_PROJECTS_CONNECT.md#research).
+
 <a name="how-we-run-a-study"></a>
 
 <a name="how-we-test-hypotheses-and-publish-results"></a>
 
-## Four methods of working with dreams
+<a name="four-methods-of-working-with-dreams"></a>
 
-The dream papers rest on methods named after their authors:
-
-- **Banchenko's method.** Techniques by which several people prepare to see the same pre-chosen details in a dream.
-- **Blokhin's dream network.** The idea of a group of people dreaming in concert.
-- **Kapustin's model.** An AI program that looks for matches in the dream records of different people.
-- **Grivtsova's method.** A way to measure and lower stress before practice: a tense person finds it hard to become lucid in a dream.
-
-The first three are described in a [2024 paper](https://www.researchgate.net/publication/378492219), the fourth in a [separate paper](https://www.researchgate.net/publication/394039715). These are first observations: the paper on matching dreams had no comparison group, and the [paper on forecasts](https://doi.org/10.33425/2690-8077.1119) gave no statistically significant result. In our experience most of the papers were accepted by journals after four or five rejections.
-
-## BCI (neural interface)
-
-A BCI, a brain-computer interface, also called a neural interface, is a device that records signals of the brain and passes them to a computer. Most often these are sensors on the head: they pick up faint electrical activity, and a program looks for repeating patterns in it.
-
-In October 2025 we released [a technological review of BCI systems and neural interfaces](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/bci-systems-and-neural-interfaces-review.md): 184 pages in Russian on devices of other makers. It contains no experiments of ours. We need the review as a map: what serial devices can already do, what signals they give and what of this can be relied on.
-
-[ASRP.drift](../PRODUCT_DRIFT.md) stands closest to it. Its question: can one measure how well a team is tuned to one another, and is this linked to how it does a shared task. The review includes another maker's application for group feedback; for us it is a reference point, not a result. To answer the question a separate experiment is needed: record the breathing and brain signals of a team and compare them with the result of a shared task. We have not run such an experiment yet, and ASRP.drift has no device of its own. The hypothesis that a state can be passed from one person to another is a separate and more distant question; the review does not test it.
-
-The second task for a BCI is feedback during an exercise. In [ASRP.dance](../PRODUCT_DANCE.md) we want to establish which changes in brain activity are reproducibly linked to a specific finger movement: such exercises for both hands were part of our lucid dreaming programme. If a reliable sign is found, a BCI will be able to show it to the participant at the moment of the exercise. There is no such sign yet.
+<a name="bci-neural-interface"></a>
 
 <a name="who-might-use-the-results"></a>
 
@@ -180,25 +159,7 @@ ASRP papers in different journals, with authors and abstracts: dreams, forecasti
 
 <a name="how-results-change-what-we-build"></a>
 
-## What research gives other projects and what it takes
-
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-links-research-mobile.en.svg"><img src="../assets/sections/story-links-research.en.svg" width="100%" alt="Research already gives papers to the journal, a method to the school and topics to ASRP.media; by plan GFS, ASRP.drift and the devices build on it. In return it is meant to receive EcoMonitor records, students&#x27; records and part of the income"></picture>
-
-Papers, devices, new projects and sometimes courses grow out of research. Part of the income is meant to fund the next studies; this is a plan.
-
-**Exists today**
-
-- **Experiment → course.** We teach the method from the 2023 paper in the course [Lucid Dreaming](../SCHOOL.md).
-- **Experiment → paper.** The breathing and field pilots are published in [ASRP.science](../PRODUCT_JOURNAL.md).
-- **Study → story.** [ASRP.media](../PRODUCT_MEDIA.md) published 20 stories about dreams.
-
-**Being built or planned**
-
-- **Dreams → forecasts and teams.** In [GFS](../PRODUCT_GFS.md) we want to compare records of dreams with later events. In [ASRP.drift](../PRODUCT_DRIFT.md), to set the breathing and brain signals of participants beside the result of a shared task.
-- **Nature → checking.** [EcoMonitor](../PRODUCT_ECOMONITOR.md) will give records for checking forecasts and UAP reports.
-- **Income → new studies.** [Part of the income](../MONEY_WHEEL.md) is meant to fund the next studies.
-
-[All links of this section in a diagram](../HOW_PROJECTS_CONNECT.md#research).
+<a name="what-research-gives-other-projects-and-what-it-takes"></a>
 
 ## Patent applications
 
