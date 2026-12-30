@@ -1,6 +1,6 @@
 **English | [Русский](PATHS_TO_MONEY_PRODUCTS.ru.md)**
 
-[← ASRP Ecosystem](../README.md) · [Documentation index](README.md)
+[ASRP ecosystem](../README.md) → [Partners, money and markets](README.md#partners-money-and-markets) → **Paths to money: products**
 
 <div align="center">
 
@@ -82,7 +82,7 @@ Research-driven paths (UAP reverse engineering, blood plasma / hyperbolic biomed
 
 **Every piece of content — article, interview, video, course — carries a targeted banner. Two kinds:**
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-2026q4-mobile.en.svg"><img src="assets/diagrams/11-cross-promo-2026q4.en.svg" alt="Cross-promotion: how a banner leads to a sale, 29 December 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-2026q4-mobile.en.svg"><img src="assets/diagrams/11-cross-promo-2026q4.en.svg" width="100%" alt="Cross-promotion: how a banner leads to a sale, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -149,7 +149,7 @@ This pattern applies consistently across **ASRP.science, ASRP.media, YouTube, Ar
 - **Channel:** Crowdfunding first (planned for 12 January 2027), then direct sales via `asrp.tech` + **ASRPshop** (🟡 domain reportedly acquired, final URL pending · B2C storefront for crystals and [ASRP.fashion](PRODUCT_FASHION.md) items) + Arcanum12th community + ASRP.media / ASRP.art content marketing.
 - **Long-term hypothesis (Q2 2026):** The project saw DAAT Crystal + Inspira-X + neurointerface as a possible mass-market product for "biological-intelligence amplification". This is a research hypothesis; without study results it says nothing about what the crystal does.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/08-cognitive-stack-2026q4-mobile.en.svg"><img src="assets/diagrams/08-cognitive-stack-2026q4.en.svg" alt="DAAT crystal: what is sold and what is studied, 29 December 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/08-cognitive-stack-2026q4-mobile.en.svg"><img src="assets/diagrams/08-cognitive-stack-2026q4.en.svg" width="100%" alt="DAAT crystal: what is sold and what is studied, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -159,7 +159,7 @@ Two separate parts. The product promises nothing about the mind or health; the s
 
 *As of 29 December 2026. The Q2 2026 figure is in the [history](HISTORY_2026Q2.md#08-cognitive-stack).*
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-2026q4-mobile.en.svg"><img src="assets/diagrams/09-daat-loop-2026q4.en.svg" alt="DAAT crystal: from the workshop to the buyer, 29 December 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-2026q4-mobile.en.svg"><img src="assets/diagrams/09-daat-loop-2026q4.en.svg" width="100%" alt="DAAT crystal: from the workshop to the buyer, 29 December 2026"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -179,7 +179,7 @@ The way of the DAAT crystal as a product (contour 1), with the school course, ac
 
 **Concept.** <!-- claim:s-pmp-gms-banchenko-market-def -->*Banchenko-Market* — the internal name for the Global Market of Lucid Dreams and Other Transcendental States of Consciousness.<!-- /claim:s-pmp-gms-banchenko-market-def --> Consciousness states are recorded via neurointerface, objectified as stable neural patterns (EEG / MEG / fMRI), classified by AI, tokenized on a quantum-resistant ledger and traded on the marketplace layer. **Naming.** `ASRP.exchange`, `ASRP Market` and `stock.asrp.*` are three public aliases used interchangeably for the **same product** (the CEO uses all three in conversation; unified branding to be fixed later). A Mental Object is framed as a **proposed new asset class** — conceptually analogous to tokenized real estate or securities, but with consciousness state as the underlying asset (priced similarly to how tokenized music or tokenized real estate is traded).
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/10-banchenko-market-mobile.en.svg"><img src="assets/diagrams/10-banchenko-market.en.svg" alt="Banchenko-Market flow"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/10-banchenko-market-mobile.en.svg"><img src="assets/diagrams/10-banchenko-market.en.svg" width="100%" alt="Banchenko-Market flow"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -218,3 +218,14 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 - **NOT VERIFIED** · Scientific basis: neuroplasticity, neurogenesis (BDNF, NGF, IGF-1, VEGF), heart-brain coherence, neuroendocrine axes<br>*Evidence:* none on this page; no citation links these mechanisms to the crystal
 - **NOT VERIFIED** · ASRPshop domain reportedly acquired<br>*Evidence:* none on this page; the page itself marks the URL as pending
 - **STATED** · GMS: all 5 components are live or in active development<br>*Evidence:* asrp.tech GMS page returned 200; component status not re-checked
+
+<!-- page-nav:start -->
+<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+
+---
+
+[← Paths to money: research](PATHS_TO_MONEY_RESEARCH.md) · [Partners, money and markets](README.md#partners-money-and-markets) · [Valuation in short →](VALUATION_SUMMARY.md)
+
+[Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
+
+<!-- page-nav:end -->

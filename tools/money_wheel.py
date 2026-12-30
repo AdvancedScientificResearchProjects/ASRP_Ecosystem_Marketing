@@ -49,7 +49,10 @@ COLOR = {"on": GREEN, "built": TEAL, "dev": VIOLET, "plan": PLANNED, "vision": I
 VISION_WORD = {"en": "long-term vision", "ru": "долгосрочное видение"}
 VISION_DASH = " stroke-dasharray='0.1 7' stroke-linecap='round'"
 # where each of the founder's eight contours (figure 21, docs/data/product_lines.json) touches the wheel: arc index
-CONTOUR_ARC = {1: 1, 2: 4, 3: 0, 4: 2, 5: 1, 6: 2, 7: 0, 8: 3}
+# Contour 8 (grants and funds) is not on the ring: its mark stands on the Grants card of the outside inflows, as on
+# the flow figure of the current quarter.
+CONTOUR_ARC = {1: 1, 2: 4, 3: 0, 4: 2, 5: 1, 6: 2, 7: 0, 8: None}
+CONTOUR_CARD = {8: "grants"}
 LINES = json.load(open(os.path.join(ROOT, "docs", "data", "product_lines.json"), encoding="utf-8"))
 CONTOURS = LINES["contours"]
 MOVES = ("on", "built")
@@ -57,11 +60,13 @@ MOVES = ("on", "built")
 # five stations, clockwise from the upper left; the arc after each station and the JSON lines it stands for
 STATIONS = ("attention", "account", "sale", "payment", "research")
 ANGLES = (-126, -54, 18, 90, 162)
-ARCS = (("L03", "L06"), ("L09", "L10", "L11", "L12", "L13"), ("L14", "L15", "L16", "L17", "L18"), ("L21",), ("L01",))
+ARCS = (("L03", "L06"), ("L09", "L10", "L11", "L12", "L13", "L38"), ("L14", "L15", "L16", "L17", "L18", "L39"), ("L21",), ("L01",))
 ARC_KIND = ("attention", "attention", "money", "money", "attention")
 SOURCES = ("media", "journal", "social", "press", "geo", "bot")
-SALES = (("shop", "L10"), ("school", "L09"), ("reading", "L11"), ("art", "L12"), ("donate", "L13"))
-INFLOWS = (("contracts", "L28"), ("patrons", "L27"), ("grants", "L30"), ("b2b", "L31"))
+SALES = (("shop", "L10"), ("school", "L09"), ("reading", "L11"), ("art", "L12"), ("donate", "L13"), ("gms", "L38"))
+# Outside inflows in the order of the founder's contour 8: gifts, then grants, then agreements for research results.
+# Contract engineering stands last: it is outside the eight contours and has its own page.
+INFLOWS = (("patrons", "L27"), ("grants", "L30"), ("b2b", "L31"), ("contracts", "L28"))
 LAUNCH = ("crowdfunding", "L29")   # an outside inflow that feeds the shop, not research
 PATH = ("L02", "L07", "L08")        # journal -> media -> school bot -> school
 BASE = ("aion", "agents", "knowledge")
@@ -81,6 +86,7 @@ UI = {
         "earn": ["ASRP earns here:", "20% of each sale"], "path": "Reader's path",
         "bridge": "Operations and knowledge", "gate_tab": "gate to a role", "c": "contour ", "ckey": "Where the eight contours touch the wheel",
         "cnote": "The wheel is the mechanism, the contours are the story: figure 21 shows all eight.",
+        "one": "one of them is the %s", "among": "The Research station includes: %s.",
     },
     "ru": {
         "title": "Колесо денег ASRP", "sub": "Как устроен общий заработок проектов ASRP. На" + NB + "%s.",
@@ -96,6 +102,7 @@ UI = {
         "earn": ["Здесь зарабатывает ASRP:", "20 % с каждой продажи"], "path": "Путь читателя",
         "bridge": "Управление и знания", "gate_tab": "вход в роль", "c": "контур ", "ckey": "Где восемь контуров касаются колеса",
         "cnote": "Колесо — механизм, контуры — сюжет: все восемь на рисунке 21.",
+        "one": "одно из них — %s", "among": "Станция «Исследования» включает: %s.",
     },
 }
 
@@ -140,6 +147,10 @@ def money(v, currency, lang, approx=False):
         "долларов" if scale > 1 and currency == "USD" else ru_unit(v, currency))
 
 
+def low(s):
+    return s if s[:2].isupper() else s[:1].lower() + s[1:]
+
+
 def date(lang):
     y, m, d = DATA["as_of"].split("-")
     return DATA["as_of"] if lang == "en" else "%s.%s.%s" % (d, m, y)
@@ -151,6 +162,11 @@ def name(nid, lang):
 
 def fact(nid, lang):
     return glue(NODE[nid]["fact_" + lang])
+
+
+def said(nid, lang):
+    """What the wheel says under a name: the node's fact, or its note where the fact is empty."""
+    return fact(nid, lang) or glue(NODE[nid].get("note_" + lang, ""))
 
 
 def stage_word(st, lang):
@@ -188,7 +204,7 @@ def describe(lang):
     def listed(ids, facts=True):
         out = []
         for i in ids:
-            f = fact(i, lang) if facts else ""
+            f = said(i, lang) if facts else ""
             out.append("%s (%s%s)" % (name(i, lang), f + "; " if f else "", w(NODE[i]["stage"])))
         return ", ".join(out)
 
@@ -216,24 +232,24 @@ def describe(lang):
     if en:
         return glue(
             "A wheel of five stations, read clockwise: %s. Each arc carries the median stage of the links it stands for. "
-            "Attention comes from: %s. Points of sale: %s. Every sale is split: %s, %s (%s); %s (%s), "
+            "Attention comes from: %s. Points of sale: %s. %s Every sale is split: %s, %s (%s); %s (%s), "
             "so the wheel is not closed yet. The payment station is marked: %s. Outside inflows are meant for research: %s. One more inflow goes to "
             "the shop: %s, %s. Two side loops: %s (%s); %s, %s (%s). Reader's path: %s. "
             "Under the wheel, %s: %s. Line styles: solid is running, double is built, long dashes are in development, dots are "
             "planned; moving dots appear only on running and built lines, and the coin that goes round the wheel is an empty "
             "outline on the others. %s No amount is bank-confirmed; patrons' gifts are not revenue. As of %s."
-            % ("; ".join(steps), listed(SOURCES), listed([s for s, _ in SALES]), name("author_share", lang), name("platform_share", lang),
+            % ("; ".join(steps), listed(SOURCES), listed([s for s, _ in SALES]), UI[lang]["among"] % listed(["uap"]), name("author_share", lang), name("platform_share", lang),
                w(EDGE["L19"]["stage"]), UI[lang]["arcs"][3], w(EDGE["L21"]["stage"]), earn, inflows, inflow(*LAUNCH), EDGE["L29"][lang], EDGE["L24"][lang], w(EDGE["L24"]["stage"]),
                op[0], op[1], w(EDGE["L25"]["stage"]), path, UI[lang]["bridge"].lower(), bases, contour_words(lang), date(lang)))
     return glue(
         "Колесо из пяти станций, читается по часовой стрелке: %s. Каждая дуга показывает среднюю (медианную) стадию звеньев, "
-        "которые она объединяет. Внимание приходит из источников: %s. Точки продажи: %s. Каждая продажа делится: %s, %s (%s); "
+        "которые она объединяет. Внимание приходит из источников: %s. Точки продажи: %s. %s Каждая продажа делится: %s, %s (%s); "
         "%s (%s), поэтому круг ещё не замкнут. У станции оплаты отмечено: %s. Внешние притоки предназначены для исследований: %s. "
         "Ещё один приток идёт в магазин: %s, %s. Две боковые петли: %s (%s); %s, %s (%s). Путь читателя: %s. Под колесом — %s: %s. Стили линий: сплошная — работает, двойная — построено, длинный "
         "штрих — в разработке, точечная — план; движущиеся точки есть только на линиях «работает» и «построено», а монета, "
         "которая обходит круг, на остальных дугах превращается в пустой контур. %s Ни одна сумма не подтверждена банком; дары "
         "меценатов — не выручка. Данные на %s."
-        % ("; ".join(steps), listed(SOURCES), listed([s for s, _ in SALES]), name("author_share", lang), name("platform_share", lang),
+        % ("; ".join(steps), listed(SOURCES), listed([s for s, _ in SALES]), UI[lang]["among"] % listed(["uap"]), name("author_share", lang), name("platform_share", lang),
            w(EDGE["L19"]["stage"]), UI[lang]["arcs"][3], w(EDGE["L21"]["stage"]), earn, inflows, inflow(*LAUNCH), EDGE["L29"][lang], EDGE["L24"][lang], w(EDGE["L24"]["stage"]),
            op[0], op[1], w(EDGE["L25"]["stage"]), path, UI[lang]["bridge"].lower(), bases, contour_words(lang), date(lang)))
 
@@ -241,8 +257,11 @@ def describe(lang):
 def contour_words(lang):
     """Which arc of the wheel each contour mark stands on."""
     ring = [RING[s][lang] for s in STATIONS]
-    items = "; ".join("%s%d %s: %s → %s" % (UI[lang]["c"], c["number"], c["name_" + lang], ring[CONTOUR_ARC[c["number"]]],
-                                             ring[(CONTOUR_ARC[c["number"]] + 1) % 5]) for c in CONTOURS)
+    def where(n):
+        i = CONTOUR_ARC[n]
+        return "%s (%s) → %s" % (RING["inflow"][lang], name(CONTOUR_CARD[n], lang), ring[4]) if i is None else "%s → %s" % (ring[i], ring[(i + 1) % 5])
+
+    items = "; ".join("%s%d %s: %s" % (UI[lang]["c"], c["number"], c["name_" + lang], where(c["number"])) for c in CONTOURS)
     return "%s: %s. %s" % (UI[lang]["ckey"], items, UI[lang]["cnote"])
 
 
@@ -491,7 +510,10 @@ def sale_rows(f, nid, w, stage=True):
 
 def inflow_rows(f, nid, lid, w, stage=True):
     am = amounts(lid)
-    vals = [money(a["value"], a["currency"], f.lang, a.get("approx", False)) for a in am]
+    # in a card "about" is the sign ≈ glued to its amount: the lone word used to end a line
+    vals = [money(a["value"], a["currency"], f.lang, a.get("approx", False)).replace(UI[f.lang]["about"], "≈" + NB) for a in am]
+    # a narrow card: the amount may break once, before its currency word
+    vals = [v if text_width(v, FS_SMALL, True) <= w - 24 else " ".join(v.rsplit(NB, 1)) for v in vals]
     body = [glue(am[0]["unit_" + f.lang])] if len(am) == 1 else [] if am else [fact(nid, f.lang)]
     return f.rows(w, name(nid, f.lang), body, vals, EDGE[lid]["stage"] if stage else None, evidence(am[0]["evidence"], f.lang) if am else None)
 
@@ -523,10 +545,14 @@ def legend(f, x, y, w, cols):
     return f.para(x, y, ui["lg_bank"], w, fill=INK)
 
 
-def studies(lang):
-    """The fact of the Research station, one line per number."""
+def studies(lang, narrow=False):
+    """The fact of the Research station and the study it names; on the phone one short line per part."""
     parts = fact("research", lang).split(", ")
-    return [p + "," for p in parts[:-1]] + parts[-1:]
+    one = UI[lang]["one"] % low(name("uap", lang))
+    if not narrow:
+        return [", ".join(parts) + ",", one]
+    cut = one.rindex(" ", 0, one.rindex(" "))
+    return [p + "," for p in parts] + [one[:cut], one[cut + 1:]]
 
 
 def reader_path(f, y):
@@ -581,7 +607,7 @@ def desktop(lang):
     boxes = {}
     for n in SOURCES:
         long = n == "geo"
-        boxes[n] = f.card(LX, y, LW, f.rows(LW, name(n, lang), [] if long else [fact(n, lang)]), NODE[n]["stage"])
+        boxes[n] = f.card(LX, y, LW, f.rows(LW, name(n, lang), [] if long else [said(n, lang)]), NODE[n]["stage"])
         y += boxes[n][3] + 8
     for i, n in enumerate(SOURCES):
         b, a = boxes[n], 228 - i * 14
@@ -595,6 +621,9 @@ def desktop(lang):
     y += 12
     for i, (n, lid) in enumerate(INFLOWS):
         b = f.card(LX, y, LW, inflow_rows(f, n, lid, LW), EDGE[lid]["stage"])
+        for num, card in CONTOUR_CARD.items():
+            if card == n:
+                f.badge(LX + LW - 24, b[1] + 1, num)
         y += b[3] + 10
         a = (166, 143, 120, 99, 78)[i]
         p0, p1, c1 = (LX + LW, b[1] + b[3] / 2), polar(*res, r + 7, a), polar(*res, r + 40 + 45 * i, a)
@@ -675,7 +704,7 @@ def phone(lang):
     cw, tops, last = 218, [y, y], []
     for i, n in enumerate(SOURCES):
         k = 0 if tops[0] <= tops[1] else 1
-        b = f.card(M + k * (cw + 12), tops[k], cw, f.rows(cw, name(n, lang), [] if n == "geo" else [fact(n, lang)]), NODE[n]["stage"])
+        b = f.card(M + k * (cw + 12), tops[k], cw, f.rows(cw, name(n, lang), [] if n == "geo" else [said(n, lang)]), NODE[n]["stage"])
         tops[k] += b[3] + 8
         last.append(b)
     y = max(tops)
@@ -698,7 +727,7 @@ def phone_svg(lang):
     ui, W, M = UI[lang], 480, 16
 
     f_y = cy + 172   # the studies, under the Research station
-    for ln in studies(lang):
+    for ln in studies(lang, True):
         f.t(26, f_y, ln, FS_SMALL, MUTED)
         f_y += 20
 
@@ -735,7 +764,11 @@ def phone_svg(lang):
             yy += 25
             for n, lid in g:
                 rw = inflow_rows(f, n, lid, CW, False) if side == 0 else sale_rows(f, n, CW, False)
-                yy += f.card(x, yy, CW, rw, st)[3] + 8
+                b = f.card(x, yy, CW, rw, st)
+                for num, card in CONTOUR_CARD.items():
+                    if card == n:
+                        f.badge(x + CW - 24, yy + 1, num)
+                yy += b[3] + 8
             gy = first + 10
             if side == 0:   # up the left margin into Research
                 gx = 18 - 9 * gi
@@ -745,8 +778,8 @@ def phone_svg(lang):
                     x - 3, gy, gx, gy, gx, turn, gx, turn - 30, p1[0] - 8, p1[1] + 28, *p1)),
                     [(x - 3, gy), (gx, gy), (gx, turn), (p1[0] - 6, p1[1] + 14), p1]), st)
             else:           # from station 3 down the right margin
-                gx = W - 21 + 7 * gi
-                a = (68, 48, 28)[gi]
+                gx = W - 21 + (7 if len(gs) < 4 else 5) * gi
+                a = (68, 48, 28, 10)[gi]
                 p0 = polar(*sale, r + 2, a)
                 turn = sale[1] + r + 40
                 wx = x + text_width(stage_word(st, lang), FS_SMALL, True) + 32

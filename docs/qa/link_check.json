@@ -841,8 +841,8 @@
   },
   "https://aleph-farms.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:31",
-    "docs/TARGET_MARKETS.ru.md:31"
+    "docs/TARGET_MARKETS.md:33",
+    "docs/TARGET_MARKETS.ru.md:33"
    ],
    "status": "ok",
    "http": 200,
@@ -1636,14 +1636,14 @@
   },
   "https://arcanum12th.education": {
    "places": [
-    "README.md:83",
-    "README.md:386",
-    "README.ru.md:80",
-    "README.ru.md:387",
+    "README.md:115",
+    "README.ru.md:115",
     "docs/ECOSYSTEM.md:111",
     "docs/ECOSYSTEM.ru.md:111",
     "docs/PATHS_TO_MONEY_PRODUCTS.md:78",
     "docs/PATHS_TO_MONEY_PRODUCTS.ru.md:78",
+    "docs/README.md:17",
+    "docs/README.ru.md:17",
     "docs/SCHOOL.md:15",
     "docs/SCHOOL.ru.md:15"
    ],
@@ -1680,14 +1680,14 @@
   },
   "https://asrp-graph.surge.sh/preview.html": {
    "places": [
-    "README.md:85",
-    "README.md:218",
-    "README.md:284",
-    "README.md:1237",
-    "README.ru.md:82",
-    "README.ru.md:222",
-    "README.ru.md:288",
-    "README.ru.md:1231"
+    "README.md:175",
+    "README.ru.md:175",
+    "docs/AT_A_GLANCE.md:84",
+    "docs/AT_A_GLANCE.ru.md:91",
+    "docs/MAINTAINERS.md:135",
+    "docs/MAINTAINERS.ru.md:135",
+    "docs/WHERE_THINGS_ARE.md:73",
+    "docs/WHERE_THINGS_ARE.ru.md:73"
    ],
    "status": "ok",
    "http": 200,
@@ -1705,8 +1705,6 @@
   },
   "https://asrp.media": {
    "places": [
-    "README.md:376",
-    "README.ru.md:377",
     "docs/ECOSYSTEM.md:101",
     "docs/ECOSYSTEM.ru.md:101",
     "docs/PRODUCT_MEDIA.md:15",
@@ -1719,8 +1717,6 @@
   },
   "https://asrp.science": {
    "places": [
-    "README.md:377",
-    "README.ru.md:378",
     "docs/ECOSYSTEM.md:102",
     "docs/ECOSYSTEM.ru.md:102",
     "docs/PRODUCT_JOURNAL.md:15",
@@ -1733,14 +1729,12 @@
   },
   "https://asrp.tech": {
    "places": [
-    "README.md:378",
-    "README.md:1236",
-    "README.md:1257",
-    "README.ru.md:379",
-    "README.ru.md:1230",
-    "README.ru.md:1250",
+    "README.md:115",
+    "README.ru.md:115",
     "docs/ECOSYSTEM.md:103",
     "docs/ECOSYSTEM.ru.md:103",
+    "docs/MAINTAINERS.md:134",
+    "docs/MAINTAINERS.ru.md:134",
     "docs/PARTNERSHIPS_AND_TERMS.md:26",
     "docs/PARTNERSHIPS_AND_TERMS.ru.md:26",
     "docs/TECH_BACKBONE.md:15",
@@ -1753,8 +1747,8 @@
   },
   "https://asrp.tech/contacts": {
    "places": [
-    "docs/PARTNERSHIPS_AND_TERMS.md:50",
-    "docs/PARTNERSHIPS_AND_TERMS.ru.md:50"
+    "docs/PARTNERSHIPS_AND_TERMS.md:62",
+    "docs/PARTNERSHIPS_AND_TERMS.ru.md:62"
    ],
    "status": "gone",
    "http": 404,
@@ -1762,8 +1756,9 @@
   },
   "https://asrp.tech/en/donate/asrp": {
    "places": [
-    "README.md:82",
-    "README.md:92",
+    "README.md:116",
+    "docs/README.md:16",
+    "docs/README.md:24",
     "docs/VALUATION.md:416"
    ],
    "status": "ok",
@@ -1772,9 +1767,9 @@
   },
   "https://asrp.tech/en/investors": {
    "places": [
-    "README.md:735",
-    "README.md:1262",
-    "README.ru.md:1255"
+    "README.md:117",
+    "docs/PARTNERSHIPS_AND_TERMS.md:32",
+    "docs/PARTNERSHIPS_AND_TERMS.ru.md:32"
    ],
    "status": "ok",
    "http": 200,
@@ -1782,16 +1777,16 @@
   },
   "https://asrp.tech/en/patrons": {
    "places": [
-    "README.md:82",
-    "README.md:92",
-    "README.md:285",
-    "README.md:733",
-    "README.md:1238",
-    "README.md:1261",
-    "README.md:1284",
-    "README.ru.md:1254",
+    "README.md:116",
+    "README.md:126",
+    "docs/AT_A_GLANCE.md:85",
     "docs/FUNDING.md:85",
-    "docs/FUNDING.ru.md:85"
+    "docs/FUNDING.ru.md:85",
+    "docs/MAINTAINERS.md:136",
+    "docs/PARTNERSHIPS_AND_TERMS.md:31",
+    "docs/PARTNERSHIPS_AND_TERMS.ru.md:31",
+    "docs/README.md:16",
+    "docs/README.md:24"
    ],
    "status": "ok",
    "http": 200,
@@ -1808,12 +1803,13 @@
   },
   "https://asrp.tech/ru/donate/asrp": {
    "places": [
-    "README.md:82",
-    "README.md:92",
-    "README.ru.md:79",
-    "README.ru.md:89",
+    "README.ru.md:116",
     "docs/FUNDING.md:89",
     "docs/FUNDING.ru.md:89",
+    "docs/README.md:16",
+    "docs/README.md:24",
+    "docs/README.ru.md:16",
+    "docs/README.ru.md:24",
     "docs/VALUATION.ru.md:418"
    ],
    "status": "ok",
@@ -1822,13 +1818,11 @@
   },
   "https://asrp.tech/ru/investors": {
    "places": [
-    "README.md:745",
-    "README.md:1262",
-    "README.ru.md:730",
-    "README.ru.md:740",
-    "README.ru.md:1255",
+    "README.ru.md:117",
     "docs/FUNDING.md:22",
-    "docs/FUNDING.ru.md:22"
+    "docs/FUNDING.ru.md:22",
+    "docs/PARTNERSHIPS_AND_TERMS.md:32",
+    "docs/PARTNERSHIPS_AND_TERMS.ru.md:32"
    ],
    "status": "ok",
    "http": 200,
@@ -1836,22 +1830,20 @@
   },
   "https://asrp.tech/ru/patrons": {
    "places": [
-    "README.md:744",
-    "README.md:1261",
-    "README.ru.md:79",
-    "README.ru.md:89",
-    "README.ru.md:289",
-    "README.ru.md:728",
-    "README.ru.md:739",
-    "README.ru.md:1232",
-    "README.ru.md:1254",
-    "README.ru.md:1276",
+    "README.ru.md:116",
+    "README.ru.md:126",
+    "docs/AT_A_GLANCE.ru.md:92",
     "docs/FUNDING.md:21",
     "docs/FUNDING.md:66",
     "docs/FUNDING.md:87",
     "docs/FUNDING.ru.md:21",
     "docs/FUNDING.ru.md:66",
-    "docs/FUNDING.ru.md:87"
+    "docs/FUNDING.ru.md:87",
+    "docs/MAINTAINERS.ru.md:136",
+    "docs/PARTNERSHIPS_AND_TERMS.md:31",
+    "docs/PARTNERSHIPS_AND_TERMS.ru.md:31",
+    "docs/README.ru.md:16",
+    "docs/README.ru.md:24"
    ],
    "status": "ok",
    "http": 200,
@@ -1859,16 +1851,6 @@
   },
   "https://asrp.tech/ru/projects": {
    "places": [
-    "README.md:388",
-    "README.md:389",
-    "README.md:390",
-    "README.md:391",
-    "README.md:396",
-    "README.ru.md:389",
-    "README.ru.md:390",
-    "README.ru.md:391",
-    "README.ru.md:392",
-    "README.ru.md:397",
     "docs/ECOSYSTEM.md:113",
     "docs/ECOSYSTEM.md:114",
     "docs/ECOSYSTEM.md:115",
@@ -1886,8 +1868,6 @@
   },
   "https://asrp.tech/ru/projects/arcanum12th": {
    "places": [
-    "README.md:431",
-    "README.ru.md:432",
     "docs/ECOSYSTEM.md:156",
     "docs/ECOSYSTEM.ru.md:156"
    ],
@@ -1897,8 +1877,6 @@
   },
   "https://asrp.tech/ru/projects/asrp.art": {
    "places": [
-    "README.md:433",
-    "README.ru.md:434",
     "docs/ECOSYSTEM.md:158",
     "docs/ECOSYSTEM.ru.md:158",
     "docs/PATHS_TO_MONEY_PRODUCTS.md:29",
@@ -1910,10 +1888,6 @@
   },
   "https://asrp.tech/ru/projects/asrp.dance": {
    "places": [
-    "README.md:394",
-    "README.md:434",
-    "README.ru.md:395",
-    "README.ru.md:435",
     "docs/ECOSYSTEM.md:119",
     "docs/ECOSYSTEM.md:159",
     "docs/ECOSYSTEM.ru.md:119",
@@ -1929,10 +1903,6 @@
   },
   "https://asrp.tech/ru/projects/asrp.drift": {
    "places": [
-    "README.md:435",
-    "README.md:581",
-    "README.ru.md:436",
-    "README.ru.md:579",
     "docs/ECOSYSTEM.md:160",
     "docs/ECOSYSTEM.ru.md:160",
     "docs/PRODUCT_DRIFT.md:15",
@@ -1946,10 +1916,6 @@
   },
   "https://asrp.tech/ru/projects/asrp.exchange": {
    "places": [
-    "README.md:397",
-    "README.md:432",
-    "README.ru.md:398",
-    "README.ru.md:433",
     "docs/ECOSYSTEM.md:122",
     "docs/ECOSYSTEM.md:157",
     "docs/ECOSYSTEM.ru.md:122",
@@ -1963,10 +1929,6 @@
   },
   "https://asrp.tech/ru/projects/asrp.fashion": {
    "places": [
-    "README.md:395",
-    "README.md:436",
-    "README.ru.md:396",
-    "README.ru.md:437",
     "docs/ECOSYSTEM.md:120",
     "docs/ECOSYSTEM.md:161",
     "docs/ECOSYSTEM.ru.md:120",
@@ -1982,8 +1944,6 @@
   },
   "https://asrp.tech/ru/projects/global_foresight_system": {
    "places": [
-    "README.md:430",
-    "README.ru.md:431",
     "docs/ECOSYSTEM.md:155",
     "docs/ECOSYSTEM.ru.md:155"
    ],
@@ -2002,8 +1962,6 @@
   },
   "https://asrp.tech/ru/projects/inspira-x": {
    "places": [
-    "README.md:393",
-    "README.ru.md:394",
     "docs/ECOSYSTEM.md:118",
     "docs/ECOSYSTEM.ru.md:118",
     "docs/PRODUCT_INSPIRA_X.md:15",
@@ -2015,8 +1973,6 @@
   },
   "https://asrp.tech/ru/projects/kapusta.money": {
    "places": [
-    "README.md:438",
-    "README.ru.md:439",
     "docs/ECOSYSTEM.md:163",
     "docs/ECOSYSTEM.ru.md:163",
     "docs/PRODUCT_KAPUSTA.md:15",
@@ -2028,8 +1984,6 @@
   },
   "https://asrp.tech/ru/team": {
    "places": [
-    "README.md:1033",
-    "README.ru.md:1028",
     "docs/TEAM.md:17",
     "docs/TEAM.ru.md:17"
    ],
@@ -2258,8 +2212,8 @@
   },
   "https://bluenalu.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:29",
-    "docs/TARGET_MARKETS.ru.md:29"
+    "docs/TARGET_MARKETS.md:31",
+    "docs/TARGET_MARKETS.ru.md:31"
    ],
    "status": "ok",
    "http": 200,
@@ -3029,8 +2983,8 @@
   },
   "https://corticallabs.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:78",
-    "docs/TARGET_MARKETS.ru.md:78"
+    "docs/TARGET_MARKETS.md:80",
+    "docs/TARGET_MARKETS.ru.md:80"
    ],
    "status": "ok",
    "http": 200,
@@ -3076,8 +3030,8 @@
   },
   "https://cyanotech.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:56",
-    "docs/TARGET_MARKETS.ru.md:56"
+    "docs/TARGET_MARKETS.md:58",
+    "docs/TARGET_MARKETS.ru.md:58"
    ],
    "status": "ok",
    "http": 200,
@@ -6104,8 +6058,6 @@
   },
   "https://doi.org/10.17605/OSF.IO/P9KHU": {
    "places": [
-    "README.md:530",
-    "README.ru.md:529",
     "docs/RESEARCH_AND_IP.md:20",
     "docs/RESEARCH_AND_IP.ru.md:20"
    ],
@@ -6135,8 +6087,6 @@
   },
   "https://doi.org/10.33140/IIMJ.02.01.06": {
    "places": [
-    "README.md:581",
-    "README.ru.md:579",
     "docs/PRODUCT_DRIFT.md:44",
     "docs/PRODUCT_DRIFT.ru.md:44",
     "docs/PRODUCT_GMS.md:72",
@@ -6153,10 +6103,6 @@
   },
   "https://doi.org/10.33140/JIBF.03.01.03": {
    "places": [
-    "README.md:409",
-    "README.md:530",
-    "README.ru.md:410",
-    "README.ru.md:529",
     "docs/ECOSYSTEM.md:134",
     "docs/ECOSYSTEM.ru.md:134",
     "docs/PRODUCT_EXCHANGE.md:54",
@@ -6197,8 +6143,6 @@
   },
   "https://doi.org/10.55186/2413046X_2023_8_8_414": {
    "places": [
-    "README.md:532",
-    "README.ru.md:531",
     "docs/PRODUCT_EXCHANGE.md:54",
     "docs/PRODUCT_EXCHANGE.ru.md:54",
     "docs/PRODUCT_GMS.md:71",
@@ -7948,8 +7892,8 @@
    "places": [
     "docs/LEGAL_ENTITIES.md:96",
     "docs/LEGAL_ENTITIES.ru.md:96",
-    "docs/PARTNERSHIPS_AND_TERMS.md:66",
-    "docs/PARTNERSHIPS_AND_TERMS.ru.md:66"
+    "docs/PARTNERSHIPS_AND_TERMS.md:78",
+    "docs/PARTNERSHIPS_AND_TERMS.ru.md:78"
    ],
    "status": "ok",
    "http": 200,
@@ -8547,8 +8491,6 @@
   },
   "https://github.com/AdvancedScientificResearchProjects": {
    "places": [
-    "README.md:1260",
-    "README.ru.md:1253",
     "docs/PARTNERSHIPS_AND_TERMS.md:29",
     "docs/PARTNERSHIPS_AND_TERMS.ru.md:29"
    ],
@@ -8558,14 +8500,14 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents": {
    "places": [
-    "README.md:215",
-    "README.md:249",
-    "README.ru.md:219",
-    "README.ru.md:253",
+    "README.md:172",
+    "README.ru.md:172",
     "docs/KNOWLEDGE_LAYER.md:33",
     "docs/KNOWLEDGE_LAYER.ru.md:33",
     "docs/PRODUCT_MEDIA.md:63",
-    "docs/PRODUCT_MEDIA.ru.md:63"
+    "docs/PRODUCT_MEDIA.ru.md:63",
+    "docs/WHERE_THINGS_ARE.md:52",
+    "docs/WHERE_THINGS_ARE.ru.md:52"
    ],
    "status": "ok",
    "http": 200,
@@ -8573,12 +8515,12 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents": {
    "places": [
-    "README.md:215",
-    "README.md:247",
-    "README.ru.md:219",
-    "README.ru.md:251",
+    "README.md:172",
+    "README.ru.md:172",
     "docs/KNOWLEDGE_LAYER.md:32",
-    "docs/KNOWLEDGE_LAYER.ru.md:32"
+    "docs/KNOWLEDGE_LAYER.ru.md:32",
+    "docs/WHERE_THINGS_ARE.md:50",
+    "docs/WHERE_THINGS_ARE.ru.md:50"
    ],
    "status": "ok",
    "http": 200,
@@ -8586,14 +8528,14 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents": {
    "places": [
-    "README.md:215",
-    "README.md:248",
-    "README.ru.md:219",
-    "README.ru.md:252",
+    "README.md:172",
+    "README.ru.md:172",
     "docs/KNOWLEDGE_LAYER.md:34",
     "docs/KNOWLEDGE_LAYER.ru.md:34",
     "docs/PRODUCT_JOURNAL.md:45",
-    "docs/PRODUCT_JOURNAL.ru.md:45"
+    "docs/PRODUCT_JOURNAL.ru.md:45",
+    "docs/WHERE_THINGS_ARE.md:51",
+    "docs/WHERE_THINGS_ARE.ru.md:51"
    ],
    "status": "ok",
    "http": 200,
@@ -8601,15 +8543,14 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory": {
    "places": [
-    "README.md:4",
-    "README.md:216",
-    "README.md:255",
-    "README.md:292",
-    "README.ru.md:220",
-    "README.ru.md:259",
-    "README.ru.md:296",
+    "README.md:173",
+    "README.md:187",
+    "README.ru.md:173",
+    "README.ru.md:187",
     "docs/AION_AND_AGENTS.md:47",
     "docs/AION_AND_AGENTS.ru.md:47",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/CHAINS.md:19",
     "docs/CHAINS.ru.md:19",
     "docs/ECOSYSTEM.md:215",
@@ -8626,8 +8567,16 @@
     "docs/PRODUCT_LINES.ru.md:660",
     "docs/RESEARCH_AND_IP.md:158",
     "docs/RESEARCH_AND_IP.ru.md:158",
+    "docs/STATUS_TODAY.md:55",
+    "docs/STATUS_TODAY.ru.md:54",
     "docs/TEAM.md:51",
-    "docs/TEAM.ru.md:51"
+    "docs/TEAM.ru.md:51",
+    "docs/VALUATION_SUMMARY.md:49",
+    "docs/VALUATION_SUMMARY.ru.md:49",
+    "docs/WHERE_THINGS_ARE.md:58",
+    "docs/WHERE_THINGS_ARE.md:86",
+    "docs/WHERE_THINGS_ARE.ru.md:58",
+    "docs/WHERE_THINGS_ARE.ru.md:86"
    ],
    "status": "ok",
    "http": 200,
@@ -8635,10 +8584,10 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-active-development-12": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
     "docs/MEMORY_FACTS.md:37",
-    "docs/MEMORY_FACTS.ru.md:37"
+    "docs/MEMORY_FACTS.ru.md:37",
+    "docs/STATUS_TODAY.md:55",
+    "docs/STATUS_TODAY.ru.md:54"
    ],
    "status": "ok",
    "http": 200,
@@ -8646,10 +8595,10 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-live-4": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
     "docs/MEMORY_FACTS.md:36",
-    "docs/MEMORY_FACTS.ru.md:36"
+    "docs/MEMORY_FACTS.ru.md:36",
+    "docs/STATUS_TODAY.md:55",
+    "docs/STATUS_TODAY.ru.md:54"
    ],
    "status": "ok",
    "http": 200,
@@ -8657,10 +8606,10 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.components-planned-3": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
     "docs/MEMORY_FACTS.md:38",
-    "docs/MEMORY_FACTS.ru.md:38"
+    "docs/MEMORY_FACTS.ru.md:38",
+    "docs/STATUS_TODAY.md:55",
+    "docs/STATUS_TODAY.ru.md:54"
    ],
    "status": "ok",
    "http": 200,
@@ -8668,8 +8617,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-asset-core-1-28m": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/MEMORY_FACTS.md:44",
     "docs/MEMORY_FACTS.ru.md:44"
    ],
@@ -8679,10 +8628,10 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-base-scenario-4-6m": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
     "docs/MEMORY_FACTS.md:45",
-    "docs/MEMORY_FACTS.ru.md:45"
+    "docs/MEMORY_FACTS.ru.md:45",
+    "docs/VALUATION_SUMMARY.md:49",
+    "docs/VALUATION_SUMMARY.ru.md:49"
    ],
    "status": "ok",
    "http": 200,
@@ -8690,8 +8639,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-repo-portfolio-1-81m": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/MEMORY_FACTS.md:42",
     "docs/MEMORY_FACTS.ru.md:42"
    ],
@@ -8701,10 +8650,10 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.model-upside-scenario-10-22m": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
     "docs/MEMORY_FACTS.md:46",
-    "docs/MEMORY_FACTS.ru.md:46"
+    "docs/MEMORY_FACTS.ru.md:46",
+    "docs/VALUATION_SUMMARY.md:49",
+    "docs/VALUATION_SUMMARY.ru.md:49"
    ],
    "status": "ok",
    "http": 200,
@@ -8721,8 +8670,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-ecosystem-map.md#asrp-ecosystem-map.stated-chocolate-60-bars": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/FUNDING.md:113",
     "docs/FUNDING.ru.md:113",
     "docs/MEMORY_FACTS.md:40",
@@ -8752,8 +8701,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp.md#asrp.team-cbe-cofounder": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/MEMORY_FACTS.md:35",
     "docs/MEMORY_FACTS.ru.md:35",
     "docs/TEAM.md:51",
@@ -8765,8 +8714,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/denis-banchenko.md#denis-banchenko.role-founder-ceo": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/MEMORY_FACTS.md:33",
     "docs/MEMORY_FACTS.ru.md:33",
     "docs/TEAM.md:51",
@@ -8778,8 +8727,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/direct-sales-daat.md#direct-sales-daat.stated-10-units-prepaid": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/FUNDING.md:113",
     "docs/FUNDING.ru.md:113",
     "docs/MEMORY_FACTS.md:39",
@@ -8791,12 +8740,12 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kazpatent.md#kazpatent.filed-by-individuals-no-assignment": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
     "docs/MEMORY_FACTS.md:31",
     "docs/MEMORY_FACTS.ru.md:31",
     "docs/RESEARCH_AND_IP.md:158",
-    "docs/RESEARCH_AND_IP.ru.md:158"
+    "docs/RESEARCH_AND_IP.ru.md:158",
+    "docs/WHERE_THINGS_ARE.md:86",
+    "docs/WHERE_THINGS_ARE.ru.md:86"
    ],
    "status": "ok",
    "http": 200,
@@ -8804,8 +8753,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kazpatent.md#kazpatent.hub-7-applications-6-families": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/MEMORY_FACTS.md:28",
     "docs/MEMORY_FACTS.ru.md:28",
     "docs/RESEARCH_AND_IP.md:158",
@@ -8817,8 +8766,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kazpatent.md#kazpatent.no-grant-documented": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/MEMORY_FACTS.md:30",
     "docs/MEMORY_FACTS.ru.md:30",
     "docs/RESEARCH_AND_IP.md:158",
@@ -8830,8 +8779,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/kazpatent.md#kazpatent.pct-deemed-withdrawn-2026-05-12": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/MEMORY_FACTS.md:29",
     "docs/MEMORY_FACTS.ru.md:29",
     "docs/RESEARCH_AND_IP.md:158",
@@ -8843,8 +8792,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/mykhailo-kapustin.md#mykhailo-kapustin.role-cto": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/MEMORY_FACTS.md:34",
     "docs/MEMORY_FACTS.ru.md:34",
     "docs/TEAM.md:51",
@@ -8856,8 +8805,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/patrons.md#patrons.c4-165k": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/FUNDING.md:113",
     "docs/FUNDING.ru.md:113",
     "docs/MEMORY_FACTS.md:21",
@@ -8869,8 +8818,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/patrons.md#patrons.table-sums-164k": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/FUNDING.md:113",
     "docs/FUNDING.ru.md:113",
     "docs/MEMORY_FACTS.md:22",
@@ -8882,8 +8831,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-10-dois": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/MEMORY_FACTS.md:27",
     "docs/MEMORY_FACTS.ru.md:27",
     "docs/RESEARCH_AND_IP.md:158",
@@ -8895,8 +8844,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-14-studies": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/ECOSYSTEM.md:215",
     "docs/ECOSYSTEM.ru.md:215",
     "docs/MEMORY_FACTS.md:23",
@@ -8908,8 +8857,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-5-public-studies": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/ECOSYSTEM.md:215",
     "docs/ECOSYSTEM.ru.md:215",
     "docs/MEMORY_FACTS.md:25",
@@ -8921,8 +8870,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/research-hub.md#research-hub.registry-8-families": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/ECOSYSTEM.md:215",
     "docs/ECOSYSTEM.ru.md:215",
     "docs/MEMORY_FACTS.md:24",
@@ -8934,8 +8883,8 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/us-copyrights.md#us-copyrights.hub-three-related": {
    "places": [
-    "README.md:292",
-    "README.ru.md:296",
+    "docs/AT_A_GLANCE.md:98",
+    "docs/AT_A_GLANCE.ru.md:105",
     "docs/MEMORY_FACTS.md:32",
     "docs/MEMORY_FACTS.ru.md:32",
     "docs/RESEARCH_AND_IP.md:158",
@@ -8947,20 +8896,20 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents": {
    "places": [
-    "README.md:83",
-    "README.md:214",
-    "README.md:240",
-    "README.ru.md:80",
-    "README.ru.md:218",
-    "README.ru.md:244",
+    "README.md:171",
+    "README.ru.md:171",
     "docs/CHAINS.md:93",
     "docs/CHAINS.md:106",
     "docs/CHAINS.ru.md:93",
     "docs/CHAINS.ru.md:106",
     "docs/KNOWLEDGE_LAYER.md:35",
     "docs/KNOWLEDGE_LAYER.ru.md:35",
+    "docs/README.md:17",
+    "docs/README.ru.md:17",
     "docs/SCHOOL.md:167",
-    "docs/SCHOOL.ru.md:167"
+    "docs/SCHOOL.ru.md:167",
+    "docs/WHERE_THINGS_ARE.md:43",
+    "docs/WHERE_THINGS_ARE.ru.md:43"
    ],
    "status": "ok",
    "http": 200,
@@ -8968,16 +8917,18 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog": {
    "places": [
-    "README.md:83",
-    "README.md:214",
-    "README.md:241",
-    "README.ru.md:80",
-    "README.ru.md:218",
-    "README.ru.md:245",
+    "README.md:134",
+    "README.md:171",
+    "README.ru.md:134",
+    "README.ru.md:171",
     "docs/KNOWLEDGE_LAYER.md:36",
     "docs/KNOWLEDGE_LAYER.ru.md:36",
+    "docs/README.md:17",
+    "docs/README.ru.md:17",
     "docs/SCHOOL.md:47",
-    "docs/SCHOOL.ru.md:47"
+    "docs/SCHOOL.ru.md:47",
+    "docs/WHERE_THINGS_ARE.md:44",
+    "docs/WHERE_THINGS_ARE.ru.md:44"
    ],
    "status": "ok",
    "http": 200,
@@ -8985,14 +8936,12 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study": {
    "places": [
-    "README.md:232",
-    "README.md:280",
-    "README.md:451",
-    "README.ru.md:236",
-    "README.ru.md:284",
-    "README.ru.md:452",
+    "docs/AT_A_GLANCE.md:80",
+    "docs/AT_A_GLANCE.ru.md:87",
     "docs/ECOSYSTEM.md:176",
-    "docs/ECOSYSTEM.ru.md:176"
+    "docs/ECOSYSTEM.ru.md:176",
+    "docs/WHERE_THINGS_ARE.md:35",
+    "docs/WHERE_THINGS_ARE.ru.md:35"
    ],
    "status": "ok",
    "http": 200,
@@ -9000,14 +8949,12 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study": {
    "places": [
-    "README.md:230",
-    "README.md:280",
-    "README.md:450",
-    "README.ru.md:234",
-    "README.ru.md:284",
-    "README.ru.md:451",
+    "docs/AT_A_GLANCE.md:80",
+    "docs/AT_A_GLANCE.ru.md:87",
     "docs/ECOSYSTEM.md:175",
-    "docs/ECOSYSTEM.ru.md:175"
+    "docs/ECOSYSTEM.ru.md:175",
+    "docs/WHERE_THINGS_ARE.md:33",
+    "docs/WHERE_THINGS_ARE.ru.md:33"
    ],
    "status": "ok",
    "http": 200,
@@ -9015,14 +8962,12 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study": {
    "places": [
-    "README.md:231",
-    "README.md:280",
-    "README.md:452",
-    "README.ru.md:235",
-    "README.ru.md:284",
-    "README.ru.md:453",
+    "docs/AT_A_GLANCE.md:80",
+    "docs/AT_A_GLANCE.ru.md:87",
     "docs/ECOSYSTEM.md:177",
-    "docs/ECOSYSTEM.ru.md:177"
+    "docs/ECOSYSTEM.ru.md:177",
+    "docs/WHERE_THINGS_ARE.md:34",
+    "docs/WHERE_THINGS_ARE.ru.md:34"
    ],
    "status": "ok",
    "http": 200,
@@ -9039,22 +8984,20 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub": {
    "places": [
-    "README.md:30",
-    "README.md:213",
-    "README.md:227",
-    "README.md:281",
-    "README.md:579",
-    "README.md:1267",
-    "README.ru.md:27",
-    "README.ru.md:217",
-    "README.ru.md:231",
-    "README.ru.md:285",
-    "README.ru.md:577",
-    "README.ru.md:1259",
+    "README.md:170",
+    "README.ru.md:170",
+    "docs/AT_A_GLANCE.md:81",
+    "docs/AT_A_GLANCE.ru.md:88",
     "docs/KNOWLEDGE_LAYER.md:31",
     "docs/KNOWLEDGE_LAYER.ru.md:31",
+    "docs/MAINTAINERS.md:145",
+    "docs/MAINTAINERS.ru.md:145",
+    "docs/PARTNERSHIPS_AND_TERMS.md:47",
+    "docs/PARTNERSHIPS_AND_TERMS.ru.md:47",
     "docs/RESEARCH_AND_IP.md:114",
-    "docs/RESEARCH_AND_IP.ru.md:114"
+    "docs/RESEARCH_AND_IP.ru.md:114",
+    "docs/WHERE_THINGS_ARE.md:29",
+    "docs/WHERE_THINGS_ARE.ru.md:29"
    ],
    "status": "ok",
    "http": 200,
@@ -9062,12 +9005,12 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA": {
    "places": [
-    "README.md:234",
-    "README.md:280",
-    "README.ru.md:238",
-    "README.ru.md:284",
+    "docs/AT_A_GLANCE.md:80",
+    "docs/AT_A_GLANCE.ru.md:87",
     "docs/ECOSYSTEM.md:205",
-    "docs/ECOSYSTEM.ru.md:205"
+    "docs/ECOSYSTEM.ru.md:205",
+    "docs/WHERE_THINGS_ARE.md:37",
+    "docs/WHERE_THINGS_ARE.ru.md:37"
    ],
    "status": "ok",
    "http": 200,
@@ -9075,27 +9018,26 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub": {
    "places": [
-    "README.md:4",
-    "README.md:29",
-    "README.md:84",
-    "README.md:162",
-    "README.md:213",
-    "README.md:226",
-    "README.md:282",
-    "README.md:318",
-    "README.md:366",
-    "README.md:447",
-    "README.md:1233",
-    "README.md:1235",
-    "README.md:1267",
-    "README.ru.md:217",
-    "README.ru.md:230",
+    "README.md:170",
+    "README.md:187",
+    "README.ru.md:170",
+    "README.ru.md:187",
+    "docs/AT_A_GLANCE.md:23",
+    "docs/AT_A_GLANCE.md:82",
     "docs/ECOSYSTEM.md:27",
     "docs/ECOSYSTEM.md:172",
     "docs/KNOWLEDGE_LAYER.md:30",
     "docs/KNOWLEDGE_LAYER.ru.md:30",
+    "docs/MAINTAINERS.md:131",
+    "docs/MAINTAINERS.md:133",
+    "docs/MAINTAINERS.md:144",
+    "docs/PARTNERSHIPS_AND_TERMS.md:47",
     "docs/PRODUCT_GMS.md:76",
-    "docs/PRODUCT_GMS.ru.md:76"
+    "docs/PRODUCT_GMS.ru.md:76",
+    "docs/README.md:18",
+    "docs/STATUS_TODAY.md:42",
+    "docs/WHERE_THINGS_ARE.md:28",
+    "docs/WHERE_THINGS_ARE.ru.md:28"
    ],
    "status": "ok",
    "http": 200,
@@ -9103,18 +9045,16 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md": {
    "places": [
-    "README.ru.md:26",
-    "README.ru.md:81",
-    "README.ru.md:160",
-    "README.ru.md:286",
-    "README.ru.md:321",
-    "README.ru.md:368",
-    "README.ru.md:448",
-    "README.ru.md:1227",
-    "README.ru.md:1229",
-    "README.ru.md:1259",
+    "docs/AT_A_GLANCE.ru.md:24",
+    "docs/AT_A_GLANCE.ru.md:89",
     "docs/ECOSYSTEM.ru.md:27",
-    "docs/ECOSYSTEM.ru.md:172"
+    "docs/ECOSYSTEM.ru.md:172",
+    "docs/MAINTAINERS.ru.md:131",
+    "docs/MAINTAINERS.ru.md:133",
+    "docs/MAINTAINERS.ru.md:144",
+    "docs/PARTNERSHIPS_AND_TERMS.ru.md:47",
+    "docs/README.ru.md:18",
+    "docs/STATUS_TODAY.ru.md:42"
    ],
    "status": "ok",
    "http": 200,
@@ -9122,8 +9062,7 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md": {
    "places": [
-    "README.md:281",
-    "README.md:547",
+    "docs/AT_A_GLANCE.md:81",
     "docs/RESEARCH_AND_IP.md:87"
    ],
    "status": "ok",
@@ -9132,8 +9071,7 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.ru.md": {
    "places": [
-    "README.ru.md:285",
-    "README.ru.md:546",
+    "docs/AT_A_GLANCE.ru.md:88",
     "docs/RESEARCH_AND_IP.ru.md:87"
    ],
    "status": "ok",
@@ -9142,7 +9080,6 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md": {
    "places": [
-    "README.md:527",
     "docs/RESEARCH_AND_IP.md:17"
    ],
    "status": "ok",
@@ -9151,7 +9088,6 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.ru.md": {
    "places": [
-    "README.ru.md:526",
     "docs/RESEARCH_AND_IP.ru.md:17"
    ],
    "status": "ok",
@@ -9210,18 +9146,16 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study": {
    "places": [
-    "README.md:233",
-    "README.md:280",
-    "README.md:449",
-    "README.ru.md:237",
-    "README.ru.md:284",
-    "README.ru.md:450",
+    "docs/AT_A_GLANCE.md:80",
+    "docs/AT_A_GLANCE.ru.md:87",
     "docs/ECOSYSTEM.md:174",
     "docs/ECOSYSTEM.ru.md:174",
     "docs/PRODUCT_LINES.md:646",
     "docs/PRODUCT_LINES.ru.md:646",
     "docs/PRODUCT_UAP_STUDY.md:15",
-    "docs/PRODUCT_UAP_STUDY.ru.md:15"
+    "docs/PRODUCT_UAP_STUDY.ru.md:15",
+    "docs/WHERE_THINGS_ARE.md:36",
+    "docs/WHERE_THINGS_ARE.ru.md:36"
    ],
    "status": "ok",
    "http": 200,
@@ -9229,14 +9163,14 @@
   },
   "https://github.com/AdvancedScientificResearchProjects/asrp-portfolio-public": {
    "places": [
-    "README.md:217",
-    "README.md:261",
-    "README.ru.md:221",
-    "README.ru.md:265",
+    "README.md:174",
+    "README.ru.md:174",
     "docs/CONTRACT_ENGINEERING.md:37",
     "docs/CONTRACT_ENGINEERING.ru.md:37",
     "docs/KNOWLEDGE_LAYER.md:37",
-    "docs/KNOWLEDGE_LAYER.ru.md:37"
+    "docs/KNOWLEDGE_LAYER.ru.md:37",
+    "docs/WHERE_THINGS_ARE.md:64",
+    "docs/WHERE_THINGS_ARE.ru.md:64"
    ],
    "status": "ok",
    "http": 200,
@@ -9276,8 +9210,6 @@
   },
   "https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent": {
    "places": [
-    "README.md:552",
-    "README.ru.md:551",
     "docs/RESEARCH_AND_IP.md:92",
     "docs/RESEARCH_AND_IP.ru.md:92"
    ],
@@ -9287,8 +9219,6 @@
   },
   "https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent": {
    "places": [
-    "README.md:553",
-    "README.ru.md:552",
     "docs/RESEARCH_AND_IP.md:93",
     "docs/RESEARCH_AND_IP.ru.md:93"
    ],
@@ -9298,8 +9228,6 @@
   },
   "https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent": {
    "places": [
-    "README.md:554",
-    "README.ru.md:553",
     "docs/RESEARCH_AND_IP.md:94",
     "docs/RESEARCH_AND_IP.ru.md:94"
    ],
@@ -9309,12 +9237,6 @@
   },
   "https://github.com/denisbanchenko/Kazpatent_Body_Food_System_Patent": {
    "places": [
-    "README.md:392",
-    "README.md:437",
-    "README.md:557",
-    "README.ru.md:393",
-    "README.ru.md:438",
-    "README.ru.md:556",
     "docs/ECOSYSTEM.md:117",
     "docs/ECOSYSTEM.md:162",
     "docs/ECOSYSTEM.ru.md:117",
@@ -9330,8 +9252,6 @@
   },
   "https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent": {
    "places": [
-    "README.md:555",
-    "README.ru.md:554",
     "docs/RESEARCH_AND_IP.md:95",
     "docs/RESEARCH_AND_IP.ru.md:95"
    ],
@@ -9341,8 +9261,6 @@
   },
   "https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent": {
    "places": [
-    "README.md:551",
-    "README.ru.md:550",
     "docs/RESEARCH_AND_IP.md:91",
     "docs/RESEARCH_AND_IP.ru.md:91"
    ],
@@ -9352,10 +9270,6 @@
   },
   "https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent": {
    "places": [
-    "README.md:393",
-    "README.md:556",
-    "README.ru.md:394",
-    "README.ru.md:555",
     "docs/ECOSYSTEM.md:118",
     "docs/ECOSYSTEM.ru.md:118",
     "docs/RESEARCH_AND_IP.md:96",
@@ -9492,8 +9406,8 @@
   },
   "https://goodmeat.co": {
    "places": [
-    "docs/TARGET_MARKETS.md:28",
-    "docs/TARGET_MARKETS.ru.md:28"
+    "docs/TARGET_MARKETS.md:30",
+    "docs/TARGET_MARKETS.ru.md:30"
    ],
    "status": "ok",
    "http": 200,
@@ -9950,8 +9864,8 @@
   },
   "https://img.shields.io/badge/ASRP-Ecosystem-purple?style=flat-square": {
    "places": [
-    "README.md:1236",
-    "README.ru.md:1230"
+    "docs/MAINTAINERS.md:134",
+    "docs/MAINTAINERS.ru.md:134"
    ],
    "status": "ok",
    "http": 200,
@@ -9959,8 +9873,8 @@
   },
   "https://img.shields.io/badge/Interactive%20Graph-asrp--graph.surge.sh-blue?logo=cytoscape&style=flat-square": {
    "places": [
-    "README.md:1237",
-    "README.ru.md:1231"
+    "docs/MAINTAINERS.md:135",
+    "docs/MAINTAINERS.ru.md:135"
    ],
    "status": "ok",
    "http": 200,
@@ -9968,8 +9882,8 @@
   },
   "https://img.shields.io/badge/Language-EN%2FRU-brightgreen?style=flat-square": {
    "places": [
-    "README.md:1231",
-    "README.ru.md:1225"
+    "docs/MAINTAINERS.md:129",
+    "docs/MAINTAINERS.ru.md:129"
    ],
    "status": "ok",
    "http": 200,
@@ -9977,7 +9891,7 @@
   },
   "https://img.shields.io/badge/Publications_and_reports-11_(Research_Hub)-34d399?style=flat-square": {
    "places": [
-    "README.md:1233"
+    "docs/MAINTAINERS.md:131"
    ],
    "status": "ok",
    "http": 200,
@@ -9985,7 +9899,7 @@
   },
   "https://img.shields.io/badge/Studies-14_in_8_families,_5_public-8957e5?style=flat-square": {
    "places": [
-    "README.md:1235"
+    "docs/MAINTAINERS.md:133"
    ],
    "status": "ok",
    "http": 200,
@@ -9993,7 +9907,7 @@
   },
   "https://img.shields.io/badge/as_of-2026--Q2_components_%C2%B7_2026--12--21_repos-FBBF24?style=flat-square&labelColor=121E34": {
    "places": [
-    "README.md:28"
+    "docs/MAINTAINERS.md:143"
    ],
    "status": "ok",
    "http": 200,
@@ -10001,7 +9915,7 @@
   },
   "https://img.shields.io/badge/content_as_of-2026--Q2-ffa657?style=flat-square": {
    "places": [
-    "README.md:1229"
+    "docs/MAINTAINERS.md:127"
    ],
    "status": "ok",
    "http": 200,
@@ -10009,7 +9923,7 @@
   },
   "https://img.shields.io/badge/language-EN_%2F_RU-A5B4CE?style=flat-square&labelColor=121E34": {
    "places": [
-    "README.md:31"
+    "docs/MAINTAINERS.md:146"
    ],
    "status": "ok",
    "http": 200,
@@ -10017,7 +9931,7 @@
   },
   "https://img.shields.io/badge/license-proprietary-A5B4CE?style=flat-square&labelColor=121E34": {
    "places": [
-    "README.md:32"
+    "docs/MAINTAINERS.md:147"
    ],
    "status": "ok",
    "http": 200,
@@ -10025,7 +9939,7 @@
   },
   "https://img.shields.io/badge/license-proprietary-blue?style=flat-square": {
    "places": [
-    "README.md:1232"
+    "docs/MAINTAINERS.md:130"
    ],
    "status": "ok",
    "http": 200,
@@ -10033,7 +9947,7 @@
   },
   "https://img.shields.io/badge/patent_applications-7%2C_not_granted-818CF8?style=flat-square&labelColor=121E34": {
    "places": [
-    "README.md:30"
+    "docs/MAINTAINERS.md:145"
    ],
    "status": "ok",
    "http": 200,
@@ -10041,7 +9955,7 @@
   },
   "https://img.shields.io/badge/patent_applications-7_in_6_families,_not_granted-818CF8?style=flat-square": {
    "places": [
-    "README.md:1234"
+    "docs/MAINTAINERS.md:132"
    ],
    "status": "ok",
    "http": 200,
@@ -10049,7 +9963,7 @@
   },
   "https://img.shields.io/badge/status-early__stage-yellow?style=flat-square": {
    "places": [
-    "README.md:1228"
+    "docs/MAINTAINERS.md:126"
    ],
    "status": "ok",
    "http": 200,
@@ -10057,7 +9971,7 @@
   },
   "https://img.shields.io/badge/status-early_stage-94A3B8?style=flat-square&labelColor=121E34": {
    "places": [
-    "README.md:27"
+    "docs/MAINTAINERS.md:142"
    ],
    "status": "ok",
    "http": 200,
@@ -10065,7 +9979,7 @@
   },
   "https://img.shields.io/badge/structure_updated-2026--12-2ea043?style=flat-square": {
    "places": [
-    "README.md:1230"
+    "docs/MAINTAINERS.md:128"
    ],
    "status": "ok",
    "http": 200,
@@ -10073,7 +9987,7 @@
   },
   "https://img.shields.io/badge/studies-5_public-38BDF8?style=flat-square&labelColor=121E34": {
    "places": [
-    "README.md:29"
+    "docs/MAINTAINERS.md:144"
    ],
    "status": "ok",
    "http": 200,
@@ -10081,7 +9995,7 @@
   },
   "https://img.shields.io/badge/Исследования-14_в_8_семействах,_5_публичных-8957e5?style=flat-square": {
    "places": [
-    "README.ru.md:1229"
+    "docs/MAINTAINERS.ru.md:133"
    ],
    "status": "other",
    "http": null,
@@ -10090,7 +10004,7 @@
   },
   "https://img.shields.io/badge/Публикации_и_отчёты-11_(Научный_хаб)-34d399?style=flat-square": {
    "places": [
-    "README.ru.md:1227"
+    "docs/MAINTAINERS.ru.md:131"
    ],
    "status": "other",
    "http": null,
@@ -10099,7 +10013,7 @@
   },
   "https://img.shields.io/badge/актуально-компоненты_2026--Q2_%C2%B7_репозитории_2026--12--21-FBBF24?style=flat-square&labelColor=121E34": {
    "places": [
-    "README.ru.md:25"
+    "docs/MAINTAINERS.ru.md:143"
    ],
    "status": "other",
    "http": null,
@@ -10108,7 +10022,7 @@
   },
   "https://img.shields.io/badge/исследования-5_открытых-38BDF8?style=flat-square&labelColor=121E34": {
    "places": [
-    "README.ru.md:26"
+    "docs/MAINTAINERS.ru.md:144"
    ],
    "status": "other",
    "http": null,
@@ -10117,7 +10031,7 @@
   },
   "https://img.shields.io/badge/лицензия-проприетарная-A5B4CE?style=flat-square&labelColor=121E34": {
    "places": [
-    "README.ru.md:29"
+    "docs/MAINTAINERS.ru.md:147"
    ],
    "status": "other",
    "http": null,
@@ -10126,7 +10040,7 @@
   },
   "https://img.shields.io/badge/лицензия-проприетарная-blue?style=flat-square": {
    "places": [
-    "README.ru.md:1226"
+    "docs/MAINTAINERS.ru.md:130"
    ],
    "status": "other",
    "http": null,
@@ -10135,7 +10049,7 @@
   },
   "https://img.shields.io/badge/патентные_заявки-7%2C_не_выданы-818CF8?style=flat-square&labelColor=121E34": {
    "places": [
-    "README.ru.md:27"
+    "docs/MAINTAINERS.ru.md:145"
    ],
    "status": "other",
    "http": null,
@@ -10144,7 +10058,7 @@
   },
   "https://img.shields.io/badge/патентные_заявки-7_в_6_семействах,_не_выданы-818CF8?style=flat-square": {
    "places": [
-    "README.ru.md:1228"
+    "docs/MAINTAINERS.ru.md:132"
    ],
    "status": "other",
    "http": null,
@@ -10153,7 +10067,7 @@
   },
   "https://img.shields.io/badge/содержание_на-2_кв._2026-ffa657?style=flat-square": {
    "places": [
-    "README.ru.md:1223"
+    "docs/MAINTAINERS.ru.md:127"
    ],
    "status": "other",
    "http": null,
@@ -10162,7 +10076,7 @@
   },
   "https://img.shields.io/badge/статус-ранняя_стадия-94A3B8?style=flat-square&labelColor=121E34": {
    "places": [
-    "README.ru.md:24"
+    "docs/MAINTAINERS.ru.md:142"
    ],
    "status": "other",
    "http": null,
@@ -10171,7 +10085,7 @@
   },
   "https://img.shields.io/badge/статус-ранняя_стадия-yellow?style=flat-square": {
    "places": [
-    "README.ru.md:1222"
+    "docs/MAINTAINERS.ru.md:126"
    ],
    "status": "other",
    "http": null,
@@ -10180,7 +10094,7 @@
   },
   "https://img.shields.io/badge/структура_обновлена-2026--12-2ea043?style=flat-square": {
    "places": [
-    "README.ru.md:1224"
+    "docs/MAINTAINERS.ru.md:128"
    ],
    "status": "other",
    "http": null,
@@ -10189,7 +10103,7 @@
   },
   "https://img.shields.io/badge/язык-EN_%2F_RU-A5B4CE?style=flat-square&labelColor=121E34": {
    "places": [
-    "README.ru.md:28"
+    "docs/MAINTAINERS.ru.md:146"
    ],
    "status": "other",
    "http": null,
@@ -10198,7 +10112,7 @@
   },
   "https://img.shields.io/badge/💛%20Support%20our%20work-asrp.tech%2Fpatrons-FBBF24?style=for-the-badge": {
    "places": [
-    "README.md:1238"
+    "docs/MAINTAINERS.md:136"
    ],
    "status": "other",
    "http": null,
@@ -10207,7 +10121,7 @@
   },
   "https://img.shields.io/badge/💛%20Поддержать%20нашу%20работу-asrp.tech%2Fpatrons-FBBF24?style=for-the-badge": {
    "places": [
-    "README.ru.md:1232"
+    "docs/MAINTAINERS.ru.md:136"
    ],
    "status": "other",
    "http": null,
@@ -10234,8 +10148,6 @@
   },
   "https://infostats.co/companies/kz/3235213": {
    "places": [
-    "README.md:1098",
-    "README.ru.md:1092",
     "docs/LEGAL_ENTITIES.md:55",
     "docs/LEGAL_ENTITIES.ru.md:55"
    ],
@@ -10547,8 +10459,6 @@
   },
   "https://kyc.kz/search/bin/240140033296": {
    "places": [
-    "README.md:1098",
-    "README.ru.md:1092",
     "docs/LEGAL_ENTITIES.md:55",
     "docs/LEGAL_ENTITIES.ru.md:55"
    ],
@@ -10678,8 +10588,8 @@
   },
   "https://meatly.co": {
    "places": [
-    "docs/TARGET_MARKETS.md:32",
-    "docs/TARGET_MARKETS.ru.md:32"
+    "docs/TARGET_MARKETS.md:34",
+    "docs/TARGET_MARKETS.ru.md:34"
    ],
    "status": "ok",
    "http": 200,
@@ -10876,8 +10786,8 @@
   },
   "https://mosameat.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:30",
-    "docs/TARGET_MARKETS.ru.md:30"
+    "docs/TARGET_MARKETS.md:32",
+    "docs/TARGET_MARKETS.ru.md:32"
    ],
    "status": "ok",
    "http": 200,
@@ -11009,8 +10919,8 @@
   },
   "https://neurable.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:80",
-    "docs/TARGET_MARKETS.ru.md:80"
+    "docs/TARGET_MARKETS.md:82",
+    "docs/TARGET_MARKETS.ru.md:82"
    ],
    "status": "ok",
    "http": 200,
@@ -11325,8 +11235,8 @@
   },
   "https://nutrition.basf.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:70",
-    "docs/TARGET_MARKETS.ru.md:70"
+    "docs/TARGET_MARKETS.md:72",
+    "docs/TARGET_MARKETS.ru.md:72"
    ],
    "status": "redirected",
    "http": 200,
@@ -11495,8 +11405,6 @@
   },
   "https://osf.io/Jgt3h": {
    "places": [
-    "README.md:580",
-    "README.ru.md:578",
     "docs/RESEARCH_AND_IP.md:115",
     "docs/RESEARCH_AND_IP.ru.md:115"
    ],
@@ -13137,8 +13045,6 @@
   },
   "https://search.sunbiz.org/Inquiry/CorporationSearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=ADVANCEDSCIENTIFICRESEARCHPROJ%20L170002096650&aggregateId=flal-l17000209665-9ae2294a-abd3-46c7-944f-b49e0eb2f7f4&searchTerm=ADVANCED%20SCIENTIFIC%20RESEARCH%20PROJECTS%20LLC&listNameOrder=ADVANCEDSCIENTIFICRESEARCHPROJ%20L170002096650": {
    "places": [
-    "README.md:1085",
-    "README.ru.md:1079",
     "docs/LEGAL_ENTITIES.md:42",
     "docs/LEGAL_ENTITIES.ru.md:42"
    ],
@@ -14322,10 +14228,8 @@
   },
   "https://t.me/Arcanum12th_BOT": {
    "places": [
-    "README.md:375",
-    "README.md:1259",
-    "README.ru.md:376",
-    "README.ru.md:1252",
+    "README.md:114",
+    "README.ru.md:114",
     "docs/ECOSYSTEM.md:100",
     "docs/ECOSYSTEM.ru.md:100",
     "docs/PARTNERSHIPS_AND_TERMS.md:28",
@@ -15048,8 +14952,8 @@
   },
   "https://upsidefoods.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:27",
-    "docs/TARGET_MARKETS.ru.md:27"
+    "docs/TARGET_MARKETS.md:29",
+    "docs/TARGET_MARKETS.ru.md:29"
    ],
    "status": "ok",
    "http": 200,
@@ -15242,8 +15146,8 @@
   },
   "https://www.abbott.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:67",
-    "docs/TARGET_MARKETS.ru.md:67"
+    "docs/TARGET_MARKETS.md:69",
+    "docs/TARGET_MARKETS.ru.md:69"
    ],
    "status": "redirected",
    "http": 200,
@@ -15310,8 +15214,8 @@
   },
   "https://www.aerofarms.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:46",
-    "docs/TARGET_MARKETS.ru.md:46"
+    "docs/TARGET_MARKETS.md:48",
+    "docs/TARGET_MARKETS.ru.md:48"
    ],
    "status": "ok",
    "http": 200,
@@ -15319,8 +15223,8 @@
   },
   "https://www.algatech.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:55",
-    "docs/TARGET_MARKETS.ru.md:55"
+    "docs/TARGET_MARKETS.md:57",
+    "docs/TARGET_MARKETS.ru.md:57"
    ],
    "status": "ok",
    "http": 200,
@@ -16197,8 +16101,8 @@
   },
   "https://www.chr-hansen.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:69",
-    "docs/TARGET_MARKETS.ru.md:69"
+    "docs/TARGET_MARKETS.md:71",
+    "docs/TARGET_MARKETS.ru.md:71"
    ],
    "status": "refused",
    "http": 403,
@@ -16392,8 +16296,8 @@
   },
   "https://www.corteva.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:44",
-    "docs/TARGET_MARKETS.ru.md:44"
+    "docs/TARGET_MARKETS.md:46",
+    "docs/TARGET_MARKETS.ru.md:46"
    ],
    "status": "ok",
    "http": 200,
@@ -16425,8 +16329,8 @@
   },
   "https://www.cropscience.bayer.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:43",
-    "docs/TARGET_MARKETS.ru.md:43"
+    "docs/TARGET_MARKETS.md:45",
+    "docs/TARGET_MARKETS.ru.md:45"
    ],
    "status": "refused",
    "http": 403,
@@ -16500,8 +16404,8 @@
   },
   "https://www.danone.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:66",
-    "docs/TARGET_MARKETS.ru.md:66"
+    "docs/TARGET_MARKETS.md:68",
+    "docs/TARGET_MARKETS.ru.md:68"
    ],
    "status": "ok",
    "http": 200,
@@ -16676,8 +16580,8 @@
   },
   "https://www.dsm-firmenich.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:68",
-    "docs/TARGET_MARKETS.ru.md:68"
+    "docs/TARGET_MARKETS.md:70",
+    "docs/TARGET_MARKETS.ru.md:70"
    ],
    "status": "redirected",
    "http": 200,
@@ -16701,8 +16605,8 @@
   },
   "https://www.earthrise.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:57",
-    "docs/TARGET_MARKETS.ru.md:57"
+    "docs/TARGET_MARKETS.md:59",
+    "docs/TARGET_MARKETS.ru.md:59"
    ],
    "status": "ok",
    "http": 200,
@@ -18270,8 +18174,8 @@
   },
   "https://www.glanbia.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:101",
-    "docs/TARGET_MARKETS.ru.md:101"
+    "docs/TARGET_MARKETS.md:103",
+    "docs/TARGET_MARKETS.ru.md:103"
    ],
    "status": "ok",
    "http": 200,
@@ -19873,8 +19777,8 @@
    "places": [
     "MARKET_PLAYERS.csv:R5-P02:source_url",
     "MARKET_PLAYERS.csv:R11-P14:source_url",
-    "docs/TARGET_MARKETS.md:79",
-    "docs/TARGET_MARKETS.ru.md:79",
+    "docs/TARGET_MARKETS.md:81",
+    "docs/TARGET_MARKETS.ru.md:81",
     "docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:186",
     "docs/market/CLAIM_CHECKS_AND_SCENARIOS.md:206",
     "docs/market/CLAIM_CHECKS_AND_SCENARIOS.ru.md:186",
@@ -19971,8 +19875,8 @@
   },
   "https://www.limagrain.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:45",
-    "docs/TARGET_MARKETS.ru.md:45"
+    "docs/TARGET_MARKETS.md:47",
+    "docs/TARGET_MARKETS.ru.md:47"
    ],
    "status": "ok",
    "http": 200,
@@ -20428,8 +20332,8 @@
   },
   "https://www.miraifoods.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:33",
-    "docs/TARGET_MARKETS.ru.md:33"
+    "docs/TARGET_MARKETS.md:35",
+    "docs/TARGET_MARKETS.ru.md:35"
    ],
    "status": "redirected",
    "http": 200,
@@ -20460,8 +20364,8 @@
   },
   "https://www.montereymushrooms.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:47",
-    "docs/TARGET_MARKETS.ru.md:47"
+    "docs/TARGET_MARKETS.md:49",
+    "docs/TARGET_MARKETS.ru.md:49"
    ],
    "status": "ok",
    "http": 200,
@@ -20722,8 +20626,8 @@
   },
   "https://www.mycotechnology.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:49",
-    "docs/TARGET_MARKETS.ru.md:49"
+    "docs/TARGET_MARKETS.md:51",
+    "docs/TARGET_MARKETS.ru.md:51"
    ],
    "status": "dns_or_connect_failure",
    "http": null,
@@ -20908,8 +20812,8 @@
   },
   "https://www.nestlehealthscience.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:65",
-    "docs/TARGET_MARKETS.ru.md:65"
+    "docs/TARGET_MARKETS.md:67",
+    "docs/TARGET_MARKETS.ru.md:67"
    ],
    "status": "ok",
    "http": 200,
@@ -21403,8 +21307,8 @@
   },
   "https://www.paradromics.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:81",
-    "docs/TARGET_MARKETS.ru.md:81"
+    "docs/TARGET_MARKETS.md:83",
+    "docs/TARGET_MARKETS.ru.md:83"
    ],
    "status": "ok",
    "http": 200,
@@ -21765,8 +21669,8 @@
   },
   "https://www.promyc.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:48",
-    "docs/TARGET_MARKETS.ru.md:48"
+    "docs/TARGET_MARKETS.md:50",
+    "docs/TARGET_MARKETS.ru.md:50"
    ],
    "status": "ok",
    "http": 200,
@@ -21922,8 +21826,6 @@
   },
   "https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko": {
    "places": [
-    "README.md:582",
-    "README.ru.md:580",
     "docs/MEDIA_AND_CHANNELS.md:183",
     "docs/MEDIA_AND_CHANNELS.ru.md:187",
     "docs/RESEARCH_AND_IP.md:117",
@@ -21936,8 +21838,6 @@
   },
   "https://www.researchgate.net/publication/377492383": {
    "places": [
-    "README.md:537",
-    "README.ru.md:536",
     "docs/RESEARCH_AND_IP.md:27",
     "docs/RESEARCH_AND_IP.ru.md:27"
    ],
@@ -21948,8 +21848,6 @@
   },
   "https://www.researchgate.net/publication/378492156": {
    "places": [
-    "README.md:533",
-    "README.ru.md:532",
     "docs/RESEARCH_AND_IP.md:23",
     "docs/RESEARCH_AND_IP.ru.md:23"
    ],
@@ -21960,8 +21858,6 @@
   },
   "https://www.researchgate.net/publication/378492219": {
    "places": [
-    "README.md:537",
-    "README.ru.md:536",
     "docs/RESEARCH_AND_IP.md:27",
     "docs/RESEARCH_AND_IP.ru.md:27"
    ],
@@ -21972,8 +21868,6 @@
   },
   "https://www.researchgate.net/publication/384668260": {
    "places": [
-    "README.md:530",
-    "README.ru.md:529",
     "docs/RESEARCH_AND_IP.md:20",
     "docs/RESEARCH_AND_IP.ru.md:20"
    ],
@@ -21984,8 +21878,6 @@
   },
   "https://www.researchgate.net/publication/384706504": {
    "places": [
-    "README.md:530",
-    "README.ru.md:529",
     "docs/RESEARCH_AND_IP.md:20",
     "docs/RESEARCH_AND_IP.ru.md:20"
    ],
@@ -21996,8 +21888,6 @@
   },
   "https://www.researchgate.net/publication/388438082": {
    "places": [
-    "README.md:530",
-    "README.ru.md:529",
     "docs/RESEARCH_AND_IP.md:20",
     "docs/RESEARCH_AND_IP.ru.md:20"
    ],
@@ -27924,8 +27814,8 @@
   },
   "https://www.syngenta.com": {
    "places": [
-    "docs/TARGET_MARKETS.md:42",
-    "docs/TARGET_MARKETS.ru.md:42"
+    "docs/TARGET_MARKETS.md:44",
+    "docs/TARGET_MARKETS.ru.md:44"
    ],
    "status": "ok",
    "http": 200,
@@ -28645,8 +28535,6 @@
   },
   "https://www.youtube.com/@ASRPfashion": {
    "places": [
-    "README.md:395",
-    "README.ru.md:396",
     "docs/ECOSYSTEM.md:120",
     "docs/ECOSYSTEM.ru.md:120",
     "docs/MEDIA_AND_CHANNELS.md:179",
@@ -28669,8 +28557,6 @@
   },
   "https://www.youtube.com/@ASRPtech": {
    "places": [
-    "README.md:387",
-    "README.ru.md:388",
     "docs/ECOSYSTEM.md:112",
     "docs/ECOSYSTEM.ru.md:112",
     "docs/MEDIA_AND_CHANNELS.md:176",

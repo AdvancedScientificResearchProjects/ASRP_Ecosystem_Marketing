@@ -1,6 +1,6 @@
 **[English](sleep_dream_economy.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Экономика сна и осознанные сновидения**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам: деньги и рынки](../../README.ru.md#партнёрам-деньги-и-рынки) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Экономика сна и осознанные сновидения**
 
 <div align="center">
 

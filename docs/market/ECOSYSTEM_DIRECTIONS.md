@@ -1,6 +1,6 @@
 **English | [Русский](ECOSYSTEM_DIRECTIONS.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Ecosystem directions**
+[ASRP ecosystem](../../README.md) → [Partners, money and markets](../README.md#partners-money-and-markets) → [Market analysis hub](../MARKET_ANALYSIS.md) → **Ecosystem directions**
 
 <div align="center">
 

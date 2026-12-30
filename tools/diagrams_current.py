@@ -1030,6 +1030,9 @@ def ladder(lang):
     p.cap(16, y - 18, EDGE["L07"][lang], None, 300, "start")
     p.stage(464, y - 18, st("L07"), "end")
     y = p.chain(("bot", "school"), y, [(st("L08"), "attention", EDGE["L08"][lang])])
+    # the way from step 3 to the bot runs down the right margin, past step 4
+    mb, bb = p.box["media"], p.box["bot"]
+    p.line(poly((mb[0] + mb[2] + 2, mb[1] + mb[3] / 2), (473, mb[1] + mb[3] / 2), (473, bb[1] + bb[3] / 2), (bb[0] + bb[2] + 7, bb[1] + bb[3] / 2)), st("L07"), "attention")
     p.note(last, y + 28)
     return d, p.finish(p.y, desc)
 

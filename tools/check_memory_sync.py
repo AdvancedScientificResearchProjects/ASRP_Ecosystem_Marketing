@@ -18,6 +18,8 @@ Checks
     6 every claim page links to the fact URL of each of its claims
     7 the generated parts are current: docs/MEMORY_FACTS(.ru).md and the "memory facts" block of
       every claim page (between <!-- memory-facts:start --> and <!-- memory-facts:end -->)
+    8 a claim that the main page also states ("hub") is worded there as registered, and the main page
+      links docs/MEMORY_FACTS; the main page itself carries no block, its detail pages do
 
 Standard library only.
 """
@@ -29,6 +31,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
 DATA = os.path.join(ROOT, "docs", "data")
 MEMORY_REPO = "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory"
 START, END = "<!-- memory-facts:start -->", "<!-- memory-facts:end -->"
@@ -141,7 +144,8 @@ def facts_page(lang, claims, facts, source, pattern):
               "exists; that facts marked not for outside use are not used; that amounts the memory keeps closed "
               "are not shown; that every claim is on its pages and each page links to its fact; that this page "
               "is current. Test: `tests/test_memory_sync.py`."]
-    return "\n".join(L) + "\n"
+    import build_nav
+    return build_nav.apply("docs/MEMORY_FACTS%s.md" % (".ru" if ru else ""), "\n".join(L) + "\n")
 
 
 def run(root=ROOT, write=False, claims_override=None):
@@ -168,7 +172,7 @@ def run(root=ROOT, write=False, claims_override=None):
         if fact_url(pattern, f) != f.get("url", fact_url(pattern, f)):
             problems.append("%s: fact URL differs from memory.json url field" % c["id"])
         if is_money(f) and not f.get("amount_public"):
-            texts = [c["claim_en"], c["claim_ru"]] + [p[k] for p in c["pages"] for k in ("needle_en", "needle_ru")]
+            texts = [c["claim_en"], c["claim_ru"]] + [p[k] for p in c["pages"] + [c.get("hub")] if p for k in ("needle_en", "needle_ru")]
             if any(AMOUNT.search(t) for t in texts):
                 problems.append("%s: money fact %s has amount_public false but an amount is shown" % (c["id"], f["id"]))
         if not c["pages"] and not (c.get("no_pages_en") and c.get("no_pages_ru")):
@@ -213,6 +217,15 @@ def run(root=ROOT, write=False, claims_override=None):
                     problems.append("%s: needle %r not in %s" % (c["id"], p["needle_" + lang], p[lang]))
                 if url not in t:
                     problems.append("%s: %s does not link %s" % (c["id"], p[lang], url))
+    for lang, page in (("en", "README.md"), ("ru", "README.ru.md")):
+        path = os.path.join(root, page)
+        t = open(path, encoding="utf-8").read() if os.path.exists(path) else ""
+        for c in known:
+            if c.get("hub") and c["hub"]["needle_" + lang] not in t:
+                problems.append("%s: hub needle %r not in %s" % (c["id"], c["hub"]["needle_" + lang], page))
+        if "](docs/MEMORY_FACTS%s.md)" % (".ru" if lang == "ru" else "") not in t:
+            problems.append("%s does not link the memory facts page" % page)
+        texts[page] = t
     for page, t in texts.items():
         for fid in no_ids:
             if "#" + fid + ")" in t:

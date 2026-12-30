@@ -1,6 +1,6 @@
 **English | [Русский](DIRECTION_DEBATES.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Direction debates**
+[ASRP ecosystem](../../README.md) → [Partners, money and markets](../README.md#partners-money-and-markets) → [Market analysis hub](../MARKET_ANALYSIS.md) → **Direction debates**
 
 <div align="center">
 
@@ -77,7 +77,7 @@ Several debates draw on the same funding and market-entry rules. They are listed
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-direction-balance-mobile.en.svg"><img src="../assets/market/market-direction-balance.en.svg" alt="Register rows cited under For and Against for each of the sixteen ecosystem directions, with open items and player rows"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-direction-balance-mobile.en.svg"><img src="../assets/market/market-direction-balance.en.svg" width="100%" alt="Register rows cited under For and Against for each of the sixteen ecosystem directions, with open items and player rows"></picture>
 
 <details><summary>Figure description</summary>
 

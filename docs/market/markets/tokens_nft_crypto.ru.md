@@ -1,6 +1,6 @@
 **[English](tokens_nft_crypto.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **NFT, токенизированные активы и выпуск токенов**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам: деньги и рынки](../../README.ru.md#партнёрам-деньги-и-рынки) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **NFT, токенизированные активы и выпуск токенов**
 
 <div align="center">
 

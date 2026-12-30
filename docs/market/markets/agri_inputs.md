@@ -1,6 +1,6 @@
 **English | [Русский](agri_inputs.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Agri-holdings: seeds, crop protection, biostimulants**
+[ASRP ecosystem](../../../README.md) → [Partners, money and markets](../../README.md#partners-money-and-markets) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Agri-holdings: seeds, crop protection, biostimulants**
 
 <div align="center">
 

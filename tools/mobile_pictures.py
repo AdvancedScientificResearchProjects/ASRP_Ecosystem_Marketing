@@ -3,19 +3,22 @@
 
 A figure `NAME.en.svg` may have a portrait twin `NAME-mobile.en.svg` drawn for a narrow
 screen. GitHub keeps `<picture>` with `<source media="(max-width: 600px)">`, so a page can
-show the twin on a phone and the original everywhere else. This script rewrites
+show the twin on a phone and the original everywhere else; `width="100%"` lets both grow and shrink with the column. This script rewrites
 
     ![alt](path/NAME.en.svg)            and            <img src="path/NAME.en.svg" ...>
 
 into
 
-    <picture><source media="(max-width: 600px)" srcset="path/NAME-mobile.en.svg"><img src="path/NAME.en.svg" alt="alt"></picture>
+    <picture><source media="(max-width: 600px)" srcset="path/NAME-mobile.en.svg"><img src="path/NAME.en.svg" width="100%" alt="alt"></picture>
 
 only where the twin exists. It is idempotent and never touches docs/VALUATION*.md.
 
 Usage:  python3 tools/mobile_pictures.py            rewrite all reader-facing pages
         python3 tools/mobile_pictures.py --check    exit 1 if a page would change or a twin is missing on disk
 `to_picture(text, md_path)` is importable for page generators.
+
+The main page (README.md, README.ru.md) is a short hub, so it gets no folded descriptions.  Instead `hub_problems()` requires that
+every figure of the hub is shown again on a page the hub links to, and that page carries the description.
 
 Text equivalent of a figure (every reader-facing page except the two VALUATION pages and docs/qa; figures inside table cells,
 list items, quotes or indented lines are skipped, because a block-level <details> would break them).  GitHub shows an SVG through
@@ -38,6 +41,7 @@ import html, re, sys
 
 ROOT = Path(__file__).resolve().parents[1]
 MEDIA = '(max-width: 600px)'
+HUB = {'README.md', 'README.ru.md'}
 FROZEN = {'docs/VALUATION.md', 'docs/VALUATION.ru.md'}
 
 MD_IMG = re.compile(r'!\[([^\]]*)\]\(([^)\s]+\.svg)\)')
@@ -55,6 +59,14 @@ def has_twin(src, md_path):
     return (md_path.parent / twin(src)).is_file()
 
 
+def full_width(line):
+    """Give the <img> of a two-variant <picture> width="100%"; icons (no <source>) keep their size."""
+    def one(m):
+        tag = re.sub(r'\s(?:width|height)="[^"]*"', '', m.group(2))
+        return m.group(1) + re.sub(r'(\ssrc="[^"]*")', r'\1 width="100%"', tag, count=1)
+    return re.sub(r'(<picture><source\b[^>]*>)(<img\b[^>]*>)', one, line)
+
+
 def to_picture(text, md_path):
     """Return text with eligible images wrapped in <picture>."""
     md_path = Path(md_path)
@@ -63,7 +75,7 @@ def to_picture(text, md_path):
     for line in text.split('\n'):
         if '<picture' in line:
             in_picture = '</picture>' not in line
-            out.append(line)
+            out.append(full_width(line))
             continue
         if in_picture:
             if '</picture>' in line:
@@ -76,7 +88,7 @@ def to_picture(text, md_path):
             if not has_twin(src, md_path):
                 return m.group(0)
             return (f'<picture><source media="{MEDIA}" srcset="{twin(src)}">'
-                    f'<img src="{src}" alt="{html.escape(alt, quote=True)}"></picture>')
+                    f'<img src="{src}" width="100%" alt="{html.escape(alt, quote=True)}"></picture>')
 
         def html_sub(m):
             src = m.group(1)
@@ -87,7 +99,7 @@ def to_picture(text, md_path):
         line = MD_IMG.sub(md_sub, line)
         if '<picture' not in line:
             line = HTML_IMG.sub(html_sub, line)
-        out.append(line)
+        out.append(full_width(line))
     return '\n'.join(out)
 
 
@@ -98,9 +110,9 @@ MD_ESCAPE = re.compile(r'([\\`*_\[\]$~|])')
 
 
 def described(md_path):
-    """True for the pages that get figure descriptions: all reader-facing pages (the VALUATION pages stay frozen)."""
+    """True for the pages that get figure descriptions: all reader-facing pages except the hub (the VALUATION pages stay frozen)."""
     rel = Path(md_path).resolve().relative_to(ROOT).as_posix()
-    return rel not in FROZEN and not rel.startswith('docs/qa/')
+    return rel not in FROZEN and rel not in HUB and not rel.startswith('docs/qa/')
 
 
 def svg_desc(svg_path):
@@ -155,6 +167,20 @@ def missing_sources(text, md_path):
             if not s.startswith('http') and not (md_path.parent / s).is_file()]
 
 
+def hub_problems():
+    """Figures of the main page that no described page linked from it shows with a description."""
+    bad = []
+    for name in sorted(HUB):
+        text = (ROOT / name).read_text(encoding='utf-8')
+        linked = [ROOT / x for x in sorted(set(re.findall(r'\]\((docs/[\w./-]+\.md)', text)))]
+        bodies = [p.read_text(encoding='utf-8') for p in linked if p.is_file() and described(p)]
+        for line in FIG_LINE.findall(text):
+            base = figure_of(line)[0].rsplit('/', 1)[-1]
+            if not any(re.search(re.escape(base) + r'"[^\n]*\n\n<details><summary>(?:Figure description|Описание рисунка)', b) for b in bodies):
+                bad.append(f'{name}: no linked page describes {base}')
+    return bad
+
+
 def main():
     check = '--check' in sys.argv
     changed, missing = [], []
@@ -168,8 +194,11 @@ def main():
                 p.write_text(new, encoding='utf-8')
     for m in missing:
         print('MISSING phone variant file:', m)
+    orphans = hub_problems()
+    for o in orphans:
+        print('HUB FIGURE WITHOUT A DESCRIPTION:', o)
     print(f"pages {'needing change' if check else 'changed'}: {len(changed)}; missing files: {len(missing)}")
-    if missing or (check and changed):
+    if missing or orphans or (check and changed):
         for c in changed:
             print('  ', c)
         sys.exit(1)

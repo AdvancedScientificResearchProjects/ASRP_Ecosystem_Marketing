@@ -12,6 +12,8 @@
 <path d='M40,545.2 L47.1,557 L32.9,557 z' fill='#34d399'/>
 <path d='M40,887 L40,931' fill='none' stroke='#34d399' stroke-width='2.6'/>
 <path d='M40,935.8 L32.9,924 L47.1,924 z' fill='#34d399'/>
+<path d='M466,495.5 L473,495.5 L473,847.5 L471,847.5' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M466.2,847.5 L478,840.4 L478,854.6 z' fill='#34d399'/>
 <path d='M16,1169 L60,1169' fill='none' stroke='#34d399' stroke-width='2.6'/>
 <path d='M64.8,1169 L53,1176.1 L53,1161.9 z' fill='#34d399'/>
 <path d='M240,1169 L284,1169' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M240,1169 L284,1169' fill='none' stroke='#0b1220' stroke-width='2.5'/>
@@ -24,6 +26,12 @@
 <circle r='3.2' fill='#e8eef8'><animateMotion dur='1.6s' begin='-0.00s' repeatCount='indefinite' path='M40,247 L40,291'/></circle>
 <circle r='3.2' fill='#e8eef8'><animateMotion dur='1.6s' begin='-0.00s' repeatCount='indefinite' path='M40,619 L40,550'/></circle>
 <circle r='3.2' fill='#e8eef8'><animateMotion dur='1.6s' begin='-0.00s' repeatCount='indefinite' path='M40,887 L40,931'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='6.9s' begin='-0.00s' repeatCount='indefinite' path='M466,495.5 L473,495.5 L473,847.5 L471,847.5'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='6.9s' begin='-1.16s' repeatCount='indefinite' path='M466,495.5 L473,495.5 L473,847.5 L471,847.5'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='6.9s' begin='-2.31s' repeatCount='indefinite' path='M466,495.5 L473,495.5 L473,847.5 L471,847.5'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='6.9s' begin='-3.47s' repeatCount='indefinite' path='M466,495.5 L473,495.5 L473,847.5 L471,847.5'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='6.9s' begin='-4.63s' repeatCount='indefinite' path='M466,495.5 L473,495.5 L473,847.5 L471,847.5'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='6.9s' begin='-5.79s' repeatCount='indefinite' path='M466,495.5 L473,495.5 L473,847.5 L471,847.5'/></circle>
 </g>
 <text x='16' y='40' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='24' fill='#e8eef8' text-anchor='start' font-weight='700'>Frequency ladder: from a study</text>
 <text x='16' y='68' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='24' fill='#e8eef8' text-anchor='start' font-weight='700'>to a course</text>

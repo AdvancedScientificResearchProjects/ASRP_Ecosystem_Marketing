@@ -49,11 +49,11 @@ SHORT = {
     FIND: ("Sixteen findings", "Шестнадцать выводов"), BEYOND: ("Beyond market size", "За пределами размера рынка"),
 }
 S = {
-    "en": dict(sw="**English | [Русский](%s)**", root="ASRP Ecosystem", docs="Documentation index", on="On this page",
+    "en": dict(sw="**English | [Русский](%s)**", root="ASRP ecosystem", docs="Partners, money and markets", on="On this page",
                related="Related", prev="Previous", nxt="Next", allm="All markets", allv="All target verticals",
                alle="All ecosystem directions", hub="Market analysis hub", missing="none",
                see="See also", top="Back to top", deb="Direction debates"),
-    "ru": dict(sw="**[English](%s) | Русский**", root="Экосистема ASRP", docs="Указатель документации", on="На этой странице",
+    "ru": dict(sw="**[English](%s) | Русский**", root="Экосистема ASRP", docs="Партнёрам: деньги и рынки", on="На этой странице",
                related="Связанные страницы", prev="Назад", nxt="Дальше", allm="Все рынки", allv="Все целевые вертикали",
                alle="Все направления экосистемы", hub="Хаб анализа рынков", missing="нет",
                see="См. также", top="Наверх", deb="Дебаты по направлениям"),
@@ -140,13 +140,13 @@ def nav_header(path, title, purpose, h2s, parent=None, prev=None, nxt=None, note
     lang = lang_of(path)
     s = S[lang]
     stem = path[:-6] if lang == "ru" else path[:-3]
-    crumbs = [lnk(path, ext(ROOT_README, lang), "← " + s["root"]), lnk(path, ext(DOCS_README, lang), s["docs"])]
+    crumbs = [lnk(path, ext(ROOT_README, lang), s["root"]), lnk(path, ext(DOCS_README, lang) + "#" + slug(s["docs"]), s["docs"])]
     if stem != HUB:
         crumbs.append(lnk(path, ext(HUB, lang), SHORT[HUB][lang == "ru"]))
     if parent:
         crumbs.append(lnk(path, ext(parent, lang), SHORT[parent][lang == "ru"]))
     crumbs.append(crumb_name or SHORT.get(stem, (title, title))[lang == "ru"])
-    o = [s["sw"] % os.path.basename(twin(path)) + " " + START, "", " · ".join(crumbs[:-1]) + " · **" + crumbs[-1] + "**", "",
+    o = [s["sw"] % os.path.basename(twin(path)) + " " + START, "", " → ".join(crumbs[:-1]) + " → **" + crumbs[-1] + "**", "",
          '<div align="center">', "", "# " + title, "", "</div>", "", purpose, ""]
     if note:
         o += [note, ""]

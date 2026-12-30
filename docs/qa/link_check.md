@@ -30,8 +30,8 @@ Run date: 2026-12-30
 ## Gone (404/410): 57
 
 - <https://asrp.tech/contacts>
-  - `docs/PARTNERSHIPS_AND_TERMS.md:50`
-  - `docs/PARTNERSHIPS_AND_TERMS.ru.md:50`
+  - `docs/PARTNERSHIPS_AND_TERMS.md:62`
+  - `docs/PARTNERSHIPS_AND_TERMS.ru.md:62`
 - <https://business.reddithelp.com/s/article/Reddit-Advertising-Policy-Health-and-Pharmaceuticals>
   - `MARKET_SECONDARY_RECHECK.csv:Reddit ads health policy:tried`
 - <https://doi.org/10.1002/jbm.a.70116~Edible>
@@ -537,8 +537,6 @@ Run date: 2026-12-30
   - `docs/market/markets/sleep_dream_economy.md:195`
   - `docs/market/markets/sleep_dream_economy.ru.md:195`
 - <https://kyc.kz/search/bin/240140033296> (tls: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local )
-  - `README.md:1098`
-  - `README.ru.md:1092`
   - `docs/LEGAL_ENTITIES.md:55`
   - `docs/LEGAL_ENTITIES.ru.md:55`
 - <https://lab-marketing.com/spec/rossijskij-ryinok-bezalkogolnyix-napitkov> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
@@ -663,8 +661,8 @@ Run date: 2026-12-30
   - `docs/market/markets/defense_rd.md:184`
   - `docs/market/markets/defense_rd.ru.md:184`
 - <https://www.mycotechnology.com> (tls: [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.)
-  - `docs/TARGET_MARKETS.md:49`
-  - `docs/TARGET_MARKETS.ru.md:49`
+  - `docs/TARGET_MARKETS.md:51`
+  - `docs/TARGET_MARKETS.ru.md:51`
 - <https://www.probioticassociation.org/> (dns: [Errno 8] nodename nor servname provided, or not known)
   - `MARKET_SECONDARY_RECHECK.csv:R3-018:tried`
   - `MARKET_SECONDARY_RECHECK.csv:R3-019:tried`
@@ -795,19 +793,18 @@ Run date: 2026-12-30
   - `docs/PRODUCT_GMS.md:70`
 - <https://doi.org/10.17605/OSF.IO/P9KHU>
   - now: <https://osf.io/p9khu/>
-  - `README.md:530`
-  - `README.ru.md:529`
   - `docs/RESEARCH_AND_IP.md:20`
+  - `docs/RESEARCH_AND_IP.ru.md:20`
 - <https://doi.org/10.33140/IIMJ.02.01.06>
   - now: <https://www.opastpublishers.com/open-access-articles/the-application-of-the-banchenkos-mnemonic-dream-synchronization-method-for-the-joint-synchronization-of-dream-elements-.pdf>
-  - `README.md:581`
-  - `README.ru.md:579`
   - `docs/PRODUCT_DRIFT.md:44`
+  - `docs/PRODUCT_DRIFT.ru.md:44`
+  - `docs/PRODUCT_GMS.md:72`
 - <https://doi.org/10.33140/JIBF.03.01.03>
   - now: <https://www.opastpublishers.com/open-access-articles/technological-transformations-formation-of-gms-global-mental-system-and-gfs-global-forecasting-systemrightbrain-technolo.pdf>
-  - `README.md:409`
-  - `README.md:530`
-  - `README.ru.md:410`
+  - `docs/ECOSYSTEM.md:134`
+  - `docs/ECOSYSTEM.ru.md:134`
+  - `docs/PRODUCT_EXCHANGE.md:54`
 - <https://doi.org/10.58372/2835-6276.1206>
   - now: <https://ajmcrr.com/index.php/pub/article/view/229>
   - `docs/PRODUCT_DRIFT.md:45`
@@ -900,8 +897,8 @@ Run date: 2026-12-30
   - `MARKET_SOURCE_CACHE.csv:R9-051:source_url`
 - <https://www.miraifoods.com>
   - now: <https://www.miraiint.com/>
-  - `docs/TARGET_MARKETS.md:33`
-  - `docs/TARGET_MARKETS.ru.md:33`
+  - `docs/TARGET_MARKETS.md:35`
+  - `docs/TARGET_MARKETS.ru.md:35`
 - <https://www.nutraingredients-usa.com/Article/2024/06/28/The-rise-and-fall-of-Care-of-A-financial-perspective>
   - now: <https://www.nutraingredients.com/Article/2024/06/28/The-rise-and-fall-of-Care-of-A-financial-perspective/>
   - `MARKET_SOURCE_CACHE.csv:R13-053:source_url`

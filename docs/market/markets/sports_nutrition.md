@@ -1,6 +1,6 @@
 **English | [Русский](sports_nutrition.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Sports nutrition**
+[ASRP ecosystem](../../../README.md) → [Partners, money and markets](../../README.md#partners-money-and-markets) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Sports nutrition**
 
 <div align="center">
 

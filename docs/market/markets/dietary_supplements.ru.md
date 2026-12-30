@@ -1,6 +1,6 @@
 **[English](dietary_supplements.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Целевые вертикали](../VERTICALS.ru.md) · **БАД и нутриентные ингредиенты**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам: деньги и рынки](../../README.ru.md#партнёрам-деньги-и-рынки) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Целевые вертикали](../VERTICALS.ru.md) → **БАД и нутриентные ингредиенты**
 
 <div align="center">
 

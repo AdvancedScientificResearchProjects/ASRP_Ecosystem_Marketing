@@ -2,7 +2,7 @@
   "schema": "asrp.visual_audit.v1",
   "structural_status": "PASS",
   "human_browser_review": "PASS_WITH_RENDERER_WARNING",
-  "svg_count": 397,
+  "svg_count": 401,
   "errors": [],
   "warnings": [],
   "files": [
@@ -334,7 +334,7 @@
       "path": "docs/assets/diagrams/07-frequency-ladder-2026q4-mobile.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 3,
+      "animations": 9,
       "human_review": "PENDING",
       "viewBox": "0 0 480 1269",
       "min_font": 16.0
@@ -343,7 +343,7 @@
       "path": "docs/assets/diagrams/07-frequency-ladder-2026q4-mobile.ru.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 3,
+      "animations": 9,
       "human_review": "PENDING",
       "viewBox": "0 0 480 1330",
       "min_font": 16.0
@@ -910,9 +910,9 @@
       "path": "docs/assets/diagrams/19-money-wheel-mobile.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 36,
+      "animations": 37,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3563",
+      "viewBox": "0 0 480 3861",
       "min_font": 15.0
     },
     {
@@ -921,25 +921,25 @@
       "png": true,
       "animations": 37,
       "human_review": "PENDING",
-      "viewBox": "0 0 480 3866",
+      "viewBox": "0 0 480 4144",
       "min_font": 15.0
     },
     {
       "path": "docs/assets/diagrams/19-money-wheel.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 46,
+      "animations": 51,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1722",
+      "viewBox": "0 0 1200 1742",
       "min_font": 16.0
     },
     {
       "path": "docs/assets/diagrams/19-money-wheel.ru.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 53,
+      "animations": 58,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1802",
+      "viewBox": "0 0 1200 1942",
       "min_font": 16.0
     },
     {
@@ -1588,6 +1588,42 @@
       "animations": 0,
       "human_review": "PENDING",
       "viewBox": "0 0 1200 1865",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/24-project-map-mobile.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 7848",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/24-project-map-mobile.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 4,
+      "human_review": "PENDING",
+      "viewBox": "0 0 480 8283",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/24-project-map.en.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 29,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 3574",
+      "min_font": 16.0
+    },
+    {
+      "path": "docs/assets/diagrams/24-project-map.ru.svg",
+      "xml_valid": true,
+      "png": true,
+      "animations": 31,
+      "human_review": "PENDING",
+      "viewBox": "0 0 1200 3830",
       "min_font": 16.0
     },
     {

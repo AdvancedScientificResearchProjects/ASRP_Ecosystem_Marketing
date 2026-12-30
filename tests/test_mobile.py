@@ -48,6 +48,14 @@ class MobileTest(unittest.TestCase):
         r = subprocess.run([sys.executable, os.path.join(ROOT, "tools/mobile_pictures.py"), "--check"], capture_output=True, text=True, cwd=ROOT)
         self.assertEqual(r.returncode, 0, r.stdout[-3000:])
 
+    def test_figures_fill_the_column_and_icons_do_not(self):
+        page = os.path.join(ROOT, "docs", "MARKET_ANALYSIS.md")
+        s = '<picture><source media="(max-width: 600px)" srcset="a-mobile.svg"><img src="a.svg" width="700" alt="x"></picture>'
+        once = mobile_pictures.to_picture(s, page)
+        self.assertIn('<img src="a.svg" width="100%" alt="x">', once)
+        self.assertEqual(mobile_pictures.to_picture(once, page), once)
+        self.assertEqual(mobile_pictures.hub_problems(), [])
+
     def test_twin_names(self):
         self.assertEqual(mobile_pictures.twin("a/b/x.en.svg"), "a/b/x-mobile.en.svg")
         self.assertEqual(mobile_pictures.twin("x.svg"), "x-mobile.svg")

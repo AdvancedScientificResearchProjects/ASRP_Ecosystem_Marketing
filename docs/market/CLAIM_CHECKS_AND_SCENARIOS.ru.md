@@ -1,6 +1,6 @@
 **[English](CLAIM_CHECKS_AND_SCENARIOS.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../README.ru.md) · [Указатель документации](../README.ru.md) · [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · **Проверка утверждений и сценарии**
+[Экосистема ASRP](../../README.ru.md) → [Партнёрам: деньги и рынки](../README.ru.md#партнёрам-деньги-и-рынки) → [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) → **Проверка утверждений и сценарии**
 
 <div align="center">
 
@@ -55,7 +55,7 @@
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-claim-check-results-mobile.ru.svg"><img src="../assets/market/market-claim-check-results.ru.svg" alt="19 заявлений репозитория по статусу, который им даёт репозиторий, и по результату проверки"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-claim-check-results-mobile.ru.svg"><img src="../assets/market/market-claim-check-results.ru.svg" width="100%" alt="19 заявлений репозитория по статусу, который им даёт репозиторий, и по результату проверки"></picture>
 
 <details><summary>Описание рисунка</summary>
 

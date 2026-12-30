@@ -1,6 +1,6 @@
 **English | [Русский](cultured_meat.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Cultured meat and cell-based nutrition**
+[ASRP ecosystem](../../../README.md) → [Partners, money and markets](../../README.md#partners-money-and-markets) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Cultured meat and cell-based nutrition**
 
 <div align="center">
 
@@ -44,7 +44,7 @@ Public money is programme-level and mostly second-hand: £184 million for UK eng
 
 The views are split on cost and on the rules. Humbird's independent analysis concludes that capital and operating costs would likely preclude affordability as food, with cheaper media necessary but insufficient [R10-V01]. Pasitka and co-authors, from industry and academia, argue that a 50,000-litre perfusion plant could bring chicken within the range of organic chicken at US$6.2 per pound [R10-V02]; CE Delft, in a study co-commissioned by GFI, says reductions across nearly all cost drivers could bring modelled cost close to the benchmark by the 2030s [R10-V03]. GFI argues that regulatory pathways now exist in Singapore, the United States and Australia-New Zealand, and that the underlying case is stronger than ever despite tightening private funding [R10-V04] [R26-V02]. The EU position is that no cell-culture-derived animal food has yet been approved for sale there [R10-V05], and an appeals court, as reported, upheld Florida's ban [R26-V03].
 
-<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-cultured-meat-mobile.en.svg"><img src="../../assets/market/market-cultured-meat.en.svg" alt="Cultured meat and cell-based nutrition"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-cultured-meat-mobile.en.svg"><img src="../../assets/market/market-cultured-meat.en.svg" width="100%" alt="Cultured meat and cell-based nutrition"></picture>
 
 <details><summary>Figure description</summary>
 

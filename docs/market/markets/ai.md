@@ -1,6 +1,6 @@
 **English | [Русский](ai.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Artificial intelligence**
+[ASRP ecosystem](../../../README.md) → [Partners, money and markets](../../README.md#partners-money-and-markets) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Artificial intelligence**
 
 <div align="center">
 

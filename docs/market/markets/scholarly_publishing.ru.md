@@ -1,6 +1,6 @@
 **[English](scholarly_publishing.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../../README.ru.md) · [Указатель документации](../../README.ru.md) · [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) · [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) · **Научное издательство**
+[Экосистема ASRP](../../../README.ru.md) → [Партнёрам: деньги и рынки](../../README.ru.md#партнёрам-деньги-и-рынки) → [Хаб анализа рынков](../../MARKET_ANALYSIS.ru.md) → [Направления экосистемы](../ECOSYSTEM_DIRECTIONS.ru.md) → **Научное издательство**
 
 <div align="center">
 
@@ -42,7 +42,7 @@
 
 Мнения расходятся о том, насколько открыта индексируемая система. Clarivate утверждает, что новые журналы могут попасть в Web of Science только по критериям качества, без порога влияния, через индекс новых источников [R14-V07]; это поставщик, описывающий собственный процесс. Правило DOAJ о том, что новый журнал должен показать издательскую историю, задаёт низкий, но реальный порог [R14-V09]. STM и Outsell описывают растущий рынок, на котором быстрее всего растут инструменты для рабочих процессов и обеспечения добросовестности [R18-V08]. С осторожной стороны Richardson с коллегами в PNAS утверждают, что лишь около 25% продукции подозреваемых бумажных фабрик когда-либо будет отозвано и что это подрывает доверие к индексируемым журналам [R14-V06]; PLOS говорит, что система стимулов вокруг научной статьи ущербна, и обязуется отходить от сборов за статьи [R18-V07]; а эпизод Wiley с Hindawi Retraction Watch описывает как стоивший ей $35-40 млн [R14-V08].
 
-<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-scholarly-publishing-mobile.ru.svg"><img src="../../assets/market/market-scholarly-publishing.ru.svg" alt="Научное издательство"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-scholarly-publishing-mobile.ru.svg"><img src="../../assets/market/market-scholarly-publishing.ru.svg" width="100%" alt="Научное издательство"></picture>
 
 <details><summary>Описание рисунка</summary>
 

@@ -7,8 +7,11 @@ Usage (from the repository root):
 What is compared
     OLD  = archive/README_2026-11-17_pre-marketing-update.md (byte-identical to tag
            pre-marketing-update-2026-11:README.md; the script checks that too)
-    NEW  = README.md, README.ru.md, docs/*.md  (archive/ is NOT counted,
-           otherwise everything would trivially "survive")
+    NEW  = README.md, README.ru.md, docs/*.md  (archive/ is NOT counted, nor is
+           docs/OLD_README_LINKS, which repeats old headings by design; otherwise
+           everything would trivially "survive")
+    Since 2026-12-30 the main page is a short hub, so a thing may live on the main page
+    or on a detail page; it must still live on one of them.
     EN corpus = NEW files that are not *.ru.md, RU corpus = NEW *.ru.md files.
 
 Checks (H = hard, fails the run; S = soft, listed for human review)
@@ -18,9 +21,13 @@ Checks (H = hard, fails the run; S = soft, listed for human review)
     H4 every date, e-mail, @handle and code span of OLD is present in NEW
     H5 every image of OLD is still shown in NEW (as the PNG or as its redrawn EN/RU SVG pair)
        and the original file still exists
-    H6 every heading anchor of OLD exists as a legacy <a id> in README.md
+    H6 every heading of OLD has its anchor in README.md or a row on docs/OLD_README_LINKS(.ru).md
+       (current with tools/build_legacy_map.py) that names the page holding it now
     H7 no broken relative link / fragment in any tracked Markdown file
     H8 no file deleted relative to the tag
+    H9 the long main pages of December 2026 (archive/README_2026-12-30_pre-hub*.md), each against the
+       corpus of its own language: URLs, numbers, dates, e-mails, handles, code spans, images, headings
+       (row on OLD_README_LINKS) and every text segment (word-trigram coverage >= 0.8)
     S1 every proper name of OLD is present in NEW
     S2 sentence level: word-trigram coverage of every OLD text segment in the same-language
        corpus (threshold 0.8)
@@ -53,6 +60,8 @@ EXTRA_PAIRS = [
     # is expected to carry half of its table rows
     ("money_flow", "archive/graph_MONEY_FLOW_2026-11-17.md", "graph/MONEY_FLOW.md", "graph/MONEY_FLOW.ru.md", 2),
 ]
+# The main pages as they were before the hub of 2026-12-30: (language, archived page)
+PRE_HUB = [("en", "archive/README_2026-12-30_pre-hub.md"), ("ru", "archive/README_2026-12-30_pre-hub.ru.md")]
 WORD_RE = re.compile(r"[^\W_]+", re.UNICODE)
 
 
@@ -73,7 +82,7 @@ def token_present(tok, text):
 
 
 def new_files():
-    fs = ["README.md", "README.ru.md"] + sorted(glob.glob("docs/*.md"))
+    fs = ["README.md", "README.ru.md"] + sorted(f for f in glob.glob("docs/*.md") if "OLD_README_LINKS" not in f)
     return [f for f in fs if os.path.exists(f)]
 
 
@@ -188,8 +197,15 @@ def main():
     res["hard"]["H5_images_missing"] = img_miss
     # H6 legacy anchors
     readme_ids = anchors_of("README.md") if os.path.exists("README.md") else set()
+    import build_legacy_map
+    legacy = {}
+    for lang, page in build_legacy_map.OUT.items():
+        current = os.path.exists(page) and read(page) == build_legacy_map.build(lang)
+        for archive in (build_legacy_map.NOV, build_legacy_map.DEC[lang]):
+            legacy[lang, archive] = {r[0] for r in build_legacy_map.rows(archive, lang)} if current else set()
     res["hard"]["H6_legacy_anchors_missing"] = [
-        h["anchor"] for h in old["headings"] if h["anchor"] not in readme_ids]
+        "%s (%s)" % (h["anchor"], lang) for h in old["headings"] for lang in ("en", "ru")
+        if h["anchor"] not in readme_ids and h["anchor"] not in legacy[lang, ARCHIVE]]
     # H7 links
     res["hard"]["H7_broken_links"] = check_links(tracked_markdown())
     # H8 deleted files
@@ -261,6 +277,26 @@ def main():
     res["stats"]["segments_checked"] = counted
     res["stats"]["segments_low"] = len(low)
 
+    # H9 the December main pages, language by language. Comments, tags and link addresses are not text: images, URLs and
+    # anchors have their own checks above, and an address changes when a sentence moves to another folder.
+    def prose(s):
+        s = re.sub(r"<!--.*?-->", "", s, flags=re.S)
+        return re.sub(r"<[^>]*>", " ", re.sub(r"\]\([^)\s]*\)", "]", s))
+    clean = {"en": prose(en), "ru": prose(ru)}
+    for lang, archive in PRE_HUB:
+        o, txt = inventory(read(archive)), {"en": en, "ru": ru}[lang]
+        bad = ["url: " + u for u in o["urls"] if u not in txt]
+        bad += ["number: " + x for x in o["numbers"] if not token_present(x, txt)]
+        for k in ("dates", "emails", "handles", "code_spans"):
+            bad += ["%s: %s" % (k, x) for x in o[k] if x not in txt]
+        bad += ["image: " + im["target"] for im in o["images"]
+                if os.path.basename(im["target"]) not in txt or not os.path.exists(im["target"])]
+        bad += ["heading: " + h["anchor"] for h in o["headings"] if h["anchor"] not in legacy[lang, archive]]
+        low9, _ = low_segments([dict(s, text=prose(s["text"])) for s in o["segments"]],
+                               clean["en"], clean["ru"] if lang == "ru" else clean["en"])
+        bad += ["text: line %d, coverage %.2f: %s" % (s["line"], s["coverage"], s["text"]) for s in low9]
+        res["hard"]["H9_december_%s_missing" % lang] = bad
+
     # S3 table rows
     def rows(text):
         return len(inventory(text)["table_rows"])
@@ -294,7 +330,9 @@ def main():
     # loosening of the check (ASRP quality standard, "no bypass without a recorded decision").
     res["waived"] = []
     if os.path.exists(WAIVERS):
-        for w in json.load(open(WAIVERS, encoding="utf-8"))["waivers"]:
+        entries = json.load(open(WAIVERS, encoding="utf-8"))["waivers"]
+        # one decision may cover several lines: "matches": [...] shares the reason
+        for w in [dict(w, match=m) for w in entries for m in w.get("matches", [w.get("match")])]:
             for kind in ("hard", "soft"):
                 items = res[kind].get(w["check"])
                 if not items:

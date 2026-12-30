@@ -1,6 +1,6 @@
 **[English](DIRECTION_DEBATES.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../README.ru.md) · [Указатель документации](../README.ru.md) · [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · **Дебаты по направлениям**
+[Экосистема ASRP](../../README.ru.md) → [Партнёрам: деньги и рынки](../README.ru.md#партнёрам-деньги-и-рынки) → [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) → **Дебаты по направлениям**
 
 <div align="center">
 
@@ -77,7 +77,7 @@
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-direction-balance-mobile.ru.svg"><img src="../assets/market/market-direction-balance.ru.svg" alt="Строки реестров, процитированные под «За» и «Против» по каждому из шестнадцати направлений, открытые вопросы и строки игроков"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-direction-balance-mobile.ru.svg"><img src="../assets/market/market-direction-balance.ru.svg" width="100%" alt="Строки реестров, процитированные под «За» и «Против» по каждому из шестнадцати направлений, открытые вопросы и строки игроков"></picture>
 
 <details><summary>Описание рисунка</summary>
 

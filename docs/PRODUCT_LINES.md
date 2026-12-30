@@ -1,6 +1,6 @@
 **English | [Русский](PRODUCT_LINES.ru.md)**
 
-[← ASRP Ecosystem](../README.md) · [Documentation index](README.md)
+[ASRP ecosystem](../README.md) → [How ASRP earns](README.md#how-asrp-earns) → **From a course to a product and a role**
 
 <div align="center">
 
@@ -46,7 +46,7 @@ Each contour ends where it began, and each round is meant to be stronger than th
 
 The buyer of a crystal is invited to study, and a graduate is meant to check the next crystals. Every sale can then add a person to the team.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-1-crystal-mobile.en.svg"><img src="assets/diagrams/20-line-contour-1-crystal.en.svg" alt="Contour 1. The DAAT crystal"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-1-crystal-mobile.en.svg"><img src="assets/diagrams/20-line-contour-1-crystal.en.svg" width="100%" alt="Contour 1. The DAAT crystal"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -85,7 +85,7 @@ More detail: [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md), [The school](S
 
 One study becomes an article, a news story, a course and a product. Each of them brings people to the others.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-2-journal-mobile.en.svg"><img src="assets/diagrams/20-line-contour-2-journal.en.svg" alt="Contour 2. From the journal to a product and back"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-2-journal-mobile.en.svg"><img src="assets/diagrams/20-line-contour-2-journal.en.svg" width="100%" alt="Contour 2. From the journal to a product and back"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -124,7 +124,7 @@ More detail: [The journal](PRODUCT_JOURNAL.md), [ASRP.media](PRODUCT_MEDIA.md), 
 
 An article recommends a useful item, and the media that brought the buyer earns a share of the sale.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-3-media-partners-mobile.en.svg"><img src="assets/diagrams/20-line-contour-3-media-partners.en.svg" alt="Contour 3. Banners and partners"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-3-media-partners-mobile.en.svg"><img src="assets/diagrams/20-line-contour-3-media-partners.en.svg" width="100%" alt="Contour 3. Banners and partners"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -164,7 +164,7 @@ More detail: [ASRP.media](PRODUCT_MEDIA.md), [Accounts, payment and accreditatio
 
 People write down their dreams, the system compares them with events, and the forecasts are meant for sale. All of this happens inside the [Global Mental System](PRODUCT_GMS.md); the [map below](#the-map-of-the-global-mental-system) shows it in full.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-4-dreams-mobile.en.svg"><img src="assets/diagrams/20-line-contour-4-dreams.en.svg" alt="Contour 4. From dreams to forecasts"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-4-dreams-mobile.en.svg"><img src="assets/diagrams/20-line-contour-4-dreams.en.svg" width="100%" alt="Contour 4. From dreams to forecasts"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -201,7 +201,7 @@ More detail: [GFS](PRODUCT_GFS.md), [Paths to money: research](PATHS_TO_MONEY_RE
 
 ASRP studies unidentified anomalous phenomena (UAP) in the open and turns the study into training for engineers. The aim is a team that can take on contracts.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-5-uap-mobile.en.svg"><img src="assets/diagrams/20-line-contour-5-uap.en.svg" alt="Contour 5. From the UAP study to engineers"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-5-uap-mobile.en.svg"><img src="assets/diagrams/20-line-contour-5-uap.en.svg" width="100%" alt="Contour 5. From the UAP study to engineers"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -239,7 +239,7 @@ More detail: [Research and rights](RESEARCH_AND_IP.md), [The school](SCHOOL.md),
 
 This contour is ASRP's **long-term vision**: a market where the author of a dream, a forecast or an artwork keeps the rights and is paid. Today there is a paper, an internal balance called [Kapusta](PRODUCT_KAPUSTA.md) and an art marketplace.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-6-economy-mobile.en.svg"><img src="assets/diagrams/20-line-contour-6-economy.en.svg" alt="Contour 6. The economy of states of mind"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-6-economy-mobile.en.svg"><img src="assets/diagrams/20-line-contour-6-economy.en.svg" width="100%" alt="Contour 6. The economy of states of mind"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -277,7 +277,7 @@ More detail: [Paths to money: products](PATHS_TO_MONEY_PRODUCTS.md), [Research a
 
 People who read about sleep also buy things for the night. This contour uses the same banners as contour 3, but for one subject.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-7-chocolate-mobile.en.svg"><img src="assets/diagrams/20-line-contour-7-chocolate.en.svg" alt="Contour 7. Chocolate and goods for sleep"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-7-chocolate-mobile.en.svg"><img src="assets/diagrams/20-line-contour-7-chocolate.en.svg" width="100%" alt="Contour 7. Chocolate and goods for sleep"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -316,7 +316,7 @@ More detail: [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md), [ASRP.media](P
 
 Open results earn trust, and funds look at trust when they decide on a grant.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-8-grants-mobile.en.svg"><img src="assets/diagrams/20-line-contour-8-grants.en.svg" alt="Contour 8. Grants and funds"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-8-grants-mobile.en.svg"><img src="assets/diagrams/20-line-contour-8-grants.en.svg" width="100%" alt="Contour 8. Grants and funds"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -357,7 +357,7 @@ A contour shows how money goes round. A road shows the same places through the e
 
 The road starts with a book and leads through a course to a diploma, cards and, later, a category on the exchange.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-tarot-mobile.en.svg"><img src="assets/diagrams/20-line-tarot.en.svg" alt="Tarot: book, course, diploma, cards, exchange"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-tarot-mobile.en.svg"><img src="assets/diagrams/20-line-tarot.en.svg" width="100%" alt="Tarot: book, course, diploma, cards, exchange"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -399,7 +399,7 @@ More detail: [The school](SCHOOL.md), [Goods and crowdfunding](GOODS_AND_CROWDFU
 
 A graduate of the school becomes one of three experts who assess an artwork before it is sold.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-expert-mobile.en.svg"><img src="assets/diagrams/20-line-expert.en.svg" alt="From student to expert on ASRP.art"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-expert-mobile.en.svg"><img src="assets/diagrams/20-line-expert.en.svg" width="100%" alt="From student to expert on ASRP.art"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -439,7 +439,7 @@ More detail: [ASRP.art](PRODUCT_ART.md), [Roles](ROLES.md).
 
 This is contour 1 seen by one person: what they study, when they get the role and what they are paid for.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-operator-mobile.en.svg"><img src="assets/diagrams/20-line-operator.en.svg" alt="From student to certified operator"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-operator-mobile.en.svg"><img src="assets/diagrams/20-line-operator.en.svg" width="100%" alt="From student to certified operator"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -478,7 +478,7 @@ More detail: [Roles](ROLES.md), [The school](SCHOOL.md).
 
 Here most of the steps already work, so this road is the best example of how a study turns into a course.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-dreams-mobile.en.svg"><img src="assets/diagrams/20-line-dreams.en.svg" alt="Lucid dreams: from a paper to a course and a device"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-dreams-mobile.en.svg"><img src="assets/diagrams/20-line-dreams.en.svg" width="100%" alt="Lucid dreams: from a paper to a course and a device"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -515,7 +515,7 @@ More detail: [Chains from research to product](CHAINS.md), [The school](SCHOOL.m
 
 One application opens the media, the journal and the school to an author. The author receives 80% of each sale.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-author-mobile.en.svg"><img src="assets/diagrams/20-line-author.en.svg" alt="The author's road"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-author-mobile.en.svg"><img src="assets/diagrams/20-line-author.en.svg" width="100%" alt="The author's road"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -551,7 +551,7 @@ More detail: [Accounts, payment and accreditation](TECH_BACKBONE.md), [Roles](RO
 
 Five steps take a student from a circuit to a robot. Each step is a separate course with its own payment.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-engineering-mobile.en.svg"><img src="assets/diagrams/20-line-engineering.en.svg" alt="The engineering ladder and the embedded kit"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-engineering-mobile.en.svg"><img src="assets/diagrams/20-line-engineering.en.svg" width="100%" alt="The engineering ladder and the embedded kit"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -604,7 +604,7 @@ The rule is the same for every road: a person passes a course, ASRP accredits th
 
 The [Global Mental System (GMS)](PRODUCT_GMS.md) is the network ASRP is building: people, their states of mind and the rights to them. GFS, the Global Forecasting System, is one part of it. The school brings people in. The [UAP study](PRODUCT_UAP_STUDY.md) stands outside and meets the network through the school.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-frontier-mobile.en.svg"><img src="assets/diagrams/20-line-frontier.en.svg" alt="The Global Mental System map: the school, GFS and UAP"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-frontier-mobile.en.svg"><img src="assets/diagrams/20-line-frontier.en.svg" width="100%" alt="The Global Mental System map: the school, GFS and UAP"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -692,3 +692,14 @@ All figures and lists on this page come from one file: [`docs/data/product_lines
 - GMS and ASRP.exchange are planned, and GFS is in development. Do not speak of forecast accuracy.
 - Kapusta is an internal balance. No token has been issued, and none is offered.
 - Launch dates are plans and may move.
+
+<!-- page-nav:start -->
+<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+
+---
+
+[← The money wheel](MONEY_WHEEL.md) · [How ASRP earns](README.md#how-asrp-earns) · [The wheel in action: documented chains →](CHAINS.md)
+
+[Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
+
+<!-- page-nav:end -->

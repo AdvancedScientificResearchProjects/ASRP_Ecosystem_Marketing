@@ -1,6 +1,6 @@
 **English | [Русский](VALUATION_RECONCILIATION.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Valuation reconciliation**
+[ASRP ecosystem](../../README.md) → [Partners, money and markets](../README.md#partners-money-and-markets) → [Market analysis hub](../MARKET_ANALYSIS.md) → **Valuation reconciliation**
 
 <div align="center">
 
@@ -351,7 +351,7 @@ Pairs that **cannot** be formed from the registers: Coloplast / Kerecis, enterpr
 
 This section records, for each market-facing assumption, what the registers hold, with the check result of [`MARKET_REPO_CLAIMS.csv`](data/MARKET_REPO_CLAIMS.csv) where there is one. Gaps are shown as a number only when both sides are numbers of the same kind. Assumptions with no row bearing on them are grouped at the end.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-valuation-assumptions-mobile.en.svg"><img src="../assets/market/market-valuation-assumptions.en.svg" alt="Assumption paragraphs of section 6 by group, by check result of the claim rows they cite and by opening verdict word"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-valuation-assumptions-mobile.en.svg"><img src="../assets/market/market-valuation-assumptions.en.svg" width="100%" alt="Assumption paragraphs of section 6 by group, by check result of the claim rows they cite and by opening verdict word"></picture>
 
 <details><summary>Figure description</summary>
 

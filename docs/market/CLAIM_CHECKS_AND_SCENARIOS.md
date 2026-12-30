@@ -1,6 +1,6 @@
 **English | [Русский](CLAIM_CHECKS_AND_SCENARIOS.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Claim checks and scenarios**
+[ASRP ecosystem](../../README.md) → [Partners, money and markets](../README.md#partners-money-and-markets) → [Market analysis hub](../MARKET_ANALYSIS.md) → **Claim checks and scenarios**
 
 <div align="center">
 
@@ -55,7 +55,7 @@ These are the project's statements, not market data. Each gets an id `C…` so t
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="../assets/market/market-claim-check-results-mobile.en.svg"><img src="../assets/market/market-claim-check-results.en.svg" alt="The 19 repository claims by the status the repository gives them and by check result"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/market/market-claim-check-results-mobile.en.svg"><img src="../assets/market/market-claim-check-results.en.svg" width="100%" alt="The 19 repository claims by the status the repository gives them and by check result"></picture>
 
 <details><summary>Figure description</summary>
 

@@ -1,6 +1,6 @@
 **English | [Русский](neurotech_bci.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Neurotechnology, BCI and biohybrid compute**
+[ASRP ecosystem](../../../README.md) → [Partners, money and markets](../../README.md#partners-money-and-markets) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Neurotechnology, BCI and biohybrid compute**
 
 <div align="center">
 

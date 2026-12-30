@@ -1,6 +1,6 @@
 **[English](PRODUCT_LINES.md) | Русский**
 
-[← Экосистема ASRP](../README.ru.md) · [Указатель документации](README.ru.md)
+[Экосистема ASRP](../README.ru.md) → [Как зарабатывает ASRP](README.ru.md#как-зарабатывает-asrp) → **От курса до товара и роли**
 
 <div align="center">
 
@@ -46,7 +46,7 @@
 
 Покупателя кристалла зовут учиться, а выпускник, по замыслу, проверяет следующие кристаллы. Так каждая продажа может привести в команду нового человека.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-1-crystal-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-1-crystal.ru.svg" alt="Контур 1. Кристалл DAAT"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-1-crystal-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-1-crystal.ru.svg" width="100%" alt="Контур 1. Кристалл DAAT"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -85,7 +85,7 @@
 
 Одно исследование становится статьёй, новостью, курсом и товаром. Каждый из них приводит людей к остальным.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-2-journal-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-2-journal.ru.svg" alt="Контур 2. От журнала к товару и обратно"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-2-journal-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-2-journal.ru.svg" width="100%" alt="Контур 2. От журнала к товару и обратно"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -124,7 +124,7 @@
 
 Статья советует полезную вещь, и СМИ, которое привело покупателя, получает долю с продажи.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-3-media-partners-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-3-media-partners.ru.svg" alt="Контур 3. Баннеры и партнёры"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-3-media-partners-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-3-media-partners.ru.svg" width="100%" alt="Контур 3. Баннеры и партнёры"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -164,7 +164,7 @@ UTM-метка на рисунке — это пометка в ссылке: п
 
 Люди записывают сны, система сравнивает их с событиями, а прогнозы предназначены для продажи. Всё это происходит внутри [Global Mental System](PRODUCT_GMS.ru.md); целиком она показана [на карте ниже](#карта-global-mental-system).
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-4-dreams-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-4-dreams.ru.svg" alt="Контур 4. От снов к прогнозам"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-4-dreams-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-4-dreams.ru.svg" width="100%" alt="Контур 4. От снов к прогнозам"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -201,7 +201,7 @@ UTM-метка на рисунке — это пометка в ссылке: п
 
 ASRP открыто изучает неопознанные аномальные явления (UAP) и превращает исследование в обучение инженеров. Цель — команда, которая сможет брать контракты.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-5-uap-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-5-uap.ru.svg" alt="Контур 5. От исследования UAP к инженерам"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-5-uap-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-5-uap.ru.svg" width="100%" alt="Контур 5. От исследования UAP к инженерам"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -239,7 +239,7 @@ ASRP открыто изучает неопознанные аномальные
 
 Этот контур — **долгосрочное видение** ASRP: рынок, на котором автор сна, прогноза или художественной работы сохраняет права и получает деньги. Сегодня есть статья, внутренний баланс [«Капуста»](PRODUCT_KAPUSTA.ru.md) и площадка для искусства.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-6-economy-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-6-economy.ru.svg" alt="Контур 6. Экономика сознания"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-6-economy-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-6-economy.ru.svg" width="100%" alt="Контур 6. Экономика сознания"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -277,7 +277,7 @@ ASRP открыто изучает неопознанные аномальные
 
 Те, кто читает о сне, покупают и вещи для сна. Здесь работают те же баннеры, что в контуре 3, только на одну тему.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-7-chocolate-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-7-chocolate.ru.svg" alt="Контур 7. Шоколад и товары для сна"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-7-chocolate-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-7-chocolate.ru.svg" width="100%" alt="Контур 7. Шоколад и товары для сна"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -316,7 +316,7 @@ ASRP открыто изучает неопознанные аномальные
 
 Открытые результаты создают доверие, а фонды смотрят на него, когда решают, кому дать грант.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-8-grants-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-8-grants.ru.svg" alt="Контур 8. Гранты и фонды"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-8-grants-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-8-grants.ru.svg" width="100%" alt="Контур 8. Гранты и фонды"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -357,7 +357,7 @@ ASRP открыто изучает неопознанные аномальные
 
 Дорога начинается с книги и ведёт через курс к диплому, картам, а позже — к отдельной категории на бирже.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-tarot-mobile.ru.svg"><img src="assets/diagrams/20-line-tarot.ru.svg" alt="Таро: книга, курс, диплом, карты, биржа"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-tarot-mobile.ru.svg"><img src="assets/diagrams/20-line-tarot.ru.svg" width="100%" alt="Таро: книга, курс, диплом, карты, биржа"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -399,7 +399,7 @@ ASRP открыто изучает неопознанные аномальные
 
 Выпускник школы становится одним из трёх экспертов, которые оценивают работу перед продажей.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-expert-mobile.ru.svg"><img src="assets/diagrams/20-line-expert.ru.svg" alt="От ученика до эксперта ASRP.art"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-expert-mobile.ru.svg"><img src="assets/diagrams/20-line-expert.ru.svg" width="100%" alt="От ученика до эксперта ASRP.art"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -439,7 +439,7 @@ ASRP открыто изучает неопознанные аномальные
 
 Это контур 1 глазами одного человека: чему он учится, когда получает роль и за что ему платят.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-operator-mobile.ru.svg"><img src="assets/diagrams/20-line-operator.ru.svg" alt="От ученика до сертифицированного оператора"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-operator-mobile.ru.svg"><img src="assets/diagrams/20-line-operator.ru.svg" width="100%" alt="От ученика до сертифицированного оператора"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -478,7 +478,7 @@ ASRP открыто изучает неопознанные аномальные
 
 Здесь работает большая часть шагов, поэтому дорога лучше других показывает, как исследование становится курсом.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-dreams-mobile.ru.svg"><img src="assets/diagrams/20-line-dreams.ru.svg" alt="Осознанные сновидения: от статьи к курсу и прибору"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-dreams-mobile.ru.svg"><img src="assets/diagrams/20-line-dreams.ru.svg" width="100%" alt="Осознанные сновидения: от статьи к курсу и прибору"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -515,7 +515,7 @@ ASRP открыто изучает неопознанные аномальные
 
 Одна заявка открывает автору СМИ, журнал и школу. С каждой продажи автор получает 80 %.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-author-mobile.ru.svg"><img src="assets/diagrams/20-line-author.ru.svg" alt="Дорога автора"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-author-mobile.ru.svg"><img src="assets/diagrams/20-line-author.ru.svg" width="100%" alt="Дорога автора"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -551,7 +551,7 @@ ASRP открыто изучает неопознанные аномальные
 
 Пять ступеней ведут ученика от схемы к роботу. Каждая ступень — отдельный курс с отдельной оплатой.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-engineering-mobile.ru.svg"><img src="assets/diagrams/20-line-engineering.ru.svg" alt="Инженерная лестница и набор электроники"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-engineering-mobile.ru.svg"><img src="assets/diagrams/20-line-engineering.ru.svg" width="100%" alt="Инженерная лестница и набор электроники"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -604,7 +604,7 @@ ASRP открыто изучает неопознанные аномальные
 
 [Global Mental System (GMS)](PRODUCT_GMS.ru.md) — это сеть, которую строит ASRP: люди, состояния их сознания и права на них. GFS, глобальная система прогнозирования, — одна из её частей. Школа приводит в сеть людей. [Исследование UAP](PRODUCT_UAP_STUDY.ru.md) стоит снаружи и встречается с сетью через школу.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-frontier-mobile.ru.svg"><img src="assets/diagrams/20-line-frontier.ru.svg" alt="Карта Global Mental System: школа, GFS и UAP"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-frontier-mobile.ru.svg"><img src="assets/diagrams/20-line-frontier.ru.svg" width="100%" alt="Карта Global Mental System: школа, GFS и UAP"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -692,3 +692,14 @@ Global Mental System (GMS): сеть людей и их состояний со�
 - GMS и ASRP.exchange в планах, GFS в разработке. О точности прогнозов не говорите.
 - «Капуста» — внутренний баланс. Токен не выпускался и не предлагается.
 - Даты запусков — это планы, они могут сдвинуться.
+
+<!-- page-nav:start -->
+<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+
+---
+
+[← Колесо денег](MONEY_WHEEL.ru.md) · [Как зарабатывает ASRP](README.ru.md#как-зарабатывает-asrp) · [Колесо в действии: задокументированные цепочки →](CHAINS.ru.md)
+
+[Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
+
+<!-- page-nav:end -->

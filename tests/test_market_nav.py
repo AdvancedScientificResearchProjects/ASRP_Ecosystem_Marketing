@@ -108,7 +108,7 @@ class HeaderFooterTest(unittest.TestCase):
         first = head.split("\n")[0]
         self.assertIn("probiotics.ru.md", first)
         self.assertTrue(first.endswith(nav.START) and head.endswith(nav.END))
-        self.assertIn("[Target verticals](../VERTICALS.md) · **Probiotics**", head)
+        self.assertIn("[Target verticals](../VERTICALS.md) → **Probiotics**", head)
         self.assertIn("[← Previous: Pharma](pharma.md) · [All target verticals](../VERTICALS.md) · [Next: Neurotech →](neurotech_bci.md)", head)
         self.assertIn("- [Figures](#figures)", head)
         self.assertTrue(foot.startswith(nav.FSTART) and foot.endswith(nav.FEND))

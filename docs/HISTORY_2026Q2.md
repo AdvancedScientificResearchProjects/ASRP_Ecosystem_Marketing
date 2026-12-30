@@ -1,6 +1,6 @@
 **English | [Русский](HISTORY_2026Q2.ru.md)**
 
-[← ASRP Ecosystem](../README.md) · [Documentation index](README.md)
+[ASRP ecosystem](../README.md) → [Repositories and records](README.md#repositories-and-records) → **The ecosystem as of Q2 2026**
 
 <div align="center">
 
@@ -15,7 +15,7 @@
 <a id="ecosystem-flow"></a>
 ## How the parts feed each other
 
-<picture><source media="(max-width: 600px)" srcset="assets/infographics/ecosystem-flow-mobile.en.svg"><img src="assets/infographics/ecosystem-flow.en.svg" alt="How the parts fed each other in Q2 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/infographics/ecosystem-flow-mobile.en.svg"><img src="assets/infographics/ecosystem-flow.en.svg" width="100%" alt="How the parts fed each other in Q2 2026"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -30,7 +30,7 @@ Flow diagram with a text status in every box. Education and audience (Telegram b
 <a id="maturity-map"></a>
 ## Component status
 
-<picture><source media="(max-width: 600px)" srcset="assets/infographics/maturity-map-mobile.en.svg"><img src="assets/infographics/maturity-map.en.svg" alt="Component status in Q2 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/infographics/maturity-map-mobile.en.svg"><img src="assets/infographics/maturity-map.en.svg" width="100%" alt="Component status in Q2 2026"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -40,12 +40,12 @@ Four columns with text status labels. Live (4): Arcanum12th\_BOT, ASRP.media, AS
 
 **What changed since.** The Q2 figure sorted components into live (4), active development (12) and planned (3), with 5 public studies beside them. The current figure uses four stages, running, built, in development and planned, and gives no totals, because it lists parts of the system and not only sites. The school has moved from development to running, and paid reading and ASRP.art are built. ASRP.drift, ASRP.dance, ASRP.fashion, Body Food System, Global Mental System and ASRP.exchange have not been reviewed since; their stages below are the latest on record.
 
-**Now:** [figure “How far each part is built”](assets/infographics/maturity-map-2026q4.en.svg) · [the front page](../README.md#component-status)
+**Now:** [figure “How far each part is built”](assets/infographics/maturity-map-2026q4.en.svg) · [How far each part is built](STATUS_TODAY.md)
 
 <a id="01-taxonomy"></a>
 ## Taxonomy: the main clusters
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/01-taxonomy-mobile.en.svg"><img src="assets/diagrams/01-taxonomy.en.svg" alt="ASRP ecosystem taxonomy, Q2 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/01-taxonomy-mobile.en.svg"><img src="assets/diagrams/01-taxonomy.en.svg" width="100%" alt="ASRP ecosystem taxonomy, Q2 2026"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -60,7 +60,7 @@ Single Sign-On (asrp.tech, arcanum12th; one login for every service, stated, not
 <a id="02-money-flow"></a>
 ## Money flow: who pays for what
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/02-money-flow-mobile.en.svg"><img src="assets/diagrams/02-money-flow.en.svg" alt="Money flow, Q2 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/02-money-flow-mobile.en.svg"><img src="assets/diagrams/02-money-flow.en.svg" width="100%" alt="Money flow, Q2 2026"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -75,7 +75,7 @@ Left: clusters that generate value. Right: who pays. R&amp;D and patent applicat
 <a id="06-funding-stack"></a>
 ## Funding stack
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/06-funding-stack-mobile.en.svg"><img src="assets/diagrams/06-funding-stack.en.svg" alt="Funding stack, Q2 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/06-funding-stack-mobile.en.svg"><img src="assets/diagrams/06-funding-stack.en.svg" width="100%" alt="Funding stack, Q2 2026"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -90,7 +90,7 @@ Seven funding sources with their status as stated by the project (2026-Q2): Patr
 <a id="07-frequency-ladder"></a>
 ## Frequency ladder
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-mobile.en.svg"><img src="assets/diagrams/07-frequency-ladder.en.svg" alt="Frequency ladder of content, Q2 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-mobile.en.svg"><img src="assets/diagrams/07-frequency-ladder.en.svg" width="100%" alt="Frequency ladder of content, Q2 2026"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -105,7 +105,7 @@ Frequency ladder of content. ASRP.science: Self-published paper (peer review not
 <a id="11-cross-promo"></a>
 ## Cross-promotion
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-mobile.en.svg"><img src="assets/diagrams/11-cross-promo.en.svg" alt="Cross-promotion, Q2 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-mobile.en.svg"><img src="assets/diagrams/11-cross-promo.en.svg" width="100%" alt="Cross-promotion, Q2 2026"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -120,7 +120,7 @@ Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, A
 <a id="08-cognitive-stack"></a>
 ## DAAT stack: the Q2 plan
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/08-cognitive-stack-mobile.en.svg"><img src="assets/diagrams/08-cognitive-stack.en.svg" alt="DAAT stack, Q2 2026 plan"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/08-cognitive-stack-mobile.en.svg"><img src="assets/diagrams/08-cognitive-stack.en.svg" width="100%" alt="DAAT stack, Q2 2026 plan"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -135,7 +135,7 @@ The user feeds four inputs, each leading to the ASRP.drift AI (interpretation + 
 <a id="09-daat-loop"></a>
 ## DAAT measurement loop: the Q2 plan
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-mobile.en.svg"><img src="assets/diagrams/09-daat-loop.en.svg" alt="DAAT measurement loop, Q2 2026 plan"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-mobile.en.svg"><img src="assets/diagrams/09-daat-loop.en.svg" width="100%" alt="DAAT measurement loop, Q2 2026 plan"></picture>
 
 <details><summary>Figure description</summary>
 
@@ -146,3 +146,14 @@ DAAT Crystal (grown in hyperbolic field; in development) is worn by user. The us
 **What changed since.** In Q2 the crystal was drawn as the start of a measuring loop that leads to premium buyers. The metrics were targets, not measurements. The current figure shows the crystal as a numbered product at USD 3,500: crowdfunding, then the shop, the ecosystem payment, and the course beside it.
 
 **Now:** [figure “DAAT crystal: from the workshop to the buyer”](assets/diagrams/09-daat-loop-2026q4.en.svg) · [Paths to money: products](PATHS_TO_MONEY_PRODUCTS.md#daat-crystals--numbered-crystal-series)
+
+<!-- page-nav:start -->
+<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+
+---
+
+[← Memory facts](MEMORY_FACTS.md) · [Repositories and records](README.md#repositories-and-records) · [Where the old sections went →](OLD_README_LINKS.md)
+
+[Main page](../README.md) · [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md) · [All pages](README.md)
+
+<!-- page-nav:end -->

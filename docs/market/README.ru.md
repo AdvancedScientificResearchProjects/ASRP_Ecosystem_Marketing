@@ -1,6 +1,6 @@
 **[English](README.md) | Русский** <!-- nav:start -->
 
-[← Экосистема ASRP](../../README.ru.md) · [Указатель документации](../README.ru.md) · [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) · **Карта папки**
+[Экосистема ASRP](../../README.ru.md) → [Партнёрам: деньги и рынки](../README.ru.md#партнёрам-деньги-и-рынки) → [Хаб анализа рынков](../MARKET_ANALYSIS.ru.md) → **Карта папки**
 
 <div align="center">
 

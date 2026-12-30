@@ -6,13 +6,13 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 
 ## Summary
 
-- **svg:** 397
-- **png:** 399
+- **svg:** 401
+- **png:** 403
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 0
 - **animation_missing:** 243
-- **review_required:** 397
+- **review_required:** 401
 
 ## Files
 
@@ -54,8 +54,8 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/06-funding-stack-mobile.ru.svg` | PASS | `0 0 480 1573` | 44 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/06-funding-stack.en.svg` | PASS | `0 0 1200 894` | 37 | 1 | 15.0 | yes | — |
 | `docs/assets/diagrams/06-funding-stack.ru.svg` | PASS | `0 0 1200 1048` | 40 | 1 | 15.0 | yes | — |
-| `docs/assets/diagrams/07-frequency-ladder-2026q4-mobile.en.svg` | PASS | `0 0 480 1269` | 50 | 3 | 16.0 | yes | — |
-| `docs/assets/diagrams/07-frequency-ladder-2026q4-mobile.ru.svg` | PASS | `0 0 480 1330` | 53 | 3 | 16.0 | yes | — |
+| `docs/assets/diagrams/07-frequency-ladder-2026q4-mobile.en.svg` | PASS | `0 0 480 1269` | 50 | 9 | 16.0 | yes | — |
+| `docs/assets/diagrams/07-frequency-ladder-2026q4-mobile.ru.svg` | PASS | `0 0 480 1330` | 53 | 9 | 16.0 | yes | — |
 | `docs/assets/diagrams/07-frequency-ladder-2026q4.en.svg` | PASS | `0 0 1200 682` | 51 | 7 | 16.0 | yes | — |
 | `docs/assets/diagrams/07-frequency-ladder-2026q4.ru.svg` | PASS | `0 0 1200 702` | 55 | 7 | 16.0 | yes | — |
 | `docs/assets/diagrams/07-frequency-ladder-mobile.en.svg` | PASS | `0 0 480 1222` | 36 | 1 | 15.0 | yes | — |
@@ -118,10 +118,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/18-data-flow-mobile.ru.svg` | PASS | `0 0 480 1505` | 51 | 2 | 15.0 | yes | — |
 | `docs/assets/diagrams/18-data-flow.en.svg` | PASS | `0 0 1200 756` | 57 | 2 | 15.0 | yes | — |
 | `docs/assets/diagrams/18-data-flow.ru.svg` | PASS | `0 0 1200 800` | 64 | 2 | 15.0 | yes | — |
-| `docs/assets/diagrams/19-money-wheel-mobile.en.svg` | PASS | `0 0 480 3563` | 174 | 36 | 15.0 | yes | — |
-| `docs/assets/diagrams/19-money-wheel-mobile.ru.svg` | PASS | `0 0 480 3866` | 195 | 37 | 15.0 | yes | — |
-| `docs/assets/diagrams/19-money-wheel.en.svg` | PASS | `0 0 1200 1722` | 185 | 46 | 16.0 | yes | — |
-| `docs/assets/diagrams/19-money-wheel.ru.svg` | PASS | `0 0 1200 1802` | 208 | 53 | 16.0 | yes | — |
+| `docs/assets/diagrams/19-money-wheel-mobile.en.svg` | PASS | `0 0 480 3861` | 189 | 37 | 15.0 | yes | — |
+| `docs/assets/diagrams/19-money-wheel-mobile.ru.svg` | PASS | `0 0 480 4144` | 209 | 37 | 15.0 | yes | — |
+| `docs/assets/diagrams/19-money-wheel.en.svg` | PASS | `0 0 1200 1742` | 197 | 51 | 16.0 | yes | — |
+| `docs/assets/diagrams/19-money-wheel.ru.svg` | PASS | `0 0 1200 1942` | 218 | 58 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-author-mobile.en.svg` | PASS | `0 0 480 3245` | 110 | 11 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-author-mobile.ru.svg` | PASS | `0 0 480 3329` | 114 | 11 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-author.en.svg` | PASS | `0 0 1200 1383` | 123 | 15 | 16.0 | yes | — |
@@ -194,6 +194,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/23-research-roots-mobile.ru.svg` | PASS | `0 0 480 4368` | 166 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/23-research-roots.en.svg` | PASS | `0 0 1200 1739` | 204 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/23-research-roots.ru.svg` | PASS | `0 0 1200 1865` | 226 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/24-project-map-mobile.en.svg` | PASS | `0 0 480 7848` | 331 | 4 | 16.0 | yes | — |
+| `docs/assets/diagrams/24-project-map-mobile.ru.svg` | PASS | `0 0 480 8283` | 351 | 4 | 16.0 | yes | — |
+| `docs/assets/diagrams/24-project-map.en.svg` | PASS | `0 0 1200 3574` | 335 | 29 | 16.0 | yes | — |
+| `docs/assets/diagrams/24-project-map.ru.svg` | PASS | `0 0 1200 3830` | 351 | 31 | 16.0 | yes | — |
 | `docs/assets/icons/archive.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/ecosystem.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/icons/funding.svg` | PASS | `0 0 64 64` | 0 | 0 | — | yes | no_svg_animation_tag |

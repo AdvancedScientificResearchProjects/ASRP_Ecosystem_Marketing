@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Three overview figures of ASRP: docs/assets/diagrams/{21-eight-contours,22-person-roads,23-research-roots}[-mobile].{en,ru}.svg (+ PNG).
+"""Four overview figures of ASRP: docs/assets/diagrams/{21-eight-contours,22-person-roads,23-research-roots,24-project-map}[-mobile].{en,ru}.svg (+ PNG).
 
-    python3 tools/overview_figures.py            write the twelve SVGs and their PNG twins
+    python3 tools/overview_figures.py            write the sixteen SVGs and their PNG twins
     python3 tools/overview_figures.py --check    exit 1 if an SVG on disk differs from what this file draws, or a PNG twin is missing
 
   21  the founder's eight contours round the school and the shared payment: every contour is a small loop whose
@@ -10,6 +10,10 @@
       what opens at each point on the right
   23  the research roots: dreams; the hyperbolic field with one emitter family; the UAP hub; what stands beside them.
       Columns: works, applications, school courses (the common trunk), products. Meeting points are hypotheses
+  24  all projects on one map: the five stations of the money wheel as bands from top to bottom, every project at its
+      station with its stage and the tabs of its contours, the school with its rule in the middle of the points of
+      sale; under them the Global Mental System (what is being built, with the long-term vision as its own layer),
+      the money from outside and operations and knowledge. The phone variant stacks the same groups
 
 One visual system with the money wheel and the contour figures (tools/money_wheel.py, tools/product_lines.py): the
 same type scale, card, stage encoding (colour + line style + icon + word), legend, gold only where money is taken,
@@ -32,7 +36,7 @@ import money_wheel as mw  # noqa: E402
 import product_lines as pl  # noqa: E402
 from money_wheel import COLOR, STAGES, STYLE, arc, f1, poly, stage_word  # noqa: E402
 from product_lines import FS, LEAD, PAD, glue  # noqa: E402
-from svgkit import ROOT, BG0, PANEL, PANEL_HI, LINE, INK, MUTED, TEAL, GOLD, RADIUS, svg_open, text_width, wrap  # noqa: E402
+from svgkit import FONT, esc, ROOT, BG0, PANEL, PANEL_HI, LINE, INK, MUTED, TEAL, GOLD, RADIUS, svg_open, text_width, wrap  # noqa: E402
 
 OUT = "docs/assets/diagrams/%s%s.%s.svg"
 CONTOURS = pl.DATA["contours"]
@@ -62,6 +66,11 @@ class Fig(pl.Fig):
         self.top.append("<circle cx='%s' cy='%s' r='12' fill='%s' stroke='%s' stroke-width='1.5'/>" % (f1(x), f1(y), BG0, MUTED))
         self.t(x, y + 5.5, s, FS, INK, "middle", 700)
 
+    def station(self, x, y, n, r=17):
+        """A station of the money wheel: the round mark with its number, as on figure 19."""
+        self.top.append("<circle cx='%s' cy='%s' r='%s' fill='%s' stroke='%s' stroke-width='%s'/>" % (f1(x), f1(y), r, PANEL_HI, INK, "2.4" if r > 12 else "1.6"))
+        self.t(x, y + 5.5, str(n), FS, INK, "middle", 700)
+
     def items_h(self, items, w):
         return sum(LEAD * (len(wrap(self.L(n), FS, w - 22, True)) + (len(wrap(self.L(d), FS, w - 22)) if self.L(d) else 0)) + 8 for _, n, d in items)
 
@@ -80,6 +89,49 @@ class Fig(pl.Fig):
                 y += LEAD
             y += 8
         return y
+
+    def flow(self, x, y, w, items, draw=True, inline=False):
+        """A compact list: stage icon (or a neutral dash), then the bold name and its muted fact as one running text.
+        Every item starts a row, or (inline) items follow each other on a row while they fit. y is the first baseline;
+        returns the baseline after the list."""
+        sp = text_width(" ", FS)
+        cx = 0.0
+
+        def put(seg, sx, yy):
+            if not (draw and seg):
+                return
+            runs = []
+            for t, b in seg:
+                if runs and runs[-1][1] == b:
+                    runs[-1][0].append(t)
+                else:
+                    runs.append(([t], b))
+            spans = "".join("<tspan fill='%s' font-weight='%d'%s>%s</tspan>" % (
+                INK if b else MUTED, 700 if b else 400, " dx='%s'" % f1(sp) if k else "", esc(" ".join(ts))) for k, (ts, b) in enumerate(runs))
+            self.top.append("<text x='%s' y='%s' font-family=\"%s\" font-size='%d' text-anchor='start'>%s</text>" % (f1(x + sx), f1(yy), FONT, FS, spans))
+
+        for st, n, d in items:
+            toks = [(t, True) for t in (self.L(n) + (":" if self.L(d) else "")).split(" ")] + [(t, False) for t in self.L(d).split(" ") if t]
+            tws = [text_width(t, FS, b) for t, b in toks]
+            unit = 22 + sum(tws) + sp * (len(toks) - 1)
+            if cx and (not inline or cx + 18 + min(unit, w) > w):
+                y, cx = y + LEAD + (0 if inline else 5), 0.0
+            gx = cx + (18 if cx else 0)
+            if draw:
+                if st:
+                    self.glyph(x + gx + 6, y - 5.5, st)
+                else:
+                    self.top.append("<path d='M%s,%s h9' stroke='%s' stroke-width='2'/>" % (f1(x + gx + 1.5), f1(y - 5.5), MUTED))
+            cx = gx + 22
+            seg, sx = [], cx
+            for (t, b), tw in zip(toks, tws):
+                if seg and cx + sp + tw > w:
+                    put(seg, sx, y)
+                    y, cx, seg, sx = y + LEAD, 22.0, [], 22.0
+                cx += (sp if seg else 0) + tw
+                seg.append((t, b))
+            put(seg, sx, y)
+        return y + LEAD
 
     def finish(self, y, title, desc):
         h = int(math.ceil(y))
@@ -736,9 +788,548 @@ def roots_phone(lang):
     return f.finish(y - 2, f.L(T23["title"]), desc23(lang))
 
 
+# ==========================================================================================================
+# 24  all projects on one map
+# ==========================================================================================================
+T24 = {
+    "title": ("All projects of ASRP on one map", "Все проекты ASRP на одной карте"),
+    "sub": ("What does ASRP consist of? The five stations of the money wheel from top to bottom, every project at its station; under them what is being built, the money from outside and what keeps the work going.",
+            "Из чего состоит ASRP? Пять станций колеса денег сверху вниз, каждый проект стоит на своей станции; ниже то, что строится, деньги извне и то, что обеспечивает работу."),
+    "notes": (("where a person first meets ASRP", "где человек впервые встречает ASRP"),
+              ("asrp.tech: one registration, then every product", "asrp.tech: одна регистрация, затем любой продукт"),
+              ("what a person can buy or support; the school is the centre", "что человек может купить или поддержать; в центре школа"),
+              ("one checkout for every sale", "одна касса для каждой продажи"),
+              ("14 studies, 5 public; all results are preliminary", "14 исследований, 5 открытых; все результаты предварительные")),
+    "station": ("station %d", "станция %d"),
+    "back": ("back to station 1", "обратно к станции 1"),
+    "rule": (("course", "курс"), ("accreditation and diploma", "аккредитация и диплом"), ("role", "роль")),
+    "rule_word": ("The rule of the school", "Правило школы"),
+    "gms": ("What ASRP is building: the Global Mental System (GMS)", "Что строит ASRP: Global Mental System (GMS)"),
+    "gms_note": ("A network of people and their states of mind; GFS is one of its subprojects. A design, not deployed: only the entrance runs. The entrance is a source of attention (station 1); ASRP.exchange and GFS are planned points of sale (station 3).",
+                 "Сеть людей и состояний их сознания; GFS — один из её подпроектов. Это проект, сеть не развёрнута: работает только вход. Вход — источник внимания (станция 1); ASRP.exchange и GFS — будущие точки продажи (станция 3)."),
+    "parts": ("How a record is meant to move", "Как должна двигаться запись"), "inside": ("Projects inside the network", "Проекты внутри сети"),
+    "vision": ("The economy of states of mind (contour 6): a recorded state has an author and can be licensed, and a fee on each exchange pays for basic science. The idea comes from the Banchenko-Market paper of 2023. No token and no marketplace exists.",
+               "Экономика сознания (контур 6): у записанного состояния есть автор, его можно лицензировать, а комиссия с каждого обмена оплачивает фундаментальную науку. Идея взята из статьи «Рынок-Банченко» 2023 года. Ни токена, ни площадки не существует."),
+    "outside": ("Money from outside", "Деньги извне"),
+    "outside_note": ("for research and first batches; gifts and grants are not sales", "на исследования и первые партии; дары и гранты — не продажи"),
+    "ops": ("Operations and knowledge", "Управление и знания"),
+    "ops_note": ("not sold; they support every station", "не продаются; помогают на каждой станции"),
+    "key": ("The eight contours: the numbered tabs on the cards", "Восемь контуров: номерные метки на карточках"),
+    "key_note": ("A circle with a number is a station of the money wheel (figure 19). A tab with a number is a contour of the founder's model (figure 21): it stands on every project the contour passes through.",
+                 "Круг с номером — станция колеса денег (рисунок 19). Метка с номером — контур из модели основателя (рисунок 21): она стоит на каждом проекте, через который проходит контур."),
+    "earn80": ("80% of each sale goes to the author or seller", "80 % с каждой продажи получает автор или продавец"),
+    "more": ("The roads of a person are on figure 22, the research behind the courses and goods on figure 23.",
+             "Дороги человека — на рисунке 22, исследования за курсами и товарами — на рисунке 23."),
+}
+ARC_KIND24 = ("person", "person", "money", "money", "product")
+
+
+def G(gid, name, stage, contours=(), fact=None, items=(), money=None, gate=False):
+    return {"id": gid, "name": name, "stage": stage, "contours": contours, "fact": fact, "items": items, "money": money, "gate": gate}
+
+
+def _f(nid):
+    return (mw.fact(nid, "en"), mw.fact(nid, "ru"))
+
+
+def _n(nid):
+    return (mw.name(nid, "en"), mw.name(nid, "ru"))
+
+
+PRICE = tuple(mw.evidence("price", lang) for lang in ("en", "ru"))
+PATRONS = tuple("%s %s; %s. %s" % (mw.money(165000, "USD", lang, True), mw.EDGE["L27"]["amount"]["unit_" + lang], OWNER[i],
+                                   ("Gifts, not revenue.", "Это дары, а не выручка.")[i]) for i, lang in enumerate(("en", "ru")))
+BANDS = (
+    (G("media", ("ASRP.media and its channels", "ASRP.media и каналы"), "on", (2, 3, 7), None, (
+        ("on", ("ASRP.media", "ASRP.media"), _f("media")),
+        ("on", _n("social"), ("", "")),
+        ("on", ("Press archive", "Архив прессы"), _f("press")),
+        ("on", _n("geo"), _f("geo")))),
+     G("journal", _n("journal"), "on", (2, 8),
+       ("ASRP's own journal: 3 articles with DOI. Here a study becomes a publication.",
+        "Собственный журнал ASRP: 3 статьи с DOI. Здесь исследование становится публикацией.")),
+     G("bot", ("School bot with the dream diary", "Бот школы с дневником снов"), "on", (4,),
+       ("A dream diary in Telegram and the way to the courses; the only running entrance to the Global Mental System.",
+        "Дневник снов в Telegram и путь к курсам; единственный работающий вход в Global Mental System."))),
+    (G("id", _n("asrp_id"), "on", (),
+       ("One registration for the media, the journal, the school, the bot and ASRP.art.",
+        "Одна регистрация для СМИ, журнала, школы, бота и ASRP.art.")),
+     G("accreditation", ("Author accreditation", "Аккредитация автора"), "dev", (),
+       ("One application for all products; e-mails to new applicants are in development.",
+        "Одна заявка на все продукты; письма новым заявителям в разработке.")),
+     G("banners", ("Banners, coupons and tags", "Баннеры, купоны и метки"), "on", (3, 7),
+       ("A banner leads from an article or a course to another product; counting its sales is in development.",
+        "Баннер ведёт со статьи или курса к другому продукту; учёт его продаж в разработке."))),
+    (G("shop", ("ASRP shop and goods", "Магазин ASRP и товары"), "dev", (1, 2, 3, 7), None, (
+        ("dev", ("DAAT crystal", "Кристалл DAAT"), ("campaign planned for 12 January 2027", "кампания намечена на 12 января 2027")),
+        ("dev", ("“Channel 19” chocolate", "Шоколад «Канал 19»"), ("", "")),
+        ("dev", ("Tarot study cards", "Учебные карты Таро"), ("June 2027", "июнь 2027")),
+        ("plan", ("Full Tarot deck", "Полная колода Таро"), ("", "")),
+        ("dev", ("“Thirty Mornings” dream diary", "Дневник снов «Тридцать утр»"), ("", "")),
+        ("dev", ("Inspira-X", "Inspira-X"), ("a breathing trainer; campaign planned for 13 April 2027", "дыхательный тренажёр; кампания намечена на 13 апреля 2027")),
+        ("dev", ("ASRP.art prints", "Принты ASRP.art"), ("2 March 2027", "2 марта 2027")),
+        ("dev", ("Pages or files exist", "Есть страницы или файлы"), ("“Bench cards”, emitter audio programs, the “Same Night” app", "«Карты для стенда», аудиопрограммы излучателя, приложение «Та же ночь»")),
+        ("plan", ("Embedded kit", "Набор по встроенным системам"), ("September 2027; also four books, honey, “living water”", "сентябрь 2027; а также четыре книги, мёд, «живая вода»"))),
+        (("DAAT crystal: USD 3,500, " + PRICE[0], "Кристалл DAAT: 3 500 долларов, " + PRICE[1]), "dev")),
+     G("school", _n("school"), "on", (1, 2, 3, 4, 5, 6, 7),
+       ("ASRP accredits the graduate and issues a diploma (" + OWNER[0] + "); the serial number is planned.",
+        "ASRP аккредитует выпускника и выдаёт диплом (" + OWNER[1] + "); серийный номер в планах."), (
+        ("on", ("Consciousness and practice", "Сознание и практика"),
+         ("Lucid Dreams; Tarot: Semiotics and Hermeneutics; Extrasensory Perception; Artifacts", "«Осознанные сновидения»; «Таро: семиотика и герменевтика»; «Экстрасенсорика»; «Артефакты»")),
+        ("on", ("Body", "Тело"), ("Breathing Practices; Bodybuilding for Women", "«Дыхательные практики»; «Бодибилдинг для женщин»")),
+        ("on", ("Engineering and science", "Инженерия и наука"),
+         ("Embedded Systems; Microelectronics; RTOS and Embedded OS; Communication Protocols and Telemetry; Robotics; Security, SSH and Debugging; AI Agents; Finsler Geometry",
+          "«Встроенные системы»; «Микроэлектроника»; «RTOS и встраиваемые ОС»; «Протоколы связи и телеметрия»; «Робототехника»; «Безопасность, SSH и отладка»; «ИИ-агенты»; «Финслерова геометрия»")),
+        ("built", ("Research tariff", "Исследовательский тариф"), ("a discount for voluntary consent that can be withdrawn", "скидка за добровольное согласие, которое можно отозвать")),
+        ("on", ("Training for company teams", "Обучение команд компаний"), ("by request", "по запросу"))),
+       ((_f("school")[0] + ", " + PRICE[0], _f("school")[1] + ", " + PRICE[1]), "on"), gate=True),
+     G("art", _n("art"), "built", (6,),
+       ("a passport of the work; three experts check rules and documents", "паспорт работы; три эксперта проверяют правила и документы"),
+       (), (("sale of a work", "продажа работы"), "built")),
+     G("reading", _n("reading"), "built", (2, 3), _f("reading"), (), (("paid access", "платный доступ"), "built")),
+     G("donate", _n("donate"), "on", (), None, (), (("a reader supports an author", "читатель поддерживает автора"), "on"))),
+    (G("payment", _n("payment"), "built", (), _f("payment")),),
+    (G("dreams", ("Dreams and forecasting", "Сны и прогнозирование"), "on", (4, 6),
+       ("Six papers of 2023–2025, from lucid dreams to the design of GMS and GFS. No accuracy of forecasts is claimed.",
+        "Шесть статей 2023–2025 годов, от осознанных снов до проекта GMS и GFS. Точность прогнозов не заявлена.")),
+     G("field", ("The hyperbolic field", "Гиперболическое поле"), "on", (1, 2, 7, 8), None, (
+         ("on", ("Blood plasma, yeast", "Плазма крови, дрожжи"), ("pilots; no effect is confirmed", "пилоты; действие не подтверждено")),
+         ("plan", ("Agriculture, plants, fish caviar, DAAT crystal, emitter programmes", "Агро, растения, икра рыб, кристалл DAAT, программы излучателя"),
+          ("no results", "результатов нет")))),
+     G("uap", ("UAP study and the engineering course", "Исследование UAP и инженерный курс"), "on", (5,), None, (
+         ("on", ("Open UAP study", "Открытое исследование UAP"), ("11 tracks; claims are hypotheses", "11 направлений; утверждения — гипотезы")),
+         ("dev", ("Course “UAP Reverse Engineering”", "Курс «Реверс-инжиниринг UAP»"), ("not on sale yet", "пока не продаётся")))),
+     G("rights", ("Applications, rights and further studies", "Заявки, права и другие исследования"), None, (2, 6), None, (
+         (None, ("7 patent applications in 6 families", "7 патентных заявок в 6 семействах"), ("none granted", "патенты не выданы")),
+         (None, ("3 US copyright registrations", "3 регистрации авторского права США"), ("works, not patents", "произведения, а не патенты")),
+         (None, ("Inspira-X study; study of the reaction to art", "Исследование Inspira-X; исследование реакции на искусство"), ("", "")),
+         (None, ("Designs on paper", "Проекты на бумаге"), ("the QTDSA sensor array, the biophotonic system", "массив датчиков QTDSA, биофотонная система"))))),
+)
+GMS_PARTS = (
+    G("entry", ("Entry", "Вход"), "on", (4,),
+      ("a dream comes through the school bot; an event diary and a neurointerface are planned", "сон приходит через бот школы; дневник событий и нейроинтерфейс в планах")),
+    G("database", ("GMS database", "База GMS"), "plan", (4, 6), ("stores a record and gives it an identifier", "хранит запись и даёт ей идентификатор")),
+    G("rights_gms", ("Rights of the author", "Права автора"), "plan", (6,), ("keep the record, sell it in full or give a licence", "оставить запись себе, продать целиком или дать лицензию")),
+    G("exchange", ("ASRP.exchange", "ASRP.exchange"), "plan", (4, 6),
+      ("dreams, insights, forecasts, Tarot readings, certified art and movement", "сны, озарения, прогнозы, расклады Таро, сертифицированное искусство и движение"),
+      (), (("fee on each deal", "комиссия с каждой сделки"), "plan")),
+    G("kapusta", ("Kapusta", "«Капуста»"), "built", (4, 6),
+      ("an internal balance today; planned as the reward, the unit and the rating of the network; no token has been issued",
+       "сегодня внутренний баланс; по плану — награда, единица и рейтинг сети; токен не выпускался")),
+)
+GMS_LINKS = (("product", ("gets a number", "получает номер")), ("right", ("the author decides", "автор решает")), ("right", ("a right or a licence", "право или лицензия")),
+             ("money", ("the buyer pays, the author is rewarded", "покупатель платит, автор получает награду")))
+GMS_IN = (
+    G("gfs", ("GFS: Global Forecasting System", "GFS: глобальная система прогнозирования"), "dev", (4,),
+      ("A subproject of GMS: it compares dreams with later events. Subscriptions and API keys are built, the forecast flow is in development. No accuracy is claimed.",
+       "Подпроект GMS: сравнивает сны с последующими событиями. Подписки и ключи API построены, выдача прогнозов в разработке. Точность не заявлена."),
+      (), (("subscriptions and forecasts", "подписки и прогнозы"), "plan")),
+    G("others", ("Other planned parts of the network", "Другие запланированные части сети"), "plan", (6, 7), None, (
+        ("plan", ("ASRP.drift", "ASRP.drift"), ("synchronising a team", "синхронизация команды")),
+        ("plan", ("ASRP.dance", "ASRP.dance"), ("certified protocols of movement", "сертифицированные протоколы движения")),
+        ("plan", ("ASRP.fashion", "ASRP.fashion"), ("clothing from living textiles", "одежда из живых тканей")),
+        ("plan", ("Body Food System", "Body Food System"), ("personal nutrition", "персональное питание")))),
+)
+OUTSIDE = (
+    G("patrons", _n("patrons"), "on", (8,), PATRONS),
+    G("grants", ("Grants and funds", "Гранты и фонды"), "plan", (8,), _f("grants")),
+    G("crowdfunding", _n("crowdfunding"), "plan", (1, 2), ("five launches of goods in 2027; they feed the shop", "пять запусков товаров в 2027 году; они питают магазин")),
+    G("b2b", ("Agreements with companies and states", "Договоры с компаниями и государством"), "plan", (4, 5),
+      ("GFS forecasts, licences; none is signed", "прогнозы GFS, лицензии; ни один не подписан")),
+    G("contracts", _n("contracts"), "on", (), ("software for outside clients; outside the contours", "программы для внешних заказчиков; вне контуров")),
+)
+OPS = (
+    G("aion", _n("aion"), "dev", (), _f("aion")),
+    G("agents", _n("agents"), "on", (), (_f("agents")[0] + "; a newsroom of agents drafts, people publish", _f("agents")[1] + "; редакция из агентов готовит черновики, публикуют люди")),
+    G("knowledge", _n("knowledge"), "on", (), _f("knowledge")),
+)
+INLINE = ("media", "others", "rights")
+BORDER = {"dev": " stroke-dasharray='10 6'", "plan": " stroke-dasharray='2 4'"}
+
+
+def money_words(f, g):
+    return f.L(g["money"][0]) + mw.NB + "· " + words(g["money"][1], f.lang).replace(" ", mw.NB)
+
+
+def project_card(f, g, x, y, w, h=None, big=False):
+    """One group of projects: name, fact, its members with their stages, where it meets the wheel, where money is taken,
+    its own stage; the tabs of its contours sit on the lower edge. Without h only the needed height is returned."""
+    inner, size, lead = w - 2 * PAD, (18 if big else FS), (24 if big else LEAD)
+    d = h is not None
+    if d:
+        st = g["stage"]
+        f.top.append("<rect x='%s' y='%s' width='%s' height='%s' rx='%d' fill='%s' stroke='%s' stroke-width='%s'%s/>" % (
+            f1(x), f1(y), f1(w), f1(h), RADIUS, PANEL_HI if g["gate"] else PANEL, INK if g["gate"] else COLOR.get(st, LINE),
+            "2.6" if g["gate"] else "1.6", "" if g["gate"] else BORDER.get(st, "")))
+        if g["gate"]:
+            f.gate_tab(x + w - 12, y - 5)
+    ty = y + (30 if big else 25)
+    name = wrap(f.L(g["name"]), size, inner, True)
+    for ln in name:
+        if d:
+            f.t(x + PAD, ty, ln, size, INK, "start", 700)
+        ty += lead
+    if g["gate"]:      # the rule of the school: three steps in a row
+        ty += 6
+        px = x + PAD
+        for k, wd in enumerate(T24["rule"]):
+            s = f.L(wd)
+            pw = text_width(s, FS, True) + 22
+            if px + pw > x + w - PAD:      # the next step does not fit: it starts a new row
+                px, ty = x + PAD, ty + 36
+            if d:
+                f.top.append("<rect x='%s' y='%s' width='%s' height='28' rx='14' fill='%s' stroke='%s' stroke-width='1.8'/>" % (f1(px), f1(ty - 19), f1(pw), BG0, INK))
+                f.t(px + 11, ty, s, FS, INK, "start", 700)
+                if k < 2:
+                    f.link(poly((px + pw + 3, ty - 5), (px + pw + 18, ty - 5)), None, None)
+            px += pw + 26
+        ty += 34
+    if g["fact"] and f.L(g["fact"]):
+        for ln in wrap(f.L(g["fact"]), FS, inner):
+            if d:
+                f.t(x + PAD, ty, ln, FS, MUTED)
+            ty += LEAD
+    if g["items"]:
+        ty += 6
+        ty = f.flow(x + PAD, ty, inner, g["items"], d, g["id"] in INLINE)
+    if g["money"]:
+        ty += 4
+        if d:
+            f.mark(x + PAD + 7, ty - 5.5, "money")
+        for ln in wrap(money_words(f, g), FS, inner - 24):
+            if d:
+                f.t(x + PAD + 24, ty, ln, FS, INK)
+            ty += LEAD
+    if g["stage"]:
+        ty += 4
+        if d:
+            f.stage(x + PAD, y + h - 14, g["stage"])
+        ty += LEAD
+    need = ty - y - LEAD + (18 if g["contours"] else 14)
+    if d:
+        for k, n in enumerate(reversed(g["contours"])):
+            f.badge(x + w - 24 - 30 * k, y + h, n)
+    return need
+
+
+def card_row(f, groups, x, y, w, gap=14, widths=None, big=()):
+    """Cards side by side with one height; returns the lower edge."""
+    ws = widths or [(w - gap * (len(groups) - 1)) / len(groups)] * len(groups)
+    h = max(project_card(f, g, 0, 0, cw, None, g["id"] in big) for g, cw in zip(groups, ws))
+    for k, (g, cw) in enumerate(zip(groups, ws)):
+        project_card(f, g, x + sum(ws[:k]) + gap * k, y, cw, h, g["id"] in big)
+    return y + h
+
+
+def payment_card(f, g, x, y, w, phone):
+    """Station 4: the one place where ASRP takes its share. Gold frame, the 20% in gold, the 80% beside it."""
+    lang = f.lang
+    earn = [glue(s) for s in mw.UI[lang]["earn"]]
+    cols = [w] * 3 if phone else [w * 0.4, w * 0.3, w * 0.3]
+    fact = wrap(f.L(g["fact"]), FS, cols[0] - 2 * PAD)
+    share = wrap(f.L(T24["earn80"]), FS, cols[2] - 2 * PAD - 24)
+    hs = (25 + LEAD * (1 + len(fact)) + 16, 25 + 24 * len(earn) + LEAD + 10, 25 + LEAD * (len(share) + 1) + 10)
+    h = sum(hs) - 20 if phone else max(hs)
+    f.top.append("<rect x='%s' y='%s' width='%s' height='%s' rx='%d' fill='%s' stroke='%s' stroke-width='2.6'/>" % (f1(x), f1(y), f1(w), f1(h), RADIUS, PANEL_HI, GOLD))
+    xs = [x] * 3 if phone else [x, x + cols[0], x + cols[0] + cols[1]]
+    ys = [y, y + hs[0] - 14, y + hs[0] + hs[1] - 24] if phone else [y] * 3
+    ty = ys[0] + 25
+    f.t(xs[0] + PAD, ty, f.L(g["name"]), FS, INK, "start", 700)
+    for ln in fact:
+        ty += LEAD
+        f.t(xs[0] + PAD, ty, ln, FS, MUTED)
+    f.stage(xs[0] + PAD, ty + LEAD + 4, g["stage"])
+    ty = ys[1] + 29
+    f.mark(xs[1] + PAD + 7, ty - 6.5, "money")
+    for ln in earn:
+        f.t(xs[1] + PAD + 24, ty, ln, 18, GOLD, "start", 700)
+        ty += 24
+    f.stage(xs[1] + PAD + 24, ty - 2, mw.EDGE["L20"]["stage"])
+    ty = ys[2] + 25
+    f.mark(xs[2] + PAD + 7, ty - 5.5, "money")
+    for ln in share:
+        f.t(xs[2] + PAD + 24, ty, ln, FS, INK)
+        ty += LEAD
+    f.stage(xs[2] + PAD + 24, ty, mw.EDGE["L19"]["stage"])
+    return y + h
+
+
+def band_head(f, i, x, y, w):
+    """Panel head of a station: the number as on the wheel, the name, what the station is."""
+    lang = f.lang
+    f.station(x + 28, y + 28, i + 1, 17)
+    name = mw.RING[mw.STATIONS[i]][lang]
+    f.t(x + 56, y + 34, name, 18, TEAL, "start", 700)
+    nx = x + 56 + text_width(name, 18, True) + 16
+    note = f.L(T24["notes"][i])
+    if text_width(note, FS) <= x + w - 16 - nx:
+        f.t(nx, y + 34, note, FS, MUTED)
+        return y + 56
+    return f.para(x + 56, y + 34 + LEAD, note, w - 72) + 4      # a narrow figure: the note stands under the name
+
+
+def arc_caption(f, i, x, y, w, tail=None):
+    """Words of the wheel's arc after station i+1 and its stage, on one line if they fit; the tail names where it leads."""
+    lang = f.lang
+    st = mw.arc_stage(mw.ARCS[i])
+    s = glue(mw.UI[lang]["arcs"][i])
+    f.mark(x + 6, y - 5.5, ARC_KIND24[i])
+    sw = text_width(stage_word(st, lang), FS, True) + 19
+    lines = wrap(s, FS, w - 20 - sw - 16)
+    for k, ln in enumerate(lines):
+        f.t(x + 20, y + LEAD * k, ln, FS, INK)
+    sx = x + 20 + text_width(lines[-1], FS) + 14
+    f.stage(sx, y + LEAD * (len(lines) - 1), st)
+    if tail and sx + sw + 24 + text_width("→ " + tail, FS) <= x + w:
+        f.t(sx + sw + 24, y + LEAD * (len(lines) - 1), "→ " + tail, FS, MUTED)
+    elif tail:
+        f.t(x + 20, y + LEAD * len(lines), "→ " + tail, FS, MUTED)
+    return st
+
+
+def section_head(f, x, y, s, note, w):
+    f.t(x, y, s, 18, TEAL, "start", 700)
+    nx = x + text_width(s, 18, True) + 16
+    if text_width(note, FS) <= x + w - nx:
+        f.t(nx, y, note, FS, MUTED)
+        return y
+    return f.para(x, y + LEAD + 2, note, w) - LEAD
+
+
+def vision_strip(f, x, y, w):
+    lang, top = f.lang, y
+    f.glyph(x + 24, y + 30, "vision")
+    yy = y + 36
+    for ln in wrap(pl.UI[lang]["vision_label"], 18, w - 64, True):
+        f.t(x + 42, yy, ln, 18, INK, "start", 700)
+        yy += 24
+    yy = f.para(x + 20, yy + 4, f.L(T24["vision"]), w - 40, fill=INK)
+    f.under.append("<rect x='%s' y='%s' width='%s' height='%s' rx='%d' fill='%s' fill-opacity='.6' stroke='%s' stroke-width='2.2'%s/>" % (
+        f1(x), f1(top), f1(w), f1(yy - top), RADIUS + 2, BG0, INK, mw.VISION_DASH))
+    return yy
+
+
+def contour_key24(f, x, y, w, cols):
+    lang = f.lang
+    y = f.head(x, y, f.L(T24["key"]), w) + 30
+    cw = w / cols
+    for r in range(0, len(CONTOURS), cols):
+        part = CONTOURS[r:r + cols]
+        rows = [wrap(glue(c["name_" + lang]), FS, cw - 56) for c in part]
+        for k, (c, ls) in enumerate(zip(part, rows)):
+            f.badge(x + k * cw + 13, y - 5, c["number"])
+            for j, ln in enumerate(ls):
+                f.t(x + k * cw + 38, y + LEAD * j, ln, FS, INK)
+            if pl.is_vision(c):
+                f.glyph(x + k * cw + 38 + text_width(ls[-1], FS) + 14, y + LEAD * (len(ls) - 1) - 5.5, "vision")
+        y += LEAD * max(map(len, rows)) + 10
+    return f.para(x, y + 6, f.L(T24["key_note"]) + " " + f.L(T24["more"]), w)
+
+
+def gms_layer(f, x, y, w, phone):
+    """What is being built: the frame of GMS, its four working parts in the paper's order, the projects inside, the vision."""
+    lang, top, pad = f.lang, y, 14 if phone else 20
+    yy = y + 36
+    head = wrap(f.L(T24["gms"]), 18, w - 2 * pad, True)
+    for ln in head:
+        f.t(x + pad, yy, ln, 18, INK, "start", 700)
+        yy += 24
+    if phone:
+        f.stage(x + pad, yy - 2, "plan")
+        yy += LEAD
+    else:
+        f.stage(x + pad + text_width(head[-1], 18, True) + 18, yy - 24, "plan")
+    yy = f.para(x + pad, yy, f.L(T24["gms_note"]), w - 2 * pad)
+    yy += 12
+    f.t(x + pad, yy, f.L(T24["parts"]), FS, TEAL, "start", 700)
+    yy += 16
+    iw = w - 2 * pad
+    if phone:
+        yy += 8
+        for k, g in enumerate(GMS_PARTS):
+            h = project_card(f, g, 0, 0, iw - 30)
+            project_card(f, g, x + pad + 30, yy, iw - 30, h)
+            f.number(x + pad + 34, yy - 2, k + 1, 13)
+            if k < len(GMS_PARTS) - 1:
+                kind, wd = GMS_LINKS[k]
+                f.link(poly((x + pad + 12, yy + h / 2), (x + pad + 12, yy + h + 44)), "plan", kind)
+                f.mark(x + pad + 36, yy + h + 23.5, kind)
+                f.t(x + pad + 50, yy + h + 29, f.L(wd), FS, INK)
+            yy += h + 44
+        yy -= 20
+    else:
+        gap = 24
+        cw = (iw - 4 * gap) / 5
+        h = max(project_card(f, g, 0, 0, cw) for g in GMS_PARTS)
+        yy += 6
+        for k, g in enumerate(GMS_PARTS):
+            cx = x + pad + k * (cw + gap)
+            project_card(f, g, cx, yy, cw, h)
+            f.number(cx + 4, yy - 2, k + 1, 13)
+            if k < len(GMS_PARTS) - 1:
+                f.link(poly((cx + cw + 4, yy + h / 2), (cx + cw + gap - 8, yy + h / 2)), "plan", GMS_LINKS[k][0])
+        yy += h + 24
+    yy += 16
+    f.t(x + pad, yy, f.L(T24["inside"]), FS, TEAL, "start", 700)
+    yy += 16
+    if phone:
+        for g in GMS_IN:
+            yy = card_row(f, [g], x + pad, yy, iw) + 22
+        yy -= 4
+    else:
+        yy = card_row(f, GMS_IN, x + pad, yy, iw, 16) + 26
+    yy = vision_strip(f, x + pad, yy, iw) + pad
+    f.under.append("<rect x='%s' y='%s' width='%s' height='%s' rx='%d' fill='%s' fill-opacity='.35' stroke='%s' stroke-width='2'/>" % (
+        f1(x), f1(top), f1(w), f1(yy - top), RADIUS + 2, PANEL, INK))
+    return yy
+
+
+def ops_strip(f, x, y, w, cols):
+    """Operations and knowledge: three things that are not sold, as one quiet band without cards."""
+    top = y
+    yy = section_head(f, x + 16, y + 32, f.L(T24["ops"]), f.L(T24["ops_note"]), w - 32) + 30
+    cw = (w - 32 - 24 * (cols - 1)) / cols
+    ends = []
+    for k, g in enumerate(OPS):
+        item = [(g["stage"], g["name"], g["fact"])]
+        if cols == 1:
+            yy = f.flow(x + 16, yy, cw, item) + 5
+        else:
+            ends.append(f.flow(x + 16 + k * (cw + 24), yy, cw, item))
+    yy = (yy - 5 if cols == 1 else max(ends)) - LEAD + 18
+    f.panel(x, top, w, yy - top)
+    return yy
+
+
+def group_words(g, lang):
+    L = lambda p: glue(p[0 if lang == "en" else 1])  # noqa: E731
+    bits = []
+    if g["gate"]:
+        bits.append(L(T24["rule_word"]) + ": " + " → ".join(L(r) for r in T24["rule"]))
+    if g["fact"] and L(g["fact"]):
+        bits.append(L(g["fact"]).rstrip("."))
+    for st, n, dsc in g["items"]:
+        bits.append(L(n) + (" (%s)" % "; ".join([L(dsc)] * bool(L(dsc)) + ([words(st, lang)] if st else [])) if L(dsc) or st else ""))
+    if g["money"]:
+        bits.append("%s: %s (%s)" % (pl.UI[lang]["taken"].lower(), L(g["money"][0]), words(g["money"][1], lang)))
+    head = L(g["name"])
+    tags = ([words(g["stage"], lang)] if g["stage"] else []) + ([K[lang].strip() + " " + ", ".join(str(n) for n in g["contours"])] if g["contours"] else [])
+    return head + (" (%s)" % "; ".join(tags) if tags else "") + (": " + "; ".join(bits) if bits else "")
+
+
+def desc24(lang):
+    L = lambda p: glue(p[0 if lang == "en" else 1])  # noqa: E731
+    out = [L(T24["sub"])]
+    for i, groups in enumerate(BANDS):
+        st = mw.arc_stage(mw.ARCS[i])
+        nxt = (L(T24["station"]) % (i + 2)) if i < 4 else L(T24["back"])
+        body = ". ".join(group_words(g, lang) for g in groups)
+        if i == 3:
+            body += ". %s (%s); %s (%s)" % (" ".join(mw.UI[lang]["earn"]), words(mw.EDGE["L20"]["stage"], lang), L(T24["earn80"]), words(mw.EDGE["L19"]["stage"], lang))
+        out.append("%s. %s (%s). %s. → %s: %s (%s)" % ((L(T24["station"]) % (i + 1)).capitalize(), mw.RING[mw.STATIONS[i]][lang], L(T24["notes"][i]), body,
+                                                    nxt, mw.UI[lang]["arcs"][i], words(st, lang)))
+    out.append("%s (%s). %s %s: %s. %s: %s. %s %s" % (
+        L(T24["gms"]), words("plan", lang), L(T24["gms_note"]), L(T24["parts"]),
+        " → ".join("%d. %s" % (k + 1, group_words(g, lang)) for k, g in enumerate(GMS_PARTS)),
+        L(T24["inside"]), ". ".join(group_words(g, lang) for g in GMS_IN), pl.UI[lang]["vision_label"], L(T24["vision"]).rstrip(".")))
+    out.append("%s (%s): %s" % (L(T24["outside"]), L(T24["outside_note"]), ". ".join(group_words(g, lang) for g in OUTSIDE)))
+    out.append("%s (%s): %s" % (L(T24["ops"]), L(T24["ops_note"]), ". ".join(group_words(g, lang) for g in OPS)))
+    out.append(L(T24["key"]) + ": " + "; ".join("%d %s" % (c["number"], c["name_" + lang]) for c in CONTOURS))
+    out += [L(T24["key_note"]).rstrip("."), L(T24["more"]).rstrip("."), pl.UI[lang]["bank"].rstrip("."), (pl.UI[lang]["asof"] % mw.date(lang)).rstrip(".")]
+    return glue(". ".join(out) + ".")
+
+
+def map_desktop(lang):
+    f, X, W = Fig(1200, lang), 24, 1152
+    BX, WB, lane = X + 26, W - 26, X + 6       # the bands; the return line runs up the left margin
+    y = f.opening(f.L(T24["title"]), f.L(T24["sub"]), X, W, False) + 22
+    ix, iw = BX + 16, WB - 32
+    tops = []
+    for i, groups in enumerate(BANDS):
+        top = y
+        tops.append(top)
+        y = band_head(f, i, BX, y, WB)
+        if i == 2:
+            sw_, cw_ = 340, 242
+            mid = iw - sw_ - cw_ - 28
+            shop, school, rest = groups[0], groups[1], groups[2:]
+            hs = [project_card(f, g, 0, 0, cw_) for g in rest]
+            h = max(project_card(f, shop, 0, 0, sw_), project_card(f, school, 0, 0, mid, None, True), sum(hs) + 22 * (len(hs) - 1))
+            project_card(f, shop, ix, y, sw_, h)
+            project_card(f, school, ix + sw_ + 14, y, mid, h, True)
+            spare = (h - sum(hs) - 22 * (len(hs) - 1)) / len(hs)
+            yy = y
+            for g, gh in zip(rest, hs):
+                project_card(f, g, ix + sw_ + mid + 28, yy, cw_, gh + spare)
+                yy += gh + spare + 22
+            y += h
+        elif i == 3:
+            y = payment_card(f, groups[0], ix, y, iw, False)
+        elif i == 4:
+            y = card_row(f, groups[:3], ix, y, iw) + 22
+            y = card_row(f, groups[3:], ix, y, iw)
+        else:
+            y = card_row(f, groups, ix, y, iw)
+        y += 26
+        f.panel(BX, top, WB, y - top)
+        st = arc_caption(f, i, BX + 50, y + 30, WB - 60, f.L(T24["back"]) if i == 4 else None)
+        if i < 4:
+            f.link(poly((BX + 28, y + 3), (BX + 28, y + 50 - 8)), st, ARC_KIND24[i])
+            y += 50
+        else:      # the return: a study becomes a publication and brings attention again
+            f.link(poly((BX + 28, y + 3), (BX + 28, y + 25), (lane, y + 25), (lane, tops[0] + 28), (BX - 8, tops[0] + 28)), st, ARC_KIND24[i])
+            y += 40
+    y = gms_layer(f, X, y + 34, W, False)
+    y = section_head(f, X, y + 48, f.L(T24["outside"]), f.L(T24["outside_note"]), W) + 18
+    y = card_row(f, OUTSIDE, X, y, W, 12, [290, 190, 210, 240, 174])
+    y = ops_strip(f, X, y + 34, W, 3)
+    y = contour_key24(f, X, y + 50, W, 4)
+    y = f.legend(X, y + 40, W, False, True, ["gate", "taken", "vision", "dash"])
+    return f.finish(y - 2, f.L(T24["title"]), desc24(lang))
+
+
+def map_phone(lang):
+    f, X, W = Fig(480, lang), 14, 452
+    y = f.opening(f.L(T24["title"]), f.L(T24["sub"]), X, W, True) + 22
+    ix, iw = X + 12, W - 24
+    for i, groups in enumerate(BANDS):
+        top = y
+        y = band_head(f, i, X, y, W)
+        if i == 4:
+            y += 6
+        order = groups if i != 2 else (groups[1], groups[0]) + tuple(groups[2:])     # the school first
+        for g in order:
+            if i == 3:
+                y = payment_card(f, g, ix, y, iw, True) + 22
+            else:
+                h = project_card(f, g, 0, 0, iw, None, g["gate"])
+                project_card(f, g, ix, y + (8 if g["gate"] else 0), iw, h, g["gate"])
+                y += h + 22 + (8 if g["gate"] else 0)
+        y += 2
+        f.panel(X, top, W, y - top)
+        st = mw.arc_stage(mw.ARCS[i])
+        if i < 4:
+            lines = len(wrap(glue(mw.UI[lang]["arcs"][i]), FS, W - 60 - 20 - text_width(stage_word(st, lang), FS, True) - 19 - 16))
+            hgap = 36 + LEAD * lines
+            f.link(poly((X + 28, y + 3), (X + 28, y + hgap - 8)), arc_caption(f, i, X + 50, y + 28, W - 60), ARC_KIND24[i])
+            y += hgap
+        else:                          # the return is said in words, with a short line that turns back up
+            f.link(poly((X + 28, y + 3), (X + 28, y + 34), (X + 8, y + 34), (X + 8, y + 10)), st, ARC_KIND24[i])
+            arc_caption(f, i, X + 50, y + 28, W - 60, f.L(T24["back"]))
+            y += 28 + LEAD * 2
+    y = gms_layer(f, X, y + 34, W, True)
+    y = section_head(f, X, y + 48, f.L(T24["outside"]), f.L(T24["outside_note"]), W) + 18
+    for g in OUTSIDE:
+        y = card_row(f, [g], X, y, W) + 22
+    y = ops_strip(f, X, y + 12, W, 1)
+    y = contour_key24(f, X, y + 50, W, 1)
+    y = f.legend(X, y + 40, W, True, True, ["gate", "taken", "vision", "dash"])
+    return f.finish(y - 2, f.L(T24["title"]), desc24(lang))
+
+
 # --- output -----------------------------------------------------------------------------------------------
 FIGS = (("21-eight-contours", contours_desktop, contours_phone), ("22-person-roads", roads_desktop, roads_phone),
-        ("23-research-roots", roots_desktop, roots_phone))
+        ("23-research-roots", roots_desktop, roots_phone), ("24-project-map", map_desktop, map_phone))
 
 
 def figures():

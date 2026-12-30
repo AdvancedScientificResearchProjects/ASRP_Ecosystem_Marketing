@@ -1,6 +1,6 @@
 **English | [Русский](cognitive_wearables_crystals.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Wellness wearables and crystals**
+[ASRP ecosystem](../../../README.md) → [Partners, money and markets](../../README.md#partners-money-and-markets) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Wellness wearables and crystals**
 
 <div align="center">
 
@@ -44,7 +44,7 @@ The line between wellness and device is drawn by the claim. The FDA's general we
 
 Views are split by evidence type. Oura's registration statement is the bull case, reporting revenue more than doubling [R12-V07] and arguing that hardware economics recover acquisition cost at sale [R20-V01]; the same filing warns that regulators could reject its wellness-product position [R12-V08] and that its pricing could be seen as too high [R20-V02]. On crystals, a Goldsmiths experiment reported by TIME (press-reported) attributed similar sensations from real and imitation crystals to suggestion [R12-V05]. NIH NCCIH finds no conclusive evidence for static magnets [R12-V06], and the Neurorights Foundation found that 29 of the 30 consumer neurotech companies it reviewed appear to access the consumer's neural data without meaningful limits [R12-V09]. No source arguing for an efficacy of crystals was found.
 
-<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-wearable-prices-mobile.en.svg"><img src="../../assets/market/market-wearable-prices.en.svg" alt="Wellness wearables and crystals"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-wearable-prices-mobile.en.svg"><img src="../../assets/market/market-wearable-prices.en.svg" width="100%" alt="Wellness wearables and crystals"></picture>
 
 <details><summary>Figure description</summary>
 

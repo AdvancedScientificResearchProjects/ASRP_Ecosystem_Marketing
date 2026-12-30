@@ -1,6 +1,6 @@
 **English | [Русский](README.ru.md)**
 
-[← ASRP Ecosystem Map](../README.md)
+[ASRP ecosystem](../README.md) → **Site map**
 
 <div align="center">
 
@@ -8,79 +8,121 @@
 
 </div>
 
-Detail pages behind the [front-page README](../README.md). Statuses and figures are as of 2026-Q2 unless a date is given, and are stated by the project. Every page has a Russian twin (`*.ru.md`).
+Every page of this repository, by subject. The [main page](../README.md) is the short version of all of them. Statuses and figures are as of 2026-Q2 unless a date is given, and are stated by the project. Every page has a Russian twin (`*.ru.md`), a path to its subject on top and links to its neighbours at the bottom.
 
----
+## Four ways in
 
-## Pages
+- **[Partner](PARTNERSHIPS_AND_TERMS.md)**<br>co-operation models without share transfer (no equity round is described here); paths to money for [research](PATHS_TO_MONEY_RESEARCH.md) and [products](PATHS_TO_MONEY_PRODUCTS.md); write to `info@asrp.tech`
+- **[Support](https://asrp.tech/en/patrons)**<br>patron tiers on asrp.tech; funding streams in [Funding](FUNDING.md); one-off donations: <https://asrp.tech/en/donate/asrp> · <https://asrp.tech/ru/donate/asrp>
+- **[Study](https://arcanum12th.education)** · [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog)<br>the school's courses and its free texts ([ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents))
+- **[Read](RESEARCH_AND_IP.md)** · [whitepapers](../whitepaper/README.md)<br>5 public studies and 7 patent applications (not granted); the registry is the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub)
 
-| | Page |
-|---|---|
-| <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md)<br>start here: the idea, the school, the money wheel, its eight contours and what stands where today, in plain words |
-| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [The money wheel](MONEY_WHEEL.md)<br>how all projects earn through one circle: five steps, eight contours, outside inflows, what is left to close it |
-| <picture><img src="assets/icons/roadmap.svg" width="30" alt=""></picture> | [From a course to a product and a role](PRODUCT_LINES.md)<br>the eight contours step by step, six roads of one person, the map of the Global Mental System |
-| <picture><img src="assets/icons/media.svg" width="30" alt=""></picture> | [How ASRP earns: the film](VIDEO.md)<br>a four-minute film in Russian and English: the wheel, the school and the eight contours, with subtitles and the narration text |
-| <picture><img src="assets/icons/team.svg" width="30" alt=""></picture> | [Your role in the ecosystem](ROLES.md)<br>investor, partner, author, employee, certified operator, student, buyer, patron, journalist: what is here for each |
-| <picture><img src="assets/icons/track.svg" width="30" alt=""></picture> | [The wheel in action: documented chains](CHAINS.md)<br>seven chains step by step: what is documented and what each still needs; each step is tied to a fact in the shared memory |
-| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [The backbone: asrp.tech](TECH_BACKBONE.md)<br>one account, author accreditation, ecosystem payment with the 80/20 split, banners, UTM |
-| <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [Arcanum12th school](SCHOOL.md)<br>three streams, 15 courses with prices and stage, how each course links to research and goods |
-| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)<br>the goods catalogue with stage and price, the 2027 launch calendar, crowdfunding as the launch route |
-| <picture><img src="assets/icons/media.svg" width="30" alt=""></picture> | [ASRP.media](PRODUCT_MEDIA.md)<br>the media outlet: where it sits in the wheel, how it earns, what is built |
-| <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [ASRP.science journal](PRODUCT_JOURNAL.md)<br>the journal: own imprint, DOI, paid reading, what is planned |
-| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [ASRP.art](PRODUCT_ART.md)<br>art with a passport and three expert reports; the 80/20 split |
-| <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Global Mental System (GMS)](PRODUCT_GMS.md)<br>the umbrella ASRP is building: a network of people, their states of mind and the rights to them; GFS is one part of it |
-| <picture><img src="assets/icons/markets.svg" width="30" alt=""></picture> | [Global Forecasting System (GFS)](PRODUCT_GFS.md)<br>a subproject of GMS: what is built, what is in development, no accuracy claims |
-| <picture><img src="assets/icons/markets.svg" width="30" alt=""></picture> | [ASRP.exchange](PRODUCT_EXCHANGE.md)<br>the planned marketplace of GMS for dreams, forecasts, art and other works born from states of mind |
-| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Kapusta](PRODUCT_KAPUSTA.md)<br>the internal balance people earn and spend in the school bot today; the reward and the rating of GMS are planned |
-| <picture><img src="assets/icons/team.svg" width="30" alt=""></picture> | [ASRP.drift (PlayOne)](PRODUCT_DRIFT.md)<br>a planned platform that helps a team learn to work in step, and the signal hub of GMS |
-| <picture><img src="assets/icons/media.svg" width="30" alt=""></picture> | [ASRP.dance](PRODUCT_DANCE.md)<br>a planned project about complex and ritual movement: how to record, check and teach it under its author's name |
-| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [ASRP.fashion](PRODUCT_FASHION.md)<br>a planned clothing project: living textiles grown from plants, bacteria and fungi |
-| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Body Food System](PRODUCT_BODY_FOOD.md)<br>an idea for personal nutrition: today a US copyright registration and a name in two courses, no product yet |
-| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Inspira-X](PRODUCT_INSPIRA_X.md)<br>a breathing trainer in development: two belts, an ECG sensor and 22 breathing methods; not a medical device |
-| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md)<br>a numbered disc of copper sulphate, a series of 32, sold as an object of art at USD 3,500; no effect is claimed |
-| <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [The open UAP study](PRODUCT_UAP_STUDY.md)<br>a public hub where every claim is a hypothesis: what was done, what is not established, the course that grows out of it |
-| <picture><img src="assets/icons/terms.svg" width="30" alt=""></picture> | [Contract engineering](CONTRACT_ENGINEERING.md)<br>software built for outside clients: a separate line of work with signed documents, clients not named |
-| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [AION and the agents hierarchy](AION_AND_AGENTS.md)<br>the control system and 915 agents: why they were built, what exists, model estimates |
-| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [The knowledge layer and GEO](KNOWLEDGE_LAYER.md)<br>the open hubs as a public archive and as the way AI assistants learn what ASRP does |
-| <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [Ecosystem map and component status](ECOSYSTEM.md)<br>About, strategic thesis, core clusters, ecosystem map, component status, Global Mental System with its members, long-term vision, research repositories |
-| <picture><img src="assets/icons/archive.svg" width="30" alt=""></picture> | [The ecosystem as of Q2 2026](HISTORY_2026Q2.md)<br>history: the nine Q2 2026 figures, what changed since, links to the current ones |
-| <picture><img src="assets/icons/research.svg" width="30" alt=""></picture> | [Research, patent applications and accreditations](RESEARCH_AND_IP.md)<br>Scientific whitepapers, the road from a study to a product and a course, research and patent applications (7 in 6 families, not granted), accreditations and credentials, epochs timeline |
-| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Memory facts](MEMORY_FACTS.md)<br>each figure, patent, role and money claim beside its fact in ASRP_All_Memory: status, source, how we word it |
-| <picture><img src="assets/icons/team.svg" width="30" alt=""></picture> | [Leadership team](TEAM.md)<br>Leadership team |
-| <picture><img src="assets/icons/legal.svg" width="30" alt=""></picture> | [Legal entities and registry verification](LEGAL_ENTITIES.md)<br>Florida LLC, ТОО ПНИР (patent-correspondence address), ownership / UBO disclaimer |
-| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Paths to money: research tracks](PATHS_TO_MONEY_RESEARCH.md)<br>UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS |
-| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Paths to money: products and platforms](PATHS_TO_MONEY_PRODUCTS.md)<br>ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross-promotion pattern, ASRP.dance, ASRP.fashion, DAAT Crystals, GMS → Banchenko-Market |
-| <picture><img src="assets/icons/money.svg" width="30" alt=""></picture> | [Potential valuation and funding forecast](VALUATION.md)<br>headline: computed asset core $1.28M (P50) · repositories' cost basis $1.81M · grand cost basis ≈$1.95M (estimated reconstruction cost, not a market value; repos + web $141K; IP mid not included) · human-team nominal $2.62M · modelled valuation scenarios $4–6M base / $10–22M upside (internal models, not an independent valuation or a market price), subsystem map incl. sibling repositories, methodologies, modelled annual revenue, tender pipeline, crowdfunding forecast, uplift ladder, frontier options, caveats, sources |
-| <picture><img src="assets/icons/track.svg" width="30" alt=""></picture> | [Track record and case studies](TRACK_RECORD.md)<br>Track record and case studies (nine cases) |
-| <picture><img src="assets/icons/outreach.svg" width="30" alt=""></picture> | [Outreach dynamics](OUTREACH.md)<br>Engagement strategy, contacts (not partnerships): NSWC IHD, Cortical Labs, a Stanford laboratory; investor outreach log |
-| <picture><img src="assets/icons/funding.svg" width="30" alt=""></picture> | [Funding sources and patrons](FUNDING.md)<br>Funding sources, funding stack, current patrons, support |
-| <picture><img src="assets/icons/media.svg" width="30" alt=""></picture> | [Media strategy and distribution channels](MEDIA_AND_CHANNELS.md)<br>Frequency ladder, media strategy, distribution channels, press mentions |
-| <picture><img src="assets/icons/markets.svg" width="30" alt=""></picture> | [Target markets and outreach targets](TARGET_MARKETS.md)<br>Target markets and outreach |
-| <picture><img src="assets/icons/markets.svg" width="30" alt=""></picture> | [Market analysis](MARKET_ANALYSIS.md)<br>hub with the entry points below, 30 per-market pages; all figures from external sources |
-| | ↳ [Findings](market/FINDINGS.md) · sixteen findings, each with the register ids behind it |
-| | ↳ [Beyond market size](market/BEYOND_MARKET_SIZE.md) · demand, platform rules and channels, audiences, capital, legal risk, scheduled events to 2030 |
-| | ↳ [Target verticals (index)](market/VERTICALS.md) · 14 vertical markets, one row each, linked to its page |
-| | ↳ [Ecosystem directions (index)](market/ECOSYSTEM_DIRECTIONS.md) · 16 ecosystem-direction markets, one row each, linked to its page |
-| | ↳ [Direction debates](market/DIRECTION_DEBATES.md) · arguments for and against each direction, side by side, with register ids |
-| | ↳ [Product segments](market/PRODUCT_SEGMENTS.md) · each product beside adjacent buyers, channels, price points and missing data |
-| | ↳ [Valuation reconciliation](market/VALUATION_RECONCILIATION.md) · market-facing assumptions of the valuation beside the evidence registers |
-| | ↳ [Methodology](market/MARKET_METHODOLOGY.md) · evidence rule, status vocabulary, rebuild steps |
-| | ↳ [Data registers](market/data/README.md) · register files: what a row is, row counts, key columns |
-| | ↳ [Folder map](market/README.md) · the pages of the folder in groups |
-| <picture><img src="assets/icons/roadmap.svg" width="30" alt=""></picture> | [Product and R&D rollout](ROADMAP.md)<br>Product and R&D rollout |
-| <picture><img src="assets/icons/products.svg" width="30" alt=""></picture> | [Interactive money engine](assets/interactive/money-engine/index.html) · [specification (TZ)](MONEY_ENGINE_TZ.md)<br>the founder's specification of 1 December 2026 with the eight contours. Evidence-linked WebGL graph: school, consent, neurodata, publications, media, products, graduates, UAP, temporal engineering, grants, contracts and separate financial statuses |
-| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | [Agents sweep — repository recommendations](RECOMMENDATIONS.md)<br>per-repo findings, fixes and their valuation impact (17 repos, priorities) |
-| <picture><img src="assets/icons/terms.svg" width="30" alt=""></picture> | [Partnerships, contacts and terms](PARTNERSHIPS_AND_TERMS.md)<br>Partnerships and contacts, important notes, license |
+## Routes by reader
+
+- **Investor**<br>*Start here:* [At a glance](AT_A_GLANCE.md#at-a-glance), [Proof points](AT_A_GLANCE.md#proof-points)<br>*Then:* [Paths to money: research](PATHS_TO_MONEY_RESEARCH.md) and [products](PATHS_TO_MONEY_PRODUCTS.md), [Funding](FUNDING.md), [Legal entities](LEGAL_ENTITIES.md)
+- **B2B / B2G partner**<br>*Start here:* [Target markets](TARGET_MARKETS.md), [Partnerships and terms](PARTNERSHIPS_AND_TERMS.md)<br>*Then:* [Track record](TRACK_RECORD.md), [Roadmap](ROADMAP.md)
+- **Patron**<br>*Start here:* [Funding and patrons](FUNDING.md)<br>*Then:* <https://asrp.tech/en/patrons> · one-off donations: <https://asrp.tech/en/donate/asrp> · <https://asrp.tech/ru/donate/asrp>
+- **Researcher**<br>*Start here:* [Research and IP](RESEARCH_AND_IP.md), [whitepapers](../whitepaper/README.md)<br>*Then:* the open study repositories listed in [Proof points](AT_A_GLANCE.md#proof-points)
+- **Media, course author**<br>*Start here:* [Media and channels](MEDIA_AND_CHANNELS.md)<br>*Then:* [Partnerships and terms](PARTNERSHIPS_AND_TERMS.md)
+
+<!-- all-pages:start -->
+<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+
+## Start here
+
+- **[ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md)**: start here: the idea, the school, the money wheel, its eight contours and what stands where today, in plain words
+- **[At a glance and proof points](AT_A_GLANCE.md)**: what exists today, the evidence for each statement with its check status, what is not claimed
+- **[How far each part is built](STATUS_TODAY.md)**: all projects on one map, the four stages and what each stage word means
+- **[How ASRP earns: the film](VIDEO.md)**: a four-minute film in Russian and English: the wheel, the school and the eight contours, with subtitles and the full narration text
+- **[Your role in the ecosystem](ROLES.md)**: investor, partner, author, employee, certified operator, student, buyer, patron, journalist: what is here for each
+- **[Ecosystem](ECOSYSTEM.md)**: strategic thesis, Global Mental System, long-term vision, six clusters, taxonomy / data-flow / money-flow diagrams, status of every component
+
+## How ASRP earns
+
+- **[The money wheel](MONEY_WHEEL.md)**: how all projects earn through one circle: five steps, eight contours, outside inflows, what is left to close it
+- **[From a course to a product and a role](PRODUCT_LINES.md)**: the eight contours step by step, six roads of one person, the map of the Global Mental System
+- **[The wheel in action: documented chains](CHAINS.md)**: seven chains step by step: what is documented and what each still needs; each step is tied to a fact in the shared memory
+- **[The backbone: asrp.tech](TECH_BACKBONE.md)**: one account, author accreditation, ecosystem payment with the 80/20 split, banners, UTM
+- **[The founder's specification of the money engine](MONEY_ENGINE_TZ.md)**: the specification of 1 December 2026 with the eight contours; the [interactive money engine](assets/interactive/money-engine/index.html) is an evidence-linked WebGL graph: school, consent, neurodata, publications, media, products, graduates, UAP, temporal engineering, grants, contracts and separate financial statuses
+
+## School, media and goods
+
+- **[Arcanum12th school](SCHOOL.md)**: three streams, 15 courses with prices and stage, how each course links to research and goods
+- **[ASRP.media](PRODUCT_MEDIA.md)**: the media outlet: where it sits in the wheel, how it earns, what is built
+- **[ASRP.science journal](PRODUCT_JOURNAL.md)**: the journal: own imprint, DOI, paid reading, what is planned
+- **[ASRP.art](PRODUCT_ART.md)**: art with a passport and three expert reports; the 80/20 split
+- **[Goods and crowdfunding](GOODS_AND_CROWDFUNDING.md)**: the goods catalogue with stage and price, the 2027 launch calendar, crowdfunding as the launch route
+- **[DAAT crystal](PRODUCT_DAAT_CRYSTAL.md)**: a numbered disc of copper sulphate, a series of 32, sold as an object of art at USD 3,500; no effect is claimed
+- **[Inspira-X](PRODUCT_INSPIRA_X.md)**: a breathing trainer in development: two belts, an ECG sensor and 22 breathing methods; not a medical device
+
+## Global Mental System
+
+- **[Global Mental System (GMS)](PRODUCT_GMS.md)**: the umbrella ASRP is building: a network of people, their states of mind and the rights to them; GFS is one part of it
+- **[Global Forecasting System (GFS)](PRODUCT_GFS.md)**: a subproject of GMS: what is built, what is in development, no accuracy claims
+- **[ASRP.exchange](PRODUCT_EXCHANGE.md)**: the planned marketplace of GMS for dreams, forecasts, art and other works born from states of mind
+- **[Kapusta](PRODUCT_KAPUSTA.md)**: the internal balance people earn and spend in the school bot today; the reward and the rating of GMS are planned
+- **[ASRP.drift (PlayOne)](PRODUCT_DRIFT.md)**: a planned platform that helps a team learn to work in step, and the signal hub of GMS
+- **[ASRP.dance](PRODUCT_DANCE.md)**: a planned project about complex and ritual movement: how to record, check and teach it under its author's name
+- **[ASRP.fashion](PRODUCT_FASHION.md)**: a planned clothing project: living textiles grown from plants, bacteria and fungi
+- **[Body Food System](PRODUCT_BODY_FOOD.md)**: an idea for personal nutrition: today a US copyright registration and a name in two courses, no product yet
+
+## Research
+
+- **[Research and IP](RESEARCH_AND_IP.md)**: flagship papers, the road from each study to a product and a course, patent applications (7 in 6 families, not granted) with numbers and exam status, accreditations, timeline
+- **[Whitepapers](../whitepaper/README.md)**: complete publication list, abstracts, authors, external scientific references
+- **[The open UAP study](PRODUCT_UAP_STUDY.md)**: a public hub where every claim is a hypothesis: what was done, what is not established, the course that grows out of it
+
+## Partners, money and markets
+
+- **[Partnerships and terms](PARTNERSHIPS_AND_TERMS.md)**: what we offer and seek per partner type, contacts, important notes, license
+- **[Funding and patrons](FUNDING.md)**: seven funding streams with status, patron tiers and current patrons, how to support
+- **[Paths to money: research](PATHS_TO_MONEY_RESEARCH.md)**: UAP reverse engineering, blood plasma / hyperbolic biomed, agricultural study, GFS forecasting
+- **[Paths to money: products](PATHS_TO_MONEY_PRODUCTS.md)**: ASRP.art, ASRP.drift, ASRP.media, Arcanum12th, cross-promotion, ASRP.dance, ASRP.fashion, DAAT Crystals, GMS
+- **[Valuation in short](VALUATION_SUMMARY.md)**: the potential valuation in five lines, with its caveats; a model, not a price
+- **[Potential valuation and funding forecast](VALUATION.md)**: the full model, another author's page: potential valuation, not realized; cost basis (repositories $1.81M; computed asset core $1.28M) and modelled scenarios, not a market price; caveats
+- **[Target markets](TARGET_MARKETS.md)**: companies ASRP intends to approach, by vertical (targets, not partners)
+- **[Market analysis](MARKET_ANALYSIS.md)**: sourced figures for 30 markets and the pages behind them
+  - [Findings](market/FINDINGS.md) · sixteen findings, each with the register ids behind it
+  - [Beyond market size](market/BEYOND_MARKET_SIZE.md) · demand, platform rules and channels, audiences, capital, legal risk, scheduled events to 2030
+  - [Target verticals (index)](market/VERTICALS.md) · 14 vertical markets, one row each, linked to its page
+  - [Ecosystem directions (index)](market/ECOSYSTEM_DIRECTIONS.md) · 16 ecosystem-direction markets, one row each, linked to its page
+  - [Direction debates](market/DIRECTION_DEBATES.md) · arguments for and against each direction, side by side, with register ids
+  - [Product segments](market/PRODUCT_SEGMENTS.md) · each product beside adjacent buyers, channels, price points and missing data
+  - [Valuation reconciliation](market/VALUATION_RECONCILIATION.md) · market-facing assumptions of the valuation beside the evidence registers
+  - [Methodology](market/MARKET_METHODOLOGY.md) · evidence rule, status vocabulary, rebuild steps
+  - [Data registers](market/data/README.md) · register files: what a row is, row counts, key columns
+  - [Folder map](market/README.md) · the pages of the folder in groups
+- **[Track record](TRACK_RECORD.md)**: nine documented cases, including the ones that did not work out
+- **[Outreach](OUTREACH.md)**: engagement funnel and the log of external reactions
+- **[Media and channels](MEDIA_AND_CHANNELS.md)**: frequency ladder, content-factory pipeline, channel inventory with reach, press topics
+
+## Company
+
+- **[Team](TEAM.md)**: leadership team and roles
+- **[Legal entities](LEGAL_ENTITIES.md)**: Florida LLC registry data, ТОО ПНИР (patent-correspondence address), ownership and UBO note
+- **[Roadmap](ROADMAP.md)**: five-phase product and R&D rollout
+- **[AION and the agents hierarchy](AION_AND_AGENTS.md)**: the control system and 915 agents: why they were built, what exists, model estimates
+- **[The knowledge layer and GEO](KNOWLEDGE_LAYER.md)**: the open hubs as a public archive and as the way AI assistants learn what ASRP does
+- **[Contract engineering](CONTRACT_ENGINEERING.md)**: software built for outside clients: a separate line of work with signed documents, clients not named
+
+## Repositories and records
+
+- **[Where things are](WHERE_THINGS_ARE.md)**: every public ASRP repository: what lives there and why go there
+- **[Interactive graph](../graph/README.md)**: browser map of entities and connections, its data and generator; [money-flow notes](../graph/MONEY_FLOW.md)
+- **[Memory facts](MEMORY_FACTS.md)**: each figure, patent application, role and money claim beside its fact in ASRP_All_Memory: status, source, how we word it
+- **[The ecosystem as of Q2 2026](HISTORY_2026Q2.md)**: history: the nine Q2 2026 figures, what changed since, links to the current ones
+- **[Where the old sections went](OLD_README_LINKS.md)**: every section of the earlier main pages and the page that holds it now
+- **[Agents sweep: repository recommendations](RECOMMENDATIONS.md)**: per-repo findings, fixes and their valuation impact (17 repos, priorities)
+- **[For maintainers](MAINTAINERS.md)**: folder structure, how to rebuild the generated parts, the checks
+
+<!-- all-pages:end -->
 
 ## Related material
 
-| | Material |
-|---|---|
-| <picture><img src="assets/icons/ecosystem.svg" width="30" alt=""></picture> | [ASRP ecosystem (sibling repositories)](../README.md#where-things-are)<br>what lives in which public ASRP repository: Research Hub, Patents Hub, shared memory, press, media, school texts, courses, 5 study repositories |
-| <picture><img src="assets/icons/report.svg" width="30" alt=""></picture> | For AI readers: [llms.txt](../llms.txt) · [metadata.yaml](../metadata.yaml) · [data/ecosystem.jsonld](data/ecosystem.jsonld)<br>short map for language models, the ecosystem source (wins over prose), schema.org JSON-LD |
-| <picture><img src="assets/icons/whitepaper.svg" width="30" alt=""></picture> | [Whitepaper index](../whitepaper/README.md)<br>complete publication list, abstracts, authors, external scientific references |
-| <picture><img src="assets/icons/graph.svg" width="30" alt=""></picture> | [Interactive graph](../graph/README.md) · [Money-flow notes](../graph/MONEY_FLOW.md)<br>interactive graph, its data and generator; money-flow notes |
-| <picture><img src="assets/icons/archive.svg" width="30" alt=""></picture> | [Archived README, 2026-11-17](../archive/README_2026-11-17_pre-marketing-update.md)<br>earlier README version, kept for the record |
+- **[ASRP ecosystem (sibling repositories)](WHERE_THINGS_ARE.md)**: what lives in which public ASRP repository: Research Hub, Patents Hub, shared memory, press, media, school texts, courses, 5 study repositories
+- **For AI readers**: [llms.txt](../llms.txt) · [metadata.yaml](../metadata.yaml) · [data/ecosystem.jsonld](data/ecosystem.jsonld) · [data/money_wheel.json](data/money_wheel.json) · [data/product_lines.json](data/product_lines.json): short map for language models, the ecosystem source (wins over prose), schema.org JSON-LD, the money wheel and the eight contours as data
+- **Archived main pages**: [2026-11-17](../archive/README_2026-11-17_pre-marketing-update.md) · [2026-12-30, the long version](../archive/README_2026-12-30_pre-hub.md): earlier versions, kept for the record
+- **[Changelog](../CHANGELOG.md)**: what changed and when
 
 ## Visual assets
 
@@ -92,5 +134,5 @@ The repository is laid out to be read on a phone as well as on a desktop.
 
 - **Figures.** Every figure has a portrait twin drawn for a narrow screen (`NAME-mobile.en.svg`, `NAME-mobile.ru.svg`, with PNG copies). Pages offer it on screens up to 600 px wide through `<picture>`; wider screens get the original. The twins are drawn from the same data as the originals by [`tools/gen_mobile_figures.py`](../tools/gen_mobile_figures.py), and [`tools/mobile_pictures.py`](../tools/mobile_pictures.py) writes the `<picture>` markup.
 - **Tables.** Tables are kept to two or three columns, or written as lists of short entries, so that nothing scrolls sideways.
-- **Check.** [`tools/mobile_audit.py`](../tools/mobile_audit.py) lays every page out at 390 px in a local approximation of GitHub's rendering and reports tables and code blocks that scroll sideways and pictures whose text is too small; the result is in [`qa/mobile_audit.md`](qa/mobile_audit.md). [`VALUATION.md`](VALUATION.md) is kept as it was: its wide tables and its figures are the originals (the README shows the phone twins of those figures).
+- **Check.** [`tools/mobile_audit.py`](../tools/mobile_audit.py) lays every page out at 390 px in a local approximation of GitHub's rendering and reports tables and code blocks that scroll sideways and pictures whose text is too small; the result is in [`qa/mobile_audit.md`](qa/mobile_audit.md). [`VALUATION.md`](VALUATION.md) is kept as it was: its wide tables and its figures are the originals ([Valuation in short](VALUATION_SUMMARY.md) shows the phone twins of two of those figures).
 - **Folded lists.** On the market pages the long lists of register entries (figures, key players, opposing views, data gaps) show their first five entries and fold the rest; tap the line that starts "Remaining" to open it. The browser's find-in-page does not search a folded list until it is opened.

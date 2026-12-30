@@ -4,6 +4,22 @@
 
 # Changelog
 
+## 2026-12-30 — a short main page and one navigation
+
+- The main page is now a short hub: about 20,000 characters instead of about 157,000, four figures instead of long folded copies. What
+  ASRP is, what it sells, how far each part is built, the eight contours, what is not claimed and the contacts stand within the
+  first 15,000 characters.
+- Nothing was removed: the long main page is archived in `archive/README_2026-12-30_pre-hub.md`, and its own content moved to
+  "At a glance and proof points", "How far each part is built", "Where things are", "Valuation in short" and "For maintainers".
+  "Where the old sections went" (`docs/OLD_README_LINKS.md`) names the new place of every old section. The no-loss check now
+  also compares the December page, language by language.
+- Navigation: a path to the subject on top of the detail pages and links to the neighbouring pages at the bottom, built from
+  one list (`docs/data/site_map.json`, `tools/build_nav.py`). The two valuation pages are left as they were.
+- Figures fill the width of the column on every page except the two valuation pages.
+- `llms.txt` now also gives the products with prices and stages, the eight contours and the raw data files.
+- Evidence records: quotes that had moved point at their present lines; the Kapusta, ASRP.art and README records quote the
+  current wording.
+
 ## 2026-12-29 — second phase: eight contours, one person's roads, the GMS map
 
 - New page "From a course to a product and a role" (`docs/PRODUCT_LINES.md`): Denis Banchenko's eight contours step by step,

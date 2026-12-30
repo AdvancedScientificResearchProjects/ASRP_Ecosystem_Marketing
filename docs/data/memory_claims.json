@@ -1,5 +1,5 @@
 {
- "about": "Marketing claim -> ASRP_All_Memory fact. Source of truth for tools/check_memory_sync.py (--check, --write). Map: marketing-fact-map 2026-12-21; facts from docs/data/memory.json (see memory.source.json).",
+ "about": "Marketing claim -> ASRP_All_Memory fact. Source of truth for tools/check_memory_sync.py (--check, --write). Map: marketing-fact-map 2026-12-21; facts from docs/data/memory.json (see memory.source.json). \"pages\" are the detail pages that carry a claim with its fact link; \"hub\" is the wording of the same claim on the short main page, checked there without a links block.",
  "fact_url": "https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/<neuron>.md#<fact-id>",
  "claims": [
   {
@@ -9,8 +9,8 @@
    "claim_ru": "Меценаты: около $165 тыс. от 22 названных меценатов",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "≈$165 k from 22 named patrons",
      "needle_ru": "≈$165 тыс. от 22 названных меценатов"
     },
@@ -20,7 +20,11 @@
      "needle_en": "≈$165 k from 22 named patrons",
      "needle_ru": "≈$165 тыс. от 22 поимённых меценатов"
     }
-   ]
+   ],
+   "hub": {
+    "needle_en": "≈$165 k from 22 named patrons",
+    "needle_ru": "≈$165 тыс. от 22 названных меценатов"
+   }
   },
   {
    "id": "C02",
@@ -29,8 +33,8 @@
    "claim_ru": "Меценаты: публичный список даёт $164,1 тыс.",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "sums to $164.1 k",
      "needle_ru": "$164,1 тыс."
     },
@@ -49,8 +53,8 @@
    "claim_ru": "Исследования: 14 в реестре Научного хаба",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "14 studies in 8 families",
      "needle_ru": "14 исследований в 8 семействах"
     },
@@ -60,7 +64,11 @@
      "needle_en": "14 studies in 8 families",
      "needle_ru": "14 исследований в 8 семействах"
     }
-   ]
+   ],
+   "hub": {
+    "needle_en": "14 studies in 8 families",
+    "needle_ru": "14 исследований в 8 семействах"
+   }
   },
   {
    "id": "C04",
@@ -69,8 +77,8 @@
    "claim_ru": "Семейства исследований: 8",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "in 8 families",
      "needle_ru": "в 8 семействах"
     },
@@ -80,7 +88,11 @@
      "needle_en": "in 8 families",
      "needle_ru": "в 8 семействах"
     }
-   ]
+   ],
+   "hub": {
+    "needle_en": "in 8 families",
+    "needle_ru": "в 8 семействах"
+   }
   },
   {
    "id": "C05",
@@ -89,8 +101,8 @@
    "claim_ru": "Публичные исследования: 5 из 14",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "5 of them with a public repository",
      "needle_ru": "у 5 из них публичный"
     },
@@ -100,7 +112,11 @@
      "needle_en": "5 of them with a public repository",
      "needle_ru": "у 5 из них публичный"
     }
-   ]
+   ],
+   "hub": {
+    "needle_en": "5 of them with a public repository",
+    "needle_ru": "у 5 из них публичный"
+   }
   },
   {
    "id": "C06",
@@ -118,8 +134,8 @@
    "claim_ru": "Публикации: 11 работ, 10 с DOI",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "lists 11 publications and reports in all",
      "needle_ru": "перечисляет 11 публикаций и отчётов"
     },
@@ -129,7 +145,11 @@
      "needle_en": "11 publications and reports, 10 with a DOI",
      "needle_ru": "11 публикаций и отчётов, 10 с DOI"
     }
-   ]
+   ],
+   "hub": {
+    "needle_en": "lists 11 publications and reports in all",
+    "needle_ru": "перечисляет 11 публикаций и отчётов"
+   }
   },
   {
    "id": "C08",
@@ -138,8 +158,8 @@
    "claim_ru": "Патентные заявки: 7 в 6 семействах (6 KZ + 1 PCT)",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "7 patent applications in 6 families",
      "needle_ru": "7 патентных заявок в 6 семействах"
     },
@@ -149,7 +169,11 @@
      "needle_en": "7 patent applications in 6 families",
      "needle_ru": "7 патентных заявок в 6 семействах"
     }
-   ]
+   ],
+   "hub": {
+    "needle_en": "7 patent applications in 6 families",
+    "needle_ru": "7 патентных заявок в 6 семействах"
+   }
   },
   {
    "id": "C09",
@@ -158,8 +182,8 @@
    "claim_ru": "PCT/KZ2026/000010 считается отозванной с 12.05.2026",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "deemed withdrawn on 12 May 2026",
      "needle_ru": "считается отозванной с 12.05.2026"
     },
@@ -178,8 +202,8 @@
    "claim_ru": "Ни один патент не выдан: это заявки, а не патенты",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "none granted",
      "needle_ru": "ни одна не выдана"
     },
@@ -189,7 +213,11 @@
      "needle_en": "none has been granted",
      "needle_ru": "ни одна не выдана"
     }
-   ]
+   ],
+   "hub": {
+    "needle_en": "none granted",
+    "needle_ru": "ни одна не выдана"
+   }
   },
   {
    "id": "C11",
@@ -198,8 +226,8 @@
    "claim_ru": "Поданы исследователями как физическими лицами; уступка прав компании не задокументирована",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/WHERE_THINGS_ARE.md",
+     "ru": "docs/WHERE_THINGS_ARE.ru.md",
      "needle_en": "filed by ASRP researchers as individuals",
      "needle_ru": "поданных исследователями ASRP как физическими лицами"
     },
@@ -209,7 +237,11 @@
      "needle_en": "no assignment to an ASRP company is documented",
      "needle_ru": "уступка прав компании ASRP не задокументирована"
     }
-   ]
+   ],
+   "hub": {
+    "needle_en": "filed by ASRP researchers as individuals",
+    "needle_ru": "их подали исследователи ASRP как физические лица"
+   }
   },
   {
    "id": "C12",
@@ -218,8 +250,8 @@
    "claim_ru": "Авторское право США: 3 регистрации (произведения, не патенты)",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "3 US copyright registrations, works, not patents",
      "needle_ru": "3 регистрации авторского права в США — произведения, не патенты"
     },
@@ -238,8 +270,8 @@
    "claim_ru": "Денис Банченко: основатель и генеральный директор (CEO)",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "Denis Banchenko (Founder & CEO)",
      "needle_ru": "Денис Банченко (основатель и генеральный директор (CEO))"
     },
@@ -249,7 +281,11 @@
      "needle_en": "**Founder & CEO**<br>Denis Banchenko",
      "needle_ru": "**Основатель и генеральный директор (CEO)**<br>Денис Банченко"
     }
-   ]
+   ],
+   "hub": {
+    "needle_en": "Denis Banchenko (Founder & CEO)",
+    "needle_ru": "Денис Банченко (основатель и генеральный директор (CEO))"
+   }
   },
   {
    "id": "C14",
@@ -258,8 +294,8 @@
    "claim_ru": "Михаил Капустин: сооснователь, CTO",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "CTO: Mykhailo Kapustin",
      "needle_ru": "CTO: Михаил Капустин"
     },
@@ -269,7 +305,11 @@
      "needle_en": "**CTO, Co-Founder**<br>Mykhailo Kapustin",
      "needle_ru": "**CTO, сооснователь**<br>Михаил Капустин"
     }
-   ]
+   ],
+   "hub": {
+    "needle_en": "CTO: Mykhailo Kapustin",
+    "needle_ru": "CTO: Михаил Капустин"
+   }
   },
   {
    "id": "C15",
@@ -278,8 +318,8 @@
    "claim_ru": "Валерия Овсянникова: основатель, CBE",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "Valeria Ovseannicova (Founder)",
      "needle_ru": "Валерия Овсянникова (основатель)"
     },
@@ -289,7 +329,11 @@
      "needle_en": "**Founder, CBE**<br>Valeria Ovseannicova",
      "needle_ru": "**Основатель, CBE**<br>Валерия Овсянникова"
     }
-   ]
+   ],
+   "hub": {
+    "needle_en": "Valeria Ovseannicova (Founder)",
+    "needle_ru": "Валерия Овсянникова (основатель)"
+   }
   },
   {
    "id": "C16",
@@ -298,8 +342,8 @@
    "claim_ru": "Работают: 4 компонента (собственный список проекта)",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/STATUS_TODAY.md",
+     "ru": "docs/STATUS_TODAY.ru.md",
      "needle_en": "4 public services online",
      "needle_ru": "4 публичных сервиса в сети"
     }
@@ -312,8 +356,8 @@
    "claim_ru": "В активной разработке: 12 компонентов (собственная метка, не готовые продукты)",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/STATUS_TODAY.md",
+     "ru": "docs/STATUS_TODAY.ru.md",
      "needle_en": "12 components listed as in active development",
      "needle_ru": "12 компонентов, которые проект относит к активной"
     }
@@ -326,8 +370,8 @@
    "claim_ru": "В планах: 3 компонента",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/STATUS_TODAY.md",
+     "ru": "docs/STATUS_TODAY.ru.md",
      "needle_en": "Planned (3): ASRPshop",
      "needle_ru": "Планируется (3): ASRPshop"
     }
@@ -340,8 +384,8 @@
    "claim_ru": "DAAT: 10 кристаллов по контрактам/предоплатам, не отгружены (со слов владельца, не проверено)",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "10 DAAT crystals ordered at the $3,500 list price (3 of 10 below full price)",
      "needle_ru": "10 кристаллов DAAT заказаны по прейскурантной цене $3,5 тыс. (3 из 10 ниже полной цены)"
     },
@@ -360,8 +404,8 @@
    "claim_ru": "Шоколад: 60 плиток × €50 (со слов владельца, не проверено)",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "60 bars of 19-channel irradiated chocolate × €50",
      "needle_ru": "60 плиток шоколада, облучённого 19-каналом, × €50"
     },
@@ -394,8 +438,8 @@
    "claim_ru": "Модель: затратная база репозиториев $1,81 млн (затраты, не рыночная стоимость)",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "repositories $1.81M",
      "needle_ru": "репозитории $1,81 млн"
     }
@@ -417,8 +461,8 @@
    "claim_ru": "Модель: вычисленное ядро активов $1,28 млн (P50)",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/AT_A_GLANCE.md",
+     "ru": "docs/AT_A_GLANCE.ru.md",
      "needle_en": "computed asset core $1.28M",
      "needle_ru": "вычисленное ядро активов $1,28 млн"
     }
@@ -431,8 +475,8 @@
    "claim_ru": "Модельный сценарий: базовый $4–6 млн",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/VALUATION_SUMMARY.md",
+     "ru": "docs/VALUATION_SUMMARY.ru.md",
      "needle_en": "base $4–6M",
      "needle_ru": "базовый $4–6 млн"
     }
@@ -445,8 +489,8 @@
    "claim_ru": "Модельный сценарий: верхний $10–22 млн, условный",
    "pages": [
     {
-     "en": "README.md",
-     "ru": "README.ru.md",
+     "en": "docs/VALUATION_SUMMARY.md",
+     "ru": "docs/VALUATION_SUMMARY.ru.md",
      "needle_en": "upside $10–22M (only if patents are granted",
      "needle_ru": "верхний $10–22 млн (только если патенты выдадут"
     }

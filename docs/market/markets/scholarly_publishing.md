@@ -1,6 +1,6 @@
 **English | [Русский](scholarly_publishing.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) · **Scholarly publishing**
+[ASRP ecosystem](../../../README.md) → [Partners, money and markets](../../README.md#partners-money-and-markets) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Ecosystem directions](../ECOSYSTEM_DIRECTIONS.md) → **Scholarly publishing**
 
 <div align="center">
 
@@ -42,7 +42,7 @@ The sector's own failure mode is review quality, and the Hindawi episode is now 
 
 Views differ on how open the indexed system is. Clarivate says new journals can enter the Web of Science on quality criteria alone, without an impact threshold, through its emerging-sources index [R14-V07]; that is a vendor describing its own process. DOAJ's rule that a new journal must show a publishing record sets a low but real floor [R14-V09]. STM and Outsell describe a growing market with workflow and integrity tools growing fastest [R18-V08]. On the sceptical side, Richardson and colleagues argue in PNAS that only around 25% of suspected paper-mill products will ever be retracted and that this undermines trust in indexed journals [R14-V06]; PLOS says the incentive system around the research article is flawed and commits to a shift away from article fees [R18-V07]; and Wiley's Hindawi episode is described by Retraction Watch as costing it $35-40 million [R14-V08].
 
-<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-scholarly-publishing-mobile.en.svg"><img src="../../assets/market/market-scholarly-publishing.en.svg" alt="Scholarly publishing"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-scholarly-publishing-mobile.en.svg"><img src="../../assets/market/market-scholarly-publishing.en.svg" width="100%" alt="Scholarly publishing"></picture>
 
 <details><summary>Figure description</summary>
 

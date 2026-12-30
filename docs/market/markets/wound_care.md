@@ -1,6 +1,6 @@
 **English | [Русский](wound_care.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../../README.md) · [Documentation index](../../README.md) · [Market analysis hub](../../MARKET_ANALYSIS.md) · [Target verticals](../VERTICALS.md) · **Wound care (military and civilian)**
+[ASRP ecosystem](../../../README.md) → [Partners, money and markets](../../README.md#partners-money-and-markets) → [Market analysis hub](../../MARKET_ANALYSIS.md) → [Target verticals](../VERTICALS.md) → **Wound care (military and civilian)**
 
 <div align="center">
 
@@ -44,7 +44,7 @@ Public research funding exists but is not tied to ASRP's mechanism. NIH-funded p
 
 On views, CMS expects the CY2026 payment change to cut Medicare skin-substitute spending by nearly 90% [R11-V04]. Coloplast expects its combined unit to grow at about double-digit organic rates, backed by clinical evidence and fish-skin biologics [R11-V05]. Organogenesis guides 2026 revenue 25-38% below 2025 [R17-V03], and MiMedx guides below 2025 while expecting low double-digit growth longer-term [R17-V04]. The two agencies' 2025 sizes differ and their growth is 4.86% versus 9.4% [R11-V06]; neither method is public. The sceptical positions are regulators and payers; the optimistic ones are company guidance and agency forecasts.
 
-<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-wound-care-mobile.en.svg"><img src="../../assets/market/market-wound-care.en.svg" alt="Wound care (military and civilian)"></picture>
+<picture><source media="(max-width: 600px)" srcset="../../assets/market/market-wound-care-mobile.en.svg"><img src="../../assets/market/market-wound-care.en.svg" width="100%" alt="Wound care (military and civilian)"></picture>
 
 <details><summary>Figure description</summary>
 

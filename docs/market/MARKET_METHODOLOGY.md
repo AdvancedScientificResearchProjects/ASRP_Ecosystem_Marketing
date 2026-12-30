@@ -1,6 +1,6 @@
 **English | [Русский](MARKET_METHODOLOGY.ru.md)** <!-- nav:start -->
 
-[← ASRP Ecosystem](../../README.md) · [Documentation index](../README.md) · [Market analysis hub](../MARKET_ANALYSIS.md) · **Methodology**
+[ASRP ecosystem](../../README.md) → [Partners, money and markets](../README.md#partners-money-and-markets) → [Market analysis hub](../MARKET_ANALYSIS.md) → **Methodology**
 
 <div align="center">
 

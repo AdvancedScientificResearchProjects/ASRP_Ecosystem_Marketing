@@ -12,6 +12,8 @@
 <path d='M40,566.2 L47.1,578 L32.9,578 z' fill='#34d399'/>
 <path d='M40,908 L40,952' fill='none' stroke='#34d399' stroke-width='2.6'/>
 <path d='M40,956.8 L32.9,945 L47.1,945 z' fill='#34d399'/>
+<path d='M466,516.5 L473,516.5 L473,868.5 L471,868.5' fill='none' stroke='#34d399' stroke-width='2.6'/>
+<path d='M466.2,868.5 L478,861.4 L478,875.6 z' fill='#34d399'/>
 <path d='M16,1210 L60,1210' fill='none' stroke='#34d399' stroke-width='2.6'/>
 <path d='M64.8,1210 L53,1217.1 L53,1202.9 z' fill='#34d399'/>
 <path d='M240,1210 L284,1210' fill='none' stroke='#38bdf8' stroke-width='5.5'/><path d='M240,1210 L284,1210' fill='none' stroke='#0b1220' stroke-width='2.5'/>
@@ -24,6 +26,12 @@
 <circle r='3.2' fill='#e8eef8'><animateMotion dur='1.6s' begin='-0.00s' repeatCount='indefinite' path='M40,268 L40,312'/></circle>
 <circle r='3.2' fill='#e8eef8'><animateMotion dur='1.6s' begin='-0.00s' repeatCount='indefinite' path='M40,640 L40,571'/></circle>
 <circle r='3.2' fill='#e8eef8'><animateMotion dur='1.6s' begin='-0.00s' repeatCount='indefinite' path='M40,908 L40,952'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='6.9s' begin='-0.00s' repeatCount='indefinite' path='M466,516.5 L473,516.5 L473,868.5 L471,868.5'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='6.9s' begin='-1.16s' repeatCount='indefinite' path='M466,516.5 L473,516.5 L473,868.5 L471,868.5'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='6.9s' begin='-2.31s' repeatCount='indefinite' path='M466,516.5 L473,516.5 L473,868.5 L471,868.5'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='6.9s' begin='-3.47s' repeatCount='indefinite' path='M466,516.5 L473,516.5 L473,868.5 L471,868.5'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='6.9s' begin='-4.63s' repeatCount='indefinite' path='M466,516.5 L473,516.5 L473,868.5 L471,868.5'/></circle>
+<circle r='3.2' fill='#e8eef8'><animateMotion dur='6.9s' begin='-5.79s' repeatCount='indefinite' path='M466,516.5 L473,516.5 L473,868.5 L471,868.5'/></circle>
 </g>
 <text x='16' y='40' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='24' fill='#e8eef8' text-anchor='start' font-weight='700'>Частотная лестница: от</text>
 <text x='16' y='68' font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" font-size='24' fill='#e8eef8' text-anchor='start' font-weight='700'>исследования к курсу</text>

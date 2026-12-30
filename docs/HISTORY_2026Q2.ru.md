@@ -1,6 +1,6 @@
 **[English](HISTORY_2026Q2.md) | Русский**
 
-[← Экосистема ASRP](../README.ru.md) · [Указатель документации](README.ru.md)
+[Экосистема ASRP](../README.ru.md) → [Репозитории и записи](README.ru.md#репозитории-и-записи) → **Экосистема на 2 квартал 2026 года**
 
 <div align="center">
 
@@ -15,7 +15,7 @@
 <a id="ecosystem-flow"></a>
 ## Как части питают друг друга
 
-<picture><source media="(max-width: 600px)" srcset="assets/infographics/ecosystem-flow-mobile.ru.svg"><img src="assets/infographics/ecosystem-flow.ru.svg" alt="Как части питали друг друга во 2 квартале 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/infographics/ecosystem-flow-mobile.ru.svg"><img src="assets/infographics/ecosystem-flow.ru.svg" width="100%" alt="Как части питали друг друга во 2 квартале 2026"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -30,7 +30,7 @@
 <a id="maturity-map"></a>
 ## Статус компонентов
 
-<picture><source media="(max-width: 600px)" srcset="assets/infographics/maturity-map-mobile.ru.svg"><img src="assets/infographics/maturity-map.ru.svg" alt="Статус компонентов во 2 квартале 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/infographics/maturity-map-mobile.ru.svg"><img src="assets/infographics/maturity-map.ru.svg" width="100%" alt="Статус компонентов во 2 квартале 2026"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -40,12 +40,12 @@
 
 **Что изменилось с тех пор.** Рисунок 2 квартала делил компоненты на работающие (4), в активной разработке (12) и планируемые (3), рядом стояли 5 открытых исследований. Текущий рисунок использует четыре стадии — работает, построено, в разработке, план — и не даёт итогов, потому что перечисляет части системы, а не только сайты. Школа перешла из разработки в работающие, платное чтение и ASRP.art построены. ASRP.drift, ASRP.dance, ASRP.fashion, Body Food System, Global Mental System и ASRP.exchange с тех пор не пересматривались; их стадии ниже — последние в записях.
 
-**Сейчас:** [рисунок «Насколько построена каждая часть»](assets/infographics/maturity-map-2026q4.ru.svg) · [главная страница](../README.ru.md#статус-компонентов)
+**Сейчас:** [рисунок «Насколько построена каждая часть»](assets/infographics/maturity-map-2026q4.ru.svg) · [Насколько построена каждая часть](STATUS_TODAY.ru.md)
 
 <a id="01-taxonomy"></a>
 ## Таксономия: основные кластеры
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/01-taxonomy-mobile.ru.svg"><img src="assets/diagrams/01-taxonomy.ru.svg" alt="Таксономия экосистемы ASRP, 2 квартал 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/01-taxonomy-mobile.ru.svg"><img src="assets/diagrams/01-taxonomy.ru.svg" width="100%" alt="Таксономия экосистемы ASRP, 2 квартал 2026"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -60,7 +60,7 @@
 <a id="02-money-flow"></a>
 ## Поток денег: кто за что платит
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/02-money-flow-mobile.ru.svg"><img src="assets/diagrams/02-money-flow.ru.svg" alt="Поток денег, 2 квартал 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/02-money-flow-mobile.ru.svg"><img src="assets/diagrams/02-money-flow.ru.svg" width="100%" alt="Поток денег, 2 квартал 2026"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -75,7 +75,7 @@
 <a id="06-funding-stack"></a>
 ## Стек финансирования
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/06-funding-stack-mobile.ru.svg"><img src="assets/diagrams/06-funding-stack.ru.svg" alt="Стек финансирования, 2 квартал 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/06-funding-stack-mobile.ru.svg"><img src="assets/diagrams/06-funding-stack.ru.svg" width="100%" alt="Стек финансирования, 2 квартал 2026"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -90,7 +90,7 @@
 <a id="07-frequency-ladder"></a>
 ## Частотная лестница
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-mobile.ru.svg"><img src="assets/diagrams/07-frequency-ladder.ru.svg" alt="Частотная лестница контента, 2 квартал 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/07-frequency-ladder-mobile.ru.svg"><img src="assets/diagrams/07-frequency-ladder.ru.svg" width="100%" alt="Частотная лестница контента, 2 квартал 2026"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -105,7 +105,7 @@
 <a id="11-cross-promo"></a>
 ## Кросс-промо
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-mobile.ru.svg"><img src="assets/diagrams/11-cross-promo.ru.svg" alt="Кросс-промо, 2 квартал 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/11-cross-promo-mobile.ru.svg"><img src="assets/diagrams/11-cross-promo.ru.svg" width="100%" alt="Кросс-промо, 2 квартал 2026"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -120,7 +120,7 @@
 <a id="08-cognitive-stack"></a>
 ## Стек DAAT: план 2 квартала
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/08-cognitive-stack-mobile.ru.svg"><img src="assets/diagrams/08-cognitive-stack.ru.svg" alt="Стек DAAT, план 2 квартала 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/08-cognitive-stack-mobile.ru.svg"><img src="assets/diagrams/08-cognitive-stack.ru.svg" width="100%" alt="Стек DAAT, план 2 квартала 2026"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -135,7 +135,7 @@
 <a id="09-daat-loop"></a>
 ## Измерительная петля DAAT: план 2 квартала
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-mobile.ru.svg"><img src="assets/diagrams/09-daat-loop.ru.svg" alt="Измерительная петля DAAT, план 2 квартала 2026"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/09-daat-loop-mobile.ru.svg"><img src="assets/diagrams/09-daat-loop.ru.svg" width="100%" alt="Измерительная петля DAAT, план 2 квартала 2026"></picture>
 
 <details><summary>Описание рисунка</summary>
 
@@ -146,3 +146,14 @@
 **Что изменилось с тех пор.** Во 2 квартале кристалл был показан как начало измерительной петли, которая ведёт к премиальным покупателям. Показатели были целями, а не измерениями. Текущий рисунок показывает кристалл как нумерованный товар за 3 500 долларов: краудфандинг, затем магазин, общая оплата экосистемы и курс рядом с ним.
 
 **Сейчас:** [рисунок «Кристалл DAAT: от мастерской до покупателя»](assets/diagrams/09-daat-loop-2026q4.ru.svg) · [Пути к деньгам: продукты](PATHS_TO_MONEY_PRODUCTS.ru.md#daat-кристаллы--нумерованная-серия-кристаллов)
+
+<!-- page-nav:start -->
+<!-- generated by tools/build_nav.py from docs/data/site_map.json; do not edit by hand -->
+
+---
+
+[← Факты в памяти](MEMORY_FACTS.ru.md) · [Репозитории и записи](README.ru.md#репозитории-и-записи) · [Куда переехали старые разделы →](OLD_README_LINKS.ru.md)
+
+[Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
+
+<!-- page-nav:end -->

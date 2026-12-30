@@ -30,7 +30,7 @@ from inventory import github_slug  # noqa: E402
 
 SLOT = re.compile(r"<!-- excerpt (\w+) (\d+)((?: \w+=\S+)*) -->\n.*?<!-- /excerpt -->", re.S)
 IMG = re.compile(r"!\[([^\]]*)\]\(([^)]+)\)")
-HTML_IMG = re.compile(r'<img src="([^"]+)" alt="([^"]*)">')  # the form tools/mobile_pictures.py writes inside <picture>
+HTML_IMG = re.compile(r'<img src="([^"]+)"(?: width="100%")? alt="([^"]*)">')  # the form tools/mobile_pictures.py writes inside <picture>
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 import mobile_pictures  # noqa: E402
 
