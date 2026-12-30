@@ -55367,7 +55367,7 @@
     {
       "path": "docs/assets/sections/story-earn-mobile.en.svg",
       "format": "SVG",
-      "bytes": 8660,
+      "bytes": 8652,
       "xml_valid": true,
       "width": "358",
       "height": "346",
@@ -55392,7 +55392,7 @@
     {
       "path": "docs/assets/sections/story-earn-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 8799,
+      "bytes": 8785,
       "xml_valid": true,
       "width": "358",
       "height": "346",
@@ -55417,7 +55417,7 @@
     {
       "path": "docs/assets/sections/story-earn.en.svg",
       "format": "SVG",
-      "bytes": 9105,
+      "bytes": 9097,
       "xml_valid": true,
       "width": "766",
       "height": "168",
@@ -55442,7 +55442,7 @@
     {
       "path": "docs/assets/sections/story-earn.ru.svg",
       "format": "SVG",
-      "bytes": 9244,
+      "bytes": 9230,
       "xml_valid": true,
       "width": "766",
       "height": "168",

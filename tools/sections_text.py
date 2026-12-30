@@ -816,23 +816,23 @@ P["earn"] = dict(file="HOW_ASRP_EARNS", col="#facc15", t=("Как мы зара�
  p('<a name="один-оборот-колеса"></a>', '<a name="one-turn-of-the-wheel"></a>'),
  h("Кто платит и кто получает", "Who pays and who receives"),
  s("earn", "Статья, аккаунт, покупка, оплата, исследования", "A story, an account, a purchase, a payment, research",
-   ("page", ("Статья", "привлекла"), ("A story", "draws you in"), "works"), ("person", ("Аккаунт", "один на всё"), ("An account", "one for all"), "works"), ("cart", ("Покупка", "курс, картина, вещь"), ("A purchase", "a course, art, an object"), "works"), ("coin", ("Оплата", "80 % автору"), ("Payment", "80% to author"), "built"), ("flask", ("Наука", "новый вопрос"), ("Research", "a new question"), "plan")),
- p("""У каждой продажи мы называем, за что платит покупатель и кто получает деньги.
+   ("page", ("Статья", "привлекла"), ("A story", "draws you in"), "works"), ("person", ("Аккаунт", "один на всё"), ("An account", "one for all"), "works"), ("cart", ("Покупка", "курс школы"), ("A purchase", "a school course"), "works"), ("coin", ("Оплата", "получает ASRP"), ("Payment", "goes to ASRP"), "works"), ("flask", ("Наука", "новый вопрос"), ("Research", "a new question"), "plan")),
+ p("""Сделок четыре вида. У каждой мы называем, за что платит покупатель и кто получает деньги.
 
-- **Собственный курс школы.** Покупатель платит ASRP. Это работает сегодня; опубликованные цены — от 1 480 до 9 990 долларов.
-- **Заказ на разработку.** Заказчик оплачивает согласованный объём работ. По двум завершённым проектам есть подписанные документы; банковского подтверждения сумм в наших записях пока нет. Подробности: {CONTRACT_ENGINEERING|разработка на заказ}.
-- **Работа внешнего автора:** курс, статья или картина. Из цены 80 % получит автор, 20 % площадка: с курса за 3 740 долларов это 2 992 и 748. Эта часть построена, но продажи внешних авторов ещё не открыты.
-- **Товар стороннего магазина.** Партнёрские продажи мы планируем. Покупатель заплатит стороннему магазину, а комиссия ASRP будет зависеть от условий договора. Одна такая выплата, по словам владельца, уже была в 2024 году; опубликованного подтверждения у нас нет ({TRACK_RECORD|примеры работ}).
+- **Покупают у нас.** Собственный курс школы: покупатель платит ASRP. Это работает сегодня; опубликованные цены — от 1 480 до 9 990 долларов. Собственные вещи — кристалл, шоколад, дыхательный тренажёр — ещё готовятся к продаже.
+- **Заказывают нам.** Заказчик оплачивает согласованный объём разработки. По двум завершённым проектам есть подписанные документы; банковского подтверждения сумм в наших записях пока нет. Подробности: {CONTRACT_ENGINEERING|разработка на заказ}.
+- **Покупают через нас.** Работа внешнего автора: курс, статья или картина. Из цены 80 % получит автор, 20 % площадка: с курса за 3 740 долларов это 2 992 и 748. Эта часть построена, но продажи внешних авторов ещё не открыты.
+- **Платят за доступ.** Подписка, например на прогнозы {PRODUCT_GFS|GFS}. В планах.
 
-Собственные вещи — кристалл, шоколад, дыхательный тренажёр — ещё готовятся к продаже. Меценатство и гранты стоят отдельно: это поддержка, а не доход.""",
-   """For every sale we name what the buyer pays for and who receives the money.
+Отдельно стоят партнёрские продажи, мы их планируем. Покупатель заплатит стороннему магазину, а комиссия ASRP будет зависеть от условий договора. В 2024 году владелец сообщил об одной продаже через баннер ASRP.media; по его словам, мы получили комиссию. Подтверждение выплаты мы не публиковали ({TRACK_RECORD|примеры работ}). Меценатство и гранты — не доход, а поддержка.""",
+   """There are four kinds of deal. For each we name what the buyer pays for and who receives the money.
 
-- **The school's own course.** The buyer pays ASRP. This runs today; the published prices go from 1,480 to 9,990 dollars.
-- **A software order.** The client pays for an agreed scope of work. For two completed projects there are signed documents; our records hold no bank confirmation of the sums yet. Details: {CONTRACT_ENGINEERING|разработка на заказ~contract engineering}.
-- **The work of an outside author:** a course, a paper or a painting. Of the price, 80% will go to the author and 20% to the platform: for a course at 3,740 dollars that is 2,992 and 748. This part is built, but sales by outside authors are not open yet.
-- **A product of an outside shop.** Partner sales are planned. The buyer will pay the outside shop, and ASRP’s commission will depend on the terms of the contract. One such payout, by the owner’s account, already took place in 2024; we have no published confirmation ({TRACK_RECORD|примеры работ~track record}).
+- **People buy from us.** The school's own course: the buyer pays ASRP. This runs today; the published prices go from 1,480 to 9,990 dollars. Our own objects (the crystal, the chocolate, the breathing trainer) are still being prepared for sale.
+- **People order from us.** The client pays for an agreed scope of software work. For two completed projects there are signed documents; our records hold no bank confirmation of the sums yet. Details: {CONTRACT_ENGINEERING|разработка на заказ~contract engineering}.
+- **People buy through us.** The work of an outside author: a course, a paper or a painting. Of the price, 80% will go to the author and 20% to the platform: for a course at 3,740 dollars that is 2,992 and 748. This part is built, but sales by outside authors are not open yet.
+- **People pay for access.** A subscription, for example to {PRODUCT_GFS|GFS} forecasts. Planned.
 
-Our own objects (the crystal, the chocolate, the breathing trainer) are still being prepared for sale. Patronage and grants stand apart: they are support, not income."""),
+Partner sales stand apart, and we plan them. The buyer will pay the outside shop, and ASRP's commission will depend on the terms of the contract. In 2024 the owner reported one sale through a banner on ASRP.media; by his account we received a commission. We have not published a confirmation of the payout ({TRACK_RECORD|примеры работ~track record}). Patronage and grants are not income but support."""),
  e("wheel", "~wheel", "MONEY_WHEEL", "Как зарабатывает ASRP: подробно", "How ASRP earns, in detail", None, "Четыре вида сделки и каждый шаг продажи. У любой суммы сказано, откуда она известна, а в конце — чего колесу ещё не хватает.", "The four kinds of deal and every step of a sale. Each sum says how it is known, and the end lists what the wheel still lacks."),
  e("list", "~cart", "WHAT_ASRP_SELLS", "Что продаётся и за сколько", "What is sold and for how much", None, "Один список: курсы, обучение команд, разработка, искусство и вещи, у каждой строки стадия и цена, если она назначена.", "One list: courses, team training, software, art and objects, each with its stage and a price if one is set."),
  p("Тот же путь основатель описал шестью станциями: журнал, СМИ, школа, оператор, магазин, общая оплата. На {MONEY_WHEEL#путь-денег-как-его-описал-основатель-шесть-станций~the-road-of-money-as-the-founder-described-it-six-stations|рисунке потока~picture of the flow} видно, где деньги приходят уже сегодня, а где только должны появиться.",

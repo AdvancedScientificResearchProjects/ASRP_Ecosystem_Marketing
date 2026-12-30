@@ -18,14 +18,14 @@ Today we earn in two ways: we sell the school's own courses and carry out engine
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-earn-mobile.en.svg"><img src="../assets/sections/story-earn.en.svg" width="100%" alt="A story, an account, a purchase, a payment, research"></picture>
 
-For every sale we name what the buyer pays for and who receives the money.
+There are four kinds of deal. For each we name what the buyer pays for and who receives the money.
 
-- **The school's own course.** The buyer pays ASRP. This runs today; the published prices go from 1,480 to 9,990 dollars.
-- **A software order.** The client pays for an agreed scope of work. For two completed projects there are signed documents; our records hold no bank confirmation of the sums yet. Details: [contract engineering](../CONTRACT_ENGINEERING.md).
-- **The work of an outside author:** a course, a paper or a painting. Of the price, 80% will go to the author and 20% to the platform: for a course at 3,740 dollars that is 2,992 and 748. This part is built, but sales by outside authors are not open yet.
-- **A product of an outside shop.** Partner sales are planned. The buyer will pay the outside shop, and ASRP’s commission will depend on the terms of the contract. One such payout, by the owner’s account, already took place in 2024; we have no published confirmation ([track record](../TRACK_RECORD.md)).
+- **People buy from us.** The school's own course: the buyer pays ASRP. This runs today; the published prices go from 1,480 to 9,990 dollars. Our own objects (the crystal, the chocolate, the breathing trainer) are still being prepared for sale.
+- **People order from us.** The client pays for an agreed scope of software work. For two completed projects there are signed documents; our records hold no bank confirmation of the sums yet. Details: [contract engineering](../CONTRACT_ENGINEERING.md).
+- **People buy through us.** The work of an outside author: a course, a paper or a painting. Of the price, 80% will go to the author and 20% to the platform: for a course at 3,740 dollars that is 2,992 and 748. This part is built, but sales by outside authors are not open yet.
+- **People pay for access.** A subscription, for example to [GFS](../PRODUCT_GFS.md) forecasts. Planned.
 
-Our own objects (the crystal, the chocolate, the breathing trainer) are still being prepared for sale. Patronage and grants stand apart: they are support, not income.
+Partner sales stand apart, and we plan them. The buyer will pay the outside shop, and ASRP's commission will depend on the terms of the contract. In 2024 the owner reported one sale through a banner on ASRP.media; by his account we received a commission. We have not published a confirmation of the payout ([track record](../TRACK_RECORD.md)). Patronage and grants are not income but support.
 
 <a href="../MONEY_WHEEL.md"><img align="left" width="84" src="../assets/sections/tile-wheel.svg" alt="How ASRP earns, in detail"></a>
 **[How ASRP earns, in detail](../MONEY_WHEEL.md)**<br>
