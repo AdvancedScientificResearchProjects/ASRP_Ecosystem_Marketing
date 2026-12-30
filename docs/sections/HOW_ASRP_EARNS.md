@@ -41,7 +41,7 @@ The founder described the same road as six stations: journal, media, school, ope
 
 ## What returns to research
 
-In [Denis Banchenko's specification of 1 December 2026](../MONEY_ENGINE_TZ.md) the ecosystem is described as eight contours. A contour starts from a source of value (a study, a publication, a product, an event), passes through sales and returns to its start with a gain: new data, trained people, reputation, orders. This is a model: none of the eight contours is closed in full today.
+In [Denis Banchenko's specification of 1 December 2026](../MONEY_ENGINE_TZ.md) the ecosystem is described as eight contours. A contour starts from a source of value (a study, a publication, a product, an event, a state of consciousness), may bring revenue, an order or funding for research on its way, and returns to its start with a gain: new data, trained people, reputation, orders. This is a model: none of the eight contours is closed in full today.
 
 Three examples of what is meant to return:
 
@@ -61,7 +61,7 @@ ASRP's founder described eight circles that money can follow: the crystal, the j
 **[What already works together](../CHAINS.md)**<br>
 Seven chains where one thing really led to another. You can see which steps are recorded and which link is missing.<br clear="left">
 
-These pages hold three different lists, and they answer different questions. The four kinds of deal say what exactly a buyer pays for ([in detail](../MONEY_WHEEL.md)). The eight contours say how a sale returns to research. The seven sources of funding say where the money for the work comes from, patrons and grants included ([the partners' section](PARTNERS_AND_PATRONS.md#seven-sources-of-money)).
+These pages hold three different lists, and they answer different questions. The four kinds of deal say what exactly a buyer pays for ([in detail](../MONEY_WHEEL.md)). The eight contours show how the results of one piece of work give resources for the next. The seven sources of funding say where the money for the work comes from, patrons and grants included ([the partners' section](PARTNERS_AND_PATRONS.md#seven-sources-of-money)).
 
 The diagrams of this section were drawn from [Denis Banchenko's specification of 1 December 2026](../MONEY_ENGINE_TZ.md). An [interactive model](https://advancedscientificresearchprojects.github.io/ASRP_Ecosystem_Marketing/) was made from it too: open it and follow the money yourself.
 
