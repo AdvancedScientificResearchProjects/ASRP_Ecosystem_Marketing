@@ -71,6 +71,8 @@
 
 <img align="left" width="64" src="assets/sections/in-drop-gms.svg" alt=""> **Статья о стрессе**, сентябрь 2024, [DOI 10.58372/2835-6276.1206](https://doi.org/10.58372/2835-6276.1206): 25 человек. Авторы сообщают о более спокойных показателях; группа сравнения не описана.<br clear="left">
 
+<img align="left" width="64" src="assets/sections/in-page-gms.svg" alt=""> **Обзор BCI (нейроинтерфейсов)**, октябрь 2025, [страница в Научном хабе](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/bci-systems-and-neural-interfaces-review.ru.md): 184 страницы об устройствах других производителей. Своих опытов в нём нет; это карта того, какие приборы и сигналы уже есть.<br clear="left">
+
 <img align="left" width="64" src="assets/sections/in-seal-gms.svg" alt=""> **Патентная заявка**<br>KZ 2026/0347.1: подана, патент не выдан.<br clear="left">
 
 Эти работы описывают методы. Они не показывают, что команда действует лучше.

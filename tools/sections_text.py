@@ -1,6 +1,7 @@
 """Texts of the section pages, Russian and English side by side.
 {PAGE|text} is a link to docs/PAGE, {PAGE#ru~en|text} the same with an anchor, {@FILE|text} another section page, {^PATH|text} a page from the repository root."""
 GH = "https://github.com/AdvancedScientificResearchProjects/"
+H14 = GH + "ASRP_Research_Hub/blob/main/docs/studies/"
 RG = "https://www.researchgate.net/publication/"
 def h(ru, en): return ("h", ru, en)
 def p(ru, en): return ("p", ru, en)
@@ -286,6 +287,17 @@ All of these are hypotheses. A "no" is a result here too."""),
 - **Grivtsova's method.** A way to measure and lower stress before practice: a tense person finds it hard to become lucid in a dream.
 
 The first three are described in a [2024 paper]({RG}378492219), the fourth in a [separate paper]({RG}394039715). These are first observations: the paper on matching dreams had no comparison group, and the {{https://doi.org/10.33425/2690-8077.1119|paper on forecasts}} gave no statistically significant result. In our experience most of the papers were accepted by journals after four or five rejections."""),
+ h("BCI (нейроинтерфейс)", "BCI (neural interface)"),
+ p(f"""BCI, по-русски нейроинтерфейс, — это устройство, которое записывает сигналы мозга и передаёт их компьютеру. Чаще всего это датчики на голове: они ловят слабую электрическую активность, и программа ищет в ней повторяющиеся рисунки.
+
+В октябре 2025 года мы выпустили [технологический обзор систем BCI и нейроинтерфейсов]({GH}ASRP_Research_Hub/blob/main/docs/publications/bci-systems-and-neural-interfaces-review.ru.md): 184 страницы на русском языке об устройствах других производителей. Своих опытов в нём нет. Обзор нужен нам как карта: что уже умеют серийные приборы, какие сигналы они дают и на что из этого можно опереться.
+
+Ближе всего к нему {{PRODUCT_DRIFT|ASRP.drift}}. Её вопрос: можно ли измерить, насколько команда настроена друг на друга, и связано ли это с тем, как она делает общее дело. В обзоре есть чужое приложение для групповой обратной связи; для нас это ориентир, а не результат. Чтобы ответить на вопрос, нужен отдельный опыт: записать у команды дыхание и сигналы мозга и сравнить с результатом общей задачи. Такого опыта мы пока не проводили, и своего прибора у ASRP.drift нет. Гипотеза о том, что состояние можно передать от одного человека другому, — отдельный и более дальний вопрос; обзор её не проверяет.""",
+   f"""A BCI, a brain-computer interface, also called a neural interface, is a device that records signals of the brain and passes them to a computer. Most often these are sensors on the head: they pick up faint electrical activity, and a program looks for repeating patterns in it.
+
+In October 2025 we released [a technological review of BCI systems and neural interfaces]({GH}ASRP_Research_Hub/blob/main/docs/publications/bci-systems-and-neural-interfaces-review.md): 184 pages in Russian on devices of other makers. It contains no experiments of ours. We need the review as a map: what serial devices can already do, what signals they give and what of this can be relied on.
+
+{{PRODUCT_DRIFT|ASRP.drift}} stands closest to it. Its question: can one measure how well a team is tuned to one another, and is this linked to how it does a shared task. The review includes another maker's application for group feedback; for us it is a reference point, not a result. To answer the question a separate experiment is needed: record the breathing and brain signals of a team and compare them with the result of a shared task. We have not run such an experiment yet, and ASRP.drift has no device of its own. The hypothesis that a state can be passed from one person to another is a separate and more distant question; the review does not test it."""),
  h("Кому это может пригодиться", "Who might use the results"),
  p("""У каждого направления есть те, кому ответ был бы нужен. Всё ниже верно, только если гипотеза подтвердится.
 
@@ -327,6 +339,34 @@ What exactly we want to offer each industry is set out in {PATHS_TO_MONEY_RESEAR
 - **A course.** We teach the lucid-dream method from a {https://doi.org/10.15761/JBN.1000134|2023 paper} at the {SCHOOL|school}. A course is only one possible result of a study.
 - **What did not hold up.** When a hypothesis fails, {RESEARCH_AND_IP#asrp-публикует-и-то-что-не-подтвердилось~asrp-publishes-what-did-not-work|we write about that too}, and the search goes on."""),
  h("Проекты и их стадии", "Projects and their stages"),
+ p("""В {@H@README.ru.md~@H@README.md|Научном хабе} у нас 14 исследований в восьми семействах. Пять репозиториев открыты, девять пока закрыты и не опубликованы. С исследованиями связаны 11 публикаций. У каждого исследования в хабе есть паспорт: что это за работа, на какой она стадии и какие у неё результаты. Ниже все 14, ссылка ведёт на паспорт.
+
+- **Гиперболическое поле, шесть исследований.** {@H@hyperbolic-blood-plasma.ru.md~@H@hyperbolic-blood-plasma.md|Плазма крови}: открыто, данные доступны. {@H@hyperbolic-saccharomyces.ru.md~@H@hyperbolic-saccharomyces.md|Дрожжи}: открыто, данные доступны. {@H@hyperbolic-agricultural.ru.md~@H@hyperbolic-agricultural.md|Растения}: открыто, полный опыт запланирован, есть первые наблюдения. {@H@hyperbolic-daat-crystal.ru.md~@H@hyperbolic-daat-crystal.md|Кристалл DAAT}: закрыто, не опубликовано. {@H@hyperbolic-emitter-programs.ru.md~@H@hyperbolic-emitter-programs.md|Программы излучателя}: закрыто, запланировано. {@H@hyperbolic-platform.ru.md~@H@hyperbolic-platform.md|Теоретическая основа}: закрыто, запланировано. На наших страницах: {PRODUCT_FBHFS|FBHFS} и {PRODUCT_DAAT_CRYSTAL|кристалл DAAT}.
+- **Неопознанные явления.** {@H@uap-reverse-engineering.ru.md~@H@uap-reverse-engineering.md|Обратная инженерия UAP}: открыто, результаты описательные. Наша страница: {PRODUCT_UAP_STUDY|исследование UAP}.
+- **Квантовые сенсоры.** {@H@qtdsa.ru.md~@H@qtdsa.md|QTDSA}: открыто; опубликовано описание замысла, рядов измерений нет.
+- **Искусство и сознание.** {@H@axionetic-art.ru.md~@H@axionetic-art.md|ASRP.art}: закрыто, не опубликовано. Наша страница: {PRODUCT_ART|ASRP.art}.
+- **GMS и GFS, два исследования.** {@H@global-forecasting-system.ru.md~@H@global-forecasting-system.md|Система прогнозирования GFS} и {@H@gms.ru.md~@H@gms.md|ментальная система GMS}: закрыты, запланированы. Наши страницы: {PRODUCT_GFS|GFS} и {PRODUCT_GMS|GMS}.
+- **Дыхание.** {@H@inspira-x.ru.md~@H@inspira-x.md|Inspira-X}: закрыто, запланировано. Наша страница: {PRODUCT_INSPIRA_X|Inspira-X}.
+- **Сновидения.** {@H@banchenko-dream-research.ru.md~@H@banchenko-dream-research.md|Исследование сновидений}: закрыто, запланировано; с ним связаны журнальные статьи о снах.
+- **Нейроинтеграция.** {@H@asrp-drift.ru.md~@H@asrp-drift.md|ASRP.drift}: закрыто, запланировано; с ним связан обзор BCI. Наша страница: {PRODUCT_DRIFT|ASRP.drift}.
+
+Слова «закрыто» и «запланировано» здесь значат одно: репозиторий ещё не открыт или опыт ещё не проведён. О результате они ничего не говорят.
+
+У четырёх проектов ниже есть своя страница в этом репозитории. Два из них, биофотонная система и EcoMonitor, в список 14 исследований не входят: первый пока описан только в патентной заявке, второй — продукт в разработке.""".replace("@H@", H14),
+   """In the {@H@README.ru.md~@H@README.md|Research Hub} we have 14 studies in eight families. Five repositories are open, nine are still closed and unpublished. 11 publications are linked to the studies. Every study has a passport in the hub: what the work is, what stage it is at and what results it has. All 14 are below; each link leads to the passport.
+
+- **The hyperbolic field, six studies.** {@H@hyperbolic-blood-plasma.ru.md~@H@hyperbolic-blood-plasma.md|Blood plasma}: open, data available. {@H@hyperbolic-saccharomyces.ru.md~@H@hyperbolic-saccharomyces.md|Yeast}: open, data available. {@H@hyperbolic-agricultural.ru.md~@H@hyperbolic-agricultural.md|Plants}: open, the full experiment is planned, first observations exist. {@H@hyperbolic-daat-crystal.ru.md~@H@hyperbolic-daat-crystal.md|The DAAT crystal}: closed, unpublished. {@H@hyperbolic-emitter-programs.ru.md~@H@hyperbolic-emitter-programs.md|Emitter programs}: closed, planned. {@H@hyperbolic-platform.ru.md~@H@hyperbolic-platform.md|The theoretical basis}: closed, planned. On our pages: {PRODUCT_FBHFS|FBHFS} and {PRODUCT_DAAT_CRYSTAL|the DAAT crystal}.
+- **Unidentified phenomena.** {@H@uap-reverse-engineering.ru.md~@H@uap-reverse-engineering.md|UAP reverse engineering}: open, the results are descriptive. Our page: {PRODUCT_UAP_STUDY|the UAP study}.
+- **Quantum sensors.** {@H@qtdsa.ru.md~@H@qtdsa.md|QTDSA}: open; a description of the idea is published, there are no measurement series.
+- **Art and consciousness.** {@H@axionetic-art.ru.md~@H@axionetic-art.md|ASRP.art}: closed, unpublished. Our page: {PRODUCT_ART|ASRP.art}.
+- **GMS and GFS, two studies.** {@H@global-forecasting-system.ru.md~@H@global-forecasting-system.md|The forecasting system GFS} and {@H@gms.ru.md~@H@gms.md|the mental system GMS}: closed, planned. Our pages: {PRODUCT_GFS|GFS} and {PRODUCT_GMS|GMS}.
+- **Breathing.** {@H@inspira-x.ru.md~@H@inspira-x.md|Inspira-X}: closed, planned. Our page: {PRODUCT_INSPIRA_X|Inspira-X}.
+- **Dreams.** {@H@banchenko-dream-research.ru.md~@H@banchenko-dream-research.md|The dream study}: closed, planned; the journal papers on dreams are linked to it.
+- **Neurointegration.** {@H@asrp-drift.ru.md~@H@asrp-drift.md|ASRP.drift}: closed, planned; the BCI review is linked to it. Our page: {PRODUCT_DRIFT|ASRP.drift}.
+
+The words "closed" and "planned" mean one thing here: the repository is not open yet or the experiment has not been run yet. They say nothing about a result.
+
+The four projects below have a page of their own in this repository. Two of them, the biophotonic system and EcoMonitor, are not among the 14 studies: the first is so far described only in a patent application, the second is a product in development.""".replace("@H@", H14)),
  e("fbhfs", "fbhfs", "PRODUCT_FBHFS", "FBHFS, система гиперболических полей", "FBHFS, the hyperbolic field system", "plan", "Может ли устройство с необычной геометрией создать поле, которое влияет на живое? Мы провели первые пробы на дрожжах и плазме крови, эффект не установлен. На странице описан опыт, который дал бы ответ.", "Can a device with an unusual geometry create a field that affects living matter? We ran the first pilots on yeast and blood plasma; no effect is established. The page describes the test that would give an answer."),
  e("biophotonic", "biophotonic", "PRODUCT_BIOPHOTONIC", "Биофотонная система", "The biophotonic system", "plan", "Живая ткань едва заметно светится. Есть ли в свете из области глаза след ритмов мозга? Пока это проект из патентной заявки: измерений ещё не было, первый опыт предложен.", "Living tissue glows, very faintly. Does light from the eye carry a trace of brain rhythms? So far this is a design in a patent application: nothing has been measured, and a first experiment is proposed."),
  e("uap", "uap", "PRODUCT_UAP_STUDY", "Открытое исследование UAP", "The open UAP study", "works", "Одиннадцать направлений о неопознанных аномальных явлениях, открытых каждому. Любое утверждение здесь считается гипотезой, происхождение объекта не установлено. Из исследования растёт инженерный курс.", "Eleven tracks on unidentified anomalous phenomena, open to everyone. Every claim here is treated as a hypothesis, and the object's origin is not established. An engineering course is growing out of the study."),

@@ -6,13 +6,13 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 
 ## Summary
 
-- **svg:** 2319
-- **png:** 2322
+- **svg:** 2320
+- **png:** 2323
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 5
-- **animation_missing:** 2161
-- **review_required:** 2319
+- **animation_missing:** 2162
+- **review_required:** 2320
 
 ## Files
 
@@ -1535,6 +1535,7 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/in-page-earn.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/in-page-gms-116.svg` | PASS | `0 0 120 218` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/in-page-gms-92.svg` | PASS | `0 0 120 172` | 0 | 0 | — | yes | no_svg_animation_tag |
+| `docs/assets/sections/in-page-gms.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/in-page-media-116.svg` | PASS | `0 0 120 218` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/in-page-media.svg` | PASS | `0 0 120 120` | 0 | 0 | — | yes | no_svg_animation_tag |
 | `docs/assets/sections/in-page-repos-116.svg` | PASS | `0 0 120 218` | 0 | 0 | — | yes | no_svg_animation_tag |

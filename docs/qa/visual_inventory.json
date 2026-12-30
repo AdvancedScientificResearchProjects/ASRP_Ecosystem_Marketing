@@ -4,13 +4,13 @@
   "scope": "docs/assets/**/*.svg and PNG twins",
   "warning": "Structural inventory is not human visual acceptance.",
   "summary": {
-    "svg": 2319,
-    "png": 2322,
+    "svg": 2320,
+    "png": 2323,
     "xml_invalid": 0,
     "png_twin_missing": 0,
     "language_twin_missing": 5,
-    "animation_missing": 2161,
-    "review_required": 2319
+    "animation_missing": 2162,
+    "review_required": 2320
   },
   "files": [
     {
@@ -39129,6 +39129,36 @@
       ]
     },
     {
+      "path": "docs/assets/sections/in-page-gms.svg",
+      "format": "SVG",
+      "bytes": 1231,
+      "xml_valid": true,
+      "width": "120",
+      "height": "120",
+      "viewBox": "0 0 120 120",
+      "text_count": 0,
+      "path_count": 1,
+      "rect_count": 4,
+      "animation_count": 0,
+      "animateMotion_count": 0,
+      "min_font_size": null,
+      "png_twin": "docs/assets/sections/in-page-gms.png",
+      "png_twin_missing": false,
+      "language": "unpaired",
+      "language_twin": null,
+      "generator_candidates": [
+        "build_diagrams.py",
+        "build_visuals.py",
+        "valuation_visuals.py",
+        "money_engine.py",
+        "money_engine_full.py"
+      ],
+      "status": "REVIEW_REQUIRED",
+      "warnings": [
+        "no_svg_animation_tag"
+      ]
+    },
+    {
       "path": "docs/assets/sections/in-page-media-116.svg",
       "format": "SVG",
       "bytes": 1237,
@@ -61559,6 +61589,7 @@
     "docs/assets/sections/in-page-earn.png",
     "docs/assets/sections/in-page-gms-116.png",
     "docs/assets/sections/in-page-gms-92.png",
+    "docs/assets/sections/in-page-gms.png",
     "docs/assets/sections/in-page-media-116.png",
     "docs/assets/sections/in-page-media.png",
     "docs/assets/sections/in-page-repos-116.png",

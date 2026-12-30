@@ -10,7 +10,7 @@ Research stands at the centre of ASRP. Our mission is to integrate scattered dis
 
 *An open scientific journal. On the left is a question, on the right a chart: the dotted line shows what was expected, the dots show what was measured. There is no growth, the page carries a red cross, and it is open to everyone all the same. The chart is only an illustration.*
 
-**On this page:** [Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [The questions we are testing now](#the-questions-we-are-testing-now) · [How we run a study](#how-we-run-a-study) · [Four methods of working with dreams](#four-methods-of-working-with-dreams) · [Who might use the results](#who-might-use-the-results) · [What we have published and what we are working on](#what-we-have-published-and-what-we-are-working-on) · [Projects and their stages](#projects-and-their-stages) · [Where to read about it](#where-to-read-about-it) · [What research gives other projects and what it takes](#what-research-gives-other-projects-and-what-it-takes) · [Patent applications](#patent-applications) · [Where next](#where-next)
+**On this page:** [Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [The questions we are testing now](#the-questions-we-are-testing-now) · [How we run a study](#how-we-run-a-study) · [Four methods of working with dreams](#four-methods-of-working-with-dreams) · [BCI (neural interface)](#bci-neural-interface) · [Who might use the results](#who-might-use-the-results) · [What we have published and what we are working on](#what-we-have-published-and-what-we-are-working-on) · [Projects and their stages](#projects-and-their-stages) · [Where to read about it](#where-to-read-about-it) · [What research gives other projects and what it takes](#what-research-gives-other-projects-and-what-it-takes) · [Patent applications](#patent-applications) · [Where next](#where-next)
 
 ## Six areas of our scientific programme
 
@@ -61,6 +61,14 @@ The dream papers rest on methods named after their authors:
 
 The first three are described in a [2024 paper](https://www.researchgate.net/publication/378492219), the fourth in a [separate paper](https://www.researchgate.net/publication/394039715). These are first observations: the paper on matching dreams had no comparison group, and the [paper on forecasts](https://doi.org/10.33425/2690-8077.1119) gave no statistically significant result. In our experience most of the papers were accepted by journals after four or five rejections.
 
+## BCI (neural interface)
+
+A BCI, a brain-computer interface, also called a neural interface, is a device that records signals of the brain and passes them to a computer. Most often these are sensors on the head: they pick up faint electrical activity, and a program looks for repeating patterns in it.
+
+In October 2025 we released [a technological review of BCI systems and neural interfaces](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/bci-systems-and-neural-interfaces-review.md): 184 pages in Russian on devices of other makers. It contains no experiments of ours. We need the review as a map: what serial devices can already do, what signals they give and what of this can be relied on.
+
+[ASRP.drift](../PRODUCT_DRIFT.md) stands closest to it. Its question: can one measure how well a team is tuned to one another, and is this linked to how it does a shared task. The review includes another maker's application for group feedback; for us it is a reference point, not a result. To answer the question a separate experiment is needed: record the breathing and brain signals of a team and compare them with the result of a shared task. We have not run such an experiment yet, and ASRP.drift has no device of its own. The hypothesis that a state can be passed from one person to another is a separate and more distant question; the review does not test it.
+
 ## Who might use the results
 
 Each direction has people who would need the answer. Everything below holds only if the hypothesis is confirmed.
@@ -87,6 +95,21 @@ In the [2024 paper on forecasting](https://doi.org/10.33425/2690-8077.1119) we s
 - **What did not hold up.** When a hypothesis fails, [we write about that too](../RESEARCH_AND_IP.md#asrp-publishes-what-did-not-work), and the search goes on.
 
 ## Projects and their stages
+
+In the [Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.md) we have 14 studies in eight families. Five repositories are open, nine are still closed and unpublished. 11 publications are linked to the studies. Every study has a passport in the hub: what the work is, what stage it is at and what results it has. All 14 are below; each link leads to the passport.
+
+- **The hyperbolic field, six studies.** [Blood plasma](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md): open, data available. [Yeast](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md): open, data available. [Plants](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md): open, the full experiment is planned, first observations exist. [The DAAT crystal](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md): closed, unpublished. [Emitter programs](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-emitter-programs.md): closed, planned. [The theoretical basis](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-platform.md): closed, planned. On our pages: [FBHFS](../PRODUCT_FBHFS.md) and [the DAAT crystal](../PRODUCT_DAAT_CRYSTAL.md).
+- **Unidentified phenomena.** [UAP reverse engineering](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md): open, the results are descriptive. Our page: [the UAP study](../PRODUCT_UAP_STUDY.md).
+- **Quantum sensors.** [QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/qtdsa.md): open; a description of the idea is published, there are no measurement series.
+- **Art and consciousness.** [ASRP.art](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md): closed, unpublished. Our page: [ASRP.art](../PRODUCT_ART.md).
+- **GMS and GFS, two studies.** [The forecasting system GFS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.md) and [the mental system GMS](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.md): closed, planned. Our pages: [GFS](../PRODUCT_GFS.md) and [GMS](../PRODUCT_GMS.md).
+- **Breathing.** [Inspira-X](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.md): closed, planned. Our page: [Inspira-X](../PRODUCT_INSPIRA_X.md).
+- **Dreams.** [The dream study](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.md): closed, planned; the journal papers on dreams are linked to it.
+- **Neurointegration.** [ASRP.drift](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.md): closed, planned; the BCI review is linked to it. Our page: [ASRP.drift](../PRODUCT_DRIFT.md).
+
+The words "closed" and "planned" mean one thing here: the repository is not open yet or the experiment has not been run yet. They say nothing about a result.
+
+The four projects below have a page of their own in this repository. Two of them, the biophotonic system and EcoMonitor, are not among the 14 studies: the first is so far described only in a patent application, the second is a product in development.
 
 <a href="../PRODUCT_FBHFS.md"><img align="left" width="84" src="../assets/sections/tile-fbhfs.svg" alt="FBHFS, the hyperbolic field system"></a>
 **[FBHFS, the hyperbolic field system](../PRODUCT_FBHFS.md)** · planned<br>

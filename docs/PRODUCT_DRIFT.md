@@ -71,6 +71,8 @@ All these links are planned. The [GMS map](PRODUCT_LINES.md#the-map-of-the-globa
 
 <img align="left" width="64" src="assets/sections/in-drop-gms.svg" alt=""> **Paper on stress**, September 2024, [DOI 10.58372/2835-6276.1206](https://doi.org/10.58372/2835-6276.1206): 25 people. The authors report calmer indicators; no comparison group is described.<br clear="left">
 
+<img align="left" width="64" src="assets/sections/in-page-gms.svg" alt=""> **The review of BCI (neural interfaces)**, October 2025, [its page in the Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/bci-systems-and-neural-interfaces-review.md): 184 pages on devices of other makers. It contains no experiments of ours; it is a map of the devices and signals that already exist.<br clear="left">
+
 <img align="left" width="64" src="assets/sections/in-seal-gms.svg" alt=""> **Patent application**<br>KZ 2026/0347.1: filed, not granted.<br clear="left">
 
 These works describe methods. They do not show that a team performs better.

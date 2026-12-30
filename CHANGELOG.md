@@ -6,6 +6,8 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- The research section has a block “BCI (neural interface)” with the 2025 review and its link to ASRP.drift, and a list of all
+  14 studies of the Research Hub in eight families, each with a link to its passport and its stage.
 - The pages speak in the team's voice: “our own data”, “we state” in place of “stated by the project”, “the project states”.
   Dates, sources and the notes that nothing was independently verified are kept. Every changed sentence of the earlier pages is
   recorded in the list of text changes. The archive page Q2 2026 is left as it was.
