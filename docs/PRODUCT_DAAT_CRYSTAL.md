@@ -23,7 +23,7 @@
 
 The DAAT crystal is a disc of copper sulphate, grown by ASRP and sold as an object of art. The series has 32 pieces, each with its own number. The list price is USD 3,500. No effect on thinking or health is claimed.
 
-Behind the crystal stands a research question: does a substance remember the conditions in which it was grown, and can a person notice this? There is no answer yet.
+Behind the crystal stands a research question: does a person's physiological response to a crystal grown next to the field emitter differ from the response to the same kind of crystal grown without the field? No such comparison has been made yet, and there is no answer.
 
 ## What question it asks
 
@@ -37,7 +37,7 @@ Today's design continues these thoughts; this is how the founders explain it. Ac
 
 ## How it is to be tested
 
-In spring 2026 the founders described the crystal as part of a set of instruments: "crystal + Inspira-X neurobreathing + neurointerface + ASRP.drift AI". There is no published protocol yet. The proposed experiment is this:
+The April 2026 concept of ASRP describes the crystal as part of a set of instruments: "crystal + Inspira-X neurobreathing + neurointerface + ASRP.drift AI". There is no published protocol yet. The proposed experiment is this:
 
 - a person does a task on memory and attention with the DAAT crystal and with its double, without knowing which of the two is in front of them. In April the plan was simpler, tests before and after, but the second time a person will do better simply because they know the task;
 - [Inspira-X](PRODUCT_INSPIRA_X.md) records the breathing and the heart, the neurointerface records brain signals, and a sensor records the electrical response of the skin;

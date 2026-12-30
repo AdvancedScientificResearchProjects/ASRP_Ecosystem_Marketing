@@ -6,6 +6,13 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- “Research and patents”: instead of the general scheme “learns, repeats, opens, publishes”, the block “How we test hypotheses
+  and publish results” gives the actual road of three studies by their documents: yeast (the dates of the repository records),
+  blood plasma (what was registered and what was measured), GMS and GFS (the preprint and the article). The April 2026 text is
+  called the concept of ASRP.
+- DAAT crystal: the question “does a thing remember how it was grown” is replaced by the research one, whether growth
+  conditions change a person's physiological response (the section “Art, devices, objects”, the cover and the opening of the
+  crystal page, “ASRP in five minutes”). The old anchor is kept.
 - Contents of the six long sections: one line of direct links, “Straight to”, and the full list folded under “Contents of the
   section”. The anchors are unchanged; picture descriptions are still not folded.
 - “Research and patents”: the block “The questions we are testing now” is removed as a repeat of the list of studies; the 14

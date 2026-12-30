@@ -2725,8 +2725,8 @@
     "next": "PRODUCT_INSPIRA_X",
     "ru": {
      "head": [
-      "Помнит ли кристалл",
-      "поле, в котором рос?"
+      "Влияют ли условия роста",
+      "на отклик человека?"
      ],
      "sub": "32 номерных кристалла и план проверки",
      "desc": "Диск из синих кристаллов медного купороса на подставке. На бирке стоит его номер в серии: 1 из 32.",
@@ -2734,8 +2734,8 @@
     },
     "en": {
      "head": [
-      "Does a crystal remember",
-      "the field it grew in?"
+      "Do growth conditions",
+      "change our response?"
      ],
      "sub": "32 numbered crystals and a plan to test",
      "desc": "A disc of blue copper sulphate crystals on a stand. The tag shows its number in the series: 1 of 32.",
