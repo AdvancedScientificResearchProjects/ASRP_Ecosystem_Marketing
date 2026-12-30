@@ -6,6 +6,9 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- The opening of the research section and its questions are written for a colleague from a neighbouring discipline: no everyday
+  illustrations, testable wordings. The headings of the blocks with limits name their subject: “The limits of the model”,
+  “How we describe the goods”, “GFS today: what is built and where the limits are”.
 - The blocks “How to say it outside” on five pages are rewritten as answers to a reader in the first person: “What the experts
   check”, “What the wheel does not show”, “What GFS can do today and what we do not promise” and others. Every limit is kept,
   and the earlier anchors still work. The same is done on the pages of the contours and the goods.

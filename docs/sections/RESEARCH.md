@@ -4,7 +4,7 @@
 
 # Research and patents
 
-Research stands at the centre of ASRP. Our mission is to integrate scattered disciplines into a unified picture of the evolution of consciousness, matter and the Universe. For this we develop technologies, models and systems that expand the limits of human perception. That limit is easy to notice: we do not see a magnetic field, we do not hear ultrasound, and by noon we can no longer retell a vivid dream. A device, a model or a way of recording moves it further.
+Research stands at the centre of ASRP. We conduct interdisciplinary research and develop technologies, models and systems that expand the limits of human perception. Our mission is to integrate scattered disciplines into a unified paradigm of the evolution of consciousness, matter, and the Universe. On this page: the six areas of the programme, the questions we are testing now, the published results and their limits.
 
 **Straight to the point:** [all 14 studies](#projects-and-their-stages) · [open data](#where-to-read-about-it) · [publications](../../whitepaper/README.md) · [patent applications](#patent-applications)
 
@@ -18,7 +18,7 @@ Research stands at the centre of ASRP. Our mission is to integrate scattered dis
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-program-mobile.en.svg"><img src="../assets/sections/story-program.en.svg" width="100%" alt="Six areas of the programme: field theory and cosmology, consciousness and interfaces, artificial intelligence and machines, living systems, engineering, energy and quantum technologies"></picture>
 
-We bring six areas together, and our programme is wider than today's experiments. One question often needs several disciplines: for ASRP.drift, for example, we need neuroscience, sensors and methods of signal analysis. Below, each area starts with a question in plain words, followed by its topics.
+The programme brings six areas together and is wider than today's experiments. One question often needs several disciplines: for ASRP.drift these are neuroscience, sensors and methods of signal analysis. For each area below we name its leading question and its topics.
 
 - **Fundamental Science and Field Theory.** How is the geometry of space and time linked to the properties of matter? Topics: quantum gravity, supersymmetry and multiverse theories; hyperbolic fields and the geometry of curved spacetime; post-nonclassical epistemology, a view of science that takes the observer into account; cosmology and the structure of matter in pre-conscious layers (the authors' term).
 - **Consciousness Technologies and Cognitive Interfaces.** What can be learnt about a person's experience from the signals of the brain and body? Topics: neuroscience, BCI and neural interfaces, that is, a link between the brain and a computer; cognitive architectures and educational metasystems; consciousness, memory, informational fields; languages of reality, symbolic and metaphysical interfaces (the authors' terms).
@@ -31,14 +31,14 @@ This is a programme: the range of questions we want to work on. It is not a list
 
 ## The questions we are testing now
 
-The subjects differ, but the approach is one: take what people notice and cannot yet explain, and test it.
+The subjects differ, the approach is shared: to put a testable question to a phenomenon that has no accepted explanation yet.
 
-- **Mind and dreams.** Can people learn to steer a dream, share one dream between two, record a person's state and pass it to another? [This is where GMS began](../PRODUCT_GMS.md).
-- **Dreams and events.** Do the dreams of many people hold hints of the future? [GFS](../PRODUCT_GFS.md) is meant to test this.
-- **The hyperbolic field.** Can a field of an unusual shape speed up or slow down processes in living tissue? This is the question of [FBHFS](../PRODUCT_FBHFS.md).
-- **Unexplained phenomena.** What can be learnt about a strange object by putting reports, images, archives and laboratory data together? That is how our [UAP study](../PRODUCT_UAP_STUDY.md) works.
+- **Mind and dreams.** Can lucid dreaming be taught? Does the content of dreams agree among people of one group? Can a person's state be recorded and passed to another? [This is where GMS began](../PRODUCT_GMS.md).
+- **Dreams and events.** Do the dream records of many people carry information about future events beyond chance coincidence? [GFS](../PRODUCT_GFS.md) is meant to test this.
+- **The hyperbolic field.** Does a field of a given geometry change the rate of processes in living tissue? This is the question of [FBHFS](../PRODUCT_FBHFS.md).
+- **Unexplained phenomena.** What does a joint analysis of testimony, images, archives and laboratory data about one observation give? That is how our [UAP study](../PRODUCT_UAP_STUDY.md) works.
 
-All of these are hypotheses. A "no" is a result here too.
+All of these are hypotheses, and a negative answer is as much a result for us.
 
 ## How we run a study
 

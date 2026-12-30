@@ -13,7 +13,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-lines-mobile.en.svg"><img src="assets/sections/facts-product-lines.en.svg" width="100%" alt="In short. 8 contours: the founder&#x27;s model; 6 roads: for one person; A diploma: after any course (running); 80%: to the author (built)"></picture>
 
-**On this page:** [How to read the figures](#how-to-read-the-figures) · [Part 1. The eight contours](#part-1-the-eight-contours) · [Part 2. One person's road](#part-2-one-persons-road) · [The map of the Global Mental System](#the-map-of-the-global-mental-system) · [All contours in one table](#all-contours-in-one-table) · [What the contours do not promise](#what-the-contours-do-not-promise) · [Where next](#where-next)
+**On this page:** [How to read the figures](#how-to-read-the-figures) · [Part 1. The eight contours](#part-1-the-eight-contours) · [Part 2. One person's road](#part-2-one-persons-road) · [The map of the Global Mental System](#the-map-of-the-global-mental-system) · [All contours in one table](#all-contours-in-one-table) · [The limits of the model](#the-limits-of-the-model) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -727,7 +727,7 @@ The table lists the steps of each contour by stage. The full list of what is mis
 All figures and lists on this page come from one file: [`docs/data/product_lines.json`](data/product_lines.json).
 
 <a name="how-to-say-it-outside-asrp"></a>
-## What the contours do not promise
+## The limits of the model
 
 - The contours are the founder's design with today's stage of each step; they are not an income report.
 - Passing a course gives accreditation and a diploma. We do not promise a course buyer a role: the certified operator's role opens when the crystal programme starts.

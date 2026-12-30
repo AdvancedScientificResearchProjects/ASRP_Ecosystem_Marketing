@@ -15,7 +15,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-goods-and-crowdfunding-mobile.en.svg"><img src="assets/sections/facts-goods-and-crowdfunding.en.svg" width="100%" alt="In short. DAAT crystal: campaign prepared (in development); Inspira-X: a working unit exists (in development); Tarot cards: study cards are ready (in development); 138 files: of audio programs (in development)"></picture>
 
-**On this page:** [Where goods sit among the ways of earning](#where-goods-sit-among-the-ways-of-earning) · [Goods catalogue](#goods-catalogue) · [2027 launch calendar](#2027-launch-calendar) · [What each product grows from](#what-each-product-grows-from) · [Orders the owner reports](#orders-the-owner-reports) · [Crowdfunding: the launch route](#crowdfunding-the-launch-route) · [How a product page connects to payment](#how-a-product-page-connects-to-payment) · [From a banner to a product](#from-a-banner-to-a-product) · [Kapusta, the internal currency](#kapusta-the-internal-currency) · [What we say about each product and what we do not promise](#what-we-say-about-each-product-and-what-we-do-not-promise) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
+**On this page:** [Where goods sit among the ways of earning](#where-goods-sit-among-the-ways-of-earning) · [Goods catalogue](#goods-catalogue) · [2027 launch calendar](#2027-launch-calendar) · [What each product grows from](#what-each-product-grows-from) · [Orders the owner reports](#orders-the-owner-reports) · [Crowdfunding: the launch route](#crowdfunding-the-launch-route) · [How a product page connects to payment](#how-a-product-page-connects-to-payment) · [From a banner to a product](#from-a-banner-to-a-product) · [Kapusta, the internal currency](#kapusta-the-internal-currency) · [How we describe the goods](#how-we-describe-the-goods) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -150,7 +150,7 @@ A reader of an article on sleep could see a banner for the dream diary, and a st
 [Kapusta](PRODUCT_KAPUSTA.md) is a user balance inside the ecosystem: a bot reward adds to it, and it can be spent on dream interpretation and comic generation. Spending it on subscriptions is in development. No token has been issued.
 
 <a name="what-may-be-said-about-each-product"></a>
-## What we say about each product and what we do not promise
+## How we describe the goods
 
 This is how we describe the goods on every campaign page, shop card and banner.
 
