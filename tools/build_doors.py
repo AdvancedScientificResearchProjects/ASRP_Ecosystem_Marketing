@@ -39,22 +39,22 @@ def low(pg):
 # ---------- pictures: drawn into a temporary folder; only changed ones reach docs/assets/sections
 def opening(n, d, t, col, X):
     a, b = t["head"]; s = getattr(inner_art, "sc_" + d["scene"])(col); ti = html.escape(f"{a} {b} {t['sub']}"); m = max(wid(a, 34), wid(b, 34)); fs, fm = min(34, 34 * 322 / m), min(27, 27 * 316 / wid(max(a, b, key=len), 27)); su = min(20, 20 * 322 / wid(t["sub"], 20))
-    save(f"{n}.{X}", 766, 262, ti, stars(766, 150, 46, n) + f"<g transform='translate(356 14)'>{s}</g>" + T(32, 74, a, round(fs, 1), w=700) + T(32, 114, b, round(fs, 1), w=700) + T(32, 158, t["sub"], round(su, 1), "#dbe4f7"), col=col)
-    save(f"{n}-mobile.{X}", 358, 318, ti, stars(358, 200, 36, n) + f"<g transform='translate(14 114) scale(.85)'>{s}</g>" + T(20, 42, a, round(fm, 1), w=700) + T(20, 74, b, round(fm, 1), w=700) + T(20, 104, t["sub"], round(min(18, 18 * 318 / (HV.getlength(t["sub"]) / 140 * 18)), 1), "#dbe4f7"), col=col)
+    save(f"{n}.{X}", 766, 262, ti, stars(766, 150, 46, n) + f"<g transform='translate(356 14)'>{s}</g>" + T(32, 74, a, round(fs, 1), w=700) + T(32, 114, b, round(fs, 1), w=700) + T(32, 158, t["sub"], round(su, 1), "#e8eef8"), col=col)
+    save(f"{n}-mobile.{X}", 358, 318, ti, stars(358, 200, 36, n) + f"<g transform='translate(14 114) scale(.85)'>{s}</g>" + T(20, 42, a, round(fm, 1), w=700) + T(20, 74, b, round(fm, 1), w=700) + T(20, 104, t["sub"], round(min(18, 18 * 318 / (HV.getlength(t["sub"]) / 140 * 18)), 1), "#e8eef8"), col=col)
 def strip(n, st, col, X, label="", arrows=False, cols=None):
     """Row of signs with two lines each; st: (icon, stage or None, word, line)."""
     wi = 766; w = wi / len(st); t = 26 if label else 0; H = t + (166 if any(x[1] for x in st) else 138); g = stars(wi, H, 26, n) + (T(24, 28, label, 17, col, 700) if label else ""); al = html.escape("; ".join(f"{x[2]}: {x[3]}" for x in st))
     for j, x in enumerate(st):
         cx = w * (j + .5); c = cols[j] if cols else col; f1 = min(17, 17 * (w - 8) / wid(x[2], 17)); f2 = min(15, 15 * (w - 6) / wid(x[3], 15)); assert f2 > 13 and f1 > 13, x
         if arrows and j: g += f"<path d='M{cx-w+36:.0f} {t+46}H{cx-42:.0f}' stroke='{col}' stroke-width='2.5' stroke-dasharray='1 6' stroke-linecap='round'/><path d='M{cx-46:.0f} {t+40}l6 6-6 6' fill='none' stroke='{col}' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/>"
-        g += f"<circle cx='{cx:.0f}' cy='{t+46}' r='30' fill='#141b4a' stroke='{c}' stroke-width='2'/>" + li(x[0], cx, t + 46, 35, "#fff", 2.2) + T(round(cx), t + 98, esc(x[2]), round(f1, 1), w=700, a="middle") + T(round(cx), t + 119, esc(x[3]), round(f2, 1), SUB, a="middle")
+        g += f"<circle cx='{cx:.0f}' cy='{t+46}' r='30' fill='#121e34' stroke='{c}' stroke-width='2'/>" + li(x[0], cx, t + 46, 35, "#fff", 2.2) + T(round(cx), t + 98, esc(x[2]), round(f1, 1), w=700, a="middle") + T(round(cx), t + 119, esc(x[3]), round(f2, 1), SUB, a="middle")
         if x[1]: pw = pill(0, 0, x[1], k=.93)[1]; g += pill(round(cx - pw / 2), t + 131, x[1], k=.93)[0]
     save(f"{n}.{X}", wi, H, al, g, col=col, glow=(.5, 0))
     rh = 66; H = t + rh * len(st) + 16; g = stars(358, H, 26, n) + (T(18, 28, label, 17, col, 700) if label else "")
     for j, x in enumerate(st):
         cy = t + 8 + rh * (j + .5); c = cols[j] if cols else col
         if arrows and j: g += f"<path d='M42 {cy-rh+26:.0f}V{cy-26:.0f}' stroke='{col}' stroke-width='2.5' stroke-dasharray='1 6' stroke-linecap='round'/>"
-        g += f"<circle cx='42' cy='{cy:.0f}' r='24' fill='#141b4a' stroke='{c}' stroke-width='2'/>" + li(x[0], 42, cy, 28, "#fff", 2) + T(80, cy - 4, esc(x[2]), round(min(17, 17 * ((344 - pill(0, 0, x[1], k=.93)[1] - 88) if x[1] else 264) / wid(x[2], 17)), 1), w=700) + T(80, cy + 17, esc(x[3]), 15, SUB)
+        g += f"<circle cx='42' cy='{cy:.0f}' r='24' fill='#121e34' stroke='{c}' stroke-width='2'/>" + li(x[0], 42, cy, 28, "#fff", 2) + T(80, cy - 4, esc(x[2]), round(min(17, 17 * ((344 - pill(0, 0, x[1], k=.93)[1] - 88) if x[1] else 264) / wid(x[2], 17)), 1), w=700) + T(80, cy + 17, esc(x[3]), 15, SUB)
         if x[1]: pw = pill(0, 0, x[1], k=.93)[1]; g += pill(round(344 - pw), cy - 24, x[1], k=.93)[0]
     save(f"{n}-mobile.{X}", 358, H, al, g, col=col, glow=(.1, .3))
 def go(n, t, ic, col, X):
@@ -64,7 +64,7 @@ def go(n, t, ic, col, X):
     ls = wrap(t, 20, 206); save(f"{n}-mobile.{X}", 358, 104, t, stars(358, 104, 20, n) + icon(ic, 48, 52, 44, col, 62) + T(94, 62 - 12 * len(ls), W[X]["go"], 15, SUB) + "".join(T(94, 88 - 12 * len(ls) + 24 * j, x, 20, w=700) for j, x in enumerate(ls)) + ar(316, 52), col=col, glow=(.1, .5))
 def badge(n, word, X):
     g, w = pill(1, 1, WORDS[X][word], word, .92); w += 2
-    (A.OUT / f"{n}.svg").write_text(f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {w:.0f} 26' width='{w:.0f}' height='26' role='img'><title>{word}</title><rect x='1' y='1' width='{w-2:.0f}' height='24' rx='12' fill='#0d1638'/>{g}</svg>\n", encoding="utf-8")
+    (A.OUT / f"{n}.svg").write_text(f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {w:.0f} 26' width='{w:.0f}' height='26' role='img'><title>{word}</title><rect x='1' y='1' width='{w-2:.0f}' height='24' rx='12' fill='#0b1220'/>{g}</svg>\n", encoding="utf-8")
 def sign(n):
     """in-<icon>-<door or "proof">[-<height>]: the sign of a row; the height is a transparent foot that keeps a long text beside it."""
     _, ic, tag, *h = n.split("-"); tile(n, ic if ic in IC else "~" + ic, PROOF[ic] if tag == "proof" else P[tag]["col"])

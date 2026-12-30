@@ -48,7 +48,7 @@ One road with six stations; it starts at the observatory 'ASRP study' (works) an
 
 </details>
 
-Today money comes in at one place of this flow: at the school, for courses. According to the owner, courses have already been paid for through the ecosystem payment; this is not verified. The other stations are partly built or still planned, and the picture shows this by the stage of each link. All sources and inflows are gathered below, in the money wheel.
+Today sales are open at one place of this road: at the school, where a course can be bought. According to the owner, courses have already been paid for through the ecosystem payment; this is not verified. The other stations are partly built or still planned, and the picture shows this by the stage of each link. All sources and inflows are gathered below, in the money wheel.
 
 ## The path of a sale: the money wheel
 

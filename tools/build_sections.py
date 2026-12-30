@@ -12,23 +12,23 @@ SEC = ROOT / "docs/sections"; DATE = "2026-12-30"
 def openings(k, d, lang):
     A.LANG[0] = lang; i = lang == "en"; a, b = d["head"][i]; sub = d["sub"][i]; col = d["col"]; ti = f"{a} {b} {sub}"
     if k == "gms":
-        bub = lambda B: "".join(f"<circle cx='{x}' cy='{y}' r='{r}' fill='#141b4a' fill-opacity='.92' stroke='{c}' stroke-width='2'/>" + (li(ic, x, y, r * 1.1, "#fff", 2.2) if ic in A.G else glyph(ic, x, y, r * 1.1, "#fff")[0]) for x, y, r, ic, c in B)
-        big_b = ((716, 104, 21, "brush", "#f472b6"), (738, 160, 17, "star", "#fbbf24"), (676, 138, 19, "wave", "#67e8f9"), (404, 208, 21, "chart", "#34d399"), (466, 194, 19, "bulb", "#a78bfa"))
-        small_b = ((300, 138, 19, "brush", "#f472b6"), (334, 184, 16, "star", "#fbbf24"), (290, 186, 17, "wave", "#67e8f9"), (40, 246, 19, "chart", "#34d399"), (96, 240, 17, "bulb", "#a78bfa"))
-        big = stars(766, 190, 60, 3) + moon(700, 48, 17) + city(0, 766, 262, 30, 74, 5) + whale(392, 26, 1.3) + "<rect x='0' y='246' width='766' height='18' fill='#1a1445'/>" + sleeper(548, 174) + bub(big_b)
-        small = stars(358, 210, 40, 3) + city(0, 358, 300, 24, 62, 5) + whale(28, 116, 1.02) + "<rect x='0' y='284' width='358' height='16' fill='#1a1445'/>" + sleeper(168, 212) + bub(small_b); hm = 300
+        bub = lambda B: "".join(f"<circle cx='{x}' cy='{y}' r='{r}' fill='#121e34' fill-opacity='.92' stroke='{c}' stroke-width='2'/>" + (li(ic, x, y, r * 1.1, "#fff", 2.2) if ic in A.G else glyph(ic, x, y, r * 1.1, "#fff")[0]) for x, y, r, ic, c in B)
+        big_b = ((716, 104, 21, "brush", "#f472b6"), (738, 160, 17, "star", "#fbbf24"), (676, 138, 19, "wave", "#38bdf8"), (404, 208, 21, "chart", "#34d399"), (466, 194, 19, "bulb", "#818cf8"))
+        small_b = ((300, 138, 19, "brush", "#f472b6"), (334, 184, 16, "star", "#fbbf24"), (290, 186, 17, "wave", "#38bdf8"), (40, 246, 19, "chart", "#34d399"), (96, 240, 17, "bulb", "#818cf8"))
+        big = stars(766, 190, 60, 3) + moon(700, 48, 17) + city(0, 766, 262, 30, 74, 5) + whale(392, 26, 1.3) + "<rect x='0' y='246' width='766' height='18' fill='#121e34'/>" + sleeper(548, 174) + bub(big_b)
+        small = stars(358, 210, 40, 3) + city(0, 358, 300, 24, 62, 5) + whale(28, 116, 1.02) + "<rect x='0' y='284' width='358' height='16' fill='#121e34'/>" + sleeper(168, 212) + bub(small_b); hm = 300
     else:
         s = getattr(A, "sc_" + k)(col); big = stars(766, 150, 46, k) + f"<g transform='translate(356 14)'>{s}</g>"; hm = 318
         small = stars(358, 200, 36, k) + f"<g transform='translate(14 114) scale(.85)'>{s}</g>"
     fs = min(34, 34 * 322 / (max(HV.getlength(a), HV.getlength(b)) / 140 * 34 * 1.09)); fm = min(27, 27 * 316 / (max(HV.getlength(a), HV.getlength(b)) / 140 * 27 * 1.09))
-    save(f"open-{k}.{lang}", 766, 262, ti, big + T(32, 74, a, round(fs, 1), w=700) + T(32, 114, b, round(fs, 1), w=700) + T(32, 158, sub, 20, "#dbe4f7"), col=col)
-    save(f"open-{k}-mobile.{lang}", 358, hm, ti, small + T(20, 42, a, round(fm, 1), w=700) + T(20, 74, b, round(fm, 1), w=700) + T(20, 104, sub, round(min(18, 18 * 318 / (HV.getlength(sub) / 140 * 18)), 1), "#dbe4f7"), col=col)
+    save(f"open-{k}.{lang}", 766, 262, ti, big + T(32, 74, a, round(fs, 1), w=700) + T(32, 114, b, round(fs, 1), w=700) + T(32, 158, sub, 20, "#e8eef8"), col=col)
+    save(f"open-{k}-mobile.{lang}", 358, hm, ti, small + T(20, 42, a, round(fm, 1), w=700) + T(20, 74, b, round(fm, 1), w=700) + T(20, 104, sub, round(min(18, 18 * 318 / (HV.getlength(sub) / 140 * 18)), 1), "#e8eef8"), col=col)
 
 def fan(it, col, lang):
     """One study, several possible results: a question and a study on the left, the results fan out on the right."""
     _, name, d, st = it; A.LANG[0] = lang; i = lang == "en"; tx = lambda x: x[2 if i else 1]; q, f, *res = st; n = len(res)
     dot = f"fill='none' stroke='{col}' stroke-width='2.5' stroke-dasharray='1 6' stroke-linecap='round'"
-    node = lambda x, y, r, ic: f"<circle cx='{x}' cy='{y}' r='{r}' fill='#141b4a' stroke='{col}' stroke-width='2'/>" + li(ic, x, y, r * 1.15, "#fff", 2.2)
+    node = lambda x, y, r, ic: f"<circle cx='{x}' cy='{y}' r='{r}' fill='#121e34' stroke='{col}' stroke-width='2'/>" + li(ic, x, y, r * 1.15, "#fff", 2.2)
     H = 56 * n + 24; m = H / 2 - 14; g = stars(766, H, 30, name) + f"<path d='M124 {m}H206' {dot}/>"
     for j, x in enumerate(res):
         y = 40 + 56 * j; g += f"<path d='M284 {m}C350 {m} 340 {y} 404 {y}' {dot}/>" + node(434, y, 23, x[0]) + T(470, y - 3, tx(x)[0], 17, w=700) + T(470, y + 17, tx(x)[1], 15, SUB)
@@ -44,7 +44,7 @@ def road(it, col, lang):
     """Several entrances on the left meet in one point; a column of steps goes on from there."""
     _, name, d, (ins, hub, outs) = it; A.LANG[0] = lang; i = lang == "en"; tx = lambda x: x[2 if i else 1]
     dot = f"fill='none' stroke='{col}' stroke-width='2.5' stroke-dasharray='1 6' stroke-linecap='round'"
-    node = lambda x, y, r, ic, c="#141b4a": f"<circle cx='{x}' cy='{y}' r='{r}' fill='{c}' stroke='{col}' stroke-width='2'/>" + li(ic, x, y, r * 1.15, "#fff", 2.2)
+    node = lambda x, y, r, ic, c="#121e34": f"<circle cx='{x}' cy='{y}' r='{r}' fill='{c}' stroke='{col}' stroke-width='2'/>" + li(ic, x, y, r * 1.15, "#fff", 2.2)
     two = lambda x, y, t: T(x, y - 3, t[0], 16.5, w=700) + T(x, y + 16, t[1], 14.5, SUB)
     H = 58 * max(len(ins), len(outs)) + 20; m = H / 2 - 12; g = stars(766, H, 34, name)
     for n, x in enumerate(ins):
@@ -63,7 +63,7 @@ def links(it, col, lang):
     """What a section takes from other projects (left) and what it gives them (right). A solid line works today, a dotted one is being built or planned."""
     _, name, d, (ins, hub, outs) = it; A.LANG[0] = lang; i = lang == "en"; tx = lambda x: x[2 if i else 1]
     ln = lambda st: f"fill='none' stroke='{'#34d399' if st else col}' stroke-width='2.5' stroke-linecap='round'" + ("" if st else " stroke-dasharray='1 6'")
-    node = lambda x, y, r, ic, c="#141b4a", st=0: f"<circle cx='{x}' cy='{y}' r='{r}' fill='{c}' stroke='{'#34d399' if st else col}' stroke-width='2'/>" + li(ic, x, y, r * 1.15, "#fff", 2.2)
+    node = lambda x, y, r, ic, c="#121e34", st=0: f"<circle cx='{x}' cy='{y}' r='{r}' fill='{c}' stroke='{'#34d399' if st else col}' stroke-width='2'/>" + li(ic, x, y, r * 1.15, "#fff", 2.2)
     two = lambda x, y, t: T(x, y - 3, t[0], 16.5, w=700) + T(x, y + 16, t[1], 14.5, SUB)
     cap = (("Получает", "Отдаёт"), ("Takes", "Gives"))[i]; leg = (("уже работает", "строится или в планах"), ("works today", "being built or planned"))[i]
     n = max(len(ins), len(outs)); H = 58 * n + 96; m = 44 + 58 * n / 2; g = stars(766, H, 34, name)
@@ -88,14 +88,14 @@ def story(it, col, lang):
     for j, x in enumerate(st):
         cx = w * (j + .5); l1, l2 = x[2 if i else 1]
         if linked and j: g += f"<path d='M{cx-w+38:.0f} 48H{cx-42:.0f}' stroke='{col}' stroke-width='2.5' stroke-dasharray='1 6' stroke-linecap='round'/><path d='M{cx-47:.0f} 42l6 6-6 6' fill='none' stroke='{col}' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/>"
-        g += f"<circle cx='{cx:.0f}' cy='48' r='31' fill='#141b4a' stroke='{col}' stroke-width='2'/>" + li(x[0], cx, 48, 36, "#fff", 2.2) + T(round(cx), 101, l1, 17, w=700, a="middle") + T(round(cx), 122, l2, 15, SUB, a="middle")
+        g += f"<circle cx='{cx:.0f}' cy='48' r='31' fill='#121e34' stroke='{col}' stroke-width='2'/>" + li(x[0], cx, 48, 36, "#fff", 2.2) + T(round(cx), 101, l1, 17, w=700, a="middle") + T(round(cx), 122, l2, 15, SUB, a="middle")
         if x[3]: pw = pill(0, 0, x[3], k=.93)[1]; g += pill(round(cx - pw / 2), 134, x[3], k=.93)[0]
     save(f"story-{name}.{lang}", W, H, d[i], g, col=col, glow=(.5, 0))
     rh = 66; hh = rh * n + 16; g = stars(358, hh, 26, name)
     for j, x in enumerate(st):
         cy = 8 + rh * (j + .5); l1, l2 = x[2 if i else 1]
         if linked and j: g += f"<path d='M42 {cy-rh+26:.0f}V{cy-26:.0f}' stroke='{col}' stroke-width='2.5' stroke-dasharray='1 6' stroke-linecap='round'/>"
-        g += f"<circle cx='42' cy='{cy:.0f}' r='24' fill='#141b4a' stroke='{col}' stroke-width='2'/>" + li(x[0], 42, cy, 28, "#fff", 2) + T(80, cy - 4, l1, 17, w=700) + T(80, cy + 17, l2, 15, SUB)
+        g += f"<circle cx='42' cy='{cy:.0f}' r='24' fill='#121e34' stroke='{col}' stroke-width='2'/>" + li(x[0], 42, cy, 28, "#fff", 2) + T(80, cy - 4, l1, 17, w=700) + T(80, cy + 17, l2, 15, SUB)
         if x[3]: pw = pill(0, 0, x[3], k=.93)[1]; g += pill(round(344 - pw), cy - 24, x[3], k=.93)[0]
     save(f"story-{name}-mobile.{lang}", 358, hh, d[i], g, col=col, glow=(.1, .3))
 
@@ -108,7 +108,7 @@ def steps(lang):
     A.LANG[0] = lang; i = lang == "en"
     for k, (n, pic, t, a, b, ps) in enumerate(S):
         t, a, b = t[i], a[i], b[i]; ps = [(s, x and x[i]) for s, x in ps]
-        ln = lambda x, y, r, h: f"<path d='M{x} {0 if k else y}V{y if k == 4 else h}' stroke='{V}' stroke-width='2.5' stroke-dasharray='1 6' stroke-linecap='round'/><circle cx='{x}' cy='{y}' r='{r}' fill='#2a1f66' stroke='{V}' stroke-width='2'/>" + T(x, y + r*.36, k + 1, r, w=700, a="middle")
+        ln = lambda x, y, r, h: f"<path d='M{x} {0 if k else y}V{y if k == 4 else h}' stroke='{V}' stroke-width='2.5' stroke-dasharray='1 6' stroke-linecap='round'/><circle cx='{x}' cy='{y}' r='{r}' fill='#18284a' stroke='{V}' stroke-width='2'/>" + T(x, y + r*.36, k + 1, r, w=700, a="middle")
         def pl(x, y, q):
             g = ""
             for s, z in ps: r, w = pill(x, y, s, z, q); g += r; x += w + 7

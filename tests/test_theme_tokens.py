@@ -4,10 +4,18 @@
       tools/svgkit.py (T1 = verified, T2 = blocked, both at 45 % on bg), white or black; case is ignored, opacity is
       free (fill-opacity, stroke-opacity, opacity) and so are none / url(#...) / currentColor
   T2  fonts: every font-family (attribute or CSS) is the theme's sans or mono stack
+  T3  canvas of the drawn pictures: no earlier base colour in docs/assets/cards, docs/assets/sections and the link maps;
+      the background gradient of each of them runs between theme colours
 
 The README header (docs/assets/banner) is not checked: it follows the headers of the other ASRP repositories, which have
 their own colours and font; tests/test_hub.py checks its stage colours and its font. The two pictures of the main page
 (25 and 26, tools/ecosystem_pictures.py) stand under that header, are drawn with its helpers and share its colours.
+
+The drawn pictures of the ten doors, of the sections and of the pages behind them (docs/assets/cards, docs/assets/sections,
+and the three link maps of tools/project_maps.py) stand on the same canvas as the figures: test T3 checks that their
+background, panels, borders, secondary text and stage colours are the theme's, and that none of the earlier violet base
+colours is left. A drawn scene keeps the colours of its objects, and each door keeps its own hue (shown with an icon and
+a name, never by colour alone).
 
 docs/assets/interactive (the WebGL app) and the figures shown only on docs/VALUATION*.md (not ours: their generators
 are left as their owner wrote them) are not checked.
@@ -32,6 +40,18 @@ VALUATION_ONLY = re.compile(r"^(valuation-(banchenko|bridge|crowdfunding|funding
 COLOR_ATTR = re.compile(r"\b(fill|stroke|stop-color|flood-color|lighting-color)\s*[=:]\s*['\"]?\s*([^'\";)}\s>]+(?:\([^)]*\))?)")
 HEX = re.compile(r"#[0-9a-fA-F]{3,8}\b")
 FONT_ATTR = re.compile(r"font-family\s*=\s*\"([^\"]*)\"|font-family\s*=\s*'([^']*)'|font-family\s*:\s*([^;}\"]+)")
+
+
+# base colours the drawn pictures had before they moved to the theme canvas: background, panels, borders, secondary text, stage "in development"
+EARLIER_BASE = {"#1b1547", "#0d1638", "#0a2140", "#141b4a", "#0b1430", "#0b1130", "#1a1445", "#2a1f66", "#2a1f5c", "#101a44", "#24306f", "#1e2a63",
+                "#1b2560", "#31407a", "#2a2468", "#3b2f7a", "#c7d5ee", "#e8edf7", "#dbe4f7", "#94a3c8", "#8b9cc7", "#7c8db5", "#a78bfa", "#c4b5fd",
+                "#8b7cf6", "#a99cf5", "#67e8f9"}
+DRAWN_LINKS = re.compile(r"^(all-projects|launches-2027|links-ring)(-mobile)?\.(en|ru)\.svg$")
+
+
+def markup_of(svg):
+    svg = re.sub(r"<(title|desc)\b[^>]*>.*?</\1>", "", svg, flags=re.S)
+    return re.sub(r">[^<]*<", "><", svg)
 
 
 def figures():
@@ -76,6 +96,25 @@ class ThemeTokens(unittest.TestCase):
                 if f not in FONTS:
                     bad.add("%s: %s" % (os.path.relpath(p, ASSETS), f))
         self.assertEqual(sorted(bad)[:40], [], "%d off-theme font stacks" % len(bad))
+
+    def test_drawn_pictures_stand_on_the_theme_canvas(self):
+        bad, seen = set(), 0
+        for d in ("cards", "sections", "links"):
+            for f in sorted(os.listdir(os.path.join(ASSETS, d))):
+                if not f.endswith(".svg") or (d == "links" and not DRAWN_LINKS.match(f)):
+                    continue
+                seen += 1
+                with open(os.path.join(ASSETS, d, f), encoding="utf-8") as fh:
+                    svg = markup_of(fh.read())
+                for h in HEX.findall(svg):
+                    if h.lower() in EARLIER_BASE:
+                        bad.add("%s/%s: %s" % (d, f, h))
+                for stops in re.findall(r"<linearGradient id='b'.*?</linearGradient>", svg, flags=re.S):
+                    for c in re.findall(r"stop-color='(#[0-9a-fA-F]{3,8})'", stops):
+                        if c.lower() not in ALLOWED:
+                            bad.add("%s/%s: background stop %s" % (d, f, c))
+        self.assertGreater(seen, 1000)
+        self.assertEqual(sorted(bad)[:40], [], "%d colours off the theme canvas" % len(bad))
 
     def test_checked_set_is_not_empty(self):
         self.assertGreater(len(list(figures())), 200)

@@ -6,6 +6,11 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- Every drawn picture (the ten doors of the main page, the covers and tiles of the sections and of the pages behind them, the three
+  link maps) stands on the same canvas as the diagrams: background, panels, borders, secondary text and stage colours come from the
+  shared theme `tools/theme/asrp-dark.json`, the one of the visual standard of the agent hierarchy. The stage “in development” has one
+  colour everywhere. The header of the main page and the pictures under it keep the palette of the ASRP headers.
+  `tests/test_theme_tokens.py` checks it.
 - Denis's texts that the rework had taken off or retold are back on their pages word for word; a newer statement stands beside them
   with its date. `tools/founder_text.py` checks it; every changed sentence and its reason is in [the list for the author](docs/qa/TEXT_CHANGES.ru.md).
 - The general sentence "Results are preliminary, no clinical validation exists" is removed; what is said about particular experiments stays.

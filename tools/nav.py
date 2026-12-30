@@ -41,7 +41,7 @@ def scene(k):
 def gate(k, lang):
     """Large card of a door: name on the left, its own scene on the right."""
     A.LANG[0] = lang; i = lang == "en"; t = P[k]["t"][i]; c = P[k]["col"]; s = scene(k)
-    g = f"<clipPath id='d'><path d='M{{a}} 0H{{w}}V{{h}}H{{b}}z'/></clipPath><g clip-path='url(#d)'><rect width='{{w}}' height='{{h}}' fill='#0b1130' opacity='.55'/><g transform='translate({{x}} {{y}}) scale({{k}})'>{s}</g></g><path d='M{{a}} 0L{{b}} {{h}}' stroke='{c}' stroke-opacity='.6' stroke-width='2'/>"
+    g = f"<clipPath id='d'><path d='M{{a}} 0H{{w}}V{{h}}H{{b}}z'/></clipPath><g clip-path='url(#d)'><rect width='{{w}}' height='{{h}}' fill='#0b1220' opacity='.55'/><g transform='translate({{x}} {{y}}) scale({{k}})'>{s}</g></g><path d='M{{a}} 0L{{b}} {{h}}' stroke='{c}' stroke-opacity='.6' stroke-width='2'/>"
     fs = min(30, 30 * 330 / wid(t, 30))
     save(f"gate-{k}.{lang}", 766, 150, t, stars(490, 150, 24, k) + g.format(a=506, b=470, w=766, h=150, x=500, y=9, k=.62) + icon(ICONS[k], 66, 75, 58, c, 70) + T(118, 71, t, round(fs, 1), w=700) + T(118, 100, SUBS[k][i], 18, SUB), col=c, glow=(.1, .5))
     ls = wrap(t, 20, 172); y = 62 - 12 * (len(ls) - 1)
