@@ -821,7 +821,7 @@ P["earn"] = dict(file="HOW_ASRP_EARNS", col="#facc15", t=("Как мы зара�
 
 - **Покупают у нас.** Собственный курс школы: покупатель платит ASRP. Это работает сегодня; опубликованные цены — от 1 480 до 9 990 долларов. Собственные вещи — кристалл, шоколад, дыхательный тренажёр — ещё готовятся к продаже.
 - **Заказывают нам.** Заказчик оплачивает согласованный объём разработки. По двум завершённым проектам есть подписанные документы; банковского подтверждения сумм в наших записях пока нет. Подробности: {CONTRACT_ENGINEERING|разработка на заказ}.
-- **Покупают через нас.** Работа внешнего автора: курс, статья или картина. Из цены 80 % получит автор, 20 % площадка: с курса за 3 740 долларов это 2 992 и 748. Эта часть построена, но продажи внешних авторов ещё не открыты.
+- **Покупают через нас.** Работа внешнего автора: курс, статья или картина. Из цены 80 % получит автор, 20 % площадка: например, с работы за 1 000 долларов это 800 и 200. Эта часть построена, но продажи внешних авторов ещё не открыты.
 - **Платят за доступ.** Подписка, например на прогнозы {PRODUCT_GFS|GFS}. В планах.
 
 Отдельно стоят партнёрские продажи, мы их планируем. Покупатель заплатит стороннему магазину, а комиссия ASRP будет зависеть от условий договора. В 2024 году владелец сообщил об одной продаже через баннер ASRP.media; по его словам, мы получили комиссию. Подтверждение выплаты мы не публиковали ({TRACK_RECORD|примеры работ}). Меценатство и гранты — не доход, а поддержка.""",
@@ -829,7 +829,7 @@ P["earn"] = dict(file="HOW_ASRP_EARNS", col="#facc15", t=("Как мы зара�
 
 - **People buy from us.** The school's own course: the buyer pays ASRP. This runs today; the published prices go from 1,480 to 9,990 dollars. Our own objects (the crystal, the chocolate, the breathing trainer) are still being prepared for sale.
 - **People order from us.** The client pays for an agreed scope of software work. For two completed projects there are signed documents; our records hold no bank confirmation of the sums yet. Details: {CONTRACT_ENGINEERING|разработка на заказ~contract engineering}.
-- **People buy through us.** The work of an outside author: a course, a paper or a painting. Of the price, 80% will go to the author and 20% to the platform: for a course at 3,740 dollars that is 2,992 and 748. This part is built, but sales by outside authors are not open yet.
+- **People buy through us.** The work of an outside author: a course, a paper or a painting. Of the price, 80% will go to the author and 20% to the platform: for example, of a work priced at 1,000 dollars that is 800 and 200. This part is built, but sales by outside authors are not open yet.
 - **People pay for access.** A subscription, for example to {PRODUCT_GFS|GFS} forecasts. Planned.
 
 Partner sales stand apart, and we plan them. The buyer will pay the outside shop, and ASRP's commission will depend on the terms of the contract. In 2024 the owner reported one sale through a banner on ASRP.media; by his account we received a commission. We have not published a confirmation of the payout ({TRACK_RECORD|примеры работ~track record}). Patronage and grants are not income but support."""),

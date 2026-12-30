@@ -22,7 +22,7 @@ There are four kinds of deal. For each we name what the buyer pays for and who r
 
 - **People buy from us.** The school's own course: the buyer pays ASRP. This runs today; the published prices go from 1,480 to 9,990 dollars. Our own objects (the crystal, the chocolate, the breathing trainer) are still being prepared for sale.
 - **People order from us.** The client pays for an agreed scope of software work. For two completed projects there are signed documents; our records hold no bank confirmation of the sums yet. Details: [contract engineering](../CONTRACT_ENGINEERING.md).
-- **People buy through us.** The work of an outside author: a course, a paper or a painting. Of the price, 80% will go to the author and 20% to the platform: for a course at 3,740 dollars that is 2,992 and 748. This part is built, but sales by outside authors are not open yet.
+- **People buy through us.** The work of an outside author: a course, a paper or a painting. Of the price, 80% will go to the author and 20% to the platform: for example, of a work priced at 1,000 dollars that is 800 and 200. This part is built, but sales by outside authors are not open yet.
 - **People pay for access.** A subscription, for example to [GFS](../PRODUCT_GFS.md) forecasts. Planned.
 
 Partner sales stand apart, and we plan them. The buyer will pay the outside shop, and ASRP's commission will depend on the terms of the contract. In 2024 the owner reported one sale through a banner on ASRP.media; by his account we received a commission. We have not published a confirmation of the payout ([track record](../TRACK_RECORD.md)). Patronage and grants are not income but support.

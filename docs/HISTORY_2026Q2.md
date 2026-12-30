@@ -127,7 +127,7 @@ Content (article, interview, video, course; ASRP.science, ASRP.media, YouTube, A
 
 </details>
 
-**What changed since.** In Q2 the plan was that the full price of an own-product sale goes to ASRP and that an outside partner pays a commission. Now a sale goes through the ecosystem payment: 80% to the author or seller, 20% to the platform. The media's own share of a sale that came through a banner is in development.
+**What changed since.** In Q2 the plan was that the full price of an own-product sale goes to ASRP and that an outside partner pays a commission. Now sales go through the ecosystem payment. For the work of an outside author or seller it sets 80% for them and 20% for the platform; when ASRP itself is the seller, the revenue is not shared with an outside author. The media's own share of a sale that came through a banner is in development.
 
 **Now:** [figure “Cross-promotion: how a banner leads to a sale”](assets/diagrams/11-cross-promo-2026q4.en.svg) · [Paths to money: products](PATHS_TO_MONEY_PRODUCTS.md#cross-promotion-pattern)
 
