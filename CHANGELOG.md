@@ -10,7 +10,7 @@
   sales by authors with an 80% share, charging for access); the pilot for companies is an offer to discuss a joint test.
   The tile “BCI (neural interface)” leads to the technical review. The GFS page's contents link to “How we will check a forecast”.
   The status “Stated” in the memory is described more exactly: someone said so, and we record who; the commission for a
-  purchase through a banner is given by the owner's account, no record of the payment is published.
+  purchase through a banner is given by the owner's account, no record of the payment is published. The author's 80% share is named everywhere as the model for future sales.
 - The sections “For partners”, “Memory and hubs”, “School”, “Art, devices, objects”, “Media”, “Technology and AI”, “How we earn”
   and “About ASRP” speak in the first person: “we study”, “we sell”, “we have”. The block on how we teach agents is a third of
   its length and starts with a real case.

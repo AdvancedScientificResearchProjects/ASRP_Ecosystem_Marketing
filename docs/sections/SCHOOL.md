@@ -83,7 +83,7 @@ After a course you can stay and take part in ASRP projects. Some doors are open 
 **Today**
 
 - **Dream contributor.** Keeps a dream diary in the bot. Later, as planned, a dream confirmed by an event will earn a reward. This is how the school meets the [consciousness economy](GMS_AND_GFS.md).
-- **Author.** Publishes papers, paintings or a course of their own and receives 80% of every sale. Publications already come out; intake of new authors is in development.
+- **Author.** Publishes papers, paintings or a course of their own. Publications already come out; intake of new authors is in development. When sales by authors open, under our model 80% of every sale will be due to the author.
 
 **Soon**
 

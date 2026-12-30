@@ -499,7 +499,7 @@ P["school"] = dict(file="SCHOOL", col="#fbbf24", t=("Школа", "School"), hea
 **Уже сегодня**
 
 - **Сновидец.** Записывает сны в дневник в боте. Позже, по плану, за сон, который подтвердило событие, появится награда. Так школа связана с {@GMS_AND_GFS|экономикой сознания}.
-- **Автор.** Публикует статьи, картины или собственный курс и получает 80 % с каждой продажи. Публикации уже выходят, приём новых авторов в разработке.
+- **Автор.** Публикует статьи, картины или собственный курс. Публикации уже выходят, приём новых авторов в разработке. Когда продажи авторов откроются, по нашей модели автору будет причитаться 80 % с каждой продажи.
 
 **Скоро**
 
@@ -514,7 +514,7 @@ P["school"] = dict(file="SCHOOL", col="#fbbf24", t=("Школа", "School"), hea
 **Today**
 
 - **Dream contributor.** Keeps a dream diary in the bot. Later, as planned, a dream confirmed by an event will earn a reward. This is how the school meets the {@GMS_AND_GFS|consciousness economy}.
-- **Author.** Publishes papers, paintings or a course of their own and receives 80% of every sale. Publications already come out; intake of new authors is in development.
+- **Author.** Publishes papers, paintings or a course of their own. Publications already come out; intake of new authors is in development. When sales by authors open, under our model 80% of every sale will be due to the author.
 
 **Soon**
 
@@ -742,8 +742,8 @@ P["media"] = dict(file="MEDIA_AND_JOURNAL", col="#38bdf8", t=("Медиа", "Med
 
 {HOW_PROJECTS_CONNECT#медиа-и-журнал~media-and-journal|All links of this section in a diagram}."""),
  h("Если вы хотите писать сами", "If you want to write"),
- p("Автору нужна одна аккредитация на asrp.tech, и её признают журнал, СМИ, школа и арт-площадка. Публикации уже выходят, приём новых авторов ещё в разработке. С платной публикации 80 % получает автор. Подробнее о роли автора: {ROLES#автор~author|«Ваша роль в экосистеме»~Your role in the ecosystem}.",
-   "An author needs one accreditation on asrp.tech, and the journal, the media outlet, the school and the art marketplace all accept it. Publications already come out; the intake of new authors is still in development. The author receives 80% of a paid publication. More on the author's role: {ROLES#автор~author|«Ваша роль в экосистеме»~Your role in the ecosystem}."),
+ p("Автору нужна одна аккредитация на asrp.tech, и её признают журнал, СМИ, школа и арт-площадка. Публикации уже выходят, приём новых авторов ещё в разработке. Когда откроем платное чтение, по нашей модели автору будет причитаться 80 % платы читателя. Подробнее о роли автора: {ROLES#автор~author|«Ваша роль в экосистеме»~Your role in the ecosystem}.",
+   "An author needs one accreditation on asrp.tech, and the journal, the media outlet, the school and the art marketplace all accept it. Publications already come out; the intake of new authors is still in development. When we open paid reading, under our model 80% of the reader's payment will be due to the author. More on the author's role: {ROLES#автор~author|«Ваша роль в экосистеме»~Your role in the ecosystem}."),
 ])
 
 P["tech"] = dict(file="TECHNOLOGY_AND_AI", col="#22d3ee", t=("Технологии и ИИ", "Technology and AI"), head=(("Три человека", "и 915 ИИ-агентов."), ("Three people", "and 915 AI agents.")), sub=("Как это устроено?", "How does it work?"),

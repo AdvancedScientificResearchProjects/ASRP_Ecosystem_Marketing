@@ -27,7 +27,7 @@ ASRP connects research, a journal, a media outlet, a school, an art marketplace 
 
 <img align="left" width="64" src="assets/sections/in-media-school-92.svg" alt=""> **Partner or advertiser**<br>A place beside ASRP's content, or an engineering team<br>*What you give:* An advertising proposal, a pilot or a project<br>*Start here:* [ASRP.media](PRODUCT_MEDIA.md)<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-pencil-school-92.svg" alt=""> **Author**<br>A place to publish and sell, and 80% of each sale<br>*What you give:* A course, an article, a study or an artwork<br>*Start here:* [The backbone: asrp.tech](TECH_BACKBONE.md)<br clear="left">
+<img align="left" width="64" src="assets/sections/in-pencil-school-92.svg" alt=""> **Author**<br>A place to publish and sell. Under our model 80% of each sale will be due to the author; sales by authors are built but not yet open<br>*What you give:* A course, an article, a study or an artwork<br>*Start here:* [The backbone: asrp.tech](TECH_BACKBONE.md)<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-gear-school-92.svg" alt=""> **Employee**<br>Shared tools and AI agents that prepare drafts<br>*What you give:* Your skill and the final decision<br>*Start here:* [AION and the agents hierarchy](AION_AND_AGENTS.md)<br clear="left">
 

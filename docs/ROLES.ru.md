@@ -27,7 +27,7 @@ ASRP связывает исследования, журнал, СМИ, школ
 
 <img align="left" width="64" src="assets/sections/in-media-school-92.svg" alt=""> **Партнёр или рекламодатель**<br>Место рядом с материалами ASRP или команду инженеров<br>*Что вы даёте:* Рекламное предложение, пилот или проект<br>*С чего начать:* [ASRP.media](PRODUCT_MEDIA.ru.md)<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-pencil-school-92.svg" alt=""> **Автор**<br>Место для публикации и продажи, 80 % с каждой продажи<br>*Что вы даёте:* Курс, статью, исследование или художественную работу<br>*С чего начать:* [Общий аккаунт: asrp.tech](TECH_BACKBONE.ru.md)<br clear="left">
+<img align="left" width="64" src="assets/sections/in-pencil-school-92.svg" alt=""> **Автор**<br>Место для публикации и продажи. По нашей модели автору будет причитаться 80 % с каждой продажи; продажи авторов построены, но ещё не открыты<br>*Что вы даёте:* Курс, статью, исследование или художественную работу<br>*С чего начать:* [Общий аккаунт: asrp.tech](TECH_BACKBONE.ru.md)<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-gear-school-92.svg" alt=""> **Сотрудник**<br>Общие инструменты и ИИ-агентов, которые готовят черновики<br>*Что вы даёте:* Своё мастерство и окончательное решение<br>*С чего начать:* [AION и иерархия агентов](AION_AND_AGENTS.ru.md)<br clear="left">
 

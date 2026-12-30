@@ -87,7 +87,7 @@ The [press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_A
 
 ## If you want to write
 
-An author needs one accreditation on asrp.tech, and the journal, the media outlet, the school and the art marketplace all accept it. Publications already come out; the intake of new authors is still in development. The author receives 80% of a paid publication. More on the author's role: [Your role in the ecosystem](../ROLES.md#author).
+An author needs one accreditation on asrp.tech, and the journal, the media outlet, the school and the art marketplace all accept it. Publications already come out; the intake of new authors is still in development. When we open paid reading, under our model 80% of the reader's payment will be due to the author. More on the author's role: [Your role in the ecosystem](../ROLES.md#author).
 
 ## Where next
 
