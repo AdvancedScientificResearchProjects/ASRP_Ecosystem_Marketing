@@ -29,7 +29,7 @@ All of these are hypotheses. A "no" is a result here too.
 
 A laboratory experiment takes this road. First ASRP's own researcher learns the method and repeats the experiment until there is a clean record. So it was with blood plasma: the first attempts of the biomedical engineer Valeria Ovseannicova failed, and the experiment could be run only after long preparation. Then the data is analysed and placed in an open repository together with the method, so that anyone can repeat the analysis. The field experiment itself cannot yet be repeated by an outside group: the design of the emitter is closed, and the authors call this the main limitation. Only after that is a paper written. Other work takes a different road: a theoretical paper needs no experiment, and the UAP study mostly analyses archives.
 
-Open data does not mean a proven hypothesis. The field's action on plasma is not confirmed, yeast shows no reproducible effect so far, and the plant test is designed but has given no results yet. Larger samples and repetitions in other laboratories are needed; that is why everything is published.
+Open data does not mean a proven hypothesis. The field's action on plasma is not confirmed, yeast shows no reproducible effect so far. For plants there are only first weighings, and the full planned comparison did not take place. Larger samples and repetitions in other laboratories are needed; that is why everything is published.
 
 The analysis itself is checked too. When AI models scored the images and could see the labels, their answers changed: one model picked the same sample 8 times out of 15 when blind and never when it saw the labels. Now only blind scores are counted. ASRP also recalculates its published numbers with separate open code and records which ones match, which do not and for which data are missing. This checks the calculation; it does not repeat the experiment.
 
@@ -127,7 +127,7 @@ ASRP papers in different journals, with authors and abstracts: dreams, forecasti
 
 ## Patent applications
 
-ASRP researchers have filed seven applications in six families: six in Kazakhstan and one international, which is considered withdrawn. They describe **GFS**, **ASRP.drift**, **ASRP.art**, **Inspira-X**, the **biophotonic system** and **FBHFS**. No patent has been granted yet: the applications are being examined.
+ASRP researchers have filed seven applications in six families: six in Kazakhstan and one international, which is considered withdrawn. They describe **GFS**, **ASRP.drift**, **ASRP.art**, **Inspira-X**, the **biophotonic system** and **FBHFS**. No patent has been granted yet: the other applications are being examined.
 
 <a href="../RESEARCH_AND_IP.md#research-and-patent-applications"><img align="left" width="84" src="../assets/sections/tile-rip.svg" alt="Numbers and stages"></a>
 **[Numbers and stages](../RESEARCH_AND_IP.md#research-and-patent-applications)**<br>

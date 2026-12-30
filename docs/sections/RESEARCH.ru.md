@@ -29,7 +29,7 @@
 
 У лабораторного опыта путь такой. Сначала свой исследователь учится методу и повторяет опыт, пока не получит чистую запись. Так было с плазмой крови: первые попытки биоинженера Валерии Овсянниковой не удались, и опыт получилось провести только после долгой подготовки. Потом данные разбирают и выкладывают в открытый репозиторий вместе с методом, чтобы разбор мог повторить кто угодно. Сам опыт с полем внешняя группа пока повторить не может: устройство излучателя закрыто, и авторы называют это главным ограничением. И только затем пишут статью. У других работ путь иной: теоретическая статья обходится без опыта, а исследование UAP большей частью разбирает архивы.
 
-Открытые данные не значат, что гипотеза доказана. Действие поля на плазму не подтверждено, у дрожжей воспроизводимого эффекта пока нет, опыт с растениями спланирован, но результатов ещё не дал. Нужны бóльшие выборки и повторения в чужих лабораториях; для этого всё и выложено.
+Открытые данные не значат, что гипотеза доказана. Действие поля на плазму не подтверждено, у дрожжей воспроизводимого эффекта пока нет. По растениям есть только первые взвешивания, а полное запланированное сравнение не состоялось. Нужны бóльшие выборки и повторения в чужих лабораториях; для этого всё и выложено.
 
 Проверяют и сам разбор. Когда модели ИИ оценивали снимки и видели подписи, их ответы менялись: одна модель выбрала один и тот же образец в 8 случаях из 15 вслепую и ни разу с подписями. Теперь учитывают только оценки вслепую. Опубликованные числа ASRP ещё и пересчитывает отдельным открытым кодом и записывает, какие совпали, какие нет и для каких не хватает данных. Это проверка расчёта, а не повтор опыта.
 
@@ -97,7 +97,7 @@
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.ru.md"><img align="left" width="84" src="../assets/sections/tile-openrepos.svg" alt="Открытые репозитории: как идёт работа"></a>
 **[Открытые репозитории: как идёт работа](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.ru.md)** · работает<br>
-Пять исследований открыты: [UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study), [плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study), [дрожжи](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study), [растения](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) и [датчики времени QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA). Копии статей с сайта журнала лежат в [отдельном хабе](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents).<br clear="left">
+Пять исследований открыты: [UAP](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study), [плазма крови](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study), [дрожжи](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study), [растения](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) и [датчики времени QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA). У QTDSA опубликовано только описание замысла: проект спрашивает, можно ли заметить, когда собственный ритм прибора становится нестабильным, а рядов измерений пока нет. Копии статей с сайта журнала лежат в [отдельном хабе](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents).<br clear="left">
 
 <a href="https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md"><img align="left" width="84" src="../assets/sections/tile-reshub.svg" alt="Научный хаб: анализ и взаимосвязи"></a>
 **[Научный хаб: анализ и взаимосвязи](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md)** · работает<br>
@@ -127,7 +127,7 @@
 
 ## Патентные заявки
 
-Исследователи ASRP подали семь заявок в шести семействах: шесть в Казахстане и одну международную, она считается отозванной. Они описывают **GFS**, **ASRP.drift**, **ASRP.art**, **Inspira-X**, **биофотонную систему** и **FBHFS**. Патентов пока нет: заявки проходят экспертизу.
+Исследователи ASRP подали семь заявок в шести семействах: шесть в Казахстане и одну международную, она считается отозванной. Они описывают **GFS**, **ASRP.drift**, **ASRP.art**, **Inspira-X**, **биофотонную систему** и **FBHFS**. Патентов пока нет: остальные заявки проходят экспертизу.
 
 <a href="../RESEARCH_AND_IP.ru.md#исследования-и-патентные-заявки"><img align="left" width="84" src="../assets/sections/tile-rip.svg" alt="Номера и стадии заявок"></a>
 **[Номера и стадии заявок](../RESEARCH_AND_IP.ru.md#исследования-и-патентные-заявки)**<br>

@@ -13,7 +13,7 @@
 
 *On the left is the emitter; on the right, dotted, a dummy of the same shape that creates no field. Between them is what the hypothesis is tested on: a drop of blood plasma on glass, a dish of yeast and a sprout. In place of an answer there is a question mark: the first trials have not established an effect, and the comparison with such a dummy is still ahead. The look of the device is only illustrative.*
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-fbhfs-mobile.en.svg"><img src="assets/sections/facts-product-fbhfs.en.svg" width="100%" alt="In short. 7 parts: in the system (planned); 990 images: yeast, 2026; 101 photographs: blood plasma, 2026; Application filed: 8 November 2025"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-fbhfs-mobile.en.svg"><img src="assets/sections/facts-product-fbhfs.en.svg" width="100%" alt="In short. 7 parts: in the system (planned); 972 images: yeast, 2026; 101 photographs: blood plasma, 2026; Application filed: 8 November 2025"></picture>
 
 **On this page:** [What exactly is being tested](#what-exactly-is-being-tested) · [What the application describes](#what-the-application-describes) · [What has been tried](#what-has-been-tried) · [What we do not know](#what-we-do-not-know) · [What would settle it](#what-would-settle-it) · [How it will earn](#how-it-will-earn) · [Patent status](#patent-status) · [Please note](#please-note) · [Work with us](#work-with-us) · [What the channel numbers mean](#what-the-channel-numbers-mean) · [What stands behind it](#what-stands-behind-it) · [Where next](#where-next)
 
@@ -55,7 +55,7 @@ ASRP has run early pilots with a laboratory emitter.
 
 <img align="left" width="64" src="assets/sections/in-plasma-research.svg" alt=""> **Blood plasma, 2026.**<br>Samples from 7 donors, 101 photographs. The result is inconclusive, and clotting itself was not measured.<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-yeast-research.svg" alt=""> **Yeast, 2026.**<br>Three cycles, 990 images. One setting showed more cells in two cycles, but the first cycle did not agree. The effect is not yet reproducible.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-yeast-research.svg" alt=""> **Yeast, 2026.**<br>Three cycles, 972 images under the microscope. One setting showed more cells in two cycles, but the first cycle did not agree. The effect is not yet reproducible.<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-plants-research.svg" alt=""> **Plants.**<br>A large trial with seeds is designed, including on simulated Moon and Mars soil; it has not been carried out. There are preliminary observations: photographs, harvest mass, leaf images. They are part of the combined report.<br clear="left">
 

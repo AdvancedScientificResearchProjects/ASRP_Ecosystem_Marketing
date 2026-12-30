@@ -9,9 +9,9 @@
 
 **Stage:** <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned">
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-dance-mobile.en.svg"><img src="assets/sections/open-product-dance.en.svg" width="100%" alt="On the left a person takes a simple, familiar step; on the right, a complex, unfamiliar movement. Both have sensors on the head and on the leg, with a place for a record below, and between the records is a question: will there be a difference? The sensors and lines are dotted and only illustrative, because no such experiment has been done yet."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-product-dance-mobile.en.svg"><img src="assets/sections/open-product-dance.en.svg" width="100%" alt="On the left a person stands in a familiar pose; on the right, another makes a complex, unfamiliar movement. Both have sensors on the head and on the leg, with a place for a record below, and between the records is a question: will there be a difference? The sensors and lines are dotted and only illustrative, because no such experiment has been done yet."></picture>
 
-*On the left a person takes a simple, familiar step; on the right, a complex, unfamiliar movement. Both have sensors on the head and on the leg, with a place for a record below, and between the records is a question: will there be a difference? The sensors and lines are dotted and only illustrative, because no such experiment has been done yet.*
+*On the left a person stands in a familiar pose; on the right, another makes a complex, unfamiliar movement. Both have sensors on the head and on the leg, with a place for a record below, and between the records is a question: will there be a difference? The sensors and lines are dotted and only illustrative, because no such experiment has been done yet.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-dance-mobile.en.svg"><img src="assets/sections/facts-product-dance.en.svg" width="100%" alt="In short. Three traditions: Toltec, Gurdjieff, dervish; Dancers: a record in their name (planned); Studios: a licence for a protocol (planned)"></picture>
 

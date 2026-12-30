@@ -99,7 +99,7 @@ Every page of this repository, in the same sections and the same order as on the
 
 ## How ASRP earns
 
-<a href="sections/HOW_ASRP_EARNS.md"><img src="assets/icons/money.svg" width="44" height="44" align="left" alt="How ASRP earns"></a> Four ways to earn, support for research, and the stage of each.<br>[→ whole section](sections/HOW_ASRP_EARNS.md)
+<a href="sections/HOW_ASRP_EARNS.md"><img src="assets/icons/money.svg" width="44" height="44" align="left" alt="How ASRP earns"></a> 38 items in four kinds of deal, support for research, and the stage of each.<br>[→ whole section](sections/HOW_ASRP_EARNS.md)
 
 <br clear="left">
 

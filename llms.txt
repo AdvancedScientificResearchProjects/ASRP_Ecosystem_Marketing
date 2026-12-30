@@ -82,7 +82,7 @@ Later:
 - [ASRP in five minutes](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/ASRP_IN_FIVE_MINUTES.md): the idea in plain words
 - [Everything ASRP sells](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/WHAT_ASRP_SELLS.md): every item with price, stage and date
 - [At a glance and proof points](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/AT_A_GLANCE.md): what exists, the evidence for each statement, what is not claimed
-- [How ASRP earns](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/MONEY_WHEEL.md): four ways to earn, support for research, the path of a sale, and the stage of each link
+- [How ASRP earns](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/MONEY_WHEEL.md): four kinds of deal, support for research, the path of a sale, and the stage of each link
 - [From a course to a product and a role](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_LINES.md): the eight contours and the roads of one person, step by step
 - [Global Mental System](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_GMS.md): the umbrella network and its parts
 - [ASRP EcoMonitor](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/PRODUCT_ECOMONITOR.md): environmental monitoring, in development; its links to GFS and to the UAP study are planned, not built

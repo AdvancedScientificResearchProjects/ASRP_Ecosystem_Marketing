@@ -28,7 +28,7 @@ Guests are also asked about ASRP's own hypotheses, and the answer is printed as 
 
 Each form has its own job:
 
-- **A journal paper** gives trust: it has a DOI and can be cited.
+- **A journal paper** gives an exact address: it has a DOI, a permanent number by which it can be cited. The number itself does not confirm the result.
 - **An ASRP.media story** puts it into everyday language.
 - **A long video** gives depth: a lecture, an interview with the author.
 - **A short video and a post** give reach: people who never heard of the topic will see them.
@@ -81,13 +81,13 @@ The [press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_A
 **Being built or planned**
 
 - **Journal → media.** ASRP.media will retell the journal's papers in plain words.
-- **Banner → shop.** Banners in stories will lead to the [goods](../GOODS_AND_CROWDFUNDING.md).
+- **Banner → shop.** Banners already stand on the stories; they will lead to the [goods](../GOODS_AND_CROWDFUNDING.md) once the goods are on sale.
 
 [All links of this section in a diagram](../HOW_PROJECTS_CONNECT.md#media-and-journal).
 
 ## If you want to write
 
-An author needs one accreditation on asrp.tech, and the journal, the media outlet, the school and the art marketplace all accept it. The author receives 80% of a paid publication. More on the author's role: [Your role in the ecosystem](../ROLES.md#author).
+An author needs one accreditation on asrp.tech, and the journal, the media outlet, the school and the art marketplace all accept it. Publications already come out; the intake of new authors is still in development. The author receives 80% of a paid publication. More on the author's role: [Your role in the ecosystem](../ROLES.md#author).
 
 ## Where next
 

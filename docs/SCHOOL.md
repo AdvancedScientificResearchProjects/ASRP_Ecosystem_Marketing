@@ -217,7 +217,7 @@ Anyone can get to know the school before paying. The [open archive](https://gith
 
 <img align="left" width="64" src="assets/sections/in-eye-school.svg" alt=""> **Extrasensory Perception**<br>37 of 40 lessons<br>*What is left to do:* the last three lessons<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-inspira-school.svg" alt=""> **Breathing and [Inspira-X](PRODUCT_INSPIRA_X.md)**<br>a course page, a study and a working device<br>*What is left to do:* link the course, the device and a media story<br clear="left">
+<img align="left" width="64" src="assets/sections/in-inspira-school.svg" alt=""> **Breathing and [Inspira-X](PRODUCT_INSPIRA_X.md)**<br>a course page, a study and a working sample of the device<br>*What is left to do:* link the course, the device and a media story<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-cart-school.svg" alt=""> **Goods beside courses**<br>Tarot cards are ready, the embedded kit is planned<br>*What is left to do:* launch them in June and September 2027<br clear="left">
 

@@ -28,10 +28,10 @@
 The question grew out of one observation. In 2023 eight people from one group kept dream diaries, four of them irregularly. After a month they began to watch one series at a set time and to discuss it after each episode. The researchers compared the dreams of the 30 days before the viewing began and of the 30 days from its start ([2024 paper](https://doi.org/10.33140/IIMJ.02.01.06)).
 
 - The images that the researchers marked as shared markers became more frequent: doors, trees, flows of energy. Halls, a labyrinth and books were also dreamed of more often.
-- The participants began to appear in each other's dreams more often: in 55 dreams out of 202 against 21 out of 164. This includes one participant's dream about another; it does not mean that two people saw the same dream.
+- The participants began to appear in each other's dreams more often: in 55 dreams out of 202 (27%) against 21 out of 164 (13%). This includes one participant's dream about another; it does not mean that two people saw the same dream.
 - A shared image appeared that was not in the series. Shortly before the start one participant had a vivid experience connected with a train, and the group actively discussed it. After that four people dreamed of a train, seven times; before that it was in one dream of one person. The authors call such a shared image a "tag-meme".
 
-The authors themselves also name a simple explanation: people got used to keeping a diary and began to write down more, 202 dreams against 164. There was no comparison group. Lucid dreams did not become more frequent: 48 against 62.
+The authors themselves also name a simple explanation: people got used to keeping a diary and began to write down more, 202 dreams against 164. There was no comparison group. Lucid dreams did not become more frequent; their share even fell: 48 out of 202 (24%) against 62 out of 164 (38%).
 
 This leads to the question of ASRP.drift: can one measure how well a group is "tuned" to one another, and is this linked to how it does a shared task? The observation about dreams does not answer it. A separate experiment is needed: to record a team's breathing and brain signals and compare them with the result of a shared task.
 

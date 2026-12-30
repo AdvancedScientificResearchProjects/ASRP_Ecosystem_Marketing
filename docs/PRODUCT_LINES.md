@@ -21,7 +21,7 @@
 
 ASRP's thesis: as artificial intelligence takes over routine mental work, value moves to human states of mind, such as attention, insight and dreams. ASRP is building a school, tools and a marketplace for them. This page shows how the parts lead to one another: a course to a diploma, a diploma to a role, a study to a product.
 
-[How ASRP earns](MONEY_WHEEL.md) shows the four ways of earning. Here are the roads of single products:
+[How ASRP earns](MONEY_WHEEL.md) shows the four kinds of deal and everything ASRP sells. Here are the roads of single products:
 
 - **[Part 1. The eight contours](#part-1-the-eight-contours).** Eight closed loops from the [founder's specification](MONEY_ENGINE_TZ.md) of 1 December 2026. Its author is Denis Banchenko, Founder & CEO.
 - **[Part 2. One person's road](#part-2-one-persons-road).** Six roads that a reader, a student or an author can take.

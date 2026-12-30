@@ -4,7 +4,7 @@
 
 # School
 
-Arcanum12th is ASRP's online school. Fourteen courses are on sale: microelectronics, robotics, lucid dreaming, Tarot, breathing. People come here from the videos, articles and studies of ASRP when they want to try things themselves. A graduate gets a diploma and can take part in other ASRP projects.
+Arcanum12th is ASRP's online school. Fourteen courses are on sale: microelectronics, robotics, lucid dreaming, Tarot, breathing. The programme is finished for four; for the other ten it is being written and comes out in versions. People come here from the videos, articles and studies of ASRP when they want to try things themselves. A graduate gets a diploma and can take part in other ASRP projects.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-school-mobile.en.svg"><img src="../assets/sections/open-school.en.svg" width="100%" alt="On the left a researcher shows a record of a whale dream with a question. On the right the same whale is on a task sheet: a student works on it with a pencil, and a mentor gives it a green mark."></picture>
 
@@ -42,7 +42,7 @@ A course is not the end of the road here. Behind each one lies a road of several
 
 <a href="../PRODUCT_LINES.md#lucid-dreams-from-a-paper-to-a-course-and-a-device"><img align="left" width="84" src="../assets/sections/tile-ex-dream.svg" alt="Dreams: from a paper to a course and a device"></a>
 **[Dreams: from a paper to a course and a device](../PRODUCT_LINES.md#lucid-dreams-from-a-paper-to-a-course-and-a-device)** · running<br>
-In 2023 [a scientific paper](https://doi.org/10.15761/JBN.1000134) on inducing lucid dreams came out. ASRP.media published 20 stories about it. They invite readers into the [bot](https://t.me/Arcanum12th_BOT), where a person starts writing dreams down, and the bot leads to the course at 3,740 dollars. Next in the plan come the diary Thirty Mornings and the Inspira-X breathing trainer. More steps work here than on any other road.<br clear="left">
+In 2023 [a scientific paper](https://doi.org/10.15761/JBN.1000134) on inducing lucid dreams came out. The same year ASRP.media published 20 stories, mostly about sleep and dreams. They invite readers into the [bot](https://t.me/Arcanum12th_BOT), where a person starts writing dreams down, and the bot leads to the course at 3,740 dollars. Next in the plan come the diary Thirty Mornings and the Inspira-X breathing trainer. More steps work here than on any other road.<br clear="left">
 
 <a href="../PRODUCT_LINES.md#tarot-book-course-diploma-cards-exchange"><img align="left" width="84" src="../assets/sections/tile-ex-tarot.svg" alt="Tarot: a book, a course, cards, the market"></a>
 **[Tarot: a book, a course, cards, the market](../PRODUCT_LINES.md#tarot-book-course-diploma-cards-exchange)** · running<br>
@@ -87,7 +87,7 @@ After a course you can stay and take part in ASRP projects. Some doors are open 
 
 **Soon**
 
-- **ASRP.art expert.** Three experts decide independently of one another whether a work goes on sale. The role is built; intake of applications is in development.
+- **ASRP.art expert.** Three experts, independently of one another, check a work's documents before it goes on sale. The role is built; intake of applications is in development.
 
 **Planned**
 

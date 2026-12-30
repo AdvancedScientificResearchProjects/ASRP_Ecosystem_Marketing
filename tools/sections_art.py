@@ -123,10 +123,10 @@ def sc_school(c):
     g += "<circle cx='22' cy='122' r='19' fill='#141b4a' stroke='#34d399' stroke-width='2.500'/>" + li("flask", 22, 122, 24, "#fff", 2.4) + ln("M150 66h34m-10-10l10 10-10 10", c, 4)
     g += "<rect x='200' y='14' width='136' height='112' rx='5' fill='#e8edf7'/>" + whale(212, 22, .3) + "<path d='M292 32h32M292 44h22' stroke='#94a3b8' stroke-width='4' stroke-linecap='round'/>"
     for y, w in ((72, 78), (90, 60), (108, 70)): g += f"<rect x='213' y='{y-6}' width='12' height='12' rx='2' fill='none' stroke='#5b4bd0' stroke-width='2.400'/>" + ln(f"M236 {y}h{w}", "#64748b", 4)
-    g += ln("M215 72l4 4 8-10M215 90l4 4 8-10", "#16a34a", 3.4) + "<circle cx='336' cy='112' r='21' fill='#16a34a' stroke='#0b1430' stroke-width='3'/>" + ln("M326 112l7 8 13-15", "#fff", 4.4)
+    g += ln("M215 72l4 4 8-10M215 90l4 4 8-10M215 108l4 4 8-10", "#16a34a", 3.4) + "<circle cx='336' cy='112' r='21' fill='#16a34a' stroke='#0b1430' stroke-width='3'/>" + ln("M326 112l7 8 13-15", "#fff", 4.4)
     g += person(76, 227, "#34d399", 1.12) + ln("M88 176L108 138", "#fcd9bd", 7)
-    g += person(232, 227, "#67e8f9", 1.12, "#7a4a24") + ln("M244 178L268 160", "#fcd9bd", 7) + "<path d='M262 168l26-34 8 6-26 34-11 5z' fill='#fbbf24'/><path d='M288 134l8 6 5-7-8-6z' fill='#f472b6'/>"
-    return g + person(362, 227, c, 1.12) + ln("M350 176L340 142", "#fcd9bd", 7) + f"<g transform='translate(362 150)'><path d='M-19-6L0-15 19-6 0 3z' fill='#1b2560' stroke='#fff7d6' stroke-width='1.800' stroke-linejoin='round'/><path d='M16-5v13' stroke='{c}' stroke-width='2.400'/></g>"
+    g += person(232, 227, "#67e8f9", 1.12, "#7a4a24") + ln("M244 178L268 160", "#fcd9bd", 7) + "<path d='M258 176l26-34 8 6-26 34z' fill='#fbbf24'/><path d='M284 142l8 6 4-14z' fill='#fcd9bd'/><path d='M293 139l3-5-2.500 1z' fill='#1b2560'/><path d='M258 176l8 6-5 7-8-6z' fill='#f472b6'/>"
+    return g + person(362, 227, c, 1.12) + ln("M350 176L340 142", "#fcd9bd", 7)
 def sc_art(c):
     """One wave three times: measured on a person (solid); whether a painting or a crystal keeps it and a viewer feels it is an open question (dotted)."""
     wv = lambda x, y, k, col, w, d="": f"<path transform='translate({x} {y}) scale({k})' d='M0 0h10l7-13 11 26 11-32 11 32 8-13h12' fill='none' stroke='{col}' stroke-width='{w/k:.1f}' stroke-dasharray='{d}' stroke-linecap='round' stroke-linejoin='round'/>"
@@ -134,7 +134,7 @@ def sc_art(c):
     g = "<rect x='-400' y='226' width='1000' height='30' fill='#1a1445'/>"
     g += f"<path d='M128 176H156V98' fill='none' stroke='#94a3c8' stroke-width='3'/><rect x='70' y='28' width='94' height='70' rx='9' fill='#0b1130' stroke='#c7d5ee' stroke-width='3'/>" + wv(82, 63, 1, c, 3.6)
     g += person(128, 227, "#67e8f9", 1.25) + f"<path d='M112 180h32' stroke='{c}' stroke-width='7'/><rect x='123' y='175' width='10' height='10' rx='2' fill='#fff7d6'/>"
-    g += f"<path d='M172 62h14m-6-6l6 6-6 6' fill='none' stroke='{c}' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>"
+    g += dt('M166 62H182', c) + f"<path d='M182 56l6 6-6 6' fill='none' stroke='{c}' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>"
     g += f"<path d='M222 118l-16 108M262 118l16 108' stroke='#8a5a34' stroke-width='6' stroke-linecap='round'/><rect x='196' y='18' width='94' height='100' rx='3' fill='#1e2a63' stroke='#fbbf24' stroke-width='5'/>" + whale(203, 28, .35) + wv(208, 92, 1, c, 3.6, "1 6")
     g += "<ellipse cx='242' cy='178' rx='44' ry='40' fill='#38bdf8' opacity='.16'/><g transform='translate(208 142)'><circle cx='34' cy='37' r='35' fill='#1d4ed8' stroke='#7dd3fc' stroke-width='3'/><path d='M34 4L62 24 56 58 34 70 10 57 6 24z' fill='#2563eb'/><path d='M34 4L62 24 38 36z' fill='#7dd3fc'/><path d='M34 4L6 24 38 36z' fill='#3b82f6'/><path d='M38 36L56 58 62 24z' fill='#60a5fa'/><path d='M38 36L10 57 34 70z' fill='#1e40af'/></g><path d='M210 220h64v8h-64z' fill='#8a5a34'/>"
     g += dt("M298 62H314", c) + dt("M284 178Q312 172 326 112", "#7dd3fc")
@@ -175,7 +175,7 @@ def sc_earn(c):
     g += "<path d='M112 226V56h156v170z' fill='#2a2468'/><path d='M100 60l14-38h152l14 38z' fill='#4c3fa8'/><path d='M145 60l6-38M190 60V22M235 60l-6-38' stroke='#6d5bd6' stroke-width='4'/>"
     for x, y, ic, col, on in ((152, 100, "cap", "#34d399", 1), (228, 100, "code", "#38bdf8", 1), (152, 178, "brush", "#a5b4ce", 0), (228, 178, "key", "#a5b4ce", 0)):
         g += f"<rect x='{x-30}' y='{y-30}' width='60' height='60' rx='7' " + ("fill='#fde68a' stroke='#fff7d6' stroke-width='2.500'/>" + li(ic, x, y - 4, 38, "#2a1f5c", 3.4) + f"<path d='M{x-30} {y+30}h60' stroke='{col}' stroke-width='8' stroke-linecap='round'/>" if on else f"fill='#141b4a' stroke='{col}' stroke-width='2.600' stroke-dasharray='1 6' stroke-linecap='round'/>" + li(ic, x, y, 34, "#a5b4ce", 2.4))
-    for x, y, on in ((284, 88, 1), (308, 78, 0), (332, 84, 0), (348, 104, 0)): g += coin(x, y, on)
+    for x, y, on in ((284, 88, 0), (308, 78, 0), (332, 84, 0), (348, 104, 0)): g += coin(x, y, on)
     return g + flask(348, 224, .92, 0) + li("question", 348, 196, 34, "#fff", 2.8)
 def sc_partners(c):
     pl = lambda a, b: "".join(f"<path d='M{x} 150v-20' stroke='#c7d5ee' stroke-width='2.500'/>" for x in range(a, b, 18))

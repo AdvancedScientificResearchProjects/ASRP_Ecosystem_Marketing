@@ -358,7 +358,7 @@ def llms_txt(meta: dict, eco: dict) -> str:
             f"- [ASRP in five minutes]({base}/docs/ASRP_IN_FIVE_MINUTES.md): the idea in plain words",
             f"- [Everything ASRP sells]({base}/docs/WHAT_ASRP_SELLS.md): every item with price, stage and date",
             f"- [At a glance and proof points]({base}/docs/AT_A_GLANCE.md): what exists, the evidence for each statement, what is not claimed",
-            f"- [How ASRP earns]({base}/docs/MONEY_WHEEL.md): four ways to earn, support for research, the path of a sale, and the stage of each link",
+            f"- [How ASRP earns]({base}/docs/MONEY_WHEEL.md): four kinds of deal, support for research, the path of a sale, and the stage of each link",
             f"- [From a course to a product and a role]({base}/docs/PRODUCT_LINES.md): the eight contours and the roads of one person, step by step",
             f"- [Global Mental System]({base}/docs/PRODUCT_GMS.md): the umbrella network and its parts",
             f"- [ASRP EcoMonitor]({base}/docs/PRODUCT_ECOMONITOR.md): environmental monitoring, in development; its links to GFS and to the UAP study are planned, not built",

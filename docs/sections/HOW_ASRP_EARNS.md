@@ -4,11 +4,11 @@
 
 # How ASRP earns
 
-ASRP earns in four ways. It sells its own: courses and objects. It takes 20% when the author of a course or a painting sells through it. It writes software to order. And later it will charge for access, for example to forecasts. A course can be bought and software ordered today. Part of the income is meant for new research; that is the plan.
+ASRP sells or is preparing to sell 38 items: courses, objects, paintings, articles, software to order, subscriptions. The deals are of four kinds. ASRP sells its own: courses and objects. It will take 20% when the author of a course or a painting starts selling through it: this part is built but not yet open. It writes software to order. And later it will charge for access, for example to forecasts. A course can be bought and software ordered today. Part of the income is meant for new research; that is the plan.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-earn-mobile.en.svg"><img src="../assets/sections/open-earn.en.svg" width="100%" alt="On the left is a flask, today&#x27;s study. An arrow leads from it to a house with four windows. Two are lit: courses and software made to order. Two are still closed: sales of other people&#x27;s work and paid access. From the house dotted coins lead to the next flask, because paying for a new study out of income is still a plan."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-earn-mobile.en.svg"><img src="../assets/sections/open-earn.en.svg" width="100%" alt="On the left is a flask, today&#x27;s study. An arrow leads from it to a house with four windows. Two are lit: courses and software made to order. Two are still closed: sales of other authors&#x27; paintings and articles, and paid access. From the house dotted coins lead to the next flask, because paying for a new study out of income is still a plan."></picture>
 
-*On the left is a flask, today's study. An arrow leads from it to a house with four windows. Two are lit: courses and software made to order. Two are still closed: sales of other people's work and paid access. From the house dotted coins lead to the next flask, because paying for a new study out of income is still a plan.*
+*On the left is a flask, today's study. An arrow leads from it to a house with four windows. Two are lit: courses and software made to order. Two are still closed: sales of other authors' paintings and articles, and paid access. From the house dotted coins lead to the next flask, because paying for a new study out of income is still a plan.*
 
 **On this page:** [One turn of the wheel](#one-turn-of-the-wheel) · [More than money goes round](#more-than-money-goes-round) · [Eight circles and one person's road](#eight-circles-and-one-persons-road) · [The five phases of the plan](#the-five-phases-of-the-plan) · [What may come next](#what-may-come-next) · [Where next](#where-next)
 
@@ -20,13 +20,13 @@ Take a made-up example. A person read a story, opened an account and bought some
 
 <a href="../MONEY_WHEEL.md"><img align="left" width="84" src="../assets/sections/tile-wheel.svg" alt="How ASRP earns, in detail"></a>
 **[How ASRP earns, in detail](../MONEY_WHEEL.md)**<br>
-The four ways to earn and every step of a sale. Each sum says how it is known, and the end lists what the wheel still lacks.<br clear="left">
+The four kinds of deal and every step of a sale. Each sum says how it is known, and the end lists what the wheel still lacks.<br clear="left">
 
 <a href="../WHAT_ASRP_SELLS.md"><img align="left" width="84" src="../assets/sections/tile-list.svg" alt="What is sold and for how much"></a>
 **[What is sold and for how much](../WHAT_ASRP_SELLS.md)**<br>
 One list: courses, team training, software, art and objects, each with its stage and a price if one is set.<br clear="left">
 
-The founder described the same road as six stations: journal, media, school, operator, shop, ecosystem payment. The [picture of the flow](../MONEY_WHEEL.md#the-founders-flow-six-stations) shows where money comes in today and where it is only meant to appear.
+The founder described the same road as six stations: journal, media, school, operator, shop, ecosystem payment. The [picture of the flow](../MONEY_WHEEL.md#the-road-of-money-as-the-founder-described-it-six-stations) shows where money comes in today and where it is only meant to appear.
 
 ## More than money goes round
 

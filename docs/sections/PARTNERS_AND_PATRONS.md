@@ -4,7 +4,7 @@
 
 # For partners and patrons
 
-ASRP wants to stay independent: it sells no shares, and seven different sources pay for the work, from patrons to advertising. This page says what ASRP offers to each person who comes, whom it is looking for and how a conversation begins. Write to `info@asrp.tech`.
+ASRP wants to stay independent: it sells no shares and counts on seven different sources of money. So far money has come from two: engineering to order and patrons. This page says what ASRP offers to each person who comes, whom it is looking for and how a conversation begins. Write to `info@asrp.tech`.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-partners-mobile.en.svg"><img src="../assets/sections/open-partners.en.svg" width="100%" alt="A river between two shores: ASRP&#x27;s observatory on one, a city on the other. A bridge is being built from both sides; a gap remains in the middle with a star above it, and two people reach for it."></picture>
 
@@ -51,8 +51,8 @@ Patron tiers run from 100 dollars to 100 thousand. A patron is promised a name o
 The funding page says: "ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent." Put simply: if one source dries up, the work does not stop, and no single party decides what is studied.
 
 - **Patrons.** Running: about 165 thousand dollars (the owner's figure, not verified).
-- **Advertising and affiliate links** in ASRP.media. Stated as running; sums are not published.
-- **Research grants.** Applications are being prepared; no grant yet.
+- **Advertising and affiliate links** in ASRP.media. Banners stand on the stories; no income from advertisers is on record.
+- **Research grants.** Applications have been filed; no grant yet.
 - **Technology licences.** Talks are under way; no agreements.
 - **Crowdfunding.** Planned: the [first campaign](../GOODS_AND_CROWDFUNDING.md) is set for 12 January 2027.
 - **Public contracts.** A goal.

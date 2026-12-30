@@ -57,7 +57,7 @@ A reader signs up once and enters the school, the journal, the media outlet and 
 
 <a href="../TECH_BACKBONE.md"><img align="left" width="84" src="../assets/sections/tile-backbone.svg" alt="asrp.tech: shared account and payment"></a>
 **[asrp.tech: shared account and payment](../TECH_BACKBONE.md)** · running<br>
-Who has signed in, whether the author is accredited, what is paid for: asrp.tech answers these. What a person may do next is up to each product.<br clear="left">
+Who has signed in, whether the author is accredited, what is paid for: asrp.tech answers these. The shared account works; the shared payment is built. What a person may do next is up to each product.<br clear="left">
 
 ## What technology gives the other projects
 

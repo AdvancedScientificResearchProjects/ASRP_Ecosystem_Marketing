@@ -107,7 +107,7 @@ def sc_plate(c):
     for x, y, f, col in ((152, 48, fish, "#fb923c"), (200, 34, leaf, "#4ade80"), (248, 48, corn, "#fbbf24")): g += dots(f"M{x} {y+24}L200 90", "#a5b4ce", 2.6) + f"<circle cx='{x}' cy='{y}' r='20' fill='#141b4a' stroke='{col}' stroke-width='2.600' {dd}/>" + f(x, y - (0 if f is not corn else 1), .56)
     g += f"<ellipse cx='200' cy='166' rx='88' ry='58' fill='#dbe4f7' opacity='.96'/><ellipse cx='200' cy='166' rx='94' ry='64' fill='none' stroke='#fff7d6' stroke-width='3' {dd}/><ellipse cx='200' cy='166' rx='64' ry='41' fill='#f8fafc' stroke='#b6c2da' stroke-width='2'/>"
     g += leaf(163, 158, .95) + leaf(181, 145, .7) + corn(238, 160, .95) + corn(222, 154, .75) + fish(200, 180, 1.35)
-    return g + f"<circle cx='284' cy='208' r='21' fill='#141b4a' stroke='#34d399' stroke-width='2.800' {dd}/>" + line("M274 208l7 8 13-15", "#fff", 4.2)
+    return g
 def sc_springs(c):
     g = "<path d='M-400 236V150L40 40 118 92 200 26 286 92 372 34 600 150V236z' fill='#241c5c'/><path d='M200 26l-26 21 14 8 12-9 14 11 12-9z' fill='#e8edf7'/>"
     for s, col, a, b in ((1, "#a78bfa", "moon", "page"), (-1, "#34d399", "rings", "page")):
@@ -281,7 +281,7 @@ def sc_journey(c):
     """A person dreams and the dream is recorded; the computer has finished its papers, and its own bubble is empty."""
     g = GROUND + "<circle cx='92' cy='132' r='5' fill='#4c3fa8'/><circle cx='88' cy='117' r='8' fill='#4c3fa8'/><ellipse cx='100' cy='60' rx='92' ry='50' fill='#2a1f66' stroke='#a78bfa' stroke-width='2.600'/>" + whale(26, 24, .62) + li("bulb", 136, 90, 25, "#fde68a", 2.6)
     g += f"<g transform='translate(6 149) scale(1.04)'>{sleeper(0, 0)}</g>"
-    g += line("M92 150Q128 124 152 152T206 160", "#34d399", 2.6) + "<circle cx='92' cy='150' r='4.500' fill='#34d399'/><rect x='198' y='138' width='58' height='48' rx='7' fill='#0b1130' stroke='#34d399' stroke-width='3'/>" + line("M206 163h8l5-11 8 22 7-15 4 4h10", "#34d399", 2.8) + line("M227 187v38M212 225h30", "#7c8db5", 4)
+    g += dots("M92 150Q128 124 152 152T206 160", "#34d399", 2.6) + "<circle cx='92' cy='150' r='4.500' fill='none' stroke='#34d399' stroke-width='2' stroke-dasharray='1 4' stroke-linecap='round'/><rect x='198' y='138' width='58' height='48' rx='7' fill='#0b1130' stroke='#34d399' stroke-width='3' stroke-dasharray='1 7' stroke-linecap='round'/>" + dots("M206 163h8l5-11 8 22 7-15 4 4h10", "#34d399", 2.8) + line("M227 187v38M212 225h30", "#7c8db5", 4)
     g += "<rect x='282' y='138' width='98' height='66' rx='6' fill='#0b1130' stroke='#c7d5ee' stroke-width='3.400'/><path d='M272 208h118l8 16H264z' fill='#94a3c8'/>"
     for y in (154, 171, 188): g += line(f"M294 {y}l4 4 7-8", "#38bdf8", 3) + line(f"M314 {y}h52", "#64748b", 4)
     return g + "<g fill='none' stroke='#a5b4ce' stroke-width='2.600' stroke-dasharray='1 7' stroke-linecap='round'><ellipse cx='328' cy='62' rx='62' ry='42'/><circle cx='331' cy='117' r='7'/></g>"

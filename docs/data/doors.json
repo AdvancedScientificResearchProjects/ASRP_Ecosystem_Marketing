@@ -13,7 +13,7 @@
       "чего не умеют машины."
      ],
      "sub": "Измерить, записать автора, оценить",
-     "desc": "Человеку снится кит, и приходит идея. Датчик на голове передаёт сигнал на экран: так сон пробуют измерить. Рядом компьютер закончил все дела по списку, но облако над ним пустое.",
+     "desc": "Человеку снится кит, и приходит идея. Датчик на голове и экран с сигналом нарисованы пунктиром: так сон собираются измерять, это план. Рядом компьютер закончил все дела по списку, но облако над ним пустое.",
      "reason": "Вы узнали, чем занимается ASRP. Дальше: чем подтверждены эти слова."
     },
     "en": {
@@ -22,7 +22,7 @@
       "what machines cannot do."
      ],
      "sub": "Measure, record the author, price",
-     "desc": "A person dreams of a whale, and an idea comes. A sensor on the head sends a signal to a screen: this is how one can try to measure a dream. Next to it a computer has finished everything on its list, but the cloud above it is empty.",
+     "desc": "A person dreams of a whale, and an idea comes. The sensor on the head and the screen with a signal are dotted: this is how a dream is to be measured, and it is a plan. Next to it a computer has finished everything on its list, but the cloud above it is empty.",
      "reason": "You know what ASRP does. Next: what backs these words."
     },
     "facts": [
@@ -986,14 +986,14 @@
       "icon": "flask",
       "stage": null,
       "ru": [
-       "990 снимков",
+       "972 снимка",
        "дрожжи, 2026 год",
-       "990 снимков"
+       "972 снимка"
       ],
       "en": [
-       "990 images",
+       "972 images",
        "yeast, 2026",
-       "990 images"
+       "972 images"
       ]
      },
      {
@@ -1226,7 +1226,7 @@
       "Сначала измерить,",
       "потом объяснять."
      ],
-     "sub": "Открытое исследование UAP",
+     "sub": "Открытое исследование неопознанных явлений",
      "desc": "На верстаке предмет, похожий на окаменелого морского ежа, рядом линейка и ярлык с вопросом: происхождение предмета не установлено. Сверху три вида сведений, которые о нём собирают: рассказы людей, сравнение снимков и архивы.",
      "reason": "Вы увидели, как проверяют необычное. Дальше: карта, на которую соберут обычные наблюдения."
     },
@@ -1235,7 +1235,7 @@
       "Measure first,",
       "explain later."
      ],
-     "sub": "The open UAP study",
+     "sub": "An open study of unidentified phenomena",
      "desc": "On a workbench lies an object that looks like a fossil sea urchin, with a ruler and a label with a question mark: its origin is not established. Above it are the three kinds of evidence being collected: people's reports, compared photographs and archives.",
      "reason": "You have seen how the unusual is checked. Next: a map meant to collect ordinary observations."
     },
@@ -1708,7 +1708,7 @@
       "14 курсов в продаже,",
       "после каждого диплом."
      ],
-     "sub": "От микросхем до осознанных снов",
+     "sub": "Готовы 4 программы, 10 пишутся",
      "desc": "Шесть знаков показывают, чему учит школа: микросхема, робот, код, карта Таро, дыхание и луна осознанных снов. От каждого своя линия к диплому с печатью. Курсов в продаже 14, здесь показан разброс тем, а не весь список; полностью программа готова пока у четырёх.",
      "reason": "Вы увидели, чему здесь учат. Дальше: кем можно стать."
     },
@@ -1717,7 +1717,7 @@
       "14 courses on sale,",
       "a diploma after each."
      ],
-     "sub": "From microchips to lucid dreams",
+     "sub": "4 programmes ready, 10 being written",
      "desc": "Six signs show what the school teaches: a microchip, a robot, code, a Tarot card, breathing and the moon of lucid dreams. Each has its own line to a diploma with a seal. There are 14 courses on sale: the picture shows the range of subjects, not the whole list, and so far four of them have a finished programme.",
      "reason": "You have seen what to learn. Next: who you can become."
     },
@@ -2088,7 +2088,7 @@
       "Прогноз записывают",
       "до события."
      ],
-     "sub": "GFS: сны многих людей и проверка по фактам",
+     "sub": "GFS: сны и проверка по фактам",
      "desc": "Линия времени. Сначала прогноз записывают и отмечают время, потом происходит событие, потом о нём пишут в новостях. Внизу два одинаковых знака: считать нужно и попадания, и промахи. Пунктир означает, что такого журнала прогнозов пока нет.",
      "reason": "Вы узнали, как сон сравнивают с новостями. Дальше: где автор сможет предложить свою запись."
     },
@@ -2097,7 +2097,7 @@
       "A forecast is written",
       "before the event."
      ],
-     "sub": "GFS: many people's dreams, checked against facts",
+     "sub": "GFS: dreams checked against facts",
      "desc": "A time line. First the forecast is written down and the time is noted, then the event happens, then the news reports it. Below are two signs of equal size: both hits and misses must be counted. The dotted lines mean that such a log of forecasts does not exist yet.",
      "reason": "You have seen how a dream is set beside the news. Next: where an author could offer a record."
     },
@@ -2413,20 +2413,20 @@
     "next": "PRODUCT_BODY_FOOD",
     "ru": {
      "head": [
-      "Что меняет в мозге",
-      "сложное движение?"
+      "Меняет ли сложное",
+      "движение сигналы мозга?"
      ],
      "sub": "ASRP.dance: проект в планах",
-     "desc": "Слева человек делает простой знакомый шаг, справа сложное непривычное движение. У обоих датчики на голове и на ноге, под каждым место для записи, а между записями вопрос: будет ли разница? Датчики и линии пунктирные и условные, потому что такого опыта ещё не было.",
+     "desc": "Слева человек стоит в привычной позе, справа делает сложное непривычное движение. У обоих датчики на голове и на ноге, под каждым место для записи, а между записями вопрос: будет ли разница? Датчики и линии пунктирные и условные, потому что такого опыта ещё не было.",
      "reason": "Вы узнали, как можно записать движение. Дальше: что в этой экономике связано с едой."
     },
     "en": {
      "head": [
-      "What does a complex",
-      "movement change in the brain?"
+      "Does complex movement",
+      "change brain signals?"
      ],
      "sub": "ASRP.dance: a planned project",
-     "desc": "On the left a person takes a simple, familiar step; on the right, a complex, unfamiliar movement. Both have sensors on the head and on the leg, with a place for a record below, and between the records is a question: will there be a difference? The sensors and lines are dotted and only illustrative, because no such experiment has been done yet.",
+     "desc": "On the left a person stands in a familiar pose; on the right, another makes a complex, unfamiliar movement. Both have sensors on the head and on the leg, with a place for a record below, and between the records is a question: will there be a difference? The sensors and lines are dotted and only illustrative, because no such experiment has been done yet.",
      "reason": "You have seen how a movement can be written down. Next: where food comes into this economy."
     },
     "facts": [
@@ -3177,20 +3177,20 @@
     "next": "PRODUCT_LINES",
     "ru": {
      "head": [
-      "Четыре способа",
-      "зарабатывать."
+      "38 позиций,",
+      "четыре вида сделки."
      ],
-     "sub": "Два уже открыты",
-     "desc": "Четыре крана над бочкой. Из двух уже капает: это курсы школы и заказы на разработку. Продажа чужих работ и платный доступ пока закрыты.",
+     "sub": "Два вида уже открыты",
+     "desc": "Четыре крана над бочкой: четыре вида сделки. Из двух уже капает: это курсы школы и заказы на разработку. Продажа чужих работ и платный доступ пока закрыты.",
      "reason": "Вы увидели, откуда приходят деньги. Дальше: восемь кругов, по которым они должны ходить."
     },
     "en": {
      "head": [
-      "Four ways",
-      "to earn."
+      "38 items,",
+      "four kinds of deal."
      ],
-     "sub": "Two are already open",
-     "desc": "Four taps above a barrel. Two are running: school courses and engineering orders. Sales of other authors' work and paid access are still closed.",
+     "sub": "Two kinds are already open",
+     "desc": "Four taps above a barrel: four kinds of deal. Two are running: school courses and engineering orders. Sales of other authors' work and paid access are still closed.",
      "reason": "You have seen where money comes from. Next: the eight circles it is meant to travel."
     },
     "facts": [

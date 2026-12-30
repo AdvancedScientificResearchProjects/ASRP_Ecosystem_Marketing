@@ -100,7 +100,7 @@
 <a name="как-зарабатывает-asrp"></a>
 ## Как мы зарабатываем
 
-<a href="sections/HOW_ASRP_EARNS.ru.md"><img src="assets/icons/money.svg" width="44" height="44" align="left" alt="Как мы зарабатываем"></a> Четыре способа зарабатывать, поддержка исследований и стадия каждой части.<br>[→ весь раздел](sections/HOW_ASRP_EARNS.ru.md)
+<a href="sections/HOW_ASRP_EARNS.ru.md"><img src="assets/icons/money.svg" width="44" height="44" align="left" alt="Как мы зарабатываем"></a> 38 позиций в четырёх видах сделки, поддержка исследований и стадия каждой части.<br>[→ весь раздел](sections/HOW_ASRP_EARNS.ru.md)
 
 <br clear="left">
 

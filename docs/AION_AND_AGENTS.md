@@ -193,7 +193,7 @@ AION and the agents are not sold. They help in two ways:
 - **They are meant to make the work cheaper.** Agents already draft for the newsroom, and the Course package checks courses before review. The saving has not been measured yet.
 - **They are assets in their own right,** with the estimated value shown above.
 
-They also link to the [Arcanum12th school](SCHOOL.md): its AI Agents course, now in development, covers the same field.
+They also link to the [Arcanum12th school](SCHOOL.md): its AI Agents course covers the same field; it is already on sale, and its programme is still being written.
 
 ## What is left to do
 

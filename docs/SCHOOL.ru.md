@@ -217,7 +217,7 @@ Arcanum12th — онлайн-школа ASRP: 15 курсов, от микроэ
 
 <img align="left" width="64" src="assets/sections/in-eye-school.svg" alt=""> **Экстрасенсорика**<br>37 из 40 уроков<br>*Что осталось сделать:* последние три урока<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-inspira-school.svg" alt=""> **Дыхание и [Inspira-X](PRODUCT_INSPIRA_X.ru.md)**<br>страница курса, исследование и работающий прибор<br>*Что осталось сделать:* связать курс, прибор и материал в СМИ<br clear="left">
+<img align="left" width="64" src="assets/sections/in-inspira-school.svg" alt=""> **Дыхание и [Inspira-X](PRODUCT_INSPIRA_X.ru.md)**<br>страница курса, исследование и рабочий образец прибора<br>*Что осталось сделать:* связать курс, прибор и материал в СМИ<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-cart-school.svg" alt=""> **Товары рядом с курсами**<br>карты Таро готовы, набор по встроенным системам запланирован<br>*Что осталось сделать:* запустить их в июне и сентябре 2027<br clear="left">
 

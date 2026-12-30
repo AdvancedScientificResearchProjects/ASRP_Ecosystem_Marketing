@@ -879,10 +879,10 @@
   "projects": {
    "title_en": "How ASRP's projects are connected",
    "title_ru": "Как связаны проекты ASRP",
-   "alt_en": "How ASRP's projects are connected: research stands in the centre, the projects around it, and each line says what one gives another. Three links work today: studies become courses, studies are published, and the school's bot keeps a dream diary. The dotted lines are planned links. The open UAP study is one of the studies.",
-   "alt_ru": "Как связаны проекты ASRP: в центре исследования, вокруг них проекты, а на каждой линии написано, что один даёт другому. Три связи есть сегодня: исследования становятся курсами, их публикуют, а бот школы ведёт дневник снов. Пунктирные линии — планируемые связи. Открытое исследование UAP — одно из исследований.",
-   "text_en": "Three links work today: studies become courses, studies are published, and the school's bot keeps a dream diary. The dotted lines are planned links. The round mark beside a name is the stage of the project itself.",
-   "text_ru": "Три связи есть сегодня: исследования становятся курсами, их публикуют, а бот школы ведёт дневник снов. Пунктирные линии — планируемые связи. Круглый значок у имени — стадия самого проекта.",
+   "alt_en": "How ASRP's projects are connected: research stands in the centre, the projects around it, and each line says what one gives another. Three links work today in this picture, out of twenty in the tables: studies become courses, studies are published, and the school's bot keeps a dream diary. The dotted lines are planned links. The open UAP study is one of the studies.",
+   "alt_ru": "Как связаны проекты ASRP: в центре исследования, вокруг них проекты, а на каждой линии написано, что один даёт другому. Три связи показаны сплошной линией как действующие, всего таких двадцать: исследования становятся курсами, их публикуют, а бот школы ведёт дневник снов. Пунктирные линии — планируемые связи. Открытое исследование UAP — одно из исследований.",
+   "text_en": "Three links work today in this picture: studies become courses, studies are published, and the school's bot keeps a dream diary. These are examples: in all, twenty links work, and they are listed in the tables below. The dotted lines are planned links. The round mark beside a name is the stage of the project itself.",
+   "text_ru": "Три связи на схеме показаны сплошной линией: исследования становятся курсами, их публикуют, а бот школы ведёт дневник снов. Это примеры: всего действующих связей двадцать, они перечислены в таблицах ниже. Пунктирные линии — планируемые связи. Круглый значок у имени — стадия самого проекта.",
    "about_en": "Research stands in the centre: consciousness and dreams, the hyperbolic field, UAP, nature, biophotonics, technology. Around it:",
    "about_ru": "В центре исследования: сознание и сны, гиперболическое поле, UAP, природа, биофотоника, технологии. Вокруг них:",
    "links_en": "Links:",
@@ -1166,12 +1166,12 @@
   "money": {
    "title_en": "How ASRP earns",
    "title_ru": "Как зарабатывает ASRP",
-   "alt_en": "How ASRP earns, four ways: people buy from us and order from us today; buying through us is built for art and paid reading and planned for the rest; paid access is in development or planned. Courses, team training and engineering can be bought or ordered now. Patronage is shown apart: it supports research and is not income. The share of income for research is a dotted line, because it is planned.",
-   "alt_ru": "Как зарабатывает ASRP, четыре способа: сегодня у нас покупают и нам заказывают; покупка через нас построена для искусства и платного чтения, остальное в планах; платный доступ в разработке или в планах. Курсы, обучение команд и инженерные работы можно купить или заказать сейчас. Меценатство показано отдельно: оно поддерживает исследования и не является доходом. Доля дохода для исследований нарисована пунктиром, потому что она в планах.",
+   "alt_en": "How ASRP earns, four kinds of deal: people buy from us and order from us today; buying through us is built for art and paid reading and planned for the rest; paid access is in development or planned. Courses, team training and engineering can be bought or ordered now. Patronage is shown apart: it supports research and is not income. The share of income for research is a dotted line, because it is planned.",
+   "alt_ru": "Как зарабатывает ASRP, четыре вида сделки: сегодня у нас покупают и нам заказывают; покупка через нас построена для искусства и платного чтения, остальное в планах; платный доступ в разработке или в планах. Курсы, обучение команд и инженерные работы можно купить или заказать сейчас. Меценатство показано отдельно: оно поддерживает исследования и не является доходом. Доля дохода для исследований нарисована пунктиром, потому что она в планах.",
    "text_en": "Today you can buy a course (4 of the 14 programmes are ready, 10 are being written) and order team training or engineering work; the rest is built, in development or planned. The 80/20 split, 80% to the author and 20% to ASRP, is provided for works of outside authors; it does not apply to the school's own courses. Patronage supports research and is not income; no grant has been received. A share of income is meant for research (planned).",
    "text_ru": "Сегодня можно купить курс (из 14 программ готовы 4, ещё 10 пишутся) и заказать обучение команды или инженерную работу; остальное построено, в разработке или в планах. Деление 80/20, то есть 80 % автору и 20 % ASRP, предусмотрено для работ внешних авторов и не относится к собственным курсам школы. Меценатство поддерживает исследования и не является доходом; грантов пока нет. Доля дохода предназначена исследованиям (план).",
-   "about_en": "Four ways to earn:",
-   "about_ru": "Четыре способа заработка:",
+   "about_en": "Four kinds of deal:",
+   "about_ru": "Четыре вида сделки:",
    "ways": [
     {
      "id": "own",
