@@ -6,9 +6,9 @@
 
 Research stands at the centre of ASRP. We conduct interdisciplinary research and develop technologies, models and systems that expand the limits of human perception. Our mission is to integrate scattered disciplines into a unified paradigm of the evolution of consciousness, matter, and the Universe.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-research-mobile.en.svg"><img src="../assets/sections/open-research.en.svg" width="100%" alt="An open scientific journal. On the left is a question, on the right a chart: the dotted line shows what was expected, the dots show what was measured. There is no growth, the page carries a red cross, and it is open to everyone all the same. The chart is only an illustration."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/cover-research-mobile.jpg"><img src="../assets/sections/cover-research.jpg" width="100%" alt="A seedling, yeast cells, crystals in a dish, the profile of a person in an EEG cap, a microscope and a sensor board against signal traces. This is an illustration of the subjects of our research programme, not a picture of our devices or of the participants in our experiments."></picture>
 
-*An open scientific journal. On the left is a question, on the right a chart: the dotted line shows what was expected, the dots show what was measured. There is no growth, the page carries a red cross, and it is open to everyone all the same. The chart is only an illustration.*
+*A seedling, yeast cells, crystals in a dish, the profile of a person in an EEG cap, a microscope and a sensor board against signal traces. This is an illustration of the subjects of our research programme, not a picture of our devices or of the participants in our experiments.*
 
 **On this page:** [Six areas of our scientific programme](#six-areas-of-our-scientific-programme) · [Projects and their stages](#projects-and-their-stages) · [Related projects](#related-projects) · [Where to read about it](#where-to-read-about-it) · [Patent applications](#patent-applications) · [Where next](#where-next)
 

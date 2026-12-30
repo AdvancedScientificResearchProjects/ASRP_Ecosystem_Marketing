@@ -146,19 +146,20 @@ def sc_art(c):
     g += "<circle cx='352' cy='64' r='38' fill='#121e34' stroke='#a5b4ce' stroke-width='2.6' stroke-dasharray='2 7' stroke-linecap='round'/>" + wv(326, 78, .74, c, 3, "1 7") + li("question", 352, 46, 30, "#fff", 2.6) + dt("M354 108V132", "#a5b4ce")
     return g + person(354, 227, "#fbbf24", 1.25, "#7a4a24")
 def sc_media(c):
-    """One study, five carriers: the same two breathing lines on a paper page, in an interview, on a video screen, in a short post, in a student's task."""
-    st = lambda d, col, w=3: f"<path d='{d}' fill='none' stroke='{col}' stroke-width='{w}' stroke-linecap='round' stroke-linejoin='round'/>"
-    two = lambda x, y, k=1: f"<g transform='translate({x} {y}) scale({k})'><rect width='76' height='40' rx='5' fill='#0b1220' stroke='{c}' stroke-width='1.800'/>" + st("M8 15q7.500-15 15 0t15 0 15 0 15 0", "#38bdf8", 3.2) + st("M8 28q7.500-13 15 0t15 0 15 0 15 0", "#fbbf24", 3.2) + "</g>"
+    """An interview becomes a source: two people talk at a microphone, and one line in the reference list of a paper page is joined to what was said."""
+    st = lambda d, col, w=3, dash="": f"<path d='{d}' fill='none' stroke='{col}' stroke-width='{w}' stroke-linecap='round' stroke-linejoin='round'{dash}/>"
     g = "<rect x='-400' y='226' width='1000' height='30' fill='#0e2d57'/>"
-    g += "<rect x='12' y='6' width='96' height='110' rx='4' fill='#e8eef8'/>" + st("M22 17h52", "#64748b", 5) + two(22, 26) + "<path d='M22 76h76v32H22zM22 87h76M22 97.500h76M48 76v32M73 76v32' fill='none' stroke='#64748b' stroke-width='2'/>"
-    g += "<path d='M146 4h84q9 0 9 9v38q0 9-9 9h-17l-9 12-4-12h-54q-9 0-9-9V13q0-9 9-9z' fill='#121e34' stroke='#a5b4ce' stroke-width='2.600' stroke-linejoin='round'/>" + two(150, 12)
-    bust = lambda x, col, hair: f"<path d='M{x-19} 118q0-24 19-24t19 24z' fill='{col}'/><circle cx='{x}' cy='84' r='10.500' fill='#fcd9bd'/><path d='M{x-11} 85q-1-15 11-15t11 15q-10-6-22 0z' fill='{hair}'/>"
-    g += bust(150, "#f0abfc", "#18284a") + bust(222, "#34d399", "#7a4a24") + st("M166 113L184 100", "#fcd9bd", 6) + st("M180 104L190 95", "#94a3b8", 5) + "<circle cx='193' cy='92' r='6.500' fill='#a5b4ce'/>"
-    g += f"<rect x='268' y='6' width='122' height='90' rx='8' fill='#121e34' stroke='#a5b4ce' stroke-width='3'/>" + two(284, 14, 1.18) + st("M302 82h76", "#64748b", 4) + st("M302 82h30", "#ef4a6b", 4) + "<circle cx='332' cy='82' r='5' fill='#ef4a6b'/><path d='M281 75l11 7-11 7z' fill='#fff'/>" + st("M329 98v14M306 115h46", "#94a3b8", 5)
-    g += "<rect x='92' y='130' width='104' height='90' rx='11' fill='#e8eef8'/><circle cx='109' cy='143' r='7.500' fill='#f472b6'/>" + st("M124 143h38", "#64748b", 5) + two(106, 155) + "<path d='M112 214c-10-7-7-13-3-13 2 0 3 1 3 3 0-2 2-3 4-3 4 0 6 6-4 13z' fill='#ef4a6b'/>" + st("M132 202h13v9h-6l-4 4v-4h-3z", "#64748b", 2.4)
-    g += "<rect x='224' y='130' width='98' height='90' rx='4' fill='#e8eef8'/>" + two(235, 138) + "".join(f"<rect x='235' y='{y}' width='11' height='11' rx='2' fill='none' stroke='#5b4bd0' stroke-width='2.400'/>" + st(f"M254 {y+5.5}h{w}", "#64748b", 4) for y, w in ((185, 46), (202, 34))) + st("M238 190l3 4 7-9", "#16a34a", 3.2)
-    g += person(362, 227, "#fbbf24", 1.12, "#7a4a24") + st("M350 176L332 187", "#fcd9bd", 7) + "<path d='M338 174l8 7-26 28-11 4 3-11z' fill='#fbbf24'/><path d='M312 202l-3 11 11-4z' fill='#fff7d6'/><path d='M338 174l8 7 5-6-8-7z' fill='#f472b6'/>"
-    return g + "<g transform='translate(362 150)'><path d='M-19-6L0-15 19-6 0 3z' fill='#18284a' stroke='#fff7d6' stroke-width='1.800' stroke-linejoin='round'/><path d='M16-5v13' stroke='#fbbf24' stroke-width='2.400'/></g>"
+    g += "<path d='M22 14h164q10 0 10 10v58q0 10-10 10h-70l-13 16-5-16H22q-10 0-10-10V24q0-10 10-10z' fill='#121e34' stroke='#a5b4ce' stroke-width='2.600' stroke-linejoin='round'/>"
+    g += f"<circle cx='34' cy='36' r='8' fill='none' stroke='{c}' stroke-width='2.400'/>" + st("M31 34q0-4 3-4t3 3q0 2-3 3M34 40v.5", c, 2) + st("M50 36h84", c, 5) + st("M28 58h150M28 73h108", "#fbbf24", 4.5)
+    g += person(62, 227, "#f0abfc", 1.12) + person(150, 227, "#34d399", 1.12, "#7a4a24")
+    g += st("M106 227v-52", "#94a3b8", 4) + "<rect x='98' y='146' width='16' height='30' rx='8' fill='#a5b4ce'/>" + st("M92 227h28", "#94a3b8", 5)
+    g += "<rect x='262' y='4' width='136' height='214' rx='5' fill='#e8eef8'/>" + st("M276 22h78", "#475569", 6) + "".join(st(f"M276 {y}h{w}", "#94a3b8", 3.4) for y, w in ((40, 108), (52, 108), (64, 96), (76, 108), (88, 70)))
+    g += st("M276 110h46", "#475569", 5)
+    for k, (y, w) in enumerate(((128, 96), (146, 84), (164, 100), (182, 76), (200, 92))):
+        on = k == 2; g += (f"<rect x='270' y='{y-9}' width='122' height='18' rx='4' fill='#fde68a'/>" if on else "") + f"<rect x='276' y='{y-5}' width='10' height='10' rx='2' fill='{'#b45309' if on else '#94a3b8'}'/>" + st(f"M294 {y}h{w - 10}", "#b45309" if on else "#94a3b8", 3.4)
+    g += st("M196 66C232 66 226 164 266 164", "#fbbf24", 2.800, " stroke-dasharray='2 7'") + "<circle cx='196' cy='66' r='4.500' fill='#fbbf24'/><path d='M258 158l9 6-9 6z' fill='#fbbf24'/>"
+    return g
+
 def sc_tech(c):
     r = random.Random(8); P = []
     while len(P) < 58:

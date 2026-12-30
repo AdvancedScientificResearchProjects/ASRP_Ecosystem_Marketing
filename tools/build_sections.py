@@ -124,10 +124,15 @@ def md(s, lang):
 def pic(n, alt, lang, href=None):
     x = f'<picture><source media="(max-width: 600px)" srcset="../assets/sections/{n}-mobile.{lang}.svg"><img src="../assets/sections/{n}.{lang}.svg" width="100%" alt="{html.escape(alt)}"></picture>'
     return f'<a href="{href}">{x}</a>' if href else x
+def cover(k, d, i, lang):
+    """The section's opening picture: the drawn SVG, or one raster picture shared by both languages when the section names a `cover`."""
+    c = d.get("cover")
+    if not c: return pic("open-" + k, d["desc"][i], lang)
+    return f'<picture><source media="(max-width: 600px)" srcset="../assets/sections/{c}-mobile.jpg"><img src="../assets/sections/{c}.jpg" width="100%" alt="{html.escape(d["desc"][i])}"></picture>'
 def page(k, lang):
     d = P[k]; i = lang == "en"; f = d["file"]; o = []
     o += [f"**English | [Русский]({f}.ru.md)**" if i else f"**[English]({f}.md) | Русский**", f"[{'ASRP ecosystem' if i else 'Экосистема ASRP'}](../../README{'' if i else '.ru'}.md) → **{d['t'][i]}**", f"# {d['t'][i]}", d["lead"][i],
-          pic("open-" + k, d["desc"][i], lang), f"*{d['desc'][i]}*"]
+          cover(k, d, i, lang), f"*{d['desc'][i]}*"]
     o += nav.contents([it[1 + i] for it in d["body"] if it[0] == "h"] + ["Where next" if i else "Куда дальше"], lang,
                       [(q[i], q[2][i] if isinstance(q[2], tuple) else q[2]) for q in d.get("quick", [])])
     fl = False
@@ -177,6 +182,7 @@ def check():
                 if w in t: bad.append(f"{n}: word {w!r}")
     used = set(re.findall(r"assets/sections/([\w.\-]+?)\.svg", "".join(x.read_text(encoding="utf-8") for x in [*SEC.glob("*.md"), *SEC.parent.glob("*.md"), *ROOT.glob("whitepaper/*.md"), *ROOT.glob("graph/*.md")])))
     bad += [f"unused picture {q.name}" for q in OUT.glob("*.svg") if q.stem not in used]
+    bad += [f"{k}: no cover file {c}{m}.jpg" for k, d in P.items() if (c := d.get("cover")) for m in ("", "-mobile") if not (OUT / f"{c}{m}.jpg").exists()]
     print("\n".join(bad) or f"ok: {len(P)} sections, {len(used)} pictures"); return bool(bad)
 if "--check" in sys.argv: sys.exit(check())
 if "--text" not in sys.argv:
@@ -184,7 +190,7 @@ if "--text" not in sys.argv:
     for k in only:
         d = P[k]
         for lang in ("ru", "en"):
-            openings(k, d, lang)
+            if not d.get("cover"): openings(k, d, lang)
             if k == "gms": steps(lang)
             for it in d["body"]:
                 if it[0] in ("story", "fan", "road", "links"): globals()[it[0]](it, d["col"], lang)

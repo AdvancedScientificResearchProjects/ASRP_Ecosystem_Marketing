@@ -4,7 +4,7 @@
 
 # For partners and patrons
 
-We want to stay independent: we sell no shares and count on seven different sources of money. So far money has come from two: engineering to order and patrons. This page says what we offer to each person who comes, whom we are looking for and how a conversation begins. Write to `info@asrp.tech`.
+For questions of cooperation write to `info@asrp.tech`.
 
 **Support the research:** [give once](https://asrp.tech/en/donate/asrp) · [choose a tier of support](https://asrp.tech/en/patrons) · [what a patron receives](#a-patron-support-the-research)
 
@@ -12,21 +12,40 @@ We want to stay independent: we sell no shares and count on seven different sour
 
 *A river between two shores: ASRP's observatory on one, a city on the other. A bridge is being built from both sides; a gap remains in the middle with a star above it, and two people reach for it.*
 
-**On this page:** [What we offer and whom we seek](#what-we-offer-and-whom-we-seek) · [How a conversation begins](#how-a-conversation-begins) · [A patron: support the research](#a-patron-support-the-research) · [Seven sources of money](#seven-sources-of-money) · [Funding and bringing technologies into use](#funding-and-bringing-technologies-into-use) · [Where next](#where-next)
+**On this page:** [Partnerships and contacts](#partnerships-and-contacts) · [How a conversation begins](#how-a-conversation-begins) · [A patron: support the research](#a-patron-support-the-research) · [Seven sources of money](#seven-sources-of-money) · [Funding and bringing technologies into use](#funding-and-bringing-technologies-into-use) · [Where next](#where-next)
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-partners-mobile.en.svg"><img src="../assets/sections/story-partners.en.svg" width="100%" alt="Three ways: a partner starts with a pilot, a patron with support, an investor with questions"></picture>
 
-## What we offer and whom we seek
+<a name="what-we-offer-and-whom-we-seek"></a>
 
-- **To a course author.** The school's platform, readers and promotion. Of every sale 80% is set for the author; sales by authors are built but not yet open. We look for experts with rare knowledge.
-- **To a scientist.** [A journal with DOIs](../PRODUCT_JOURNAL.md) and [open repositories](RESEARCH.md#projects-and-their-stages) with data and code that let our calculations be checked again. Another laboratory cannot yet repeat the field experiment itself: we have not disclosed the design of the emitter. We look for strong papers, reviewers and laboratories ready to test our results. "Not confirmed" is an answer we need too.
-- **To a company.** A pilot, that is one small joint test. We have made first observations on plants and yeast; no effect of the field is established. With those who grow seeds, yeast or microalgae we want to discuss a joint test on their material. We also [write software to order](../CONTRACT_ENGINEERING.md).
-- **To a newsroom or a blogger.** Topics, interviews and material no one else has. We look for readers and joint issues.
-- **To a public body or a foundation.** Research to order and [GFS](../PRODUCT_GFS.md) forecasts once the system runs. We look for grants, orders and access to laboratories.
+## Partnerships and contacts
+
+- **Course authors**
+  - *We offer:* audience, platform, promotion.
+  - *We seek:* experts with unique knowledge.
+  - *Today:* we run the school's courses ourselves. The intake of applications from outside authors is still in development; the sale of their courses is built but not open. When an outside author's course is sold through us, the author will receive 80% and the platform 20%: [the author's role](../ROLES.md#author).
+- **Researchers**
+  - *We offer:* a [journal](../PRODUCT_JOURNAL.md) that we publish ourselves, with DOI registration under our own Crossref prefix. Peer review in it is not documented, and DOI registration is not indexing.
+  - *We seek:* quality research, reviewers.
+  - *Today:* the data and code of our studies lie in [open repositories](RESEARCH.md#projects-and-their-stages), and the calculations can be checked again from them. Another laboratory cannot yet repeat the field experiment itself: we have not disclosed the design of the emitter. We also need laboratories ready to test our results; "not confirmed" is an answer we need too.
+- **Business and investors**
+  - *We offer:* technologies and pilot projects. We hold no patents: [seven applications](RESEARCH.md#patent-applications) have been filed, and none has been granted.
+  - *We seek:* funding, implementation, scale.
+  - *Today:* a pilot is one small joint test. We have made first observations on plants and yeast; no effect of the field is established. With those who grow seeds, yeast or microalgae we want to discuss a test on their material. We seek funding for pilot projects, and partners to implement and scale the technologies after such a test. We do not promise a licence under the applications: who may dispose of each one is established by its documents. For investors [our site](https://asrp.tech/en/investors) describes models of cooperation without a transfer of shares; this is not an offer, and no return is promised.
+- **Media and influencers**
+  - *We offer:* exclusive content, topics.
+  - *We seek:* reach, promotion, cross-collabs, that is joint issues.
+  - *Today:* [ASRP.media](MEDIA_AND_JOURNAL.md) publishes interviews with scientists and engineers. In the [press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) 36 publications about us come from other outlets.
+- **Government / defense**
+  - *We offer:* reverse engineering, forecasting, biomed. These are the three directions as the April 2026 concept names them.
+  - *We seek:* contracts, grants, facility access, that is access to research infrastructure.
+  - *Today:* reverse engineering is an [open descriptive study](../PRODUCT_UAP_STUDY.md) of archives. In [GFS](../PRODUCT_GFS.md) the paper on forecasts gave no statistically significant result. The biomedical hypotheses remain working hypotheses, and we have done no clinical work. We have no contracts or grants from public bodies.
+
+**Contacts:** `info@asrp.tech` · [asrp.tech](https://asrp.tech) · Telegram [@Arcanum12th_BOT](https://t.me/Arcanum12th_BOT) · [GitHub](https://github.com/AdvancedScientificResearchProjects)
 
 <a href="../PARTNERSHIPS_AND_TERMS.md"><img align="left" width="84" src="../assets/sections/tile-terms.svg" alt="Partnerships and terms"></a>
 **[Partnerships and terms](../PARTNERSHIPS_AND_TERMS.md)**<br>
-The same offer-and-seek table with its caveats, contacts, six working rules and the licence.<br clear="left">
+The terms and caveats for each offer, the full list of contacts, six working rules and the licence.<br clear="left">
 
 ## How a conversation begins
 
@@ -50,7 +69,7 @@ Patron tiers run from 100 dollars to 100 thousand. A patron is promised a name o
 
 ## Seven sources of money
 
-The funding page says: "ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent." Put simply: if one source dries up, the work does not stop, and no single party decides what is studied.
+The funding page says: "ASRP deliberately diversifies funding across 7 streams — this is how we survived 3+ years of research-heavy work and stay independent."
 
 - **Patrons.** Running: about 165 thousand dollars (the owner's figure, not verified).
 - **Advertising and affiliate links** in ASRP.media. Banners stand on the stories; no income from advertisers is on record.

@@ -4,45 +4,21 @@
 
 # Media
 
-Doing the research is not enough; it has to be told, to each reader in their own language. The journal speaks to specialists, ASRP.media to the general reader, videos and posts to someone with a minute to spare.
+ASRP.media is the outlet of our research group. We publish interviews with scientists and engineers, discuss our own hypotheses with them and introduce readers to the work of ASRP. In the journal ASRP.science we publish scientific papers and reports.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-media-mobile.en.svg"><img src="../assets/sections/open-media.en.svg" width="100%" alt="The same two breathing lines appear five times: in a paper with a table, in an interview, on a video screen, in a short post and in a student&#x27;s task. The study is one, and it can be told in different ways. The picture shows the approach, not five finished pieces about one experiment."></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/open-media-mobile.en.svg"><img src="../assets/sections/open-media.en.svg" width="100%" alt="Two people talk at a microphone; above them is a speech bubble with a question and an answer. On the right is a page of a scientific paper: one line in its list of references is joined to that bubble. This is how ASRP.media interviews become sources of our papers."></picture>
 
-*The same two breathing lines appear five times: in a paper with a table, in an interview, on a video screen, in a short post and in a student's task. The study is one, and it can be told in different ways. The picture shows the approach, not five finished pieces about one experiment.*
+*Two people talk at a microphone; above them is a speech bubble with a question and an answer. On the right is a page of a scientific paper: one line in its list of references is joined to that bubble. This is how ASRP.media interviews become sources of our papers.*
 
-**Straight to:** [interviews](#how-asrpmedia-began) · [the journal](../PRODUCT_JOURNAL.md) · [channels](#where-to-read-and-watch) · [for authors](#if-you-want-to-write)
+**On this page:** [Outlets and archives](#outlets-and-archives) · [From an interview to a scientific publication](#from-an-interview-to-a-scientific-publication) · [Audiences and channels](#audiences-and-channels) · [The newsroom and authors](#the-newsroom-and-authors) · [Where next](#where-next)
 
-<details><summary>Contents of the section</summary>
+<a name="where-to-read-and-watch"></a>
 
-[How one topic finds its reader](#how-one-topic-finds-its-reader) · [How ASRP.media began](#how-asrpmedia-began) · [Why one study takes five forms](#why-one-study-takes-five-forms) · [Where to read and watch](#where-to-read-and-watch) · [Each project has its own voice](#each-project-has-its-own-voice) · [A story leads further](#a-story-leads-further) · [A new reader: the AI assistant](#a-new-reader-the-ai-assistant) · [What others write](#what-others-write) · [What the media takes and what it gives](#what-the-media-takes-and-what-it-gives) · [If you want to write](#if-you-want-to-write) · [Where next](#where-next)
+<a name="what-others-write"></a>
 
-</details>
+## Outlets and archives
 
 Why a research group needs outlets of its own, Denis Banchenko explained in [a 2025 interview](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/ot-temnoj-storony-sily-k-svetu-znaniy-novogo-vremeni-intervyu-s-denisom-banchenko/content.en.md): "our independent research group, our alliance, created its own media system to give a voice to everyone who has something to say".
-
-## How one topic finds its reader
-
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-media-mobile.en.svg"><img src="../assets/sections/story-media.en.svg" width="100%" alt="A scientific paper, media stories, the school&#x27;s bot, a course"></picture>
-
-This is what happened with lucid dreams. In 2023 [a scientific paper](https://doi.org/10.15761/JBN.1000134) described the method, and the same year ASRP.media published 20 stories, mostly about sleep and dreams. Some of them invite the reader into the school's bot, and from there the road leads to the course. How many people went all the way is not recorded yet; the steps are set out on the page [What already works together](../CHAINS.md). Not every topic leads to a course. We placed the data of the blood-plasma experiment in an open repository, and telling about it on LinkedIn in spring 2026 led to conversations with laboratories. The [combined paper on the hyperbolic field](https://doi.org/10.66082/asrp-2026-003) came out in the journal later, in July.
-
-## How ASRP.media began
-
-ASRP.media began in March 2023 with questions to scientists: its first pieces were interviews with researchers of sleep and dreams. Those conversations became a source for us. A [2023 paper](https://doi.org/10.55186/2413046X_2023_8_8_414) cites five of these interviews, and the [2024 forecasting paper](https://doi.org/10.33425/2690-8077.1119) cites ten ASRP.media pieces. The media does more than tell about research: it gathers knowledge for it.
-
-Guests are also asked about our own hypotheses, and the answer is printed as given. In a [2025 interview on hyperbolic fields](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md) the guest, a researcher of hyperbolic fields, was asked whether the future can be seen in a dream. He answered: "I find it difficult to answer. According to the equations it is possible, but as a fact, experiments need to be conducted." The site holds 31 pieces today; the latest came out in December 2025.
-
-## Why one study takes five forms
-
-Each form has its own job:
-
-- **A journal paper** gives an exact address: it has a DOI, a permanent number by which it can be cited. The number itself does not confirm the result.
-- **An ASRP.media story** puts it into everyday language.
-- **A long video** gives depth: a lecture, an interview with the author.
-- **A short video and a post** give reach: people who never heard of the topic will see them.
-- **The bot and the school** turn interest into practice: a person starts a dream diary or takes a course.
-
-## Where to read and watch
 
 <a href="../PRODUCT_MEDIA.md"><img align="left" width="84" src="../assets/sections/tile-media.svg" alt="ASRP.media"></a>
 **[ASRP.media](../PRODUCT_MEDIA.md)** · running<br>
@@ -54,46 +30,45 @@ A journal we publish ourselves. Three papers with a DOI are out: on the [Inspira
 
 <a href="../MEDIA_AND_CHANNELS.md"><img align="left" width="84" src="../assets/sections/tile-channels.svg" alt="Channels and topics"></a>
 **[Channels and topics](../MEDIA_AND_CHANNELS.md)**<br>
-Every channel with its address: YouTube, Telegram, TikTok, LinkedIn and others. Also the production scheme and the topics the press has already covered.<br clear="left">
+Every channel with its address: YouTube, Telegram, TikTok, LinkedIn and others. Also the production scheme and the topics the press has already covered. [A film](../VIDEO.md) on how it all fits together is being made.<br clear="left">
 
-## Each project has its own voice
+<a href="https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents"><img align="left" width="84" src="../assets/sections/tile-press.svg" alt="What the press wrote"></a>
+**[What the press wrote](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents)** · running<br>
+The archive keeps 61 publications from 29 sites, 2021–2026. More than half of them, 36, come from other outlets.<br clear="left">
 
-Our channels are designed as one system. The school, the journal, the media outlet, art and fashion have pages of their own on different platforms. One source item, say a recording of an experiment or a shoot, is meant to become about 11 publications on 10 platforms: seven videos and four texts. Programs are to assemble them, while long videos and LinkedIn posts are prepared by people. This is the target design; reach has not been measured yet.
+<a name="how-one-topic-finds-its-reader"></a>
 
-LinkedIn stands apart: specialists read it, and the first [conversations with laboratories and companies](PARTNERS_AND_PATRONS.md) came from there.
+<a name="how-asrpmedia-began"></a>
 
-## A story leads further
+## From an interview to a scientific publication
 
-Every story, video and course is meant to have a place for a link to ASRP's own product or a partner's. A story on breathing leads to Inspira-X, a course on dreams to the crystal. By the owner's account, one such case has happened: a reader followed a banner and bought a neurointerface from another seller, and ASRP received a commission. We have not published a record of the payment, so the case is not verified.
+<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-media-mobile.en.svg"><img src="../assets/sections/story-media.en.svg" width="100%" alt="An interview with a scientist, a story on ASRP.media, a reference in the list of sources, a scientific paper"></picture>
 
-## A new reader: the AI assistant
+ASRP.media began in March 2023 with questions to scientists: its first pieces were interviews with researchers of sleep and dreams. Those conversations became a source for us. A [2023 paper](https://doi.org/10.55186/2413046X_2023_8_8_414) cites five of these interviews, and the [2024 forecasting paper](https://doi.org/10.33425/2690-8077.1119) cites ten ASRP.media pieces. The media does more than tell about research: it gathers knowledge for it.
 
-More and more often people ask about a company not in a search engine but from an AI assistant. It answers from what it finds in open sources. So we keep an open memory of facts with sources: [Memory and hubs](REPOSITORIES.md).
+We also ask our guests about our own hypotheses. In a [2025 interview on hyperbolic fields](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents/blob/main/documents/hyperbolic-fields-and-pyramids-of-giza-how-ancient-civilizations-influenced-time-and-space/content.en.md) we asked the guest, a researcher of hyperbolic fields, whether the future can be seen in a dream. He answered: "I find it difficult to answer. According to the equations it is possible, but as a fact, experiments need to be conducted." The site holds 31 pieces today; the latest came out in December 2025.
 
-A [new film](../VIDEO.md) on how it all fits together and how ASRP earns is being made.
+<a name="why-one-study-takes-five-forms"></a>
 
-## What others write
+<a name="each-project-has-its-own-voice"></a>
 
-The [press archive](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents) keeps 61 publications from 29 sites, 2021–2026. More than half of them, 36, come from other outlets.
+<a name="a-story-leads-further"></a>
 
-## What the media takes and what it gives
+<a name="a-new-reader-the-ai-assistant"></a>
 
-<picture><source media="(max-width: 600px)" srcset="../assets/sections/story-links-media-mobile.en.svg"><img src="../assets/sections/story-links-media.en.svg" width="100%" alt="The journal already takes papers from research, the newsroom takes drafts from AI agents, and readers come to the school and to the dream-diary bot. Planned: banners lead to the goods, and ASRP.media retells the journal&#x27;s papers"></picture>
+<a name="what-the-media-takes-and-what-it-gives"></a>
 
-**Exists today**
+## Audiences and channels
 
-- **Story → school.** Some ASRP.media stories invite the reader to the [school](../SCHOOL.md) and to the dream diary bot; how many readers followed was not counted.
-- **Agents → newsroom.** [AI agents](../AION_AND_AGENTS.md) prepare drafts, people publish.
-- **Research → journal.** We publish our [studies](../RESEARCH_AND_IP.md) in ASRP.science.
+Each kind of publication has its own task. A journal paper gives an exact address: it has a DOI, a permanent number by which it can be cited; the number itself does not confirm the result. An ASRP.media story sets the subject out for a general reader. A long video gives depth, a short video and a post give reach. In some stories of 2023 we invited readers to keep a dream diary and introduced them to the programme of the [school](../SCHOOL.md); we did not measure how many followed. The publication of the blood plasma data on LinkedIn in spring 2026 became an occasion for [discussing the results with laboratories](PARTNERS_AND_PATRONS.md#how-a-conversation-begins). All channels and the production plan: [Channels and topics](../MEDIA_AND_CHANNELS.md).
 
-**Being built or planned**
+The outlet's income is meant to come from advertising and partner links: a story, a video and a course each have a place for a link. If it leads to our own product, we are the seller; if to another seller's goods, a commission is due to us. By the owner's account, one such case has happened: a reader followed a banner and bought a neural interface from another seller, and we received a commission. We have not published a record of the payment, so the case is not verified. The ways and their stages: [Paths to money: products](../PATHS_TO_MONEY_PRODUCTS.md).
 
-- **Journal → media.** ASRP.media will retell the journal's papers in plain words.
-- **Banner → shop.** Banners already stand on the stories; they will lead to the [goods](../GOODS_AND_CROWDFUNDING.md) once the goods are on sale.
+<a name="if-you-want-to-write"></a>
 
-[All links of this section in a diagram](../HOW_PROJECTS_CONNECT.md#media-and-journal).
+## The newsroom and authors
 
-## If you want to write
+In the newsroom 30 [AI agents](../AION_AND_AGENTS.md) prepare drafts, and every publication passes through two different people. When preparing material the agents check it against [ASRP's open memory](REPOSITORIES.md); it is open to outside AI assistants as well.
 
 An author needs one accreditation on asrp.tech, and the journal, the media outlet, the school and the art marketplace all accept it. Publications already come out; the intake of new authors is still in development. When we open paid reading, under our model 80% of the reader's payment will be due to the author. More on the author's role: [Your role in the ecosystem](../ROLES.md#author).
 
