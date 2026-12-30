@@ -6,6 +6,8 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- The research page tells how AI scores of photographs are checked: the place of a sample in the picture and the experiment with a
+  mirrored photograph of radish trays. The fourth contour says how a likeness between a dream and the news differs from a forecast.
 - The GMS page has a new section, “One paper, two questions: a team and a painting”: how in 2024 the GMS and GFS preprint was referred
   to in a conversation about matching a team and in an interview about paintings, what the two share and how the checks differ.
   Sources: the open hubs of ASRP.media and of the press.
