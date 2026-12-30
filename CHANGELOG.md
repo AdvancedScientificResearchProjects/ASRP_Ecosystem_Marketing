@@ -8,7 +8,9 @@
 
 - The research section has a new block, “How results change what we build”: three examples with numbers from the papers and a
   note on what has already changed and what is still a plan. The dream count is worded as in the paper: dreams in which the
-  group or one of its members appeared; on the ASRP.drift page the project's question is separated from the dream observation.
+  group or one of its members appeared; on the ASRP.drift page the project's question is separated from the dream observation. On the maps the link from
+  dreams to ASRP.drift is captioned by the shared theme, “group synchrony”, not by the project's origin. A new test compares the captions of the eight
+  link pictures with the data.
 - “How we earn” and “For partners”: today's sales (courses and software to order) are separated from future ones (objects,
   sales by authors with an 80% share, charging for access); the pilot for companies is an offer to discuss a joint test.
   The tile “BCI (neural interface)” leads to the technical review. The GFS page's contents link to “How we will check a forecast”.

@@ -159,6 +159,20 @@ class HubTest(unittest.TestCase):
                 if x[1].get("sale"):
                     self.assertIn(x[1][lang], read("docs/WHAT_ASRP_SELLS" + tail).split("\n## ")[1], "on sale today, but not in the first list")
 
+    def test_link_pictures_carry_the_captions_of_the_data(self):
+        """The eight pictures of links are drawn by hand: each must show the short caption that docs/data/project_links.json holds for every link of its group."""
+        import json
+        d = json.loads(read("docs/data/project_links.json"))
+        for k, r in enumerate(d["regions"], 1):
+            ids = {p["id"] for p in d["projects"] if p["region"] == r["id"]}
+            links = [l for l in d["links"] if l["from"] in ids or l["to"] in ids]
+            for lang in ("ru", "en"):
+                for phone in ("", "-mobile"):
+                    name = "docs/assets/links/region-%d-%s%s.%s.svg" % (k, r["id"], phone, lang)
+                    svg = re.sub(r"\s+", " ", read(name))
+                    for l in links:
+                        self.assertIn(">%s<" % l["short"][lang], svg, "%s: link %s shows another caption" % (name, l["n"]))
+
     def test_old_section_map_is_current(self):
         r = subprocess.run([sys.executable, "tools/build_legacy_map.py", "--check"], cwd=ROOT, capture_output=True, text=True)
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)

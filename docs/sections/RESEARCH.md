@@ -155,7 +155,7 @@ For us the result of an experiment is not only a number. More often it changes h
 
 - **Blood plasma → a rule for reading images.** We showed an AI model the same photographs twice. Without labels it named the plasma from channel 19 the most clotted 8 times out of 15, with labels never. The label suggested the answer. *Already changed:* when comparing channels we rely only on blind scores. Details on the [FBHFS](../PRODUCT_FBHFS.md) page.
 - **Breathing → the next experiment with Inspira-X.** In the [pilot](https://doi.org/10.66082/asrp-2026-001) 77 people over four weeks went on average from 16.6 to 12.5 breaths a minute. There was no comparison group, so the cause cannot be named. *Plan:* repeat the study with a comparison group; it stands in the list of work on [Inspira-X](../PRODUCT_INSPIRA_X.md).
-- **A group's dreams → the starting point of ASRP.drift.** In the diaries of eight participants we counted the dreams in which the group or one of its members appeared. Before the group began to watch and discuss one series together there were 21 such dreams out of 164, from the start of the viewing 55 out of 202 ([a 2024 paper](https://doi.org/10.33140/IIMJ.02.01.06)). This is an observation without a comparison group, and it names no cause. *What we want to check in* [ASRP.drift](../PRODUCT_DRIFT.md): whether the agreement of participants' breathing and brain signals is linked to how a team copes with a shared task. We have not run such an experiment yet.
+- **Dream diaries → what we want to check in ASRP.drift.** In the diaries of eight participants we counted the dreams in which the group or one of its members appeared. Before the group began to watch and discuss one series together there were 21 such dreams out of 164, from the start of the viewing 55 out of 202 ([a 2024 paper](https://doi.org/10.33140/IIMJ.02.01.06)). This is an observation without a comparison group, and it names no cause. In [ASRP.drift](../PRODUCT_DRIFT.md) we want to check something else: whether the agreement of participants' breathing and brain signals is linked to how a team copes with a shared task. We have not run such an experiment yet.
 
 ## What research gives other projects and what it takes
 
@@ -171,7 +171,7 @@ Papers, devices, new projects and sometimes courses grow out of research. Part o
 
 **Being built or planned**
 
-- **Dreams → forecasts and teams.** [GFS](../PRODUCT_GFS.md) and [ASRP.drift](../PRODUCT_DRIFT.md) are built on the dream studies.
+- **Dreams → forecasts and teams.** In [GFS](../PRODUCT_GFS.md) we want to compare records of dreams with later events. In [ASRP.drift](../PRODUCT_DRIFT.md), to set the breathing and brain signals of participants beside the result of a shared task.
 - **Nature → checking.** [EcoMonitor](../PRODUCT_ECOMONITOR.md) will give records for checking forecasts and UAP reports.
 - **Income → new studies.** [Part of the income](../MONEY_WHEEL.md) is meant to fund the next studies.
 

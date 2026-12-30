@@ -218,9 +218,9 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/24-project-map-mobile.ru.svg` | PASS | `0 0 470 8810` | 369 | 4 | 16.0 | yes | — |
 | `docs/assets/diagrams/24-project-map.en.svg` | PASS | `0 0 1200 3917` | 346 | 4 | 16.0 | yes | — |
 | `docs/assets/diagrams/24-project-map.ru.svg` | PASS | `0 0 1200 4097` | 360 | 4 | 16.0 | yes | — |
-| `docs/assets/diagrams/25-projects-connected-mobile.en.svg` | PASS | `0 0 480 1680` | 69 | 0 | 16.5 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/25-projects-connected-mobile.en.svg` | PASS | `0 0 480 1680` | 68 | 0 | 16.5 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/25-projects-connected-mobile.ru.svg` | PASS | `0 0 480 1680` | 68 | 0 | 16.5 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/25-projects-connected.en.svg` | PASS | `0 0 1200 880` | 61 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/25-projects-connected.en.svg` | PASS | `0 0 1200 880` | 60 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/25-projects-connected.ru.svg` | PASS | `0 0 1200 880` | 62 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/26-how-asrp-earns-mobile.en.svg` | PASS | `0 0 480 1056` | 37 | 0 | 16.5 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/26-how-asrp-earns-mobile.ru.svg` | PASS | `0 0 480 1056` | 38 | 0 | 16.5 | yes | no_svg_animation_tag |

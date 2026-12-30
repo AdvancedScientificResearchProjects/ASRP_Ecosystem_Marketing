@@ -396,12 +396,12 @@ The four projects below have a page of their own in this repository. Two of them
 
 - **Плазма крови → правило чтения снимков.** Мы показали модели ИИ одни и те же фотографии дважды. Без подписей она назвала плазму из канала 19 самой свернувшейся в 8 случаях из 15, с подписями ни разу. Подпись подсказывала ответ. *Уже изменилось:* при сравнении каналов мы опираемся только на оценки вслепую. Подробности на странице {PRODUCT_FBHFS|FBHFS}.
 - **Дыхание → следующий опыт с Inspira-X.** В {https://doi.org/10.66082/asrp-2026-001|пилоте} у 77 человек за четыре недели частота дыхания снизилась в среднем с 16,6 до 12,5 дыхательных движений в минуту. Группы сравнения не было, поэтому причину назвать нельзя. *План:* повторить исследование с группой сравнения; это стоит в списке работ по {PRODUCT_INSPIRA_X|Inspira-X}.
-- **Сны группы → отправная точка ASRP.drift.** В дневниках восьми участников мы считали сны, в которых появлялась группа или кто-то из её участников. До того как группа стала вместе смотреть и обсуждать один сериал, таких снов был 21 из 164, с начала просмотра 55 из 202 ({https://doi.org/10.33140/IIMJ.02.01.06|статья 2024 года}). Это наблюдение без группы сравнения, причину оно не называет. *Что мы хотим проверить в* {PRODUCT_DRIFT|ASRP.drift}: связана ли согласованность дыхания и сигналов мозга участников с тем, как команда справляется с общей задачей. Такого опыта мы ещё не проводили.""",
+- **Дневники снов → что мы хотим проверить в ASRP.drift.** В дневниках восьми участников мы считали сны, в которых появлялась группа или кто-то из её участников. До того как группа стала вместе смотреть и обсуждать один сериал, таких снов был 21 из 164, с начала просмотра 55 из 202 ({https://doi.org/10.33140/IIMJ.02.01.06|статья 2024 года}). Это наблюдение без группы сравнения, причину оно не называет. В {PRODUCT_DRIFT|ASRP.drift} мы хотим проверить другое: связана ли согласованность дыхания и сигналов мозга участников с тем, как команда справляется с общей задачей. Такого опыта мы ещё не проводили.""",
    """For us the result of an experiment is not only a number. More often it changes how we set up the next experiment and what we build next. Three examples, each saying what has already changed and what is still a plan.
 
 - **Blood plasma → a rule for reading images.** We showed an AI model the same photographs twice. Without labels it named the plasma from channel 19 the most clotted 8 times out of 15, with labels never. The label suggested the answer. *Already changed:* when comparing channels we rely only on blind scores. Details on the {PRODUCT_FBHFS|FBHFS} page.
 - **Breathing → the next experiment with Inspira-X.** In the {https://doi.org/10.66082/asrp-2026-001|pilot} 77 people over four weeks went on average from 16.6 to 12.5 breaths a minute. There was no comparison group, so the cause cannot be named. *Plan:* repeat the study with a comparison group; it stands in the list of work on {PRODUCT_INSPIRA_X|Inspira-X}.
-- **A group's dreams → the starting point of ASRP.drift.** In the diaries of eight participants we counted the dreams in which the group or one of its members appeared. Before the group began to watch and discuss one series together there were 21 such dreams out of 164, from the start of the viewing 55 out of 202 ({https://doi.org/10.33140/IIMJ.02.01.06|a 2024 paper}). This is an observation without a comparison group, and it names no cause. *What we want to check in* {PRODUCT_DRIFT|ASRP.drift}: whether the agreement of participants' breathing and brain signals is linked to how a team copes with a shared task. We have not run such an experiment yet."""),
+- **Dream diaries → what we want to check in ASRP.drift.** In the diaries of eight participants we counted the dreams in which the group or one of its members appeared. Before the group began to watch and discuss one series together there were 21 such dreams out of 164, from the start of the viewing 55 out of 202 ({https://doi.org/10.33140/IIMJ.02.01.06|a 2024 paper}). This is an observation without a comparison group, and it names no cause. In {PRODUCT_DRIFT|ASRP.drift} we want to check something else: whether the agreement of participants' breathing and brain signals is linked to how a team copes with a shared task. We have not run such an experiment yet."""),
  h("Что исследования дают другим проектам и что получают", "What research gives other projects and what it takes"),
  links("links-research", "Исследования уже дают статьи журналу, метод школе и темы для ASRP.media; по плану на них строятся GFS, ASRP.drift и приборы. Взамен они должны получить записи EcoMonitor, записи учеников и часть дохода", "Research already gives papers to the journal, a method to the school and topics to ASRP.media; by plan GFS, ASRP.drift and the devices build on it. In return it is meant to receive EcoMonitor records, students' records and part of the income",
    ("flask", ("Исследования",), ("Research",)),
@@ -417,7 +417,7 @@ The four projects below have a page of their own in this repository. Two of them
 
 **Строится или в планах**
 
-- **Сны → прогнозы и команды.** На исследованиях снов строятся {PRODUCT_GFS|GFS} и {PRODUCT_DRIFT|ASRP.drift}.
+- **Сны → прогнозы и команды.** В {PRODUCT_GFS|GFS} мы хотим сверять записи снов с последующими событиями. В {PRODUCT_DRIFT|ASRP.drift} — сопоставить дыхание и сигналы мозга участников с результатом общей задачи.
 - **Природа → проверка.** {PRODUCT_ECOMONITOR|EcoMonitor} даст записи для проверки прогнозов и наблюдений UAP.
 - **Доход → новые исследования.** {MONEY_WHEEL|Часть дохода} должна финансировать следующие исследования.
 
@@ -432,7 +432,7 @@ The four projects below have a page of their own in this repository. Two of them
 
 **Being built or planned**
 
-- **Dreams → forecasts and teams.** {PRODUCT_GFS|GFS} and {PRODUCT_DRIFT|ASRP.drift} are built on the dream studies.
+- **Dreams → forecasts and teams.** In {PRODUCT_GFS|GFS} we want to compare records of dreams with later events. In {PRODUCT_DRIFT|ASRP.drift}, to set the breathing and brain signals of participants beside the result of a shared task.
 - **Nature → checking.** {PRODUCT_ECOMONITOR|EcoMonitor} will give records for checking forecasts and UAP reports.
 - **Income → new studies.** {MONEY_WHEEL|Part of the income} is meant to fund the next studies.
 

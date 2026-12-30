@@ -4592,12 +4592,12 @@
     {
       "path": "docs/assets/diagrams/25-projects-connected-mobile.en.svg",
       "format": "SVG",
-      "bytes": 66836,
+      "bytes": 66719,
       "xml_valid": true,
       "width": "480",
       "height": "1680",
       "viewBox": "0 0 480 1680",
-      "text_count": 69,
+      "text_count": 68,
       "path_count": 150,
       "rect_count": 18,
       "animation_count": 0,
@@ -4616,7 +4616,7 @@
     {
       "path": "docs/assets/diagrams/25-projects-connected-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 68256,
+      "bytes": 68230,
       "xml_valid": true,
       "width": "480",
       "height": "1680",
@@ -4640,12 +4640,12 @@
     {
       "path": "docs/assets/diagrams/25-projects-connected.en.svg",
       "format": "SVG",
-      "bytes": 70172,
+      "bytes": 70058,
       "xml_valid": true,
       "width": "1200",
       "height": "880",
       "viewBox": "0 0 1200 880",
-      "text_count": 61,
+      "text_count": 60,
       "path_count": 151,
       "rect_count": 18,
       "animation_count": 0,
@@ -4664,7 +4664,7 @@
     {
       "path": "docs/assets/diagrams/25-projects-connected.ru.svg",
       "format": "SVG",
-      "bytes": 71792,
+      "bytes": 71766,
       "xml_valid": true,
       "width": "1200",
       "height": "880",
@@ -7426,7 +7426,7 @@
     {
       "path": "docs/assets/links/region-1-research-mobile.en.svg",
       "format": "SVG",
-      "bytes": 109842,
+      "bytes": 109828,
       "xml_valid": true,
       "width": "480",
       "height": "1994",
@@ -7450,7 +7450,7 @@
     {
       "path": "docs/assets/links/region-1-research-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 112265,
+      "bytes": 112277,
       "xml_valid": true,
       "width": "480",
       "height": "1994",
@@ -7474,7 +7474,7 @@
     {
       "path": "docs/assets/links/region-1-research.en.svg",
       "format": "SVG",
-      "bytes": 111116,
+      "bytes": 111102,
       "xml_valid": true,
       "width": "1200",
       "height": "890",
@@ -7498,7 +7498,7 @@
     {
       "path": "docs/assets/links/region-1-research.ru.svg",
       "format": "SVG",
-      "bytes": 114008,
+      "bytes": 114020,
       "xml_valid": true,
       "width": "1200",
       "height": "890",
@@ -7618,7 +7618,7 @@
     {
       "path": "docs/assets/links/region-3-devices-mobile.en.svg",
       "format": "SVG",
-      "bytes": 84806,
+      "bytes": 84792,
       "xml_valid": true,
       "width": "480",
       "height": "1690",
@@ -7642,7 +7642,7 @@
     {
       "path": "docs/assets/links/region-3-devices-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 87161,
+      "bytes": 87173,
       "xml_valid": true,
       "width": "480",
       "height": "1690",
@@ -7666,7 +7666,7 @@
     {
       "path": "docs/assets/links/region-3-devices.en.svg",
       "format": "SVG",
-      "bytes": 86213,
+      "bytes": 86199,
       "xml_valid": true,
       "width": "1200",
       "height": "774",
@@ -7690,7 +7690,7 @@
     {
       "path": "docs/assets/links/region-3-devices.ru.svg",
       "format": "SVG",
-      "bytes": 88537,
+      "bytes": 88549,
       "xml_valid": true,
       "width": "1200",
       "height": "774",

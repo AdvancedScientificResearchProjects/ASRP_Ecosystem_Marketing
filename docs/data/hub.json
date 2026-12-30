@@ -1074,8 +1074,8 @@
     {
      "from": "research",
      "to": "teams",
-     "en": "grows from a dream study",
-     "ru": "вырастает из опыта со снами",
+     "en": "group synchrony",
+     "ru": "синхронность группы",
      "ref": "fixed:plan",
      "source": "docs/PRODUCT_DRIFT.md"
     },
