@@ -55,7 +55,7 @@ Everyone at ASRP works this way: a task goes to an agent, and a result is accept
 
 ## Shared memory
 
-An agent must not invent facts about the company. So we keep an open memory: more than a thousand statements, each with its source and status. Its own agents read it, and so do outside AI assistants when asked about ASRP. More: [Memory and hubs](REPOSITORIES.md).
+An agent must not invent facts about the company. So we keep an open memory: more than a thousand statements, each with its source and status. Our own agents read it. Outside AI assistants can read it too when asked about ASRP; whether they always do, we do not know. More: [Memory and hubs](REPOSITORIES.md).
 
 ## One entrance for every project
 

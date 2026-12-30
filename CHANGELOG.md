@@ -6,6 +6,11 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- “How we earn” and “For partners”: today's sales (courses and software to order) are separated from future ones (objects,
+  sales by authors with an 80% share, charging for access); the pilot for companies is an offer to discuss a joint test.
+  The tile “BCI (neural interface)” leads to the technical review. The GFS page's contents link to “How we will check a forecast”.
+  The status “Stated” in the memory is described more exactly: someone said so, and we record who; the commission for a
+  purchase through a banner is given by the owner's account, no record of the payment is published.
 - The sections “For partners”, “Memory and hubs”, “School”, “Art, devices, objects”, “Media”, “Technology and AI”, “How we earn”
   and “About ASRP” speak in the first person: “we study”, “we sell”, “we have”. The block on how we teach agents is a third of
   its length and starts with a real case.

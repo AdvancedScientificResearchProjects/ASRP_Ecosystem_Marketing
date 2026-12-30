@@ -4,7 +4,7 @@
 
 # How ASRP earns
 
-We sell or are preparing to sell 38 items: courses, objects, paintings, articles, software to order, subscriptions. The deals are of four kinds. We sell our own: courses and objects. We will take 20% when the author of a course or a painting starts selling through us: this part is built but not yet open. We write software to order. And later we will charge for access, for example to forecasts. A course can be bought and software ordered today. Part of the income is meant for new research; that is the plan.
+We sell or are preparing to sell 38 items: courses, objects, paintings, articles, software to order, subscriptions. The deals are of four kinds. Today we sell our own courses and take orders for software; objects are still being prepared for sale. For future sales by authors through our platform 80% is set for the author and 20% for us: this part is built but not yet open. Charging for access, for example to forecasts, is still a plan. Part of the income is meant for new research; that is the plan.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-earn-mobile.en.svg"><img src="../assets/sections/open-earn.en.svg" width="100%" alt="On the left is a flask, today&#x27;s study. An arrow leads from it to a house with four windows. Two are lit: courses and software made to order. Two are still closed: sales of other authors&#x27; paintings and articles, and paid access. From the house dotted coins lead to the next flask, because paying for a new study out of income is still a plan."></picture>
 
@@ -16,7 +16,7 @@ We sell or are preparing to sell 38 items: courses, objects, paintings, articles
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-earn-mobile.en.svg"><img src="../assets/sections/story-earn.en.svg" width="100%" alt="A story, an account, a purchase, a payment, research"></picture>
 
-Take a made-up example. A person read a story, opened an account and bought something. Today that is a course. Payment for paintings on ASRP.art and paid reading of journal papers are not open yet, and the crystal and the forecast lie ahead. The rule is one: of the sale of an author's work 80% goes to the author and 20% to ASRP. If an outside author's course costs 3,740 dollars, the author receives 2,992 and we receive 748. Our own courses and objects are not split this way. Our share is meant for research, research gives a new paper, and the wheel turns again. Patronage and grants stand apart: they are support, not income.
+Take a made-up example. A person read a story, opened an account and bought something. Today that is a course. Payment for paintings on ASRP.art and paid reading of journal papers are not open yet, and the crystal and the forecast lie ahead. The rule for future sales by authors is one: 80% will go to the author and 20% to ASRP. If an outside author's course costs 3,740 dollars, the author will receive 2,992 and we 748. Our own courses and objects are not split this way. Our share is meant for research, research gives a new paper, and the wheel turns again. Patronage and grants stand apart: they are support, not income.
 
 <a href="../MONEY_WHEEL.md"><img align="left" width="84" src="../assets/sections/tile-wheel.svg" alt="How ASRP earns, in detail"></a>
 **[How ASRP earns, in detail](../MONEY_WHEEL.md)**<br>

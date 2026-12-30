@@ -56,7 +56,7 @@ LinkedIn stands apart: specialists read it, and the first [conversations with la
 
 ## A story leads further
 
-Every story, video and course is meant to have a place for a link to ASRP's own product or a partner's. A story on breathing leads to Inspira-X, a course on dreams to the crystal. One such case has happened: a reader followed a banner and bought a neurointerface from another seller, and we received a commission (the owner's account, not verified).
+Every story, video and course is meant to have a place for a link to ASRP's own product or a partner's. A story on breathing leads to Inspira-X, a course on dreams to the crystal. By the owner's account, one such case has happened: a reader followed a banner and bought a neurointerface from another seller, and ASRP received a commission. We have not published a record of the payment, so the case is not verified.
 
 ## A new reader: the AI assistant
 

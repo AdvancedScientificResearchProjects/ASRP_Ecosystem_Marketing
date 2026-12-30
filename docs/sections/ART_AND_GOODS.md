@@ -72,9 +72,9 @@ The idea of food chosen for one person. Today it is a text under registered copy
 
 ## Devices every road needs
 
-<a href="../HOW_PROJECTS_CONNECT.md#devices-teams-and-nature"><img align="left" width="84" src="../assets/sections/tile-neuro.svg" alt="Neurointerface"></a>
-**[Neurointerface](../HOW_PROJECTS_CONNECT.md#devices-teams-and-nature)** · planned<br>
-The word usually means a device that links a brain with a computer. In a [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) ASRP's authors set another aim: to pass a state from person to person. The first step is simpler: to record brain signals reliably.<br clear="left">
+<a href="../HOW_PROJECTS_CONNECT.md#devices-teams-and-nature"><img align="left" width="84" src="../assets/sections/tile-neuro.svg" alt="BCI (neural interface)"></a>
+**[BCI (neural interface)](../HOW_PROJECTS_CONNECT.md#devices-teams-and-nature)** · planned<br>
+This is the name for a device that links a brain with a computer. What such devices from other makers can do, we went through in [a technical review of 184 pages](RESEARCH.md#bci-neural-interface); we have no device of our own. In a [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) ASRP's authors set another aim: to pass a state from person to person. The first step is simpler: to record brain signals reliably.<br clear="left">
 
 <a href="../PRODUCT_BIOPHOTONIC.md"><img align="left" width="84" src="../assets/sections/tile-bio.svg" alt="Biophotonic system"></a>
 **[Biophotonic system](../PRODUCT_BIOPHOTONIC.md)** · planned<br>

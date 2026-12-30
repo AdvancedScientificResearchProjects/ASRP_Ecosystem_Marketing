@@ -19,7 +19,7 @@ ASRP's knowledge used to be scattered over about 165 repositories, sites and jou
 Take the sentence "ASRP's researchers have filed seven patent applications". The memory holds it once. Beside it stand the document it comes from, a date and a status. There are four statuses:
 
 - **Documented:** a document says so. There are 462 such records.
-- **Stated:** we say so ourselves, with no document yet. 698 of them.
+- **Stated:** someone said so, and we record who. The statement alone does not confirm that it was so. 698 of them.
 - **Open:** the question is not settled. 88 of them.
 - **Refuted:** a document says the opposite, and a correction stands beside it. 26 of them.
 

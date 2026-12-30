@@ -18,9 +18,9 @@ We want to stay independent: we sell no shares and count on seven different sour
 
 ## What we offer and whom we seek
 
-- **To a course author.** The school's platform, readers and promotion; the author receives 80% of every sale. We look for experts with rare knowledge.
+- **To a course author.** The school's platform, readers and promotion. Of every sale 80% is set for the author; sales by authors are built but not yet open. We look for experts with rare knowledge.
 - **To a scientist.** A journal with DOIs and open repositories with data and code that let our calculations be checked again. Another laboratory cannot yet repeat the field experiment itself: we have not disclosed the design of the emitter. We look for strong papers, reviewers and laboratories ready to test our results. "Not confirmed" is an answer we need too.
-- **To a company.** A pilot, that is one small joint test. For example, we study whether the hyperbolic field changes the growth of seeds, yeast and algae; those who grow them can test it on their own material. We also [write software to order](../CONTRACT_ENGINEERING.md).
+- **To a company.** A pilot, that is one small joint test. We have made first observations on plants and yeast; no effect of the field is established. With those who grow seeds, yeast or microalgae we want to discuss a joint test on their material. We also [write software to order](../CONTRACT_ENGINEERING.md).
 - **To a newsroom or a blogger.** Topics, interviews and material no one else has. We look for readers and joint issues.
 - **To a public body or a foundation.** Research to order and [GFS](../PRODUCT_GFS.md) forecasts once the system runs. We look for grants, orders and access to laboratories.
 
