@@ -6,6 +6,9 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- The pages speak in the team's voice: “our own data”, “we state” in place of “stated by the project”, “the project states”.
+  Dates, sources and the notes that nothing was independently verified are kept. Every changed sentence of the earlier pages is
+  recorded in the list of text changes. The archive page Q2 2026 is left as it was.
 - “Research and patents” opens with the mission and the six areas of the scientific programme (after the official description
   of ASRP); the areas are kept apart from today's studies. The block “What research leads to” is replaced by “What we have
   published and what we are working on”: the report, the application, GFS, the course. The section and the opening of the main

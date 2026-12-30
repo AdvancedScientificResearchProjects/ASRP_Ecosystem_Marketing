@@ -160,8 +160,8 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/20-line-contour-3-media-partners.ru.svg` | PASS | `0 0 1200 1233` | 106 | 6 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-contour-4-dreams-mobile.en.svg` | PASS | `0 0 480 2375` | 87 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/20-line-contour-4-dreams-mobile.ru.svg` | PASS | `0 0 480 2450` | 91 | 0 | 16.0 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/20-line-contour-4-dreams.en.svg` | PASS | `0 0 1200 1065` | 90 | 0 | 16.0 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/20-line-contour-4-dreams.ru.svg` | PASS | `0 0 1200 1114` | 93 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-4-dreams.en.svg` | PASS | `0 0 1200 1086` | 91 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/20-line-contour-4-dreams.ru.svg` | PASS | `0 0 1200 1135` | 94 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/20-line-contour-5-uap-mobile.en.svg` | PASS | `0 0 480 2023` | 78 | 1 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-contour-5-uap-mobile.ru.svg` | PASS | `0 0 480 2107` | 82 | 1 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-contour-5-uap.en.svg` | PASS | `0 0 1200 1039` | 85 | 3 | 16.0 | yes | — |
@@ -192,7 +192,7 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/20-line-expert.ru.svg` | PASS | `0 0 1200 1427` | 129 | 17 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-frontier-mobile.en.svg` | PASS | `0 0 480 5021` | 160 | 3 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-frontier-mobile.ru.svg` | PASS | `0 0 480 5210` | 169 | 3 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-frontier.en.svg` | PASS | `0 0 1200 2262` | 181 | 17 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-frontier.en.svg` | PASS | `0 0 1200 2283` | 182 | 17 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-frontier.ru.svg` | PASS | `0 0 1200 2353` | 194 | 17 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-operator-mobile.en.svg` | PASS | `0 0 480 3516` | 124 | 8 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-operator-mobile.ru.svg` | PASS | `0 0 480 3588` | 127 | 8 | 16.0 | yes | — |
@@ -211,7 +211,7 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/22-person-roads.en.svg` | PASS | `0 0 1200 1726` | 156 | 5 | 16.0 | yes | — |
 | `docs/assets/diagrams/22-person-roads.ru.svg` | PASS | `0 0 1200 1876` | 174 | 7 | 16.0 | yes | — |
 | `docs/assets/diagrams/23-research-roots-mobile.en.svg` | PASS | `0 0 470 4191` | 158 | 0 | 16.0 | yes | no_svg_animation_tag |
-| `docs/assets/diagrams/23-research-roots-mobile.ru.svg` | PASS | `0 0 470 4347` | 165 | 0 | 16.0 | yes | no_svg_animation_tag |
+| `docs/assets/diagrams/23-research-roots-mobile.ru.svg` | PASS | `0 0 470 4368` | 166 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/23-research-roots.en.svg` | PASS | `0 0 1200 1736` | 202 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/23-research-roots.ru.svg` | PASS | `0 0 1200 1862` | 225 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/24-project-map-mobile.en.svg` | PASS | `0 0 470 8354` | 349 | 4 | 16.0 | yes | — |

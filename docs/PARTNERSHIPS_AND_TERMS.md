@@ -17,7 +17,7 @@
 
 <!-- section-nav:end -->
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified.
 
 ## Partnerships & Contacts
 
@@ -55,7 +55,7 @@
 
 This repository is the **entry point to the ASRP ecosystem**, not a registry, press archive or offer: research records live in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), patent records in the [ASRP Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub), and this repository links them.
 
-This repository describes an early-stage ecosystem. It is not a public offer; use of the intellectual property requires written permission. Research hypotheses described in the detail pages, including biomedical ones, are working hypotheses, and the main page makes no regulatory or clinical-efficacy claim. The detail pages carry the project's own wording, which in places is stronger than the evidence shown; the "Evidence status" section at the end of a page says where. Some defense-facing materials require an NDA.
+This repository describes an early-stage ecosystem. It is not a public offer; use of the intellectual property requires written permission. Research hypotheses described in the detail pages, including biomedical ones, are working hypotheses, and the main page makes no regulatory or clinical-efficacy claim. The detail pages carry our own wording, which in places is stronger than the evidence shown; the "Evidence status" section at the end of a page says where. Some defense-facing materials require an NDA.
 
 Every page exists in two language versions: `*.md` (English) and `*.ru.md` (Russian); graphics as `*.en.svg` / `*.ru.svg`. Languages are not mixed in the body text.
 
@@ -70,7 +70,7 @@ Proprietary, all rights reserved: see [LICENSE](../LICENSE), which lists the exc
 
 ## Evidence status
 
-Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
+Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = our own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.en.svg"><img src="assets/sections/proof-key.en.svg" width="100%" alt="VERIFIED: evidence was found; STATED: there is a public link; NOT VERIFIED: no evidence here"></picture>
 

@@ -99,9 +99,9 @@ One route is documented from start to finish: in 2023 the media published 20 pie
 
 <img align="left" width="32" src="assets/sections/in-chart-media.svg" alt=""> **Largest topics**: lucid dreaming 10, technology and AI 5, history and philosophy 4, health and sleep 3, UAP 2; 21 December 2026<br clear="left">
 
-<img align="left" width="32" src="assets/sections/in-play-media.svg" alt=""> **YouTube, main ASRP channel**: 447 subscribers, stated by the project; 30 June 2026<br clear="left">
+<img align="left" width="32" src="assets/sections/in-play-media.svg" alt=""> **YouTube, main ASRP channel**: 447 subscribers, by our own count; 30 June 2026<br clear="left">
 
-<img align="left" width="32" src="assets/sections/in-play-media.svg" alt=""> **TikTok, main ASRP channel**: 6,014 followers, stated by the project; 30 June 2026<br clear="left">
+<img align="left" width="32" src="assets/sections/in-play-media.svg" alt=""> **TikTok, main ASRP channel**: 6,014 followers, by our own count; 30 June 2026<br clear="left">
 
 The channels are described in [Media and channels](MEDIA_AND_CHANNELS.md).
 

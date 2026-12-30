@@ -536,6 +536,16 @@
    "check": "H9_december_en_missing",
    "match": "[The ecosystem as of Q2 2026]** history: the nine Q2 2026 figures",
    "reason": "On 30 December 2026 the owner asked for a section \"Quarterly reports\" and for the format Q2 2026 in both languages. The former page keeps its address and anchors (docs/HISTORY_2026Q2) and is now titled \"Q2 2026: an archive review of nine figures\"; the caption under each current figure now reads \"The Q2 2026 figure is in the quarterly report\" and leads to the same anchor. No fact is removed."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    "**Что есть сегодня.** 4 публичных сервиса в сети, 12 компонентов, которые проект относит к активной",
+    "страницы написаны словами самого проекта, на 2 квартал 2026.",
+    "Во 2 квартале 2026 собственный список проекта был таким.",
+    "Списки ниже — собственные списки проекта на 2 квартал 2026."
+   ],
+   "reason": "On 30 December 2026 the owner asked that the pages speak in the team's voice. In these lines \"проект\" became \"мы\" / \"наш\" (\"которые мы относим\", \"нашими собственными словами\", \"наш собственный список\"). Dates, numbers, sources and the notes that nothing was independently verified are unchanged; every changed sentence is listed in docs/qa/TEXT_CHANGES.ru.md under \"Голос команды\"."
   }
  ]
 }

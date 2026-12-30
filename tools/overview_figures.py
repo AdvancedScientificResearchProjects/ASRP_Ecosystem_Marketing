@@ -693,8 +693,8 @@ LANES = (
 # (number, lane, lane, words)
 MEET = ((1, "dreams", "field", ("Dreams and the field: the forecasting paper offers the brain as an antenna for the field; not tested",
                                  "Сны и поле: статья о прогнозировании предлагает мозг как антенну для поля; не проверено")),
-        (2, "field", "uap", ("The field and UAP: that the two lines converge is the project's own statement; not verified",
-                             "Поле и UAP: то, что две линии сходятся, — утверждение самого проекта; не проверено")),
+        (2, "field", "uap", ("The field and UAP: that the two lines converge is our own statement; not independently verified",
+                             "Поле и UAP: то, что две линии сходятся, — наше собственное утверждение; независимо не проверено")),
         (3, "dreams", "uap", ("Dreams and UAP: they meet only in the long-term vision; today they share no data and no product",
                               "Сны и UAP: встречаются только в долгосрочном видении; сегодня у них нет общих данных и общего продукта")))
 

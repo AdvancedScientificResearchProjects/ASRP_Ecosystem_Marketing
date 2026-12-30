@@ -99,9 +99,9 @@
 
 <img align="left" width="32" src="assets/sections/in-chart-media.svg" alt=""> **Крупнейшие темы**: осознанные сновидения 10, технологии и ИИ 5, история и философия 4, здоровье и сон 3, UAP 2; 21 декабря 2026<br clear="left">
 
-<img align="left" width="32" src="assets/sections/in-play-media.svg" alt=""> **YouTube, основной канал ASRP**: 447 подписчиков, со слов проекта; 30 июня 2026<br clear="left">
+<img align="left" width="32" src="assets/sections/in-play-media.svg" alt=""> **YouTube, основной канал ASRP**: 447 подписчиков, по нашим данным; 30 июня 2026<br clear="left">
 
-<img align="left" width="32" src="assets/sections/in-play-media.svg" alt=""> **TikTok, основной канал ASRP**: 6 014 подписчиков, со слов проекта; 30 июня 2026<br clear="left">
+<img align="left" width="32" src="assets/sections/in-play-media.svg" alt=""> **TikTok, основной канал ASRP**: 6 014 подписчиков, по нашим данным; 30 июня 2026<br clear="left">
 
 Каналы описаны на странице [Медиа-стратегия и каналы дистрибуции](MEDIA_AND_CHANNELS.ru.md).
 

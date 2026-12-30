@@ -17,7 +17,7 @@
 
 <!-- section-nav:end -->
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified.
 
 The ASRP ecosystem and its monetisation model are grounded in a **family of published works on ResearchGate** authored by the core ASRP team.<!-- /claim:wp-family-published-works --> <!-- claim:wp-rejections-4-5 -->Most canonical papers went through several journal rejections (typically 4–5, the project's account) before acceptance<!-- /claim:wp-rejections-4-5 -->; all are published in journals <!-- claim:s-wp-inspira-self-published -->except the Inspira-X article, **self-published under ASRP's own imprint (ASRP Science)**<!-- /claim:s-wp-inspira-self-published -->, and the **BCI / Neural-Interfaces Technical Report**, issued as a report (a journal article is in preparation). This file contains three flagship summaries followed by the complete publication list and a map between the papers' sections and the marketing README.
 
@@ -77,7 +77,7 @@ Every canonical ASRP publication on ResearchGate, deduplicated across preprint /
 
 <img align="left" width="64" src="../docs/assets/sections/in-star-research-116.svg" alt=""> 8. <!-- claim:s-wp-row-lucid -->**Research on methods of inducing lucid dreaming** within the Banchenko Algorithm framework<!-- /claim:s-wp-row-lucid --><br>Banchenko D. et al.<br>*Versions (RG):* [RG 370913525](https://www.researchgate.net/publication/370913525)<br>*Status:* ✅ Article<br clear="left">
 
-> Licences: <!-- claim:s-wp-licences-by-row -->the published articles in rows 3, 4, 5, 6 and 8 are under **CC BY**; for the others the project states **CC BY-NC-ND 4.0**, not checked against the publisher<!-- /claim:s-wp-licences-by-row -->. Full lab profile: [researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) · Founder profile: [Denis Banchenko on RG](https://www.researchgate.net/profile/Denis-Banchenko).
+> Licences: <!-- claim:s-wp-licences-by-row -->the published articles in rows 3, 4, 5, 6 and 8 are under **CC BY**; for the others we state **CC BY-NC-ND 4.0**, not checked against the publisher<!-- /claim:s-wp-licences-by-row -->. Full lab profile: [researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko](https://www.researchgate.net/lab/Advanced-Scientific-Research-Projects-Denis-Banchenko) · Founder profile: [Denis Banchenko on RG](https://www.researchgate.net/profile/Denis-Banchenko).
 
 ## Authors
 
@@ -185,7 +185,7 @@ External literature that ASRP cites next to its hyperbolic-field and temporal-de
 
 - *Evaluating Hyperbolic Dispersion Materials for Cancer Detection.* External research paper on hyperbolic dispersion materials applied to cancer-detection sensors. Cited next to the "hyperbolic fields + oncology" hypothesis that ASRP develops from a therapeutic angle.
 
-- *Three-Dimensional Time: A Mathematical Framework for Fundamental Physics* · [World Scientific, DOI 10.1142/S2424942425500045](https://www.worldscientific.com/doi/epdf/10.1142/S2424942425500045). <!-- claim:s-wp-external-3dt -->A mathematical framework extending physical time from one dimension to three.<!-- /claim:s-wp-external-3dt --> **Relevance to ASRP (the project's own interpretation, not verified):** ASRP uses the 3D-time formalism as a mathematical analogy for its **temporal-desynchronization hypothesis** in UAP-adjacent oncology and for the T₊ / T₋ / Δt kinetics notation (acceleration / deceleration channels; see [Primary pathogenic-factor hypothesis in the main README](../docs/PATHS_TO_MONEY_RESEARCH.md#primary-pathogenic-factor-hypothesis--temporal-desynchronization)). Whether the framework applies to biology or to this notation is not verified. Cited as external literature, not as ASRP-authored work.
+- *Three-Dimensional Time: A Mathematical Framework for Fundamental Physics* · [World Scientific, DOI 10.1142/S2424942425500045](https://www.worldscientific.com/doi/epdf/10.1142/S2424942425500045). <!-- claim:s-wp-external-3dt -->A mathematical framework extending physical time from one dimension to three.<!-- /claim:s-wp-external-3dt --> **Relevance to ASRP (our own interpretation, not verified):** ASRP uses the 3D-time formalism as a mathematical analogy for its **temporal-desynchronization hypothesis** in UAP-adjacent oncology and for the T₊ / T₋ / Δt kinetics notation (acceleration / deceleration channels; see [Primary pathogenic-factor hypothesis in the main README](../docs/PATHS_TO_MONEY_RESEARCH.md#primary-pathogenic-factor-hypothesis--temporal-desynchronization)). Whether the framework applies to biology or to this notation is not verified. Cited as external literature, not as ASRP-authored work.
 
 ## License
 

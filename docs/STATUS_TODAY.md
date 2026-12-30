@@ -13,7 +13,7 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-status-today-mobile.en.svg"><img src="assets/sections/facts-status-today.en.svg" width="100%" alt="In short. Running: works now (running); Built: done in code (built); In development: being made (in development); Planned: decided on (planned)"></picture>
 
-**On this page:** [The stage words](#the-stage-words) · [How the projects are connected](#how-the-projects-are-connected) · [All projects on one map](#all-projects-on-one-map) · [How far each part is built](#how-far-each-part-is-built) · [The project's own list of Q2 2026](#the-projects-own-list-of-q2-2026) · [Where the details are](#where-the-details-are) · [Where next](#where-next)
+**On this page:** [The stage words](#the-stage-words) · [How the projects are connected](#how-the-projects-are-connected) · [All projects on one map](#all-projects-on-one-map) · [How far each part is built](#how-far-each-part-is-built) · [Our own list of Q2 2026](#our-own-list-of-q2-2026) · [Where the details are](#where-the-details-are) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
@@ -75,12 +75,12 @@ Four columns, one per stage. As of 29 December 2026. Cards: Running: ASRP ID (on
 | **long-term vision** | [open economy of states of consciousness](ECOSYSTEM.md) |
 <!-- hub-parts:end -->
 
-## The project's own list of Q2 2026
+## Our own list of Q2 2026
 
-In Q2 2026 the project's own list read: Live (4): Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech. Active development
+In Q2 2026 our own list read: Live (4): Arcanum12th_BOT, ASRP.media, ASRP.science, asrp.tech. Active development
 (12), see the lists on [Ecosystem](ECOSYSTEM.md#component-status). Planned (3): ASRPshop, ASRP Market /stock subdomain, Inspira-X crowdfunding.
 
-"Live" means a public service that is online. "Active development" is the project's own label for components
+"Live" means a public service that is online. "Active development" is our own label for components
 with a working prototype, a patent application (not granted) or an active pilot; it includes a YouTube channel and research-stage
 programmes, and it is not the same as a shipped product. Five of the 14 studies in the
 [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub) are shown, with the

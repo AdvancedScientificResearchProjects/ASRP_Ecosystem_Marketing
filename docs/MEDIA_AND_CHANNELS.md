@@ -17,7 +17,7 @@
 
 <!-- section-nav:end -->
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 ## Frequency Ladder
 
@@ -27,7 +27,7 @@
 
 <details><summary>Figure description</summary>
 
-A ladder of four steps and the reader's way from the media to a course. As of 29 December 2026. Cards: 1. Study (for researchers; 14 studies, 5 public; running); 2. Journal article (ASRP.science, for specialists; 3 articles with DOI, own imprint; running); 3. Article or interview (ASRP.media, for any reader; 29 documents in the catalogue; running); 4. Post or video (for those who scroll a feed; followers on 30 June 2026, stated by the project:; YouTube 447, TikTok 6,014; running); School bot (free entry to the school; running); Arcanum12th school (14 courses on sale, USD 1,480 to 9,990; running). Links: 1. Study → 2. Journal article (study becomes a publication, running); 2. Journal article → 3. Article or interview (media retells the journal article, planned); 4. Post or video → 3. Article or interview (posts and video bring readers, running); 3. Article or interview → School bot (call to action in articles, running); School bot → Arcanum12th school (bot leads to a course, running). The numbers are what is on record, not targets of reach. The first task is the planned link: none of the three journal articles has been retold by the media yet. Line styles: solid is running, double is built, long dashes are in development, dots are planned.
+A ladder of four steps and the reader's way from the media to a course. As of 29 December 2026. Cards: 1. Study (for researchers; 14 studies, 5 public; running); 2. Journal article (ASRP.science, for specialists; 3 articles with DOI, own imprint; running); 3. Article or interview (ASRP.media, for any reader; 29 documents in the catalogue; running); 4. Post or video (for those who scroll a feed; followers on 30 June 2026, by our own count:; YouTube 447, TikTok 6,014; running); School bot (free entry to the school; running); Arcanum12th school (14 courses on sale, USD 1,480 to 9,990; running). Links: 1. Study → 2. Journal article (study becomes a publication, running); 2. Journal article → 3. Article or interview (media retells the journal article, planned); 4. Post or video → 3. Article or interview (posts and video bring readers, running); 3. Article or interview → School bot (call to action in articles, running); School bot → Arcanum12th school (bot leads to a course, running). The numbers are what is on record, not targets of reach. The first task is the planned link: none of the three journal articles has been retold by the media yet. Line styles: solid is running, double is built, long dashes are in development, dots are planned.
 
 </details>
 
@@ -223,7 +223,7 @@ LinkedIn is the **highest-yield single channel**<!-- /claim:med-linkedin-yield -
 
 ## Evidence status
 
-Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
+Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = our own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.en.svg"><img src="assets/sections/proof-key.en.svg" width="100%" alt="VERIFIED: evidence was found; STATED: there is a public link; NOT VERIFIED: no evidence here"></picture>
 

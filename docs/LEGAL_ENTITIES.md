@@ -15,7 +15,7 @@
 
 <!-- section-nav:end -->
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified.
 
 ## Legal Entities & Registry Verification
 
@@ -83,11 +83,11 @@ Legal entities: registration epochs. TOO "PNIR" (Kazakhstan): 27 Jan 2024, ■ f
 
 #### Ownership, UBO and corporate-affiliation disclaimer
 
-> The statements in this section are the project's own. No shareholders' agreement, register entry or UBO declaration is linked here; the section does not establish a legal structure of ownership or control.
+> The statements in this section are our own. No shareholders' agreement, register entry or UBO declaration is linked here; the section does not establish a legal structure of ownership or control.
 
 > This note accompanies the Kazakhstan entity above and applies to the multi-jurisdiction group as a whole (US + KZ).
 
-The project states that the legal entity registered in the Republic of Kazakhstan is part of the international ASRP group of companies (the "Group"), which also includes legal entities and corporate structures in the **United States** (the former United Kingdom entity was dissolved in 2019).
+We state that the legal entity registered in the Republic of Kazakhstan is part of the international ASRP group of companies (the "Group"), which also includes legal entities and corporate structures in the **United States** (the former United Kingdom entity was dissolved in 2019).
 
 Due to national-law constraints — including founder-residency requirements and specifics of Kazakhstan corporate regulation — the KZ entity is formally registered on **Denis Banchenko**, who currently acts as the nominal founder and/or sole executive body (director).
 
@@ -106,7 +106,7 @@ The ASRP Group is executing a **phased model** of consolidating assets and legal
 
 ## Evidence status
 
-Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
+Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = our own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.en.svg"><img src="assets/sections/proof-key.en.svg" width="100%" alt="VERIFIED: evidence was found; STATED: there is a public link; NOT VERIFIED: no evidence here"></picture>
 

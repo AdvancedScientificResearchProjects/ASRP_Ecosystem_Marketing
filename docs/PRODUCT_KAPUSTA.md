@@ -65,7 +65,7 @@ Kapusta brings in no money of its own today. Its job is to give people a reason 
 
 ## What stands behind it
 
-The [forecasting paper of July 2024](https://doi.org/10.33425/2690-8077.1119) describes a reward for dreamers, with an extra bonus for a dream confirmed by an event. The text of the GFS patent application (filed, not granted) also describes a reward for data and matches. The rating that rises and falls is the project's own concept.
+The [forecasting paper of July 2024](https://doi.org/10.33425/2690-8077.1119) describes a reward for dreamers, with an extra bonus for a dream confirmed by an event. The text of the GFS patent application (filed, not granted) also describes a reward for data and matches. The rating that rises and falls is our own concept.
 
 ## Where it may lead
 

@@ -38,11 +38,11 @@ Around them it runs education, a journal site, media and commerce as one cross-l
 repository is the single entry point for people outside it.<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-globe-company-140.svg" alt=""> **What exists today.**<br>4 public services online, 12 components listed as in active development, 3
-planned: the project's own list of Q2 2026. Stages of 29 December 2026: [How far each part is built](STATUS_TODAY.md). The research itself is registered in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the source of truth for<!-- claim:s-rd-registry-14-studies -->
+planned: our own list of Q2 2026. Stages of 29 December 2026: [How far each part is built](STATUS_TODAY.md). The research itself is registered in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the source of truth for<!-- claim:s-rd-registry-14-studies -->
 studies, publications and patent applications: 14 studies in 8 families, 5 of them with a public repository.<!-- /claim:s-rd-registry-14-studies --><br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-seal-company-164.svg" alt=""> **What backs it.**<br>Checked on 21 December 2026: 5 public study repositories and 7 public
-patent-documentation repositories. <!-- claim:s-rd-publications-11 -->Stated by the project and linked, not re-checked: 11 publications<!-- /claim:s-rd-publications-11 --><!-- claim:s-rd-patents-7 -->
+patent-documentation repositories. <!-- claim:s-rd-publications-11 -->Stated by us and linked, not re-checked: 11 publications<!-- /claim:s-rd-publications-11 --><!-- claim:s-rd-patents-7 -->
 and reports in the Research Hub (3 under ASRP's own 10.66082 imprint), 7 patent applications in 6 families<!-- /claim:s-rd-patents-7 -->
 (6 national in Kazakhstan, none granted; the ASRP.art PCT application was deemed withdrawn in May 2026), <!-- claim:s-rd-copyrights-3 -->3 US copyright registrations (works, not patents), two legal entities with registry numbers<!-- /claim:s-rd-copyrights-3 -->, community support of ≈$165 k from 22 named patrons (owner-reported, not verified; the itemised list sums to $164.1 k; gifts, not revenue). Evidence and check
 status per item: [Proof points](#proof-points).<br clear="left">
@@ -58,7 +58,7 @@ see [Valuation → Stated product sales](VALUATION.md#stated-product-sales-owner
 clients is a separate line with [signed documents](CONTRACT_ENGINEERING.md). "Channel 19" is the name of the chocolate; no effect is claimed. Cost figures are cost basis
 (repositories $1.81M; computed asset core $1.28M); $4–6M / $10–22M are modelled valuation scenarios, not an independent valuation or a market price.
 Outreach targets are targets, contacts are contacts, and the DARPA<!-- claim:rd-darpa-portal -->
-item is portal access, not an award.<!-- /claim:rd-darpa-portal --> The detail pages carry the project's own wording, dated 2026-Q2.<br clear="left">
+item is portal access, not an award.<!-- /claim:rd-darpa-portal --> The detail pages carry our own wording, dated 2026-Q2.<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-chart-company-164.svg" alt=""> **How to read the figures and results.**<br>No revenue is published, and no amount here is confirmed by a bank. No patents. The 7 applications in 6 families: none granted, filed by ASRP researchers as individuals. No signed R&D licence, product contract or state contract, and no grant received yet. Outside contacts are contacts, not partnerships. No effect of any product, no clinical result, no accuracy of forecasts. Studies are not independently replicated. Gifts are not income. Valuation figures are [internal models](VALUATION_SUMMARY.md), not a price.<br clear="left">
 
@@ -87,11 +87,11 @@ Four parts in a circle: research, publications and audience, points of sale, eco
 
 *As of 29 December 2026. The Q2 2026 figure is in the [quarterly report](HISTORY_2026Q2.md#ecosystem-flow).*
 
-*How the pieces fit, as the project describes its own model.* Each item carries its stage in words. Solid
+*How the pieces fit, as we describe our own model.* Each item carries its stage in words. Solid
 arrows already run: a study becomes a publication, a publication brings readers, a reader signs up once and buys a
 course; patrons and contract engineering fund the work. The double arrow is built: one payment for every connected
 product, 80% to the author or seller and 20% to the platform. <!-- claim:rd-model-flow -->Dotted arrows are the plan: the platform's share returning to research closes the commercial loop the ecosystem is built for<!-- /claim:rd-model-flow -->.
-The project reports first isolated orders and sales (owner-reported, not verified) but publishes no recognised
+We report first isolated orders and sales (owner-reported, not verified) but publishes no recognised
 revenue. Details: [Ecosystem map and component status](ECOSYSTEM.md).
 
 ## Proof points
@@ -122,7 +122,7 @@ Check status legend: **VERIFIED** = checked by an automated request on 17 Novemb
 
 ## How to read the detail pages
 
-<img align="left" width="64" src="assets/sections/in-doc2-company.svg" alt=""> The detail pages carry the project's own wording, which in places is stronger than the evidence shown; the "Evidence status" section at the end of a page says where.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-doc2-company.svg" alt=""> The detail pages carry our own wording, which in places is stronger than the evidence shown; the "Evidence status" section at the end of a page says where.<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-flask-company.svg" alt=""> Research hypotheses described there, including biomedical ones, are working hypotheses. No page makes a regulatory or clinical-efficacy claim.<br clear="left">
 

@@ -4,7 +4,7 @@
 
 # Research and patents
 
-Research stands at the centre of ASRP. Our mission is to integrate scattered disciplines into a unified picture of the evolution of consciousness, matter and the Universe. For this we develop technologies, models and systems that expand the limits of human perception. That limit is easy to notice: we do not see a magnetic field, we do not hear ultrasound, and by noon we can no longer retell a vivid dream. A device, a model or a way of recording moves it further. Papers, devices, new projects and sometimes courses grow out of research. Part of the income is meant to fund the next studies (planned).
+Research stands at the centre of ASRP. Our mission is to integrate scattered disciplines into a unified picture of the evolution of consciousness, matter and the Universe. For this we develop technologies, models and systems that expand the limits of human perception. That limit is easy to notice: we do not see a magnetic field, we do not hear ultrasound, and by noon we can no longer retell a vivid dream. A device, a model or a way of recording moves it further.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-research-mobile.en.svg"><img src="../assets/sections/open-research.en.svg" width="100%" alt="An open scientific journal. On the left is a question, on the right a chart: the dotted line shows what was expected, the dots show what was measured. There is no growth, the page carries a red cross, and it is open to everyone all the same. The chart is only an illustration."></picture>
 
@@ -16,10 +16,10 @@ Research stands at the centre of ASRP. Our mission is to integrate scattered dis
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-program-mobile.en.svg"><img src="../assets/sections/story-program.en.svg" width="100%" alt="Six areas of the programme: field theory and cosmology, consciousness and interfaces, artificial intelligence and machines, living systems, engineering, energy and quantum technologies"></picture>
 
-We work where disciplines meet, and our programme is wider than today's experiments. The official description of ASRP divides it into six areas. Below, each one starts with a question in plain words (worded by the editors of this page), followed by the topics as the description names them.
+We bring six areas together, and our programme is wider than today's experiments. One question often needs several disciplines: for ASRP.drift, for example, we need neuroscience, sensors and methods of signal analysis. Below, each area starts with a question in plain words, followed by its topics.
 
 - **Fundamental Science and Field Theory.** How is the geometry of space and time linked to the properties of matter? Topics: quantum gravity, supersymmetry and multiverse theories; hyperbolic fields and the geometry of curved spacetime; post-nonclassical epistemology, a view of science that takes the observer into account; cosmology and the structure of matter in pre-conscious layers (the authors' term).
-- **Consciousness Technologies and Cognitive Interfaces.** What can be learnt about a person's experience from the signals of the brain and body? Topics: neuroscience and neural interfaces that link the brain to a computer (BCI); cognitive architectures and educational metasystems; consciousness, memory, informational fields; languages of reality, symbolic and metaphysical interfaces (the authors' terms).
+- **Consciousness Technologies and Cognitive Interfaces.** What can be learnt about a person's experience from the signals of the brain and body? Topics: neuroscience, BCI and neural interfaces, that is, a link between the brain and a computer; cognitive architectures and educational metasystems; consciousness, memory, informational fields; languages of reality, symbolic and metaphysical interfaces (the authors' terms).
 - **Artificial Intelligence and Machine Lifeforms.** How does a machine learn in a changing environment, and what here depends on the build of its body? Topics: hybrid neural networks and self-aware algorithms; morphological intelligence and robotics; ethical AI and learning in unstable environments. Whether a machine can be self-aware remains an open question.
 - **Genetics, Bioengineering, and Biomimetics.** How do living systems store and pass on information, and what of this can be repeated in engineering? Topics: epigenetics, DNA communication, neocoding (the authors' term); bioenergetics and water structuring; biomimetic and synthetic lifeforms.
 - **Cyber-Physical Systems and Engineering of the Future.** How can the workings of an unknown object be understood from observations and measurements? Topics: full-stack and embedded systems; reverse engineering of unknown objects (UAP); cybersecurity where many software agents work together; aerospace interfaces and controlled gravitational fields.
@@ -128,9 +128,11 @@ ASRP papers in different journals, with authors and abstracts: dreams, forecasti
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/story-links-research-mobile.en.svg"><img src="../assets/sections/story-links-research.en.svg" width="100%" alt="Research already gives papers to the journal, a method to the school and topics to ASRP.media; by plan GFS, ASRP.drift and the devices build on it. In return it is meant to receive EcoMonitor records, students&#x27; records and part of the income"></picture>
 
+Papers, devices, new projects and sometimes courses grow out of research. Part of the income is meant to fund the next studies; this is a plan.
+
 **Exists today**
 
-- **Experiment → course.** The method from the 2023 paper is taught in the course [Lucid Dreaming](../SCHOOL.md).
+- **Experiment → course.** We teach the method from the 2023 paper in the course [Lucid Dreaming](../SCHOOL.md).
 - **Experiment → paper.** The breathing and field pilots are published in [ASRP.science](../PRODUCT_JOURNAL.md).
 - **Study → story.** [ASRP.media](../PRODUCT_MEDIA.md) published 20 stories about dreams.
 

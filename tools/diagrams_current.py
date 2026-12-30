@@ -978,7 +978,7 @@ def ladder(lang):
         f.node("journal", L("2. Journal article", "2. Статья в журнале"), [L("ASRP.science, for specialists", "ASRP.science, для специалистов"), mw.fact("journal", lang)], (), st("journal"))
         f.node("media", L("3. Article or interview", "3. Статья или интервью"), [L("ASRP.media, for any reader", "ASRP.media, для любого читателя"), L("29 documents in the catalogue", "29 документов в каталоге")], (), st("media"))
         f.node("social", L("4. Post or video", "4. Пост или видео"), [L("for those who scroll a feed", "для тех, кто листает ленту"),
-               L("followers on 30 June 2026, stated by the project:", "подписчики на 30 июня 2026, со слов проекта:"), L("YouTube 447, TikTok 6,014", "YouTube 447, TikTok 6 014")], (), st("social"))
+               L("followers on 30 June 2026, by our own count:", "подписчики на 30 июня 2026, по нашим данным:"), L("YouTube 447, TikTok 6,014", "YouTube 447, TikTok 6 014")], (), st("social"))
         f.node("bot", mw.name("bot", lang), [L("free entry to the school", "бесплатный вход в школу")], (), st("bot"))
         f.jnode("school")
         return f

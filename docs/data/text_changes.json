@@ -64,6 +64,11 @@
    "id": "nav",
    "title": "Подписи, оглавления и указатели",
    "why": "Главная страница стала короткой, а разделы переехали на свои страницы. Сами тексты разделов целы; изменились подписи вроде «раздел ниже» и описания страниц в списке."
+  },
+  {
+   "id": "voice",
+   "title": "Голос команды",
+   "why": "30 декабря 2026 года владелец репозитория попросил говорить на страницах от лица команды. Во фразах вида «со слов проекта», «проект заявляет», «собственный список проекта» слово «проект» заменено на «мы» и «наши данные». Даты, источники и оговорки о том, что независимо это не проверено, остались на месте."
   }
  ],
  "open": [
@@ -2099,6 +2104,272 @@
    "is": "Полный текст оговорки на этой странице",
    "page": "docs/PARTNERSHIPS_AND_TERMS",
    "reason": "disclaimer"
+  },
+  {
+   "lang": "en",
+   "was": "Stated by the project and linked, not re-checked: 11 publications and reports in the Research Hub (3 under ASRP's own 10.66082 imprint), 7 patent applications in 6 families (6 national in Kazakhstan, none granted; the ASRP.art PCT application was deemed withdrawn in May 2026), 3 US copyright registrations (works, not patents), two legal entities with registry numbers, community support of ≈$165 k from 22 named patrons (owner-reported, not verified; the itemised list sums to $164.1 k; gifts, not revenue).",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "README",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "The detail pages carry the project's own wording, dated 2026-Q2.",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "README",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "What ASRP is, how its parts reinforce each other, the strategic thesis and why this entry point exists, in the project's own words.",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "README",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "\"Active development\" is the project's own label for components with a working prototype, a patent application (not granted) or an active pilot; it includes a YouTube channel and research-stage programmes, and it is not the same as a shipped product.",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "README",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "- **Что есть сегодня.** 4 публичных сервиса в сети, 12 компонентов, которые проект относит к активной разработке, 3 в планах.",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "README",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "Подробные страницы написаны словами самого проекта, на 2 квартал 2026.",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "README",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "Что такое ASRP, как её части усиливают друг друга, стратегический тезис и зачем нужна эта точка входа — словами самого проекта.",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "README",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "Списки ниже — собственные списки проекта на 2 квартал 2026.",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "README",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "Бизнес-модель и научная основа ASRP задокументированы **семьёй публикаций на ResearchGate** — большинство до принятия прошли несколько отказов журналов (обычно 4–5, по словам проекта).",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "README",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "со слов владельца, не проверено (данные самого проекта; платёжных документов в этом репозитории нет)",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "README",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "**STATED** = the project's own statement with a public link a reader can follow, not re-checked;",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "docs/ECOSYSTEM",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "**ЗАЯВЛЕНО** — утверждение самого проекта с публичной ссылкой, по которой может пройти читатель, повторно не проверялось;",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/ECOSYSTEM",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "The statements in this section are the project's own.",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "docs/LEGAL_ENTITIES",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "The project states that the legal entity registered in the Republic of Kazakhstan is part of the international ASRP group of companies (the \"Group\"), which also includes legal entities and corporate structures in the **United States** (the former United Kingdom entity was dissolved in 2019).",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "docs/LEGAL_ENTITIES",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "Утверждения этого раздела — собственные заявления проекта.",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/LEGAL_ENTITIES",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "Проект заявляет, что указанное юрлицо, зарегистрированное в Республике Казахстан, является частью международной группы компаний ASRP (далее — «Группа»), включающей также юрлица и корпоративные структуры в **США** (бывшая компания в Великобритании ликвидирована в 2019 году).",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/LEGAL_ENTITIES",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "Ovseannicova of the ASRP team, as stated by the project; effect not confirmed) surfaced during the hype cycle; alignment with Cortical Labs' biological-substrate work",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "docs/OUTREACH",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "(1) открытая научная публикация (`Hyperbolic_Field_BloodPlasma_Study`; сырые данные и анализ открыты; по словам проекта, В.",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/OUTREACH",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "Овсянниковой из команды ASRP, со слов проекта; эффект не подтверждён) всплыл в момент хайпа; пересечение с работой Cortical Labs по биологическим субстратам",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/OUTREACH",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "- **Что есть сейчас:** результатов не опубликовано; исследование ASRP_Hyperbolic_Field_DAAT_Crystal_Study (закрытый репозиторий; стадия набора со слов проекта), патентные заявки KZ 2025/1095.1 (ФБСГП) + KZ 2026/0347.1 (ASRP.drift), не выданы.",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/PATHS_TO_MONEY_PRODUCTS",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "The project states that within hours of publication it saw access to the UAP repository from a U.S. federal IP range, which it attributes to the Department of Energy; this is an inference, and DoE has not confirmed it.",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "Its applicability to biology is the project's own interpretation and is not verified.",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "none on this page; the cited paper's applicability to biology is the project's own interpretation",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "По словам проекта, в течение нескольких часов после публикации замечен заход в UAP-репозиторий с федерального IP-диапазона США, который проект относит к Министерству энергетики; это вывод проекта, министерство его не подтверждало.",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "- **Открытые материалы:** Репозиторий `Hyperbolic_Field_BloodPlasma_Study` — поисковый пилот; по словам проекта, В.",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "- **Канал — канонический playbook аутрича ASRP (шаблон Cortical Labs):** (1) внутренняя компетенция выстроена (Валерия обучена протоколу) → (2) попытки воспроизведения (первичные провалы; по словам проекта, после длительного обучения протокол повторён; отдельный повторный прогон в репозитории исследования не задокументирован, эффект не подтверждён) → (3) сырые данные → анализ командой → (4) публикация на GitHub → (5) прямой аутрич к цели (Cortical Labs) — **без ответа** в первый раз → (6) ожидание профильного хайп-окна цели (анонс игры Cortical Labs на нейрон-кремниевой платформе DishBrain) → (7) **публикация репозитория как LinkedIn-контента в пик хайпа** → (8) цель выходит на связь → переговоры (соглашения нет, Q2 2026).",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "Применимость к биологии — собственная интерпретация проекта, она не проверена.",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "- **ЗАЯВЛЕНО** · По словам проекта, В.",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "на странице нет; применимость цитируемой статьи к биологии — собственная интерпретация проекта",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/PATHS_TO_MONEY_RESEARCH",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "The status column of whitepaper/README.md says so; the file is the project's own, journal pages not checked",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "Numbers match the ASRP Research Hub; repositories are the project's own; no Kazpatent register record is linked and none was checked",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "docs/RESEARCH_AND_IP",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "- The project states that within hours of publishing `UAP_Reverse_Engineering_Study` it observed access from a U.S. federal IP range, which it attributes to the **Department of Energy (DoE) / Los Alamos National Laboratory** segment (the same institutional track that historically commissioned IBM-supercomputer simulations on UAP-adjacent research).",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "docs/TRACK_RECORD",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "By the project's own account this is a repeat of the protocol by an ASRP team member; the study repository does not document a separate repeat run.",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "docs/TRACK_RECORD",
+   "reason": "voice"
+  },
+  {
+   "lang": "en",
+   "was": "- Tactical nuclear weapon use — the project states an early flag matched subsequent public events (no dated forecast published).",
+   "is": "The same sentence in the team's voice: “we”, “our own” in place of “the project”",
+   "page": "docs/TRACK_RECORD",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "- По словам проекта, в течение нескольких часов после публикации `UAP_Reverse_Engineering_Study` замечен заход с федерального IP-диапазона США, который проект относит к сегменту **Министерства энергетики США / Лос-Аламосской национальной лаборатории** (та же институциональная цепочка, которая исторически заказывала симуляции на суперкомпьютерах IBM по UAP-adjacent исследованиям).",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/TRACK_RECORD",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "По словам самого проекта, это повтор протокола участником команды ASRP; отдельный повторный прогон в репозитории исследования не описан.",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/TRACK_RECORD",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "- Тактическое применение ядерного оружия — по словам проекта, ранний флаг совпал с последующими публичными событиями (прогноз с датой не опубликован).",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/TRACK_RECORD",
+   "reason": "voice"
+  },
+  {
+   "lang": "ru",
+   "was": "Hyperbolic_Field_BloodPlasma_Study вернул 200 17.11.2026, репозиторий существует; сама репродукция — утверждение проекта",
+   "is": "Та же фраза от лица команды: вместо «проект» сказано «мы», «наши данные»",
+   "page": "docs/TRACK_RECORD",
+   "reason": "voice"
   }
  ]
 }

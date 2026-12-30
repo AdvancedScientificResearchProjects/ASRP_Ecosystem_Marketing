@@ -15,7 +15,7 @@
 
 <!-- section-nav:end -->
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified. Lines dated 29 December 2026 were updated on that day; undated lines still describe Q2 2026.
 
 ## Paths to Money
 
@@ -45,7 +45,7 @@ Five-step target funnel; no contract or grant so far (2026-Q2). 1 Open reverse-e
 
 <img align="left" width="64" src="assets/sections/in-box-earn-116.svg" alt=""> **Offer:**<br>Reverse-engineering research in **open public repositories** ([UAP study](PRODUCT_UAP_STUDY.md) + Hyperbolic Field Blood Plasma); <!-- claim:s-pmr-uap-descriptive -->the UAP study is descriptive and generates hypotheses, it does not validate a capability<!-- /claim:s-pmr-uap-descriptive --> → subcontracts on engineered-object research.<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-shelf-earn-164.svg" alt=""> **Public material:**<br>`UAP_Reverse_Engineering_Study` repo (descriptive, not a validation), <!-- claim:s-pmr-uap-ecp-session -->Hyperbolic Field Blood Plasma study (exploratory pilot), ECP-2026-04-04 session (descriptive)<!-- /claim:s-pmr-uap-ecp-session -->. <!-- claim:s-pmr-doe-read-repo -->The project states that within hours of publication it saw access to the UAP repository from a U.S. federal IP range, which it attributes to the Department of Energy<!-- /claim:s-pmr-doe-read-repo -->; this is an inference, and DoE has not confirmed it.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-shelf-earn-164.svg" alt=""> **Public material:**<br>`UAP_Reverse_Engineering_Study` repo (descriptive, not a validation), <!-- claim:s-pmr-uap-ecp-session -->Hyperbolic Field Blood Plasma study (exploratory pilot), ECP-2026-04-04 session (descriptive)<!-- /claim:s-pmr-uap-ecp-session -->. <!-- claim:s-pmr-doe-read-repo -->By our own observation, within hours of publication it saw access to the UAP repository from a U.S. federal IP range, which it attributes to the Department of Energy<!-- /claim:s-pmr-doe-read-repo -->; this is an inference, and DoE has not confirmed it.<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-globe-earn.svg" alt=""> **Channel:**<br>LinkedIn + direct intros + scientific publications + public repositories timed to industry hype windows.<br clear="left">
 
@@ -91,7 +91,7 @@ The channel numbers (17, 19, 21 and the others) are taken from the Tarot arcana:
 
 **Hypothesised relation:** `T₊ ≫ T₀ ≫ T₋` for plasma-fibrin clots. <!-- claim:s-pmr-clot-phenotypes-reproducible -->It illustrates a hypothesis: the study did not measure clotting, its best computer-vision result is suggestive but inconclusive, and the effect is neither proven nor independently reproduced<!-- /claim:s-pmr-clot-phenotypes-reproducible -->. The T-notation is the public-facing label used in external correspondence (e.g. the letter to a Stanford laboratory office, 4 Feb 2026); the Channel-19 / Channel-21 taxonomy is the equivalent internal label used within the rest of this document.
 
-**Theoretical reference:** ASRP reads the temporal-kinetic framework above through the *Three-Dimensional Time* formalism (World Scientific, [DOI 10.1142/S2424942425500045](https://www.worldscientific.com/doi/epdf/10.1142/S2424942425500045)) — <!-- claim:s-pmr-3d-time-framework -->an external framework that extends physical time from one dimension to three<!-- /claim:s-pmr-3d-time-framework -->. Its applicability to biology is the project's own interpretation and is not verified. See [whitepaper/README.md → External scientific references](../whitepaper/README.md#-external-scientific-references--внешние-научные-ссылки) for the citation.
+**Theoretical reference:** ASRP reads the temporal-kinetic framework above through the *Three-Dimensional Time* formalism (World Scientific, [DOI 10.1142/S2424942425500045](https://www.worldscientific.com/doi/epdf/10.1142/S2424942425500045)) — <!-- claim:s-pmr-3d-time-framework -->an external framework that extends physical time from one dimension to three<!-- /claim:s-pmr-3d-time-framework -->. Its applicability to biology is our own interpretation and is not verified. See [whitepaper/README.md → External scientific references](../whitepaper/README.md#-external-scientific-references--внешние-научные-ссылки) for the citation.
 
 **Geophysical-correlation context (research input, not product claim):** Kazakhstan — where ASRP's core field work is registered — overlaps historically with a cluster of documented radiation and geophysical anomalies: Semipalatinsk test-site legacy, Baikonur-area military infrastructure, and active geofault zones. Mainstream geophysics literature documents physical mechanisms in these conditions — radon-driven ionization, plasma formation along geofaults, pre-seismic electromagnetic anomalies — which overlap directly with ASRP's hyperbolic-field research domain. The overlap motivates the specific regional focus of our field studies; it is cited here as **environmental context** for the research programme, not as a product-level claim. Alongside the geophysics baseline, Soviet-era and post-Soviet ufology catalogues list the same region as a high-density UAP-observation zone (secondary, ufology-literature context: [UFO Sightings Over Kazakhstan](https://nexusmagazine.com/product/ufo-sightings-over-kazakhstan/) · [r/UFOs_Archive discussion thread](https://www.reddit.com/r/UFOs_Archive/comments/1qaqibp/ufos_in_kazakhstan/)).
 
@@ -139,13 +139,13 @@ Main chain (2026-Q2): Arcanum12th\_BOT (dream ingest; live, stated) feeds the ge
 
 <img align="left" width="64" src="assets/sections/in-shelf-earn-140.svg" alt=""> **Proof:**<br>Historical forecast track with early flags on geopolitical events — **two non-trivial forecasts are currently on trajectory: (a) tactical-nuclear weapon employment risk, (b) extraterrestrial-contact signal**. Both were dismissed as fantasy when originally logged; current geopolitical context shows gradual convergence toward both (see Case Studies).<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-clock-earn-164.svg" alt=""> **Status (29 December 2026):**<br>The flow of forecasts is in development and their sale is planned; **no accuracy is claimed**, and no dated public log of forecasts exists. In Q2 2026 the project stated that two forecasts it had logged earlier, (a) tactical-nuclear weapon employment risk and (b) extraterrestrial-contact signal, were "on trajectory". These are the project's own unverified statements, not proof that GFS works. Details: [GFS](PRODUCT_GFS.md).<br clear="left">
+<img align="left" width="64" src="assets/sections/in-clock-earn-164.svg" alt=""> **Status (29 December 2026):**<br>The flow of forecasts is in development and their sale is planned; **no accuracy is claimed**, and no dated public log of forecasts exists. In Q2 2026 the project stated that two forecasts it had logged earlier, (a) tactical-nuclear weapon employment risk and (b) extraterrestrial-contact signal, were "on trajectory". These are our own unverified statements, not proof that GFS works. Details: [GFS](PRODUCT_GFS.md).<br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-globe-earn.svg" alt=""> **Channel:**<br>B2G direct, B2B terminal-style API, and B2C via the ASRP.exchange/Market betting UI.<br clear="left">
 
 ## Evidence status
 
-Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
+Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = our own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.en.svg"><img src="assets/sections/proof-key.en.svg" width="100%" alt="VERIFIED: evidence was found; STATED: there is a public link; NOT VERIFIED: no evidence here"></picture>
 
@@ -173,7 +173,7 @@ Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or
 
 <img align="left" width="44" src="assets/sections/in-link-proof-134.svg" alt=""> **STATED** · Three-Dimensional Time paper is published in World Scientific (peer-reviewed)<br>*Evidence:* DOI link on the page returned 403 on 2026-11-17 (publisher blocks automated clients; existence not confirmed)<br clear="left">
 
-<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · That framework applies to "localized spacetime curvature at biological scales"<br>*Evidence:* none on this page; the cited paper's applicability to biology is the project's own interpretation<br clear="left">
+<img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · That framework applies to "localized spacetime curvature at biological scales"<br>*Evidence:* none on this page; the cited paper's applicability to biology is our own interpretation<br clear="left">
 
 <img align="left" width="44" src="assets/sections/in-question-proof-134.svg" alt=""> **NOT VERIFIED** · Kazakhstan hosts documented radiation and geophysical anomalies that overlap with hyperbolic-field research (radon ionization, geofault plasma, pre-seismic anomalies)<br>*Evidence:* none on this page; no geophysics source is cited<br clear="left">
 

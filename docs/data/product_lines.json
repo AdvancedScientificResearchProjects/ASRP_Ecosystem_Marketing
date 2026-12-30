@@ -850,9 +850,9 @@
      "stage": "on",
      "en": "Dream diary in the school bot",
      "ru": "Дневник снов в боте школы",
-     "fact_en": "the project says dreams are collected; not verified",
-     "fact_ru": "проект заявляет, что сны собираются; не проверено",
-     "detail_en": "A person writes dreams into the school bot. The bot works; that the dreams are collected for forecasting is stated by the project and has not been verified.",
+     "fact_en": "we state that dreams are collected; not independently verified",
+     "fact_ru": "мы заявляем, что сны собираются; независимо не проверено",
+     "detail_en": "A person writes dreams into the school bot. The bot works; that the dreams are collected for forecasting is our own statement and has not been independently verified.",
      "detail_ru": "Человек записывает сны в бот школы. Бот работает; о том, что сны собирают для прогнозов, заявляет проект, это не проверено.",
      "sources": [
       "tz",
@@ -3461,7 +3461,7 @@
     "stage": "on",
     "en": "Entry: dream diary in the school bot",
     "ru": "Вход: дневник снов в боте школы",
-    "fact_en": "collection for forecasts is stated by the project, not verified; an event diary and a neurointerface are planned",
+    "fact_en": "collection for forecasts is our own statement, not independently verified; an event diary and a neurointerface are planned",
     "fact_ru": "о сборе для прогнозов заявляет проект, не проверено; дневник событий и нейроинтерфейс в планах",
     "sources": [
      "gms-paper",
@@ -3551,7 +3551,7 @@
     "kind": "product",
     "en": "writes down a dream",
     "ru": "записывает сон",
-    "detail_en": "A person writes a dream into the school bot. The bot works; that the dreams are collected for forecasts is stated by the project and has not been verified.",
+    "detail_en": "A person writes a dream into the school bot. The bot works; that the dreams are collected for forecasts is our own statement and has not been independently verified.",
     "detail_ru": "Человек записывает сон в бот школы. Бот работает; о том, что сны собирают для прогнозов, заявляет проект, это не проверено."
    },
    {

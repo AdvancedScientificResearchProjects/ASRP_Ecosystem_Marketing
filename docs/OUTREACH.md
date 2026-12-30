@@ -15,7 +15,7 @@
 
 <!-- section-nav:end -->
 
-> Statuses and figures on this page are as of 2026-Q2 unless a date is given, and are stated by the project; they have not been independently re-verified.
+> Statuses and figures on this page are as of 2026-Q2 unless a date is given. They are our own data; they have not been independently re-verified.
 
 ## Outreach Dynamics
 
@@ -53,7 +53,7 @@ Eight-step funnel in two rows; status per step. 1 Reverse engineering (research 
 - *Organisation:* Melbourne, Australia · biocomputing pioneer (organoid-on-silicon) · DishBrain platform (neuron-silicon hybrid compute)
 - *Channel:* GitHub publication of `Hyperbolic_Field_BloodPlasma_Study` → LinkedIn content distribution aligned with Cortical Labs' own sector hype window
 - *Engagement strategy:* (1) <!-- claim:tr-plasma-reproduced -->open scientific publication (`Hyperbolic_Field_BloodPlasma_Study`; raw data and analysis public; by the project's account V. Ovseannicova repeated the protocol, effect not confirmed)<!-- /claim:tr-plasma-reproduced --> → (2) LinkedIn content wave during Cortical Labs' own hype window → (3) comment / direct outreach → (4) inbound response → (5) talks (no agreement).
-- *Trigger:* ASRP blood-plasma photograph dataset (protocol repeated by V. Ovseannicova of the ASRP team, as stated by the project; effect not confirmed) surfaced during the hype cycle; alignment with Cortical Labs' biological-substrate work
+- *Trigger:* ASRP blood-plasma photograph dataset (protocol repeated by V. Ovseannicova of our team, by our own account; effect not confirmed) surfaced during the hype cycle; alignment with Cortical Labs' biological-substrate work
 - *ASRP entry:* LinkedIn content wave + direct outreach
 - *Signal:* Two-way engagement initiated — bilateral messaging active
 - *Status:* talks, no agreement and no term sheet (owner-reported, as of 2026-Q2); Cortical Labs has made no public statement about ASRP. Contact, not a partnership.
@@ -77,7 +77,7 @@ Eight-step funnel in two rows; status per step. 1 Reverse engineering (research 
 
 ## Evidence status
 
-Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = the project's own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
+Checked on 17 November 2026. **VERIFIED** = confirmed by an automated request or by a file in this repository; **STATED** = our own statement with a public link a reader can follow, not re-checked; **NOT VERIFIED** = no public evidence in this repository.
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/proof-key-mobile.en.svg"><img src="assets/sections/proof-key.en.svg" width="100%" alt="VERIFIED: evidence was found; STATED: there is a public link; NOT VERIFIED: no evidence here"></picture>
 
