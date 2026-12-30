@@ -10,7 +10,7 @@ When a machine takes over routine thinking, what stays valuable is what a person
 
 *In the centre is a record with a number and its author's name. Two checks lead from it. On the left a device measures a person's state: this is in development, there are no data yet. On the right the result is compared with what happened: the rule is written, there is no series of checks yet. At the top right exchange is shown dotted; it is planned.*
 
-**On this page:** [Why we came up with it](#why-we-came-up-with-it) · [What we can record](#what-we-can-record) · [How to check it: two ways](#how-to-check-it-two-ways) · [What it includes](#what-it-includes) · [How it will work](#how-it-will-work) · [An example: the road of one image](#an-example-the-road-of-one-image) · [What helps a person](#what-helps-a-person) · [What comes into the network and what goes out](#what-comes-into-the-network-and-what-goes-out) · [Where next](#where-next)
+**On this page:** [Why we came up with it](#why-we-came-up-with-it) · [What we can record](#what-we-can-record) · [What the value of a mental object depends on](#what-the-value-of-a-mental-object-depends-on) · [How to check it: two ways](#how-to-check-it-two-ways) · [What it includes](#what-it-includes) · [How it will work](#how-it-will-work) · [What the buyer acquires](#what-the-buyer-acquires) · [An example: the road of one image](#an-example-the-road-of-one-image) · [What helps a person](#what-helps-a-person) · [What comes into the network and what goes out](#what-comes-into-the-network-and-what-goes-out) · [Where next](#where-next)
 
 ## Why we came up with it
 
@@ -23,6 +23,16 @@ Why now. Programs already keep the books, translate texts and write code. What t
 What can be recorded is not the experience itself but its trace: a text, a drawing, a video of a movement and, in the future, brain signals taken by a BCI (neural interface). We call such a record a **mental object**. Each will have an author, a description, a category and a number.
 
 A [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) defines a mental object as something that is made by the mind, keeps a stable form and content, like a painting, and, in the authors' view, can be perceived by other people, even in a dream. The last point has not been shown. In spring 2026 the founder put forward a hypothesis: a state can be taken by a BCI, described as a stable neural pattern (EEG, MEG, fMRI), classified with AI and entered in a register; the mental object is named there a proposed new class of assets ([the thesis in full](../PATHS_TO_MONEY_PRODUCTS.md#gms--banchenko-market)). In the GMS as designed, a record receives an author and a number. Writing down the story of a dream, measuring a signal and passing on an experience are three different tasks. Between them lies one more question: can the same state be recognised in a new recording. The first can be done today. We plan to study the second; the third remains a distant goal, and we cannot show it yet.
+
+## What the value of a mental object depends on
+
+In the [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) we named three criteria by which a record of a state can be valued: uniqueness, predictive value and emotional significance. Which of them matters depends on the buyer's task. We have no measurements and no agreed scales for any of them yet. Below is how each question can be put in practice.
+
+- **Uniqueness.** How does an author's sequence of movements differ from those already known? In [ASRP.dance](../PRODUCT_DANCE.md) this means separating the author's contribution from the elements of a shared tradition.
+- **Predictive value.** The paper names it with dreams as the example. The question is: does the method give an advantage over a way of comparison chosen in advance? It can be answered only by the rule of [GFS](../PRODUCT_GFS.md): the forecast, the term and the condition of a hit are written down before the event, and every attempt is counted, misses included. There is no series of such checks yet.
+- **Emotional significance.** Which features of a painting call forth a similar response in different viewers? We propose to compare independent descriptions by viewers, made before they hear the artist's account. The document check on [ASRP.art](../PRODUCT_ART.md) does not include this today, and a similarity of responses does not by itself mean that the viewers lived through the author's state.
+
+The same paper ties the value of a state to the possibility of passing it to another person: a person → reading → an objective record → transmission → another person. Direct transmission remains a distant hypothesis. A narrower question can be asked already: if two people repeat one movement exactly, what else will coincide, the record of signals, the description of the experience, both or neither?
 
 ## How to check it: two ways
 
@@ -65,6 +75,14 @@ Every step has a project behind it:
 - **Check.** Experts of [ASRP.art](../PRODUCT_ART.md) look at a painting's documents, and sensors in [ASRP.dance](../PRODUCT_DANCE.md) will check a movement. Dreams and forecasts are the job of [GFS](../PRODUCT_GFS.md). One dream proves nothing, and a match found after the news is not yet a forecast; the rule of the check is described above. No log of forecasts exists yet; it has to be set up. The idea is that those who are accurate more often will gain a higher rating.
 - **Decide.** The author chooses: keep the work, sell it, or let others use it for a fee. The [ASRP.exchange](../PRODUCT_EXCHANGE.md) is meant for this.
 - **Be rewarded.** Besides payment the author will get [Kapusta](../PRODUCT_KAPUSTA.md). Today it is an internal balance in the bot; later a reward and a rating.
+
+## What the buyer acquires
+
+In the scheme of the [2025 paper](https://doi.org/10.33140/JIBF.03.01.03) the decisions belong to the author. The first: keep the record or offer it to others. The second: pass the rights in full or grant a licence to use it. The chosen kind of rights is assigned to the author in their account. When a buyer comes, [ASRP.exchange](../PRODUCT_EXCHANGE.md) asks [GMS](../PRODUCT_GMS.md) for the records that fit the buyer's task and, once the choice is made, arranges the transfer of the rights or the licence. This is a design: there is no database and no exchange yet, and no deals have been made.
+
+An example outside dreams. It is hypothetical: we have no buyer, and no result that it rests on either. An author has worked out a sequence of movements for the fingers of both hands. Suppose [ASRP.dance](../PRODUCT_DANCE.md) has established which changes in brain activity are reproducibly linked to it. A studio wants to include the sequence in its classes, and the author grants it a licence for the video and the written method. Whether to open the performers' own signal recordings to researchers is a separate decision: permission to teach a movement gives no access to personal data.
+
+A token in the paper is a way to write an object and the terms of a deal into a register. An entry in a register does not confirm that a state has been measured or reproduced. In the studio example the subject of the contract is clear already at the level of teaching materials. Whether information about a performer's state has a value of its own remains to be found out.
 
 ## An example: the road of one image
 

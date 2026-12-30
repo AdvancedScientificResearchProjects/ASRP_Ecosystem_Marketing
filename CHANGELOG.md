@@ -6,6 +6,9 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- “Consciousness economy”: two new blocks from the 2025 paper. “What the value of a mental object depends on”: the authors'
+  three criteria (uniqueness, predictive value, emotional significance) and the hypothesis of passing a state on. “What the
+  buyer acquires”: the author's decisions (keep or offer, full rights or a licence) and a hypothetical example outside dreams.
 - ASRP.dance: the starting point is named, the exercises for the fingers of both hands from the lucid dreaming programme
   (Hypothesis IV of the 2023 paper), and the task: to find a reproducible link between a movement and brain activity, so that
   a BCI can give feedback during the exercise. The same is said in the BCI block of the research section and in “Art, devices, objects”.
