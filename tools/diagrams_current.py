@@ -822,7 +822,7 @@ def taxonomy(lang):
                 "Сверху один аккаунт (ASRP ID) и одна оплата; к ним подключены три кластера, Global Mental System с GFS пока нет; "
                 "исследования и управление стоят рядом.", phone, pays=False)
         L = f.L
-        f.node("core", L("Backbone: asrp.tech", "Хребет: asrp.tech"), items=[f.item("asrp_id"), f.item("payment"), kapusta_item(L)])
+        f.node("core", L("Backbone: asrp.tech", "Общий аккаунт: asrp.tech"), items=[f.item("asrp_id"), f.item("payment"), kapusta_item(L)])
         for i, title, _, items in clusters(lang):
             f.node(i, title, items=items)
         return f

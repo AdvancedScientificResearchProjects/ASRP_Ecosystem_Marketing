@@ -45,7 +45,7 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/01-taxonomy-2026q4-mobile.en.svg` | PASS | `0 0 480 2483` | 99 | 13 | 16.0 | yes | — |
 | `docs/assets/diagrams/01-taxonomy-2026q4-mobile.ru.svg` | PASS | `0 0 480 2623` | 106 | 13 | 16.0 | yes | — |
 | `docs/assets/diagrams/01-taxonomy-2026q4.en.svg` | PASS | `0 0 1200 1412` | 121 | 8 | 16.0 | yes | — |
-| `docs/assets/diagrams/01-taxonomy-2026q4.ru.svg` | PASS | `0 0 1200 1472` | 128 | 9 | 16.0 | yes | — |
+| `docs/assets/diagrams/01-taxonomy-2026q4.ru.svg` | PASS | `0 0 1200 1472` | 129 | 9 | 16.0 | yes | — |
 | `docs/assets/diagrams/01-taxonomy-mobile.en.svg` | PASS | `0 0 480 1382` | 47 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/01-taxonomy-mobile.ru.svg` | PASS | `0 0 480 1432` | 48 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/01-taxonomy.en.svg` | PASS | `0 0 1200 737` | 43 | 0 | 15.0 | yes | no_svg_animation_tag |

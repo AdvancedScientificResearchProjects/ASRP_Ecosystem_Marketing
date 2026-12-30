@@ -21,7 +21,7 @@
 
 > Statuses on this page are as of 30 December 2026. EcoMonitor is in development: a demo works in the browser, and there is no public service yet. It has no sales and no price.
 
-Smoke does not stop at a border, and neither does a polluted river. Information about them usually does. One agency keeps the air measurements, another the water, a third the satellite images, and what a resident saw yesterday may reach none of them.
+Smoke does not stop at a border, and neither does a polluted river. Information about them often stays on its own side of the border. One agency keeps the air measurements, another the water, a third the satellite images, and what a resident saw yesterday may reach none of them.
 
 **ASRP EcoMonitor**, in full the Unified Global Environmental Monitoring System, is meant to bring these pieces together. Instruments, satellite layers, archives and people's reports are to stand on one map, and each record is to say where it came from, when, and how far it can be trusted.
 

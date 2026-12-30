@@ -33,7 +33,7 @@
 
 **What the paper had in mind was wider.** The authors described Kapusta as a cryptocurrency on a blockchain designed to be protected against quantum computers. The papers of 2024 and 2025 promised a release soon. It did not take place: no token has been issued, and there is no decision about one.
 
-**The main unsolved point.** The rule "more for a dream confirmed by an event" can be introduced only after [GFS](PRODUCT_GFS.md#what-question-it-asks) starts to record forecasts before events. Otherwise people will be rewarded for matches found after the fact. And the rating has to show the number of all attempts next to the hits, otherwise the first place will go to whoever simply wrote down the most.
+**The main unsolved point.** The rule "more for a dream confirmed by an event" can be introduced only after [GFS](PRODUCT_GFS.md#what-question-it-asks) starts to record forecasts before events. Otherwise people will be rewarded for matches found after the fact. And the rating has to show the number of all attempts next to the hits, otherwise the first place will go to whoever simply wrote down the most. There is also the opposite risk: if only matches are rewarded, it becomes profitable to stay silent about misses, and the reward rules will spoil the data. So a record without a match must count as a contribution too.
 
 ## Who it is for
 

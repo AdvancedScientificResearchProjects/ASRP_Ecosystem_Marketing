@@ -614,7 +614,7 @@
     {
       "path": "docs/assets/diagrams/01-taxonomy-2026q4-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 37803,
+      "bytes": 37881,
       "xml_valid": true,
       "width": "480",
       "height": "2623",
@@ -658,12 +658,12 @@
     {
       "path": "docs/assets/diagrams/01-taxonomy-2026q4.ru.svg",
       "format": "SVG",
-      "bytes": 41489,
+      "bytes": 41752,
       "xml_valid": true,
       "width": "1200",
       "height": "1472",
       "viewBox": "0 0 1200 1472",
-      "text_count": 128,
+      "text_count": 129,
       "path_count": 27,
       "rect_count": 8,
       "animation_count": 0,
@@ -49487,7 +49487,7 @@
     {
       "path": "docs/assets/sections/open-page-school-mobile.en.svg",
       "format": "SVG",
-      "bytes": 5740,
+      "bytes": 5746,
       "xml_valid": true,
       "width": "358",
       "height": "318",
@@ -49535,7 +49535,7 @@
     {
       "path": "docs/assets/sections/open-page-school.en.svg",
       "format": "SVG",
-      "bytes": 6348,
+      "bytes": 6354,
       "xml_valid": true,
       "width": "766",
       "height": "262",
@@ -51220,7 +51220,7 @@
     {
       "path": "docs/assets/sections/open-product-journal-mobile.en.svg",
       "format": "SVG",
-      "bytes": 6393,
+      "bytes": 6400,
       "xml_valid": true,
       "width": "358",
       "height": "318",
@@ -51244,7 +51244,7 @@
     {
       "path": "docs/assets/sections/open-product-journal-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 6466,
+      "bytes": 6474,
       "xml_valid": true,
       "width": "358",
       "height": "318",
@@ -51268,7 +51268,7 @@
     {
       "path": "docs/assets/sections/open-product-journal.en.svg",
       "format": "SVG",
-      "bytes": 6999,
+      "bytes": 7002,
       "xml_valid": true,
       "width": "766",
       "height": "262",
@@ -51292,7 +51292,7 @@
     {
       "path": "docs/assets/sections/open-product-journal.ru.svg",
       "format": "SVG",
-      "bytes": 7072,
+      "bytes": 7082,
       "xml_valid": true,
       "width": "766",
       "height": "262",
@@ -51508,7 +51508,7 @@
     {
       "path": "docs/assets/sections/open-product-media-mobile.en.svg",
       "format": "SVG",
-      "bytes": 6289,
+      "bytes": 6282,
       "xml_valid": true,
       "width": "358",
       "height": "318",
@@ -51532,7 +51532,7 @@
     {
       "path": "docs/assets/sections/open-product-media-mobile.ru.svg",
       "format": "SVG",
-      "bytes": 6346,
+      "bytes": 6368,
       "xml_valid": true,
       "width": "358",
       "height": "318",
@@ -51556,7 +51556,7 @@
     {
       "path": "docs/assets/sections/open-product-media.en.svg",
       "format": "SVG",
-      "bytes": 6900,
+      "bytes": 6897,
       "xml_valid": true,
       "width": "766",
       "height": "262",
@@ -51580,7 +51580,7 @@
     {
       "path": "docs/assets/sections/open-product-media.ru.svg",
       "format": "SVG",
-      "bytes": 6961,
+      "bytes": 6979,
       "xml_valid": true,
       "width": "766",
       "height": "262",

@@ -1,8 +1,8 @@
 **[English](TECH_BACKBONE.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) → **Хребет: asrp.tech**
+[Экосистема ASRP](../README.ru.md) → [Технологии и ИИ](sections/TECHNOLOGY_AND_AI.ru.md) → **Общий аккаунт: asrp.tech**
 
-# Экосистема ASRP — Хребет: asrp.tech
+# Экосистема ASRP — Общий аккаунт: asrp.tech
 
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
@@ -179,7 +179,7 @@ UTM-метки — короткие пометки в ссылке, по кот�
 
 ---
 
-**Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--хребет-asrptech) · [EN](TECH_BACKBONE.md) · [RU](TECH_BACKBONE.ru.md)
+**Последнее обновление:** 2026-12-30 · [↑ Наверх](#экосистема-asrp--общий-аккаунт-asrptech) · [EN](TECH_BACKBONE.md) · [RU](TECH_BACKBONE.ru.md)
 
 **Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons](https://asrp.tech/ru/patrons)
 

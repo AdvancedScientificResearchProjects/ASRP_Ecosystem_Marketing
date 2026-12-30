@@ -1389,8 +1389,8 @@
     "next": "PRODUCT_JOURNAL",
     "ru": {
      "head": [
-      "Интервью о снах,",
-      "науке и технологиях."
+      "Вопрос журналиста",
+      "становится источником."
      ],
      "sub": "Собственное СМИ ASRP",
      "desc": "Микрофон для интервью. Вокруг него четыре темы: сны, технологии, здоровье и наука.",
@@ -1398,8 +1398,8 @@
     },
     "en": {
      "head": [
-      "Interviews on dreams,",
-      "science and technology."
+      "A journalist's question",
+      "becomes a source."
      ],
      "sub": "ASRP's own media outlet",
      "desc": "An interview microphone. Around it are four subjects: dreams, technology, health and science.",
@@ -1471,19 +1471,19 @@
     "next": "MEDIA_AND_CHANNELS",
     "ru": {
      "head": [
-      "У каждой статьи есть",
-      "постоянный адрес."
+      "Что измерили",
+      "и что предположили."
      ],
-     "sub": "Научный журнал ASRP",
+     "sub": "Три статьи журнала ASRP.science",
      "desc": "Три почтовых ящика с номерами 001, 002 и 003, в каждом лежит статья. Так работает DOI: по нему статью находят всегда.",
      "reason": "Вы узнали, где статья получает свой адрес. Дальше: как она превращается в пост и видео."
     },
     "en": {
      "head": [
-      "Every article has",
-      "a permanent address."
+      "What was measured",
+      "and what was assumed."
      ],
-     "sub": "ASRP's scientific journal",
+     "sub": "Three papers of ASRP.science",
      "desc": "Three mailboxes numbered 001, 002 and 003, each with an article inside. This is how a DOI works: it always leads to the article.",
      "reason": "You have seen where an article gets its address. Next: how it becomes a post and a video."
     },
@@ -1705,7 +1705,7 @@
     "next": "ROLES",
     "ru": {
      "head": [
-      "Пятнадцать курсов,",
+      "14 курсов в продаже,",
       "после каждого диплом."
      ],
      "sub": "От микросхем до осознанных снов",
@@ -1714,7 +1714,7 @@
     },
     "en": {
      "head": [
-      "Fifteen courses,",
+      "14 courses on sale,",
       "a diploma after each."
      ],
      "sub": "From microchips to lucid dreams",

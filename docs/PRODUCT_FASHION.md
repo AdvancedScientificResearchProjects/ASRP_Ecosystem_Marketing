@@ -15,13 +15,19 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-product-fashion-mobile.en.svg"><img src="assets/sections/facts-product-fashion.en.svg" width="100%" alt="In short. Three lines: dance, night, every day (planned); Living textiles: plants and fungi (planned); Draft pages: already in catalogue; Designers: the first collections (planned)"></picture>
 
-**On this page:** [Who it is for](#who-it-is-for) · [Three lines](#three-lines) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
+**On this page:** [What question it asks](#what-question-it-asks) · [Who it is for](#who-it-is-for) · [Three lines](#three-lines) · [How it will earn](#how-it-will-earn) · [What it takes and gives](#what-it-takes-and-gives) · [What stands behind it](#what-stands-behind-it) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
 <!-- section-nav:end -->
 
 > Statuses on this page are as of 29 December 2026. ASRP.fashion is planned. There is no prototype and no price.
 
 [ASRP.fashion](https://asrp.tech/ru/projects/asrp.fashion) is a planned clothing project. Its idea is living textiles: fabrics grown from plants, bacteria and fungi. ASRP wants to grow them in the hyperbolic field, the subject of its own research hypothesis.
+
+## What question it asks
+
+Ordinary eco-fabric is good because it breaks down after wear. ASRP.fashion asks something else: can a fabric stay alive when a garment has already been sewn from it? The main thing is not named yet: which part of the finished garment should be alive, for how long, and by what sign this will be judged.
+
+It is more honest to split the idea about the field into two questions. First: does the material change if it is grown next to the emitter? Second: if it does, will the difference stay in the finished garment after washing? The question about the [DAAT crystal](PRODUCT_DAAT_CRYSTAL.md) is built the same way, and the answer to the first depends on whether the [field](PRODUCT_FBHFS.md) itself is found. There is no fabric sample, and no experiments have been done.
 
 ## Who it is for
 
