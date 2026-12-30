@@ -1396,18 +1396,18 @@
       "path": "docs/assets/diagrams/20-line-frontier.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 6,
+      "animations": 17,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 2158",
+      "viewBox": "0 0 1200 2262",
       "min_font": 16.0
     },
     {
       "path": "docs/assets/diagrams/20-line-frontier.ru.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 6,
+      "animations": 17,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 2270",
+      "viewBox": "0 0 1200 2374",
       "min_font": 16.0
     },
     {
@@ -1488,7 +1488,7 @@
       "png": true,
       "animations": 8,
       "human_review": "PENDING",
-      "viewBox": "0 0 470 3220",
+      "viewBox": "0 0 470 3642",
       "min_font": 16.0
     },
     {
@@ -1497,7 +1497,7 @@
       "png": true,
       "animations": 8,
       "human_review": "PENDING",
-      "viewBox": "0 0 470 3283",
+      "viewBox": "0 0 470 3747",
       "min_font": 16.0
     },
     {
@@ -1506,7 +1506,7 @@
       "png": true,
       "animations": 40,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1617",
+      "viewBox": "0 0 1200 1860",
       "min_font": 16.0
     },
     {
@@ -1515,7 +1515,7 @@
       "png": true,
       "animations": 40,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1708",
+      "viewBox": "0 0 1200 1951",
       "min_font": 16.0
     },
     {
@@ -1560,7 +1560,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 470 4191",
+      "viewBox": "0 0 470 4212",
       "min_font": 16.0
     },
     {
@@ -1569,7 +1569,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 470 4368",
+      "viewBox": "0 0 470 4389",
       "min_font": 16.0
     },
     {
@@ -1578,7 +1578,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1739",
+      "viewBox": "0 0 1200 1757",
       "min_font": 16.0
     },
     {
@@ -1587,7 +1587,7 @@
       "png": true,
       "animations": 0,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 1865",
+      "viewBox": "0 0 1200 1883",
       "min_font": 16.0
     },
     {
@@ -1596,7 +1596,7 @@
       "png": true,
       "animations": 4,
       "human_review": "PENDING",
-      "viewBox": "0 0 470 7963",
+      "viewBox": "0 0 470 7955",
       "min_font": 16.0
     },
     {
@@ -1605,25 +1605,25 @@
       "png": true,
       "animations": 4,
       "human_review": "PENDING",
-      "viewBox": "0 0 470 8398",
+      "viewBox": "0 0 470 8432",
       "min_font": 16.0
     },
     {
       "path": "docs/assets/diagrams/24-project-map.en.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 30,
+      "animations": 4,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 3663",
+      "viewBox": "0 0 1200 3688",
       "min_font": 16.0
     },
     {
       "path": "docs/assets/diagrams/24-project-map.ru.svg",
       "xml_valid": true,
       "png": true,
-      "animations": 31,
+      "animations": 4,
       "human_review": "PENDING",
-      "viewBox": "0 0 1200 3842",
+      "viewBox": "0 0 1200 3847",
       "min_font": 16.0
     },
     {

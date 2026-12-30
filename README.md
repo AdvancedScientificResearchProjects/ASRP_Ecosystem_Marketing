@@ -15,9 +15,9 @@
 
 Artificial intelligence is taking over the routine work of the mind, so value moves to what stays human: attention, insight, dreams, creative states. ASRP is building the school that trains such states, the instruments that measure and record them, and the marketplace where people can exchange what comes out and keep their rights. The school already sells courses; the marketplace is planned.
 
-- **The school is the centre.** [Arcanum12th](docs/SCHOOL.md) is an online school. Its rule: you pass a course, ASRP accredits you and issues a diploma (owner-stated, not verified), and that opens the way to a role: author, art expert, certified operator, engineer. Most [roles](docs/ROLES.md) are still planned.
+- **Research is the centre.** Everything starts there, and money is meant to return there (planned). One account and a shared payment connect the projects. The subjects are dreams and forecasting, ASRP's own hypothesis of a hyperbolic field, and an open study of UAP (unidentified anomalous phenomena). The registry holds 14 studies in 8 families, 5 of them with a public repository, and lists 11 publications and reports in all. More: [Research and IP](docs/RESEARCH_AND_IP.md).
+- **The school is where a reader becomes a participant.** [Arcanum12th](docs/SCHOOL.md) is an online school. Its rule: you pass a course, ASRP accredits you and issues a diploma (owner-stated, not verified), and that opens the way to a role: author, art expert, certified operator, engineer. Most [roles](docs/ROLES.md) are still planned.
 - **The umbrella is being built.** The [Global Mental System (GMS)](docs/PRODUCT_GMS.md) is meant to become a network of people, their states of mind and the rights to them. Its entrance, the dream diary in the school's bot, is running; the network is planned. The [Global Forecasting System (GFS)](docs/PRODUCT_GFS.md) is one subproject inside it.
-- **Research stands behind both.** The subjects are dreams and forecasting, ASRP's own hypothesis of a hyperbolic field, and an open study of UAP (unidentified anomalous phenomena). The registry holds 14 studies in 8 families, 5 of them with a public repository, and lists 11 publications and reports in all. More: [Research and IP](docs/RESEARCH_AND_IP.md).
 
 ## What ASRP sells
 
@@ -85,7 +85,7 @@ All projects earn through one circle, the money wheel. **Attention:** the journa
 | **[8. Grants and funds](docs/PRODUCT_LINES.md#contour-8-grants-and-funds)** | open research earns trust, and trust can bring a grant<br>*work with funds (applications filed, none granted): in development; a grant: planned* |
 <!-- hub-contours:end -->
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/21-eight-contours-mobile.en.svg"><img src="docs/assets/diagrams/21-eight-contours.en.svg" width="100%" alt="The eight contours of ASRP around the school, with the points where they meet"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/diagrams/21-eight-contours-mobile.en.svg"><img src="docs/assets/diagrams/21-eight-contours.en.svg" width="100%" alt="The eight contours of ASRP around its research, with the points where they meet"></picture>
 
 *Every contour step by step, and the roads one person can take: [From a course to a product and a role](docs/PRODUCT_LINES.md).*
 

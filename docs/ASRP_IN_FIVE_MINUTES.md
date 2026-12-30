@@ -16,7 +16,11 @@
 
 Machines are taking over the routine work of the mind. Value moves to what stays human: attention, insight, dreams, creative states. ASRP is a private research group that builds a place for this. It trains people to reach such states and helps them record what they find. Later, authors are to keep the rights to those records and exchange them.
 
-## The school is the centre
+## Research is the centre
+
+Everything starts with ASRP's own studies, and money is meant to return to them (planned). One account and one shared payment connect the projects. The school, the media, the journal, art and goods stand around the research.
+
+## The school: a reader becomes a participant
 
 Arcanum12th is an online school with 14 courses on sale, from USD 1,480 to USD 9,990 (running). You pass a course, ASRP accredits you and issues a diploma (owner-stated, not verified). Accreditation opens the way to a role: author, art expert, certified operator, engineer. Each role has its own stage, and most are still planned. More: [the school](SCHOOL.md), [roles](ROLES.md).
 

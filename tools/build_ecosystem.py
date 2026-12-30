@@ -280,7 +280,8 @@ def llms_txt(meta: dict, eco: dict) -> str:
     shown = {h["repo"] for h in visible(eco.get("hubs"))}
     hub = Hub()
     out = [f"# {meta.get('title', 'ASRP Ecosystem Map')}", "", "> " + definition(), "",
-           "ASRP builds a school that trains attention, insight, lucid dreaming and creative states (Arcanum12th, running), "
+           "The centre is ASRP's research: everything starts there, and money is meant to return there (planned). One account "
+           "and a shared payment connect the projects. ASRP builds a school that trains attention, insight, lucid dreaming and creative states (Arcanum12th, running), "
            "instruments that measure and record such states, and a marketplace where their authors can exchange the results and "
            "keep the rights (planned). A passed course gives accreditation and a diploma (owner-stated, not verified), which "
            "opens the way to a role. The Global Mental System (GMS) is the umbrella network being built; the Global Forecasting "

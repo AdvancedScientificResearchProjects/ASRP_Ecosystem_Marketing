@@ -4,15 +4,16 @@
     python3 tools/overview_figures.py            write the sixteen SVGs and their PNG twins
     python3 tools/overview_figures.py --check    exit 1 if an SVG on disk differs from what this file draws, or a PNG twin is missing
 
-  21  the founder's eight contours round the school and the shared payment: every contour is a small loop whose
-      segments are its steps in their stages, with its money point; lines between contours show where one feeds another
+  21  the founder's eight contours round ASRP's research: every contour is a small loop whose segments are its steps in
+      their stages, with its money point; lines between contours show where one feeds another; under the ring stand the
+      three things that join the projects: one account, the shared payment and the school (a node, not the centre)
   22  all roads of one person: the trunk reader -> one account -> student -> accreditation and diploma on the left,
       what opens at each point on the right
   23  the research roots: dreams; the hyperbolic field with one emitter family; the UAP hub; what stands beside them.
-      Columns: works, applications, school courses (the common trunk), products. Meeting points are hypotheses
-  24  all projects on one map: the five stations of the money wheel as bands from top to bottom, every project at its
-      station with its stage and the tabs of its contours, the school with its rule in the middle of the points of
-      sale; under them the Global Mental System (what is being built, with the long-term vision as its own layer),
+      Columns: works (the start of every row, highlighted), applications, school courses, products. Meeting points are hypotheses
+  24  all projects on one map: the five stations of the money wheel as bands from top to bottom, research first as the
+      centre and the planned return of money to it up the margin; every project at its station with its stage and the
+      tabs of its contours, the school with its rule among the points of sale; under them the Global Mental System (what is being built, with the long-term vision as its own layer),
       the money from outside and operations and knowledge. The phone variant stacks the same groups
 
 One visual system with the money wheel and the contour figures (tools/money_wheel.py, tools/product_lines.py): the
@@ -149,14 +150,22 @@ def words(st, lang):
 # ==========================================================================================================
 T21 = {
     "title": ("The eight contours of ASRP", "Восемь контуров ASRP"),
-    "sub": ("What turns the wheel? Eight loops of the founder's model round the school and the shared payment; each is meant to close on itself and come back stronger.",
-            "Что вращает колесо? Восемь кругов из модели основателя вокруг школы и общей оплаты; каждый должен замыкаться и возвращаться сильнее."),
+    "sub": ("What turns the wheel? Eight loops of the founder's model round ASRP's research; each is meant to close on itself and come back stronger.",
+            "Что вращает колесо? Восемь кругов из модели основателя вокруг исследований ASRP; каждый должен замыкаться и возвращаться сильнее."),
     "loop": ("Loop: ", "Круг: "), "steps": ("Steps: %d", "Шагов: %d"),
-    "school": ("Arcanum12th school", "Школа Arcanum12th"),
-    "school_fact": ("teaches, accredits and issues a diploma: the gate to a role", "учит, аккредитует и выдаёт диплом: вход в роль"),
+    "research": ("The centre: ASRP's research", "Центр: исследования ASRP"),
+    "research_fact": ("everything starts here; 14 studies, 5 public, all results are preliminary", "отсюда всё начинается; 14 исследований, 5 открытых, все результаты предварительные"),
+    "return": ("money is meant to return here", "сюда должны возвращаться деньги"),
+    "join": ("What joins the projects", "Что соединяет проекты"),
+    "account": ("One account (ASRP ID)", "Один аккаунт (ASRP ID)"),
+    "account_fact": ("one registration for the connected projects", "одна регистрация на все подключённые проекты"),
     "pay": ("Ecosystem payment", "Общая оплата экосистемы"),
     "pay_fact": ("80% to the author or seller, 20% to the platform", "80 % автору или продавцу, 20 % платформе"),
-    "centre": ("Every contour passes through the school or the shared payment.", "Каждый контур проходит через школу или общую оплату."),
+    "school": ("Arcanum12th school", "Школа Arcanum12th"),
+    "school_fact": ("a reader becomes a participant: course, accreditation and diploma, the road to a role",
+                    "читатель становится участником: курс, аккредитация и диплом, дорога к роли"),
+    "centre": ("Research is the centre: everything starts there, and money is meant to return there (planned). The school has a step in contours 1, 2, 4 and 5; sales in contours 1, 2, 3, 5 and 7 are to go through the shared payment.",
+               "Центр — исследования: отсюда всё начинается, и сюда должны возвращаться деньги (план). У школы есть шаг в контурах 1, 2, 4 и 5; продажи контуров 1, 2, 3, 5 и 7 должны идти через общую оплату."),
     "wheel": ("The wheel is the mechanism (figure 19), the contours are the story.", "Колесо — механизм (рисунок 19), контуры — сюжет."),
     "cross": ("Where one contour feeds another", "Где один контур питает другой"),
     "two": ("Contours 1 and 5 give two professions from one school: the certified operator and the engineer (planned).",
@@ -164,6 +173,8 @@ T21 = {
     "model": ("The contours are the founder's model, not a report of income. Each loop is drawn from its steps: a segment has the line of its step's stage. The contours light up in turn only as a guide for the eye.",
               "Контуры — модель основателя, а не отчёт о доходах. Каждый круг собран из шагов: у сегмента линия стадии его шага. Контуры подсвечиваются по очереди только как подсказка глазу."),
 }
+# what joins the projects: key, stage, the contours with a step or a sale there (docs/data/product_lines.json)
+NODES21 = (("account", "on", ()), ("pay", "built", (1, 2, 3, 5, 7)), ("school", "on", (1, 2, 4, 5)))
 LOOPS = {1: ("a crystal → one more operator", "кристалл → ещё один оператор"),
          2: ("a study → the next study", "исследование → следующее исследование"),
          3: ("an article → more content", "статья → новые материалы"),
@@ -243,28 +254,59 @@ def contour_card(f, c, x, y, w, h=None):
     return need
 
 
-def hub21(f, x, y, w, h):
-    """The centre: the school (the gate) over the shared payment (where money is taken)."""
-    hh = (h - 14) / 2
-    for k, (key, st, gate) in enumerate((("school", "on", True), ("pay", "built", False))):
-        rows = wrap(f.L(T21[key]), 18, w - 2 * PAD, True)
-        fact = wrap(f.L(T21[key + "_fact"]), FS, w - 2 * PAD - (0 if gate else 24))
-        yy = y + k * (hh + 14)
-        f.top.append("<rect x='%s' y='%s' width='%s' height='%s' rx='%d' fill='%s' stroke='%s' stroke-width='2.6'/>"
-                     % (f1(x), f1(yy), f1(w), f1(hh), RADIUS, PANEL_HI, INK if gate else GOLD))
-        if gate:
-            f.gate_tab(x + w - 12, yy - 5)
-        need = 24 * len(rows) + LEAD * (len(fact) + 1)
-        ty = yy + (hh - need) / 2 + 20
-        for ln in rows:
-            f.t(x + PAD, ty, ln, 18, INK, "start", 700)
-            ty += 24
-        if not gate:
-            f.mark(x + PAD + 7, ty - 5.5, "money")
-        for ln in fact:
-            f.t(x + PAD + (0 if gate else 24), ty, ln, FS, MUTED)
-            ty += LEAD
-        f.stage(x + PAD, ty, st)
+def hub21(f, x, y, w, h=None):
+    """The centre: ASRP's research, and the money that is meant to come back to it. Without h only the needed height."""
+    rows = wrap(f.L(T21["research"]), 20, w - 2 * PAD, True)
+    fact = wrap(f.L(T21["research_fact"]), FS, w - 2 * PAD)
+    back = wrap(f.L(T21["return"]), FS, w - 2 * PAD - 24)
+    need = 26 * len(rows) + LEAD * (len(fact) + len(back) + 2) + 10 + 30
+    if h is None:
+        return need
+    f.top.append("<rect x='%s' y='%s' width='%s' height='%s' rx='%d' fill='%s' stroke='%s' stroke-width='3.2'/>"
+                 % (f1(x), f1(y), f1(w), f1(h), RADIUS, PANEL_HI, INK))
+    ty = y + (h - need) / 2 + 35
+    for ln in rows:
+        f.t(x + PAD, ty, ln, 20, INK, "start", 700)
+        ty += 26
+    for ln in fact:
+        f.t(x + PAD, ty, ln, FS, MUTED)
+        ty += LEAD
+    f.stage(x + PAD, ty, "on")
+    ty += LEAD + 10
+    f.mark(x + PAD + 7, ty - 5.5, "money")
+    for ln in back:
+        f.t(x + PAD + 24, ty, ln, FS, INK)
+        ty += LEAD
+    f.stage(x + PAD + 24, ty, "plan")
+    return need
+
+
+def node21(f, node, x, y, w, h=None):
+    """One of the three things that join the projects; tabs name the contours that pass through it."""
+    key, st, contours = node
+    pay, gate = key == "pay", key == "school"
+    rows = wrap(f.L(T21[key]), FS, w - 2 * PAD, True)
+    fact = wrap(f.L(T21[key + "_fact"]), FS, w - 2 * PAD - (24 if pay else 0))
+    need = LEAD * (len(rows) + len(fact) + 1) + 23 + (10 if contours else 0)
+    if h is None:
+        return need
+    f.top.append("<rect x='%s' y='%s' width='%s' height='%s' rx='%d' fill='%s' stroke='%s' stroke-width='%s'/>"
+                 % (f1(x), f1(y), f1(w), f1(h), RADIUS, PANEL, GOLD if pay else INK if gate else COLOR[st], "2.2" if pay or gate else "1.6"))
+    if gate:
+        f.gate_tab(x + w - 12, y - 5)
+    ty = y + 25
+    for ln in rows:
+        f.t(x + PAD, ty, ln, FS, INK, "start", 700)
+        ty += LEAD
+    if pay:
+        f.mark(x + PAD + 7, ty - 5.5, "money")
+    for ln in fact:
+        f.t(x + PAD + (24 if pay else 0), ty, ln, FS, MUTED)
+        ty += LEAD
+    f.stage(x + PAD, ty, st)
+    for k, n in enumerate(reversed(contours)):
+        f.badge(x + w - 24 - 30 * k, y + h, n)
+    return need
 
 
 def cross_list(f, x, y, w, cols):
@@ -293,8 +335,10 @@ def cross_list(f, x, y, w, cols):
 
 def desc21(lang):
     L = lambda p: glue(p[0 if lang == "en" else 1])  # noqa: E731
-    out = [L(T21["sub"]), L(T21["school"]) + ": " + L(T21["school_fact"]) + " (%s)" % words("on", lang),
-           L(T21["pay"]) + ": " + L(T21["pay_fact"]) + " (%s)" % words("built", lang), L(T21["centre"]).rstrip(".")]
+    out = [L(T21["sub"]).rstrip("."), "%s: %s (%s); %s (%s)" % (L(T21["research"]), L(T21["research_fact"]), words("on", lang), L(T21["return"]), words("plan", lang)),
+           L(T21["join"]) + ": " + "; ".join("%s: %s (%s%s)" % (
+               L(T21[k]), L(T21[k + "_fact"]), words(st, lang), "; " + K[lang].strip() + " " + ", ".join(map(str, cs)) if cs else "") for k, st, cs in NODES21),
+           L(T21["centre"]).rstrip(".")]
     for c in CONTOURS:
         m = c["money"][0]
         mixs = ", ".join("%s %d" % (words(st, lang), n) for st, n in mix(c) if n)
@@ -342,7 +386,11 @@ def contours_desktop(lang):
         f.link(poly(*pts), st, kind)
         (x0, y0), (x1, y1) = pts[seg], pts[seg + 1]
         f.chip((x0 + x1) / 2, (y0 + y1) / 2, letter)
-    y = cross_list(f, X, low + 54, W, 2)
+    y = f.head(X, low + 54, f.L(T21["join"]), W) + 26
+    h = max(node21(f, n, 0, 0, cw) for n in NODES21)
+    for i, n in enumerate(NODES21):
+        node21(f, n, col[i], y, cw, h)
+    y = cross_list(f, X, y + h + 58, W, 2)
     y = f.para(X, y + 34, f.L(T21["centre"]) + " " + f.L(T21["two"]) + " " + f.L(T21["wheel"]), W, fill=INK)
     y = f.para(X, y + 4, f.L(T21["model"]), W)
     y = f.legend(X, y + 40, W, False, True, ["gate", "taken", "vision"], ("person", "product", "right"))
@@ -352,8 +400,15 @@ def contours_desktop(lang):
 def contours_phone(lang):
     f, X, W = Fig(PHONE, lang), 13, 444
     y = f.opening(f.L(T21["title"]), f.L(T21["sub"]), X, W, True) + 26
-    hub21(f, X, y, W, 236)
-    y = f.para(X, y + 236 + 30, f.L(T21["centre"]), W, fill=INK) + 4
+    h = hub21(f, X, y, W)
+    hub21(f, X, y, W, h)
+    y = f.head(X, y + h + 44, f.L(T21["join"]), W) + 26
+    for n in NODES21:
+        y += 14 if n[0] == "school" else 0      # the gate tab clears the contour tabs of the card above
+        h = node21(f, n, 0, 0, W)
+        node21(f, n, X, y, W, h)
+        y += h + 26
+    y = f.para(X, y + 14, f.L(T21["centre"]), W, fill=INK) + 4
     for c in CONTOURS:
         h = contour_card(f, c, 0, 0, W)
         contour_card(f, c, X, y, W, h)
@@ -569,15 +624,15 @@ def roads_phone(lang):
 # ==========================================================================================================
 T23 = {
     "title": ("The research roots of ASRP", "Исследовательские корни ASRP"),
-    "sub": ("What stands behind the courses and the products? Two roots (dreams; the hyperbolic field with one emitter family), the UAP hub beside them, and the school as the common trunk.",
-            "Что стоит за курсами и товарами? Два корня (сны; гиперболическое поле с одним семейством излучателей), рядом узел UAP, а общий ствол — школа."),
+    "sub": ("What stands behind the courses and the products? Two roots (dreams; the hyperbolic field with one emitter family), the UAP hub beside them. Research is where every row starts; the school is where a study becomes a course.",
+            "Что стоит за курсами и товарами? Два корня (сны; гиперболическое поле с одним семейством излучателей), рядом узел UAP. С исследований начинается каждая строка; в школе исследование становится курсом."),
     "cols": (("Works and articles", "Работы и статьи"), ("Applications and rights", "Заявки и права"),
-             ("School courses: the trunk", "Курсы школы: ствол"), ("Products and systems", "Продукты и системы")),
+             ("School courses", "Курсы школы"), ("Products and systems", "Продукты и системы")),
     "contours": ("contours", "контуры"), "meets": ("meets at", "встречи"),
     "status": ("All results are preliminary; no study confirms the effect of any product. Reading a row from left to right means a shared subject, not a proof.",
                "Все результаты предварительные; ни одно исследование не подтверждает действие какого-либо товара. Строка слева направо означает общую тему, а не доказательство."),
     "meet": ("Where the roots meet: hypotheses only", "Где корни встречаются: только гипотезы"),
-    "trunk": ("After every course: accreditation and a diploma.", "После каждого курса — аккредитация и диплом."),
+    "after": ("After every course: accreditation and a diploma.", "После каждого курса — аккредитация и диплом."),
     "names": ("The channel numbers 17, 19 and 21 are ASRP's own naming scheme that follows the Tree of Life numbering described in article 002; it is not a physical claim.",
               "Номера каналов 17, 19 и 21 — собственная схема названий ASRP, которая следует нумерации каналов Древа жизни, описанной в статье 002; это не физическое утверждение."),
 }
@@ -698,7 +753,7 @@ def desc23(lang):
                 L(n) + (" (%s)" % "; ".join([L(d)] * bool(L(d)) + ([words(st, lang)] if st else [])) if L(d) or st else "") for st, n, d in cell))
         out.append("%s (%s %s): %s" % (L(ln["name"]), L(T23["contours"]), ", ".join(str(n) for n in ln["contours"]), "; ".join(cells)))
     out.append(L(T23["meet"]) + ": " + "; ".join(L(wd) for _, _, _, wd in MEET))
-    out += [L(T23["trunk"]).rstrip("."), L(T23["names"]).rstrip("."), L(T23["status"]).rstrip("."), (pl.UI[lang]["asof"] % mw.date(lang)).rstrip(".")]
+    out += [L(T23["after"]).rstrip("."), L(T23["names"]).rstrip("."), L(T23["status"]).rstrip("."), (pl.UI[lang]["asof"] % mw.date(lang)).rstrip(".")]
     return glue(". ".join(out) + ".")
 
 
@@ -714,7 +769,6 @@ def roots_desktop(lang):
         if i:
             f.link(poly((xs[i] - 2, y - 5.5), (xs[i] + 16, y - 5.5)), None, None)
     y += LEAD * max(map(len, heads)) + 2
-    top = y
     half = (ws[0] - 2 * PAD - 16) / 2
     for ln in LANES:
         # the lane: its name, the numbers of its meeting points and its contours on one line, then four cells
@@ -737,26 +791,23 @@ def roots_desktop(lang):
         hs = [max(f.items_h(c, half) for c in parts)] + [f.items_h(c, w - 2 * PAD) for c, w in zip(ln["cells"][1:], ws[1:])]
         h = max(hs) + 2 * PAD - 6
         for i, (c, w) in enumerate(zip(ln["cells"], ws)):
-            if i != 2:
-                f.top.append("<rect x='%s' y='%s' width='%s' height='%s' rx='%d' fill='%s' stroke='%s' stroke-width='1.2'/>" % (f1(xs[i]), f1(hy), f1(w), f1(h), RADIUS, PANEL, LINE))
+            f.top.append("<rect x='%s' y='%s' width='%s' height='%s' rx='%d' fill='%s' stroke='%s' stroke-width='%s'/>" % (
+                f1(xs[i]), f1(hy), f1(w), f1(h), RADIUS, PANEL if i else PANEL_HI, LINE if i else INK, "1.2" if i else "2.2"))
             if i:
                 f.items(xs[i] + PAD, hy + PAD + 12, w - 2 * PAD, c)
         for k, c in enumerate(parts):
             f.items(xs[0] + PAD + k * (half + 16), hy + PAD + 12, half, c)
         y = hy + h + 14
     y -= 14
-    # the school: one band through every lane, closed by the gate
-    note = wrap(f.L(T23["trunk"]), FS, ws[2] - 2 * PAD)
-    f.under.append("<rect x='%s' y='%s' width='%s' height='%s' rx='%d' fill='%s' stroke='%s' stroke-width='2.6'/>"
-                   % (f1(xs[2]), f1(top - 4), f1(ws[2]), f1(y - top + 4 + 28 + LEAD * len(note) + 4), RADIUS, PANEL_HI, INK))
-    for k, s in enumerate(note):
-        f.t(xs[2] + PAD, y + 28 + k * LEAD, s, FS, INK)
+    # under the column of courses: what a finished course gives
+    note = wrap(f.L(T23["after"]), FS, ws[2] - 2 * PAD)
+    f.link(poly((xs[2] + 34, y + 3), (xs[2] + 34, y + 18)), None, None)
+    f.card(xs[2], y + 26, ws[2], [(t, INK, 400) for t in note], None, gate=True)
     y += 28 + LEAD * len(note) + 4
-    f.gate_tab(xs[2] + ws[2] - 12, y)
     # the meeting points stand in the room to the left of the band's foot
     y1 = meet_list(f, X, y - 28 - LEAD * len(note) - 4 + 46, xs[2] - X - 30)
     half = (1152 - 40) / 2
-    y2 = f.para(X + half + 40, y + 13 + 40, f.L(T23["status"]), half, fill=INK)
+    y2 = f.para(X + half + 40, y + 13 + 58, f.L(T23["status"]), half, fill=INK)
     y3 = f.para(X + half + 40, y2 + 8, f.L(T23["names"]), half)
     y2 = y1 + LEAD
     y = f.legend(X, max(y2, y3) + 28, 1152, False, False, ["dash", "gate"], (), samples=False)
@@ -774,13 +825,13 @@ def roots_phone(lang):
             ih = f.items_h(c, W - 28 - 2 * PAD)
             hh = 34 + ih + PAD
             f.top.append("<rect x='%s' y='%s' width='%s' height='%s' rx='%d' fill='%s' stroke='%s' stroke-width='%s'/>"
-                         % (f1(X + 28), f1(y), f1(W - 28), f1(hh), RADIUS, PANEL_HI if i == 2 else PANEL, INK if i == 2 else LINE, 2.6 if i == 2 else 1.2))
+                         % (f1(X + 28), f1(y), f1(W - 28), f1(hh), RADIUS, PANEL if i else PANEL_HI, LINE if i else INK, 1.2 if i else 2.2))
             f.t(X + 28 + PAD, y + 26, f.L(head), FS, TEAL, "start", 700)
             f.items(X + 28 + PAD, y + 30 + 22, W - 28 - 2 * PAD, c)
             f.under.append("<path d='M%s,%s V%s H%s' fill='none' stroke='%s' stroke-width='1.6'/>" % (f1(X + 12), f1(y - 10), f1(y + 20), f1(X + 28), MUTED))
             y += hh + 10
         y += 16
-    note = wrap(f.L(T23["trunk"]), FS, W - 2 * PAD)
+    note = wrap(f.L(T23["after"]), FS, W - 2 * PAD)
     f.card(X, y + 8, W, [(s, INK, 400) for s in note], None, gate=True)
     y = meet_list(f, X, y + 8 + f.card_h(note) + 44, W)
     y = f.para(X, y + 40, f.L(T23["status"]), W, fill=INK)
@@ -794,15 +845,15 @@ def roots_phone(lang):
 # ==========================================================================================================
 T24 = {
     "title": ("All projects of ASRP on one map", "Все проекты ASRP на одной карте"),
-    "sub": ("What does ASRP consist of? The five stations of the money wheel from top to bottom, every project at its station; under them what is being built, the money from outside and what keeps the work going.",
-            "Из чего состоит ASRP? Пять станций колеса денег сверху вниз, каждый проект стоит на своей станции; ниже то, что строится, деньги извне и то, что обеспечивает работу."),
+    "sub": ("What does ASRP consist of? The five stations of the money wheel, every project at its station. Research comes first: it is the centre, everything starts there. Under the stations: what is being built, the money from outside and what keeps the work going.",
+            "Из чего состоит ASRP? Пять станций колеса денег, каждый проект стоит на своей станции. Первыми идут исследования: это центр, отсюда всё начинается. Под станциями: то, что строится, деньги извне и то, что обеспечивает работу."),
     "notes": (("where a person first meets ASRP", "где человек впервые встречает ASRP"),
               ("asrp.tech: one registration, then every product", "asrp.tech: одна регистрация, затем любой продукт"),
-              ("what a person can buy or support; the school is the centre", "что человек может купить или поддержать; в центре школа"),
+              ("what a person can buy or support", "что человек может купить или поддержать"),
               ("one checkout for every sale", "одна касса для каждой продажи"),
-              ("14 studies, 5 public; all results are preliminary", "14 исследований, 5 открытых; все результаты предварительные")),
+              ("the centre: everything starts here. 14 studies, 5 public; all results are preliminary", "центр: отсюда всё начинается. 14 исследований, 5 открытых; все результаты предварительные")),
     "station": ("station %d", "станция %d"),
-    "back": ("back to station 1", "обратно к станции 1"),
+    "back": ("back to research, station 5", "обратно к исследованиям, станция 5"),
     "rule": (("course", "курс"), ("accreditation and diploma", "аккредитация и диплом"), ("role", "роль")),
     "rule_word": ("The rule of the school", "Правило школы"),
     "gms": ("What ASRP is building: the Global Mental System (GMS)", "Что строит ASRP: Global Mental System (GMS)"),
@@ -822,6 +873,7 @@ T24 = {
     "more": ("The roads of a person are on figure 22, the research behind the courses and goods on figure 23.",
              "Дороги человека — на рисунке 22, исследования за курсами и товарами — на рисунке 23."),
 }
+ORDER24 = (4, 0, 1, 2, 3)      # research first: the centre; the circle of the wheel is the same
 ARC_KIND24 = ("person", "person", "money", "money", "product")
 
 
@@ -873,7 +925,7 @@ BANDS = (
         ("plan", ("Embedded kit", "Набор по встроенным системам"), ("September 2027", "сентябрь 2027")),
         ("plan", ("Four books, honey, “living water”", "Четыре книги, мёд, «живая вода»"), ("no date", "без даты"))),
         (("DAAT crystal: USD 3,500, " + PRICE[0], "Кристалл DAAT: 3 500 долларов, " + PRICE[1]), "dev")),
-     G("school", _n("school"), "on", (1, 2, 3, 4, 5, 6, 7),
+     G("school", _n("school"), "on", (1, 2, 4, 5),
        ("Of the 14 courses on sale, 4 have a finished programme; the programmes of the other 10 are still being written. ASRP accredits the graduate and issues a diploma (" + OWNER[0] + "); the serial number is planned.",
         "Из 14 курсов в продаже программа готова у 4, у остальных 10 она ещё пишется. ASRP аккредитует выпускника и выдаёт диплом (" + OWNER[1] + "); серийный номер в планах."), (
         ("on", ("Consciousness and practice", "Сознание и практика"),
@@ -1223,9 +1275,9 @@ def group_words(g, lang):
 def desc24(lang):
     L = lambda p: glue(p[0 if lang == "en" else 1])  # noqa: E731
     out = [L(T24["sub"])]
-    for i, groups in enumerate(BANDS):
-        st = mw.arc_stage(mw.ARCS[i])
-        nxt = (L(T24["station"]) % (i + 2)) if i < 4 else L(T24["back"])
+    for i in ORDER24:
+        groups, st = BANDS[i], mw.arc_stage(mw.ARCS[i])
+        nxt = L(T24["back"]) if i == 3 else L(T24["station"]) % ((i + 1) % 5 + 1)
         body = ". ".join(group_words(g, lang) for g in groups)
         if i == 3:
             body += ". %s (%s); %s (%s)" % (" ".join(mw.UI[lang]["earn"]), words(mw.EDGE["L20"]["stage"], lang), L(T24["earn80"]), words(mw.EDGE["L19"]["stage"], lang))
@@ -1242,24 +1294,33 @@ def desc24(lang):
     return glue(". ".join(out) + ".")
 
 
+def centre24(f, i, x, y, w, h):
+    """The panel of a station; research, the centre, has the strong frame."""
+    if i == 4:
+        f.panel(x, y, w, h, INK, PANEL_HI, 0.8, 3)
+    else:
+        f.panel(x, y, w, h)
+
+
 def map_desktop(lang):
     f, X, W = Fig(1200, lang), 24, 1152
     BX, WB, lane = X + 26, W - 26, X + 6       # the bands; the return line runs up the left margin
     y = f.opening(f.L(T24["title"]), f.L(T24["sub"]), X, W, False) + 22
     ix, iw = BX + 16, WB - 32
     tops = []
-    for i, groups in enumerate(BANDS):
-        top = y
+    for i in ORDER24:
+        groups, top = BANDS[i], y
         tops.append(top)
         y = band_head(f, i, BX, y, WB)
         if i == 2:
             sw_, cw_ = 340, 242
+            y += 12      # room for the gate tab under the head of the band
             mid = iw - sw_ - cw_ - 28
             shop, school, rest = groups[0], groups[1], groups[2:]
             hs = [project_card(f, g, 0, 0, cw_) for g in rest]
-            h = max(project_card(f, shop, 0, 0, sw_), project_card(f, school, 0, 0, mid, None, True), sum(hs) + 22 * (len(hs) - 1))
-            project_card(f, shop, ix, y, sw_, h)
-            project_card(f, school, ix + sw_ + 14, y, mid, h, True)
+            h = max(project_card(f, shop, 0, 0, sw_), project_card(f, school, 0, 0, mid), sum(hs) + 22 * (len(hs) - 1))
+            project_card(f, school, ix, y, mid, h)
+            project_card(f, shop, ix + mid + 14, y, sw_, h)
             spare = (h - sum(hs) - 22 * (len(hs) - 1)) / len(hs)
             yy = y
             for g, gh in zip(rest, hs):
@@ -1274,12 +1335,12 @@ def map_desktop(lang):
         else:
             y = card_row(f, groups, ix, y, iw)
         y += 26
-        f.panel(BX, top, WB, y - top)
-        st = arc_caption(f, i, BX + 50, y + 30, WB - 60, f.L(T24["back"]) if i == 4 else None)
-        if i < 4:
+        centre24(f, i, BX, top, WB, y - top)
+        st = arc_caption(f, i, BX + 50, y + 30, WB - 60, f.L(T24["back"]) if i == 3 else None)
+        if i != 3:
             f.link(poly((BX + 28, y + 3), (BX + 28, y + 50 - 8)), st, ARC_KIND24[i])
             y += 50
-        else:      # the return: a study becomes a publication and brings attention again
+        else:      # the planned return: the platform's share goes back to research
             f.link(poly((BX + 28, y + 3), (BX + 28, y + 25), (lane, y + 25), (lane, tops[0] + 28), (BX - 8, tops[0] + 28)), st, ARC_KIND24[i])
             y += 40
     y = gms_layer(f, X, y + 34, W, False)
@@ -1295,8 +1356,8 @@ def map_phone(lang):
     f, X, W = Fig(PHONE, lang), 9, 452
     y = f.opening(f.L(T24["title"]), f.L(T24["sub"]), X, W, True) + 22
     ix, iw = X + 12, W - 24
-    for i, groups in enumerate(BANDS):
-        top = y
+    for i in ORDER24:
+        groups, top = BANDS[i], y
         y = band_head(f, i, X, y, W)
         if i == 4:
             y += 6
@@ -1305,13 +1366,13 @@ def map_phone(lang):
             if i == 3:
                 y = payment_card(f, g, ix, y, iw, True) + 22
             else:
-                h = project_card(f, g, 0, 0, iw, None, g["gate"])
-                project_card(f, g, ix, y + (8 if g["gate"] else 0), iw, h, g["gate"])
+                h = project_card(f, g, 0, 0, iw)
+                project_card(f, g, ix, y + (8 if g["gate"] else 0), iw, h)
                 y += h + 22 + (8 if g["gate"] else 0)
         y += 2
-        f.panel(X, top, W, y - top)
+        centre24(f, i, X, top, W, y - top)
         st = mw.arc_stage(mw.ARCS[i])
-        if i < 4:
+        if i != 3:
             lines = len(wrap(glue(mw.UI[lang]["arcs"][i]), FS, W - 60 - 20 - text_width(stage_word(st, lang), FS, True) - 19 - 16))
             hgap = 36 + LEAD * lines
             f.link(poly((X + 28, y + 3), (X + 28, y + hgap - 8)), arc_caption(f, i, X + 50, y + 28, W - 60), ARC_KIND24[i])

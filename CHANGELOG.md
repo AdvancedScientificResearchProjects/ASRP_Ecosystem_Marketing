@@ -4,6 +4,15 @@
 
 # Changelog
 
+## 2026-12-30 — research is the centre
+
+- Ruling of the owner, 30 December 2026: the centre of the ecosystem is ASRP's research. Everything starts there, and money is
+  meant to return there (planned). Pages and figures that called the school the centre are corrected; that was our own inference.
+- The school is described as a node where a reader becomes a participant: it has a step in contours 1, 2, 4 and 5, not in 3, 6, 7
+  and 8. "Every contour passes through the school or the shared payment" is removed: contours 6 and 8 do neither.
+- Figures redrawn: the eight contours, the research roots, the project map and the map of GMS. The film page says that the
+  present film is being replaced; its transcript is unchanged.
+
 ## 2026-12-30 — a short main page and one navigation
 
 - The main page is now a short hub: about 20,000 characters instead of about 157,000, four figures instead of long folded copies. What

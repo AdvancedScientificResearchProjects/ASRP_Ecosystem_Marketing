@@ -3424,7 +3424,6 @@
    {
     "id": "school",
     "stage": "on",
-    "hub": true,
     "en": "Arcanum12th school",
     "ru": "Школа Arcanum12th",
     "fact_en": "trains people: courses on lucid dreams and extrasensory perception, a bot with a dream diary; accredits graduates and issues a diploma (owner-stated, not verified)",
@@ -3472,6 +3471,7 @@
    {
     "id": "database",
     "stage": "plan",
+    "hub": true,
     "en": "GMS database",
     "ru": "База GMS",
     "fact_en": "a dream or an image is sorted and gets its own identifier",

@@ -8,7 +8,7 @@
 
 </div>
 
-> Statuses and figures in the film are as of 29 December 2026. Prices are published prices or are stated by the owner; none of the amounts is bank-confirmed. The film shows the founder's model of eight contours: it is a design under construction, not a report of income.
+> Statuses and figures in the film are as of 29 December 2026. Prices are published prices or are stated by the owner; none of the amounts is bank-confirmed. The film shows the founder's model of eight contours: it is a design under construction, not a report of income. This version of the film is being replaced: its voice puts the school in the centre, while the centre of the ecosystem is ASRP's research.
 
 ---
 
@@ -29,7 +29,7 @@ Subtitles: [English .vtt](assets/video/how-asrp-earns.en.vtt) · [English .srt](
 Machines are taking over the routine work of the mind. ASRP is building the school, the instruments and the marketplace for what stays human. The film shows how this ecosystem earns in two steps.
 
 1. **The wheel.** Five stations shared by all projects: attention, one account, points of sale, the ecosystem payment, research. ASRP earns at the fourth station: 20% of each payment stays with the platform.
-2. **Eight contours.** The founder's model: eight closed loops that turn the wheel. At the centre is the school. After a course it accredits the graduate and issues a diploma, and a buyer can become a participant: an expert, an operator, an author.
+2. **Eight contours.** The founder's model: eight closed loops that turn the wheel. The film puts the school in the centre. After a course it accredits the graduate and issues a diploma, and a buyer can become a participant: an expert, an operator, an author.
 
 The picture is explained on [Money wheel](MONEY_WHEEL.md); every contour is laid out step by step on [From a course to a product and a role](PRODUCT_LINES.md).
 

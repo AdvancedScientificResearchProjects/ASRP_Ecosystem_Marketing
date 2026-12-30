@@ -30,7 +30,7 @@ Every page of this repository, by subject. The [main page](../README.md) is the 
 
 ## Start here
 
-- **[ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md)**: start here: the idea, the school, the money wheel, its eight contours and what stands where today, in plain words
+- **[ASRP in five minutes](ASRP_IN_FIVE_MINUTES.md)**: start here: the idea, research as the centre, the school, the money wheel, its eight contours and what stands where today, in plain words
 - **[At a glance and proof points](AT_A_GLANCE.md)**: what exists today, the evidence for each statement with its check status, what is not claimed
 - **[How far each part is built](STATUS_TODAY.md)**: all projects on one map, the four stages and what each stage word means
 - **[How ASRP earns: the film](VIDEO.md)**: a four-minute film in Russian and English: the wheel, the school and the eight contours, with subtitles and the full narration text

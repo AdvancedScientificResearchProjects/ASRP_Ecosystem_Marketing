@@ -15,7 +15,7 @@ A contour (the founder's eight loops, docs/MONEY_ENGINE_TZ.md) is a ring of card
 the places where money is taken and what the next round gains. A step with "gate" (accreditation between a student and a
 role) has a gold frame. A line is a numbered road (three cards in a row, turning at the end like a snake; one column on the phone), then what
 joins or leaves the road, then who pays and who receives. The frontier figure is the map of the Global Mental System:
-GMS is a gold dotted container (long-term vision) with GFS, the school and the loop of a dream inside; the UAP study stands outside
+GMS is the container with its database in the middle; GFS, the school and the loop of a dream stand round it; the UAP study stands outside
 and is tied to GFS only by a gold dotted vision link, never with travellers.
 Moving parts are invisible in the static frame and hidden under prefers-reduced-motion.
 """
@@ -48,7 +48,7 @@ UI = {
         "pay": "Ecosystem payment", "unset": "price not set", "from": "from USD %s to %s",
         "legend": mw.UI["en"]["lg_line"], "moves": "What travels",
         "note": "Shapes move only along running and built lines.", "bank": "No amount here is bank-confirmed.",
-        "asof": "As of %s.", "road": "A road of %d steps", "map": "A map with the school in the middle",
+        "asof": "As of %s.", "road": "A road of %d steps", "map": "A map with the GMS database in the middle",
         "loop": "A closed contour of %d steps", "taken": "Where money is taken", "returns": "Why the next round is stronger",
         "back": "back to step" + mw.NB + "1", "joins": "What joins the contour and where else it leads",
         "gate": "accreditation: the gate to a role", "gate_tab": "gate to a role", "taken_mark": "money is taken here",
@@ -61,7 +61,7 @@ UI = {
         "pay": "Общая оплата экосистемы", "unset": "цена не назначена", "from": "от %s до %s долларов",
         "legend": mw.UI["ru"]["lg_line"], "moves": "Что движется",
         "note": "Фигуры движутся только по линиям «работает» и «построено».", "bank": "Ни одна сумма здесь не подтверждена банком.",
-        "asof": "На %s.", "road": "Дорога, шагов: %d", "map": "Карта, в центре которой школа",
+        "asof": "На %s.", "road": "Дорога, шагов: %d", "map": "Карта, в центре которой база GMS",
         "loop": "Замкнутый контур, шагов: %d", "taken": "Где берутся деньги", "returns": "Чем сильнее следующий круг",
         "back": "обратно к шагу" + mw.NB + "1", "joins": "Что подходит к контуру и куда ещё он ведёт",
         "gate": "аккредитация: вход в роль", "gate_tab": "вход в роль", "taken_mark": "здесь берутся деньги",
@@ -757,9 +757,9 @@ def frontier_desktop(m, lang):
     name, _, rest = m["container"][lang].partition(": ")
     f.t(X + 8, top + 36, name, 22, INK, "start", 700)
     f.para(X + 8, top + 60, low(rest) + "; " + ui["inside"], 2 * cw + gap - 10)
-    y = top + 96
+    y = top + 96 + 104      # two lanes above the first row join the school and the UAP study
     E, pos = {(e["from"], e["to"]): e for e in m["links"]}, {}
-    for r, ids in enumerate((("gfs", "school", "uap"), ("database", "entry", "person"), ("rights", "exchange", "reward"))):
+    for r, ids in enumerate((("school", "gfs", "uap"), ("entry", "database", "rights"), ("person", "reward", "exchange"))):
         rows = [f.node_rows(node[i], cw) for i in ids]
         h = max(max(map(f.card_h, rows)), 150)
         for c, i in enumerate(ids):
@@ -782,19 +782,29 @@ def frontier_desktop(m, lang):
         k = len(wrap(glue(e[lang]), FS, width - 18))
         f.caption(x + (14 if side == "start" else -14), (y0 + y1) / 2 - k * LEAD / 2 + 5, e[lang], e["stage"], e["kind"], width, side)
 
+    def lane(a, b, y, xa, xb):
+        """A link over the top of the first row, with its words and its stage on one line above it."""
+        e = E[a, b]
+        f.link(poly((xa, pos[a][1] - 3), (xa, y), (xb, y), (xb, pos[b][1] - 8)), e["stage"], e["kind"])
+        x = pos["gfs"][0] - 110
+        f.mark(x + 7, y - 14.5, e["kind"])
+        f.t(x + 20, y - 9, glue(e[lang]), FS, INK)
+        f.stage(x + 20 + text_width(glue(e[lang]), FS) + 18, y - 9, e["stage"])
+
     flat("school", "gfs")
-    flat("school", "uap", 0.27)
-    flat("uap", "school", 0.75)
-    flat("person", "entry")
     flat("entry", "database")
-    flat("rights", "exchange")
+    flat("database", "rights")
     flat("exchange", "reward")
-    gx, sx, px = pos["gfs"][0], pos["school"][0], pos["uap"][0]
+    flat("reward", "person")
+    sx, gx, px = pos["school"][0], pos["gfs"][0], pos["uap"][0]
+    row = pos["school"][1]
+    lane("school", "uap", row - 78, sx + 70, px + 110)
+    lane("uap", "school", row - 32, px + 60, sx + 120)
+    tall("school", "entry", sx + 40)
     tall("database", "gfs", gx + 24, width=125)
     tall("gfs", "database", gx + 165, width=150)
-    tall("school", "entry", sx + cw / 2 - 60)
-    tall("database", "rights", gx + 24)
-    tall("reward", "person", px + cw - 24, "end")
+    tall("person", "entry", sx + 40)
+    tall("rights", "exchange", px + 40)
     f.t(px + cw, pos["uap"][1] - 16, ui["outside"], FS, MUTED, "end")
     y = f.head(X + 8, y + 46, m["parts"][lang], W) + 18
     cells = [n for n in m["nodes"] if n.get("part")] + m["more"]["cells"]
@@ -805,7 +815,7 @@ def frontier_desktop(m, lang):
         f.card(X + 8 + i * (pw + 14), y, pw, r, n["stage"], h)
     y += h + 18
     # the container goes round the UAP study, which stands outside it
-    step, edge = pos["uap"][1] + pos["uap"][3] + 40, sx + cw + 5
+    step, edge = pos["uap"][1] + pos["uap"][3] + 40, gx + cw + gap / 2
     f.under.append("<path d='M%s z' fill='%s' fill-opacity='.3' stroke='%s' stroke-width='2' stroke-linejoin='round'/>" % (
         " L".join("%s,%s" % (f1(a), f1(b)) for a, b in ((X - 10, top), (edge, top), (edge, step), (X + W + 10, step), (X + W + 10, y), (X - 10, y))), PANEL_HI, INK))
     y = vision_panel(f, m, X - 10, y + 30, W + 20)

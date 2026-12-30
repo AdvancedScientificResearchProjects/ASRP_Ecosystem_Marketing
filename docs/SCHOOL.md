@@ -12,7 +12,7 @@
 
 ---
 
-Arcanum12th is ASRP's online school: 15 courses, from microelectronics to lucid dreaming, 14 of them on sale at [arcanum12th.education](https://arcanum12th.education). In the [money wheel](MONEY_WHEEL.md) it is a point of sale, and also the place where most other lines meet and where a reader becomes a person with a role. Research becomes a course, articles and the Telegram bot bring learners, a course leads on to a book, a kit or a device, and the course fee goes through ecosystem payment: 80% to the author, 20% to the platform. Courses have already been sold this way (owner-stated, not verified).
+Arcanum12th is ASRP's online school: 15 courses, from microelectronics to lucid dreaming, 14 of them on sale at [arcanum12th.education](https://arcanum12th.education). In the [money wheel](MONEY_WHEEL.md) it is a point of sale, and also a node where many other lines meet and where a reader becomes a person with a role. Research becomes a course, articles and the Telegram bot bring learners, a course leads on to a book, a kit or a device, and the course fee goes through ecosystem payment: 80% to the author, 20% to the platform. Courses have already been sold this way (owner-stated, not verified).
 
 ## Three streams
 
