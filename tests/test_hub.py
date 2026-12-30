@@ -160,18 +160,25 @@ class HubTest(unittest.TestCase):
                     self.assertIn(x[1][lang], read("docs/WHAT_ASRP_SELLS" + tail).split("\n## ")[1], "on sale today, but not in the first list")
 
     def test_link_pictures_carry_the_captions_of_the_data(self):
-        """The eight pictures of links are drawn by hand: each must show the short caption that docs/data/project_links.json holds for every link of its group."""
-        import json
+        """The eight pictures of links are drawn by hand. Each must show, for every link of its group, the number and
+        the short caption that docs/data/project_links.json holds (once per end of the link that lies in the group),
+        and its description must name both projects, the caption and the stage of every link."""
+        import collections, html, json
         d = json.loads(read("docs/data/project_links.json"))
+        name = {p["id"]: p for p in d["projects"]}
+        stage = {"ru": {"on": "есть сегодня", "plan": "в планах или строится"}, "en": {"on": "exists today", "plan": "planned or being built"}}
         for k, r in enumerate(d["regions"], 1):
             ids = {p["id"] for p in d["projects"] if p["region"] == r["id"]}
             links = [l for l in d["links"] if l["from"] in ids or l["to"] in ids]
             for lang in ("ru", "en"):
+                seen = collections.Counter((str(l["n"]), l["short"][lang]) for l in links for end in ("from", "to") if l[end] in ids)
+                told = sorted(("%s %s – %s: %s (%s)" % (l["n"], name[l["from"]][lang], name[l["to"]][lang], l["short"][lang], stage[lang][l["stage"]])).replace("\xa0", " ") for l in links)
                 for phone in ("", "-mobile"):
-                    name = "docs/assets/links/region-%d-%s%s.%s.svg" % (k, r["id"], phone, lang)
-                    svg = re.sub(r"\s+", " ", read(name))
-                    for l in links:
-                        self.assertIn(">%s<" % l["short"][lang], svg, "%s: link %s shows another caption" % (name, l["n"]))
+                    path = "docs/assets/links/region-%d-%s%s.%s.svg" % (k, r["id"], phone, lang)
+                    svg = read(path)
+                    self.assertEqual(collections.Counter(re.findall(r"<text[^>]*>(\d+)</text><text[^>]*>([^<]+)</text>", svg)), seen, path + ": numbers and captions on the lines")
+                    desc = html.unescape(re.search(r"<desc[^>]*>(.*?)</desc>", svg, re.S).group(1)).replace("\xa0", " ")
+                    self.assertEqual(sorted(x.strip().rstrip(".") for x in desc.split(";") if x.strip()), told, path + ": the description")
 
     def test_old_section_map_is_current(self):
         r = subprocess.run([sys.executable, "tools/build_legacy_map.py", "--check"], cwd=ROOT, capture_output=True, text=True)
