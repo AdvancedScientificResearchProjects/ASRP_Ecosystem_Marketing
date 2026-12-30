@@ -13,7 +13,7 @@
 
 *Six signs show what the school teaches: a microchip, a robot, code, a Tarot card, breathing and the moon of lucid dreams. Each has its own line to a diploma with a seal. There are 14 courses on sale: the picture shows the range of subjects, not the whole list, and so far four of them have a finished programme.*
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-page-school-mobile.en.svg"><img src="assets/sections/facts-page-school.en.svg" width="100%" alt="In short. 14 courses: on sale (running); A diploma: and accreditation (running); 80%: to the author; 68 texts: free to read (running)"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/facts-page-school-mobile.en.svg"><img src="assets/sections/facts-page-school.en.svg" width="100%" alt="In short. 14 courses: on sale (running); A diploma: and accreditation (running); 80%: to an outside author; 68 texts: free to read (running)"></picture>
 
 **On this page:** [Three streams](#three-streams) · [All courses](#all-courses) · [Each course is a small wheel](#each-course-is-a-small-wheel) · [How a course runs](#how-a-course-runs) · [A graduate's professional development](#a-graduates-professional-development) · [How authors make courses](#how-authors-make-courses) · [What the school does not promise](#what-the-school-does-not-promise) · [Free school texts](#free-school-texts) · [What is left to do](#what-is-left-to-do) · [Where next](#where-next)
 
@@ -21,7 +21,7 @@
 
 > Statuses and figures on this page are as of 29 December 2026. Course prices are the published prices on the school site; that courses have been sold is owner-stated, not verified, and no counts are given.
 
-Arcanum12th is ASRP's online school: 15 courses, from microelectronics to lucid dreaming, 14 of them on sale at [arcanum12th.education](https://arcanum12th.education). In the [money wheel](MONEY_WHEEL.md) it is a point of sale, and also a node where many other lines meet and where a reader becomes a person with a role. Research becomes a course, articles and the Telegram bot bring learners, a course leads on to a book, a kit or a device, and the course fee goes through ecosystem payment: 80% to the author, 20% to the platform. Courses have already been sold this way (owner-stated, not verified).
+Arcanum12th is ASRP's online school: 15 courses, from microelectronics to lucid dreaming, 14 of them on sale at [arcanum12th.education](https://arcanum12th.education). In the [money wheel](MONEY_WHEEL.md) it is a point of sale, and also a node where many other lines meet and where a reader becomes a person with a role. Research becomes a course, articles and the Telegram bot bring learners, a course leads on to a book, a kit or a device, and the course fee goes through ecosystem payment. The school sells its own courses itself: the seller is ASRP, and revenue is not shared with an outside author. For courses by outside authors the rule "80% to an outside author, 20% to the platform" is built; such sales are not open yet. That courses have already been sold is known from the owner (not verified).
 
 ## Three streams
 
@@ -126,7 +126,7 @@ Some of these roads can be walked today, others are being built. Each role also 
 
 <sub>Role · What the graduate does · Where the road starts · Stage</sub>
 
-<img align="left" width="64" src="assets/sections/in-pencil-school-92.svg" alt=""> **Author**<br>publishes articles, artworks or courses and receives 80% of each sale<br>*Where the road starts:* any course, then an application on [asrp.tech](TECH_BACKBONE.md)<br>*Stage:* publishing: <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">; new applications: <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
+<img align="left" width="64" src="assets/sections/in-pencil-school-92.svg" alt=""> **Author**<br>publishes articles, artworks or courses; when sales by authors open, under our model 80% of each sale will be due to the author<br>*Where the road starts:* any course, then an application on [asrp.tech](TECH_BACKBONE.md)<br>*Stage:* publishing: <img src="assets/sections/stage-0.en.svg" height="24" align="absmiddle" alt="running">; new applications: <img src="assets/sections/stage-2.en.svg" height="24" align="absmiddle" alt="in development"><br clear="left">
 
 <img align="left" width="64" src="assets/sections/in-cap-school-92.svg" alt=""> **Teacher or mentor**<br>helps with homework, gives lectures, leads a group<br>*Where the road starts:* the course the person has passed<br>*Stage:* <img src="assets/sections/stage-3.en.svg" height="24" align="absmiddle" alt="planned"> as a programme<br clear="left">
 
@@ -150,7 +150,7 @@ What each person does, receives and reads first is on the [roles page](ROLES.md)
 
 ### The path to certified operator
 
-A certified operator checks crystals before they are sold and earns a share for it. Part of the ground is already there. Two courses lead towards the role: Extrasensory Perception (USD 3,420), whose module 8 prepares an operator, and Artifacts (USD 3,374), whose subject is close to the crystal. Which of the two is the operator's course is being decided. Tarot is one way in: it leads on to Extrasensory Perception, where module 6 is about Tarot and the elements.
+The role is planned: by design a certified operator will check crystals before they are sold and earn a share for it; the checking programme and the size of the share are not written down. Part of the ground is already there. Two courses lead towards the role: Extrasensory Perception (USD 3,420), whose module 8 prepares an operator, and Artifacts (USD 3,374), whose subject is close to the crystal. Which of the two is the operator's course is being decided. Tarot is one way in: it leads on to Extrasensory Perception, where module 6 is about Tarot and the elements.
 
 <sub>Step · What exists · Stage</sub>
 

@@ -35,7 +35,7 @@ The authors themselves also name a simple explanation: people got used to keepin
 
 In the diaries we looked at how the content of dreams changed. In ASRP.drift we want to check something else: whether the agreement of breathing and brain signals is linked to how a team copes with a shared task. The observation about dreams does not answer this question. A separate experiment is needed: to record a team's breathing and brain signals and compare them with the result of a shared task.
 
-The platform has a second role too. It is to collect records from several people at once. Other projects need this as well: for example, to compare viewers' reactions to one painting on [ASRP.art](PRODUCT_ART.md) or to bring together the records in the [experiment with the crystal](PRODUCT_DAAT_CRYSTAL.md#how-it-is-to-be-tested).
+The platform has a second role too. It is to collect records from several people at once. Other projects need this as well: for example, to compare viewers' reactions to one painting on [ASRP.art](PRODUCT_ART.md) or to bring together the records in the [experiment with the crystal](PRODUCT_DAAT_CRYSTAL.md#how-it-is-to-be-tested). When several people perform an exercise of the course, their recordings also have to be aligned in time; feedback to a single participant is the task of [ASRP.dance](PRODUCT_DANCE.md#what-question-it-asks), not of the platform.
 
 ## Who it is for
 
@@ -61,7 +61,7 @@ Through programmes for teams and joint projects with sports and research organis
 
 <img align="left" width="64" src="assets/sections/in-in-gms-92.svg" alt=""> **Takes (planned):**<br>brain signals from a neurointerface, breathing signals from [Inspira-X](PRODUCT_INSPIRA_X.md), later readings of the biophotonic system, and dream diaries from the school, part of [contour 4](PRODUCT_LINES.md#contour-4-from-dreams-to-forecasts).<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Gives:**<br>data to four systems: [GFS](PRODUCT_GFS.md), [ASRP.art](PRODUCT_ART.md), Inspira-X itself and the hyperbolic field system.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-out-gms.svg" alt=""> **Gives:**<br>by plan, data to four systems: [GFS](PRODUCT_GFS.md), [ASRP.art](PRODUCT_ART.md), Inspira-X itself and the hyperbolic field system. The patent application describes a different action: there GFS builds the common profile of a team for ASRP.drift.<br clear="left">
 
 All these links are planned. The [GMS map](PRODUCT_LINES.md#the-map-of-the-global-mental-system) shows them.
 

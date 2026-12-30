@@ -544,7 +544,7 @@ More detail: [Chains from research to product](CHAINS.md), [The school](SCHOOL.m
 
 ### The author's road
 
-One application opens the media, the journal and the school to an author. The author receives 80% of each sale.
+One application is to open the media, the journal and the school to an author; the intake of new applications is in development. Under our model 80% of each future sale will be due to the author.
 
 <picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-author-mobile.en.svg"><img src="assets/diagrams/20-line-author.en.svg" width="100%" alt="The author's road"></picture>
 
@@ -560,8 +560,8 @@ A road of 6 steps: 1. One account: ASRP ID (a researcher or a journalist signs u
 2. **Accreditation, once for all products** — in development. The author applies once on asrp.tech, and an approved author is accepted by every product.
 3. **Writes in the way that suits them** — running. An accredited author works in the web panel or connects their own AI assistant through a personal-key server: 38 tools for the journal, 29 for the media, 88 for the school. None of them can publish.
 4. **People review and publish** — running. The draft goes for review, and a person makes the decision to publish. The journal is ASRP's own imprint with internal editorial review.
-5. **Paid reading or a course** — built. The reader pays for a premium article, a journal document or a course.
-6. **80% to the author** — built. 80% of the price is the author's, 20% the platform's. The income journal is built, staff record the payouts, and automatic payouts are planned.
+5. **Paid reading or a course** — built. The reader will pay for a premium article, a journal document or an outside author's course. Paid reading is built; sales by outside authors are not open yet.
+6. **80% to the author** — built. Under the model of future sales 80% of the price is due to the author and 20% to the platform. The income journal is built, staff record the payouts, and automatic payouts are planned.
 
 **Where money is taken**
 

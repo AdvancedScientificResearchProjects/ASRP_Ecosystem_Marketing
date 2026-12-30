@@ -21,7 +21,7 @@
 
 > Statuses on this page are as of 29 December 2026. Inspira-X is in development. The price is not set, and the launch date is a plan.
 
-[Inspira-X](https://asrp.tech/ru/projects/inspira-x) is a breathing trainer. Two belts follow the breathing, an ECG sensor follows the heart, and the device guides a person through 22 breathing methods. It is a wellness trainer, not a medical device.
+[Inspira-X](https://asrp.tech/ru/projects/inspira-x) is a breathing trainer. Two belts measure the movements of the chest and the abdomen, an ECG sensor records the work of the heart, and the device guides a person through 22 breathing methods. It is a wellness trainer, not a medical device.
 
 ## What problem it solves
 
@@ -71,7 +71,7 @@ The campaign is meant to pay for the first batch. After that the shop sells the 
 
 <img align="left" width="64" src="assets/sections/in-in-art-116.svg" alt=""> **Takes:**<br>an audience from two courses on a related subject, Breathing Practices and [Lucid Dreams](PRODUCT_LINES.md#lucid-dreams-from-a-paper-to-a-course-and-a-device). The courses are running. Inspira-X is planned as the device of the Breathing Practices course, and graduates of the engineering courses are to work on it (planned).<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-out-art.svg" alt=""> **Gives:**<br>a product to [contour 2](PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back) and [contour 7](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep) (in development), and breathing signals to [ASRP.drift](PRODUCT_DRIFT.md) (planned). In the planned [experiment with the DAAT crystal](PRODUCT_DAAT_CRYSTAL.md#how-it-is-to-be-tested) Inspira-X is to record the breathing and the heart, to tell an action of the crystal from simple calming down (planned).<br clear="left">
+<img align="left" width="64" src="assets/sections/in-out-art.svg" alt=""> **Gives:**<br>a product to [contour 2](PRODUCT_LINES.md#contour-2-from-the-journal-to-a-product-and-back) and [contour 7](PRODUCT_LINES.md#contour-7-chocolate-and-goods-for-sleep) (in development), and breathing signals to [ASRP.drift](PRODUCT_DRIFT.md) (planned). In the planned [experiment with the DAAT crystal](PRODUCT_DAAT_CRYSTAL.md#how-it-is-to-be-tested) Inspira-X is to record the breathing and the heart rhythm (planned). By themselves these records do not single out the contribution of the crystal.<br clear="left">
 
 ## What stands behind it
 

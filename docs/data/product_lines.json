@@ -3009,8 +3009,8 @@
      "ru": "Платное чтение или курс",
      "fact_en": "paid reading is built; courses are on sale",
      "fact_ru": "платное чтение построено; курсы продаются",
-     "detail_en": "The reader pays for a premium article, a journal document or a course.",
-     "detail_ru": "Читатель платит за премиум-статью, документ журнала или курс.",
+     "detail_en": "The reader will pay for a premium article, a journal document or an outside author's course. Paid reading is built; sales by outside authors are not open yet.",
+     "detail_ru": "Читатель будет платить за премиум-статью, документ журнала или курс внешнего автора. Платное чтение построено; продажи внешних авторов ещё не открыты.",
      "sources": [
       "wheel",
       "school"
@@ -3023,8 +3023,8 @@
      "ru": "80 % автору",
      "fact_en": "payouts are recorded by staff; automatic ones are planned",
      "fact_ru": "выплаты записывают сотрудники; автоматические — в планах",
-     "detail_en": "80% of the price is the author's, 20% the platform's. The income journal is built, staff record the payouts, and automatic payouts are planned.",
-     "detail_ru": "80 % цены — автору, 20 % — платформе. Журнал доходов построен, выплаты записывают сотрудники, автоматические выплаты в планах.",
+     "detail_en": "Under the model of future sales 80% of the price is due to the author and 20% to the platform. The income journal is built, staff record the payouts, and automatic payouts are planned.",
+     "detail_ru": "По модели будущих продаж 80 % цены причитается автору, 20 % — платформе. Журнал доходов построен, выплаты записывают сотрудники, автоматические выплаты в планах.",
      "sources": [
       "tech"
      ]
