@@ -393,15 +393,13 @@ P["school"] = dict(file="SCHOOL", col="#fbbf24", t=("Школа", "School"), hea
  p('<a name="что-здесь-изучают"></a>', '<a name="what-is-taught-here"></a>'),
  p('<a name="шесть-дорог-куда-ведёт-курс"></a>', '<a name="six-roads-where-a-course-leads"></a>'),
  h("Направления и программы", "Directions and programmes"),
- p("""- **Инженерия:** микроэлектроника, встроенные системы, операционные системы реального времени, протоколы связи, робототехника, безопасность. Программы опираются одна на другую.
-- **Математика и ИИ:** финслерова геометрия и её приложения в физике, ИИ-агенты.
-- **Сознание и традиции:** осознанные сновидения, Таро, экстрасенсорика, артефакты. Школа преподаёт их как практику и традицию.
+ p("""- **Инженерия:** микроэлектроника, встроенные системы, операционные системы реального времени, протоколы связи, робототехника, безопасность, ИИ-агенты. Первые пять программ опираются одна на другую. Рядом стоит финслерова геометрия, программа по математике и физике.
+- **Практики и сознание:** осознанные сновидения, Таро, экстрасенсорика, артефакты. Школа преподаёт их как практику и традицию.
 - **Тело:** дыхательные практики и бодибилдинг для женщин.
 
 Пятнадцатая программа каталога, реверс-инжиниринг UAP, находится в разработке и не продаётся.""",
-   """- **Engineering:** microelectronics, embedded systems, real-time operating systems, communication protocols, robotics, security. The programmes build on one another.
-- **Mathematics and AI:** Finsler geometry and its applications in physics, AI agents.
-- **Mind and traditions:** lucid dreaming, Tarot, extrasensory perception, artefacts. The school teaches them as practice and tradition.
+   """- **Engineering:** microelectronics, embedded systems, real-time operating systems, communication protocols, robotics, security, AI agents. The first five programmes build on one another. Beside them stands Finsler geometry, a programme in mathematics and physics.
+- **Practices and consciousness:** lucid dreaming, Tarot, extrasensory perception, artefacts. The school teaches them as practice and tradition.
 - **Body:** breathing practices, and bodybuilding for women.
 
 The fifteenth programme of the catalogue, UAP reverse engineering, is in development and is not on sale."""),
@@ -425,7 +423,7 @@ The fifteenth programme of the catalogue, UAP reverse engineering, is in develop
 
 **Продолжить обучение.** Взять следующий курс. Инженерные курсы выстроены лестницей, а после курса Таро идёт «Экстрасенсорика».
 
-**Участвовать уже сегодня.** Вести дневник снов в боте школы. Награда за сон, который подтвердило событие, пока в планах. Так школа связана с {@GMS_AND_GFS|экономикой сознания}.
+**Участвовать уже сегодня.** Записи дневника снов в боте школы — вход в {@GMS_AND_GFS|экономику сознания}; курс для этого не нужен. Награда за сон, который подтвердило событие, пока в планах.
 
 **Роли с отдельным отбором.** Приём на них пока закрыт.
 
@@ -440,7 +438,7 @@ The fifteenth programme of the catalogue, UAP reverse engineering, is in develop
 
 **Continue studying.** Take the next course. The engineering courses form a ladder, and the Tarot course is followed by Extrasensory Perception.
 
-**Take part today.** Keep a dream diary in the school's bot. A reward for a dream confirmed by an event is still planned. This is how the school meets the {@GMS_AND_GFS|consciousness economy}.
+**Take part today.** Dream diary entries in the school's bot are the way into the {@GMS_AND_GFS|consciousness economy}; no course is needed for this. A reward for a dream confirmed by an event is still planned.
 
 **Roles with a separate selection.** Intake for them is not open yet.
 

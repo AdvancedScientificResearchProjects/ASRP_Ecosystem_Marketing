@@ -28,9 +28,8 @@ Arcanum12th is the educational arm of ASRP. In the school we develop programmes 
 
 ## Directions and programmes
 
-- **Engineering:** microelectronics, embedded systems, real-time operating systems, communication protocols, robotics, security. The programmes build on one another.
-- **Mathematics and AI:** Finsler geometry and its applications in physics, AI agents.
-- **Mind and traditions:** lucid dreaming, Tarot, extrasensory perception, artefacts. The school teaches them as practice and tradition.
+- **Engineering:** microelectronics, embedded systems, real-time operating systems, communication protocols, robotics, security, AI agents. The first five programmes build on one another. Beside them stands Finsler geometry, a programme in mathematics and physics.
+- **Practices and consciousness:** lucid dreaming, Tarot, extrasensory perception, artefacts. The school teaches them as practice and tradition.
 - **Body:** breathing practices, and bodybuilding for women.
 
 The fifteenth programme of the catalogue, UAP reverse engineering, is in development and is not on sale.
@@ -61,7 +60,7 @@ After a course there are three ways on. They are not equally open, and a diploma
 
 **Continue studying.** Take the next course. The engineering courses form a ladder, and the Tarot course is followed by Extrasensory Perception.
 
-**Take part today.** Keep a dream diary in the school's bot. A reward for a dream confirmed by an event is still planned. This is how the school meets the [consciousness economy](GMS_AND_GFS.md).
+**Take part today.** Dream diary entries in the school's bot are the way into the [consciousness economy](GMS_AND_GFS.md); no course is needed for this. A reward for a dream confirmed by an event is still planned.
 
 **Roles with a separate selection.** Intake for them is not open yet.
 

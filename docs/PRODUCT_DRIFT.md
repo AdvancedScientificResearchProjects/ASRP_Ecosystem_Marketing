@@ -35,7 +35,7 @@ The authors themselves also name a simple explanation: people got used to keepin
 
 In the diaries we looked at how the content of dreams changed. In ASRP.drift we want to check something else: whether the agreement of breathing and brain signals is linked to how a team copes with a shared task. The observation about dreams does not answer this question. A separate experiment is needed: to record a team's breathing and brain signals and compare them with the result of a shared task.
 
-The platform has a second role too. It is to collect records from several people at once. Other projects need this as well: for example, to compare viewers' reactions to one painting on [ASRP.art](PRODUCT_ART.md) or to bring together the records in the [experiment with the crystal](PRODUCT_DAAT_CRYSTAL.md#how-it-is-to-be-tested). When several people perform an exercise of the course, their recordings also have to be aligned in time; feedback to a single participant is the task of [ASRP.dance](PRODUCT_DANCE.md#what-question-it-asks), not of the platform.
+The platform has a second role too. It is to collect records from several people at once. Other projects need this as well: for example, to compare viewers' reactions to one painting on [ASRP.art](PRODUCT_ART.md) or to bring together the records in the [experiment with the crystal](PRODUCT_DAAT_CRYSTAL.md#how-it-is-to-be-tested). In [ASRP.dance](PRODUCT_DANCE.md#what-question-it-asks) we want to test whether EEG signals can be used to give a participant feedback on a movement. When a group performs, ASRP.drift is to synchronise the participants' recordings.
 
 ## Who it is for
 
