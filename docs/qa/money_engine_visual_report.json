@@ -1051,7 +1051,7 @@
       "min_font": 16.0
     },
     {
-      "path": "docs/assets/diagrams/20-line-contour-3-banners-mobile.en.svg",
+      "path": "docs/assets/diagrams/20-line-contour-3-media-partners-mobile.en.svg",
       "xml_valid": true,
       "png": true,
       "animations": 3,
@@ -1060,7 +1060,7 @@
       "min_font": 16.0
     },
     {
-      "path": "docs/assets/diagrams/20-line-contour-3-banners-mobile.ru.svg",
+      "path": "docs/assets/diagrams/20-line-contour-3-media-partners-mobile.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 3,
@@ -1069,7 +1069,7 @@
       "min_font": 16.0
     },
     {
-      "path": "docs/assets/diagrams/20-line-contour-3-banners.en.svg",
+      "path": "docs/assets/diagrams/20-line-contour-3-media-partners.en.svg",
       "xml_valid": true,
       "png": true,
       "animations": 6,
@@ -1078,7 +1078,7 @@
       "min_font": 16.0
     },
     {
-      "path": "docs/assets/diagrams/20-line-contour-3-banners.ru.svg",
+      "path": "docs/assets/diagrams/20-line-contour-3-media-partners.ru.svg",
       "xml_valid": true,
       "png": true,
       "animations": 6,

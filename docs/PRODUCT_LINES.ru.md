@@ -124,7 +124,7 @@
 
 Статья советует полезную вещь, и СМИ, которое привело покупателя, получает долю с продажи.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-3-banners-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-3-banners.ru.svg" alt="Контур 3. Баннеры и партнёры"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-3-media-partners-mobile.ru.svg"><img src="assets/diagrams/20-line-contour-3-media-partners.ru.svg" alt="Контур 3. Баннеры и партнёры"></picture>
 
 <details><summary>Описание рисунка</summary>
 

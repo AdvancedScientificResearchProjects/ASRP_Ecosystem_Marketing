@@ -134,10 +134,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/diagrams/20-line-contour-2-journal-mobile.ru.svg` | PASS | `0 0 480 1922` | 75 | 1 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-contour-2-journal.en.svg` | PASS | `0 0 1200 875` | 78 | 2 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-contour-2-journal.ru.svg` | PASS | `0 0 1200 956` | 82 | 2 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-contour-3-banners-mobile.en.svg` | PASS | `0 0 480 2856` | 97 | 3 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-contour-3-banners-mobile.ru.svg` | PASS | `0 0 480 2889` | 99 | 3 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-contour-3-banners.en.svg` | PASS | `0 0 1200 1195` | 102 | 6 | 16.0 | yes | — |
-| `docs/assets/diagrams/20-line-contour-3-banners.ru.svg` | PASS | `0 0 1200 1233` | 106 | 6 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-3-media-partners-mobile.en.svg` | PASS | `0 0 480 2856` | 97 | 3 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-3-media-partners-mobile.ru.svg` | PASS | `0 0 480 2889` | 99 | 3 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-3-media-partners.en.svg` | PASS | `0 0 1200 1195` | 102 | 6 | 16.0 | yes | — |
+| `docs/assets/diagrams/20-line-contour-3-media-partners.ru.svg` | PASS | `0 0 1200 1233` | 106 | 6 | 16.0 | yes | — |
 | `docs/assets/diagrams/20-line-contour-4-dreams-mobile.en.svg` | PASS | `0 0 480 2375` | 87 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/20-line-contour-4-dreams-mobile.ru.svg` | PASS | `0 0 480 2450` | 91 | 0 | 16.0 | yes | no_svg_animation_tag |
 | `docs/assets/diagrams/20-line-contour-4-dreams.en.svg` | PASS | `0 0 1200 1065` | 90 | 0 | 16.0 | yes | no_svg_animation_tag |

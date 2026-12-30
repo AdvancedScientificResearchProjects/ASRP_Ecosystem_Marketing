@@ -124,7 +124,7 @@ More detail: [The journal](PRODUCT_JOURNAL.md), [ASRP.media](PRODUCT_MEDIA.md), 
 
 An article recommends a useful item, and the media that brought the buyer earns a share of the sale.
 
-<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-3-banners-mobile.en.svg"><img src="assets/diagrams/20-line-contour-3-banners.en.svg" alt="Contour 3. Banners and partners"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/diagrams/20-line-contour-3-media-partners-mobile.en.svg"><img src="assets/diagrams/20-line-contour-3-media-partners.en.svg" alt="Contour 3. Banners and partners"></picture>
 
 <details><summary>Figure description</summary>
 
