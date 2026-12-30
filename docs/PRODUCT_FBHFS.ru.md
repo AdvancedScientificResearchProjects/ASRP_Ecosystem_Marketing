@@ -53,11 +53,11 @@
 
 ASRP провела первые пробы с лабораторным излучателем.
 
-<img align="left" width="64" src="assets/sections/in-plasma-research.svg" alt=""> **Плазма крови, 2026 год.**<br>Образцы 7 доноров, 101 фотография. Определённого результата нет, само свёртывание не измеряли.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-plasma-research.svg" alt=""> **Плазма крови, 2026 год.**<br>Образцы 7 доноров, 101 фотография. Определённого результата нет, само свёртывание не измеряли. Данные и разбор: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study).<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-yeast-research.svg" alt=""> **Дрожжи, 2026 год.**<br>Три цикла, 972 снимка под микроскопом. В двух циклах при одной из настроек клеток было больше, но первый цикл этого не подтвердил. Эффект пока не воспроизводится.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-yeast-research.svg" alt=""> **Дрожжи, 2026 год.**<br>Три цикла, 972 снимка под микроскопом. В двух циклах при одной из настроек клеток было больше, но первый цикл этого не подтвердил. Эффект пока не воспроизводится. Снимки и подсчёты: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study).<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-plants-research.svg" alt=""> **Растения.**<br>Спроектирован большой опыт с семенами, в том числе на имитации лунного и марсианского грунта; он не проведён. Есть предварительные наблюдения: фотографии, масса урожая, снимки листьев. Они вошли в общий отчёт.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-plants-research.svg" alt=""> **Растения.**<br>Спроектирован большой опыт с семенами, в том числе на имитации лунного и марсианского грунта; он не проведён. Есть предварительные наблюдения: фотографии, масса урожая, снимки листьев. Они вошли в общий отчёт. Фотографии и первые взвешивания: [открытый репозиторий](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study).<br clear="left">
 
 ## Чего мы не знаем
 

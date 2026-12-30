@@ -7,9 +7,9 @@
 <!-- section-nav:start -->
 <!-- written by tools/build_doors.py from docs/data/doors.json; do not edit by hand -->
 
-<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/open-asrp-in-five-minutes.en.svg" width="100%" alt="An image, a forecast and an idea come to a person: the cloud above holds a brush, a chart and a light bulb. The sensor on the head and the screen with a signal are dotted: this is how the state is meant to be measured, and it is a plan. Beside them a computer has finished every task on its list, but the cloud above it is empty."></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/sections/open-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/open-asrp-in-five-minutes.en.svg" width="100%" alt="A researcher compares three things: a sensor signal, a written observation and a model&#x27;s result. Question marks stand between them: whether they agree is what a study checks."></picture>
 
-*An image, a forecast and an idea come to a person: the cloud above holds a brush, a chart and a light bulb. The sensor on the head and the screen with a signal are dotted: this is how the state is meant to be measured, and it is a plan. Beside them a computer has finished every task on its list, but the cloud above it is empty.*
+*A researcher compares three things: a sensor signal, a written observation and a model's result. Question marks stand between them: whether they agree is what a study checks.*
 
 <picture><source media="(max-width: 600px)" srcset="assets/sections/facts-asrp-in-five-minutes-mobile.en.svg"><img src="assets/sections/facts-asrp-in-five-minutes.en.svg" width="100%" alt="In short. Research: 11 papers and reports (running); School: 14 courses, a diploma (running); Art and things: paintings, devices (in development); Economy of mind: an author and a price (planned)"></picture>
 
@@ -21,7 +21,7 @@
 
 ## Who we are
 
-ASRP (Advanced Scientific Research Projects) is a private research group. We study what people notice but cannot explain yet. Why does a person sometimes understand in a dream that they are asleep? What changes in a person when they control their breathing? Do fields of a special shape influence living cells? What do people see in the sky when they speak of unidentified phenomena?
+ASRP (Advanced Scientific Research Projects) is a private research group. Our mission is to integrate scattered disciplines into a unified picture of the evolution of consciousness, matter and the Universe. We start small: we study what people notice but cannot explain yet. Why does a person sometimes understand in a dream that they are asleep? What changes in a person when they control their breathing? Do fields of a special shape influence living cells? What do people see in the sky when they speak of unidentified phenomena?
 
 From the research we make things that others can use: courses, devices, paintings and programs.
 

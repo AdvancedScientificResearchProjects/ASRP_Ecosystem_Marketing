@@ -6,6 +6,8 @@
 
 Research stands at the centre of ASRP. Our mission is to integrate scattered disciplines into a unified picture of the evolution of consciousness, matter and the Universe. For this we develop technologies, models and systems that expand the limits of human perception. That limit is easy to notice: we do not see a magnetic field, we do not hear ultrasound, and by noon we can no longer retell a vivid dream. A device, a model or a way of recording moves it further.
 
+**Straight to the point:** [all 14 studies](#projects-and-their-stages) · [open data](#where-to-read-about-it) · [publications](../../whitepaper/README.md) · [patent applications](#patent-applications)
+
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-research-mobile.en.svg"><img src="../assets/sections/open-research.en.svg" width="100%" alt="An open scientific journal. On the left is a question, on the right a chart: the dotted line shows what was expected, the dots show what was measured. There is no growth, the page carries a red cross, and it is open to everyone all the same. The chart is only an illustration."></picture>
 
 *An open scientific journal. On the left is a question, on the right a chart: the dotted line shows what was expected, the dots show what was measured. There is no growth, the page carries a red cross, and it is open to everyone all the same. The chart is only an illustration.*

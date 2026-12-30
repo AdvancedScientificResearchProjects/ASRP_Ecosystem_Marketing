@@ -288,13 +288,16 @@ def sc_sprout(c):
     return g + "".join(f"<g transform='translate({x} {y}) rotate({q})'><rect x='-13' y='-6' width='26' height='12' rx='6' fill='#22d3ee' opacity='.85'/><path d='M13 0q8-6 14 0t12 0' fill='none' stroke='#22d3ee' stroke-width='2'/></g>" for x, y, q in ((344, 66, 20), (318, 116, -30), (366, 130, 10), (52, 76, -20), (72, 122, 24)))
 
 def sc_journey(c):
-    """A person dreams and the dream is recorded; the computer has finished its papers, and its own bubble is empty."""
-    g = GROUND + "<circle cx='92' cy='132' r='5' fill='#4c3fa8'/><circle cx='88' cy='117' r='8' fill='#4c3fa8'/><ellipse cx='100' cy='60' rx='92' ry='50' fill='#18284a' stroke='#818cf8' stroke-width='2.600'/>" + li("brush", 56, 58, 40, "#f0abfc", 2.8) + li("chart", 102, 58, 40, "#34d399", 2.8) + li("bulb", 148, 58, 40, "#fde68a", 2.8)
-    g += f"<g transform='translate(6 149) scale(1.04)'>{sleeper(0, 0)}</g>"
-    g += dots("M92 150Q128 124 152 152T206 160", "#34d399", 2.6) + "<circle cx='92' cy='150' r='4.500' fill='none' stroke='#34d399' stroke-width='2' stroke-dasharray='1 4' stroke-linecap='round'/><rect x='198' y='138' width='58' height='48' rx='7' fill='#0b1220' stroke='#34d399' stroke-width='3' stroke-dasharray='1 7' stroke-linecap='round'/>" + dots("M206 163h8l5-11 8 22 7-15 4 4h10", "#34d399", 2.8) + line("M227 187v38M212 225h30", "#94a3b8", 4)
-    g += "<rect x='282' y='138' width='98' height='66' rx='6' fill='#0b1220' stroke='#a5b4ce' stroke-width='3.400'/><path d='M272 208h118l8 16H264z' fill='#94a3b8'/>"
-    for y in (154, 171, 188): g += line(f"M294 {y}l4 4 7-8", "#38bdf8", 3) + line(f"M314 {y}h52", "#64748b", 4)
-    return g + "<g fill='none' stroke='#a5b4ce' stroke-width='2.600' stroke-dasharray='1 7' stroke-linecap='round'><ellipse cx='328' cy='62' rx='62' ry='42'/><circle cx='331' cy='117' r='7'/></g>"
+    """One study: a researcher compares a sensor signal, a written observation and a model's result. The question marks between them are the work."""
+    g = GROUND + person(46, 226, "#f0abfc", 1.5)
+    card = lambda x: f"<rect x='{x}' y='44' width='86' height='96' rx='8' fill='#0b1220' stroke='{c}' stroke-width='2.600'/>"
+    g += card(106) + line("M116 94q7-26 14 0t14 0 14 0 14 0 10-4", "#34d399", 3) + "<circle cx='149' cy='58' r='4' fill='#34d399'/>"
+    g += f"<rect x='208' y='44' width='86' height='96' rx='4' fill='#e8eef8'/>" + line("M220 64h62M220 80h62M220 96h44M220 112h54", "#64748b", 4) + f"<path d='M268 136l16-22 8 6-16 22-10 4z' fill='#fbbf24'/>"
+    g += card(310) + line("M322 126V60M322 126h64", "#a5b4ce", 2.4) + "".join(f"<rect x='{330+k*14}' y='{126-h}' width='9' height='{h}' fill='#38bdf8'/>" for k, h in enumerate((22, 40, 30, 52)))
+    for x in (200, 302): g += f"<circle cx='{x}' cy='92' r='11' fill='#121e34' stroke='#fde68a' stroke-width='2'/>" + T(x, 98, "?", 16, "#fde68a", 700, "middle")
+    for x, a, b in ((149, L("Сигнал", "A sensor"), L("датчика", "signal")), (251, L("Запись", "A written"), L("наблюдения", "observation")), (353, L("Расчёт", "A model's"), L("модели", "result"))):
+        g += T(x, 168, a, 16, "#fff", 700, "middle") + T(x, 188, b, 15, SUB, a="middle")
+    return g + dots("M72 132Q88 108 104 96", "#fde68a", 2.6)
 def sc_taps(c):
     g = GROUND + line("M10 40H390", "#94a3b8", 12)
     for j, (x, ic, col, on) in enumerate(((62, "cap", "#34d399", 1), (154, "brush", "#94a3b8", 0), (246, "wrench", "#38bdf8", 1), (338, "key", "#94a3b8", 0))):

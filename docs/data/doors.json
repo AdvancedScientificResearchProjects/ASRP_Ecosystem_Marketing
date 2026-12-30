@@ -9,20 +9,20 @@
     "next": "AT_A_GLANCE",
     "ru": {
      "head": [
-      "Исследуем сознание:",
-      "чего не умеют машины."
+      "Что лежит за границей",
+      "нашего восприятия?"
      ],
-     "sub": "Измерить, записать автора, оценить",
-     "desc": "Человеку приходят образ, прогноз и идея: в облаке над ним кисть, график и лампочка. Датчик на голове и экран с сигналом нарисованы пунктиром: так состояние собираются измерять, это план. Рядом компьютер закончил все дела по списку, но облако над ним пустое.",
+     "sub": "Исследования ASRP за пять минут",
+     "desc": "Исследователь сравнивает три вещи: сигнал датчика, запись наблюдения и расчёт модели. Между ними стоят знаки вопроса: совпадают ли они, и есть то, что проверяет исследование.",
      "reason": "Вы узнали, чем занимается ASRP. Дальше: чем подтверждены эти слова."
     },
     "en": {
      "head": [
-      "We study the mind:",
-      "what machines cannot do."
+      "What lies beyond",
+      "what we perceive?"
      ],
-     "sub": "Measure, record the author, price",
-     "desc": "An image, a forecast and an idea come to a person: the cloud above holds a brush, a chart and a light bulb. The sensor on the head and the screen with a signal are dotted: this is how the state is meant to be measured, and it is a plan. Beside them a computer has finished every task on its list, but the cloud above it is empty.",
+     "sub": "ASRP's research in five minutes",
+     "desc": "A researcher compares three things: a sensor signal, a written observation and a model's result. Question marks stand between them: whether they agree is what a study checks.",
      "reason": "You know what ASRP does. Next: what backs these words."
     },
     "facts": [

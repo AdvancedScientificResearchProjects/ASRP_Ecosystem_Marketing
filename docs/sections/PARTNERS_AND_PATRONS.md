@@ -4,7 +4,9 @@
 
 # For partners and patrons
 
-ASRP wants to stay independent: it sells no shares and counts on seven different sources of money. So far money has come from two: engineering to order and patrons. This page says what ASRP offers to each person who comes, whom it is looking for and how a conversation begins. Write to `info@asrp.tech`.
+We want to stay independent: we sell no shares and count on seven different sources of money. So far money has come from two: engineering to order and patrons. This page says what we offer to each person who comes, whom we are looking for and how a conversation begins. Write to `info@asrp.tech`.
+
+**Support the research:** [give once](https://asrp.tech/en/donate/asrp) · [choose a tier of support](https://asrp.tech/en/patrons) · [what a patron receives](#a-patron-support-the-research)
 
 <picture><source media="(max-width: 600px)" srcset="../assets/sections/open-partners-mobile.en.svg"><img src="../assets/sections/open-partners.en.svg" width="100%" alt="A river between two shores: ASRP&#x27;s observatory on one, a city on the other. A bridge is being built from both sides; a gap remains in the middle with a star above it, and two people reach for it."></picture>
 

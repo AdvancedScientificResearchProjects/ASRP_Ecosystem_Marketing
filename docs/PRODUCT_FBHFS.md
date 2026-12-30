@@ -53,11 +53,11 @@ The seventh part is the most interesting. It is a set of precise instruments, in
 
 ASRP has run early pilots with a laboratory emitter.
 
-<img align="left" width="64" src="assets/sections/in-plasma-research.svg" alt=""> **Blood plasma, 2026.**<br>Samples from 7 donors, 101 photographs. The result is inconclusive, and clotting itself was not measured.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-plasma-research.svg" alt=""> **Blood plasma, 2026.**<br>Samples from 7 donors, 101 photographs. The result is inconclusive, and clotting itself was not measured. Data and analysis: [the open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study).<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-yeast-research.svg" alt=""> **Yeast, 2026.**<br>Three cycles, 972 images under the microscope. One setting showed more cells in two cycles, but the first cycle did not agree. The effect is not yet reproducible.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-yeast-research.svg" alt=""> **Yeast, 2026.**<br>Three cycles, 972 images under the microscope. One setting showed more cells in two cycles, but the first cycle did not agree. The effect is not yet reproducible. Images and counts: [the open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study).<br clear="left">
 
-<img align="left" width="64" src="assets/sections/in-plants-research.svg" alt=""> **Plants.**<br>A large trial with seeds is designed, including on simulated Moon and Mars soil; it has not been carried out. There are preliminary observations: photographs, harvest mass, leaf images. They are part of the combined report.<br clear="left">
+<img align="left" width="64" src="assets/sections/in-plants-research.svg" alt=""> **Plants.**<br>A large trial with seeds is designed, including on simulated Moon and Mars soil; it has not been carried out. There are preliminary observations: photographs, harvest mass, leaf images. They are part of the combined report. Photographs and first weighings: [the open repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study).<br clear="left">
 
 ## What we do not know
 

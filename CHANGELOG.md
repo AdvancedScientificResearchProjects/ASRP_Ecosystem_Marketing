@@ -6,6 +6,8 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- “Technology and AI” has an open example: how we pass rules to agents and what checks the result; the example is this very
+  repository. On the FBHFS page every pilot links to its open repository with the data.
 - “Consciousness economy” opens with two questions: what we can record and how to check it. Checking is described as two ways
   (compare the result with what happened; measure the state with a device), and price is a separate question. A new cover of the
   section: a record in the centre, two checks, exchange dotted. The whale left the covers of GMS, GFS and “ASRP in five minutes”

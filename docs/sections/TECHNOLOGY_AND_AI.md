@@ -10,7 +10,7 @@ ASRP builds its work around artificial intelligence. It has its own AI agents: 9
 
 *On the left a cloud of dozens of linked dots, the AI agents. A finished draft goes from them to a person, who puts a green mark on it.*
 
-**On this page:** [How the work goes](#how-the-work-goes) · [Our own agents: 915 roles](#our-own-agents-915-roles) · [Our own engineering environment: AION](#our-own-engineering-environment-aion) · [People learn to work with AI](#people-learn-to-work-with-ai) · [Shared memory](#shared-memory) · [One entrance for every project](#one-entrance-for-every-project) · [What technology gives the other projects](#what-technology-gives-the-other-projects) · [Software for others](#software-for-others) · [Where next](#where-next)
+**On this page:** [How the work goes](#how-the-work-goes) · [Our own agents: 915 roles](#our-own-agents-915-roles) · [How we teach agents to work by our standards](#how-we-teach-agents-to-work-by-our-standards) · [Our own engineering environment: AION](#our-own-engineering-environment-aion) · [People learn to work with AI](#people-learn-to-work-with-ai) · [Shared memory](#shared-memory) · [One entrance for every project](#one-entrance-for-every-project) · [What technology gives the other projects](#what-technology-gives-the-other-projects) · [Software for others](#software-for-others) · [Where next](#where-next)
 
 ## How the work goes
 
@@ -25,6 +25,18 @@ Another example, from the laboratory. The program in which several AI models sco
 ## Our own agents: 915 roles
 
 The roles form a hierarchy, like departments in an institute: medicine, neuroscience, physics, electronics, biology, statistics, law, design, journalism. Each role has a written description: what the agent can do, which tools it uses and to whom it hands the work. If the right specialist is missing, the system says so, and a new role is described. 866 of the 915 roles have passed self-checking.
+
+## How we teach agents to work by our standards
+
+An agent writes fast, but it does not know by itself what matters to us. So every rule goes through three steps: we explain why it is needed, pass it to the agents and check the result. The example is open: it is the repository you are reading now. Its pages and pictures were put together by AI agents under our direction, and the rules and checks lie beside them, in the folders `tools` and `tests`.
+
+- **A reader must be able to find a page.** Suppose an agent added a page in two languages. Both open, but if nothing links to them, a reader will not find them. A program catches this mistake: a [check](../../tests/test_hub.py) requires that every page is no more than two clicks from the main page and that a way back and a way on lead from it.
+- **Lose nothing.** The texts of the earlier pages must not be shortened silently. A [program](../../tools/founder_text.py) compares each of their sentences with the current pages. If a sentence has changed, this must be recorded in the list of [what was, what is and why](../qa/TEXT_CHANGES.ru.md) (in Russian).
+- **One number in two languages.** A number in the Russian picture must match the number in the English one. A [program](../../tests/test_figure_consistency.py) checks this too.
+
+On 30 December 2026 the repository has 89 such tests, and anyone can run them. But a program does not catch everything. Here is a case from this very work. A test confirmed that the research section can be opened from the main page. But at first reading we ourselves missed the link to the full list of studies. So we gathered all 14 studies right in the section and moved the way to them to the very top. This was our own reading; we ran no separate test with readers. Whether a link's name makes clear where it leads, we look at together, walking the reader's route. And we check meaning against the primary sources: people do this, and a second, independent agent.
+
+We work the same way in the laboratory and in the editorial office: a rule, a check and a record of every deviation. We do not publish our internal standards and role descriptions; only what you can open and run yourself is shown here.
 
 ## Our own engineering environment: AION
 
