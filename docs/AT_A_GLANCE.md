@@ -20,7 +20,7 @@
   Around them it runs education, a journal site, media and commerce as one cross-linked system. This
   repository is the single entry point for people outside it.
 - **What exists today.** 4 public services online, 12 components listed as in active development, 3
-  planned. The research itself is registered in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the source of truth for<!-- claim:s-rd-registry-14-studies -->
+  planned: the project's own list of Q2 2026. Stages of 29 December 2026: [How far each part is built](STATUS_TODAY.md). The research itself is registered in the [ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub), the source of truth for<!-- claim:s-rd-registry-14-studies -->
   studies, publications and patent applications: 14 studies in 8 families, 5 of them with a public repository.<!-- /claim:s-rd-registry-14-studies -->
   All results are preliminary, and no clinical validation exists.
 - **What backs it.** Checked on 21 December 2026: 5 public study repositories and 7 public
@@ -42,15 +42,15 @@
 - **Who is behind it.** <!-- claim:s-mc-c13-readme -->Founders: Denis Banchenko (Founder & CEO) and Valeria Ovseannicova (Founder).<!-- /claim:s-mc-c13-readme --> CTO: Mykhailo Kapustin.
   [Team](TEAM.md).
 
-<picture><source media="(max-width: 600px)" srcset="assets/banner/hero-banner-mobile.en.svg"><img src="assets/banner/hero-banner.en.svg" width="100%" alt="ASRP Ecosystem Map: the ecosystem drawn as a building in section. Above the street, what is built (4 live, 12 in development, 3 planned); below it, the piles it rests on (5 public studies, 11 publications and reports, 7 patent applications not granted, 2 legal entities); four doors: Partner, Support, Study, Read"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/banner/hero-banner-mobile.en.svg"><img src="assets/banner/hero-banner.en.svg" width="100%" alt="ASRP Ecosystem Map: the ecosystem drawn as a building in section. Above the street, how far each part is built (9 running, 4 built, 6 in development, 10 planned, 1 long-term vision); below it, the piles it rests on (5 public studies, 11 publications and reports, 7 patent applications not granted, 2 legal entities); four doors: Partner, Support, Study, Read"></picture>
 
 <details><summary>Figure description</summary>
 
-ASRP Ecosystem header drawn as a building in section. Above the street line is what is built: 4 live components (lit gold windows), 12 in development (sky outlines) and 3 planned (dashed top floor), as stated by the project in docs/ECOSYSTEM.md, Component Status, 2026-Q2. Piles going into the ground show what it rests on: 5 public studies and 11 publications and reports (ASRP Research Hub registry, checked 2026-12-21), 7 patent applications in 6 families, none granted (6 Kazakhstan national applications and PCT/KZ2026/000010, deemed withdrawn), and 2 legal entities (ASRP LLC, Florida, USA; TOO PNIR, Kazakhstan; the UK entity, dissolved in 2019, is not counted). Four doors at street level are the 4 ways to join: Partner, Support, Study, Read.
+ASRP Ecosystem header drawn as a building in section. Above the street line is how far each part is built, one floor per stage and one window per part: 9 running (filled green), 4 built (double sky frames), 6 in development (violet dashes), 10 planned (grey dots) and 1 long-term vision (a star over the roof), counted from the stage table of the main page as of 29 December 2026. Piles going into the ground show what it rests on: 5 public studies and 11 publications and reports (ASRP Research Hub registry, checked 2026-12-21), 7 patent applications in 6 families, none granted (6 Kazakhstan national applications and PCT/KZ2026/000010, deemed withdrawn), and 2 legal entities (ASRP LLC, Florida, USA; TOO PNIR, Kazakhstan; the UK entity, dissolved in 2019, is not counted). Four doors at street level are the 4 ways to join: Partner, Support, Study, Read.
 
 </details>
 
-*The ecosystem as a building in section. Above the street stands what is built, by the project's own Q2 2026 list; below it are the piles it rests on.*
+*The ecosystem as a building in section. Above the street, one window stands for one part in the [stage table of the main page](../README.md#how-far-each-part-is-built), as of 29 December 2026; below it are the piles it rests on.*
 
 ## How the parts feed each other
 

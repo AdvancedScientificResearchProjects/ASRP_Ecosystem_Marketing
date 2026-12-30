@@ -294,7 +294,7 @@ def llms_txt(meta: dict, eco: dict) -> str:
     out += ["", "## Eight contours (the founder's model; none is fully closed yet)"]
     out += [f"- {n}. {name}: {what}. Stage: {st}." for n, name, slug, what, st in hub.contours("en")]
     out += ["", "## Read first",
-            f"- [README]({base}/README.md): the whole of ASRP on one page (Russian: [README.ru.md]({base}/README.ru.md))",
+            f"- [README]({base}/README.md): the main page, a short hub: what ASRP sells, stages, contours, contacts and a link to every page (Russian: [README.ru.md]({base}/README.ru.md))",
             f"- [ASRP in five minutes]({base}/docs/ASRP_IN_FIVE_MINUTES.md): the idea in plain words",
             f"- [At a glance and proof points]({base}/docs/AT_A_GLANCE.md): what exists, the evidence for each statement, what is not claimed",
             f"- [The money wheel]({base}/docs/MONEY_WHEEL.md): how all projects earn through one circle, with the stage of each link",

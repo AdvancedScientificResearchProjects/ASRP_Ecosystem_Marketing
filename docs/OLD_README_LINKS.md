@@ -42,7 +42,7 @@ The page as it was: [archived version](../archive/README_2026-12-30_pre-hub.md).
 | Accreditations and timeline | [Research, Patent Applications and Accreditations](RESEARCH_AND_IP.md) |
 | Epochs — chronology of registrations, filings and events | [Research, Patent Applications and Accreditations → Epochs — chronology of registrations, filings and events](RESEARCH_AND_IP.md#epochs--chronology-of-registrations-filings-and-events) |
 | Partnerships | [Partnerships, Contacts and Terms](PARTNERSHIPS_AND_TERMS.md) |
-| Paths to money | [Paths to Money: Products and Platforms](PATHS_TO_MONEY_PRODUCTS.md) |
+| Paths to money | [Paths to Money: Products and Platforms](PATHS_TO_MONEY_PRODUCTS.md) · [Paths to Money: Research Tracks](PATHS_TO_MONEY_RESEARCH.md) |
 | Funding | [Funding Sources and Patrons](FUNDING.md) |
 | How money is counted on these pages | [Funding Sources and Patrons → How money is counted on these pages](FUNDING.md#how-money-is-counted-on-these-pages) |
 | Funding stack | [Funding Sources and Patrons → Funding stack](FUNDING.md#funding-stack) |

@@ -1,109 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="1086" viewBox="0 0 480 1086" role="img" aria-labelledby="t d" font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" lang="en">
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="916" viewBox="0 0 470 916" role="img" aria-labelledby="t d" font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" lang="en">
 <title id="t">ASRP Ecosystem: what is built, what it rests on, and how to join</title>
-<desc id="d">ASRP Ecosystem header drawn as a building in section. Above the street line is what is built: 4 live components (lit gold windows), 12 in development (sky outlines) and 3 planned (dashed top floor), as stated by the project in docs/ECOSYSTEM.md, Component Status, 2026-Q2. Piles going into the ground show what it rests on: 5 public studies and 11 publications and reports (ASRP Research Hub registry, checked 2026-12-21), 7 patent applications in 6 families, none granted (6 Kazakhstan national applications and PCT/KZ2026/000010, deemed withdrawn), and 2 legal entities (ASRP LLC, Florida, USA; TOO PNIR, Kazakhstan; the UK entity, dissolved in 2019, is not counted). Four doors at street level are the 4 ways to join: Partner, Support, Study, Read.</desc>
+<desc id="d">ASRP Ecosystem header drawn as a building in section. Above the street line is how far each part is built, one floor per stage and one window per part: 9 running (filled green), 4 built (double sky frames), 6 in development (violet dashes), 10 planned (grey dots) and 1 long-term vision (a star over the roof), counted from the stage table of the main page as of 29 December 2026. Piles going into the ground show what it rests on: 5 public studies and 11 publications and reports (ASRP Research Hub registry, checked 2026-12-21), 7 patent applications in 6 families, none granted (6 Kazakhstan national applications and PCT/KZ2026/000010, deemed withdrawn), and 2 legal entities (ASRP LLC, Florida, USA; TOO PNIR, Kazakhstan; the UK entity, dissolved in 2019, is not counted). Four doors at street level are the 4 ways to join: Partner, Support, Study, Read.</desc>
 <defs><linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#0F1A2E"/></linearGradient><pattern id="earth" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#121E34"/><line x1="0" y1="0" x2="0" y2="10" stroke="#2A3B5E" stroke-width="2"/></pattern></defs>
-<rect x="1" y="1" width="478" height="1084" rx="22" fill="url(#bgg)" stroke="#2A3B5E" stroke-width="1.5"/>
-<text x="456" y="40" font-size="16" font-weight="700" fill="#38BDF8" text-anchor="end" letter-spacing="2">ASRP</text>
-<text x="24" y="48" font-size="15" font-weight="700" fill="#818CF8" letter-spacing="1.2">ADVANCED SCIENTIFIC</text>
-<text x="24" y="69" font-size="15" font-weight="700" fill="#818CF8" letter-spacing="1.2">RESEARCH PROJECTS · ASRP</text>
-<text x="24" y="113" font-size="30" font-weight="700" fill="#FFFFFF">ASRP Ecosystem</text>
-<text x="24" y="141" font-size="16" fill="#A5B4CE">The way into ASRP: what is built, what it rests on,</text>
-<text x="24" y="163" font-size="16" fill="#A5B4CE">and how to join.</text>
-<text x="24" y="199" font-size="15" font-weight="700" fill="#A5B4CE" letter-spacing="1.2">WHAT IS BUILT</text>
-<rect x="16" y="585" width="448" height="218" rx="12" fill="url(#earth)"/>
-<rect x="18" y="585" width="444" height="10" rx="2" fill="#18284A" stroke="#A5B4CE" stroke-width="1.2"/>
-<path d="M55.0 595V635L58.0 645L61.0 635V595z" fill="#38BDF8"/>
-<path d="M65.0 595V635L68.0 645L71.0 635V595z" fill="#38BDF8"/>
-<path d="M75.0 595V635L78.0 645L81.0 635V595z" fill="#38BDF8"/>
-<path d="M85.0 595V635L88.0 645L91.0 635V595z" fill="#38BDF8"/>
-<path d="M95.0 595V635L98.0 645L101.0 635V595z" fill="#38BDF8"/>
-<path d="M153.0 595V635L156.0 645L159.0 635V595z" fill="#818CF8"/>
-<path d="M163.0 595V635L166.0 645L169.0 635V595z" fill="#818CF8"/>
-<path d="M173.0 595V635L176.0 645L179.0 635V595z" fill="#818CF8"/>
-<path d="M183.0 595V635L186.0 645L189.0 635V595z" fill="#818CF8"/>
-<path d="M193.0 595V635L196.0 645L199.0 635V595z" fill="#818CF8"/>
-<path d="M203.0 595V635L206.0 645L209.0 635V595z" fill="#818CF8"/>
-<path d="M213.0 595V635L216.0 645L219.0 635V595z" fill="#818CF8"/>
-<path d="M252.0 595V635L254.0 643L256.0 635V595z" fill="#E8EEF8"/>
-<path d="M260.0 595V635L262.0 643L264.0 635V595z" fill="#E8EEF8"/>
-<path d="M268.0 595V635L270.0 643L272.0 635V595z" fill="#E8EEF8"/>
-<path d="M276.0 595V635L278.0 643L280.0 635V595z" fill="#E8EEF8"/>
-<path d="M284.0 595V635L286.0 643L288.0 635V595z" fill="#E8EEF8"/>
-<path d="M292.0 595V635L294.0 643L296.0 635V595z" fill="#E8EEF8"/>
-<path d="M300.0 595V635L302.0 643L304.0 635V595z" fill="#E8EEF8"/>
-<path d="M308.0 595V635L310.0 643L312.0 635V595z" fill="#E8EEF8"/>
-<path d="M316.0 595V635L318.0 643L320.0 635V595z" fill="#E8EEF8"/>
-<path d="M324.0 595V635L326.0 643L328.0 635V595z" fill="#E8EEF8"/>
-<path d="M332.0 595V635L334.0 643L336.0 635V595z" fill="#E8EEF8"/>
-<path d="M387.0 595V635L393.0 651L399.0 635V595z" fill="#0B1220" stroke="#A5B4CE" stroke-width="1.6"/>
-<path d="M405.0 595V635L411.0 651L417.0 635V595z" fill="#0B1220" stroke="#A5B4CE" stroke-width="1.6"/>
-<text x="78" y="675" font-size="20" font-weight="700" fill="#38BDF8" text-anchor="middle">5</text>
-<text x="78" y="697" font-size="15" fill="#E8EEF8" text-anchor="middle">public studies</text>
-<text x="78" y="717" font-size="15" fill="#A5B4CE" text-anchor="middle">GitHub</text>
-<text x="186" y="675" font-size="20" font-weight="700" fill="#818CF8" text-anchor="middle">7</text>
-<text x="186" y="697" font-size="15" fill="#E8EEF8" text-anchor="middle">patent</text>
-<text x="186" y="717" font-size="15" fill="#E8EEF8" text-anchor="middle">applications</text>
-<text x="186" y="737" font-size="15" fill="#A5B4CE" text-anchor="middle">6 families</text>
-<text x="186" y="757" font-size="15" fill="#A5B4CE" text-anchor="middle">not granted</text>
-<text x="294" y="675" font-size="20" font-weight="700" fill="#E8EEF8" text-anchor="middle">11</text>
-<text x="294" y="697" font-size="15" fill="#E8EEF8" text-anchor="middle">publications</text>
-<text x="294" y="717" font-size="15" fill="#E8EEF8" text-anchor="middle">and reports</text>
-<text x="294" y="737" font-size="15" fill="#A5B4CE" text-anchor="middle">Research Hub</text>
-<text x="402" y="675" font-size="20" font-weight="700" fill="#A5B4CE" text-anchor="middle">2</text>
-<text x="402" y="697" font-size="15" fill="#E8EEF8" text-anchor="middle">legal</text>
-<text x="402" y="717" font-size="15" fill="#E8EEF8" text-anchor="middle">entities</text>
-<text x="402" y="737" font-size="15" fill="#A5B4CE" text-anchor="middle">USA</text>
-<text x="402" y="757" font-size="15" fill="#A5B4CE" text-anchor="middle">Kazakhstan</text>
-<rect x="32.0" y="215" width="308.0" height="70" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="6 5"/>
-<text x="38" y="239" font-size="20" font-weight="700" fill="#94A3B8">3</text>
-<text x="58.0592" y="239" font-size="15" fill="#A5B4CE">planned</text>
-<rect x="48.0" y="251.0" width="60" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
-<rect x="156.0" y="251.0" width="60" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
-<rect x="264.0" y="251.0" width="60" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
-<rect x="24" y="285" width="432" height="266" fill="#121E34" stroke="#A5B4CE" stroke-width="1.2"/>
-<line x1="24" y1="421" x2="456" y2="421" stroke="#2A3B5E" stroke-width="1.2"/>
-<line x1="24" y1="493" x2="456" y2="493" stroke="#2A3B5E" stroke-width="1.2"/>
-<text x="38" y="311" font-size="20" font-weight="700" fill="#38BDF8">12</text>
-<text x="72.1184" y="311" font-size="15" fill="#A5B4CE">in development</text>
-<rect x="48.0" y="323.0" width="60" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="156.0" y="323.0" width="60" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="264.0" y="323.0" width="60" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="372.0" y="323.0" width="60" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="48.0" y="355.0" width="60" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="156.0" y="355.0" width="60" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="264.0" y="355.0" width="60" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="372.0" y="355.0" width="60" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="48.0" y="387.0" width="60" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="156.0" y="387.0" width="60" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="264.0" y="387.0" width="60" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="372.0" y="387.0" width="60" height="20" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<text x="38" y="447" font-size="20" font-weight="700" fill="#FBBF24">4</text>
-<text x="58.0592" y="447" font-size="15" fill="#A5B4CE">live</text>
-<rect x="48.0" y="459.0" width="60" height="20" rx="3" fill="#FBBF24"/>
-<rect x="156.0" y="459.0" width="60" height="20" rx="3" fill="#FBBF24"/>
-<rect x="264.0" y="459.0" width="60" height="20" rx="3" fill="#FBBF24"/>
-<rect x="372.0" y="459.0" width="60" height="20" rx="3" fill="#FBBF24"/>
-<path d="M60.0 551V525.0a18 18 0 0 1 36 0V551z" fill="#0B1220" stroke="#34D399" stroke-width="1.8"/>
-<path d="M168.0 551V525.0a18 18 0 0 1 36 0V551z" fill="#0B1220" stroke="#34D399" stroke-width="1.8"/>
-<path d="M276.0 551V525.0a18 18 0 0 1 36 0V551z" fill="#0B1220" stroke="#34D399" stroke-width="1.8"/>
-<path d="M384.0 551V525.0a18 18 0 0 1 36 0V551z" fill="#0B1220" stroke="#34D399" stroke-width="1.8"/>
-<line x1="16" y1="551" x2="464" y2="551" stroke="#A5B4CE" stroke-width="1.8"/>
-<text x="78" y="573" font-size="15" fill="#34D399" text-anchor="middle">Partner</text>
-<text x="186" y="573" font-size="15" fill="#34D399" text-anchor="middle">Support</text>
-<text x="294" y="573" font-size="15" fill="#34D399" text-anchor="middle">Study</text>
-<text x="402" y="573" font-size="15" fill="#34D399" text-anchor="middle">Read</text>
-<text x="28" y="787" font-size="15" font-weight="700" fill="#A5B4CE" letter-spacing="1.2">WHAT IT RESTS ON</text>
-<rect x="24.0" y="827.0" width="432.0" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#FBBF24" stroke-width="1.6"/>
-<rect x="40.0" y="839.0" width="14" height="14" rx="2" fill="#FBBF24"/>
-<text x="64" y="851.5" font-size="15" font-weight="700" fill="#FBBF24">4 live · 12 in development</text>
-<rect x="24.0" y="875.0" width="432.0" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#38BDF8" stroke-width="1.6"/>
-<rect x="39.0" y="889.0" width="16" height="10" rx="2" fill="#38BDF8"/>
-<text x="64" y="899.5" font-size="15" font-weight="700" fill="#38BDF8">5 public studies</text>
-<rect x="24.0" y="923.0" width="432.0" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#818CF8" stroke-width="1.6"/>
-<path d="M39.0 949.0L47.0 935.0L55.0 949.0z" fill="#818CF8"/>
-<text x="64" y="947.5" font-size="15" font-weight="700" fill="#818CF8">7 patent applications · not granted</text>
-<rect x="24.0" y="971.0" width="432.0" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#34D399" stroke-width="1.6"/>
-<path d="M41.0 998.0V989.0a6 6 0 0 1 12 0V998.0" fill="none" stroke="#34D399" stroke-width="1.8"/>
-<text x="64" y="995.5" font-size="15" font-weight="700" fill="#34D399">4 ways to join</text>
-<text x="24" y="1037" font-size="15" fill="#FBBF24">As of 2026-Q2 (components) · 2026-12-21 (repos)</text>
+<rect x="1" y="1" width="468" height="914" rx="22" fill="url(#bgg)" stroke="#2A3B5E" stroke-width="1.5"/>
+<text x="450" y="40" font-size="16" font-weight="700" fill="#E8EEF8" text-anchor="end" letter-spacing="2">ASRP</text>
+<text x="20" y="46" font-size="16" font-weight="700" fill="#A5B4CE" letter-spacing="1">ADVANCED SCIENTIFIC</text>
+<text x="20" y="67" font-size="16" font-weight="700" fill="#A5B4CE" letter-spacing="1">RESEARCH PROJECTS · ASRP</text>
+<text x="20" y="111" font-size="30" font-weight="700" fill="#FFFFFF">ASRP Ecosystem</text>
+<text x="20" y="141" font-size="17" fill="#A5B4CE">The way into ASRP: what is built, what it rests on,</text>
+<text x="20" y="164" font-size="17" fill="#A5B4CE">and how to join.</text>
+<text x="20" y="202" font-size="16" font-weight="700" fill="#A5B4CE" letter-spacing="1.2">HOW FAR IT IS BUILT</text>
+<rect x="12" y="624" width="446" height="218" rx="12" fill="url(#earth)"/>
+<rect x="14" y="624" width="442" height="10" rx="2" fill="#18284A" stroke="#A5B4CE" stroke-width="1.2"/>
+<path d="M48.5 634V674L51.5 684L54.5 674V634z" fill="#E8EEF8"/>
+<path d="M58.5 634V674L61.5 684L64.5 674V634z" fill="#E8EEF8"/>
+<path d="M68.5 634V674L71.5 684L74.5 674V634z" fill="#E8EEF8"/>
+<path d="M78.5 634V674L81.5 684L84.5 674V634z" fill="#E8EEF8"/>
+<path d="M88.5 634V674L91.5 684L94.5 674V634z" fill="#E8EEF8"/>
+<path d="M155.0 634V674L158.0 684L161.0 674V634z" fill="#A5B4CE"/>
+<path d="M165.0 634V674L168.0 684L171.0 674V634z" fill="#A5B4CE"/>
+<path d="M175.0 634V674L178.0 684L181.0 674V634z" fill="#A5B4CE"/>
+<path d="M185.0 634V674L188.0 684L191.0 674V634z" fill="#A5B4CE"/>
+<path d="M195.0 634V674L198.0 684L201.0 674V634z" fill="#A5B4CE"/>
+<path d="M205.0 634V674L208.0 684L211.0 674V634z" fill="#A5B4CE"/>
+<path d="M215.0 634V674L218.0 684L221.0 674V634z" fill="#A5B4CE"/>
+<path d="M259.0 634V674L261.0 682L263.0 674V634z" fill="#E8EEF8"/>
+<path d="M267.0 634V674L269.0 682L271.0 674V634z" fill="#E8EEF8"/>
+<path d="M275.0 634V674L277.0 682L279.0 674V634z" fill="#E8EEF8"/>
+<path d="M283.0 634V674L285.0 682L287.0 674V634z" fill="#E8EEF8"/>
+<path d="M291.0 634V674L293.0 682L295.0 674V634z" fill="#E8EEF8"/>
+<path d="M299.0 634V674L301.0 682L303.0 674V634z" fill="#E8EEF8"/>
+<path d="M307.0 634V674L309.0 682L311.0 674V634z" fill="#E8EEF8"/>
+<path d="M315.0 634V674L317.0 682L319.0 674V634z" fill="#E8EEF8"/>
+<path d="M323.0 634V674L325.0 682L327.0 674V634z" fill="#E8EEF8"/>
+<path d="M331.0 634V674L333.0 682L335.0 674V634z" fill="#E8EEF8"/>
+<path d="M339.0 634V674L341.0 682L343.0 674V634z" fill="#E8EEF8"/>
+<path d="M397.0 634V674L403.0 690L409.0 674V634z" fill="#0B1220" stroke="#A5B4CE" stroke-width="1.6"/>
+<path d="M415.0 634V674L421.0 690L427.0 674V634z" fill="#0B1220" stroke="#A5B4CE" stroke-width="1.6"/>
+<text x="71.5" y="714" font-size="20" font-weight="700" fill="#E8EEF8" text-anchor="middle">5</text>
+<text x="71.5" y="736" font-size="16" fill="#E8EEF8" text-anchor="middle">public studies</text>
+<text x="71.5" y="756" font-size="16" fill="#A5B4CE" text-anchor="middle">GitHub</text>
+<text x="188" y="714" font-size="20" font-weight="700" fill="#E8EEF8" text-anchor="middle">7</text>
+<text x="188" y="736" font-size="16" fill="#E8EEF8" text-anchor="middle">patent</text>
+<text x="188" y="756" font-size="16" fill="#E8EEF8" text-anchor="middle">applications</text>
+<text x="188" y="776" font-size="16" fill="#A5B4CE" text-anchor="middle">6 families</text>
+<text x="188" y="796" font-size="16" fill="#A5B4CE" text-anchor="middle">not granted</text>
+<text x="301" y="714" font-size="20" font-weight="700" fill="#E8EEF8" text-anchor="middle">11</text>
+<text x="301" y="736" font-size="16" fill="#E8EEF8" text-anchor="middle">publications</text>
+<text x="301" y="756" font-size="16" fill="#E8EEF8" text-anchor="middle">and reports</text>
+<text x="301" y="776" font-size="16" fill="#A5B4CE" text-anchor="middle">Research Hub</text>
+<text x="412" y="714" font-size="20" font-weight="700" fill="#E8EEF8" text-anchor="middle">2</text>
+<text x="412" y="736" font-size="16" fill="#E8EEF8" text-anchor="middle">legal</text>
+<text x="412" y="756" font-size="16" fill="#E8EEF8" text-anchor="middle">entities</text>
+<text x="412" y="776" font-size="16" fill="#A5B4CE" text-anchor="middle">USA</text>
+<text x="412" y="796" font-size="16" fill="#A5B4CE" text-anchor="middle">Kazakhstan</text>
+<path d="M58 221l3.14286 7.85714l7.85714 3.14286l-7.85714 3.14286l-3.14286 7.85714l-3.14286 -7.85714l-7.85714 -3.14286l7.85714 -3.14286z" fill="#E8EEF8"/>
+<text x="80" y="238" font-size="20" font-weight="700" fill="#E8EEF8">1</text>
+<text x="100" y="238" font-size="16" fill="#A5B4CE">long-term vision</text>
+<rect x="36" y="252" width="398" height="70" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 5" stroke-linecap="round"/>
+<rect x="20" y="322" width="430" height="268" fill="#121E34" stroke="#A5B4CE" stroke-width="1.2"/>
+<text x="50" y="276" font-size="20" font-weight="700" fill="#94A3B8">10</text>
+<text x="84" y="276" font-size="16" fill="#A5B4CE">planned</text>
+<rect x="46" y="286" width="27" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="85" y="286" width="27" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="124" y="286" width="27" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="163" y="286" width="27" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="202" y="286" width="27" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="241" y="286" width="27" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="280" y="286" width="27" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="319" y="286" width="27" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="358" y="286" width="27" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="397" y="286" width="27" height="22" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<line x1="20" y1="392" x2="450" y2="392" stroke="#2A3B5E" stroke-width="1.2"/>
+<text x="34" y="346" font-size="20" font-weight="700" fill="#818CF8">6</text>
+<text x="54" y="346" font-size="16" fill="#A5B4CE">in development</text>
+<rect x="32.5" y="356" width="57" height="22" rx="3" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="9 5"/>
+<rect x="102" y="356" width="57" height="22" rx="3" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="9 5"/>
+<rect x="171.5" y="356" width="57" height="22" rx="3" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="9 5"/>
+<rect x="241.5" y="356" width="57" height="22" rx="3" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="9 5"/>
+<rect x="311" y="356" width="57" height="22" rx="3" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="9 5"/>
+<rect x="380.5" y="356" width="57" height="22" rx="3" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="9 5"/>
+<line x1="20" y1="462" x2="450" y2="462" stroke="#2A3B5E" stroke-width="1.2"/>
+<text x="34" y="416" font-size="20" font-weight="700" fill="#38BDF8">4</text>
+<text x="54" y="416" font-size="16" fill="#A5B4CE">built</text>
+<rect x="46" y="426" width="64" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.6"/><rect x="50" y="430" width="56" height="14" rx="1.5" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+<rect x="151" y="426" width="64" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.6"/><rect x="155" y="430" width="56" height="14" rx="1.5" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+<rect x="255" y="426" width="64" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.6"/><rect x="259" y="430" width="56" height="14" rx="1.5" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+<rect x="360" y="426" width="64" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.6"/><rect x="364" y="430" width="56" height="14" rx="1.5" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+<line x1="20" y1="532" x2="450" y2="532" stroke="#2A3B5E" stroke-width="1.2"/>
+<text x="34" y="486" font-size="20" font-weight="700" fill="#34D399">9</text>
+<text x="54" y="486" font-size="16" fill="#A5B4CE">running</text>
+<rect x="32" y="496" width="34" height="22" rx="3" fill="#34D399"/>
+<rect x="78.5" y="496" width="34" height="22" rx="3" fill="#34D399"/>
+<rect x="125" y="496" width="34" height="22" rx="3" fill="#34D399"/>
+<rect x="171.5" y="496" width="34" height="22" rx="3" fill="#34D399"/>
+<rect x="218" y="496" width="34" height="22" rx="3" fill="#34D399"/>
+<rect x="264.5" y="496" width="34" height="22" rx="3" fill="#34D399"/>
+<rect x="311" y="496" width="34" height="22" rx="3" fill="#34D399"/>
+<rect x="357.5" y="496" width="34" height="22" rx="3" fill="#34D399"/>
+<rect x="404" y="496" width="34" height="22" rx="3" fill="#34D399"/>
+<path d="M53.5 590V564.0a18 18 0 0 1 36 0V590z" fill="#0B1220" stroke="#E8EEF8" stroke-width="1.8"/>
+<path d="M170.0 590V564.0a18 18 0 0 1 36 0V590z" fill="#0B1220" stroke="#E8EEF8" stroke-width="1.8"/>
+<path d="M283.0 590V564.0a18 18 0 0 1 36 0V590z" fill="#0B1220" stroke="#E8EEF8" stroke-width="1.8"/>
+<path d="M394.0 590V564.0a18 18 0 0 1 36 0V590z" fill="#0B1220" stroke="#E8EEF8" stroke-width="1.8"/>
+<line x1="12" y1="590" x2="458" y2="590" stroke="#A5B4CE" stroke-width="1.8"/>
+<text x="71.5" y="612" font-size="16" fill="#E8EEF8" text-anchor="middle">Partner</text>
+<text x="188" y="612" font-size="16" fill="#E8EEF8" text-anchor="middle">Support</text>
+<text x="301" y="612" font-size="16" fill="#E8EEF8" text-anchor="middle">Study</text>
+<text x="412" y="612" font-size="16" fill="#E8EEF8" text-anchor="middle">Read</text>
+<text x="24" y="826" font-size="16" font-weight="700" fill="#A5B4CE" letter-spacing="1.2">WHAT IT RESTS ON</text>
+<text x="20" y="872" font-size="16" fill="#A5B4CE">Stages as of 29 December 2026. Research counts</text>
+<text x="20" y="893" font-size="16" fill="#A5B4CE">checked on 21 December 2026.</text>
 </svg>

@@ -589,8 +589,8 @@
    "ru": "Контур 3. Баннеры и партнёры",
    "name_en": "Banners and partners",
    "name_ru": "Баннеры и партнёры",
-   "sub_en": "Content brings a reader to a product, and a share of the sale pays for new content.",
-   "sub_ru": "Материал приводит читателя к товару, а доля с продажи оплачивает новые материалы.",
+   "sub_en": "Content brings a reader to a product, and a share of the sale is meant to pay for new content.",
+   "sub_ru": "Материал приводит читателя к товару, а доля с продажи, по замыслу, оплатит новые материалы.",
    "steps": [
     {
      "id": "content",
@@ -1053,8 +1053,8 @@
    "ru": "Контур 5. От исследования UAP к инженерам",
    "name_en": "From the UAP study to engineers",
    "name_ru": "От исследования UAP к инженерам",
-   "sub_en": "An open study trains engineers, and engineers bring contracts that pay for research.",
-   "sub_ru": "Открытое исследование готовит инженеров, а инженеры приносят контракты, которые оплачивают исследования.",
+   "sub_en": "An open study is meant to train engineers, and engineers to bring contracts that pay for research.",
+   "sub_ru": "По замыслу, открытое исследование готовит инженеров, а инженеры приносят контракты, которые оплатят исследования.",
    "steps": [
     {
      "id": "study",
@@ -1443,8 +1443,8 @@
    "ru": "Контур 7. Шоколад и товары для сна",
    "name_en": "Chocolate and goods for sleep",
    "name_ru": "Шоколад и товары для сна",
-   "sub_en": "Science content about sleep leads to partners’ goods and to the shop.",
-   "sub_ru": "Материалы о науке сна ведут к товарам партнёров и в магазин.",
+   "sub_en": "Science content about sleep is meant to lead to partners’ goods and to the shop.",
+   "sub_ru": "Материалы о науке сна, по замыслу, приведут к товарам партнёров и в магазин.",
    "steps": [
     {
      "id": "content",

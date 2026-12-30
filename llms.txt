@@ -7,32 +7,34 @@ ASRP builds a school that trains attention, insight, lucid dreaming and creative
 Stage words: running = works now; built = done in code, switched on by the owner's decision; in development = being made; planned = decided, not started; long-term vision = a direction without a date.
 
 ## What ASRP sells
-- School courses: 14 courses, USD 1,480 to 9,990 (published price). Stage: running.
+- School courses: 14 courses, USD 1,480 to 9,990 (published price); 4 have a finished programme, 10 are still being written. Stage: running.
 - DAAT crystal: USD 3,500, a numbered object of art (published price); campaign planned for 12 January 2027. Stage: in development.
 - Works on ASRP.art: set for each work; 80% to the author or seller, 20% to the platform. Stage: built.
 - Paid reading: premium articles and journal documents; price not listed here. Stage: built.
-- Chocolate, Inspira-X, Tarot cards: prices to be set; launches planned during 2027. Stage: in development.
+- Inspira-X breathing trainer: price to be set; launch planned for 13 April 2027. Stage: in development.
+- Tarot study cards: price to be set; launch planned for June 2027. Stage: in development.
+- “Channel 19” chocolate: price to be set; no launch date. Stage: in development.
 - Forecasts of GFS: not on sale; no accuracy is claimed. Stage: in development.
 
 ## Stage of each part
-- running: one account (ASRP ID), Arcanum12th school, school bot with a dream diary, ASRP.media, journal ASRP.science, support for authors, open UAP study, agents hierarchy, knowledge layer
+- running: one account (ASRP ID), Arcanum12th school (4 of 14 programmes finished), school bot with a dream diary, ASRP.media, journal ASRP.science, support for authors, open UAP study, agents hierarchy, knowledge layer
 - built: shared payment with the 80/20 split, ASRP.art, paid reading, Kapusta as an internal balance (no token)
 - in development: shop and goods, DAAT crystal, Inspira-X breathing trainer, Global Forecasting System (GFS), course on UAP reverse engineering, AION control system
 - planned: Global Mental System (GMS) as a network, ASRP.exchange, certified operator, ASRP.drift, ASRP.dance, ASRP.fashion, Body Food System, crowdfunding, grants (applications filed, none received), the platform's share returning to research
 - long-term vision: open economy of states of consciousness
 
 ## Eight contours (the founder's model; none is fully closed yet)
-- 1. The DAAT crystal: the buyer of a crystal studies and is meant to check the next ones. Stage: crystal: in development; operator's role: planned.
-- 2. From the journal to a product and back: a study becomes an article, a news story, a course and a product. Stage: journal: running; courses: running; retelling in the media: planned.
-- 3. Banners and partners: an article brings a buyer, and the media earns a share. Stage: banners: running; the media's share: in development.
-- 4. From dreams to forecasts: dreams go through GMS to GFS and become forecasts. Stage: dream diary: running; GFS: in development; sale of forecasts: planned.
-- 5. From the UAP study to engineers: an open study trains engineers who can take contracts. Stage: study: running; course: in development; contracts: planned.
-- 6. The economy of states of mind: a market for dreams, insights and art pays for science. Stage: ASRP.exchange: planned; the contour as a whole: long-term vision.
-- 7. Chocolate and goods for sleep: readers of dream stories buy goods for the night. Stage: stories: running; chocolate and shop: in development.
-- 8. Grants and funds: open research earns trust, and trust can bring a grant. Stage: applications to funds: in development; a grant (none received yet): planned.
+- 1. The DAAT crystal: the buyer of a crystal is meant to study and then check the next ones. Stage: crystal: in development; operator's role: planned.
+- 2. From the journal to a product and back: a study becomes an article and a course; a news story and a product are meant to follow. Stage: journal: running; courses on sale: running; retelling in the media: planned.
+- 3. Banners and partners: a banner in an article leads to a product; the media is meant to earn a share of the sale. Stage: banners: running; the media's share: in development.
+- 4. From dreams to forecasts: dreams are meant to go through GMS to GFS and help make forecasts; today only the dream diary runs. Stage: dream diary: running; GMS: planned; GFS: in development; sale of forecasts: planned.
+- 5. From the UAP study to engineers: an open study is meant to train engineers who could take contracts; today only the study runs. Stage: study: running; course: in development; contracts: planned.
+- 6. The economy of states of mind: a market for dreams, insights and art is meant to pay for science; it does not exist yet. Stage: ASRP.exchange: planned; the contour as a whole: long-term vision.
+- 7. Chocolate and goods for sleep: readers of dream stories are meant to buy goods for the night; today only the stories run. Stage: stories: running; chocolate and shop: in development.
+- 8. Grants and funds: open research earns trust, and trust can bring a grant. Stage: work with funds (applications filed, none granted): in development; a grant: planned.
 
 ## Read first
-- [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.md): the whole of ASRP on one page (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.ru.md))
+- [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.md): the main page, a short hub: what ASRP sells, stages, contours, contacts and a link to every page (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/README.ru.md))
 - [ASRP in five minutes](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/ASRP_IN_FIVE_MINUTES.md): the idea in plain words
 - [At a glance and proof points](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/AT_A_GLANCE.md): what exists, the evidence for each statement, what is not claimed
 - [The money wheel](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/main/docs/MONEY_WHEEL.md): how all projects earn through one circle, with the stage of each link

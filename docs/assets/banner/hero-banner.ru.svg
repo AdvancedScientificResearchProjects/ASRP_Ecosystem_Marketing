@@ -1,112 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="580" viewBox="0 0 1200 580" role="img" aria-labelledby="t d" font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" lang="ru">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="636" viewBox="0 0 1200 636" role="img" aria-labelledby="t d" font-family="'DejaVu Sans', 'Liberation Sans', Arial, Helvetica, 'Segoe UI', sans-serif" lang="ru">
 <title id="t">Экосистема ASRP: что построено, на чём стоит и как подключиться</title>
-<desc id="d">Шапка «Экосистема ASRP» нарисована как здание в разрезе. Над линией улицы то, что построено: 4 работающих компонента (горящие золотые окна), 12 в разработке (голубые контуры) и 3 в планах (пунктирный верхний этаж), по данным проекта в docs/ECOSYSTEM.ru.md, «Статус компонентов», 2026-Q2. Сваи, уходящие в грунт, показывают, на чём это стоит: 5 открытых исследований и 11 публикаций и отчётов (реестр ASRP Research Hub, проверено 2026-12-21), 7 патентных заявок в 6 семействах, ни одна не выдана (6 национальных заявок в Казахстане и PCT/KZ2026/000010, считается отозванной), и 2 юрлица (ASRP LLC, Флорида, США; ТОО ПНИР, Казахстан; британское юрлицо, ликвидированное в 2019 году, не считается). Четыре двери на уровне улицы — 4 способа подключиться: партнёрство, поддержка, учёба, чтение.</desc>
+<desc id="d">Шапка «Экосистема ASRP» нарисована как здание в разрезе. Над линией улицы — насколько построена каждая часть, этаж на стадию и окно на часть: 9 работают (зелёные окна), 4 построены (двойные голубые рамки), 6 в разработке (фиолетовый штрих), 10 в планах (серые точки) и 1 долгосрочное видение (звезда над крышей); подсчёт по таблице стадий главной страницы на 29 декабря 2026. Сваи, уходящие в грунт, показывают, на чём это стоит: 5 открытых исследований и 11 публикаций и отчётов (реестр ASRP Research Hub, проверено 2026-12-21), 7 патентных заявок в 6 семействах, ни одна не выдана (6 национальных заявок в Казахстане и PCT/KZ2026/000010, считается отозванной), и 2 юрлица (ASRP LLC, Флорида, США; ТОО ПНИР, Казахстан; британское юрлицо, ликвидированное в 2019 году, не считается). Четыре двери на уровне улицы — 4 способа подключиться: партнёрство, поддержка, учёба, чтение.</desc>
 <defs><linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#0F1A2E"/></linearGradient><pattern id="earth" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#121E34"/><line x1="0" y1="0" x2="0" y2="10" stroke="#2A3B5E" stroke-width="2"/></pattern></defs>
-<rect x="1" y="1" width="1198" height="578" rx="22" fill="url(#bgg)" stroke="#2A3B5E" stroke-width="1.5"/>
-<text x="1168" y="52" font-size="18" font-weight="700" fill="#38BDF8" text-anchor="end" letter-spacing="2">ASRP</text>
-<rect x="32" y="334" width="656" height="222" rx="12" fill="url(#earth)"/>
-<line x1="40" y1="300" x2="40" y2="334" stroke="#A5B4CE" stroke-width="1.2"/><line x1="536" y1="300" x2="536" y2="334" stroke="#A5B4CE" stroke-width="1.2"/>
-<rect x="32" y="334" width="512" height="10" rx="2" fill="#18284A" stroke="#A5B4CE" stroke-width="1.2"/>
-<path d="M79.0 344V396L82.0 406L85.0 396V344z" fill="#38BDF8"/>
-<path d="M89.0 344V396L92.0 406L95.0 396V344z" fill="#38BDF8"/>
-<path d="M99.0 344V396L102.0 406L105.0 396V344z" fill="#38BDF8"/>
-<path d="M109.0 344V396L112.0 406L115.0 396V344z" fill="#38BDF8"/>
-<path d="M119.0 344V396L122.0 406L125.0 396V344z" fill="#38BDF8"/>
-<path d="M187.0 344V396L190.0 406L193.0 396V344z" fill="#818CF8"/>
-<path d="M199.0 344V396L202.0 406L205.0 396V344z" fill="#818CF8"/>
-<path d="M211.0 344V396L214.0 406L217.0 396V344z" fill="#818CF8"/>
-<path d="M223.0 344V396L226.0 406L229.0 396V344z" fill="#818CF8"/>
-<path d="M235.0 344V396L238.0 406L241.0 396V344z" fill="#818CF8"/>
-<path d="M247.0 344V396L250.0 406L253.0 396V344z" fill="#818CF8"/>
-<path d="M259.0 344V396L262.0 406L265.0 396V344z" fill="#818CF8"/>
-<path d="M298.0 344V396L300.0 404L302.0 396V344z" fill="#E8EEF8"/>
-<path d="M308.0 344V396L310.0 404L312.0 396V344z" fill="#E8EEF8"/>
-<path d="M318.0 344V396L320.0 404L322.0 396V344z" fill="#E8EEF8"/>
-<path d="M328.0 344V396L330.0 404L332.0 396V344z" fill="#E8EEF8"/>
-<path d="M338.0 344V396L340.0 404L342.0 396V344z" fill="#E8EEF8"/>
-<path d="M348.0 344V396L350.0 404L352.0 396V344z" fill="#E8EEF8"/>
-<path d="M358.0 344V396L360.0 404L362.0 396V344z" fill="#E8EEF8"/>
-<path d="M368.0 344V396L370.0 404L372.0 396V344z" fill="#E8EEF8"/>
-<path d="M378.0 344V396L380.0 404L382.0 396V344z" fill="#E8EEF8"/>
-<path d="M388.0 344V396L390.0 404L392.0 396V344z" fill="#E8EEF8"/>
-<path d="M398.0 344V396L400.0 404L402.0 396V344z" fill="#E8EEF8"/>
-<path d="M458.0 344V396L464.0 412L470.0 396V344z" fill="#0B1220" stroke="#A5B4CE" stroke-width="1.6"/>
-<path d="M478.0 344V396L484.0 412L490.0 396V344z" fill="#0B1220" stroke="#A5B4CE" stroke-width="1.6"/>
-<text x="102" y="436" font-size="22" font-weight="700" fill="#38BDF8" text-anchor="middle">5</text>
-<text x="102" y="458" font-size="15" fill="#E8EEF8" text-anchor="middle">открытых</text>
-<text x="102" y="478" font-size="15" fill="#E8EEF8" text-anchor="middle">исследований</text>
-<text x="102" y="498" font-size="15" fill="#A5B4CE" text-anchor="middle">GitHub</text>
-<text x="226" y="436" font-size="22" font-weight="700" fill="#818CF8" text-anchor="middle">7</text>
-<text x="226" y="458" font-size="15" fill="#E8EEF8" text-anchor="middle">патентных</text>
-<text x="226" y="478" font-size="15" fill="#E8EEF8" text-anchor="middle">заявок</text>
-<text x="226" y="498" font-size="15" fill="#A5B4CE" text-anchor="middle">6 семейств</text>
-<text x="226" y="518" font-size="15" fill="#A5B4CE" text-anchor="middle">не выданы</text>
-<text x="350" y="436" font-size="22" font-weight="700" fill="#E8EEF8" text-anchor="middle">11</text>
-<text x="350" y="458" font-size="15" fill="#E8EEF8" text-anchor="middle">публикаций</text>
-<text x="350" y="478" font-size="15" fill="#E8EEF8" text-anchor="middle">и отчётов</text>
-<text x="350" y="498" font-size="15" fill="#A5B4CE" text-anchor="middle">Research Hub</text>
-<text x="474" y="436" font-size="22" font-weight="700" fill="#A5B4CE" text-anchor="middle">2</text>
-<text x="474" y="458" font-size="15" fill="#E8EEF8" text-anchor="middle">юрлица</text>
-<text x="474" y="478" font-size="15" fill="#A5B4CE" text-anchor="middle">США</text>
-<text x="474" y="498" font-size="15" fill="#A5B4CE" text-anchor="middle">Казахстан</text>
-<text x="552" y="374" font-size="15" font-weight="700" fill="#A5B4CE" letter-spacing="1.5">НА ЧЁМ</text>
-<text x="552" y="395" font-size="15" font-weight="700" fill="#A5B4CE" letter-spacing="1.5">СТОИТ</text>
-<rect x="104" y="68" width="368" height="48" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="6 5"/>
-<rect x="137.5" y="80.0" width="56" height="24" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
-<rect x="260.0" y="80.0" width="56" height="24" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
-<rect x="382.5" y="80.0" width="56" height="24" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4"/>
-<rect x="40" y="116" width="496" height="184" fill="#121E34" stroke="#A5B4CE" stroke-width="1.2"/>
-<line x1="40" y1="196" x2="536" y2="196" stroke="#2A3B5E" stroke-width="1.2"/>
-<line x1="40" y1="240" x2="536" y2="240" stroke="#2A3B5E" stroke-width="1.2"/>
-<rect x="68.5" y="130.0" width="52" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="146.0" y="130.0" width="52" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="223.5" y="130.0" width="52" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="300.5" y="130.0" width="52" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="378.0" y="130.0" width="52" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="455.5" y="130.0" width="52" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="68.5" y="164.0" width="52" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="146.0" y="164.0" width="52" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="223.5" y="164.0" width="52" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="300.5" y="164.0" width="52" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="378.0" y="164.0" width="52" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="455.5" y="164.0" width="52" height="22" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.8"/>
-<rect x="70.0" y="207.0" width="64" height="22" rx="3" fill="#FBBF24"/>
-<rect x="194.0" y="207.0" width="64" height="22" rx="3" fill="#FBBF24"/>
-<rect x="318.0" y="207.0" width="64" height="22" rx="3" fill="#FBBF24"/>
-<rect x="442.0" y="207.0" width="64" height="22" rx="3" fill="#FBBF24"/>
-<path d="M82.0 300V272.0a20 20 0 0 1 40 0V300z" fill="#0B1220" stroke="#34D399" stroke-width="1.8"/>
-<path d="M206.0 300V272.0a20 20 0 0 1 40 0V300z" fill="#0B1220" stroke="#34D399" stroke-width="1.8"/>
-<path d="M330.0 300V272.0a20 20 0 0 1 40 0V300z" fill="#0B1220" stroke="#34D399" stroke-width="1.8"/>
-<path d="M454.0 300V272.0a20 20 0 0 1 40 0V300z" fill="#0B1220" stroke="#34D399" stroke-width="1.8"/>
-<line x1="32" y1="300" x2="688" y2="300" stroke="#A5B4CE" stroke-width="1.8"/>
-<text x="102" y="322" font-size="15" font-weight="700" fill="#34D399" text-anchor="middle">Партнёрство</text>
-<text x="226" y="322" font-size="15" font-weight="700" fill="#34D399" text-anchor="middle">Поддержать</text>
-<text x="350" y="322" font-size="15" font-weight="700" fill="#34D399" text-anchor="middle">Учиться</text>
-<text x="474" y="322" font-size="15" font-weight="700" fill="#34D399" text-anchor="middle">Читать</text>
-<text x="40" y="52" font-size="15" font-weight="700" fill="#A5B4CE" letter-spacing="1.5">ЧТО ПОСТРОЕНО</text>
-<text x="552" y="90" font-size="20" font-weight="700" fill="#94A3B8">3</text>
-<text x="552" y="110" font-size="15" fill="#A5B4CE">в планах</text>
-<text x="552" y="154" font-size="20" font-weight="700" fill="#38BDF8">12</text>
-<text x="552" y="174" font-size="15" fill="#A5B4CE">в разработке</text>
-<text x="552" y="216" font-size="20" font-weight="700" fill="#FBBF24">4</text>
-<text x="552" y="236" font-size="15" fill="#A5B4CE">работают</text>
-<text x="728" y="87.5" font-size="15" font-weight="700" fill="#818CF8" letter-spacing="1.5">ADVANCED SCIENTIFIC</text>
-<text x="728" y="109.5" font-size="15" font-weight="700" fill="#818CF8" letter-spacing="1.5">RESEARCH PROJECTS · ASRP</text>
-<text x="728" y="161" font-size="43" font-weight="700" fill="#FFFFFF">Экосистема ASRP</text>
-<text x="728" y="198" font-size="19" fill="#A5B4CE">Вход в ASRP: что построено, на чём стоит</text>
-<text x="728" y="225" font-size="19" fill="#A5B4CE">и как подключиться.</text>
-<rect x="728.0" y="247.0" width="330.5" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#FBBF24" stroke-width="1.6"/>
-<rect x="744.0" y="259.0" width="14" height="14" rx="2" fill="#FBBF24"/>
-<text x="768" y="272" font-size="16" font-weight="700" fill="#FBBF24">4 работают · 12 в разработке</text>
-<rect x="728.0" y="295.0" width="301.0" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#38BDF8" stroke-width="1.6"/>
-<rect x="743.0" y="309.0" width="16" height="10" rx="2" fill="#38BDF8"/>
-<text x="768" y="320" font-size="16" font-weight="700" fill="#38BDF8">5 открытых исследований</text>
-<rect x="728.0" y="343.0" width="373.5" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#818CF8" stroke-width="1.6"/>
-<path d="M743.0 369.0L751.0 355.0L759.0 369.0z" fill="#818CF8"/>
-<text x="768" y="368" font-size="16" font-weight="700" fill="#818CF8">7 патентных заявок · не выданы</text>
-<rect x="728.0" y="391.0" width="287.0" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#34D399" stroke-width="1.6"/>
-<path d="M745.0 418.0V409.0a6 6 0 0 1 12 0V418.0" fill="none" stroke="#34D399" stroke-width="1.8"/>
-<text x="768" y="416" font-size="16" font-weight="700" fill="#34D399">4 способа подключиться</text>
-<text x="728" y="464" font-size="15" fill="#FBBF24">По состоянию на 2026-Q2 (компоненты) · 2026-12-21</text>
-<text x="728" y="485" font-size="15" fill="#FBBF24">(репозитории)</text>
+<rect x="1" y="1" width="1198" height="634" rx="22" fill="url(#bgg)" stroke="#2A3B5E" stroke-width="1.5"/>
+<text x="1168" y="52" font-size="18" font-weight="700" fill="#E8EEF8" text-anchor="end" letter-spacing="2">ASRP</text>
+<rect x="32" y="408" width="656" height="204" rx="12" fill="url(#earth)"/>
+<line x1="40" y1="374" x2="40" y2="408" stroke="#A5B4CE" stroke-width="1.2"/><line x1="536" y1="374" x2="536" y2="408" stroke="#A5B4CE" stroke-width="1.2"/>
+<rect x="32" y="408" width="512" height="10" rx="2" fill="#18284A" stroke="#A5B4CE" stroke-width="1.2"/>
+<path d="M79.0 418V470L82.0 480L85.0 470V418z" fill="#E8EEF8"/>
+<path d="M89.0 418V470L92.0 480L95.0 470V418z" fill="#E8EEF8"/>
+<path d="M99.0 418V470L102.0 480L105.0 470V418z" fill="#E8EEF8"/>
+<path d="M109.0 418V470L112.0 480L115.0 470V418z" fill="#E8EEF8"/>
+<path d="M119.0 418V470L122.0 480L125.0 470V418z" fill="#E8EEF8"/>
+<path d="M187.0 418V470L190.0 480L193.0 470V418z" fill="#A5B4CE"/>
+<path d="M199.0 418V470L202.0 480L205.0 470V418z" fill="#A5B4CE"/>
+<path d="M211.0 418V470L214.0 480L217.0 470V418z" fill="#A5B4CE"/>
+<path d="M223.0 418V470L226.0 480L229.0 470V418z" fill="#A5B4CE"/>
+<path d="M235.0 418V470L238.0 480L241.0 470V418z" fill="#A5B4CE"/>
+<path d="M247.0 418V470L250.0 480L253.0 470V418z" fill="#A5B4CE"/>
+<path d="M259.0 418V470L262.0 480L265.0 470V418z" fill="#A5B4CE"/>
+<path d="M298.0 418V470L300.0 478L302.0 470V418z" fill="#E8EEF8"/>
+<path d="M308.0 418V470L310.0 478L312.0 470V418z" fill="#E8EEF8"/>
+<path d="M318.0 418V470L320.0 478L322.0 470V418z" fill="#E8EEF8"/>
+<path d="M328.0 418V470L330.0 478L332.0 470V418z" fill="#E8EEF8"/>
+<path d="M338.0 418V470L340.0 478L342.0 470V418z" fill="#E8EEF8"/>
+<path d="M348.0 418V470L350.0 478L352.0 470V418z" fill="#E8EEF8"/>
+<path d="M358.0 418V470L360.0 478L362.0 470V418z" fill="#E8EEF8"/>
+<path d="M368.0 418V470L370.0 478L372.0 470V418z" fill="#E8EEF8"/>
+<path d="M378.0 418V470L380.0 478L382.0 470V418z" fill="#E8EEF8"/>
+<path d="M388.0 418V470L390.0 478L392.0 470V418z" fill="#E8EEF8"/>
+<path d="M398.0 418V470L400.0 478L402.0 470V418z" fill="#E8EEF8"/>
+<path d="M458.0 418V470L464.0 486L470.0 470V418z" fill="#0B1220" stroke="#A5B4CE" stroke-width="1.6"/>
+<path d="M478.0 418V470L484.0 486L490.0 470V418z" fill="#0B1220" stroke="#A5B4CE" stroke-width="1.6"/>
+<text x="102" y="510" font-size="22" font-weight="700" fill="#E8EEF8" text-anchor="middle">5</text>
+<text x="102" y="532" font-size="15" fill="#E8EEF8" text-anchor="middle">открытых</text>
+<text x="102" y="552" font-size="15" fill="#E8EEF8" text-anchor="middle">исследований</text>
+<text x="102" y="572" font-size="15" fill="#A5B4CE" text-anchor="middle">GitHub</text>
+<text x="226" y="510" font-size="22" font-weight="700" fill="#E8EEF8" text-anchor="middle">7</text>
+<text x="226" y="532" font-size="15" fill="#E8EEF8" text-anchor="middle">патентных</text>
+<text x="226" y="552" font-size="15" fill="#E8EEF8" text-anchor="middle">заявок</text>
+<text x="226" y="572" font-size="15" fill="#A5B4CE" text-anchor="middle">6 семейств</text>
+<text x="226" y="592" font-size="15" fill="#A5B4CE" text-anchor="middle">не выданы</text>
+<text x="350" y="510" font-size="22" font-weight="700" fill="#E8EEF8" text-anchor="middle">11</text>
+<text x="350" y="532" font-size="15" fill="#E8EEF8" text-anchor="middle">публикаций</text>
+<text x="350" y="552" font-size="15" fill="#E8EEF8" text-anchor="middle">и отчётов</text>
+<text x="350" y="572" font-size="15" fill="#A5B4CE" text-anchor="middle">Research Hub</text>
+<text x="474" y="510" font-size="22" font-weight="700" fill="#E8EEF8" text-anchor="middle">2</text>
+<text x="474" y="532" font-size="15" fill="#E8EEF8" text-anchor="middle">юрлица</text>
+<text x="474" y="552" font-size="15" fill="#A5B4CE" text-anchor="middle">США</text>
+<text x="474" y="572" font-size="15" fill="#A5B4CE" text-anchor="middle">Казахстан</text>
+<text x="552" y="448" font-size="15" font-weight="700" fill="#A5B4CE" letter-spacing="1.5">НА ЧЁМ</text>
+<text x="552" y="469" font-size="15" font-weight="700" fill="#A5B4CE" letter-spacing="1.5">СТОИТ</text>
+<rect x="64" y="122" width="448" height="48" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 5" stroke-linecap="round"/>
+<rect x="40" y="170" width="496" height="204" fill="#121E34" stroke="#A5B4CE" stroke-width="1.2"/>
+<rect x="76.5" y="134" width="31" height="24" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="120" y="134" width="31" height="24" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="163.5" y="134" width="31" height="24" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="207" y="134" width="31" height="24" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="250.5" y="134" width="31" height="24" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="294.5" y="134" width="31" height="24" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="338" y="134" width="31" height="24" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="381.5" y="134" width="31" height="24" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="425" y="134" width="31" height="24" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<rect x="468.5" y="134" width="31" height="24" rx="3" fill="none" stroke="#94A3B8" stroke-width="1.6" stroke-dasharray="0.1 4" stroke-linecap="round"/>
+<line x1="40" y1="218" x2="536" y2="218" stroke="#2A3B5E" stroke-width="1.2"/>
+<rect x="56" y="182" width="64" height="24" rx="3" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="9 5"/>
+<rect x="136" y="182" width="64" height="24" rx="3" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="9 5"/>
+<rect x="216" y="182" width="64" height="24" rx="3" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="9 5"/>
+<rect x="296" y="182" width="64" height="24" rx="3" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="9 5"/>
+<rect x="376" y="182" width="64" height="24" rx="3" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="9 5"/>
+<rect x="456" y="182" width="64" height="24" rx="3" fill="none" stroke="#818CF8" stroke-width="1.8" stroke-dasharray="9 5"/>
+<line x1="40" y1="266" x2="536" y2="266" stroke="#2A3B5E" stroke-width="1.2"/>
+<rect x="76" y="230" width="64" height="24" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.6"/><rect x="80" y="234" width="56" height="16" rx="1.5" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+<rect x="196" y="230" width="64" height="24" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.6"/><rect x="200" y="234" width="56" height="16" rx="1.5" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+<rect x="316" y="230" width="64" height="24" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.6"/><rect x="320" y="234" width="56" height="16" rx="1.5" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+<rect x="436" y="230" width="64" height="24" rx="3" fill="none" stroke="#38BDF8" stroke-width="1.6"/><rect x="440" y="234" width="56" height="16" rx="1.5" fill="none" stroke="#38BDF8" stroke-width="1.4"/>
+<line x1="40" y1="314" x2="536" y2="314" stroke="#2A3B5E" stroke-width="1.2"/>
+<rect x="54" y="278" width="41" height="24" rx="3" fill="#34D399"/>
+<rect x="107.5" y="278" width="41" height="24" rx="3" fill="#34D399"/>
+<rect x="161" y="278" width="41" height="24" rx="3" fill="#34D399"/>
+<rect x="214" y="278" width="41" height="24" rx="3" fill="#34D399"/>
+<rect x="267.5" y="278" width="41" height="24" rx="3" fill="#34D399"/>
+<rect x="321" y="278" width="41" height="24" rx="3" fill="#34D399"/>
+<rect x="374" y="278" width="41" height="24" rx="3" fill="#34D399"/>
+<rect x="427.5" y="278" width="41" height="24" rx="3" fill="#34D399"/>
+<rect x="481" y="278" width="41" height="24" rx="3" fill="#34D399"/>
+<path d="M82.0 374V346.0a20 20 0 0 1 40 0V374z" fill="#0B1220" stroke="#E8EEF8" stroke-width="1.8"/>
+<path d="M206.0 374V346.0a20 20 0 0 1 40 0V374z" fill="#0B1220" stroke="#E8EEF8" stroke-width="1.8"/>
+<path d="M330.0 374V346.0a20 20 0 0 1 40 0V374z" fill="#0B1220" stroke="#E8EEF8" stroke-width="1.8"/>
+<path d="M454.0 374V346.0a20 20 0 0 1 40 0V374z" fill="#0B1220" stroke="#E8EEF8" stroke-width="1.8"/>
+<line x1="32" y1="374" x2="688" y2="374" stroke="#A5B4CE" stroke-width="1.8"/>
+<text x="102" y="396" font-size="15" font-weight="700" fill="#E8EEF8" text-anchor="middle">Партнёрство</text>
+<text x="226" y="396" font-size="15" font-weight="700" fill="#E8EEF8" text-anchor="middle">Поддержать</text>
+<text x="350" y="396" font-size="15" font-weight="700" fill="#E8EEF8" text-anchor="middle">Учиться</text>
+<text x="474" y="396" font-size="15" font-weight="700" fill="#E8EEF8" text-anchor="middle">Читать</text>
+<text x="40" y="52" font-size="15" font-weight="700" fill="#A5B4CE" letter-spacing="1.5">НАСКОЛЬКО ПОСТРОЕНО</text>
+<path d="M288 72l3.14286 7.85714l7.85714 3.14286l-7.85714 3.14286l-3.14286 7.85714l-3.14286 -7.85714l-7.85714 -3.14286l7.85714 -3.14286z" fill="#E8EEF8"/>
+<text x="552" y="144" font-size="20" font-weight="700" fill="#94A3B8">10</text>
+<text x="552" y="163" font-size="15" fill="#A5B4CE">в планах</text>
+<text x="552" y="192" font-size="20" font-weight="700" fill="#818CF8">6</text>
+<text x="552" y="211" font-size="15" fill="#A5B4CE">в разработке</text>
+<text x="552" y="240" font-size="20" font-weight="700" fill="#38BDF8">4</text>
+<text x="552" y="259" font-size="15" fill="#A5B4CE">построены</text>
+<text x="552" y="288" font-size="20" font-weight="700" fill="#34D399">9</text>
+<text x="552" y="307" font-size="15" fill="#A5B4CE">работают</text>
+<text x="552" y="73" font-size="20" font-weight="700" fill="#E8EEF8">1</text>
+<text x="552" y="92" font-size="15" fill="#A5B4CE">долгосрочное</text>
+<text x="552" y="110" font-size="15" fill="#A5B4CE">видение</text>
+<text x="728" y="115.5" font-size="15" font-weight="700" fill="#A5B4CE" letter-spacing="1.5">ADVANCED SCIENTIFIC</text>
+<text x="728" y="137.5" font-size="15" font-weight="700" fill="#A5B4CE" letter-spacing="1.5">RESEARCH PROJECTS · ASRP</text>
+<text x="728" y="189" font-size="43" font-weight="700" fill="#FFFFFF">Экосистема ASRP</text>
+<text x="728" y="226" font-size="19" fill="#A5B4CE">Вход в ASRP: что построено, на чём стоит</text>
+<text x="728" y="253" font-size="19" fill="#A5B4CE">и как подключиться.</text>
+<rect x="728.0" y="275.0" width="296.0" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#A5B4CE" stroke-width="1.6"/>
+<rect x="744.0" y="287.0" width="14" height="14" rx="2" fill="#34D399"/>
+<text x="768" y="300" font-size="16" font-weight="700" fill="#E8EEF8">9 работают · 4 построены</text>
+<rect x="728.0" y="323.0" width="301.0" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#A5B4CE" stroke-width="1.6"/>
+<rect x="743.0" y="337.0" width="16" height="10" rx="2" fill="#E8EEF8"/>
+<text x="768" y="348" font-size="16" font-weight="700" fill="#E8EEF8">5 открытых исследований</text>
+<rect x="728.0" y="371.0" width="373.5" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#A5B4CE" stroke-width="1.6"/>
+<path d="M743.0 397.0L751.0 383.0L759.0 397.0z" fill="#A5B4CE"/>
+<text x="768" y="396" font-size="16" font-weight="700" fill="#E8EEF8">7 патентных заявок · не выданы</text>
+<rect x="728.0" y="419.0" width="287.0" height="38" rx="19" fill="#0B1220" fill-opacity="0.6" stroke="#A5B4CE" stroke-width="1.6"/>
+<path d="M745.0 446.0V437.0a6 6 0 0 1 12 0V446.0" fill="none" stroke="#E8EEF8" stroke-width="1.8"/>
+<text x="768" y="444" font-size="16" font-weight="700" fill="#E8EEF8">4 способа подключиться</text>
+<text x="728" y="492" font-size="15" fill="#A5B4CE">Стадии — на 29 декабря 2026. Числа по</text>
+<text x="728" y="513" font-size="15" fill="#A5B4CE">исследованиям проверены 21 декабря 2026.</text>
 </svg>

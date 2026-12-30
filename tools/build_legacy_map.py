@@ -37,6 +37,8 @@ DEC_PAGES = (["README", "MONEY_WHEEL", "README", "AT_A_GLANCE", "WHERE_THINGS_AR
              + ["FUNDING"] * 3 + ["README", "TRACK_RECORD", "OUTREACH", "OUTREACH", "MEDIA_AND_CHANNELS", "ROADMAP", "TARGET_MARKETS",
                                   "MARKET_ANALYSIS", "TEAM"] + ["LEGAL_ENTITIES"] * 3
              + ["VALUATION_SUMMARY", "PARTNERSHIPS_AND_TERMS", "README", "PARTNERSHIPS_AND_TERMS"])
+# December sections whose content went to two pages: heading number in DEC_PAGES -> the second page
+DEC_ALSO = {DEC_PAGES.index("PATHS_TO_MONEY_PRODUCTS"): "PATHS_TO_MONEY_RESEARCH"}
 T = {
     "en": dict(title="ASRP Ecosystem — Where the old sections went", other="**English | [Русский](OLD_README_LINKS.ru.md)**", root="README.md",
                note="The main page became a short hub on 30 December 2026. A link to a section of an earlier main page now opens the top of "
@@ -105,12 +107,13 @@ def rows(archive, lang):
     return out
 
 
-def row_line(old, page, anchor):
+def row_line(old, page, anchor, also=None):
     rel = os.path.relpath(page, "docs").replace(os.sep, "/")
     title = heads(page)[0][0].split(" — ", 1)[-1]
     if anchor:
         title += " → " + clean(dict((a, t) for t, a in heads(page))[anchor])
-    return "| %s | [%s](%s%s) |" % (old, title, rel, "#" + anchor if anchor else "")
+    second = " · [%s](%s)" % (heads(also)[0][0].split(" — ", 1)[-1], os.path.basename(also)) if also else ""
+    return "| %s | [%s](%s%s)%s |" % (old, title, rel, "#" + anchor if anchor else "", second)
 
 
 def build(lang):
@@ -119,7 +122,8 @@ def build(lang):
            "> " + t["note"], "", "---", ""]
     for head, archive in ((t["dec"], DEC[lang]), (t["nov"], NOV)):
         out += ["## " + head, "", t["arch"] % archive, "", t["head"], "|---|---|"]
-        out += [row_line(old, page, a) for _, old, page, a in rows(archive, lang)] + [""]
+        also = {i: "docs/" + p + (".ru.md" if lang == "ru" else ".md") for i, p in DEC_ALSO.items()} if archive != NOV else {}
+        out += [row_line(old, page, a, also.get(i)) for i, (_, old, page, a) in enumerate(rows(archive, lang))] + [""]
     import build_nav
     return build_nav.apply(OUT[lang], "\n".join(out))
 

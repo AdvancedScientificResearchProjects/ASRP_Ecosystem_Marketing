@@ -1,6 +1,6 @@
 **[English](OUTREACH.md) | Русский**
 
-[Экосистема ASRP](../README.ru.md) → [Партнёрам: деньги и рынки](README.ru.md#партнёрам-деньги-и-рынки) → **Аутрич**
+[Экосистема ASRP](../README.ru.md) → [Партнёрам: деньги и рынки](README.ru.md#партнёрам-деньги-и-рынки) → **Внешние контакты**
 
 <div align="center">
 
@@ -96,7 +96,7 @@
 
 ---
 
-[← Кейсы](TRACK_RECORD.ru.md) · [Партнёрам: деньги и рынки](README.ru.md#партнёрам-деньги-и-рынки) · [Медиа и каналы →](MEDIA_AND_CHANNELS.ru.md)
+[← Примеры работ](TRACK_RECORD.ru.md) · [Партнёрам: деньги и рынки](README.ru.md#партнёрам-деньги-и-рынки) · [Медиа и каналы →](MEDIA_AND_CHANNELS.ru.md)
 
 [Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 

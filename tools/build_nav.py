@@ -9,8 +9,9 @@ Writes
   docs/README.md / .ru.md         the same markers: every page with one line about it
   docs/*.md                       line 3: the breadcrumb "ASRP ecosystem -> subject -> this page"
                                   last lines: <!-- page-nav:start --> ... <!-- page-nav:end -->  previous / next page of the subject
-Not touched: pages listed as `frozen`, and pages with the market header (<!-- nav:start -->), whose navigation comes from
-tools/market_nav.py. Generators of whole pages (check_memory_sync.py, build_legacy_map.py) call `apply()` on their text.
+  whitepaper/, graph/             the README pages named in the registry: the same breadcrumb and last lines
+Not touched: pages listed as `frozen`. A page with the market header (<!-- nav:start -->) keeps the header and the footer that
+tools/market_nav.py writes; if it is named in the registry (docs/MARKET_ANALYSIS), only the last lines are added below them. Generators of whole pages (check_memory_sync.py, build_legacy_map.py) call `apply()` on their text.
 Standard library only.
 """
 import json
@@ -78,19 +79,20 @@ def footer(path):
     return "\n".join([P_START, NOTE, "", "---", ""] + ([" · ".join(line), ""] if line else []) + [" · ".join(home), "", P_END])
 
 
-def managed(path, text):
+def managed(path):
     stem, _ = split(path)
-    return stem in SECTION and stem.startswith("docs/") and stem not in MAP["frozen"] and market_nav.START not in text
+    return stem in SECTION and stem not in MAP["frozen"]
 
 
 def apply(path, text):
     """The page text with its breadcrumb and footer (idempotent)."""
-    if not managed(path, text):
+    if not managed(path):
         return text
     lines = text.split("\n")
-    if "README" not in lines[2]:
-        raise SystemExit("%s: line 3 is not the navigation line" % path)
-    lines[2] = breadcrumb(path)
+    if market_nav.START not in text:
+        if "README" not in lines[2]:
+            raise SystemExit("%s: line 3 is not the navigation line" % path)
+        lines[2] = breadcrumb(path)
     return FOOT.sub("\n", "\n".join(lines)).rstrip("\n") + "\n\n" + footer(path) + "\n"
 
 
@@ -122,6 +124,7 @@ def outputs():
     """({path: wanted text}, [problems])"""
     out, bad = {}, []
     docs = sorted("docs/" + n for n in os.listdir(os.path.join(ROOT, "docs")) if n.endswith(".md"))
+    docs += [ext(stem, lang) for stem in ENTRY if not stem.startswith("docs/") for lang in ("en", "ru") if os.path.exists(os.path.join(ROOT, ext(stem, lang)))]
     for path in docs:
         stem, lang = split(path)
         if stem == "docs/README":

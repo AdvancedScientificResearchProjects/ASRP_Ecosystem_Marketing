@@ -28,6 +28,11 @@ Checks (H = hard, fails the run; S = soft, listed for human review)
     H9 the long main pages of December 2026 (archive/README_2026-12-30_pre-hub*.md), each against the
        corpus of its own language: URLs, numbers, dates, e-mails, handles, code spans, images, headings
        (row on OLD_README_LINKS) and every text segment (word-trigram coverage >= 0.8)
+    H10 the short cautions of tools/must_keep.json stand word for word on their page, in both languages
+        (H9 lets a line pass at 0.8 coverage, so one short caution could vanish from a long line)
+    H11 every figure the December pages displayed is still displayed, in its language, on a reader page: inside
+        <img> or srcset or as ![..](..); a plain link to the file does not count. The same for the figures
+        named in must_keep.json, on the page named there, desktop and phone file
     S1 every proper name of OLD is present in NEW
     S2 sentence level: word-trigram coverage of every OLD text segment in the same-language
        corpus (threshold 0.8)
@@ -52,6 +57,7 @@ ARCHIVE = "archive/README_2026-11-17_pre-marketing-update.md"
 TAG = "pre-marketing-update-2026-11"
 THRESHOLD = 0.8
 WAIVERS = "tools/waivers.json"
+MUST_KEEP = "tools/must_keep.json"
 # (label, archived original, English page, Russian page, table-row divisor)
 EXTRA_PAIRS = [
     ("whitepaper", "archive/whitepaper_README_2026-11-17.md", "whitepaper/README.md", "whitepaper/README.ru.md", 1),
@@ -81,9 +87,42 @@ def token_present(tok, text):
     return re.search(r"(?<![\d])" + re.escape(tok) + r"(?![\d])", text) is not None
 
 
-def new_files():
-    fs = ["README.md", "README.ru.md"] + sorted(f for f in glob.glob("docs/*.md") if "OLD_README_LINKS" not in f)
-    return [f for f in fs if os.path.exists(f)]
+def new_files(root="."):
+    fs = ["README.md", "README.ru.md"] + sorted("docs/" + os.path.basename(f) for f in glob.glob(os.path.join(root, "docs", "*.md")) if "OLD_README_LINKS" not in f)
+    return [f for f in fs if os.path.exists(os.path.join(root, f))]
+
+
+def plain(s):
+    """Text as a reader sees it: no comments, tags, link addresses or emphasis, single spaces."""
+    s = re.sub(r"<!--.*?-->", "", s, flags=re.S)
+    s = re.sub(r"\]\([^)\s]*\)", "]", re.sub(r"<[^>]*>", " ", s))
+    return re.sub(r"\s+", " ", re.sub(r"[*\[\]`]", "", s).replace("\u00a0", " "))
+
+
+def displayed(text):
+    """File names of the images a page shows (not of those it only links to)."""
+    out = re.findall(r'<img\b[^>]*?\ssrc="([^"]+)"', text) + re.findall(r'\ssrcset="([^"\s]+)', text)
+    out += re.findall(r"!\[[^\]]*\]\(([^)\s]+)\)", text)
+    return {os.path.basename(x) for x in out if "/icons/" not in x}      # small decorative marks are not figures
+
+
+def kept(root="."):
+    """({"H10...": [...], "H11...": [...]}) for tools/must_keep.json and the figures of the December pages."""
+    keep = json.load(open(os.path.join(root, MUST_KEEP), encoding="utf-8"))
+    text = lambda p: read(os.path.join(root, p)) if os.path.exists(os.path.join(root, p)) else ""  # noqa: E731
+    page = lambda c, lang: c["page"] + (".ru.md" if lang == "ru" else ".md")  # noqa: E731
+    lost = ["%s: %s" % (page(c, lang), c[lang]) for c in keep["cautions"] for lang in ("en", "ru")
+            if plain(c[lang]) not in plain(text(page(c, lang)))]
+    dark = []
+    for lang, archive in PRE_HUB:
+        pages = [f for f in new_files(root) if f.endswith(".ru.md") == (lang == "ru")]
+        shown = set().union(*(displayed(text(f)) for f in pages))
+        dark += ["%s (%s) is on no page" % (n, lang) for n in sorted(displayed(text(archive)) - shown)]
+    for c in keep["figures"]:
+        for lang in ("en", "ru"):
+            here = displayed(text(page(c, lang)))
+            dark += ["%s: %s.%s.svg" % (page(c, lang), s, lang) for s in (c["figure"], c["figure"] + "-mobile") if "%s.%s.svg" % (s, lang) not in here]
+    return {"H10_cautions_missing": lost, "H11_figures_not_displayed": dark}
 
 
 def tracked_markdown():
@@ -296,6 +335,9 @@ def main():
                                clean["en"], clean["ru"] if lang == "ru" else clean["en"])
         bad += ["text: line %d, coverage %.2f: %s" % (s["line"], s["coverage"], s["text"]) for s in low9]
         res["hard"]["H9_december_%s_missing" % lang] = bad
+
+    # H10, H11 short cautions and displayed figures
+    res["hard"].update(kept())
 
     # S3 table rows
     def rows(text):

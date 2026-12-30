@@ -41,6 +41,7 @@ from svgkit import FONT, esc, ROOT, BG0, PANEL, PANEL_HI, LINE, INK, MUTED, TEAL
 OUT = "docs/assets/diagrams/%s%s.%s.svg"
 CONTOURS = pl.DATA["contours"]
 K = {"en": "contour ", "ru": "контур "}
+PHONE = 470      # width of a phone figure: 16 units stay above 11 px in the 324 px column of a 390 px screen
 ALL_STAGES = STAGES + ("vision",)
 
 
@@ -349,7 +350,7 @@ def contours_desktop(lang):
 
 
 def contours_phone(lang):
-    f, X, W = Fig(480, lang), 18, 444
+    f, X, W = Fig(PHONE, lang), 13, 444
     y = f.opening(f.L(T21["title"]), f.L(T21["sub"]), X, W, True) + 26
     hub21(f, X, y, W, 236)
     y = f.para(X, y + 236 + 30, f.L(T21["centre"]), W, fill=INK) + 4
@@ -538,7 +539,7 @@ def roads_desktop(lang):
 
 
 def roads_phone(lang):
-    f, X, W = Fig(480, lang), 18, 444
+    f, X, W = Fig(PHONE, lang), 13, 444
     y = f.opening(f.L(T22["title"]), f.L(T22["sub"]), X, W, True) + 26
     for i, t in enumerate(TRUNK):
         y += trunk_card(f, t, X, y, W, i + 1)
@@ -763,7 +764,7 @@ def roots_desktop(lang):
 
 
 def roots_phone(lang):
-    f, X, W = Fig(480, lang), 18, 444
+    f, X, W = Fig(PHONE, lang), 13, 444
     y = f.opening(f.L(T23["title"]), f.L(T23["sub"]), X, W, True) + 24
     for ln in LANES:
         h = lane_head(f, ln, 0, 0, W)
@@ -862,18 +863,19 @@ BANDS = (
         "Баннер ведёт со статьи или курса к другому продукту; учёт его продаж в разработке."))),
     (G("shop", ("ASRP shop and goods", "Магазин ASRP и товары"), "dev", (1, 2, 3, 7), None, (
         ("dev", ("DAAT crystal", "Кристалл DAAT"), ("campaign planned for 12 January 2027", "кампания намечена на 12 января 2027")),
-        ("dev", ("“Channel 19” chocolate", "Шоколад «Канал 19»"), ("", "")),
+        ("dev", ("“Channel 19” chocolate", "Шоколад «Канал 19»"), ("no date", "без даты")),
         ("dev", ("Tarot study cards", "Учебные карты Таро"), ("June 2027", "июнь 2027")),
         ("plan", ("Full Tarot deck", "Полная колода Таро"), ("", "")),
         ("dev", ("“Thirty Mornings” dream diary", "Дневник снов «Тридцать утр»"), ("", "")),
         ("dev", ("Inspira-X", "Inspira-X"), ("a breathing trainer; campaign planned for 13 April 2027", "дыхательный тренажёр; кампания намечена на 13 апреля 2027")),
         ("dev", ("ASRP.art prints", "Принты ASRP.art"), ("2 March 2027", "2 марта 2027")),
         ("dev", ("Pages or files exist", "Есть страницы или файлы"), ("“Bench cards”, emitter audio programs, the “Same Night” app", "«Карты для стенда», аудиопрограммы излучателя, приложение «Та же ночь»")),
-        ("plan", ("Embedded kit", "Набор по встроенным системам"), ("September 2027; also four books, honey, “living water”", "сентябрь 2027; а также четыре книги, мёд, «живая вода»"))),
+        ("plan", ("Embedded kit", "Набор по встроенным системам"), ("September 2027", "сентябрь 2027")),
+        ("plan", ("Four books, honey, “living water”", "Четыре книги, мёд, «живая вода»"), ("no date", "без даты"))),
         (("DAAT crystal: USD 3,500, " + PRICE[0], "Кристалл DAAT: 3 500 долларов, " + PRICE[1]), "dev")),
      G("school", _n("school"), "on", (1, 2, 3, 4, 5, 6, 7),
-       ("ASRP accredits the graduate and issues a diploma (" + OWNER[0] + "); the serial number is planned.",
-        "ASRP аккредитует выпускника и выдаёт диплом (" + OWNER[1] + "); серийный номер в планах."), (
+       ("Of the 14 courses on sale, 4 have a finished programme; the programmes of the other 10 are still being written. ASRP accredits the graduate and issues a diploma (" + OWNER[0] + "); the serial number is planned.",
+        "Из 14 курсов в продаже программа готова у 4, у остальных 10 она ещё пишется. ASRP аккредитует выпускника и выдаёт диплом (" + OWNER[1] + "); серийный номер в планах."), (
         ("on", ("Consciousness and practice", "Сознание и практика"),
          ("Lucid Dreams; Tarot: Semiotics and Hermeneutics; Extrasensory Perception; Artifacts", "«Осознанные сновидения»; «Таро: семиотика и герменевтика»; «Экстрасенсорика»; «Артефакты»")),
         ("on", ("Body", "Тело"), ("Breathing Practices; Bodybuilding for Women", "«Дыхательные практики»; «Бодибилдинг для женщин»")),
@@ -881,7 +883,8 @@ BANDS = (
          ("Embedded Systems; Microelectronics; RTOS and Embedded OS; Communication Protocols and Telemetry; Robotics; Security, SSH and Debugging; AI Agents; Finsler Geometry",
           "«Встроенные системы»; «Микроэлектроника»; «RTOS и встраиваемые ОС»; «Протоколы связи и телеметрия»; «Робототехника»; «Безопасность, SSH и отладка»; «ИИ-агенты»; «Финслерова геометрия»")),
         ("built", ("Research tariff", "Исследовательский тариф"), ("a discount for voluntary consent that can be withdrawn", "скидка за добровольное согласие, которое можно отозвать")),
-        ("on", ("Training for company teams", "Обучение команд компаний"), ("by request", "по запросу"))),
+        ("on", ("Training for company teams", "Обучение команд компаний"), ("by request", "по запросу")),
+        ("plan", ("Certified operator", "Сертифицированный оператор"), ("a role for a graduate who checks crystals", "роль выпускника, который проверяет кристаллы"))),
        ((_f("school")[0] + ", " + PRICE[0], _f("school")[1] + ", " + PRICE[1]), "on"), gate=True),
      G("art", _n("art"), "built", (6,),
        ("a passport of the work; three experts check rules and documents", "паспорт работы; три эксперта проверяют правила и документы"),
@@ -1289,7 +1292,7 @@ def map_desktop(lang):
 
 
 def map_phone(lang):
-    f, X, W = Fig(480, lang), 14, 452
+    f, X, W = Fig(PHONE, lang), 9, 452
     y = f.opening(f.L(T24["title"]), f.L(T24["sub"]), X, W, True) + 22
     ix, iw = X + 12, W - 24
     for i, groups in enumerate(BANDS):

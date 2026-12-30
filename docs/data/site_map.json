@@ -341,14 +341,14 @@
     {
      "page": "docs/TRACK_RECORD",
      "en": "Track record",
-     "ru": "Кейсы",
+     "ru": "Примеры работ",
      "desc_en": "nine documented cases, including the ones that did not work out",
      "desc_ru": "девять задокументированных случаев, включая те, что не получились"
     },
     {
      "page": "docs/OUTREACH",
      "en": "Outreach",
-     "ru": "Аутрич",
+     "ru": "Внешние контакты",
      "desc_en": "engagement funnel and the log of external reactions",
      "desc_ru": "воронка аутрича и журнал внешних реакций"
     },
@@ -453,7 +453,7 @@
     {
      "page": "docs/RECOMMENDATIONS",
      "en": "Agents sweep: repository recommendations",
-     "ru": "Рейд агентов: рекомендации по репозиториям",
+     "ru": "Проверка репозиториев агентами: рекомендации",
      "desc_en": "per-repo findings, fixes and their valuation impact (17 repos, priorities)",
      "desc_ru": "находки по каждому репо, правки и их влияние на оценку (17 репо, приоритеты)"
     },

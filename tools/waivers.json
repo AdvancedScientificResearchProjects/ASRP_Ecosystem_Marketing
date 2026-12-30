@@ -257,6 +257,43 @@
     ": Поддержать:** если эта работа для вас ценна — [asrp.tech/ru/patrons]\""
    ],
    "reason": "Reworded on purpose for the short hub of 30 December 2026: the same statement stands in shorter or newer words on README (wheel steps, contacts, licence, patron line) or on docs/MONEY_WHEEL, docs/FUNDING, docs/PARTNERSHIPS_AND_TERMS, docs/VALUATION_SUMMARY."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "matches": [
+    ": an article brings a buyer, and the media earns a share",
+    ": dreams go through GMS to GFS and become forecasts",
+    ": an open study trains engineers who can take contracts",
+    ": a market for dreams, insights and art pays for science",
+    ": readers of dream stories buy goods for the night"
+   ],
+   "reason": "Acceptance review of 30 December 2026: the old sentence voiced a plan as a fact. The same contour stands in the table of README with 'is meant to' and the stage of each part (docs/data/hub.json); no fact was dropped."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "matches": [
+    ": статья приводит покупателя, и СМИ получает долю",
+    ": сны идут через GMS в GFS и становятся прогнозами",
+    ": открытое исследование готовит инженеров, которые могут брать контракты",
+    ": рынок снов, озарений и искусства оплачивает науку",
+    ": читатели материалов о снах покупают товары для ночи"
+   ],
+   "reason": "Acceptance review of 30 December 2026: the old sentence voiced a plan as a fact. The same contour stands in the table of README.ru with «по замыслу» and the stage of each part (docs/data/hub.json); no fact was dropped."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "match": ": Искусственный интеллект забирает рутинную умственную работу",
+   "reason": "Acceptance review of 30 December 2026: plainer Russian for the same sentence on README.ru («приборы» for «инструменты», «люди смогут обмениваться результатами»)."
+  },
+  {
+   "check": "H9_december_en_missing",
+   "match": ": ASRP Ecosystem header drawn as a building in section.",
+   "reason": "Text equivalent of the banner. The banner now counts the stage table of README (29 December 2026) instead of the Q2 list; the Q2 counts 4, 12 and 3 stand on docs/STATUS_TODAY, docs/AT_A_GLANCE and docs/HISTORY_2026Q2, the studies, applications and entities are unchanged in the new text."
+  },
+  {
+   "check": "H9_december_ru_missing",
+   "match": ": Шапка «Экосистема ASRP» нарисована как здание в разрезе.",
+   "reason": "Text equivalent of the banner. The banner now counts the stage table of README.ru (29 December 2026) instead of the Q2 list; the Q2 counts 4, 12 and 3 stand on docs/STATUS_TODAY.ru, docs/AT_A_GLANCE.ru and docs/HISTORY_2026Q2.ru, the studies, applications and entities are unchanged in the new text."
   }
  ]
 }

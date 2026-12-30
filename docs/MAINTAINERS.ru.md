@@ -152,7 +152,7 @@ ASRP_Ecosystem_Marketing/
 
 ---
 
-[← Рейд агентов: рекомендации по репозиториям](RECOMMENDATIONS.ru.md) · [Репозитории и записи](README.ru.md#репозитории-и-записи)
+[← Проверка репозиториев агентами: рекомендации](RECOMMENDATIONS.ru.md) · [Репозитории и записи](README.ru.md#репозитории-и-записи)
 
 [Главная](../README.ru.md) · [ASRP за пять минут](ASRP_IN_FIVE_MINUTES.ru.md) · [Все страницы](README.ru.md)
 
