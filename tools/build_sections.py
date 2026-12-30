@@ -83,7 +83,7 @@ def links(it, col, lang):
     save(f"story-{name}-mobile.{lang}", 358, hh, d[i], g, col=col, glow=(.2, .5))
 
 def story(it, col, lang):
-    _, name, d, st = it; A.LANG[0] = lang; i = lang == "en"; n = len(st); linked = name != "partners"
+    _, name, d, st = it; A.LANG[0] = lang; i = lang == "en"; n = len(st); linked = name not in ("partners", "program")
     W, H = 766, 168 if any(x[3] for x in st) else 142; w = W / n; g = stars(W, H, 26, name)
     for j, x in enumerate(st):
         cx = w * (j + .5); l1, l2 = x[2 if i else 1]

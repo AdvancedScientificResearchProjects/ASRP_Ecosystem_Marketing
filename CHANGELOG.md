@@ -6,6 +6,10 @@
 
 ## 2026-12-30 — two pictures on the main page, dream studies, pages for FBHFS and the biophotonic system
 
+- “Research and patents” opens with the mission and the six areas of the scientific programme (after the official description
+  of ASRP); the areas are kept apart from today's studies. The block “What research leads to” is replaced by “What we have
+  published and what we are working on”: the report, the application, GFS, the course. The section and the opening of the main
+  page speak in the team's voice.
 - “About ASRP” has “Quarterly reports”: an index of records of how the ecosystem looked at the end of a quarter. The first record
   is “Q2 2026: an archive review of nine figures” (the former page about the second quarter; its address and anchors are kept).
 - New icons on the doors of the main page: gold ingots on “How ASRP earns”; the journal beside the media outlet on “Media”.

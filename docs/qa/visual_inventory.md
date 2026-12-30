@@ -6,13 +6,13 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 
 ## Summary
 
-- **svg:** 2315
-- **png:** 2318
+- **svg:** 2319
+- **png:** 2322
 - **xml_invalid:** 0
 - **png_twin_missing:** 0
 - **language_twin_missing:** 5
-- **animation_missing:** 2157
-- **review_required:** 2315
+- **animation_missing:** 2161
+- **review_required:** 2319
 
 ## Files
 
@@ -2209,6 +2209,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/story-partners-talk.ru.svg` | PASS | `0 0 766 142` | 10 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/story-partners.en.svg` | PASS | `0 0 766 142` | 6 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/story-partners.ru.svg` | PASS | `0 0 766 142` | 6 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-program-mobile.en.svg` | PASS | `0 0 358 412` | 12 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-program-mobile.ru.svg` | PASS | `0 0 358 412` | 12 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-program.en.svg` | PASS | `0 0 766 142` | 12 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-program.ru.svg` | PASS | `0 0 766 142` | 12 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/story-repos-mobile.en.svg` | PASS | `0 0 358 280` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/story-repos-mobile.ru.svg` | PASS | `0 0 358 280` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/story-repos.en.svg` | PASS | `0 0 766 142` | 8 | 0 | 15.0 | yes | no_svg_animation_tag |
@@ -2217,10 +2221,10 @@ Generated: `deterministic build (tools/gate0_inventory.py); see git log for the 
 | `docs/assets/sections/story-research-method-mobile.ru.svg` | PASS | `0 0 358 346` | 10 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/story-research-method.en.svg` | PASS | `0 0 766 142` | 10 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/story-research-method.ru.svg` | PASS | `0 0 766 142` | 10 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/story-research-mobile.en.svg` | PASS | `0 0 358 450` | 14 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
-| `docs/assets/sections/story-research-mobile.ru.svg` | PASS | `0 0 358 450` | 14 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
-| `docs/assets/sections/story-research.en.svg` | PASS | `0 0 766 304` | 14 | 0 | 15.0 | yes | no_svg_animation_tag |
-| `docs/assets/sections/story-research.ru.svg` | PASS | `0 0 766 304` | 14 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-research-mobile.en.svg` | PASS | `0 0 358 390` | 12 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-research-mobile.ru.svg` | PASS | `0 0 358 390` | 12 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
+| `docs/assets/sections/story-research.en.svg` | PASS | `0 0 766 248` | 12 | 0 | 15.0 | yes | no_svg_animation_tag |
+| `docs/assets/sections/story-research.ru.svg` | PASS | `0 0 766 248` | 12 | 0 | 15.0 | yes | no_svg_animation_tag |
 | `docs/assets/sections/story-school-mobile.en.svg` | PASS | `0 0 358 650` | 21 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/story-school-mobile.ru.svg` | PASS | `0 0 358 650` | 21 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |
 | `docs/assets/sections/story-school.en.svg` | PASS | `0 0 766 310` | 22 | 0 | 14.5 | yes | font_below_15px; no_svg_animation_tag |

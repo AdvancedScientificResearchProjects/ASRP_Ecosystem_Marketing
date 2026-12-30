@@ -17,6 +17,8 @@ Night, a lake, an observatory on the shore: here ASRP does its research. A beam 
 
 # ASRP Ecosystem Map
 
+**We are Advanced Scientific Research Projects (ASRP), an independent scientific research alliance.** Our mission is to integrate scattered disciplines into a unified paradigm of the evolution of consciousness, matter, and the Universe. We work at the intersection of disciplines and develop technologies, models and systems that expand the limits of human perception. The core team is three people: [who we are](docs/TEAM.md) · [our scientific programme](docs/sections/RESEARCH.md#six-areas-of-our-scientific-programme).
+
 **Advanced Scientific Research Projects (ASRP)** is an early-stage private research group that runs research, education, media and commerce as one cross-linked ecosystem. This page is the entry point: what is built, what it rests on, and how to partner, support, study or read.
 
 **New here?** Start with the short story: **[ASRP in five minutes](docs/ASRP_IN_FIVE_MINUTES.md)**.
